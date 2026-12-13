@@ -10351,7 +10351,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Inflammatory bowel disease is a relative contraindication to external beam radiation therapy, as are active collagen vascular disease and microvascular damage from hypertension or diabetes.** Bowel dysfunction is a potential short-term or delayed side effect of radiation.\n\n**A. radical prostatectomy בניתוח \"פתוח\" יעיל יותר מניתוח לפרוסקופי במקרה של ממאירות.** In experienced hands, laparoscopic and robotic prostatectomy give outcomes comparable to open surgery and may involve less morbidity.\n**B. מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is listed among the relative contraindications to external beam radiation, and bowel dysfunction is a known radiation side effect.\n**C. טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Incontinence is the primary side effect after prostatectomy, whereas brachytherapy implants emit short-range radiation that generally avoids the bladder and rectum.\n**D. טיפול הורמונלי נאו-אדג'ובנטי יכול להפחית סיבוכים גם של ניתוח וגם של קרינה.** Randomized trials showed no benefit of neoadjuvant hormonal therapy with prostatectomy, and with radiation it is given for intermediate- and high-risk disease, not to lessen complications.\n\nTrap: Neoadjuvant hormonal therapy for both surgery and radiation tempts because it benefits selected radiation patients, but trials showed no benefit before prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "**Inflammatory bowel disease is a relative contraindication to external beam radiation therapy, as are active collagen vascular disease and microvascular damage from hypertension or diabetes.** Bowel dysfunction is a potential short-term or delayed side effect of radiation.\n\n**A. radical prostatectomy בניתוח \"פתוח\" יעיל יותר מניתוח לפרוסקופי במקרה של ממאירות.** In experienced hands, laparoscopic and robotic prostatectomy give outcomes comparable to open surgery and may involve less morbidity.\n**B. מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is a relative contraindication to external beam radiation, and bowel dysfunction is a known radiation side effect.\n**C. טיפול ב- brachytherapy כרוך בסיכון גבוה לאי שליטה על שתן לטווח ארוך.** Incontinence is the primary side effect after prostatectomy, whereas brachytherapy implants emit short-range radiation that generally avoids the bladder and rectum.\n**D. טיפול הורמונלי נאו-אדג'ובנטי יכול להפחית סיבוכים גם של ניתוח וגם של קרינה.** Randomized trials showed no benefit of neoadjuvant hormonal therapy with prostatectomy, and with radiation it is given for intermediate- and high-risk disease, not to lessen complications.\n\nTrap: Neoadjuvant hormonal therapy for both surgery and radiation tempts because it benefits selected radiation patients, but trials showed no benefit before prostatectomy.\n\nReference · Hazzard 8e, pp. 1414–1415.",
     "ref": "Hazzard 7e · p. 1463-1464",
     "images": [],
     "topic": 26,
@@ -10381,7 +10381,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is listed among the relative contraindications to external beam radiation, and bowel dysfunction is a known radiation side effect."
+          "body": ". מחלת מעי דלקתית מהווה קונטראינדיקציה יחסית לטיפול קרינתי חיצוני external beam ( radiation therapy).** Inflammatory bowel disease is a relative contraindication to external beam radiation, and bowel dysfunction is a known radiation side effect."
         }
       ],
       [
@@ -57573,19 +57573,19 @@
     "id": "mcq-c585156f3902ef8bdc5bb363",
     "sourceIndex": 769,
     "kind": "practice",
-    "q": "An 85-year-old man with metastatic lung cancer presents with bowel obstruction. He also has diabetes, peripheral vascular disease and chronic kidney disease. The team is weighing emergency surgery against conservative care. Which surgical principle applies?",
+    "q": "An 82-year-old woman who lives alone and manages her own affairs has colon cancer with 3 small liver metastases. Colonoscopy shows a sigmoid tumor that narrows the lumen so the scope barely passes, and she has had 2 episodes of cramping pain with constipation this month. She has diabetes and peripheral arterial disease. Before systemic therapy starts, which surgical plan is most appropriate?",
     "o": [
-      "Urgent operations carry higher complication rates and should guide benefit-risk counseling.",
-      "Preventive operations should be avoided in advanced cancer even when obstruction is likely.",
-      "Aging impairs late collagen remodeling while sparing early inflammatory wound responses.",
-      "Geriatric surgical comanagement improves length of stay without affecting 90-day mortality."
+      "Planned resection now, with geriatric comanagement",
+      "Systemic therapy first, operating if the tumor obstructs",
+      "Systemic therapy, since liver metastases preclude resection",
+      "Planned resection now, with standard surgical care"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Complications are more common when surgery in an older patient is done on an emergency basis, so that higher risk belongs in his benefit-risk discussion.** Comorbidity, decreased wound healing and lack of physiologic reserve prolong stay and rehabilitation, and a preventive operation is often more appropriate than waiting for an emergency.\n\n**A. Urgent operations carry higher complication rates and should guide benefit-risk counseling.** Emergency surgery carries more complications, and his diabetes and vascular disease further delay wound healing, so this risk must shape the decision.\n**B. Preventive operations should be avoided in advanced cancer even when obstruction is likely.** A preventive operation is often more appropriate in older people, for example a hemicolectomy even in advanced colorectal cancer to avoid emergency surgery for obstruction or perforation.\n**C. Aging impairs late collagen remodeling while sparing early inflammatory wound responses.** Aging compromises all phases of healing, and both the inflammatory and proliferative responses decrease, so the early inflammatory phase is not spared.\n**D. Geriatric surgical comanagement improves length of stay without affecting 90-day mortality.** Geriatric comanagement can improve 90-day postoperative mortality, so it does affect mortality.\n\nTrap: Avoiding preventive operations in advanced cancer tempts as sparing a frail patient, but a planned operation avoids the higher complication rate of emergency surgery.\n\nReference · Hazzard 8e, pp. 1388–1389.",
+    "explanation": "**Complications are more common when an older patient is operated on as an emergency, so a near-obstructing colon cancer is resected as a planned, preventive operation even when the disease is advanced.** Geriatric comanagement around surgery can improve 90-day postoperative mortality.\n\n**A. Planned resection now, with geriatric comanagement.** A preventive hemicolectomy, even in advanced colorectal cancer, avoids an emergency operation for obstruction or perforation, and geriatric comanagement can improve 90-day postoperative mortality.\n**B. Systemic therapy first, operating if the tumor obstructs.** Waiting for obstruction turns a planned operation into an emergency one, and complications are more common when surgery is done on an emergency basis.\n**C. Systemic therapy, since liver metastases preclude resection.** A hemicolectomy may be performed even in advanced colorectal cancer to prevent emergency surgery for obstruction or perforation, so liver metastases do not by themselves rule it out.\n**D. Planned resection now, with standard surgical care.** Her diabetes and vascular disease delay wound healing and her reserve is limited, and geriatric comanagement can improve 90-day postoperative mortality, a benefit standard care forgoes.\n\nTrap: Systemic therapy first tempts as treating the metastases before the primary, but her narrowed sigmoid then risks an emergency operation, where complications are more common.\n\nReference · Hazzard 8e, pp. 1388–1389.",
     "ref": "Hazzard 8e, pp. 1388–1389",
     "images": [],
     "topic": 26,
@@ -57595,46 +57595,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
       "locator": "pp. 1388–1389",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:04+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urgent operations carry higher complication rates and should guide benefit-risk counseling.** Emergency surgery carries more complications, and his diabetes and vascular disease further delay wound healing, so this risk must shape the decision."
+          "body": ". Planned resection now, with geriatric comanagement.** A preventive hemicolectomy, even in advanced colorectal cancer, avoids an emergency operation for obstruction or perforation, and geriatric comanagement can improve 90-day postoperative mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Preventive operations should be avoided in advanced cancer even when obstruction is likely.** A preventive operation is often more appropriate in older people, for example a hemicolectomy even in advanced colorectal cancer to avoid emergency surgery for obstruction or perforation."
+          "body": ". Systemic therapy first, operating if the tumor obstructs.** Waiting for obstruction turns a planned operation into an emergency one, and complications are more common when surgery is done on an emergency basis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aging impairs late collagen remodeling while sparing early inflammatory wound responses.** Aging compromises all phases of healing, and both the inflammatory and proliferative responses decrease, so the early inflammatory phase is not spared."
+          "body": ". Systemic therapy, since liver metastases preclude resection.** A hemicolectomy may be performed even in advanced colorectal cancer to prevent emergency surgery for obstruction or perforation, so liver metastases do not by themselves rule it out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Geriatric surgical comanagement improves length of stay without affecting 90-day mortality.** Geriatric comanagement can improve 90-day postoperative mortality, so it does affect mortality."
+          "body": ". Planned resection now, with standard surgical care.** Her diabetes and vascular disease delay wound healing and her reserve is limited, and geriatric comanagement can improve 90-day postoperative mortality, a benefit standard care forgoes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Complications are more common when surgery in an older patient is done on an emergency basis, so that higher risk belongs in his benefit-risk discussion.** Comorbidity, decreased wound healing and lack of physiologic reserve prolong stay and rehabilitation, and a preventive operation is often more appropriate than waiting for an emergency.\n"
+        "text": "**Complications are more common when an older patient is operated on as an emergency, so a near-obstructing colon cancer is resected as a planned, preventive operation even when the disease is advanced.** Geriatric comanagement around surgery can improve 90-day postoperative mortality.\n"
       },
       {
         "options": [
@@ -57657,7 +57657,7 @@
         ]
       },
       {
-        "text": "\nTrap: Avoiding preventive operations in advanced cancer tempts as sparing a frail patient, but a planned operation avoids the higher complication rate of emergency surgery.\n\nReference · Hazzard 8e, pp. 1388–1389."
+        "text": "\nTrap: Systemic therapy first tempts as treating the metastases before the primary, but her narrowed sigmoid then risks an emergency operation, where complications are more common.\n\nReference · Hazzard 8e, pp. 1388–1389."
       }
     ],
     "content_changed": true
@@ -58034,19 +58034,19 @@
     "id": "mcq-b770bd49be0a78af3fb136d8",
     "sourceIndex": 774,
     "kind": "practice",
-    "q": "A 76-year-old man with metastatic gastric cancer is offered palliative chemotherapy. Before the first cycle, his Chemotherapy Risk Assessment Scale for High-Age Patients result falls in the low-risk category. When you counsel him and his daughter about side effects, which toxicity estimate should you give?",
+    "q": "A 76-year-old man with metastatic gastric cancer is starting palliative chemotherapy. Before the first cycle, his Chemotherapy Risk Assessment Scale for High-Age Patients result falls in the low-risk category, and his daughter asks what to watch for at home. Which toxicity should the counseling and follow-up plan emphasize?",
     "o": [
-      "Hematologic toxicity about 33% and nonhematologic toxicity about 7%",
-      "Combined hematologic and other toxicity of about 30%",
-      "Hematologic toxicity about 7% and nonhematologic toxicity about 33%",
-      "Hematologic toxicity about 100% and nonhematologic toxicity about 93%"
+      "Neutropenia and anemia, seen in about 1 in 3 at his risk",
+      "Little in particular, as under 1 in 10 has serious toxicity",
+      "Effects other than low counts, which affect about 1 in 3",
+      "Both kinds, as over 9 in 10 at his risk develop each"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A low-risk result on the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) predicts hematologic toxicity in only about 7% and nonhematologic toxicity in about 33% of patients.** High-risk results predict about 100% and 93%; the Cancer and Aging Research Group (CARG) model reports one overall rate instead, about 30% in its low-risk band.\n\n**A. Hematologic toxicity about 33% and nonhematologic toxicity about 7%.** This reverses the pair: in the low-risk CRASH group, nonhematologic toxicity (33%) was more common than hematologic toxicity (7%).\n**B. Combined hematologic and other toxicity of about 30%.** About 30% is the overall toxicity of the low-risk band of the CARG model (0 to 5 points), a different tool reported as one overall rate.\n**C. Hematologic toxicity about 7% and nonhematologic toxicity about 33%.** Low-risk CRASH patients had only a 7% chance of hematologic and a 33% chance of nonhematologic toxicity, so side effects other than low blood counts are the main concern to discuss.\n**D. Hematologic toxicity about 100% and nonhematologic toxicity about 93%.** These are the high-risk CRASH rates, the opposite end of the scale from his low-risk result.\n\nTrap: A combined toxicity of about 30% tempts as a low-risk figure, but that is the low-risk band of the CARG model; a low-risk CRASH result separates hematologic (7%) from nonhematologic (33%) toxicity.\n\nReference · Hazzard 8e, p. 1388.",
+    "explanation": "**A low-risk result on the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) predicts hematologic toxicity in only about 7% but nonhematologic toxicity in about 33%, so counseling and follow-up emphasize toxicity other than low blood counts.** High-risk results predict about 100% and 93%.\n\n**A. Neutropenia and anemia, seen in about 1 in 3 at his risk.** Low blood counts affect only about 7% of low-risk patients; the one-in-three figure belongs to nonhematologic toxicity.\n**B. Little in particular, as under 1 in 10 has serious toxicity.** Under 1 in 10 fits only hematologic toxicity (7%), whereas nonhematologic toxicity still affects about 33% of low-risk patients.\n**C. Effects other than low counts, which affect about 1 in 3.** In the low-risk group nonhematologic toxicity (33%) is far more common than hematologic toxicity (7%), so it leads the counseling and follow-up.\n**D. Both kinds, as over 9 in 10 at his risk develop each.** Rates of 100% hematologic and 93% nonhematologic toxicity describe the high-risk group, the opposite end of the scale from his result.\n\nTrap: Little in particular tempts because his result is low risk, but in the low-risk group only blood count toxicity is uncommon (7%), and about a third still have nonhematologic toxicity.\n\nReference · Hazzard 8e, p. 1388.",
     "ref": "Hazzard 8e, p. 1388",
     "images": [],
     "topic": 26,
@@ -58061,41 +58061,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
       "locator": "p. 1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hematologic toxicity about 33% and nonhematologic toxicity about 7%.** This reverses the pair: in the low-risk CRASH group, nonhematologic toxicity (33%) was more common than hematologic toxicity (7%)."
+          "body": ". Neutropenia and anemia, seen in about 1 in 3 at his risk.** Low blood counts affect only about 7% of low-risk patients; the one-in-three figure belongs to nonhematologic toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combined hematologic and other toxicity of about 30%.** About 30% is the overall toxicity of the low-risk band of the CARG model (0 to 5 points), a different tool reported as one overall rate."
+          "body": ". Little in particular, as under 1 in 10 has serious toxicity.** Under 1 in 10 fits only hematologic toxicity (7%), whereas nonhematologic toxicity still affects about 33% of low-risk patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hematologic toxicity about 7% and nonhematologic toxicity about 33%.** Low-risk CRASH patients had only a 7% chance of hematologic and a 33% chance of nonhematologic toxicity, so side effects other than low blood counts are the main concern to discuss."
+          "body": ". Effects other than low counts, which affect about 1 in 3.** In the low-risk group nonhematologic toxicity (33%) is far more common than hematologic toxicity (7%), so it leads the counseling and follow-up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hematologic toxicity about 100% and nonhematologic toxicity about 93%.** These are the high-risk CRASH rates, the opposite end of the scale from his low-risk result."
+          "body": ". Both kinds, as over 9 in 10 at his risk develop each.** Rates of 100% hematologic and 93% nonhematologic toxicity describe the high-risk group, the opposite end of the scale from his result."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A low-risk result on the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) predicts hematologic toxicity in only about 7% and nonhematologic toxicity in about 33% of patients.** High-risk results predict about 100% and 93%; the Cancer and Aging Research Group (CARG) model reports one overall rate instead, about 30% in its low-risk band.\n"
+        "text": "**A low-risk result on the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) predicts hematologic toxicity in only about 7% but nonhematologic toxicity in about 33%, so counseling and follow-up emphasize toxicity other than low blood counts.** High-risk results predict about 100% and 93%.\n"
       },
       {
         "options": [
@@ -58118,7 +58118,7 @@
         ]
       },
       {
-        "text": "\nTrap: A combined toxicity of about 30% tempts as a low-risk figure, but that is the low-risk band of the CARG model; a low-risk CRASH result separates hematologic (7%) from nonhematologic (33%) toxicity.\n\nReference · Hazzard 8e, p. 1388."
+        "text": "\nTrap: Little in particular tempts because his result is low risk, but in the low-risk group only blood count toxicity is uncommon (7%), and about a third still have nonhematologic toxicity.\n\nReference · Hazzard 8e, p. 1388."
       }
     ],
     "content_changed": true
@@ -58963,14 +58963,14 @@
       "Regular testing makes progression before treatment negligible",
       "Follow-up is light, and later treatment would be palliative",
       "Spread before treatment remains possible despite monitoring",
-      "The strategy suits disease expected to spread despite cure"
+      "Repeat biopsy waits until urinary symptoms appear"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Active surveillance may avoid overtreatment and preserve quality of life, but it carries a risk of local or metastatic progression before treatment, and even careful monitoring may miss the window for cure.** Monitoring uses prostate-specific antigen (PSA) testing every 3 months and examination every 6 months.\n\n**A. Regular testing makes progression before treatment negligible.** Even the most careful monitoring may miss the window for curative therapy, so progression before treatment is a real risk.\n**B. Follow-up is light, and later treatment would be palliative.** Low-intensity follow-up with palliative treatment describes watchful waiting, whereas active surveillance monitors intensively and expects potentially curative therapy.\n**C. Spread before treatment remains possible despite monitoring.** Active surveillance carries a risk of local or metastatic progression before active treatment is started, which he should understand when choosing it.\n**D. The strategy suits disease expected to spread despite cure.** Surveillance rests on the observation that many men are overdiagnosed, and experts consider it reasonable for low-risk disease, not for disease expected to spread.\n\nTrap: Regular testing making progression negligible tempts as reassurance, but even the most careful monitoring may miss the window for curative therapy.\n\nReference · Hazzard 8e, p. 1414.",
+    "explanation": "**Active surveillance may avoid overtreatment and preserve quality of life, but it carries a risk of local or metastatic progression before treatment, and even careful monitoring may miss the window for cure.** Monitoring uses prostate-specific antigen (PSA) testing every 3 months and examination every 6 months.\n\n**A. Regular testing makes progression before treatment negligible.** Even the most careful monitoring may miss the window for curative therapy, so progression before treatment is a real risk.\n**B. Follow-up is light, and later treatment would be palliative.** Low-intensity follow-up with palliative treatment describes watchful waiting, whereas active surveillance monitors intensively and expects potentially curative therapy.\n**C. Spread before treatment remains possible despite monitoring.** Active surveillance carries a risk of local or metastatic progression before active treatment is started, which he should understand when choosing it.\n**D. Repeat biopsy waits until urinary symptoms appear.** Surveillance includes repeat biopsies as warranted by prostate-specific antigen and examination, as often as once a year, so biopsy does not wait for symptoms.\n\nTrap: Regular testing making progression negligible tempts as reassurance, but even the most careful monitoring may miss the window for curative therapy.\n\nReference · Hazzard 8e, p. 1414.",
     "ref": "Hazzard 8e, p. 1414",
     "images": [],
     "topic": 26,
@@ -58984,7 +58984,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "p. 1414",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -59012,7 +59012,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The strategy suits disease expected to spread despite cure.** Surveillance rests on the observation that many men are overdiagnosed, and experts consider it reasonable for low-risk disease, not for disease expected to spread."
+          "body": ". Repeat biopsy waits until urinary symptoms appear.** Surveillance includes repeat biopsies as warranted by prostate-specific antigen and examination, as often as once a year, so biopsy does not wait for symptoms."
         }
       ]
     ],
@@ -59896,8 +59896,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Aromatase inhibitors raise the risk of osteoporosis and fractures, and a T-score below −1.5 with one additional risk factor calls for bone-directed therapy.** It is also given for a T-score below −2.0, or for two or more risk factors, on top of exercise with calcium and vitamin D.\n\n**A. Continue calcium, vitamin D and exercise, and repeat densitometry later.** Supplements and exercise are the baseline advice on an aromatase inhibitor, but her T-score of −1.7 with one risk factor already meets the threshold for bone-directed therapy.\n**B. Add bone-directed drug therapy to calcium, vitamin D and exercise.** A T-score below −1.5 with one additional risk factor is a threshold for bone-directed therapy in women on aromatase inhibitors, given with exercise, calcium and vitamin D.\n**C. Switch the aromatase inhibitor to tamoxifen to protect her bones.** Tamoxifen carries a higher risk of thromboembolic events and stroke, and bone loss on an aromatase inhibitor is handled with bone-directed therapy at set thresholds.\n**D. Stop the aromatase inhibitor until her T-score improves.** Adjuvant endocrine therapy should be offered to almost all women with hormone receptor-positive breast cancer, so bone loss is treated rather than the cancer therapy stopped.\n\nTrap: Continuing calcium, vitamin D and exercise with later densitometry tempts because her T-score is only mildly low, but −1.7 with one risk factor meets the threshold for bone-directed therapy.\n\nReference · Hazzard 8e, pp. 1390, 1402.",
-    "ref": "Hazzard 8e, pp. 1390, 1402",
+    "explanation": "**Aromatase inhibitors raise the risk of osteoporosis and fractures, and a T-score below −1.5 with one additional risk factor calls for bone-directed therapy.** It is also given for a T-score below −2.0, or for two or more risk factors, on top of exercise with calcium and vitamin D.\n\n**A. Continue calcium, vitamin D and exercise, and repeat densitometry later.** Supplements and exercise are the baseline advice on an aromatase inhibitor, but her T-score of −1.7 with one risk factor already meets the threshold for bone-directed therapy.\n**B. Add bone-directed drug therapy to calcium, vitamin D and exercise.** A T-score below −1.5 with one additional risk factor is a threshold for bone-directed therapy in women on aromatase inhibitors, given with exercise, calcium and vitamin D.\n**C. Switch the aromatase inhibitor to tamoxifen to protect her bones.** Aromatase inhibitors give a modestly but significantly better outcome than tamoxifen in postmenopausal women, so bone loss is treated with bone-directed therapy rather than by switching to the less effective drug.\n**D. Stop the aromatase inhibitor until her T-score improves.** Adjuvant endocrine therapy should be offered to almost all women with hormone receptor-positive breast cancer, so bone loss is treated rather than the cancer therapy stopped.\n\nTrap: Continuing calcium, vitamin D and exercise with later densitometry tempts because her T-score is only mildly low, but −1.7 with one risk factor meets the threshold for bone-directed therapy.\n\nReference · Hazzard 8e, pp. 1390, 1402; Harrison 22e, p. 637.",
+    "ref": "Hazzard 8e, pp. 1390, 1402; Harrison 22e, p. 637",
     "images": [],
     "topic": 26,
     "law": false,
@@ -59907,10 +59907,10 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
-      "locator": "p. 1390; Ch. 89, p. 1402",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88 and 89; Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Hazzard p. 1390; Ch. 89, p. 1402; Harrison p. 637",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -59931,7 +59931,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch the aromatase inhibitor to tamoxifen to protect her bones.** Tamoxifen carries a higher risk of thromboembolic events and stroke, and bone loss on an aromatase inhibitor is handled with bone-directed therapy at set thresholds."
+          "body": ". Switch the aromatase inhibitor to tamoxifen to protect her bones.** Aromatase inhibitors give a modestly but significantly better outcome than tamoxifen in postmenopausal women, so bone loss is treated with bone-directed therapy rather than by switching to the less effective drug."
         }
       ],
       [
@@ -59967,7 +59967,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing calcium, vitamin D and exercise with later densitometry tempts because her T-score is only mildly low, but −1.7 with one risk factor meets the threshold for bone-directed therapy.\n\nReference · Hazzard 8e, pp. 1390, 1402."
+        "text": "\nTrap: Continuing calcium, vitamin D and exercise with later densitometry tempts because her T-score is only mildly low, but −1.7 with one risk factor meets the threshold for bone-directed therapy.\n\nReference · Hazzard 8e, pp. 1390, 1402; Harrison 22e, p. 637."
       }
     ],
     "content_changed": true
@@ -60993,20 +60993,20 @@
     "id": "mcq-0ac39e58767706e8c11aeecd",
     "sourceIndex": 806,
     "kind": "practice",
-    "q": "An 88-year-old man with colon adenocarcinoma, dementia, and functional decline is referred for discussion of cancer treatment. What does a comprehensive geriatric assessment contribute to treatment selection?",
+    "q": "An 81-year-old man with metastatic colon cancer wants palliative chemotherapy, and his oncologist rates his performance status as good. A comprehensive geriatric assessment before the first cycle finds two falls this year, 11 regular medications, a 4 kg weight loss and depressive symptoms; he lives with his wife. What is the most appropriate next step?",
     "o": [
-      "It derives functional age from the number of years lived",
-      "It identifies deficits beyond those found in a routine oncology visit",
-      "It infers absence of deficits from a good oncology performance score",
-      "It separates treatment selection from the effects of existing comorbidities"
+      "Withhold chemotherapy because the assessment found deficits",
+      "Start chemotherapy at full dose and keep the findings on file",
+      "Start chemotherapy with interventions aimed at each deficit",
+      "Defer chemotherapy until a repeat assessment in 3 months"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**A comprehensive geriatric assessment (CGA) uncovers problems that a routine history, physical examination and performance status miss, such as falls risk and cognitive impairment.** Chronological age does not capture physiologic and functional status, so the CGA is used to assess functional age.\n\n**A. It derives functional age from the number of years lived.** Aging is heterogeneous and not captured by chronological age, so functional age cannot be read from the years lived.\n**B. It identifies deficits beyond those found in a routine oncology visit.** The CGA uncovers problems such as falls risk and cognitive impairment that a routine history, physical examination or performance status tool would not identify.\n**C. It infers absence of deficits from a good oncology performance score.** The CGA adds substantial information even in patients with a good performance status, so a good score does not rule out deficits.\n**D. It separates treatment selection from the effects of existing comorbidities.** Comorbidities that may interfere with cancer therapy are one of the CGA domains, so the assessment links them to the choice of treatment.\n\nTrap: Inferring no deficits from a good oncology performance score tempts because performance status is routine, but the CGA finds deficits even when performance status is good.\n\nReference · Hazzard 8e, pp. 1386–1388.",
-    "ref": "Hazzard 8e, pp. 1386–1388",
+    "explanation": "**Deficits found on a comprehensive geriatric assessment (CGA) are acted on while treatment starts, because CGA-guided interventions reduced chemotherapy toxicity by 20% in one randomized trial and by 10% in another.** The CGA finds problems such as falls risk that performance status misses.\n\n**A. Withhold chemotherapy because the assessment found deficits.** In the trial of patients 70 or older with advanced cancer and at least one geriatric deficit, CGA-guided recommendations cut toxicity by an absolute 20%, so deficits shape his care rather than bar treatment.\n**B. Start chemotherapy at full dose and keep the findings on file.** When oncologists received the assessment results without interventions, toxicity fell by 10% only in the arm that acted on them, so the findings must be acted on.\n**C. Start chemotherapy with interventions aimed at each deficit.** CGA-guided interventions decreased treatment toxicity, by 20% in one trial and 10% in another, so each deficit is addressed as chemotherapy starts.\n**D. Defer chemotherapy until a repeat assessment in 3 months.** The benefit came from tailored interventions put in place as a new line of chemotherapy started, so a 3-month delay leaves his falls, drug burden and weight loss unaddressed and his cancer untreated.\n\nTrap: Withholding chemotherapy tempts because the assessment uncovered several problems, but those deficits are targets for intervention, which lowered toxicity in randomized trials.\n\nReference · Hazzard 8e, pp. 1387–1388.",
+    "ref": "Hazzard 8e, pp. 1387–1388",
     "images": [],
     "topic": 26,
     "law": false,
@@ -61014,46 +61014,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1386–1388",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
+      "locator": "pp. 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:04+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It derives functional age from the number of years lived.** Aging is heterogeneous and not captured by chronological age, so functional age cannot be read from the years lived."
+          "body": ". Withhold chemotherapy because the assessment found deficits.** In the trial of patients 70 or older with advanced cancer and at least one geriatric deficit, CGA-guided recommendations cut toxicity by an absolute 20%, so deficits shape his care rather than bar treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It identifies deficits beyond those found in a routine oncology visit.** The CGA uncovers problems such as falls risk and cognitive impairment that a routine history, physical examination or performance status tool would not identify."
+          "body": ". Start chemotherapy at full dose and keep the findings on file.** When oncologists received the assessment results without interventions, toxicity fell by 10% only in the arm that acted on them, so the findings must be acted on."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It infers absence of deficits from a good oncology performance score.** The CGA adds substantial information even in patients with a good performance status, so a good score does not rule out deficits."
+          "body": ". Start chemotherapy with interventions aimed at each deficit.** CGA-guided interventions decreased treatment toxicity, by 20% in one trial and 10% in another, so each deficit is addressed as chemotherapy starts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It separates treatment selection from the effects of existing comorbidities.** Comorbidities that may interfere with cancer therapy are one of the CGA domains, so the assessment links them to the choice of treatment."
+          "body": ". Defer chemotherapy until a repeat assessment in 3 months.** The benefit came from tailored interventions put in place as a new line of chemotherapy started, so a 3-month delay leaves his falls, drug burden and weight loss unaddressed and his cancer untreated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A comprehensive geriatric assessment (CGA) uncovers problems that a routine history, physical examination and performance status miss, such as falls risk and cognitive impairment.** Chronological age does not capture physiologic and functional status, so the CGA is used to assess functional age.\n"
+        "text": "**Deficits found on a comprehensive geriatric assessment (CGA) are acted on while treatment starts, because CGA-guided interventions reduced chemotherapy toxicity by 20% in one randomized trial and by 10% in another.** The CGA finds problems such as falls risk that performance status misses.\n"
       },
       {
         "options": [
@@ -61076,7 +61076,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inferring no deficits from a good oncology performance score tempts because performance status is routine, but the CGA finds deficits even when performance status is good.\n\nReference · Hazzard 8e, pp. 1386–1388."
+        "text": "\nTrap: Withholding chemotherapy tempts because the assessment uncovered several problems, but those deficits are targets for intervention, which lowered toxicity in randomized trials.\n\nReference · Hazzard 8e, pp. 1387–1388."
       }
     ],
     "content_changed": true
@@ -108175,18 +108175,18 @@
     "kind": "practice",
     "q": "An 82-year-old man with gout has taken colchicine 0.5 mg twice daily as prophylaxis for a year; his estimated glomerular filtration rate is 24 mL/min. Over 3 weeks he has struggled to climb stairs and rise from a chair, with intact sensation and reflexes, and his creatine kinase is 1450 U/L. What is the most appropriate management?",
     "o": [
-      "Keep the colchicine dose unchanged and recheck creatine kinase in 4 weeks",
-      "Treat colchicine toxicity by adjusting the dose to his renal function",
-      "Start prednisone for presumed polymyositis and keep colchicine going",
-      "Attribute the weakness to sarcopenia and begin resistance training"
+      "Halve the colchicine dose and follow creatine kinase",
+      "Stop colchicine and follow creatine kinase",
+      "Keep colchicine and add prednisone 40 mg daily",
+      "Keep colchicine and start resistance training"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Renal insufficiency makes even low daily prophylactic doses of colchicine prone to cause neuromyotoxicity, so the colchicine dose is always adjusted for renal function.** The myopathy presents with proximal weakness, an elevated creatine kinase and a nonspecific vacuolar myopathy on biopsy.\n\n**A. Keep the colchicine dose unchanged and recheck creatine kinase in 4 weeks.** Low prophylactic doses are exactly the ones that cause neuromyotoxicity when renal function is poor, so continuing unchanged keeps the toxic exposure.\n**B. Treat colchicine toxicity by adjusting the dose to his renal function.** Proximal weakness with a raised creatine kinase in a patient with renal insufficiency on colchicine fits colchicine neuromyotoxicity, and the dose must be adjusted for renal function.\n**C. Start prednisone for presumed polymyositis and keep colchicine going.** Drug-induced myopathies in older people usually need a cofactor such as renal insufficiency, and here the drug, not an inflammatory myositis, is the treatable cause.\n**D. Attribute the weakness to sarcopenia and begin resistance training.** Mean creatine kinase falls with age, so a clearly raised level does not fit simple age-related muscle loss, whereas colchicine myopathy presents with proximal weakness and an elevated creatine kinase.\n\nTrap: Keeping the dose unchanged and rechecking creatine kinase tempts as cautious, but with renal insufficiency even low daily doses of colchicine cause neuromyotoxicity.\n\nReference · Hazzard 8e, pp. 1590, 1597–1598.",
-    "ref": "Hazzard 8e, pp. 1590, 1597–1598",
+    "explanation": "**Proximal weakness with a creatine kinase of 1450 U/L in a man with renal insufficiency on prophylactic colchicine is colchicine neuromyotoxicity, so colchicine is stopped and creatine kinase followed.** Symptoms generally resolve within a week to several months; if prophylaxis is still needed afterward, any restart uses a dose adjusted for renal function.\n\n**A. Halve the colchicine dose and follow creatine kinase.** Adjusting the dose for renal function prevents neuromyotoxicity, but once weakness and a raised creatine kinase have appeared the drug must be stopped, and a lower dose keeps the toxic exposure going.\n**B. Stop colchicine and follow creatine kinase.** With renal insufficiency even low daily prophylactic doses cause neuromyotoxicity, and once colchicine is stopped the symptoms generally resolve within a week to several months.\n**C. Keep colchicine and add prednisone 40 mg daily.** His vacuolar myopathy is caused by the drug, with renal insufficiency as the cofactor, so a steroid treats no inflammation while colchicine keeps damaging the muscle.\n**D. Keep colchicine and start resistance training.** Mean creatine kinase falls with age, so 1450 U/L does not fit age-related muscle loss, and training cannot reverse a drug toxicity that continues while he takes colchicine.\n\nTrap: Halving the dose tempts because colchicine is always dosed for renal function, but dose adjustment is prevention; established neuromyotoxicity needs the drug stopped.\n\nReference · Hazzard 8e, pp. 1590, 1597–1598; Colcrys (colchicine) prescribing information, sections 5.4 and 17.5.",
+    "ref": "Hazzard 8e, pp. 1590, 1597–1598; Colcrys (colchicine) prescribing information, sections 5.4 and 17.5",
     "images": [],
     "topic": 24,
     "law": false,
@@ -108196,44 +108196,44 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 100",
-      "locator": "pp. 1590, 1597–1598",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 100; Colcrys (colchicine) prescribing information",
+      "locator": "Hazzard pp. 1590, 1597–1598; prescribing information sections 5.4 and 17.5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep the colchicine dose unchanged and recheck creatine kinase in 4 weeks.** Low prophylactic doses are exactly the ones that cause neuromyotoxicity when renal function is poor, so continuing unchanged keeps the toxic exposure."
+          "body": ". Halve the colchicine dose and follow creatine kinase.** Adjusting the dose for renal function prevents neuromyotoxicity, but once weakness and a raised creatine kinase have appeared the drug must be stopped, and a lower dose keeps the toxic exposure going."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treat colchicine toxicity by adjusting the dose to his renal function.** Proximal weakness with a raised creatine kinase in a patient with renal insufficiency on colchicine fits colchicine neuromyotoxicity, and the dose must be adjusted for renal function."
+          "body": ". Stop colchicine and follow creatine kinase.** With renal insufficiency even low daily prophylactic doses cause neuromyotoxicity, and once colchicine is stopped the symptoms generally resolve within a week to several months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start prednisone for presumed polymyositis and keep colchicine going.** Drug-induced myopathies in older people usually need a cofactor such as renal insufficiency, and here the drug, not an inflammatory myositis, is the treatable cause."
+          "body": ". Keep colchicine and add prednisone 40 mg daily.** His vacuolar myopathy is caused by the drug, with renal insufficiency as the cofactor, so a steroid treats no inflammation while colchicine keeps damaging the muscle."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attribute the weakness to sarcopenia and begin resistance training.** Mean creatine kinase falls with age, so a clearly raised level does not fit simple age-related muscle loss, whereas colchicine myopathy presents with proximal weakness and an elevated creatine kinase."
+          "body": ". Keep colchicine and start resistance training.** Mean creatine kinase falls with age, so 1450 U/L does not fit age-related muscle loss, and training cannot reverse a drug toxicity that continues while he takes colchicine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Renal insufficiency makes even low daily prophylactic doses of colchicine prone to cause neuromyotoxicity, so the colchicine dose is always adjusted for renal function.** The myopathy presents with proximal weakness, an elevated creatine kinase and a nonspecific vacuolar myopathy on biopsy.\n"
+        "text": "**Proximal weakness with a creatine kinase of 1450 U/L in a man with renal insufficiency on prophylactic colchicine is colchicine neuromyotoxicity, so colchicine is stopped and creatine kinase followed.** Symptoms generally resolve within a week to several months; if prophylaxis is still needed afterward, any restart uses a dose adjusted for renal function.\n"
       },
       {
         "options": [
@@ -108256,7 +108256,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the dose unchanged and rechecking creatine kinase tempts as cautious, but with renal insufficiency even low daily doses of colchicine cause neuromyotoxicity.\n\nReference · Hazzard 8e, pp. 1590, 1597–1598."
+        "text": "\nTrap: Halving the dose tempts because colchicine is always dosed for renal function, but dose adjustment is prevention; established neuromyotoxicity needs the drug stopped.\n\nReference · Hazzard 8e, pp. 1590, 1597–1598; Colcrys (colchicine) prescribing information, sections 5.4 and 17.5."
       }
     ],
     "content_changed": true
@@ -141084,20 +141084,20 @@
     "id": "mcq-df5f0e0b3a44f67c5a031888",
     "sourceIndex": 1674,
     "kind": "practice",
-    "q": "An 82-year-old man with lung cancer appears independent and has good performance status. Why is comprehensive geriatric assessment still useful before chemotherapy?",
+    "q": "An 82-year-old man with advanced non-small-cell lung cancer is offered first-line chemotherapy. He walks into clinic unaided, and his oncologist rates his performance status as good. His daughter mentions that he stopped driving last month and has lost 3 kg. What is the most appropriate next step?",
     "o": [
-      "It substitutes the patient's functional age for the tumor and treatment variables in toxicity assessment",
-      "It confirms that a good performance score is sufficient for assessment before chemotherapy",
-      "It assigns physiologic and functional status from the patient's chronological age",
-      "It identifies vulnerabilities missed by routine oncology performance-status measures"
+      "Geriatric assessment before choosing the regimen",
+      "Doses cut by a quarter because he is over 80",
+      "Supportive care, as chemotherapy is too toxic after 80",
+      "Standard chemotherapy, given his good performance status"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A good performance status can hide geriatric problems that change chemotherapy risk.** Performance status alone is insufficient in older patients with cancer; a comprehensive geriatric assessment (CGA) adds substantial information even with a good score and identifies patients aged 65 or older at increased risk of chemotherapy toxicity.\n\n**A. It substitutes the patient's functional age for the tumor and treatment variables in toxicity assessment.** Toxicity models combine geriatric assessment variables with sociodemographic, tumor, treatment and laboratory variables, so the assessment adds to them rather than replacing them.\n**B. It confirms that a good performance score is sufficient for assessment before chemotherapy.** Performance status alone has been shown to be insufficient in older patients with cancer, so a good score is the reason to look further, not to stop.\n**C. It assigns physiologic and functional status from the patient's chronological age.** Aging is heterogeneous and not captured by chronological age, so the assessment measures function directly instead of inferring it from age.\n**D. It identifies vulnerabilities missed by routine oncology performance-status measures.** The CGA uncovers problems that routine history, physical examination and performance status tools miss, and it identifies older patients at increased risk of chemotherapy toxicity.\n\nTrap: Confirming that a good performance score is sufficient tempts in an independent man, but performance status alone misses geriatric problems that the CGA finds.\n\nReference · Hazzard 8e, pp. 1386–1388.",
-    "ref": "Hazzard 8e, pp. 1386–1388",
+    "explanation": "**A good performance status can hide geriatric problems that change chemotherapy risk, so a comprehensive geriatric assessment (CGA) comes before the regimen is chosen.** It adds substantial information even with a good score and identifies patients aged 65 or older at increased risk of chemotherapy toxicity.\n\n**A. Geriatric assessment before choosing the regimen.** The CGA uncovers problems that routine history, examination and performance status miss, and it identifies older patients at increased risk of chemotherapy toxicity.\n**B. Doses cut by a quarter because he is over 80.** Aging is heterogeneous and not captured by chronological age, so a dose cut chosen by age alone targets neither his actual deficits nor his toxicity risk.\n**C. Supportive care, as chemotherapy is too toxic after 80.** Chronological age is not a reliable estimate of life expectancy, functional reserve or risk of treatment complications, so being over 80 does not by itself rule out chemotherapy.\n**D. Standard chemotherapy, given his good performance status.** Performance status alone is not sufficient in older patients with cancer, and his recent weight loss and loss of driving are the kind of problems it misses.\n\nTrap: Standard chemotherapy tempts because he looks independent with a good performance status, but performance status alone misses geriatric problems that the CGA finds.\n\nReference · Hazzard 8e, pp. 1386–1388, 1393.",
+    "ref": "Hazzard 8e, pp. 1386–1388, 1393",
     "images": [],
     "topic": 26,
     "law": false,
@@ -141105,46 +141105,46 @@
     "chapterTitle": "Cancer and Aging: General Principles",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1387–1388",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
+      "locator": "pp. 1386–1388, 1393",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:04+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It substitutes the patient's functional age for the tumor and treatment variables in toxicity assessment.** Toxicity models combine geriatric assessment variables with sociodemographic, tumor, treatment and laboratory variables, so the assessment adds to them rather than replacing them."
+          "body": ". Geriatric assessment before choosing the regimen.** The CGA uncovers problems that routine history, examination and performance status miss, and it identifies older patients at increased risk of chemotherapy toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It confirms that a good performance score is sufficient for assessment before chemotherapy.** Performance status alone has been shown to be insufficient in older patients with cancer, so a good score is the reason to look further, not to stop."
+          "body": ". Doses cut by a quarter because he is over 80.** Aging is heterogeneous and not captured by chronological age, so a dose cut chosen by age alone targets neither his actual deficits nor his toxicity risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It assigns physiologic and functional status from the patient's chronological age.** Aging is heterogeneous and not captured by chronological age, so the assessment measures function directly instead of inferring it from age."
+          "body": ". Supportive care, as chemotherapy is too toxic after 80.** Chronological age is not a reliable estimate of life expectancy, functional reserve or risk of treatment complications, so being over 80 does not by itself rule out chemotherapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It identifies vulnerabilities missed by routine oncology performance-status measures.** The CGA uncovers problems that routine history, physical examination and performance status tools miss, and it identifies older patients at increased risk of chemotherapy toxicity."
+          "body": ". Standard chemotherapy, given his good performance status.** Performance status alone is not sufficient in older patients with cancer, and his recent weight loss and loss of driving are the kind of problems it misses."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A good performance status can hide geriatric problems that change chemotherapy risk.** Performance status alone is insufficient in older patients with cancer; a comprehensive geriatric assessment (CGA) adds substantial information even with a good score and identifies patients aged 65 or older at increased risk of chemotherapy toxicity.\n"
+        "text": "**A good performance status can hide geriatric problems that change chemotherapy risk, so a comprehensive geriatric assessment (CGA) comes before the regimen is chosen.** It adds substantial information even with a good score and identifies patients aged 65 or older at increased risk of chemotherapy toxicity.\n"
       },
       {
         "options": [
@@ -141167,9 +141167,10 @@
         ]
       },
       {
-        "text": "\nTrap: Confirming that a good performance score is sufficient tempts in an independent man, but performance status alone misses geriatric problems that the CGA finds.\n\nReference · Hazzard 8e, pp. 1386–1388."
+        "text": "\nTrap: Standard chemotherapy tempts because he looks independent with a good performance status, but performance status alone misses geriatric problems that the CGA finds.\n\nReference · Hazzard 8e, pp. 1386–1388, 1393."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2430b0cf4ece4ecc88cf9ca8",
@@ -151598,20 +151599,20 @@
     "id": "mcq-1022c846920c65105d58e1d0",
     "sourceIndex": 1788,
     "kind": "practice",
-    "q": "An 84-year-old man with symptomatic carotid stenosis is being assessed for intervention. How do the complication profiles of carotid endarterectomy and transfemoral carotid stenting compare?",
+    "q": "An 84-year-old man had 20 minutes of left hand weakness last week, and duplex ultrasound shows 80% stenosis of the right internal carotid artery. Ten years ago he had neck dissection and radiation for laryngeal cancer, and his left vocal cord has been paralyzed since. He is independent and expected to live well beyond 5 years. Which treatment is most appropriate?",
     "o": [
-      "More myocardial infarction with endarterectomy and more stroke with transfemoral stenting",
-      "More stroke with endarterectomy and more myocardial infarction with transfemoral stenting",
-      "Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting",
-      "Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting"
+      "Carotid endarterectomy through a neck incision",
+      "Maximal medical therapy with no intervention",
+      "Carotid stenting by transfemoral catheter",
+      "Medical therapy until stenosis exceeds 90%"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Endarterectomy carries the higher risk of myocardial infarction, whereas transfemoral stenting carries the higher perioperative stroke rate.** Endarterectomy also has the highest rate of cranial nerve injury of the revascularization techniques, though complete recovery is typical.\n\n**A. More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Myocardial infarction risk is higher with endarterectomy, whereas perioperative stroke rates are higher with transfemoral stenting.\n**B. More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** Stroke rates are higher with transfemoral stenting and myocardial infarction with endarterectomy, the reverse of this pairing.\n**C. Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy has more, not less, myocardial infarction, and transfemoral stenting has more, not less, perioperative stroke.\n**D. Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy has the highest rate of cranial nerve injury of the revascularization techniques, and stenting has the higher stroke rate.\n\nTrap: Less cranial nerve injury with endarterectomy tempts because nerve injury sounds like a catheter hazard, but endarterectomy has the highest rate of cranial nerve injury.\n\nReference · Hazzard 8e, p. 1214.",
-    "ref": "Hazzard 8e, p. 1214",
+    "explanation": "**Prior neck radiation and a contralateral vocal cord injury are indications for carotid stenting, so in this man they outweigh the general preference for endarterectomy after age 80.** Endarterectomy carries the highest rate of cranial nerve injury and more myocardial infarction, whereas transfemoral stenting carries more perioperative stroke.\n\n**A. Carotid endarterectomy through a neck incision.** Endarterectomy has the highest rate of cranial nerve injury of the revascularization techniques, and with his left vocal cord already paralyzed and his neck irradiated, those features make stenting the indicated procedure.\n**B. Maximal medical therapy with no intervention.** Intervention is recommended for symptomatic stenosis above 70% when life expectancy exceeds 5 years, so medical therapy alone withholds the intervention his 80% symptomatic stenosis qualifies for.\n**C. Carotid stenting by transfemoral catheter.** Stenting is indicated after prior neck radiation or neck surgery and with a contralateral vocal cord injury, all present here, even though it carries more perioperative stroke than endarterectomy.\n**D. Medical therapy until stenosis exceeds 90%.** Symptomatic stenosis above 70% already qualifies for intervention, so waiting for 90% delays a treatment he meets the threshold for now.\n\nTrap: Endarterectomy tempts because it is generally preferred after 80, but his irradiated neck and contralateral vocal cord palsy are indications for stenting.\n\nReference · Hazzard 8e, pp. 1213–1214.",
+    "ref": "Hazzard 8e, pp. 1213–1214",
     "images": [],
     "topic": 17,
     "law": false,
@@ -151619,46 +151620,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1214",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
+      "locator": "pp. 1213–1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:11+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". More myocardial infarction with endarterectomy and more stroke with transfemoral stenting.** Myocardial infarction risk is higher with endarterectomy, whereas perioperative stroke rates are higher with transfemoral stenting."
+          "body": ". Carotid endarterectomy through a neck incision.** Endarterectomy has the highest rate of cranial nerve injury of the revascularization techniques, and with his left vocal cord already paralyzed and his neck irradiated, those features make stenting the indicated procedure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More stroke with endarterectomy and more myocardial infarction with transfemoral stenting.** Stroke rates are higher with transfemoral stenting and myocardial infarction with endarterectomy, the reverse of this pairing."
+          "body": ". Maximal medical therapy with no intervention.** Intervention is recommended for symptomatic stenosis above 70% when life expectancy exceeds 5 years, so medical therapy alone withholds the intervention his 80% symptomatic stenosis qualifies for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Less myocardial infarction with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy has more, not less, myocardial infarction, and transfemoral stenting has more, not less, perioperative stroke."
+          "body": ". Carotid stenting by transfemoral catheter.** Stenting is indicated after prior neck radiation or neck surgery and with a contralateral vocal cord injury, all present here, even though it carries more perioperative stroke than endarterectomy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less cranial nerve injury with endarterectomy and less stroke with transfemoral stenting.** Endarterectomy has the highest rate of cranial nerve injury of the revascularization techniques, and stenting has the higher stroke rate."
+          "body": ". Medical therapy until stenosis exceeds 90%.** Symptomatic stenosis above 70% already qualifies for intervention, so waiting for 90% delays a treatment he meets the threshold for now."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Endarterectomy carries the higher risk of myocardial infarction, whereas transfemoral stenting carries the higher perioperative stroke rate.** Endarterectomy also has the highest rate of cranial nerve injury of the revascularization techniques, though complete recovery is typical.\n"
+        "text": "**Prior neck radiation and a contralateral vocal cord injury are indications for carotid stenting, so in this man they outweigh the general preference for endarterectomy after age 80.** Endarterectomy carries the highest rate of cranial nerve injury and more myocardial infarction, whereas transfemoral stenting carries more perioperative stroke.\n"
       },
       {
         "options": [
@@ -151681,7 +151682,7 @@
         ]
       },
       {
-        "text": "\nTrap: Less cranial nerve injury with endarterectomy tempts because nerve injury sounds like a catheter hazard, but endarterectomy has the highest rate of cranial nerve injury.\n\nReference · Hazzard 8e, p. 1214."
+        "text": "\nTrap: Endarterectomy tempts because it is generally preferred after 80, but his irradiated neck and contralateral vocal cord palsy are indications for stenting.\n\nReference · Hazzard 8e, pp. 1213–1214."
       }
     ],
     "content_changed": true
@@ -152335,20 +152336,20 @@
     "id": "mcq-d27afce187bf131c421e9848",
     "sourceIndex": 1796,
     "kind": "practice",
-    "q": "An 80-year-old woman with intermittent claudication remains limited despite supervised exercise. She takes an antiplatelet agent and a statin, has no heart failure and is not scheduled for intervention. Which addition is appropriate?",
+    "q": "An 80-year-old woman with intermittent calf claudication can walk only 150 m after 12 weeks of supervised exercise, and the limit keeps her from shopping on her own. She takes aspirin and a high-intensity statin, has no heart failure and is not a candidate for revascularization. Which addition is most likely to lengthen her walking distance?",
     "o": [
-      "Add cilostazol to lengthen her walking distance.",
-      "Reduce painful walking to protect the limb muscles from injury.",
-      "Prioritize antiplatelet therapy over exercise for walking gains.",
-      "Obtain invasive angiography as the initial study of vascular anatomy."
+      "Add cilostazol to her current drugs",
+      "Add pentoxifylline to her current drugs",
+      "Add warfarin at full anticoagulant dose",
+      "Add clopidogrel as a second antiplatelet"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Cilostazol, which inhibits smooth muscle contraction and platelet aggregation, has the most data for intermittent claudication and improves walking distance by up to 50%; it needs caution in heart failure.** Antiplatelet agents give only a marginal walking gain compared with exercise.\n\n**A. Add cilostazol to lengthen her walking distance.** She remains limited despite supervised exercise and has no heart failure, so cilostazol, which improves walking distance by up to 50%, is the appropriate addition.\n**B. Reduce painful walking to protect the limb muscles from injury.** Walking to and through the onset of pain has no adverse effect on the legs or muscles and increases walking distance.\n**C. Prioritize antiplatelet therapy over exercise for walking gains.** Antiplatelet agents give only a marginal gain in walking distance compared with exercise therapy.\n**D. Obtain invasive angiography as the initial study of vascular anatomy.** Invasive procedures are not used as the initial diagnostic study, and digital subtraction angiography is reserved for when an intervention is planned.\n\nTrap: Reducing painful walking tempts as protecting the muscles, but walking through pain is harmless and increases distance; cilostazol adds further benefit.\n\nReference · Hazzard 8e, pp. 1210–1211.",
-    "ref": "Hazzard 8e, pp. 1210–1211",
+    "explanation": "**Cilostazol has the most data for intermittent claudication and improves walking distance by up to 50%, so it is the drug to add when exercise leaves her limited and she has no heart failure.** Antiplatelet agents give only a marginal walking gain compared with exercise.\n\n**A. Add cilostazol to her current drugs.** Cilostazol inhibits smooth muscle contraction and platelet aggregation and lengthens walking distance by up to 50%, and she lacks the heart failure that calls for caution.\n**B. Add pentoxifylline to her current drugs.** Pentoxifylline modestly increased exercise duration in several placebo-controlled studies, but other trials did not confirm its efficacy, so it is weaker than cilostazol.\n**C. Add warfarin at full anticoagulant dose.** Warfarin prevents cardiovascular events no better than antiplatelet therapy and causes more major bleeding, so it is not indicated in chronic peripheral arterial disease.\n**D. Add clopidogrel as a second antiplatelet.** Antiplatelet agents give only a marginal walking gain compared with exercise, and the benefit of adding clopidogrel to aspirin is uncertain even for cardiovascular events.\n\nTrap: Clopidogrel as a second antiplatelet tempts as stronger protection for her arteries, but antiplatelet agents barely lengthen walking, whereas cilostazol improves it by up to 50%.\n\nReference · Hazzard 8e, pp. 1210–1211; Harrison 22e, pp. 2173–2174.",
+    "ref": "Hazzard 8e, pp. 1210–1211; Harrison 22e, pp. 2173–2174",
     "images": [],
     "topic": 17,
     "law": false,
@@ -152356,46 +152357,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1210–1211",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78; Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Hazzard pp. 1210–1211; Harrison pp. 2173–2174",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:11+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add cilostazol to lengthen her walking distance.** She remains limited despite supervised exercise and has no heart failure, so cilostazol, which improves walking distance by up to 50%, is the appropriate addition."
+          "body": ". Add cilostazol to her current drugs.** Cilostazol inhibits smooth muscle contraction and platelet aggregation and lengthens walking distance by up to 50%, and she lacks the heart failure that calls for caution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce painful walking to protect the limb muscles from injury.** Walking to and through the onset of pain has no adverse effect on the legs or muscles and increases walking distance."
+          "body": ". Add pentoxifylline to her current drugs.** Pentoxifylline modestly increased exercise duration in several placebo-controlled studies, but other trials did not confirm its efficacy, so it is weaker than cilostazol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prioritize antiplatelet therapy over exercise for walking gains.** Antiplatelet agents give only a marginal gain in walking distance compared with exercise therapy."
+          "body": ". Add warfarin at full anticoagulant dose.** Warfarin prevents cardiovascular events no better than antiplatelet therapy and causes more major bleeding, so it is not indicated in chronic peripheral arterial disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain invasive angiography as the initial study of vascular anatomy.** Invasive procedures are not used as the initial diagnostic study, and digital subtraction angiography is reserved for when an intervention is planned."
+          "body": ". Add clopidogrel as a second antiplatelet.** Antiplatelet agents give only a marginal walking gain compared with exercise, and the benefit of adding clopidogrel to aspirin is uncertain even for cardiovascular events."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cilostazol, which inhibits smooth muscle contraction and platelet aggregation, has the most data for intermittent claudication and improves walking distance by up to 50%; it needs caution in heart failure.** Antiplatelet agents give only a marginal walking gain compared with exercise.\n"
+        "text": "**Cilostazol has the most data for intermittent claudication and improves walking distance by up to 50%, so it is the drug to add when exercise leaves her limited and she has no heart failure.** Antiplatelet agents give only a marginal walking gain compared with exercise.\n"
       },
       {
         "options": [
@@ -152418,7 +152419,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing painful walking tempts as protecting the muscles, but walking through pain is harmless and increases distance; cilostazol adds further benefit.\n\nReference · Hazzard 8e, pp. 1210–1211."
+        "text": "\nTrap: Clopidogrel as a second antiplatelet tempts as stronger protection for her arteries, but antiplatelet agents barely lengthen walking, whereas cilostazol improves it by up to 50%.\n\nReference · Hazzard 8e, pp. 1210–1211; Harrison 22e, pp. 2173–2174."
       }
     ],
     "content_changed": true
@@ -152795,19 +152796,19 @@
     "id": "mcq-d606d4971ee0e51892e25d64",
     "sourceIndex": 1801,
     "kind": "practice",
-    "q": "An 81-year-old man with symptomatic carotid stenosis and coronary artery disease is being evaluated for revascularization. Why is carotid endarterectomy generally preferred over transfemoral stenting in patients older than 80?",
+    "q": "An 81-year-old woman had transient right arm weakness with word-finding difficulty 5 days ago. Duplex ultrasound shows 85% stenosis of the left internal carotid artery, and computed tomography angiography confirms it and shows a heavily calcified, tortuous aortic arch. She has treated hypertension, no heart disease and no prior neck surgery or radiation, is independent and is expected to live well beyond 5 years. Which treatment is most appropriate?",
     "o": [
-      "Transfemoral stenting carries a higher risk of cranial nerve injury",
-      "Transfemoral stenting carries a higher risk of myocardial infarction",
-      "Transfemoral stenting carries a higher risk of perioperative stroke",
-      "Transfemoral stenting is contraindicated in coronary artery disease"
+      "Carotid stenting by transfemoral catheter",
+      "Maximal medical therapy with no intervention",
+      "Medical therapy, intervening after a second event",
+      "Carotid endarterectomy through a neck incision"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Transfemoral stenting is anatomically difficult in older adults with calcific, remodeled aortic arches, and studies show higher stroke rates in older patients, so endarterectomy is generally preferred after 80.**\n\n**A. Transfemoral stenting carries a higher risk of cranial nerve injury.** Endarterectomy, not stenting, has the highest rate of cranial nerve injury, although complete recovery is typical.\n**B. Transfemoral stenting carries a higher risk of myocardial infarction.** Myocardial infarction risk is higher with endarterectomy, so it cannot explain preferring endarterectomy.\n**C. Transfemoral stenting carries a higher risk of perioperative stroke.** Multiple studies document increased stroke rates with stenting in older patients, which is why endarterectomy is generally preferred after 80.\n**D. Transfemoral stenting is contraindicated in coronary artery disease.** Significant coronary artery disease is an indication for stenting, not a contraindication, because stenting suits poor surgical candidates with cardiac disease.\n\nTrap: A higher risk of cranial nerve injury with stenting tempts, but that risk belongs to endarterectomy; stenting carries more stroke in older patients.\n\nReference · Hazzard 8e, pp. 1213–1214.",
+    "explanation": "**Transfemoral stenting is anatomically difficult with a calcified, remodeled aortic arch and carries higher stroke rates in older patients, so endarterectomy is generally preferred after 80 for symptomatic stenosis above 70%.** Endarterectomy is the gold-standard operation for high-grade stenosis and reduces future stroke risk compared with medical management.\n\n**A. Carotid stenting by transfemoral catheter.** Her calcified, tortuous arch makes transfemoral stenting anatomically challenging, and multiple studies show increased stroke rates with stenting in older patients.\n**B. Maximal medical therapy with no intervention.** Intervention is recommended for symptomatic stenosis above 70% when life expectancy exceeds 5 years, so medical therapy alone withholds the intervention her 85% stenosis qualifies for.\n**C. Medical therapy, intervening after a second event.** Her symptomatic 85% stenosis already meets the threshold for intervention, so waiting for another event delays an intervention she already qualifies for.\n**D. Carotid endarterectomy through a neck incision.** Endarterectomy reduced future stroke risk against medical management in randomized trials and is generally preferred after 80, and she has none of the neck or cardiac features that favor stenting.\n\nTrap: Transfemoral stenting tempts as the less invasive option for an 81-year-old, but her calcified arch makes it difficult and stenting carries more stroke in older patients.\n\nReference · Hazzard 8e, pp. 1213–1214.",
     "ref": "Hazzard 8e, pp. 1213–1214",
     "images": [],
     "topic": 38,
@@ -152816,46 +152817,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "p. 1214",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
+      "locator": "pp. 1213–1214",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:11+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transfemoral stenting carries a higher risk of cranial nerve injury.** Endarterectomy, not stenting, has the highest rate of cranial nerve injury, although complete recovery is typical."
+          "body": ". Carotid stenting by transfemoral catheter.** Her calcified, tortuous arch makes transfemoral stenting anatomically challenging, and multiple studies show increased stroke rates with stenting in older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transfemoral stenting carries a higher risk of myocardial infarction.** Myocardial infarction risk is higher with endarterectomy, so it cannot explain preferring endarterectomy."
+          "body": ". Maximal medical therapy with no intervention.** Intervention is recommended for symptomatic stenosis above 70% when life expectancy exceeds 5 years, so medical therapy alone withholds the intervention her 85% stenosis qualifies for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Transfemoral stenting carries a higher risk of perioperative stroke.** Multiple studies document increased stroke rates with stenting in older patients, which is why endarterectomy is generally preferred after 80."
+          "body": ". Medical therapy, intervening after a second event.** Her symptomatic 85% stenosis already meets the threshold for intervention, so waiting for another event delays an intervention she already qualifies for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Transfemoral stenting is contraindicated in coronary artery disease.** Significant coronary artery disease is an indication for stenting, not a contraindication, because stenting suits poor surgical candidates with cardiac disease."
+          "body": ". Carotid endarterectomy through a neck incision.** Endarterectomy reduced future stroke risk against medical management in randomized trials and is generally preferred after 80, and she has none of the neck or cardiac features that favor stenting."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Transfemoral stenting is anatomically difficult in older adults with calcific, remodeled aortic arches, and studies show higher stroke rates in older patients, so endarterectomy is generally preferred after 80.**\n"
+        "text": "**Transfemoral stenting is anatomically difficult with a calcified, remodeled aortic arch and carries higher stroke rates in older patients, so endarterectomy is generally preferred after 80 for symptomatic stenosis above 70%.** Endarterectomy is the gold-standard operation for high-grade stenosis and reduces future stroke risk compared with medical management.\n"
       },
       {
         "options": [
@@ -152878,7 +152879,7 @@
         ]
       },
       {
-        "text": "\nTrap: A higher risk of cranial nerve injury with stenting tempts, but that risk belongs to endarterectomy; stenting carries more stroke in older patients.\n\nReference · Hazzard 8e, pp. 1213–1214."
+        "text": "\nTrap: Transfemoral stenting tempts as the less invasive option for an 81-year-old, but her calcified arch makes it difficult and stenting carries more stroke in older patients.\n\nReference · Hazzard 8e, pp. 1213–1214."
       }
     ],
     "content_changed": true
@@ -152887,20 +152888,20 @@
     "id": "mcq-e4bc651942adef02174dabf5",
     "sourceIndex": 1802,
     "kind": "practice",
-    "q": "A 79-year-old woman with peripheral arterial disease reports new rest pain after bypass surgery. Before attributing it to neuropathic pain and choosing an analgesic, which vascular mechanism should be assessed?",
+    "q": "A 79-year-old woman had a femoral-popliteal vein bypass for rest pain 10 months ago, and the pain resolved. For 3 weeks she has had burning pain in the same foot at night that eases when she hangs the leg over the side of the bed. She has diabetes with reduced monofilament sensation in both feet, and the foot is cool with no palpable pedal pulse. What is the most appropriate next step?",
     "o": [
-      "Increased arterial inflow to the painful tissue",
-      "Decreased arterial inflow to the painful tissue",
-      "Increased oxygen delivery to muscles at rest",
-      "Decreased oxygen demand by muscles at rest"
+      "Start gabapentin for her diabetic neuropathic pain",
+      "Check her ankle-brachial index and scan the graft",
+      "Start a bedtime opioid and review her in 3 months",
+      "Reassure her that the bypass keeps the limb safe"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Rest pain is severe ischemic pain due to insufficient arterial inflow, so new rest pain after bypass means the inflow must be reassessed before the pain is called neuropathic.** Foot viability is judged by retained muscular and neurologic function, not by pulses.\n\n**A. Increased arterial inflow to the painful tissue.** Increased arterial inflow would relieve ischemia, whereas rest pain arises when inflow falls short even of resting needs.\n**B. Decreased arterial inflow to the painful tissue.** Rest pain is defined as severe ischemic pain due to insufficient arterial inflow, so its new onset after bypass requires checking the inflow.\n**C. Increased oxygen delivery to muscles at rest.** Greater oxygen delivery would relieve ischemic pain rather than cause it.\n**D. Decreased oxygen demand by muscles at rest.** Lower muscle oxygen demand at rest would ease ischemia, whereas rest pain means inflow is inadequate even at that low demand.\n\nTrap: Decreased muscle oxygen demand at rest tempts as the resting state, but rest pain means arterial inflow is too low even for resting needs.\n\nReference · Hazzard 8e, p. 1210.",
-    "ref": "Hazzard 8e, p. 1210",
+    "explanation": "**Night pain in the foot that eases with the leg hanging down is ischemic rest pain, which after a bypass signals a failing graft, so new leg symptoms call for an ankle-brachial index and arterial duplex ultrasound.** Prompt reintervention for a failing revascularization can improve patency.\n\n**A. Start gabapentin for her diabetic neuropathic pain.** Her diabetic neuropathy is real, but pain at night that eases with the leg dependent is ischemic, and treating it as neuropathy delays detection of a failing graft.\n**B. Check her ankle-brachial index and scan the graft.** Rest pain is severe ischemic pain from insufficient arterial inflow, and new leg symptoms after revascularization call for an ankle-brachial index with arterial duplex ultrasound.\n**C. Start a bedtime opioid and review her in 3 months.** An opioid masks the ischemic pain for 3 months while a failing graft can occlude, whereas early detection allows prompt reintervention.\n**D. Reassure her that the bypass keeps the limb safe.** Femoral-popliteal bypasses stay open in only 70% to 80% of patients at 5 years, and a cool pulseless foot with new rest pain suggests this one is failing.\n\nTrap: Gabapentin tempts because she has diabetic neuropathy, but night pain relieved by hanging the leg down is ischemic, and the graft must be checked first.\n\nReference · Hazzard 8e, pp. 1210, 1212; Harrison 22e, p. 2172; Gornik et al., Circulation 2024;149:e1313–e1410, section 12.",
+    "ref": "Hazzard 8e, pp. 1210, 1212; Harrison 22e, p. 2172; Gornik et al., Circulation 2024;149:e1313–e1410, section 12",
     "images": [],
     "topic": 14,
     "law": false,
@@ -152908,46 +152909,46 @@
     "chapterTitle": "Peripheral Vascular Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
-      "locator": "pp. 1210, 1212",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78; Harrison's Principles of Internal Medicine, 22nd ed.; ACC/AHA 2024 lower extremity peripheral artery disease guideline",
+      "locator": "Hazzard pp. 1210, 1212; Harrison p. 2172; guideline section 12, recommendation 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:32:11+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Increased arterial inflow to the painful tissue.** Increased arterial inflow would relieve ischemia, whereas rest pain arises when inflow falls short even of resting needs."
+          "body": ". Start gabapentin for her diabetic neuropathic pain.** Her diabetic neuropathy is real, but pain at night that eases with the leg dependent is ischemic, and treating it as neuropathy delays detection of a failing graft."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Decreased arterial inflow to the painful tissue.** Rest pain is defined as severe ischemic pain due to insufficient arterial inflow, so its new onset after bypass requires checking the inflow."
+          "body": ". Check her ankle-brachial index and scan the graft.** Rest pain is severe ischemic pain from insufficient arterial inflow, and new leg symptoms after revascularization call for an ankle-brachial index with arterial duplex ultrasound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased oxygen delivery to muscles at rest.** Greater oxygen delivery would relieve ischemic pain rather than cause it."
+          "body": ". Start a bedtime opioid and review her in 3 months.** An opioid masks the ischemic pain for 3 months while a failing graft can occlude, whereas early detection allows prompt reintervention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decreased oxygen demand by muscles at rest.** Lower muscle oxygen demand at rest would ease ischemia, whereas rest pain means inflow is inadequate even at that low demand."
+          "body": ". Reassure her that the bypass keeps the limb safe.** Femoral-popliteal bypasses stay open in only 70% to 80% of patients at 5 years, and a cool pulseless foot with new rest pain suggests this one is failing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rest pain is severe ischemic pain due to insufficient arterial inflow, so new rest pain after bypass means the inflow must be reassessed before the pain is called neuropathic.** Foot viability is judged by retained muscular and neurologic function, not by pulses.\n"
+        "text": "**Night pain in the foot that eases with the leg hanging down is ischemic rest pain, which after a bypass signals a failing graft, so new leg symptoms call for an ankle-brachial index and arterial duplex ultrasound.** Prompt reintervention for a failing revascularization can improve patency.\n"
       },
       {
         "options": [
@@ -152970,9 +152971,10 @@
         ]
       },
       {
-        "text": "\nTrap: Decreased muscle oxygen demand at rest tempts as the resting state, but rest pain means arterial inflow is too low even for resting needs.\n\nReference · Hazzard 8e, p. 1210."
+        "text": "\nTrap: Gabapentin tempts because she has diabetic neuropathy, but night pain relieved by hanging the leg down is ischemic, and the graft must be checked first.\n\nReference · Hazzard 8e, pp. 1210, 1212; Harrison 22e, p. 2172; Gornik et al., Circulation 2024;149:e1313–e1410, section 12."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e7b19e4e91bcb638b7e68eac",
@@ -162572,20 +162574,20 @@
     "id": "mcq-b1ab2313e3e2afe1687ea87c",
     "sourceIndex": 1909,
     "kind": "practice",
-    "q": "An 81-year-old woman with metastatic colorectal cancer is about to start chemotherapy. Her geriatric assessment, tumor and treatment details and laboratory results give a Cancer and Aging Research Group toxicity score of 11 points. When counseling her and her family, which toxicity estimate should you give?",
+    "q": "An 81-year-old woman with metastatic colorectal cancer is offered palliative chemotherapy. Her geriatric assessment, tumor and treatment details and laboratory results give a Cancer and Aging Research Group toxicity score of 11 points. She says she wants treatment only if she can stay independent at home. How should the team proceed?",
     "o": [
-      "Chemotherapy toxicity in about 30% of patients with her score",
-      "Chemotherapy toxicity in about 52% of patients with her score",
-      "Chemotherapy toxicity in about 83% of patients with her score",
-      "Chemotherapy toxicity in about 93% of patients with her score"
+      "Proceed, telling her 3 in 10 at her score have toxicity",
+      "Proceed, telling her 1 in 2 at her score have toxicity",
+      "Discuss goals, as 4 in 5 at her score have toxicity",
+      "Decline treatment for her, as a score of 11 rules it out"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**On the Cancer and Aging Research Group (CARG) model, 10 to 19 points means high risk, with chemotherapy toxicity in about 83% of patients.** Scores of 0 to 5 (low risk) carry about 30% and 6 to 9 (intermediate) about 52%; the model combines geriatric assessment, sociodemographic, tumor, treatment and laboratory variables.\n\n**A. Chemotherapy toxicity in about 30% of patients with her score.** About 30% applies to the low-risk group of 0 to 5 points, well below her 11.\n**B. Chemotherapy toxicity in about 52% of patients with her score.** About 52% applies to the intermediate group of 6 to 9 points, and her 11 points lie in the high-risk band of 10 to 19.\n**C. Chemotherapy toxicity in about 83% of patients with her score.** Her 11 points fall in the high-risk band of 10 to 19, where about 83% of patients had chemotherapy toxicity.\n**D. Chemotherapy toxicity in about 93% of patients with her score.** A 93% risk of nonhematologic toxicity is the high-risk figure of a different tool, the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH), rather than the CARG model.\n\nTrap: About 52% toxicity tempts because 11 points sounds mid-range on a scale up to 19, but the high-risk band starts at 10 points.\n\nReference · Hazzard 8e, p. 1388.",
-    "ref": "Hazzard 8e, p. 1388",
+    "explanation": "**On the Cancer and Aging Research Group (CARG) model, 10 to 19 points is high risk, with chemotherapy toxicity in about 83% of patients, so her score of 11 is weighed with her against her goal of staying independent.** Scores of 0 to 5 carry about 30% and 6 to 9 about 52%.\n\n**A. Proceed, telling her 3 in 10 at her score have toxicity.** About 30% applies to the low-risk band of 0 to 5 points, whereas her 11 points fall in the high-risk band of 10 to 19, where about 83% had toxicity.\n**B. Proceed, telling her 1 in 2 at her score have toxicity.** About half (52%) applies to the intermediate band of 6 to 9 points, whereas her 11 points are high risk, at about 83%.\n**C. Discuss goals, as 4 in 5 at her score have toxicity.** About 83% of patients scoring 10 to 19 had chemotherapy toxicity, and patients and their caregivers discuss goals of care with the oncologist throughout the illness.\n**D. Decline treatment for her, as a score of 11 rules it out.** The score estimates toxicity risk to inform her choice, not to make it, and goals of care are discussed with her and her family rather than decided for them.\n\nTrap: Telling her 1 in 2 tempts because 11 points sounds mid-range on a scale up to 19, but the high-risk band starts at 10 points, where about 83% have toxicity.\n\nReference · Hazzard 8e, pp. 1388, 1393.",
+    "ref": "Hazzard 8e, pp. 1388, 1393",
     "images": [],
     "topic": 26,
     "law": false,
@@ -162596,43 +162598,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
-      "locator": "p. 1388",
+      "locator": "pp. 1388, 1393",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chemotherapy toxicity in about 30% of patients with her score.** About 30% applies to the low-risk group of 0 to 5 points, well below her 11."
+          "body": ". Proceed, telling her 3 in 10 at her score have toxicity.** About 30% applies to the low-risk band of 0 to 5 points, whereas her 11 points fall in the high-risk band of 10 to 19, where about 83% had toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Chemotherapy toxicity in about 52% of patients with her score.** About 52% applies to the intermediate group of 6 to 9 points, and her 11 points lie in the high-risk band of 10 to 19."
+          "body": ". Proceed, telling her 1 in 2 at her score have toxicity.** About half (52%) applies to the intermediate band of 6 to 9 points, whereas her 11 points are high risk, at about 83%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Chemotherapy toxicity in about 83% of patients with her score.** Her 11 points fall in the high-risk band of 10 to 19, where about 83% of patients had chemotherapy toxicity."
+          "body": ". Discuss goals, as 4 in 5 at her score have toxicity.** About 83% of patients scoring 10 to 19 had chemotherapy toxicity, and patients and their caregivers discuss goals of care with the oncologist throughout the illness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Chemotherapy toxicity in about 93% of patients with her score.** A 93% risk of nonhematologic toxicity is the high-risk figure of a different tool, the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH), rather than the CARG model."
+          "body": ". Decline treatment for her, as a score of 11 rules it out.** The score estimates toxicity risk to inform her choice, not to make it, and goals of care are discussed with her and her family rather than decided for them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**On the Cancer and Aging Research Group (CARG) model, 10 to 19 points means high risk, with chemotherapy toxicity in about 83% of patients.** Scores of 0 to 5 (low risk) carry about 30% and 6 to 9 (intermediate) about 52%; the model combines geriatric assessment, sociodemographic, tumor, treatment and laboratory variables.\n"
+        "text": "**On the Cancer and Aging Research Group (CARG) model, 10 to 19 points is high risk, with chemotherapy toxicity in about 83% of patients, so her score of 11 is weighed with her against her goal of staying independent.** Scores of 0 to 5 carry about 30% and 6 to 9 about 52%.\n"
       },
       {
         "options": [
@@ -162655,7 +162657,7 @@
         ]
       },
       {
-        "text": "\nTrap: About 52% toxicity tempts because 11 points sounds mid-range on a scale up to 19, but the high-risk band starts at 10 points.\n\nReference · Hazzard 8e, p. 1388."
+        "text": "\nTrap: Telling her 1 in 2 tempts because 11 points sounds mid-range on a scale up to 19, but the high-risk band starts at 10 points, where about 83% have toxicity.\n\nReference · Hazzard 8e, pp. 1388, 1393."
       }
     ],
     "content_changed": true
@@ -165722,7 +165724,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A daily androgen receptor antagonist given without prednisone, such as enzalutamide, caused seizures in about 1% of patients, so a known seizure disorder calls for caution.** A rising prostate-specific antigen (PSA) with testosterone below 50 ng/dL defines castration-resistant disease, where abiraterone with prednisone or enzalutamide is the next hormonal step. Common side effects of enzalutamide are fatigue, headache and hot flashes.\n\n**A. A known history of tension-type headache.** Headache is among the common side effects of enzalutamide, with fatigue and hot flashes, but the condition that calls for caution before starting it is a seizure disorder.\n**B. A known history of peripheral neuropathy.** Peripheral neuropathy is a nerve disorder rather than a seizure disorder, and the neurologic caution with enzalutamide concerns seizures, seen in about 1% of patients.\n**C. A known history of essential tremor.** Essential tremor is a movement disorder rather than a seizure disorder, and the neurologic caution with enzalutamide concerns seizures, seen in about 1% of patients.\n**D. A known history of a seizure disorder.** Androgen receptor antagonists such as enzalutamide caused seizures in about 1% of patients, so they are used with caution in a known seizure disorder.\n\nTrap: A history of tension-type headache tempts because headache is a common enzalutamide side effect, but the caution the drug carries concerns a known seizure disorder.\n\nReference · Hazzard 8e, pp. 1416–1417, Table 90-3.",
+    "explanation": "**A daily androgen receptor antagonist given without prednisone, such as enzalutamide, caused seizures in about 1% of patients, so a known seizure disorder calls for caution.** A rising prostate-specific antigen (PSA) with testosterone below 50 ng/dL defines castration-resistant disease, where abiraterone with prednisone or enzalutamide is the next hormonal step. Common side effects of enzalutamide are fatigue, headache and hot flashes.\n\n**A. A known history of tension-type headache.** Headache is among the common side effects of enzalutamide, with fatigue and hot flashes, but the condition that calls for caution before starting it is a seizure disorder.\n**B. A known history of peripheral neuropathy.** Peripheral neuropathy is not a recognized caution for androgen receptor antagonists, whose neurologic risk is provoking seizures, seen in about 1% of patients.\n**C. A known history of essential tremor.** Essential tremor is not a recognized caution either; the drug's common side effects are fatigue, headache and hot flashes, and its one neurologic caution is a seizure disorder.\n**D. A known history of a seizure disorder.** Androgen receptor antagonists such as enzalutamide caused seizures in about 1% of patients, so they are used with caution in a known seizure disorder.\n\nTrap: A history of tension-type headache tempts because headache is a common enzalutamide side effect, but the caution the drug carries concerns a known seizure disorder.\n\nReference · Hazzard 8e, pp. 1416–1417, Table 90-3.",
     "ref": "Hazzard 8e, pp. 1416–1417, Table 90-3",
     "images": [],
     "topic": 26,
@@ -165736,7 +165738,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "pp. 1416–1417, Table 90-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -165750,14 +165752,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A known history of peripheral neuropathy.** Peripheral neuropathy is a nerve disorder rather than a seizure disorder, and the neurologic caution with enzalutamide concerns seizures, seen in about 1% of patients."
+          "body": ". A known history of peripheral neuropathy.** Peripheral neuropathy is not a recognized caution for androgen receptor antagonists, whose neurologic risk is provoking seizures, seen in about 1% of patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A known history of essential tremor.** Essential tremor is a movement disorder rather than a seizure disorder, and the neurologic caution with enzalutamide concerns seizures, seen in about 1% of patients."
+          "body": ". A known history of essential tremor.** Essential tremor is not a recognized caution either; the drug's common side effects are fatigue, headache and hot flashes, and its one neurologic caution is a seizure disorder."
         }
       ],
       [
@@ -165998,8 +166000,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) such as sertraline is the first-line antidepressant in older adults with cancer once other causes are excluded.** Thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests come first; venlafaxine, mirtazapine and bupropion are second-line, and nortriptyline or desipramine third-line.\n\n**A. Sertraline as initial antidepressant treatment.** Citalopram, fluoxetine, paroxetine and sertraline are the first-line drugs for depression in older adults, so sertraline is an appropriate start.\n**B. Nortriptyline as initial antidepressant treatment.** Nortriptyline is a third-line drug, kept for severe melancholic depression, and is difficult to tolerate because of side effects.\n**C. Bupropion as initial antidepressant treatment.** Bupropion is a second-line antidepressant in older adults, used after an SSRI.\n**D. Venlafaxine as initial antidepressant treatment.** Venlafaxine is second-line, grouped with mirtazapine and bupropion after the SSRI drugs.\n\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 930, 1392.",
-    "ref": "Hazzard 8e, pp. 930, 1392",
+    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) such as sertraline is the first-line antidepressant in older adults with cancer once other causes are excluded.** Thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests come first; venlafaxine, mirtazapine and bupropion are second-line, and nortriptyline or desipramine third-line.\n\n**A. Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects.\n**B. Nortriptyline as initial antidepressant treatment.** Nortriptyline is a third-line drug, kept for severe melancholic depression, and is difficult to tolerate because of side effects.\n**C. Bupropion as initial antidepressant treatment.** Bupropion is a second-line antidepressant in older adults, used after an SSRI.\n**D. Venlafaxine as initial antidepressant treatment.** Venlafaxine is second-line, grouped with mirtazapine and bupropion after the SSRI drugs.\n\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392.",
+    "ref": "Hazzard 8e, pp. 929–930, 1392",
     "images": [],
     "topic": 7,
     "law": false,
@@ -166013,14 +166015,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
       "locator": "p. 1392",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline as initial antidepressant treatment.** Citalopram, fluoxetine, paroxetine and sertraline are the first-line drugs for depression in older adults, so sertraline is an appropriate start."
+          "body": ". Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects."
         }
       ],
       [
@@ -166070,7 +166072,7 @@
         ]
       },
       {
-        "text": "\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 930, 1392."
+        "text": "\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392."
       }
     ],
     "content_changed": true
@@ -166091,7 +166093,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe pain at one or two bone sites that narcotics control poorly calls for referral to radiation oncology for palliative radiation.** Most is given in 1 to 10 fractions, 80% to 90% of men gain significant, durable relief, and it also prevents impending pathologic fracture; systemic radioisotopes are for widespread painful metastases.\n\n**A. Administer strontium-89 for single-site pain to spare bone marrow reserve.** Strontium-89 is a systemic radioisotope for widespread painful bone metastases and can cause significant myelosuppression, so it neither targets one site nor spares the marrow.\n**B. Initiate intravenous zoledronic acid for rapid analgesia within 48 hours.** Renal insufficiency is a contraindication to zoledronic acid, which his creatinine of 1.8 mg/dL signals; relief that can begin within 48 hours is a feature of palliative radiation.\n**C. Refer to radiation oncology for palliative radiation to the site.** Pain at one or two sites that narcotics control poorly is referred for palliative radiation, which gives 80% to 90% of men durable relief and also prevents fracture.\n**D. Delay radiation referral until MRI demonstrates epidural cord compression.** Palliative radiation treats painful metastases now and prevents impending fracture, so referral does not wait for cord compression to appear.\n\nTrap: Strontium-89 tempts as a bone-seeking pain treatment, but systemic radioisotopes are for widespread pain and suppress the marrow, while one or two painful sites get palliative radiation.\n\nReference · Hazzard 8e, pp. 1418–1419.",
+    "explanation": "**Severe pain at one or two bone sites that narcotics control poorly calls for referral to radiation oncology for palliative radiation.** Most is given in 1 to 10 fractions, 80% to 90% of men gain significant, durable relief, and it also prevents impending pathologic fracture; systemic radioisotopes are for widespread painful metastases.\n\n**A. Administer strontium-89 for single-site pain to spare bone marrow reserve.** Strontium-89 is a systemic radioisotope for widespread painful bone metastases and can cause significant myelosuppression, so it neither targets one site nor spares the marrow.\n**B. Initiate intravenous zoledronic acid for rapid analgesia within 48 hours.** Renal insufficiency is a contraindication to zoledronic acid, and his creatinine of 1.8 mg/dL signals renal insufficiency.\n**C. Refer to radiation oncology for palliative radiation to the site.** Pain at one or two sites that narcotics control poorly is referred for palliative radiation, which gives 80% to 90% of men durable relief and also prevents fracture.\n**D. Delay radiation referral until MRI demonstrates epidural cord compression.** Palliative radiation treats painful metastases now and prevents impending fracture, so referral does not wait for cord compression to appear.\n\nTrap: Strontium-89 tempts as a bone-seeking pain treatment, but systemic radioisotopes are for widespread pain and suppress the marrow, while one or two painful sites get palliative radiation.\n\nReference · Hazzard 8e, pp. 1418–1419.",
     "ref": "Hazzard 8e, pp. 1418–1419",
     "images": [],
     "topic": 26,
@@ -166105,7 +166107,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "pp. 1418–1419",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -166119,7 +166121,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Initiate intravenous zoledronic acid for rapid analgesia within 48 hours.** Renal insufficiency is a contraindication to zoledronic acid, which his creatinine of 1.8 mg/dL signals; relief that can begin within 48 hours is a feature of palliative radiation."
+          "body": ". Initiate intravenous zoledronic acid for rapid analgesia within 48 hours.** Renal insufficiency is a contraindication to zoledronic acid, and his creatinine of 1.8 mg/dL signals renal insufficiency."
         }
       ],
       [
@@ -166447,19 +166449,19 @@
     "id": "mcq-8d614ab4fa13b1d541dd33b8",
     "sourceIndex": 1951,
     "kind": "practice",
-    "q": "An 84-year-old man with asymptomatic high-risk localized prostate cancer has severe cardiopulmonary comorbidities and an estimated life expectancy of 3 years. Which statement accurately applies to managing his disease with watchful waiting?",
+    "q": "An 84-year-old man with oxygen-dependent chronic obstructive pulmonary disease and heart failure has an estimated life expectancy of 3 years. A rising prostate-specific antigen led to a biopsy showing Gleason 4 + 4 cancer in 6 of 12 cores; staging shows no metastases, and he has no urinary symptoms or bone pain. Which management fits him best?",
     "o": [
-      "Scheduled prostate biopsies are required yearly to preserve a delayed curative window",
-      "Primary androgen-deprivation therapy is started immediately while he is asymptomatic",
-      "External-beam radiation is delivered early to prevent progression before symptoms arise",
-      "Treatment is deferred until symptoms develop, fitting his limited survival"
+      "Active surveillance with repeat biopsies to keep a later cure possible",
+      "Androgen deprivation therapy started now, while he has no symptoms",
+      "External beam radiation with 2 to 3 years of hormone therapy",
+      "Watchful waiting, deferring any treatment until symptoms develop"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In high-risk prostate cancer, watchful waiting is considered only for asymptomatic men with a limited life expectancy of 5 years or less, and it defers treatment until symptoms develop.** Primary androgen deprivation therapy (ADT) offers no chance of cure and is not recommended for asymptomatic patients.\n\n**A. Scheduled prostate biopsies are required yearly to preserve a delayed curative window.** Scheduled repeat biopsies belong to active surveillance, which keeps a delayed curative option open; watchful waiting in a man with 3 years to live forgoes that aim.\n**B. Primary androgen-deprivation therapy is started immediately while he is asymptomatic.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients, so starting it now contradicts the plan to wait for symptoms.\n**C. External-beam radiation is delivered early to prevent progression before symptoms arise.** Early external-beam radiation is immediate treatment, the opposite of watchful waiting, which defers any therapy until symptoms develop.\n**D. Treatment is deferred until symptoms develop, fitting his limited survival.** With high-risk disease, no symptoms and a life expectancy within 5 years, watchful waiting defers treatment until symptoms develop.\n\nTrap: Starting primary androgen deprivation while asymptomatic tempts as doing something, but it is not recommended in asymptomatic men; treatment waits for symptoms.\n\nReference · Hazzard 8e, pp. 1414–1415.",
+    "explanation": "**In high-risk prostate cancer, watchful waiting is considered only for asymptomatic men with a limited life expectancy of 5 years or less, so with 3 years to live and no symptoms he defers treatment until symptoms develop.** Primary androgen deprivation therapy (ADT) offers no chance of cure and is not recommended for asymptomatic patients.\n\n**A. Active surveillance with repeat biopsies to keep a later cure possible.** Active surveillance expects delayed but potentially curative therapy and suits low-risk disease, whereas his Gleason 8 cancer and 3-year life expectancy leave no curative aim to preserve.\n**B. Androgen deprivation therapy started now, while he has no symptoms.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients, so starting it now adds side effects without a symptom to treat.\n**C. External beam radiation with 2 to 3 years of hormone therapy.** Radiation with 2 to 3 years of ADT is the local treatment for high-risk disease, but in an asymptomatic man with 3 years to live watchful waiting is the option considered instead.\n**D. Watchful waiting, deferring any treatment until symptoms develop.** With high-risk disease, no symptoms and a life expectancy within 5 years, watchful waiting defers treatment until symptoms develop.\n\nTrap: Radiation with hormones tempts as the standard treatment for high-risk cancer, but with a 3-year life expectancy and no symptoms watchful waiting is the option considered.\n\nReference · Hazzard 8e, pp. 1414–1415.",
     "ref": "Hazzard 8e, pp. 1414–1415",
     "images": [],
     "topic": 26,
@@ -166468,46 +166470,46 @@
     "chapterTitle": "PROSTATE CANCER",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70c-source-review",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed.",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 90",
       "locator": "pp. 1414–1415",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T23:33:00+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scheduled prostate biopsies are required yearly to preserve a delayed curative window.** Scheduled repeat biopsies belong to active surveillance, which keeps a delayed curative option open; watchful waiting in a man with 3 years to live forgoes that aim."
+          "body": ". Active surveillance with repeat biopsies to keep a later cure possible.** Active surveillance expects delayed but potentially curative therapy and suits low-risk disease, whereas his Gleason 8 cancer and 3-year life expectancy leave no curative aim to preserve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary androgen-deprivation therapy is started immediately while he is asymptomatic.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients, so starting it now contradicts the plan to wait for symptoms."
+          "body": ". Androgen deprivation therapy started now, while he has no symptoms.** Primary ADT offers no chance of cure and is not recommended for asymptomatic patients, so starting it now adds side effects without a symptom to treat."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". External-beam radiation is delivered early to prevent progression before symptoms arise.** Early external-beam radiation is immediate treatment, the opposite of watchful waiting, which defers any therapy until symptoms develop."
+          "body": ". External beam radiation with 2 to 3 years of hormone therapy.** Radiation with 2 to 3 years of ADT is the local treatment for high-risk disease, but in an asymptomatic man with 3 years to live watchful waiting is the option considered instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treatment is deferred until symptoms develop, fitting his limited survival.** With high-risk disease, no symptoms and a life expectancy within 5 years, watchful waiting defers treatment until symptoms develop."
+          "body": ". Watchful waiting, deferring any treatment until symptoms develop.** With high-risk disease, no symptoms and a life expectancy within 5 years, watchful waiting defers treatment until symptoms develop."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In high-risk prostate cancer, watchful waiting is considered only for asymptomatic men with a limited life expectancy of 5 years or less, and it defers treatment until symptoms develop.** Primary androgen deprivation therapy (ADT) offers no chance of cure and is not recommended for asymptomatic patients.\n"
+        "text": "**In high-risk prostate cancer, watchful waiting is considered only for asymptomatic men with a limited life expectancy of 5 years or less, so with 3 years to live and no symptoms he defers treatment until symptoms develop.** Primary androgen deprivation therapy (ADT) offers no chance of cure and is not recommended for asymptomatic patients.\n"
       },
       {
         "options": [
@@ -166530,7 +166532,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting primary androgen deprivation while asymptomatic tempts as doing something, but it is not recommended in asymptomatic men; treatment waits for symptoms.\n\nReference · Hazzard 8e, pp. 1414–1415."
+        "text": "\nTrap: Radiation with hormones tempts as the standard treatment for high-risk cancer, but with a 3-year life expectancy and no symptoms watchful waiting is the option considered.\n\nReference · Hazzard 8e, pp. 1414–1415."
       }
     ],
     "content_changed": true
@@ -167287,7 +167289,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A seizure from hyponatremia is an emergency; with the syndrome of inappropriate antidiuretic hormone secretion (SIADH) and high urine osmolality, hypertonic saline with or without a loop diuretic works best, raising sodium no more than 8 mEq/L in 24 hours.**\n\n**A. Stop both drugs and restrict fluid.** Both drugs are listed causes, but stopping them and restricting fluid do not give the immediate rise a seizure requires.\n**B. Isotonic saline at a maintenance rate.** Isotonic saline corrects hypovolemic hyponatremia, whereas she is euvolemic with the concentrated urine of SIADH.\n**C. Hypertonic saline, adding a loop diuretic.** Patients with SIADH and high urine osmolality respond most effectively to hypertonic saline, with a loop diuretic to enhance free-water excretion.\n**D. Loop diuretic with strict water restriction.** High-dose loop diuretic with water restriction treats hypervolemic hyponatremia, and she has no edema and needs an immediate rise.\n\nTrap: Stopping both drugs and restricting fluid tempts because sertraline and haloperidol both cause hyponatremia, but a seizure demands immediate hypertonic saline rather than slow measures.\n\nReference · Hazzard 8e, p. 587, Table 39-7.",
+    "explanation": "**A seizure from hyponatremia is an emergency; with the syndrome of inappropriate antidiuretic hormone secretion (SIADH) and high urine osmolality, hypertonic saline with or without a loop diuretic works best, raising sodium no more than 8 mEq/L in 24 hours.**\n\n**A. Stop both drugs and restrict fluid.** Both drugs can cause SIADH, but stopping them and restricting fluid do not give the immediate rise a seizure requires.\n**B. Isotonic saline at a maintenance rate.** Isotonic saline corrects hypovolemic hyponatremia, whereas she is euvolemic with the concentrated urine of SIADH.\n**C. Hypertonic saline, adding a loop diuretic.** Patients with SIADH and high urine osmolality respond most effectively to hypertonic saline, with a loop diuretic to enhance free-water excretion.\n**D. Loop diuretic with strict water restriction.** High-dose loop diuretic with water restriction treats hypervolemic hyponatremia, and she has no edema and needs an immediate rise.\n\nTrap: Stopping both drugs and restricting fluid tempts because sertraline and haloperidol both cause hyponatremia, but a seizure demands immediate hypertonic saline rather than slow measures.\n\nReference · Hazzard 8e, p. 587, Table 39-7.",
     "ref": "Hazzard 8e, p. 587, Table 39-7",
     "images": [],
     "topic": 8,
@@ -167301,14 +167303,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "p. 587, Table 39-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop both drugs and restrict fluid.** Both drugs are listed causes, but stopping them and restricting fluid do not give the immediate rise a seizure requires."
+          "body": ". Stop both drugs and restrict fluid.** Both drugs can cause SIADH, but stopping them and restricting fluid do not give the immediate rise a seizure requires."
         }
       ],
       [
@@ -172546,15 +172548,15 @@
     "o": [
       "Resting transthoracic echocardiography evaluating valves, chambers, and systolic function",
       "Comprehensive geriatric assessment evaluating mobility, cognition, and social support",
-      "Contrast cranial magnetic resonance imaging evaluating leukemic infiltration, edema, and hemorrhage",
-      "Glycated hemoglobin testing evaluating average glycemia, fluctuations, and control"
+      "Performance status rating scoring his overall function from 0 to 5",
+      "Frailty phenotype evaluating weight loss, grip strength, and gait speed"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Before intensive therapy, a comprehensive geriatric assessment adds the functional, cognitive, nutritional and social picture that performance status and routine tests miss.** Acute myeloid leukemia (AML) already carries a much poorer prognosis in older patients because of adverse disease biology, so host vulnerabilities such as falls, slow gait and trouble managing bills also need measuring.\n\n**A. Resting transthoracic echocardiography evaluating valves, chambers, and systolic function.** Cardiac imaging measures one organ and says nothing about his falls, slow gait or unpaid bills, which are the deficits a geriatric assessment uncovers.\n**B. Comprehensive geriatric assessment evaluating mobility, cognition, and social support.** The assessment covers functional status, comorbidities, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues and geriatric syndromes, and it identifies problems such as falls risk and cognitive impairment.\n**C. Contrast cranial magnetic resonance imaging evaluating leukemic infiltration, edema, and hemorrhage.** Brain imaging looks for leukemic disease, not for the cognitive and functional deficits that determine how well he will tolerate treatment.\n**D. Glycated hemoglobin testing evaluating average glycemia, fluctuations, and control.** Glycemic control describes one comorbidity, whereas a geriatric assessment weighs comorbidities together with function, cognition and support.\n\nTrap: Echocardiography tempts as a fitness test before intensive chemotherapy, but it assesses one organ; his falls, gait and unpaid bills call for a comprehensive geriatric assessment.\n\nReference · Hazzard 8e, pp. 1385, 1387–1388.",
+    "explanation": "**Before intensive therapy, a comprehensive geriatric assessment adds the functional, cognitive, nutritional and social picture that performance status and routine tests miss.** Acute myeloid leukemia (AML) already carries a much poorer prognosis in older patients because of adverse disease biology, so host vulnerabilities such as falls, slow gait and trouble managing bills also need measuring.\n\n**A. Resting transthoracic echocardiography evaluating valves, chambers, and systolic function.** Cardiac imaging measures one organ and says nothing about his falls, slow gait or unpaid bills, which are the deficits a geriatric assessment uncovers.\n**B. Comprehensive geriatric assessment evaluating mobility, cognition, and social support.** The assessment covers functional status, comorbidities, nutrition, polypharmacy, psychological and cognitive status, socioeconomic issues and geriatric syndromes, and it identifies problems such as falls risk and cognitive impairment.\n**C. Performance status rating scoring his overall function from 0 to 5.** Performance status alone is not sufficient in older patients with cancer, and the assessment adds substantial information even when the score is good.\n**D. Frailty phenotype evaluating weight loss, grip strength, and gait speed.** A frailty phenotype captures his weak grip and slow gait, but not the cognitive and social problems his unpaid bills suggest, which the broader assessment covers.\n\nTrap: A frailty phenotype tempts because his weak grip and slow gait fit it, but it misses the cognitive and social problems behind his unpaid bills, which the comprehensive assessment finds.\n\nReference · Hazzard 8e, pp. 1385, 1387–1388.",
     "ref": "Hazzard 8e, pp. 1385, 1387–1388",
     "images": [],
     "topic": 2,
@@ -172568,7 +172570,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
       "locator": "pp. 1385, 1387–1388",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -172589,14 +172591,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast cranial magnetic resonance imaging evaluating leukemic infiltration, edema, and hemorrhage.** Brain imaging looks for leukemic disease, not for the cognitive and functional deficits that determine how well he will tolerate treatment."
+          "body": ". Performance status rating scoring his overall function from 0 to 5.** Performance status alone is not sufficient in older patients with cancer, and the assessment adds substantial information even when the score is good."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glycated hemoglobin testing evaluating average glycemia, fluctuations, and control.** Glycemic control describes one comorbidity, whereas a geriatric assessment weighs comorbidities together with function, cognition and support."
+          "body": ". Frailty phenotype evaluating weight loss, grip strength, and gait speed.** A frailty phenotype captures his weak grip and slow gait, but not the cognitive and social problems his unpaid bills suggest, which the broader assessment covers."
         }
       ]
     ],
@@ -172625,7 +172627,7 @@
         ]
       },
       {
-        "text": "\nTrap: Echocardiography tempts as a fitness test before intensive chemotherapy, but it assesses one organ; his falls, gait and unpaid bills call for a comprehensive geriatric assessment.\n\nReference · Hazzard 8e, pp. 1385, 1387–1388."
+        "text": "\nTrap: A frailty phenotype tempts because his weak grip and slow gait fit it, but it misses the cognitive and social problems behind his unpaid bills, which the comprehensive assessment finds.\n\nReference · Hazzard 8e, pp. 1385, 1387–1388."
       }
     ],
     "content_changed": true
@@ -174112,7 +174114,7 @@
     "id": "mcq-29f663b5e3631c15295b9a24",
     "sourceIndex": 2034,
     "kind": "practice",
-    "q": "An 84-year-old man is brought in from his unheated flat with a core temperature of 30°C. He is breathing on his own, with a slow palpable pulse of 40, and the electrocardiogram shows atrial fibrillation with J waves. Which approach to his heart is right while he is rewarmed?",
+    "q": "An 84-year-old man is brought in from his unheated apartment with a core temperature of 30°C. He is breathing on his own, with a slow palpable pulse of 40, and the electrocardiogram shows atrial fibrillation with J waves. Which approach to his heart is right while he is rewarmed?",
     "o": [
       "Chest compressions to support his cardiac output",
       "A temporary transvenous pacemaker for the slow rate",
@@ -174138,7 +174140,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "pp. 583–584, Table 39-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -174216,7 +174218,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Phenothiazines, other neuroleptics and sedating drugs are potentially reversible factors contributing to hypothermia, so a recently started phenothiazine such as chlorpromazine is withdrawn.** At 32°C to 35°C passive rewarming generally suffices, and J waves are relatively specific to hypothermia.\n\n**A. Withdraw the phenothiazine as a reversible cause.** Chlorpromazine is a phenothiazine, a drug class listed among the potentially reversible factors contributing to hypothermia, and it began just before this episode.\n**B. Treat the J waves as an acute myocardial infarction.** Abnormal J waves are relatively specific to hypothermia and disappear as temperature returns to normal, so they do not call for infarction treatment.\n**C. Add active rewarming with electric blankets.** At 32°C to 35°C passive rewarming generally suffices, and active external rewarming can precipitate hypovolemic shock through warmth-induced vasodilatation.\n**D. Hold antibiotics until blood cultures return.** Infection is suspected in hypothermic older adults, and broad-spectrum antibiotics are given without waiting for confirmatory cultures.\n\nTrap: Adding active rewarming with electric blankets tempts as faster treatment, but at 32.5°C passive rewarming suffices, and active external warming risks hypovolemic shock.\n\nReference · Hazzard 8e, pp. 582–584, Tables 39-2 and 39-4.",
+    "explanation": "**Phenothiazines, other neuroleptics and sedating drugs are potentially reversible factors contributing to hypothermia, so a recently started phenothiazine such as chlorpromazine is withdrawn.** At 32°C to 35°C passive rewarming generally suffices, and J waves are relatively specific to hypothermia.\n\n**A. Withdraw the phenothiazine as a reversible cause.** Chlorpromazine is a phenothiazine, a recognized reversible cause of hypothermia, and it began just before this episode.\n**B. Treat the J waves as an acute myocardial infarction.** Abnormal J waves are relatively specific to hypothermia and disappear as temperature returns to normal, so they do not call for infarction treatment.\n**C. Add active rewarming with electric blankets.** At 32°C to 35°C passive rewarming generally suffices, and active external rewarming can precipitate hypovolemic shock through warmth-induced vasodilatation.\n**D. Hold antibiotics until blood cultures return.** Infection is suspected in hypothermic older adults, and broad-spectrum antibiotics are given without waiting for confirmatory cultures.\n\nTrap: Adding active rewarming with electric blankets tempts as faster treatment, but at 32.5°C passive rewarming suffices, and active external warming risks hypovolemic shock.\n\nReference · Hazzard 8e, pp. 582–584, Tables 39-2 and 39-4.",
     "ref": "Hazzard 8e, pp. 582–584, Tables 39-2 and 39-4",
     "images": [],
     "topic": 8,
@@ -174230,7 +174232,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
       "locator": "pp. 582–584, Tables 39-2 and 39-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -174238,7 +174240,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withdraw the phenothiazine as a reversible cause.** Chlorpromazine is a phenothiazine, a drug class listed among the potentially reversible factors contributing to hypothermia, and it began just before this episode."
+          "body": ". Withdraw the phenothiazine as a reversible cause.** Chlorpromazine is a phenothiazine, a recognized reversible cause of hypothermia, and it began just before this episode."
         }
       ],
       [
@@ -174572,19 +174574,19 @@
     "id": "mcq-e98497a1250e0ae6cd89ec5b",
     "sourceIndex": 2039,
     "kind": "practice",
-    "q": "An older woman found in a cold home had a core temperature of 34.5°C. After treatment, which assessment addresses her risk of recurrence?",
+    "q": "An 84-year-old widow who lives alone was found at home on a winter morning with a core temperature of 34.5°C and was rewarmed passively. She takes levothyroxine and nightly lorazepam for sleep, scored 21 of 30 on a cognitive screen, and her neighbor says the heating has been off since the bills went unpaid. Before discharge, which review best addresses her risk of recurrence?",
     "o": [
-      "Thyroid, glucose, cortisol and electrolyte tests",
-      "Medical, cognitive, social and economic factors",
-      "Age, height, weight and basal temperature",
-      "Room temperature, thermostat and insulation"
+      "Medical and cognitive review, leaving her finances to family",
+      "A combined medical, cognitive, social and economic review",
+      "Medical and social review, leaving cognition to a later clinic",
+      "Social and economic review, as her drugs and thyroid are stable"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Her 34.5°C reading is hypothermia, a core temperature below 35°C, and socioeconomic contributors include self-neglect, poor judgment and lack of money for heating.\n\n**A. Thyroid, glucose, cortisol and electrolyte tests.** Thyroid, glucose and cortisol tests look for medical contributors such as hypothyroidism and hypoglycemia, but they miss cognitive, social and economic causes of recurrence.\n**B. Medical, cognitive, social and economic factors.** A comprehensive assessment of medical, cognitive, social and economic factors finds the reversible contributors, such as self-neglect or lack of money for heating.\n**C. Age, height, weight and basal temperature.** Basal body temperature remains unaltered with aging, and age, height and weight are not reversible factors that prevention can correct.\n**D. Room temperature, thermostat and insulation.** A cold home is one contributor, but heating it misses medical and cognitive factors such as hypothyroidism, sedating drugs or poor judgment.\n\nTrap: Thyroid, glucose, cortisol and electrolyte tests tempt as a thorough workup, but they miss the cognitive, social and economic factors, such as no money for heating, that drive recurrence.\n\nReference · Hazzard 8e, pp. 582–583, Table 39-2.",
+    "explanation": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Her 34.5°C reading is hypothermia, a core temperature below 35°C, and her sedative, low cognitive score and unpaid heating bills each point to a different reversible contributor.\n\n**A. Medical and cognitive review, leaving her finances to family.** Lack of money for adequate heating is a reversible contributor to hypothermia, and her heating is off because the bills went unpaid, so the economic review cannot be left out.\n**B. A combined medical, cognitive, social and economic review.** A comprehensive assessment of medical, cognitive, social and economic factors reaches every reversible contributor she shows, from benzodiazepine use to poor judgment and unpaid heating bills.\n**C. Medical and social review, leaving cognition to a later clinic.** Self-neglect and poor judgment contribute to hypothermia, and her score of 21 of 30 suggests impairment that bears on her safety at home now, not at a later clinic.\n**D. Social and economic review, as her drugs and thyroid are stable.** Benzodiazepines contribute to hypothermia, and her nightly lorazepam is a reversible medical factor that a social and economic review would miss.\n\nTrap: Leaving her finances to family tempts as outside the clinician's role, but her unpaid heating bills are a reversible cause of hypothermia that must be addressed before she goes home.\n\nReference · Hazzard 8e, pp. 582–583, Table 39-2.",
     "ref": "Hazzard 8e, pp. 582–583, Table 39-2",
     "images": [],
     "topic": 23,
@@ -174593,46 +174595,46 @@
     "chapterTitle": "HOMEOSTASIS",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70a-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 39",
-      "locator": "p. 582",
+      "locator": "pp. 582–583, Table 39-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Thyroid, glucose, cortisol and electrolyte tests.** Thyroid, glucose and cortisol tests look for medical contributors such as hypothyroidism and hypoglycemia, but they miss cognitive, social and economic causes of recurrence."
+          "body": ". Medical and cognitive review, leaving her finances to family.** Lack of money for adequate heating is a reversible contributor to hypothermia, and her heating is off because the bills went unpaid, so the economic review cannot be left out."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Medical, cognitive, social and economic factors.** A comprehensive assessment of medical, cognitive, social and economic factors finds the reversible contributors, such as self-neglect or lack of money for heating."
+          "body": ". A combined medical, cognitive, social and economic review.** A comprehensive assessment of medical, cognitive, social and economic factors reaches every reversible contributor she shows, from benzodiazepine use to poor judgment and unpaid heating bills."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Age, height, weight and basal temperature.** Basal body temperature remains unaltered with aging, and age, height and weight are not reversible factors that prevention can correct."
+          "body": ". Medical and social review, leaving cognition to a later clinic.** Self-neglect and poor judgment contribute to hypothermia, and her score of 21 of 30 suggests impairment that bears on her safety at home now, not at a later clinic."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Room temperature, thermostat and insulation.** A cold home is one contributor, but heating it misses medical and cognitive factors such as hypothyroidism, sedating drugs or poor judgment."
+          "body": ". Social and economic review, as her drugs and thyroid are stable.** Benzodiazepines contribute to hypothermia, and her nightly lorazepam is a reversible medical factor that a social and economic review would miss."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Her 34.5°C reading is hypothermia, a core temperature below 35°C, and socioeconomic contributors include self-neglect, poor judgment and lack of money for heating.\n"
+        "text": "**Many potentially reversible factors contribute to hypothermia, so the approach requires a comprehensive assessment of medical, cognitive, social and economic factors.** Her 34.5°C reading is hypothermia, a core temperature below 35°C, and her sedative, low cognitive score and unpaid heating bills each point to a different reversible contributor.\n"
       },
       {
         "options": [
@@ -174655,7 +174657,7 @@
         ]
       },
       {
-        "text": "\nTrap: Thyroid, glucose, cortisol and electrolyte tests tempt as a thorough workup, but they miss the cognitive, social and economic factors, such as no money for heating, that drive recurrence.\n\nReference · Hazzard 8e, pp. 582–583, Table 39-2."
+        "text": "\nTrap: Leaving her finances to family tempts as outside the clinician's role, but her unpaid heating bills are a reversible cause of hypothermia that must be addressed before she goes home.\n\nReference · Hazzard 8e, pp. 582–583, Table 39-2."
       }
     ],
     "content_changed": true
@@ -177432,7 +177434,7 @@
     "id": "mcq-f67a3eafe354eadb75dce541",
     "sourceIndex": 2070,
     "kind": "practice",
-    "q": "An 86-year-old woman with normal renal function presents 4 days after a band of zoster appeared on her right flank. New vesicles are still forming at the edge of the band, and her pain is 6 on a 10-point scale despite paracetamol. Alongside stronger analgesia, which treatment should she receive?",
+    "q": "An 86-year-old woman with normal renal function presents 4 days after a band of zoster appeared on her right flank. New vesicles are still forming at the edge of the band, and her pain is 6 on a 10-point scale despite acetaminophen. Alongside stronger analgesia, which treatment should she receive?",
     "o": [
       "Oral gabapentin titrated over 2 weeks",
       "Oral valacyclovir for 7 days",
@@ -177459,7 +177461,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 107",
       "locator": "pp. 1727–1728, Table 107-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -191351,7 +191353,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Lowering testosterone causes an androgen-deprivation syndrome that includes changes in cognition and memory decline, so the risk of cognitive decline and dementia belongs in his counseling.** The syndrome also brings hot flashes, fatigue, muscle and bone loss with fractures, anemia, depression, diabetes and cardiovascular risk.\n\n**A. הטיפול יכול להביא להחלמה מלאה בערך ב- 50% מהחולים.** Androgen depletion is not curative because cells that survive castration are present when the disease is first diagnosed; measurable disease regresses in over 50% of men, which is a response, not a cure.\n**B. הטיפול יכול להעלות סיכון לדמנציה.** Agents that lower testosterone change cognition and memory, and a large cohort of older men linked androgen deprivation to a later diagnosis of Alzheimer disease or dementia.\n**C. הטיפול יכול לגרום לירידה בלחץ הדם.** Androgen deprivation brings weight gain, fluid retention, insulin resistance, diabetes and more cardiovascular events rather than a fall in blood pressure.\n**D. הטיפול יכול לגרום לפוליציטמיה משנית.** Anemia, not polycythemia, is part of the androgen-deprivation syndrome.\n\nTrap: A cure in about half tempts because measurable disease regresses in over 50% of men, but androgen depletion is not curative because castration-resistant cells are present from diagnosis.\n\nCurrent practice: For men first presenting with metastatic prostate cancer who are fit for combination therapy and expected to live at least 1 year, androgen deprivation alone is no longer advised; it is combined with abiraterone plus prednisone, apalutamide, enzalutamide or darolutamide (European Association of Urology prostate cancer guideline, 2026).\n\nReference · Hazzard 8e, pp. 1390, 1417; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019;2:e196562; EAU Prostate Cancer Guidelines 2026, ch. 6.",
+    "explanation": "**Lowering testosterone causes an androgen-deprivation syndrome that includes changes in cognition and memory decline, so the risk of cognitive decline and dementia belongs in his counseling.** The syndrome also brings hot flashes, fatigue, muscle and bone loss with fractures, anemia, depression, diabetes and cardiovascular risk.\n\n**A. הטיפול יכול להביא להחלמה מלאה בערך ב- 50% מהחולים.** Androgen depletion is not curative because cells that survive castration are present when the disease is first diagnosed; measurable disease regresses in over 50% of men, which is a response, not a cure.\n**B. הטיפול יכול להעלות סיכון לדמנציה.** Agents that lower testosterone change cognition and memory, and a large cohort of older men linked androgen deprivation to a later diagnosis of Alzheimer disease or dementia.\n**C. הטיפול יכול לגרום לירידה בלחץ הדם.** Androgen deprivation brings weight gain, fluid retention, insulin resistance, diabetes and more cardiovascular events rather than a fall in blood pressure.\n**D. הטיפול יכול לגרום לפוליציטמיה משנית.** Anemia, not polycythemia, is part of the androgen-deprivation syndrome.\n\nTrap: A cure in about half tempts because measurable disease regresses in over 50% of men, but androgen depletion is not curative because castration-resistant cells are present from diagnosis.\n\nReference · Hazzard 8e, pp. 1390, 1417; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019;2:e196562.",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 26,
@@ -191418,7 +191420,7 @@
         ]
       },
       {
-        "text": "\nTrap: A cure in about half tempts because measurable disease regresses in over 50% of men, but androgen depletion is not curative because castration-resistant cells are present from diagnosis.\n\nCurrent practice: For men first presenting with metastatic prostate cancer who are fit for combination therapy and expected to live at least 1 year, androgen deprivation alone is no longer advised; it is combined with abiraterone plus prednisone, apalutamide, enzalutamide or darolutamide (European Association of Urology prostate cancer guideline, 2026).\n\nReference · Hazzard 8e, pp. 1390, 1417; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019;2:e196562; EAU Prostate Cancer Guidelines 2026, ch. 6."
+        "text": "\nTrap: A cure in about half tempts because measurable disease regresses in over 50% of men, but androgen depletion is not curative because castration-resistant cells are present from diagnosis.\n\nReference · Hazzard 8e, pp. 1390, 1417; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019;2:e196562."
       }
     ]
   },
@@ -194417,7 +194419,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**For symptomatic 50% to 69% carotid stenosis, every patient receives maximal medical therapy, and intervention follows careful risk-benefit analysis at centers with excellent perioperative outcomes.** Benefit accrues over time, so patients should be expected to live 4 to 5 years after treatment, and in older frail patients, particularly with renal failure, the benefit is less pronounced.\n\n**A. טיפול תרופתי כולל נוגדי טסיות, סטטינים, איזון סוכרת ויתר לחץ דם.** Initial management of symptomatic and asymptomatic stenosis maximizes antiplatelet and lipid-lowering therapy, with tight blood pressure control and optimized diabetes management.\n**B. Carotid artery stenting.** Stenting carries a greater stroke risk than endarterectomy, with higher perioperative stroke rates after transfemoral stenting in older patients, and is kept for specific indications such as prior neck radiation.\n**C. Carotid endarterectomy.** Endarterectomy is supported for symptomatic 50% to 69% stenosis only after careful risk-benefit analysis at centers with excellent outcomes, and her frailty with renal disease lessens its benefit.\n**D. ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** The benefit of carotid intervention accrues over time, so the decision rests on an expected survival of 4 to 5 years after treatment, weighed against her frailty and nephropathy.\n\nTrap: Carotid stenting tempts as the less invasive option for a frail woman, but stenting carries a greater stroke risk than endarterectomy in older patients.\n\nReference · Hazzard 8e, pp. 1212–1214.",
+    "explanation": "**Every patient with carotid stenosis first receives maximal medical therapy, and for a frail 78-year-old with nephropathy and a 50% stenosis, where intervention adds least, medical therapy is the treatment.** Intervention for symptomatic 50% to 69% stenosis needs careful risk-benefit analysis at centers with excellent perioperative outcomes, and its benefit is less pronounced in older frail patients, particularly with renal failure.\n\n**A. טיפול תרופתי כולל נוגדי טסיות, סטטינים, איזון סוכרת ויתר לחץ דם.** Initial management of symptomatic and asymptomatic stenosis maximizes antiplatelet and lipid-lowering therapy, with tight blood pressure control and optimized diabetes management.\n**B. Carotid artery stenting.** Stenting carries a greater stroke risk than endarterectomy, with higher perioperative stroke rates after transfemoral stenting in older patients, and is kept for specific indications such as prior neck radiation.\n**C. Carotid endarterectomy.** Endarterectomy is supported for symptomatic 50% to 69% stenosis only after careful risk-benefit analysis at centers with excellent outcomes, and her frailty with renal disease lessens its benefit.\n**D. ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** Life expectancy is one input, since the benefit of intervention accrues over 4 to 5 years, but every patient gets maximal medical therapy first, and with her frailty, nephropathy and a 50% stenosis medical therapy is already the answer.\n\nTrap: Carotid stenting tempts as the less invasive option for a frail woman, but stenting carries a greater stroke risk than endarterectomy in older patients.\n\nReference · Hazzard 8e, pp. 1212–1214.",
     "ref": "Hazzard 8e · p. 1213-1214",
     "images": [],
     "topic": 20,
@@ -194466,13 +194468,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** The benefit of carotid intervention accrues over time, so the decision rests on an expected survival of 4 to 5 years after treatment, weighed against her frailty and nephropathy."
+          "body": ". ההחלטה הטיפולית תלויה בתוחלת החיים הצפויה.** Life expectancy is one input, since the benefit of intervention accrues over 4 to 5 years, but every patient gets maximal medical therapy first, and with her frailty, nephropathy and a 50% stenosis medical therapy is already the answer."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For symptomatic 50% to 69% carotid stenosis, every patient receives maximal medical therapy, and intervention follows careful risk-benefit analysis at centers with excellent perioperative outcomes.** Benefit accrues over time, so patients should be expected to live 4 to 5 years after treatment, and in older frail patients, particularly with renal failure, the benefit is less pronounced.\n"
+        "text": "**Every patient with carotid stenosis first receives maximal medical therapy, and for a frail 78-year-old with nephropathy and a 50% stenosis, where intervention adds least, medical therapy is the treatment.** Intervention for symptomatic 50% to 69% stenosis needs careful risk-benefit analysis at centers with excellent perioperative outcomes, and its benefit is less pronounced in older frail patients, particularly with renal failure.\n"
       },
       {
         "options": [
@@ -206314,7 +206316,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, though its fever is typically less pronounced and its wheezing more pronounced; both circulate in winter.** Care for RSV is mainly supportive, while neuraminidase inhibitors act on influenza A and B.\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The clinical features of RSV cannot definitively be distinguished from those of influenza, but fever is typically less pronounced in RSV.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** An early community cohort found fewer office visits for RSV than for influenza, but later studies found similar if not higher hospitalization rates for RSV.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Like influenza, RSV circulates during winter months in temperate climates, from about October until early spring, often before influenza epidemics.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir is a neuraminidase inhibitor active against influenza A and B, whereas care for RSV is mainly supportive.\n\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: Hazzard states that studies after the early community cohort showed RSV causing similar if not higher hospitalization rates than influenza in older adults, which contradicts the statement that RSV leads to fewer hospitalizations.\n\nReference · Hazzard 8e, pp. 1736–1737.",
+    "explanation": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, though its fever is typically less pronounced and its wheezing more pronounced; both circulate in winter.** Care for RSV is mainly supportive, while neuraminidase inhibitors act on influenza A and B.\n\n**A. לשניהם תסמינים דומים, אך חום אופייני יותר בשפעת.** The clinical features of RSV cannot definitively be distinguished from those of influenza, but fever is typically less pronounced in RSV.\n**B. RSV גורר פחות אשפוזים ביחס לשפעת.** An early community cohort found fewer office visits for RSV than for influenza, but later studies found similar if not higher hospitalization rates for RSV.\n**C. שפעת היא מחלה עונתית (חורף) וה- RSV לא.** Like influenza, RSV circulates during winter months in temperate climates, from about October until early spring, often before influenza epidemics.\n**D. טיפול ב- OSELTAMIVIR (TAMIFLU) יעיל בשניהם.** Oseltamivir is a neuraminidase inhibitor active against influenza A and B, whereas care for RSV is mainly supportive.\n\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nReference · Hazzard 8e, pp. 1736–1737.",
     "ref": "Hazzard 8e · p. 1736-1737",
     "images": [],
     "topic": 27,
@@ -206393,7 +206395,7 @@
         ]
       },
       {
-        "text": "\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nKey note: Hazzard states that studies after the early community cohort showed RSV causing similar if not higher hospitalization rates than influenza in older adults, which contradicts the statement that RSV leads to fewer hospitalizations.\n\nReference · Hazzard 8e, pp. 1736–1737."
+        "text": "\nTrap: Influenza being seasonal and RSV not tempts because RSV is known mainly from childhood bronchiolitis, but RSV also circulates in winter, often before influenza epidemics.\n\nReference · Hazzard 8e, pp. 1736–1737."
       }
     ],
     "sourceOptionOrder": true
@@ -219031,7 +219033,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) is the first-line antidepressant in older adults, especially with ischemic heart disease, prostatic hypertrophy or uncontrolled glaucoma.** Other causes are excluded first with thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests; venlafaxine, mirtazapine and bupropion are second-line, and tricyclic antidepressant (TCA) drugs such as nortriptyline are third-line.\n\n**A. SSRI's.** Citalopram, fluoxetine, paroxetine and sertraline are first-line in older adults, particularly with ischemic heart disease or conduction defects, prostatic hypertrophy or uncontrolled glaucoma, all of which shape this case.\n**B. SNRI’s.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor (SNRI), is a second-line antidepressant in older adults, used after an SSRI.\n**C. TCA's.** Tricyclics such as nortriptyline are third-line, kept for severe melancholic depression, and are difficult to tolerate because of side effects.\n**D. MAO-I.** Monoamine oxidase (MAO) inhibitors are difficult to use because of dietary and medication restrictions, so they are not a first-line choice.\n\nTrap: TCA's tempt as long-established antidepressants, but tricyclics are third-line and poorly tolerated; with heart disease, prostatic hypertrophy and glaucoma an SSRI is first-line.\n\nReference · Hazzard 8e, pp. 930, 1392.",
+    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) is the first-line antidepressant in older adults, especially with ischemic heart disease, prostatic hypertrophy or uncontrolled glaucoma.** Other causes are excluded first with thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests; venlafaxine, mirtazapine and bupropion are second-line, and tricyclic antidepressant (TCA) drugs such as nortriptyline are third-line.\n\n**A. SSRI's.** SSRIs such as citalopram, sertraline and escitalopram are first-line in older adults, particularly with ischemic heart disease, prostatic hypertrophy or uncontrolled glaucoma, whereas paroxetine, which is anticholinergic, is avoided in older adults, a particular hazard with prostatic hypertrophy and glaucoma.\n**B. SNRI’s.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor (SNRI), is a second-line antidepressant in older adults, used after an SSRI.\n**C. TCA's.** Tricyclics such as nortriptyline are third-line, kept for severe melancholic depression, and are difficult to tolerate because of side effects.\n**D. MAO-I.** Monoamine oxidase (MAO) inhibitors are difficult to use because of dietary and medication restrictions, so they are not a first-line choice.\n\nTrap: TCA's tempt as long-established antidepressants, but tricyclics are third-line and poorly tolerated; with heart disease, prostatic hypertrophy and glaucoma an SSRI is first-line.\n\nReference · Hazzard 8e, pp. 930, 1392.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 7,
@@ -219049,7 +219051,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". SSRI's.** Citalopram, fluoxetine, paroxetine and sertraline are first-line in older adults, particularly with ischemic heart disease or conduction defects, prostatic hypertrophy or uncontrolled glaucoma, all of which shape this case."
+          "body": ". SSRI's.** SSRIs such as citalopram, sertraline and escitalopram are first-line in older adults, particularly with ischemic heart disease, prostatic hypertrophy or uncontrolled glaucoma, whereas paroxetine, which is anticholinergic, is avoided in older adults, a particular hazard with prostatic hypertrophy and glaucoma."
         }
       ],
       [
@@ -225119,7 +225121,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Abdominal ultrasound is the screening test and the preferred surveillance method, advised for men older than 65 with any smoking history.** It is simple, noninvasive and painless with no risk, though it cannot fully image the aneurysm in many obese patients.\n\n**A. Abdominal palpation to detect a midabdominal pulsatile mass.** Examination detects aneurysms of 3 to 3.9 cm only 29% of the time, which is why imaging screening is needed even in a slim man.\n**B. Abdominal ultrasonography to measure maximum aortic diameter.** Ultrasound is the initial screening study and the preferred method of surveillance, and it carries no risk to the patient.\n**C. Contrast-enhanced CT angiography to measure aortic diameter.** Computed tomography exposes the patient to contrast dye and radiation, so ultrasound is preferred whenever feasible.\n**D. Noncontrast magnetic resonance imaging of the abdominal aorta.** Because of expense, time and limited access, magnetic resonance imaging should not be first-line imaging for an aneurysm.\n\nTrap: Abdominal palpation tempts as the bedside screen in a slim man, but it finds only 29% of aneurysms of 3 to 3.9 cm; ultrasound is the screening test.\n\nReference · Hazzard 8e, p. 1215.",
+    "explanation": "**Abdominal ultrasound is the screening test for abdominal aortic aneurysm and the preferred method of surveillance.** It is simple, noninvasive and painless with no risk, though it cannot fully image the aneurysm in many obese patients.\n\n**A. Abdominal palpation to detect a midabdominal pulsatile mass.** Examination detects aneurysms of 3 to 3.9 cm only 29% of the time, which is why imaging screening is needed even in a slim man.\n**B. Abdominal ultrasonography to measure maximum aortic diameter.** Ultrasound is the initial screening study and the preferred method of surveillance, and it carries no risk to the patient.\n**C. Contrast-enhanced CT angiography to measure aortic diameter.** Computed tomography exposes the patient to contrast dye and radiation, so ultrasound is preferred whenever feasible.\n**D. Noncontrast magnetic resonance imaging of the abdominal aorta.** Because of expense, time and limited access, magnetic resonance imaging should not be first-line imaging for an aneurysm.\n\nTrap: Abdominal palpation tempts as the bedside screen in a slim man, but it finds only 29% of aneurysms of 3 to 3.9 cm; ultrasound is the screening test.\n\nReference · Hazzard 8e, p. 1215.",
     "ref": "Hazzard 8e, p. 1215",
     "images": [],
     "topic": 44,
@@ -225133,7 +225135,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 78",
       "locator": "p. 1215",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
@@ -225167,7 +225169,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Abdominal ultrasound is the screening test and the preferred surveillance method, advised for men older than 65 with any smoking history.** It is simple, noninvasive and painless with no risk, though it cannot fully image the aneurysm in many obese patients.\n"
+        "text": "**Abdominal ultrasound is the screening test for abdominal aortic aneurysm and the preferred method of surveillance.** It is simple, noninvasive and painless with no risk, though it cannot fully image the aneurysm in many obese patients.\n"
       },
       {
         "options": [
@@ -228941,7 +228943,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Herpes zoster rises with age and with diseases and drugs that impair cellular immunity, and systemic lupus erythematosus is among the listed immunocompromising conditions.** Other listed risk factors are White race, female sex, psychological stress and physical trauma.\n\n**A. מין זכר.** Female sex, not male sex, is a listed risk factor for herpes zoster.\n**B. גזע אסיאתי.** White race, not Asian race, is the listed racial risk factor for herpes zoster.\n**C. חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus is listed with leukemia, lymphoma, transplantation and immunosuppressive drugs as conditions that raise zoster risk.\n**D. טיפול ב- Interferon-Gamma.** Interferon-gamma does not appear among the listed risk factors, which center on diseases and drugs that impair cellular immunity.\n\nTrap: Interferon-gamma therapy tempts as an immune-modifying drug, but the listed drug risk is immunosuppressive medication, and interferon-gamma is not among the risk factors.\n\nReference · Hazzard 8e, pp. 1725–1726.",
+    "explanation": "**Herpes zoster rises with age and with diseases and drugs that impair cellular immunity, and systemic lupus erythematosus is one such immunocompromising condition.** White race, female sex, psychological stress and physical trauma also raise the risk.\n\n**A. מין זכר.** Female sex, not male sex, raises the risk of herpes zoster.\n**B. גזע אסיאתי.** White race, not Asian race, carries the higher risk of herpes zoster.\n**C. חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus, like leukemia, lymphoma, transplantation and immunosuppressive drugs, raises zoster risk by impairing cellular immunity.\n**D. טיפול ב- Interferon-Gamma.** Interferon-gamma is not a risk factor for zoster, whose drug risk comes from medicines that impair cellular immunity.\n\nTrap: Interferon-gamma therapy tempts as an immune-modifying drug, but the drugs that raise zoster risk are immunosuppressive medicines, and interferon-gamma is not one of them.\n\nReference · Hazzard 8e, pp. 1725–1726.",
     "ref": "Hazzard 8e · ch. 107 · p. 1725",
     "images": [
       "data/mcq/images/geri_2026_q22.webp"
@@ -228961,34 +228963,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מין זכר.** Female sex, not male sex, is a listed risk factor for herpes zoster."
+          "body": ". מין זכר.** Female sex, not male sex, raises the risk of herpes zoster."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". גזע אסיאתי.** White race, not Asian race, is the listed racial risk factor for herpes zoster."
+          "body": ". גזע אסיאתי.** White race, not Asian race, carries the higher risk of herpes zoster."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus is listed with leukemia, lymphoma, transplantation and immunosuppressive drugs as conditions that raise zoster risk."
+          "body": ". חולים ב- Systemic Lupus Erythematous.** Systemic lupus erythematosus, like leukemia, lymphoma, transplantation and immunosuppressive drugs, raises zoster risk by impairing cellular immunity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". טיפול ב- Interferon-Gamma.** Interferon-gamma does not appear among the listed risk factors, which center on diseases and drugs that impair cellular immunity."
+          "body": ". טיפול ב- Interferon-Gamma.** Interferon-gamma is not a risk factor for zoster, whose drug risk comes from medicines that impair cellular immunity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Herpes zoster rises with age and with diseases and drugs that impair cellular immunity, and systemic lupus erythematosus is among the listed immunocompromising conditions.** Other listed risk factors are White race, female sex, psychological stress and physical trauma.\n"
+        "text": "**Herpes zoster rises with age and with diseases and drugs that impair cellular immunity, and systemic lupus erythematosus is one such immunocompromising condition.** White race, female sex, psychological stress and physical trauma also raise the risk.\n"
       },
       {
         "options": [
@@ -229011,7 +229013,7 @@
         ]
       },
       {
-        "text": "\nTrap: Interferon-gamma therapy tempts as an immune-modifying drug, but the listed drug risk is immunosuppressive medication, and interferon-gamma is not among the risk factors.\n\nReference · Hazzard 8e, pp. 1725–1726."
+        "text": "\nTrap: Interferon-gamma therapy tempts as an immune-modifying drug, but the drugs that raise zoster risk are immunosuppressive medicines, and interferon-gamma is not one of them.\n\nReference · Hazzard 8e, pp. 1725–1726."
       }
     ]
   },
@@ -231151,7 +231153,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, but in older adults its fever is typically less pronounced and its wheezing more pronounced.** The nonspecific picture calls for diagnostic testing.\n\n**A. חום גבוה יותר ב-RSV.** Fever is typically less pronounced in RSV than in influenza, so a higher fever points the other way.\n**B. צפצופים בולטים יותר ב-RSV.** Wheezing is typically more pronounced in RSV than in influenza, the one feature that leans toward RSV.\n**C. שיעול פחות שכיח ב-RSV.** Cough is among the usual signs of RSV and also predominates in influenza in older adults, so it does not separate them.\n**D. קוצר נשימה פחות שכיח ב-RSV.** Dyspnea is among the listed signs and symptoms of RSV, and both infections can present as an exacerbation of underlying conditions.\n\nTrap: A higher fever in RSV tempts because both are febrile winter infections, but fever is typically less pronounced in RSV than in influenza.\n\nReference · Hazzard 8e, pp. 1734, 1737.",
+    "explanation": "**Respiratory syncytial virus (RSV) cannot be told apart from influenza with confidence, but in older adults its fever is typically less pronounced and its wheezing more pronounced.** The nonspecific picture calls for diagnostic testing.\n\n**A. חום גבוה יותר ב-RSV.** Fever is typically less pronounced in RSV than in influenza, so a higher fever points the other way.\n**B. צפצופים בולטים יותר ב-RSV.** Wheezing is typically more pronounced in RSV than in influenza, the one feature that leans toward RSV.\n**C. שיעול פחות שכיח ב-RSV.** Cough is among the usual signs of RSV and also predominates in influenza in older adults, so it does not separate them.\n**D. קוצר נשימה פחות שכיח ב-RSV.** Dyspnea is common in RSV, and both infections can present as an exacerbation of underlying conditions.\n\nTrap: A higher fever in RSV tempts because both are febrile winter infections, but fever is typically less pronounced in RSV than in influenza.\n\nReference · Hazzard 8e, pp. 1734, 1737.",
     "ref": "Hazzard 8e · p. 1737",
     "images": [],
     "topic": 27,
@@ -231190,7 +231192,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". קוצר נשימה פחות שכיח ב-RSV.** Dyspnea is among the listed signs and symptoms of RSV, and both infections can present as an exacerbation of underlying conditions."
+          "body": ". קוצר נשימה פחות שכיח ב-RSV.** Dyspnea is common in RSV, and both infections can present as an exacerbation of underlying conditions."
         }
       ]
     ],
@@ -238497,7 +238499,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**For a depressed older patient with cancer who also eats poorly, mirtazapine is a reasonable antidepressant because it helps mood, appetite and sleep with minimal side effects.** Treatable causes of poor intake, such as oral candidiasis, constipation, nausea and pain, are addressed first.\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Routine symptom assessment and intervention can improve overall survival by upwards of 5 months without any change to cancer treatment.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** Pharmacologic options for cancer-related fatigue include antidepressants, corticosteroids and stimulants such as modafinil or methylphenidate, alongside exercise.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Antiemetics are routinely given for all types of chemotherapy, many oral targeted treatments, radiation depending on location and surgery, to prevent nausea rather than wait for it.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is second-line for older adults in general, but in patients with cancer it is useful for mood, appetite and sleep with minimal side effects.\n\nTrap: Withholding antiemetics until nausea appears tempts as sparing drugs, but antiemetics are given routinely as prevention for chemotherapy and emetogenic radiation.\n\nCurrent practice: Exercise, cognitive behavioral therapy and mindfulness programs are now preferred for cancer-related fatigue, and antidepressants and wakefulness agents are not recommended to treat fatigue (American Society of Clinical Oncology and Society for Integrative Oncology guideline, 2024); in a 2021 randomized trial, mirtazapine 15 mg at night was no better than placebo for cancer anorexia in patients without marked depression.\n\nReference · Hazzard 8e, pp. 1391–1392; Bower et al., J Clin Oncol 2024;42:2456–2487; Hunter et al., J Pain Symptom Manage 2021;62:1207–1215.",
+    "explanation": "**For a depressed older patient with cancer who also eats poorly, mirtazapine is a reasonable antidepressant because it helps mood, appetite and sleep with minimal side effects.** Treatable causes of poor intake, such as oral candidiasis, constipation, nausea and pain, are addressed first.\n\n**A. טיפול פליאטיבי משפר את איכות החיים של המטופל, אבל לא את ההישרדות הכללית.** Routine symptom assessment and intervention can improve overall survival by upwards of 5 months without any change to cancer treatment.\n**B. לתשישות המאפיינת מטופלים אונקולוגיים רבים אין טיפול פרמקולוגי.** Pharmacologic options for cancer-related fatigue include antidepressants, corticosteroids and stimulants such as modafinil or methylphenidate, alongside exercise.\n**C. הטיפול בבחילות ניתן רק במידה ויש סימפטומים ולא כטיפול מונע.** Antiemetics are routinely given for all types of chemotherapy, many oral targeted treatments, radiation depending on location and surgery, to prevent nausea rather than wait for it.\n**D. אם למטופל יש דיכאון סביר לתת טיפול ב- MIRTAZAPINE (MIRO).** Mirtazapine is second-line for older adults in general, but in patients with cancer it is useful for mood, appetite and sleep with minimal side effects.\n\nTrap: Withholding antiemetics until nausea appears tempts as sparing drugs, but antiemetics are given routinely as prevention for chemotherapy and emetogenic radiation.\n\nReference · Hazzard 8e, pp. 1391–1392.",
     "ref": "Hazzard 8e · p. 1392",
     "images": [],
     "topic": 28,
@@ -238565,7 +238567,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding antiemetics until nausea appears tempts as sparing drugs, but antiemetics are given routinely as prevention for chemotherapy and emetogenic radiation.\n\nCurrent practice: Exercise, cognitive behavioral therapy and mindfulness programs are now preferred for cancer-related fatigue, and antidepressants and wakefulness agents are not recommended to treat fatigue (American Society of Clinical Oncology and Society for Integrative Oncology guideline, 2024); in a 2021 randomized trial, mirtazapine 15 mg at night was no better than placebo for cancer anorexia in patients without marked depression.\n\nReference · Hazzard 8e, pp. 1391–1392; Bower et al., J Clin Oncol 2024;42:2456–2487; Hunter et al., J Pain Symptom Manage 2021;62:1207–1215."
+        "text": "\nTrap: Withholding antiemetics until nausea appears tempts as sparing drugs, but antiemetics are given routinely as prevention for chemotherapy and emetogenic radiation.\n\nReference · Hazzard 8e, pp. 1391–1392."
       }
     ]
   },
@@ -262308,20 +262310,20 @@
     "id": "mcq-396bf7d502bb917e6cdd6cc8",
     "sourceIndex": 4833,
     "kind": "practice",
-    "q": "A 79-year-old woman with newly diagnosed colon cancer, found after a positive stool test, asks how long her tumor may have been developing since the first mutated cell. Which estimate of this latency fits the theory that aging allows time for multistep carcinogenesis?",
+    "q": "An 86-year-old woman in a nursing home has severe heart failure, needs help with bathing, dressing and transfers, and has an estimated life expectancy under 2 years. She is cognitively intact and has no bowel symptoms. Her daughter asks whether to book the colonoscopy that her previous doctor said was due this year. What is the most appropriate next step?",
     "o": [
-      "About 10% to 30% of maximum lifespan, meaning decades",
-      "A few months, as tumors grow faster in older tissue",
-      "A fixed 10 to 30 years in every species, whatever its lifespan",
-      "Under 2 years, as repair of genetic damage improves with age"
+      "Proceed with colonoscopy, as cancer incidence is highest at her age",
+      "Switch to stool screening, which avoids the risks of colonoscopy",
+      "Proceed with colonoscopy, as older patients delay reporting symptoms",
+      "Stop routine cancer screening, as net benefit is unlikely"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The time for a mutated cell to become a detectable tumor is estimated at about 10% to 30% of a species' maximum lifespan, so in long-lived humans it spans decades.** This fits the theory that aging gives time for multistep carcinogenesis, though time alone is not likely to explain the whole rise in cancer with age.\n\n**A. About 10% to 30% of maximum lifespan, meaning decades.** Latency is a fraction of lifespan, about 10% to 30%, and in a species whose maximum lifespan exceeds 100 years that fraction amounts to decades.\n**B. A few months, as tumors grow faster in older tissue.** Tumors do not grow uniformly faster in older hosts; breast cancers in older women, for example, show longer doubling times.\n**C. A fixed 10 to 30 years in every species, whatever its lifespan.** The estimate is a percentage of each species' maximum lifespan, which ranges from a few years to more than 100, not a fixed number of years.\n**D. Under 2 years, as repair of genetic damage improves with age.** Repair of genetic damage decreases with age, so damage is harder to repair in older cells, the reverse of this option.\n\nTrap: A fixed 10 to 30 years tempts because the same numbers appear in the estimate, but they are percentages of a species' maximum lifespan, not years.\n\nReference · Hazzard 8e, pp. 1383, 1385.",
-    "ref": "Hazzard 8e, pp. 1383, 1385",
+    "explanation": "**Routine cancer screening has little likelihood of net benefit for people with limited life expectancy, so with severe disability and under 2 years to live her screening stops.** Screening such patients can also cause net harm through the diagnostic procedures and overtreatment that follow.\n\n**A. Proceed with colonoscopy, as cancer incidence is highest at her age.** Cancer incidence rises through later life but falls slightly in the very oldest, and with her limited life expectancy routine screening has little likelihood of net benefit.\n**B. Switch to stool screening, which avoids the risks of colonoscopy.** A stool test is still screening, and a positive result leads to diagnostic procedures and possible overtreatment, the harms that outweigh benefit when life expectancy is limited.\n**C. Proceed with colonoscopy, as older patients delay reporting symptoms.** Most older people do not delay appreciably in seeking help once they notice a symptom that seems related to cancer, and she is cognitively intact to report one.\n**D. Stop routine cancer screening, as net benefit is unlikely.** Routine screening has little likelihood of net benefit with limited life expectancy and may cause net harm through subsequent diagnostic procedures and overtreatment.\n\nTrap: Switching to stool screening tempts as a gentler test, but a positive result still leads to procedures and overtreatment that her limited life expectancy makes unlikely to pay off.\n\nReference · Hazzard 8e, pp. 1381, 1384–1385.",
+    "ref": "Hazzard 8e, pp. 1381, 1384–1385",
     "images": [],
     "topic": 26,
     "law": false,
@@ -262334,43 +262336,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 88",
-      "locator": "pp. 1383, 1385",
+      "locator": "pp. 1381, 1384–1385",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:56:09+00:00"
+      "changedAt": "2026-12-13T22:40:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 10% to 30% of maximum lifespan, meaning decades.** Latency is a fraction of lifespan, about 10% to 30%, and in a species whose maximum lifespan exceeds 100 years that fraction amounts to decades."
+          "body": ". Proceed with colonoscopy, as cancer incidence is highest at her age.** Cancer incidence rises through later life but falls slightly in the very oldest, and with her limited life expectancy routine screening has little likelihood of net benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A few months, as tumors grow faster in older tissue.** Tumors do not grow uniformly faster in older hosts; breast cancers in older women, for example, show longer doubling times."
+          "body": ". Switch to stool screening, which avoids the risks of colonoscopy.** A stool test is still screening, and a positive result leads to diagnostic procedures and possible overtreatment, the harms that outweigh benefit when life expectancy is limited."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A fixed 10 to 30 years in every species, whatever its lifespan.** The estimate is a percentage of each species' maximum lifespan, which ranges from a few years to more than 100, not a fixed number of years."
+          "body": ". Proceed with colonoscopy, as older patients delay reporting symptoms.** Most older people do not delay appreciably in seeking help once they notice a symptom that seems related to cancer, and she is cognitively intact to report one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Under 2 years, as repair of genetic damage improves with age.** Repair of genetic damage decreases with age, so damage is harder to repair in older cells, the reverse of this option."
+          "body": ". Stop routine cancer screening, as net benefit is unlikely.** Routine screening has little likelihood of net benefit with limited life expectancy and may cause net harm through subsequent diagnostic procedures and overtreatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The time for a mutated cell to become a detectable tumor is estimated at about 10% to 30% of a species' maximum lifespan, so in long-lived humans it spans decades.** This fits the theory that aging gives time for multistep carcinogenesis, though time alone is not likely to explain the whole rise in cancer with age.\n"
+        "text": "**Routine cancer screening has little likelihood of net benefit for people with limited life expectancy, so with severe disability and under 2 years to live her screening stops.** Screening such patients can also cause net harm through the diagnostic procedures and overtreatment that follow.\n"
       },
       {
         "options": [
@@ -262393,7 +262395,7 @@
         ]
       },
       {
-        "text": "\nTrap: A fixed 10 to 30 years tempts because the same numbers appear in the estimate, but they are percentages of a species' maximum lifespan, not years.\n\nReference · Hazzard 8e, pp. 1383, 1385."
+        "text": "\nTrap: Switching to stool screening tempts as a gentler test, but a positive result still leads to procedures and overtreatment that her limited life expectancy makes unlikely to pay off.\n\nReference · Hazzard 8e, pp. 1381, 1384–1385."
       }
     ],
     "content_changed": true
@@ -287060,7 +287062,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and pneumococcus remains the most common cause of pneumonia overall.** Bacterial infection complicating influenza is among the causes of influenza deaths in older adults.\n\n**A. STREPTOCOCUS PNEUMONIA.** Streptococcus pneumoniae causes 20% to 65% of pneumonias overall, and influenza predisposes to it.\n**B. HEAMOPHILUS INFLUENZA.** Haemophilus influenzae is a bacterium despite its name, and although it appears in some outbreak superinfections, influenza chiefly predisposes to pneumococcal and staphylococcal pneumonia.\n**C. STAPH AUREUS.** Influenza also predisposes to Staphylococcus aureus pneumonia, and previous influenza is a listed risk factor for it.\n**D. PNEUMOCYSTIS CARINII.** Pneumocystis pneumonia arises with cellular immunodeficiency, as in advanced human immunodeficiency virus infection or transplantation, not after influenza.\n\nTrap: Haemophilus influenzae tempts because of its name, but it is a bacterium, and influenza chiefly predisposes to pneumococcal and staphylococcal pneumonia.\n\nReference · Hazzard 8e, p. 1734; pp. 1681–1683, Tables 105-1 and 105-3.",
+    "explanation": "**Influenza predisposes to Streptococcus pneumoniae or Staphylococcus aureus infection, most often bacterial pneumonia, and pneumococcus remains the most common cause of pneumonia overall.** Bacterial infection complicating influenza is among the causes of influenza deaths in older adults.\n\n**A. STREPTOCOCUS PNEUMONIA.** Streptococcus pneumoniae causes 20% to 65% of pneumonias overall, and influenza predisposes to it.\n**B. HEAMOPHILUS INFLUENZA.** Haemophilus influenzae is a bacterium despite its name, and although it appears in some outbreak superinfections, influenza chiefly predisposes to pneumococcal and staphylococcal pneumonia.\n**C. STAPH AUREUS.** Influenza also predisposes to Staphylococcus aureus pneumonia, and previous influenza is a recognized risk factor for it.\n**D. PNEUMOCYSTIS CARINII.** Pneumocystis pneumonia arises with cellular immunodeficiency, as in advanced human immunodeficiency virus infection or transplantation, not after influenza.\n\nTrap: Haemophilus influenzae tempts because of its name, but it is a bacterium, and influenza chiefly predisposes to pneumococcal and staphylococcal pneumonia.\n\nReference · Hazzard 8e, p. 1734; pp. 1681–1683, Tables 105-1 and 105-3.",
     "optionRationales": [
       [
         {
@@ -287080,7 +287082,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". STAPH AUREUS.** Influenza also predisposes to Staphylococcus aureus pneumonia, and previous influenza is a listed risk factor for it."
+          "body": ". STAPH AUREUS.** Influenza also predisposes to Staphylococcus aureus pneumonia, and previous influenza is a recognized risk factor for it."
         }
       ],
       [
