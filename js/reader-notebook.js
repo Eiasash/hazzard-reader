@@ -78,12 +78,12 @@ function notebookHeading(root,index,start){
   }
   return null;
 }
-function notebookPlacements(root,units,items,aliases=[]){
+function notebookPlacements(root,units,items){
   const index=bookTextIndex(root),anchored=new Map([...root.querySelectorAll('[data-mark-key]')].map(n=>[n.dataset.markKey,n]));
   const ranges=new Map();
   for(const span of root.querySelectorAll('[data-range]')){const key=span.dataset.range;if(!ranges.has(key))ranges.set(key,[]);ranges.get(key).push(span);}
   const markEntries=items.filter(item=>item.kind==='marks').map(item=>({id:item.id,mark:item}));
-  const unitMatches=markEntries.length?matchUnitEntries(markEntries,units,index,null,aliases,root.dataset.chapterId).matched:new Map();
+  const unitMatches=markEntries.length?matchUnitEntries(markEntries,units,index).matched:new Map();
   const unitByItem=new Map();
   for(const [entry,unit] of unitMatches)unitByItem.set(entry.mark,unit);
   const placed=[],unplaced=[];
@@ -94,7 +94,7 @@ function notebookPlacements(root,units,items,aliases=[]){
     const parts=fragments.filter(n=>root.contains(n)&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),.exam-page-badge'));
     let start=-1,end=-1;
     if(parts.length){const range=document.createRange();range.setStartBefore(parts[0]);range.setEndAfter(parts.at(-1));({start,end}=bookOffsets(index,range));}
-    if(start<0){const resolved=resolveRangeInIndex(item,index,root.dataset.chapterId,units,aliases);if(resolved){({start,end}=resolved);}}
+    if(start<0){const resolved=resolveRangeInIndex(item,index,root.dataset.chapterId);if(resolved){({start,end}=resolved);}}
     if(start<0){unplaced.push(item);continue;}
     const contextHint=!item.prefix&&!item.suffix?shortMarkContext(parts,index,start,end,item.text):'';
     const displayLines=notebookLineBreaks(parts,item.text);
@@ -126,25 +126,23 @@ function notebookPlacements(root,units,items,aliases=[]){
   return sections;
 }
 async function notebookSections(ch,items){
-  if(ch===reader.cid&&reader.readingPage)return notebookPlacements(reader.copy,reader.unitMap,items,reader.highlightAliases);
+  if(ch===reader.cid&&reader.readingPage)return notebookPlacements(reader.copy,reader.unitMap,items);
   const cached=articleCache.get(ch);
-  if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items,cached.highlightAliases);
-  const [root,registry,rawAliases]=await Promise.all([
+  if(cached&&cached.saved===localStorage.getItem('stage-a-highlights-v1:'+ch))return notebookPlacements(cached.copy,cached.unitMap,items);
+  const [root,registry]=await Promise.all([
     chapterArticle(ch,true),
-    chapterMarkUnits(ch),
-    (/^\d+s?$/.test(ch) ? HazzardEvidence.forChapter(ch).then(ref=>ref.highlightAliases??readingJSON('data/highlight-aliases.json')) : readingJSON('data/highlight-aliases.json')).catch(()=>[])
+    chapterMarkUnits(ch)
   ]);
   if(root.dataset.notLoaded)throw Error('Chapter unavailable');
   const saved=JSON.parse(localStorage.getItem('stage-a-highlights-v1:'+ch)||'{}'),units=new Map();
   HazzardStudyPage.prepareWording(root,saved);HazzardFlashcardReading.foldRecall?.(root,ch,saved);
   if(ch==='laws'||ch==='articles'){await HazzardLoadScript('js/law-cards.js');await HazzardLawCards.decorate(root,'',saved);}
   smoothPageMarkers(root);await registerUnits(root,units,registry,[],true);
-  const aliases=ch==='articles'&&window.HazzardLawCards?.bulletAliases?[...(rawAliases||[]),...HazzardLawCards.bulletAliases(root,'articles')]:(rawAliases||[]);
   await macroYield();
   HazzardChapterContent.formatReadEndMatter(root,ch);
   await HazzardMemoryAids.decorate(root,ch);
   HazzardStudyPage.mount(root,ch);
-  return notebookPlacements(root,units,items,aliases);
+  return notebookPlacements(root,units,items);
 }
  async function fillNotebookHighlights(host,view,onCountChange,ticket){
   const {ch,marks,places,history:earlier}=view;
@@ -190,6 +188,9 @@ function rememberNotebookRow(row,chapter,key,kind='highlight'){
   const view=row.closest('[data-notebook-view]')?.dataset.notebookView;
   HazzardScreenResume.keep({notebookRow:{chapter:notebookBaseChapter(chapter),view,key,kind,offset:row.getBoundingClientRect().top-top,fromSearch:Boolean($('#notebookSearch')?.value.trim())}});
 }
+// Restoring expanded chapters queues separate toggle events. An empty busy counter
+// between those events does not mean that all rows above the saved item exist.
+const openedNotebookGroups=new WeakSet();
 function restoreNotebookRow(){
   const place=history.state?.notebookRow;if(!place||!panel.open||panel.dataset.currentPane!=='notebook')return;
   const pane=$('[data-pane="notebook"]');
@@ -198,7 +199,8 @@ function restoreNotebookRow(){
     const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
     pane.scrollTop+=row.getBoundingClientRect().top-top-place.offset;
     scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
-    if(notebookRendering||notebookBusyDepth)return;
+    if(notebookRendering||notebookBusyDepth||
+       [...pane.querySelectorAll('details.nb-chapter[open]')].some(box=>!openedNotebookGroups.has(box)))return;
     HazzardScreenResume.drop('notebookRow');
   };
   if($('#notebookSearch')?.value.trim()&&!$('#notebookSearchResults').hidden){
@@ -821,7 +823,10 @@ async function renderNotebook(snap=null){
       box.append(sec);
     }
      box.append(qWrap);
-    box.addEventListener('toggle',()=>{count();fillQuestions();});
+    box.addEventListener('toggle',()=>{
+      count();fillQuestions();
+      if(box.open){openedNotebookGroups.add(box);restoreNotebookRow();}
+    });
     box.open=openGroups.has(g.id);
     if(box.open&&g.questions.size)queueMicrotask(fillQuestions);
     renderedNodes.set(g.id,{box,count,renderQuestionsSlot,fillQuestions});
