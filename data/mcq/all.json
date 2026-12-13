@@ -15801,7 +15801,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1540",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -19039,7 +19039,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1279",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -19131,7 +19131,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1280",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -19663,16 +19663,16 @@
     "q": "A 79-year-old woman in the clinic has no urinary symptoms, fever or hemodynamic instability. A urine culture grows more than 100,000 colony-forming units (CFU) per mL of E. coli, and no urologic procedure is planned. What is the most appropriate management?",
     "o": [
       "Start oral antibiotics guided by the susceptibilities",
-      "Withhold antibiotics and watch for new symptoms",
+      "Start daily prophylactic antibiotics",
       "Repeat the culture and treat if bacteriuria persists",
-      "Start daily prophylactic antibiotics"
+      "Withhold antibiotics and watch for new symptoms"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Older adults should not be screened or treated for asymptomatic bacteriuria except before invasive urologic procedures, because trials showed no difference in morbidity or mortality with treatment.**\n\n**A. Start oral antibiotics guided by the susceptibilities.** Susceptibility results do not turn asymptomatic bacteriuria into an indication for treatment.\n**B. Withhold antibiotics and watch for new symptoms.** No treatment is recommended for asymptomatic bacteriuria when no urologic procedure is planned.\n**C. Repeat the culture and treat if bacteriuria persists.** Persistent asymptomatic colonization still does not need treatment, because it carries no added harm.\n**D. Start daily prophylactic antibiotics.** Prolonged suppressive antibiotics are generally avoided in older adults, because their risks likely outweigh any benefit.\n\nTrap: Repeating the culture and treating if bacteriuria persists is tempting as confirmation, but persistence still needs no treatment.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1713, Table 106-2.",
+    "explanation": "**Older adults should not be screened or treated for asymptomatic bacteriuria except before invasive urologic procedures, because trials showed no difference in morbidity or mortality with treatment.**\n\n**A. Start oral antibiotics guided by the susceptibilities.** Susceptibility results do not turn asymptomatic bacteriuria into an indication for treatment.\n**B. Start daily prophylactic antibiotics.** Prolonged suppressive antibiotics are generally avoided in older adults, because their risks likely outweigh any benefit.\n**C. Repeat the culture and treat if bacteriuria persists.** Persistent asymptomatic colonization still does not need treatment, because it carries no added harm.\n**D. Withhold antibiotics and watch for new symptoms.** No treatment is recommended for asymptomatic bacteriuria when no urologic procedure is planned.\n\nTrap: Repeating the culture and treating if bacteriuria persists is tempting as confirmation, but persistence still needs no treatment.\n\nReference · Hazzard 8e, ch. 106, pp. 1702, 1713, Table 106-2.",
     "ref": "Hazzard 8e, ch. 106, pp. 1702, 1713, Table 106-2",
     "images": [],
     "topic": 27,
@@ -19695,7 +19695,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Withhold antibiotics and watch for new symptoms.** No treatment is recommended for asymptomatic bacteriuria when no urologic procedure is planned."
+          "body": ". Start daily prophylactic antibiotics.** Prolonged suppressive antibiotics are generally avoided in older adults, because their risks likely outweigh any benefit."
         }
       ],
       [
@@ -19709,7 +19709,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Start daily prophylactic antibiotics.** Prolonged suppressive antibiotics are generally avoided in older adults, because their risks likely outweigh any benefit."
+          "body": ". Withhold antibiotics and watch for new symptoms.** No treatment is recommended for asymptomatic bacteriuria when no urologic procedure is planned."
         }
       ]
     ],
@@ -19747,7 +19747,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, pp. 1702, 1713, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -28331,7 +28331,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, Table 83-1",
       "locator": "ch. 83, p. 1282, Table 83-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -31291,7 +31291,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 796",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -31478,7 +31478,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 801",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -46084,7 +46084,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, pp. 794, 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -77655,7 +77655,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, pp. 1703, 1706, Figure 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -77934,7 +77934,7 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -78302,7 +78302,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1532",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -79311,7 +79311,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, pp. 1700, 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -84432,7 +84432,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 798",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -86000,7 +86000,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -87010,7 +87010,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, and ch. 99, Table 99-11",
       "locator": "ch. 83, p. 1291, and ch. 99, p. 1576, Table 99-11",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -89201,7 +89201,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1713",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -89846,7 +89846,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -91047,7 +91047,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1703",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -99806,7 +99806,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
       "locator": "ch. 101, p. 1614",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -102663,7 +102663,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1713",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -104044,7 +104044,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -105899,7 +105899,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, pp. 1699, 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -106178,7 +106178,7 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Table 7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -118272,17 +118272,17 @@
     "kind": "practice",
     "q": "An 83-year-old woman with diabetes and hypertension is hospitalized for heart failure. A urine culture grows 100,000 colony-forming units (CFU) per mL of E. coli. She is cognitively intact, afebrile and has no urinary symptoms, and no urologic procedure is planned. How should the bacteriuria be managed?",
     "o": [
-      "Withhold antibiotics and monitor symptoms",
-      "Give a five-day course of nitrofurantoin",
       "Give oral ciprofloxacin before discharge",
+      "Give a five-day course of nitrofurantoin",
+      "Withhold antibiotics and monitor symptoms",
       "Start trimethoprim-sulfamethoxazole and reculture"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Screening for or treating asymptomatic bacteriuria is not recommended in older adults, including those with diabetes, and is recommended only before endoscopic urologic procedures with mucosal trauma.**\n\n**A. Withhold antibiotics and monitor symptoms.** Diabetes does not change the advice, because asymptomatic bacteriuria is not treated in diabetes either.\n**B. Give a five-day course of nitrofurantoin.** There is no indication, because she has bacteriuria without urinary symptoms.\n**C. Give oral ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit for asymptomatic bacteriuria.\n**D. Start trimethoprim-sulfamethoxazole and reculture.** Treating and re-culturing still pursues asymptomatic bacteriuria, which needs no treatment.\n\nTrap: A five-day course of nitrofurantoin is tempting because she has diabetes, but diabetes does not change the advice.\n\nReference · Hazzard 8e, ch. 106, p. 1703, Table 106-2.",
+    "explanation": "**Screening for or treating asymptomatic bacteriuria is not recommended in older adults, including those with diabetes, and is recommended only before endoscopic urologic procedures with mucosal trauma.**\n\n**A. Give oral ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit for asymptomatic bacteriuria.\n**B. Give a five-day course of nitrofurantoin.** There is no indication, because she has bacteriuria without urinary symptoms.\n**C. Withhold antibiotics and monitor symptoms.** Diabetes does not change the advice, because asymptomatic bacteriuria is not treated in diabetes either.\n**D. Start trimethoprim-sulfamethoxazole and reculture.** Treating and re-culturing still pursues asymptomatic bacteriuria, which needs no treatment.\n\nTrap: A five-day course of nitrofurantoin is tempting because she has diabetes, but diabetes does not change the advice.\n\nReference · Hazzard 8e, ch. 106, p. 1703, Table 106-2.",
     "ref": "Hazzard 8e, ch. 106, p. 1703, Table 106-2",
     "images": [],
     "topic": 27,
@@ -118297,14 +118297,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1703, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold antibiotics and monitor symptoms.** Diabetes does not change the advice, because asymptomatic bacteriuria is not treated in diabetes either."
+          "body": ". Give oral ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit for asymptomatic bacteriuria."
         }
       ],
       [
@@ -118318,7 +118318,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give oral ciprofloxacin before discharge.** Treatment brings side effects and resistance without benefit for asymptomatic bacteriuria."
+          "body": ". Withhold antibiotics and monitor symptoms.** Diabetes does not change the advice, because asymptomatic bacteriuria is not treated in diabetes either."
         }
       ],
       [
@@ -121264,7 +121264,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53, Figure 53-2",
       "locator": "ch. 53, p. 794, Figure 53-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -122558,7 +122558,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 800",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -125511,7 +125511,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-6",
       "locator": "ch. 106, p. 1708, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -147209,7 +147209,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1289",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -157163,7 +157163,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1291",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -157807,7 +157807,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-6",
       "locator": "ch. 106, pp. 1709, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -158083,7 +158083,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1530",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -158360,7 +158360,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-2",
       "locator": "ch. 106, pp. 1699, 1703, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -163809,7 +163809,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1531",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -164453,7 +164453,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97, Table 97-10",
       "locator": "ch. 97, pp. 1526, 1538, Table 97-10",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -165925,7 +165925,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-6",
       "locator": "ch. 106, p. 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -167031,7 +167031,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97, Table 97-3",
       "locator": "ch. 97, pp. 1530–1531, Table 97-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -174697,7 +174697,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1531–1532",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -176727,7 +176727,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-6",
       "locator": "ch. 106, pp. 1708, 1711, Table 106-6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -177096,7 +177096,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-5",
       "locator": "ch. 106, pp. 1700–1701, Table 106-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -223751,7 +223751,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1533–1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -223843,7 +223843,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1535–1536",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -223936,7 +223936,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97, Table 97-7",
       "locator": "ch. 97, p. 1535, Table 97-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -224028,7 +224028,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -224213,7 +224213,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -224305,7 +224305,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1533",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -224490,7 +224490,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1533–1534",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -254591,7 +254591,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 794",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -254779,7 +254779,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53, Figure 53-2",
       "locator": "ch. 53, p. 794, Figure 53-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -254931,7 +254931,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 794",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -254967,7 +254967,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -255119,7 +255119,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 797",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -255250,7 +255250,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 53",
       "locator": "ch. 53, p. 801",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -261318,7 +261318,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83, Table 83-1",
       "locator": "ch. 83, pp. 1280, 1282, Table 83-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -261412,7 +261412,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1289",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -261506,7 +261506,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 83",
       "locator": "ch. 83, p. 1294",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -264749,7 +264749,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1526, 1530",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -264843,7 +264843,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1531",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -264879,7 +264879,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1529",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -264973,7 +264973,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1532",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -265067,7 +265067,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, pp. 1526, 1535",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -265219,7 +265219,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1536",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -265255,7 +265255,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1536",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -265409,7 +265409,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
       "locator": "ch. 97, p. 1539",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "content_changed": true
   },
@@ -265727,7 +265727,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101, Table 101-1",
       "locator": "ch. 101, p. 1608, Table 101-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -265880,7 +265880,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
       "locator": "ch. 101, pp. 1610–1611",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     }
   },
   {
@@ -266009,7 +266009,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 101",
       "locator": "ch. 101, p. 1626",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -267319,7 +267319,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-1",
       "locator": "ch. 106, p. 1699, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -267472,7 +267472,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-1",
       "locator": "ch. 106, p. 1700, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     }
   },
   {
@@ -267566,7 +267566,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1702",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     }
   },
   {
@@ -267660,7 +267660,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-2",
       "locator": "ch. 106, pp. 1703, 1708, Table 106-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     }
   },
   {
@@ -267695,7 +267695,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
       "locator": "ch. 106, p. 1705",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
@@ -267789,7 +267789,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106, Table 106-1",
       "locator": "ch. 106, p. 1700, Table 106-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:34:12+00:00"
+      "changedAt": "2026-12-13T22:55:21+00:00"
     },
     "optionRationales": [
       [
