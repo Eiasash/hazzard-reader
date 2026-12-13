@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v717",
+      "version": "v713",
       "date": "2026-12-13",
       "changes": [
-        " Chapter 105 pneumonia: 13 questions rewritten to the question standard."
+        "Delirium questions: 30 past-exam explanations and 15 practice questions rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
