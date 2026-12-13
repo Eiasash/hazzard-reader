@@ -16,7 +16,7 @@ Continence requires low-pressure storage, fullness sensation, coordinated voidin
 | **Somatic** | S2–S4 | Maintains pelvic floor and external sphincter tone |
 | **Parasympathetic** | S2–S4 | Contracts detrusor cholinergically to void |
 
-Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity **300–600 mL**, voiding every 3–4 h (<2 min). With aging, PVR rises and capacity falls; involuntary detrusor contractions occur in **40%–75%** of older incontinent adults (5%–10% of continent women; up to 1/3 of minimally symptomatic men). In women, obesity, deconditioning, hysterectomy, and oral estrogen raise risk (prior childbirth matters less >65 yr). **Detrusor hyperactivity with impaired contractility (DHIC)** empties **<1/3** of bladder volume and mimics outlet obstruction—obtain cystometry/pressure-flow study before prostatectomy in frail men with Parkinson disease or spinal cord injury.
+Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity **300–600 mL**, voiding every 3–4 h (<2 min). With aging, postvoid residual (PVR) rises and capacity falls; involuntary detrusor contractions occur in **40%–75%** of older incontinent adults (5%–10% of continent women; up to 1/3 of minimally symptomatic men). In women, obesity, deconditioning, hysterectomy, and oral estrogen raise risk (prior childbirth matters less >65 yr). **Detrusor hyperactivity with impaired contractility (DHIC)** empties **<1/3** of bladder volume and mimics outlet obstruction—obtain cystometry/pressure-flow study before prostatectomy in frail men with Parkinson disease or spinal cord injury.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699–701</a> · <a href="?chapter=47#p703">p. 703</a> · <a href="?chapter=38#p562">Ch. 38 p. 562</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-44ea7b7d5de2b617e3e9bfed,mcq-30f0309dc8329f9569c19e59,mcq-e2d127b4b2b341b7154a9425,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66">Asked 5x · 2025, 2024, 2023, 2022</a></p>
@@ -24,24 +24,24 @@ Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity
 ## Reversible causes and medications worsening continence
 
 Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening UI (hospital-acquired UI can persist weeks after discharge):
-- **Infection:** Treat symptomatic UTI; **do NOT treat asymptomatic bacteriuria** (with or without pyuria) in stable nursing-home residents with chronic UI.
-- **Atrophic vaginitis/urethritis (GSM):** Patchy erythema, friability, or urethral caruncle → **topical vaginal estrogen**. Postprostatectomy UI often improves over year 1 → start **PFMT** and defer surgery in year 1 (current practice: consider at 6 mo if severe, offer at 1 yr).
-- **Fecal impaction:** Compresses outlet (retention) and leaks watery mucus around hard stool (mimicking diarrhea) → **disimpact**, give laxatives/fiber/fluids; **never give loperamide**.
+- **Infection:** Treat symptomatic urinary tract infection (UTI); **do NOT treat asymptomatic bacteriuria** (with or without pyuria) in stable nursing-home residents with chronic UI.
+- **Atrophic vaginitis/urethritis (genitourinary syndrome of menopause):** Patchy erythema, friability, or urethral caruncle → **topical vaginal estrogen**. Postprostatectomy UI often improves over year 1 → start **pelvic floor muscle training (PFMT)** and defer surgery in year 1.
+- **Fecal impaction:** Compresses outlet (retention) and leaks watery mucus around hard stool (mimicking diarrhea) → **disimpact**, give laxatives/fiber/fluids; **avoid antidiarrheals such as loperamide**.
 - **Polyuria & barriers:** Hyperglycemia, **hypercalcemia** (NOT hypocalcemia), excess fluids/caffeine/alcohol, heart failure, **venous insufficiency edema** (NOT peripheral arterial disease—use compression/elevation), delirium, restraints, lines, immobility. Check PVR in sudden-onset UI to exclude spinal cord compression or stroke.
 
 <div hidden data-study-aid="Drugs worsening continence" data-reader-metadata="study-aid"></div>
 
 | Culprit drug | Mechanism | Clinical clue & action |
 |---|---|---|
-| **ACE inhibitors** (e.g. enalapril) | Dry cough | Triggers stress leakage; switch class |
+| **Angiotensin-converting enzyme (ACE) inhibitors** (e.g. enalapril) | Dry cough | Triggers stress leakage; switch class |
 | **Cholinesterase inhibitors** (e.g. donepezil) | Cholinergic detrusor contraction | Sudden urgency/frequency; weigh benefit |
 | **Anticholinergics, opioids** | Impaired emptying, constipation | High PVR, overflow, delirium; stop culprit |
 | **Diuretics, caffeine, alcohol** | Polyuria, irritation, sedation | Loop diuretics provoke urgency; retime/adjust |
-| **CCBs, gabapentin, pregabalin, glitazones** | Dependent edema (CCBs also aid retention) | Nocturnal polyuria; check legs & PVR |
+| **Calcium channel blockers (CCBs), gabapentin, pregabalin, glitazones** | Dependent edema (CCBs also aid retention) | Nocturnal polyuria; check legs & PVR |
 | **α-blockers / oral estrogen** | Urethral relaxation / tissue change | Avoid nonselective α-blockers and systemic estrogen in women |
-| **α/β-agonists; psychotropics** | Outlet constriction / sedation | Retention / impaired toilet access |
+| **α/β-agonists; psychotropics** | Outlet constriction / sedation | Retention (β-agonists rarely) / impaired toilet access |
 
-> Current practice (not the book): Do not screen for or treat asymptomatic bacteriuria outside pregnancy or high-risk urologic procedures.
+> Current practice (not the book): Do not give antibiotics for asymptomatic bacteriuria in older adults — STOPP/START version 3, 2023; screening and treatment are kept for pregnancy and before high-risk urologic procedures — Infectious Diseases Society of America, 2019.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-d3016371143763c986f9973c,mcq-2e7dd4430690d60bc89b80f4,mcq-c2ee36b048f810572296abfe,mcq-77e6ef73149271bca24a7601">Asked 8x · 2026, 2025, 2024, 2021</a></p>
@@ -53,8 +53,8 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 | Type | Features & mechanism | Primary care |
 |---|---|---|
 | **Stress UI** | Small leaks with cough/laugh/exercise; pelvic floor/sphincter weakness (in men, mainly post-prostate surgery/radiation) | **Simultaneous** leak on standing cough test; **Kegel (PFMT)** first-line, surgery if refractory |
-| **Urgency UI / OAB** | Sudden strong urge, often larger leaks ("wet" OAB = leaking); detrusor overactivity | **Delayed (>3 s)** leak on cough test; bladder training, bladder relaxants, topical estrogen, α-blocker in men |
-| **High-PVR (overflow)** | Small leaks + hesitancy/straining; painful palpable bladder (acute) vs painless (chronic); BPH/stricture, acontractile bladder, dyssynergia, drugs | **PVR >200 mL** abnormal; relieve obstruction, intermittent/indwelling cath, stop culprits |
+| **Urgency UI / overactive bladder (OAB)** | Sudden strong urge, often larger leaks ("wet" OAB = leaking); detrusor overactivity | **Delayed (>3 s)** leak on cough test; bladder training, bladder relaxants, topical estrogen (if atrophic vaginitis), α-blocker in men |
+| **High-PVR (overflow)** | Small leaks + hesitancy/straining; painful palpable bladder (acute) vs painless (chronic); benign prostatic hyperplasia (BPH)/stricture, acontractile bladder, dyssynergia, drugs | **PVR >200 mL** abnormal; relieve obstruction, intermittent/indwelling cath, stop culprits |
 | **Functional UI** | Inability to reach toilet (dementia, immobility, barriers); detrusor overactivity often coexists | Caregiver toileting (scheduled/habit/prompted), environmental fixes, pads |
 | **Mixed UI** | Stress + urgency (commonest in older women; urge + functional in nursing homes) | Target whichever symptoms bother the patient most first |
 
@@ -69,11 +69,11 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 
 ## Clinical evaluation, postvoid residual, and referral
 
-Basic workup for every persistent UI: **focused history** (bladder diary, 3IQ, storage vs voiding, nocturia/meds), **targeted exam** (mobility, cognition, lumbosacral nerves, abdomen/rectal/pelvic), **clean urinalysis** (no routine catheterization; add glucose/calcium/culture if sudden onset), and **PVR** by ultrasound when retention risk exists (neuropathy, obstructive symptoms, prior retention, anticholinergics). Abdominal palpation detects only **≥500 mL**. **Standing cough stress test** (~200 mL fill): simultaneous leak = stress UI; delayed (>3 s) = detrusor overactivity.
+Basic workup for every persistent UI: **focused history** (bladder diary, 3 Incontinence Questions [3IQ], storage vs voiding, nocturia/meds), **targeted exam** (mobility, cognition, lumbosacral nerves, abdomen/rectal/pelvic), **clean urinalysis** (no routine catheterization; add glucose/calcium/culture if sudden onset), and **PVR** by ultrasound when retention risk exists (neuropathy, obstructive symptoms, prior retention, anticholinergics). Abdominal palpation detects only **≥500 mL**. **Standing cough stress test** (~200 mL fill): simultaneous leak = stress UI; delayed (>3 s) generally = cough-induced detrusor contraction.
 
-**PVR cutoffs:** **<100 mL** adequate; **100–200 mL** interpret clinically; **>200 mL** abnormal. Skip routine urodynamics initially; **refer to urology** for:
-- **PVR ≥200 mL** or difficulty passing a 14-Fr straight catheter.
-- Unexplained hematuria (**≥3 RBC/HPF** without infection) or **≥2 symptomatic UTIs/12 mo**.
+**PVR cutoffs:** **<100 mL** adequate (without straining); **100–200 mL** interpret clinically; **>200 mL** abnormal. Skip routine urodynamics initially; **refer to urology** for:
+- **PVR ≥200 mL** or difficulty passing a 14-French straight catheter.
+- Unexplained hematuria (**≥3 red blood cells per high-power field** without infection) or **≥2 symptomatic UTIs/12 mo**.
 - Pelvic/lower-tract surgery or radiation within 6–12 mo, full-height cystocele, marked/suspicious prostate (induration/asymmetry), or refractory symptoms.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a></p>
@@ -81,44 +81,44 @@ Basic workup for every persistent UI: **focused history** (bladder diary, 3IQ, s
 
 ## Behavioral, lifestyle, and environmental management
 
-Avoid hospital indwelling catheters unless tracking hourly hemodynamic output or end-of-life comfort. Core measures: **5%–10% weight loss** in women, limit evening fluids/caffeine/alcohol, treat constipation, optimize lighting and toilet aids (e.g., bedside commode after knee surgery), and use pads without skipping diagnosis. Patient-dependent behavioral care improves ~**75%** of motivated intact adults.
+Avoid hospital indwelling catheters unless tracking hourly hemodynamic output or end-of-life comfort. Core measures: **5%–10% weight loss** in women, limit evening fluids/caffeine/alcohol, treat constipation, optimize lighting and toilet aids (e.g., bedside commode after knee surgery), and use pads without skipping diagnosis. In several studies, ~**75%** of motivated intact adults report improvement with patient-dependent behavioral care.
 
 | Program | Candidate & protocol |
 |---|---|
 | **PFMT (Kegels)** | Intact cognition (stress, urgency, mixed, postprostatectomy): **3 sets of 15/day**, 3–10 s holds without Valsalva (add biofeedback if straining); squeeze before cough or rapidly to abort urge |
 | **Bladder training** | Intact cognition (urgency/mixed): diary + urge suppression + PFMT |
-| **Scheduled / habit / prompted voiding** | Impaired cognition/mobility: scheduled q2–3h; habit = tailored to diary; **prompted voiding** q2h day (ask wet/dry, praise dry; **25%–40%** NH respond; 3-day trial; prompt only when awake at night) |
-| **Post-catheter bladder retraining** | Remove Foley **without clamping**, treat UTI, toilet q2h day / q4h night; if retention or 8-h output **≤240 mL**, check PVR q6–8h until ≤200 mL and **reinsert if >300–400 mL**; urology at 1–2 wk, urodynamics at 3–4 wk |
+| **Scheduled / habit / prompted voiding** | Impaired cognition/mobility: scheduled q2–3h; habit = tailored to diary; **prompted voiding** q2h day (ask wet/dry, praise dry; **25%–40%** of nursing home residents respond; 3-day trial; prompt only when awake at night) |
+| **Post-catheter bladder retraining** | Remove Foley **without clamping**, treat UTI, toilet q2h day / q4h night; if retention or 8-h output **≤240 mL**, check PVR q6–8h until ≤200 mL and **reinsert if >300–400 mL**; consider urology at 1–2 wk, urodynamics at 3–4 wk |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08d1f5a8c0d9c28af969b1a0,mcq-93174381fd654b82b0cca672,mcq-16901cf73d684c18a48a5302,mcq-d332a08b6fe7baa4d221260c">Asked 4x · 2025, 2023, 2021, 2020</a></p>
 
 ## Pharmacotherapy, procedures, devices, and catheters
 
-Pair drugs with behavioral care (cuts urgency UI **60%–70%**; allow a **2–4 week** trial).
+Pair drugs with behavioral care (in most studies, drugs cut urgency UI episodes **60%–70%** in selected older adults; allow a **2–4 week** trial).
 
 | Drug / class | Dose & role | Key cautions & renal/hepatic caps |
 |---|---|---|
-| **Antimuscarinics** (oxybutynin IR 2.5–5 mg TID / 3.9 mg patch; tolterodine 4 mg ER; darifenacin 7.5–15 mg; solifenacin 5–10 mg; fesoterodine 4–8 mg; trospium 20 mg BID / 60 mg ER) | Urgency UI/OAB (trospium empty stomach >1 h pre-meal; 20 mg qhs if CrCl <30 or age >75) | Dry mouth, constipation, blurry vision, delirium, **~50% ↑ dementia odds** (worst with oxybutynin IR); caution glaucoma, severe GERD, retention |
-| **Beta-3 agonists** (**mirabegron** 25–50 mg/d; **vibegron** 75 mg/d) | Urgency UI/OAB **without anticholinergic harm** | Mirabegron raises BP/HR (avoid uncontrolled HTN ≥180/110), CYP2D6 inhibitor, max 25 mg if eGFR 15–29 or Child-Pugh B; vibegron avoids HTN/CYP2D6 warnings (avoid <15/Child-Pugh C; monitor digoxin) |
+| **Antimuscarinics** (oxybutynin immediate-release [IR] 2.5–5 mg TID / 3.9 mg patch; tolterodine 4 mg extended-release [ER]; darifenacin 7.5–15 mg; solifenacin 5–10 mg; fesoterodine 4–8 mg; trospium 20 mg BID / 60 mg ER) | Urgency UI/OAB (trospium empty stomach >1 h pre-meal; 20 mg qhs if creatinine clearance [CrCl] <30 or age >75) | Dry mouth, constipation, blurry vision, delirium, **~50% relative ↑ dementia odds in observational studies**; anticholinergic effects are commonest with immediate-release forms (avoid **oxybutynin IR** in frail older adults); caution glaucoma, severe gastroesophageal reflux, retention |
+| **Beta-3 agonists** (**mirabegron** 25–50 mg/d; **vibegron** 75 mg/d) | Urgency UI/OAB **without anticholinergic harm** | Mirabegron raises blood pressure/heart rate (avoid uncontrolled hypertension ≥180/110), CYP2D6 inhibitor, max 25 mg if estimated glomerular filtration rate (eGFR) 15–29 or Child-Pugh B; vibegron avoids hypertension/CYP2D6 warnings (avoid <15/Child-Pugh C; monitor digoxin) |
 | **Topical vaginal estrogen** | Cream 0.5–1 g nightly 1–2 wk then 2–3×/wk, or ring q3mo | Needs months; contraindicated in gynecologic cancer, relative in breast cancer (oral estrogen worsens UI) |
-| **α-blockers** (tamsulosin 0.4–0.8 mg, alfuzosin 10 mg, silodosin 4–8 mg; nonselective doxazosin/terazosin/prazosin) | First-line male OAB/BPH (combine with relaxant + PFMT if needed); silodosin 4 mg if CrCl 30–50 | Orthostasis (less with uroselective); avoid nonselective in women; **poor efficacy if PVR >200–300 mL** |
-| **Tadalafil** 5 mg/d (PDE5i) | Male BPH/OAB | Orthostasis; **contraindicated** with nitrates and nonselective α-blockers (label: avoid any BPH α-blocker) |
-| **5α-reductase inhibitors** (finasteride 5 mg type II; dutasteride 0.5 mg I–II) | Shrink prostate ≤30% over 6 mo | Sexual dysfunction, gynecomastia (finasteride), higher high-grade cancer risk, **suicidal ideation** warning; may fail if PVR >200–300 mL |
-| **Stress UI drugs** (pseudoephedrine 30–60 mg TID; duloxetine 30–60 mg/d) | Less effective than behavioral/surgery | Pseudoephedrine contraindicated in HTN/CVD; duloxetine second-line in some countries |
+| **α-blockers** (tamsulosin 0.4–0.8 mg, alfuzosin 10 mg, silodosin 4–8 mg; nonselective doxazosin/terazosin/prazosin) | May be the better first-line drug in male OAB/BPH (combine with relaxant + PFMT if needed); silodosin 4 mg if CrCl 30–50 | Orthostasis (less with uroselective); avoid nonselective in women; **poor efficacy if PVR >200–300 mL** |
+| **Tadalafil** 5 mg/d (phosphodiesterase-5 inhibitor) | Male BPH/OAB | Orthostasis; **contraindicated** with nitrates and nonselective α-blockers (label: avoid any BPH α-blocker) |
+| **5α-reductase inhibitors** (finasteride 5 mg type II; dutasteride 0.5 mg I–II) | Shrink prostate ≤30% over 6 mo | Sexual dysfunction, gynecomastia (finasteride), lower overall but higher high-grade prostate cancer risk, **suicidal ideation** warning (finasteride); may fail if PVR >200–300 mL |
+| **Stress UI drugs** (pseudoephedrine 30–60 mg TID; duloxetine 30–60 mg/d) | Less effective than behavioral/surgery | Pseudoephedrine contraindicated in hypertension/cardiovascular disease; duloxetine second-line in some countries |
 
-> Current practice (not the book): Avoid bladder antimuscarinics in delirium/dementia when possible (especially oxybutynin IR); counsel on dementia risk and finasteride suicidal ideation.
+> Current practice (not the book): Avoid systemic bladder antimuscarinics (oxybutynin, tolterodine, trospium) in dementia or chronic cognitive impairment — STOPP/START version 3, 2023; do not offer oxybutynin immediate release to older women at risk of sudden physical or mental deterioration — NICE urinary incontinence guideline NG123, 2019; finasteride carries a suicidal-thoughts warning — European Medicines Agency, 2025.
 
-**Procedures:** Severe female stress UI → **synthetic mid-urethral sling** (best subjective outcome), collagen injections, fascial sling, or Burch; severe male postprostatectomy stress UI → artificial sphincter or sling. Men with spontaneous acute retention, recurrent UTIs, hydronephrosis, or BPH overflow with hesitancy → evaluate for **prostate resection** (obstructive symptoms respond better than irritative). Refractory urgency UI: **PTNS** (weekly 30 min ×12 wk; non-neurogenic), **sacral neuromodulation**, or **cystoscopic botulinum toxin A** (~6 mo; confirm PVR ≤200 mL and self-catheterization ability).
+**Procedures:** Severe female stress UI → **synthetic mid-urethral sling** (best subjective outcome), collagen injections, fascial sling, or Burch; severe male postprostatectomy stress UI → artificial sphincter or sling. Men with spontaneous acute retention, recurrent UTIs, hydronephrosis, or BPH overflow with hesitancy → evaluate for **prostate resection** (obstructive symptoms respond better than irritative). Refractory urgency UI: **percutaneous tibial nerve stimulation (PTNS)** (weekly 30 min for up to 12 wk; non-neurogenic), **sacral neuromodulation**, or **cystoscopic botulinum toxin A** (~6 mo; confirm PVR ≤200 mL and self-catheterization ability).
 
-**Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (preferred in paraplegia/neurogenic retention). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
+**Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (evidence mostly from younger paraplegic patients; hard to run in nursing homes). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
 ## Fecal incontinence
 
-Affects **30%–50%** of institutionalized older adults with frequent UI (constipation = <3 stools/wk). Main causes: **fecal impaction** (overflow liquid stool), laxative abuse, hyperosmotic tube feeds (dilute or switch to slow continuous infusion), neurologic disease, and sphincter/colorectal injury (check DRE tone and anal wink; endoanal ultrasound/manometry if structural defect suspected). **Exam trap:** Check for fecal impaction (rectal exam) in apparent diarrhea—disimpact overflow impaction rather than giving antidiarrheals. **Toilet dependent patients after meals** (gastrocolic reflex); offer biofeedback to intact patients, and in end-stage dementia alternating constipating agents (if needed) with scheduled osmotic laxatives or weekly enemas may help.
+Affects **30%–50%** of institutionalized older adults with frequent UI (constipation = <3 stools/wk). Main causes: **fecal impaction** (overflow liquid stool), laxative abuse, hyperosmotic tube feeds (dilute or switch to slow continuous infusion), neurologic disease, and sphincter/colorectal injury (check digital rectal examination tone and anal wink; endoanal ultrasound/manometry if structural defect suspected). **Exam trap:** Check for fecal impaction (rectal exam) in apparent diarrhea—disimpact overflow impaction rather than giving antidiarrheals. **Toilet dependent patients after meals** (gastrocolic reflex); offer biofeedback to intact patients, and in end-stage dementia alternating constipating agents (if needed) with scheduled osmotic laxatives or weekly enemas may help.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p716">Hazzard p. 716–717</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ec5cbb9f7b28b3e7733522d9">Asked 1x · 2026</a></p>
@@ -132,11 +132,11 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| PVR & referral | <100 mL generally adequate (no straining); 100–200 mL context; >200 mL abnormal (refer ≥200 mL); DHIC empties <1/3 volume | [p. 703](?chapter=47#p703), [p. 707](?chapter=47#p707), [p. 708](?chapter=47#p708) · 2026–2021 |
+| PVR & referral | Postvoid residual (PVR) <100 mL generally adequate (no straining); 100–200 mL context; >200 mL abnormal (refer ≥200 mL); detrusor hyperactivity with impaired contractility (DHIC) empties <1/3 volume | [p. 703](?chapter=47#p703), [p. 707](?chapter=47#p707), [p. 708](?chapter=47#p708) · 2026–2021 |
 | Bladder physiology | Filling ≤15 cm H₂O; urge 150–350 mL; capacity 300–600 mL; storage sympathetic (T11–L2)/somatic (S2–S4), voiding parasympathetic (S2–S4) | [p. 700](?chapter=47#p700), [p. 701](?chapter=47#p701) · 2025–2023 |
-| Intermittent cath & retraining | Straight cath 2–4+/d (keep <300–400 mL); post-Foley no clamping, reinsert if PVR >300–400 mL | [p. 711](?chapter=47#p711), [p. 715](?chapter=47#p715) · 2025 |
-| BPH & urgency drugs | Oral BPH drugs may fail if PVR >200–300 mL; finasteride 5 mg/d (type II, gynecomastia, sexual dysfunction) / dutasteride 0.5 mg/d (I–II); mirabegron 25–50 mg/d (avoid uncontrolled HTN); antimuscarinics associated with 50% relative ↑ dementia odds | [p. 712](?chapter=47#p712), [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) · 2024–2020 |
-| Behavioral & aging | Kegels 3×15/d (3–10 s holds); scheduled q2–3h daytime; prompted q2h daytime (25%–40% NH response); uninhibited contractions in 40%–75% incontinent elders | [p. 701](?chapter=47#p701), [p. 709](?chapter=47#p709), [p. 711](?chapter=47#p711) · 2022–2020 |
+| Intermittent cath & retraining | Straight catheterization 2–4+/d (keep <300–400 mL); post-Foley no clamping, reinsert if PVR >300–400 mL | [p. 711](?chapter=47#p711), [p. 715](?chapter=47#p715) · 2025 |
+| BPH & urgency drugs | Oral benign prostatic hyperplasia (BPH) drugs may fail if PVR >200–300 mL; finasteride 5 mg/d (type II, gynecomastia, sexual dysfunction) / dutasteride 0.5 mg/d (I–II); mirabegron 25–50 mg/d (avoid uncontrolled hypertension); antimuscarinics associated with 50% relative ↑ dementia odds | [p. 712](?chapter=47#p712), [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) · 2024–2020 |
+| Behavioral & aging | Kegels 3×15/d (3–10 s holds); scheduled q2–3h daytime; prompted q2h daytime (25%–40% nursing home response); uninhibited contractions in 40%–75% incontinent elders | [p. 701](?chapter=47#p701), [p. 709](?chapter=47#p709), [p. 711](?chapter=47#p711) · 2022–2020 |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">pp. 707–708</a> · <a href="?chapter=47#p711">pp. 711–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-44ea7b7d5de2b617e3e9bfed,mcq-911d970243b87dbe2fe1c675,mcq-d3016371143763c986f9973c,mcq-30f0309dc8329f9569c19e59,mcq-2e7dd4430690d60bc89b80f4,mcq-08d1f5a8c0d9c28af969b1a0,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c2ee36b048f810572296abfe,mcq-e2d127b4b2b341b7154a9425,mcq-93174381fd654b82b0cca672,mcq-7b5f1873a64c120ce3892039,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617,mcq-77e6ef73149271bca24a7601,mcq-16901cf73d684c18a48a5302,mcq-7c2dad0adf8d1917ff506524,mcq-d332a08b6fe7baa4d221260c">Asked 25x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
