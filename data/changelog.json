@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v722",
+      "date": "2026-12-13",
+      "changes": [
+        "Incontinence questions: 20 past-exam explanations and 22 practice questions rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
       "version": "v718",
       "date": "2026-12-13",
       "changes": [
