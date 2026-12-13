@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v729",
+      "version": "v727",
       "date": "2026-12-13",
       "changes": [
         "Parkinson disease past-exam explanations: all 29 rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v726",
+      "date": "2026-12-13",
+      "changes": [
+        "Pressure injury past-exam explanations: all 22 rewritten so every choice explains why it is right or wrong; the complex-nursing admission question now explains in Hebrew."
       ]
     },
     {
