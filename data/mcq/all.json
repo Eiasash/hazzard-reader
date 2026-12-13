@@ -2725,7 +2725,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria makes a urinary source likely, whereas a past urosepsis episode does not localize the current fever.**\n\n**A. מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A previous infection is history rather than a current localizing sign, so it does not point the present fever to the urinary tract.\n**C. אצירת שתן.** Impaired voiding causes urinary stasis that stops the bladder from flushing out organisms, which makes a urinary source more plausible, although retention is not among the minimum criteria.\n**D. עכירות של השתן.** Cloudy urine draws attention to the urine, but urine appearance and odor do not separate bacteriuria from infection, so it raises suspicion without localizing the fever.\n\nTrap: A urosepsis episode three months earlier tempts as a sign of recurrence, but past infection does not localize the current fever, whereas new gross hematuria does.\n\nKey note: The minimum criteria for starting antibiotics in a resident without a catheter list fever with gross hematuria, whereas neither urinary retention nor cloudy urine appears among those criteria, and foul-smelling urine is not a diagnostic criterion in recent guidelines.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1707, Table 106-4.",
+    "explanation": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria meets the minimum criteria for starting antibiotics, whereas a past urosepsis episode does not localize the current fever.** Those criteria pair fever with new urgency, frequency, gross hematuria, suprapubic or costovertebral angle tenderness, or incontinence, and neither urinary retention nor cloudy urine is among them.\n\n**A. מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A previous infection is history rather than a current localizing sign, so it does not point the present fever to the urinary tract.\n**C. אצירת שתן.** Urinary retention is not among the minimum criteria, and a high postvoid residual has not consistently been shown to raise the risk of symptomatic infection, so retention does not point this fever to the urinary tract.\n**D. עכירות של השתן.** Cloudy urine is not among the minimum criteria, and recent guidelines do not count foul-smelling urine as a diagnostic criterion either, so the look or smell of urine does not localize the fever.\n\nTrap: A urosepsis episode three months earlier tempts as a sign of recurrence, but past infection does not localize the current fever, whereas new gross hematuria does.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4.",
     "ref": "Hazzard 7e · p. 1977",
     "images": [],
     "topic": 27,
@@ -2770,20 +2770,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אצירת שתן.** Impaired voiding causes urinary stasis that stops the bladder from flushing out organisms, which makes a urinary source more plausible, although retention is not among the minimum criteria."
+          "body": ". אצירת שתן.** Urinary retention is not among the minimum criteria, and a high postvoid residual has not consistently been shown to raise the risk of symptomatic infection, so retention does not point this fever to the urinary tract."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עכירות של השתן.** Cloudy urine draws attention to the urine, but urine appearance and odor do not separate bacteriuria from infection, so it raises suspicion without localizing the fever."
+          "body": ". עכירות של השתן.** Cloudy urine is not among the minimum criteria, and recent guidelines do not count foul-smelling urine as a diagnostic criterion either, so the look or smell of urine does not localize the fever."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria makes a urinary source likely, whereas a past urosepsis episode does not localize the current fever.**\n"
+        "text": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria meets the minimum criteria for starting antibiotics, whereas a past urosepsis episode does not localize the current fever.** Those criteria pair fever with new urgency, frequency, gross hematuria, suprapubic or costovertebral angle tenderness, or incontinence, and neither urinary retention nor cloudy urine is among them.\n"
       },
       {
         "options": [
@@ -2806,7 +2806,7 @@
         ]
       },
       {
-        "text": "\nTrap: A urosepsis episode three months earlier tempts as a sign of recurrence, but past infection does not localize the current fever, whereas new gross hematuria does.\n\nKey note: The minimum criteria for starting antibiotics in a resident without a catheter list fever with gross hematuria, whereas neither urinary retention nor cloudy urine appears among those criteria, and foul-smelling urine is not a diagnostic criterion in recent guidelines.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1707, Table 106-4."
+        "text": "\nTrap: A urosepsis episode three months earlier tempts as a sign of recurrence, but past infection does not localize the current fever, whereas new gross hematuria does.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4."
       }
     ]
   },
@@ -21395,7 +21395,7 @@
     "id": "mcq-c7013f855357a7a5236ccd7f",
     "sourceIndex": 263,
     "kind": "practice",
-    "q": "A 52-year-old accountant in the clinic must now hold restaurant menus at arm's length to read them, a difficulty that began around age 46. Distance acuity is 20/20 in each eye in good light, and the rest of the eye examination is normal. Which change explains her symptom?",
+    "q": "A 52-year-old woman, an accountant, in the clinic must now hold restaurant menus at arm's length to read them, a difficulty that began around age 46. Distance acuity is 20/20 in each eye in good light, and the rest of the eye examination is normal. Which change explains her symptom?",
     "o": [
       "Smaller pupils letting less light reach the retina",
       "A stiffer lens with weaker ciliary muscle tone",
@@ -21421,7 +21421,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "ch. 33, pp. 470–472, Table 33-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
@@ -24621,7 +24621,7 @@
     "id": "mcq-0d6283b336c45ebe8a92dd4b",
     "sourceIndex": 412,
     "kind": "practice",
-    "q": "A 78-year-old man in the clinic reports slowly worsening vision over 2 years, with dazzle from oncoming headlights, colors that look washed out and straight door frames that look wavy. He now needs weaker reading glasses than before. Which structural change most likely explains this picture?",
+    "q": "A 78-year-old man in the clinic reports slowly worsening vision over 2 years, with dazzle from oncoming headlights, colors that look washed out and vision that blurs more in bright sunlight than indoors. He now needs weaker reading glasses than before. Which structural change most likely explains this picture?",
     "o": [
       "Degeneration of the central macula",
       "Leakage from diabetic retinal vessels",
@@ -24633,7 +24633,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cataract is a gradual opacity of the lens that scatters light, causing reduced acuity, glare sensitivity, altered color perception, image distortion and possible myopia.** The myopic shift and glare separate it from retinal and optic nerve disease.\n\n**A. Degeneration of the central macula.** Macular degeneration distorts lines too, but it causes central scotomas with loss of acuity and contrast rather than glare and a myopic shift.\n**B. Leakage from diabetic retinal vessels.** Diabetic retinopathy causes scattered scotomas and fluctuating vision, with sudden smoky vision after bleeding, rather than a myopic shift.\n**C. Damage to the optic disc from raised pressure.** Glaucomatous optic disc damage causes peripheral field loss, whereas glare and color change come from the lens.\n**D. Gradual opacity of the crystalline lens.** An opaque lens scatters light, which explains the glare, washed-out colors and wavy lines, and its myopic shift explains the weaker reading glasses.\n\nTrap: Degeneration of the central macula tempts because straight lines look wavy, but glare, washed-out colors and a myopic shift point to the lens.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2.",
+    "explanation": "**Cataract is a gradual opacity of the lens that scatters light, causing glare sensitivity, trouble in bright light, altered color perception and possible myopia.** A myopic shift that lowers the reading correction points to the lens rather than the retina or optic nerve.\n\n**A. Degeneration of the central macula.** Macular degeneration takes central vision, acuity and contrast, with distortion of the view straight ahead, rather than causing glare in bright light and a myopic shift.\n**B. Leakage from diabetic retinal vessels.** Diabetic retinopathy causes scattered scotomas and fluctuating vision, with sudden smoky vision after bleeding, rather than a myopic shift.\n**C. Damage to the optic disc from raised pressure.** Glaucomatous optic disc damage causes peripheral field loss, whereas glare and color change come from the lens.\n**D. Gradual opacity of the crystalline lens.** An opaque lens scatters light, which explains the dazzle, washed-out colors and worse vision in bright light, and its myopic shift explains the weaker reading glasses.\n\nTrap: Degeneration of the central macula tempts as a common cause of slow visual loss at his age, but it takes central vision and contrast, whereas glare in bright light, faded colors and a myopic shift point to the lens.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2.",
     "ref": "Hazzard 8e, ch. 33, pp. 473–474, Table 33-2",
     "images": [],
     "topic": 37,
@@ -24647,14 +24647,14 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
       "locator": "ch. 33, pp. 473–474, Table 33-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Degeneration of the central macula.** Macular degeneration distorts lines too, but it causes central scotomas with loss of acuity and contrast rather than glare and a myopic shift."
+          "body": ". Degeneration of the central macula.** Macular degeneration takes central vision, acuity and contrast, with distortion of the view straight ahead, rather than causing glare in bright light and a myopic shift."
         }
       ],
       [
@@ -24675,13 +24675,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gradual opacity of the crystalline lens.** An opaque lens scatters light, which explains the glare, washed-out colors and wavy lines, and its myopic shift explains the weaker reading glasses."
+          "body": ". Gradual opacity of the crystalline lens.** An opaque lens scatters light, which explains the dazzle, washed-out colors and worse vision in bright light, and its myopic shift explains the weaker reading glasses."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cataract is a gradual opacity of the lens that scatters light, causing reduced acuity, glare sensitivity, altered color perception, image distortion and possible myopia.** The myopic shift and glare separate it from retinal and optic nerve disease.\n"
+        "text": "**Cataract is a gradual opacity of the lens that scatters light, causing glare sensitivity, trouble in bright light, altered color perception and possible myopia.** A myopic shift that lowers the reading correction points to the lens rather than the retina or optic nerve.\n"
       },
       {
         "options": [
@@ -24704,7 +24704,7 @@
         ]
       },
       {
-        "text": "\nTrap: Degeneration of the central macula tempts because straight lines look wavy, but glare, washed-out colors and a myopic shift point to the lens.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2."
+        "text": "\nTrap: Degeneration of the central macula tempts as a common cause of slow visual loss at his age, but it takes central vision and contrast, whereas glare in bright light, faded colors and a myopic shift point to the lens.\n\nReference · Hazzard 8e, ch. 33, pp. 473–474, Table 33-2."
       }
     ],
     "content_changed": true
@@ -54044,18 +54044,18 @@
     "kind": "practice",
     "q": "A 75-year-old woman in palliative care for advanced pancreatic cancer wants to stay sexually intimate with her husband. She had estrogen-receptor-positive breast cancer 10 years ago and has severe dyspareunia from vaginal atrophy; long-acting morphine controls her baseline pain. What approach fits?",
     "o": [
-      "Withhold hormones for the past cancer and raise scheduled morphine",
-      "Consider hormones despite the cancer, or time analgesia before sex",
-      "Give daily flibanserin with vaginal moisturizers",
-      "Give systemic testosterone, since estrogen is barred after breast cancer"
+      "Avoid hormones because of the past cancer and raise scheduled morphine",
+      "Offer vaginal estrogen and time breakthrough analgesia before sex",
+      "Start daily flibanserin and add vaginal moisturizers",
+      "Start systemic testosterone and stop estrogen products"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In palliative care, sex hormone therapy can be offered even after an estrogen-sensitive cancer, and nonhormonal dyspareunia can be eased by timing breakthrough pain medicine before sexual activity.**\n\n**A. Withhold hormones for the past cancer and raise scheduled morphine.** A past estrogen-sensitive cancer does not bar hormone therapy in palliation, and raising scheduled morphine does not target pain during intercourse.\n**B. Consider hormones despite the cancer, or time analgesia before sex.** Hormone therapy despite the earlier breast cancer, or breakthrough analgesia timed before sex, are both palliative options for her dyspareunia.\n**C. Give daily flibanserin with vaginal moisturizers.** Flibanserin treats low sexual desire rather than pain, and it is not approved for postmenopausal women.\n**D. Give systemic testosterone, since estrogen is barred after breast cancer.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, whereas her problem is atrophic pain.\n\nTrap: Withholding hormones for the past breast cancer tempts as standard caution, but in palliation hormone therapy remains an option even after an estrogen-sensitive cancer.\n\nReference · Hazzard 8e, ch. 35, pp. 506, 523.",
-    "ref": "Hazzard Ch 35 — SEXUALITY, SEXUAL FUNCTION, AND THE AGING WOMAN",
+    "explanation": "**In palliative care, sex hormone therapy can be offered even after an estrogen-sensitive cancer, and nonhormonal dyspareunia can be eased by timing breakthrough pain medicine before sexual activity.** Local vaginal estrogen is commonly used to treat dyspareunia after menopause.\n\n**A. Avoid hormones because of the past cancer and raise scheduled morphine.** A past estrogen-sensitive cancer does not bar hormone therapy in palliation, and raising scheduled morphine does not target the pain of intercourse.\n**B. Offer vaginal estrogen and time breakthrough analgesia before sex.** Vaginal estrogen treats the atrophy behind her dyspareunia despite the earlier breast cancer, and breakthrough analgesia timed before sex covers pain during intercourse.\n**C. Start daily flibanserin and add vaginal moisturizers.** Flibanserin treats low sexual desire rather than pain and is not approved for postmenopausal women, so it misses her atrophic dyspareunia.\n**D. Start systemic testosterone and stop estrogen products.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, whereas her problem is atrophic pain.\n\nTrap: Avoiding hormones because of the past breast cancer tempts as standard caution, but in palliation hormone therapy remains an option even after an estrogen-sensitive cancer.\n\nReference · Hazzard 8e, ch. 35, pp. 506, 523.",
+    "ref": "Hazzard 8e, ch. 35, pp. 506, 523",
     "images": [],
     "topic": 28,
     "law": false,
@@ -54064,46 +54064,46 @@
     "sourceType": "Hazzard practice",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
-      "locator": "p. 506",
+      "locator": "ch. 35, pp. 506, 523",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Withhold hormones for the past cancer and raise scheduled morphine.** A past estrogen-sensitive cancer does not bar hormone therapy in palliation, and raising scheduled morphine does not target pain during intercourse."
+          "body": ". Avoid hormones because of the past cancer and raise scheduled morphine.** A past estrogen-sensitive cancer does not bar hormone therapy in palliation, and raising scheduled morphine does not target the pain of intercourse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Consider hormones despite the cancer, or time analgesia before sex.** Hormone therapy despite the earlier breast cancer, or breakthrough analgesia timed before sex, are both palliative options for her dyspareunia."
+          "body": ". Offer vaginal estrogen and time breakthrough analgesia before sex.** Vaginal estrogen treats the atrophy behind her dyspareunia despite the earlier breast cancer, and breakthrough analgesia timed before sex covers pain during intercourse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give daily flibanserin with vaginal moisturizers.** Flibanserin treats low sexual desire rather than pain, and it is not approved for postmenopausal women."
+          "body": ". Start daily flibanserin and add vaginal moisturizers.** Flibanserin treats low sexual desire rather than pain and is not approved for postmenopausal women, so it misses her atrophic dyspareunia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Give systemic testosterone, since estrogen is barred after breast cancer.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, whereas her problem is atrophic pain."
+          "body": ". Start systemic testosterone and stop estrogen products.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, whereas her problem is atrophic pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In palliative care, sex hormone therapy can be offered even after an estrogen-sensitive cancer, and nonhormonal dyspareunia can be eased by timing breakthrough pain medicine before sexual activity.**\n"
+        "text": "**In palliative care, sex hormone therapy can be offered even after an estrogen-sensitive cancer, and nonhormonal dyspareunia can be eased by timing breakthrough pain medicine before sexual activity.** Local vaginal estrogen is commonly used to treat dyspareunia after menopause.\n"
       },
       {
         "options": [
@@ -54126,7 +54126,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding hormones for the past breast cancer tempts as standard caution, but in palliation hormone therapy remains an option even after an estrogen-sensitive cancer.\n\nReference · Hazzard 8e, ch. 35, pp. 506, 523."
+        "text": "\nTrap: Avoiding hormones because of the past breast cancer tempts as standard caution, but in palliation hormone therapy remains an option even after an estrogen-sensitive cancer.\n\nReference · Hazzard 8e, ch. 35, pp. 506, 523."
       }
     ]
   },
@@ -54411,20 +54411,20 @@
     "id": "mcq-4c163dcfdbc593e097a17817",
     "sourceIndex": 735,
     "kind": "practice",
-    "q": "A 78-year-old woman with recurrent urinary tract infections, pelvic organ prolapse and stress urinary incontinence stopped intercourse 2 years ago because of pain and urine loss during sex. She has a partner and wants to resume. Pelvic floor therapy and a pessary have begun, and examination shows a pale, dry, narrowed introitus. Which additional plan is most appropriate?",
+    "q": "A 78-year-old woman with pelvic organ prolapse and stress urinary incontinence stopped intercourse 2 years ago because of pain during sex. She has a partner and wants to resume. Pelvic floor therapy and a pessary have begun, and examination shows a pale, dry, thin vaginal lining with a narrowed introitus. Which additional plan is most appropriate?",
     "o": [
-      "Diagnose a low-desire disorder and start daily flibanserin",
-      "Advise oil-based lubricant with latex condoms for intercourse",
-      "Refer for intravaginal laser therapy as first-line treatment",
-      "Ask about bowel leakage and offer graded vaginal dilators"
+      "Daily flibanserin for a low-desire disorder",
+      "Intravaginal laser therapy as first-line care",
+      "Systemic testosterone with a water-based vaginal lubricant",
+      "Local vaginal estrogen with graded vaginal dilators"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary and fecal incontinence, worsened by estrogen loss, inhibit sexual function, and graded vaginal dilators help women resuming intercourse after a long hiatus.** Her pale, narrowed introitus fits genitourinary syndrome of menopause, the genital and urinary changes of estrogen loss and aging.\n\n**A. Diagnose a low-desire disorder and start daily flibanserin.** Pain and leakage explain her avoidance rather than low desire, and flibanserin is not approved for postmenopausal women.\n**B. Advise oil-based lubricant with latex condoms for intercourse.** Oil-based lubricants degrade latex condoms and reduce their effectiveness, so water or silicone types are advised instead.\n**C. Refer for intravaginal laser therapy as first-line treatment.** Intravaginal lasers are not approved for vulvovaginal atrophy, and warnings about injuries from them were issued in 2018.\n**D. Ask about bowel leakage and offer graded vaginal dilators.** Fecal as well as urinary incontinence can inhibit sexual function, and graded dilators suit a woman resuming intercourse after a 2-year hiatus.\n\nTrap: Flibanserin for a low-desire disorder tempts because she avoids sex, but pain and leakage explain the avoidance, and the drug is not approved after menopause.\n\nReference · Hazzard 8e, ch. 35, pp. 509, 513, 521–523.",
-    "ref": "Hazzard 8e, ch. 35, pp. 509, 513, 521–523",
+    "explanation": "**Low estrogen dries and thins the vaginal lining and narrows the introitus, and local estrogen with graded dilators helps a woman resuming intercourse after a long hiatus.** Her findings fit genitourinary syndrome of menopause, the genital and urinary changes of estrogen loss and aging.\n\n**A. Daily flibanserin for a low-desire disorder.** Pain explains her avoidance rather than low desire, and flibanserin is not approved for postmenopausal women.\n**B. Intravaginal laser therapy as first-line care.** Intravaginal lasers are not approved for vulvovaginal atrophy, and warnings about injuries from them were issued in 2018.\n**C. Systemic testosterone with a water-based vaginal lubricant.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, so it does not treat the atrophy behind her pain.\n**D. Local vaginal estrogen with graded vaginal dilators.** Local estrogen treats the atrophy that makes sex painful, and graded dilators suit a woman resuming intercourse after a 2-year hiatus with a narrowed introitus.\n\nTrap: Intravaginal laser therapy tempts as a single modern treatment for atrophy, but it is not approved for vulvovaginal atrophy and has drawn warnings about injuries.\n\nReference · Hazzard 8e, ch. 35, pp. 513, 522–523.",
+    "ref": "Hazzard 8e, ch. 35, pp. 513, 522–523",
     "images": [],
     "topic": 11,
     "law": false,
@@ -54436,43 +54436,43 @@
       "release": "v733",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 35",
-      "locator": "ch. 35, pp. 509, 513, 521–523",
+      "locator": "ch. 35, pp. 513, 522–523",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diagnose a low-desire disorder and start daily flibanserin.** Pain and leakage explain her avoidance rather than low desire, and flibanserin is not approved for postmenopausal women."
+          "body": ". Daily flibanserin for a low-desire disorder.** Pain explains her avoidance rather than low desire, and flibanserin is not approved for postmenopausal women."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Advise oil-based lubricant with latex condoms for intercourse.** Oil-based lubricants degrade latex condoms and reduce their effectiveness, so water or silicone types are advised instead."
+          "body": ". Intravaginal laser therapy as first-line care.** Intravaginal lasers are not approved for vulvovaginal atrophy, and warnings about injuries from them were issued in 2018."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Refer for intravaginal laser therapy as first-line treatment.** Intravaginal lasers are not approved for vulvovaginal atrophy, and warnings about injuries from them were issued in 2018."
+          "body": ". Systemic testosterone with a water-based vaginal lubricant.** Testosterone is used off-label for interest or arousal disorders and its safety is not established in older women, so it does not treat the atrophy behind her pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ask about bowel leakage and offer graded vaginal dilators.** Fecal as well as urinary incontinence can inhibit sexual function, and graded dilators suit a woman resuming intercourse after a 2-year hiatus."
+          "body": ". Local vaginal estrogen with graded vaginal dilators.** Local estrogen treats the atrophy that makes sex painful, and graded dilators suit a woman resuming intercourse after a 2-year hiatus with a narrowed introitus."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urinary and fecal incontinence, worsened by estrogen loss, inhibit sexual function, and graded vaginal dilators help women resuming intercourse after a long hiatus.** Her pale, narrowed introitus fits genitourinary syndrome of menopause, the genital and urinary changes of estrogen loss and aging.\n"
+        "text": "**Low estrogen dries and thins the vaginal lining and narrows the introitus, and local estrogen with graded dilators helps a woman resuming intercourse after a long hiatus.** Her findings fit genitourinary syndrome of menopause, the genital and urinary changes of estrogen loss and aging.\n"
       },
       {
         "options": [
@@ -54495,7 +54495,7 @@
         ]
       },
       {
-        "text": "\nTrap: Flibanserin for a low-desire disorder tempts because she avoids sex, but pain and leakage explain the avoidance, and the drug is not approved after menopause.\n\nReference · Hazzard 8e, ch. 35, pp. 509, 513, 521–523."
+        "text": "\nTrap: Intravaginal laser therapy tempts as a single modern treatment for atrophy, but it is not approved for vulvovaginal atrophy and has drawn warnings about injuries.\n\nReference · Hazzard 8e, ch. 35, pp. 513, 522–523."
       }
     ]
   },
@@ -54981,7 +54981,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Transfusion thresholds are set case by case: in asymptomatic chronic hemolytic anemia with a baseline hemoglobin of 6 g/dL, aiming for 7 g/dL only adds transfusions without improving quality of life.**\n\n**A. Transfuse regularly to hold her hemoglobin at 7 g/dL.** A 7 g/dL goal at her stable baseline of 6 g/dL would raise transfusion frequency without improving her quality of life.\n**B. Transfuse to the 8 g/dL threshold used with ischemia.** The 8 g/dL threshold applies to symptoms of end-organ ischemia, and she has no chest pain, dyspnea or dizziness.\n**C. Start an erythropoiesis-stimulating agent to reach 7 g/dL.** These agents are established for end-stage kidney disease and myelodysplastic anemia, whereas data in other causes of anemia are limited.\n**D. Continue current care without a transfusion.** She is asymptomatic at a stable baseline and keeps her routine, so a higher hemoglobin goal would add transfusions and visits without benefit to her quality of life.\n\nTrap: Regular transfusion to hold 7 g/dL tempts as comfort care, but in asymptomatic chronic hemolysis it only adds transfusions without improving her quality of life.\n\nReference · Hazzard 8e, ch. 94, p. 1480.",
+    "explanation": "**Transfusion thresholds are set case by case: in asymptomatic chronic hemolytic anemia with a baseline hemoglobin of 6 g/dL, aiming for 7 g/dL only adds transfusions without improving quality of life.**\n\n**A. Transfuse regularly to hold her hemoglobin at 7 g/dL.** The general 7 g/dL cutoff guides transfusion for acute symptomatic anemia, whereas at her stable, asymptomatic baseline of 6 g/dL holding 7 g/dL would only raise transfusion frequency without improving her quality of life.\n**B. Transfuse to the 8 g/dL threshold used with ischemia.** The 8 g/dL threshold applies to symptoms of end-organ ischemia, and she has no chest pain, dyspnea or dizziness.\n**C. Start an erythropoiesis-stimulating agent to reach 7 g/dL.** These agents are established for end-stage kidney disease and myelodysplastic anemia, whereas data in other causes of anemia are limited.\n**D. Continue current care without a transfusion.** She is asymptomatic at a stable baseline and keeps her routine, so a higher hemoglobin goal would add transfusions and visits without benefit to her quality of life.\n\nTrap: Regular transfusion to hold 7 g/dL tempts as comfort care, but in asymptomatic chronic hemolysis it only adds transfusions without improving her quality of life.\n\nReference · Hazzard 8e, ch. 94, p. 1480.",
     "ref": "Hazzard 8e, ch. 94, p. 1480",
     "images": [],
     "topic": 25,
@@ -55002,7 +55002,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transfuse regularly to hold her hemoglobin at 7 g/dL.** A 7 g/dL goal at her stable baseline of 6 g/dL would raise transfusion frequency without improving her quality of life."
+          "body": ". Transfuse regularly to hold her hemoglobin at 7 g/dL.** The general 7 g/dL cutoff guides transfusion for acute symptomatic anemia, whereas at her stable, asymptomatic baseline of 6 g/dL holding 7 g/dL would only raise transfusion frequency without improving her quality of life."
         }
       ],
       [
@@ -63868,20 +63868,20 @@
     "id": "mcq-fb7876f48837c2cd5f94c43d",
     "sourceIndex": 837,
     "kind": "practice",
-    "q": "In a randomized trial of nearly 32,000 adults aged 65 or older, which influenza vaccine prevented more influenza illness than standard-dose inactivated vaccine?",
+    "q": "An 81-year-old woman with heart failure comes to the clinic in October for her yearly influenza vaccine. Last winter, after a standard-dose inactivated vaccine, she was admitted with laboratory-confirmed influenza. She asks for the vaccine that best protects someone her age. Which vaccine is most appropriate?",
     "o": [
       "Live attenuated intranasal vaccine",
+      "Standard-dose quadrivalent inactivated vaccine",
       "High-dose trivalent inactivated vaccine",
-      "Quadrivalent standard-dose inactivated vaccine",
-      "Intradermal inactivated vaccine"
+      "Intradermal inactivated influenza vaccine"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**High-dose trivalent inactivated vaccine, with four times the hemagglutinin per strain, prevented more influenza-like illness than standard dose in nearly 32,000 older adults, a relative efficacy of 24%.** It also gave equivalent or higher antibody titers.\n\n**A. Live attenuated intranasal vaccine.** The live attenuated vaccine replicates in the nasal mucosa and is not approved for adults 65 or older, so it was not the vaccine compared.\n**B. High-dose trivalent inactivated vaccine.** Four times the hemagglutinin dose per strain gave a 24% relative efficacy against influenza-like illness over standard dose.\n**C. Quadrivalent standard-dose inactivated vaccine.** The comparison tested dose rather than the number of strains, and standard-dose vaccine was the comparator that performed worse.\n**D. Intradermal inactivated vaccine.** Intradermal vaccine raised antibody titers in one study but is not approved for adults 65 or older and was not compared for illness prevention.\n\nTrap: Quadrivalent standard-dose vaccine tempts as broader strain coverage, but the comparison tested dose, and the high-dose vaccine prevented more illness.\n\nReference · Hazzard 8e, ch. 3, pp. 59–60; DiazGranados et al., N Engl J Med 2014;371:635–645.",
-    "ref": "Hazzard 8e, Ch 11 p. 165 and Ch 3 p. 60; DiazGranados et al. 2014",
+    "explanation": "**High-dose inactivated vaccine, with four times the hemagglutinin per strain, protected adults 65 or older better than standard dose against laboratory-confirmed influenza, a relative efficacy of about 24% in nearly 32,000 people.** It also gives equivalent or higher antibody titers.\n\n**A. Live attenuated intranasal vaccine.** The live attenuated vaccine replicates in the nasal mucosa and is not approved for adults 65 or older, so it is not an option at 81.\n**B. Standard-dose quadrivalent inactivated vaccine.** A fourth strain broadens coverage but keeps the standard dose, the comparator that protected less well than high dose in the trial.\n**C. High-dose trivalent inactivated vaccine.** Four times the hemagglutinin per strain gave about 24% better protection than standard dose against laboratory-confirmed influenza in adults 65 or older.\n**D. Intradermal inactivated influenza vaccine.** Intradermal vaccine raised antibody titers in one study but is not approved for adults 65 or older, so it is not an option at 81.\n\nTrap: Standard-dose quadrivalent vaccine tempts as broader strain coverage, but it keeps the standard dose that protected less well, whereas high dose improves protection in older adults.\n\nKey note: Hazzard gives the 24% relative efficacy as prevention of influenza-like illness, whereas the trial's endpoint was laboratory-confirmed influenza in people with a protocol-defined influenza-like illness.\n\nReference · Hazzard 8e, ch. 3, pp. 59–60; DiazGranados et al., N Engl J Med 2014;371:635–645.",
+    "ref": "Hazzard 8e, ch. 3, pp. 59–60; DiazGranados et al., N Engl J Med 2014;371:635–645",
     "images": [],
     "topic": 44,
     "law": false,
@@ -63889,46 +63889,46 @@
     "chapterTitle": "PREVENTION AND SCREENING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 3; DiazGranados, NEJM 2014",
-      "locator": "Ch. 3, p. 60",
+      "release": "v733",
+      "route": "fix78-harden",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 3; DiazGranados et al., N Engl J Med 2014",
+      "locator": "ch. 3, pp. 59–60; N Engl J Med 2014;371:635–645",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Live attenuated intranasal vaccine.** The live attenuated vaccine replicates in the nasal mucosa and is not approved for adults 65 or older, so it was not the vaccine compared."
+          "body": ". Live attenuated intranasal vaccine.** The live attenuated vaccine replicates in the nasal mucosa and is not approved for adults 65 or older, so it is not an option at 81."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". High-dose trivalent inactivated vaccine.** Four times the hemagglutinin dose per strain gave a 24% relative efficacy against influenza-like illness over standard dose."
+          "body": ". Standard-dose quadrivalent inactivated vaccine.** A fourth strain broadens coverage but keeps the standard dose, the comparator that protected less well than high dose in the trial."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Quadrivalent standard-dose inactivated vaccine.** The comparison tested dose rather than the number of strains, and standard-dose vaccine was the comparator that performed worse."
+          "body": ". High-dose trivalent inactivated vaccine.** Four times the hemagglutinin per strain gave about 24% better protection than standard dose against laboratory-confirmed influenza in adults 65 or older."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intradermal inactivated vaccine.** Intradermal vaccine raised antibody titers in one study but is not approved for adults 65 or older and was not compared for illness prevention."
+          "body": ". Intradermal inactivated influenza vaccine.** Intradermal vaccine raised antibody titers in one study but is not approved for adults 65 or older, so it is not an option at 81."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-dose trivalent inactivated vaccine, with four times the hemagglutinin per strain, prevented more influenza-like illness than standard dose in nearly 32,000 older adults, a relative efficacy of 24%.** It also gave equivalent or higher antibody titers.\n"
+        "text": "**High-dose inactivated vaccine, with four times the hemagglutinin per strain, protected adults 65 or older better than standard dose against laboratory-confirmed influenza, a relative efficacy of about 24% in nearly 32,000 people.** It also gives equivalent or higher antibody titers.\n"
       },
       {
         "options": [
@@ -63951,7 +63951,7 @@
         ]
       },
       {
-        "text": "\nTrap: Quadrivalent standard-dose vaccine tempts as broader strain coverage, but the comparison tested dose, and the high-dose vaccine prevented more illness.\n\nReference · Hazzard 8e, ch. 3, pp. 59–60; DiazGranados et al., N Engl J Med 2014;371:635–645."
+        "text": "\nTrap: Standard-dose quadrivalent vaccine tempts as broader strain coverage, but it keeps the standard dose that protected less well, whereas high dose improves protection in older adults.\n\nKey note: Hazzard gives the 24% relative efficacy as prevention of influenza-like illness, whereas the trial's endpoint was laboratory-confirmed influenza in people with a protocol-defined influenza-like illness.\n\nReference · Hazzard 8e, ch. 3, pp. 59–60; DiazGranados et al., N Engl J Med 2014;371:635–645."
       }
     ],
     "content_changed": true
@@ -64065,7 +64065,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Low-dose rapamycin, an immunosuppressant used against transplant rejection, raised influenza vaccine antibody responses by about 20% in older adults, a benefit mediated mainly by target of rapamycin complex 1 (TORC1).** Rapamycin inhibits the mechanistic target of rapamycin (mTOR), and TORC1 lies downstream of it.\n\n**A. Inhibition of target of rapamycin complex 1 signaling.** Rapamycin inhibits mTOR, and both its vaccine benefit and its extension of lifespan in mice run mainly through TORC1 downstream of it.\n**B. Activation of Toll-like receptor 4 on antigen-presenting cells.** Activating Toll-like receptors is the adjuvant strategy for boosting innate immunity to vaccines, rather than how the transplant drug acts.\n**C. Activation of adenosine monophosphate-activated protein kinase.** Activation of adenosine monophosphate-activated kinase is the main action of metformin, another candidate immune booster, rather than of rapamycin.\n**D. Induction of apoptosis in senescent immune cells.** Inducing apoptosis of senescent cells is the aim of senolytic drugs such as dasatinib with quercetin, which are in early trials rather than the tested immunosuppressant.\n\nTrap: Activation of adenosine monophosphate-activated protein kinase tempts as another nutrient-sensing route to better immunity, but that is metformin's action, whereas the transplant drug works through TORC1.\n\nReference · Hazzard 8e, ch. 3, p. 60.",
+    "explanation": "**Low-dose rapamycin, an immunosuppressant used against transplant rejection, raised influenza vaccine antibody responses by about 20% in older adults, a benefit mediated mainly by target of rapamycin complex 1 (TORC1).** Rapamycin inhibits the mechanistic target of rapamycin (mTOR), and TORC1 lies downstream of it.\n\n**A. Inhibition of target of rapamycin complex 1 signaling.** Rapamycin inhibits mTOR, and both its vaccine benefit and its extension of lifespan in mice run mainly through TORC1 downstream of it.\n**B. Activation of Toll-like receptor 4 on antigen-presenting cells.** Activating Toll-like receptors is the adjuvant strategy for boosting innate immunity to vaccines, rather than how the transplant drug acts.\n**C. Activation of adenosine monophosphate-activated protein kinase.** Activation of adenosine monophosphate-activated kinase is the main action of metformin, another candidate immune booster, rather than of rapamycin.\n**D. Induction of apoptosis in senescent immune cells.** Inducing apoptosis of senescent cells is the aim of senolytic drugs such as dasatinib with quercetin, which are in early trials rather than the tested immunosuppressant.\n\nTrap: Activation of adenosine monophosphate-activated protein kinase tempts as another nutrient-sensing route to better immunity, but that is metformin's action, whereas the transplant drug works through TORC1.\n\nKey note: Hazzard names the trial drug rapamycin, whereas the placebo-controlled trial gave RAD001 (everolimus), a rapamycin analogue that also inhibits mTOR.\n\nReference · Hazzard 8e, ch. 3, p. 60; Mannick et al., Sci Transl Med 2014;6:268ra179.",
     "ref": "Hazzard 8e, ch. 3, p. 60",
     "images": [],
     "topic": 0,
@@ -64136,7 +64136,7 @@
         ]
       },
       {
-        "text": "\nTrap: Activation of adenosine monophosphate-activated protein kinase tempts as another nutrient-sensing route to better immunity, but that is metformin's action, whereas the transplant drug works through TORC1.\n\nReference · Hazzard 8e, ch. 3, p. 60."
+        "text": "\nTrap: Activation of adenosine monophosphate-activated protein kinase tempts as another nutrient-sensing route to better immunity, but that is metformin's action, whereas the transplant drug works through TORC1.\n\nKey note: Hazzard names the trial drug rapamycin, whereas the placebo-controlled trial gave RAD001 (everolimus), a rapamycin analogue that also inhibits mTOR.\n\nReference · Hazzard 8e, ch. 3, p. 60; Mannick et al., Sci Transl Med 2014;6:268ra179."
       }
     ],
     "content_changed": true
@@ -66546,20 +66546,20 @@
     "id": "mcq-cd082a2f87cf79989c3bb991",
     "sourceIndex": 866,
     "kind": "practice",
-    "q": "A 73-year-old man is offered geriatric assessment after a hospital stay for pneumonia. In a randomized trial of posthospital assessment against usual care, which outcome improved?",
+    "q": "An 84-year-old woman with heart failure and mild cognitive impairment is going home after her second admission in 4 months. She walks with a cane, and her daughter, who lives nearby, says the family's main goal is to avoid another admission. Which geriatric assessment program best fits this goal?",
     "o": [
-      "Less functional decline at 24 weeks",
-      "Fewer acute care visits after discharge",
-      "Fewer hospital readmissions",
-      "Less depression at 24 weeks"
+      "Outpatient geriatric assessment in the clinic",
+      "Preventive geriatric assessment visits at home",
+      "Geriatric comanagement on her medical ward",
+      "Geriatric assessment after hospital discharge"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Posthospital geriatric assessment programs show inconsistent benefits: in one randomized trial, functional decline, acute care visits and depression did not differ at 24 weeks, but readmissions were fewer.**\n\n**A. Less functional decline at 24 weeks.** Functional decline at 24 weeks did not differ between assessment and usual care in this trial.\n**B. Fewer acute care visits after discharge.** Post-discharge acute care visits did not differ between the groups, so this outcome did not improve.\n**C. Fewer hospital readmissions.** Patients assigned to posthospital assessment were less likely to be readmitted to hospital, even though their function and mood outcomes did not differ.\n**D. Less depression at 24 weeks.** Depression after 24 weeks showed no difference between the groups.\n\nTrap: Less functional decline tempts because function is the main target of geriatric assessment, but in this trial function did not differ; only readmissions fell.\n\nReference · Hazzard 8e, ch. 8, p. 130.",
-    "ref": "Hazzard Ch 8 — PRINCIPLES OF GERIATRIC ASSESSMENT",
+    "explanation": "**Geriatric assessment programs differ in what they improve, and posthospital discharge assessment reduced readmissions in one randomized trial, although functional decline, acute care visits and depression did not differ at 24 weeks.** Care transition programs built on its components also reduce rehospitalization.\n\n**A. Outpatient geriatric assessment in the clinic.** Outpatient assessment has inconsistent evidence, with some benefit on quality of care and function but none on hospitalization or nursing home placement.\n**B. Preventive geriatric assessment visits at home.** Home assessment targets prevention in people at low risk of nursing home admission, rather than keeping a frail woman with repeated stays out of the hospital.\n**C. Geriatric comanagement on her medical ward.** Comanagement on nongeriatric wards shortened length of stay and improved function in meta-analyses, rather than reducing readmissions after she goes home.\n**D. Geriatric assessment after hospital discharge.** Patients assigned to posthospital assessment were less likely to be readmitted, which matches her family's goal, even though function and mood did not differ.\n\nTrap: Outpatient geriatric assessment tempts as routine follow-up, but it has shown no benefit on hospitalization, whereas posthospital assessment reduced readmissions.\n\nReference · Hazzard 8e, ch. 8, pp. 130–131.",
+    "ref": "Hazzard 8e, ch. 8, pp. 130–131",
     "images": [],
     "topic": 2,
     "law": false,
@@ -66567,46 +66567,46 @@
     "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v677",
-      "route": "fix70a-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "p. 130",
+      "locator": "ch. 8, pp. 130–131",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Less functional decline at 24 weeks.** Functional decline at 24 weeks did not differ between assessment and usual care in this trial."
+          "body": ". Outpatient geriatric assessment in the clinic.** Outpatient assessment has inconsistent evidence, with some benefit on quality of care and function but none on hospitalization or nursing home placement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Fewer acute care visits after discharge.** Post-discharge acute care visits did not differ between the groups, so this outcome did not improve."
+          "body": ". Preventive geriatric assessment visits at home.** Home assessment targets prevention in people at low risk of nursing home admission, rather than keeping a frail woman with repeated stays out of the hospital."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fewer hospital readmissions.** Patients assigned to posthospital assessment were less likely to be readmitted to hospital, even though their function and mood outcomes did not differ."
+          "body": ". Geriatric comanagement on her medical ward.** Comanagement on nongeriatric wards shortened length of stay and improved function in meta-analyses, rather than reducing readmissions after she goes home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Less depression at 24 weeks.** Depression after 24 weeks showed no difference between the groups."
+          "body": ". Geriatric assessment after hospital discharge.** Patients assigned to posthospital assessment were less likely to be readmitted, which matches her family's goal, even though function and mood did not differ."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Posthospital geriatric assessment programs show inconsistent benefits: in one randomized trial, functional decline, acute care visits and depression did not differ at 24 weeks, but readmissions were fewer.**\n"
+        "text": "**Geriatric assessment programs differ in what they improve, and posthospital discharge assessment reduced readmissions in one randomized trial, although functional decline, acute care visits and depression did not differ at 24 weeks.** Care transition programs built on its components also reduce rehospitalization.\n"
       },
       {
         "options": [
@@ -66629,7 +66629,7 @@
         ]
       },
       {
-        "text": "\nTrap: Less functional decline tempts because function is the main target of geriatric assessment, but in this trial function did not differ; only readmissions fell.\n\nReference · Hazzard 8e, ch. 8, p. 130."
+        "text": "\nTrap: Outpatient geriatric assessment tempts as routine follow-up, but it has shown no benefit on hospitalization, whereas posthospital assessment reduced readmissions.\n\nReference · Hazzard 8e, ch. 8, pp. 130–131."
       }
     ],
     "content_changed": true
@@ -101148,18 +101148,18 @@
     "kind": "practice",
     "q": "An 80-year-old woman in assisted living has macular degeneration with acuity of 20/200. She has stopped going to bingo, misses meals and stays in bed. Which environmental plan best supports her participation?",
     "o": [
-      "Glare-free task lighting, high contrast and large-print bingo cards",
       "A reverse telescope, farther seating and standard bingo cards",
-      "Overhead fluorescent light, glossy surfaces and changed table layouts",
-      "Audio activities, dim hallways and no printed materials"
+      "Brighter ceiling lights, a seat by the sunny window and large-print cards",
+      "Glare-free task lighting, high contrast and large-print bingo cards",
+      "Voice-output aids, a long white cane and staff reading her cards aloud"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Loss of detailed vision is met by enlarging what she views, task lighting without glare and higher contrast, which lets her rejoin activities and meals.** Older people need 2 to 3 times more light, yet glare from glossy surfaces can leave a resident with low vision functioning as if blind.\n\n**A. Glare-free task lighting, high contrast and large-print bingo cards.** Large print enlarges the bingo cards for her central loss, and glare-free task light with high contrast makes the cards and her plate visible.\n**B. A reverse telescope, farther seating and standard bingo cards.** A reverse telescope and moving away minify the view, which helps peripheral field loss with normal acuity, whereas her 20/200 central loss needs enlargement.\n**C. Overhead fluorescent light, glossy surfaces and changed table layouts.** Glare from glossy surfaces can leave a person with low vision functioning as if blind in a dining room, and fluorescent light gives less contrast.\n**D. Audio activities, dim hallways and no printed materials.** Older eyes need 2 to 3 times more light, so dim hallways add to her risk, and dropping all print wastes the useful vision she still has.\n\nTrap: A reverse telescope tempts as a low-vision device, but it minifies the view for peripheral field loss, whereas her central loss needs large print, task light and contrast.\n\nReference · Hazzard 8e, ch. 33, pp. 482–483, Table 33-7.",
-    "ref": "Hazzard Ch 33 — LOW VISION: ASSESSMENT AND REHABILITATION",
+    "explanation": "**Loss of detailed vision is met by enlarging what she views, task lighting without glare and higher contrast, which lets her rejoin activities and meals.** Older people need 2 to 3 times more light, yet glare from a sunny window can leave a person with low vision functioning as if blind.\n\n**A. A reverse telescope, farther seating and standard bingo cards.** A reverse telescope and moving away minify the view, which helps peripheral field loss with normal acuity, whereas her 20/200 central loss needs enlargement.\n**B. Brighter ceiling lights, a seat by the sunny window and large-print cards.** Light from ceiling height gives too little task illumination, and glare from a sunny window can leave a person with low vision functioning as if blind, even with large print.\n**C. Glare-free task lighting, high contrast and large-print bingo cards.** Large print enlarges the bingo cards for her central loss, and glare-free task light with high contrast makes the cards and her plate visible.\n**D. Voice-output aids, a long white cane and staff reading her cards aloud.** Strategies that bypass vision are alternatives, whereas her loss of detailed vision is met first by enlargement, task light and contrast that put her remaining vision to use.\n\nTrap: Brighter ceiling lights tempt because older eyes need 2 to 3 times more light, but ceiling light gives poor task illumination and a sunny window adds disabling glare.\n\nReference · Hazzard 8e, ch. 33, pp. 482–483, Table 33-7.",
+    "ref": "Hazzard 8e, ch. 33, pp. 482–483, Table 33-7",
     "images": [],
     "topic": 37,
     "law": false,
@@ -101167,46 +101167,46 @@
     "chapterTitle": "LOW VISION: ASSESSMENT AND REHABILITATION",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 33",
-      "locator": "pp. 482–483",
+      "locator": "ch. 33, pp. 482–483, Table 33-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Glare-free task lighting, high contrast and large-print bingo cards.** Large print enlarges the bingo cards for her central loss, and glare-free task light with high contrast makes the cards and her plate visible."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". A reverse telescope, farther seating and standard bingo cards.** A reverse telescope and moving away minify the view, which helps peripheral field loss with normal acuity, whereas her 20/200 central loss needs enlargement."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Brighter ceiling lights, a seat by the sunny window and large-print cards.** Light from ceiling height gives too little task illumination, and glare from a sunny window can leave a person with low vision functioning as if blind, even with large print."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Overhead fluorescent light, glossy surfaces and changed table layouts.** Glare from glossy surfaces can leave a person with low vision functioning as if blind in a dining room, and fluorescent light gives less contrast."
+          "body": ". Glare-free task lighting, high contrast and large-print bingo cards.** Large print enlarges the bingo cards for her central loss, and glare-free task light with high contrast makes the cards and her plate visible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Audio activities, dim hallways and no printed materials.** Older eyes need 2 to 3 times more light, so dim hallways add to her risk, and dropping all print wastes the useful vision she still has."
+          "body": ". Voice-output aids, a long white cane and staff reading her cards aloud.** Strategies that bypass vision are alternatives, whereas her loss of detailed vision is met first by enlargement, task light and contrast that put her remaining vision to use."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Loss of detailed vision is met by enlarging what she views, task lighting without glare and higher contrast, which lets her rejoin activities and meals.** Older people need 2 to 3 times more light, yet glare from glossy surfaces can leave a resident with low vision functioning as if blind.\n"
+        "text": "**Loss of detailed vision is met by enlarging what she views, task lighting without glare and higher contrast, which lets her rejoin activities and meals.** Older people need 2 to 3 times more light, yet glare from a sunny window can leave a person with low vision functioning as if blind.\n"
       },
       {
         "options": [
@@ -101229,7 +101229,7 @@
         ]
       },
       {
-        "text": "\nTrap: A reverse telescope tempts as a low-vision device, but it minifies the view for peripheral field loss, whereas her central loss needs large print, task light and contrast.\n\nReference · Hazzard 8e, ch. 33, pp. 482–483, Table 33-7."
+        "text": "\nTrap: Brighter ceiling lights tempt because older eyes need 2 to 3 times more light, but ceiling light gives poor task illumination and a sunny window adds disabling glare.\n\nReference · Hazzard 8e, ch. 33, pp. 482–483, Table 33-7."
       }
     ],
     "content_changed": true
@@ -134809,14 +134809,14 @@
       "A decline in instrumental activities to watch",
       "A decline in advanced activities and social roles",
       "A decline in basic activities needing evaluation",
-      "An aging change to recheck once a cause is found"
+      "A normal change of aging that needs reassurance"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Bathing and dressing are basic activities of daily living, and changes in functional status should prompt further diagnostic evaluation and intervention.** Function summarizes the overall impact of health conditions in the context of environment and social support.\n\n**A. A decline in instrumental activities to watch.** Bathing and dressing are basic self-care tasks, whereas instrumental activities cover household tasks such as shopping, finances and medications.\n**B. A decline in advanced activities and social roles.** Advanced activities are societal, community, family, recreational and occupational roles rather than personal care such as bathing and dressing.\n**C. A decline in basic activities needing evaluation.** New dependence in bathing and dressing is a loss of basic activities, and changes in function prompt diagnostic evaluation even when routine tests are normal.\n**D. An aging change to recheck once a cause is found.** The functional decline itself is the reason to start a diagnostic evaluation, rather than waiting until some other cause turns up.\n\nTrap: Calling it an aging change to recheck later tempts because his tests are unremarkable, but a new functional decline itself prompts evaluation.\n\nReference · Hazzard 8e, ch. 8, pp. 122–123.",
+    "explanation": "**Bathing and dressing are basic activities of daily living, and changes in functional status should prompt further diagnostic evaluation and intervention.** Function summarizes the overall impact of health conditions in the context of environment and social support.\n\n**A. A decline in instrumental activities to watch.** Bathing and dressing are basic self-care tasks, whereas instrumental activities cover household tasks such as shopping, finances and medications.\n**B. A decline in advanced activities and social roles.** Advanced activities are societal, community, family, recreational and occupational roles rather than personal care such as bathing and dressing.\n**C. A decline in basic activities needing evaluation.** New dependence in bathing and dressing is a loss of basic activities, and changes in function prompt diagnostic evaluation even when routine tests are normal.\n**D. A normal change of aging that needs reassurance.** A change in functional status should prompt diagnostic evaluation and intervention, so reassurance alone skips the work-up that his new dependence calls for.\n\nTrap: Calling it a normal change of aging tempts because his tests are unremarkable, but a new functional decline itself prompts evaluation.\n\nReference · Hazzard 8e, ch. 8, pp. 122–123.",
     "ref": "Hazzard 8e, ch. 8, pp. 122–123",
     "images": [],
     "topic": 2,
@@ -134830,7 +134830,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
       "locator": "ch. 8, pp. 122–123",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
@@ -134858,7 +134858,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". An aging change to recheck once a cause is found.** The functional decline itself is the reason to start a diagnostic evaluation, rather than waiting until some other cause turns up."
+          "body": ". A normal change of aging that needs reassurance.** A change in functional status should prompt diagnostic evaluation and intervention, so reassurance alone skips the work-up that his new dependence calls for."
         }
       ]
     ],
@@ -134887,7 +134887,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calling it an aging change to recheck later tempts because his tests are unremarkable, but a new functional decline itself prompts evaluation.\n\nReference · Hazzard 8e, ch. 8, pp. 122–123."
+        "text": "\nTrap: Calling it a normal change of aging tempts because his tests are unremarkable, but a new functional decline itself prompts evaluation.\n\nReference · Hazzard 8e, ch. 8, pp. 122–123."
       }
     ],
     "content_changed": true
@@ -136000,20 +136000,20 @@
     "id": "mcq-d8bc8ca89e3dd8c1f8871ea6",
     "sourceIndex": 1619,
     "kind": "practice",
-    "q": "A 75-year-old man still fears serious heart disease after an unrevealing evaluation, checks his pulse repeatedly and avoids activity. Psychotherapy for illness anxiety is planned. Which psychotherapy is the most rigorously studied for anxiety disorders?",
+    "q": "A 75-year-old man has feared for a year that he has serious heart disease. His electrocardiogram, echocardiogram and stress test were normal, yet he checks his pulse many times a day, avoids walking and asks for new tests at each visit. He has no low mood and takes no regular medicines. Which first step fits best?",
     "o": [
-      "Supportive psychotherapy",
-      "Cognitive behavioral therapy",
-      "Progressive muscle relaxation",
-      "Biofeedback training"
+      "Refer him for cognitive behavioral therapy",
+      "Repeat the cardiac tests to reassure him again",
+      "Start an as-needed benzodiazepine",
+      "Start a serotonin reuptake inhibitor"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Cognitive behavioral therapy is the most rigorously studied psychotherapy for anxiety disorders and consistently beats no treatment, though response rates are lower in older than in younger adults.** Psychotherapy is the prominent treatment of illness anxiety disorder, which affects about 3% of primary care visitors.\n\n**A. Supportive psychotherapy.** Supportive therapy may help as much, since cognitive behavioral therapy has not consistently beaten it, but it is not the most rigorously studied modality.\n**B. Cognitive behavioral therapy.** It is the most rigorously studied modality, with a consistent benefit over no treatment, though older adults respond less often than younger ones.\n**C. Progressive muscle relaxation.** Progressive relaxation is a complementary therapy, useful and largely free of side effects, but it lacks the trial base of cognitive behavioral therapy.\n**D. Biofeedback training.** Biofeedback is likewise a complementary approach, rather than the most rigorously studied psychotherapy for anxiety.\n\nTrap: Supportive psychotherapy tempts because cognitive behavioral therapy has not proved better than it, but cognitive behavioral therapy remains the most rigorously studied.\n\nReference · Hazzard 8e, ch. 66, p. 1033.",
-    "ref": "Hazzard 8e (marked) · p.1033",
+    "explanation": "**Illness anxiety disorder, persistent worry about having a serious illness despite reassurance, is treated mainly with psychotherapy, and cognitive behavioral therapy is the most rigorously studied modality.** It affects about 3% of primary care visitors, and older adults respond less often than younger ones.\n\n**A. Refer him for cognitive behavioral therapy.** Psychotherapy is the prominent treatment of illness anxiety disorder, and cognitive behavioral therapy, the most studied modality, is largely free of adverse effects.\n**B. Repeat the cardiac tests to reassure him again.** People with illness anxiety are often unconvinced by their physician's reassurance, so more normal tests do not settle the worry.\n**C. Start an as-needed benzodiazepine.** Benzodiazepines are used with great caution in older adults because they impair cognition, cause dependence and raise fall risk, and a reflex prescription teaches that anxiety must be relieved at once.\n**D. Start a serotonin reuptake inhibitor.** A serotonin reuptake inhibitor is the cornerstone of drug treatment in other anxiety disorders, whereas psychotherapy leads in illness anxiety disorder.\n\nTrap: A serotonin reuptake inhibitor tempts as the cornerstone of drug treatment for anxiety, but psychotherapy is the prominent treatment of illness anxiety disorder.\n\nReference · Hazzard 8e, ch. 66, pp. 1033–1034.",
+    "ref": "Hazzard 8e, ch. 66, pp. 1033–1034",
     "images": [],
     "topic": 7,
     "law": false,
@@ -136021,48 +136021,47 @@
     "chapterTitle": "General Topics in Geriatric Psychiatry",
     "sourceType": "Hazzard practice",
     "topics": [],
-    "label": "Source: Hazzard 8e (marked) · p.1033",
     "sourceChecked": {
-      "release": "v680",
-      "route": "fix77-book-check",
+      "release": "v733",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 66",
-      "locator": "p. 1033",
+      "locator": "ch. 66, pp. 1033–1034",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T00:12:13+00:00"
+      "changedAt": "2026-12-13T22:13:51+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Supportive psychotherapy.** Supportive therapy may help as much, since cognitive behavioral therapy has not consistently beaten it, but it is not the most rigorously studied modality."
+          "body": ". Refer him for cognitive behavioral therapy.** Psychotherapy is the prominent treatment of illness anxiety disorder, and cognitive behavioral therapy, the most studied modality, is largely free of adverse effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive behavioral therapy.** It is the most rigorously studied modality, with a consistent benefit over no treatment, though older adults respond less often than younger ones."
+          "body": ". Repeat the cardiac tests to reassure him again.** People with illness anxiety are often unconvinced by their physician's reassurance, so more normal tests do not settle the worry."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progressive muscle relaxation.** Progressive relaxation is a complementary therapy, useful and largely free of side effects, but it lacks the trial base of cognitive behavioral therapy."
+          "body": ". Start an as-needed benzodiazepine.** Benzodiazepines are used with great caution in older adults because they impair cognition, cause dependence and raise fall risk, and a reflex prescription teaches that anxiety must be relieved at once."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Biofeedback training.** Biofeedback is likewise a complementary approach, rather than the most rigorously studied psychotherapy for anxiety."
+          "body": ". Start a serotonin reuptake inhibitor.** A serotonin reuptake inhibitor is the cornerstone of drug treatment in other anxiety disorders, whereas psychotherapy leads in illness anxiety disorder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cognitive behavioral therapy is the most rigorously studied psychotherapy for anxiety disorders and consistently beats no treatment, though response rates are lower in older than in younger adults.** Psychotherapy is the prominent treatment of illness anxiety disorder, which affects about 3% of primary care visitors.\n"
+        "text": "**Illness anxiety disorder, persistent worry about having a serious illness despite reassurance, is treated mainly with psychotherapy, and cognitive behavioral therapy is the most rigorously studied modality.** It affects about 3% of primary care visitors, and older adults respond less often than younger ones.\n"
       },
       {
         "options": [
@@ -136085,7 +136084,7 @@
         ]
       },
       {
-        "text": "\nTrap: Supportive psychotherapy tempts because cognitive behavioral therapy has not proved better than it, but cognitive behavioral therapy remains the most rigorously studied.\n\nReference · Hazzard 8e, ch. 66, p. 1033."
+        "text": "\nTrap: A serotonin reuptake inhibitor tempts as the cornerstone of drug treatment for anxiety, but psychotherapy is the prominent treatment of illness anxiety disorder.\n\nReference · Hazzard 8e, ch. 66, pp. 1033–1034."
       }
     ],
     "content_changed": true
@@ -138408,7 +138407,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Most people want to know their diagnoses, and 91% of cognitively intact people want to know of dementia, but patients may also decline, so she is asked privately how much she wants to hear.**\n\n**A. Withhold the diagnosis as her daughter requested.** She is asking, and patients should be offered the chance to learn about their condition, so the daughter cannot decide for her what she hears.\n**B. Disclose the cancer and its prognosis in full right away.** Giving information a patient does not want is not ethically justifiable, so the amount and kind she wants is asked first.\n**C. Ask her privately how much she wishes to know.** Asking how much and what kind of information she wants is the invitation step, which respects both her right to know and a cultural wish to defer to family.\n**D. Keep to the family's account of an infection.** A false account answers her direct question with misinformation, whereas the family's reasons are heard and she chooses what to learn.\n\nTrap: Full disclosure at once tempts as honest and patient-centered, but giving information a patient does not want is not ethically justifiable, so she is first asked what she wants.\n\nReference · Hazzard 8e, ch. 72, pp. 1101–1102, Table 72-3.",
+    "explanation": "**Patients should be offered the chance to learn about their condition and also have the right to decline, so before disclosing serious news the clinician asks her privately how much and what kind of information she wants.** Most people want to know their diagnoses, but in some cultures serious illness is shared with the family rather than the patient.\n\n**A. Withhold the diagnosis as her daughter requested.** She is asking, and patients should be offered the chance to learn about their condition, so the daughter cannot decide for her what she hears.\n**B. Disclose the cancer and its prognosis in full right away.** Giving information a patient does not want is not ethically justifiable, so the amount and kind she wants is asked first.\n**C. Ask her privately how much she wishes to know.** Asking how much and what kind of information she wants is the invitation step, which respects both her right to know and a cultural wish to defer to family.\n**D. Keep to the family's account of an infection.** A false account answers her direct question with misinformation, whereas the family's reasons are heard and she chooses what to learn.\n\nTrap: Full disclosure at once tempts as honest and patient-centered, but giving information a patient does not want is not ethically justifiable, so she is first asked what she wants.\n\nReference · Hazzard 8e, ch. 72, pp. 1101–1102, Table 72-3.",
     "ref": "Hazzard 8e, ch. 72, pp. 1101–1102, Table 72-3",
     "images": [],
     "topic": 29,
@@ -138456,7 +138455,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Most people want to know their diagnoses, and 91% of cognitively intact people want to know of dementia, but patients may also decline, so she is asked privately how much she wants to hear.**\n"
+        "text": "**Patients should be offered the chance to learn about their condition and also have the right to decline, so before disclosing serious news the clinician asks her privately how much and what kind of information she wants.** Most people want to know their diagnoses, but in some cultures serious illness is shared with the family rather than the patient.\n"
       },
       {
         "options": [
@@ -205854,7 +205853,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Normocytic anemia with a creatinine of 1.9 mg/dL and replete iron stores fits anemia of kidney disease, which stems from lack of erythropoietin and is treated with erythropoietin.** Renal anemia generally appears once the glomerular filtration rate is around 35 mL/min and is normochromic, normocytic and hypoproliferative.\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Her ferritin of 648 ng/mL lies above even the 500 ng/mL level below which kidney patients are judged functionally iron deficient, so iron replacement does not address the anemia.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** She has native aortic stenosis rather than a prosthetic valve, and lactate dehydrogenase and haptoglobin are second-line tests kept for when the initial work-up is unrevealing, whereas hers already points to the kidneys.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** A creatinine of 1.9 mg/dL at 92 implies a filtration rate below 35 mL/min, where the kidneys fail to make enough erythropoietin, and recombinant erythropoietin effectively treats this anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Marrow aspiration and biopsy are needed when a hematologic malignancy is suspected, whereas her normocytic indices, normal white count and kidney failure give a sufficient explanation.\n\nTrap: Low serum iron tempts toward iron deficiency and intravenous iron, but a ferritin of 648 ng/mL shows replete stores, whereas her kidneys explain the anemia.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480.",
+    "explanation": "**Normocytic anemia with a creatinine of 1.9 mg/dL and replete iron stores fits anemia of kidney disease, which stems from lack of erythropoietin and is treated with erythropoietin.** Renal anemia generally appears once the glomerular filtration rate is around 35 mL/min and is normochromic, normocytic and hypoproliferative.\n\n**A. מדובר באנמיה מחסר ברזל ומומלץ טיפול בברזל לווריד.** Her ferritin of 648 ng/mL lies above even the 500 ng/mL level below which kidney patients are judged functionally iron deficient, so iron replacement does not address the anemia.\n**B. בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** She has native aortic stenosis rather than a prosthetic valve, and her normal lactate dehydrogenase of 275 U/L argues against hemolysis, which raises it, so haptoglobin is not the next test when her kidneys already explain the anemia.\n**C. מדובר באנמיה של אי ספיקה כלייתית ומומלץ טיפול באריתרופואטין.** A creatinine of 1.9 mg/dL at 92 implies a filtration rate below 35 mL/min, where the kidneys fail to make enough erythropoietin, and recombinant erythropoietin effectively treats this anemia.\n**D. בחשד ל- MYELODYSPLASTIC SYNDROME כדאי לבצע בדיקת מח עצם.** Marrow aspiration and biopsy are needed when a hematologic malignancy is suspected, whereas her normocytic indices, normal white count and kidney failure give a sufficient explanation.\n\nTrap: Low serum iron tempts toward iron deficiency and intravenous iron, but a ferritin of 648 ng/mL shows replete stores, whereas her kidneys explain the anemia.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 105, p. 791, Table 105-2.",
     "ref": "Hazzard 8e · p. 1480",
     "images": [],
     "topic": 25,
@@ -205974,7 +205973,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** She has native aortic stenosis rather than a prosthetic valve, and lactate dehydrogenase and haptoglobin are second-line tests kept for when the initial work-up is unrevealing, whereas hers already points to the kidneys."
+          "body": ". בחשד להמוליזה על המסתם התותב כדאי להשלים בדיקת HAPTOGLOBIN.** She has native aortic stenosis rather than a prosthetic valve, and her normal lactate dehydrogenase of 275 U/L argues against hemolysis, which raises it, so haptoglobin is not the next test when her kidneys already explain the anemia."
         }
       ],
       [
@@ -206017,7 +206016,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low serum iron tempts toward iron deficiency and intravenous iron, but a ferritin of 648 ng/mL shows replete stores, whereas her kidneys explain the anemia.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480."
+        "text": "\nTrap: Low serum iron tempts toward iron deficiency and intravenous iron, but a ferritin of 648 ng/mL shows replete stores, whereas her kidneys explain the anemia.\n\nReference · Hazzard 8e, ch. 83, p. 1294, and ch. 94, p. 1480; Harrison 22e, ch. 105, p. 791, Table 105-2."
       }
     ]
   },
@@ -208338,7 +208337,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Traumatic brain injury of any severity raises the risk of later dementia, and head trauma can scar the meninges and block cerebrospinal fluid resorption, producing normal pressure hydrocephalus.** Its long-standing link with Alzheimer disease is weaker at autopsy.\n\n**A. ALZHEIMER’S DISEASE.** Mild-to-severe traumatic brain injury is listed as a risk factor for Alzheimer disease, and a single moderate-to-severe injury leaves denser amyloid plaques than in controls.\n**B. NORMAL PRESSURE HYDROCEPHALUS.** Head trauma can scar the meninges and block cerebrospinal fluid resorption, so normal pressure hydrocephalus can follow it.\n**C. AMYOTROPHIC LATERAL SCLEROSIS.** An illness resembling it has been described only in some people with chronic traumatic encephalopathy from repetitive impacts, rather than as a consequence of brain injury.\n**D. MENINGIOMA.** Meningiomas are linked to female sex, neurofibromatosis type 2 and previous cranial irradiation, rather than to brain injury.\n\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: Hazzard states that in pooled cohorts of 7130 people, brain injury with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with its neuropathology at autopsy, whereas Harrison lists mild-to-severe brain injury as a risk factor for Alzheimer disease.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523.",
+    "explanation": "**Traumatic brain injury of any severity is a risk factor for later dementia and has long been regarded as a risk factor for Alzheimer disease.** Years after a single moderate-to-severe injury, amyloid plaques are denser than in controls.\n\n**A. ALZHEIMER’S DISEASE.** Mild-to-severe traumatic brain injury is listed as a risk factor for Alzheimer disease, and a single moderate-to-severe injury leaves denser amyloid plaques than in controls.\n**B. NORMAL PRESSURE HYDROCEPHALUS.** Head trauma is only one of several causes of the meningeal scarring that blocks cerebrospinal fluid resorption, alongside meningitis and subarachnoid hemorrhage, so hydrocephalus is an occasional sequel rather than the consistent association that large cohorts show for dementia.\n**C. AMYOTROPHIC LATERAL SCLEROSIS.** An illness resembling it has been described only in some people with chronic traumatic encephalopathy from repetitive impacts, rather than as a consequence of brain injury.\n**D. MENINGIOMA.** Meningiomas are linked to female sex, neurofibromatosis type 2 and previous cranial irradiation, rather than to brain injury.\n\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: Hazzard states that in pooled cohorts of 7130 people, brain injury with loss of consciousness was not associated with a clinical diagnosis of Alzheimer dementia or with its neuropathology at autopsy, whereas Harrison lists mild-to-severe brain injury as a risk factor for Alzheimer disease.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523.",
     "ref": "Hazzard 8e · p. 997",
     "images": [],
     "topic": 6,
@@ -208374,7 +208373,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". NORMAL PRESSURE HYDROCEPHALUS.** Head trauma can scar the meninges and block cerebrospinal fluid resorption, so normal pressure hydrocephalus can follow it."
+          "body": ". NORMAL PRESSURE HYDROCEPHALUS.** Head trauma is only one of several causes of the meningeal scarring that blocks cerebrospinal fluid resorption, alongside meningitis and subarachnoid hemorrhage, so hydrocephalus is an occasional sequel rather than the consistent association that large cohorts show for dementia."
         }
       ],
       [
@@ -208394,7 +208393,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Traumatic brain injury of any severity raises the risk of later dementia, and head trauma can scar the meninges and block cerebrospinal fluid resorption, producing normal pressure hydrocephalus.** Its long-standing link with Alzheimer disease is weaker at autopsy.\n"
+        "text": "**Traumatic brain injury of any severity is a risk factor for later dementia and has long been regarded as a risk factor for Alzheimer disease.** Years after a single moderate-to-severe injury, amyloid plaques are denser than in controls.\n"
       },
       {
         "options": [
@@ -210157,7 +210156,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Day-of-admission triggers for palliative consultation in a life-threatening illness are clinical: hard-to-control physical or psychological symptoms, repeat admissions for one reason, complex transitions, failure to thrive and expected death within 12 months.** Age alone is not among them.\n\n**A. גיל מעל 90.** Age is absent from the triggers, which rest on symptoms, readmissions, transitions, failure to thrive and whether death within 12 months would surprise.\n**B. כאב המצריך טיפול באופיואידים.** Pain severe enough to need opioids in a life-threatening illness fits the trigger of physical symptoms that are difficult to control.\n**C. דליריום.** Delirium is a distressing symptom with physical and psychological sides, so when it is difficult to control it also prompts consultation on the first day.\n**D. אשפוז עקב אותה הבעיה לפני חודש.** A readmission for the same problem within a month meets the trigger of more than 1 admission for the same reason in recent months.\n\nTrap: Age over 90 tempts because very old patients often need palliative care, but chronological age is not a trigger, whereas symptoms and readmissions are.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3.",
+    "explanation": "**Day-of-admission triggers for palliative consultation in a life-threatening illness are clinical: hard-to-control physical or psychological symptoms, repeat admissions for one reason, complex transitions, failure to thrive and expected death within 12 months.** Age alone is not among them.\n\n**A. גיל מעל 90.** Age is absent from the triggers, which rest on symptoms, readmissions, transitions, failure to thrive and whether death within 12 months would surprise.\n**B. כאב המצריך טיפול באופיואידים.** Pain that needs opioids in a life-threatening illness is read as a physical symptom that is difficult to control, the symptom trigger for consultation on the first day.\n**C. דליריום.** Delirium is named without any sign that it resists treatment, whereas the symptom trigger requires a physical or psychological symptom that is difficult to control.\n**D. אשפוז עקב אותה הבעיה לפני חודש.** The stem gives a single earlier admission, so it shows one return rather than the repeated admissions for one reason over several months that the readmission trigger describes.\n\nTrap: Age over 90 tempts because very old patients often need palliative care, but chronological age is not a trigger, whereas symptoms and readmissions are.\n\nKey note: The book's Figure 70-3A lists more than one admission for the same reason in the last several months as a day-of-admission trigger, so the present stay with an admission a month earlier can meet it; the official key after appeals also accepts delirium and this choice.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3.",
     "ref": "Hazzard 8e · p. 1082",
     "images": [],
     "topic": 28,
@@ -210194,21 +210193,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כאב המצריך טיפול באופיואידים.** Pain severe enough to need opioids in a life-threatening illness fits the trigger of physical symptoms that are difficult to control."
+          "body": ". כאב המצריך טיפול באופיואידים.** Pain that needs opioids in a life-threatening illness is read as a physical symptom that is difficult to control, the symptom trigger for consultation on the first day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דליריום.** Delirium is a distressing symptom with physical and psychological sides, so when it is difficult to control it also prompts consultation on the first day."
+          "body": ". דליריום.** Delirium is named without any sign that it resists treatment, whereas the symptom trigger requires a physical or psychological symptom that is difficult to control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אשפוז עקב אותה הבעיה לפני חודש.** A readmission for the same problem within a month meets the trigger of more than 1 admission for the same reason in recent months."
+          "body": ". אשפוז עקב אותה הבעיה לפני חודש.** The stem gives a single earlier admission, so it shows one return rather than the repeated admissions for one reason over several months that the readmission trigger describes."
         }
       ]
     ],
@@ -210237,7 +210236,7 @@
         ]
       },
       {
-        "text": "\nTrap: Age over 90 tempts because very old patients often need palliative care, but chronological age is not a trigger, whereas symptoms and readmissions are.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3."
+        "text": "\nTrap: Age over 90 tempts because very old patients often need palliative care, but chronological age is not a trigger, whereas symptoms and readmissions are.\n\nKey note: The book's Figure 70-3A lists more than one admission for the same reason in the last several months as a day-of-admission trigger, so the present stay with an admission a month earlier can meet it; the official key after appeals also accepts delirium and this choice.\n\nReference · Hazzard 8e, ch. 70, pp. 1081–1082, Figure 70-3."
       }
     ]
   },
