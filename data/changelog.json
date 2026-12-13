@@ -9,6 +9,13 @@
       ]
     },
     {
+      "version": "v698",
+      "date": "2026-12-13",
+      "changes": [
+        "45 diabetes questions are now board-level clinical cases that turn on the book's targets, thresholds and drug rules, with the 2026 ADA Standards where they are newer, and every choice named exactly as shown."
+      ]
+    },
+    {
       "version": "v697",
       "date": "2026-12-13",
       "changes": [
