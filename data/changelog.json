@@ -2,10 +2,10 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v708",
+      "version": "v707",
       "date": "2026-12-13",
       "changes": [
-        "Frailty questions: 17 past-exam explanations and 20 practice questions rewritten so every choice explains why it is right or wrong."
+        "Delirium practice questions: 27 more rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
