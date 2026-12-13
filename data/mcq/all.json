@@ -18551,20 +18551,20 @@
     "id": "mcq-df8d82c1297db051571bb46f",
     "sourceIndex": 232,
     "kind": "practice",
-    "q": "A 68-year-old man with treated hypertension has never had a pneumococcal vaccine and has no immunocompromising condition, cochlear implant or cerebrospinal fluid leak. At today's clinic visit he receives the 15-valent conjugate vaccine. Which plan completes his pneumococcal vaccination?",
+    "q": "A 68-year-old man with treated hypertension asks at a clinic visit about pneumococcal vaccination. His only pneumococcal vaccine was a 23-valent polysaccharide dose given 2 years ago. Which plan completes his pneumococcal vaccination?",
     "o": [
-      "A repeat 15-valent conjugate dose in 1 year",
-      "One 23-valent polysaccharide dose in 5 years",
-      "One 23-valent polysaccharide dose in 1 year",
-      "Nothing further once the conjugate dose is given"
+      "No further dose once a polysaccharide dose is given",
+      "A second 23-valent polysaccharide dose given today",
+      "A single 20-valent conjugate dose given today",
+      "A 20-valent conjugate dose, then 23-valent in 1 year"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**After a 15-valent conjugate vaccine, an immunocompetent adult completes pneumococcal vaccination with one 23-valent polysaccharide dose 1 year later.** The 8-week minimum interval applies only to immunocompromising conditions, cochlear implants and cerebrospinal fluid leaks.\n\n**A. A repeat 15-valent conjugate dose in 1 year.** After a 15-valent conjugate dose the schedule calls for one 23-valent polysaccharide dose, not a second conjugate dose.\n**B. One 23-valent polysaccharide dose in 5 years.** The polysaccharide dose follows the 15-valent conjugate vaccine after 1 year, so waiting 5 years leaves the series incomplete for 4 extra years.\n**C. One 23-valent polysaccharide dose in 1 year.** When 15-valent vaccine is used, one dose of 23-valent polysaccharide vaccine is given 1 year later, and only one such dose is indicated.\n**D. Nothing further once the conjugate dose is given.** No further dose is needed after a 20- or 21-valent conjugate vaccine, whereas the 15-valent vaccine requires the polysaccharide dose.\n\nTrap: Nothing further tempts because a 20- or 21-valent conjugate vaccine completes the series alone, but after the 15-valent vaccine one polysaccharide dose is still required.\n\nCurrent practice: Every adult aged 50 or older who has never received a conjugate vaccine now gets one dose, either 20- or 21-valent vaccine alone or 15-valent vaccine followed by 23-valent polysaccharide vaccine 1 year later (CDC, Pneumococcal Vaccine Recommendations, 2026); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine in 6 to 12 months for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; CDC, Pneumococcal Vaccine Recommendations, 25 Feb 2026, section Adults 50 years or older.",
-    "ref": "Hazzard 8e, ch. 11, p. 165; CDC, Pneumococcal Vaccine Recommendations, 25 Feb 2026, section Adults 50 years or older",
+    "explanation": "**An older adult whose only pneumococcal vaccine was a polysaccharide dose receives one 20-valent conjugate dose at least 1 year after that dose, and the single conjugate dose completes vaccination.** His polysaccharide dose was 2 years ago, so the interval has passed and the conjugate dose is due today.\n\n**A. No further dose once a polysaccharide dose is given.** Earlier pneumococcal vaccination of any number or type does not complete the schedule, so he still needs one 20-valent conjugate dose.\n**B. A second 23-valent polysaccharide dose given today.** The 23-valent polysaccharide vaccine is a low-priority vaccine for adults, whereas the conjugate dose he has never received is what completes vaccination.\n**C. A single 20-valent conjugate dose given today.** One 20-valent conjugate dose is given at least 1 year after the last pneumococcal dose, and his polysaccharide dose was 2 years ago.\n**D. A 20-valent conjugate dose, then 23-valent in 1 year.** Adults generally receive the 20-valent conjugate vaccine as a single dose, so no polysaccharide dose follows it.\n\nTrap: No further dose tempts because he has already had a pneumococcal vaccine, but a polysaccharide dose alone leaves the conjugate dose still due.\n\nCurrent practice: In Israel the 20-valent conjugate vaccine (Prevenar 20) replaced the 13-valent conjugate vaccine in February 2025, and one dose is recommended for everyone aged 65 or older and for adults aged 18 or older at increased risk, given at least 1 year after any earlier pneumococcal dose (Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, 2025); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine in 6 to 12 months for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025, sections 1.2 and 7.3.",
+    "ref": "Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025, sections 1.2 and 7.3",
     "images": [],
     "topic": 44,
     "law": false,
@@ -18574,44 +18574,44 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11; CDC Pneumococcal Vaccine Recommendations, 2026",
-      "locator": "ch. 11, p. 165; CDC Pneumococcal Vaccine Recommendations, 25 Feb 2026, adults 50 years or older",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025",
+      "locator": "ch. 11, p. 165; Immunization guide: pneumococcal vaccines, sections 1.2, 1.3, 7.3.1–7.3.4 and Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:44:33+00:00"
+      "changedAt": "2026-12-13T22:29:20+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A repeat 15-valent conjugate dose in 1 year.** After a 15-valent conjugate dose the schedule calls for one 23-valent polysaccharide dose, not a second conjugate dose."
+          "body": ". No further dose once a polysaccharide dose is given.** Earlier pneumococcal vaccination of any number or type does not complete the schedule, so he still needs one 20-valent conjugate dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One 23-valent polysaccharide dose in 5 years.** The polysaccharide dose follows the 15-valent conjugate vaccine after 1 year, so waiting 5 years leaves the series incomplete for 4 extra years."
+          "body": ". A second 23-valent polysaccharide dose given today.** The 23-valent polysaccharide vaccine is a low-priority vaccine for adults, whereas the conjugate dose he has never received is what completes vaccination."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". One 23-valent polysaccharide dose in 1 year.** When 15-valent vaccine is used, one dose of 23-valent polysaccharide vaccine is given 1 year later, and only one such dose is indicated."
+          "body": ". A single 20-valent conjugate dose given today.** One 20-valent conjugate dose is given at least 1 year after the last pneumococcal dose, and his polysaccharide dose was 2 years ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nothing further once the conjugate dose is given.** No further dose is needed after a 20- or 21-valent conjugate vaccine, whereas the 15-valent vaccine requires the polysaccharide dose."
+          "body": ". A 20-valent conjugate dose, then 23-valent in 1 year.** Adults generally receive the 20-valent conjugate vaccine as a single dose, so no polysaccharide dose follows it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**After a 15-valent conjugate vaccine, an immunocompetent adult completes pneumococcal vaccination with one 23-valent polysaccharide dose 1 year later.** The 8-week minimum interval applies only to immunocompromising conditions, cochlear implants and cerebrospinal fluid leaks.\n"
+        "text": "**An older adult whose only pneumococcal vaccine was a polysaccharide dose receives one 20-valent conjugate dose at least 1 year after that dose, and the single conjugate dose completes vaccination.** His polysaccharide dose was 2 years ago, so the interval has passed and the conjugate dose is due today.\n"
       },
       {
         "options": [
@@ -18634,7 +18634,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nothing further tempts because a 20- or 21-valent conjugate vaccine completes the series alone, but after the 15-valent vaccine one polysaccharide dose is still required.\n\nCurrent practice: Every adult aged 50 or older who has never received a conjugate vaccine now gets one dose, either 20- or 21-valent vaccine alone or 15-valent vaccine followed by 23-valent polysaccharide vaccine 1 year later (CDC, Pneumococcal Vaccine Recommendations, 2026); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine in 6 to 12 months for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; CDC, Pneumococcal Vaccine Recommendations, 25 Feb 2026, section Adults 50 years or older."
+        "text": "\nTrap: No further dose tempts because he has already had a pneumococcal vaccine, but a polysaccharide dose alone leaves the conjugate dose still due.\n\nCurrent practice: In Israel the 20-valent conjugate vaccine (Prevenar 20) replaced the 13-valent conjugate vaccine in February 2025, and one dose is recommended for everyone aged 65 or older and for adults aged 18 or older at increased risk, given at least 1 year after any earlier pneumococcal dose (Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, 2025); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine in 6 to 12 months for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025, sections 1.2 and 7.3."
       }
     ],
     "content_changed": true
@@ -64435,8 +64435,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Influenza vaccine is given every year because influenza causes epidemics every winter that fall hardest on older adults, and after 65 a high-dose vaccine may give a better immune response.** A sore arm is the most common adverse event.\n\n**A. Every 5 years with a high-dose vaccine.** Influenza vaccination is recommended every year against yearly winter epidemics, so a 5-year interval leaves her unprotected for four seasons.\n**B. Every 2 years with a standard-dose vaccine.** Skipping alternate winters leaves her exposed to yearly epidemics, and standard dose gives up the better immune response of high-dose vaccine after 65.\n**C. Every 10 years with a high-dose booster.** A 10-year booster interval belongs to tetanus and diphtheria vaccination, whereas influenza vaccine is repeated every year.\n**D. Every year with a high-dose vaccine.** Yearly vaccination reduces influenza illness and death, and after 65 a high-dose vaccine may elicit a better immune response.\n\nTrap: Every 5 years tempts because she believes one high-dose shot lasts, but influenza vaccination is recommended every year.\n\nCurrent practice: For the 2026–27 season, adults aged 65 or older should preferentially receive a high-dose, recombinant or adjuvanted inactivated influenza vaccine (CDC, 2026); the book said only that a high-dose vaccine may elicit a better immune response after 65.\n\nReference · Hazzard 8e, ch. 11, pp. 164–165; CDC, Seasonal influenza vaccines: clinical considerations for the 2026–27 season, 2026.",
-    "ref": "Hazzard 8e, ch. 11, pp. 164–165; CDC, Seasonal influenza vaccines: clinical considerations for the 2026–27 season, 2026",
+    "explanation": "**Influenza vaccine is given every year because influenza causes epidemics every winter that fall hardest on older adults, and after 65 a high-dose vaccine may give a better immune response.** A sore arm is the most common adverse event.\n\n**A. Every 5 years with a high-dose vaccine.** Influenza vaccination is recommended every year against yearly winter epidemics, so a 5-year interval leaves her unprotected for four seasons.\n**B. Every 2 years with a standard-dose vaccine.** Skipping alternate winters leaves her exposed to yearly epidemics, and standard dose gives up the better immune response of high-dose vaccine after 65.\n**C. Every 10 years with a high-dose booster.** A 10-year booster interval belongs to tetanus and diphtheria vaccination, whereas influenza vaccine is repeated every year.\n**D. Every year with a high-dose vaccine.** Yearly vaccination reduces influenza illness and death, and after 65 a high-dose vaccine may elicit a better immune response.\n\nTrap: Every 5 years tempts because she believes one high-dose shot lasts, but influenza vaccination is recommended every year.\n\nCurrent practice: In Israel influenza vaccine is recommended every season for everyone aged 6 months or older, and from age 65 either a standard-dose or a high-dose inactivated vaccine may be given; only from 65 has the high dose been shown to reduce illness, hospitalization, complications and death compared with the standard dose (Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026); the book said only that a high-dose vaccine may elicit a better immune response after 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026, Table 1.",
+    "ref": "Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026, Table 1",
     "images": [],
     "topic": 44,
     "law": false,
@@ -64446,8 +64446,8 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11; CDC Seasonal Influenza Vaccines Clinical Considerations 2026–27",
-      "locator": "ch. 11, pp. 164–165",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 11; Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026",
+      "locator": "ch. 11, p. 165; Immunization guide: influenza vaccines, opening section and Table 1",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T21:44:33+00:00"
     },
@@ -64506,7 +64506,7 @@
         ]
       },
       {
-        "text": "\nTrap: Every 5 years tempts because she believes one high-dose shot lasts, but influenza vaccination is recommended every year.\n\nCurrent practice: For the 2026–27 season, adults aged 65 or older should preferentially receive a high-dose, recombinant or adjuvanted inactivated influenza vaccine (CDC, 2026); the book said only that a high-dose vaccine may elicit a better immune response after 65.\n\nReference · Hazzard 8e, ch. 11, pp. 164–165; CDC, Seasonal influenza vaccines: clinical considerations for the 2026–27 season, 2026."
+        "text": "\nTrap: Every 5 years tempts because she believes one high-dose shot lasts, but influenza vaccination is recommended every year.\n\nCurrent practice: In Israel influenza vaccine is recommended every season for everyone aged 6 months or older, and from age 65 either a standard-dose or a high-dose inactivated vaccine may be given; only from 65 has the high dose been shown to reduce illness, hospitalization, complications and death compared with the standard dose (Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026); the book said only that a high-dose vaccine may elicit a better immune response after 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Israeli Ministry of Health, Immunization guide: influenza vaccines, August 2026, Table 1."
       }
     ],
     "content_changed": true
@@ -191254,7 +191254,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Meningococcal vaccine is not routine for older adults and is reserved for those at increased risk, such as asplenia or complement deficiency, whereas influenza, pneumococcal and zoster vaccines are recommended for nearly all older adults.**\n\n**A. חיסון לשפעת (INFLUENZA).** Annual influenza vaccination is recommended for all persons older than 6 months, so age alone is enough.\n**B. חיסון לזיהום על ידי PNEUMOCOCOCUS.** Pneumococcal vaccination is recommended for all adults older than 65, and risk factors such as smoking or diabetes extend it to younger adults rather than limiting it.\n**C. חיסון לזיהום על ידי MENINGOCOCOCUS.** Adults aged 24 and older are not routinely vaccinated against meningococcal disease, which is reserved for increased risk such as asplenia, complement deficiency or laboratory exposure.\n**D. חיסון לשלבקת חוגרת (VARICELLA ZOSTER).** The two-dose recombinant zoster vaccine is recommended for all adults aged 50 and older, so no risk factor is needed.\n\nTrap: Pneumococcal vaccine tempts because risk factors such as diabetes qualify younger adults, but after 65 it is recommended for everyone.\n\nCurrent practice: Routine pneumococcal conjugate vaccination now starts at age 50 for every adult who has never received a conjugate vaccine (CDC, Pneumococcal Vaccine Recommendations, 2026); the book set the routine age at 65.\n\nReference · Hazzard 8e, ch. 11, pp. 164–166; Mbaeyi et al., Meningococcal Vaccination: Recommendations of the Advisory Committee on Immunization Practices, MMWR Recomm Rep 2020;69(9):1–41, Tables 2–3; CDC, Pneumococcal Vaccine Recommendations, 25 Feb 2026.",
+    "explanation": "**Meningococcal vaccine is not routine for older adults and is reserved for those at increased risk, such as asplenia or complement deficiency, whereas influenza, pneumococcal and zoster vaccines are recommended for nearly all older adults.**\n\n**A. חיסון לשפעת (INFLUENZA).** Annual influenza vaccination is recommended for all persons older than 6 months, so age alone is enough.\n**B. חיסון לזיהום על ידי PNEUMOCOCOCUS.** Pneumococcal vaccination is recommended for all adults aged 65 or older, and risk conditions such as diabetes or chronic lung disease extend it to younger adults rather than limiting it.\n**C. חיסון לזיהום על ידי MENINGOCOCOCUS.** Older adults are not routinely vaccinated against meningococcal disease, which is reserved for increased risk such as asplenia, complement deficiency or laboratory exposure.\n**D. חיסון לשלבקת חוגרת (VARICELLA ZOSTER).** The two-dose recombinant zoster vaccine is recommended for all adults aged 50 and older, so no risk factor is needed.\n\nTrap: Pneumococcal vaccine tempts because risk factors such as diabetes qualify younger adults, but from age 65 it is recommended for everyone.\n\nCurrent practice: In Israel one dose of 20-valent conjugate pneumococcal vaccine (Prevenar 20) is recommended for everyone aged 65 or older and for adults aged 18 or older at increased risk, given at least 1 year after any earlier pneumococcal dose (Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, 2025); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Mbaeyi et al., Meningococcal Vaccination: Recommendations of the Advisory Committee on Immunization Practices, MMWR Recomm Rep 2020;69(9):1–41, Tables 2–3; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025, section 7.3.",
     "ref": "GRS — Infectious Diseases",
     "images": [],
     "topic": 44,
@@ -191278,14 +191278,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חיסון לזיהום על ידי PNEUMOCOCOCUS.** Pneumococcal vaccination is recommended for all adults older than 65, and risk factors such as smoking or diabetes extend it to younger adults rather than limiting it."
+          "body": ". חיסון לזיהום על ידי PNEUMOCOCOCUS.** Pneumococcal vaccination is recommended for all adults aged 65 or older, and risk conditions such as diabetes or chronic lung disease extend it to younger adults rather than limiting it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חיסון לזיהום על ידי MENINGOCOCOCUS.** Adults aged 24 and older are not routinely vaccinated against meningococcal disease, which is reserved for increased risk such as asplenia, complement deficiency or laboratory exposure."
+          "body": ". חיסון לזיהום על ידי MENINGOCOCOCUS.** Older adults are not routinely vaccinated against meningococcal disease, which is reserved for increased risk such as asplenia, complement deficiency or laboratory exposure."
         }
       ],
       [
@@ -191321,7 +191321,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pneumococcal vaccine tempts because risk factors such as diabetes qualify younger adults, but after 65 it is recommended for everyone.\n\nCurrent practice: Routine pneumococcal conjugate vaccination now starts at age 50 for every adult who has never received a conjugate vaccine (CDC, Pneumococcal Vaccine Recommendations, 2026); the book set the routine age at 65.\n\nReference · Hazzard 8e, ch. 11, pp. 164–166; Mbaeyi et al., Meningococcal Vaccination: Recommendations of the Advisory Committee on Immunization Practices, MMWR Recomm Rep 2020;69(9):1–41, Tables 2–3; CDC, Pneumococcal Vaccine Recommendations, 25 Feb 2026."
+        "text": "\nTrap: Pneumococcal vaccine tempts because risk factors such as diabetes qualify younger adults, but from age 65 it is recommended for everyone.\n\nCurrent practice: In Israel one dose of 20-valent conjugate pneumococcal vaccine (Prevenar 20) is recommended for everyone aged 65 or older and for adults aged 18 or older at increased risk, given at least 1 year after any earlier pneumococcal dose (Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, 2025); the book taught 13-valent conjugate vaccine followed by 23-valent polysaccharide vaccine for all adults older than 65.\n\nReference · Hazzard 8e, ch. 11, p. 165; Mbaeyi et al., Meningococcal Vaccination: Recommendations of the Advisory Committee on Immunization Practices, MMWR Recomm Rep 2020;69(9):1–41, Tables 2–3; Israeli Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025, section 7.3."
       }
     ]
   },
@@ -225571,8 +225571,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A single dose of respiratory syncytial virus (RSV) vaccine is recommended for all adults aged 75 or older, without needing a chronic condition, and it is not repeated each season.** Adults aged 50 to 74 qualify when they are at increased risk of severe illness.\n\n**A. A dose once heart or lung disease develops.** Chronic heart or lung disease qualifies adults aged 50 to 74, but at 82 his age alone qualifies him.\n**B. One dose now, with no repeat each season.** All adults aged 75 or older are recommended one dose, and people who have received it have completed vaccination.\n**C. Two doses 1 month apart this winter.** Only a single dose is recommended, so a second dose a month later is outside the schedule.\n**D. A dose each autumn with his influenza shot.** The RSV vaccine is not currently an annual vaccine, unlike influenza vaccine, so eligible adults do not need a dose every season.\n\nTrap: A dose each autumn with his influenza shot tempts because both protect against winter respiratory viruses, but RSV vaccine is a single dose rather than an annual one.\n\nCurrent practice: CDC (2026) recommends a single RSV vaccine dose for all adults aged 75 or older and for adults aged 50 to 74 at increased risk, and the vaccine is not given annually; the book, written before licensure, stated that no RSV vaccine was licensed.\n\nReference · Hazzard 8e, ch. 108, p. 1737; CDC, RSV Vaccine Guidance for Adults, 24 Feb 2026, section Number of doses.",
-    "ref": "Hazzard 8e, ch. 108, p. 1737; CDC, RSV Vaccine Guidance for Adults, 24 Feb 2026, section Number of doses",
+    "explanation": "**A single dose of respiratory syncytial virus (RSV) vaccine may be given to adults aged 60 or older after a shared decision with their clinician, and it is not repeated every season.** Advanced age, frailty, chronic heart or lung disease and living in an institution support giving it.\n\n**A. A dose once heart or lung disease develops.** Heart or lung disease strengthens the case for vaccination, but from age 60 no such condition is required, and at 82 his age already supports it.\n**B. One dose now, with no repeat each season.** Adults aged 60 or older may receive one dose after a shared decision, and his advanced age supports giving it before winter.\n**C. Two doses 1 month apart this winter.** The vaccine is given as a single dose, so a second dose a month later is outside the schedule.\n**D. A dose each autumn with his influenza shot.** Unlike influenza vaccine, which is repeated every season, RSV vaccine is given as a single dose, so he does not need it each autumn.\n\nTrap: A dose each autumn with his influenza shot tempts because both protect against winter respiratory viruses, but RSV vaccine is a single dose rather than an annual one.\n\nCurrent practice: In Israel one dose of an RSV vaccine (Arexvy or Abrysvo) may be given from age 60 after a shared decision between clinician and patient, and from age 18 to 59 to those at increased risk (Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026); the book, written before licensure, stated that no RSV vaccine was licensed.\n\nReference · Hazzard 8e, ch. 108, p. 1737; Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026, part B, section 6.",
+    "ref": "Hazzard 8e, ch. 108, p. 1737; Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026, part B, section 6",
     "images": [],
     "topic": 44,
     "law": false,
@@ -225582,8 +225582,8 @@
     "sourceChecked": {
       "release": "v733",
       "route": "fix78-harden",
-      "source": "CDC RSV Vaccine Guidance for Adults, 2026; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 108",
-      "locator": "CDC RSV Vaccine Guidance for Adults, 24 Feb 2026, Number of doses; ch. 108, p. 1737",
+      "source": "Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 108",
+      "locator": "Immunization guide: RSV vaccines, August 2026, part B, sections 6.1–6.2; ch. 108, p. 1737",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T21:44:33+00:00"
     },
@@ -225593,34 +225593,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A dose once heart or lung disease develops.** Chronic heart or lung disease qualifies adults aged 50 to 74, but at 82 his age alone qualifies him."
+          "body": ". A dose once heart or lung disease develops.** Heart or lung disease strengthens the case for vaccination, but from age 60 no such condition is required, and at 82 his age already supports it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One dose now, with no repeat each season.** All adults aged 75 or older are recommended one dose, and people who have received it have completed vaccination."
+          "body": ". One dose now, with no repeat each season.** Adults aged 60 or older may receive one dose after a shared decision, and his advanced age supports giving it before winter."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Two doses 1 month apart this winter.** Only a single dose is recommended, so a second dose a month later is outside the schedule."
+          "body": ". Two doses 1 month apart this winter.** The vaccine is given as a single dose, so a second dose a month later is outside the schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A dose each autumn with his influenza shot.** The RSV vaccine is not currently an annual vaccine, unlike influenza vaccine, so eligible adults do not need a dose every season."
+          "body": ". A dose each autumn with his influenza shot.** Unlike influenza vaccine, which is repeated every season, RSV vaccine is given as a single dose, so he does not need it each autumn."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A single dose of respiratory syncytial virus (RSV) vaccine is recommended for all adults aged 75 or older, without needing a chronic condition, and it is not repeated each season.** Adults aged 50 to 74 qualify when they are at increased risk of severe illness.\n"
+        "text": "**A single dose of respiratory syncytial virus (RSV) vaccine may be given to adults aged 60 or older after a shared decision with their clinician, and it is not repeated every season.** Advanced age, frailty, chronic heart or lung disease and living in an institution support giving it.\n"
       },
       {
         "options": [
@@ -225643,7 +225643,7 @@
         ]
       },
       {
-        "text": "\nTrap: A dose each autumn with his influenza shot tempts because both protect against winter respiratory viruses, but RSV vaccine is a single dose rather than an annual one.\n\nCurrent practice: CDC (2026) recommends a single RSV vaccine dose for all adults aged 75 or older and for adults aged 50 to 74 at increased risk, and the vaccine is not given annually; the book, written before licensure, stated that no RSV vaccine was licensed.\n\nReference · Hazzard 8e, ch. 108, p. 1737; CDC, RSV Vaccine Guidance for Adults, 24 Feb 2026, section Number of doses."
+        "text": "\nTrap: A dose each autumn with his influenza shot tempts because both protect against winter respiratory viruses, but RSV vaccine is a single dose rather than an annual one.\n\nCurrent practice: In Israel one dose of an RSV vaccine (Arexvy or Abrysvo) may be given from age 60 after a shared decision between clinician and patient, and from age 18 to 59 to those at increased risk (Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026); the book, written before licensure, stated that no RSV vaccine was licensed.\n\nReference · Hazzard 8e, ch. 108, p. 1737; Israeli Ministry of Health, Immunization guide: RSV vaccines, August 2026, part B, section 6."
       }
     ]
   },
