@@ -129092,17 +129092,17 @@
     "q": "An 88-year-old man with Parkinson disease of 12 years' standing has seen silent, well-formed figures of people in his living room for 2 years, and he knows they are not real. He is admitted with pneumonia. His wife says that last week he recited the months backward for the nurse without error. Which finding most directly shows a new delirium?",
     "o": [
       "Figures of people in the room, the same ones he has described at home for 2 years",
-      "Today he stops at October when reciting the months in reverse and loses track",
       "His recall for appointments and names has slowly worsened over the past 8 months",
+      "Today he halts at October going back through the year and loses his place",
       "He gives the wrong date and the wrong hospital name, but follows talk easily"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task, such as the months backward, shows it; long-standing hallucinations and disorientation alone do not.\n\n**A. Figures of people in the room, the same ones he has described at home for 2 years.** Hallucinations he has had for 2 years with insight are part of his Parkinson disease, not evidence of an acute change.\n**B. Today he stops at October when reciting the months in reverse and loses track.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium.\n**C. His recall for appointments and names has slowly worsened over the past 8 months.** A decline over 8 months is insidious, the pattern of dementia rather than delirium.\n**D. He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one; with attention intact it does not establish delirium.\n\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature, not a cardinal one; the newly failed months-backward test is the deciding finding.\n\nReference · Hazzard 8e, p. 883.",
-    "ref": "Hazzard 8e, p. 883",
+    "explanation": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task such as the months backward shows it, whereas long-standing hallucinations and disorientation alone do not.\n\n**A. Figures of people in the room, the same ones he has described at home for 2 years.** Hallucinations he has had for 2 years with insight are part of his Parkinson disease, not evidence of an acute change.\n**B. His recall for appointments and names has slowly worsened over the past 8 months.** A decline over 8 months is insidious, the pattern of dementia rather than delirium.\n**C. Today he halts at October going back through the year and loses his place.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium.\n**D. He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one, and with attention intact it does not establish delirium.\n\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature rather than a cardinal one, whereas the newly failed months-backward test decides.\n\nReference · Hazzard 8e, ch. 58, p. 883.",
+    "ref": "Hazzard 8e, ch. 58, p. 883",
     "images": [],
     "topic": 40,
     "law": false,
@@ -129110,12 +129110,12 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 883",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
@@ -129129,27 +129129,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Today he stops at October when reciting the months in reverse and loses track.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "C",
           "body": ". His recall for appointments and names has slowly worsened over the past 8 months.** A decline over 8 months is insidious, the pattern of dementia rather than delirium."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Today he halts at October going back through the year and loses his place.** Reciting the months backward without error last week and failing today is an acute change in attention, a central feature of delirium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "D",
-          "body": ". He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one; with attention intact it does not establish delirium."
+          "body": ". He gives the wrong date and the wrong hospital name, but follows talk easily.** Disorientation is a frequently associated feature, not a cardinal one, and with attention intact it does not establish delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task, such as the months backward, shows it; long-standing hallucinations and disorientation alone do not.\n"
+        "text": "**Acute onset and inattention are the central features of delirium.** A change from his own baseline on a simple attention task such as the months backward shows it, whereas long-standing hallucinations and disorientation alone do not.\n"
       },
       {
         "options": [
@@ -129172,7 +129172,7 @@
         ]
       },
       {
-        "text": "\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature, not a cardinal one; the newly failed months-backward test is the deciding finding.\n\nReference · Hazzard 8e, p. 883."
+        "text": "\nTrap: The wrong date and hospital name tempt because disorientation is common in delirium, but it is an associated feature rather than a cardinal one, whereas the newly failed months-backward test decides.\n\nReference · Hazzard 8e, ch. 58, p. 883."
       }
     ],
     "content_changed": true
@@ -129181,20 +129181,20 @@
     "id": "mcq-96dc1672da29e913039241a6",
     "sourceIndex": 1545,
     "kind": "practice",
-    "q": "An 84-year-old woman is admitted to a postacute rehabilitation unit 5 days after hip-fracture repair. On arrival the CAM is positive: she drifts off mid-sentence and cannot keep track of the therapist's instructions. Before the fracture she walked to the shops alone. Her son asks what her delirium means for her recovery. Which statement is accurate?",
+    "q": "An 84-year-old woman is admitted to a postacute rehabilitation unit 5 days after hip-fracture repair. On arrival the Confusion Assessment Method is positive: she drifts off mid-sentence and cannot keep track of the therapist's instructions. Before the fracture she walked to the shops alone. Her son asks what her delirium means for the months ahead. Which statement is accurate?",
     "o": [
-      "Over half are still delirious a month later; function returned only if it cleared in 2 weeks",
-      "Most clear within a week once home medicines resume, and function then follows the hip course",
-      "Delirium lasting a month delays rehabilitation but leaves mortality the same as in her peers",
-      "About 16% are still delirious after a month; it predicts more falls but not readmission or death"
+      "Most clear within a week once home medicines resume, and function follows the hip",
+      "Over half are still delirious a month later; early clearance predicts recovery",
+      "Delirium lasting a month delays rehabilitation but leaves mortality unchanged",
+      "About 16% are still delirious after a month, with more falls but no added deaths"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Of patients admitted to postacute care with delirium, over 50% are still delirious a month later, and only those whose delirium cleared within 2 weeks of admission regained their prehospital function.** Delirium on admission brings more falls, more rehospitalization, and higher mortality.\n\n**A. Over half are still delirious a month later; function returned only if it cleared in 2 weeks.** This states both facts: most remain delirious at 1 month, and functional recovery to the prefracture level was seen only when delirium cleared within 2 weeks.\n**B. Most clear within a week once home medicines resume, and function then follows the hip course.** Delirium often persists, and the functional course depends on its clearing, not on restarting home medicines.\n**C. Delirium lasting a month delays rehabilitation but leaves mortality the same as in her peers.** Persistent delirium is associated with higher mortality as well as failed functional recovery.\n**D. About 16% are still delirious after a month; it predicts more falls but not readmission or death.** Sixteen percent is the share of postacute admissions meeting full CAM criteria; delirium on admission is linked to falls, rehospitalization, and death.\n\nTrap: The claim that about 16% are still delirious after a month tempts because 16% comes from the same postacute studies, but it is the share of admissions with full CAM criteria; over half of those admitted delirious are still delirious a month later.\n\nReference · Hazzard 8e, p. 890.",
-    "ref": "Hazzard 8e, p. 890",
+    "explanation": "**Over half of patients admitted to post-acute care with delirium are still delirious a month later, and those whose delirium cleared within 2 weeks were the ones who regained prehospital function.** Delirium on admission brings more falls, rehospitalization and higher mortality.\n\n**A. Most clear within a week once home medicines resume, and function follows the hip.** Delirium often persists for a month or more, and recovery of function depends on its clearing rather than on restarting home medicines.\n**B. Over half are still delirious a month later; early clearance predicts recovery.** Over 50% remain delirious at 1 month, and patients whose delirium cleared within 2 weeks of admission recovered their prefracture function.\n**C. Delirium lasting a month delays rehabilitation but leaves mortality unchanged.** Persistent delirium is associated with higher mortality as well as failed functional recovery.\n**D. About 16% are still delirious after a month, with more falls but no added deaths.** Sixteen percent is the share of post-acute admissions meeting full criteria, and delirium on admission is linked to falls, rehospitalization and death.\n\nTrap: The 16% figure is tempting because it comes from the same post-acute studies, but it is the share of admissions meeting full criteria, whereas over half of those admitted delirious remain so at a month.\n\nReference · Hazzard 8e, ch. 58, pp. 884, 890.",
+    "ref": "Hazzard 8e, ch. 58, pp. 884, 890",
     "images": [],
     "topic": 5,
     "law": false,
@@ -129202,46 +129202,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 890",
+      "locator": "pp. 884, 890",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Over half are still delirious a month later; function returned only if it cleared in 2 weeks.** This states both facts: most remain delirious at 1 month, and functional recovery to the prefracture level was seen only when delirium cleared within 2 weeks."
+          "body": ". Most clear within a week once home medicines resume, and function follows the hip.** Delirium often persists for a month or more, and recovery of function depends on its clearing rather than on restarting home medicines."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Most clear within a week once home medicines resume, and function then follows the hip course.** Delirium often persists, and the functional course depends on its clearing, not on restarting home medicines."
+          "body": ". Over half are still delirious a month later; early clearance predicts recovery.** Over 50% remain delirious at 1 month, and patients whose delirium cleared within 2 weeks of admission recovered their prefracture function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Delirium lasting a month delays rehabilitation but leaves mortality the same as in her peers.** Persistent delirium is associated with higher mortality as well as failed functional recovery."
+          "body": ". Delirium lasting a month delays rehabilitation but leaves mortality unchanged.** Persistent delirium is associated with higher mortality as well as failed functional recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 16% are still delirious after a month; it predicts more falls but not readmission or death.** Sixteen percent is the share of postacute admissions meeting full CAM criteria; delirium on admission is linked to falls, rehospitalization, and death."
+          "body": ". About 16% are still delirious after a month, with more falls but no added deaths.** Sixteen percent is the share of post-acute admissions meeting full criteria, and delirium on admission is linked to falls, rehospitalization and death."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Of patients admitted to postacute care with delirium, over 50% are still delirious a month later, and only those whose delirium cleared within 2 weeks of admission regained their prehospital function.** Delirium on admission brings more falls, more rehospitalization, and higher mortality.\n"
+        "text": "**Over half of patients admitted to post-acute care with delirium are still delirious a month later, and those whose delirium cleared within 2 weeks were the ones who regained prehospital function.** Delirium on admission brings more falls, rehospitalization and higher mortality.\n"
       },
       {
         "options": [
@@ -129264,7 +129264,7 @@
         ]
       },
       {
-        "text": "\nTrap: The claim that about 16% are still delirious after a month tempts because 16% comes from the same postacute studies, but it is the share of admissions with full CAM criteria; over half of those admitted delirious are still delirious a month later.\n\nReference · Hazzard 8e, p. 890."
+        "text": "\nTrap: The 16% figure is tempting because it comes from the same post-acute studies, but it is the share of admissions meeting full criteria, whereas over half of those admitted delirious remain so at a month.\n\nReference · Hazzard 8e, ch. 58, pp. 884, 890."
       }
     ],
     "content_changed": true
@@ -129365,20 +129365,20 @@
     "id": "mcq-e3f2ab93267eef5182037a65",
     "sourceIndex": 1547,
     "kind": "practice",
-    "q": "An 80-year-old man developed delirium on day 2 after transurethral prostate surgery. Sodium was 124 mmol/L, oxycodone was given every 4 hours, a urinary catheter remained in place, and he slept poorly on a noisy bay. By day 4 his sodium is 135 mmol/L, yet he is still inattentive and drowsy by day and restless at night. The resident asks why he has not improved. What is the best explanation and plan?",
+    "q": "An 80-year-old man developed delirium on day 2 after transurethral prostate surgery. Sodium was 124 mmol/L, oxycodone was given every 4 hours, a urinary catheter remained in place, and he slept poorly on a noisy bay. By day 4 his sodium is 135 mmol/L, yet he is still inattentive and drowsy by day and restless at night. The resident asks why he has not improved. Which explanation and plan fit best?",
     "o": [
-      "The sodium was corrected too slowly; keep saline and catheter until he clears",
-      "One factor alone seldom resolves it; review the opioid, catheter, and sleep too",
-      "Persisting confusion despite corrected sodium shows dementia; stop the work-up",
-      "Persisting confusion points to a structural lesion; arrange brain MRI first"
+      "The sodium was corrected too slowly; keep saline and the catheter until he clears",
+      "Confusion persisting after sodium correction shows dementia; stop the work-up",
+      "Persisting confusion points to a structural lesion; arrange brain imaging first",
+      "One factor alone seldom resolves it; review the opioid, catheter and sleep too"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium is usually multifactorial, and removing or treating one risk factor alone often fails to resolve it; many or all contributors must be addressed before symptoms improve.** The effects of multiple risk factors are cumulative, and each is potentially modifiable.\n\n**A. The sodium was corrected too slowly; keep saline and catheter until he clears.** His sodium is now normal; continuing saline treats a factor already fixed, and the catheter is itself a precipitant.\n**B. One factor alone seldom resolves it; review the opioid, catheter, and sleep too.** The opioid, the catheter, and the broken sleep are each recognized precipitants, and they must be dealt with alongside the sodium.\n**C. Persisting confusion despite corrected sodium shows dementia; stop the work-up.** Delirium symptoms often persist for weeks, and an acute change over days is not dementia; stopping the search leaves treatable causes in place.\n**D. Persisting confusion points to a structural lesion; arrange brain MRI first.** Imaging is kept for new focal signs, head trauma, or no other identifiable cause; he has three untreated precipitants.\n\nTrap: Blaming slow sodium correction tempts because hyponatremia was the most striking abnormality, but his sodium is now normal; delirium is multifactorial and often persists until the other precipitants are addressed too.\n\nReference · Hazzard 8e, pp. 881–882, 885.",
-    "ref": "Hazzard 8e, pp. 881–882, 885",
+    "explanation": "**Delirium is usually multifactorial, and removing or treating one risk factor alone often fails to resolve it.** The effects of multiple risk factors are cumulative, and each is potentially modifiable.\n\n**A. The sodium was corrected too slowly; keep saline and the catheter until he clears.** His sodium is now normal, so continuing saline treats a factor already fixed, and the catheter is itself a precipitant.\n**B. Confusion persisting after sodium correction shows dementia; stop the work-up.** Delirium symptoms often persist for weeks, and an acute change over days is not dementia, so stopping the search leaves treatable causes in place.\n**C. Persisting confusion points to a structural lesion; arrange brain imaging first.** Imaging is kept for new focal signs, head trauma or no other identifiable cause, and he has three untreated precipitants.\n**D. One factor alone seldom resolves it; review the opioid, catheter and sleep too.** The opioid, the catheter and the broken sleep are each recognized precipitants, so they are dealt with alongside the sodium.\n\nTrap: Blaming slow sodium correction tempts because hyponatremia was the most striking abnormality, but his sodium is now normal, and delirium often persists until the other precipitants are addressed too.\n\nReference · Hazzard 8e, ch. 58, pp. 881–882, 885.",
+    "ref": "Hazzard 8e, ch. 58, pp. 881–882, 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -129386,46 +129386,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 881–882, 885",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The sodium was corrected too slowly; keep saline and catheter until he clears.** His sodium is now normal; continuing saline treats a factor already fixed, and the catheter is itself a precipitant."
+          "body": ". The sodium was corrected too slowly; keep saline and the catheter until he clears.** His sodium is now normal, so continuing saline treats a factor already fixed, and the catheter is itself a precipitant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One factor alone seldom resolves it; review the opioid, catheter, and sleep too.** The opioid, the catheter, and the broken sleep are each recognized precipitants, and they must be dealt with alongside the sodium."
+          "body": ". Confusion persisting after sodium correction shows dementia; stop the work-up.** Delirium symptoms often persist for weeks, and an acute change over days is not dementia, so stopping the search leaves treatable causes in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Persisting confusion despite corrected sodium shows dementia; stop the work-up.** Delirium symptoms often persist for weeks, and an acute change over days is not dementia; stopping the search leaves treatable causes in place."
+          "body": ". Persisting confusion points to a structural lesion; arrange brain imaging first.** Imaging is kept for new focal signs, head trauma or no other identifiable cause, and he has three untreated precipitants."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Persisting confusion points to a structural lesion; arrange brain MRI first.** Imaging is kept for new focal signs, head trauma, or no other identifiable cause; he has three untreated precipitants."
+          "body": ". One factor alone seldom resolves it; review the opioid, catheter and sleep too.** The opioid, the catheter and the broken sleep are each recognized precipitants, so they are dealt with alongside the sodium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium is usually multifactorial, and removing or treating one risk factor alone often fails to resolve it; many or all contributors must be addressed before symptoms improve.** The effects of multiple risk factors are cumulative, and each is potentially modifiable.\n"
+        "text": "**Delirium is usually multifactorial, and removing or treating one risk factor alone often fails to resolve it.** The effects of multiple risk factors are cumulative, and each is potentially modifiable.\n"
       },
       {
         "options": [
@@ -129448,7 +129448,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blaming slow sodium correction tempts because hyponatremia was the most striking abnormality, but his sodium is now normal; delirium is multifactorial and often persists until the other precipitants are addressed too.\n\nReference · Hazzard 8e, pp. 881–882, 885."
+        "text": "\nTrap: Blaming slow sodium correction tempts because hyponatremia was the most striking abnormality, but his sodium is now normal, and delirium often persists until the other precipitants are addressed too.\n\nReference · Hazzard 8e, ch. 58, pp. 881–882, 885."
       }
     ],
     "content_changed": true
@@ -129551,18 +129551,18 @@
     "kind": "practice",
     "q": "An 80-year-old man with alcohol-related cirrhosis has been drowsy and muddled since yesterday, with flapping of the outstretched hands. Blood count, electrolytes, glucose, renal tests, urinalysis, and chest radiograph are normal; he is afebrile, his drugs are unchanged, and the neurologic examination is nonfocal apart from the flapping. Which further test fits his presentation?",
     "o": [
-      "Head CT, as every new confusion needs brain imaging",
-      "Lumbar puncture, in case of meningitis without fever",
-      "Ammonia, chosen for his liver disease and asterixis",
-      "EEG first, as the flapping may be seizure activity"
+      "Ammonia, chosen for his liver disease and the flapping tremor",
+      "Brain computed tomography, as every new confusion needs a scan",
+      "Lumbar puncture, in case meningitis is present without fever",
+      "Electroencephalography first, as the flapping may be seizures"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Beyond the basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels, and ammonia are chosen by the clinical presentation; lumbar puncture is for febrile delirium with suspected meningitis or encephalitis, and imaging for focal signs, head trauma, or no other cause.**\n\n**A. Head CT, as every new confusion needs brain imaging.** Imaging is reserved for new focal signs, head trauma, or no other identifiable cause.\n**B. Lumbar puncture, in case of meningitis without fever.** It is indicated for febrile delirium with suspected meningitis or encephalitis.\n**C. Ammonia, chosen for his liver disease and asterixis.** His cirrhosis and asterixis make ammonia the test his presentation calls for.\n**D. EEG first, as the flapping may be seizure activity.** Asterixis is a known nonspecific finding in delirium, and EEG yield is low.\n\nTrap: A head CT, as every new confusion needs brain imaging, tempts because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma, or no other cause; his liver disease points to ammonia.\n\nReference · Hazzard 8e, p. 885.",
-    "ref": "Hazzard 8e, p. 885",
+    "explanation": "**Beyond basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels and ammonia are chosen by the clinical presentation.** Lumbar puncture is for febrile delirium with suspected meningitis, and imaging for focal signs, head trauma or no other cause.\n\n**A. Ammonia, chosen for his liver disease and the flapping tremor.** His cirrhosis and asterixis make ammonia the test his presentation calls for, since additional tests are chosen by the specific clinical picture.\n**B. Brain computed tomography, as every new confusion needs a scan.** Imaging is reserved for new focal signs, head trauma or no other identifiable cause, and his liver disease offers a likely cause.\n**C. Lumbar puncture, in case meningitis is present without fever.** Lumbar puncture is indicated for febrile delirium with suspected meningitis or encephalitis, and he is afebrile.\n**D. Electroencephalography first, as the flapping may be seizures.** Asterixis is a known nonspecific finding in delirium, and electroencephalography is used mainly when subclinical seizures are suspected.\n\nTrap: A brain scan is tempting because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma or no other cause, and his liver disease points to ammonia.\n\nReference · Hazzard 8e, ch. 58, p. 885.",
+    "ref": "Hazzard 8e, ch. 58, p. 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -129570,46 +129570,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 885",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Head CT, as every new confusion needs brain imaging.** Imaging is reserved for new focal signs, head trauma, or no other identifiable cause."
+          "body": ". Ammonia, chosen for his liver disease and the flapping tremor.** His cirrhosis and asterixis make ammonia the test his presentation calls for, since additional tests are chosen by the specific clinical picture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lumbar puncture, in case of meningitis without fever.** It is indicated for febrile delirium with suspected meningitis or encephalitis."
+          "body": ". Brain computed tomography, as every new confusion needs a scan.** Imaging is reserved for new focal signs, head trauma or no other identifiable cause, and his liver disease offers a likely cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ammonia, chosen for his liver disease and asterixis.** His cirrhosis and asterixis make ammonia the test his presentation calls for."
+          "body": ". Lumbar puncture, in case meningitis is present without fever.** Lumbar puncture is indicated for febrile delirium with suspected meningitis or encephalitis, and he is afebrile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". EEG first, as the flapping may be seizure activity.** Asterixis is a known nonspecific finding in delirium, and EEG yield is low."
+          "body": ". Electroencephalography first, as the flapping may be seizures.** Asterixis is a known nonspecific finding in delirium, and electroencephalography is used mainly when subclinical seizures are suspected."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Beyond the basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels, and ammonia are chosen by the clinical presentation; lumbar puncture is for febrile delirium with suspected meningitis or encephalitis, and imaging for focal signs, head trauma, or no other cause.**\n"
+        "text": "**Beyond basic tests, levels such as thyroid function, vitamin B12, cortisol, drug levels and ammonia are chosen by the clinical presentation.** Lumbar puncture is for febrile delirium with suspected meningitis, and imaging for focal signs, head trauma or no other cause.\n"
       },
       {
         "options": [
@@ -129632,7 +129632,7 @@
         ]
       },
       {
-        "text": "\nTrap: A head CT, as every new confusion needs brain imaging, tempts because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma, or no other cause; his liver disease points to ammonia.\n\nReference · Hazzard 8e, p. 885."
+        "text": "\nTrap: A brain scan is tempting because new confusion raises fear of a bleed, but imaging is for focal signs, head trauma or no other cause, and his liver disease points to ammonia.\n\nReference · Hazzard 8e, ch. 58, p. 885."
       }
     ],
     "content_changed": true
@@ -130106,20 +130106,20 @@
     "id": "mcq-1a5d9fad15c87c0f2916d2b8",
     "sourceIndex": 1555,
     "kind": "practice",
-    "q": "An 82-year-old man with vascular dementia had delirium on days 2 to 4 of a heart-failure admission. On day 6 he no longer meets the full CAM algorithm: he is alert and his thinking is organized, but he still loses track reciting the months backward and is worse in the evenings. The team plans to stop the delirium measures and discharge him to a care home tomorrow. What should guide the plan?",
+    "q": "An 82-year-old man with vascular dementia had delirium on days 2 to 4 of a heart-failure admission. On day 6 the full Confusion Assessment Method algorithm is negative: he is alert and thinks in an orderly way, but he still loses track reciting the months backward and is worse in the evenings. The team plans to stop the delirium measures and discharge him to a care home tomorrow. What should guide the plan?",
     "o": [
-      "Delirium has resolved, as the CAM algorithm is no longer met",
+      "Delirium has resolved, since the full algorithm is now negative",
       "Restart haloperidol to finish treating the remaining symptoms",
-      "His inattention is baseline dementia and needs no further action",
-      "Partial delirium persists and harms outcomes; continue care"
+      "Partial delirium persists and harms outcomes; continue care",
+      "His inattention is baseline dementia and needs no further action"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and adversely influences long-term outcomes; delirium, once thought transient, often persists, so preventive measures and follow-up continue through the transition.**\n\n**A. Delirium has resolved, as the CAM algorithm is no longer met.** Failing to meet the full algorithm does not mean recovery; partial forms persist.\n**B. Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, not residual inattention.\n**C. His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline.\n**D. Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which worsens outcomes.\n\nTrap: Delirium has resolved, as the CAM algorithm is no longer met, tempts because the algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, p. 883.",
-    "ref": "Hazzard 8e, p. 883",
+    "explanation": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and worsens long-term outcomes.** Delirium measures and follow-up therefore continue through the transition.\n\n**A. Delirium has resolved, since the full algorithm is now negative.** A negative full algorithm does not mean recovery, because partial forms with persisting symptoms are common during resolution.\n**B. Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, so residual inattention is not an indication to restart haloperidol.\n**C. Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which adversely influences long-term outcomes, so prevention and follow-up continue.\n**D. His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline, so labelling it dementia ends care too early.\n\nTrap: Calling the delirium resolved is tempting because the full algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889.",
+    "ref": "Hazzard 8e, ch. 58, pp. 883, 888–889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -130127,46 +130127,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 883",
+      "locator": "pp. 883, 888–889",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Delirium has resolved, as the CAM algorithm is no longer met.** Failing to meet the full algorithm does not mean recovery; partial forms persist."
+          "body": ". Delirium has resolved, since the full algorithm is now negative.** A negative full algorithm does not mean recovery, because partial forms with persisting symptoms are common during resolution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, not residual inattention."
+          "body": ". Restart haloperidol to finish treating the remaining symptoms.** Antipsychotics are kept for dangerous agitation, so residual inattention is not an indication to restart haloperidol."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline."
+          "body": ". Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which adversely influences long-term outcomes, so prevention and follow-up continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Partial delirium persists and harms outcomes; continue care.** Persisting inattention during resolution is partial delirium, which worsens outcomes."
+          "body": ". His inattention is baseline dementia and needs no further action.** New inattention with evening worsening after delirium is not his baseline, so labelling it dementia ends care too early."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and adversely influences long-term outcomes; delirium, once thought transient, often persists, so preventive measures and follow-up continue through the transition.**\n"
+        "text": "**Partial or subsyndromal delirium, with some features persisting during resolution, is common in older patients and worsens long-term outcomes.** Delirium measures and follow-up therefore continue through the transition.\n"
       },
       {
         "options": [
@@ -130189,7 +130189,7 @@
         ]
       },
       {
-        "text": "\nTrap: Delirium has resolved, as the CAM algorithm is no longer met, tempts because the algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, p. 883."
+        "text": "\nTrap: Calling the delirium resolved is tempting because the full algorithm is negative, but partial delirium persists during resolution and still harms outcomes.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889."
       }
     ],
     "content_changed": true
@@ -132702,8 +132702,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Trials of haloperidol and atypical antipsychotics have shown no effect on delirium duration, severity, length of stay, or mortality, and an intensive care trial of haloperidol and ziprasidone also showed no benefit.** Their role is narrow: control of agitation that endangers the patient or needed therapy, with an awake, manageable patient as the end point.\n\n**A. It shortens the delirium by about half when it is started within the first day.** Trials found no effect on delirium duration, and there is evidence that antipsychotics may prolong delirium.\n**B. It lowers her risk of dying in hospital, although it does not shorten her stay.** No mortality benefit was shown, and official warnings cite increased mortality with antipsychotics in dementia.\n**C. It can calm the dangerous agitation but has not shortened delirium, stay, or death.** This is the realistic aim: protecting her central line by controlling dangerous agitation, without changing the course of the delirium.\n**D. It speeds the return of her thinking, so she can usually go home a few days sooner.** Antipsychotics did not shorten length of stay or speed recovery, and sedation may cloud her mental status further.\n\nTrap: Promising a halving of delirium duration tempts because the drug visibly calms her, but trials found no effect on duration, severity, length of stay, or mortality, and antipsychotics may even prolong delirium.\n\nReference · Hazzard 8e, pp. 888–889.",
-    "ref": "Hazzard 8e, pp. 888–889",
+    "explanation": "**Trials of haloperidol and atypical antipsychotics have shown no effect on delirium duration, severity, length of stay or mortality, and an intensive care trial of haloperidol and ziprasidone also showed no benefit.** Their role is control of agitation that endangers the patient or needed therapy.\n\n**A. It shortens the delirium by about half when it is started within the first day.** Trials found no effect on delirium duration, and there is evidence that antipsychotics may prolong delirium.\n**B. It lowers her risk of dying in hospital, although it does not shorten her stay.** No mortality benefit was shown, and official warnings cite increased mortality with antipsychotics in dementia.\n**C. It can calm the dangerous agitation but has not shortened delirium, stay, or death.** Protecting her central line by controlling dangerous agitation is the realistic aim, without changing the course of the delirium.\n**D. It speeds the return of her thinking, so she can usually go home a few days sooner.** Antipsychotics did not shorten length of stay or speed recovery, and sedation may cloud her mental status further.\n\nTrap: Shortening the delirium by about half is tempting because the drug visibly calms her, but trials found no effect on duration, severity, length of stay or mortality.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889.",
+    "ref": "Hazzard 8e, ch. 58, pp. 888–889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -132737,7 +132737,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It can calm the dangerous agitation but has not shortened delirium, stay, or death.** This is the realistic aim: protecting her central line by controlling dangerous agitation, without changing the course of the delirium."
+          "body": ". It can calm the dangerous agitation but has not shortened delirium, stay, or death.** Protecting her central line by controlling dangerous agitation is the realistic aim, without changing the course of the delirium."
         }
       ],
       [
@@ -132750,7 +132750,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Trials of haloperidol and atypical antipsychotics have shown no effect on delirium duration, severity, length of stay, or mortality, and an intensive care trial of haloperidol and ziprasidone also showed no benefit.** Their role is narrow: control of agitation that endangers the patient or needed therapy, with an awake, manageable patient as the end point.\n"
+        "text": "**Trials of haloperidol and atypical antipsychotics have shown no effect on delirium duration, severity, length of stay or mortality, and an intensive care trial of haloperidol and ziprasidone also showed no benefit.** Their role is control of agitation that endangers the patient or needed therapy.\n"
       },
       {
         "options": [
@@ -132773,7 +132773,7 @@
         ]
       },
       {
-        "text": "\nTrap: Promising a halving of delirium duration tempts because the drug visibly calms her, but trials found no effect on duration, severity, length of stay, or mortality, and antipsychotics may even prolong delirium.\n\nReference · Hazzard 8e, pp. 888–889."
+        "text": "\nTrap: Shortening the delirium by about half is tempting because the drug visibly calms her, but trials found no effect on duration, severity, length of stay or mortality.\n\nReference · Hazzard 8e, ch. 58, pp. 888–889."
       }
     ],
     "content_changed": true
@@ -134278,8 +134278,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum; decreased mobility is strongly linked to delirium and functional decline.**\n\n**A. Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers minimized is the protocol for immobilization.\n**B. Bed rest with a bed alarm until the delirium clears.** Immobility worsens delirium and function; early mobilization is the tested intervention.\n**C. Bedrails up and a lap belt in the chair during restless spells.** Restraints are a precipitating factor and immobilize him.\n**D. Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and is not dangerous; antipsychotics are not for prevention.\n\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him; early mobilization is the tested measure.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5.",
-    "ref": "Hazzard 8e, pp. 882, 888, Table 58-5",
+    "explanation": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum.** Decreased mobility is strongly linked to delirium and functional decline.\n\n**A. Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers kept to a minimum is the tested protocol for immobilization, which is strongly linked to delirium.\n**B. Bed rest with a bed alarm until the delirium clears.** Bed rest deepens the immobility that is strongly associated with delirium and functional decline, so early mobilization is preferred.\n**C. Bedrails up and a lap belt in the chair during restless spells.** Bedrails and a lap belt act as restraints, which increase agitation, injury and worsening delirium while immobilizing him.\n**D. Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and endangers no one, and antipsychotics are kept for agitation that endangers safety or care.\n\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him, whereas early mobilization is the tested measure.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -134299,34 +134299,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers minimized is the protocol for immobilization."
+          "body": ". Walking or bedside exercises daily, with tethers kept minimal.** Walking or bedside exercises with tethers kept to a minimum is the tested protocol for immobilization, which is strongly linked to delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bed rest with a bed alarm until the delirium clears.** Immobility worsens delirium and function; early mobilization is the tested intervention."
+          "body": ". Bed rest with a bed alarm until the delirium clears.** Bed rest deepens the immobility that is strongly associated with delirium and functional decline, so early mobilization is preferred."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bedrails up and a lap belt in the chair during restless spells.** Restraints are a precipitating factor and immobilize him."
+          "body": ". Bedrails up and a lap belt in the chair during restless spells.** Bedrails and a lap belt act as restraints, which increase agitation, injury and worsening delirium while immobilizing him."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and is not dangerous; antipsychotics are not for prevention."
+          "body": ". Haloperidol 0.25 mg at night to prevent restless wandering.** He settles with reorientation and endangers no one, and antipsychotics are kept for agitation that endangers safety or care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum; decreased mobility is strongly linked to delirium and functional decline.**\n"
+        "text": "**For immobilization, the tested protocol is early mobilization, such as walking or bedside exercises, with immobilizing equipment like restraints and bladder catheters kept to a minimum.** Decreased mobility is strongly linked to delirium and functional decline.\n"
       },
       {
         "options": [
@@ -134349,7 +134349,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him; early mobilization is the tested measure.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5."
+        "text": "\nTrap: Bedrails up and a lap belt during restless spells tempt because they seem to prevent falls, but restraints precipitate delirium and immobilize him, whereas early mobilization is the tested measure.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5."
       }
     ],
     "content_changed": true
@@ -137674,20 +137674,20 @@
     "id": "mcq-643a1146e490e42a4b43e430",
     "sourceIndex": 1637,
     "kind": "practice",
-    "q": "An 86-year-old nursing-home resident with severe Alzheimer disease, who speaks only a few words, has resisted care and stopped following staff with her eyes over 2 days. She takes apixaban for atrial fibrillation. She has not fallen. Temperature is 37.2°C, pulse 104/min, and blood pressure 108/64 mm Hg (usually 140/80). She grimaces and guards when the abdomen is pressed; there are no focal neurologic findings. Hemoglobin is 9.6 g/dL, down from 12.4 g/dL a month ago. Which step comes first?",
+    "q": "An 86-year-old nursing-home resident with severe Alzheimer disease, who speaks only a few words, has resisted care and stopped following staff with her eyes over 2 days. She takes apixaban for atrial fibrillation. She has not fallen. Temperature is 37.2°C, pulse 104/min, and blood pressure 108/64 mm Hg (usually 140/80). She grimaces and guards when her belly is pressed; there are no focal neurologic findings. Hemoglobin is 9.6 g/dL, down from 12.4 g/dL a month ago. Which step comes first?",
     "o": [
-      "Noncontrast head CT, as she is anticoagulated and newly confused",
-      "Look for an abdominal source, with a rectal check for occult blood",
-      "An EEG, as reduced eye tracking may reflect nonconvulsive seizures",
-      "A lumbar puncture, as a low-grade fever may hide early meningitis"
+      "Brain imaging, as she is anticoagulated and newly confused",
+      "Electroencephalography, as poor eye tracking may mean seizures",
+      "Lumbar puncture, as a low-grade fever may hide early meningitis",
+      "Abdominal examination with a rectal check for hidden bleeding"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**The examination in delirium looks for clues to the underlying disease, and an abdominal examination looks for an acute abdominal process such as occult bleeding, a perforated viscus, or infection.** In older adults, and above all in dementia, delirium is often the only sign of a serious illness.\n\n**A. Noncontrast head CT, as she is anticoagulated and newly confused.** Brain imaging is kept for new focal signs, head trauma, or no other identifiable cause; she has not fallen, has no focal signs, and has an abdominal lead.\n**B. Look for an abdominal source, with a rectal check for occult blood.** Guarding, a falling hemoglobin, tachycardia, and lower blood pressure on an anticoagulant point to occult bleeding or another acute abdominal process.\n**C. An EEG, as reduced eye tracking may reflect nonconvulsive seizures.** EEG is used mainly for subclinical seizures; it does not explain her guarding and falling hemoglobin.\n**D. A lumbar puncture, as a low-grade fever may hide early meningitis.** Spinal fluid examination is for the febrile delirious patient with suspected meningitis or encephalitis; 37.2°C with an abdominal source does not meet that.\n\nTrap: Noncontrast head CT for a newly confused, anticoagulated patient tempts, but she has not fallen and has no focal signs; her guarding and falling hemoglobin point to the abdomen.\n\nReference · Hazzard 8e, pp. 882, 885.",
-    "ref": "Hazzard 8e, pp. 882, 885",
+    "explanation": "**The examination in delirium looks for clues to the underlying disease, including an acute abdominal process such as occult bleeding, a perforated viscus or infection.** In dementia, delirium may be the first sign of a serious new illness.\n\n**A. Brain imaging, as she is anticoagulated and newly confused.** Brain imaging is kept for new focal signs, head trauma or no other identifiable cause, and she has not fallen and has an abdominal lead.\n**B. Electroencephalography, as poor eye tracking may mean seizures.** Electroencephalography is used mainly for subclinical seizures, and it does not explain her guarding and falling hemoglobin.\n**C. Lumbar puncture, as a low-grade fever may hide early meningitis.** Spinal fluid examination is for the febrile delirious patient with suspected meningitis, and 37.2°C with an abdominal source does not meet that.\n**D. Abdominal examination with a rectal check for hidden bleeding.** Guarding, a falling hemoglobin, tachycardia and lower blood pressure on an anticoagulant point to occult bleeding or another acute abdominal process.\n\nTrap: Brain imaging for a newly confused, anticoagulated patient is tempting, but she has not fallen and has no focal signs, whereas her guarding and falling hemoglobin point to the abdomen.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 885.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 885",
     "images": [],
     "topic": 14,
     "law": false,
@@ -137695,46 +137695,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 882, 885",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Noncontrast head CT, as she is anticoagulated and newly confused.** Brain imaging is kept for new focal signs, head trauma, or no other identifiable cause; she has not fallen, has no focal signs, and has an abdominal lead."
+          "body": ". Brain imaging, as she is anticoagulated and newly confused.** Brain imaging is kept for new focal signs, head trauma or no other identifiable cause, and she has not fallen and has an abdominal lead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Look for an abdominal source, with a rectal check for occult blood.** Guarding, a falling hemoglobin, tachycardia, and lower blood pressure on an anticoagulant point to occult bleeding or another acute abdominal process."
+          "body": ". Electroencephalography, as poor eye tracking may mean seizures.** Electroencephalography is used mainly for subclinical seizures, and it does not explain her guarding and falling hemoglobin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An EEG, as reduced eye tracking may reflect nonconvulsive seizures.** EEG is used mainly for subclinical seizures; it does not explain her guarding and falling hemoglobin."
+          "body": ". Lumbar puncture, as a low-grade fever may hide early meningitis.** Spinal fluid examination is for the febrile delirious patient with suspected meningitis, and 37.2°C with an abdominal source does not meet that."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A lumbar puncture, as a low-grade fever may hide early meningitis.** Spinal fluid examination is for the febrile delirious patient with suspected meningitis or encephalitis; 37.2°C with an abdominal source does not meet that."
+          "body": ". Abdominal examination with a rectal check for hidden bleeding.** Guarding, a falling hemoglobin, tachycardia and lower blood pressure on an anticoagulant point to occult bleeding or another acute abdominal process."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The examination in delirium looks for clues to the underlying disease, and an abdominal examination looks for an acute abdominal process such as occult bleeding, a perforated viscus, or infection.** In older adults, and above all in dementia, delirium is often the only sign of a serious illness.\n"
+        "text": "**The examination in delirium looks for clues to the underlying disease, including an acute abdominal process such as occult bleeding, a perforated viscus or infection.** In dementia, delirium may be the first sign of a serious new illness.\n"
       },
       {
         "options": [
@@ -137757,7 +137757,7 @@
         ]
       },
       {
-        "text": "\nTrap: Noncontrast head CT for a newly confused, anticoagulated patient tempts, but she has not fallen and has no focal signs; her guarding and falling hemoglobin point to the abdomen.\n\nReference · Hazzard 8e, pp. 882, 885."
+        "text": "\nTrap: Brain imaging for a newly confused, anticoagulated patient is tempting, but she has not fallen and has no focal signs, whereas her guarding and falling hemoglobin point to the abdomen.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 885."
       }
     ],
     "content_changed": true
@@ -140824,8 +140824,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The tested prevention protocol pairs each risk factor with an intervention: hearing impairment, amplifying devices and repaired hearing aids with staff instructed in communication; dehydration, early recognition and volume repletion; cognitive impairment, orienting communication; sleep, nonpharmacologic protocols and timed night care.**\n\n**A. Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and repletion, not 48 hours of charting.\n**B. Repair her aid now and teach staff how to speak with her.** Repaired hearing aids and staff communication methods are the protocol for hearing impairment.\n**C. Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted; night care is rescheduled to allow sleep.\n**D. Defer the orientation board until any confusion first appears.** Orienting communication is preventive, and prevention starts early in the admission.\n\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, pp. 886–888, Table 58-5.",
-    "ref": "Hazzard 8e, pp. 886–888, Table 58-5",
+    "explanation": "**The tested prevention protocol pairs each risk factor with an intervention, and for hearing impairment that means repaired hearing aids with staff taught how to communicate.** Dehydration gets early recognition and repletion, and sleep gets nondrug protocols and timed night care.\n\n**A. Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and volume repletion, so waiting 48 hours to chart intake delays the tested response.\n**B. Repair her aid now and teach staff how to speak with her.** Repairing her hearing aid and instructing staff in communication methods is the tested intervention for hearing impairment.\n**C. Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted in the protocol, and night care is rescheduled to allow uninterrupted sleep instead.\n**D. Defer the orientation board until any confusion first appears.** Orienting communication is a preventive measure, and prevention strategies should begin early in the admission, before confusion appears.\n\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, ch. 58, pp. 887–888, Table 58-5.",
+    "ref": "Hazzard 8e, ch. 58, pp. 887–888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -140843,7 +140843,7 @@
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**The tested prevention protocol pairs each risk factor with an intervention: hearing impairment, amplifying devices and repaired hearing aids with staff instructed in communication; dehydration, early recognition and volume repletion; cognitive impairment, orienting communication; sleep, nonpharmacologic protocols and timed night care.**\n"
+        "text": "**The tested prevention protocol pairs each risk factor with an intervention, and for hearing impairment that means repaired hearing aids with staff taught how to communicate.** Dehydration gets early recognition and repletion, and sleep gets nondrug protocols and timed night care.\n"
       },
       {
         "options": [
@@ -140866,7 +140866,7 @@
         ]
       },
       {
-        "text": "\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, pp. 886–888, Table 58-5."
+        "text": "\nTrap: Deferring the orientation board until confusion appears tempts because she is not yet confused, but prevention starts early, before delirium develops.\n\nReference · Hazzard 8e, ch. 58, pp. 887–888, Table 58-5."
       }
     ],
     "optionRationales": [
@@ -140874,28 +140874,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and repletion, not 48 hours of charting."
+          "body": ". Plan IV fluids after her intake is charted for 48 hours.** Dehydration calls for early recognition and volume repletion, so waiting 48 hours to chart intake delays the tested response."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Repair her aid now and teach staff how to speak with her.** Repaired hearing aids and staff communication methods are the protocol for hearing impairment."
+          "body": ". Repair her aid now and teach staff how to speak with her.** Repairing her hearing aid and instructing staff in communication methods is the tested intervention for hearing impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted; night care is rescheduled to allow sleep."
+          "body": ". Offer as-needed zolpidem so that night care can go on as usual.** As-needed sleep drugs are restricted in the protocol, and night care is rescheduled to allow uninterrupted sleep instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Defer the orientation board until any confusion first appears.** Orienting communication is preventive, and prevention starts early in the admission."
+          "body": ". Defer the orientation board until any confusion first appears.** Orienting communication is a preventive measure, and prevention strategies should begin early in the admission, before confusion appears."
         }
       ]
     ]
@@ -142014,18 +142014,18 @@
     "kind": "practice",
     "q": "A 79-year-old woman with mild dementia has had 2 days of inattention and drowsiness. For 2 weeks she has taken an over-the-counter diphenhydramine sleep aid each night, and she takes hydrochlorothiazide for hypertension. She is afebrile, with no urinary symptoms. Sodium is 127 mmol/L (138 three months ago), and urinalysis shows pyuria. How should the evaluation and treatment proceed?",
     "o": [
+      "Stop the antihistamine, correct the sodium and seek a true infection",
       "Start antibiotics for the pyuria and recheck her attention after 48 hours",
       "Correct the sodium first and review the drugs if she then stays confused",
-      "Stop the antihistamine, correct the sodium and its cause, and seek true infection",
       "Restage her dementia with cognitive and functional scores before any change"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium is usually multifactorial: an anticholinergic drug, hyponatremia, and a possible infection are each precipitants, and they are addressed together because treating one alone often fails.** Antihistamines are anticholinergic; hyponatremia is a recognized metabolic precipitant.\n\n**A. Start antibiotics for the pyuria and recheck her attention after 48 hours.** She has no urinary symptoms or fever, and an antibiotic leaves the antihistamine and the low sodium in place.\n**B. Correct the sodium first and review the drugs if she then stays confused.** Sequential treatment delays removing the anticholinergic drug; removing or treating one factor alone often fails to resolve delirium.\n**C. Stop the antihistamine, correct the sodium and its cause, and seek true infection.** Stopping diphenhydramine, correcting the sodium with attention to the thiazide, and looking for a true infection address every precipitant at once.\n**D. Restage her dementia with cognitive and functional scores before any change.** A 2-day change is delirium, not dementia progression; staging delays treatment of reversible causes.\n\nTrap: Correcting the sodium first tempts because 127 mmol/L is the most striking result, but treating one factor at a time often fails; the antihistamine is stopped at the same time.\n\nReference · Hazzard 8e, pp. 881–883, Table 58-2; p. 1703.",
-    "ref": "Hazzard 8e, pp. 881–883, Table 58-2; p. 1703",
+    "explanation": "**Delirium is usually multifactorial, and an anticholinergic drug, hyponatremia and a possible infection are each precipitants, so they are addressed together because treating one alone often fails.** Antihistamines are anticholinergic, and hyponatremia is a recognized metabolic precipitant.\n\n**A. Stop the antihistamine, correct the sodium and seek a true infection.** Stopping diphenhydramine, correcting the sodium with attention to the thiazide and looking for a true infection address every precipitant together.\n**B. Start antibiotics for the pyuria and recheck her attention after 48 hours.** She has no urinary symptoms or fever, so pyuria alone does not justify treatment, and an antibiotic leaves the antihistamine and low sodium in place.\n**C. Correct the sodium first and review the drugs if she then stays confused.** Sequential treatment delays removing the anticholinergic drug, because removing or treating one factor alone often fails to resolve delirium.\n**D. Restage her dementia with cognitive and functional scores before any change.** A 2-day change is delirium rather than dementia progression, so staging delays treatment of reversible causes.\n\nTrap: Correcting the sodium first and reviewing drugs later is tempting because 127 mmol/L is the most striking result, but treating one factor at a time often fails.\n\nReference · Hazzard 8e, ch. 58, pp. 881–883, Table 58-2, and ch. 106, p. 1703.",
+    "ref": "Hazzard 8e, ch. 58, pp. 881–883, Table 58-2, and ch. 106, p. 1703",
     "images": [],
     "topic": 5,
     "law": false,
@@ -142033,46 +142033,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58 and Ch. 106",
-      "locator": "pp. 881–883, Table 58-2; p. 1703",
+      "locator": "ch. 58, pp. 881–883, Table 58-2; ch. 106, p. 1703",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start antibiotics for the pyuria and recheck her attention after 48 hours.** She has no urinary symptoms or fever, and an antibiotic leaves the antihistamine and the low sodium in place."
+          "body": ". Stop the antihistamine, correct the sodium and seek a true infection.** Stopping diphenhydramine, correcting the sodium with attention to the thiazide and looking for a true infection address every precipitant together."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Correct the sodium first and review the drugs if she then stays confused.** Sequential treatment delays removing the anticholinergic drug; removing or treating one factor alone often fails to resolve delirium."
+          "body": ". Start antibiotics for the pyuria and recheck her attention after 48 hours.** She has no urinary symptoms or fever, so pyuria alone does not justify treatment, and an antibiotic leaves the antihistamine and low sodium in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop the antihistamine, correct the sodium and its cause, and seek true infection.** Stopping diphenhydramine, correcting the sodium with attention to the thiazide, and looking for a true infection address every precipitant at once."
+          "body": ". Correct the sodium first and review the drugs if she then stays confused.** Sequential treatment delays removing the anticholinergic drug, because removing or treating one factor alone often fails to resolve delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Restage her dementia with cognitive and functional scores before any change.** A 2-day change is delirium, not dementia progression; staging delays treatment of reversible causes."
+          "body": ". Restage her dementia with cognitive and functional scores before any change.** A 2-day change is delirium rather than dementia progression, so staging delays treatment of reversible causes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium is usually multifactorial: an anticholinergic drug, hyponatremia, and a possible infection are each precipitants, and they are addressed together because treating one alone often fails.** Antihistamines are anticholinergic; hyponatremia is a recognized metabolic precipitant.\n"
+        "text": "**Delirium is usually multifactorial, and an anticholinergic drug, hyponatremia and a possible infection are each precipitants, so they are addressed together because treating one alone often fails.** Antihistamines are anticholinergic, and hyponatremia is a recognized metabolic precipitant.\n"
       },
       {
         "options": [
@@ -142095,7 +142095,7 @@
         ]
       },
       {
-        "text": "\nTrap: Correcting the sodium first tempts because 127 mmol/L is the most striking result, but treating one factor at a time often fails; the antihistamine is stopped at the same time.\n\nReference · Hazzard 8e, pp. 881–883, Table 58-2; p. 1703."
+        "text": "\nTrap: Correcting the sodium first and reviewing drugs later is tempting because 127 mmol/L is the most striking result, but treating one factor at a time often fails.\n\nReference · Hazzard 8e, ch. 58, pp. 881–883, Table 58-2, and ch. 106, p. 1703."
       }
     ],
     "content_changed": true
@@ -142935,18 +142935,18 @@
     "kind": "practice",
     "q": "A 79-year-old man with metastatic pancreatic cancer is in inpatient hospice care. Over 2 days he has become severely agitated and frightened, cries out, and tries to climb from bed; haloperidol has not settled him. Dehydration and urinary retention have been looked for and treated. His wife says that he is clearly suffering, and after discussion the family and team agree that sedation fits his goals of care. Which sedation plan is recommended?",
     "o": [
-      "Lorazepam 0.5 to 1 mg by mouth, vein, or under the skin, titrated to effect",
       "Diazepam 10 mg rectally twice daily as a fixed schedule for steady sedation",
+      "Lorazepam 0.5 to 1 mg by mouth, vein or under the skin, titrated to effect",
       "Haloperidol 2.5 mg every 30 minutes until he no longer responds to voice",
-      "Morphine doubled at once, so that its sedating effect settles the agitation"
+      "Morphine doubled at once, so that its sedating effect calms the agitation"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**When sedation is chosen for severe agitated delirium at the end of life, an agent that is short acting and easily titrated to effect is recommended; lorazepam, starting at 0.5 to 1.0 mg by mouth, vein, or under the skin, is the agent of choice.** The choice is made with the family because sedation reduces meaningful interaction and can cause respiratory depression.\n\n**A. Lorazepam 0.5 to 1 mg by mouth, vein, or under the skin, titrated to effect.** A short-acting agent given by any route and titrated to effect matches the recommendation and lets the level of sedation follow the family's goals.\n**B. Diazepam 10 mg rectally twice daily as a fixed schedule for steady sedation.** A long-acting drug on a fixed schedule cannot be titrated to effect, the property the recommendation requires.\n**C. Haloperidol 2.5 mg every 30 minutes until he no longer responds to voice.** Haloperidol is first-line for delirium in the terminally ill, but it has failed here, and repeated doses aimed at unresponsiveness are not a titrated sedation plan.\n**D. Morphine doubled at once, so that its sedating effect settles the agitation.** Narcotics carry a threefold delirium risk, and doubling the dose adds respiratory depression without the titrated sedation that is recommended.\n\nTrap: Haloperidol every 30 minutes tempts because it remains first-line for terminal delirium, but it has already failed, and dosing to unresponsiveness is not a titrated sedation plan.\n\nReference · Hazzard 8e, pp. 882, 890.",
-    "ref": "Hazzard 8e, pp. 882, 890",
+    "explanation": "**When sedation is chosen for severe agitated delirium at the end of life, a short-acting agent easily titrated to effect is recommended.** Lorazepam, starting at 0.5 to 1.0 mg by mouth, vein or under the skin, is the agent of choice, chosen with the family because sedation reduces interaction and can depress breathing.\n\n**A. Diazepam 10 mg rectally twice daily as a fixed schedule for steady sedation.** A long-acting drug on a fixed schedule cannot be titrated to effect, the property the recommendation requires.\n**B. Lorazepam 0.5 to 1 mg by mouth, vein or under the skin, titrated to effect.** A short-acting agent given by any route and titrated to effect matches the recommendation and lets the depth of sedation follow the family's goals.\n**C. Haloperidol 2.5 mg every 30 minutes until he no longer responds to voice.** Haloperidol is first-line for delirium in the terminally ill, but it has failed here, and repeated doses aimed at unresponsiveness are not titrated sedation.\n**D. Morphine doubled at once, so that its sedating effect calms the agitation.** Narcotics carry a threefold delirium risk, and doubling the dose adds respiratory depression without the titrated sedation that is recommended.\n\nTrap: Haloperidol every 30 minutes tempts because it remains first-line for terminal delirium, but it has already failed, and dosing to unresponsiveness is not a titrated sedation plan.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 890.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 890",
     "images": [],
     "topic": 28,
     "law": false,
@@ -142954,46 +142954,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 882, 890",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lorazepam 0.5 to 1 mg by mouth, vein, or under the skin, titrated to effect.** A short-acting agent given by any route and titrated to effect matches the recommendation and lets the level of sedation follow the family's goals."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". Diazepam 10 mg rectally twice daily as a fixed schedule for steady sedation.** A long-acting drug on a fixed schedule cannot be titrated to effect, the property the recommendation requires."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lorazepam 0.5 to 1 mg by mouth, vein or under the skin, titrated to effect.** A short-acting agent given by any route and titrated to effect matches the recommendation and lets the depth of sedation follow the family's goals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Haloperidol 2.5 mg every 30 minutes until he no longer responds to voice.** Haloperidol is first-line for delirium in the terminally ill, but it has failed here, and repeated doses aimed at unresponsiveness are not a titrated sedation plan."
+          "body": ". Haloperidol 2.5 mg every 30 minutes until he no longer responds to voice.** Haloperidol is first-line for delirium in the terminally ill, but it has failed here, and repeated doses aimed at unresponsiveness are not titrated sedation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Morphine doubled at once, so that its sedating effect settles the agitation.** Narcotics carry a threefold delirium risk, and doubling the dose adds respiratory depression without the titrated sedation that is recommended."
+          "body": ". Morphine doubled at once, so that its sedating effect calms the agitation.** Narcotics carry a threefold delirium risk, and doubling the dose adds respiratory depression without the titrated sedation that is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When sedation is chosen for severe agitated delirium at the end of life, an agent that is short acting and easily titrated to effect is recommended; lorazepam, starting at 0.5 to 1.0 mg by mouth, vein, or under the skin, is the agent of choice.** The choice is made with the family because sedation reduces meaningful interaction and can cause respiratory depression.\n"
+        "text": "**When sedation is chosen for severe agitated delirium at the end of life, a short-acting agent easily titrated to effect is recommended.** Lorazepam, starting at 0.5 to 1.0 mg by mouth, vein or under the skin, is the agent of choice, chosen with the family because sedation reduces interaction and can depress breathing.\n"
       },
       {
         "options": [
@@ -143016,7 +143016,7 @@
         ]
       },
       {
-        "text": "\nTrap: Haloperidol every 30 minutes tempts because it remains first-line for terminal delirium, but it has already failed, and dosing to unresponsiveness is not a titrated sedation plan.\n\nReference · Hazzard 8e, pp. 882, 890."
+        "text": "\nTrap: Haloperidol every 30 minutes tempts because it remains first-line for terminal delirium, but it has already failed, and dosing to unresponsiveness is not a titrated sedation plan.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 890."
       }
     ],
     "content_changed": true
@@ -152066,18 +152066,18 @@
     "kind": "practice",
     "q": "An 83-year-old woman in the emergency department is drowsy, cannot recite the months backward, and has fluctuated since morning; a urinary infection is found. Her son, keen to take her home tonight, asks whether the confusion matters for her outlook. What does the evidence say?",
     "o": [
-      "It doubles her risk at 6 months, less than in the ICU",
+      "It doubles her risk at 6 months, less than in intensive care",
       "It adds no risk once the infection has been treated",
-      "It carries about a sevenfold risk of death at 6 months",
-      "It raises in-hospital death fourfold but not later risk"
+      "It raises in-hospital death fourfold but not later risk",
+      "It carries about a sevenfold risk of death at 6 months"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months; in the ICU it carries a fourfold in-hospital and sixfold 6-month mortality risk, and clinicians miss up to 70% to 85% of cases.**\n\n**A. It doubles her risk at 6 months, less than in the ICU.** The emergency department figure is sevenfold, above even the sixfold 6-month risk in the ICU.\n**B. It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection.\n**C. It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk.\n**D. It raises in-hospital death fourfold but not later risk.** That figure is the ICU in-hospital risk; emergency department delirium raises 6-month mortality.\n\nTrap: Fourfold in-hospital death without later risk tempts because fourfold is a quoted delirium figure, but that is the ICU in-hospital risk; emergency department delirium carries a sevenfold 6-month risk.\n\nReference · Hazzard 8e, p. 880.",
-    "ref": "Hazzard 8e, p. 880",
+    "explanation": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months.** In intensive care it carries a fourfold in-hospital mortality risk, and clinicians miss up to 70% to 85% of cases.\n\n**A. It doubles her risk at 6 months, less than in intensive care.** The emergency department figure is sevenfold, far above a doubling, and it applies to 6-month mortality.\n**B. It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection, so treating the infection does not remove the risk.\n**C. It raises in-hospital death fourfold but not later risk.** A fourfold in-hospital risk is the intensive care figure, whereas emergency department delirium raises 6-month mortality.\n**D. It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk, which is why her confusion changes the plan for tonight.\n\nTrap: Fourfold in-hospital death without later risk is tempting because fourfold is a quoted delirium figure, but it is the intensive care in-hospital risk.\n\nReference · Hazzard 8e, ch. 58, pp. 879–880.",
+    "ref": "Hazzard 8e, ch. 58, pp. 879–880",
     "images": [],
     "topic": 5,
     "law": false,
@@ -152085,46 +152085,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 880",
+      "locator": "pp. 879–880",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It doubles her risk at 6 months, less than in the ICU.** The emergency department figure is sevenfold, above even the sixfold 6-month risk in the ICU."
+          "body": ". It doubles her risk at 6 months, less than in intensive care.** The emergency department figure is sevenfold, far above a doubling, and it applies to 6-month mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection."
+          "body": ". It adds no risk once the infection has been treated.** Delirium is a marker of poor prognosis in its own right, not only of the infection, so treating the infection does not remove the risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk."
+          "body": ". It raises in-hospital death fourfold but not later risk.** A fourfold in-hospital risk is the intensive care figure, whereas emergency department delirium raises 6-month mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It raises in-hospital death fourfold but not later risk.** That figure is the ICU in-hospital risk; emergency department delirium raises 6-month mortality."
+          "body": ". It carries about a sevenfold risk of death at 6 months.** Emergency department delirium carries about a sevenfold 6-month mortality risk, which is why her confusion changes the plan for tonight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months; in the ICU it carries a fourfold in-hospital and sixfold 6-month mortality risk, and clinicians miss up to 70% to 85% of cases.**\n"
+        "text": "**Delirium in the emergency department is associated with a sevenfold increased risk of death at 6 months.** In intensive care it carries a fourfold in-hospital mortality risk, and clinicians miss up to 70% to 85% of cases.\n"
       },
       {
         "options": [
@@ -152147,7 +152147,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fourfold in-hospital death without later risk tempts because fourfold is a quoted delirium figure, but that is the ICU in-hospital risk; emergency department delirium carries a sevenfold 6-month risk.\n\nReference · Hazzard 8e, p. 880."
+        "text": "\nTrap: Fourfold in-hospital death without later risk is tempting because fourfold is a quoted delirium figure, but it is the intensive care in-hospital risk.\n\nReference · Hazzard 8e, ch. 58, pp. 879–880."
       }
     ],
     "content_changed": true
@@ -152709,20 +152709,20 @@
     "id": "mcq-5147a78085d0ebd52ab07d45",
     "sourceIndex": 1800,
     "kind": "practice",
-    "q": "A 78-year-old woman is on day 2 after femoral endarterectomy. She takes gabapentin 300 mg three times daily for diabetic neuropathy and since surgery has received oxycodone 5 mg every 4 hours. Tonight she is CAM-positive, drowsy, and seeing figures at the foot of the bed; she has no focal neurologic findings. Creatinine is 1.8 mg/dL (1.2 before surgery); sodium and glucose are normal. Which medication change is appropriate while the rest of the evaluation proceeds?",
+    "q": "A 78-year-old woman is on day 2 after femoral endarterectomy. She takes gabapentin 300 mg three times daily for diabetic neuropathy and since surgery has received oxycodone 5 mg every 4 hours. Tonight the Confusion Assessment Method is positive; she is drowsy and seeing figures at the foot of the bed, and she has no focal neurologic findings. Creatinine is 1.8 mg/dL (1.2 before surgery); sodium and glucose are normal. Which medication change is appropriate while the rest of the evaluation proceeds?",
     "o": [
+      "Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain",
       "Keep the gabapentin and stop the oxycodone, as the opioid alone explains the drowsiness",
-      "Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain control",
-      "Add zolpidem at night to restore her sleep before any change is made to her pain drugs",
+      "Add zolpidem at night to restore her sleep before any change to her pain drugs",
       "Switch the gabapentin to pregabalin, which does not build up as kidney function falls"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Gabapentin is renally cleared and is to be avoided in renal impairment and with a concurrent opioid; psychoactive drugs are stopped or minimized in delirium.** Pain is reassessed, because untreated pain is not the aim of the change.\n\n**A. Keep the gabapentin and stop the oxycodone, as the opioid alone explains the drowsiness.** The gabapentin is accumulating as her creatinine rises and adds to the opioid's sedation; stopping only the opioid leaves that and may leave her in pain.\n**B. Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain control.** Her falling kidney function and concurrent oxycodone are both reasons to avoid gabapentin, and her pain is then reassessed.\n**C. Add zolpidem at night to restore her sleep before any change is made to her pain drugs.** A hypnotic adds another deliriogenic drug before the culprits are dealt with.\n**D. Switch the gabapentin to pregabalin, which does not build up as kidney function falls.** Pregabalin is also renally cleared, with a dose reduction below a clearance of 60 mL/min for central nervous system effects.\n\nTrap: Keeping the gabapentin and stopping only the oxycodone tempts because opioids are a familiar cause of postoperative drowsiness, but gabapentin accumulates as the kidneys fail and is to be avoided with a concurrent opioid.\n\nReference · Hazzard 8e, p. 885; p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
-    "ref": "Hazzard 8e, p. 885; p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6",
+    "explanation": "**Gabapentin is renally cleared and is to be avoided in renal impairment and with a concurrent opioid, and psychoactive drugs are stopped or minimized in delirium.** Pain is reassessed, because leaving her in pain is not the aim of the change.\n\n**A. Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain.** Her falling kidney function and concurrent oxycodone are both reasons to avoid gabapentin, and her pain is then reassessed.\n**B. Keep the gabapentin and stop the oxycodone, as the opioid alone explains the drowsiness.** The gabapentin accumulates as her creatinine rises and adds to the opioid's sedation, so stopping only the opioid leaves that and may leave her in pain.\n**C. Add zolpidem at night to restore her sleep before any change to her pain drugs.** Zolpidem adds another drug that induces delirium before the culprits are dealt with.\n**D. Switch the gabapentin to pregabalin, which does not build up as kidney function falls.** Pregabalin is also renally cleared, with a dose reduction below a clearance of 60 mL/min for central nervous system effects.\n\nTrap: Keeping the gabapentin and stopping only the oxycodone tempts because opioids are a familiar cause of postoperative drowsiness, but gabapentin accumulates as the kidneys fail and is to be avoided with a concurrent opioid.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 885, and ch. 68, p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "ref": "Hazzard 8e, ch. 58, pp. 883, 885, and ch. 68, p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 5,
     "law": false,
@@ -152730,33 +152730,33 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58 and Ch. 68; AGS Beers Criteria 2023",
-      "locator": "p. 885; p. 1063, Table 68-8; Beers 2023 Table 6",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58 and Ch. 68; American Geriatrics Society 2023 Updated AGS Beers Criteria",
+      "locator": "ch. 58, pp. 883, 885; ch. 68, p. 1063, Table 68-8; Beers 2023 Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep the gabapentin and stop the oxycodone, as the opioid alone explains the drowsiness.** The gabapentin is accumulating as her creatinine rises and adds to the opioid's sedation; stopping only the opioid leaves that and may leave her in pain."
+          "body": ". Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain.** Her falling kidney function and concurrent oxycodone are both reasons to avoid gabapentin, and her pain is then reassessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop or cut the gabapentin, given her kidneys and the opioid, and reassess her pain control.** Her falling kidney function and concurrent oxycodone are both reasons to avoid gabapentin, and her pain is then reassessed."
+          "body": ". Keep the gabapentin and stop the oxycodone, as the opioid alone explains the drowsiness.** The gabapentin accumulates as her creatinine rises and adds to the opioid's sedation, so stopping only the opioid leaves that and may leave her in pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add zolpidem at night to restore her sleep before any change is made to her pain drugs.** A hypnotic adds another deliriogenic drug before the culprits are dealt with."
+          "body": ". Add zolpidem at night to restore her sleep before any change to her pain drugs.** Zolpidem adds another drug that induces delirium before the culprits are dealt with."
         }
       ],
       [
@@ -152769,7 +152769,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Gabapentin is renally cleared and is to be avoided in renal impairment and with a concurrent opioid; psychoactive drugs are stopped or minimized in delirium.** Pain is reassessed, because untreated pain is not the aim of the change.\n"
+        "text": "**Gabapentin is renally cleared and is to be avoided in renal impairment and with a concurrent opioid, and psychoactive drugs are stopped or minimized in delirium.** Pain is reassessed, because leaving her in pain is not the aim of the change.\n"
       },
       {
         "options": [
@@ -152792,7 +152792,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the gabapentin and stopping only the oxycodone tempts because opioids are a familiar cause of postoperative drowsiness, but gabapentin accumulates as the kidneys fail and is to be avoided with a concurrent opioid.\n\nReference · Hazzard 8e, p. 885; p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6."
+        "text": "\nTrap: Keeping the gabapentin and stopping only the oxycodone tempts because opioids are a familiar cause of postoperative drowsiness, but gabapentin accumulates as the kidneys fail and is to be avoided with a concurrent opioid.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 885, and ch. 68, p. 1063, Table 68-8; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6."
       }
     ],
     "content_changed": true
@@ -154460,17 +154460,17 @@
     "q": "An 86-year-old woman with heart failure had her furosemide raised from 40 to 80 mg daily a week ago for ankle swelling. Over 2 days she has become drowsy and inattentive. Her mouth is dry, blood pressure falls from 128/70 mm Hg lying to 104/60 mm Hg standing, her lungs are clear, and there is no edema. Urea is 31 mg/dL with creatinine 1.0 mg/dL (urea-to-creatinine ratio 31), and sodium is 147 mmol/L. Which plan addresses her delirium?",
     "o": [
       "Keep the furosemide and restrict fluids, as heart failure itself may cause confusion",
-      "Hold or reduce the furosemide and replete fluids, weighing her and checking her chest",
       "Give haloperidol for the confusion and recheck her volume after the delirium settles",
+      "Hold or reduce the furosemide and replete fluids, checking weight and chest",
       "Raise the furosemide further, since a failing heart often presents as confusion"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated urea-to-creatinine ratio, and the tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema, and orthostatic hypotension point to overdiuresis.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium.\n**B. Hold or reduce the furosemide and replete fluids, weighing her and checking her chest.** Removing the cause and restoring volume treats the precipitant, and weights and lung checks guard against overcorrection.\n**C. Give haloperidol for the confusion and recheck her volume after the delirium settles.** A drug for confusion leaves the dehydration untreated, and she is drowsy rather than dangerously agitated.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but her clear lungs, no edema, high ratio, and postural drop show the opposite problem.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a urea-to-creatinine ratio of 31, and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5.",
-    "ref": "Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5",
+    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated urea-to-creatinine ratio, and the tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high urea-to-creatinine ratio and a postural drop show the opposite problem.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a urea-to-creatinine ratio of 31 and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -154478,46 +154478,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 882, Table 58-1; p. 888, Table 58-5",
+      "locator": "p. 882, Table 58-1; pp. 888–889, Table 58-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium."
+          "body": ". Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hold or reduce the furosemide and replete fluids, weighing her and checking her chest.** Removing the cause and restoring volume treats the precipitant, and weights and lung checks guard against overcorrection."
+          "body": ". Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give haloperidol for the confusion and recheck her volume after the delirium settles.** A drug for confusion leaves the dehydration untreated, and she is drowsy rather than dangerously agitated."
+          "body": ". Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but her clear lungs, no edema, high ratio, and postural drop show the opposite problem."
+          "body": ". Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high urea-to-creatinine ratio and a postural drop show the opposite problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated urea-to-creatinine ratio, and the tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema, and orthostatic hypotension point to overdiuresis.\n"
+        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated urea-to-creatinine ratio, and the tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n"
       },
       {
         "options": [
@@ -154540,7 +154540,7 @@
         ]
       },
       {
-        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a urea-to-creatinine ratio of 31, and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, pp. 882, 888, Tables 58-1 and 58-5."
+        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a urea-to-creatinine ratio of 31 and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5."
       }
     ],
     "content_changed": true
@@ -154827,20 +154827,20 @@
     "id": "mcq-86175617f99098e659f10da9",
     "sourceIndex": 1823,
     "kind": "practice",
-    "q": "An 81-year-old man with severe COPD on home oxygen at 2 L/min and mild cognitive impairment has had 3 days of worsening confusion, daytime sleepiness, and poor nights. He finished antibiotics for an exacerbation last week and is on a prednisone taper, now at 20 mg. Temazepam 15 mg at night was started a week ago. He breathes quietly at 16 breaths/min, oxygen saturation is 91% on his usual oxygen, and the chest is no worse than usual. Which step is most important now?",
+    "q": "An 81-year-old man with severe chronic obstructive pulmonary disease on home oxygen at 2 L/min and mild cognitive impairment has had 3 days of worsening confusion, daytime sleepiness, and poor nights. He finished antibiotics for an exacerbation last week and is on a prednisone taper, now at 20 mg. Temazepam 15 mg at night was started a week ago. He breathes quietly at 16 breaths/min, oxygen saturation is 91% on his usual oxygen, and the chest is no worse than usual. Which step is most important now?",
     "o": [
       "Raise the prednisone back to 40 mg, since his confusion may reflect a relapse",
-      "Stop the temazepam and check an arterial blood gas for occult respiratory failure",
+      "Stop the temazepam and check a blood gas for hidden respiratory failure",
       "Change the temazepam to zolpidem 5 mg, which is gentler on breathing at night",
-      "Arrange a head CT, as new confusion with sleepiness may reflect a small stroke"
+      "Arrange brain imaging, as new confusion with sleepiness may reflect a small stroke"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Benzodiazepines induce or worsen delirium, and occult respiratory failure is an increasingly recognized precipitant in older patients, who often lack dyspnea and tachypnea.** In pulmonary disease an arterial blood gas belongs in the delirium evaluation.\n\n**A. Raise the prednisone back to 40 mg, since his confusion may reflect a relapse.** Corticosteroids also induce or worsen delirium, and his chest is no worse, so a higher dose adds a culprit.\n**B. Stop the temazepam and check an arterial blood gas for occult respiratory failure.** The benzodiazepine started a week ago fits the timing, and sleepiness with quiet breathing in severe COPD can hide carbon dioxide retention that only a blood gas shows.\n**C. Change the temazepam to zolpidem 5 mg, which is gentler on breathing at night.** Nonbenzodiazepine hypnotics such as zolpidem are on the same deliriogenic list.\n**D. Arrange a head CT, as new confusion with sleepiness may reflect a small stroke.** Imaging is kept for focal signs, head trauma, or no other identifiable cause; he has two likely causes and no focal findings.\n\nTrap: Changing temazepam to zolpidem tempts as a gentler hypnotic, but zolpidem is on the same list of drugs that induce or worsen delirium, and the switch leaves possible carbon dioxide retention unchecked.\n\nReference · Hazzard 8e, pp. 882–883, 885, Table 58-2.",
-    "ref": "Hazzard 8e, pp. 882–883, 885, Table 58-2",
+    "explanation": "**Benzodiazepines induce or worsen delirium, and occult respiratory failure is a growing precipitant in older patients, who often lack dyspnea and tachypnea.** In pulmonary disease an arterial blood gas belongs in the delirium evaluation.\n\n**A. Raise the prednisone back to 40 mg, since his confusion may reflect a relapse.** Corticosteroids also induce or worsen delirium, and his chest is no worse, so a higher dose adds a culprit.\n**B. Stop the temazepam and check a blood gas for hidden respiratory failure.** The benzodiazepine started a week ago fits the timing, and sleepiness with quiet breathing in severe lung disease can hide carbon dioxide retention that only a blood gas shows.\n**C. Change the temazepam to zolpidem 5 mg, which is gentler on breathing at night.** Nonbenzodiazepine hypnotics such as zolpidem are on the same list of drugs that induce or worsen delirium.\n**D. Arrange brain imaging, as new confusion with sleepiness may reflect a small stroke.** Imaging is kept for focal signs, head trauma or no other identifiable cause, and he has two likely causes and no focal findings.\n\nTrap: Changing temazepam to zolpidem tempts as a gentler hypnotic, but zolpidem is on the same list of drugs that induce or worsen delirium, and the switch leaves possible carbon dioxide retention unchecked.\n\nReference · Hazzard 8e, ch. 58, pp. 882–883, 885, Table 58-2.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882–883, 885, Table 58-2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -154848,12 +154848,12 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 882–883, 885, Table 58-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
@@ -154867,27 +154867,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the temazepam and check an arterial blood gas for occult respiratory failure.** The benzodiazepine started a week ago fits the timing, and sleepiness with quiet breathing in severe COPD can hide carbon dioxide retention that only a blood gas shows."
+          "body": ". Stop the temazepam and check a blood gas for hidden respiratory failure.** The benzodiazepine started a week ago fits the timing, and sleepiness with quiet breathing in severe lung disease can hide carbon dioxide retention that only a blood gas shows."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change the temazepam to zolpidem 5 mg, which is gentler on breathing at night.** Nonbenzodiazepine hypnotics such as zolpidem are on the same deliriogenic list."
+          "body": ". Change the temazepam to zolpidem 5 mg, which is gentler on breathing at night.** Nonbenzodiazepine hypnotics such as zolpidem are on the same list of drugs that induce or worsen delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange a head CT, as new confusion with sleepiness may reflect a small stroke.** Imaging is kept for focal signs, head trauma, or no other identifiable cause; he has two likely causes and no focal findings."
+          "body": ". Arrange brain imaging, as new confusion with sleepiness may reflect a small stroke.** Imaging is kept for focal signs, head trauma or no other identifiable cause, and he has two likely causes and no focal findings."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Benzodiazepines induce or worsen delirium, and occult respiratory failure is an increasingly recognized precipitant in older patients, who often lack dyspnea and tachypnea.** In pulmonary disease an arterial blood gas belongs in the delirium evaluation.\n"
+        "text": "**Benzodiazepines induce or worsen delirium, and occult respiratory failure is a growing precipitant in older patients, who often lack dyspnea and tachypnea.** In pulmonary disease an arterial blood gas belongs in the delirium evaluation.\n"
       },
       {
         "options": [
@@ -154910,7 +154910,7 @@
         ]
       },
       {
-        "text": "\nTrap: Changing temazepam to zolpidem tempts as a gentler hypnotic, but zolpidem is on the same list of drugs that induce or worsen delirium, and the switch leaves possible carbon dioxide retention unchecked.\n\nReference · Hazzard 8e, pp. 882–883, 885, Table 58-2."
+        "text": "\nTrap: Changing temazepam to zolpidem tempts as a gentler hypnotic, but zolpidem is on the same list of drugs that induce or worsen delirium, and the switch leaves possible carbon dioxide retention unchecked.\n\nReference · Hazzard 8e, ch. 58, pp. 882–883, 885, Table 58-2."
       }
     ],
     "content_changed": true
@@ -155011,20 +155011,20 @@
     "id": "mcq-0f1e3e7869e11fc1cd38677a",
     "sourceIndex": 1825,
     "kind": "practice",
-    "q": "An 85-year-old man with COPD and chronic kidney disease is on a general medical ward, without cardiac monitoring, with pneumonia. On day 2 he pulls out his oxygen tubing and intravenous line and strikes at staff, despite a sitter and his son at the bedside. He has never taken an antipsychotic. The team decides on haloperidol. Which first order is appropriate?",
+    "q": "An 85-year-old man with chronic obstructive pulmonary disease and chronic kidney disease is on a general medical ward, without cardiac monitoring, with pneumonia. On day 2 he pulls out his oxygen tubing and intravenous line and strikes at staff, despite a sitter and his son at the bedside. He has never taken an antipsychotic. The team decides on haloperidol. Which first order is appropriate?",
     "o": [
+      "Haloperidol 0.25 mg by mouth or into muscle, repeated half-hourly if needed",
       "Haloperidol 2 mg intravenously now, repeated every hour until he is asleep",
-      "Haloperidol 0.25 mg by mouth or intramuscularly, repeated every 30 minutes as needed",
-      "Haloperidol 0.25 mg intravenously on the ward, as the vein gives the quickest control",
-      "Haloperidol 5 mg intramuscularly once, the dose most older patients need to settle"
+      "Haloperidol 0.25 mg intravenously on the ward, since the vein acts fastest",
+      "Haloperidol 5 mg into muscle once, the dose most older patients need to settle"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Haloperidol for delirium starts at 0.25 mg, repeated every 30 minutes after vital signs are rechecked, toward an awake but manageable patient.** The intravenous route is reserved for monitored settings because of the risk of torsades and sudden death, and most antipsychotic-naive older patients need a total of no more than 2.5 mg.\n\n**A. Haloperidol 2 mg intravenously now, repeated every hour until he is asleep.** The dose is eight times the starting dose, the route needs monitoring, and sleep is not the end point.\n**B. Haloperidol 0.25 mg by mouth or intramuscularly, repeated every 30 minutes as needed.** The starting dose by a route with a more suitable duration of action, repeated every 30 minutes after vital signs are rechecked, fits an unmonitored ward.\n**C. Haloperidol 0.25 mg intravenously on the ward, as the vein gives the quickest control.** The dose is right, but intravenous haloperidol is reserved for monitored settings because of torsades and sudden death.\n**D. Haloperidol 5 mg intramuscularly once, the dose most older patients need to settle.** Five milligrams is twice the total that most antipsychotic-naive older patients should need.\n\nTrap: Giving 0.25 mg intravenously on the ward tempts because the dose is correct and the vein gives the quickest control, but without cardiac monitoring the intravenous route risks torsades and sudden death.\n\nReference · Hazzard 8e, p. 889.",
-    "ref": "Hazzard 8e, p. 889",
+    "explanation": "**Haloperidol for delirium starts at 0.25 mg, repeated every 30 minutes after vital signs are rechecked, toward an awake but manageable patient.** The intravenous route is reserved for monitored settings because of the risk of torsades and sudden death.\n\n**A. Haloperidol 0.25 mg by mouth or into muscle, repeated half-hourly if needed.** The starting dose by mouth or into muscle, repeated every 30 minutes after vital signs are rechecked, fits an unmonitored ward.\n**B. Haloperidol 2 mg intravenously now, repeated every hour until he is asleep.** The dose is eight times the starting dose, the route needs monitoring, and sleep is not the end point.\n**C. Haloperidol 0.25 mg intravenously on the ward, since the vein acts fastest.** The dose is right, but intravenous haloperidol is reserved for monitored settings because of torsades and sudden death.\n**D. Haloperidol 5 mg into muscle once, the dose most older patients need to settle.** Five milligrams is twice the total of 2.5 mg that most antipsychotic-naive older patients should need.\n\nTrap: Giving 0.25 mg intravenously on the ward tempts because the dose is correct and the vein gives the quickest control, but without cardiac monitoring the intravenous route risks torsades and sudden death.\n\nReference · Hazzard 8e, ch. 58, p. 889.",
+    "ref": "Hazzard 8e, ch. 58, p. 889",
     "images": [],
     "topic": 5,
     "law": false,
@@ -155032,46 +155032,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 889",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Haloperidol 2 mg intravenously now, repeated every hour until he is asleep.** The dose is eight times the starting dose, the route needs monitoring, and sleep is not the end point."
+          "body": ". Haloperidol 0.25 mg by mouth or into muscle, repeated half-hourly if needed.** The starting dose by mouth or into muscle, repeated every 30 minutes after vital signs are rechecked, fits an unmonitored ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Haloperidol 0.25 mg by mouth or intramuscularly, repeated every 30 minutes as needed.** The starting dose by a route with a more suitable duration of action, repeated every 30 minutes after vital signs are rechecked, fits an unmonitored ward."
+          "body": ". Haloperidol 2 mg intravenously now, repeated every hour until he is asleep.** The dose is eight times the starting dose, the route needs monitoring, and sleep is not the end point."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Haloperidol 0.25 mg intravenously on the ward, as the vein gives the quickest control.** The dose is right, but intravenous haloperidol is reserved for monitored settings because of torsades and sudden death."
+          "body": ". Haloperidol 0.25 mg intravenously on the ward, since the vein acts fastest.** The dose is right, but intravenous haloperidol is reserved for monitored settings because of torsades and sudden death."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Haloperidol 5 mg intramuscularly once, the dose most older patients need to settle.** Five milligrams is twice the total that most antipsychotic-naive older patients should need."
+          "body": ". Haloperidol 5 mg into muscle once, the dose most older patients need to settle.** Five milligrams is twice the total of 2.5 mg that most antipsychotic-naive older patients should need."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Haloperidol for delirium starts at 0.25 mg, repeated every 30 minutes after vital signs are rechecked, toward an awake but manageable patient.** The intravenous route is reserved for monitored settings because of the risk of torsades and sudden death, and most antipsychotic-naive older patients need a total of no more than 2.5 mg.\n"
+        "text": "**Haloperidol for delirium starts at 0.25 mg, repeated every 30 minutes after vital signs are rechecked, toward an awake but manageable patient.** The intravenous route is reserved for monitored settings because of the risk of torsades and sudden death.\n"
       },
       {
         "options": [
@@ -155094,7 +155094,7 @@
         ]
       },
       {
-        "text": "\nTrap: Giving 0.25 mg intravenously on the ward tempts because the dose is correct and the vein gives the quickest control, but without cardiac monitoring the intravenous route risks torsades and sudden death.\n\nReference · Hazzard 8e, p. 889."
+        "text": "\nTrap: Giving 0.25 mg intravenously on the ward tempts because the dose is correct and the vein gives the quickest control, but without cardiac monitoring the intravenous route risks torsades and sudden death.\n\nReference · Hazzard 8e, ch. 58, p. 889."
       }
     ],
     "content_changed": true
@@ -162763,20 +162763,20 @@
     "id": "mcq-f6625a4a01d8ceb3e99e5c06",
     "sourceIndex": 1911,
     "kind": "practice",
-    "q": "An 84-year-old woman is on day 3 after hemicolectomy for colon cancer. Overnight she pulled out her urinary catheter and became agitated when staff tried to replace it. The CAM shows acute onset, inattention, and disorganized thinking. She has mild dementia; electrolytes are normal and hemoglobin is 8.9 g/dL. The team confirms that the catheter has no ongoing indication; she voided 200 mL since it came out. What should be done about the catheter?",
+    "q": "An 84-year-old woman is on day 3 after hemicolectomy for colon cancer. Overnight she pulled out her urinary catheter and became agitated when staff tried to replace it. The Confusion Assessment Method shows acute onset, inattention, and disorganized thinking. She has mild dementia; electrolytes are normal and hemoglobin is 8.9 g/dL. The team confirms that the catheter has no ongoing indication; she voided 200 mL since it came out. What should be done about the catheter?",
     "o": [
       "Replace it and add soft wrist restraints so that she cannot pull it out again",
       "Replace it under haloperidol cover to allow accurate hourly urine output",
-      "Leave it out and check that she empties her bladder with a voiding trial",
-      "Replace it until she is fully oriented, then remove it before discharge"
+      "Replace it until she is fully oriented, then remove it before discharge",
+      "Leave it out and check that she empties her bladder with a voiding trial"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Indwelling bladder catheters and physical restraints immobilize patients and are validated precipitants of delirium; minimizing immobilizing equipment is a tested intervention.** A catheter without an indication is left out, with a check that she voids.\n\n**A. Replace it and add soft wrist restraints so that she cannot pull it out again.** Restraints add a second precipitant, increasing agitation, injury, and delirium.\n**B. Replace it under haloperidol cover to allow accurate hourly urine output.** Using an antipsychotic to keep an unneeded device in place adds a drug without an indication.\n**C. Leave it out and check that she empties her bladder with a voiding trial.** Removing the catheter removes a precipitant, and the voiding trial checks safely that she empties her bladder.\n**D. Replace it until she is fully oriented, then remove it before discharge.** Keeping the catheter until the delirium clears sustains a factor that keeps the delirium going.\n\nTrap: Replacing the catheter until she is oriented tempts as a short-term measure, but the catheter is itself a validated precipitant, so keeping it prolongs the delirium it waits on.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5.",
-    "ref": "Hazzard 8e, pp. 882, 888, Table 58-5",
+    "explanation": "**Indwelling bladder catheters and physical restraints immobilize patients and are validated precipitants of delirium, and minimizing immobilizing equipment is a tested intervention.** A catheter without an indication is left out, with a check that she voids.\n\n**A. Replace it and add soft wrist restraints so that she cannot pull it out again.** Restraints add a second precipitant and lead to increased agitation, injury and worsening delirium, so they compound the problem.\n**B. Replace it under haloperidol cover to allow accurate hourly urine output.** Using an antipsychotic to keep an unneeded device in place adds a drug without an indication, because she endangers no needed therapy.\n**C. Replace it until she is fully oriented, then remove it before discharge.** Keeping the catheter until the delirium clears sustains a validated precipitant that keeps the delirium going.\n**D. Leave it out and check that she empties her bladder with a voiding trial.** Removing the catheter removes a precipitant, and the voiding trial checks safely that she empties her bladder.\n\nTrap: Replacing the catheter until she is oriented tempts as a short-term measure, but the catheter is itself a validated precipitant, so keeping it prolongs the delirium it waits on.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -162784,46 +162784,46 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 882, 888, Table 58-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace it and add soft wrist restraints so that she cannot pull it out again.** Restraints add a second precipitant, increasing agitation, injury, and delirium."
+          "body": ". Replace it and add soft wrist restraints so that she cannot pull it out again.** Restraints add a second precipitant and lead to increased agitation, injury and worsening delirium, so they compound the problem."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace it under haloperidol cover to allow accurate hourly urine output.** Using an antipsychotic to keep an unneeded device in place adds a drug without an indication."
+          "body": ". Replace it under haloperidol cover to allow accurate hourly urine output.** Using an antipsychotic to keep an unneeded device in place adds a drug without an indication, because she endangers no needed therapy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Leave it out and check that she empties her bladder with a voiding trial.** Removing the catheter removes a precipitant, and the voiding trial checks safely that she empties her bladder."
+          "body": ". Replace it until she is fully oriented, then remove it before discharge.** Keeping the catheter until the delirium clears sustains a validated precipitant that keeps the delirium going."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Replace it until she is fully oriented, then remove it before discharge.** Keeping the catheter until the delirium clears sustains a factor that keeps the delirium going."
+          "body": ". Leave it out and check that she empties her bladder with a voiding trial.** Removing the catheter removes a precipitant, and the voiding trial checks safely that she empties her bladder."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Indwelling bladder catheters and physical restraints immobilize patients and are validated precipitants of delirium; minimizing immobilizing equipment is a tested intervention.** A catheter without an indication is left out, with a check that she voids.\n"
+        "text": "**Indwelling bladder catheters and physical restraints immobilize patients and are validated precipitants of delirium, and minimizing immobilizing equipment is a tested intervention.** A catheter without an indication is left out, with a check that she voids.\n"
       },
       {
         "options": [
@@ -162846,7 +162846,7 @@
         ]
       },
       {
-        "text": "\nTrap: Replacing the catheter until she is oriented tempts as a short-term measure, but the catheter is itself a validated precipitant, so keeping it prolongs the delirium it waits on.\n\nReference · Hazzard 8e, pp. 882, 888, Table 58-5."
+        "text": "\nTrap: Replacing the catheter until she is oriented tempts as a short-term measure, but the catheter is itself a validated precipitant, so keeping it prolongs the delirium it waits on.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888, Table 58-5."
       }
     ],
     "content_changed": true
@@ -164335,20 +164335,20 @@
     "id": "mcq-4062961e61fb6205290592dd",
     "sourceIndex": 1928,
     "kind": "practice",
-    "q": "An 82-year-old nursing-home resident with advanced dementia and breast cancer metastatic to bone has had 2 days of shouting, food refusal, and pulling at her clothes. She is nonverbal at baseline. She grimaces on abdominal palpation and has not opened her bowels for 4 days. Temperature is 37.1°C, pulse 88/min, and blood pressure 142/78 mm Hg; there are no focal neurologic findings. She takes memantine and regular paracetamol. Her daughter wants her kept comfortable but not sent to hospital unless needed. Which approach is best?",
+    "q": "An 82-year-old nursing-home resident with advanced dementia and breast cancer metastatic to bone has had 2 days of shouting, food refusal, and pulling at her clothes. She is nonverbal at baseline. She grimaces on abdominal palpation and has passed no stool for 4 days. Temperature is 37.1°C, pulse 88/min, and blood pressure 142/78 mm Hg, and she is neurologically nonfocal. She takes memantine and regular paracetamol. Her daughter wants her kept comfortable and sent to hospital only if needed. Which approach is best?",
     "o": [
       "Start low-dose haloperidol for the agitation, since she is near the end of life",
+      "Examine her fully and check serum calcium, glucose and kidney function",
       "Arrange brain imaging to look for metastases as the cause of the change",
-      "Examine her fully and check serum calcium, glucose, and kidney function",
       "Give lorazepam as needed and treat this as the final phase of dementia"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Even near the end of life, many causes of delirium are reversible, so the evaluation goes as far as the goals of care allow while symptoms are managed.** Bone metastases with constipation and abdominal pain raise hypercalcemia, a metabolic cause of delirium found by a simple blood test.\n\n**A. Start low-dose haloperidol for the agitation, since she is near the end of life.** Symptom relief is part of care, but a drug alone leaves a reversible cause, likely hypercalcemia, untreated.\n**B. Arrange brain imaging to look for metastases as the cause of the change.** Without focal signs or head trauma, brain imaging is not the first step, and her bone disease and abdominal findings suggest a metabolic cause.\n**C. Examine her fully and check serum calcium, glucose, and kidney function.** Simple tests compatible with comfort-focused care can show hypercalcemia, hypoglycemia, or renal failure, each reversible.\n**D. Give lorazepam as needed and treat this as the final phase of dementia.** Benzodiazepines are not first-line in delirium, and labelling this the final phase abandons causes that may be reversible.\n\nTrap: Treating the change as the final phase of dementia tempts because she is frail and nonverbal, but even in the terminal phase many causes are reversible, and her bone metastases point to hypercalcemia.\n\nReference · Hazzard 8e, pp. 882, 885, 888–890.",
-    "ref": "Hazzard 8e, pp. 882, 885, 888–890",
+    "explanation": "**Even near the end of life, many causes of delirium are reversible, so the evaluation goes as far as the goals of care allow while symptoms are managed.** Bone metastases with constipation and abdominal pain raise hypercalcemia, a metabolic cause found by a simple blood test.\n\n**A. Start low-dose haloperidol for the agitation, since she is near the end of life.** Symptom relief is part of care, but a drug alone leaves a reversible cause, likely hypercalcemia, untreated.\n**B. Examine her fully and check serum calcium, glucose and kidney function.** Simple tests compatible with comfort-focused care can show hypercalcemia, hypoglycemia or renal failure, each reversible.\n**C. Arrange brain imaging to look for metastases as the cause of the change.** Without focal signs or head trauma, brain imaging is not the first step, and her bone disease and abdominal findings suggest a metabolic cause.\n**D. Give lorazepam as needed and treat this as the final phase of dementia.** Benzodiazepines are not first-line in delirium, and labelling this the final phase abandons causes that may be reversible.\n\nTrap: Treating the change as the final phase of dementia tempts because she is frail and nonverbal, but even in the terminal phase many causes are reversible, and her bone metastases point to hypercalcemia.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 885, 889–890.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882, 885, 889–890",
     "images": [],
     "topic": 5,
     "law": false,
@@ -164356,12 +164356,12 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "pp. 882, 885, 888–890",
+      "locator": "pp. 882, 885, 889–890",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
@@ -164375,14 +164375,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange brain imaging to look for metastases as the cause of the change.** Without focal signs or head trauma, brain imaging is not the first step, and her bone disease and abdominal findings suggest a metabolic cause."
+          "body": ". Examine her fully and check serum calcium, glucose and kidney function.** Simple tests compatible with comfort-focused care can show hypercalcemia, hypoglycemia or renal failure, each reversible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Examine her fully and check serum calcium, glucose, and kidney function.** Simple tests compatible with comfort-focused care can show hypercalcemia, hypoglycemia, or renal failure, each reversible."
+          "body": ". Arrange brain imaging to look for metastases as the cause of the change.** Without focal signs or head trauma, brain imaging is not the first step, and her bone disease and abdominal findings suggest a metabolic cause."
         }
       ],
       [
@@ -164395,7 +164395,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Even near the end of life, many causes of delirium are reversible, so the evaluation goes as far as the goals of care allow while symptoms are managed.** Bone metastases with constipation and abdominal pain raise hypercalcemia, a metabolic cause of delirium found by a simple blood test.\n"
+        "text": "**Even near the end of life, many causes of delirium are reversible, so the evaluation goes as far as the goals of care allow while symptoms are managed.** Bone metastases with constipation and abdominal pain raise hypercalcemia, a metabolic cause found by a simple blood test.\n"
       },
       {
         "options": [
@@ -164418,7 +164418,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treating the change as the final phase of dementia tempts because she is frail and nonverbal, but even in the terminal phase many causes are reversible, and her bone metastases point to hypercalcemia.\n\nReference · Hazzard 8e, pp. 882, 885, 888–890."
+        "text": "\nTrap: Treating the change as the final phase of dementia tempts because she is frail and nonverbal, but even in the terminal phase many causes are reversible, and her bone metastases point to hypercalcemia.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 885, 889–890."
       }
     ],
     "content_changed": true
@@ -170869,20 +170869,20 @@
     "id": "mcq-3ee13517fb25c7db1b3e744d",
     "sourceIndex": 1999,
     "kind": "practice",
-    "q": "An 84-year-old woman with mild cognitive impairment and stage 4 chronic kidney disease is on day 3 of treatment for pneumonia with levofloxacin. Tonight she is CAM-positive, agitated, and seeing people in her room; she pulls at a urinary catheter that is no longer needed. She takes acetaminophen, amlodipine, and atorvastatin. The night doctor is asked for something to help her sleep. Which order is most appropriate?",
+    "q": "An 84-year-old woman with mild cognitive impairment and stage 4 chronic kidney disease is on day 3 of treatment for pneumonia with levofloxacin. Tonight the Confusion Assessment Method is positive; she is agitated, seeing people in her room, and pulling at a urinary catheter whose indication has ended. She takes acetaminophen, amlodipine, and atorvastatin. The night doctor is asked for something to help her sleep. Which order is most appropriate?",
     "o": [
-      "Diphenhydramine 25 mg at night as needed, a mild sleep aid for agitation",
-      "Keep the catheter and give haloperidol 0.25 mg if she pulls at it again",
       "Remove the catheter, check that she voids, and use nondrug sleep measures",
+      "Diphenhydramine 25 mg at night, a mild sleep aid for the agitation",
+      "Keep the catheter and give haloperidol 0.25 mg if she pulls at it again",
       "Olanzapine 2.5 mg intramuscularly now, to calm her for the rest of the night"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**An unneeded bladder catheter is a precipitant and is removed, and sleep is supported without drugs; antipsychotics are kept for agitation that endangers safety or care.** Antihistamines such as diphenhydramine are anticholinergic and worsen delirium.\n\n**A. Diphenhydramine 25 mg at night as needed, a mild sleep aid for agitation.** Anticholinergic drugs carry a 5- to 12-fold increase in delirium risk, so this sleep aid can deepen her delirium.\n**B. Keep the catheter and give haloperidol 0.25 mg if she pulls at it again.** The device provoking the agitation stays, and an antipsychotic is used to protect something she does not need.\n**C. Remove the catheter, check that she voids, and use nondrug sleep measures.** Removing the catheter removes both a precipitant and the target of her agitation; warm drinks, music, and back massage support sleep.\n**D. Olanzapine 2.5 mg intramuscularly now, to calm her for the rest of the night.** The dose fits the starting range, but nothing she is doing endangers her or needed therapy once the catheter is gone.\n\nTrap: As-needed diphenhydramine tempts as a mild over-the-counter sleep aid, but it is anticholinergic, a class with a 5- to 12-fold increase in delirium risk.\n\nReference · Hazzard 8e, pp. 882–883, 888–889, Tables 58-2 and 58-5.",
-    "ref": "Hazzard 8e, pp. 882–883, 888–889, Tables 58-2 and 58-5",
+    "explanation": "**An unneeded bladder catheter is a precipitant and is removed, and sleep is supported without drugs, while antipsychotics are kept for agitation that endangers safety or care.** Antihistamines such as diphenhydramine are anticholinergic and worsen delirium.\n\n**A. Remove the catheter, check that she voids, and use nondrug sleep measures.** Removing the catheter removes both a precipitant and the target of her agitation, and warm drinks, music and back massage support sleep.\n**B. Diphenhydramine 25 mg at night, a mild sleep aid for the agitation.** Anticholinergic drugs carry a 5- to 12-fold increase in delirium risk, so this sleep aid can deepen her delirium.\n**C. Keep the catheter and give haloperidol 0.25 mg if she pulls at it again.** The device provoking the agitation stays, and an antipsychotic is used to protect something she does not need.\n**D. Olanzapine 2.5 mg intramuscularly now, to calm her for the rest of the night.** The dose fits the starting range, but nothing she is doing endangers her or needed therapy once the catheter is gone.\n\nTrap: Diphenhydramine at night tempts as a mild over-the-counter sleep aid, but it is anticholinergic, a class with a 5- to 12-fold increase in delirium risk.\n\nReference · Hazzard 8e, ch. 58, pp. 882–883, 888–889, Tables 58-2 and 58-5.",
+    "ref": "Hazzard 8e, ch. 58, pp. 882–883, 888–889, Tables 58-2 and 58-5",
     "images": [],
     "topic": 5,
     "law": false,
@@ -170890,33 +170890,33 @@
     "chapterTitle": "Delirium",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 882–883, 888–889, Tables 58-2 and 58-5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diphenhydramine 25 mg at night as needed, a mild sleep aid for agitation.** Anticholinergic drugs carry a 5- to 12-fold increase in delirium risk, so this sleep aid can deepen her delirium."
+          "body": ". Remove the catheter, check that she voids, and use nondrug sleep measures.** Removing the catheter removes both a precipitant and the target of her agitation, and warm drinks, music and back massage support sleep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep the catheter and give haloperidol 0.25 mg if she pulls at it again.** The device provoking the agitation stays, and an antipsychotic is used to protect something she does not need."
+          "body": ". Diphenhydramine 25 mg at night, a mild sleep aid for the agitation.** Anticholinergic drugs carry a 5- to 12-fold increase in delirium risk, so this sleep aid can deepen her delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Remove the catheter, check that she voids, and use nondrug sleep measures.** Removing the catheter removes both a precipitant and the target of her agitation; warm drinks, music, and back massage support sleep."
+          "body": ". Keep the catheter and give haloperidol 0.25 mg if she pulls at it again.** The device provoking the agitation stays, and an antipsychotic is used to protect something she does not need."
         }
       ],
       [
@@ -170929,7 +170929,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**An unneeded bladder catheter is a precipitant and is removed, and sleep is supported without drugs; antipsychotics are kept for agitation that endangers safety or care.** Antihistamines such as diphenhydramine are anticholinergic and worsen delirium.\n"
+        "text": "**An unneeded bladder catheter is a precipitant and is removed, and sleep is supported without drugs, while antipsychotics are kept for agitation that endangers safety or care.** Antihistamines such as diphenhydramine are anticholinergic and worsen delirium.\n"
       },
       {
         "options": [
@@ -170952,7 +170952,7 @@
         ]
       },
       {
-        "text": "\nTrap: As-needed diphenhydramine tempts as a mild over-the-counter sleep aid, but it is anticholinergic, a class with a 5- to 12-fold increase in delirium risk.\n\nReference · Hazzard 8e, pp. 882–883, 888–889, Tables 58-2 and 58-5."
+        "text": "\nTrap: Diphenhydramine at night tempts as a mild over-the-counter sleep aid, but it is anticholinergic, a class with a 5- to 12-fold increase in delirium risk.\n\nReference · Hazzard 8e, ch. 58, pp. 882–883, 888–889, Tables 58-2 and 58-5."
       }
     ],
     "content_changed": true
@@ -244936,20 +244936,20 @@
     "id": "mcq-14048e7f3bac621d08d5fd03",
     "sourceIndex": 4647,
     "kind": "practice",
-    "q": "An 84-year-old man at home recovering from pneumonia seems \"off\" to his daughter. The visiting nurse cannot come today, so the daughter completes a family-informed delirium questionnaire by phone, and the result is negative. She asks whether she can stop worrying. What is accurate?",
+    "q": "An 84-year-old man at home recovering from pneumonia seems \"off\" to his daughter. The visiting nurse cannot come today, so the daughter completes a family-informed delirium questionnaire by phone, and the result is negative. She asks whether she can stop worrying. How should you answer?",
     "o": [
       "Yes; a negative result excludes delirium at home",
-      "Not yet; an EEG is needed to exclude delirium",
-      "Yes, if he also sleeps normally tonight at home",
-      "Not yet; such tools miss up to a third of cases"
+      "Not yet; brain wave testing is needed to exclude it",
+      "Not yet; such tools miss up to a third of cases",
+      "Yes, if he also sleeps normally tonight at home"
     ],
-    "c": 3,
+    "c": 2,
     "accepted": [
-      3
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Family-informed delirium tools, completed by clinicians or families, have sensitivities of 67% to 90% and specificities of 56% to 90%; a negative result can miss up to a third of cases, so a clinician's assessment follows when concern persists.**\n\n**A. Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative result can miss up to a third of cases.\n**B. Not yet; an EEG is needed to exclude delirium.** Delirium is diagnosed clinically; EEG is for selected cases.\n**C. Yes, if he also sleeps normally tonight at home.** A good night does not exclude a fluctuating disorder.\n**D. Not yet; such tools miss up to a third of cases.** Sensitivity of 67% to 90% means a negative tool does not exclude delirium.\n\nTrap: Accepting that a negative result excludes delirium at home tempts because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, p. 884.",
-    "ref": "Hazzard 8e, p. 884",
+    "explanation": "**Family-informed delirium tools have sensitivities of 67% to 90% and specificities of 56% to 90%, so a negative result can miss up to a third of cases.** A clinician's assessment follows when concern persists.\n\n**A. Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative family-informed result can miss up to a third of cases, so it does not exclude delirium.\n**B. Not yet; brain wave testing is needed to exclude it.** Delirium is a clinical diagnosis made at the bedside, and electroencephalography plays a limited role reserved for selected cases.\n**C. Not yet; such tools miss up to a third of cases.** A sensitivity of 67% to 90% means a negative tool misses up to a third of delirium, so a clinical assessment is still needed.\n**D. Yes, if he also sleeps normally tonight at home.** A good night does not exclude a disorder whose symptoms wax and wane over 24 hours.\n\nTrap: Accepting that a negative result excludes delirium is tempting because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, ch. 58, pp. 883–885.",
+    "ref": "Hazzard 8e, ch. 58, pp. 883–885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -244959,46 +244959,46 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
-      "locator": "p. 884",
+      "locator": "pp. 883–885",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative result can miss up to a third of cases."
+          "body": ". Yes; a negative result excludes delirium at home.** With sensitivity as low as 67%, a negative family-informed result can miss up to a third of cases, so it does not exclude delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Not yet; an EEG is needed to exclude delirium.** Delirium is diagnosed clinically; EEG is for selected cases."
+          "body": ". Not yet; brain wave testing is needed to exclude it.** Delirium is a clinical diagnosis made at the bedside, and electroencephalography plays a limited role reserved for selected cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Yes, if he also sleeps normally tonight at home.** A good night does not exclude a fluctuating disorder."
+          "body": ". Not yet; such tools miss up to a third of cases.** A sensitivity of 67% to 90% means a negative tool misses up to a third of delirium, so a clinical assessment is still needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Not yet; such tools miss up to a third of cases.** Sensitivity of 67% to 90% means a negative tool does not exclude delirium."
+          "body": ". Yes, if he also sleeps normally tonight at home.** A good night does not exclude a disorder whose symptoms wax and wane over 24 hours."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Family-informed delirium tools, completed by clinicians or families, have sensitivities of 67% to 90% and specificities of 56% to 90%; a negative result can miss up to a third of cases, so a clinician's assessment follows when concern persists.**\n"
+        "text": "**Family-informed delirium tools have sensitivities of 67% to 90% and specificities of 56% to 90%, so a negative result can miss up to a third of cases.** A clinician's assessment follows when concern persists.\n"
       },
       {
         "options": [
@@ -245021,7 +245021,7 @@
         ]
       },
       {
-        "text": "\nTrap: Accepting that a negative result excludes delirium at home tempts because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, p. 884."
+        "text": "\nTrap: Accepting that a negative result excludes delirium is tempting because the family knows him best, but these tools have sensitivities as low as 67%.\n\nReference · Hazzard 8e, ch. 58, pp. 883–885."
       }
     ],
     "content_changed": true
@@ -245124,20 +245124,20 @@
     "id": "mcq-9ea2f8a0c96c9f3eb7f2b802",
     "sourceIndex": 4649,
     "kind": "practice",
-    "q": "A 78-year-old man is brought to clinic by his daughter, who says he has not been himself for about 10 days since a chest infection: he loses track of conversations, naps by day, and seems worse some evenings. Before that he managed his own finances and drove locally. How should this change be evaluated?",
+    "q": "A 78-year-old man is brought to clinic by his daughter, who says he has been unlike himself for about 10 days since a chest infection: he loses track of conversations, naps by day, and seems worse some evenings. Before that he managed his own finances and drove locally. How should this change be evaluated?",
     "o": [
       "As dementia, since a change lasting over a week is too slow for delirium",
-      "As an acute change, with cognitive testing to establish whether it is delirium",
       "As depression, since daytime napping and poor focus followed his infection",
-      "As normal aging, with a review in 6 months to see whether it progresses"
+      "As normal aging, with a review in 6 months to see whether it progresses",
+      "As an acute change, with cognitive testing for delirium now"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Acute alterations in mental status develop over hours to weeks and are evaluated with cognitive testing for delirium; chronic changes over months to years point to dementia.** The mental status changes of delirium typically arise over hours to days, while dementia develops insidiously over weeks to months.\n\n**A. As dementia, since a change lasting over a week is too slow for delirium.** A 10-day change is an acute alteration, which the evaluation algorithm places at hours to weeks; dementia develops over months to years.\n**B. As an acute change, with cognitive testing to establish whether it is delirium.** An abrupt deterioration within weeks, with inattention, daytime drowsiness, and evening worsening, is evaluated with cognitive testing for delirium.\n**C. As depression, since daytime napping and poor focus followed his infection.** Depression is considered when delirium features are absent; his inattention and fluctuating alertness are delirium features.\n**D. As normal aging, with a review in 6 months to see whether it progresses.** Losing the thread of conversation and the ability to manage finances in 10 days is not normal aging and needs evaluation now.\n\nTrap: Calling a 10-day change too slow for delirium tempts because delirium is taught as hours to days, but acute alterations are evaluated over hours to weeks, and his inattention and drowsiness are delirium features.\n\nReference · Hazzard 8e, pp. 883, 886, Figure 58-2.",
-    "ref": "Hazzard 8e, pp. 883, 886, Figure 58-2",
+    "explanation": "**Acute alterations in mental status develop over hours to weeks and are evaluated with cognitive testing for delirium, whereas chronic changes over months to years point to dementia.** The changes of delirium typically arise over hours to days.\n\n**A. As dementia, since a change lasting over a week is too slow for delirium.** A 10-day change is an acute alteration, which the evaluation algorithm places at hours to weeks, whereas dementia develops over months to years.\n**B. As depression, since daytime napping and poor focus followed his infection.** Depression is considered when delirium features are absent, and his inattention and fluctuating alertness are delirium features.\n**C. As normal aging, with a review in 6 months to see whether it progresses.** Losing the thread of conversation and the ability to manage finances within 10 days is not normal aging and needs evaluation now.\n**D. As an acute change, with cognitive testing for delirium now.** An abrupt deterioration within weeks, with inattention, daytime drowsiness and evening worsening, is evaluated with cognitive testing for delirium.\n\nTrap: Calling a 10-day change too slow for delirium tempts because delirium is taught as hours to days, but acute alterations are evaluated over hours to weeks, and his inattention and drowsiness are delirium features.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 886, Figure 58-2.",
+    "ref": "Hazzard 8e, ch. 58, pp. 883, 886, Figure 58-2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -245151,34 +245151,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". As dementia, since a change lasting over a week is too slow for delirium.** A 10-day change is an acute alteration, which the evaluation algorithm places at hours to weeks; dementia develops over months to years."
+          "body": ". As dementia, since a change lasting over a week is too slow for delirium.** A 10-day change is an acute alteration, which the evaluation algorithm places at hours to weeks, whereas dementia develops over months to years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". As an acute change, with cognitive testing to establish whether it is delirium.** An abrupt deterioration within weeks, with inattention, daytime drowsiness, and evening worsening, is evaluated with cognitive testing for delirium."
+          "body": ". As depression, since daytime napping and poor focus followed his infection.** Depression is considered when delirium features are absent, and his inattention and fluctuating alertness are delirium features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". As depression, since daytime napping and poor focus followed his infection.** Depression is considered when delirium features are absent; his inattention and fluctuating alertness are delirium features."
+          "body": ". As normal aging, with a review in 6 months to see whether it progresses.** Losing the thread of conversation and the ability to manage finances within 10 days is not normal aging and needs evaluation now."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". As normal aging, with a review in 6 months to see whether it progresses.** Losing the thread of conversation and the ability to manage finances in 10 days is not normal aging and needs evaluation now."
+          "body": ". As an acute change, with cognitive testing for delirium now.** An abrupt deterioration within weeks, with inattention, daytime drowsiness and evening worsening, is evaluated with cognitive testing for delirium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Acute alterations in mental status develop over hours to weeks and are evaluated with cognitive testing for delirium; chronic changes over months to years point to dementia.** The mental status changes of delirium typically arise over hours to days, while dementia develops insidiously over weeks to months.\n"
+        "text": "**Acute alterations in mental status develop over hours to weeks and are evaluated with cognitive testing for delirium, whereas chronic changes over months to years point to dementia.** The changes of delirium typically arise over hours to days.\n"
       },
       {
         "options": [
@@ -245201,16 +245201,16 @@
         ]
       },
       {
-        "text": "\nTrap: Calling a 10-day change too slow for delirium tempts because delirium is taught as hours to days, but acute alterations are evaluated over hours to weeks, and his inattention and drowsiness are delirium features.\n\nReference · Hazzard 8e, pp. 883, 886, Figure 58-2."
+        "text": "\nTrap: Calling a 10-day change too slow for delirium tempts because delirium is taught as hours to days, but acute alterations are evaluated over hours to weeks, and his inattention and drowsiness are delirium features.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 886, Figure 58-2."
       }
     ],
     "sourceChecked": {
-      "release": "v691",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "pp. 883, 886, Figure 58-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "content_changed": true
   },
@@ -245218,20 +245218,20 @@
     "id": "mcq-b5c7f56bdf42643d32830b5d",
     "sourceIndex": 4650,
     "kind": "practice",
-    "q": "An 83-year-old woman with postoperative delirium has been CAM-positive every day for 4 days. Her family asks whether she is getting better, and the team wants a measure that tracks change and predicts how she will do. What should they use?",
+    "q": "An 83-year-old woman with postoperative delirium has had a positive Confusion Assessment Method (CAM) result every day for 4 days. Her family asks whether she is getting better, and the team wants a measure that tracks change and predicts how she will do. What should they use?",
     "o": [
-      "The CAM-S, which rates severity and forecasts outcomes",
       "The CAM short form, rescored each day as positive or negative",
+      "The CAM-S, which rates severity and forecasts outcomes",
       "The 4AT daily, as scores above 4 grade the severity",
-      "The UB-2 screener twice daily, counting the errors made"
+      "The two-item screener twice daily, counting the errors"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**The CAM-S, derived from the CAM, rates delirium severity and has shown predictive validity for clinical outcomes; the CAM algorithm gives a positive or negative diagnosis, and screening tools such as the 4AT and UB-2 detect rather than grade delirium.**\n\n**A. The CAM-S, which rates severity and forecasts outcomes.** The CAM-S rates severity and predicts outcomes.\n**B. The CAM short form, rescored each day as positive or negative.** The CAM algorithm gives a yes-or-no diagnosis, which cannot show improvement while it stays positive.\n**C. The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool; a score of 4 or more suggests possible delirium but does not grade it.\n**D. The UB-2 screener twice daily, counting the errors made.** The UB-2 is a 2-item screen that triggers a fuller assessment.\n\nTrap: Rescoring the CAM short form each day tempts because it is the standard instrument, but it gives only positive or negative; the CAM-S grades severity.\n\nReference · Hazzard 8e, p. 884, Table 58-3.",
-    "ref": "Hazzard 8e, p. 884, Table 58-3",
+    "explanation": "**The severity version of the Confusion Assessment Method (CAM-S) rates delirium severity and has shown predictive validity for clinical outcomes.** The standard algorithm and the screening tools give a positive or negative result rather than a grade.\n\n**A. The CAM short form, rescored each day as positive or negative.** The CAM algorithm gives a yes-or-no diagnosis, which cannot show improvement while it stays positive.\n**B. The CAM-S, which rates severity and forecasts outcomes.** The CAM-S, derived from the CAM, rates severity and has demonstrated predictive validity for relevant clinical outcomes.\n**C. The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool in which 4 or more suggests possible delirium, so it detects rather than grades it.\n**D. The two-item screener twice daily, counting the errors.** The two-item screener is positive with one or both errors and triggers a fuller assessment rather than grading severity.\n\nTrap: Rescoring the CAM short form each day is tempting because it is the standard instrument, but it gives only positive or negative, whereas the CAM-S grades severity.\n\nReference · Hazzard 8e, ch. 58, p. 884, Table 58-3.",
+    "ref": "Hazzard 8e, ch. 58, p. 884, Table 58-3",
     "images": [],
     "topic": 5,
     "law": false,
@@ -245245,34 +245245,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The CAM-S, which rates severity and forecasts outcomes.** The CAM-S rates severity and predicts outcomes."
-        }
-      ],
-      [
-        {
-          "prefix": "**",
-          "sourceLabel": "B",
           "body": ". The CAM short form, rescored each day as positive or negative.** The CAM algorithm gives a yes-or-no diagnosis, which cannot show improvement while it stays positive."
         }
       ],
       [
         {
           "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The CAM-S, which rates severity and forecasts outcomes.** The CAM-S, derived from the CAM, rates severity and has demonstrated predictive validity for relevant clinical outcomes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool; a score of 4 or more suggests possible delirium but does not grade it."
+          "body": ". The 4AT daily, as scores above 4 grade the severity.** The 4AT is a screening tool in which 4 or more suggests possible delirium, so it detects rather than grades it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The UB-2 screener twice daily, counting the errors made.** The UB-2 is a 2-item screen that triggers a fuller assessment."
+          "body": ". The two-item screener twice daily, counting the errors.** The two-item screener is positive with one or both errors and triggers a fuller assessment rather than grading severity."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The CAM-S, derived from the CAM, rates delirium severity and has shown predictive validity for clinical outcomes; the CAM algorithm gives a positive or negative diagnosis, and screening tools such as the 4AT and UB-2 detect rather than grade delirium.**\n"
+        "text": "**The severity version of the Confusion Assessment Method (CAM-S) rates delirium severity and has shown predictive validity for clinical outcomes.** The standard algorithm and the screening tools give a positive or negative result rather than a grade.\n"
       },
       {
         "options": [
@@ -245295,16 +245295,16 @@
         ]
       },
       {
-        "text": "\nTrap: Rescoring the CAM short form each day tempts because it is the standard instrument, but it gives only positive or negative; the CAM-S grades severity.\n\nReference · Hazzard 8e, p. 884, Table 58-3."
+        "text": "\nTrap: Rescoring the CAM short form each day is tempting because it is the standard instrument, but it gives only positive or negative, whereas the CAM-S grades severity.\n\nReference · Hazzard 8e, ch. 58, p. 884, Table 58-3."
       }
     ],
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 884, Table 58-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "content_changed": true
   },
@@ -245312,20 +245312,20 @@
     "id": "mcq-794282c10b77e5fd9c7d1b79",
     "sourceIndex": 4651,
     "kind": "practice",
-    "q": "A hospital's delirium order set sends every confused older patient for head CT, EEG, and lumbar puncture on admission. Auditing the set, which statement about these tests is accurate?",
+    "q": "A 79-year-old woman is admitted from the emergency department with 2 days of fluctuating confusion during a urinary infection; her temperature is normal and her neurologic examination is nonfocal. The hospital's delirium order set sends every confused older patient for head imaging, electroencephalography and lumbar puncture on admission. Auditing the set against her case, which statement about these tests is accurate?",
     "o": [
       "They find a cause in about half of cases and belong in every work-up",
-      "They suit under 5% to 10% of cases, each for specific features",
-      "CT is routine, while EEG and lumbar puncture are kept for fever",
+      "Brain imaging is routine, while the other two are kept for fever",
+      "They suit few patients, each test reserved for specific features",
       "They are needed before delirium can be diagnosed at the bedside"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**Lumbar puncture, brain imaging, and EEG have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases: lumbar puncture for fever with suspected meningitis, imaging for focal signs, head trauma, or no other cause.**\n\n**A. They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, not about half.\n**B. They suit under 5% to 10% of cases, each for specific features.** Each test is kept for its specific indication.\n**C. CT is routine, while EEG and lumbar puncture are kept for fever.** Imaging is not routine; it is reserved for focal signs, head trauma, or no other cause.\n**D. They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis, made with tools such as the CAM.\n\nTrap: Routine CT with EEG and lumbar puncture kept for fever tempts because CT seems a safe default, but imaging too is reserved for focal signs, head trauma, or no other identifiable cause.\n\nReference · Hazzard 8e, p. 885.",
-    "ref": "Hazzard 8e, p. 885",
+    "explanation": "**Lumbar puncture, brain imaging and electroencephalography have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases.** Each is kept for a specific indication, such as fever with suspected meningitis, focal signs or head trauma, or suspected subclinical seizures.\n\n**A. They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, and they are probably indicated in fewer than 5% to 10% of delirium cases.\n**B. Brain imaging is routine, while the other two are kept for fever.** Imaging is not routine either, because it is reserved for new focal signs, head trauma or no other identifiable cause.\n**C. They suit few patients, each test reserved for specific features.** Each test has its own indication, so ordering all three for every confused patient wastes effort on a low-yield search.\n**D. They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis made at the bedside with careful cognitive assessment and an informant's history.\n\nTrap: Routine imaging with the other tests kept for fever is tempting because imaging seems a safe default, but it too is reserved for focal signs, head trauma or no other cause.\n\nReference · Hazzard 8e, ch. 58, p. 885.",
+    "ref": "Hazzard 8e, ch. 58, p. 885",
     "images": [],
     "topic": 5,
     "law": false,
@@ -245335,46 +245335,46 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v699",
+      "release": "v718",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 58",
       "locator": "p. 885",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T12:00:00+02:00"
+      "changedAt": "2026-12-13T16:54:01+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, not about half."
+          "body": ". They find a cause in about half of cases and belong in every work-up.** Their overall diagnostic yield is low, and they are probably indicated in fewer than 5% to 10% of delirium cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". They suit under 5% to 10% of cases, each for specific features.** Each test is kept for its specific indication."
+          "body": ". Brain imaging is routine, while the other two are kept for fever.** Imaging is not routine either, because it is reserved for new focal signs, head trauma or no other identifiable cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CT is routine, while EEG and lumbar puncture are kept for fever.** Imaging is not routine; it is reserved for focal signs, head trauma, or no other cause."
+          "body": ". They suit few patients, each test reserved for specific features.** Each test has its own indication, so ordering all three for every confused patient wastes effort on a low-yield search."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis, made with tools such as the CAM."
+          "body": ". They are needed before delirium can be diagnosed at the bedside.** Delirium is a clinical diagnosis made at the bedside with careful cognitive assessment and an informant's history."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lumbar puncture, brain imaging, and EEG have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases: lumbar puncture for fever with suspected meningitis, imaging for focal signs, head trauma, or no other cause.**\n"
+        "text": "**Lumbar puncture, brain imaging and electroencephalography have a low yield in delirium and are probably indicated in fewer than 5% to 10% of cases.** Each is kept for a specific indication, such as fever with suspected meningitis, focal signs or head trauma, or suspected subclinical seizures.\n"
       },
       {
         "options": [
@@ -245397,7 +245397,7 @@
         ]
       },
       {
-        "text": "\nTrap: Routine CT with EEG and lumbar puncture kept for fever tempts because CT seems a safe default, but imaging too is reserved for focal signs, head trauma, or no other identifiable cause.\n\nReference · Hazzard 8e, p. 885."
+        "text": "\nTrap: Routine imaging with the other tests kept for fever is tempting because imaging seems a safe default, but it too is reserved for focal signs, head trauma or no other cause.\n\nReference · Hazzard 8e, ch. 58, p. 885."
       }
     ],
     "content_changed": true
