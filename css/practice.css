@@ -126,19 +126,18 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #mcqViewport .test-config-link .ic {width:1.15em;height:1.15em}
 #statsViewport .weak-empty p {margin:0}
 #statsViewport .weak-empty a {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--accent)}
-@media (width < 900px) {
-  /* Give question navigation its own strip outside the scrollport. */
-  #mcqViewport:has(:is(.mcq-actions,.sim-actions)) {
-    --question-actions-height:calc(49px + 2 * var(--s1));
-    inset-block-end:var(--question-actions-height);
-  }
-  #mcqViewport.question-run :is(.mcq-actions,.sim-actions) {
-    position:fixed;z-index:1;
-    inset:auto auto var(--reader-bottom) var(--vv-left,0px);
-    inline-size:var(--vv-width,100%);block-size:var(--question-actions-height);
-    margin:0;padding:var(--s1) var(--app-gutter);
-    border-block-start:1px solid var(--rule);background:var(--page);
-  }
+/* Give question navigation its own strip outside the scrollport. */
+#mcqViewport:has(:is(.mcq-actions,.sim-actions)) {
+  --question-actions-height:calc(49px + 2 * var(--s1));
+  inset-block-end:var(--question-actions-height);
+}
+#mcqViewport.question-run :is(.mcq-actions,.sim-actions) {
+  position:fixed;z-index:1;
+  inset:auto auto var(--reader-bottom) var(--vv-left,0px);
+  inline-size:var(--vv-width,100%);block-size:var(--question-actions-height);
+  margin:0;padding-block:var(--s1);
+  padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)));
+  border-block-start:1px solid var(--rule);background:var(--page);
 }
 
 .paper-progress {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:var(--row-gap) .55em;margin:.2em 0 .45em;font:600 var(--type-control)/1.35 var(--ui)}

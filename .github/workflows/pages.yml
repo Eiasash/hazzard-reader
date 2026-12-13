@@ -19,7 +19,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.redeploy.outputs.page_url || steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -87,6 +87,38 @@ jobs:
         # deploy-pages can look the artifact up before GitHub lists it ("No artifacts named github-pages")
         run: sleep 20
 
+      # Concurrency serializes deployments. Also reject an obsolete workflow
+      # re-run if main advanced while it was queued or being verified.
+      - name: Confirm this is still main
+        run: test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+
+      - name: Verify every published response body
+        id: verify
+        if: steps.deployment.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python3 tools/verify_live_assets.py "$PAGE_URL" --root _site
+
+      - name: Check main before retrying
+        id: retry
+        if: steps.deployment.outcome == 'failure' || steps.verify.outcome == 'failure'
+        run: test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+
+      - name: Redeploy the same artifact once
+        id: redeploy
+        if: steps.retry.outcome == 'success'
+        uses: actions/deploy-pages@v5
+
+      - name: Verify every response after the retry
+        if: steps.redeploy.outcome == 'success'
+        timeout-minutes: 10
+        env:
+          PAGE_URL: ${{ steps.redeploy.outputs.page_url }}
+        run: python3 tools/verify_live_assets.py "$PAGE_URL" --root _site

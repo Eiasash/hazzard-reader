@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v731';
+const CACHE_VERSION = 'v732';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -243,7 +243,6 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
   for(const id of recent.length?recent:[release.firstChapter]){
     for(const pack of packs)if(pack.chapters.includes(id))recentPacks.add(pack);
   }
-  const neededForReading=new Set([shell,questions,references,...[...recentPacks].slice(0,1)].filter(Boolean));
   await cache.put(LIST_URL,new Response(release.bytes,{headers:{'Content-Type':'application/json'}}));
   let verifiedFiles=0,verifiedBytes=0,resumedBytes=0;
   const started=performance.now();
@@ -256,7 +255,9 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
     const percent=Math.min(99,Math.floor(100*verifiedBytes/totalBytes));
     await notify(percent,{verifiedFiles,totalFiles,verifiedBytes,totalBytes,verifiedBytesPerSecond:bytesPerSecond,
       etaSeconds:bytesPerSecond?Math.ceil((totalBytes-verifiedBytes)/bytesPerSecond):null,
-      readyToRead:fresh?servingReady:neededForReading.size===0});
+      // A partial download can start the app but cannot open an arbitrary
+      // chapter. Only a verified serving copy is ready during a rebuild.
+      readyToRead:servingReady});
   }
   async function stage(pack){
     await checkRunning();
@@ -274,7 +275,6 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
       await cache.put(mark,new Response(null));
     }
     verifiedBytes+=pack.unpackedBytes;verifiedFiles+=pack.files.length;
-    neededForReading.delete(pack);
     await report();
   }
   await stage(shell);

@@ -102,8 +102,17 @@ window.HazzardReview = (() => {
     if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
     return r;
   }
-  function set(id,value,batchAnswer=null){
+  function set(id,value,batchAnswer=null,overdueItems=null){
     const v=read();id=HazzardMCQ.currentId(id);
+    // Clear them can be the first study action of the day. Save the normal
+    // schedule with that grade, before the last overdue item leaves the queue.
+    if(overdueItems&&batchAnswer&&v.batch?.day!==day()){
+      const {day:date,ids}=HazzardMCQ.pick('todayBatch',{items:overdueItems,session:null});
+      if(ids.length){
+        v.batch={day:date,ids,position:0,answers:{}};
+        v.batchAt=Math.max(Date.now(),v.batchAt+1);
+      }
+    }
     v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};
     if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id)){
       v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
