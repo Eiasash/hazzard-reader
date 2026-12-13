@@ -214,7 +214,7 @@ window.HazzardStats=(()=>{
   }
   const MIN_TOPIC_MISSES=3;
   // Today's weak draw and the weak-topic mix (Eias): a Weak spots topic (ten answers) with at least 3 first-try misses still open.
-  const isWeak=row=>row.answered>=MIN_FIRST_TRY&&row.missed.length>=MIN_TOPIC_MISSES;
+  const isWeak=row=>row.answered>=MIN_FIRST_TRY&&row.misses.length>=MIN_TOPIC_MISSES;
   // Topic rows with their first-try misses still open: a miss closes when a later attempt is answered right, read from
   // the answer record (which backups carry). Clears an older Weak spots set kept only on this device still count.
   function missedTopicRows(data,m){
@@ -228,8 +228,8 @@ window.HazzardStats=(()=>{
     }
     const answeredRight=q=>{const a=m.standing(q);return !!a?.checked&&m.rightNow(q,a);};
     const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
-    // A saved question is a weak signal for its topic with the weight of an open miss, whatever screen saved it and
-    // whichever pool it is in: missed = open misses + saved questions (counted once); misses and saved keep the parts.
+    // Weak spots includes saves once alongside open misses. Only actual open
+    // first-try misses qualify a topic for the daily draw and the weak mix.
     const saved=M().savedQuestions(m.all);
     return topicRows(data,m).map(row=>{
       const misses=row.list.filter(stillMissed).map(q=>q.id),open=new Set(misses);
