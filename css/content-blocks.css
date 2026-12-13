@@ -194,15 +194,15 @@ body #reader #copy.reading-copy :is(h2,h3,h4,h5,h6) {
   color:var(--ink);text-align:start;text-wrap:pretty;overflow-wrap:anywhere;
 }
 body #reader #copy.reading-copy h2:not(summary *),
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
   font:var(--section-title)!important;
   border:0;border-block-start:2px solid var(--rule);border-radius:0;
   margin-block:var(--section-space) .55em;padding-block:.72em 0;background:none;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source) {
   border:0;padding:0;margin-block:0;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
   padding-block:.62em .32em;min-block-size:44px;align-content:center;margin-block-end:.2em;
 }
 body #reader #copy.reading-copy h3:not(summary *) {
@@ -263,7 +263,7 @@ body #reader #copy.reading-copy details.reading-table>summary.reading-table-titl
 .reading-table-subject {display:block;overflow-wrap:anywhere;text-align:start}
 body #reader #copy.reading-copy .reading-table-frame :is(button,summary):focus-visible {outline-offset:-3px}
 body #reader #copy.reading-copy details.reading-table>table {
-  box-sizing:border-box;inline-size:100%;margin:0;border:0;border-collapse:collapse;
+  box-sizing:border-box;inline-size:100%;min-inline-size:0;margin:0;border:0;border-collapse:collapse;
 }
 body #reader #copy.reading-copy details.reading-table>img {
   display:block;max-inline-size:100%;block-size:auto;padding:6px;box-sizing:border-box;margin:0 auto;
@@ -276,7 +276,6 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
     padding:0 10px 6px;
   }
   body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr:first-child {border-block-start:0}
-  body #reader #copy.reading-copy .rehab-table details.reading-table>table.phone-records {min-inline-size:0}
 }
 @media (width >= 700px) {
   body #reader #copy.reading-copy details.reading-table>table :is(td,th) {min-inline-size:0;overflow-wrap:anywhere;padding:8px 12px}

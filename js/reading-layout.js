@@ -885,7 +885,7 @@ window.HazzardReading = (() => {
       cleanSourceGaps(copy);
     }
     sourceSections(copy);
-    for(const part of copy.querySelectorAll('.law-lesson,details:not(.reading-sources,.law-sources,.clinical-sources,.read-references)')){
+    for(const part of copy.querySelectorAll('.law-lesson,details:not(.reading-table,.reading-sources,.law-sources,.clinical-sources,.read-references)')){
       if(!part.closest('.reading-sources,.law-sources,.clinical-sources,.read-references'))sourceSections(part);
     }
     for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.hams-cite,.pg-cite,.cite-line,.study-source-link')){
