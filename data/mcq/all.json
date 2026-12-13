@@ -160360,20 +160360,20 @@
     "id": "mcq-e67ed6d39b3de3192047448f",
     "sourceIndex": 1884,
     "kind": "practice",
-    "q": "A 77-year-old man with Parkinson disease and prostatic enlargement started tolterodine 2 mg twice daily 10 days ago for urgency. Since then he has become constipated, muddled in the afternoons, and unable to empty his bladder fully; his residual is 380 mL. Temperature is 37.0°C and urine microscopy shows 2 white cells per field. What links these problems?",
+    "q": "A 77-year-old man with Parkinson disease and prostatic enlargement started tolterodine 2 mg twice daily 10 days ago for urgency. Since then he has become constipated, muddled in the afternoons, and unable to empty his bladder fully; his residual is 380 mL. Temperature is 37.0°C and urine microscopy shows 2 white cells per field. What is the best next step?",
     "o": [
-      "Progression of Parkinson disease with autonomic failure",
-      "Prostatic obstruction alone, now decompensating",
-      "A urinary infection causing delirium and retention",
-      "Anticholinergic effects of his newest prescription"
+      "Keep tolterodine and raise tamsulosin to 0.8 mg for the residual",
+      "Stop tolterodine, then drain and remeasure the residual",
+      "Start an antibiotic for a urinary infection behind the confusion",
+      "Raise his levodopa for advancing Parkinson disease"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Anticholinergic drugs can cause urinary retention, overflow incontinence, and stool impaction, and antimuscarinic bladder relaxants can cause delirium; men with outflow obstruction are at highest risk of retention on them.** Three problems starting together within days of a new antimuscarinic point to the drug.\n\n**A. Progression of Parkinson disease with autonomic failure.** Progression is gradual; three problems beginning within 10 days of a new drug point to the drug.\n**B. Prostatic obstruction alone, now decompensating.** Obstruction raises his risk, but it does not explain constipation and confusion starting together.\n**C. A urinary infection causing delirium and retention.** A normal temperature and a bland urine make infection unlikely, and infection would not explain the constipation.\n**D. Anticholinergic effects of his newest prescription.** An antimuscarinic explains retention, constipation, and confusion at once, and prostatic obstruction makes him the highest-risk patient.\n\nTrap: Prostatic obstruction alone tempts because his residual is 380 mL, but obstruction does not cause constipation and confusion; the new antimuscarinic explains all three.\n\nReference · Hazzard 8e, pp. 703, 712–714, Tables 47-4 and 47-12.",
-    "ref": "Hazzard 8e, pp. 703, 712–714, Tables 47-4 and 47-12",
+    "explanation": "**Antimuscarinic bladder relaxants cause urinary retention, constipation, and delirium, and men with outflow obstruction are at highest risk of retention on them; a residual above 200 mL is abnormal.** Three problems starting together after the new drug point to it, and stopping it may be the only treatment needed.\n\n**A. Keep tolterodine and raise tamsulosin to 0.8 mg for the residual.** Alpha blockers are usually not effective for retention with a high residual, and the cause remains.\n**B. Stop tolterodine, then drain and remeasure the residual.** The antimuscarinic explains all three problems, and his 380 mL residual needs drainage and remeasurement off the drug.\n**C. Start an antibiotic for a urinary infection behind the confusion.** A normal temperature and bland urine do not support infection, and infection would not explain the constipation.\n**D. Raise his levodopa for advancing Parkinson disease.** Parkinson progression is gradual; the problems began within 10 days of the new drug.\n\nTrap: Keeping tolterodine and raising tamsulosin tempts because his residual is high and he has prostatic enlargement, but drug treatment rarely helps a high residual, and the tolterodine that caused it stays.\n\nReference · Hazzard 8e, pp. 703, 707, 712–714, Tables 47-4 and 47-12.",
+    "ref": "Hazzard 8e, pp. 703, 707, 712–714, Tables 47-4 and 47-12",
     "images": [],
     "topic": 8,
     "law": false,
@@ -160381,10 +160381,10 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v690",
+      "release": "v691",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 703, 712–714, Tables 47-4 and 47-12",
+      "locator": "pp. 703, 707, 712–714, Tables 47-4 and 47-12",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -160393,34 +160393,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Progression of Parkinson disease with autonomic failure.** Progression is gradual; three problems beginning within 10 days of a new drug point to the drug."
+          "body": ". Keep tolterodine and raise tamsulosin to 0.8 mg for the residual.** Alpha blockers are usually not effective for retention with a high residual, and the cause remains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prostatic obstruction alone, now decompensating.** Obstruction raises his risk, but it does not explain constipation and confusion starting together."
+          "body": ". Stop tolterodine, then drain and remeasure the residual.** The antimuscarinic explains all three problems, and his 380 mL residual needs drainage and remeasurement off the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A urinary infection causing delirium and retention.** A normal temperature and a bland urine make infection unlikely, and infection would not explain the constipation."
+          "body": ". Start an antibiotic for a urinary infection behind the confusion.** A normal temperature and bland urine do not support infection, and infection would not explain the constipation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anticholinergic effects of his newest prescription.** An antimuscarinic explains retention, constipation, and confusion at once, and prostatic obstruction makes him the highest-risk patient."
+          "body": ". Raise his levodopa for advancing Parkinson disease.** Parkinson progression is gradual; the problems began within 10 days of the new drug."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticholinergic drugs can cause urinary retention, overflow incontinence, and stool impaction, and antimuscarinic bladder relaxants can cause delirium; men with outflow obstruction are at highest risk of retention on them.** Three problems starting together within days of a new antimuscarinic point to the drug.\n"
+        "text": "**Antimuscarinic bladder relaxants cause urinary retention, constipation, and delirium, and men with outflow obstruction are at highest risk of retention on them; a residual above 200 mL is abnormal.** Three problems starting together after the new drug point to it, and stopping it may be the only treatment needed.\n"
       },
       {
         "options": [
@@ -160443,7 +160443,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prostatic obstruction alone tempts because his residual is 380 mL, but obstruction does not cause constipation and confusion; the new antimuscarinic explains all three.\n\nReference · Hazzard 8e, pp. 703, 712–714, Tables 47-4 and 47-12."
+        "text": "\nTrap: Keeping tolterodine and raising tamsulosin tempts because his residual is high and he has prostatic enlargement, but drug treatment rarely helps a high residual, and the tolterodine that caused it stays.\n\nReference · Hazzard 8e, pp. 703, 707, 712–714, Tables 47-4 and 47-12."
       }
     ],
     "content_changed": true
@@ -221464,19 +221464,19 @@
     "id": "mcq-6a7a6572c9f100e565672523",
     "sourceIndex": 3533,
     "kind": "practice",
-    "q": "A 76-year-old woman with type 2 diabetes has had watery diarrhea and two episodes of fecal incontinence a day since her diabetes medicines were changed 3 weeks ago. Rectal examination shows no impaction, and she has no fever. Her list now includes oxybutynin, tramadol, zolpidem, and metformin. Which drug is most likely causing the diarrhea directly?",
+    "q": "A 76-year-old woman with type 2 diabetes has had watery stools and two episodes of fecal incontinence a day since her immediate-release metformin was raised from 500 mg to 1 g twice daily 3 weeks ago. Her HbA1c had been 8.4%. Rectal examination shows no retained stool, and she has no fever. She also takes oxybutynin and tramadol. Which change best treats the cause while keeping her diabetes treated?",
     "o": [
-      "The antimuscarinic bladder drug",
-      "The biguanide glucose drug",
-      "The opioid analgesic drug",
-      "The Z-drug sleeping pill"
+      "Add loperamide each morning and keep the current metformin",
+      "Extended-release metformin at the same total dose",
+      "Add a fiber supplement and keep the immediate-release tablets",
+      "Stop the tramadol, which commonly loosens the stools"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Fecal incontinence arises from constipation with impaction or from diarrheal illness; without impaction, a drug that causes diarrhea is the lead.** Metformin's listed side effects are gastrointestinal, diarrhea and abdominal discomfort, with fewer with the extended-release form.\n\n**A. The antimuscarinic bladder drug.** An anticholinergic causes constipation and stool impaction, not diarrhea.\n**B. The biguanide glucose drug.** Diarrhea is its listed gastrointestinal side effect, and the timing fits the medicine change.\n**C. The opioid analgesic drug.** Narcotic analgesics cause constipation and fecal impaction.\n**D. The Z-drug sleeping pill.** A hypnotic causes sedation and immobility, not diarrhea.\n\nTrap: The antimuscarinic bladder drug tempts because oxybutynin is the drug most linked to incontinence, but anticholinergics cause constipation; metformin is the one that causes diarrhea.\n\nReference · Hazzard 8e, pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11.",
+    "explanation": "**Metformin's main disadvantage is gastrointestinal: diarrhea and abdominal discomfort, with fewer gastrointestinal effects from the extended-release form.** Fecal incontinence arises from impaction or from diarrheal illness; without impaction, a drug that causes diarrhea is the lead.\n\n**A. Add loperamide each morning and keep the current metformin.** Slowing the bowel treats the symptom and leaves the cause, the immediate-release metformin, in place.\n**B. Extended-release metformin at the same total dose.** The diarrhea began with the dose rise, and the extended-release form keeps glucose control with fewer gastrointestinal effects.\n**C. Add a fiber supplement and keep the immediate-release tablets.** Fiber is used for constipation and does not address a drug-induced diarrhea.\n**D. Stop the tramadol, which commonly loosens the stools.** Narcotic analgesics cause constipation and fecal impaction, not loose stools.\n\nTrap: Stopping the tramadol, thought to loosen stools, tempts because opioids are frequent bowel culprits, but narcotics cause constipation and impaction; the metformin dose rise explains her diarrhea, and the extended-release form eases it.\n\nReference · Hazzard 8e, pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11.",
     "ref": "Hazzard 8e, pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11",
     "images": [],
     "topic": 11,
@@ -221485,7 +221485,7 @@
     "chapterTitle": "Incontinence",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v690",
+      "release": "v691",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47 and Ch. 99",
       "locator": "pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11",
@@ -221497,34 +221497,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The antimuscarinic bladder drug.** An anticholinergic causes constipation and stool impaction, not diarrhea."
+          "body": ". Add loperamide each morning and keep the current metformin.** Slowing the bowel treats the symptom and leaves the cause, the immediate-release metformin, in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The biguanide glucose drug.** Diarrhea is its listed gastrointestinal side effect, and the timing fits the medicine change."
+          "body": ". Extended-release metformin at the same total dose.** The diarrhea began with the dose rise, and the extended-release form keeps glucose control with fewer gastrointestinal effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The opioid analgesic drug.** Narcotic analgesics cause constipation and fecal impaction."
+          "body": ". Add a fiber supplement and keep the immediate-release tablets.** Fiber is used for constipation and does not address a drug-induced diarrhea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The Z-drug sleeping pill.** A hypnotic causes sedation and immobility, not diarrhea."
+          "body": ". Stop the tramadol, which commonly loosens the stools.** Narcotic analgesics cause constipation and fecal impaction, not loose stools."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Fecal incontinence arises from constipation with impaction or from diarrheal illness; without impaction, a drug that causes diarrhea is the lead.** Metformin's listed side effects are gastrointestinal, diarrhea and abdominal discomfort, with fewer with the extended-release form.\n"
+        "text": "**Metformin's main disadvantage is gastrointestinal: diarrhea and abdominal discomfort, with fewer gastrointestinal effects from the extended-release form.** Fecal incontinence arises from impaction or from diarrheal illness; without impaction, a drug that causes diarrhea is the lead.\n"
       },
       {
         "options": [
@@ -221547,7 +221547,7 @@
         ]
       },
       {
-        "text": "\nTrap: The antimuscarinic bladder drug tempts because oxybutynin is the drug most linked to incontinence, but anticholinergics cause constipation; metformin is the one that causes diarrhea.\n\nReference · Hazzard 8e, pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11."
+        "text": "\nTrap: Stopping the tramadol, thought to loosen stools, tempts because opioids are frequent bowel culprits, but narcotics cause constipation and impaction; the metformin dose rise explains her diarrhea, and the extended-release form eases it.\n\nReference · Hazzard 8e, pp. 703, 716–717, Tables 47-4 and 47-15; p. 1577, Table 99-11."
       }
     ],
     "content_changed": true
@@ -249569,20 +249569,20 @@
     "id": "mcq-2e93d7899b1c2036b45aa3c5",
     "sourceIndex": 4696,
     "kind": "practice",
-    "q": "A 74-year-old woman reports a sudden strong need to void eight to ten times a day and twice at night, which limits her outings. She has never lost urine; she plans her day around toilets. Her urinalysis is normal and residual 30 mL. How is her condition classified and approached?",
+    "q": "A 74-year-old woman has a sudden strong need to void eight to ten times a day and twice at night, which keeps her from her choir; she reaches the toilet in time and has never lost urine. Urinalysis is normal and her residual is 30 mL. She asks for a tablet. What is the best first approach?",
     "o": [
-      "Urgency incontinence that needs an antimuscarinic drug at once",
-      "Overactive bladder, treated like urgency incontinence",
-      "Normal aging, since no leakage means no condition to manage",
-      "Stress incontinence in its early stage, managed with a pessary"
+      "No treatment, since without leakage she does not have incontinence",
+      "Bladder training with urge suppression and a diary, as for urgency incontinence",
+      "Oxybutynin at once, since tablets work faster than behavioral methods",
+      "Urodynamic testing first, to prove detrusor overactivity before treating"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Urinary incontinence is the complaint of any involuntary leakage of urine; urgency with frequency and nocturia without leakage is overactive bladder, which is assessed and treated like urgency incontinence.** Many older people without leakage have bothersome symptoms that affect their lives.\n\n**A. Urgency incontinence that needs an antimuscarinic drug at once.** Without leakage it is not incontinence, and treatment starts with behavioral measures.\n**B. Overactive bladder, treated like urgency incontinence.** Urgency, frequency, and nocturia without leakage are overactive bladder, managed like urgency incontinence.\n**C. Normal aging, since no leakage means no condition to manage.** Bothersome urgency that restricts her outings is a treatable condition, not normal aging.\n**D. Stress incontinence in its early stage, managed with a pessary.** Stress incontinence is leakage with rises in abdominal pressure, which she has never had.\n\nTrap: Starting an antimuscarinic at once for urgency incontinence tempts because urgency dominates, but incontinence means involuntary leakage; without it this is overactive bladder, treated in the same way.\n\nReference · Hazzard 8e, pp. 699, 704–705.",
-    "ref": "Hazzard 8e, pp. 699, 704–705",
+    "explanation": "**Urgency with frequency and nocturia, with or without leakage, is overactive bladder, which is assessed and treated like urgency incontinence.** Behavioral therapies are equivalent to drug therapy in several studies, with about three-fourths of patients improving, and patients often prefer them.\n\n**A. No treatment, since without leakage she does not have incontinence.** Overactive bladder without leakage is still treated like urgency incontinence when it is bothersome.\n**B. Bladder training with urge suppression and a diary, as for urgency incontinence.** Behavioral treatment works about as well as drugs, with about three-fourths improving, and is the first approach.\n**C. Oxybutynin at once, since tablets work faster than behavioral methods.** Behavioral therapy is as effective, and antimuscarinics bring anticholinergic effects.\n**D. Urodynamic testing first, to prove detrusor overactivity before treating.** Complex urodynamic testing is not needed before a trial of behavioral or drug therapy.\n\nTrap: No treatment, since without leakage there is no incontinence, tempts, but overactive bladder is assessed and treated like urgency incontinence when it limits her life.\n\nReference · Hazzard 8e, pp. 699, 704–705, 707, 709.",
+    "ref": "Hazzard 8e, pp. 699, 704–705, 707, 709",
     "images": [],
     "topic": 11,
     "law": false,
@@ -249592,10 +249592,10 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v690",
+      "release": "v691",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 699, 704–705",
+      "locator": "pp. 699, 704–705, 707, 709",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -249605,34 +249605,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Urgency incontinence that needs an antimuscarinic drug at once.** Without leakage it is not incontinence, and treatment starts with behavioral measures."
+          "body": ". No treatment, since without leakage she does not have incontinence.** Overactive bladder without leakage is still treated like urgency incontinence when it is bothersome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Overactive bladder, treated like urgency incontinence.** Urgency, frequency, and nocturia without leakage are overactive bladder, managed like urgency incontinence."
+          "body": ". Bladder training with urge suppression and a diary, as for urgency incontinence.** Behavioral treatment works about as well as drugs, with about three-fourths improving, and is the first approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Normal aging, since no leakage means no condition to manage.** Bothersome urgency that restricts her outings is a treatable condition, not normal aging."
+          "body": ". Oxybutynin at once, since tablets work faster than behavioral methods.** Behavioral therapy is as effective, and antimuscarinics bring anticholinergic effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stress incontinence in its early stage, managed with a pessary.** Stress incontinence is leakage with rises in abdominal pressure, which she has never had."
+          "body": ". Urodynamic testing first, to prove detrusor overactivity before treating.** Complex urodynamic testing is not needed before a trial of behavioral or drug therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urinary incontinence is the complaint of any involuntary leakage of urine; urgency with frequency and nocturia without leakage is overactive bladder, which is assessed and treated like urgency incontinence.** Many older people without leakage have bothersome symptoms that affect their lives.\n"
+        "text": "**Urgency with frequency and nocturia, with or without leakage, is overactive bladder, which is assessed and treated like urgency incontinence.** Behavioral therapies are equivalent to drug therapy in several studies, with about three-fourths of patients improving, and patients often prefer them.\n"
       },
       {
         "options": [
@@ -249655,7 +249655,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting an antimuscarinic at once for urgency incontinence tempts because urgency dominates, but incontinence means involuntary leakage; without it this is overactive bladder, treated in the same way.\n\nReference · Hazzard 8e, pp. 699, 704–705."
+        "text": "\nTrap: No treatment, since without leakage there is no incontinence, tempts, but overactive bladder is assessed and treated like urgency incontinence when it limits her life.\n\nReference · Hazzard 8e, pp. 699, 704–705, 707, 709."
       }
     ]
   },
@@ -249663,20 +249663,20 @@
     "id": "mcq-29f0f8e55b516a6da7c64429",
     "sourceIndex": 4697,
     "kind": "practice",
-    "q": "A 79-year-old woman attends for her annual review with hypertension and osteoarthritis. She has never mentioned bladder problems, but her daughter says she has stopped going to her weekly choir. How should the clinician raise incontinence?",
+    "q": "A 79-year-old woman attends her annual review. Asked whether she has any trouble with her bladder or holding her urine, she says no. Her daughter mentions privately that her mother now buys pads every week and has stopped going to her choir. How should the clinician continue?",
     "o": [
-      "Wait for her to raise it, since asking unprompted may embarrass her",
-      "Ask a closed question, such as whether she is incontinent of urine",
-      "Ask open questions, such as about any trouble holding her urine",
-      "Ask if her pad use or wet clothing is seen during the visit"
+      "Accept her answer, since she has denied any bladder trouble",
+      "Ask about unwanted leakage episodes and weekly pad use",
+      "Order urodynamic testing to look for leakage objectively",
+      "Start oxybutynin, since pad use points to urgency incontinence"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Many older patients are embarrassed to discuss incontinence and do not know treatment exists, so clinicians should ask periodically, with open-ended questions in plain language.** Follow-up questions about how often urine is lost and pad use help if the first answers are negative.\n\n**A. Wait for her to raise it, since asking unprompted may embarrass her.** Waiting misses the many patients who never raise it out of embarrassment.\n**B. Ask a closed question, such as whether she is incontinent of urine.** A yes-or-no question about being incontinent is easy to deny; open, plain-language questions work better.\n**C. Ask open questions, such as about any trouble holding her urine.** Asking about any trouble holding urine, then about frequency and pad use, invites disclosure.\n**D. Ask if her pad use or wet clothing is seen during the visit.** Many affected people show no visible signs; periodic asking is recommended for everyone.\n\nTrap: Leaving it for her to raise, since asking unprompted may embarrass her, tempts out of respect for privacy, but embarrassment keeps many patients silent, so clinicians ask periodically with open questions.\n\nReference · Hazzard 8e, pp. 699–700, Table 47-1.",
-    "ref": "Hazzard 8e, pp. 699–700, Table 47-1",
+    "explanation": "**Many older people are embarrassed to discuss incontinence and do not know treatment exists; when open questions are answered negatively, follow-up questions help: how often urine is lost unintentionally and how often a pad is worn.** Incontinence should be asked about periodically and noted as a problem.\n\n**A. Accept her answer, since she has denied any bladder trouble.** Embarrassment often hides incontinence; a negative answer to open questions calls for follow-up questions.\n**B. Ask about unwanted leakage episodes and weekly pad use.** These are the recommended follow-up questions when open questions are answered negatively.\n**C. Order urodynamic testing to look for leakage objectively.** Complex urodynamic testing is not a screening tool and is not needed for most incontinent older patients.\n**D. Start oxybutynin, since pad use points to urgency incontinence.** Pad use does not establish the type of incontinence; the basic evaluation comes first.\n\nTrap: Accepting her answer tempts out of respect, but embarrassment keeps many older people silent; when open questions are answered no, ask how often she loses urine and wears a pad.\n\nReference · Hazzard 8e, pp. 699–700, 707, Table 47-1.",
+    "ref": "Hazzard 8e, pp. 699–700, 707, Table 47-1",
     "images": [],
     "topic": 11,
     "law": false,
@@ -249686,10 +249686,10 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "release": "v690",
+      "release": "v691",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 699–700, Table 47-1",
+      "locator": "pp. 699–700, 707, Table 47-1",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
@@ -249698,34 +249698,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Wait for her to raise it, since asking unprompted may embarrass her.** Waiting misses the many patients who never raise it out of embarrassment."
+          "body": ". Accept her answer, since she has denied any bladder trouble.** Embarrassment often hides incontinence; a negative answer to open questions calls for follow-up questions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ask a closed question, such as whether she is incontinent of urine.** A yes-or-no question about being incontinent is easy to deny; open, plain-language questions work better."
+          "body": ". Ask about unwanted leakage episodes and weekly pad use.** These are the recommended follow-up questions when open questions are answered negatively."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask open questions, such as about any trouble holding her urine.** Asking about any trouble holding urine, then about frequency and pad use, invites disclosure."
+          "body": ". Order urodynamic testing to look for leakage objectively.** Complex urodynamic testing is not a screening tool and is not needed for most incontinent older patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ask if her pad use or wet clothing is seen during the visit.** Many affected people show no visible signs; periodic asking is recommended for everyone."
+          "body": ". Start oxybutynin, since pad use points to urgency incontinence.** Pad use does not establish the type of incontinence; the basic evaluation comes first."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Many older patients are embarrassed to discuss incontinence and do not know treatment exists, so clinicians should ask periodically, with open-ended questions in plain language.** Follow-up questions about how often urine is lost and pad use help if the first answers are negative.\n"
+        "text": "**Many older people are embarrassed to discuss incontinence and do not know treatment exists; when open questions are answered negatively, follow-up questions help: how often urine is lost unintentionally and how often a pad is worn.** Incontinence should be asked about periodically and noted as a problem.\n"
       },
       {
         "options": [
@@ -249748,7 +249748,7 @@
         ]
       },
       {
-        "text": "\nTrap: Leaving it for her to raise, since asking unprompted may embarrass her, tempts out of respect for privacy, but embarrassment keeps many patients silent, so clinicians ask periodically with open questions.\n\nReference · Hazzard 8e, pp. 699–700, Table 47-1."
+        "text": "\nTrap: Accepting her answer tempts out of respect, but embarrassment keeps many older people silent; when open questions are answered no, ask how often she loses urine and wears a pad.\n\nReference · Hazzard 8e, pp. 699–700, 707, Table 47-1."
       }
     ],
     "content_changed": true
@@ -249851,20 +249851,20 @@
     "id": "mcq-a3bda36f293f2ad9135fe261",
     "sourceIndex": 4699,
     "kind": "practice",
-    "q": "A 72-year-old woman with hypertension had her treatment changed 2 months ago. She now has a dry, tickling cough most of the day and leaks small amounts of urine with each coughing bout; she did not leak before. Her lungs are clear and her residual is 40 mL. Which antihypertensive class is the likely cause?",
+    "q": "A 72-year-old woman with hypertension had lisinopril 10 mg added 2 months ago. She now has a dry, tickling cough most of the day and leaks small amounts of urine with each coughing bout; she was continent before. Her lungs are clear, chest radiograph is normal, and her residual is 40 mL. What is the best step?",
     "o": [
-      "An angiotensin-converting enzyme inhibitor",
-      "An alpha-adrenergic blocker such as doxazosin",
-      "A loop or thiazide diuretic taken each morning",
-      "A calcium channel blocker such as amlodipine"
+      "Refer for pelvic floor training and keep the current antihypertensives",
+      "Replace the lisinopril with another antihypertensive and reassess",
+      "Add oxybutynin for the leakage and keep the lisinopril",
+      "Add codeine linctus at night to settle the cough"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Angiotensin-converting enzyme inhibitors can cause a cough, and the cough can precipitate stress incontinence; stopping or changing the drug can be the only treatment needed.** Other antihypertensives affect continence in different ways.\n\n**A. An angiotensin-converting enzyme inhibitor.** A dry cough after a treatment change, with leakage on each bout, fits cough-induced stress leakage.\n**B. An alpha-adrenergic blocker such as doxazosin.** Alpha blockers relax the urethra and can cause leakage, but they do not cause a cough.\n**C. A loop or thiazide diuretic taken each morning.** Diuretics cause polyuria, frequency, and urgency, not cough-linked leakage.\n**D. A calcium channel blocker such as amlodipine.** Calcium channel blockers contribute to retention and edema with nocturia, not cough.\n\nTrap: An alpha blocker tempts because urethral relaxation does cause leakage, but her leakage comes with each cough, and the dry cough points to an ACE inhibitor.\n\nReference · Hazzard 8e, pp. 702–703, Table 47-4.",
-    "ref": "Hazzard 8e, pp. 702–703, Table 47-4",
+    "explanation": "**Angiotensin-converting enzyme inhibitors can cause a cough that precipitates stress incontinence, and stopping or changing the drug can be the only treatment needed.** A drug cause is sought whenever incontinence is new.\n\n**A. Refer for pelvic floor training and keep the current antihypertensives.** Exercises may help, but the leakage is driven by a drug-induced cough that can be removed.\n**B. Replace the lisinopril with another antihypertensive and reassess.** Removing the ACE inhibitor removes the cough and with it the stress leakage.\n**C. Add oxybutynin for the leakage and keep the lisinopril.** A bladder relaxant treats urgency, not leakage provoked by coughing.\n**D. Add codeine linctus at night to settle the cough.** Narcotic analgesics cause urinary retention, fecal impaction, sedation, and delirium, and leave the cause in place.\n\nTrap: Pelvic floor training tempts because the leakage is stress leakage, but it is driven by an ACE-inhibitor cough, and changing the drug can be the only treatment needed.\n\nReference · Hazzard 8e, pp. 702–703, Tables 47-3 and 47-4.",
+    "ref": "Hazzard 8e, pp. 702–703, Tables 47-3 and 47-4",
     "images": [],
     "topic": 11,
     "law": false,
@@ -249878,34 +249878,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An angiotensin-converting enzyme inhibitor.** A dry cough after a treatment change, with leakage on each bout, fits cough-induced stress leakage."
+          "body": ". Refer for pelvic floor training and keep the current antihypertensives.** Exercises may help, but the leakage is driven by a drug-induced cough that can be removed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". An alpha-adrenergic blocker such as doxazosin.** Alpha blockers relax the urethra and can cause leakage, but they do not cause a cough."
+          "body": ". Replace the lisinopril with another antihypertensive and reassess.** Removing the ACE inhibitor removes the cough and with it the stress leakage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A loop or thiazide diuretic taken each morning.** Diuretics cause polyuria, frequency, and urgency, not cough-linked leakage."
+          "body": ". Add oxybutynin for the leakage and keep the lisinopril.** A bladder relaxant treats urgency, not leakage provoked by coughing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A calcium channel blocker such as amlodipine.** Calcium channel blockers contribute to retention and edema with nocturia, not cough."
+          "body": ". Add codeine linctus at night to settle the cough.** Narcotic analgesics cause urinary retention, fecal impaction, sedation, and delirium, and leave the cause in place."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Angiotensin-converting enzyme inhibitors can cause a cough, and the cough can precipitate stress incontinence; stopping or changing the drug can be the only treatment needed.** Other antihypertensives affect continence in different ways.\n"
+        "text": "**Angiotensin-converting enzyme inhibitors can cause a cough that precipitates stress incontinence, and stopping or changing the drug can be the only treatment needed.** A drug cause is sought whenever incontinence is new.\n"
       },
       {
         "options": [
@@ -249928,14 +249928,14 @@
         ]
       },
       {
-        "text": "\nTrap: An alpha blocker tempts because urethral relaxation does cause leakage, but her leakage comes with each cough, and the dry cough points to an ACE inhibitor.\n\nReference · Hazzard 8e, pp. 702–703, Table 47-4."
+        "text": "\nTrap: Pelvic floor training tempts because the leakage is stress leakage, but it is driven by an ACE-inhibitor cough, and changing the drug can be the only treatment needed.\n\nReference · Hazzard 8e, pp. 702–703, Tables 47-3 and 47-4."
       }
     ],
     "sourceChecked": {
-      "release": "v690",
+      "release": "v691",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "pp. 702–703, Table 47-4",
+      "locator": "pp. 702–703, Tables 47-3 and 47-4",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-13T12:00:00+02:00"
     },
