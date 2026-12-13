@@ -16,8 +16,9 @@ window.HazzardStats=(()=>{
       // Chapter membership and titles, so a topic named after a book chapter counts as the Chapters list does.
       const chapters=HazzardLoadScript('js/exam-evidence.js').then(()=>Promise.all([
         summary?HazzardStudyHome.libraryStats():HazzardEvidence.load().then(evidence=>({evidence})),json('data/mcq/hazzard8e-toc.json')]));
-      filesPromise=Promise.all([fetchData,chapters]).then(([data,[lib,toc]])=>({...data,evidence:lib.evidence,toc,
-        lawIds:lib.law||data.collections?.israeliLawEthics?.ids||[],articleIds:lib.articles||data.collections?.suppliedArticles?.ids||[]}))
+      filesPromise=Promise.all([fetchData,chapters]).then(async([data,[lib,toc]])=>({...data,evidence:lib.evidence,toc,
+        lawIds:lib.law||data.collections?.israeliLawEthics?.ids||[],articleIds:lib.articles||data.collections?.suppliedArticles?.ids||[],
+        examShares:lib.examShares||(await window.HazzardManifest)?.examShares||{}}))
         .catch(error=>{filesPromise=null;throw error;});
     }
     return filesPromise;
@@ -159,14 +160,6 @@ window.HazzardStats=(()=>{
   const ratio=(value,total)=>number(value)+' / '+number(total);
   const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+ratio(r.answered,total)+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
   const section=(id,title,html)=>'<section class="stats-section" id="stats-'+id+'"><h2>'+title+'</h2>'+html+'</section>';
-  const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short',hour12:false}).format(at).replaceAll('/','.');
-  const disclosure=(id,title,html)=>'<details class="stats-section stats-disclosure" id="stats-'+id+'"><summary>'+title+'</summary>'+html+'</details>';
-  const BANDS={amber:60,green:80};
-  const pill=(r,answers=false)=>{const f=firstTry(r),n=f.percent;if(!f.enough)return '<span class="stats-pill stats-too-few">'+f.label+'</span>';return '<span class="stats-pill '+(n<BANDS.amber?'stats-red':n<BANDS.green?'stats-amber':'stats-green')+'">'+f.label+(answers?' \u00b7 '+number(r.answered)+' answers':'')+'</span>';};
-  function donut(value,total,label,legend,small=false,legendHTML=null){
-    const percent=total?Math.round(100*value/total):0;
-    return '<figure class="stats-donut'+(small?' stats-donut-small':'')+'"><svg viewBox="0 0 100 100" role="img" aria-label="'+esc(label+': '+number(value)+' of '+number(total)+'; '+(legend||number(total-value)+' not yet answered'))+'"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="'+percent+' 100" transform="rotate(-90 50 50)"/><text x="50" y="51" text-anchor="middle" dominant-baseline="middle">'+(total?(value>0&&percent===0?'&lt;1%':percent+'%'):'\u2014')+'</text></svg>'+(small?'':'<figcaption><strong>'+esc(label)+'</strong><span>'+(legendHTML||esc(legend))+'</span></figcaption>')+'</figure>';
-  }
   function officialCoverage(m){
     const available=officialAvailable(m),current=available.filter(q=>m.live.has(q.id));
     // A correction invalidates the old attempt, not the question's place in the exam.
@@ -185,11 +178,22 @@ window.HazzardStats=(()=>{
       node.replaceWith(fragment);
     }
   }
+  // The progress lines of Home and Progress, one count (measure): past-exam and practice questions answered at least once,
+  // and today's answers split into new and reviews.
+  function progressCounts(m){
+    // The practice line needs only how many are answered (HazzardMCQ.answered), not first-try results: Home stays as fast as before.
+    const coverage=officialCoverage(m),pool=m.all.filter(q=>q.kind==='practice'&&!M().excluded(q.id)&&m.eligible(q));
+    const practice={total:pool.length,answered:pool.filter(q=>m.live.has(q.id)&&m.answered(q)).length};
+    let today=null;try{today=M().answeredToday();}catch{}
+    return {coverage,past:m.measure(coverage.available),practice,today};
+  }
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
-    const coverage=officialCoverage(m);
-    return '<p>Subspecialty exam · '+ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+
-      ' answered</p><p>Basic track exam · '+ratio(coverage.basic.answered,coverage.basic.total)+' answered</p>';
+    const {coverage,past,practice,today}=progressCounts(m);
+    return '<p>Past-exam questions · '+ratio(past.answered,past.total)+' answered</p><p class="meta">Subspecialty '+
+      ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+' · Basic track '+ratio(coverage.basic.answered,coverage.basic.total)+
+      '</p><p>Practice questions · '+ratio(practice.answered,practice.total)+' answered</p>'+
+      (today?'<p>Today · '+number(today.answered)+' answered: '+number(today.new)+' new, '+number(today.reviews)+(today.reviews===1?' review':' reviews')+'</p>':'');
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
   // from a 65% prior so untried high-yield topics rank beside missed ones.
@@ -255,13 +259,13 @@ window.HazzardStats=(()=>{
   // Weak spots: the topics Weakest first ranks by a first-try percentage, in that order.
   const weakSpotRows=(data,m)=>rankTopics(missedTopicRows(data,m).filter(row=>row.answered>=MIN_FIRST_TRY));
   async function weakSpots(){const data=await files(),m=model(data);return {rows:weakSpotRows(data,m),topics:missedTopicRows(data,m),all:m.all,choice:poolChoice()};}
-  // Today's weak draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's).
+  // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
+  // chapter's share of past exam questions (the yield weight).
   function todayDrawTopics(data){
-    const m=model(data),rows=topicRows(data,m);
-    const answered=Object.fromEntries(rows.map(row=>[row.id,row.answered]));
+    const m=model(data);
     const weak=rankedWeak(data,m),weakRank=new Map();
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
-    return {answered,weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id)};
+    return {weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
   }
   const rankedWeak=(data,m)=>m.ready?weakSpotRows(data,m).filter(isWeak):[];
   // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers
@@ -300,10 +304,10 @@ window.HazzardStats=(()=>{
   }
   const topicSort=()=>{const saved=HazzardScreenResume.get('progress-topics')?.sort;return TOPIC_SORTS.some(([key])=>key===saved)?saved:'weakest';};
   // The one topic row (Progress and Weak spots): answered / total and its bar; the first-try percentage from ten answers
-  // (MIN_FIRST_TRY), a quiet note before; note adds a secondary label.
+  // (MIN_FIRST_TRY), a plain note until then; note adds a secondary label.
   function topicRow(r,href,note=''){
     const rate=firstTry(r);
-    return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="'+esc(href)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered · '+(rate.enough?rate.label:'% after '+MIN_FIRST_TRY+' answers')+(note?' · '+esc(note):'')+'</small>'+
+    return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="'+esc(href)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered · '+(rate.enough?rate.label:'right-first-time shown from '+MIN_FIRST_TRY+' answers')+(note?' · '+esc(note):'')+'</small>'+
       '<progress value="'+r.answered+'" max="'+r.total+'" aria-label="Answered"></progress></a>';
   }
   const poolTitle=choice=>choice.kind==='practice'?'Practice questions by topic':choice.kind==='all'?'Questions by topic':choice.track==='Basic'?'Basic track exams by topic':'Past exams by topic';
@@ -321,17 +325,7 @@ window.HazzardStats=(()=>{
       first.map(row).join('')+'<details class="stats-more"><summary>Show all topics</summary>'+
       (hasWeakTopics?'<a class="quiet" href="#" data-weak-drill>Practice a mix of weak topics</a>':'')+remaining.map(row).join('')+'</details></details>';
   }
-  // Home and Progress use the same past-exam pool.
-  async function headline(){
-    const data=await files(),m=model(data);if(!m.ready)return null;
-    const r=m.measure(officialAvailable(m)),top=weakSpotRows(data,m)[0]||null;
-    // tone: the colour band the Progress pills use (red below 60%, amber below 80%, else green).
-    const tone=f=>f.enough?(f.percent<BANDS.amber?'red':f.percent<BANDS.green?'amber':'green'):'';
-    const acc=firstTry(r),weak=top?firstTry(top):null;
-    return {accuracy:{...acc,tone:tone(acc),answered:r.answered,clean:r.clean,missed:r.answered-r.clean},
-      weakest:top?{id:top.id,name:top.name,answered:top.answered,...weak,tone:tone(weak)}:null};
-  }
-  // A practice set of 20 official subspecialty questions from the three top-ranked weak topics (startSet draws them).
+  // A practice set of 20 official subspecialty questions from the three top-ranked weak topics (the picker draws them, HazzardMCQ.pick 'set').
   async function weakDrillURL(){
     const data=await files(),m=model(data);if(!m.ready)throw Error('The question record is unavailable.');
     const top=rankedWeak(data,m).slice(0,3);
@@ -349,22 +343,6 @@ window.HazzardStats=(()=>{
       note.textContent=' '+error.message;
     });
   },true);
-  function sittingRows(m){return [...new Set(m.all.filter(q=>q.kind==='past').map(q=>q.t))].sort().reverse().map(t=>{const list=m.questions.filter(q=>q.kind==='past'&&q.t===t),r=m.measure(list),ordered=list.slice().sort((a,b)=>a.examNumber-b.examNumber),first=ordered.find(q=>!m.answered(q))||ordered[0];return {t,...r,size:m.all.filter(q=>q.kind==='past'&&q.t===t).length,first};});}
-  const sittingLink=r=>'?chapter=bank&amp;sitting='+encodeURIComponent(r.t)+'&amp;q='+encodeURIComponent(r.first.id);
-  function sittings(m){
-    if(!m.ready)return '<p>unavailable</p>';
-    return sittingRows(m).filter(r=>r.answered>0).map(r=>{
-      const content=donut(r.answered,r.size,HazzardEvidence.sittingLabel(r.t)+' answered','',true)+'<div><h3>'+esc(HazzardEvidence.sittingLabel(r.t))+'</h3><p class="meta">'+r.answered+' / '+r.size+'</p>'+pill(r)+'</div>';
-      const line=r.first?'<a class="stats-sitting" href="'+sittingLink(r)+'">'+content+'</a>':'<div class="stats-sitting">'+content+'</div>';
-      return '<article data-stats-sitting="'+r.t+'">'+line+'</article>';
-    }).join('');
-  }
-  function simulations(m){const rows=[],s=m.s;let warning='';if(s.simulation.ok)for(const r of Object.values(s.simulation.value.history))rows.push({at:r.at,label:'Past exam · '+HazzardEvidence.sittingLabel(r.sitting),correct:r.correct,total:r.total});else warning+='<p>Simulations unavailable</p>';
-    if(!s.paper.ok)warning+='<p>Practice exam unavailable</p>';else if(s.paper.value?.paper?.finished){const p=s.paper.value.paper,byId=new Map(m.all.map(q=>[q.id,q])),list=p.ids.map(id=>({q:byId.get(M().currentId(id)),a:p.answers[id]}));rows.push({at:p.at||s.paper.value.at,label:'Practice exam \u00b7 last saved',correct:list.filter(({q,a})=>{if(!q)return false;const prior=HazzardChanged.priorAnswer(q,a);return prior?.checked&&q.accepted.includes(prior.selected);}).length,total:p.ids.length});}
-    return warning+(rows.length?rows.sort((a,b)=>b.at-a.at).map(r=>'<p>'+esc(r.label)+' \u00b7 '+date(r.at)+'<br><strong>'+r.correct+' / '+r.total+'</strong> \u00b7 includes questions seen before</p>').join(''):'');
-  }
-  const day=at=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(at);
-  function week(at){const d=day(at),n=Date.parse(d+'T12:00:00Z');return new Date(n-new Date(n).getUTCDay()*86400000).toISOString().slice(0,10);}
   function captureState(){
     const host=document.getElementById('statsViewport');
     if(!host||host.hidden)return null;
@@ -385,7 +363,7 @@ window.HazzardStats=(()=>{
          if(snap)restoreState(snap);
          return;
        }
-        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','By exam track',overview(m))+weakTopics(data,m)+'</div>';
+        host.innerHTML='<div class="mcq-page stats-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+section('overview','Questions answered',overview(m))+weakTopics(data,m)+'</div>';
       // The topic section redraws in place when its order or its question pool changes.
       const topics=focus=>{
         const old=host.querySelector('#stats-weak'),all=old.querySelector('.stats-more')?.open,next=document.createElement('template');
@@ -412,5 +390,5 @@ window.HazzardStats=(()=>{
     open(host.parentElement,captureState());
   });
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,week,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder,headline};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();

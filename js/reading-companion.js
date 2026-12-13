@@ -276,6 +276,11 @@ window.HazzardScreenResume = (() => {
     return entries;
   }
   return {
+    // The one writer of a screen's place in its history entry (Back, reload and a tab return read it): keep merges fields
+    // into the current entry (url: also replace the address), drop removes fields, push adds an entry over this one.
+    keep(fields={},url){history.replaceState({...history.state,...fields},'',url);},
+    drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
+    push(fields={},url){history.pushState({...history.state,...fields},'',url);},
     get(name,store){return read(store)[name];},
     set(name,value){try{write(key,name,value,80);}catch{}},
     update(store,name,limit,update){

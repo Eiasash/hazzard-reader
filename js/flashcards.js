@@ -145,9 +145,9 @@ window.HazzardFlashcards = (() => {
       url.searchParams.set('order', session.order);
       if (cardId) url.searchParams.set('card', cardId);
       else url.searchParams.delete('card');
-      history.replaceState({...history.state, hazzardFlashcards: snapshot}, '', url);
+      HazzardScreenResume.keep({hazzardFlashcards: snapshot},url);
     } else {
-      history.replaceState({...history.state, hazzardFlashcards: snapshot}, '');
+      HazzardScreenResume.keep({hazzardFlashcards: snapshot});
     }
   }
   function getState() {

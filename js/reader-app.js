@@ -4687,7 +4687,7 @@ function refreshReview(){
       .catch(()=>paintTodayProgress(null)).finally(()=>{todayProgressLoad=null;});
   }catch{paintTodayProgress(null);}
 }
-for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-bad-change','hazzard-plan-change'])addEventListener(eventName,scheduleReviewRefresh);
+for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-plan-change'])addEventListener(eventName,scheduleReviewRefresh);
 addEventListener('storage',event=>{if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();});
 
 function refreshResume(){
@@ -4726,7 +4726,7 @@ function refreshResume(){
 }
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
-for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-bad-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
+for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
 $('#homeRetry').onclick=refreshResume;
 const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';

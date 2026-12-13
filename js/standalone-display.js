@@ -33,7 +33,7 @@
       frame=requestAnimationFrame(()=>{
         frame=0;
         const step=steps.findLast(section=>section.getBoundingClientRect().top<=100);
-        if(step&&location.hash!=='#'+step.id)history.replaceState(history.state,'','#'+step.id);
+        if(step&&location.hash!=='#'+step.id)HazzardScreenResume.keep({},'#'+step.id);
       });
     },{passive:true});
   });
