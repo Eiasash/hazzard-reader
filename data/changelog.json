@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v697",
+      "date": "2026-12-13",
+      "changes": [
+        "32 pressure injury questions are now board-level clinical cases that turn on the book's staging rules, intervals, trial figures and dressing choices, with every choice named exactly as shown."
+      ]
+    },
+    {
       "version": "v693",
       "date": "2026-12-13",
       "changes": [
