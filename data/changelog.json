@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v685",
+      "date": "2026-12-13",
+      "changes": [
+        "34 incontinence practice questions are now full clinical cases with choices of the same kind and explanations that teach each choice."
+      ]
+    },
+    {
       "version": "v684",
       "date": "2026-12-13",
       "changes": [
