@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v727",
+      "version": "v728",
       "date": "2026-12-13",
       "changes": [
         "Pressure injury practice questions: 30 rewritten so every choice explains why it is right or wrong, with answer positions spread evenly."
+      ]
+    },
+    {
+      "version": "v725",
+      "date": "2026-12-13",
+      "changes": [
+        "Dementia practice questions: 24 rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v724",
+      "date": "2026-12-13",
+      "changes": [
+        "Six past-exam explanations no longer carry a note about which answers were credited."
       ]
     },
     {
