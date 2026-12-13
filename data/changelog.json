@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v736",
+      "version": "v737",
       "date": "2026-12-14",
       "changes": [
         "Questions for Perioperative Care, The Aging Cardiovascular System, Cardiac Arrhythmias, Osteoarthritis: rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v736",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 92, 96, 69, 30, 67 and 62: 151 questions to the question standard"
       ]
     },
     {
