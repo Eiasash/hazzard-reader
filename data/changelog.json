@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v712",
+      "date": "2026-12-13",
+      "changes": [
+        " Chapter 63: 12 Harrison review explanations rewritten to the question standard."
+      ]
+    },
+    {
       "version": "v711",
       "date": "2026-12-13",
       "changes": [
