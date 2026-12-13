@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v717",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
       "version": "v716",
       "date": "2026-12-13",
       "changes": [
