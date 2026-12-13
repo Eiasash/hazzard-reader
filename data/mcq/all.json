@@ -333342,6 +333342,75 @@
       341
     ],
     "harrisonChapter": 341,
+    "explanationParts": [
+      {
+        "text": "**The answer is E.** *(Chap. 341)* This patient likely has a small bowel obstruction as evidenced by his symptoms, exam findings, and presence of air-fluid levels and dilated small bowel loops on the CT scan. While the most common cause of small bowel obstruction is postsurgical adhesions, a number of other conditions can lead to acute small bowel obstruction. While he does have a history of atrial fibrillation in the past, the presentation is not consistent with acute mesenteric ischemia, and he is currently in sinus rhythm. He has no clear signs or symptoms of acute cholecystitis, and the normal ultrasound is reassuring that he does not have gallstone pancreatitis with a resulting ileus.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atrial fibrillation in the history draws the eye to mesenteric ischemia, but he is in sinus rhythm and the findings are those of a mechanical small-bowel obstruction.\n\nReference · Harrison 22e, ch. 341, pp. 2590, 2593. Figure VII-9 reproduced with permission from D Longo et al.: *Harrison’s Principles of Internal Medicine*, 18th ed. New York: McGraw-Hill; 2012."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute mesenteric ischemia.** Atrial fibrillation raises the concern, but he is in sinus rhythm and the CT shows dilated small-bowel loops with air–fluid levels."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute cholecystitis.** He has no signs of it, and right upper quadrant ultrasound shows no gallstones or duct dilatation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cecal volvulus.** A twisted cecum distends the right colon and most often needs laparotomy or laparoscopic correction; here the dilated loops are small bowel."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Colonic pseudo-obstruction.** Ogilvie syndrome is colonic dilatation without a mechanical block, often from colonic dysmotility; it does not give dilated small-bowel loops with air–fluid levels."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "E",
+          "body": ". Small bowel obstruction.** Pain in intense waves, vomiting that briefly relieves it, distension, high-pitched bowel sounds and dilated small-bowel loops with air–fluid levels fit it, even without prior surgery."
+        }
+      ]
+    ],
     "sourceChecked": {
       "release": "v681",
       "route": "fix72-stem-source-phrase",
@@ -342858,6 +342927,75 @@
       176
     ],
     "harrisonChapter": 176,
+    "explanationParts": [
+      {
+        "text": "**The answer is E.** *(Chap. 176)* This patient has a case of bubonic plague. Prairie dogs and other small mammals serve as a reservoir. After an incubation period of 2–6 days, the onset of bubonic plague is sudden and is characterized by fever (>38°C), malaise, myalgia, dizziness, and increasing pain due to progressive lymphadenitis in the regional lymph nodes near the fleabite or other inoculation site. Lymphadenitis manifests as a tense, tender swelling (bubo) that, when palpated, has a boggy consistency with an underlying hard core. Generally, there is one painful and erythematous bubo with surrounding peri-ganglionic edema. The bubo is most commonly inguinal but can also be crural, axillary, cervical, or submaxillary, depending on the site of the bite. There is often an eschar at the site of the fleabite or inoculation. *Yersinia* species are gram-negative coccobacilli (short rods with rounded ends) 1–3 μm in length and 0.5–0.8 μm in diameter. *Y. pestis* in particular appears bipolar (with a “closed safety pin” appearance) as shown in the Gram stain. The appropriate specimens for diagnosis of bubonic, pneumonic, and septicemic plague are bubo aspirate, bronchoalveolar lavage fluid or sputum, and blood, respectively. *Clostridium* and staphylococcal species are gram positive and lack the bipolar staining pattern. *Pseudomonas*, a gram-negative rod, may cause skin infections, most strikingly pyoderma gangrenosum, although this is clinically characterized by a green, foul-smelling erosion with purulent drainage as opposed to eschar and bubo formation. The filamentous fungus *Rhizopus arrhizus* is one of the most common causes of mucormycosis.\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A tender axillary swelling tempts as a staphylococcal abscess, but the eschar, the rodent exposure and the bipolar gram-negative coccobacilli point to plague.\n\nReference · Harrison 22e, ch. 176. Figure III-140 reproduced with permission from Fauci AS et al: *Harrison’s Principles of Internal Medicine*, 17th ed. New York: McGraw Hill, 2008."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clostridium gangrenosum.** Clostridia are gram positive and lack the bipolar staining, and they do not explain an eschar with a regional bubo after rodent work."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pseudomonas aeruginosa.** This gram-negative rod can infect skin, but as a green, foul-smelling erosion with purulent drainage, not an eschar and a bubo."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rhizopus arrhizus.** A filamentous fungus and one of the commonest causes of mucormycosis, not a coccobacillus on Gram stain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Staphylococcus aureus.** Staphylococci are gram-positive cocci and lack the bipolar \"safety pin\" staining seen here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "E",
+          "body": ". Yersinia pestis.** Prairie-dog exposure, sudden fever, a tense, boggy axillary bubo with a hard core, an eschar at the inoculation site and bipolar gram-negative coccobacilli in the aspirate make bubonic plague."
+        }
+      ]
+    ],
     "sourceChecked": {
       "release": "v681",
       "route": "fix72-stem-source-phrase",
