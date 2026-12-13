@@ -135,7 +135,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .stats-week-line{display:flex;align-items:center;gap:6px;font-size:var(--type-small)}.stats-week-line h3{font-size:var(--type-small);flex:1}.stats-week-line p{flex:1;font-size:var(--type-small)}
 
 /* Per-option rationale uses the existing answer palette and unchanged type size. */
-.mcq-option-explanation[dir="rtl"],.mcq-option-explanation:has(.mcq-option-lead[dir="rtl"]){direction:rtl;text-align:start}
+.mcq-option-explanation[dir="rtl"]{direction:rtl;text-align:start}
 .mcq-explanation-icon{flex:0 0 1.1em;font-weight:600;text-align:center}
 .mcq-option-lead>.mcq-explanation-icon{display:inline-block;width:1.1em;margin-inline-end:4px}
 .mcq-option-explanation.correct .mcq-explanation-icon{color:var(--mcq-right)}
@@ -296,10 +296,10 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-explanation .mcq-option-explanation.picked{border-inline-start-color:var(--mcq-wrong)}
 #mcqViewport .mcq-explanation .mcq-option-reason>p{margin:0;line-height:1.5}
 #mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias){
-  display:block;unicode-bidi:isolate;
+  display:block;unicode-bidi:isolate;text-align:start;
   padding:0;margin:0 0 .3em;line-height:1.4;font-size:1.1em;font-weight:700
 }
-#mcqViewport .mcq-explanation :is(.mcq-option-lead,.answer-option-alias)>bdi:first-of-type{white-space:nowrap;margin-inline:.2em;font-size:1.15em}
+#mcqViewport .mcq-explanation .mcq-option-letter{white-space:nowrap;margin-inline:.2em;font-size:1.15em}
 #mcqViewport .mcq-explanation .mcq-option-explanation .mcq-explanation-icon{
   position:static;flex:none;width:auto;padding:0;margin:0;border:0;background:none;line-height:inherit;font-size:1.15em;font-weight:700
 }
