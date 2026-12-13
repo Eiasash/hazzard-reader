@@ -280,6 +280,9 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
 #mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
 #mcqViewport .mcq-explanation .answer-lead{font-weight:700}
+#mcqViewport .answer-inline-option{font-weight:700;white-space:nowrap}
+#mcqViewport .answer-inline-option.correct::before{content:"\2713\00a0";color:var(--mcq-right)}
+#mcqViewport .answer-inline-option.wrong::before{content:"\2717\00a0";color:var(--mcq-wrong)}
 #mcqViewport .mcq-explanation .mcq-answer-declaration > strong[style] :is(b,strong){font-weight:inherit}
 /* Each option's explanation is its own block: a bold header line (tick or cross, letter, option text) a step above the
    body text, the tick or cross and the letter larger again, its reasons below at body size. A thin bar marks the right

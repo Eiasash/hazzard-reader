@@ -229,6 +229,7 @@ async function chapterArticle(id,yieldSteps=false){
 const nonNumericRank=id=>id==='law'?0:id==='articles'?1:2;
  const isSpecialChapter=id=>id==='law'||id==='articles';
  const harrisonLesson=id=>/^H(\d+)s$/.exec(id)?.[1];
+const readingChapterId=HazzardStorage.readingChapterId;
 const baseChapterId=s=>/^(?:\d+|law)s$/.test(String(s||''))?String(s).slice(0,-1):String(s||'');
 const rankedChapterId=id=>/^\d+$/.test(id)||isSpecialChapter(id);
 const chapterCatalog=new Map();
@@ -345,7 +346,7 @@ function parentDestination(route){
     return /^(?:\d+|law)$/.test(scope)?'?chapter='+scope+'s':'?practice=1';
   }
   if(tab==='notebook')return '?home=1';
-  if(/^(?:\d+s?|laws?|articles)$/.test(chapter)){
+  if(readingChapterId(chapter)){
     return route.get('view')==='questions'&&questionScreenOpen()?'?chapter='+chapter:'?tab=chapters';
   }
   if(chapter==='drugs')return '?tab=chapters';
@@ -1398,7 +1399,7 @@ function syncTabs(){
   chapterHeader.classList.toggle('study-header',chapterView);
   const utility=!pane&&!chapterView&&currentView==='reader'&&(cid==='bank'||cid==='mock'||!!$('#statsViewport'));
   chapterHeader.toggleAttribute('data-utility-header',utility);
-   const sectionMode=(chapterView||harrisonLesson(cid)&&currentView==='reader'&&!copy.dataset.notLoaded)&&currentMode!=='questions'&&!mcq?.active&&!pane&&findBar.hidden&&examBar.hidden;
+   const sectionMode=readingPage&&currentView==='reader'&&!$('#statsViewport')&&currentMode!=='questions'&&!mcq?.active&&!pane&&findBar.hidden&&examBar.hidden;
   document.body.classList.toggle('reader-section-mode',sectionMode);
   if(sectionMode)HazzardSections.refresh();
   for(const b of appTabs.querySelectorAll('[data-tab]')){if(b.dataset.tab===active)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');if(b.dataset.panel)b.setAttribute('aria-expanded',String(b.dataset.tab===active&&!!pane))}
@@ -1440,7 +1441,6 @@ async function restoreLibrarySnapshot(libSnap,marksPromise){
 }
 function activeTab(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
-  if(currentView==='reader'&&/^H\d+s$/.test(cid)&&(!pane||pane==='contents'))return 'chapters';
   if((!pane||pane==='contents')&&currentView==='reader'&&['articles','drugs'].includes(cid)&&new URLSearchParams(location.search).get('via')==='practice')return 'practice';
   return pane==='revision'?'chapters':pane&&pane!=='contents'?(['practice','syllabus','qbank','mock','missed','session','cram','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':pane==='whatsNew'?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':readingPage?'chapters':'home';
 }
@@ -1500,7 +1500,7 @@ function captureRouteSnapshot(explicitUrl){
     summaryMode:readingPage?copy.dataset.summaryMode:null,
     topBarHidden,
     readingAnchor:readingReturnAnchor(),
-    ...(placeCapablePage()||harrisonLesson(cid)?captureReadingDisclosures(copy):{openDetails:[],closedDetails:[]}),
+    ...(placeCapablePage()?captureReadingDisclosures(copy):{openDetails:[],closedDetails:[]}),
     surfaceY:surface?.scrollTop||0,
     pane:paneName,
     panelExpanded:panel.open&&panel.dataset.expanded==='true',
@@ -3371,7 +3371,7 @@ function reopenSavedTable(root,route){
     else showTable(item);
   }else if(!id.startsWith('private-')||root.matches('.private-notes'))flash('This saved table is no longer available here.',4000);
 }
-function addTableControls(table,root,chapter,route,title,kind,counts){
+function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   if(tableRecords.has(table))return;
   const scan=kind==='scan';
   const wrap=table.parentElement;
@@ -3412,7 +3412,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
     const captionText=captionSource?.querySelector('.reading-fold-label')?.textContent||tableText(plainCaption);
     const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
     const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
-    const context=/^(?:\d+|law|articles)$/.test(chapter)?notebookTitle(chapter):'';
+    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const suppliedTitle=title&&tableDisplayTitle(record);
      tableHeadings.set(table,{chapter:context,caption:privateTable?fallback:scan?caption||fallback:
        (namedCaption&&captionText)||suppliedTitle||comparison||captionText||caption||fallback});
@@ -3439,10 +3439,13 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
       }
     }
    if(!scan)phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
-  if(wrap.matches('.table-wrap[aria-label="Table"]'))wrap.setAttribute('aria-label',record.title);
    const bar=document.createElement('div');
    bar.className='table-actions';bar.dataset.readerMetadata='table';
    const displayCaption=tableHeadings.get(table).caption;
+   if(wrap.matches('.table-wrap[role="region"]')){
+     const position=(he?'\u05d8\u05d1\u05dc\u05d4 ':'Table ')+ordinal;
+     wrap.setAttribute('aria-label',displayCaption===position?position:position+' \u00b7 '+displayCaption);
+   }
    const openLabel=he?'פתיחת '+displayCaption+' במסך מלא':'Open '+displayCaption+' in full screen';
    if(scan){
      table.tabIndex=0;table.setAttribute('role','button');table.setAttribute('aria-label',openLabel);
@@ -3453,7 +3456,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
    }else{
      const open=document.createElement('button');
      open.type='button';open.className='open-table';open.textContent='Open table';open.dir='ltr';open.lang='en';
-     open.setAttribute('aria-label',openLabel);open.onclick=()=>showTable(table);
+     open.setAttribute('aria-label',open.textContent+' \u00b7 '+displayCaption);open.onclick=()=>showTable(table);
      bar.append(open);
    }
    bar.append(tableBookmarkButton(record,he));
@@ -3483,7 +3486,7 @@ function foldLongReading(root,wantedOpen){
     const summary=fold.firstElementChild;
     summary.dir='ltr';
     if(table){
-      summary.setAttribute('aria-label',viewerTableTitle(node)+' · '+label);
+      summary.setAttribute('aria-label',label+' · '+viewerTableTitle(node));
     }else{
       const preview=document.createElement('bdi');
       preview.textContent=tableText(node.firstElementChild).slice(0,100);
@@ -3500,12 +3503,12 @@ function foldLongReading(root,wantedOpen){
 }
 function mountTables(root,chapter,route,title,kind='table',reopen=true){
   if(!root)return;
-  const base=notebookBaseChapter(chapter),group=/^(?:\d+|law|articles)$/.test(base)?base:'unassigned';
-  const counts=new Map();
+  const base=notebookBaseChapter(chapter),group=readingChapterId(base)?base:'unassigned';
+  const counts=new Map();let ordinal=0;
   for(const table of root.querySelectorAll(kind==='scan'?'img[alt]':'table')){
     if(kind==='scan'&&!/^table\b/i.test(table.alt))continue;
     if(root===copy&&!HazzardChapterContent.isProseNode(table))continue;
-    addTableControls(table,root,group,route,title,kind,counts);
+    addTableControls(table,root,group,route,title,kind,counts,++ordinal);
   }
   if(reopen){foldLongReading(root);reopenSavedTable(root,route);}
 }
@@ -4362,7 +4365,7 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
     if(panel.open){
       return panel.dataset.primary==='true'?panel.querySelector(':scope > [data-pane=notebook]:not([hidden])'):null;
     }
-    const chapter=/^(?:\d+s?|laws?|articles)$/.test(cid)||harrisonLesson(cid);
+    const chapter=readingChapterId(cid);
     return chapter&&document.body.classList.contains('reader-section-mode')&&currentPrimaryScroller()===readerScroll?readerScroll:null;
   }
   function fastScrollMetrics(el){
@@ -4623,7 +4626,7 @@ readerScroll.addEventListener('click',event=>{
 });
 readerScroll.addEventListener('toggle',event=>{
   if(event.target?.tagName!=='DETAILS'||!copy.contains(event.target))return;
-  if(event.target.open&&!event.target.classList.contains('reader-long')&&(readingPage||harrisonLesson(cid)))foldLongReading(event.target);
+  if(event.target.open&&!event.target.classList.contains('reader-long')&&readingPage)foldLongReading(event.target);
   if(isRevisionFold(event.target)||isStudyCheck(event.target))return;
   if(loadingRoute||restoringDisclosures||copy._mounting||mcq?.active||currentMode==='questions'||!placeCapablePage()||panel.open||zoom.open)return;
   placeDirty=true;userScrolled=true;
@@ -5005,7 +5008,7 @@ function loadChapter(){
    if(cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(copy.hasAttribute('data-citation-lesson'))done=true;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
-   const reloadReading=reload&&(readingPage||harrisonLesson(cid))&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
+   const reloadReading=reload&&readingPage&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
    if(savedReaderY!==null&&(reloadReading||back&&(snap?.cid===cid||!state?.examReturn&&(!h||savedReaderY>0)))){
     const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
     const backOpen=Array.isArray(snap?.openDetails)?snap.openDetails:(savedPlace?.open||null);
@@ -5432,12 +5435,8 @@ async function loadArticle(id,force,isCurrent,superseded){
   const cached=force?null:articleCache.get(id);
   const reusable=cached&&cached.saved===raw;
   if(cached&&!reusable)evictCachedArticle(id);
-  const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
+  const readingRoute=readingChapterId(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
   let articleRequest=reusable?cached.copy:null;
-   const harrisonPage=harrisonLesson(id)&&manifestChapters.some(ch=>String(ch.number)===id);
-  if(!articleRequest&&harrisonPage){
-    articleRequest=loadReadingModules(false).then(()=>chapterArticle(id,true));
-  }
   if(!articleRequest&&readingRoute){
     const entry=manifestChapters.find(chapter=>String(chapter.number)===id);
     if(entry){
@@ -5532,8 +5531,6 @@ async function loadArticle(id,force,isCurrent,superseded){
          if(chEntry)HazzardChapterContent.presentChapter(copy,cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
          HazzardReading.finishSources(copy,cid,chEntry?.title);
         disableTextDrag(copy);
-       }else if(harrisonPage&&!copy.dataset.notLoaded){
-         HazzardReading.finishSources(copy,id);
        }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(copy);if(stale())return;}
     }
     if(stale())return;
@@ -5693,13 +5690,13 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!launchParams.has('home')){url.search='?home=1';launchParams=url.searchParams;history.replaceState(history.state,'',url);}
   }
   if(!launchParams.has('chapter')&&routeChapter==='bank'){url.searchParams.set('chapter','bank');history.replaceState(history.state,'',url);launchParams=url.searchParams;}
-  if(!opensOnHome&&!stats&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter))lastChapterContext=baseChapterId(routeChapter);
+  if(!opensOnHome&&!stats&&readingChapterId(routeChapter))lastChapterContext=baseChapterId(routeChapter);
   const screen=settings?tabDestinations.settings:tabDestinations[tab]||[opensOnHome?'desk':'reader',hub?'practice':null];
    currentMode=launchParams.get('view')==='questions'?'questions':/^(?:\d+s|laws|articles)$/.test(routeChapter)||harrisonLesson(routeChapter)?'study':'read';
   chapterHeader.classList.toggle('study-header',!opensOnHome&&!stats&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter));
   const pane=launchParams.get('panel')||screen[1];
   const questions=!opensOnHome&&!stats&&(currentMode==='questions'||['bank','mock'].includes(routeChapter));
-  const books=!opensOnHome&&!stats&&(/^(?:\d+s?|laws?|articles)$/.test(routeChapter)||harrisonLesson(routeChapter));
+  const books=!opensOnHome&&!stats&&readingChapterId(routeChapter);
   const medicines=!opensOnHome&&!stats&&routeChapter==='drugs';
   const modules=[];
   if(questions||books||stats||hub||tab==='chapters'||pane==='notebook'||pane==='flashcards')modules.push(HazzardMCQ.loadAliases());
@@ -5770,7 +5767,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        if(!isCurrent())return;
      }
     const showQuestions=currentMode==='questions'||['bank','mock'].includes(routeChapter);
-    if(!showQuestions&&(readingPage||harrisonLesson(routeChapter)))foldLongReading(copy);
+    if(!showQuestions&&readingPage)foldLongReading(copy);
     if(showQuestions&&!copy.dataset.notLoaded){
       if(launchParams.get('simulation')==='1')await loadPastExams();
       await Promise.all([
@@ -5814,7 +5811,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
           const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
           await landAtRoute(url,state,back||(revisionFocus&&activeSnap?.summaryMode==='quick'),activeSnap,reload);
       }
-      else if(placeCapablePage()||harrisonLesson(cid)){
+      else if(placeCapablePage()){
         const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
         const tabOpen=Array.isArray(activeSnap?.openDetails)?activeSnap.openDetails:(savedPlace?.open||null);
         const tabClosed=Array.isArray(activeSnap?.closedDetails)?activeSnap.closedDetails:(savedPlace?.closed||null);
@@ -5834,7 +5831,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     }
   }else if(hub||screen[0]==='desk'){refreshReview();}
   if(launchParams.has('savedTable')){
-    if(currentMode!=='questions'&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter))reopenSavedTable(copy,{chapter:routeChapter});
+    if(currentMode!=='questions'&&readingPage)reopenSavedTable(copy,{chapter:routeChapter});
    }else if(launchParams.has('printedTable')){
      const table=tableById(copy,launchParams.get('printedTable'));
      if(table?.matches('img')&&!zoom.open)openZoom(table);

@@ -126,13 +126,14 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       .replace(/(?:טבלה|לוח|איור)(?=\s*\d)/gu,word=>word==='איור'?'figure':'table')
       .replace(/\b((?:hazzard|harrison|ham[’']s)\s+\d+e)\s*·\s*(?=\d)/g,'$1 p. ')
       .replace(/[\s,·:]*\b(?:pp?\.?|pages?)\s*(?=\d)/g,' p. ').replace(/(\d)\.(?=\s|$)/g,'$1')
+      .replace(/\bch(?:apter)?\.?\s*(?=\d)/g,'ch. ')
       .replace(/[·,;]+/g,' ').replace(/\s+/g,' ').replace(/[\s.]+$/,'').trim();
   }
   function answerSourceLine(section,body,sources,he){
-    const reference=body.querySelector('p.answer-original-reference,p.mcq-ref-bar');
+    const references=body.querySelectorAll('p.answer-original-reference,p.mcq-ref-bar');
     const citations=section.querySelector('.mcq-citations'),fallback=section.querySelector('.mcq-source');
     const order=section.querySelector('.mcq-official-order'),sourceLabels=section.querySelectorAll('[data-answer-citation]');
-    if(!reference&&!citations&&!fallback&&!sources.length&&!sourceLabels.length&&!order)return;
+    if(!references.length&&!citations&&!fallback&&!sources.length&&!sourceLabels.length&&!order)return;
     const fold=document.createElement('details'),label=document.createElement('summary');
     fold.className='answer-sources';fold.dataset.readerMetadata='answer-sources';fold.dir=he?'rtl':'ltr';
     fold.append(label);
@@ -222,7 +223,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         if(!rows.has(key))rows.set(key,row);
       }
     }
-    if(reference){
+    for(const reference of references){
       // The original stays at its published position so saved answer highlights keep their offsets.
       const copy=reference.cloneNode(true);
       const first=document.createTreeWalker(copy,NodeFilter.SHOW_TEXT).nextNode();
@@ -235,7 +236,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       fold.append(citations);
       const row=citations.querySelector('.mcq-source-row:not([hidden])');if(row)register(row);
     }
-    if(fallback){fold.append(fallback);register(fallback,!!reference);}
+    if(fallback){fold.append(fallback);register(fallback,!!references.length);}
     for(const row of sourceLabels){fold.append(row);register(row);}
     for(const entry of sources){
       const key=citationKey(entry.label);
@@ -359,7 +360,18 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         lead=[...lead.childNodes].find(n=>n.nodeType!==Node.TEXT_NODE||n.data.replace(/[\s✅️]/gu,''));
       if(lead?.nodeType===Node.ELEMENT_NODE&&lead.matches('strong,b'))lead.classList.add('answer-lead');
       const sentences=[...new Intl.Segmenter(lang.lang,{granularity:'sentence'}).segment(concept.textContent)];
-      for(const {index} of sentences.filter((_,i)=>i>0&&i%3===0).reverse()){
+      // Review prose sometimes names a choice in a sentence instead of supplying separate option rows.
+      // Keep the original sequence and highlight region. A comparison mentioning two choices has no single key.
+      const proseOnly=!q.optionRationales&&order.every((n,i)=>n===i);
+      const breaks=[];let start=0;
+      for(const [i,{index,segment}] of sentences.entries()){
+        const named=proseOnly&&segment.match(/^(?:Option|Choice) ([A-J])\b/u);
+        if(!i||(!named&&i-start<3))continue;
+        start=i;
+        const single=named&&!/\b(?:option|choice)s?\s+[A-J]\b/iu.test(segment.slice(named[0].length));
+        breaks.push({index,named:single?named:null});
+      }
+      for(const {index,named} of breaks.reverse()){
         const walker=document.createTreeWalker(concept,NodeFilter.SHOW_TEXT);
         let node,offset=index;
         while((node=walker.nextNode())&&offset>node.length)offset-=node.length;
@@ -368,6 +380,13 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         range.setStart(node,offset);range.setEnd(concept,concept.childNodes.length);
         const paragraph=concept.cloneNode(false);
         paragraph.append(range.extractContents());concept.after(paragraph);
+        if(named){
+          const label=paragraph.firstChild,option=questionScript(q).letters.indexOf(named[1]);
+          if(option<0||option>=order.length||!label?.data?.startsWith(named[0]))continue;
+          const lead=document.createElement('span');
+          lead.className='answer-inline-option '+(accepted.includes(option)?'correct':'wrong');
+          label.splitText(named[0].length);label.before(lead);lead.append(label);
+        }
       }
     }
     const heading=document.createElement('h2');
@@ -417,8 +436,15 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
     // Each labelled line (Trap, Current practice) starts its own paragraph so the shared block renderer can set it apart.
     const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?(?:'+HazzardChapterContent.BLOCK_LABEL+')\\s*[:：])','giu');
-    // A Harrison review table's lone "||" line (an empty border row of the source) is not shown before its title.
-    const prose=text=>rich(text.replace(/^[ \t]*\|\|[ \t]*$/gmu,'').replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
+    // A review export can run a figure or table number into its title and join emphasis markers
+    // to the adjacent words. Separate the boundaries before Markdown parses the surrounding prose.
+    const prose=text=>rich(text.replace(/^[ \t]*\|\|[ \t]*$/gmu,'')
+      .replace(/^(\*\*(?:FIGURE|TABLE) [IVX]+-\d+)\*([A-Z]|\([A-Z]\))\*\*/gmu,'$1** *$2')
+      .replace(/^((?:\*\*)?(?:FIGURE|TABLE) [IVX]+-\d+[A-Z]?\.?)(?=[A-Z][a-z]|A\s)/gmu,'$1 ')
+      .replace(/\*\*([-–—≤≥<>])\*\*/gu,'$1')
+      .replace(/(\w)(?=\*[A-Z][^*|\n]{1,20}\*[a-z])/gu,'$1 ')
+      .replace(/(\*[A-Z][^*|\n]{1,20}\*)(?=[a-z])/gu,'$1 ')
+      .replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
     for(const {line,label} of lines){

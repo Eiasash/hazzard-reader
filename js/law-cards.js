@@ -101,11 +101,13 @@ window.HazzardLawCards = (() => {
     try {
       const data = await read();
       if (host.dataset.bankId !== id || !host.querySelector('.mcq-result')) return;
-      const citations = host.querySelector('.mcq-citations') || host.querySelector('details.answer-sources');
+      // A repeated citation can be hidden after it is merged into the reference line.
+      // The card itself still needs one visible destination, in both practice and exam review.
+      const citations = host.querySelector('.mcq-citations:not([hidden])') || host.querySelector('details.answer-sources');
       const he = host.querySelector('.mcq-explanation')?.lang === 'he';
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
-        if (citations.querySelector('[data-harrison-card="' + card.id + '"]')) continue;
+        if (host.querySelector('[data-harrison-card="' + card.id + '"],.answer-study-link[href$="#law-card-' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
         link.href = sourceURL(card.id, true, true);
@@ -123,7 +125,7 @@ window.HazzardLawCards = (() => {
         label.dir=he?'rtl':'ltr';label.textContent=card.id.startsWith('valve-')?(he?'לקריאה':'Study'):card.articleItem?(he?'מאמר הר״י ':'IMA article ')+card.articleItem:card.imaItem?(he?'הר״י ':'IMA ')+card.imaItem:(he?'מקור מצוטט':'Cited source');
         title.dir='auto';title.textContent=card.title;link.dir=label.dir;link.lang=he?'he':'en';link.append(label,' · ',title);
 
-        const base=citations?.querySelector('.mcq-source-text');
+        const base=citations?.querySelector('.mcq-source-row:not([hidden]) .mcq-source-text');
         if(base&&!card.articleItem&&!card.imaItem&&!card.id.startsWith('valve-')&&!base.querySelector('a')){
           link.dataset.lawSource=card.id;link.replaceChildren(...base.childNodes);base.append(link);
         }else links.append(link);

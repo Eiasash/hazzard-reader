@@ -3,7 +3,9 @@ window.HazzardPracticeDirectory = (() => {
   const PAGE = 20;
   const NO_TOPICS = 'none';
   const kinds = [['past','Past exams'],['practice','Practice questions']];
-  const clean = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
+  // Rows and their search text are plain text. Keep lab comparisons such as "<100 ... >40".
+  const clean = value => String(value || '').replace(/<\/?[a-z][\w-]*(?:\s[^<>]*)?\/?>/gi, ' ')
+    .replace(/(\*{1,3})([^*\n]+?)\1/g, '$2').replace(/\(\.([א-ת])/gu, '($1').replace(/(^|[^א-ת])([בהוכלמש]{1,2})(\d+%|[A-Za-z]{3,})/gu, '$1$2 $3').replace(/\s+/g, ' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   const heading = q => HazzardMCQ.sourceLabel(q);
   let optionsRequest,optionText,prepSerial=0;
