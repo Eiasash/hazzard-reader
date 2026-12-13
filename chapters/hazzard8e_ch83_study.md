@@ -138,7 +138,7 @@ Acute kidney injury (AKI) is a rapid rise in serum creatinine over hours to days
 **How to read AKI urine output categories**
 
 - **Prognostic ladder:** **nonoliguric (≥400 mL/day)** carries the best prognosis; **oliguric (100 to <400 mL/day)** signals intermediate severity; **anuric (<100 mL/day)** signals severe injury or complete obstruction.
-- **Trap:** a rising creatinine is not very sensitive to early injury; the KDIGO creatinine and urine-output thresholds below are current practice, not the book's definition.
+- **Trap:** a rising creatinine is not very sensitive to early injury, so a small rise already matters.
 
 > Current practice (not the book): KDIGO defines AKI as creatinine rising ≥ 0.3 mg/dL (26.5 µmol/L) in 48 hours. Baseline rises ≥1.5x in 7 days or urine < 0.5 mL/kg/h for 6 hours also qualify — KDIGO AKI guideline, 2012.
 
@@ -174,6 +174,8 @@ Unilateral ureteral obstruction rarely raises creatinine markedly without CKD or
 ### Drugs and nephrotoxins
 
 Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction.
+
+> Current practice (not the book): SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. Escitalopram, a selective serotonin reuptake inhibitor, is not a usual AKI culprit and does not impair renal hemodynamics. — KDIGO CKD guideline, 2024.
 
 ATN follows tubular uptake of toxins like intravenous contrast, chemotherapy, or aminoglycosides. Pigment injury from hemoglobin or myoglobin after trauma, hemolysis, or prolonged seizures also causes ATN. **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
@@ -420,7 +422,7 @@ On peripheral smear, uremia produces **burr cells (echinocytes)** with numerous 
 
 Recombinant erythropoietin and darbepoetin treat renal anemia; oral hypoxia-inducible factor prolyl hydroxylase inhibitors (HIF-PHIs) are noninferior for raising hemoglobin, with mixed cardiovascular results. Correcting anemia has been associated with fewer transfusions and better quality of life, cognition, and left ventricular hypertrophy. Adverse effects include **iron depletion**, hypertension, cardiovascular events, and vascular thrombosis. Keep a conservative hemoglobin target near 11.5 g/dL (115 g/L).
 
-Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. The book calls iron deficiency functional when ferritin falls below 500 ng/mL or transferrin saturation (TSAT) below 30%.
+Oral iron absorbs poorly in ESKD, and erythropoiesis depletes stores. Iron-deficient patients therefore usually receive intravenous iron at the end of dialysis. Iron deficiency is functional when ferritin falls below 500 ng/mL or transferrin saturation (TSAT) below 30%.
 
 > Current practice (not the book): Give intravenous iron on hemodialysis when ferritin ≤500 ng/mL and TSAT ≤30%. Keep hemoglobin <11.5 g/dL (115 g/L) on erythropoiesis-stimulating agents — KDIGO anemia in CKD guideline, 2026.
 

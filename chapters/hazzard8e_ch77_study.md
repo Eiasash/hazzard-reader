@@ -95,7 +95,7 @@ Always exclude reversible triggers before pacing. Pace symptomatic irreversible 
 
 ### Atrioventricular conduction block
 
-Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace acquired **Mobitz type II**, high-grade, or complete AVB (Table 77-4 says symptomatic; current guidance below paces regardless of symptoms), plus symptomatic AVB from required medications. Use VVI pacing only when expected ventricular pacing is infrequent.
+Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV node, His bundle, bundle branches, or Purkinje fibers. Always exclude transient causes before pacing. Pace acquired **Mobitz type II**, high-grade, or complete AVB, plus symptomatic AVB from required medications. Use VVI pacing only when expected ventricular pacing is infrequent.
 
 **Atrioventricular block ECG patterns and pacing indications**
 
@@ -153,7 +153,11 @@ no: Use atrial-based pacing (AAI or DDD), reserving VVI or leadless pacing for i
 
 ### TAVR conduction injury and end-of-life care
 
-Transcatheter aortic valve replacement (TAVR) causes new LBBB in 19% to 55% and high-degree AVB in 10%. Half of these may resolve before discharge; pace new symptomatic AVB with hemodynamic instability before discharge. Monitor prolonged PR or new block because up to **30% with new LBBB** develop delayed high-degree AVB. Predictors of post-TAVR pacing include:
+Transcatheter aortic valve replacement (TAVR) causes new LBBB in 19% to 55% and high-degree AVB in 10%. Half of these may resolve before discharge. Pace new symptomatic AVB with hemodynamic instability before discharge. Pace persistent post-TAVR AVB before discharge. Monitor prolonged PR or new block because up to **30% with new LBBB** develop delayed high-degree AVB.
+
+> Current practice (not the book): Implant a permanent pacemaker when complete or high-degree AVB **persists for 24–48 hours** after TAVR, whatever the symptoms. — European Society of Cardiology (ESC) cardiac pacing guideline, 2021.
+
+Predictors of post-TAVR pacing include:
 
 - Pre-existing right bundle branch block (RBBB)
 - Larger LV diameter
@@ -164,7 +168,7 @@ Discuss device preferences before implantation and encourage early advance direc
 
 Deactivation needs a written request plus a do-not-resuscitate (DNR) order; the Heart Rhythm Society 2010 consensus sets out the principles. See the Israeli context below for local guidance separating shock deactivation from stopping continuous pacing.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a> · Harrison 22e, p. 1930</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a> · Harrison 22e, p. 1930 · <a href="https://doi.org/10.1093/eurheartj/ehab364">European Society of Cardiology (ESC) cardiac pacing guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-80487577b314a49f9eb9ccb2">Asked 1x · 2023</a></p>
 
 ## Atrial fibrillation: rate, rhythm, and ablation
@@ -270,7 +274,7 @@ High HAS-BLED scores or falls prompt fixing modifiable risks rather than withhol
 
 ### Valve status and pre-treatment checks
 
-Check valve anatomy first before choosing an anticoagulant. **Valvular AF** means strictly moderate-to-severe mitral stenosis (MS) or a mechanical heart valve. Give warfarin, a vitamin K antagonist (VKA), regardless of CHA₂DS₂-VASc or reduced glomerular filtration rate (GFR). Table 77-8 targets INR 2.0 to 3.0; for a mechanical mitral valve the 2020 ACC/AHA valve guideline targets INR 3.0.
+Check valve anatomy first before choosing an anticoagulant. **Valvular AF** means strictly moderate-to-severe mitral stenosis (MS) or a mechanical heart valve. Give warfarin, a vitamin K antagonist (VKA), regardless of CHA₂DS₂-VASc or reduced glomerular filtration rate (GFR). Target an INR of 2.0 to 3.0, or 3.0 for a mechanical mitral valve.
 
 Severe native aortic stenosis and bioprosthetic valves are nonvalvular AF and take direct oral anticoagulants (DOACs). Recheck kidney function at least yearly on a DOAC, or every 6 months in renal insufficiency. Before starting OAC, assess baseline frailty, organ function, and drug risks:
 
@@ -301,19 +305,19 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 
 | Anticoagulant | Standard and reduced AF dosing | Renal and clinical notes |
 | --- | --- | --- |
-| Warfarin | Target INR 2–3 (book); 3.0 for a mechanical mitral valve (ACC/AHA 2020) | Required for valvular AF, switch to DOAC if INR unstable |
+| Warfarin | Target INR 2.0–3.0; 3.0 for a mechanical mitral valve | Required for valvular AF, switch to DOAC if INR unstable |
 | Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 years, ≤60 kg, creatinine ≥1.5 mg/dL (133 µmol/L) | Usable in dialysis per ACC, preferred by Beers in NVAF |
-| Rivaroxaban | 20 mg daily, 15 mg if CrCl 30–49 mL/min (Table 77-8: ≤50) | Avoid Child-Pugh B/C, Beers avoids long-term use |
-| Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; US label: less effective at CrCl >95 mL/min |
-| Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Lower dose at CrCl 15–30, none in end-stage CKD or dialysis (Table 77-8); Beers: use with caution |
+| Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
+| Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
+| Dabigatran | 150 mg twice daily, 110 mg if ≥80 years, verapamil, or GI bleed risk | Contraindicated at CrCl <30 mL/min, end-stage CKD, or dialysis; Beers: use with caution |
 
-> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria avoid rivaroxaban for long-term treatment of nonvalvular AF in favor of safer DOACs, particularly apixaban — AGS Beers Criteria, 2023.
+> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria avoid rivaroxaban for long-term treatment of nonvalvular AF in favor of safer DOACs, particularly apixaban. The Israeli dabigatran label sets **110 mg twice daily from age 80** and contraindicates treatment at CrCl <30 mL/min. The lower dose some tables list for CrCl 15–30 does not apply in Israel or Europe. Rivaroxaban 15 mg daily covers CrCl 15–49 mL/min, with caution at 15–29. — AGS Beers Criteria, 2023; Pradaxa prescribing information, Ministry of Health, 2022; Xarelto product information, European Medicines Agency, 2026.
 
 > Current practice (not the book): The 2023 ACC guideline lists rivaroxaban 15 mg daily at CrCl <15 or dialysis. It joins apixaban or warfarin, though pivotal trials excluded dialysis — ACC/AHA/ACCP/HRS AF guideline, 2023.
 
 ### Reversal, occlusion, and occult AF
 
-Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex concentrate (PCC). For factor Xa inhibitors, the book lists andexanet alfa, or PCC or activated PCC for severe bleeding when no specific agent is available. In December 2025 the US Food and Drug Administration (FDA) judged andexanet's thromboembolic risks to outweigh its benefits, and its US sales ended (FDA safety communication, 2025).
+Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex concentrate (PCC). For factor Xa inhibitors, use 4-factor PCC (25–50 units/kg) or activated PCC. Andexanet alfa was withdrawn in December 2025 following serious thromboembolic events.
 
 For patients who cannot take long-term OAC but can tolerate short-term warfarin, the **Watchman** left atrial appendage occlusion (LAAO) device is an option. Its protocol gives warfarin (INR 2–3) for 45 days until transesophageal echocardiography (TEE) confirms closure. Give aspirin plus clopidogrel for 6 months afterward, then lifelong aspirin. Surgical left atrial appendage (LAA) ligation can accompany cardiac surgery.
 
@@ -321,7 +325,7 @@ In about 30% of embolic strokes no cause is apparent (cryptogenic stroke, or emb
 
 > Current practice (not the book): In device-detected subclinical AF (ARTESiA), apixaban reduced stroke or systemic embolism versus aspirin but increased major bleeding; a DOAC may be considered at elevated stroke risk unless bleeding risk is high — ESC AF guideline, 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · Harrison 22e, p. 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline</p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · Harrison 22e, pp. 953 (PCC dose), 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline (INR for a mechanical mitral valve) · andexanet withdrawal: US Food and Drug Administration safety communication, 2025 · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Pradaxa prescribing information, Ministry of Health</a> · <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto">Xarelto product information, European Medicines Agency</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 7x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Atrial flutter, supraventricular tachyarrhythmias, and ventricular arrhythmias
@@ -356,7 +360,7 @@ Incidental asymptomatic nonsustained ventricular tachycardia (NSVT) warrants che
 | Primary (nonischemic) | Nonischemic cardiomyopathy on GDMT | LVEF ≤35% (NYHA II–III) |
 | Secondary | Nonreversible VT or ventricular fibrillation (VF) arrest, structural sustained VT, or inducible syncope | No LVEF cutoff |
 
-> Current practice (not the book): Primary ICD timing requires ≥40 days after MI and ≥90 days after revascularization. The 2017 AHA/ACC/HRS guideline uses LVEF ≤30% for NYHA I and meaningful survival >1 year — ACC ventricular arrhythmia guideline tool, 2018.
+> Current practice (not the book): Primary ICD timing requires ≥40 days after MI and ≥90 days after revascularization. The 2017 AHA/ACC/HRS guideline uses LVEF ≤30% for NYHA I and meaningful survival >1 year — AHA/ACC/HRS ventricular arrhythmia guideline, 2017.
 
 An **ICD** placed just 2 weeks after MI or 1 month after bypass is premature. Compared with AADs, ICDs reduce SCD and total mortality in both primary and secondary prevention.
 
@@ -370,6 +374,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 - Hazzard groups Shy-Drager syndrome under Parkinson disease rather than multiple system atrophy, an autonomic synucleinopathy (p. 1194).
 - Table 77-2 prints the mixed vasovagal syncope pause criterion as >3 seconds rather than ≥3 seconds (p. 1194).
 - Hazzard misspells Purkinje as "Purkinjie" when describing atrioventricular conduction block (p. 1198).
+- Table 77-4 limits pacing for acquired Mobitz II, high-grade, or third-degree AVB to symptomatic patients, whereas guidelines pace nonreversible block regardless of symptoms (p. 1199).
 - Hazzard misspells left bundle branch area pacing as "brunch" area pacing (p. 1199).
 - Table 77-7A prints "primary MI" instead of prior myocardial infarction and "Age ≥ 65" for the 1-point age tier in CHA₂DS₂-VASc (p. 1202).
 - Hazzard misspells the RE-SPECT ESUS trial as "RE-SPECT EUS" (p. 1203).
@@ -393,7 +398,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | Vasovagal syncope | Cardioinhibitory: pause ≥3 s or heart rate (HR) <40 beats per minute (bpm) >10 s (dual-chamber pacing reasonable >40 yr if recurrent with spontaneous pauses); vasodepressor: systolic fall ≥50 mm Hg (or 30–50 + symptoms), HR drop ≤10% | [p. 1194](?chapter=77#p1194) |
 | Carotid sinus hypersensitivity (CSH) / syndrome (CSS) | CSH estimated up to 30% in older adults with unexplained falls; pause ≥3 s or systolic drop ≥50 mm Hg on massage (+ syncope/presyncope = CSS); avoid massage if bruit or stroke/TIA/MI ≤3 mo | [p. 1195](?chapter=77#p1195) |
 | Pacemaker age & frailty | >80% placed at ≥65 yr (sinus node dysfunction [SND] leading); single-chamber ventricular pacing may be considered if infrequent, frail, or survival <1 yr | [p. 1193](?chapter=77#p1193), [p. 1197](?chapter=77#p1197) |
-| Bradycardia & atrioventricular (AV) block | Sinus <60 bpm; 1st-degree PR >200 ms; high-grade ≥2 consecutive blocked P waves; pace nonreversible acquired Mobitz II, high-grade, or 3rd-degree (Table 77-4 prints symptomatic) | [p. 1195](?chapter=77#p1195), [p. 1198](?chapter=77#p1198), [p. 1199](?chapter=77#p1199) |
+| Bradycardia & atrioventricular (AV) block | Sinus <60 bpm; 1st-degree PR >200 ms; high-grade ≥2 consecutive blocked P waves; pace nonreversible acquired Mobitz II, high-grade, or 3rd-degree | [p. 1195](?chapter=77#p1195), [p. 1198](?chapter=77#p1198), [p. 1199](?chapter=77#p1199) |
 | Pacing burden & AV-block CRT | Right ventricular pacing ≥40% raises HF hospitalization 2.6-fold; cardiac resynchronization therapy (CRT) reasonable in AV block if LVEF <50% and pacing >40% | [p. 1199](?chapter=77#p1199) |
 | Heart-failure CRT | Best: LVEF ≤35%, sinus, left bundle branch block (LBBB), QRS ≥150 ms, NYHA II–ambulatory IV; no benefit if non-LBBB <150 ms (NYHA I–II) or survival <1 yr | [p. 1199](?chapter=77#p1199) |
 | Transcatheter valve (TAVR) block | New LBBB 19%–55%, high-degree AV block 10% (half may resolve); up to 30% with new LBBB develop delayed block | [p. 1200](?chapter=77#p1200) |
@@ -512,7 +517,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-13"><summary>Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?</summary>
 
-<strong>Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; andexanet alfa US sales ended</strong> (FDA safety communication, Dec 2025); PCC or activated PCC remain. (<a href="?chapter=77#p1202">p. 1202</a>)
+<strong>Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn</strong> (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (<a href="?chapter=77#p1202">p. 1202</a>)
 
 </details>
 

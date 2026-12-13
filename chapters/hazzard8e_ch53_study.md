@@ -18,18 +18,31 @@ Two prominent risk factors underlie hip fracture: **osteoporosis** with weak bon
 
 ### Mortality and excess multi-organ risk
 
-First-year mortality is high and twice as deadly in men as in women. About 18% of women and **36% of men** die within year 1.
+First-year mortality is high and twice as deadly in men as in women. About 18% of women and **36% of men** die within year 1. Overall mortality across both sexes reaches 20% to 25% at 1 year.
 
-Deaths peak in the first few months among patients in poorest health. Compared with similarly impaired peers, hip fracture adds nine extra deaths per 100 women over 4 years. This excess risk persists even among the healthiest women.
+Deaths peak in the first few months among patients in poorest health, approaching 10% at 1 month. Compared with similarly impaired peers, hip fracture adds nine extra deaths per 100 women over 4 years. This excess risk persists even among the healthiest women.
 
 Excess deaths span multiple organ systems rather than surgical injury alone. Heart disease, cerebrovascular disease, and chronic obstructive pulmonary disease (COPD) deaths climb in both sexes. In one study, men also faced markedly higher deaths from septicemia and pneumonia during the first 2 years.
 
-**Excess cause-specific deaths after hip fracture**
+**Mortality and functional outcomes after hip fracture**
 
 | Postfracture outcome | Rate or excess risk | Clinical scope |
 |---|---|---|
 | Heart disease deaths | 4× higher | Both sexes vs. nonfracture peers |
 | Cerebrovascular & COPD deaths | 3× higher | Both sexes vs. nonfracture peers |
+| 1-year community survivors | 11% bedridden, 16% long-term care | 80% require a walking aid |
+| Postoperative reoperation | 10% to 49% | Across fixation and replacement cohorts |
+
+### Predictors of poor survival
+
+Six nonmodifiable traits predict higher short- and intermediate-term mortality. Identify these baseline risk factors early on admission:
+
+- Advancing age
+- Male sex
+- Socioeconomic deprivation
+- Coexisting chronic illnesses
+- Dementia
+- Nursing-home residency
 
 ```chart
 type: bar
@@ -42,7 +55,7 @@ First-year mortality (women) | 18% | p. 793
 First-year mortality (men) | 36% | p. 793
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793–794</a> · <a href="?chapter=53#book-figure-53-1">Figure 53-1</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793–794</a> · <a href="?chapter=53#book-figure-53-1">Figure 53-1</a> · overall 1-year mortality: <a href="?chapter=51#p760">Ch. 51, p. 760</a> · 1-month mortality: <a href="https://pubmed.ncbi.nlm.nih.gov/16299013/">Roche et al., <em>BMJ</em> 2005</a> · predictors: <a href="https://pubmed.ncbi.nlm.nih.gov/24895018/">Smith et al., <em>Age Ageing</em> 2014</a>; deprivation: <a href="https://pubmed.ncbi.nlm.nih.gov/27098537/">Thorne et al., <em>Osteoporos Int</em> 2016</a> · function and reoperation at 1 year: <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-aef3c629ece2ab30b9a741de">Asked 1x · 2020</a></p>
 
 ## Fracture patterns and surgical repair
@@ -64,7 +77,7 @@ Suspect an occult fracture when gentle leg rolling provokes pain after trauma. O
 
 Half of hip fractures occur in the intracapsular femoral neck. The other half are extracapsular intertrochanteric fractures between the greater and lesser trochanters. Less common subtrochanteric fractures are extracapsular and lie within **5 cm** below the lesser trochanter.
 
-Intertrochanteric fracture patients are typically older with more comorbidities than femoral-neck patients. The Garden system classifies femoral-neck fractures as nondisplaced or impacted (types I–II) versus displaced (types III–IV).
+Intertrochanteric fracture patients are typically older with more comorbidities than femoral-neck patients. Roughly one-third of femoral-neck fractures are nondisplaced. The Garden system classifies femoral-neck fractures as nondisplaced or impacted (types I–II) versus displaced (types III–IV).
 
 Fine retinacular arteries from the **medial circumflex femoral artery** supply the femoral head. These vessels hug the femoral neck closely. Displaced femoral-neck fractures disrupt them, causing high rates of nonunion and avascular necrosis. Therefore, displaced neck fractures usually require arthroplasty.
 
@@ -103,7 +116,7 @@ no: Intertrochanteric (plentiful redundant blood supply) or subtrochanteric (wit
 After surgical repair (arthroplasty or internal fixation), allow immediate weight bearing as tolerated (p. 794)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (exam article; repair table, Figure 3) · AAOS hip fracture guideline 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (repair choice, Figure 3; nondisplaced share, Figure 1) · AAOS hip fracture guideline 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d59bcda0cc381a35cc3134db,mcq-78b3359272a717f584c23b2c,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-75d3bab7b0cbdfbc7293b06a">Asked 5x · 2024, 2023, 2021, 2020</a></p>
 
 ## Physiology, delirium and nutrition
@@ -160,9 +173,9 @@ Most hip fracture patients undergo surgery to restore anatomic alignment and pre
 
 Geriatricians weigh baseline function, cognition, comorbidities, and patient goals to guide shared decisions. When surgery is inappropriate, they lead palliative care.
 
-Among patients managed without surgery, the 2017 exam review links bed rest with more deaths than early mobilization.
+Among patients too ill for surgery, bed rest carried 3.8 times the odds of death at 30 days compared with early mobilization (73% died with bed rest). Even when surgery is impossible, early mobilization lowers death rates compared with bed rest.
 
-The 2017 exam review describes a **48-hour** operative target when feasible. It cites an observational link between surgery within 24 hours of admission and lower mortality; medical instability can both delay surgery and raise mortality, so timing alone is unproven.
+Aim to operate within **48 hours** when feasible. Surgery within 24 hours of admission is linked to lower mortality in observational studies. Medical instability can both delay surgery and raise mortality, so timing alone is unproven.
 
 > Current practice (not the book): Hip Fracture Accelerated Surgical Treatment and Care Track (HIP ATTACK) tested 6-hour surgery. Versus 24 hours, 90-day mortality and complications were unchanged. Guidelines link repair within **24 to 48 hours** of admission with better outcomes and advise against routine preoperative traction — HIP ATTACK, Lancet, 2020; AAOS hip fracture guideline, 2021.
 
@@ -195,7 +208,7 @@ No mortality difference exists between general and spinal anesthesia. A preopera
 | RAGA trial (950 patients) | Unsedated regional vs. general | 7-day delirium 6.2% vs. 5.1% |
 | Apixaban (atrial fibrillation) | Hold before neuraxial block | **72 hours** (ASRA 2018) |
 
-<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (exam article; timing) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA 2018 · AAOS hip fracture guideline 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (timing) · <a href="https://pubmed.ncbi.nlm.nih.gov/12582802/">Jain et al., <em>Int Orthop</em> 2003</a> (bed rest) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA 2018 · AAOS hip fracture guideline 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-5b0c5d8693a2a6b69ff477c9,mcq-863c990591ff2eedbfe5e922,mcq-85ecd5f34b95bd4208559b25">Asked 4x · 2025, 2022, 2021, 2020</a></p>
 
 ## Postoperative care and secondary prevention
@@ -419,7 +432,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797); hours: Bhandari 2017 · 2022, 2020 |
 | Functional Independence Measure (FIM) scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 / FIM manual · 2021 |
 | Mobilization & catheter | Mobilize day 0 or by postoperative day 1; remove urinary catheter morning after | [p. 797](?chapter=53#p797) · 2020 |
-| 1-yr mortality by sex | ~18% women vs 36% men (peaks first few months) | [p. 793](?chapter=53#p793) · 2020 |
+| 1-yr mortality by sex | ~18% women vs 36% men; 20%–25% overall; near 10% at 1 month | [p. 793](?chapter=53#p793) · 2020 |
 | Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794); nail: Bhandari 2017 · 2020 |
 | Epidemiology | Mean age 82 yr; 25%–30% men | [p. 793](?chapter=53#p793) |
 | Lifetime fracture risk | Age 85 yr: ~19% women, ~12% men; 90 yr: 30% women, 20% men | [p. 793](?chapter=53#p793) |

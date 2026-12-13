@@ -65,7 +65,7 @@ Six consensus definitions from 2010 to 2014 added function to muscle mass. They 
 **How to read sarcopenia consensus definitions**
 
 - **2010–2014 legacy consensus:** ESPEN, IWGS, and SSCWD pair **muscle mass + physical performance**; EWGSOP (2010) and AWGS (2014) add **muscle strength**; FNIH (2014) pairs **muscle mass + strength**.
-- **Cutoffs:** every group except the original **EWGSOP (2010)** defined cut-off points; AWGS (2014) is the only one ticking all four columns.
+- **Cutoffs:** every group except the original **EWGSOP (2010)** defined cut-off points; AWGS (2014) is the only one requiring mass, strength, and performance with cutoffs.
 - **Clinical shift:** later function-first frameworks (the revised EWGSOP, EWGSOP2) put **low muscle strength first** because strength and gait speed predict disability better than mass alone.
 
 ### Function-first diagnostic frameworks
@@ -172,7 +172,7 @@ Screening for sarcopenia is not proved cost-effective overall or in defined sett
 
 ![Table 49-3: Components of the SARC-F screening test (p. 734)](hazzard8e_ch49_table-49-3_p734.webp)
 
-SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated positive screen is **4 or more out of 10**. This cutoff gives roughly 95% specificity (Ch. 51) but low-to-moderate sensitivity (EWGSOP2). Falls score 1 for 1 to 3 and 2 for 4 or more *[sic — the book's own Ch. 51, p771, prints "≥ 3 falls = 2", overlapping its "1 to 3 falls = 1"]*.
+SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated positive screen is **4 or more out of 10**. This cutoff gives roughly 95% specificity (Ch. 51) but low-to-moderate sensitivity (EWGSOP2). Falls score 1 for 1 to 3 and 2 for 4 or more.
 
 **SARC-F screening tasks and key testing details**
 
@@ -182,12 +182,12 @@ SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated posi
 | Walking across a room | Tests assistance in walking |
 | Rising from a chair or bed | Repositioning in bed is not tested |
 | Climbing 10 steps | Tests going up, not descending |
-| Past-year falls | 1–3 falls score 1; 4 or more score 2 (Ch. 51 prints ≥3) |
+| Past-year falls | 1–3 falls score 1; 4 or more score 2 |
 
 **How to read SARC-F (0–10; Table 49-3)**
 
 - **Cutoff:** five tasks scored 0–2 each (total 0–10); **≥4/10** is a positive screen (~95% specificity, low-to-moderate sensitivity).
-- **Item traps:** climbing **10 steps** tests going *up* (not down), chair/bed transfer does **not** test repositioning in bed, and **≥4 past-year falls** scores the maximum 2 points (Chapter 51 prints ≥3).
+- **Item traps:** climbing **10 steps** tests going *up* (not down), chair/bed transfer does **not** test repositioning in bed, and **≥4 past-year falls** scores the maximum 2 points.
 
 Clinical triggers prompt direct strength testing without prior screening. Watch for these warning signs during evaluation:
 
@@ -229,7 +229,7 @@ Low grip points to sarcopenia, though clinicians must exclude other causes. Howe
 Measuring muscle mass is the optional second step linking weakness to muscle. Not all experts require it because every tool relies on assumptions and shows high rater variability. Mass also correlates weakly with outcomes and falls in malnutrition or cachexia. Creatine dilution using oral deuterium-labeled D3-creatine in urine is emerging to measure active mass.
 
 - **DXA:** Has the widest evidence base and measures bone mineral density simultaneously. It estimates **appendicular skeletal muscle mass (ASM)**, usually height-adjusted.
-- **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations. Hazzard prints this method as "bioimpedance absorptiometry."
+- **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations.
 - **CT, MRI, and ultrasound:** Opportunistic psoas or thigh computed tomography (CT) or magnetic resonance imaging (MRI) needs larger outcome studies. Sarcopenia through Ultrasound (SARCUS) lacks validated cutoffs. Very low mass plus low grip makes sarcopenia very likely, whereas borderline values are equivocal.
 - **Muscle quality:** Means either force per unit muscle mass or structural traits like fat infiltration and fiber-type ratios. It is not yet defined for routine care.
 
@@ -401,8 +401,10 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 - Table 49-1 prints "Slow" for Type IIx fatigue resistance, whereas the accompanying text states that Type IIx fibers fatigue rapidly (p. 730).
 - The text prints "low glycolytic capacity" for Type IIx fibers, whereas Table 49-1 lists their energy source as anaerobic (p. 730).
 - The text states that long-term low protein intake is "associated with reduced muscle mass loss," reversing the association shown later where the lowest protein quartile loses more muscle mass (p. 730).
+- Hazzard calls bioelectrical impedance analysis "bioimpedance absorptiometry" (p. 735).
 - Hazzard prints "suspected sarcopenia" for low muscle strength before mass testing, whereas EWGSOP2 terms this stage probable sarcopenia (p. 732).
 - Hazzard prints the high-specificity SARC-F cutoff as "> 4" points rather than the validated positive screen of 4 or more out of 10 (p. 734).
+- Chapter 51 prints the SARC-F falls item as "≥ 3 falls = 2," overlapping its own "1 to 3 falls = 1"; 4 or more falls score 2 (p. 771).
 - Hazzard prints "over 0.1 m/s or over 1 point" for substantial gait-speed or SPPB improvement, rather than 0.10 m/s or more and 1.0 point or more (p. 738).
 
 ## Key numbers
@@ -412,7 +414,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Global Leadership Initiative on Malnutrition (GLIM) criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
 | Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; ≈ 70–84 g/day for 70 kg, calculated) | [p. 737](?chapter=49#p737) · 2024 |
 | Resistance exercise prescription | Upper and lower limbs ≥2×/week (weights or elastic bands); ~3 mo minimum for objective gain (aerobic alone fails) | [p. 737](?chapter=49#p737) · 2024, 2020 |
-| SARC-F screen (Strength, Assistance, Rise, Climb, Falls; 0–10) | ≥4 positive (~95% specificity; Ch. 49 prints >4, >1 high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
+| SARC-F screen (Strength, Assistance, Rise, Climb, Falls; 0–10) | ≥4 positive (~95% specificity; >1 for high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
 | Short Physical Performance Battery (SPPB) score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50, p. 743](?chapter=50#p743) · 2024, 2023 |
 | Revised European Working Group on Sarcopenia in Older People (EWGSOP2) low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
 | Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
@@ -421,7 +423,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (falls work-up >12 s Ch. 8, >14 s Ch. 51) | [Ch. 8, p. 121](?chapter=8#p121), [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
 | Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42, p. 621](?chapter=42#p621) |
 | Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30, p. 415](?chapter=30#p415), [Ch. 30, p. 425](?chapter=30#p425) |
-| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point (Ch. 49 prints >0.1 m/s, >1 point) | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
+| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
 | Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (≈ 6.9–10.4 nmol/L, calculated) may raise mass without clear functional gain; vitamin D not shown to help sarcopenia, may help in severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
 | Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
 | Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |

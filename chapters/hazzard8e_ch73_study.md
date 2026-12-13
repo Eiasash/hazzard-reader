@@ -44,7 +44,7 @@ Aging myocardium nearly universally develops focal basophilic degeneration and l
 
 ### Pacemaker and conduction-system dropout
 
-Conduction loss hits the **sinoatrial (SA) node** hardest. Pacemaker cells fall by 75% (Table 73-1) to 90% by age 70 (text), with most nodal volume replaced by fat. Although L-type calcium-channel density stays stable, channel function declines. Sensitivity of the old SA node to calcium-channel blockers appears to increase (shown in the older guinea pig pacemaker).
+Conduction loss hits the **sinoatrial (SA) node** hardest. Pacemaker cells fall by 75% to 90% by age 70, with most nodal volume replaced by fat. Although L-type calcium-channel density stays stable, channel function declines. Sensitivity of the old SA node to calcium-channel blockers appears to increase (shown in the older guinea pig pacemaker).
 
 The **atrioventricular (AV) node** shows far less dropout. Instead, it develops fibrosis alongside the His bundle and left anterior fascicle. This distinction is clinically critical. Fatty pacemaker loss belongs to the SA node, whereas distal conduction changes remain minimal.
 
@@ -102,15 +102,17 @@ Normal aging regurgitation is always trivial or mild, central, and paired with a
 | Valvular finding | Key feature or threshold | Aging versus disease |
 | :--- | :--- | :--- |
 | Physiologic regurgitation | Trivial or mild, central | Normal aging (90% by age 80) |
-| Aortic valve sclerosis | Leaflet thickening without significant obstruction | Simulates disease (1.5-fold cardiovascular mortality) |
+| Aortic valve sclerosis | Leaflet thickening without significant obstruction (jet ≤2.5 m/s) | Simulates disease (1.5-fold cardiovascular mortality) |
 | Calcific aortic stenosis | Progressive valve obstruction | Disease (statins ineffective) |
 | Gross MAC | Up to 40% women >90 years (4:1 female) | Likely disease (AV block, mitral regurgitation) |
 
 **How to read the valvular aging table**
 
 - **Normal aging:** only trivial or mild, central regurgitation with age-normal leaflets.
-- **Simulates disease:** aortic sclerosis has no significant obstruction, yet its excess cardiovascular mortality questions calling it normal.
+- **Simulates disease:** aortic sclerosis has no significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg), yet its excess cardiovascular mortality questions calling it normal.
 - **Disease:** calcific aortic stenosis, isolated severe aortic regurgitation and gross MAC are not explained by aging.
+
+> Current practice (not the book): A peak aortic jet of **2.5 m/s or less** over thickened leaflets is sclerosis; mild stenosis starts at 2.6 m/s. — European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.), 2017.
 
 ![Figure 73-2: Normal indexed valve circumferences widen across adulthood, steepest in the aortic and pulmonary valves (p. 1120)](hazzard8e_ch73_figure-73-2_p1120.webp)
 
@@ -122,7 +124,7 @@ Lipomatous hypertrophy of the atrial septum creates a benign, dumbbell-shaped ps
 
 Epicardial coronary arteries grow dilated and tortuous with aging. **Coronary atherosclerosis** (atheroma formation) is always pathology, whereas Mönckeberg medial calcification likely reflects aging. Meanwhile, the senile calcification triad affects the aortic cusps, mitral annulus, and coronary arteries. This triad may lower coronary calcium-score specificity after age 75.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a></p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; <a href="https://doi.org/10.1093/ehjci/jew335">European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.)</a></p>
 
 ## Resting cardiac function and clinical implications
 
@@ -245,13 +247,12 @@ Regular aerobic training can raise `VO₂max` by **≥15%** in older adults. Thi
 
 Large-artery stiffening arises from medial calcification, cross-linked collagen, and elastin fragmentation. Matrix metalloproteinases, perhaps behind the elastin fragmentation, may also liberate proinflammatory nuclear factor-κB (NFκB). Vascular smooth muscle cell (SMC) migration and hypertrophy thicken the arterial wall. Because the aorta also lengthens between fixed ends, chest radiographs show a **tortuous, rightward-shifted aorta**.
 
-At turbulent sites, high endothelial turnover suggests replicative senescence, linked to telomere shortening. Reactive oxygen species rise, and senescent endothelial cells release proinflammatory cytokines. Meanwhile, senescent endothelial progenitor cells impair vascular repair, and Table 73-4 lists these endothelial pathways as decreased:
+At turbulent sites, high endothelial turnover suggests replicative senescence, linked to telomere shortening. Reactive oxygen species rise, mammalian target of rapamycin (mTOR) signaling may increase, and senescent endothelial cells release proinflammatory cytokines. Meanwhile, senescent endothelial progenitor cells impair vascular repair, and protective pathways decline:
 
 - Nitric oxide (NO) and superoxide dismutase (SOD)
 - Forkhead box O (FOXO)
 - Sirtuins
 - Adenosine monophosphate-activated protein kinase (AMPK)
-- Mammalian target of rapamycin (mTOR) activity *[sic — the book's own Chapter 1, p17, notes that mTOR signaling may increase in older individuals]*
 
 ![Table 73-4: Molecular, cellular, structural, and dynamic components of vascular aging across endothelium, intima, and media (p. 1129)](hazzard8e_ch73_table-73-4_p1129.webp)
 
@@ -327,7 +328,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Myocardial interstitial collagen | Approximately doubles on magnetic resonance imaging (MRI) (some studies mixed) | [p. 1117](?chapter=73#p1117) · 2026, 2023 |
-| Sinoatrial (SA) node pacemaker cells | 75% lost (Table 73-1) to 90% by age 70, fat-replaced; atrioventricular (AV) node shows modest loss and fibrosis | [p. 1116](?chapter=73#p1116), [p. 1117](?chapter=73#p1117) · 2026 |
+| Sinoatrial (SA) node pacemaker cells | 75% to 90% lost by age 70, fat-replaced; atrioventricular (AV) node shows modest loss and fibrosis | [p. 1116](?chapter=73#p1116), [p. 1117](?chapter=73#p1117) · 2026 |
 | Cardiomyocyte count | May fall 50% across lifespan; surviving cells enlarge heterogeneously | [p. 1116](?chapter=73#p1116) · 2026 |
 | Sarcoplasmic reticulum (SR) Ca²⁺ | 10- to 20-fold release; 90% cycles via SR young; reuptake falls almost 50% in old rodents (lower human Ca²⁺-ATPase) | [p. 1117](?chapter=73#p1117) · 2026 |
 | Left atrial (LA) enlargement | Increases ages 30–70; frank dilation <70 years may reflect disease, >70 years may reflect aging | [p. 1118](?chapter=73#p1118) · 2024 |
@@ -433,7 +434,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-10"><summary>What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?</summary>
 
-<strong>Thickened/calcified leaflets without significant obstruction</strong> carry 1.5× cardiovascular mortality; statins do not slow AS progression. (<a href="?chapter=73#p1119">p. 1119</a>)
+<strong>Thickened/calcified leaflets without significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg)</strong> carry 1.5× cardiovascular mortality; statins do not slow AS progression. (<a href="?chapter=73#p1119">p. 1119</a>)
 
 </details>
 

@@ -37,13 +37,13 @@ Extrinsic nutritional and social vulnerabilities compound these intrinsic immune
 |---|---|---|
 | Hospital PEM | 30%–60% at age >65 y | Higher pneumonia, ulcers, stay, and mortality |
 | Mild outpatient PEM | Serum albumin 3.0–3.5 g/dL | Already impairs vaccine responsiveness |
-| Low serum vitamin B12 (not in Hazzard) | One small prospective study (Fata et al., 1996) | Weaker 23-valent pneumococcal polysaccharide vaccine antibodies |
+| Low serum vitamin B12 | One small prospective study (Fata et al., 1996) | Weaker 23-valent pneumococcal polysaccharide vaccine antibodies |
 | Vitamin D deficiency | Documented deficiency | Linked to TB, *C. difficile*, and SARS-CoV-2 |
 | Routine supplements | Normal vitamin levels or high protein | No consistent infection prevention |
 
 Replete documented micronutrient deficiencies, such as vitamin D. Low vitamin D links to TB, *Clostridioides difficile*, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). High-protein supplements have not consistently prevented infection, and minimal data support supplementing normal vitamin levels.
 
-> Current practice (not the book): Systemic inflammation lowers serum albumin independently. Low albumin alone cannot diagnose malnutrition. — Harrison 22e, p. 2621, 2025.
+> Current practice (not the book): Systemic inflammation lowers serum albumin independently. Low albumin alone cannot diagnose malnutrition — Harrison 22e, p. 2621, 2025.
 
 ### Socioeconomic and long-term care risk
 
@@ -179,7 +179,7 @@ Leukocytosis, younger adults | 60% | p. 1671
 | Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced |
 | Prophylaxis indications | Same indications across ages | Age alone never changes endocarditis prophylaxis |
 
-> Current practice (not the book): Add cefepime for culture-pending prosthetic-valve endocarditis when the valve has been in place <1 year. Reserve dental prophylaxis for the highest-risk cardiac conditions, do not use clindamycin, and omit routine gastrointestinal or genitourinary prophylaxis. — Harrison 22e, p. 1045, 2025; AHA endocarditis prevention wallet card, 2026; AHA scientific statement (Wilson et al.), 2021.
+> Current practice (not the book): Add cefepime for culture-pending prosthetic-valve endocarditis when the valve has been in place <1 year. Reserve dental prophylaxis for the highest-risk cardiac conditions, do not use clindamycin, and omit routine gastrointestinal or genitourinary prophylaxis; it may be considered only in the highest-risk patients — Harrison 22e, p. 1045, 2025; European Society of Cardiology (ESC) endocarditis guideline, 2023.
 
 ### Prosthetic device and prosthetic joint infections
 
@@ -199,9 +199,9 @@ In clinically stable patients, **withhold empiric antibiotics** before sampling.
 | Retention with suppression | Stable >3 wk/30 d; life expectancy <5 years or no surgery | Debridement/aspiration + 2–6 wk IV, then prolonged/lifelong oral | Suppression |
 | Palliative care | Curative surgery unsuitable | Lifelong oral antibiotics; consider amputation if needed | Pain relief; prevent sepsis |
 
-Prophylaxis around dental, gastrointestinal, or genitourinary procedures is recommended for prosthetic heart valves and, by extrapolation, vascular grafts (particularly in the first 12 to 24 months), yet even there the evidence is thin. Evidence is even weaker for prosthetic joints. The American Dental Association suggests considering prophylaxis for high-risk joints: placed within 2 years, in immunosuppressed patients (including diabetes, rheumatoid arthritis, or malnourishment), or after prior joint infection.
+Prophylaxis around dental, gastrointestinal, or genitourinary procedures is recommended for prosthetic heart valves and, by extrapolation, vascular grafts (particularly in the first 12 to 24 months), yet even there the evidence is thin. Evidence is even weaker for prosthetic joints. Historical advice (2012, American Dental Association) was to consider prophylaxis for high-risk joints: placed within 2 years, in immunosuppressed patients (including diabetes, rheumatoid arthritis, or malnourishment), or after prior joint infection.
 
-> Current practice (not the book): Periprosthetic joint timing is <3 weeks acute hematogenous or ≤30 days early postinterventional. Timing >3 weeks is chronic. In general, dental prophylaxis is not recommended for prosthetic joints. — Harrison 22e, pp. 1065–1066, 2025; American Dental Association (Sollecito et al.), 2015.
+> Current practice (not the book): Periprosthetic joint timing is <3 weeks acute hematogenous or ≤30 days early postinterventional. Timing >3 weeks is chronic. In general, dental prophylaxis is not recommended for prosthetic joints — Harrison 22e, pp. 1065–1066, 2025; American Dental Association (Sollecito et al.), 2015.
 
 ### Empiric antimicrobial regimens across common syndromes
 
@@ -235,9 +235,9 @@ Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic
 
 > Current practice (not the book): Treat stable nonsevere pneumonia <5 days (minimum 3 days). Treat severe disease ≥5 days, and consider systemic steroids in severe pneumonia not caused by influenza. — ATS community-acquired pneumonia guideline, 2025.
 
-> Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam are further first-line cystitis options; like nitrofurantoin, fosfomycin reaches low renal tissue levels and is not used for pyelonephritis. — AGS Beers Criteria, 2023; Harrison 22e, p. 1093, 2025.
+> Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam are further first-line cystitis options; like nitrofurantoin, fosfomycin reaches low renal tissue levels and is not used for pyelonephritis — Harrison 22e, p. 1093, 2025; AGS Beers Criteria, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · Harrison 22e, pp. 991 (Listeria), 1065–1066 (tissue cultures), 1085 (vancomycin route)</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · Harrison 22e, pp. 991 (Listeria), 1065–1066 (tissue cultures), 1085 (vancomycin route) · <a href="https://doi.org/10.1093/eurheartj/ehad193">European Society of Cardiology (ESC) endocarditis guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 
 ## Gastrointestinal infections and Clostridioides difficile infection
@@ -267,9 +267,9 @@ First-line nonfulminant therapy drops metronidazole and favors oral vancomycin. 
 
 | CDI stage | Defining features | Recommended regimen |
 |---|---|---|
-| Initial nonfulminant | Acute diarrhea and positive stool test | Oral vancomycin (Hazzard; current dose 125 mg four times daily for 10 days), or fidaxomicin |
-| Severe CDI | White blood cell (WBC) count ≥15,000/µL (15 × 10⁹/L) or creatinine >1.5 mg/dL (133 µmol/L); IDSA/SHEA 2017, not Hazzard | Oral vancomycin or fidaxomicin for 10 days |
-| Fulminant CDI | Hypotension, shock, ileus, or toxic megacolon | Enteral vancomycin 500 mg every 6 hours + IV metronidazole 500 mg every 8 hours (doses: AGA 2026) |
+| Initial nonfulminant | Acute diarrhea and positive stool test | Oral vancomycin 125 mg four times daily for 10 days, or fidaxomicin |
+| Severe CDI | White blood cell (WBC) count ≥15,000/µL (15 × 10⁹/L) or creatinine >1.5 mg/dL (133 µmol/L) | Oral vancomycin or fidaxomicin for 10 days |
+| Fulminant CDI | Hypotension, shock, ileus, or toxic megacolon | Enteral vancomycin 500 mg every 6 hours + IV metronidazole 500 mg every 8 hours |
 | Recurrent CDI | Relapse after initial therapy (15%–30% overall) | Oral vancomycin taper; fecal microbiota transplantation (FMT) cures 80%–90% |
 
 **How to read Clostridioides difficile (CDI) severity stages**
@@ -278,7 +278,7 @@ First-line nonfulminant therapy drops metronidazole and favors oral vancomycin. 
 - **Fulminant CDI (escalation trigger):** **hypotension, shock, ileus, or toxic megacolon** → escalate immediately to **enteral vancomycin 500 mg every 6 hours + IV metronidazole 500 mg every 8 hours** (add rectal vancomycin for ileus) and call surgery early.
 - **Recurrent & safety trap:** treat relapse with vancomycin taper or FMT (80%–90% cure); **avoid antiperistaltics** (loperamide/opiates) and never rely on stopping the inciting antibiotic alone.
 
-> Current practice (not the book): Fidaxomicin 200 mg twice daily (10 days) is preferred over oral vancomycin. Fulminant disease adds rectal vancomycin for ileus. — AGA clinical practice update, 2026; IDSA/SHEA focused update, 2021.
+> Current practice (not the book): Fidaxomicin 200 mg twice daily (10 days) is preferred over oral vancomycin. Fulminant disease adds rectal vancomycin for ileus. — European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline, 2021; IDSA/SHEA focused update, 2021.
 
 <span data-exam-ids="mcq-1eb064d03b4a7940c7ca9ab5" data-exam-read-page="1675" data-reader-metadata="exam"></span><a id="cdi-recurrence-prevention"></a>
 
@@ -288,9 +288,9 @@ Relapse occurs in 15% to 30% of treated patients overall and is **much higher af
 
 Some high-risk patients with recent CDI need subsequent systemic antibiotics without diarrhea. Per Hazzard, **oral vancomycin prophylaxis** cuts recurrence from 26% to 4% in this setting. Hazzard also describes passive antibody given before later antibiotics as protective for up to 6 months.
 
-> Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during antibiotics. Offer microbiota therapy after two recurrences. Bezlotoxumab was given during treatment of an active episode and has since been discontinued. — AGA clinical practice update, 2026; IDSA/SHEA focused update, 2021; FDA drug shortage list (discontinuation), 2026.
+> Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during antibiotics. Offer microbiota therapy after two recurrences. Bezlotoxumab was given during treatment of an active episode and has since been discontinued. — European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline, 2021; IDSA/SHEA focused update, 2021.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · Harrison 22e, pp. 1084–1086 (recurrence 15–30%) · IDSA/SHEA 2017 (severity) · AGA 2026</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · Harrison 22e, pp. 1084–1086 (recurrence 15–30%) · IDSA/SHEA 2017 (severity cutoffs, doses) · ESCMID 2021 · <a href="https://doi.org/10.1016/j.cmi.2021.09.038">European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-9314de1137fde9d2d0386670,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-2f8468da786ef8f8b77c15fe">Asked 5x · 2026, 2025, 2023, 2022, 2020</a></p>
 
 ## Tuberculosis testing and atypical presentation
@@ -329,7 +329,7 @@ Standard active TB regimens do not change with age. However, adverse reactions i
 
 Fever of unknown origin (FUO) means fever >38.3 °C lasting **at least 3 weeks**. It remains undiagnosed after 1 week of evaluation, and this 3-week rule never shortens with age.
 
-> Current practice (not the book): Modern criteria require fever >38.3 °C on at least two occasions over ≥3 weeks, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses. — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
+> Current practice (not the book): Modern criteria require fever >38.3 °C on at least two occasions over ≥3 weeks, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
 
 Pooled cohorts identify a cause in 87% of older adults, leaving 13% undiagnosed. Autoimmune disease rises sharply after age 60, causing **nearly 1 in 4** FUOs. Systemic lupus erythematosus (SLE), common in young adults, is essentially absent in older cohorts.
 
@@ -345,7 +345,7 @@ Giant cell arteritis (GCA) causes nearly 1 in 6 FUOs at age 60 or older. GCA is 
 | Other causes | 5% | Pulmonary embolism (PE) and drug fever |
 | No diagnosis | 13% | Remains undiagnosed after workup |
 
-> Current practice (not the book): Modern all-age and some older-adult cohorts rank noninfectious inflammatory diseases above infections overall. — Harrison 22e, pp. 149–150, 2025; Tal et al., Clin Geriatr Med, 2007.
+> Current practice (not the book): Modern all-age and some older-adult cohorts rank noninfectious inflammatory diseases above infections overall — Harrison 22e, pp. 149–150, 2025; Tal et al., Clin Geriatr Med, 2007.
 
 ### Diagnostic evaluation
 
@@ -392,6 +392,8 @@ Novel vaccine platforms overcome immune senescence with higher antigen doses, ad
 
 Complement direct immunization with **cocooning** by vaccinating family members, caregivers, and nursing-home staff. Childhood pneumococcal vaccination also lowers older-adult pneumonia. If records cannot confirm prior vaccination, treat the patient as unvaccinated and vaccinate. Prior pneumococcal pneumonia never substitutes for vaccination.
 
+> Current practice (not the book): Israel also recommends shared clinical decision-making for respiratory syncytial virus vaccination. Offer a single dose beginning at age 60. — Ministry of Health RSV vaccine guide 380, August 2026.
+
 ### Travel medicine
 
 Older travelers face elevated risks from live vaccines, prophylaxis toxicity, and enteric illness. Careful pre-travel review protects both efficacy and safety:
@@ -400,9 +402,9 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 - **Malaria chemoprophylaxis:** Adverse effects increase with age. Mefloquine causes dizziness, altered mental status, bradycardia, and QT prolongation. Verify local resistance patterns and cardiac drug interactions before prescribing.
 - **Travelers' diarrhea:** Illness affects 25% to 50% of travelers to developing regions. Fluid and electrolyte replacement is primary. Hazzard lists a fluoroquinolone for febrile or bloody illness alongside safe antimotility use.
 
-> Current practice (not the book): Routine 10-year yellow fever boosters are no longer given, except for certain groups. Azithromycin (500 mg daily for 3 days, or a single 1000 mg dose) is preferred over fluoroquinolones for severe travelers' diarrhea. — Harrison 22e, pp. 1014, 1019, 2025.
+> Current practice (not the book): Routine 10-year yellow fever boosters are no longer given, except for certain groups. Azithromycin (500 mg daily for 3 days, or a single 1000 mg dose) is preferred over fluoroquinolones for severe travelers' diarrhea — Harrison 22e, pp. 1014, 1019, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1676">p. 1676</a> · Israel MoH pneumococcal vaccine guide 330 (May 2025)</p>
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1676">p. 1676</a> · Israel Ministry of Health pneumococcal vaccine guide 330 (May 2025) and RSV vaccine guide 380 (August 2026) · <a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf">Ministry of Health RSV vaccine guide 380</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4022e7f03af5b3eaeb7ba769">Asked 1x · 2020</a></p>
 
 ## Book quirks
