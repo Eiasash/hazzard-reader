@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v729",
+      "date": "2026-12-13",
+      "changes": [
+        "Two Parkinson past-exam explanations read more clearly."
+      ]
+    },
+    {
       "version": "v728",
       "date": "2026-12-13",
       "changes": [
