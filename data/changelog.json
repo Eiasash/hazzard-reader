@@ -2,10 +2,38 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v719",
+      "version": "v722",
       "date": "2026-12-13",
       "changes": [
         "Incontinence practice questions: the last 21 of the chapter rewritten so every choice explains why it is right or wrong."
+      ]
+    },
+    {
+      "version": "v716",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
+      "version": "v715",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
+      "version": "v714",
+      "date": "2026-12-13",
+      "changes": [
+        "Chapter"
+      ]
+    },
+    {
+      "version": "v713",
+      "date": "2026-12-13",
+      "changes": [
+        "Delirium questions: 30 past-exam explanations and 15 practice questions rewritten so every choice explains why it is right or wrong."
       ]
     },
     {
