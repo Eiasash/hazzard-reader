@@ -13114,7 +13114,7 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "Normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
+    "back": "Normal >−1.0, osteopenia ≤−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
@@ -13257,7 +13257,7 @@
     "id": "ch51-study-recall-12",
     "chapter": "51",
     "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?",
-    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
+    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-12"
@@ -14531,7 +14531,7 @@
     "id": "ch101-study-recall-7",
     "chapter": "101",
     "front": "Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?",
-    "back": "Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab—treat latent TB ≥1 month first to prevent reactivation. (p. 1614)",
+    "back": "Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab. (p. 1614)",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-7"
@@ -14596,7 +14596,7 @@
     "id": "ch101-study-recall-13",
     "chapter": "101",
     "front": "Which biologic class is NOT recommended for sicca symptoms in primary Sjögren syndrome, and what are the mainstays of dry-eye care?",
-    "back": "No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion because anti-TNF trials failed (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (p. 1623)",
+    "back": "No anti-TNF; use preservative-free artificial tears, low-dose topical cyclosporine, punctal occlusion as the 2016 Sjögren's Syndrome Foundation guidance advises (stop anticholinergics; use pilocarpine/cevimeline for dry mouth). (p. 1623)",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-13"
@@ -16105,7 +16105,7 @@
     "id": "ch77-study-recall-13",
     "chapter": "77",
     "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
-    "back": "Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (p. 1202)",
+    "back": "Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; andexanet alfa US sales ended (FDA safety communication, Dec 2025); PCC or activated PCC remain. (p. 1202)",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
@@ -17384,7 +17384,7 @@
     "id": "ch73-study-recall-10",
     "chapter": "73",
     "front": "What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?",
-    "back": "Thickened/calcified leaflets without obstruction (jet <2.5 m/s, gradient <25 mm Hg) carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
+    "back": "Thickened/calcified leaflets without significant obstruction carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-10"
@@ -17488,7 +17488,7 @@
     "id": "ch82-study-recall-7",
     "chapter": "82",
     "front": "Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?",
-    "back": "No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign; sustained proteinuria warrants workup and dialysis planning. (p. 1269)",
+    "back": "No; proteinuria is always pathological and needs a full work-up; refer at stage 4 CKD (15–29 mL/min/1.73 m²) for complications and replacement-therapy planning. (p. 1269)",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-7"
@@ -17774,7 +17774,7 @@
     "id": "ch53-study-recall-14",
     "chapter": "53",
     "front": "How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?",
-    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (p. 801)",
+    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (p. 801)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-14"
@@ -17787,7 +17787,7 @@
     "id": "ch53-study-recall-15",
     "chapter": "53",
     "front": "How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?",
-    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (p. 800)",
+    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (p. 800)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-15"
