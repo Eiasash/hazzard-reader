@@ -799,7 +799,7 @@ function measureViewport(){
 let focusAfterPanelClose=null;
 function setUnderlyingInert(value,modalSheet=false){
   for(const id of ['readerViewport','library','desk','readerSectionOutline','chapterCompanion']){const el=document.getElementById(id);if(el)el.inert=value;}
-  chapterHeader.inert=modalSheet||chapterHeader.classList.contains('is-collapsed');
+  chapterHeader.inert=modalSheet;
 }
 function hidePanel(){
   $('#readerDebug').open=false;panel.removeAttribute('aria-modal');setUnderlyingInert(false,false);
@@ -1372,7 +1372,7 @@ document.addEventListener('pointerdown',e=>{
   const root=e.target.closest?.(readingText);if(!root)return;
   // Annotations and question links can be rendered again after the chapter opens.
   for(let el=e.target;el&&root.contains(el);el=el.parentElement){
-    if(el===root||el.matches('span,a'))el.draggable=false;
+    if((el===root||el.matches('span,a'))&&el.draggable)el.draggable=false;
   }
 },true);
 function disableTextDrag(root){root.draggable=false;for(const link of root.querySelectorAll('a'))if(HazzardChapterContent.isProseNode(link))link.draggable=false;}
@@ -1500,7 +1500,7 @@ function captureRouteSnapshot(explicitUrl){
     summaryMode:readingPage?copy.dataset.summaryMode:null,
     topBarHidden,
     readingAnchor:readingReturnAnchor(),
-    ...(placeCapablePage()?captureReadingDisclosures(copy):{openDetails:[],closedDetails:[]}),
+    ...(placeCapablePage()||harrisonLesson(cid)?captureReadingDisclosures(copy):{openDetails:[],closedDetails:[]}),
     surfaceY:surface?.scrollTop||0,
     pane:paneName,
     panelExpanded:panel.open&&panel.dataset.expanded==='true',
@@ -3358,8 +3358,9 @@ function tableById(root,id){
   return [...root.querySelectorAll('table,img')].find(node=>tableRecords.get(node)?.tableId===id);
 }
 function tableOpener(table){
-  return table.previousElementSibling?.querySelector('.open-table')||
-    table.parentElement.previousElementSibling?.querySelector('.open-table')||table;
+  const block=table.parentElement?.matches('details.reader-long')?table.parentElement:table;
+  return block.previousElementSibling?.querySelector('.open-table')||
+    block.parentElement.previousElementSibling?.querySelector('.open-table')||table;
 }
 function reopenSavedTable(root,route){
   const params=new URL(location.href).searchParams,id=params.get('savedTable');
@@ -3461,6 +3462,42 @@ function addTableControls(table,root,chapter,route,title,kind,counts){
     table.before(bar,scroll);scroll.append(table);
   }else table.before(bar);
 }
+// Measure only after the reading mode and phone cards are laid out, before restoring the
+// saved position. Keep the original nodes, including marks, cell links and table identity.
+function foldLongReading(root,wantedOpen){
+  if(!root?.isConnected)return;
+  const limit=2*Math.min(innerHeight,800);
+  const blocks=[...root.querySelectorAll('table,ul,ol,dl,.study-cards,.memory-hooks,.cram-cards')].filter(node=>
+    !node.closest('details.reader-long,details:not([open]),nav,.mcq-options,.sim-options,.directory-list,[hidden]')&&
+    node.offsetHeight>limit);
+  const targets=new Set(blocks);
+  for(const node of blocks){
+    let parent=node.parentElement;
+    while(parent!==root&&!targets.has(parent))parent=parent.parentElement;
+    if(targets.has(parent))continue;
+    const table=node.tagName==='TABLE';
+    const count=table?[...node.tBodies].reduce((n,body)=>n+body.rows.length,0):
+      node.tagName==='DL'?node.querySelectorAll(':scope > dt').length:node.childElementCount;
+    const label=count+' '+(table?(count===1?'row':'rows'):(count===1?'item':'items'));
+    const fold=HazzardChapterContent.disclosure(label,'reader-long');
+    const summary=fold.firstElementChild;
+    summary.dir='ltr';
+    if(table){
+      summary.setAttribute('aria-label',viewerTableTitle(node)+' · '+label);
+    }else{
+      const preview=document.createElement('bdi');
+      preview.textContent=tableText(node.firstElementChild).slice(0,100);
+      summary.append(preview);
+    }
+    for(const key of ['readingFullOnly','readingQuickOnly']){
+      if(node.dataset[key]!==undefined)fold.dataset[key]=node.dataset[key];
+    }
+    fold.dataset.longKey=tableRecords.get(node)?.tableId||HazzardChapterContent.textKey(node.textContent);
+    if(wantedOpen?.has(disclosureBaseKey(fold)))fold.open=true;
+    node.before(fold);fold.append(node);
+  }
+  if(blocks.length&&root===copy&&HazzardRevisionFocus.on())restoreRevisionDisclosures(root,true);
+}
 function mountTables(root,chapter,route,title,kind='table',reopen=true){
   if(!root)return;
   const base=notebookBaseChapter(chapter),group=/^(?:\d+|law|articles)$/.test(base)?base:'unassigned';
@@ -3470,7 +3507,7 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true){
     if(root===copy&&!HazzardChapterContent.isProseNode(table))continue;
     addTableControls(table,root,group,route,title,kind,counts);
   }
-  if(reopen)reopenSavedTable(root,route);
+  if(reopen){foldLongReading(root);reopenSavedTable(root,route);}
 }
 window.HazzardTables={
   mount:mountTables,
@@ -3480,6 +3517,8 @@ window.HazzardTables={
     const lab=stem?.querySelector('.mcq-lab-scroll');
     mountTables(stem,chapter,route,lab?.getAttribute('aria-label'),'stem',false);
     mountTables(root?.querySelector('.mcq-explanation'),chapter,route,null,'table',false);
+    foldLongReading(stem);
+    foldLongReading(root?.querySelector('.mcq-explanation'));
     if(root)reopenSavedTable(root,route);
   }
 };
@@ -3781,6 +3820,7 @@ let loadingRoute=false,restoringDisclosures=false,landedScrollTop=0,placeDirty=f
  const placeCapablePage=()=>Boolean((readingPage||cid==='drugs')&&!copy.dataset.notLoaded&&!copy.hasAttribute('data-citation-lesson'));
 function disclosureBaseKey(d){
   if(!d||d.tagName!=='DETAILS')return null;
+  if(d.dataset.longKey)return 'long:'+d.dataset.longKey;
   if(d.id)return '#'+d.id;
   if(d.dataset.studyGroup)return 'sg:'+d.dataset.studyGroup;
   if(d.dataset.cramChapter)return 'cram:'+d.dataset.cramChapter;
@@ -3866,7 +3906,10 @@ function restoreOpenDisclosures(root=copy,openList=null,closedList=null){
        if(d._combinedPracticeFold||isRevisionFold(d)||isStudyCheck(d))continue;
        const k=keys.get(d);
        const open=d.dataset.defaultOpen==='1'?!(k&&wantedClosed.has(k)):combinedOpen.has(d)||Boolean(k&&wantedOpen.has(k));
-      if(d.open!==open)d.open=open;
+       if(d.open!==open){
+         d.open=open;
+         if(open&&!d.classList.contains('reader-long'))foldLongReading(d,wantedOpen);
+       }
     }
   }finally{restoringDisclosures=false;}
 }
@@ -4132,11 +4175,11 @@ function setHeaderHidden(topHidden){
     else active.blur?.();
   }
   topBarHidden=topHidden;
-  const modalSheet=panel.open&&panel.getAttribute('aria-modal')==='true';
+  // Visibility already removes these controls from focus and hit testing. Changing inert here
+  // would invalidate body:has() rules and restyle the whole chapter during a swipe.
   chapterHeader.classList.toggle('is-collapsed',topHidden);
-  if(chapterHeader.inert!==(modalSheet||topHidden))chapterHeader.inert=modalSheet||topHidden;
   // Only these controls move. A body class restyles the open book on a swipe.
-  for(const node of [$('#mcqViewport'),findBar,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
+  for(const node of [$('#mcqViewport'),findBar,bottomSlot,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
     node?.classList.toggle('bars-hidden',topHidden);
   }
 }
@@ -4351,10 +4394,9 @@ document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();i
   }
   function showFastScroll(event){
     if(event?.type==='scroll'&&!fastScrollDragging){
-      const target=fastScrollTarget();
-      if(!target||event.target!==target)return;
+      if(event.target!==readerScroll&&event.target?.dataset?.pane!=='notebook')return;
       clearTimeout(fastScrollHideTimer);
-      fastScroll.classList.remove('is-visible');
+      if(fastScroll.classList.contains('is-visible'))fastScroll.classList.remove('is-visible');
       // The handle is hidden during movement; measure its thumb only when it returns.
       fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
       return;
@@ -4453,7 +4495,7 @@ if(matchMedia('(pointer: coarse)').matches){
   }
   function reset(){
     pull=null;
-    if(!refreshing)indicator.hidden=true;
+    if(!refreshing&&!indicator.hidden)indicator.hidden=true;
   }
   async function refresh(){
     refreshing=true;
@@ -4465,7 +4507,7 @@ if(matchMedia('(pointer: coarse)').matches){
     }catch(error){
       refreshing=false;
       indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,'Your changes could not be saved.');
-      setTimeout(()=>{if(!refreshing)indicator.hidden=true;},4000);
+      setTimeout(()=>{if(!refreshing&&!indicator.hidden)indicator.hidden=true;},4000);
       return;
     }
     location.reload();
@@ -4500,7 +4542,7 @@ if(matchMedia('(pointer: coarse)').matches){
     if(pull.ready&&indicator.hidden){
       indicator.textContent='Release to refresh';
       indicator.hidden=false;
-    }else if(!pull.ready)indicator.hidden=true;
+    }else if(!pull.ready&&!indicator.hidden)indicator.hidden=true;
   },{capture:true,passive:false});
   addEventListener('touchend',event=>{
     const finger=event.changedTouches[0];
@@ -4581,6 +4623,7 @@ readerScroll.addEventListener('click',event=>{
 });
 readerScroll.addEventListener('toggle',event=>{
   if(event.target?.tagName!=='DETAILS'||!copy.contains(event.target))return;
+  if(event.target.open&&!event.target.classList.contains('reader-long')&&(readingPage||harrisonLesson(cid)))foldLongReading(event.target);
   if(isRevisionFold(event.target)||isStudyCheck(event.target))return;
   if(loadingRoute||restoringDisclosures||copy._mounting||mcq?.active||currentMode==='questions'||!placeCapablePage()||panel.open||zoom.open)return;
   placeDirty=true;userScrolled=true;
@@ -4962,7 +5005,7 @@ function loadChapter(){
    if(cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(copy.hasAttribute('data-citation-lesson'))done=true;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
-   const reloadReading=reload&&readingPage&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
+   const reloadReading=reload&&(readingPage||harrisonLesson(cid))&&snap?.cid===cid&&snap.url===url.href&&snap.view==='reader'&&!snap.pane&&!snap.mcq;
    if(savedReaderY!==null&&(reloadReading||back&&(snap?.cid===cid||!state?.examReturn&&(!h||savedReaderY>0)))){
     const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
     const backOpen=Array.isArray(snap?.openDetails)?snap.openDetails:(savedPlace?.open||null);
@@ -5727,6 +5770,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        if(!isCurrent())return;
      }
     const showQuestions=currentMode==='questions'||['bank','mock'].includes(routeChapter);
+    if(!showQuestions&&(readingPage||harrisonLesson(routeChapter)))foldLongReading(copy);
     if(showQuestions&&!copy.dataset.notLoaded){
       if(launchParams.get('simulation')==='1')await loadPastExams();
       await Promise.all([
@@ -5770,7 +5814,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
           const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
           await landAtRoute(url,state,back||(revisionFocus&&activeSnap?.summaryMode==='quick'),activeSnap,reload);
       }
-      else if(placeCapablePage()){
+      else if(placeCapablePage()||harrisonLesson(cid)){
         const savedPlace=readJSON(PLACE_KEY,{}).chapters?.[cid];
         const tabOpen=Array.isArray(activeSnap?.openDetails)?activeSnap.openDetails:(savedPlace?.open||null);
         const tabClosed=Array.isArray(activeSnap?.closedDetails)?activeSnap.closedDetails:(savedPlace?.closed||null);

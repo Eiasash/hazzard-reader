@@ -2,10 +2,24 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v689",
+      "version": "v693",
       "date": "2026-12-13",
       "changes": [
-        "31 questions on behavioral symptoms of dementia are now full clinical cases that turn on the book's own rules and numbers, with explanations that teach each choice."
+        "31 questions on behavioral symptoms of dementia are now full clinical cases that turn on the book's own rules and numbers, with every choice named exactly as shown in the explanation."
+      ]
+    },
+    {
+      "version": "v690",
+      "date": "2026-12-13",
+      "changes": [
+        "All 68 incontinence practice questions rebuilt again at board-exam level: each decision turns on a fact from the book, no question gives away its wrong choices, and each explanation names every choice exactly as shown."
+      ]
+    },
+    {
+      "version": "v687",
+      "date": "2026-12-13",
+      "changes": [
+        "Long tables and lists now fold away. See the source of practice questions, topic counts for your search and larger controls."
       ]
     },
     {

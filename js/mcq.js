@@ -468,7 +468,6 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   const explanationHTML=(...args)=>questionExplanationAPI().explanationHTML(...args);
   const explanationSection=(...args)=>questionExplanationAPI().explanationSection(...args);
   const finishExplanation=(...args)=>questionExplanationAPI().finishExplanation(...args);
-  const PRACTICE_LABEL='Book questions';
   const normalizeSource=value=>['system','Law & ethics','Israeli law & system','Israeli law & ethics'].includes(value)?'law':value;
   const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
   function validStore(value) {
@@ -511,10 +510,17 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   function sourceLabel(q) {
     if (q.sourceLine) return q.sourceLine;
-    if (q.sourceChecked) return 'Book question';
+    // The catalogue, direct links and hydrated questions use the same checked bibliography.
+    // Keep source names and years here. Full citations stay in Sources.
+    if (q.sourceChecked?.source) return q.sourceChecked.source
+      .replaceAll("Hazzard's Geriatric Medicine and Gerontology, 8th ed.",'Hazzard 8e')
+      .replaceAll("Harrison's Principles of Internal Medicine, 22nd ed.",'Harrison 22e')
+      .replace(/American Geriatrics Society 2023 Updated AGS Beers Criteria(?:, J Am Geriatr Soc 2023;71\(7\):2052[-–]2081)?/g,'AGS Beers Criteria 2023')
+      .replace(/\b4AT [^;]*?Clinical User Guide[^;]*/g,'4AT Clinical User Guide and test')
+      .replace(/(\d{4});\d+(?:\(\d+\))?:[e\d]+(?:[-–]\d+)?/g,'$1')
+      .replaceAll('Prescribing Information','drug label');
     if (q.kind === 'practice' && (q.t === 'Israeli law' || q.t === 'Israeli law / MoH')) return 'Israeli law question';
-    if (q.source === 'drill') return 'Book question';
-    if (q.kind === 'practice') return PRACTICE_LABEL;
+    if (q.kind === 'practice') return 'Practice question';
     const match = /^(\d{4})(?:-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?(?:-(Subspec|Basic))?$/.exec(q.t);
     if (!match) return 'Shlav A';
     return q.examNumber ? HazzardEvidence.label({sitting:q.t,number:q.examNumber}) : HazzardEvidence.sittingLabel(q.t);
