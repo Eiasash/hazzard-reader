@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v681",
+      "version": "v682",
       "date": "2026-12-13",
       "changes": [
         "Today and Next questions now start with subspecialty past papers, mostly from the chapters the exam asks most. Home and Progress also count the practice questions you answered, and Progress shows today's new questions and reviews."
+      ]
+    },
+    {
+      "version": "v681",
+      "date": "2026-12-13",
+      "changes": [
+        "Explanations no longer cite the Geriatrics Review Syllabus: each point now rests on the book or a named guideline. Sources moved out of explanation text, missing trap lines added, and one back-pain explanation corrected."
       ]
     },
     {
