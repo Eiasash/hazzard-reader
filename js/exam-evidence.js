@@ -7,10 +7,19 @@ window.HazzardEvidence = (() => {
       return r.json();
     }).catch(e=>{window.HazzardEarlyFetch?.delete('data/mcq/exam-references.json');referencePromise=null;throw e;});
   }
+  let reading;
+  function readerIndex(){
+    if(reading)return reading;
+    const path='data/reader-index.json';
+    const request=window.HazzardEarlyFetch?.get(path)||fetch(path);
+    window.HazzardEarlyFetch?.delete(path);
+    return reading=request.then(r=>{if(!r.ok)throw Error('Reading index unavailable');return r.json();})
+      .catch(e=>{reading=null;throw e;});
+  }
   const chapters=new Map();
   function forChapter(id){
-    const chapter=String(id).replace(/s$/,'');
-    if(!window.HazzardHomeSummary||!/^\d+$/.test(chapter))return references();
+    const chapter=id==='articles'?id:String(id).replace(/s$/,'');
+    if(!window.HazzardHomeSummary||!/^(?:\d+|law|articles)$/.test(chapter))return references();
     const path='data/reader-references/'+chapter+'.json';
     if(!chapters.has(chapter)){
       const request=window.HazzardEarlyFetch?.get(path)||fetch(path);
@@ -970,5 +979,5 @@ window.HazzardEvidence = (() => {
     const own=[q.harrisonChapter,...(q.harrisonChapters||[]),assigned].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
     return own?'?chapter='+own+'&examBack=1':'';
   }
-  return {summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {readerIndex,summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

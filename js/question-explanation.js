@@ -331,7 +331,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
   }
 
   function revealAnswerMark(mark){
-    mark.closest('.answer-source-original,.answer-option-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
+    mark.closest('.answer-source-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
   const answerDirection=text=>HazzardChapterContent.textDir(text);
   function answerOverview(section,q,order,accepted=q.accepted||[q.c]){
@@ -405,19 +405,6 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
       const icon=option.querySelector('.mcq-explanation-icon');
       if(icon)icon.textContent=right?'✓':'✗';
-      const lead=option.querySelector('.mcq-option-lead');
-      if(!lead)continue;
-      const label=lead.querySelector(':scope > bdi');
-      if(lead.dataset.previousOptionLead){
-        // The explanation can name an option differently from the paper. Retain the paper wording for old marks.
-        const alias=document.createElement('span'),name=document.createElement('bdi');
-        alias.className='answer-option-alias';alias.dataset.readerMetadata='option-alias';
-        name.textContent=lead.dataset.previousOptionLead.slice(label.textContent.length).trim();
-        alias.dir=name.dir=option.dir=answerDirection(name.textContent);
-        const shownLabel=label.cloneNode(true);shownLabel.dir=alias.dir;
-        alias.append(icon.cloneNode(true),' ',shownLabel,' ',name);
-        lead.before(alias);lead.classList.add('answer-option-original');
-      }
     }
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
@@ -488,26 +475,36 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         content.append(...block.childNodes);
         const lead=content.querySelector('p:first-child > strong:first-child, :scope > strong:first-child');
         if(lead&&/^[A-Eא-ה][.)](?:\s|$)/u.test(lead.textContent.trim())){
-          // A Latin run inside a Hebrew bold label splits it into sibling bold parts; take them back into the label.
-          while(lead.nextSibling&&(lead.nextSibling.nodeName==='STRONG'||lead.nextSibling.nodeName==='BDI'&&[...lead.nextSibling.childNodes].every(n=>n.nodeName==='STRONG'))){
-            const part=lead.nextSibling;lead.append(part);
-            for(const bold of part.nodeName==='STRONG'?[part]:[...part.querySelectorAll('strong')])bold.replaceWith(...bold.childNodes);
+          // An LTR run can contain the bold tail of a Hebrew choice AND the start
+          // of the English reason. Move only its leading bold fragments into the
+          // heading. Leave the normal text and any later emphasis in the reason.
+          for(let part=lead.nextSibling;part;part=lead.nextSibling){
+            if(part.nodeName==='STRONG'){
+              lead.append(...part.childNodes);part.remove();continue;
+            }
+            if(part.nodeName!=='BDI'||part.firstChild?.nodeName!=='STRONG')break;
+            while(part.firstChild?.nodeName==='STRONG')lead.append(part.firstChild);
+            if(part.hasChildNodes())break;
+            part.remove();
           }
           const sourceIndex=Number(block.dataset.optionIndex),original=lead.textContent.trim();
           const letter=original.match(/^[A-Eא-ה][.)]/u)[0];
           const option=document.createElement('div');option.innerHTML=rich(q.o[sourceIndex]||'');
           const actual=option.textContent.trim().replace(/\s+/g,' ');
+          // The old wording is an anchor for previous highlights only. Display
+          // the complete choice from the same source as its answer button.
           if(actual&&original!==letter+' '+actual)lead.dataset.previousOptionLead=original;
-          const label=document.createElement('bdi'),name=document.createElement('bdi');
-          label.textContent=letter;
-          name.dir=answerDirection(actual||original.slice(letter.length));
-          label.dir=name.dir;
+          // A plain inline letter sets the heading's own base direction. The choice
+          // may wrap beside it, even inside a rationale written in the other language.
+          const label=document.createElement('span'),name=document.createElement('span');
+          label.className='mcq-option-letter';label.textContent=letter;
+          // Match the option row, including mixed choices that start in Latin script.
           const richName=option.firstElementChild;
+          name.dir=richName?.dir||answerDirection(actual||original.slice(letter.length));
           if(richName?.matches('p:only-child'))name.append(...richName.childNodes);
           else name.textContent=actual||original.slice(letter.length).trim();
           lead.replaceChildren(label,' ',name);
-          const leadDir=name.dir;
-          lead.className='mcq-option-lead';lead.dir=leadDir;block.dir=leadDir;
+          lead.className='mcq-option-lead';lead.dir='auto';block.dir=name.dir;
           const reasoning=document.createElement('span');reasoning.className='mcq-option-rationale';
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){

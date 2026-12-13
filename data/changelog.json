@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v703",
+      "date": "2026-12-13",
+      "changes": [
+        "Today counts each answer once across screens. Tables open on tap, reading resumes faster and offline updates recover after interruptions."
+      ]
+    },
+    {
       "version": "v701",
       "date": "2026-12-13",
       "changes": [

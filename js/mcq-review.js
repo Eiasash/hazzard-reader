@@ -144,7 +144,7 @@ window.HazzardReview = (() => {
   function dailySize(){
     try{
       const v=read(),today=day();
-      if(v.settings.at>0)return v.settings.size;
+      // Keep old settings intact in backups. Only the review queue sets today's size.
       if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
       return due(v,today,false,true).length?BACKLOG_REVIEWS:DAY_REVIEWS;
     }catch{return DAY_REVIEWS;}

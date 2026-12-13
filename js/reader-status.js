@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v701', RELEASED = '13.12.2026';
+  const VERSION = 'v703', RELEASED = '13.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -75,7 +75,9 @@
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
-    let registration, complete = false, progress = null, progressVersion = VERSION, newerController = false, applying = false, applyPhase = '', saveError = '', updateError = '';
+    // Also prune at startup after a previously installed worker updates offline.
+    HazzardHealth.release(VERSION);
+    let registration, complete = false, progress = null, progressVersion = VERSION, otherCopyReady = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
     let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;
     // Set when an update had to activate online before its offline copy was complete (kept across the reload in history.state).
@@ -93,7 +95,9 @@
     addEventListener('hazzard-notebook-restored',rememberPriorities);
     window.HazzardOfflineProgress=()=>({version:progressVersion,percent:progress,state:detail.dataset.status,...metrics});
     const versions=new WeakMap();
-    const waiting = () => registration?.waiting || (newerController && sw?.controller);
+    const switched=(worker=sw?.controller)=>versions.has(worker)&&versions.get(worker)!==VERSION;
+    const trace=(phase,details)=>HazzardHealth.trace(phase,{version:VERSION,...details});
+    const waiting = () => registration?.waiting || (switched() && sw.controller);
     let refreshWorker;
     // A repeated hidden attribute write can invalidate :has() across the entire reader
     // on every download progress message, even when the control stays hidden.
@@ -105,7 +109,7 @@
       const offline=document.getElementById('readerConnection');
       if(offline){
         setFlag(offline, 'hidden', navigator.onLine);
-        const message=complete||newerController?'Offline · everything saved on this phone':'Offline';
+        const message=complete||otherCopyReady?'Offline · everything saved on this phone':'Offline';
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
       const incoming=versions.get(waiting());
@@ -113,7 +117,7 @@
          progress?'Downloading content for offline use ('+progress+'%)':'Preparing offline copy';
       let state, text;
       if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
-      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }
+      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : switched()&&!registration?.waiting&&!otherCopyReady?'Reader updated · tap to reload': 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':offlineUnsupported?'Offline copy unavailable in this browser':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
@@ -188,7 +192,9 @@
         const receive = event => {
           const data=event.data;
           if (event.source===worker && data?.type==='HAZZARD_OFFLINE_STATUS' && !Number.isFinite(data.progress)) {
-            finish(data.version===VERSION && data.complete===true);
+            // An update in a different tab leaves this page on the previous release.
+            // Its status is never permission to download that old version again.
+            finish(data.version===VERSION?data.complete===true:null);
           }
         };
         // No reply in time means unknown (the worker may be busy), not "missing": null never starts a fresh download.
@@ -201,11 +207,29 @@
       return new Promise((resolve,reject) => {
         const loader=new Worker(new URL('sw.js?prepare='+encodeURIComponent(VERSION)+(fresh?'&fresh=1':''),location.href));
         const fail=error=>{loader.terminate();reject(error);};
-        loader.onerror=event=>{if(fresh)event.preventDefault();fail(Error('Offline download interrupted'));};
+        trace(fresh?'rebuild started':'download started');
+        loader.onerror=event=>{
+          event.preventDefault();
+          const error=Error('Offline download interrupted');
+          error.details={path:event.filename||'sw.js',line:event.lineno,column:event.colno,status:0};
+          if(event.error?.stack)error.details.frames=HazzardHealth.frames(event.error.stack);
+          fail(error);
+        };
         loader.onmessage=event=>{
           const data=event.data;
-          if(data.error){const error=Error(data.error);if(typeof data.name==='string')error.name=data.name;fail(error);return;}
-          if(data.prepared){loader.terminate();resolve();return;}
+          if(data.nextVersion){
+            loader.terminate();
+            trace('release changed',{nextVersion:data.nextVersion});
+            checkReplacement();
+            resolve();return;
+          }
+          if(data.error){
+            const error=Error(data.error);
+            if(typeof data.name==='string')error.name=data.name;
+            error.details=data.details;
+            fail(error);return;
+          }
+          if(data.prepared){loader.terminate();trace(fresh?'rebuild ready':'download ready');resolve();return;}
           if(Number.isFinite(data.progress)){metrics=data.metrics||null;progress=data.progress;progressVersion=VERSION;render();}
         };
         loader.postMessage({type:'HAZZARD_PREPARE_COLD',version:VERSION,recent});
@@ -217,7 +241,7 @@
       retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;prepareError='';
       render();
       starting=prepareCold(true).catch(error=>{
-        HazzardHealth.error('offline download',error);
+        HazzardHealth.error('offline download',error,error.details);
         retryRebuild=true;prepareError=friendlyOffline(error);progress=null;
       }).finally(()=>{
         rebuilding=false;preparing=false;starting=null;requestStatus();
@@ -259,8 +283,9 @@
         step='registration';
         // An existing registration is used as it is. register() would fetch sw.js again, and a phone switching
         // networks (the online and connection-change calls) fails that fetch for nothing; the visibility check updates it.
-        const reg=prior&&!manual?prior:await sw.register('sw.js');
-        if(reg===prior&&!manual)prior.update().catch(()=>{});
+        if(!prior)trace('register');
+        const reg=prior||await sw.register('sw.js');
+        if(prior)prior.update().catch(()=>{});
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
         if(reg!==registration){
           registration=reg;
@@ -272,10 +297,12 @@
         await handoffFirstVisit?.(worker,slowNet);
         step='status';
         const alreadyReady=await confirmedOffline(worker);
-        if(!complete&&(alreadyReady===false||manual&&!alreadyReady)&&(!slowNet||manual)&&!reg.waiting&&!(reg.installing&&prior?.active)){
+        // sw.ready can precede clients.claim on first install. Only an actual different controller rules out this worker.
+        const eligible=()=>navigator.onLine&&!complete&&!switched(worker)&&(!sw.controller||sw.controller===worker)&&!reg.waiting&&!(reg.installing&&prior?.active);
+        if((alreadyReady===false||manual&&!alreadyReady)&&!slowNet&&eligible()){
           if(prior&&!manual){
             await yieldToReader();
-            if(!navigator.onLine||complete||reg.waiting)return;
+            if(!eligible())return;
           }
           preparing=true;progress=0;render();
           step='download';
@@ -284,12 +311,26 @@
           requestStatus();
         }
       })().catch(error=>{
-        HazzardHealth.error('offline '+step,error);
+        HazzardHealth.error('offline '+step,error,error.details);
         // An intact earlier copy stays complete; the worker's own status reply decides.
         offlineUnsupported=!!error?.offlineUnsupported;prepareError=friendlyOffline(error);progress=null;
       }).finally(()=>{preparing=false;starting=null;requestStatus();});
       render();
       return starting;
+    }
+    // Let the obsolete worker finish failing before asking Chrome for the replacement.
+    let replacing=false;
+    function checkReplacement(){
+      if(replacing||!registration||!navigator.onLine)return;
+      replacing=true;
+      const pending=registration.installing;
+      const retry=()=>{
+        if(pending?.state==='installing')return;
+        pending?.removeEventListener('statechange',retry);
+        registration.update().catch(error=>HazzardHealth.error('update check',error)).finally(()=>{replacing=false;});
+      };
+      pending?.addEventListener('statechange',retry);
+      retry();
     }
     function watch(worker) {
       if (!worker) return;
@@ -302,6 +343,7 @@
       event?.preventDefault(); event?.stopImmediatePropagation();
       if (applying) return;
       if (event) window.HazzardStorage?.requestPersistence();
+      trace(reloadWorker?'refresh':'update tap',{nextVersion:versions.get(waiting())});
       applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
       // Freeze interactions only during the requested save/activation, so a new
       // answer cannot race the snapshot we are about to await.
@@ -310,6 +352,7 @@
       surfaces.forEach(element => { element.inert = true; });
       try {
         await window.HazzardPrepareUpdate();
+        trace('saved');
       } catch (error) {
         HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
@@ -354,7 +397,7 @@
                   render();
                 } else if (data.phase === 'fallback') {
                   console.warn('Activating waiting update online after repair issue:', data.error || 'Offline copy incomplete');
-                  fellBack = true;
+                  trace('fallback');fellBack = true;
                 } else if (data.phase === 'error') {
                   console.warn('Update incomplete:', data.error);
                   done(reject, Error(navigator.onLine ? 'The update is not fully downloaded. Tap Update again in a moment.' : 'The update is not fully downloaded. Reconnect, then tap Update again.'));
@@ -395,9 +438,11 @@
     if (sw) {
       sw.addEventListener('message', async event => {
         const data = event.data;
-        if (data?.type !== 'HAZZARD_OFFLINE_STATUS') return;
         const source=event.source;
         if(!source?.scriptURL||new URL(source.scriptURL).origin!==location.origin||new URL(source.scriptURL).pathname!==new URL('sw.js',location.href).pathname)return;
+        if(data?.type==='HAZZARD_ERROR_CONTEXT'){event.ports[0]?.postMessage(HazzardHealth.context());return;}
+        if(data?.type==='HAZZARD_RELEASE_CHANGED'){checkReplacement();return;}
+        if(data?.type!=='HAZZARD_OFFLINE_STATUS')return;
         if(/^v\d+$/.test(data.version))versions.set(source,data.version);
         if(Number.isFinite(data.progress)){
           const reg=registration||await sw.getRegistration();
@@ -410,7 +455,7 @@
         if (event.source === sw.controller) {
           complete = !rebuilding && data.version === VERSION && data.complete === true;
           if(complete&&!registration?.installing)progress=null;
-          newerController = data.version !== VERSION && data.complete === true;
+          otherCopyReady = data.version !== VERSION && data.complete === true;
         }
         render();
         if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
@@ -423,7 +468,7 @@
         refreshWorker=worker;
         worker.postMessage({type:'HAZZARD_OFFLINE_STATUS',reloadStartedAt:performance.timeOrigin});
       }).catch(()=>{refreshWorker=null;});
-      sw.addEventListener('controllerchange', () => { complete = false; newerController=false; requestStatus(); });
+      sw.addEventListener('controllerchange', () => { trace('controller changed');complete = false; otherCopyReady=false; requestStatus(); });
       document.getElementById('redownloadOffline')?.addEventListener('click',downloadAgain);
       document.getElementById('downloadOffline')?.addEventListener('click',()=>retryRebuild?downloadAgain():registerReader(true));
       navigator.connection?.addEventListener('change', () => { render(); if (!complete && !preparing && !starting && !isSlowNet()) registerReader(); });
