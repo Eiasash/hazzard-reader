@@ -140,7 +140,7 @@ Most risk factors carry one of three evidence levels, shown in the table. Reduce
 | Calcium channel antagonists | Verapamil and nifedipine slow rectosigmoid | Switch antihypertensive when feasible |
 | Oral iron (Level 3) | Iron sulfate >325 mg/day may add gastrointestinal toxicity | Use lowest dose or intravenous iron |
 | Calcium and antacids | Calcium (13% vs 9.1%), aluminum antacids | Review indication and bowel regimen |
-| NSAIDs | Prostaglandin blockade and stercoral perforation | Constipation and straining often lead to stopping them |
+| NSAIDs | Prostaglandin blockade and stercoral perforation | Review need; stop if constipation, straining or bleeding |
 | Potassium resins | Resins given to avoid hyperkalemia cause fecal impaction | Watch for impaction in inpatients and dialysis patients |
 
 ### Anticholinergics, opioids, and iron
@@ -427,7 +427,7 @@ In adult meta-analyses, **polyethylene glycol (PEG)** holds Level 1 (good) evide
 | Lactulose or sorbitol | 15–30 mL 1–2×/d, 24–48 h | Bacterial fermentation (+1.9/wk, cramps, gas) |
 | Psyllium or methylcellulose | 5 mL up to 3×/d (polycarbophil 2–4 tablets/d) | Bulk forming (+1.4/wk, impaction if dry) |
 | Senna | Bedtime (20 mg/d safe >80 yr), 8–12 h | Myenteric stimulant (melanosis coli, cramps) |
-| Bisacodyl or picosulfate | 5–10 mg oral ≤3×/wk or 10 mg rectal | Prodrug metabolite (cramps, rectal burning) |
+| Bisacodyl or picosulfate | 5–10 mg oral ≤3×/wk or 10 mg rectal (0.25–1 h) | Prodrug metabolite (cramps, rectal burning) |
 | Docusate sodium | 100 mg twice daily, 12–72 h | Discourage (ineffective even at 300 mg/d) |
 | Magnesium hydroxide | 15–30 mL 1–2×/d, 1–3 h | Avoid in chronic kidney disease (CKD) |
 | Oral mineral oil | 15–45 mL, 6–8 h | Avoid (lipoid pneumonia, vitamin malabsorption) |

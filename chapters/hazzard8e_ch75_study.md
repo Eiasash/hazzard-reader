@@ -442,7 +442,7 @@ For temporary surgical interruption of a low-risk mechanical aortic valve, Hazza
 
 ### Prosthetic valve choices and specialized options
 
-Unless anticoagulation is contraindicated, **valve choice belongs to the patient**. Patients trade lifelong warfarin and mechanical durability against finite bioprosthetic lifespan. Bileaflet mechanical designs replaced older ball-caged valves. Mechanical valves suit AF, multiple valves, prior mechanical valves, prior surgery, or annulus size.
+Unless anticoagulation is contraindicated, **valve choice belongs to the patient**. Patients trade lifelong warfarin and mechanical durability against finite bioprosthetic lifespan. Bileaflet mechanical designs replaced older ball-caged valves. Mechanical valves suit AF, multiple valves, prior mechanical valves, prior surgery, or small annuli.
 
 Bioprosthetic degeneration slows with age, showing 90% freedom from deterioration at 15 to 20 years at age 70. Above age 75, freedom from reoperation reaches 90% to 95%. Stentless valves lower gradients without improving older-adult survival. Biological aortic valves outlast mitral valves; because deterioration slows with age, many surgeons recommend bioprostheses past age 65 (aortic) and 70 (mitral).
 
