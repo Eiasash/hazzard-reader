@@ -195,7 +195,7 @@ window.HazzardMemoryAids = (() => {
             question.href = '?chapter=bank&q=' + encodeURIComponent(HazzardMCQ.currentId(item.questionId));
             question.textContent = 'Q' + item.number;
             question.setAttribute('aria-label', HazzardEvidence.label(item));
-            if (onStudyPage) question.addEventListener('click', () => history.replaceState({...history.state, hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}, ''));
+            if (onStudyPage) question.addEventListener('click', () => HazzardScreenResume.keep({hazzardStudyMode: 'notes', hazzardAidReturn: {scroll: document.querySelector('#readerScroll').scrollTop, question: item.questionId}}));
             tested.append(question);
           });
         });
