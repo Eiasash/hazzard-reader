@@ -98408,8 +98408,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**At a creatinine clearance of 41 mL/min, ceftriaxone (adjusted only below 10 mL/min) and azithromycin (no adjustment required) keep their usual doses.** Levofloxacin, piperacillin–tazobactam, tobramycin and cefepime all change dose or interval at this level.\n\n**A. IV ceftriaxone with IV levofloxacin.** Levofloxacin is reduced to 250 mg every 12–24 h at a clearance of 20–50 mL/min.\n**B. IV ceftriaxone with IV azithromycin.** Neither needs a renal dose change at 41 mL/min.\n**C. IV piperacillin–tazobactam with IV tobramycin.** Both change: piperacillin–tazobactam to 2/0.25 g every 6 h at 20–50 mL/min, and tobramycin to 3.5 mg/kg/24 h at 40–60 mL/min.\n**D. IV cefepime with IV ciprofloxacin.** IV ciprofloxacin needs no change at 30–50 mL/min, but cefepime drops to 2 g every 12 h.\n\nTrap: One drug that needs no adjustment does not spare a pair whose partner must be reduced.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11.",
-    "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
+    "explanation": "**At a creatinine clearance of 41 mL/min, ceftriaxone and azithromycin both keep their usual doses: ceftriaxone is adjusted only below 10 mL/min, and azithromycin needs no adjustment.** Every other pair contains at least one drug whose dose or interval changes in this range.\n\n**A. IV ceftriaxone with IV levofloxacin.** Levofloxacin is cut to 250 mg every 12 to 24 hours at a clearance of 20 to 50 mL/min, so this pair cannot stay at usual doses.\n**B. IV ceftriaxone with IV azithromycin.** Ceftriaxone needs adjustment only below 10 mL/min and azithromycin 500 mg daily needs none, so both stay at full dose at 41 mL/min.\n**C. IV piperacillin–tazobactam with IV tobramycin.** Piperacillin–tazobactam falls to 2/0.25 g every 6 hours at 20 to 50 mL/min, and tobramycin to 3.5 mg/kg daily at 40 to 60 mL/min, so both drugs change.\n**D. IV cefepime with IV ciprofloxacin.** Intravenous ciprofloxacin needs no change at 30 to 50 mL/min, but cefepime goes from 2 g every 8 hours to 2 g every 12 hours in that range.\n\nTrap: Cefepime with ciprofloxacin tempts because ciprofloxacin keeps its usual dose at 30 to 50 mL/min, but its partner cefepime must be stretched to every 12 hours, so the pair still needs adjustment.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1689, Table 105-11",
     "images": [],
     "topic": 27,
     "law": false,
@@ -98430,34 +98430,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IV ceftriaxone with IV levofloxacin.** Levofloxacin is reduced to 250 mg every 12–24 h at a clearance of 20–50 mL/min."
+          "body": ". IV ceftriaxone with IV levofloxacin.** Levofloxacin is cut to 250 mg every 12 to 24 hours at a clearance of 20 to 50 mL/min, so this pair cannot stay at usual doses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". IV ceftriaxone with IV azithromycin.** Neither needs a renal dose change at 41 mL/min."
+          "body": ". IV ceftriaxone with IV azithromycin.** Ceftriaxone needs adjustment only below 10 mL/min and azithromycin 500 mg daily needs none, so both stay at full dose at 41 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IV piperacillin–tazobactam with IV tobramycin.** Both change: piperacillin–tazobactam to 2/0.25 g every 6 h at 20–50 mL/min, and tobramycin to 3.5 mg/kg/24 h at 40–60 mL/min."
+          "body": ". IV piperacillin–tazobactam with IV tobramycin.** Piperacillin–tazobactam falls to 2/0.25 g every 6 hours at 20 to 50 mL/min, and tobramycin to 3.5 mg/kg daily at 40 to 60 mL/min, so both drugs change."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IV cefepime with IV ciprofloxacin.** IV ciprofloxacin needs no change at 30–50 mL/min, but cefepime drops to 2 g every 12 h."
+          "body": ". IV cefepime with IV ciprofloxacin.** Intravenous ciprofloxacin needs no change at 30 to 50 mL/min, but cefepime goes from 2 g every 8 hours to 2 g every 12 hours in that range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**At a creatinine clearance of 41 mL/min, ceftriaxone (adjusted only below 10 mL/min) and azithromycin (no adjustment required) keep their usual doses.** Levofloxacin, piperacillin–tazobactam, tobramycin and cefepime all change dose or interval at this level.\n"
+        "text": "**At a creatinine clearance of 41 mL/min, ceftriaxone and azithromycin both keep their usual doses: ceftriaxone is adjusted only below 10 mL/min, and azithromycin needs no adjustment.** Every other pair contains at least one drug whose dose or interval changes in this range.\n"
       },
       {
         "options": [
@@ -98480,7 +98480,7 @@
         ]
       },
       {
-        "text": "\nTrap: One drug that needs no adjustment does not spare a pair whose partner must be reduced.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11."
+        "text": "\nTrap: Cefepime with ciprofloxacin tempts because ciprofloxacin keeps its usual dose at 30 to 50 mL/min, but its partner cefepime must be stretched to every 12 hours, so the pair still needs adjustment.\n\nReference · Hazzard 8e, Ch. 105, p. 1689, Table 105-11."
       }
     ],
     "content_changed": true
@@ -172739,7 +172739,7 @@
     "id": "mcq-a5775dc3f3b63d06765128e4",
     "sourceIndex": 2019,
     "kind": "practice",
-    "q": "A 76-year-old man receiving chemotherapy develops pneumonia while profoundly neutropenic. Which group of pathogens does neutropenia favor?",
+    "q": "A 76-year-old man with acute myeloid leukemia is admitted 10 days after induction chemotherapy with a temperature of 38.9 °C, a productive cough and a new right upper-lobe infiltrate. His neutrophil count is 100 per microliter, while his lymphocyte count is preserved. Which group of pathogens does his main immune defect favor?",
     "o": [
       "S aureus, enteric gram-negative bacilli and Aspergillus species",
       "Pneumocystis jirovecii, cytomegalovirus and M tuberculosis",
@@ -172751,8 +172751,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The type of immunosuppression determines the etiologic spectrum: neutropenia favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi (especially Aspergillus, Mucor or Candida).** Cellular immunodeficiency, as in advanced HIV, transplantation or immunosuppressive therapy, predisposes instead to Pseudomonas, S aureus, Legionella, tuberculosis, invasive fungi, Pneumocystis, cytomegalovirus or RSV, helminths and protozoa.\n\n**A. S aureus, enteric gram-negative bacilli and Aspergillus species.** Without neutrophils the host cannot clear pyogenic bacteria and molds, so S aureus, enteric gram-negative bacilli such as Pseudomonas and fungi such as Aspergillus, Mucor or Candida cause the pneumonia.\n**B. Pneumocystis jirovecii, cytomegalovirus and M tuberculosis.** These belong to cellular immunodeficiency, not neutropenia.\n**C. Legionella pneumophila, respiratory syncytial virus and protozoa.** These are also listed under cellular immunodeficiency.\n**D. Mycoplasma pneumoniae, Chlamydophila pneumoniae and helminths.** Atypical organisms become less frequent with age, and helminths are a cellular-immunodeficiency pathogen.\n\nTrap: Pneumocystis, CMV and tuberculosis are the opportunists people associate with chemotherapy, but they follow cellular immunodeficiency, not neutropenia.\n\nReference · Hazzard 8e, Ch. 105, p. 1681.",
-    "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
+    "explanation": "**A neutrophil count of 100 per microliter after induction chemotherapy is profound neutropenia, which favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi, especially Aspergillus, Mucor or Candida.** Cellular immunodeficiency, as in advanced human immunodeficiency virus infection, transplantation or immunosuppressive therapy, has a different and wider spectrum.\n\n**A. S aureus, enteric gram-negative bacilli and Aspergillus species.** Without neutrophils the host cannot clear pyogenic bacteria and molds, so S aureus, enteric gram-negative bacilli and fungi such as Aspergillus are the pathogens neutropenia favors.\n**B. Pneumocystis jirovecii, cytomegalovirus and M tuberculosis.** Pneumocystis, cytomegalovirus and tuberculosis belong to cellular immunodeficiency, a T-cell defect, whereas his lymphocytes are preserved and his defect is a lack of neutrophils.\n**C. Legionella pneumophila, respiratory syncytial virus and protozoa.** Legionella, respiratory syncytial virus and protozoa are also listed under cellular immunodeficiency, not under neutropenia.\n**D. Mycoplasma pneumoniae, Chlamydophila pneumoniae and helminths.** Atypical organisms such as Mycoplasma and Chlamydophila become less frequent with age, and helminths follow cellular immunodeficiency, so none of these is favored by neutropenia.\n\nTrap: Pneumocystis, cytomegalovirus and tuberculosis tempt as the classic opportunists after chemotherapy, but they follow cellular immunodeficiency; his defect is neutropenia, which favors S aureus, gram-negative bacilli and molds.\n\nReference · Hazzard 8e, Ch. 105, p. 1681.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1681",
     "images": [],
     "topic": 27,
     "law": false,
@@ -172761,46 +172761,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70d-book-check",
+      "release": "v713",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1681",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-13T18:06:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". S aureus, enteric gram-negative bacilli and Aspergillus species.** Without neutrophils the host cannot clear pyogenic bacteria and molds, so S aureus, enteric gram-negative bacilli such as Pseudomonas and fungi such as Aspergillus, Mucor or Candida cause the pneumonia."
+          "body": ". S aureus, enteric gram-negative bacilli and Aspergillus species.** Without neutrophils the host cannot clear pyogenic bacteria and molds, so S aureus, enteric gram-negative bacilli and fungi such as Aspergillus are the pathogens neutropenia favors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Pneumocystis jirovecii, cytomegalovirus and M tuberculosis.** These belong to cellular immunodeficiency, not neutropenia."
+          "body": ". Pneumocystis jirovecii, cytomegalovirus and M tuberculosis.** Pneumocystis, cytomegalovirus and tuberculosis belong to cellular immunodeficiency, a T-cell defect, whereas his lymphocytes are preserved and his defect is a lack of neutrophils."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Legionella pneumophila, respiratory syncytial virus and protozoa.** These are also listed under cellular immunodeficiency."
+          "body": ". Legionella pneumophila, respiratory syncytial virus and protozoa.** Legionella, respiratory syncytial virus and protozoa are also listed under cellular immunodeficiency, not under neutropenia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mycoplasma pneumoniae, Chlamydophila pneumoniae and helminths.** Atypical organisms become less frequent with age, and helminths are a cellular-immunodeficiency pathogen."
+          "body": ". Mycoplasma pneumoniae, Chlamydophila pneumoniae and helminths.** Atypical organisms such as Mycoplasma and Chlamydophila become less frequent with age, and helminths follow cellular immunodeficiency, so none of these is favored by neutropenia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The type of immunosuppression determines the etiologic spectrum: neutropenia favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi (especially Aspergillus, Mucor or Candida).** Cellular immunodeficiency, as in advanced HIV, transplantation or immunosuppressive therapy, predisposes instead to Pseudomonas, S aureus, Legionella, tuberculosis, invasive fungi, Pneumocystis, cytomegalovirus or RSV, helminths and protozoa.\n"
+        "text": "**A neutrophil count of 100 per microliter after induction chemotherapy is profound neutropenia, which favors pneumonia due to S aureus, enteric gram-negative bacilli such as Pseudomonas aeruginosa, and fungi, especially Aspergillus, Mucor or Candida.** Cellular immunodeficiency, as in advanced human immunodeficiency virus infection, transplantation or immunosuppressive therapy, has a different and wider spectrum.\n"
       },
       {
         "options": [
@@ -172823,7 +172823,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pneumocystis, CMV and tuberculosis are the opportunists people associate with chemotherapy, but they follow cellular immunodeficiency, not neutropenia.\n\nReference · Hazzard 8e, Ch. 105, p. 1681."
+        "text": "\nTrap: Pneumocystis, cytomegalovirus and tuberculosis tempt as the classic opportunists after chemotherapy, but they follow cellular immunodeficiency; his defect is neutropenia, which favors S aureus, gram-negative bacilli and molds.\n\nReference · Hazzard 8e, Ch. 105, p. 1681."
       }
     ],
     "content_changed": true
@@ -176348,8 +176348,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For severe community-acquired pneumonia in an older adult without frailty, the regimen is ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone, adding linezolid or vancomycin only for S aureus risk factors, an antipseudomonal beta-lactam only for Pseudomonas risk factors, and oseltamivir only if influenza is epidemic.** The first dose should be given as soon as possible, and combination therapy with a beta-lactam and a macrolide is indicated when ICU criteria are met.\n\n**A. IV piperacillin–tazobactam plus IV tobramycin.** This is directed therapy for Pseudomonas aeruginosa; he has no Pseudomonas risk factors.\n**B. IV ceftriaxone plus IV azithromycin.** A beta-lactam plus a macrolide is the severe-pneumonia regimen without added risk factors.\n**C. IV linezolid plus IV clindamycin.** Linezolid is added only for S aureus risk factors, and this pair lacks the beta-lactam–macrolide backbone.\n**D. IV vancomycin plus oral oseltamivir.** Vancomycin is for S aureus risk and oseltamivir for epidemic influenza; neither applies.\n\nTrap: Severity alone does not call for anti-MRSA or antipseudomonal cover without the corresponding risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-8 and 105-9.",
-    "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
+    "explanation": "**An older adult without frailty admitted with community-acquired pneumonia, even severe, receives ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone.** Anti-staphylococcal, antipseudomonal and antiviral drugs are added only for their own risk factors, and the first dose should be given as soon as possible.\n\n**A. IV piperacillin–tazobactam plus IV tobramycin.** This is the directed regimen for Pseudomonas aeruginosa, whose risk factors include bronchiectasis with colonization, nasogastric feeding and intensive care admission, and he has none of them.\n**B. IV ceftriaxone plus IV azithromycin.** With no recent hospitalization, no antibiotics and no influenza, a beta-lactam plus a macrolide covers pneumococcus and Legionella without needless breadth.\n**C. IV linezolid plus IV clindamycin.** Linezolid is added to the backbone only for risk factors for S aureus, and this pair lacks the macrolide or fluoroquinolone that the beta-lactam backbone needs.\n**D. IV vancomycin plus oral oseltamivir.** Oseltamivir is added only when influenza is epidemic in the community and vancomycin only for S aureus risk factors; influenza is not circulating and he has no such risk.\n\nTrap: Piperacillin–tazobactam with tobramycin tempts because his hypotension, delirium and low saturation look severe, but antipseudomonal cover is added only for Pseudomonas risk factors, which he lacks.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682, 1688–1689, Tables 105-2, 105-8 and 105-9.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1682, 1688–1689, Tables 105-2, 105-8 and 105-9",
     "images": [],
     "topic": 27,
     "law": false,
@@ -176370,34 +176370,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". IV piperacillin–tazobactam plus IV tobramycin.** This is directed therapy for Pseudomonas aeruginosa; he has no Pseudomonas risk factors."
+          "body": ". IV piperacillin–tazobactam plus IV tobramycin.** This is the directed regimen for Pseudomonas aeruginosa, whose risk factors include bronchiectasis with colonization, nasogastric feeding and intensive care admission, and he has none of them."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". IV ceftriaxone plus IV azithromycin.** A beta-lactam plus a macrolide is the severe-pneumonia regimen without added risk factors."
+          "body": ". IV ceftriaxone plus IV azithromycin.** With no recent hospitalization, no antibiotics and no influenza, a beta-lactam plus a macrolide covers pneumococcus and Legionella without needless breadth."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IV linezolid plus IV clindamycin.** Linezolid is added only for S aureus risk factors, and this pair lacks the beta-lactam–macrolide backbone."
+          "body": ". IV linezolid plus IV clindamycin.** Linezolid is added to the backbone only for risk factors for S aureus, and this pair lacks the macrolide or fluoroquinolone that the beta-lactam backbone needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". IV vancomycin plus oral oseltamivir.** Vancomycin is for S aureus risk and oseltamivir for epidemic influenza; neither applies."
+          "body": ". IV vancomycin plus oral oseltamivir.** Oseltamivir is added only when influenza is epidemic in the community and vancomycin only for S aureus risk factors; influenza is not circulating and he has no such risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For severe community-acquired pneumonia in an older adult without frailty, the regimen is ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone, adding linezolid or vancomycin only for S aureus risk factors, an antipseudomonal beta-lactam only for Pseudomonas risk factors, and oseltamivir only if influenza is epidemic.** The first dose should be given as soon as possible, and combination therapy with a beta-lactam and a macrolide is indicated when ICU criteria are met.\n"
+        "text": "**An older adult without frailty admitted with community-acquired pneumonia, even severe, receives ceftriaxone, cefotaxime, ceftaroline or ertapenem plus azithromycin or a fluoroquinolone.** Anti-staphylococcal, antipseudomonal and antiviral drugs are added only for their own risk factors, and the first dose should be given as soon as possible.\n"
       },
       {
         "options": [
@@ -176420,7 +176420,7 @@
         ]
       },
       {
-        "text": "\nTrap: Severity alone does not call for anti-MRSA or antipseudomonal cover without the corresponding risk factors.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-8 and 105-9."
+        "text": "\nTrap: Piperacillin–tazobactam with tobramycin tempts because his hypotension, delirium and low saturation look severe, but antipseudomonal cover is added only for Pseudomonas risk factors, which he lacks.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682, 1688–1689, Tables 105-2, 105-8 and 105-9."
       }
     ],
     "content_changed": true
@@ -176800,20 +176800,20 @@
     "id": "mcq-c8ac05492eb019648c556a92",
     "sourceIndex": 2063,
     "kind": "practice",
-    "q": "A 77-year-old woman hospitalized with community-acquired pneumonia is receiving ceftriaxone. Legionella infection has not been ruled out, and she can take a macrolide. Which antibiotic plan is appropriate while investigations continue?",
+    "q": "A 77-year-old woman whose apartment building's air-conditioning cooling tower was recently found to be contaminated is admitted with community-acquired pneumonia: temperature 38.9 °C, respiratory rate 26 per minute and right lower-lobe consolidation. Intravenous ceftriaxone has been started, and her urinary Legionella antigen test is negative. Which antibiotic plan is appropriate while investigations continue?",
     "o": [
-      "Add a single 500 mg dose of azithromycin to ceftriaxone",
-      "Replace both drugs with amoxicillin–clavulanate alone",
-      "Stop ceftriaxone until the pathogen is identified",
-      "Add azithromycin 500 mg daily and continue ceftriaxone"
+      "Continue ceftriaxone alone and repeat the antigen test",
+      "Switch ceftriaxone to amoxicillin–clavulanate alone",
+      "Stop antibiotics until a pathogen is identified",
+      "Add azithromycin and continue ceftriaxone"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**If infection due to Legionella cannot be ruled out, a macrolide or a respiratory quinolone should be given with a beta-lactam.** Azithromycin is dosed at 500 mg every 24 h, and the beta-lactam stays so that the usual pathogens remain covered from the first dose.\n\n**A. Add a single 500 mg dose of azithromycin to ceftriaxone.** Azithromycin is given as 500 mg every 24 h; a single dose is not a course of treatment.\n**B. Replace both drugs with amoxicillin–clavulanate alone.** A beta-lactam alone leaves possible Legionella uncovered; it needs a macrolide or quinolone added.\n**C. Stop ceftriaxone until the pathogen is identified.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers hospital stay and mortality.\n**D. Add azithromycin 500 mg daily and continue ceftriaxone.** A beta-lactam plus a macrolide covers the usual pathogens and Legionella.\n\nTrap: A negative urinary antigen test does not rule out Legionella: it detects only L pneumophila serogroup I.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685, 1688–1689, Tables 105-8 and 105-11.",
-    "ref": "Hazzard Ch 105 — BACTERIAL PNEUMONIA AND TUBERCULOSIS",
+    "explanation": "**When Legionella cannot be ruled out, a macrolide or respiratory quinolone is given with the beta-lactam, and a negative urinary antigen does not rule it out, because the test detects only L pneumophila serogroup I.** Exposure to air conditioning or cooling towers is a recognized source of L pneumophila.\n\n**A. Continue ceftriaxone alone and repeat the antigen test.** The urinary antigen detects only serogroup I, so a negative or repeated negative test cannot exclude Legionella, and a beta-lactam alone leaves it uncovered.\n**B. Switch ceftriaxone to amoxicillin–clavulanate alone.** Amoxicillin–clavulanate is another beta-lactam, so it also leaves Legionella uncovered; a macrolide or respiratory quinolone has to be given with the beta-lactam.\n**C. Stop antibiotics until a pathogen is identified.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers length of stay and mortality.\n**D. Add azithromycin and continue ceftriaxone.** Her cooling-tower exposure and a test that misses all but serogroup I leave Legionella possible, so a macrolide is added while the beta-lactam keeps the usual pathogens covered.\n\nTrap: Continuing ceftriaxone alone tempts because the urinary antigen is negative, but the test detects only serogroup I, so Legionella is not ruled out and a macrolide is still needed.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1685, 1689, Table 105-3.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1683, 1685, 1689, Table 105-3",
     "images": [],
     "topic": 27,
     "law": false,
@@ -176822,46 +176822,46 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "release": "v674",
-      "route": "fix70d-book-check",
+      "release": "v713",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
-      "locator": "pp. 1685, 1688–1689, Tables 105-8, 105-11",
+      "locator": "pp. 1683, 1685, 1689, Table 105-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-13T18:06:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Add a single 500 mg dose of azithromycin to ceftriaxone.** Azithromycin is given as 500 mg every 24 h; a single dose is not a course of treatment."
+          "body": ". Continue ceftriaxone alone and repeat the antigen test.** The urinary antigen detects only serogroup I, so a negative or repeated negative test cannot exclude Legionella, and a beta-lactam alone leaves it uncovered."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace both drugs with amoxicillin–clavulanate alone.** A beta-lactam alone leaves possible Legionella uncovered; it needs a macrolide or quinolone added."
+          "body": ". Switch ceftriaxone to amoxicillin–clavulanate alone.** Amoxicillin–clavulanate is another beta-lactam, so it also leaves Legionella uncovered; a macrolide or respiratory quinolone has to be given with the beta-lactam."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop ceftriaxone until the pathogen is identified.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers hospital stay and mortality."
+          "body": ". Stop antibiotics until a pathogen is identified.** The first dose should be given as soon as possible, because a shorter interval to effective therapy lowers length of stay and mortality."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add azithromycin 500 mg daily and continue ceftriaxone.** A beta-lactam plus a macrolide covers the usual pathogens and Legionella."
+          "body": ". Add azithromycin and continue ceftriaxone.** Her cooling-tower exposure and a test that misses all but serogroup I leave Legionella possible, so a macrolide is added while the beta-lactam keeps the usual pathogens covered."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**If infection due to Legionella cannot be ruled out, a macrolide or a respiratory quinolone should be given with a beta-lactam.** Azithromycin is dosed at 500 mg every 24 h, and the beta-lactam stays so that the usual pathogens remain covered from the first dose.\n"
+        "text": "**When Legionella cannot be ruled out, a macrolide or respiratory quinolone is given with the beta-lactam, and a negative urinary antigen does not rule it out, because the test detects only L pneumophila serogroup I.** Exposure to air conditioning or cooling towers is a recognized source of L pneumophila.\n"
       },
       {
         "options": [
@@ -176884,7 +176884,7 @@
         ]
       },
       {
-        "text": "\nTrap: A negative urinary antigen test does not rule out Legionella: it detects only L pneumophila serogroup I.\n\nReference · Hazzard 8e, Ch. 105, pp. 1685, 1688–1689, Tables 105-8 and 105-11."
+        "text": "\nTrap: Continuing ceftriaxone alone tempts because the urinary antigen is negative, but the test detects only serogroup I, so Legionella is not ruled out and a macrolide is still needed.\n\nReference · Hazzard 8e, Ch. 105, pp. 1683, 1685, 1689, Table 105-3."
       }
     ],
     "content_changed": true
@@ -202171,7 +202171,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**A CURB-65 score of 4 or 5 carries >40% mortality and requires hospital admission.** CURB-65 scores confusion, urea >44 mg/dL, respiratory rate >=30/min, hypotension, and age >=65. His presenting confusion, tachypnea, hypotension, and age 80 already total 4 points despite brief stabilization.\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Outpatient oral therapy applies only to CURB-65 scores of 0 or 1 with low mortality.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** CURB-65 score 4 carries >40% mortality, mandating inpatient admission and intensive care evaluation (p. 1686).\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Four clinical criteria already reach the 4–5 band, so any urea value cannot alter admission.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** CURB-65 determines site of care rather than antibiotic route, mandating hospital admission over home hospitalization.\n\nTrap: Early fever reduction never lowers a presenting CURB-65 high-mortality risk score.",
+    "explanation": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score.\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Oral tolerance is one discharge criterion among several; stability also needs a heart rate below 100, a respiratory rate below 24 and a systolic pressure above 90 mm Hg, and usually takes until the third or fourth hospital day.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care.\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Confusion, respiratory rate, hypotension and age already give 4 points, well above the admission threshold of 2, so a missing urea value cannot change the decision.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** The only alternative to conventional hospitalization offered for this scale is a short stay unit for a score of 2; at a score of 4 the scale advises admission with consideration of intensive care.\n\nTrap: Treatment at home tempts because his fever fell and he improved after fluids, but stability has not been reached and his score of 4 places him in the group with mortality above 40%.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -202189,34 +202189,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Outpatient oral therapy applies only to CURB-65 scores of 0 or 1 with low mortality."
+          "body": ". במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Oral tolerance is one discharge criterion among several; stability also needs a heart rate below 100, a respiratory rate below 24 and a systolic pressure above 90 mm Hg, and usually takes until the third or fourth hospital day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** CURB-65 score 4 carries >40% mortality, mandating inpatient admission and intensive care evaluation (p. 1686)."
+          "body": ". מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Four clinical criteria already reach the 4–5 band, so any urea value cannot alter admission."
+          "body": ". חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Confusion, respiratory rate, hypotension and age already give 4 points, well above the admission threshold of 2, so a missing urea value cannot change the decision."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** CURB-65 determines site of care rather than antibiotic route, mandating hospital admission over home hospitalization."
+          "body": ". צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** The only alternative to conventional hospitalization offered for this scale is a short stay unit for a score of 2; at a score of 4 the scale advises admission with consideration of intensive care."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A CURB-65 score of 4 or 5 carries >40% mortality and requires hospital admission.** CURB-65 scores confusion, urea >44 mg/dL, respiratory rate >=30/min, hypotension, and age >=65. His presenting confusion, tachypnea, hypotension, and age 80 already total 4 points despite brief stabilization.\n"
+        "text": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score.\n"
       },
       {
         "options": [
@@ -202239,7 +202239,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early fever reduction never lowers a presenting CURB-65 high-mortality risk score."
+        "text": "\nTrap: Treatment at home tempts because his fever fell and he improved after fluids, but stability has not been reached and his score of 4 places him in the group with mortality above 40%.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4."
       }
     ]
   },
@@ -202915,7 +202915,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Each listed antibiotic fits severe COPD with bronchiectasis depending on severity and resistant pathogens.** Repeated hospitalizations raise risks for Pseudomonas aeruginosa and ESBL-producing Enterobacteriaceae alongside typical COPD pathogens. Because severity, pneumonia status, and prior sputum cultures are unspecified, every listed agent has a valid indication.\n\n**A. INVANZ (ERTAPENEM).** Ertapenem reliably treats ESBL-producing Enterobacteriaceae in frail or hospitalized severe pneumonia patients (p. 1682-1683). Ertapenem lacks activity against Pseudomonas aeruginosa, so cultures should guide ongoing therapy.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate treats moderate COPD exacerbations without respiratory failure and non-severe pneumonia (p. 1682-1683).\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone covers severe COPD exacerbations and inpatient pneumonia alongside a macrolide or fluoroquinolone (p. 1682-1683).\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin provides oral antipseudomonal coverage for COPD exacerbations with Pseudomonas risk factors (p. 1682-1683). Clinicians should obtain sputum cultures and add an antipseudomonal beta-lactam for severe illness.\n\nTrap: Ertapenem looks attractive for a repeatedly hospitalized COPD patient, but it lacks Pseudomonas activity, the very risk that repeated admissions and bronchiectasis raise; sputum cultures should guide therapy.",
+    "explanation": "**All four choices are accepted, because the stem gives neither severity nor culture results. Bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n\n**A. INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent, but it is not among the listed antipseudomonal drugs.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here.\n\nTrap: Ertapenem tempts as the broadest choice after repeated admissions, but its target is extended-spectrum beta-lactamase producers; Pseudomonas, which bronchiectasis raises, needs piperacillin–tazobactam, imipenem, meropenem or cefepime, so sputum culture should guide the choice.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
     "ref": "Hazzard 8e · p. 1682-1683 · Table 105-2,105-3",
     "images": [],
     "topic": 21,
@@ -202936,34 +202936,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". INVANZ (ERTAPENEM).** Ertapenem reliably treats ESBL-producing Enterobacteriaceae in frail or hospitalized severe pneumonia patients (p. 1682-1683). Ertapenem lacks activity against Pseudomonas aeruginosa, so cultures should guide ongoing therapy."
+          "body": ". INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent, but it is not among the listed antipseudomonal drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin with clavulanate treats moderate COPD exacerbations without respiratory failure and non-severe pneumonia (p. 1682-1683)."
+          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ROCEPHINE (CEFTRIAXONE).** Ceftriaxone covers severe COPD exacerbations and inpatient pneumonia alongside a macrolide or fluoroquinolone (p. 1682-1683)."
+          "body": ". ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin provides oral antipseudomonal coverage for COPD exacerbations with Pseudomonas risk factors (p. 1682-1683). Clinicians should obtain sputum cultures and add an antipseudomonal beta-lactam for severe illness."
+          "body": ". CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Each listed antibiotic fits severe COPD with bronchiectasis depending on severity and resistant pathogens.** Repeated hospitalizations raise risks for Pseudomonas aeruginosa and ESBL-producing Enterobacteriaceae alongside typical COPD pathogens. Because severity, pneumonia status, and prior sputum cultures are unspecified, every listed agent has a valid indication.\n"
+        "text": "**All four choices are accepted, because the stem gives neither severity nor culture results. Bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n"
       },
       {
         "options": [
@@ -202986,7 +202986,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ertapenem looks attractive for a repeatedly hospitalized COPD patient, but it lacks Pseudomonas activity, the very risk that repeated admissions and bronchiectasis raise; sputum cultures should guide therapy."
+        "text": "\nTrap: Ertapenem tempts as the broadest choice after repeated admissions, but its target is extended-spectrum beta-lactamase producers; Pseudomonas, which bronchiectasis raises, needs piperacillin–tazobactam, imipenem, meropenem or cefepime, so sputum culture should guide the choice.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9."
       }
     ]
   },
@@ -211674,7 +211674,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**A patient meets the classic HCAP definition by fulfilling at least one of six criteria, among them chronic dialysis within 30 days.** The six are hospitalization for ≥2 days within the preceding 90 days, residence in a nursing home or extended care facility, home infusion therapy (including antibiotics), chronic dialysis within 30 days, home wound care, or a family member with a multidrug-resistant pathogen. Health care–associated pneumonia (HCAP) was defined to identify community-onset pneumonia in patients with recent significant health care exposure who may harbor multidrug-resistant pathogens. Because these criteria have high sensitivity but low specificity (only 10%–30% of HCAP patients actually have resistant bacteria), modern clinical decision-making increasingly relies on individual resistance risk factors and illness severity instead.\n\n**A. מטופל חצי שנה לאחר שחרור מאשפוז ממושך בבית חולים.** Prior acute-care hospitalization qualifies for HCAP only if it lasted 2 days or more within the preceding 90 days. A discharge 6 months earlier falls outside the 90-day window.\n**B. מטופל המו-דיאליזה.** Receiving chronic dialysis within the preceding 30 days is one of the six defining criteria for HCAP, reflecting frequent health care exposure and increased risk of resistant organisms.\n**C. מטופל המתגורר בדיור מוגן.** The residential HCAP criterion requires living in a nursing home or extended care facility. Independent or sheltered senior housing does not meet that threshold.\n**D. מטופל לאחר טיפול אנטיביוטי ב- AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID) שבועיים טרם קבלתו.** Prior oral antibiotic exposure increases individual risk of resistant organisms, but the formal HCAP criterion specifies home infusion (intravenous) therapy rather than oral antibiotics.\n\nTrap: Treating recent oral antibiotics, sheltered senior housing, or a hospitalization older than 90 days as formal HCAP criteria when only chronic dialysis (within 30 days) qualifies.\n\nCurrent practice (not the book): The 2019 ATS/IDSA community-acquired pneumonia guideline strongly recommends abandoning the HCAP category to guide extended-spectrum empiric antibiotic coverage, instead covering MRSA or Pseudomonas aeruginosa only when locally validated individual risk factors are present (Metlay et al., Am J Respir Crit Care Med 2019).\n\nReference · Hazzard 8e, Ch. 105, p. 1682",
+    "explanation": "**Chronic dialysis within the past 30 days is one of the six criteria for health care–associated pneumonia, so the patient on hemodialysis qualifies.** The others are hospitalization for 2 days or more in the preceding 90 days, residence in a nursing home or extended care facility, home infusion therapy including antibiotics, home wound care, and a family member with a multidrug-resistant pathogen.\n\n**A. מטופל חצי שנה לאחר שחרור מאשפוז ממושך בבית חולים.** The hospitalization criterion covers a stay of 2 days or more within the preceding 90 days, and a discharge 6 months ago lies outside that window.\n**B. מטופל המו-דיאליזה.** Chronic dialysis within 30 days is a defining criterion, because regular dialysis means frequent health care contact and a higher risk of resistant organisms.\n**C. מטופל המתגורר בדיור מוגן.** The residence criterion names a nursing home or extended care facility; assisted living for independent older adults is not included.\n**D. מטופל לאחר טיפול אנטיביוטי ב- AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID) שבועיים טרם קבלתו.** The antibiotic criterion is home infusion therapy; a course of oral amoxicillin–clavulanate raises the risk of resistant organisms but is not one of the six criteria.\n\nTrap: Recent amoxicillin–clavulanate tempts because previous antibiotics do raise the risk of resistant organisms, but the definition counts only home infusion therapy, not an oral course.\n\nCurrent practice: The 2019 American Thoracic Society and Infectious Diseases Society of America guideline for community-acquired pneumonia recommends abandoning this category for choosing extended coverage, and covering methicillin-resistant S aureus or Pseudomonas aeruginosa only when locally validated risk factors are present; the book still teaches the category while noting that only 10% to 30% of patients who meet it have resistant bacteria.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681–1682, Table 105-1; Metlay JP et al., Am J Respir Crit Care Med 2019.",
     "ref": "Hazzard 8e · p. 1682",
     "images": [],
     "topic": 27,
@@ -211692,34 +211692,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מטופל חצי שנה לאחר שחרור מאשפוז ממושך בבית חולים.** Prior acute-care hospitalization qualifies for HCAP only if it lasted 2 days or more within the preceding 90 days. A discharge 6 months earlier falls outside the 90-day window."
+          "body": ". מטופל חצי שנה לאחר שחרור מאשפוז ממושך בבית חולים.** The hospitalization criterion covers a stay of 2 days or more within the preceding 90 days, and a discharge 6 months ago lies outside that window."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מטופל המו-דיאליזה.** Receiving chronic dialysis within the preceding 30 days is one of the six defining criteria for HCAP, reflecting frequent health care exposure and increased risk of resistant organisms."
+          "body": ". מטופל המו-דיאליזה.** Chronic dialysis within 30 days is a defining criterion, because regular dialysis means frequent health care contact and a higher risk of resistant organisms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מטופל המתגורר בדיור מוגן.** The residential HCAP criterion requires living in a nursing home or extended care facility. Independent or sheltered senior housing does not meet that threshold."
+          "body": ". מטופל המתגורר בדיור מוגן.** The residence criterion names a nursing home or extended care facility; assisted living for independent older adults is not included."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מטופל לאחר טיפול אנטיביוטי ב- AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID) שבועיים טרם קבלתו.** Prior oral antibiotic exposure increases individual risk of resistant organisms, but the formal HCAP criterion specifies home infusion (intravenous) therapy rather than oral antibiotics."
+          "body": ". מטופל לאחר טיפול אנטיביוטי ב- AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID) שבועיים טרם קבלתו.** The antibiotic criterion is home infusion therapy; a course of oral amoxicillin–clavulanate raises the risk of resistant organisms but is not one of the six criteria."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A patient meets the classic HCAP definition by fulfilling at least one of six criteria, among them chronic dialysis within 30 days.** The six are hospitalization for ≥2 days within the preceding 90 days, residence in a nursing home or extended care facility, home infusion therapy (including antibiotics), chronic dialysis within 30 days, home wound care, or a family member with a multidrug-resistant pathogen. Health care–associated pneumonia (HCAP) was defined to identify community-onset pneumonia in patients with recent significant health care exposure who may harbor multidrug-resistant pathogens. Because these criteria have high sensitivity but low specificity (only 10%–30% of HCAP patients actually have resistant bacteria), modern clinical decision-making increasingly relies on individual resistance risk factors and illness severity instead.\n"
+        "text": "**Chronic dialysis within the past 30 days is one of the six criteria for health care–associated pneumonia, so the patient on hemodialysis qualifies.** The others are hospitalization for 2 days or more in the preceding 90 days, residence in a nursing home or extended care facility, home infusion therapy including antibiotics, home wound care, and a family member with a multidrug-resistant pathogen.\n"
       },
       {
         "options": [
@@ -211742,7 +211742,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treating recent oral antibiotics, sheltered senior housing, or a hospitalization older than 90 days as formal HCAP criteria when only chronic dialysis (within 30 days) qualifies.\n\nCurrent practice (not the book): The 2019 ATS/IDSA community-acquired pneumonia guideline strongly recommends abandoning the HCAP category to guide extended-spectrum empiric antibiotic coverage, instead covering MRSA or Pseudomonas aeruginosa only when locally validated individual risk factors are present (Metlay et al., Am J Respir Crit Care Med 2019).\n\nReference · Hazzard 8e, Ch. 105, p. 1682"
+        "text": "\nTrap: Recent amoxicillin–clavulanate tempts because previous antibiotics do raise the risk of resistant organisms, but the definition counts only home infusion therapy, not an oral course.\n\nCurrent practice: The 2019 American Thoracic Society and Infectious Diseases Society of America guideline for community-acquired pneumonia recommends abandoning this category for choosing extended coverage, and covering methicillin-resistant S aureus or Pseudomonas aeruginosa only when locally validated risk factors are present; the book still teaches the category while noting that only 10% to 30% of patients who meet it have resistant bacteria.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681–1682, Table 105-1; Metlay JP et al., Am J Respir Crit Care Med 2019."
       }
     ]
   },
@@ -219236,7 +219236,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**A CURB-65 score of 1 carries low mortality and supports outpatient pneumonia treatment.** CURB-65 scores one point each for confusion, urea above 7 mmol/L, respiratory rate at least 30/min, hypotension, and age 65 or older. Scores of 2, 3, and 4 to 5 correspond to roughly 9%, 15%, and over 40% mortality.\n\n**A. סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** Age 88 gives a CURB-65 score of 1, matching 1.5% pooled low-risk mortality (p. 1686-1687). Outpatient therapy is appropriate when adequate home support and oral intake are confirmed.\n**B. סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** Intermediate mortality near 9.2% corresponds to a CURB-65 score of 2 requiring hospital consideration. Fever and leukocytosis do not add CURB-65 points, so this patient scores only 1.\n**C. סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** Mortality exceeding 20% corresponds to CURB-65 scores of 3 or higher. Confusion, elevated urea, tachypnea above 30/min, and hypotension are all absent here.\n**D. סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** Mortality above 40% reflects a CURB-65 score of 4 or 5 requiring admission. Age 88 alone yields a score of 1 rather than severe pneumonia criteria.\n\nTrap: High fever, leukocytosis and age 88 feel like admission criteria, but fever and white count add no CURB-65 points; age alone scores 1, which supports outpatient care with home support.\n\nKey note: Hazzard (p. 1686) gives a mortality of 0.7% to 2.1% for a CURB-65 score of 0 or 1; the score-1 figure, 2.1%, is slightly above 2%.",
+    "explanation": "**Age is his only point on the confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale, so his score of 1 places him in the low-mortality group, for which outpatient treatment is possible.** Fever and a white cell count of 18,000 are not among the five items.\n\n**A. סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** A score of 0 or 1 carries a mortality of 0.7% to 2.1%, and treatment at home is possible when his intake and support at home allow it.\n**B. סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** A mortality of 9.2% belongs to a score of 2, which would need a second item such as confusion or a blood urea nitrogen above 20 mg/dL, and he has neither.\n**C. סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** A score of 3 carries 15% and a score of 4 to 5 above 40%, and reaching either needs at least three items, whereas his respiratory rate of 20 and blood pressure of 146/85 mm Hg score nothing.\n**D. סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** A mortality above 40% with consideration of intensive care belongs to a score of 4 or 5, far above his single point for age.\n\nTrap: Admission to a medical ward tempts because of high fever and leukocytosis at 88, but neither scores on the scale; age alone gives 1 point, which falls in the low-mortality group.\n\nKey note: The low-risk band for a score of 0 or 1 is 0.7% to 2.1%, so the official wording of less than 2% slightly understates its upper end; it is still the only choice that matches a score of 1.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686-1687 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -219254,34 +219254,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** Age 88 gives a CURB-65 score of 1, matching 1.5% pooled low-risk mortality (p. 1686-1687). Outpatient therapy is appropriate when adequate home support and oral intake are confirmed."
+          "body": ". סיכויי התמותה פחות מ - 2%, מתאים לטיפול בקהילה אם יש מערכת תמיכה.** A score of 0 or 1 carries a mortality of 0.7% to 2.1%, and treatment at home is possible when his intake and support at home allow it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** Intermediate mortality near 9.2% corresponds to a CURB-65 score of 2 requiring hospital consideration. Fever and leukocytosis do not add CURB-65 points, so this patient scores only 1."
+          "body": ". סיכויי התמותה 10%, מתאים לאשפוז במחלקה פנימית.** A mortality of 9.2% belongs to a score of 2, which would need a second item such as confusion or a blood urea nitrogen above 20 mg/dL, and he has neither."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** Mortality exceeding 20% corresponds to CURB-65 scores of 3 or higher. Confusion, elevated urea, tachypnea above 30/min, and hypotension are all absent here."
+          "body": ". סיכויי התמותה מעל 20%, מתאים לאשפוז בחדר מוגבר.** A score of 3 carries 15% and a score of 4 to 5 above 40%, and reaching either needs at least three items, whereas his respiratory rate of 20 and blood pressure of 146/85 mm Hg score nothing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** Mortality above 40% reflects a CURB-65 score of 4 or 5 requiring admission. Age 88 alone yields a score of 1 rather than severe pneumonia criteria."
+          "body": ". סיכויי התמותה מעל 40%, מתאים לאשפוז בטיפול נמרץ.** A mortality above 40% with consideration of intensive care belongs to a score of 4 or 5, far above his single point for age."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A CURB-65 score of 1 carries low mortality and supports outpatient pneumonia treatment.** CURB-65 scores one point each for confusion, urea above 7 mmol/L, respiratory rate at least 30/min, hypotension, and age 65 or older. Scores of 2, 3, and 4 to 5 correspond to roughly 9%, 15%, and over 40% mortality.\n"
+        "text": "**Age is his only point on the confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale, so his score of 1 places him in the low-mortality group, for which outpatient treatment is possible.** Fever and a white cell count of 18,000 are not among the five items.\n"
       },
       {
         "options": [
@@ -219304,7 +219304,7 @@
         ]
       },
       {
-        "text": "\nTrap: High fever, leukocytosis and age 88 feel like admission criteria, but fever and white count add no CURB-65 points; age alone scores 1, which supports outpatient care with home support.\n\nKey note: Hazzard (p. 1686) gives a mortality of 0.7% to 2.1% for a CURB-65 score of 0 or 1; the score-1 figure, 2.1%, is slightly above 2%."
+        "text": "\nTrap: Admission to a medical ward tempts because of high fever and leukocytosis at 88, but neither scores on the scale; age alone gives 1 point, which falls in the low-mortality group.\n\nKey note: The low-risk band for a score of 0 or 1 is 0.7% to 2.1%, so the official wording of less than 2% slightly understates its upper end; it is still the only choice that matches a score of 1.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4."
       }
     ]
   },
@@ -233332,7 +233332,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A CURB-65 score of 4 or 5 carries >40% mortality and warrants higher-acuity admission.** This patient scores 4 points for confusion, respiratory rate 32/min, diastolic pressure 50 mm Hg, and age 80. BUN 18 mg/dL, creatinine, and sodium do not add points.\n\n**A. ציון 2 – שחרור עם טיפול תוך ורידי.** Age 80 and respiratory rate 32/min give 2 points before adding confusion and hypotension.\n**B. ציון 3 - אשפוז במחלקה פנימית.** Blood pressure 95/50 mm Hg meets diastolic hypotension (≤60 mm Hg), raising CURB-65 to 4.\n**C. ציון 4 – אשפוז ביחידה מוגברת.** Confusion, tachypnea, diastolic hypotension, and age ≥65 total 4 points, predicting >40% mortality (p. 1686).\n**D. ציון 5 - אשפוז ביחידה מוגברת.** BUN 18 mg/dL stays below the >20 mg/dL cutoff, and creatinine or sodium never score.\n\nTrap: Diastolic ≤60 mm Hg scores in CURB-65 even when systolic exceeds 90.",
+    "explanation": "**Confusion, a respiratory rate of 32, a diastolic pressure of 50 mm Hg and age 80 score 4 points, which carries mortality above 40% and calls for admission with consideration of intensive care.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, and a blood urea nitrogen of 18 mg/dL is below its cutoff of 20 mg/dL.\n\n**A. ציון 2 – שחרור עם טיפול תוך ורידי.** His score is 4, not 2, and even a score of 2 directs hospital treatment, with a short stay unit as the only listed alternative to a ward.\n**B. ציון 3 - אשפוז במחלקה פנימית.** A score of 3 would need the blood pressure item to be absent, but a diastolic pressure of 60 mm Hg or less scores even when the systolic is above 90, so 95/50 adds the fourth point.\n**C. ציון 4 – אשפוז ביחידה מוגברת.** Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised.\n**D. ציון 5 - אשפוז ביחידה מוגברת.** The fifth point would need a blood urea nitrogen above 20 mg/dL; his 18 mg/dL is below that cutoff, and creatinine and sodium are not items of the scale.\n\nTrap: A score of 3 tempts because the systolic pressure of 95 mm Hg is above 90, but a diastolic pressure of 60 or less also scores, so 95/50 counts and the total is 4.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686",
     "images": [],
     "topic": 27,
@@ -233350,34 +233350,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ציון 2 – שחרור עם טיפול תוך ורידי.** Age 80 and respiratory rate 32/min give 2 points before adding confusion and hypotension."
+          "body": ". ציון 2 – שחרור עם טיפול תוך ורידי.** His score is 4, not 2, and even a score of 2 directs hospital treatment, with a short stay unit as the only listed alternative to a ward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ציון 3 - אשפוז במחלקה פנימית.** Blood pressure 95/50 mm Hg meets diastolic hypotension (≤60 mm Hg), raising CURB-65 to 4."
+          "body": ". ציון 3 - אשפוז במחלקה פנימית.** A score of 3 would need the blood pressure item to be absent, but a diastolic pressure of 60 mm Hg or less scores even when the systolic is above 90, so 95/50 adds the fourth point."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ציון 4 – אשפוז ביחידה מוגברת.** Confusion, tachypnea, diastolic hypotension, and age ≥65 total 4 points, predicting >40% mortality (p. 1686)."
+          "body": ". ציון 4 – אשפוז ביחידה מוגברת.** Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ציון 5 - אשפוז ביחידה מוגברת.** BUN 18 mg/dL stays below the >20 mg/dL cutoff, and creatinine or sodium never score."
+          "body": ". ציון 5 - אשפוז ביחידה מוגברת.** The fifth point would need a blood urea nitrogen above 20 mg/dL; his 18 mg/dL is below that cutoff, and creatinine and sodium are not items of the scale."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A CURB-65 score of 4 or 5 carries >40% mortality and warrants higher-acuity admission.** This patient scores 4 points for confusion, respiratory rate 32/min, diastolic pressure 50 mm Hg, and age 80. BUN 18 mg/dL, creatinine, and sodium do not add points.\n"
+        "text": "**Confusion, a respiratory rate of 32, a diastolic pressure of 50 mm Hg and age 80 score 4 points, which carries mortality above 40% and calls for admission with consideration of intensive care.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, and a blood urea nitrogen of 18 mg/dL is below its cutoff of 20 mg/dL.\n"
       },
       {
         "options": [
@@ -233400,7 +233400,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diastolic ≤60 mm Hg scores in CURB-65 even when systolic exceeds 90."
+        "text": "\nTrap: A score of 3 tempts because the systolic pressure of 95 mm Hg is above 90, but a diastolic pressure of 60 or less also scores, so 95/50 counts and the total is 4.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4."
       }
     ]
   },
@@ -267056,20 +267056,20 @@
     "id": "mcq-dc159d6b533cb3b7f545a983",
     "sourceIndex": 4883,
     "kind": "practice",
-    "q": "An 81-year-old woman presents with community-acquired pneumonia, and no organism has been identified. Which age-related pattern of causes should guide initial empiric coverage?",
+    "q": "An 81-year-old woman who lives independently at home, with no hospitalization or antibiotics in the past year, presents with 2 days of fever, cough and left lower-lobe consolidation. Blood and sputum cultures are sent, and no organism will be known for at least 48 hours. Which age-related pattern of causes should guide her initial empiric coverage?",
     "o": [
       "Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline",
       "Respiratory viruses overtake S pneumoniae as the most common single cause",
       "S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase",
-      "Pseudomonas aeruginosa and MRSA replace S pneumoniae as the main causes"
+      "Pseudomonas aeruginosa and methicillin-resistant S aureus replace S pneumoniae as the main causes"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In older adults, Streptococcus pneumoniae remains the most common agent (20%–65%) and should always be covered when initial antibiotics are chosen; with increasing age, atypical organisms become less frequent and H influenzae and gram-negative bacilli relatively more frequent.** The causative pathogen is usually unknown at diagnosis and often never established, so initial treatment is empirical.\n\n**A. Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline.** Reversed: atypicals decline with age and gram-negative bacilli increase.\n**B. Respiratory viruses overtake S pneumoniae as the most common single cause.** Viruses are involved in only 12%–18% of cases.\n**C. S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase.** This is the age-related pattern that empiric therapy must cover.\n**D. Pseudomonas aeruginosa and MRSA replace S pneumoniae as the main causes.** Pseudomonas causes only 1%–2% of pneumonia in older adults.\n\nTrap: More atypical pathogens with age tempts as the textbook shift, but it is reversed: atypicals decline and gram-negative bacilli rise, with S pneumoniae still first.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683.",
-    "ref": "Hazzard 8e Ch 105 - p1681",
+    "explanation": "**In older adults S pneumoniae remains the most common cause of pneumonia and must always be covered, while atypical organisms decline and H influenzae and gram-negative bacilli become relatively more frequent with age.** The pathogen is usually unknown at diagnosis, so initial treatment is empirical.\n\n**A. Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline.** The direction is reversed: with age, atypical organisms such as Legionella, Mycoplasma and Chlamydophila become less frequent, while H influenzae and gram-negative bacilli become relatively more frequent.\n**B. Respiratory viruses overtake S pneumoniae as the most common single cause.** Viruses are involved in only 12% to 18% of cases, whereas S pneumoniae causes 20% to 65% and stays the most common single agent.\n**C. S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase.** S pneumoniae remains the most common agent and must always be covered, and the relative rise of H influenzae and gram-negative bacilli with age means empiric choices must reach them too.\n**D. Pseudomonas aeruginosa and methicillin-resistant S aureus replace S pneumoniae as the main causes.** Pseudomonas causes only 1% to 2% of pneumonia in older adults, and resistant organisms are covered only when individual risk factors such as recent hospitalization are present, which she lacks.\n\nTrap: More atypical pathogens tempts as a familiar age shift, but the shift runs the other way: atypicals decline and gram-negative bacilli rise, with S pneumoniae still first.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1681, 1683",
     "images": [],
     "topic": 27,
     "law": false,
@@ -267079,46 +267079,46 @@
     "source": "drill",
     "drillNumber": 1,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70d-book-check",
+      "release": "v713",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "pp. 1681, 1683",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-13T18:06:00+02:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline.** Reversed: atypicals decline with age and gram-negative bacilli increase."
+          "body": ". Atypical pathogens become more frequent, while H influenzae and gram-negative bacilli decline.** The direction is reversed: with age, atypical organisms such as Legionella, Mycoplasma and Chlamydophila become less frequent, while H influenzae and gram-negative bacilli become relatively more frequent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Respiratory viruses overtake S pneumoniae as the most common single cause.** Viruses are involved in only 12%–18% of cases."
+          "body": ". Respiratory viruses overtake S pneumoniae as the most common single cause.** Viruses are involved in only 12% to 18% of cases, whereas S pneumoniae causes 20% to 65% and stays the most common single agent."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase.** This is the age-related pattern that empiric therapy must cover."
+          "body": ". S pneumoniae remains most common, while H influenzae and gram-negative bacilli increase.** S pneumoniae remains the most common agent and must always be covered, and the relative rise of H influenzae and gram-negative bacilli with age means empiric choices must reach them too."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pseudomonas aeruginosa and MRSA replace S pneumoniae as the main causes.** Pseudomonas causes only 1%–2% of pneumonia in older adults."
+          "body": ". Pseudomonas aeruginosa and methicillin-resistant S aureus replace S pneumoniae as the main causes.** Pseudomonas causes only 1% to 2% of pneumonia in older adults, and resistant organisms are covered only when individual risk factors such as recent hospitalization are present, which she lacks."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In older adults, Streptococcus pneumoniae remains the most common agent (20%–65%) and should always be covered when initial antibiotics are chosen; with increasing age, atypical organisms become less frequent and H influenzae and gram-negative bacilli relatively more frequent.** The causative pathogen is usually unknown at diagnosis and often never established, so initial treatment is empirical.\n"
+        "text": "**In older adults S pneumoniae remains the most common cause of pneumonia and must always be covered, while atypical organisms decline and H influenzae and gram-negative bacilli become relatively more frequent with age.** The pathogen is usually unknown at diagnosis, so initial treatment is empirical.\n"
       },
       {
         "options": [
@@ -267141,7 +267141,7 @@
         ]
       },
       {
-        "text": "\nTrap: More atypical pathogens with age tempts as the textbook shift, but it is reversed: atypicals decline and gram-negative bacilli rise, with S pneumoniae still first.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683."
+        "text": "\nTrap: More atypical pathogens tempts as a familiar age shift, but the shift runs the other way: atypicals decline and gram-negative bacilli rise, with S pneumoniae still first.\n\nReference · Hazzard 8e, Ch. 105, pp. 1681, 1683."
       }
     ],
     "content_changed": true
@@ -267150,20 +267150,20 @@
     "id": "mcq-a9c76ae88b71901e2543a753",
     "sourceIndex": 4884,
     "kind": "practice",
-    "q": "An 82-year-old man is admitted with pneumonia. Which laboratory result is a predictor of 30-day mortality in older adults with pneumonia?",
+    "q": "An 82-year-old man is admitted from home with right lower-lobe pneumonia. He is alert, with a temperature of 38.4 °C, a respiratory rate of 22 per minute and a blood pressure of 118/70 mm Hg. Tests show a C-reactive protein of 240 mg/L, a white cell count of 19,000 per microliter, a blood lactic acid of 2.6 mmol/L and gram-positive diplococci in sputum. Which result best predicts his 30-day mortality?",
     "o": [
-      "A markedly raised C-reactive protein",
-      "A high white blood cell count",
-      "A serum lactate of 2 mmol/L or more",
-      "Gram-positive cocci on sputum Gram stain"
+      "The C-reactive protein of 240 mg/L",
+      "The serum lactate level of 2.6 mmol/L",
+      "The white cell count of 19,000 per microliter",
+      "The gram-positive diplococci in sputum"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A serum lactate greater than or equal to 2 mmol/L is a predictor of 30-day mortality in older adults with pneumonia.** C-reactive protein and white cell count are not helpful for assessing severity, because the inflammatory response may be impaired by immune senescence and underestimate the severity of the process.\n\n**A. A markedly raised C-reactive protein.** CRP is not helpful for judging severity in older adults with pneumonia.\n**B. A high white blood cell count.** The white cell count is not helpful either, for the same reason.\n**C. A serum lactate of 2 mmol/L or more.** This is the cited predictor of 30-day mortality.\n**D. Gram-positive cocci on sputum Gram stain.** The Gram stain guides the choice of antibiotic, not the mortality risk.\n\nTrap: A markedly raised C-reactive protein tempts as a severity marker, but CRP does not judge severity in older adults; a lactate of 2 mmol/L or more predicts death.\n\nReference · Hazzard 8e, Ch. 105, p. 1685.",
-    "ref": "Hazzard 8e Ch 105 - p1685",
+    "explanation": "**A serum lactate of 2 mmol/L or more predicts 30-day mortality in older adults with pneumonia, whereas C-reactive protein and the white cell count do not reliably reflect severity at this age.** Immune senescence can blunt the inflammatory response and so understate how ill the patient is.\n\n**A. The C-reactive protein of 240 mg/L.** C-reactive protein does not help judge severity in older adults, because an impaired inflammatory response can understate how severe the infection is.\n**B. The serum lactate level of 2.6 mmol/L.** A serum lactate of 2 mmol/L or more predicts 30-day mortality in older adults, and his 2.6 mmol/L is above that threshold.\n**C. The white cell count of 19,000 per microliter.** The white cell count is unhelpful for severity for the same reason: an impaired inflammatory response in older adults uncouples the count from the severity of the infection.\n**D. The gram-positive diplococci in sputum.** A Gram stain shows the likely organism and so guides changes to the initial antibiotic, but it does not stratify the risk of death.\n\nTrap: The very high C-reactive protein tempts as a marker of severe infection, but in older adults neither it nor the white cell count tracks severity, whereas a lactate of 2 mmol/L or more predicts death.\n\nReference · Hazzard 8e, Ch. 105, p. 1685.",
+    "ref": "Hazzard 8e, Ch. 105, p. 1685",
     "images": [],
     "topic": 27,
     "law": false,
@@ -267177,34 +267177,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A markedly raised C-reactive protein.** CRP is not helpful for judging severity in older adults with pneumonia."
+          "body": ". The C-reactive protein of 240 mg/L.** C-reactive protein does not help judge severity in older adults, because an impaired inflammatory response can understate how severe the infection is."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A high white blood cell count.** The white cell count is not helpful either, for the same reason."
+          "body": ". The serum lactate level of 2.6 mmol/L.** A serum lactate of 2 mmol/L or more predicts 30-day mortality in older adults, and his 2.6 mmol/L is above that threshold."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A serum lactate of 2 mmol/L or more.** This is the cited predictor of 30-day mortality."
+          "body": ". The white cell count of 19,000 per microliter.** The white cell count is unhelpful for severity for the same reason: an impaired inflammatory response in older adults uncouples the count from the severity of the infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gram-positive cocci on sputum Gram stain.** The Gram stain guides the choice of antibiotic, not the mortality risk."
+          "body": ". The gram-positive diplococci in sputum.** A Gram stain shows the likely organism and so guides changes to the initial antibiotic, but it does not stratify the risk of death."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A serum lactate greater than or equal to 2 mmol/L is a predictor of 30-day mortality in older adults with pneumonia.** C-reactive protein and white cell count are not helpful for assessing severity, because the inflammatory response may be impaired by immune senescence and underestimate the severity of the process.\n"
+        "text": "**A serum lactate of 2 mmol/L or more predicts 30-day mortality in older adults with pneumonia, whereas C-reactive protein and the white cell count do not reliably reflect severity at this age.** Immune senescence can blunt the inflammatory response and so understate how ill the patient is.\n"
       },
       {
         "options": [
@@ -267227,37 +267227,37 @@
         ]
       },
       {
-        "text": "\nTrap: A markedly raised C-reactive protein tempts as a severity marker, but CRP does not judge severity in older adults; a lactate of 2 mmol/L or more predicts death.\n\nReference · Hazzard 8e, Ch. 105, p. 1685."
+        "text": "\nTrap: The very high C-reactive protein tempts as a marker of severe infection, but in older adults neither it nor the white cell count tracks severity, whereas a lactate of 2 mmol/L or more predicts death.\n\nReference · Hazzard 8e, Ch. 105, p. 1685."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70d-book-check",
+      "release": "v713",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
       "locator": "p. 1685",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-13T18:06:00+02:00"
     }
   },
   {
     "id": "mcq-03e28da92e27e549e85f18d3",
     "sourceIndex": 4885,
     "kind": "practice",
-    "q": "A 79-year-old man with presumed community-acquired pneumonia has weight loss and an upper-lobe infiltrate, and pulmonary tuberculosis is suspected. Why should a fluoroquinolone be avoided as empiric therapy?",
+    "q": "A 79-year-old man who lives independently and moved 10 years ago from a country with high tuberculosis rates is admitted with 5 weeks of cough, night sweats and a 6 kg weight loss. His temperature is 38.1 °C, respiratory rate 22 per minute and blood pressure 128/76 mm Hg, and chest radiography shows a right upper-lobe infiltrate. Blood and sputum cultures are sent. Which empiric antibiotic regimen is most appropriate meanwhile?",
     "o": [
-      "It can make later first-line drugs unusable through liver injury",
-      "Its tuberculostatic activity can delay the diagnosis",
-      "It has no activity against M tuberculosis at all",
-      "It is reserved as a first-line drug for susceptible TB"
+      "Ceftriaxone plus azithromycin",
+      "Ceftriaxone plus levofloxacin",
+      "Moxifloxacin as a single agent",
+      "Ceftriaxone plus clindamycin"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**In suspected pulmonary tuberculosis, quinolones should not be prescribed because of their tuberculostatic activity and the possibility of delaying the diagnosis of pulmonary tuberculosis.** Fluoroquinolones are second-line agents in drug-resistant tuberculosis.\n\n**A. It can make later first-line drugs unusable through liver injury.** Among the first-line drugs, hepatotoxicity comes from isoniazid, rifampin and pyrazinamide; levofloxacin and moxifloxacin are options when a regimen without hepatotoxic agents is needed.\n**B. Its tuberculostatic activity can delay the diagnosis.** Partial suppression of the mycobacteria can mask tuberculosis and delay its diagnosis.\n**C. It has no activity against M tuberculosis at all.** Fluoroquinolones are active antituberculous agents used in drug-resistant tuberculosis.\n**D. It is reserved as a first-line drug for susceptible TB.** The first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; fluoroquinolones are alternatives for resistance or intolerance.\n\nTrap: That fluoroquinolones have no activity against tuberculosis tempts, but the reverse is true; their partial activity can mask tuberculosis and delay diagnosis.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689, 1694, 1696.",
-    "ref": "Hazzard 8e Ch 105 - p1689",
+    "explanation": "**A subacute course, weight loss and an upper-lobe infiltrate in a man from a high-incidence country raise suspicion of tuberculosis, and then quinolones should be avoided because their tuberculostatic activity can delay the diagnosis.** A beta-lactam with azithromycin covers the usual pathogens and Legionella instead.\n\n**A. Ceftriaxone plus azithromycin.** A beta-lactam plus a macrolide covers pneumococcus and Legionella without a quinolone, so it treats the pneumonia without masking tuberculosis.\n**B. Ceftriaxone plus levofloxacin.** Levofloxacin would be a valid partner in ordinary pneumonia, but its tuberculostatic activity can partly suppress M tuberculosis and delay the diagnosis.\n**C. Moxifloxacin as a single agent.** Moxifloxacin is active against M tuberculosis, so given alone it could partly treat and mask the disease; quinolones are reserved as alternative agents combined with other second-line drugs.\n**D. Ceftriaxone plus clindamycin.** Ceftriaxone plus clindamycin is the regimen for frail patients at risk of enteric and anaerobic organisms; this independent man needs a partner that covers Legionella, and of those only the macrolide is safe here.\n\nTrap: Ceftriaxone with levofloxacin tempts as a standard inpatient regimen, but when tuberculosis is suspected a quinolone's tuberculostatic activity can delay the diagnosis.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, 1694, Table 105-8.",
+    "ref": "Hazzard 8e, Ch. 105, pp. 1688–1689, 1694, Table 105-8",
     "images": [],
     "topic": 27,
     "law": false,
@@ -267267,12 +267267,12 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70d-book-check",
+      "release": "v713",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 105",
-      "locator": "pp. 1689, 1694, 1696",
+      "locator": "pp. 1688–1689, 1694, Table 105-8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-13T18:06:00+02:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -267280,34 +267280,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It can make later first-line drugs unusable through liver injury.** Among the first-line drugs, hepatotoxicity comes from isoniazid, rifampin and pyrazinamide; levofloxacin and moxifloxacin are options when a regimen without hepatotoxic agents is needed."
+          "body": ". Ceftriaxone plus azithromycin.** A beta-lactam plus a macrolide covers pneumococcus and Legionella without a quinolone, so it treats the pneumonia without masking tuberculosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Its tuberculostatic activity can delay the diagnosis.** Partial suppression of the mycobacteria can mask tuberculosis and delay its diagnosis."
+          "body": ". Ceftriaxone plus levofloxacin.** Levofloxacin would be a valid partner in ordinary pneumonia, but its tuberculostatic activity can partly suppress M tuberculosis and delay the diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It has no activity against M tuberculosis at all.** Fluoroquinolones are active antituberculous agents used in drug-resistant tuberculosis."
+          "body": ". Moxifloxacin as a single agent.** Moxifloxacin is active against M tuberculosis, so given alone it could partly treat and mask the disease; quinolones are reserved as alternative agents combined with other second-line drugs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It is reserved as a first-line drug for susceptible TB.** The first-line drugs are isoniazid, rifampin, pyrazinamide and ethambutol; fluoroquinolones are alternatives for resistance or intolerance."
+          "body": ". Ceftriaxone plus clindamycin.** Ceftriaxone plus clindamycin is the regimen for frail patients at risk of enteric and anaerobic organisms; this independent man needs a partner that covers Legionella, and of those only the macrolide is safe here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In suspected pulmonary tuberculosis, quinolones should not be prescribed because of their tuberculostatic activity and the possibility of delaying the diagnosis of pulmonary tuberculosis.** Fluoroquinolones are second-line agents in drug-resistant tuberculosis.\n"
+        "text": "**A subacute course, weight loss and an upper-lobe infiltrate in a man from a high-incidence country raise suspicion of tuberculosis, and then quinolones should be avoided because their tuberculostatic activity can delay the diagnosis.** A beta-lactam with azithromycin covers the usual pathogens and Legionella instead.\n"
       },
       {
         "options": [
@@ -267330,7 +267330,7 @@
         ]
       },
       {
-        "text": "\nTrap: That fluoroquinolones have no activity against tuberculosis tempts, but the reverse is true; their partial activity can mask tuberculosis and delay diagnosis.\n\nReference · Hazzard 8e, Ch. 105, pp. 1689, 1694, 1696."
+        "text": "\nTrap: Ceftriaxone with levofloxacin tempts as a standard inpatient regimen, but when tuberculosis is suspected a quinolone's tuberculostatic activity can delay the diagnosis.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, 1694, Table 105-8."
       }
     ]
   },
@@ -272008,40 +272008,40 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Ceftazidime and cefepime share antipseudomonal activity for high-risk hospital-acquired pneumonia.** Ceftazidime is a third-generation antipseudomonal cephalosporin, whereas fourth-generation cefepime covers both Pseudomonas aeruginosa and gram-positive cocci.\n\n**A. כיסוי אנאירובים.** Neither cephalosporin treats anaerobes, which require metronidazole, clindamycin, a carbapenem, or beta-lactamase-inhibitor combinations.\n**B. כיסוי MRSA.** MRSA resists ceftazidime and cefepime, requiring vancomycin or linezolid when MRSA is suspected.\n**C. כיסוי Pseudomonas.** Ceftazidime and cefepime are antipseudomonal beta-lactams recommended for high-risk hospital-acquired pneumonia (p. 1688).\n**D. כיסוי Legionella.** Legionella and atypical pathogens resist all beta-lactams and require macrolides or respiratory fluoroquinolones.\n\nTrap: Cefepime's gram-positive cover makes MRSA tempting, but MRSA resists both drugs; what they share is antipseudomonal activity.",
+    "explanation": "**Ceftazidime and cefepime are both antipseudomonal beta-lactams, listed as first choices for late hospital-acquired pneumonia or pneumonia with risk factors.** Each is combined with ciprofloxacin, levofloxacin, amikacin or tobramycin, with linezolid or vancomycin added when methicillin-resistant Staphylococcus aureus (MRSA) is a concern.\n\n**A. כיסוי אנאירובים.** Anaerobic cover in the tables comes from ertapenem, amoxicillin–clavulanate or ceftriaxone with clindamycin, and neither cephalosporin is listed for anaerobes.\n**B. כיסוי MRSA.** For methicillin-resistant S aureus the regimen adds linezolid or vancomycin to the cephalosporin, which shows that the cephalosporins themselves do not cover it.\n**C. כיסוי Pseudomonas.** Both appear among the antipseudomonal beta-lactams of the regimen for late hospital-acquired pneumonia, alongside imipenem, meropenem and piperacillin–tazobactam.\n**D. כיסוי Legionella.** Legionella needs a macrolide or respiratory quinolone with the beta-lactam, because beta-lactams alone do not cover it.\n\nTrap: Resistant S aureus cover tempts because both are broad cephalosporins used in hospital, but the regimen must add linezolid or vancomycin for it; what the two share is activity against Pseudomonas.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-9 and 105-10.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". כיסוי אנאירובים.** Neither cephalosporin treats anaerobes, which require metronidazole, clindamycin, a carbapenem, or beta-lactamase-inhibitor combinations."
+          "body": ". כיסוי אנאירובים.** Anaerobic cover in the tables comes from ertapenem, amoxicillin–clavulanate or ceftriaxone with clindamycin, and neither cephalosporin is listed for anaerobes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כיסוי MRSA.** MRSA resists ceftazidime and cefepime, requiring vancomycin or linezolid when MRSA is suspected."
+          "body": ". כיסוי MRSA.** For methicillin-resistant S aureus the regimen adds linezolid or vancomycin to the cephalosporin, which shows that the cephalosporins themselves do not cover it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". כיסוי Pseudomonas.** Ceftazidime and cefepime are antipseudomonal beta-lactams recommended for high-risk hospital-acquired pneumonia (p. 1688)."
+          "body": ". כיסוי Pseudomonas.** Both appear among the antipseudomonal beta-lactams of the regimen for late hospital-acquired pneumonia, alongside imipenem, meropenem and piperacillin–tazobactam."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". כיסוי Legionella.** Legionella and atypical pathogens resist all beta-lactams and require macrolides or respiratory fluoroquinolones."
+          "body": ". כיסוי Legionella.** Legionella needs a macrolide or respiratory quinolone with the beta-lactam, because beta-lactams alone do not cover it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Ceftazidime and cefepime share antipseudomonal activity for high-risk hospital-acquired pneumonia.** Ceftazidime is a third-generation antipseudomonal cephalosporin, whereas fourth-generation cefepime covers both Pseudomonas aeruginosa and gram-positive cocci.\n"
+        "text": "**Ceftazidime and cefepime are both antipseudomonal beta-lactams, listed as first choices for late hospital-acquired pneumonia or pneumonia with risk factors.** Each is combined with ciprofloxacin, levofloxacin, amikacin or tobramycin, with linezolid or vancomycin added when methicillin-resistant Staphylococcus aureus (MRSA) is a concern.\n"
       },
       {
         "options": [
@@ -272064,7 +272064,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cefepime's gram-positive cover makes MRSA tempting, but MRSA resists both drugs; what they share is antipseudomonal activity."
+        "text": "\nTrap: Resistant S aureus cover tempts because both are broad cephalosporins used in hospital, but the regimen must add linezolid or vancomycin for it; what the two share is activity against Pseudomonas.\n\nReference · Hazzard 8e, Ch. 105, pp. 1688–1689, Tables 105-9 and 105-10."
       }
     ]
   },
