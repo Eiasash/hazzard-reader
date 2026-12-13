@@ -1474,7 +1474,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          let toc,context;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
          const crossChapter=bankMode&&(browsing||directoryPick&&params.has('topics'));
-        const chapterData=/^\d+$/.test(chapter)&&window.HazzardHomeSummary?await HazzardEvidence.forChapter(chapter):null;
+        const chapterData=window.HazzardHomeSummary&&(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await HazzardEvidence.forChapter(chapter):null;
         const compactBank=(bankMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){

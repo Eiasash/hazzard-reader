@@ -2,16 +2,35 @@ const CACHE_VERSION = 'v698';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 if (!freshLoader) importScripts('./js/reader-health.js');
 let activationMethod = 'last older tab closed';
-async function workerError(stage,error){
+const trace=(phase,details)=>HazzardHealth.trace(phase,{version:CACHE_VERSION,...details});
+function failureDetails(error){
   const details={version:CACHE_VERSION};
   if(error?.asset)details.path=HazzardHealth.pathOnly(error.asset);
   if(Number.isInteger(error?.status))details.status=error.status;
-  if(error?.code)details.reason=error.code;
-  await HazzardHealth.error(stage,error,details);
-  if(self.clients){
-    const clients=await self.clients.matchAll({includeUncontrolled:true});
-    for(const c of clients)if(c.url.startsWith(self.registration.scope))c.postMessage({type:'HAZZARD_SW_ERROR',at:new Date().toISOString(),stage,...details});
+  if(typeof error?.code==='string')details.reason=error.code;
+  return details;
+}
+async function notifyPages(message){
+  const clients=await self.clients.matchAll({includeUncontrolled:true});
+  const pages=clients.filter(c=>c.url.startsWith(self.registration.scope));
+  for(const page of pages)page.postMessage(message);
+  return pages.find(c=>c.focused)||pages.find(c=>c.visibilityState==='visible');
+}
+async function workerError(stage,error){
+  const details=failureDetails(error);
+  const page=await notifyPages({type:'HAZZARD_SW_ERROR',at:new Date().toISOString(),stage,...details}).catch(()=>null);
+  // Only a foreground reader can attribute a worker error to a user action.
+  if(page){
+    const context=await new Promise(resolve=>{
+      const channel=new MessageChannel();
+      const done=data=>{clearTimeout(timer);channel.port1.close();resolve(data);};
+      const timer=setTimeout(()=>done({}),180);
+      channel.port1.onmessage=e=>done(e.data);
+      try{page.postMessage({type:'HAZZARD_ERROR_CONTEXT'},[channel.port2]);}catch{done({});}
+    });
+    for(const key of ['route','tab','action'])details[key]=context?.[key];
   }
+  await HazzardHealth.error(stage,error,details);
 }
 function downloadError(code,url,status){
   const error=new Error(code+': '+url);error.code=code;error.asset=url;error.status=status;return error;
@@ -96,7 +115,8 @@ async function downloadBytes(url, hash, priority, cacheMode, headers={'x-hazzard
 async function readRelease(scope, cacheMode) {
   const bytes=await downloadBytes(LIST_URL,null,'auto',cacheMode);
   const list=JSON.parse(new TextDecoder().decode(bytes));
-  if(list.version!==CACHE_VERSION || !list.files?.length || !list.packs?.length) throw Error('Wrong offline file list');
+  if(list.version!==CACHE_VERSION || !list.files?.length || !list.packs?.length)
+    throw downloadError('Wrong offline file list',LIST_URL,200);
   const byId=new Map(), urls=new Set();
   for(const descriptor of list.packs){
     const {id,url,sha256,bytes:size,encoding,chapters}=descriptor;
@@ -311,9 +331,20 @@ async function prepareCoreShell(scope){
   };
   return navigator.locks?.request?navigator.locks.request(SHELL_CACHE+'@'+scope,prepare):prepare();
 }
+// A deployment can replace the content-addressed pack between the list and pack requests.
+// Only a confirmed different release is superseded. A missing file on this release is a real failure.
+async function replacementVersion(error){
+  if(error?.code!=='Wrong offline file list'&&!(error?.status===404&&error?.asset?.startsWith('./offline-packs/')))return;
+  try{
+    const bytes=await downloadBytes(LIST_URL,null,'auto','no-store');
+    const {version,packs,files}=JSON.parse(new TextDecoder().decode(bytes));
+    if(/^v\d+$/.test(version)&&version!==CACHE_VERSION&&packs?.length&&files?.length)return version;
+  }catch{}
+}
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const scope = self.registration.scope;
+    await trace('install started');
     if (self.registration.active) {
       await prepareRelease(scope, async (progress, metrics) => {
         const clients = await self.clients.matchAll({includeUncontrolled:true});
@@ -321,6 +352,7 @@ self.addEventListener('install', event => {
           client.postMessage({type:'HAZZARD_OFFLINE_STATUS', version:CACHE_VERSION, complete:false, progress, metrics});
         }
       });
+      await trace('update ready',{ready:true});
       // Workers before v50 had no explicit update button.
       if ((await caches.keys()).includes('hazzard-shell-v49-r1')) await self.skipWaiting();
     } else {
@@ -328,7 +360,14 @@ self.addEventListener('install', event => {
       activationMethod='initial installation';
       await self.skipWaiting();
     }
-  })().catch(async e=>{await workerError('update install',e);throw e}));
+  })().catch(async e=>{
+    const nextVersion=self.registration.active&&await replacementVersion(e);
+    if(nextVersion){
+      await trace('install superseded',{...failureDetails(e),nextVersion});
+      await notifyPages({type:'HAZZARD_RELEASE_CHANGED',nextVersion});
+    }else await workerError('update install',e);
+    throw e;
+  }));
 });
 async function verifyCoreHashes(cache) {
   const listRes = await cache.match(LIST_URL);
@@ -371,12 +410,17 @@ self.addEventListener('message', event => {
   if (!self.registration) {
     if (event.data?.type !== 'HAZZARD_PREPARE_COLD') return;
     const scope = new URL('./', self.location.href).href;
-    if (event.data.version !== CACHE_VERSION) { self.postMessage({error:'Release changed. Reload the reader.'}); return; }
+    if (event.data.version !== CACHE_VERSION) { self.postMessage({nextVersion:CACHE_VERSION,error:'Release changed. Reload the reader.'}); return; }
     const shared=typeof BroadcastChannel==='function'?new BroadcastChannel(SHELL_CACHE+'@'+scope):null;
     if(shared)shared.onmessage=e=>{if(Number.isFinite(e.data?.progress))self.postMessage(e.data);};
     const fresh=freshLoader;
     prepareRelease(scope, (progress,metrics) => {self.postMessage({progress,metrics});shared?.postMessage({progress,metrics});}, {fresh,recent:Array.isArray(event.data.recent)?event.data.recent:[]}).then(
-      () => self.postMessage({prepared:true}), async error => {if(!fresh)await workerError('offline download',error);self.postMessage({error:error.message,name:error?.name})}).finally(()=>shared?.close());
+      () => self.postMessage({prepared:true}), async error => {
+        const nextVersion=await replacementVersion(error);
+        // The page owns this failure. Send its location so a single record includes the failed download and the action.
+        const details=fresh?{status:error?.status,path:error?.asset}:{...failureDetails(error),frames:HazzardHealth.frames(error?.stack)};
+        self.postMessage({nextVersion,error:error.message,name:error?.name,details});
+      }).finally(()=>shared?.close());
     return;
   }
   if(event.data?.type==='HAZZARD_WARM_VISITED' && Array.isArray(event.data.urls)){
@@ -473,6 +517,7 @@ self.addEventListener('activate', event => {
       await cache.delete(READY_URL).catch(() => {});
     }
     if (ready) await pruneOldCaches();
+    await trace('activated',{via:activationMethod,ready});
     await HazzardHealth.release(CACHE_VERSION,activationMethod);
     await self.clients.claim();
   })().catch(async e=>{await workerError('worker activate',e);throw e}));
@@ -532,8 +577,8 @@ self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.headers.get('x-hazzard-offline') === '1') return;
   const lookup=new URL(req.url);
-  // A failed manual loader must report back to Settings without writing a diagnostic record.
-  if (lookup.pathname === new URL('sw.js',self.registration.scope).pathname && lookup.searchParams.has('prepare') && lookup.searchParams.get('fresh') === '1') return;
+  // Dedicated download workers have a page-owned error handler. Avoid a second fetch error for one interruption.
+  if (lookup.pathname === new URL('sw.js',self.registration.scope).pathname && lookup.searchParams.has('prepare')) return;
   if(lookup.pathname===new URL('manifest.json',self.registration.scope).pathname&&lookup.searchParams.get('check-newer')==='1')return;
   if (req.method !== 'GET' || !req.url.startsWith(self.registration.scope)) return;
   const appPath=new URL(self.registration.scope).pathname;

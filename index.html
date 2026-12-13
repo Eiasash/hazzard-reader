@@ -168,17 +168,23 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     // The question summary (733 KB) waits for the page's own files, so a slow line spends its bandwidth on what opens the screen first.
     const job=url==='data/home-question-summary.json'?new Promise(r=>document.readyState==='complete'?r():addEventListener('load',r,{once:true})).then(()=>fetch(url,{priority:'low'})):fetch(url,{priority:secondary?'low':'auto'});job.catch(()=>{});early.set(url,job);
   }
+  if(!query.has('tab')&&/^(?:laws?|articles)$/.test(id)){
+    window.HazzardLoadScript('js/law-cards.js').catch(()=>{});
+    if(id!=='law'&&!query.has('lawCard'))start('data/reader-cards/'+id+'.json');
+    if(query.get('view')==='questions')start('data/reader-references/'+(id==='articles'?id:'law')+'.json');
+    else start('data/reader-index.json');
+  }
   urls.forEach(start);
   window.HazzardManifest=early.get('manifest.json').then(response=>{
     if(!response.ok)throw Error('Chapter list unavailable');
     return response.json();
   });
   window.HazzardManifest.catch(()=>{});
-  if(readingRoute){
+  if(readingRoute||query.get('view')==='questions'&&/^(?:laws?|articles)$/.test(id)){
     window.HazzardManifest.then(manifest=>{
       const chapter=manifest.chapters.find(row=>String(row.number)===id);
       if(!chapter)return;
-      if(/^\d+s$/.test(id))start('data/memory-aids/'+id+'.json');
+      if(/^(?:\d+s|laws)$/.test(id))start('data/memory-aids/'+id+'.json');
       if(/^(?:\d+s|laws)$/.test(id))window.HazzardLoadScript('js/cram.js').catch(()=>{});
       start('chapters/'+chapter.file);start(chapter.textLayout);start(chapter.markUnits);
       if(/^\d+s?$/.test(id))start('data/reader-references/'+id.replace(/s$/,'')+'.json');

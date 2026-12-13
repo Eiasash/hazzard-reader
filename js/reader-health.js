@@ -21,12 +21,14 @@ self.HazzardHealth = (() => {
   }
   function pathOnly(raw){
     try {
+      if(typeof raw!=='string'||!raw)return null;
+      if(['[external]','[other app]','[other path]'].includes(raw))return raw;
       const url=new URL(raw,self.location.href);
       if(url.origin!==self.location.origin)return '[external]';
       const base=new URL('./',self.location.href).pathname;
       if(!url.pathname.startsWith(base))return '[other app]';
       const part=url.pathname.slice(base.length);
-      return /^(?:(?:js|css|icons|chapters|data)\/[\w./-]+\.(?:js|css|json|md|png|webp|jpe?g|svg)|index\.html|sw\.js|(?:asset-list|manifest)\.json|app\.webmanifest|)$/.test(part)?url.pathname:'[other path]';
+      return part.length<=180&&/^(?:(?:js|css|icons|chapters|data|guide|fonts)\/[\w./-]+\.(?:js|css|json|md|png|webp|jpe?g|svg|gif|woff2)|offline-packs\/[a-z0-9-]+\.[a-f0-9]{64}\.bin|(?:index|guide)\.html|sw\.js|(?:asset-list|manifest)\.json|app\.webmanifest|)$/.test(part)?url.pathname:'[other path]';
     } catch{return null}
   }
   async function write(store,operation) {
@@ -38,17 +40,104 @@ self.HazzardHealth = (() => {
       });
     }catch{} // Diagnostics storage is optional.
   }
-  function error(source,e,extra={}){
+  // Keep code locations only. Never persist the exception text, function names or a URL's query or hash.
+  function frames(stack){
+    const result=[];
+    if(typeof stack!=='string')return result;
+    for(const line of stack.slice(0,12000).split('\n').slice(1)){
+      const match=/^\s*at (?:.*?\()?(https?:\/\/\S+):(\d{1,8}):(\d{1,8})\)?$/.exec(line);
+      if(!match)continue;
+      const path=pathOnly(match[1]);
+      if(!path?.startsWith('/'))continue;
+      result.push({path,line:Number(match[2]),column:Number(match[3])});
+      if(result.length===5)break;
+    }
+    return result;
+  }
+  let context;
+  const label=value=>typeof value==='string'&&/^[a-zA-Z0-9 -]{1,60}$/.test(value);
+  const version=value=>typeof value==='string'&&/^v\d{1,8}$/.test(value);
+  function current(){
+    try{return context?.()||{};}catch{return {};}
+  }
+  const reasons=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline repair timed out','Offline repair cancelled','Update did not activate','Update download timed out','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker','Release changed','Download failed','Network request failed','HTTP error','ResizeObserver loop','Script error','An offline download is already running in another tab'];
+  function details(data){
+    const out={};
+    for(const key of ['route','tab','action','via'])if(label(data[key]))out[key]=data[key];
+    for(const key of ['version','nextVersion'])if(version(data[key]))out[key]=data[key];
+    for(const key of ['line','column','status','quota','usage','cacheBytes','percent'])if(Number.isSafeInteger(data[key])&&data[key]>=0)out[key]=data[key];
+    for(const key of ['online','ready','hidden'])if(typeof data[key]==='boolean')out[key]=data[key];
+    if(typeof data.cache==='string'&&/^hazzard-shell-v\d+-sources(?:-alternate)?$/.test(data.cache))out.cache=data.cache;
+    if(data.path)out.path=pathOnly(data.path);
+    if(reasons.includes(data.reason))out.reason=data.reason;
+    if(Array.isArray(data.frames)){
+      const safe=[];
+      for(const frame of data.frames.slice(0,5)){
+        const path=pathOnly(frame?.path);
+        if(path?.startsWith('/')&&Number.isInteger(frame.line)&&Number.isInteger(frame.column))safe.push({path,line:frame.line,column:frame.column});
+      }
+      if(safe.length)out.frames=safe;
+    }
+    return out;
+  }
+  function cleanError(row){
+    return {at:date(row?.at),source:label(row?.source)?row.source:'unknown',type:errorType({name:row?.type}),...details(row||{})};
+  }
+  const date=value=>typeof value==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(value)?value:null;
+  // Update the last failure and recent phases atomically in the existing diagnostic record.
+  // The old format was the error row itself. Reading it does not migrate or rewrite it.
+  function state(value){
+    return {failure:value?.failure??(value?.source?value:null),timeline:Array.isArray(value?.timeline)?value.timeline.slice(-30):[]};
+  }
+  function trace(phase,data={},failure){
+    const event={at:now(),phase, ...details({version:self.HazzardRelease?.version,online:navigator.onLine,...data})};
+    return write('last',store=>{
+      const get=store.get('updateError');
+      get.onsuccess=()=>{
+        const saved=state(get.result);
+        if(failure)saved.failure=failure;
+        saved.timeline.push(event);
+        store.put({failure:saved.failure,timeline:saved.timeline.slice(-30)},'updateError');
+      };
+    });
+  }
+  async function timeline(){
+    const saved=state((await rows('last'))[0]);
+    return saved.timeline.filter(e=>label(e?.phase)).map(e=>({at:date(e.at),phase:e.phase,...details(e)}));
+  }
+  async function lastUpdateError(){
+    const saved=state((await rows('last'))[0]);
+    return saved.failure?cleanError(saved.failure):null;
+  }
+  async function storage(row){
+    try{
+      const {quota,usage,usageDetails}=await navigator.storage.estimate();
+      Object.assign(row,details({quota,usage,cacheBytes:usageDetails?.caches}));
+    }catch{}
+    try{
+      if(!row.version)return;
+      const cache='hazzard-shell-'+row.version+'-sources';
+      const alternate=cache+'-alternate';
+      const active=await caches.match('./.offline-serving',{cacheName:alternate})?alternate:cache;
+      if((await caches.keys()).includes(active)){
+        row.cache=active;
+        row.ready=!!await caches.match('./.offline-ready',{cacheName:active});
+      }
+    }catch{}
+  }
+  async function error(source,e,extra={}){
     const message=typeof e?.message==='string'?e.message:'';
-    const reason=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline repair timed out','Offline repair cancelled','Update did not activate','Update download timed out','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker'].find(code=>message.startsWith(code));
-    const row={at:now(),source,type:errorType(e),...(reason?{reason}:{}),...extra};
+    const reason=reasons.find(code=>message.startsWith(code));
+    const row=cleanError({at:now(),source,type:errorType(e),version:self.HazzardRelease?.version,online:navigator.onLine,
+      hidden:self.document?.hidden,...current(),reason,frames:frames(e?.stack),...extra});
+    await storage(row);
     const log=write('errors',s=>{
       s.add(row);
       const count=s.count();
       count.onsuccess=()=>{if(count.result>200){const keys=s.getAllKeys(null,count.result-200);keys.onsuccess=()=>keys.result.forEach(k=>s.delete(k))}};
     });
     if(['update save','update activation','update install','worker activate','offline download','update repair'].includes(source))
-      return Promise.all([log,write('last',s=>s.put(row,'updateError'))]);
+      return Promise.all([log,trace(source+' failed',row,row)]);
     return log;
   }
   function release(version,via){
@@ -60,7 +149,8 @@ self.HazzardHealth = (() => {
   }
   async function rows(name){
     const db=await database();
-    return new Promise((resolve,reject)=>{const r=db.transaction(name).objectStore(name).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
+    const list=await new Promise((resolve,reject)=>{const r=db.transaction(name).objectStore(name).getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
+    return name==='errors'?list.map(cleanError):list;
   }
   // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().
   const STORAGE_FULL='Phone storage is full. This change was not saved. Download a backup, then free space.';
@@ -80,5 +170,6 @@ self.HazzardHealth = (() => {
     if(!message||(e?.name&&e.name!=='Error')||/\b(?:undefined|null|is not a function|is not defined|Unexpected token|JSON\.parse|not valid JSON|properties of)\b/.test(message))return fallback;
     return message;
   }
-  return {errorType,pathOnly,error,release,rows,isQuota,isNetwork,plain,STORAGE_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
+  return {errorType,pathOnly,frames,error,release,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
+    isQuota,isNetwork,plain,STORAGE_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
 })();

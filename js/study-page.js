@@ -480,9 +480,12 @@ window.HazzardStudyPage = (() => {
     async function decorateAbbreviations(root, chapter, options = {}) {
       if (!root || (root.nodeType===1&&!isProseNode(root))) return;
       ensureAbbrListeners();
-      let dict;
-      try { dict = await loadAbbreviations(); } catch { return; }
       const ch = String(chapter || '').replace(/s$/, '');
+      let dict;
+      try {
+        dict = !abbrPromise && (ch === 'law' || ch === 'article') && window.HazzardEvidence?.readerIndex
+          ? await HazzardEvidence.readerIndex().catch(loadAbbreviations) : await loadAbbreviations();
+      } catch { return; }
       const normAbbr = s => s.replace(/[₀-₉]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48));
       // Definitions belong to the chapter that defines them. A bank card without
       // that chapter's definition gets no tooltip.
