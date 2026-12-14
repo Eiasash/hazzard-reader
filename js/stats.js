@@ -4,8 +4,8 @@ window.HazzardTopicCategories = Object.freeze([{"id":"cognition","name":"Cogniti
 window.HazzardStats=(()=>{
   const M=()=>HazzardMCQ;
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  let active=false,openTicket=0,filesPromise;
-  function close(){active=false;openTicket++;}
+  let active=false,openTicket=0,filesPromise,visit;
+  function close(){active=false;openTicket++;visit?.abort();}
   async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable');return r.json();}
   function files(){
     if(!filesPromise){
@@ -115,8 +115,9 @@ window.HazzardStats=(()=>{
     // The shared count for Chapters, Progress, Weak spots and exam tracks: total is every question in
     // the list; answered and right first time count every recorded answer (HazzardMCQ.answered), one from before a rewording included.
     const measure=list=>{
-      const done=list.filter(q=>live.has(q.id)&&answered(q)),missed=ready?done.filter(q=>!clean(q)):[],n=done.length,c=ready?n-missed.length:0;
-      return {total:list.length,answered:n,clean:c,rate:n?c/n:null,missedIds:missed.map(q=>q.id)};
+      const {total,done,right,misses}=M().measure(list,q=>live.has(q.id)?s.answers.value?.[q.id]:null,
+        {firstRight:ready?clean:()=>null});
+      return {total,answered:done,clean:right,rate:done?right/done:null,missedIds:misses.map(q=>q.id)};
     };
     const missedFirst=q=>{
       if(!answered(q))return false;
@@ -225,7 +226,7 @@ window.HazzardStats=(()=>{
     return topicRows(data,m).map(row=>({...row,misses:row.list.filter(stillMissed).map(q=>q.id)}));
   }
   // A topic's Summary: the chapter Summary its row counts (none for a topic with no chapter of that name).
-  const summaryURL=row=>/^\d+$/.test(row.chapter||'')||row.chapter==='law'?'?chapter='+row.chapter+'s':row.chapter==='articles'?'?chapter=articles':'';
+  const summaryURL=row=>/^\d+$/.test(row.chapter||'')||row.chapter==='law'?'?chapter='+row.chapter+'s&focus=full':row.chapter==='articles'?'?chapter=articles':'';
   // The expanded list alone can change sort. Automatic draws always use risk.
   const weakestFirst=(a,b)=>b.risk-a.risk||a.name.localeCompare(b.name);
   const TOPIC_SORTS=[['weakest','Weakest first'],['most','Most asked'],['fewest','Fewest asked']];
@@ -331,15 +332,42 @@ window.HazzardStats=(()=>{
     HazzardScreenResume.restoreSurface(host,snap);
     requestAnimationFrame(()=>{if(host.isConnected)HazzardScreenResume.restoreSurface(host,snap);});
   }
-  async function open(viewport,snap=null){const ticket=++openTicket;active=true;let host=document.getElementById('statsViewport');if(!host){host=document.createElement('section');host.id='statsViewport';host.setAttribute('aria-label','Progress');viewport.append(host);}host.hidden=false;const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Loading\u2026</p></div>';
-     try{
-       const [data]=await Promise.all([files(),HazzardLoadScript('js/practice-directory.js'),HazzardLoadScript('js/mistake-cards.js')]);
-       if(ticket!==openTicket||!host.isConnected)return;
-       host.innerHTML='<div class="mcq-page stats-page">'+recovery()+'<section id="weak-spots" class="practice-card"><h2>Weak spots</h2><div data-topic-list></div></section><section id="stats-overview"></section></div>';
-       overview(host.querySelector('#stats-overview'),model(data));
-       await HazzardMistakeCards.renderList(host.querySelector('[data-topic-list]'));
-       if(ticket!==openTicket||!host.isConnected)return;
-      if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Progress could not be loaded.</p></div>';}
+  async function open(viewport,snap=null){
+    visit?.abort();
+    visit=new AbortController();
+    const {signal}=visit,ticket=++openTicket;
+    active=true;
+    let host=document.getElementById('statsViewport');
+    if(!host){
+      host=document.createElement('div');host.id='statsViewport';viewport.append(host);
+    }
+    host.hidden=false;
+    // An in-place change between lists must not anchor the incoming list to
+    // the outgoing progress card. Back restores its own snapshot below.
+    if(!snap)host.scrollTop=0;
+    const recovery=()=>window.HazzardStorage?HazzardStorage.recoveryHTML(null):'';
+    host.innerHTML='<div class="mcq-page">'+recovery()+'<p>Loading…</p></div>';
+    try{
+      const [data]=await Promise.all([files(),HazzardLoadScript('js/practice-directory.js'),HazzardLoadScript('js/mistake-cards.js')]);
+      if(signal.aborted||!host.isConnected)return;
+      const m=model(data);
+      host.replaceChildren();
+      const page=M().createViewport(host,'Questions & progress');
+      page.className='mcq-page stats-page';
+      page.innerHTML=recovery()+
+        '<details name="question-section" class="practice-card" id="weak-spots"><summary>Weak spots</summary><div data-topic-list></div></details>'+
+        '<details name="question-section" class="practice-card" id="saved"><summary>Saved questions</summary><div data-collection></div></details>'+
+        '<details name="question-section" class="practice-card" id="questions"><summary>All questions</summary><div data-bank></div></details>'+
+        '<div class="question-tests"><a class="test-config-link" data-timed-test href="?chapter=mock&amp;n=20">'+HazzardIcon('clock')+'Create a test</a>'+
+        '<a class="test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'Full past papers</a></div>'+
+        '<section id="stats-overview"></section>';
+      overview(host.querySelector('#stats-overview'),m);
+      await HazzardPracticeDirectory.studySections(host,m,signal,snap);
+      if(ticket!==openTicket||!host.isConnected)return;
+      if(snap)restoreState(snap);
+    }catch{
+      if(!signal.aborted&&host.isConnected)host.innerHTML='<div class="mcq-page">'+recovery()+'<p role="alert">Questions and progress could not be loaded.</p></div>';
+    }
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   // The pool, full-list order and folds share a storage key. Folds alone do not change the ranking.
@@ -353,6 +381,5 @@ window.HazzardStats=(()=>{
     if(!active||!host?.isConnected||host.hidden||!topicChange(event))return;
     open(host.parentElement,captureState());
   });
-  addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
   return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicChange,topicRow,topicOrder,allTopics,mixRows,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();

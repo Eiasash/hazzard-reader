@@ -75,8 +75,8 @@ window.HazzardStudyHome = (() => {
       const home=await summary();
       return {stats:{all:home.catalog,changes:home.changes},evidence:home.evidence,law:home.law,articles:home.articles,examShares:home.examShares,examShareOrder:home.examShareOrder};
     }
-    const [stats,evidence,meta]=await Promise.all([HazzardStats.files(),HazzardEvidence.load(),HazzardMCQ.preload()]);
-    return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
+    const stats=await HazzardStats.files();
+    return {stats,evidence:stats.evidence,law:stats.lawIds,articles:stats.articleIds};
   }
   // One card moves between the two routes. Never duplicate its IDs or compute a second score.
   let card,turn=0;

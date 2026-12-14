@@ -15,7 +15,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-citations .meta:empty{display:none}
 .mcq-page-link{min-height:44px;font:600 var(--type-label) var(--ui);color:var(--accent)}
 .mcq-page-unavailable{font:var(--type-label)/1.5 var(--ui);color:var(--muted)}
-#mcqViewport{position:absolute;inset:var(--question-top,var(--active-header-height,48px)) 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
+:where(#readerViewport)>#mcqViewport{position:absolute;inset:var(--question-top,var(--active-header-height,48px)) 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
 .mcq-page{max-width:740px;margin:0 auto;padding:18px var(--gutter,16px) 24px}
 
 .mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-stem{font:600 var(--type-body)/1.55 var(--ui);margin:12px 0}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}

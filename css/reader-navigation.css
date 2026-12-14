@@ -103,24 +103,32 @@ body:not(.reader-section-mode) #appTabs .exam-return {display:none}
 body #bottomSlot #appTabs .exam-return button {
   min-inline-size:0;white-space:normal;text-wrap:balance;line-height:1.15;color:var(--accent);font-weight:600;
 }
-#edgeSections {position:fixed;right:3px;bottom:calc(var(--tabs-height) + 92px);z-index:5;display:flex;
-  align-items:center;gap:3px;background:var(--surface);color:var(--accent);border:1px solid var(--rule);
-  border-radius:8px;padding:5px;font:600 var(--type-small)/1.2 var(--ui)}
+#edgeSections {display:flex;align-items:center;gap:6px;min-block-size:44px;padding:0;
+  background:var(--surface);color:var(--accent);border:0;border-radius:8px;font:600 var(--type-small)/1.2 var(--ui)}
 #edgeSections[hidden],body:not(.reader-section-mode) #edgeSections,body:has(dialog[open]) #edgeSections {display:none}
-@media(max-width:1199px){
-  body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
-    display:flex;justify-content:space-between;align-items:center;flex:none;
-    padding-inline:16px;margin-block-end:var(--tabs-height);background:var(--surface);
-    border-block-start:1px solid var(--rule);min-block-size:44px;
-  }
-  body.reader-section-mode:has(#readerUpdateButton:not([hidden])) #readerActions {margin-block-end:0}
-  /* Leave the same gap as the two 44px jump buttons and their 4px gap. */
-  #readerActions .exam-return {flex:1 1 auto;margin-inline:4px calc(92px + env(safe-area-inset-right,0px))}
-  #readerActions.show-resume:has(.exam-return)>#resumeNotice {display:none}
-  #edgeSections {position:static;min-block-size:40px;gap:6px;border:0;padding:0}
+/* The button also reopens a hidden desktop outline. */
+body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
+  display:flex;justify-content:space-between;align-items:center;flex:none;
+  padding-inline:16px;margin-block-end:var(--tabs-height);background:var(--surface);
+  border-block-start:1px solid var(--rule);min-block-size:44px;
 }
-@media(max-width:1199px) {
-  body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
+body.reader-section-mode:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) #readerActions {margin-block-end:0}
+#readerActions .exam-return {flex:1 1 auto;margin-inline:4px calc(92px + env(safe-area-inset-right,0px))}
+#readerActions.show-resume:has(.exam-return)>#resumeNotice {display:none}
+body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
+/* On desktop, fit Sections and the jump controls beside the tabs when the
+   row is free. Keep separate space for a question return or an active notice. */
+@media (width >= 900px) {
+  body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
+    #readerActions .exam-return, dialog[open], :is(#readerUpdateButton,#readerUpdateProgress,#highlightEditor,#markBar):not([hidden]))) {
+    --section-inset:max(16px,calc((var(--vv-width,100vw) - var(--app-column))/2 + 16px));
+    & #readerActions {box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;padding-inline:var(--section-inset)}
+    & #bottomSlot {inset-inline:calc(var(--section-inset) + 108px)}
+    & #bottomSlot #appTabs {padding-inline:0}
+    @media (width < 1200px) {
+      & #fastScroll.reading-scroll-tools {bottom:calc(var(--vv-bottom-gap,0px) + (var(--tabs-height) - 44px)/2)}
+    }
+  }
 }
 #readerSectionOutline header {display:flex;align-items:center;justify-content:space-between}
 #readerSectionOutline .reader-section-link bdi {flex:1 1 auto;min-width:0}
@@ -400,5 +408,4 @@ body #reader #copy .reading-sources>summary {font-weight:600!important}
 }
 @media(min-width:1200px){
   html body.with-section-outline {--reader-outline-width:clamp(224px,var(--preferred-sections,min(16vw,256px)),35vw)}
-  #edgeSections {inset:calc(var(--active-header-height) + 6px) auto auto 6px}
 }
