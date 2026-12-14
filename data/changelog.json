@@ -2,6 +2,27 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v744",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 39, 108, 107, 78, 90, 85, 100, 88, 93, 89, 74 and 50"
+      ]
+    },
+    {
+      "version": "v743",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 76, 43, 105, 68, 87, 57, 81, 98, 75, 44, 102 and 106"
+      ]
+    },
+    {
+      "version": "v742",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 97, 83, 101, 53, 51, 104, 49, 82, 45, 27, 73 and 77"
+      ]
+    },
+    {
       "version": "v741",
       "date": "2026-12-14",
       "changes": [
