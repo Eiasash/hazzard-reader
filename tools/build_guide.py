@@ -375,7 +375,7 @@ def main():
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=CHROME, headless=True)
         for theme in ('light','dark'):
-            ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,service_workers='block')
+            ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,has_touch=True,service_workers='block')
             page = ctx.new_page()
             page.goto(url+'?tab=settings')
             page.locator('[data-theme-choice='+theme+']').click()
