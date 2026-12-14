@@ -624,23 +624,11 @@
       "firstSix": "Hospital admission day 1 Difficult to",
       "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
     },
-    "question/mcq-a71b7ae51235fd1aa80e4961/key-note@850815e9459413917c4f96110636a40cebd03dae566245559c747e4518e8ae68": {
-      "source": "Harrison 22e",
-      "locator": "p. 2835",
-      "firstSix": "Other substances associated with DIL include",
-      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
-    },
     "question/mcq-a71b7ae51235fd1aa80e4961/opening@357ac9498446a242b33ab46e694eeb560f42dd53010fc6b7dbcedcb0b3bdde5d": {
       "source": "Harrison 22e",
       "locator": "p. 414",
       "firstSix": "In many patients with SCLE drugs",
       "sha256": "a6a0fa41ded567b46d5a8951dd3aa1d628dca3b1fafb3b0a2f239e17631df258"
-    },
-    "question/mcq-b0f7ab1d00cb03ea73d29af6/key-note@1bb0bd7debfac881b5637e4b55b8e0462988eb16c3cc18e6bb58eedf81119ec7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1737",
-      "firstSix": "Since then RSV has been shown",
-      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
     },
     "question/mcq-b0f7ab1d00cb03ea73d29af6/option/1@1658de5ce4eaff840b6e8bacc8e0704daad5cdc24c66880f0e2ca5209f702327": {
       "source": "Hazzard 8e",
@@ -4013,12 +4001,6 @@
       "locator": "p. 888",
       "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
       "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369"
-    },
-    "question/mcq-89aeb9862614a5d1971d95fa/opening@28f08c321fb368a151b98222c34a5c27a88a50adc8f83fd555a636e3298d0197": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "This protocol was demonstrated to be",
-      "sha256": "77ce828a5322a8215e36132c4e675ff31a5cda2c81c1855d703d84261f7da3cd"
     },
     "question/mcq-89aeb9862614a5d1971d95fa/option/0@272b7f9f946679bf73da004fe26e5dd302abb46034a1a5a39f65c9a0419afa9d": {
       "source": "Hazzard 8e",
@@ -15432,23 +15414,11 @@
       "firstSix": "Scores of 5 to 9 indicate",
       "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
     },
-    "question/mcq-5243aa556e0d2320e60b280e/opening@b45c1e9f7a850ea23188b549b3cdeb3ec3df5b52dc3ee86c0fc96076a56e9078": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "Those individuals who meet at least",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
-    },
     "question/mcq-538d9ecf8a93eba8c26e4dbf/opening@6266941fef88bcf7d9b33bb6e5a167587633df0c7b46d7de4ec973950d768871": {
       "source": "Hazzard 8e",
       "locator": "p. 559",
       "firstSix": "Symptom Indices The International Prostate Symptom",
       "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
-    },
-    "question/mcq-568a570a893c8db62fea050b/opening@9108f507b6cccb277c89bd9ac8b59b826c5202c1fbdbb57bc045c6ca66afa776": {
-      "source": "Hazzard 8e",
-      "locator": "p. 744",
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
     },
     "question/mcq-568a570a893c8db62fea050b/option/0@1a0b90c4bfa1edbba2c2f1ed339845b6bf12aa4b41a310f5ecb18fb165f31647": {
       "source": "Hazzard 8e",
@@ -15558,18 +15528,6 @@
       "firstSix": "Reduce DOAC dose in moderate-to-severe CKD",
       "sha256": "ab77811ec2352e0ba4298a2c22bff8bb756711abfbb776d11c6348db2224fcc3"
     },
-    "question/mcq-93e0cbe108de9a8412f0af06/option/3@a231930e972a79c3e7c5d6e89c80c189a120b6060b08c2721ad7694196b05bae": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1203",
-      "firstSix": "CHA2DS2-VASc 2 in men or 3",
-      "sha256": "71622cbfe52a95d8ca040e38a7e2626dfa52f934a1d6b2fd5ca3e94064a58ff3"
-    },
-    "question/mcq-93e0cbe108de9a8412f0af06/option/3@c91f25f13032f9758765810e432e9f60834daa70947227c6e2b8bc9042caf110": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
     "question/mcq-9ab814190f15985799248cbf/option/1@a9b3ceb16417ee56e0d526966f8307c0b211bf731771f50def935fb1a2115620": {
       "source": "articles/1_AGS-Beers-2023.pdf",
       "locator": "PDF p. 14",
@@ -15605,18 +15563,6 @@
       "locator": "PDF p. 2",
       "firstSix": "Limit alcohol use as alcohol misuse",
       "sha256": "2be24d1265d20affb5a073b0a871caca9caae6289bc884d01236bb66065aa642"
-    },
-    "question/mcq-d705e101701ec10430730317/option/1@6e30c2e2081f532b3f88887b5ff9f91c1a811ff048e60ecf7d6bd95d6bd8a298": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
-    },
-    "question/mcq-d705e101701ec10430730317/option/3@897620a2cd33c5d5c44450026357ecf20213dfdd688519cb0249cb0b2aacaa02": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 22",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
     },
     "question/mcq-e25e4aabace92dfb737c4053/option/1@9be4ab74ec0c12839748760ac4a0cd8312a03a0ee0b82dd6a80d03fde4f22b58": {
       "source": "Harrison 22e",
@@ -15701,6 +15647,138 @@
       "locator": "p. 2255",
       "firstSix": "TABLE 303-1 Comparison of GOLD and",
       "sha256": "28dc45933f2be7d690c9c77ef148704272f319b62145a388f23e50718b833409"
+    },
+    "question/mcq-02092e35bdf82a72a2b6c074/opening@cfcd1ba544577cce85b8f2d5ed9eb5a8d3131d5227fc09b7e30508667cb8ca5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1736",
+      "firstSix": "Given that school-aged children appear to",
+      "sha256": "8bbac12b879b0f11c31e244371d35a9f3ac4373fde4d12d56dfc8993d4eee377"
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/opening@930e176457364968e6058fe80815f9b5c8173c05fd1b0c7b7c7e8946764bd373": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/opening@984e62aae8c05afa79a8d309335a05ee8a3393ce4434145b4e9683fcb76d927c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-64697dbbe0116e769b7ec7db/opening@720e2eadd93947f7365cab409afb118bd65d5d66c43c7cb6dc693a62353b094f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Potential complications of both VP and",
+      "sha256": "c4b48af1166904d80726acff6cf150720873034c9ba8a60c7ee4941399218b4d"
+    },
+    "question/mcq-93e0cbe108de9a8412f0af06/option/3@a94c16938e6ddeb1a3cda4105cb872b855cb307e912f7d14afc4e5f069465c95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "question/mcq-93e0cbe108de9a8412f0af06/option/3@e472a21a28da380b129fa951e800b3634982c76b527d3a37e4b74aadeb2e5fef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "question/mcq-a71b7ae51235fd1aa80e4961/key-note@9fb1bb641dcd1e688cf541ad7ef4c88c213cf14ba7ddbbe72db54f463b067e39": {
+      "source": "Harrison 22e",
+      "locator": "p. 2835",
+      "firstSix": "Other substances associated with DIL include",
+      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/key-note@4c59b053d14ea23102fa735d168230b80929952d5f08f4454cfdbeffe12bec9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Since then RSV has been shown",
+      "sha256": "5cbbf3ff32d39ceb2f933aec874e5d6aa862ff5a9d20907e4f7ceeb2aca5a02f"
+    },
+    "question/mcq-b0f7ab1d00cb03ea73d29af6/opening@285faa5889e677e75e12f0f605bbdfa03778146cef2dd426efedcca02d2329d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1737",
+      "firstSix": "Clinical Features of Respiratory Syncytial Virus",
+      "sha256": "dec34a9706a588969d34b3fbf4fe84196cad3252763e6b8eca0d9a91ea84b6a2"
+    },
+    "question/mcq-d705e101701ec10430730317/key-note@f615057e3d96a8fb18d4ce9b64b6a6f6ca3354e2e2f9cc76d591e21d1e3f0d95": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-d705e101701ec10430730317/opening@13324776f0d4a77340013ce981b8445ab0512daafa03c48425d453b4a2da6c50": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-d705e101701ec10430730317/opening@f2360a99149a55b5bac71affcc3c8bc975c11448f90d717ca5dba37fe25c000b": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-d705e101701ec10430730317/option/0@021eab89378e952987a579a4ef9b8fd92cca9972e55be01b2ac1e3bba3de0c18": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-d705e101701ec10430730317/option/0@b7ace4ca898221bd2f3cc94157b196b749df92255b67832b41bfe9b9b589bb28": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-d705e101701ec10430730317/option/1@021eab89378e952987a579a4ef9b8fd92cca9972e55be01b2ac1e3bba3de0c18": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-d705e101701ec10430730317/option/1@26768672ee5b50ea754745406c61c210a1d1c6d6c74a174cd0244fd381996c52": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-d705e101701ec10430730317/option/2@9be7dd318473216b0a4f8aa14e24f4b086d6c24dd6c742fb25c87dc6daaaa845": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Capsaicin 0.075 cream Apply thin film",
+      "sha256": "20020b97ca70c6a48956e14b5c72849f72a5d4a37c52e07da6bc457b66ef7fb3"
+    },
+    "question/mcq-d705e101701ec10430730317/option/2@c7463aeb95b29212a17d31d49e58759485f65f9e76541cd57834c4f05f6a6afa": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-d705e101701ec10430730317/option/3@021eab89378e952987a579a4ef9b8fd92cca9972e55be01b2ac1e3bba3de0c18": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-d705e101701ec10430730317/option/3@e0d40f2c3292a09436df3795e129ca1d652468594ff0175d93703bb3edd6cdb6": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-d705e101701ec10430730317/trap@2756142d21d7ca26e4accdafdbb44f615d09fb4a575d269423f05c0a18fa4f44": {
+      "source": "subspecialty/2020_key.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "100א ב ג ד",
+      "sha256": "001858bba976e4d4b27970ceb6602bf07d669f235958634dc156b9653b6cf415"
+    },
+    "question/mcq-ee932e717022b76574c5c475/opening@bb4afb15ce95eb35fa24a33b33763b978c8042255c54fe9b6034cc6737205d19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Polyethylene glycol PEG is a more",
+      "sha256": "90c9d457b5cd0f193a58f42428bee15839804b6a6fc89183425abd3bdc5a0106"
     }
   },
   "corrections": {
@@ -15766,7 +15844,7 @@
     },
     "question/mcq-5243aa556e0d2320e60b280e": {
       "issue": "depth-d8#2",
-      "change": "788e18f6189b53830c9966f72f9b00f0a130d74b71e807267f949179d18ecdb0"
+      "change": "9529a333d2301d0063d2ad9036b3e663470b9cfc1c5b5025eff619a70a343e2d"
     },
     "question/mcq-53129c84f608ac807da5bc14": {
       "issue": "explain-x3#34",
@@ -15865,12 +15943,12 @@
       "change": "d2783a93c206759916115dbcaaffb60ca129a3c4f120b793ded56ab135d2bd2c"
     },
     "question/mcq-a71b7ae51235fd1aa80e4961": {
-      "issue": "explain-x3#44",
-      "change": "9732f21619470ed3e33048da024a093044837c08296e6aa2e483fe343759ae2d"
+      "issue": "depth-d8#14",
+      "change": "f4b0f53a6b622756da90373759c61d7845f7e392d5d78bdea7c7bd9d1c57777a"
     },
     "question/mcq-b0f7ab1d00cb03ea73d29af6": {
-      "issue": "explain-x3#12",
-      "change": "2456476ac0406c2dad0aef36955c39249b966729de620b1c08d312368614a3cb"
+      "issue": "depth-d8#0",
+      "change": "43061323dd5c3e91d9e63db573e2cfc0954c910f1d990e49aca66a4cd6ccf1ea"
     },
     "question/mcq-be30faa89f4f223edef3ac59": {
       "issue": "explain-x4#4",
@@ -17110,7 +17188,7 @@
     },
     "question/mcq-568a570a893c8db62fea050b": {
       "issue": "depth-d8#27",
-      "change": "a6d33a5517b60f296edcea3865b5e3897890c6fae664cec44c8adbf368900225"
+      "change": "435197f677316dfd1296ea9fc2b43a116f56fdbb360ac83b61d5190c8e2e807e"
     },
     "question/mcq-587a66507712957a38af1bdc": {
       "issue": "explain-q4#53",
@@ -17233,8 +17311,8 @@
       "change": "f9579cd0fe70efef4805f23a10e9d246fcf27db8d43cb0760214b7c1446ec36a"
     },
     "question/mcq-89aeb9862614a5d1971d95fa": {
-      "issue": "explain-q3#82",
-      "change": "3dff1a44d14b123114b572255af9b33ea914d880c5bb8e08c6bf56bcbb5ba371"
+      "issue": "depth-d8#30",
+      "change": "9faa98bec312ab9ba3dcba13ce9c4aac35b3f334fd6308bff659f5e8c134520c"
     },
     "question/mcq-89f44e91e99a5812e1bf85ea": {
       "issue": "explain-q3#83",
@@ -20230,7 +20308,7 @@
     },
     "question/mcq-3c902dfe8cf32cf96518b8b1": {
       "issue": "depth-d8#6",
-      "change": "8d9457b2c5240060dbf92a061a00650e7e3d72f03f07e650cb940a19ee51fa07"
+      "change": "8bcfe1ad211bcd93aae29366f5c6bb47066c16657f7e86aed00a4664e511e598"
     },
     "question/mcq-614440aa6ac525d6d42ed6f2": {
       "issue": "depth-d8#11",
@@ -20242,7 +20320,7 @@
     },
     "question/mcq-732f99b5e51e155790d5574d": {
       "issue": "depth-d8#23",
-      "change": "6b2ddd4b98c4813874f2521515c471305d37d976d6b51c305d2162e877e76eb1"
+      "change": "1eb0f8f10d7442d5ddbb92d5da2e31eca37f85aca22a69f27761318ad265ed50"
     },
     "question/mcq-7efe9820383252fed75a57f3": {
       "issue": "depth-d8#13",
@@ -20250,7 +20328,7 @@
     },
     "question/mcq-93e0cbe108de9a8412f0af06": {
       "issue": "depth-d8#9",
-      "change": "f560a5e2677150ca5cc0d84454a946826728e94a55f4e3280cd0195246ae2c7b"
+      "change": "1c695ed1fe0a8bafefdf93a7782b2e8ea68e69cb257caf55b8c8882aa2773f87"
     },
     "question/mcq-9ab814190f15985799248cbf": {
       "issue": "depth-d8#20",
@@ -20258,7 +20336,7 @@
     },
     "question/mcq-b0d94cb18b71551a1333fa84": {
       "issue": "depth-d8#25",
-      "change": "2647a93c2d07ea37978385efd345768c3977562557ee4b7f4f4d49db806f5ee7"
+      "change": "319975ddbbba5f82f2394786106fec69c253c84329de9ca37f2aa0f5f749ee09"
     },
     "question/mcq-cae00a287bb5d67f443b04bb": {
       "issue": "depth-d8#5",
@@ -20266,11 +20344,11 @@
     },
     "question/mcq-d705e101701ec10430730317": {
       "issue": "depth-d8#8",
-      "change": "c9e83dfc5b408e092efed980bd92e8051c6f1485ba751118095a77b7c19ba5ff"
+      "change": "098bdf3b2b7a946d238d310da4b694c9d70f8f2d664fb3728e9b66c6a478d3c9"
     },
     "question/mcq-ee932e717022b76574c5c475": {
       "issue": "depth-d8#39",
-      "change": "9bb55aabb0a80063560ae6eb2575b78ec6dcce0c425cef77e52247033d917386"
+      "change": "c6d01f447f04de1c05ebb30951d4767849e75777665061b40a054bac99843c4a"
     },
     "question/pq-9786a7f47ee97619": {
       "issue": "depth-d8#53",
@@ -20287,6 +20365,18 @@
     "question/pq-fd357f83a8cbf83e": {
       "issue": "depth-d8#48",
       "change": "83d3533812dd1ee1859c036589466a2276a407e4278b76bfecac0c0d4363c451"
+    },
+    "question/mcq-02092e35bdf82a72a2b6c074": {
+      "issue": "depth-d8#19",
+      "change": "9c5df8b0803c1026892ac9a6ae2c323d319e9623b8cc194ef91c2312ed568e37"
+    },
+    "question/mcq-64697dbbe0116e769b7ec7db": {
+      "issue": "depth-d8#36",
+      "change": "c23c73c05b08bc01d0a5e539b1c64a7bf7acb3da6865cb038b9a9dd7755e9ff6"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45": {
+      "issue": "depth-d8#7",
+      "change": "75b8e5119de4eb28d7989a63b10b3234ecd64944d3cdc0d1294148f0408c5fe9"
     }
   }
 }
