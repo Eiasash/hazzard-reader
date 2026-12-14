@@ -7662,7 +7662,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Cholinesterase inhibitors can cause bradycardia, atrioventricular nodal block and syncope, adverse effects that would trigger deprescribing.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril lowers blood pressure, rather than slowing atrioventricular conduction.\n**B. LERCANIDIPINE ( VASODIP).** A dihydropyridine lowers vascular resistance, rather than blocking the atrioventricular node.\n**C. MEMANTIN ( MEMOX).** Memantine is used first-line when cholinesterase inhibitors cause bradycardia, so it is not the culprit.\n**D. DONEPEZIL ( MEMORIT).** Bradycardia, nodal block and syncope are recognized donepezil effects that prompt deprescribing.\n\nTrap: MEMANTIN is tempting as the other dementia drug, but it is the alternative when bradycardia occurs.\n\nReference · Hazzard 8e, ch. 59, p. 911.",
+    "explanation": "**Cholinesterase inhibitors can cause bradycardia, atrioventricular nodal block and syncope, adverse effects that would trigger deprescribing.**\n\n**A. RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure and can cause orthostasis, without slowing atrioventricular nodal conduction.\n**B. LERCANIDIPINE ( VASODIP).** Lercanidipine is a dihydropyridine calcium channel blocker without cholinergic activity, so it does not cause the bradycardia or atrioventricular nodal block seen with cholinesterase inhibitors.\n**C. MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction. It serves as first-line therapy when cholinesterase inhibitors cause bradycardia.\n**D. DONEPEZIL ( MEMORIT).** Donepezil enhances cholinergic activity, which can provoke vagotonic bradycardia, atrioventricular nodal block, and syncope that prompt stopping the drug.\n\nTrap: MEMANTIN is tempting as the other dementia drug, but it is the alternative when bradycardia occurs.\n\nReference · Hazzard 8e, ch. 59, p. 911.",
     "ref": "Hazzard 7e · p. 1008-1010 · Table 66-6",
     "images": [
       "data/mcq/images/b0d6385e35d82f9b3b46.png"
@@ -7682,28 +7682,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". RAMIPRIL (TRITACE).** Ramipril lowers blood pressure, rather than slowing atrioventricular conduction."
+          "body": ". RAMIPRIL (TRITACE).** Ramipril is an angiotensin-converting enzyme inhibitor that lowers systemic blood pressure and can cause orthostasis, without slowing atrioventricular nodal conduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". LERCANIDIPINE ( VASODIP).** A dihydropyridine lowers vascular resistance, rather than blocking the atrioventricular node."
+          "body": ". LERCANIDIPINE ( VASODIP).** Lercanidipine is a dihydropyridine calcium channel blocker without cholinergic activity, so it does not cause the bradycardia or atrioventricular nodal block seen with cholinesterase inhibitors."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MEMANTIN ( MEMOX).** Memantine is used first-line when cholinesterase inhibitors cause bradycardia, so it is not the culprit."
+          "body": ". MEMANTIN ( MEMOX).** Memantine is an uncompetitive N-methyl-D-aspartate (NMDA) receptor antagonist rather than a cholinergic enhancer, so it does not slow cardiac conduction. It serves as first-line therapy when cholinesterase inhibitors cause bradycardia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". DONEPEZIL ( MEMORIT).** Bradycardia, nodal block and syncope are recognized donepezil effects that prompt deprescribing."
+          "body": ". DONEPEZIL ( MEMORIT).** Donepezil enhances cholinergic activity, which can provoke vagotonic bradycardia, atrioventricular nodal block, and syncope that prompt stopping the drug."
         }
       ]
     ],
@@ -16849,7 +16849,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Opioids with benzodiazepines are an interaction to avoid, because together they can cause profound sedation, respiratory depression, coma and death, and the taper exception applies to gabapentinoids.**\n\n**A. Avoid it when the benzodiazepine is long-acting.** The avoidance applies to benzodiazepines as a class, whatever their duration of action.\n**B. Avoid it for respiratory depression risk.** Together they can cause profound sedation, respiratory depression, coma and death, so the pairing is avoided.\n**C. Allow it while the opioid is being tapered.** The taper exception covers gabapentin or pregabalin with opioids, rather than benzodiazepines.\n**D. Use a Z-drug instead to remove added sedation.** Z-drugs have adverse events similar to those of benzodiazepines, so they do not remove the risk.\n\nTrap: Allowing it during a taper is tempting as an exception, but that exception covers gabapentinoids.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 5.",
+    "explanation": "**Opioids with benzodiazepines are an interaction to avoid, because together they can cause profound sedation, respiratory depression, coma and death, and the taper exception applies to gabapentinoids.**\n\n**A. Avoid it when the benzodiazepine is long-acting.** Older adults have increased sensitivity to all benzodiazepines and decreased metabolism of long-acting agents, so lorazepam is avoided alongside oxycodone regardless of half-life.\n**B. Avoid it for respiratory depression risk.** Concomitant benzodiazepines and opioids raise the risk of overdose, respiratory depression, and adverse events, making the oxycodone and lorazepam pairing unsafe.\n**C. Allow it while the opioid is being tapered.** The taper exception covers gabapentin or pregabalin with opioids, rather than benzodiazepines.\n**D. Use a Z-drug instead to remove added sedation.** Nonbenzodiazepine hypnotics carry adverse events similar to benzodiazepines, including delirium, falls, fractures, and hospitalizations, while providing minimal sleep benefit.\n\nTrap: Allowing it during a taper is tempting as an exception, but that exception covers gabapentinoids.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 5.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 5",
     "images": [],
     "topic": 8,
@@ -16870,14 +16870,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Avoid it when the benzodiazepine is long-acting.** The avoidance applies to benzodiazepines as a class, whatever their duration of action."
+          "body": ". Avoid it when the benzodiazepine is long-acting.** Older adults have increased sensitivity to all benzodiazepines and decreased metabolism of long-acting agents, so lorazepam is avoided alongside oxycodone regardless of half-life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Avoid it for respiratory depression risk.** Together they can cause profound sedation, respiratory depression, coma and death, so the pairing is avoided."
+          "body": ". Avoid it for respiratory depression risk.** Concomitant benzodiazepines and opioids raise the risk of overdose, respiratory depression, and adverse events, making the oxycodone and lorazepam pairing unsafe."
         }
       ],
       [
@@ -16891,7 +16891,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use a Z-drug instead to remove added sedation.** Z-drugs have adverse events similar to those of benzodiazepines, so they do not remove the risk."
+          "body": ". Use a Z-drug instead to remove added sedation.** Nonbenzodiazepine hypnotics carry adverse events similar to benzodiazepines, including delirium, falls, fractures, and hospitalizations, while providing minimal sleep benefit."
         }
       ]
     ],
@@ -37209,7 +37209,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.** Central events lack the signal to breathe.\n\n**A. Bronchospasm despite respiratory effort.** Sleep-disordered breathing involves the upper airway rather than bronchospasm in the lower airways.\n**B. Airway obstruction with no respiratory drive.** Events with both obstructive and central components are mixed, whereas his belts keep moving throughout.\n**C. An open airway with no respiratory drive.** Failure of the respiratory center to send a signal defines central events, which stop effort too.\n**D. Upper-airway obstruction despite effort.** Continued chest and abdominal effort while airflow stops defines an obstructive event.\n\nTrap: Airway obstruction with no respiratory drive is tempting because obstruction is right, but his effort continues.\n\nReference · Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2.",
+    "explanation": "**Apneas last at least 10 seconds, and persistent respiratory effort classifies them as obstructive, from anatomic upper-airway obstruction.** Central events lack the signal to breathe.\n\n**A. Bronchospasm despite respiratory effort.** Obstructive events stem from anatomic upper-airway narrowing or inadequate neuromuscular tone, not lower-airway bronchospasm.\n**B. Airway obstruction with no respiratory drive.** Mixed sleep-disordered breathing combines central and obstructive components, whereas his chest and abdominal belts move continuously throughout each 20-second pause.\n**C. An open airway with no respiratory drive.** Failure of the respiratory control center to signal breathing defines central sleep apnea, which stops chest and abdominal belt effort along with airflow.\n**D. Upper-airway obstruction despite effort.** His 20-second pauses exceed the at-least-10-second apnea threshold, and ongoing chest and abdominal effort against a collapsed upper airway confirms obstructive apnea.\n\nTrap: Airway obstruction with no respiratory drive is tempting because obstruction is right, but his effort continues.\n\nReference · Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2.",
     "ref": "Hazzard 8e, ch. 44, pp. 644–646, Figure 44-2",
     "images": [],
     "topic": 13,
@@ -37230,28 +37230,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bronchospasm despite respiratory effort.** Sleep-disordered breathing involves the upper airway rather than bronchospasm in the lower airways."
+          "body": ". Bronchospasm despite respiratory effort.** Obstructive events stem from anatomic upper-airway narrowing or inadequate neuromuscular tone, not lower-airway bronchospasm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Airway obstruction with no respiratory drive.** Events with both obstructive and central components are mixed, whereas his belts keep moving throughout."
+          "body": ". Airway obstruction with no respiratory drive.** Mixed sleep-disordered breathing combines central and obstructive components, whereas his chest and abdominal belts move continuously throughout each 20-second pause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An open airway with no respiratory drive.** Failure of the respiratory center to send a signal defines central events, which stop effort too."
+          "body": ". An open airway with no respiratory drive.** Failure of the respiratory control center to signal breathing defines central sleep apnea, which stops chest and abdominal belt effort along with airflow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Upper-airway obstruction despite effort.** Continued chest and abdominal effort while airflow stops defines an obstructive event."
+          "body": ". Upper-airway obstruction despite effort.** His 20-second pauses exceed the at-least-10-second apnea threshold, and ongoing chest and abdominal effort against a collapsed upper airway confirms obstructive apnea."
         }
       ]
     ],
@@ -48491,7 +48491,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Resistance exercise has compelling evidence for improving muscle function and mass in sarcopenia, started under an expert, at least twice a week, with gains after about 3 months.**\n\n**A. A regular aerobic walking program as the principal exercise modality.** Walking and other cardiovascular exercise will not have an impact on sarcopenia.\n**B. A regular resistance exercise program started with expert supervision.** Resistance exercise is the cornerstone, and supervision teaches correct technique and avoids injury.\n**C. Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D has not been shown to improve muscle function in sarcopenia.\n**D. Scheduled growth hormone therapy to increase skeletal muscle mass.** Growth hormone trials have shown negative results, and no drug is approved.\n\nTrap: Aerobic walking is tempting as usual advice, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
+    "explanation": "**Resistance exercise has compelling evidence for improving muscle function and mass in sarcopenia, started under an expert, at least twice a week, with gains after about 3 months.**\n\n**A. A regular aerobic walking program as the principal exercise modality.** Cardiovascular exercises such as walking, swimming, and bicycling improve endurance but do not treat sarcopenia without resistance training.\n**B. A regular resistance exercise program started with expert supervision.** Weights or elastic bands targeting upper and lower extremities at least twice weekly under initial expert supervision build strength and power while preventing injury.\n**C. Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency. Nutritional support instead emphasizes raising protein intake to 1 to 1.2 g per kg daily (up to 1.5 g per kg in disease).\n**D. Scheduled growth hormone therapy to increase skeletal muscle mass.** Trials of growth hormone, combined estrogen-progesterone, and dehydroepiandrosterone yielded negative results, and no medication is approved for sarcopenia.\n\nTrap: Aerobic walking is tempting as usual advice, but it does not treat sarcopenia.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
     "ref": "Hazzard 8e, ch. 49, p. 737",
     "images": [],
     "topic": 3,
@@ -48515,28 +48515,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A regular aerobic walking program as the principal exercise modality.** Walking and other cardiovascular exercise will not have an impact on sarcopenia."
+          "body": ". A regular aerobic walking program as the principal exercise modality.** Cardiovascular exercises such as walking, swimming, and bicycling improve endurance but do not treat sarcopenia without resistance training."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A regular resistance exercise program started with expert supervision.** Resistance exercise is the cornerstone, and supervision teaches correct technique and avoids injury."
+          "body": ". A regular resistance exercise program started with expert supervision.** Weights or elastic bands targeting upper and lower extremities at least twice weekly under initial expert supervision build strength and power while preventing injury."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D has not been shown to improve muscle function in sarcopenia."
+          "body": ". Daily vitamin D supplementation for muscle function without deficiency.** Vitamin D may improve muscle function only in severe vitamin D deficiency. Nutritional support instead emphasizes raising protein intake to 1 to 1.2 g per kg daily (up to 1.5 g per kg in disease)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Scheduled growth hormone therapy to increase skeletal muscle mass.** Growth hormone trials have shown negative results, and no drug is approved."
+          "body": ". Scheduled growth hormone therapy to increase skeletal muscle mass.** Trials of growth hormone, combined estrogen-progesterone, and dehydroepiandrosterone yielded negative results, and no medication is approved for sarcopenia."
         }
       ]
     ],
@@ -95593,7 +95593,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The hallmark of vasovagal syncope is transient hypotension and/or bradycardia profound enough to cause cerebral ischemia, through the Bezold-Jarisch reflex.**\n\n**A. Raised blood pressure with a slow pulse.** The reflex dilates vessels and lowers pressure, rather than raising it.\n**B. Transient hypotension with bradycardia.** Peripheral vasodilatation and a slow pulse cut cerebral flow, heralded by nausea and pallor.\n**C. A sudden fast, irregular pulse.** A tachyarrhythmia is a cardiac cause, rather than a vasovagal reflex.\n**D. Unchanged blood pressure and heart rate.** The episode needs a fall in pressure, heart rate or both, rather than stable values.\n\nTrap: Raised blood pressure with a slow pulse is tempting because the pulse slows, but the reflex lowers pressure.\n\nReference · Hazzard 8e, ch. 45, pp. 668–669.",
+    "explanation": "**The hallmark of vasovagal syncope is transient hypotension and/or bradycardia profound enough to cause cerebral ischemia, through the Bezold-Jarisch reflex.**\n\n**A. Raised blood pressure with a slow pulse.** Stimulating ventricular mechanoreceptors triggers the Bezold-Jarisch reflex, producing peripheral vasodilatation and hypotension rather than elevated blood pressure.\n**B. Transient hypotension with bradycardia.** Physical pain like her dressing change can trigger cardioinhibitory bradycardia and vasodepressor hypotension, cutting cerebral perfusion after prodromal nausea, diaphoresis, and pallor.\n**C. A sudden fast, irregular pulse.** A sudden fast, irregular pulse points to an occult tachyarrhythmia causing cardiac syncope rather than vagal slowing from the Bezold-Jarisch reflex.\n**D. Unchanged blood pressure and heart rate.** Vasovagal syncope takes cardioinhibitory, vasodepressor, or mixed forms, each requiring a drop in heart rate, blood pressure, or both.\n\nTrap: Raised blood pressure with a slow pulse is tempting because the pulse slows, but the reflex lowers pressure.\n\nReference · Hazzard 8e, ch. 45, pp. 668–669.",
     "ref": "Hazzard 8e, ch. 45, pp. 668–669",
     "images": [],
     "topic": 38,
@@ -95614,28 +95614,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raised blood pressure with a slow pulse.** The reflex dilates vessels and lowers pressure, rather than raising it."
+          "body": ". Raised blood pressure with a slow pulse.** Stimulating ventricular mechanoreceptors triggers the Bezold-Jarisch reflex, producing peripheral vasodilatation and hypotension rather than elevated blood pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transient hypotension with bradycardia.** Peripheral vasodilatation and a slow pulse cut cerebral flow, heralded by nausea and pallor."
+          "body": ". Transient hypotension with bradycardia.** Physical pain like her dressing change can trigger cardioinhibitory bradycardia and vasodepressor hypotension, cutting cerebral perfusion after prodromal nausea, diaphoresis, and pallor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A sudden fast, irregular pulse.** A tachyarrhythmia is a cardiac cause, rather than a vasovagal reflex."
+          "body": ". A sudden fast, irregular pulse.** A sudden fast, irregular pulse points to an occult tachyarrhythmia causing cardiac syncope rather than vagal slowing from the Bezold-Jarisch reflex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Unchanged blood pressure and heart rate.** The episode needs a fall in pressure, heart rate or both, rather than stable values."
+          "body": ". Unchanged blood pressure and heart rate.** Vasovagal syncope takes cardioinhibitory, vasodepressor, or mixed forms, each requiring a drop in heart rate, blood pressure, or both."
         }
       ]
     ],
@@ -95869,7 +95869,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The fix-it model may not explain the real value or lifestyle effect of surgery, so shared decisions discuss recovery, quality of life and intermediate care, with someone accompanying him.**\n\n**A. Present surgery as fixing the problem and restoring normal.** Presenting surgery as restoring normal may not explain its effect on his lifestyle.\n**B. Discuss recovery time, daily impact and rehabilitation.** Discussing recovery time and rehabilitation links surgery to his goal of independence.\n**C. Focus on 5-year survival and operative mortality.** Shorter-term goals such as quality of life may matter more to him than 5-year survival.\n**D. See him alone and involve family after surgery.** Having someone accompany him to visits is recommended, rather than involving family later.\n\nTrap: Five-year survival is tempting as objective counseling, but his goal is independence.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 376–377.",
+    "explanation": "**The fix-it model may not explain the real value or lifestyle effect of surgery, so shared decisions discuss recovery, quality of life and intermediate care, with someone accompanying him.**\n\n**A. Present surgery as fixing the problem and restoring normal.** The fix-it model can obscure the real value of elective cholecystectomy and how a prolonged recovery or lifestyle change affects daily life.\n**B. Discuss recovery time, daily impact and rehabilitation.** Shared decision-making addresses recovery duration, functional tolerance, and potential subacute rehabilitation or home care so surgery aligns with his gardening and woodwork goals.\n**C. Focus on 5-year survival and operative mortality.** Shorter-term goals such as quality rather than quantity of life often matter most to an 84-year-old deciding on elective surgery.\n**D. See him alone and involve family after surgery.** Having a companion at preoperative clinic visits helps discuss surgical goals, preparation, and recovery plans rather than waiting until after surgery.\n\nTrap: Five-year survival is tempting as objective counseling, but his goal is independence.\n\nReference · Hazzard 8e, ch. 27, pp. 372, 376–377.",
     "ref": "Hazzard 8e, ch. 27, pp. 372, 376–377",
     "images": [],
     "topic": 38,
@@ -95890,28 +95890,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Present surgery as fixing the problem and restoring normal.** Presenting surgery as restoring normal may not explain its effect on his lifestyle."
+          "body": ". Present surgery as fixing the problem and restoring normal.** The fix-it model can obscure the real value of elective cholecystectomy and how a prolonged recovery or lifestyle change affects daily life."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discuss recovery time, daily impact and rehabilitation.** Discussing recovery time and rehabilitation links surgery to his goal of independence."
+          "body": ". Discuss recovery time, daily impact and rehabilitation.** Shared decision-making addresses recovery duration, functional tolerance, and potential subacute rehabilitation or home care so surgery aligns with his gardening and woodwork goals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Focus on 5-year survival and operative mortality.** Shorter-term goals such as quality of life may matter more to him than 5-year survival."
+          "body": ". Focus on 5-year survival and operative mortality.** Shorter-term goals such as quality rather than quantity of life often matter most to an 84-year-old deciding on elective surgery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". See him alone and involve family after surgery.** Having someone accompany him to visits is recommended, rather than involving family later."
+          "body": ". See him alone and involve family after surgery.** Having a companion at preoperative clinic visits helps discuss surgical goals, preparation, and recovery plans rather than waiting until after surgery."
         }
       ]
     ],
@@ -106386,7 +106386,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, but tricyclics require several months; fluoxetine, with its long half-life, needs no taper and can smooth the last stage of withdrawal from other drugs.**\n\n**A. Over 2 to 4 weeks, as for most SSRIs and SNRIs.** That interval suits SSRIs, SNRIs, and mirtazapine, not tricyclics.\n**B. At once, as a single episode needs no taper.** Abrupt stopping risks withdrawal effects; tricyclics need a long taper.\n**C. Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months. Stopping is reasonable because his single episode of depression leaves little need for a perpetual maintenance medication.\n**D. With a single fluoxetine 20 mg dose in place of a taper.** A single fluoxetine dose smooths the last stage of withdrawal; it does not replace a tricyclic taper.\n\nTrap: A taper over 2 to 4 weeks tempts as the usual antidepressant taper, but that applies to SSRIs, SNRIs, and mirtazapine; tricyclics need several months.\n\nReference · Hazzard 8e, pp. 1016–1017.",
+    "explanation": "**Most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, but tricyclics require several months; fluoxetine, with its long half-life, needs no taper and can smooth the last stage of withdrawal from other drugs.**\n\n**A. Over 2 to 4 weeks, as for most SSRIs and SNRIs.** Tapering over 2 to 4 weeks fits selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, whereas tricyclics require several months to avoid discontinuation distress.\n**B. At once, as a single episode needs no taper.** Stopping nortriptyline abruptly risks distressing withdrawal symptoms that can mimic depressive relapse, even though a single remitted episode warrants planned discontinuation.\n**C. Over several months, as tricyclics need a long taper.** Nortriptyline is a tricyclic, and tricyclics require a taper over several months. Stopping is reasonable because his single episode of depression leaves little need for a perpetual maintenance medication.\n**D. With a single fluoxetine 20 mg dose in place of a taper.** A single 20 mg dose of long-acting fluoxetine is reserved to smooth withdrawal symptoms if they persist despite a long taper, not to replace tapering.\n\nTrap: A taper over 2 to 4 weeks tempts as the usual antidepressant taper, but that applies to SSRIs, SNRIs, and mirtazapine; tricyclics need several months.\n\nReference · Hazzard 8e, pp. 1016–1017.",
     "ref": "Hazzard 8e, pp. 1016–1017",
     "images": [],
     "topic": 4,
@@ -106407,14 +106407,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Over 2 to 4 weeks, as for most SSRIs and SNRIs.** That interval suits SSRIs, SNRIs, and mirtazapine, not tricyclics."
+          "body": ". Over 2 to 4 weeks, as for most SSRIs and SNRIs.** Tapering over 2 to 4 weeks fits selective serotonin reuptake inhibitors, serotonin-norepinephrine reuptake inhibitors, and mirtazapine, whereas tricyclics require several months to avoid discontinuation distress."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". At once, as a single episode needs no taper.** Abrupt stopping risks withdrawal effects; tricyclics need a long taper."
+          "body": ". At once, as a single episode needs no taper.** Stopping nortriptyline abruptly risks distressing withdrawal symptoms that can mimic depressive relapse, even though a single remitted episode warrants planned discontinuation."
         }
       ],
       [
@@ -106428,7 +106428,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". With a single fluoxetine 20 mg dose in place of a taper.** A single fluoxetine dose smooths the last stage of withdrawal; it does not replace a tricyclic taper."
+          "body": ". With a single fluoxetine 20 mg dose in place of a taper.** A single 20 mg dose of long-acting fluoxetine is reserved to smooth withdrawal symptoms if they persist despite a long taper, not to replace tapering."
         }
       ]
     ],
@@ -107031,7 +107031,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Deprescribing identifies and stops or reduces drugs whose existing or potential harms outweigh benefits within the patient's goals, functioning, life expectancy and preferences, after reconciliation shows what he takes.**\n\n**A. Keep each cardiovascular dose per guidelines.** Guidelines must be balanced against harms in a frail man with a pressure of 108/64.\n**B. Stop drugs until fewer than five remain.** A pill count is not the basis for deprescribing, unlike each drug's harm and benefit.\n**C. Reconcile, then stop drugs that harm more.** Reconciliation shows what he takes, then drugs whose harms outweigh benefits are stopped.\n**D. Leave long-standing drugs he tolerates.** Tolerating a drug does not show benefit, although clinicians are often reluctant to stop it.\n\nTrap: Fewer than five is tempting as tackling polypharmacy, but deprescribing weighs each drug.\n\nReference · Hazzard 8e, ch. 22, p. 312.",
+    "explanation": "**Deprescribing identifies and stops or reduces drugs whose existing or potential harms outweigh benefits within the patient's goals, functioning, life expectancy and preferences, after reconciliation shows what he takes.**\n\n**A. Keep each cardiovascular dose per guidelines.** Applying single-disease guidelines in a frail 80-year-old with blood pressure 108/64 mm Hg causes postural hypotension and falls when potential harms outweigh potential benefits.\n**B. Stop drugs until fewer than five remain.** An arbitrary pill-count threshold could remove helpful therapies while leaving harmful ones; each of his 12 medicines is weighed against care goals, functioning, and life expectancy.\n**C. Reconcile, then stop drugs that harm more.** Comparing the reconciled list of what he takes against current indications identifies medicines whose risks or dosing now outweigh therapeutic benefit.\n**D. Leave long-standing drugs he tolerates.** A tolerated medicine may still confer no therapeutic benefit while exposing an older patient with chronic kidney disease to future toxicity during dehydration.\n\nTrap: Fewer than five is tempting as tackling polypharmacy, but deprescribing weighs each drug.\n\nReference · Hazzard 8e, ch. 22, p. 312.",
     "ref": "Hazzard 8e, ch. 22, p. 312",
     "images": [],
     "topic": 8,
@@ -107052,28 +107052,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Keep each cardiovascular dose per guidelines.** Guidelines must be balanced against harms in a frail man with a pressure of 108/64."
+          "body": ". Keep each cardiovascular dose per guidelines.** Applying single-disease guidelines in a frail 80-year-old with blood pressure 108/64 mm Hg causes postural hypotension and falls when potential harms outweigh potential benefits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop drugs until fewer than five remain.** A pill count is not the basis for deprescribing, unlike each drug's harm and benefit."
+          "body": ". Stop drugs until fewer than five remain.** An arbitrary pill-count threshold could remove helpful therapies while leaving harmful ones; each of his 12 medicines is weighed against care goals, functioning, and life expectancy."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reconcile, then stop drugs that harm more.** Reconciliation shows what he takes, then drugs whose harms outweigh benefits are stopped."
+          "body": ". Reconcile, then stop drugs that harm more.** Comparing the reconciled list of what he takes against current indications identifies medicines whose risks or dosing now outweigh therapeutic benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Leave long-standing drugs he tolerates.** Tolerating a drug does not show benefit, although clinicians are often reluctant to stop it."
+          "body": ". Leave long-standing drugs he tolerates.** A tolerated medicine may still confer no therapeutic benefit while exposing an older patient with chronic kidney disease to future toxicity during dehydration."
         }
       ]
     ],
@@ -112844,7 +112844,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.** Clonazepam has cognitive side effects.\n\n**A. Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam has cognitive side effects, so a higher dose deepens the confusion he already has on it.\n**B. Use soft restraints during sleep to prevent injuries.** Restraints add injury and distress and do not address his symptoms or his goals of care.\n**C. Ask palliative care to help set his goals.** A wheelchair-bound, fully dependent man with refractory symptoms fits the group that benefits from palliative consultation.\n**D. Add quetiapine at bedtime and keep the clonazepam.** Quetiapine adds sedation without addressing his goals, because it is used for psychosis or night-time disturbance in dementia.\n\nTrap: Raising clonazepam to 2 mg is tempting because it is within the usual range, but it is already confusing him, whereas palliative care helps set goals.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 950.",
+    "explanation": "**Patients with late-stage Parkinson disease who are confined to a wheelchair or cannot perform daily activities often benefit from palliative care consultation.** Clonazepam has cognitive side effects.\n\n**A. Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam already worsened his confusion and also carries risks of falls, rebound anxiety, and dependence, so escalating toward 2 mg is unsafe.\n**B. Use soft restraints during sleep to prevent injuries.** Physical restraints worsen agitation, delirium, and injury rather than safely managing dream enactment, which instead calls for removing bedroom hazards or placing mattresses on the floor.\n**C. Ask palliative care to help set his goals.** Wheelchair confinement, full daily-activity dependence, and refractory symptoms in late-stage Parkinson disease warrant palliative consultation to align goals of care and caregiver support.\n**D. Add quetiapine at bedtime and keep the clonazepam.** Low-dose quetiapine treats levodopa-induced psychosis or nocturnal behavioral disturbance rather than rapid eye movement sleep behavior disorder, and keeping clonazepam perpetuates confusion.\n\nTrap: Raising clonazepam to 2 mg is tempting because it is within the usual range, but it is already confusing him, whereas palliative care helps set goals.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 950.",
     "ref": "Hazzard 8e, ch. 61, pp. 947, 950",
     "images": [],
     "topic": 40,
@@ -112865,28 +112865,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam has cognitive side effects, so a higher dose deepens the confusion he already has on it."
+          "body": ". Raise clonazepam to 2 mg, the top of its usual range.** Clonazepam already worsened his confusion and also carries risks of falls, rebound anxiety, and dependence, so escalating toward 2 mg is unsafe."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Use soft restraints during sleep to prevent injuries.** Restraints add injury and distress and do not address his symptoms or his goals of care."
+          "body": ". Use soft restraints during sleep to prevent injuries.** Physical restraints worsen agitation, delirium, and injury rather than safely managing dream enactment, which instead calls for removing bedroom hazards or placing mattresses on the floor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ask palliative care to help set his goals.** A wheelchair-bound, fully dependent man with refractory symptoms fits the group that benefits from palliative consultation."
+          "body": ". Ask palliative care to help set his goals.** Wheelchair confinement, full daily-activity dependence, and refractory symptoms in late-stage Parkinson disease warrant palliative consultation to align goals of care and caregiver support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add quetiapine at bedtime and keep the clonazepam.** Quetiapine adds sedation without addressing his goals, because it is used for psychosis or night-time disturbance in dementia."
+          "body": ". Add quetiapine at bedtime and keep the clonazepam.** Low-dose quetiapine treats levodopa-induced psychosis or nocturnal behavioral disturbance rather than rapid eye movement sleep behavior disorder, and keeping clonazepam perpetuates confusion."
         }
       ]
     ],
@@ -125680,7 +125680,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.** Medication is not the first response.\n\n**A. Give the full plan more slowly so that she understands it.** A long plan overwhelms her whatever the pace; tasks are broken into single steps.\n**B. One instruction at a time, with no more than two choices offered.** Single-step instructions and limited choices reduce the overwhelm that drives her resistance.\n**C. Let her choose freely among her six toiletries to keep her in control.** Many options overwhelm; no more than two are offered at a time.\n**D. Lorazepam half an hour before each bath to ease the anxiety.** Benzodiazepines are avoided in dementia because their cognitive and deliriogenic effects raise the risk of falls and fractures.\n\nTrap: Letting her choose freely among all her toiletries tempts as respecting her control, but too many choices overwhelm her; no more than two at a time are offered.\n\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6.",
+    "explanation": "**For a person overwhelmed by tasks, break each task into very simple steps, give one- or two-step commands, offer no more than two choices, and remove unnecessary items.** Medication is not the first response.\n\n**A. Give the full plan more slowly so that she understands it.** Explaining an entire bath routine at once overwhelms working memory in moderate Alzheimer disease regardless of pace; tasks should be broken into simple steps with simple verbal commands.\n**B. One instruction at a time, with no more than two choices offered.** Using single-step verbal commands, removing extra toiletries, and keeping a predictable routine ease her disorientation after moving to a smaller bathroom.\n**C. Let her choose freely among her six toiletries to keep her in control.** Presenting six toiletries simultaneously creates task overwhelm; unnecessary items should be removed and at most two simple choices offered.\n**D. Lorazepam half an hour before each bath to ease the anxiety.** Benzodiazepines are avoided in dementia because their cognitive and deliriogenic effects raise the risk of falls and fractures.\n\nTrap: Letting her choose freely among all her toiletries tempts as respecting her control, but too many choices overwhelm her; no more than two at a time are offered.\n\nReference · Hazzard 8e, pp. 925–926, 931, Table 60-6.",
     "ref": "Hazzard 8e, pp. 925–926, 931, Table 60-6",
     "images": [],
     "topic": 6,
@@ -125704,21 +125704,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give the full plan more slowly so that she understands it.** A long plan overwhelms her whatever the pace; tasks are broken into single steps."
+          "body": ". Give the full plan more slowly so that she understands it.** Explaining an entire bath routine at once overwhelms working memory in moderate Alzheimer disease regardless of pace; tasks should be broken into simple steps with simple verbal commands."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One instruction at a time, with no more than two choices offered.** Single-step instructions and limited choices reduce the overwhelm that drives her resistance."
+          "body": ". One instruction at a time, with no more than two choices offered.** Using single-step verbal commands, removing extra toiletries, and keeping a predictable routine ease her disorientation after moving to a smaller bathroom."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Let her choose freely among her six toiletries to keep her in control.** Many options overwhelm; no more than two are offered at a time."
+          "body": ". Let her choose freely among her six toiletries to keep her in control.** Presenting six toiletries simultaneously creates task overwhelm; unnecessary items should be removed and at most two simple choices offered."
         }
       ],
       [
@@ -147181,7 +147181,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Medical therapy is the accepted first-line treatment for renal artery stenosis, and a trial of 947 patients found no benefit from revascularization over medical management.**\n\n**A. Continue medical therapy without stenting.** Medical therapy covers pressure, antiplatelet, lipid and glucose care, and trials show no added benefit from stenting.\n**B. Stenting to reduce cardiovascular events.** Composite outcomes were similar with revascularization in the trials, so stenting does not reduce events.\n**C. Stenting so the filtration rate improves.** With unilateral stenosis and at least moderately decreased filtration, intervention usually does not improve it.\n**D. Stopping lisinopril to protect the kidney.** Angiotensin blockers have improved blood pressure control in renal artery stenosis, and many patients tolerate them.\n\nTrap: Stenting to improve filtration is tempting as saving the kidney, but with unilateral stenosis it usually does not.\n\nReference · Hazzard 8e, ch. 83, pp. 1288–1289.",
+    "explanation": "**Medical therapy is the accepted first-line treatment for renal artery stenosis, and a trial of 947 patients found no benefit from revascularization over medical management.**\n\n**A. Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management. Patients assigned to stenting had similar primary composite outcomes after a median follow-up of 3.6 years.\n**B. Stenting to reduce cardiovascular events.** Randomized revascularization trials and meta-analyses demonstrated similar composite cardiovascular and renal event rates whether patients received stenting or medical therapy alone.\n**C. Stenting so the filtration rate improves.** With unilateral stenosis and moderately reduced filtration (her rate is 41 mL/min), renal revascularization usually does not improve kidney function, unlike selected bilateral disease.\n**D. Stopping lisinopril to protect the kidney.** Angiotensin-converting enzyme inhibitors improve blood pressure control in renal artery stenosis and are tolerated by many patients without acute filtration decline.\n\nTrap: Stenting to improve filtration is tempting as saving the kidney, but with unilateral stenosis it usually does not.\n\nReference · Hazzard 8e, ch. 83, pp. 1288–1289.",
     "ref": "Hazzard 8e, ch. 83, pp. 1288–1289",
     "images": [],
     "topic": 19,
@@ -147202,28 +147202,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue medical therapy without stenting.** Medical therapy covers pressure, antiplatelet, lipid and glucose care, and trials show no added benefit from stenting."
+          "body": ". Continue medical therapy without stenting.** At 138/78 mm Hg, intensive blood pressure, antiplatelet, lipid, and glucose control is preferred because the 947-patient trial showed no benefit from revascularization over medical management. Patients assigned to stenting had similar primary composite outcomes after a median follow-up of 3.6 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stenting to reduce cardiovascular events.** Composite outcomes were similar with revascularization in the trials, so stenting does not reduce events."
+          "body": ". Stenting to reduce cardiovascular events.** Randomized revascularization trials and meta-analyses demonstrated similar composite cardiovascular and renal event rates whether patients received stenting or medical therapy alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stenting so the filtration rate improves.** With unilateral stenosis and at least moderately decreased filtration, intervention usually does not improve it."
+          "body": ". Stenting so the filtration rate improves.** With unilateral stenosis and moderately reduced filtration (her rate is 41 mL/min), renal revascularization usually does not improve kidney function, unlike selected bilateral disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stopping lisinopril to protect the kidney.** Angiotensin blockers have improved blood pressure control in renal artery stenosis, and many patients tolerate them."
+          "body": ". Stopping lisinopril to protect the kidney.** Angiotensin-converting enzyme inhibitors improve blood pressure control in renal artery stenosis and are tolerated by many patients without acute filtration decline."
         }
       ]
     ],
@@ -154388,7 +154388,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Opiates and benzodiazepines may decrease ventilatory control and increase the risk of aspiration in people with this disease, so his new lorazepam fits the rising carbon dioxide and acidosis.**\n\n**A. Myopathic weakness of respiratory and ambulatory muscles.** A myopathic effect on the muscles of respiration and ambulation is the concern with statins rather than benzodiazepines.\n**B. Sympathetic tachyarrhythmia and intracellular hypokalemia.** Reflex tachycardia, arrhythmia and hypokalemia are beta-2 agonist effects rather than benzodiazepine effects.\n**C. Exacerbation of underlying heart failure and bradycardia.** Worsening heart failure and bradycardia are the concern with beta-blockers rather than benzodiazepines.\n**D. Decreased ventilatory control and greater aspiration risk.** Benzodiazepines may decrease ventilatory control and raise aspiration risk, which explains his hypercapnia.\n\nTrap: Sympathetic tachyarrhythmia is tempting as a drug effect, but that is the beta-2 agonist profile, whereas benzodiazepines blunt ventilation.\n\nReference · Hazzard 8e, ch. 81, pp. 1247, 1249, Table 81-10.",
+    "explanation": "**Opiates and benzodiazepines may decrease ventilatory control and increase the risk of aspiration in people with this disease, so his new lorazepam fits the rising carbon dioxide and acidosis.**\n\n**A. Myopathic weakness of respiratory and ambulatory muscles.** A myopathic effect on the muscles of respiration and ambulation is the concern with statins rather than benzodiazepines.\n**B. Sympathetic tachyarrhythmia and intracellular hypokalemia.** Reflex tachycardia, arrhythmia and hypokalemia are beta-2 agonist effects rather than benzodiazepine effects.\n**C. Exacerbation of underlying heart failure and bradycardia.** Worsening heart failure and bradycardia are the concern with beta-blockers rather than benzodiazepines.\n**D. Decreased ventilatory control and greater aspiration risk.** Lorazepam blunts central ventilatory drive and raises aspiration risk, explaining his acute respiratory acidosis (pH 7.32, PaCO2 58 mm Hg) and confusion.\n\nTrap: Sympathetic tachyarrhythmia is tempting as a drug effect, but that is the beta-2 agonist profile, whereas benzodiazepines blunt ventilation.\n\nReference · Hazzard 8e, ch. 81, pp. 1247, 1249, Table 81-10.",
     "ref": "Hazzard 8e, ch. 81, pp. 1247, 1249, Table 81-10",
     "images": [],
     "topic": 21,
@@ -154430,7 +154430,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Decreased ventilatory control and greater aspiration risk.** Benzodiazepines may decrease ventilatory control and raise aspiration risk, which explains his hypercapnia."
+          "body": ". Decreased ventilatory control and greater aspiration risk.** Lorazepam blunts central ventilatory drive and raises aspiration risk, explaining his acute respiratory acidosis (pH 7.32, PaCO2 58 mm Hg) and confusion."
         }
       ]
     ],
@@ -160657,7 +160657,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories, using local anesthetic gel if needed, and a regimen to prevent recurrence follows.**\n\n**A. Perform gentle manual evacuation of the rectum.** Manual evacuation comes before enemas or suppositories when the impaction is firm and large.\n**B. Give an oil-retention enema before evacuation.** Arachis oil retention enemas loosen colonic impactions, whereas a firm rectal impaction is removed manually first.\n**C. Start oral docusate before attempting removal.** Docusate has little or no laxative action, so it does not clear an impaction.\n**D. Give a soapsuds enema before attempting removal.** Soapsuds enemas should never be given to older patients, because they damage the rectal mucosa.\n\nTrap: An oil-retention enema is tempting as gentle softening, but a firm, large rectal impaction is removed manually before enemas.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
+    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories, using local anesthetic gel if needed, and a regimen to prevent recurrence follows.**\n\n**A. Perform gentle manual evacuation of the rectum.** Manual evacuation (with local anesthetic gel if needed) clears the firm rectal mass first, followed by hyperosmolar laxatives or enemas to prevent recurrence.\n**B. Give an oil-retention enema before evacuation.** Arachis oil retention enemas loosen colonic impactions, whereas a firm rectal impaction is removed manually first.\n**C. Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction. It also proved inferior to psyllium for softening stools and increasing bowel frequency.\n**D. Give a soapsuds enema before attempting removal.** Soapsuds enemas should never be given to older patients, because they damage the rectal mucosa.\n\nTrap: An oil-retention enema is tempting as gentle softening, but a firm, large rectal impaction is removed manually before enemas.\n\nReference · Hazzard 8e, ch. 87, p. 1376.",
     "ref": "Hazzard 8e, ch. 87, p. 1376",
     "images": [],
     "topic": 8,
@@ -160678,7 +160678,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Perform gentle manual evacuation of the rectum.** Manual evacuation comes before enemas or suppositories when the impaction is firm and large."
+          "body": ". Perform gentle manual evacuation of the rectum.** Manual evacuation (with local anesthetic gel if needed) clears the firm rectal mass first, followed by hyperosmolar laxatives or enemas to prevent recurrence."
         }
       ],
       [
@@ -160692,7 +160692,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start oral docusate before attempting removal.** Docusate has little or no laxative action, so it does not clear an impaction."
+          "body": ". Start oral docusate before attempting removal.** Oral docusate has no effect on colonic motility even at 300 mg/day, risking undertreatment of his 12-day impaction. It also proved inferior to psyllium for softening stools and increasing bowel frequency."
         }
       ],
       [
@@ -161950,7 +161950,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Tricyclics such as amitriptyline and nortriptyline have potent anticholinergic activity, causing constipation, dry mouth, urinary retention and confusion in older adults.**\n\n**A. Replace amitriptyline with gabapentin at bedtime.** Gabapentin treats the neuropathy without anticholinergic effects, started at a low dose and raised gradually.\n**B. Switch amitriptyline to nortriptyline 10 mg at bedtime.** Nortriptyline is also a tricyclic with potent anticholinergic activity, so the constipation would continue.\n**C. Continue amitriptyline and add daily bisacodyl.** A laxative treats the constipation but leaves amitriptyline, the anticholinergic cause, in place.\n**D. Switch amitriptyline to cyclobenzaprine at bedtime.** Cyclobenzaprine carries a high risk of sedation and anticholinergic effects, so it repeats the problem.\n\nTrap: Nortriptyline is tempting as the gentler tricyclic, but it is still a potent anticholinergic, whereas gabapentin's listed risks are central nervous system depression, fatigue, dizziness and disorientation.\n\nReference · Hazzard 8e, ch. 68, p. 1064, Table 68-8.",
+    "explanation": "**Tricyclics such as amitriptyline and nortriptyline have potent anticholinergic activity, causing constipation, dry mouth, urinary retention and confusion in older adults.**\n\n**A. Replace amitriptyline with gabapentin at bedtime.** Gabapentin treats chronic neuropathic pain without muscarinic blockade, relieving her 4-to-5-day constipation while starting low and monitoring for dizziness or sedation.\n**B. Switch amitriptyline to nortriptyline 10 mg at bedtime.** Nortriptyline is also a tricyclic with potent anticholinergic activity, so the constipation would continue.\n**C. Continue amitriptyline and add daily bisacodyl.** Adding a laxative creates a prescribing cascade that leaves amitriptyline's anticholinergic risks—urinary retention, dry mouth, confusion, and hallucinations—in place.\n**D. Switch amitriptyline to cyclobenzaprine at bedtime.** Cyclobenzaprine is a centrally acting skeletal muscle relaxer rather than a neuropathic analgesic and carries high sedation and anticholinergic toxicity.\n\nTrap: Nortriptyline is tempting as the gentler tricyclic, but it is still a potent anticholinergic, whereas gabapentin's listed risks are central nervous system depression, fatigue, dizziness and disorientation.\n\nReference · Hazzard 8e, ch. 68, p. 1064, Table 68-8.",
     "ref": "Hazzard 8e, ch. 68, p. 1064, Table 68-8",
     "images": [],
     "topic": 8,
@@ -161971,7 +161971,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace amitriptyline with gabapentin at bedtime.** Gabapentin treats the neuropathy without anticholinergic effects, started at a low dose and raised gradually."
+          "body": ". Replace amitriptyline with gabapentin at bedtime.** Gabapentin treats chronic neuropathic pain without muscarinic blockade, relieving her 4-to-5-day constipation while starting low and monitoring for dizziness or sedation."
         }
       ],
       [
@@ -161985,14 +161985,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue amitriptyline and add daily bisacodyl.** A laxative treats the constipation but leaves amitriptyline, the anticholinergic cause, in place."
+          "body": ". Continue amitriptyline and add daily bisacodyl.** Adding a laxative creates a prescribing cascade that leaves amitriptyline's anticholinergic risks—urinary retention, dry mouth, confusion, and hallucinations—in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch amitriptyline to cyclobenzaprine at bedtime.** Cyclobenzaprine carries a high risk of sedation and anticholinergic effects, so it repeats the problem."
+          "body": ". Switch amitriptyline to cyclobenzaprine at bedtime.** Cyclobenzaprine is a centrally acting skeletal muscle relaxer rather than a neuropathic analgesic and carries high sedation and anticholinergic toxicity."
         }
       ]
     ],
@@ -179662,7 +179662,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Established kidney impairment is a clinical risk factor in preoperative cardiac assessment.**\n\n**A. נוכחות טרום סוכרת.** A glucose of 117 mg/dL does not establish diabetes requiring treatment.\n**B. Mild Mitral regurgitation.** The finding is mild. Severe symptomatic valve disease would raise a different concern.\n**C. קריאטינין >2.** Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index factor used to estimate major adverse cardiac event risk. The measured 2.2 mg/dL in established kidney disease identifies clinically important renal insufficiency.\n**D. פתולוגיה בבדיקת אק\"ג.** An isolated right bundle branch block is different from evidence of ischemia or a significant unstable arrhythmia.\n\nTrap: An abnormal tracing is conspicuous, but the specific abnormality matters more than the word abnormal.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2.",
+    "explanation": "**Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index predictor, and his measured creatinine of 2.2 mg/dL confirms chronic renal insufficiency.**\n\n**A. נוכחות טרום סוכרת.** The Revised Cardiac Risk Index counts diabetes only when treated with insulin, so a glucose of 117 mg/dL with prediabetes does not qualify.\n**B. Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease. Severe symptomatic valve disease would raise a different concern.\n**C. קריאטינין >2.** Serum creatinine above 2 mg/dL enters the cardiac risk score for major adverse events. In established chronic kidney disease, reduced muscle mass can mask filtration loss, making 2.2 mg/dL clinically significant.\n**D. פתולוגיה בבדיקת אק\"ג.** The risk index counts pathological Q waves or active myocardial ischemia on an electrocardiogram, not an isolated right bundle branch block.\n\nTrap: An abnormal electrocardiogram finding tempts because ischemic changes raise risk, yet an isolated right bundle branch block does not predict major cardiac events.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2.",
     "ref": "Hazzard 7e · p. 456-458",
     "images": [],
     "topic": 38,
@@ -179722,34 +179722,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". נוכחות טרום סוכרת.** A glucose of 117 mg/dL does not establish diabetes requiring treatment."
+          "body": ". נוכחות טרום סוכרת.** The Revised Cardiac Risk Index counts diabetes only when treated with insulin, so a glucose of 117 mg/dL with prediabetes does not qualify."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Mitral regurgitation.** The finding is mild. Severe symptomatic valve disease would raise a different concern."
+          "body": ". Mild Mitral regurgitation.** Mild mitral regurgitation is not a clinical risk factor on the Revised Cardiac Risk Index, unlike heart failure or ischemic heart disease. Severe symptomatic valve disease would raise a different concern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". קריאטינין >2.** Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index factor used to estimate major adverse cardiac event risk. The measured 2.2 mg/dL in established kidney disease identifies clinically important renal insufficiency."
+          "body": ". קריאטינין >2.** Serum creatinine above 2 mg/dL enters the cardiac risk score for major adverse events. In established chronic kidney disease, reduced muscle mass can mask filtration loss, making 2.2 mg/dL clinically significant."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פתולוגיה בבדיקת אק\"ג.** An isolated right bundle branch block is different from evidence of ischemia or a significant unstable arrhythmia."
+          "body": ". פתולוגיה בבדיקת אק\"ג.** The risk index counts pathological Q waves or active myocardial ischemia on an electrocardiogram, not an isolated right bundle branch block."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Established kidney impairment is a clinical risk factor in preoperative cardiac assessment.**\n"
+        "text": "**Preoperative creatinine above 2 mg/dL is a Revised Cardiac Risk Index predictor, and his measured creatinine of 2.2 mg/dL confirms chronic renal insufficiency.**\n"
       },
       {
         "options": [
@@ -179772,7 +179772,7 @@
         ]
       },
       {
-        "text": "\nTrap: An abnormal tracing is conspicuous, but the specific abnormality matters more than the word abnormal.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2."
+        "text": "\nTrap: An abnormal electrocardiogram finding tempts because ischemic changes raise risk, yet an isolated right bundle branch block does not predict major cardiac events.\n\nReference · Hazzard 8e, pp. 376, 380. Harrison 22e, pp. 3906–3907, Table 492-2."
       }
     ]
   },
@@ -186224,7 +186224,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class listed as sedating.** Calcium channel blockers can also be alerting.\n\n**A. ENALAPRIL.** Enalapril is an antihypertensive, a class listed as sedating, so it is a less likely cause of her insomnia than a beta-blocker.\n**B. BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers can be alerting, so it is the most likely of her drugs to impair sleep.\n**C. VALSARTAN (דיובן).** Valsartan is an antihypertensive, a class listed as sedating, unlike a beta-blocker, which is listed as alerting.\n**D. DOXAZOCIN ( קדקס).** Doxazosin is an antihypertensive, a class listed as sedating. Its typical effects are postural hypotension and dizziness.\n\nTrap: Doxazosin is tempting because it is often taken at bedtime, but its main problem is postural hypotension rather than insomnia.\n\nReference · Hazzard 8e, ch. 44, p. 658, Table 44-3, and ch. 47, p. 713.",
+    "explanation": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.** Calcium channel blockers can also be alerting.\n\n**A. ENALAPRIL.** Enalapril is an angiotensin-converting enzyme inhibitor, and antihypertensives are classified as sedating rather than alerting.\n**B. BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers are classified as alerting medications that can disturb sleep.\n**C. VALSARTAN (דיובן).** Valsartan is an angiotensin receptor blocker, and antihypertensives are classified as sedating rather than alerting.\n**D. DOXAZOCIN ( קדקס).** Doxazosin is an alpha-adrenergic blocker that lowers blood pressure and causes postural hypotension and dizziness rather than alerting insomnia.\n\nTrap: Doxazosin is tempting because it is often taken at bedtime, but its main problem is postural hypotension rather than insomnia.\n\nReference · Hazzard 8e, ch. 44, p. 658, Table 44-3, and ch. 47, p. 713.",
     "ref": "Hazzard 7e · p. 747",
     "images": [],
     "topic": 13,
@@ -186246,34 +186246,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ENALAPRIL.** Enalapril is an antihypertensive, a class listed as sedating, so it is a less likely cause of her insomnia than a beta-blocker."
+          "body": ". ENALAPRIL.** Enalapril is an angiotensin-converting enzyme inhibitor, and antihypertensives are classified as sedating rather than alerting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers can be alerting, so it is the most likely of her drugs to impair sleep."
+          "body": ". BISOPROLOL ( קרדילוק).** Bisoprolol is a beta-blocker, and beta-blockers are classified as alerting medications that can disturb sleep."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". VALSARTAN (דיובן).** Valsartan is an antihypertensive, a class listed as sedating, unlike a beta-blocker, which is listed as alerting."
+          "body": ". VALSARTAN (דיובן).** Valsartan is an angiotensin receptor blocker, and antihypertensives are classified as sedating rather than alerting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". DOXAZOCIN ( קדקס).** Doxazosin is an antihypertensive, a class listed as sedating. Its typical effects are postural hypotension and dizziness."
+          "body": ". DOXAZOCIN ( קדקס).** Doxazosin is an alpha-adrenergic blocker that lowers blood pressure and causes postural hypotension and dizziness rather than alerting insomnia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class listed as sedating.** Calcium channel blockers can also be alerting.\n"
+        "text": "**Beta-blockers such as bisoprolol can have an alerting effect and disturb sleep, whereas enalapril, valsartan and doxazosin are antihypertensives, a class that is sedating.** Calcium channel blockers can also be alerting.\n"
       },
       {
         "options": [
@@ -192056,7 +192056,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n\n**A. פלקטואציות בערנות ובריכוז.** Fluctuations in alertness and attention are a core feature, often among the earliest clues to the diagnosis.\n**B. הזיות ויזואליות חוזרות.** Recurrent visual hallucinations are a core feature and among the most characteristic findings.\n**C. מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature of dementia with Lewy bodies.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature, occurring in up to 70% of cases.\n\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
+    "explanation": "**The core features of dementia with Lewy bodies are parkinsonism, cognitive fluctuations, rapid eye movement sleep behavior disorder and recurrent visual hallucinations.** Systematized delusions are not among them.\n\n**A. פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day.\n**B. הזיות ויזואליות חוזרות.** Recurrent well-formed visual hallucinations occur early in about two-thirds of patients, linked to temporal Lewy bodies and marked acetylcholine deficits.\n**C. מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature and cannot establish probable dementia with Lewy bodies without core features.\n**D. פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature occurring in up to 70% of patients, typically bilateral rigidity and bradykinesia with less tremor.\n\nTrap: Delusions sound typical of a psychotic dementia, but the four core features are parkinsonism, fluctuations, dream enactment and visual hallucinations.\n\nReference · Hazzard 8e, ch. 61, p. 942, and ch. 63, pp. 983–984, Table 63-3.",
     "ref": "Hazzard 7e · p. 1034 · Table 68-3",
     "images": [],
     "topic": 6,
@@ -192078,28 +192078,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פלקטואציות בערנות ובריכוז.** Fluctuations in alertness and attention are a core feature, often among the earliest clues to the diagnosis."
+          "body": ". פלקטואציות בערנות ובריכוז.** Cognitive fluctuations with prominent variations in attention and alertness are a core feature and can swing screening scores by up to 50% from day to day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הזיות ויזואליות חוזרות.** Recurrent visual hallucinations are a core feature and among the most characteristic findings."
+          "body": ". הזיות ויזואליות חוזרות.** Recurrent well-formed visual hallucinations occur early in about two-thirds of patients, linked to temporal Lewy bodies and marked acetylcholine deficits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature of dementia with Lewy bodies."
+          "body": ". מחשבות שווא סיסטמיות.** Systematized delusions are classified as a supportive feature rather than a core feature and cannot establish probable dementia with Lewy bodies without core features."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature, occurring in up to 70% of cases."
+          "body": ". פרקינסוניזם ספונטאני.** Spontaneous parkinsonism is a core feature occurring in up to 70% of patients, typically bilateral rigidity and bradykinesia with less tremor."
         }
       ]
     ],
@@ -206017,7 +206017,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Parkinson disease is defined by loss of dopaminergic neurons in the substantia nigra pars compacta and by Lewy bodies made of misfolded alpha-synuclein.**\n\n**A. קיפול לא תקין של חלבון TAU ששוקע במוח.** Misfolded tau underlies progressive supranuclear palsy and corticobasal syndrome, rather than Parkinson disease.\n**B. אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Loss of dopaminergic neurons in the substantia nigra pars compacta is a postmortem hallmark of Parkinson disease.\n**C. אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** The motor deficit comes from loss of dopaminergic input to the basal ganglia, rather than loss of cholinergic neurons there.\n**D. הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Alpha-synuclein accumulates and misfolds into Lewy bodies, rather than being produced in smaller amounts.\n\nTrap: Abnormal protein folding is tempting because it is central to the disease, but the protein is alpha-synuclein, whereas tau defines the atypical syndromes.\n\nReference · Hazzard 8e, ch. 61, pp. 935, 938–939.",
+    "explanation": "**Parkinson disease is defined by loss of dopaminergic neurons in the substantia nigra pars compacta and by Lewy bodies made of misfolded alpha-synuclein.**\n\n**A. קיפול לא תקין של חלבון TAU ששוקע במוח.** Misfolded tau underlies progressive supranuclear palsy and corticobasal syndrome, rather than Parkinson disease.\n**B. אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Motor signs emerge after losing over 60% to 80% of dopaminergic terminals projecting to the posterior putamen. Dopamine depletion weakens direct-pathway excitation and disinhibits indirect-pathway suppression of movement.\n**C. אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** Although basal forebrain cholinergic loss contributes to cognitive decline, motor parkinsonism stems from nigrostriatal dopamine deficiency rather than cholinergic neuron loss in the basal ganglia.\n**D. הפחתת ייצור של החלבון הסינפטי הנקרא α-SYNUCLEIN.** Alpha-synuclein accumulates and misfolds into Lewy bodies, rather than being produced in smaller amounts.\n\nTrap: Abnormal protein folding is tempting because it is central to the disease, but the protein is alpha-synuclein, whereas tau defines the atypical syndromes.\n\nReference · Hazzard 8e, ch. 61, pp. 935, 938–939.",
     "ref": "Hazzard 8e · p. 938",
     "images": [],
     "topic": 40,
@@ -206042,14 +206042,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Loss of dopaminergic neurons in the substantia nigra pars compacta is a postmortem hallmark of Parkinson disease."
+          "body": ". אובדן של נוירונים דופמינרגיים ב- SUBSTANTIA NIGRA.** Motor signs emerge after losing over 60% to 80% of dopaminergic terminals projecting to the posterior putamen. Dopamine depletion weakens direct-pathway excitation and disinhibits indirect-pathway suppression of movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** The motor deficit comes from loss of dopaminergic input to the basal ganglia, rather than loss of cholinergic neurons there."
+          "body": ". אובדן נוירונים כולינרגיים ב- BASAL GANGLIA.** Although basal forebrain cholinergic loss contributes to cognitive decline, motor parkinsonism stems from nigrostriatal dopamine deficiency rather than cholinergic neuron loss in the basal ganglia."
         }
       ],
       [
@@ -206678,7 +206678,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Low-dose gabapentin reduces uremic pruritus in patients on hemodialysis, alongside more dialysis, treatment of anemia and iron deficiency, a low phosphate and skin care.**\n\n**A. GABAPENTIN במינון נמוך.** Low-dose gabapentin has been shown to reduce uremic pruritus on hemodialysis.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** A low serum phosphate is part of managing itch, whereas a phosphate supplement raises it.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram is not among the measures for uremic itch, which are dialysis, phosphate, skin and gabapentin.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin treats scabies rather than uremic itch, which comes from kidney failure itself.\n\nTrap: A phosphate supplement is tempting as a mineral fix, but itch management keeps phosphate low.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296.",
+    "explanation": "**Low-dose gabapentin reduces uremic pruritus in patients on hemodialysis, alongside more dialysis, treatment of anemia and iron deficiency, a low phosphate and skin care.**\n\n**A. GABAPENTIN במינון נמוך.** Itching affects up to 40% of patients with kidney failure, and low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure.\n**B. CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Managing uremic itch requires maintaining a low serum phosphate, whereas a phosphate supplement raises phosphate and can worsen pruritus.\n**C. CIPRALEX (ESCITALOPRAM).** Escitalopram is a selective serotonin reuptake inhibitor without an established role in uremic pruritus, unlike dialysis optimization, low serum phosphate, skin moisturizing, and low-dose gabapentin.\n**D. LYCLEAR CREAM (PERMETHRIN ).** Permethrin eradicates scabies mites, whereas uremic pruritus in hemodialysis stems from kidney failure, xerosis, and metabolic disturbances.\n\nTrap: A phosphate supplement is tempting as a mineral fix, but itch management keeps phosphate low.\n\nKey note: Table 28-4 advises avoiding gabapentin in end-stage renal disease, whereas the credited answer gives low-dose gabapentin on hemodialysis.\n\nReference · Hazzard 8e, ch. 28, p. 392, and ch. 83, p. 1296.",
     "ref": "Hazzard 8e · p. 1296",
     "images": [],
     "topic": 24,
@@ -206696,28 +206696,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". GABAPENTIN במינון נמוך.** Low-dose gabapentin has been shown to reduce uremic pruritus on hemodialysis."
+          "body": ". GABAPENTIN במינון נמוך.** Itching affects up to 40% of patients with kidney failure, and low-dose gabapentin eases uremic pruritus on hemodialysis while avoiding standard doses that accumulate in renal failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** A low serum phosphate is part of managing itch, whereas a phosphate supplement raises it."
+          "body": ". CALCILESS ( POTASSIUM & SODIUM PHOSPHATE ).** Managing uremic itch requires maintaining a low serum phosphate, whereas a phosphate supplement raises phosphate and can worsen pruritus."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CIPRALEX (ESCITALOPRAM).** Escitalopram is not among the measures for uremic itch, which are dialysis, phosphate, skin and gabapentin."
+          "body": ". CIPRALEX (ESCITALOPRAM).** Escitalopram is a selective serotonin reuptake inhibitor without an established role in uremic pruritus, unlike dialysis optimization, low serum phosphate, skin moisturizing, and low-dose gabapentin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". LYCLEAR CREAM (PERMETHRIN ).** Permethrin treats scabies rather than uremic itch, which comes from kidney failure itself."
+          "body": ". LYCLEAR CREAM (PERMETHRIN ).** Permethrin eradicates scabies mites, whereas uremic pruritus in hemodialysis stems from kidney failure, xerosis, and metabolic disturbances."
         }
       ]
     ],
@@ -207045,7 +207045,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**High calcium with a low parathyroid hormone (PTH) points to a PTH-independent cause, and malignancy, including local osteolytic hypercalcemia from multiple myeloma, is the common one.**\n\n**A. טיפול ב- DISOTHIAZIDE.** Thiazides are an uncommon PTH-independent cause, whereas myeloma also explains the kidney failure.\n**B. היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism gives a high or normal PTH rather than a suppressed level of 12.\n**C. היפרפאראתירואידיזם שלישוני.** Tertiary disease is autonomous PTH secretion, so PTH would be high rather than suppressed.\n**D. MULTIPLE MYELOMA.** Osteolytic bone lesions release calcium and suppress PTH, and myeloma can injure the kidneys.\n\nTrap: Tertiary hyperparathyroidism is tempting because of the kidney failure, but it raises PTH rather than suppressing it.\n\nReference · Hazzard 8e, ch. 97, p. 1538.",
+    "explanation": "**High calcium with a low parathyroid hormone (PTH) points to a PTH-independent cause, and malignancy, including local osteolytic hypercalcemia from multiple myeloma, is the common one.**\n\n**A. טיפול ב- DISOTHIAZIDE.** Thiazide diuretics reduce urinary calcium excretion and are an uncommon parathyroid hormone-independent cause of hypercalcemia, whereas myeloma also accounts for his creatinine of 3 mg/dL.\n**B. היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism presents with elevated or inappropriately high-normal parathyroid hormone alongside hypercalcemia, rather than his suppressed level of 12 pg/mL (normal 15 to 65 pg/mL).\n**C. היפרפאראתירואידיזם שלישוני.** Tertiary hyperparathyroidism reflects autonomous parathyroid hormone secretion after chronic stimulation and raises hormone levels above 65 pg/mL, opposite to his suppressed 12 pg/mL.\n**D. MULTIPLE MYELOMA.** Myeloma causes local osteolytic bone resorption that raises serum calcium to 11.5 mg/dL, suppresses parathyroid hormone to 12 pg/mL, and injures the kidneys to raise creatinine to 3 mg/dL.\n\nTrap: Tertiary hyperparathyroidism is tempting because of the kidney failure, but it raises PTH rather than suppressing it.\n\nReference · Hazzard 8e, ch. 97, p. 1538.",
     "ref": "Hazzard 8e · p. 1538 · Table 97-9",
     "images": [],
     "topic": 71,
@@ -207063,28 +207063,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב- DISOTHIAZIDE.** Thiazides are an uncommon PTH-independent cause, whereas myeloma also explains the kidney failure."
+          "body": ". טיפול ב- DISOTHIAZIDE.** Thiazide diuretics reduce urinary calcium excretion and are an uncommon parathyroid hormone-independent cause of hypercalcemia, whereas myeloma also accounts for his creatinine of 3 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism gives a high or normal PTH rather than a suppressed level of 12."
+          "body": ". היפרפאראתירואידיזם ראשוני.** Primary hyperparathyroidism presents with elevated or inappropriately high-normal parathyroid hormone alongside hypercalcemia, rather than his suppressed level of 12 pg/mL (normal 15 to 65 pg/mL)."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". היפרפאראתירואידיזם שלישוני.** Tertiary disease is autonomous PTH secretion, so PTH would be high rather than suppressed."
+          "body": ". היפרפאראתירואידיזם שלישוני.** Tertiary hyperparathyroidism reflects autonomous parathyroid hormone secretion after chronic stimulation and raises hormone levels above 65 pg/mL, opposite to his suppressed 12 pg/mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MULTIPLE MYELOMA.** Osteolytic bone lesions release calcium and suppress PTH, and myeloma can injure the kidneys."
+          "body": ". MULTIPLE MYELOMA.** Myeloma causes local osteolytic bone resorption that raises serum calcium to 11.5 mg/dL, suppresses parathyroid hormone to 12 pg/mL, and injures the kidneys to raise creatinine to 3 mg/dL."
         }
       ]
     ],
@@ -213891,7 +213891,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Knee osteoarthritis shows medial tibiofemoral or patellofemoral joint-space narrowing with osteophytes, while stiffness under 30 minutes and crepitus support the clinical diagnosis.**\n\n**A. היצרות המרווח הטיביו-פמורלי, אוסטאופיטים.** Tibiofemoral narrowing with osteophytes is the radiographic pattern of knee osteoarthritis, unlike the other options.\n**B. עבוי קורטיקלי, אזורים סקלרוטיים וטרבקולות גסות.** Cortical thickening with coarse trabeculae is not an osteoarthritis feature, unlike narrowing and osteophytes.\n**C. אוסטאופניה ונגעים ליטיים.** Lytic lesions destroy bone, whereas osteoarthritis builds osteophytes and sclerosis.\n**D. תגובה פריאוסטלית ודמינרליזציה.** Periosteal reaction with demineralization is not an osteoarthritis feature, unlike joint-space narrowing.\n\nTrap: Cortical thickening with sclerosis is tempting because sclerosis occurs in osteoarthritis, but narrowing with osteophytes defines it.\n\nReference · Hazzard 8e, ch. 52, p. 782.",
+    "explanation": "**Knee osteoarthritis shows medial tibiofemoral or patellofemoral joint-space narrowing with osteophytes, while stiffness under 30 minutes and crepitus support the clinical diagnosis.**\n\n**A. היצרות המרווח הטיביו-פמורלי, אוסטאופיטים.** Medial tibiofemoral or patellofemoral joint-space narrowing and marginal osteophytes reflect cartilage loss and reactive bone remodeling, confirming knee osteoarthritis alongside subchondral sclerosis and cysts.\n**B. עבוי קורטיקלי, אזורים סקלרוטיים וטרבקולות גסות.** Cortical thickening and coarse trabeculae reflect generalized bone remodeling rather than osteoarthritis's joint space narrowing, osteophytes, and subchondral sclerosis.\n**C. אוסטאופניה ונגעים ליטיים.** Osteopenia and lytic lesions reflect net bone destruction rather than the osteophytes, subchondral sclerosis, and subchondral cysts of osteoarthritis.\n**D. תגובה פריאוסטלית ודמינרליזציה.** Periosteal reaction and demineralization point away from osteoarthritis, which produces joint space narrowing, osteophytes, and subchondral sclerosis.\n\nTrap: Cortical thickening with sclerosis is tempting because sclerosis occurs in osteoarthritis, but narrowing with osteophytes defines it.\n\nReference · Hazzard 8e, ch. 52, p. 782.",
     "ref": "Hazzard 8e · p. 781-782",
     "images": [],
     "topic": 16,
@@ -213917,28 +213917,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". היצרות המרווח הטיביו-פמורלי, אוסטאופיטים.** Tibiofemoral narrowing with osteophytes is the radiographic pattern of knee osteoarthritis, unlike the other options."
+          "body": ". היצרות המרווח הטיביו-פמורלי, אוסטאופיטים.** Medial tibiofemoral or patellofemoral joint-space narrowing and marginal osteophytes reflect cartilage loss and reactive bone remodeling, confirming knee osteoarthritis alongside subchondral sclerosis and cysts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עבוי קורטיקלי, אזורים סקלרוטיים וטרבקולות גסות.** Cortical thickening with coarse trabeculae is not an osteoarthritis feature, unlike narrowing and osteophytes."
+          "body": ". עבוי קורטיקלי, אזורים סקלרוטיים וטרבקולות גסות.** Cortical thickening and coarse trabeculae reflect generalized bone remodeling rather than osteoarthritis's joint space narrowing, osteophytes, and subchondral sclerosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אוסטאופניה ונגעים ליטיים.** Lytic lesions destroy bone, whereas osteoarthritis builds osteophytes and sclerosis."
+          "body": ". אוסטאופניה ונגעים ליטיים.** Osteopenia and lytic lesions reflect net bone destruction rather than the osteophytes, subchondral sclerosis, and subchondral cysts of osteoarthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תגובה פריאוסטלית ודמינרליזציה.** Periosteal reaction with demineralization is not an osteoarthritis feature, unlike joint-space narrowing."
+          "body": ". תגובה פריאוסטלית ודמינרליזציה.** Periosteal reaction and demineralization point away from osteoarthritis, which produces joint space narrowing, osteophytes, and subchondral sclerosis."
         }
       ]
     ],
@@ -215112,7 +215112,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Loss of lung elasticity leaves more air after maximal exhalation, so residual volume rises with age while vital capacity, 1-second volume and diffusing capacity fall.**\n\n**A. Residual Volume – RV.** More air trapped at the end of maximal exhalation raises residual volume, because elastic recoil is lost.\n**B. Forced Vital Capacity - FVC.** A weaker diaphragm and air trapping reduce forced vital capacity, rather than raising it.\n**C. Forced Expiratory Flow 1 sec – FEV1.** Bronchial thickening, smooth-muscle tone and diaphragmatic weakness lower the 1-second volume.\n**D. Diffusing Capacity – DLCO.** Capillary loss and ventilation-perfusion mismatch lower diffusing capacity with age, rather than raising it.\n\nTrap: Forced vital capacity is tempting as stable, but air trapping and a weaker diaphragm lower it.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
+    "explanation": "**Loss of lung elasticity leaves more air after maximal exhalation, so residual volume rises with age while vital capacity, 1-second volume and diffusing capacity fall.**\n\n**A. Residual Volume – RV.** With reduced inward elastic recoil, the resting lung volume enlarges and traps more air after maximal exhalation while chest-wall stiffness keeps total lung capacity relatively constant.\n**B. Forced Vital Capacity - FVC.** A weaker diaphragm and air trapping reduce forced vital capacity, rather than raising it.\n**C. Forced Expiratory Flow 1 sec – FEV1.** Bronchial thickening, increased smooth-muscle tone, and diaphragmatic weakness lower the 1-second forced expiratory volume even more than vital capacity, so their ratio drops.\n**D. Diffusing Capacity – DLCO.** Capillary loss and ventilation-perfusion mismatch lower diffusing capacity with age, rather than raising it.\n\nTrap: Forced vital capacity is tempting as stable, but air trapping and a weaker diaphragm lower it.\n\nReference · Hazzard 8e, ch. 80, p. 1231.",
     "ref": "Hazzard 8e · p. 1231",
     "images": [],
     "topic": 72,
@@ -215138,7 +215138,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Residual Volume – RV.** More air trapped at the end of maximal exhalation raises residual volume, because elastic recoil is lost."
+          "body": ". Residual Volume – RV.** With reduced inward elastic recoil, the resting lung volume enlarges and traps more air after maximal exhalation while chest-wall stiffness keeps total lung capacity relatively constant."
         }
       ],
       [
@@ -215152,7 +215152,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Forced Expiratory Flow 1 sec – FEV1.** Bronchial thickening, smooth-muscle tone and diaphragmatic weakness lower the 1-second volume."
+          "body": ". Forced Expiratory Flow 1 sec – FEV1.** Bronchial thickening, increased smooth-muscle tone, and diaphragmatic weakness lower the 1-second forced expiratory volume even more than vital capacity, so their ratio drops."
         }
       ],
       [
@@ -215296,7 +215296,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.** Most of these factors raise risk between 1.1 and more than 4 times that of the general population.\n\n**A. וסת ראשונה בגיל מאוחר.** The risk factor is early menarche, which lengthens lifetime estrogen exposure; a late first period shortens it.\n**B. לידות מרובות.** The reproductive risk factor is a late first birth after age 30, not having many children.\n**C. שתיית אלכוהול.** Moderate-to-excessive alcohol use is one of the established, and modifiable, risk factors for breast cancer.\n**D. תת משקל.** Obesity, not low body weight, is the risk factor, along with high endogenous hormone levels.\n\nTrap: Late menarche tempts because the age at menarche matters, but it is early menarche that raises risk by lengthening estrogen exposure.\n\nReference · Hazzard 8e, p. 1396.",
+    "explanation": "**Moderate-to-excessive alcohol use is an established risk factor for breast cancer, alongside early menarche, late menopause, a first birth after age 30, obesity and high endogenous hormone levels.** Most of these factors raise risk between 1.1 and more than 4 times that of the general population.\n\n**A. וסת ראשונה בגיל מאוחר.** The risk factor is early menarche, which lengthens lifetime estrogen exposure; a late first period shortens it.\n**B. לידות מרובות.** The reproductive risk factor is a late first birth after age 30, not having many children.\n**C. שתיית אלכוהול.** Moderate-to-excessive alcohol use is an established modifiable breast cancer risk factor, sitting in the 1.1 to more than 4 times relative risk range.\n**D. תת משקל.** Obesity and postmenopausal hormone exposure raise breast cancer risk, whereas low body weight is not an established risk factor.\n\nTrap: Late menarche tempts because the age at menarche matters, but it is early menarche that raises risk by lengthening estrogen exposure.\n\nReference · Hazzard 8e, p. 1396.",
     "ref": "Hazzard 8e · p. 1396",
     "images": [],
     "topic": 26,
@@ -215336,14 +215336,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שתיית אלכוהול.** Moderate-to-excessive alcohol use is one of the established, and modifiable, risk factors for breast cancer."
+          "body": ". שתיית אלכוהול.** Moderate-to-excessive alcohol use is an established modifiable breast cancer risk factor, sitting in the 1.1 to more than 4 times relative risk range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תת משקל.** Obesity, not low body weight, is the risk factor, along with high endogenous hormone levels."
+          "body": ". תת משקל.** Obesity and postmenopausal hormone exposure raise breast cancer risk, whereas low body weight is not an established risk factor."
         }
       ]
     ],
@@ -232612,7 +232612,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Fecal impaction causes paradoxical liquid leakage around hard stool and can impair bladder emptying, so disimpaction with laxatives treats both.**\n\n**A. מתן משלשלים.** Disimpaction and laxatives clear the impaction, which can resolve urinary as well as fecal incontinence.\n**B. הכנסת Rectal Tube.** A rectal tube drains liquid but leaves in place the hard impacted stool that produces the leakage.\n**C. התחלת טיפול ב- LOPERAMIDE.** Loperamide slows the bowel and would worsen the impaction behind the leakage, since the fluid leaks around impacted stool.\n**D. התחלת טיפול אנטביוטי.** A normal white count and inflammatory marker with fecal loading point away from infection, so antibiotics treat no cause.\n\nTrap: Loperamide is tempting for diarrhea, but the liquid stool here leaks around an impaction, which an antimotility drug worsens.\n\nReference · Hazzard 8e, ch. 47, pp. 701–702, 717, Table 47-3.",
+    "explanation": "**Fecal impaction causes paradoxical liquid leakage around hard stool and can impair bladder emptying, so disimpaction with laxatives treats both.**\n\n**A. מתן משלשלים.** Impacted stool mechanically distends the bladder and impinges on the outlet, explaining her oliguria and creatinine of 3 mg/dL. Disimpaction with laxatives clears the mass and can resolve both urinary and fecal problems.\n**B. הכנסת Rectal Tube.** A rectal tube drains liquid stool but leaves the hard obstructing mass in place, whereas relief of fecal impaction is needed to resolve urinary and fecal incontinence.\n**C. התחלת טיפול ב- LOPERAMIDE.** Loperamide slows the bowel and would worsen the impaction behind the leakage, since the fluid leaks around impacted stool.\n**D. התחלת טיפול אנטביוטי.** A white cell count of 9.5 within normal limits and a C-reactive protein of 0.3 mg/dL alongside fecal loading exclude acute infection, so she should not be treated with antibiotics.\n\nTrap: Loperamide is tempting for diarrhea, but the liquid stool here leaks around an impaction, which an antimotility drug worsens.\n\nReference · Hazzard 8e, ch. 47, pp. 701–702, 717, Table 47-3.",
     "ref": "Hazzard 8e · ch. 47 · pp. 701–702 · Table 47-3",
     "images": [
       "data/mcq/images/geri_2026_q64.webp"
@@ -232679,14 +232679,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". מתן משלשלים.** Disimpaction and laxatives clear the impaction, which can resolve urinary as well as fecal incontinence."
+          "body": ". מתן משלשלים.** Impacted stool mechanically distends the bladder and impinges on the outlet, explaining her oliguria and creatinine of 3 mg/dL. Disimpaction with laxatives clears the mass and can resolve both urinary and fecal problems."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הכנסת Rectal Tube.** A rectal tube drains liquid but leaves in place the hard impacted stool that produces the leakage."
+          "body": ". הכנסת Rectal Tube.** A rectal tube drains liquid stool but leaves the hard obstructing mass in place, whereas relief of fecal impaction is needed to resolve urinary and fecal incontinence."
         }
       ],
       [
@@ -232700,7 +232700,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התחלת טיפול אנטביוטי.** A normal white count and inflammatory marker with fecal loading point away from infection, so antibiotics treat no cause."
+          "body": ". התחלת טיפול אנטביוטי.** A white cell count of 9.5 within normal limits and a C-reactive protein of 0.3 mg/dL alongside fecal loading exclude acute infection, so she should not be treated with antibiotics."
         }
       ]
     ],
@@ -235075,7 +235075,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The Colored Analog Scale can be used in older adults with and without cognitive impairment, whereas the Visual Analog Scale has high failure rates and is avoided.**\n\n**A. VAS (Visual Analog Scale) כי הוא הכלי בעל המהימנות הגבוהה ביותר.** The Visual Analog Scale has high rates of failure and low reliability in older adults, so it is avoided.\n**B. VAS (Visual Analog Scale ) כי הוא הכלי הפשוט ביותר להבנה.** The Visual Analog Scale may be difficult for older adults to understand, rather than the simplest.\n**C. CAS (Colored Analog Scale) כי הוא מותאם גם לירידה קוגניטיבית.** The colored scale can be used with or without cognitive impairment, although it needs visual acuity.\n**D. FPS-R (Faces Pain Scale Revised ) כי הוא הכלי המותאם גם לירידה בחדות הראייה.** The faces scale requires visual acuity, so it does not suit people with reduced vision.\n\nTrap: The faces scale is tempting because it is recommended for older adults, but it requires visual acuity, whereas the colored scale suits cognitive decline.\n\nReference · Hazzard 8e, ch. 68, p. 1059, Table 68-3.",
+    "explanation": "**The Colored Analog Scale can be used in older adults with and without cognitive impairment, whereas the Visual Analog Scale has high failure rates and is avoided.**\n\n**A. VAS (Visual Analog Scale) כי הוא הכלי בעל המהימנות הגבוהה ביותר.** The Visual Analog Scale uses a 100-mm line between no pain and worst pain and shows low reliability and high failure rates in older adults.\n**B. VAS (Visual Analog Scale ) כי הוא הכלי הפשוט ביותר להבנה.** Rather than being simplest, the 100-mm line of the Visual Analog Scale is hard for older adults to grasp and is avoided in this population.\n**C. CAS (Colored Analog Scale) כי הוא מותאם גם לירידה קוגניטיבית.** The Colored Analog Scale grades pain from white to deep red and works with or without cognitive impairment, though it requires visual acuity.\n**D. FPS-R (Faces Pain Scale Revised ) כי הוא הכלי המותאם גם לירידה בחדות הראייה.** The Faces Pain Scale-revised displays facial expressions from face 1 for zero pain to face 6 for maximum pain and is recommended for older adults, but it requires visual acuity.\n\nTrap: The faces scale is tempting because it is recommended for older adults, but it requires visual acuity, whereas the colored scale suits cognitive decline.\n\nReference · Hazzard 8e, ch. 68, p. 1059, Table 68-3.",
     "ref": "Hazzard 8e · p. 1059 · Table 68-3",
     "images": [],
     "topic": 14,
@@ -235093,28 +235093,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". VAS (Visual Analog Scale) כי הוא הכלי בעל המהימנות הגבוהה ביותר.** The Visual Analog Scale has high rates of failure and low reliability in older adults, so it is avoided."
+          "body": ". VAS (Visual Analog Scale) כי הוא הכלי בעל המהימנות הגבוהה ביותר.** The Visual Analog Scale uses a 100-mm line between no pain and worst pain and shows low reliability and high failure rates in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". VAS (Visual Analog Scale ) כי הוא הכלי הפשוט ביותר להבנה.** The Visual Analog Scale may be difficult for older adults to understand, rather than the simplest."
+          "body": ". VAS (Visual Analog Scale ) כי הוא הכלי הפשוט ביותר להבנה.** Rather than being simplest, the 100-mm line of the Visual Analog Scale is hard for older adults to grasp and is avoided in this population."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". CAS (Colored Analog Scale) כי הוא מותאם גם לירידה קוגניטיבית.** The colored scale can be used with or without cognitive impairment, although it needs visual acuity."
+          "body": ". CAS (Colored Analog Scale) כי הוא מותאם גם לירידה קוגניטיבית.** The Colored Analog Scale grades pain from white to deep red and works with or without cognitive impairment, though it requires visual acuity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". FPS-R (Faces Pain Scale Revised ) כי הוא הכלי המותאם גם לירידה בחדות הראייה.** The faces scale requires visual acuity, so it does not suit people with reduced vision."
+          "body": ". FPS-R (Faces Pain Scale Revised ) כי הוא הכלי המותאם גם לירידה בחדות הראייה.** The Faces Pain Scale-revised displays facial expressions from face 1 for zero pain to face 6 for maximum pain and is recommended for older adults, but it requires visual acuity."
         }
       ]
     ],
@@ -248766,7 +248766,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Scar from a previous full-thickness injury never regains the strength of native tissue, reaching about 40% of its tensile strength, so the old site breaks down more easily.**\n\n**A. Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue, however long ago the wound closed.\n**B. Scar reaches about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly.\n**C. Scar has about 80% of the strength of normal skin.** The figure is about 40%, so 80% overstates how strong the scar is.\n**D. Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, which is why a prior pressure injury raises risk.\n\nTrap: Scar at about 80% of normal strength is tempting as a plausible near-normal figure, but scar reaches about 40%, so the old site breaks down.\n\nReference · Hazzard 8e, ch. 46, p. 682.",
+    "explanation": "**Scar from a previous full-thickness injury never regains the strength of native tissue, reaching about 40% of its tensile strength, so the old site breaks down more easily.**\n\n**A. Scar regains full strength after a year of closure.** Full-thickness scar tissue never regains the mechanical properties of native skin regardless of time since closure, leaving reduced tolerance for pressure and shear.\n**B. Scar reaches about 40% of native tensile strength.** With roughly 40% of native tensile strength, healed stage 4 sacral scar breaks down rapidly under sitting pressure and shear.\n**C. Scar has about 80% of the strength of normal skin.** Healed scar reaches only about 40% of native tensile strength, so 80% doubles its actual resistance to mechanical loading.\n**D. Healed scar resists pressure better than normal skin.** Prior full-thickness injury permanently weakens soft-tissue tolerance to pressure and shear, placing all patients with previous ulcers at high risk for recurrence.\n\nTrap: Scar at about 80% of normal strength is tempting as a plausible near-normal figure, but scar reaches about 40%, so the old site breaks down.\n\nReference · Hazzard 8e, ch. 46, p. 682.",
     "ref": "Hazzard 8e, ch. 46, p. 682",
     "images": [],
     "topic": 10,
@@ -248781,28 +248781,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scar regains full strength after a year of closure.** Scar never acquires the strength of native tissue, however long ago the wound closed."
+          "body": ". Scar regains full strength after a year of closure.** Full-thickness scar tissue never regains the mechanical properties of native skin regardless of time since closure, leaving reduced tolerance for pressure and shear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Scar reaches about 40% of native tensile strength.** At about 40% of native tensile strength, the scar tolerates pressure and shear poorly."
+          "body": ". Scar reaches about 40% of native tensile strength.** With roughly 40% of native tensile strength, healed stage 4 sacral scar breaks down rapidly under sitting pressure and shear."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Scar has about 80% of the strength of normal skin.** The figure is about 40%, so 80% overstates how strong the scar is."
+          "body": ". Scar has about 80% of the strength of normal skin.** Healed scar reaches only about 40% of native tensile strength, so 80% doubles its actual resistance to mechanical loading."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Healed scar resists pressure better than normal skin.** Scar is weaker than native tissue, which is why a prior pressure injury raises risk."
+          "body": ". Healed scar resists pressure better than normal skin.** Prior full-thickness injury permanently weakens soft-tissue tolerance to pressure and shear, placing all patients with previous ulcers at high risk for recurrence."
         }
       ]
     ],
@@ -253831,7 +253831,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Unlike bisphosphonates, denosumab is not incorporated into bone, so the antifracture effect falls to baseline 12 months after stopping, and risk rises markedly after a prior vertebral fracture.**\n\n**A. It worked through intermittent hormone pulses.** Intermittent hormone action describes teriparatide rather than denosumab.\n**B. It acted by blocking sclerostin.** Blocking sclerostin is romosozumab, whereas denosumab binds the osteoclast-activating ligand.\n**C. It is cleared faster by osteoprotegerin.** The effect fades because the drug is not stored in bone, rather than through osteoprotegerin clearance.\n**D. It is not incorporated into bone.** Because it is not stored in bone, the antifracture effect declines to pretreatment levels 12 months after discontinuing therapy.\n\nTrap: Osteoprotegerin clearance is tempting as a mechanism, but the drug simply is not stored in bone.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777.",
+    "explanation": "**Unlike bisphosphonates, denosumab is not incorporated into bone, so the antifracture effect falls to baseline 12 months after stopping, and risk rises markedly after a prior vertebral fracture.**\n\n**A. It worked through intermittent hormone pulses.** Intermittent daily subcutaneous parathyroid hormone (teriparatide 20 mcg) stimulates bone formation for up to 2 years, whereas denosumab inhibits osteoclasts every 6 months.\n**B. It acted by blocking sclerostin.** Sclerostin blockade describes romosozumab, which both increases bone formation and reduces resorption for up to 12 months, unlike denosumab.\n**C. It is cleared faster by osteoprotegerin.** Denosumab binds receptor activator of nuclear factor kappa-B ligand (RANKL) like endogenous osteoprotegerin; protection fades because it is not incorporated into bone.\n**D. It is not incorporated into bone.** Unlike alendronate, which binds bone mineral and retains antifracture effect after stopping, denosumab washes out by 12 months—explaining her 2 new fractures at 14 months.\n\nTrap: Osteoprotegerin clearance is tempting as a mechanism, but the drug simply is not stored in bone.\n\nReference · Hazzard 8e, ch. 51, pp. 776–777.",
     "ref": "Hazzard 8e, ch. 51, pp. 776–777",
     "images": [],
     "topic": 15,
@@ -253854,28 +253854,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It worked through intermittent hormone pulses.** Intermittent hormone action describes teriparatide rather than denosumab."
+          "body": ". It worked through intermittent hormone pulses.** Intermittent daily subcutaneous parathyroid hormone (teriparatide 20 mcg) stimulates bone formation for up to 2 years, whereas denosumab inhibits osteoclasts every 6 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It acted by blocking sclerostin.** Blocking sclerostin is romosozumab, whereas denosumab binds the osteoclast-activating ligand."
+          "body": ". It acted by blocking sclerostin.** Sclerostin blockade describes romosozumab, which both increases bone formation and reduces resorption for up to 12 months, unlike denosumab."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It is cleared faster by osteoprotegerin.** The effect fades because the drug is not stored in bone, rather than through osteoprotegerin clearance."
+          "body": ". It is cleared faster by osteoprotegerin.** Denosumab binds receptor activator of nuclear factor kappa-B ligand (RANKL) like endogenous osteoprotegerin; protection fades because it is not incorporated into bone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It is not incorporated into bone.** Because it is not stored in bone, the antifracture effect declines to pretreatment levels 12 months after discontinuing therapy."
+          "body": ". It is not incorporated into bone.** Unlike alendronate, which binds bone mineral and retains antifracture effect after stopping, denosumab washes out by 12 months—explaining her 2 new fractures at 14 months."
         }
       ]
     ],
@@ -254583,7 +254583,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**If plain radiographs are negative, magnetic resonance imaging is performed to look for bone marrow edema and fracture, because it is more sensitive than computed tomography.**\n\n**A. Repeat standard plain radiographs after hospital discharge.** Waiting delays diagnosis, whereas a missed nondisplaced fracture can become displaced.\n**B. Obtain magnetic resonance imaging of the affected hip.** It shows marrow edema and an occult fracture, with greater sensitivity than computed tomography.\n**C. Obtain computed tomography of the hip and proximal femur.** Computed tomography is less sensitive than magnetic resonance for an occult fracture.\n**D. Perform bedside ultrasonography of the hip joint capsule.** Capsule ultrasound cannot exclude an occult fracture, whereas magnetic resonance shows marrow edema.\n\nTrap: Computed tomography is tempting as quicker, but magnetic resonance is more sensitive here.\n\nReference · Hazzard 8e, ch. 53, p. 794.",
+    "explanation": "**If plain radiographs are negative, magnetic resonance imaging is performed to look for bone marrow edema and fracture, because it is more sensitive than computed tomography.**\n\n**A. Repeat standard plain radiographs after hospital discharge.** Delaying diagnosis risks letting a nondisplaced hairline fracture propagate into a displaced femoral neck fracture requiring joint replacement rather than in situ fixation.\n**B. Obtain magnetic resonance imaging of the affected hip.** When plain radiographs are negative despite pain on gentle leg rolling, magnetic resonance imaging detects bone marrow edema and occult fracture earlier than other scans.\n**C. Obtain computed tomography of the hip and proximal femur.** Computed tomography is less sensitive than magnetic resonance imaging for occult nondisplaced hip fractures and lacks marrow-edema resolution.\n**D. Perform bedside ultrasonography of the hip joint capsule.** Ultrasonography of the hip capsule cannot visualize intramedullary bone marrow edema or exclude an occult femoral neck fracture.\n\nTrap: Computed tomography is tempting as quicker, but magnetic resonance is more sensitive here.\n\nReference · Hazzard 8e, ch. 53, p. 794.",
     "ref": "Hazzard 8e, ch. 53, p. 794",
     "images": [],
     "topic": 48,
@@ -254607,28 +254607,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat standard plain radiographs after hospital discharge.** Waiting delays diagnosis, whereas a missed nondisplaced fracture can become displaced."
+          "body": ". Repeat standard plain radiographs after hospital discharge.** Delaying diagnosis risks letting a nondisplaced hairline fracture propagate into a displaced femoral neck fracture requiring joint replacement rather than in situ fixation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Obtain magnetic resonance imaging of the affected hip.** It shows marrow edema and an occult fracture, with greater sensitivity than computed tomography."
+          "body": ". Obtain magnetic resonance imaging of the affected hip.** When plain radiographs are negative despite pain on gentle leg rolling, magnetic resonance imaging detects bone marrow edema and occult fracture earlier than other scans."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Obtain computed tomography of the hip and proximal femur.** Computed tomography is less sensitive than magnetic resonance for an occult fracture."
+          "body": ". Obtain computed tomography of the hip and proximal femur.** Computed tomography is less sensitive than magnetic resonance imaging for occult nondisplaced hip fractures and lacks marrow-edema resolution."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Perform bedside ultrasonography of the hip joint capsule.** Capsule ultrasound cannot exclude an occult fracture, whereas magnetic resonance shows marrow edema."
+          "body": ". Perform bedside ultrasonography of the hip joint capsule.** Ultrasonography of the hip capsule cannot visualize intramedullary bone marrow edema or exclude an occult femoral neck fracture."
         }
       ]
     ],
@@ -264214,7 +264214,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Chronic lymphocytic leukemia needs at least 5,000 monoclonal B cells per microliter coexpressing CD5 and CD20/23 on blood flow cytometry, and marrow studies are usually not needed.**\n\n**A. Bone marrow aspiration and biopsy.** Bone marrow studies are usually not needed, because the clonal cells circulate.\n**B. Lymph node excisional biopsy.** Node biopsy is needed for lymphoma subtyping, whereas this disease is diagnosed from blood.\n**C. Peripheral blood flow cytometry.** Blood flow cytometry shows the clonal B cells coexpressing CD5 and CD20/23.\n**D. Serum protein electrophoresis.** Electrophoresis looks for a monoclonal protein of plasma cell disorders, rather than clonal lymphocytes.\n\nTrap: A marrow biopsy is tempting as the standard leukemia test, but blood flow cytometry usually suffices.\n\nReference · Hazzard 8e, ch. 95, p. 1490.",
+    "explanation": "**Chronic lymphocytic leukemia needs at least 5,000 monoclonal B cells per microliter coexpressing CD5 and CD20/23 on blood flow cytometry, and marrow studies are usually not needed.**\n\n**A. Bone marrow aspiration and biopsy.** Bone marrow studies are usually unnecessary because diagnostic monoclonal B cells circulate in peripheral blood and smudge cells reflect their smear fragility.\n**B. Lymph node excisional biopsy.** Excisional node biopsy is reserved for lymphoma subtyping, whereas B-cell chronic lymphocytic leukemia (over 95% of cases) is established from blood smear and immunophenotyping.\n**C. Peripheral blood flow cytometry.** His lymphocyte count of 14,000 per microliter exceeds the diagnostic threshold, and blood flow cytometry confirms clonal B cells coexpressing CD5 and CD20/23 with weak surface immunoglobulin.\n**D. Serum protein electrophoresis.** Serum protein electrophoresis detects monoclonal paraproteins in plasma cell disorders such as multiple myeloma rather than surface markers on clonal B lymphocytes.\n\nTrap: A marrow biopsy is tempting as the standard leukemia test, but blood flow cytometry usually suffices.\n\nReference · Hazzard 8e, ch. 95, p. 1490.",
     "ref": "Hazzard 8e, ch. 95, p. 1490",
     "images": [],
     "topic": 53,
@@ -264237,28 +264237,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bone marrow aspiration and biopsy.** Bone marrow studies are usually not needed, because the clonal cells circulate."
+          "body": ". Bone marrow aspiration and biopsy.** Bone marrow studies are usually unnecessary because diagnostic monoclonal B cells circulate in peripheral blood and smudge cells reflect their smear fragility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lymph node excisional biopsy.** Node biopsy is needed for lymphoma subtyping, whereas this disease is diagnosed from blood."
+          "body": ". Lymph node excisional biopsy.** Excisional node biopsy is reserved for lymphoma subtyping, whereas B-cell chronic lymphocytic leukemia (over 95% of cases) is established from blood smear and immunophenotyping."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Peripheral blood flow cytometry.** Blood flow cytometry shows the clonal B cells coexpressing CD5 and CD20/23."
+          "body": ". Peripheral blood flow cytometry.** His lymphocyte count of 14,000 per microliter exceeds the diagnostic threshold, and blood flow cytometry confirms clonal B cells coexpressing CD5 and CD20/23 with weak surface immunoglobulin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serum protein electrophoresis.** Electrophoresis looks for a monoclonal protein of plasma cell disorders, rather than clonal lymphocytes."
+          "body": ". Serum protein electrophoresis.** Serum protein electrophoresis detects monoclonal paraproteins in plasma cell disorders such as multiple myeloma rather than surface markers on clonal B lymphocytes."
         }
       ]
     ],
@@ -264779,7 +264779,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**For a pituitary macroincidentaloma of 1 cm or more, solid or cystic, a careful evaluation for hormone deficiency (testosterone and gonadotropins, free thyroxine and thyrotropin, morning cortisol) is done.**\n\n**A. Repeat imaging in 1 to 2 years without blood tests.** Serial imaging every 1 to 2 years follows the baseline blood tests rather than replacing them.\n**B. Growth hormone axis tests for deficiency.** The recommended panel covers the gonadal, thyroid and cortisol axes rather than growth.\n**C. Pituitary blood tests deferred until it grows.** The evaluation is done at baseline for any lesion of 1 cm or more, whether or not it grows.\n**D. Baseline cortisol, thyroid and gonadal tests.** Cortisol, thyroid and gonadal testing looks for deficiency, which a large lesion can cause.\n\nTrap: Imaging alone is tempting for a cystic lesion, but a lesion of 1 cm or more needs baseline blood tests.\n\nReference · Hazzard 8e, ch. 97, p. 1529.",
+    "explanation": "**For a pituitary macroincidentaloma of 1 cm or more, solid or cystic, a careful evaluation for hormone deficiency (testosterone and gonadotropins, free thyroxine and thyrotropin, morning cortisol) is done.**\n\n**A. Repeat imaging in 1 to 2 years without blood tests.** Serial sellar imaging every 1 to 2 years monitors growth of a 1.2-cm lesion, often a benign Rathke cleft cyst, but never replaces baseline hormone testing.\n**B. Growth hormone axis tests for deficiency.** Growth hormone deficiency has minimal clinical relevance in older adults and rarely warrants replacement, unlike testing cortisol, thyroid, and gonadal axes.\n**C. Pituitary blood tests deferred until it grows.** Her 1.2-cm lesion meets the 1 cm or larger macroincidentaloma cutoff, which requires baseline deficiency screening regardless of whether future growth occurs.\n**D. Baseline cortisol, thyroid and gonadal tests.** Testing morning cortisol, free T4 with thyrotropin, and testosterone with gonadotropins screens for hypopituitarism, including life-threatening secondary hypoadrenalism, caused by a 1.2-cm mass.\n\nTrap: Imaging alone is tempting for a cystic lesion, but a lesion of 1 cm or more needs baseline blood tests.\n\nReference · Hazzard 8e, ch. 97, p. 1529.",
     "ref": "Hazzard 8e, ch. 97, p. 1529",
     "images": [],
     "topic": 43,
@@ -264802,28 +264802,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeat imaging in 1 to 2 years without blood tests.** Serial imaging every 1 to 2 years follows the baseline blood tests rather than replacing them."
+          "body": ". Repeat imaging in 1 to 2 years without blood tests.** Serial sellar imaging every 1 to 2 years monitors growth of a 1.2-cm lesion, often a benign Rathke cleft cyst, but never replaces baseline hormone testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Growth hormone axis tests for deficiency.** The recommended panel covers the gonadal, thyroid and cortisol axes rather than growth."
+          "body": ". Growth hormone axis tests for deficiency.** Growth hormone deficiency has minimal clinical relevance in older adults and rarely warrants replacement, unlike testing cortisol, thyroid, and gonadal axes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pituitary blood tests deferred until it grows.** The evaluation is done at baseline for any lesion of 1 cm or more, whether or not it grows."
+          "body": ". Pituitary blood tests deferred until it grows.** Her 1.2-cm lesion meets the 1 cm or larger macroincidentaloma cutoff, which requires baseline deficiency screening regardless of whether future growth occurs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Baseline cortisol, thyroid and gonadal tests.** Cortisol, thyroid and gonadal testing looks for deficiency, which a large lesion can cause."
+          "body": ". Baseline cortisol, thyroid and gonadal tests.** Testing morning cortisol, free T4 with thyrotropin, and testosterone with gonadotropins screens for hypopituitarism, including life-threatening secondary hypoadrenalism, caused by a 1.2-cm mass."
         }
       ]
     ],
@@ -266380,7 +266380,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Lumbar spine changes are ubiquitous in older people and poorly correlated with pain, and in one study of people over 65 without back pain, all had disc degeneration and 83% had a bulge.**\n\n**A. Imaging of neural tissue is too poor to judge.** Magnetic resonance imaging gives excellent contrast between neural tissue, fat and vessels.\n**B. Plain films would have shown the true cause.** Plain films show fractures or slips, but they cannot establish that degeneration causes the pain.\n**C. Bulges at 3 levels confirm the cause of pain.** Degeneration and bulges appear in people without pain, so they cannot confirm the cause alone.\n**D. Such changes are common without pain.** Findings this common in painless people are interpreted against the history and examination.\n\nTrap: Bulges at 3 levels are tempting as proof, but such findings are common in people without pain.\n\nReference · Hazzard 8e, ch. 102, p. 1636.",
+    "explanation": "**Lumbar spine changes are ubiquitous in older people and poorly correlated with pain, and in one study of people over 65 without back pain, all had disc degeneration and 83% had a bulge.**\n\n**A. Imaging of neural tissue is too poor to judge.** Magnetic resonance imaging provides excellent contrast between neural tissue, fat, and epineural vessels and is the standard test for lumbar spinal stenosis.\n**B. Plain films would have shown the true cause.** Plain films reveal fractures or spondylolisthesis, yet degenerative disc changes are just as common on plain radiographs in painless adults, including 89% of men and 57% of women aged 55 to 64.\n**C. Bulges at 3 levels confirm the cause of pain.** In asymptomatic adults older than 60, 36% have a herniated disc and 93% have degenerative disc disease, so three-level bulges do not establish the pain source alone.\n**D. Such changes are common without pain.** Because degenerative findings are ubiquitous without symptoms, the three-level bulges must be correlated with her clinical history and physical examination before attributing her 4-month pain to them.\n\nTrap: Bulges at 3 levels are tempting as proof, but such findings are common in people without pain.\n\nReference · Hazzard 8e, ch. 102, p. 1636.",
     "ref": "Hazzard 8e, ch. 102, p. 1636",
     "images": [],
     "topic": 55,
@@ -266395,28 +266395,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Imaging of neural tissue is too poor to judge.** Magnetic resonance imaging gives excellent contrast between neural tissue, fat and vessels."
+          "body": ". Imaging of neural tissue is too poor to judge.** Magnetic resonance imaging provides excellent contrast between neural tissue, fat, and epineural vessels and is the standard test for lumbar spinal stenosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Plain films would have shown the true cause.** Plain films show fractures or slips, but they cannot establish that degeneration causes the pain."
+          "body": ". Plain films would have shown the true cause.** Plain films reveal fractures or spondylolisthesis, yet degenerative disc changes are just as common on plain radiographs in painless adults, including 89% of men and 57% of women aged 55 to 64."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bulges at 3 levels confirm the cause of pain.** Degeneration and bulges appear in people without pain, so they cannot confirm the cause alone."
+          "body": ". Bulges at 3 levels confirm the cause of pain.** In asymptomatic adults older than 60, 36% have a herniated disc and 93% have degenerative disc disease, so three-level bulges do not establish the pain source alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Such changes are common without pain.** Findings this common in painless people are interpreted against the history and examination."
+          "body": ". Such changes are common without pain.** Because degenerative findings are ubiquitous without symptoms, the three-level bulges must be correlated with her clinical history and physical examination before attributing her 4-month pain to them."
         }
       ]
     ],
@@ -269367,7 +269367,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.** Preserved pupillary responses support this interpretation. Posturing alone cannot localize a lesion precisely in a person with coma.\n\n**A. חוט שדרה צווארי.** Cervical spinal cord injury causes tetraplegia and sensory deficits rather than coma with flexor posturing.\n**B. דו צדדי מעל Midbrain.** Disrupting bilateral pathways above the midbrain causes flexor posturing while sparing pupillary reflexes.\n**C. ב-Pons תחתון.** Lower pontine damage causes extensor decerebrate posturing with pinpoint pupils and absent ocular reflexes.\n**D. באונה פרונטלית.** Unilateral frontal lesions cause abulia or gaze deviation rather than coma with bilateral decorticate posturing.\n\nTrap: Lower pontine injury favors an extensor response, whereas the elbows here flex. The posture is a clue to the level of injury, not proof of it.\n\nReference · Harrison 22e, ch. 30, pp. 187, 189–190.",
+    "explanation": "**Flexion of both elbows with leg extension classically suggests injury above the midbrain on both sides.** Preserved pupillary responses support this interpretation. Posturing alone cannot localize a lesion precisely in a person with coma.\n\n**A. חוט שדרה צווארי.** Cervical spinal cord injury causes tetraplegia and sensory deficits rather than coma with flexor posturing.\n**B. דו צדדי מעל Midbrain.** Bilateral lesions rostral to the midbrain produce elbow and wrist flexion while leaving midbrain and third cranial nerve pupillary light reflexes intact.\n**C. ב-Pons תחתון.** Lower pontine lesions caudal to the midbrain cause elbow and wrist extension with pronation, pinpoint pupils below 1 mm, and absent reflex eye movements.\n**D. באונה פרונטלית.** Unilateral frontal lesions cause abulia or gaze deviation rather than coma with bilateral decorticate posturing.\n\nTrap: Lower pontine injury favors an extensor response, whereas the elbows here flex. The posture is a clue to the level of injury, not proof of it.\n\nReference · Harrison 22e, ch. 30, pp. 187, 189–190.",
     "optionRationales": [
       [
         {
@@ -269380,14 +269380,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". דו צדדי מעל Midbrain.** Disrupting bilateral pathways above the midbrain causes flexor posturing while sparing pupillary reflexes."
+          "body": ". דו צדדי מעל Midbrain.** Bilateral lesions rostral to the midbrain produce elbow and wrist flexion while leaving midbrain and third cranial nerve pupillary light reflexes intact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ב-Pons תחתון.** Lower pontine damage causes extensor decerebrate posturing with pinpoint pupils and absent ocular reflexes."
+          "body": ". ב-Pons תחתון.** Lower pontine lesions caudal to the midbrain cause elbow and wrist extension with pronation, pinpoint pupils below 1 mm, and absent reflex eye movements."
         }
       ],
       [
@@ -270362,27 +270362,27 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Diabetic autonomic neuropathy can cause bladder dysfunction, gastroparesis, constipation or diarrhea, anhidrosis, erectile dysfunction and resting tachycardia.**\n\n**A. ברדיקרידה במנוחה.** Autonomic neuropathy causes resting tachycardia rather than bradycardia.\n**B. בריחת שתן.** Bladder dysfunction from autonomic neuropathy can cause incontinence and raises the risk of urinary infection.\n**C. הזעת יתר בגפיים תחתונות.** Autonomic neuropathy causes anhidrosis, a loss of sweating, rather than excess sweating.\n**D. עליה בווריאביליות של קצב הלב.** Cardiac autonomic neuropathy fixes the heart rate with resting tachycardia, rather than increasing its variability.\n\nTrap: Resting bradycardia is tempting as a cardiac sign, but autonomic neuropathy causes resting tachycardia, whereas bladder dysfunction causes incontinence.\n\nReference · Hazzard 8e, ch. 99, p. 1573.",
+    "explanation": "**Diabetic autonomic neuropathy can cause bladder dysfunction, gastroparesis, constipation or diarrhea, anhidrosis, erectile dysfunction and resting tachycardia.**\n\n**A. ברדיקרידה במנוחה.** Cardiovascular autonomic neuropathy impairs vagal heart-rate control and produces resting tachycardia, exercise intolerance, and silent myocardial ischemia rather than bradycardia.\n**B. בריחת שתן.** Bladder autonomic dysfunction impairs detrusor sensation and emptying, causing urinary incontinence and increasing susceptibility to urinary tract infections.\n**C. הזעת יתר בגפיים תחתונות.** Diabetic autonomic neuropathy causes anhidrosis with loss of lower-extremity sweating, drying the skin rather than producing excess sweating.\n**D. עליה בווריאביליות של קצב הלב.** Cardiac autonomic neuropathy fixes the heart rate with resting tachycardia, rather than increasing its variability.\n\nTrap: Resting bradycardia is tempting as a cardiac sign, but autonomic neuropathy causes resting tachycardia, whereas bladder dysfunction causes incontinence.\n\nReference · Hazzard 8e, ch. 99, p. 1573.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ברדיקרידה במנוחה.** Autonomic neuropathy causes resting tachycardia rather than bradycardia."
+          "body": ". ברדיקרידה במנוחה.** Cardiovascular autonomic neuropathy impairs vagal heart-rate control and produces resting tachycardia, exercise intolerance, and silent myocardial ischemia rather than bradycardia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בריחת שתן.** Bladder dysfunction from autonomic neuropathy can cause incontinence and raises the risk of urinary infection."
+          "body": ". בריחת שתן.** Bladder autonomic dysfunction impairs detrusor sensation and emptying, causing urinary incontinence and increasing susceptibility to urinary tract infections."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הזעת יתר בגפיים תחתונות.** Autonomic neuropathy causes anhidrosis, a loss of sweating, rather than excess sweating."
+          "body": ". הזעת יתר בגפיים תחתונות.** Diabetic autonomic neuropathy causes anhidrosis with loss of lower-extremity sweating, drying the skin rather than producing excess sweating."
         }
       ],
       [
@@ -272972,34 +272972,34 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**When thyroid dysfunction is suspected, the first step is to measure thyroid-stimulating hormone (TSH), and a serum TSH is the initial test for hypothyroidism.**\n\n**A. בדיקת רמת Thyroid-Stimulating Hormone (TSH).** TSH is the first test, and her symptoms on amiodarone suggest hypothyroidism.\n**B. בדיקת רמת Thyroid-Binding Globulin (TBG).** Binding globulin changes alter total T4 without reflecting thyroid function, so it is not a first test.\n**C. מפוי לבלוטת התריס.** Radioiodine scanning separates causes of thyrotoxicosis and is not valid after a large iodine load.\n**D. אולטרסאונד לבלוטת התריס.** Ultrasound examines nodules rather than thyroid function.\n\nTrap: Thyroid-binding globulin is tempting as a thyroid test, but it alters total T4 only, whereas TSH judges function.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550, 1552.",
+    "explanation": "**When thyroid dysfunction is suspected, the first step is to measure thyroid-stimulating hormone (TSH), and a serum TSH is the initial test for hypothyroidism.**\n\n**A. בדיקת רמת Thyroid-Stimulating Hormone (TSH).** Amiodarone is 37% organic iodide by weight and can precipitate hypothyroidism, especially in underlying Hashimoto thyroiditis; serum TSH is the initial diagnostic test.\n**B. בדיקת רמת Thyroid-Binding Globulin (TBG).** Changes in binding globulin alter total T4 while free thyroid hormone levels stay stable, so it does not diagnose thyroid dysfunction.\n**C. מפוי לבלוטת התריס.** Unlabeled iodide from amiodarone competes at the sodium-iodide symporter and invalidates radioiodine uptake, and scanning evaluates thyrotoxicosis rather than hypothyroidism.\n**D. אולטרסאונד לבלוטת התריס.** Ultrasonography evaluates thyroid nodules and gland anatomy, whereas hormone function in suspected hypothyroidism is judged biochemically starting with TSH.\n\nTrap: Thyroid-binding globulin is tempting as a thyroid test, but it alters total T4 only, whereas TSH judges function.\n\nReference · Hazzard 8e, ch. 98, pp. 1548, 1550, 1552.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בדיקת רמת Thyroid-Stimulating Hormone (TSH).** TSH is the first test, and her symptoms on amiodarone suggest hypothyroidism."
+          "body": ". בדיקת רמת Thyroid-Stimulating Hormone (TSH).** Amiodarone is 37% organic iodide by weight and can precipitate hypothyroidism, especially in underlying Hashimoto thyroiditis; serum TSH is the initial diagnostic test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בדיקת רמת Thyroid-Binding Globulin (TBG).** Binding globulin changes alter total T4 without reflecting thyroid function, so it is not a first test."
+          "body": ". בדיקת רמת Thyroid-Binding Globulin (TBG).** Changes in binding globulin alter total T4 while free thyroid hormone levels stay stable, so it does not diagnose thyroid dysfunction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מפוי לבלוטת התריס.** Radioiodine scanning separates causes of thyrotoxicosis and is not valid after a large iodine load."
+          "body": ". מפוי לבלוטת התריס.** Unlabeled iodide from amiodarone competes at the sodium-iodide symporter and invalidates radioiodine uptake, and scanning evaluates thyrotoxicosis rather than hypothyroidism."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אולטרסאונד לבלוטת התריס.** Ultrasound examines nodules rather than thyroid function."
+          "body": ". אולטרסאונד לבלוטת התריס.** Ultrasonography evaluates thyroid nodules and gland anatomy, whereas hormone function in suspected hypothyroidism is judged biochemically starting with TSH."
         }
       ]
     ],
@@ -287278,40 +287278,40 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Aortic stenosis causes compensatory left ventricular hypertrophy, seen on echocardiogram, electrocardiogram and even chest x-ray, with a late-peaking systolic murmur and a weak, late pulse.**\n\n**A. בחלק מהחולים יש אנמיה משנת לחסר ויטמין B12.** The bleeding linked to aortic stenosis comes from colonic angiodysplasias rather than vitamin B12 deficiency.\n**B. בהאזנה ללב מעבר לאוושה אופייני קול שלישי.** Beyond the late-peaking murmur, the second sound may be paradoxically split and the pulse is weak and late, whereas a third sound is not typical.\n**C. בשכיחות גבוהה יש באק\"ג עדות ל LV hypertrophy.** Compensatory hypertrophy is seen on the electrocardiogram as well as the echocardiogram.\n**D. ככל שהמחלה מתקדמת, צפוי כי ה- PULSE PRESSURE של החולה יהיה גדול יותר.** A widened pulse pressure belongs to aortic insufficiency, whereas stenosis gives a weak, diminished pulse.\n\nTrap: A wider pulse pressure is tempting as the disease advances, but that belongs to aortic insufficiency rather than stenosis.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1151, 1154.",
+    "explanation": "**Severe aortic stenosis below 1.0 cm2 drives compensatory left ventricular hypertrophy on electrocardiogram and echocardiogram, alongside a late-peaking murmur and weak, delayed pulse.**\n\n**A. בחלק מהחולים יש אנמיה משנת לחסר ויטמין B12.** Bleeding in severe aortic stenosis stems from gastrointestinal colonic angiodysplasias (Heyde syndrome), impaired platelets, and low von Willebrand factor rather than vitamin B12 deficiency.\n**B. בהאזנה ללב מעבר לאוושה אופייני קול שלישי.** Characteristic findings are a harsh late-peaking systolic murmur radiating to the carotids, paradoxical splitting of the second heart sound, and a weak, delayed pulse rather than a third heart sound.\n**C. בשכיחות גבוהה יש באק\"ג עדות ל LV hypertrophy.** With a valve area of 0.8 cm2 below the 1.0 cm2 severe threshold, chronic outflow obstruction produces compensatory left ventricular hypertrophy visible on electrocardiogram and echocardiogram.\n**D. ככל שהמחלה מתקדמת, צפוי כי ה- PULSE PRESSURE של החולה יהיה גדול יותר.** A widened pulse pressure characterizes aortic insufficiency, whereas progressive aortic stenosis narrows the pulse as a weak, diminished upstroke.\n\nTrap: A wider pulse pressure is tempting as the disease advances, but that belongs to aortic insufficiency rather than stenosis.\n\nReference · Hazzard 8e, ch. 75, pp. 1150–1151, 1154.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בחלק מהחולים יש אנמיה משנת לחסר ויטמין B12.** The bleeding linked to aortic stenosis comes from colonic angiodysplasias rather than vitamin B12 deficiency."
+          "body": ". בחלק מהחולים יש אנמיה משנת לחסר ויטמין B12.** Bleeding in severe aortic stenosis stems from gastrointestinal colonic angiodysplasias (Heyde syndrome), impaired platelets, and low von Willebrand factor rather than vitamin B12 deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בהאזנה ללב מעבר לאוושה אופייני קול שלישי.** Beyond the late-peaking murmur, the second sound may be paradoxically split and the pulse is weak and late, whereas a third sound is not typical."
+          "body": ". בהאזנה ללב מעבר לאוושה אופייני קול שלישי.** Characteristic findings are a harsh late-peaking systolic murmur radiating to the carotids, paradoxical splitting of the second heart sound, and a weak, delayed pulse rather than a third heart sound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בשכיחות גבוהה יש באק\"ג עדות ל LV hypertrophy.** Compensatory hypertrophy is seen on the electrocardiogram as well as the echocardiogram."
+          "body": ". בשכיחות גבוהה יש באק\"ג עדות ל LV hypertrophy.** With a valve area of 0.8 cm2 below the 1.0 cm2 severe threshold, chronic outflow obstruction produces compensatory left ventricular hypertrophy visible on electrocardiogram and echocardiogram."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ככל שהמחלה מתקדמת, צפוי כי ה- PULSE PRESSURE של החולה יהיה גדול יותר.** A widened pulse pressure belongs to aortic insufficiency, whereas stenosis gives a weak, diminished pulse."
+          "body": ". ככל שהמחלה מתקדמת, צפוי כי ה- PULSE PRESSURE של החולה יהיה גדול יותר.** A widened pulse pressure characterizes aortic insufficiency, whereas progressive aortic stenosis narrows the pulse as a weak, diminished upstroke."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aortic stenosis causes compensatory left ventricular hypertrophy, seen on echocardiogram, electrocardiogram and even chest x-ray, with a late-peaking systolic murmur and a weak, late pulse.**\n"
+        "text": "**Severe aortic stenosis below 1.0 cm2 drives compensatory left ventricular hypertrophy on electrocardiogram and echocardiogram, alongside a late-peaking murmur and weak, delayed pulse.**\n"
       },
       {
         "options": [
@@ -291103,20 +291103,20 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n\n**A. עליה משמעותית בלחץ הדם.** Massive backward flow into the left atrium abruptly lowers forward stroke volume.\n**B. בצקת ריאות.** Sudden volume overload into a stiff left atrium sharply raises pulmonary venous pressure.\n**C. דופק לא סדיר.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm. Acute severe mitral regurgitation from papillary muscle rupture is often signaled by chest pain, hypotension and pulmonary edema.\n\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure.\n\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053.",
+    "explanation": "**Post-infarction papillary muscle rupture causes acute pulmonary edema, hypotension, and cardiogenic shock.** A new short early systolic murmur on day 3 after myocardial infarction signals acute severe mitral regurgitation. Abrupt regurgitation into a noncompliant left atrium spikes pulmonary venous pressure and cuts off the murmur before S2.\n\n**A. עליה משמעותית בלחץ הדם.** Massive regurgitation into an unprepared left atrium cuts forward stroke volume, so systemic arterial pressure falls with a narrow pulse pressure rather than rising.\n**B. בצקת ריאות.** After myocardial infarction (within 2-7 days of presentation, when papillary muscle rupture occurs), sudden volume overload into a noncompliant left atrium spikes pulmonary venous pressure and causes acute pulmonary edema.\n**C. דופק לא סדיר.** Atrial fibrillation classically accompanies chronic mitral regurgitation with longstanding left atrial dilation.\n**D. קול רביעי.** A fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm. Acute severe mitral regurgitation from papillary muscle rupture is often signaled by chest pain, hypotension and pulmonary edema.\n\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure.\n\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עליה משמעותית בלחץ הדם.** Massive backward flow into the left atrium abruptly lowers forward stroke volume."
+          "body": ". עליה משמעותית בלחץ הדם.** Massive regurgitation into an unprepared left atrium cuts forward stroke volume, so systemic arterial pressure falls with a narrow pulse pressure rather than rising."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בצקת ריאות.** Sudden volume overload into a stiff left atrium sharply raises pulmonary venous pressure."
+          "body": ". בצקת ריאות.** After myocardial infarction (within 2-7 days of presentation, when papillary muscle rupture occurs), sudden volume overload into a noncompliant left atrium spikes pulmonary venous pressure and causes acute pulmonary edema."
         }
       ],
       [
@@ -291159,10 +291159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure."
-      },
-      {
-        "text": "\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053."
+        "text": "\nTrap: Expecting a rise in blood pressure is the error: in acute severe mitral regurgitation the arterial pressure may be reduced, with a narrow pulse pressure.\n\nKey note: The key gives pulmonary edema, but Harrison also states that a fourth heart sound is often audible in acute severe mitral regurgitation when the patient is in sinus rhythm.\n\nReference · Hazzard 8e, ch. 75, p. 1158. Harrison 22e, ch. 44, p. 284, Table 44-1; ch. 275, p. 2053."
       }
     ]
   },
