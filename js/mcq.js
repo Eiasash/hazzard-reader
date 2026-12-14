@@ -359,21 +359,8 @@ window.HazzardMCQ = (() => {
   ]);
   const excluded=id=>P005_IDS.has(currentId(id));
   // Retired IDs also stay out of due and hidden-setting counts.
-  const RETIRED_IDS=new Set(["mcq-699b4273355c31992364f1f1", "mcq-660fc34f37f3fe1432f26a67", "mcq-d9e9b335f768d1e86d09bef0", "mcq-d979aae832677997cb1ec3a5", "mcq-f9f713a941f2f2e330c614bc", "mcq-7db87995a797f5e507720fae", "mcq-9f8d7037088960a8ef814358", "mcq-66c7b713ba79de02b490ed75", "mcq-b1165d1cc2f7176dcde22187", "mcq-a123634fe43e01ca9d3ed602", "mcq-90f12c9da219a8f407f8e65a", "mcq-073b9a7d0bcb3934f98309b1", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-78b26021e830fa359de80e66", "mcq-239f0c13003ce65b950cb76e", "mcq-39dfcd43e2048d61f5739915", "mcq-130d97e08ddb84a7858b4c55", "mcq-a70b0f47b2d732cef02426c9", "mcq-2c112419b704cf2ee7c61fc6", "mcq-34337a8c30021c8cfb10d7f7", "mcq-af2450a26aa2622ff6b15272", "mcq-321439623b418bc450fb8b55", "mcq-11cda3cf800da67d87b7ef1e", "mcq-85fc106feb538a0c7bf7475a", "mcq-3b739e5674dffc8044abd0f4", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-3a9307f8035b13b33778beee", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-49cc0543456718a3076c6045", "mcq-8044e5976524be641141c648", "mcq-3cb90368c2ed36db8f6675e3", "mcq-20be0cad52ddc8e488192bbf", "mcq-66cfb59089803f7958244223", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-09ff26e2548551d17575e9ed", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-66df9fb2064c7277ae4c8acf", "mcq-308fd50fb061d108ca145814", "mcq-4383c4d92923a12de298515f", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-62ca800059668ecc4185efea", "mcq-475269ffe6e67d4223caa928", "mcq-54c5288e90331e34de673c84", "mcq-011ced50ff0e95a7c2d36b7d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-4ec2588aabe3af775206f353", "mcq-e2100ebcbca4dd2867150799", "mcq-fbaf9e3019b3dc8782080787", "mcq-07d656d350160581b0bc7267"]);
-  for(const id of ["mcq-3afbf0f9b72106238069c283", "mcq-eb930fa58023870834e4de2a", "mcq-87ded8958c78f614611129e7", "mcq-d83b57579731130f5223d128", "mcq-5590fc958a0c9be33349042f", "mcq-a7166eeee0950320121fee29", "mcq-019bf231802c4f0babcf3e65", "mcq-10e277586d2f7f61487d08fa", "mcq-5507c165c4e52230feb53668", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-a9ee28406aba3bbef8715ceb", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-c34569120a71dde31a3d8c16"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-4eb7d8c6ec78250e52740308", "mcq-297fb7e6f60e37619a03938c", "mcq-8d25fea5556f4c89b2cf5562", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-14e2e5ff163e497053d7130d", "mcq-3aa4068599e84cb1fc02b213", "mcq-6f8b4823d7eda84189604783", "mcq-db0c9a824f90f89b3788d4ac"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-33ddccb3cf8b212727819548"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-445940e74ca4e81988f72948", "mcq-cfcb08dc21c429cd1042b522", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-27c9522f7399889d7b6d97f2", "mcq-0f5a41d1ea056cf046c126a8", "mcq-2b057944259328001d2b7de2", "mcq-ab85e9f80243ed93ba23123b", "mcq-035772140143b94b98a3cfcc", "mcq-62185f4e4e3506551c73d2aa", "mcq-e74765c6da8535f2c44c9733"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-cd6be951aac49e6e00a15063", "mcq-2c327c2b9f89ad81edc2adb4"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-2a0e19fa9b6faf6858428b34", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-b76c93838a260bf35155ca1f", "mcq-c896abd73d775364b49421ad"])RETIRED_IDS.add(id);
-  for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d", "pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9", "pq-e41790f43737ac03", "pq-f6b9af67b02c2d05", "pq-f1a85e6715d71bd6"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-74a0305090fcc330100088db", "mcq-59f7f6afbb89778d1f176255", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-689864a7022e7275995b1be0", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-db45546407640bceabe83264", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-a5e6caf253e655dda8018c77"])RETIRED_IDS.add(id);
-  for(const id of ["mcq-2104f7bc0e98089cbf014728", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-f30028539307c40ad42d8153", "mcq-b06df8d06b254d4a88344a1c", "mcq-b4f4cd298cb9dc69bfec895a"])RETIRED_IDS.add(id);
-  for(const id of ["pq-e20bf98031cf2692"])RETIRED_IDS.add(id);
-  for(const id of ["pq-360aa2c895cb3cd1"])RETIRED_IDS.add(id);
-  for(const id of ["pq-b3537a90293e0b50", "pq-7a57ddb7095bc9b7", "pq-23abe77085e0962a"])RETIRED_IDS.add(id);
-  for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d", "pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9", "pq-e41790f43737ac03", "pq-a2fd2efdd72d7758"])RETIRED_IDS.add(id);
-const retired=id=>RETIRED_IDS.has(currentId(id));
+  const RETIRED_IDS=new Set(["mcq-011ced50ff0e95a7c2d36b7d", "mcq-019bf231802c4f0babcf3e65", "mcq-035772140143b94b98a3cfcc", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-073b9a7d0bcb3934f98309b1", "mcq-07d656d350160581b0bc7267", "mcq-09ff26e2548551d17575e9ed", "mcq-0f5a41d1ea056cf046c126a8", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-10e277586d2f7f61487d08fa", "mcq-11cda3cf800da67d87b7ef1e", "mcq-130d97e08ddb84a7858b4c55", "mcq-14e2e5ff163e497053d7130d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-20be0cad52ddc8e488192bbf", "mcq-2104f7bc0e98089cbf014728", "mcq-239f0c13003ce65b950cb76e", "mcq-27c9522f7399889d7b6d97f2", "mcq-297fb7e6f60e37619a03938c", "mcq-2a0e19fa9b6faf6858428b34", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-2b057944259328001d2b7de2", "mcq-2c112419b704cf2ee7c61fc6", "mcq-2c327c2b9f89ad81edc2adb4", "mcq-308fd50fb061d108ca145814", "mcq-321439623b418bc450fb8b55", "mcq-33ddccb3cf8b212727819548", "mcq-34337a8c30021c8cfb10d7f7", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-39dfcd43e2048d61f5739915", "mcq-3a9307f8035b13b33778beee", "mcq-3aa4068599e84cb1fc02b213", "mcq-3afbf0f9b72106238069c283", "mcq-3b739e5674dffc8044abd0f4", "mcq-3cb90368c2ed36db8f6675e3", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-4383c4d92923a12de298515f", "mcq-445940e74ca4e81988f72948", "mcq-475269ffe6e67d4223caa928", "mcq-49cc0543456718a3076c6045", "mcq-4eb7d8c6ec78250e52740308", "mcq-4ec2588aabe3af775206f353", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-54c5288e90331e34de673c84", "mcq-5507c165c4e52230feb53668", "mcq-5590fc958a0c9be33349042f", "mcq-59f7f6afbb89778d1f176255", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-62185f4e4e3506551c73d2aa", "mcq-62ca800059668ecc4185efea", "mcq-660fc34f37f3fe1432f26a67", "mcq-66c7b713ba79de02b490ed75", "mcq-66cfb59089803f7958244223", "mcq-66df9fb2064c7277ae4c8acf", "mcq-689864a7022e7275995b1be0", "mcq-699b4273355c31992364f1f1", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-6f8b4823d7eda84189604783", "mcq-74a0305090fcc330100088db", "mcq-78b26021e830fa359de80e66", "mcq-7db87995a797f5e507720fae", "mcq-8044e5976524be641141c648", "mcq-85fc106feb538a0c7bf7475a", "mcq-87ded8958c78f614611129e7", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-8d25fea5556f4c89b2cf5562", "mcq-90f12c9da219a8f407f8e65a", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-9f8d7037088960a8ef814358", "mcq-a123634fe43e01ca9d3ed602", "mcq-a5e6caf253e655dda8018c77", "mcq-a70b0f47b2d732cef02426c9", "mcq-a7166eeee0950320121fee29", "mcq-a9ee28406aba3bbef8715ceb", "mcq-ab85e9f80243ed93ba23123b", "mcq-af2450a26aa2622ff6b15272", "mcq-b06df8d06b254d4a88344a1c", "mcq-b1165d1cc2f7176dcde22187", "mcq-b4f4cd298cb9dc69bfec895a", "mcq-b76c93838a260bf35155ca1f", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-c34569120a71dde31a3d8c16", "mcq-c896abd73d775364b49421ad", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-cd6be951aac49e6e00a15063", "mcq-cfcb08dc21c429cd1042b522", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-d83b57579731130f5223d128", "mcq-d979aae832677997cb1ec3a5", "mcq-d9e9b335f768d1e86d09bef0", "mcq-db0c9a824f90f89b3788d4ac", "mcq-db45546407640bceabe83264", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-e2100ebcbca4dd2867150799", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-e74765c6da8535f2c44c9733", "mcq-eb930fa58023870834e4de2a", "mcq-f30028539307c40ad42d8153", "mcq-f9f713a941f2f2e330c614bc", "mcq-fbaf9e3019b3dc8782080787", "pq-23abe77085e0962a", "pq-360aa2c895cb3cd1", "pq-64bbb64fddb70eea", "pq-7a57ddb7095bc9b7", "pq-a2fd2efdd72d7758", "pq-ae821b7a55192bb9", "pq-b3537a90293e0b50", "pq-cb14bd17ee05e7b4", "pq-dc13c51df95e9a1d", "pq-e20bf98031cf2692", "pq-e41790f43737ac03", "pq-f1a85e6715d71bd6", "pq-f6b9af67b02c2d05"]);
+  const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
@@ -463,7 +450,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   }
   let questionExplanation;
   function questionExplanationAPI(){
-    return questionExplanation ||= HazzardCreateQuestionExplanation({isProseRange, proseWalker, questionScript, optionOrder, escape, rich});
+    return questionExplanation ||= HazzardCreateQuestionExplanation({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, questionImagesHTML});
   }
   const explanationText=(...args)=>questionExplanationAPI().explanationText(...args);
   const summaryPassage=(...args)=>questionExplanationAPI().summaryPassage(...args);
@@ -859,12 +846,20 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     const cell=value=>table.direction==='rtl'?rich(value):String(value).split(/(\d+(?:[.,]\d+)*(?:\s*[-\u2013\u2212]\s*\d+(?:[.,]\d+)*)?)/g).map((part,i)=>i%2?'<span class="mcq-lab-number">'+escape(part)+'</span>':escape(part)).join('');
     return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table" dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead><tbody>'+table.rows.map(row=>'<tr>'+row.map((v,i)=>i===0?'<th scope="row">'+cell(v)+'</th>':'<td>'+(table.header[i]?.startsWith('Value')?'<strong>'+cell(v)+'</strong>':cell(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+stem(q.q.slice(at+table.span.length));
   }
-  function questionImageHTML(url,i){
+  // Retain the full, ordered image list for offline and saved sessions. Only
+  // the diagnostic images belong above the choices. Teaching figures follow
+  // the graded explanation on every route that can show it.
+  function questionImagesHTML(q,feedback=false){
+    const images=q.images||[],cut=q.stemImageCount??images.length;
+    return images.flatMap((url,i)=>(i>=cut)===feedback?[questionImageHTML(url,i,feedback)]:[]).join('');
+  }
+  function questionImageHTML(url,i,feedback){
+    const label=(feedback?'Explanation image ':'Question image ')+(i+1);
     const d=window.HazzardQuestionImages?.[String(url||'').split('/').pop()];
     const w=d?.[0],h=d?.[1];
     const btnStyle=w&&h?' style="width:min(100%,'+w+'px)"':'';
     const imgAttrs=w&&h?' width="'+w+'" height="'+h+'" loading="lazy" decoding="async" style="width:100%;height:auto;aspect-ratio:'+w+'/'+h+'"':' loading="lazy" decoding="async"';
-    return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge question image '+(i+1)+'"'+btnStyle+'><img src="'+escape(url)+'" alt="Question image '+(i+1)+'"'+imgAttrs+'></button>';
+    return '<button class="mcq-image" data-image="'+i+'" aria-label="Enlarge '+label.toLowerCase()+'"'+btnStyle+'><img src="'+escape(url)+'" alt="'+label+'"'+imgAttrs+'></button>';
   }
   const FAILED_NOTES_KEY='hazzard-failed-error-notes-v1';
   const failedNotes=new Map();
@@ -1157,9 +1152,12 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
   function unanswered(rows,answers){return rows.filter(q=>!answered(q,answers instanceof Map?answers.get(q.id):answers?.[q.id]));}
   // A set's questions not answered right: stateOf gives this sitting's answer; with the attempt log, a question's first try
   // decides (a later right answer does not hide a first-try miss).
+  // First-try credit is attached to the stable ID, even when the current
+  // wording must be opened without showing the old choice.
+  const firstAttempt=entries=>entries?.find(e=>e[4]==='answer'&&e[2]===1&&!e[5]);
   function misses(list,stateOf,{log=null,accepted=q=>q.accepted||[q.c]}={}){
     return list.filter(q=>{
-      const answer=stateOf(q),first=log?.[q.id]?.find(entry=>entry[4]==='answer'&&entry[2]===1&&!entry[5]);
+      const answer=stateOf(q),first=firstAttempt(log?.[q.id]);
       if(!answered(q,answer))return true;
       if(first)return first[1]!=='c';
       const grade=standing(q,answer);
@@ -1351,7 +1349,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
     json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,proseWalker,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,
     standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
@@ -1360,7 +1358,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answered,standing,answeredToday,attemptsLabel,gradesSaved,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImageHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answered,standing,firstAttempt,answeredToday,attemptsLabel,gradesSaved,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLinkLabel,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

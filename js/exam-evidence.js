@@ -863,7 +863,14 @@ window.HazzardEvidence = (() => {
     const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
     const mkPageHref=p=>pageURL(p);
     const findIn=(list,pred)=>list?.find(p=>p.available&&pred(p))||null;
-    const verifiedOn=pNum=>findIn(ref?.pages,p=>!p.citationOnly&&p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum);
+    // A related lesson can quote a Ministry circular or a yearbook. Only a
+    // printed page inside this book chapter can replace its generic page link.
+    const teaching=(ref?.relatedTeaching||[]).map(t=>{
+      const printed=tocChapters.some(c=>String(c.chapter)===String(t.chapter)&&c.start<=t.page&&t.page<=c.end);
+      return {...t,available:true,page:printed?Number(t.page):0};
+    });
+    const verifiedOn=pNum=>findIn(ref?.pages,p=>!p.citationOnly&&p.page===pNum)||findIn(ref?.supportPages,p=>p.page===pNum)
+      ||findIn(teaching,p=>p.page===pNum);
     const verifiedInRange=(a,b)=>verifiedOn(a)||findIn(ref?.pages,p=>!p.citationOnly&&p.page>=a&&p.page<=b)||findIn(ref?.supportPages,p=>p.page>=a&&p.page<=b);
     let readHref='',readChapter='',readPage=0,readAnchor='',readLabel='',isBookPage=false,isChapterOnly=false,hasRelatedTeaching=false;
     const extraReadLinks=[],seenHref=new Set(),seenPage=new Set();
@@ -910,9 +917,6 @@ window.HazzardEvidence = (() => {
         seenPage.add(sp.page);
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
-      for(const t of ref?.relatedTeaching||[]){
-        pushExtra(teachingURL(t),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
-      }
       for(const rp of ref?.pages||[]){
         if(!rp.available||parsed.pageSet.has(rp.page)||seenPage.has(rp.page))continue;
         seenPage.add(rp.page);
@@ -949,8 +953,8 @@ window.HazzardEvidence = (() => {
         readHref=mkPageHref({chapter:readChapter,page:readPage,anchor:readAnchor});
         readLabel='Open book passage · p. '+readPage;
         isBookPage=true;
-      }else if(ref?.relatedTeaching?.length){
-        const t=ref.relatedTeaching[0];
+      }else if(teaching.length){
+        const t=teaching[0];
         readChapter=String(t.chapter);
         readPage=Number(t.page||0);
         readAnchor=t.anchor;
@@ -982,8 +986,8 @@ window.HazzardEvidence = (() => {
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
     }
-    for(const t of ref?.relatedTeaching||[]){
-      pushExtra(teachingURL(t),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
+    for(const t of teaching){
+      if(!t.page||!seenPage.has(t.page))pushExtra(teachingURL(t),'Teaching passage · '+t.label,'teaching',t.page);
     }
     for(const ch of parsed?.pdfChapters||[]){
       if(ch!==readChapter)pushExtra('?chapter='+ch+'&examBack=1&chapterTop=1','Read chapter '+ch,'chapter');

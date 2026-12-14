@@ -1,4 +1,4 @@
-window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScript, optionOrder, escape, rich})=>{
+window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, questionImagesHTML})=>{
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
     const letters=questionScript(q).letters,display=new Map(order.map((original,i)=>[original,i]));
@@ -288,6 +288,21 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
     const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
     label.textContent='Sources'+(shownWorks.size?' ('+shownWorks.size+')':'');
+    // Wrapped lesson links on adjacent lines have overlapping touch padding.
+    // Keep page numbers inline and give each named destination its own row.
+    for(const group of fold.querySelectorAll('.mcq-ref-links')){
+      const links=group.querySelectorAll('a[href]');
+      if(links.length<2)continue;
+      let previous=group.closest('p')||group;
+      for(const link of links){
+        if(/^(?:p+\.|עמ[׳'])?\s*\d+(?:\s*[-–]\s*\d+)?$/u.test(link.textContent.trim()))continue;
+        const separator=link.previousSibling;
+        if(separator?.nodeType===3&&separator.data.trim()==='·')separator.remove();
+        const row=document.createElement('p');row.dir='auto';
+        row.append(link);previous.after(row);previous=row;
+      }
+      if(!group.textContent.trim())group.remove();
+    }
     for(const row of fold.querySelectorAll('p'))linkRow(row);
     section.append(fold);
   }
@@ -599,7 +614,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
   // summary line, with his answer highlights when asked.
   function explanationSection(q,order=optionOrder(q)){
     return '<section class="mcq-explanation" dir="auto" lang="'+questionScript({q:q.explanation}).lang+'"><div class="mcq-mixed" dir="auto">'+
-      explanationHTML(q,order)+'</div>'+explanationReviewHTML(q)+'</section>';
+      explanationHTML(q,order)+'</div>'+questionImagesHTML(q,true)+explanationReviewHTML(q)+
+      (q.imageCredit?'<p class="mcq-source-note" data-answer-citation dir="auto">'+escape(q.imageCredit)+'</p>':'')+'</section>';
   }
   function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false}={}){
     if(!section)return;
