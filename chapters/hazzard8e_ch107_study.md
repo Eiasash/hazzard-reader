@@ -87,7 +87,7 @@ Follow patients closely during the first months for safety, tolerability, and vi
 **Algorithm — HIV testing, immediate ART initiation, and longitudinal monitoring (p. 1720–1721)**
 
 ```flow
-Screen adults and test unexplained cytopenias, zoster, neuropathy, weight loss, or cognitive change with fourth-generation HIV-1/2 antibody plus p24 antigen immunoassay (add HIV-1 RNA PCR if acute exposure within 5–7 days before p24 turns positive) (p. 1720)
+Screen adults and test unexplained cytopenias, zoster, neuropathy, weight loss, or cognitive change with fourth-generation HIV antibody plus p24 antigen immunoassay (add HIV-1 RNA PCR if recent exposure or acute symptoms, because p24 turns positive only about 5–7 days after RNA is detectable) [p. 1720]
 HIV infection confirmed on HIV-1/2 differentiation assay or HIV-1 RNA PCR (p. 1720)?
 yes: Link immediately to an HIV specialist and start ART regardless of CD4+ count (typically INSTI plus 1 or 2 NRTIs); once suppressed for 6–12 months with CD4+ >350–500 cells/µL, monitor viral load every 6 months and CD4+ annually or less (pp. 1720–1721)
 no: HIV excluded; address underlying cause of presenting signs and repeat testing if ongoing exposure risk exists (p. 1720)
@@ -363,11 +363,11 @@ Reconstitute lyophilized gE with liquid adjuvant and inject **0.5 mL intramuscul
 
 At publication, guidelines gave no formal recommendation for immunocompromised adults. Immune compromise was not a contraindication, supporting **individualized shared decisions**.
 
-Trials of 100 to 1000 patients showed **immunogenicity without safety concerns** across immunocompromised groups. Efficacy was proven in several populations:
+Trials of 100 to 1000 patients showed **immunogenicity without safety concerns** across immunocompromised groups. Efficacy was proven in these populations, except the last:
 - Hematopoietic stem cell transplant (HSCT; efficacy 68%)
 - Hematologic malignancies (efficacy 87%)
 - Immune-mediated diseases (efficacy 91%)
-- Kidney transplant, solid tumors on chemotherapy, and HIV
+- Kidney transplant, solid tumors on chemotherapy, and HIV (immunogenicity and safety only)
 
 ```chart
 type: bar

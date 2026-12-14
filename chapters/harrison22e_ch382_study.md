@@ -75,8 +75,8 @@ Examine the **28 easily palpated joints** (PIPs, MCPs, wrists, elbows, shoulders
 <p data-content-block="how-to-read"><strong>How to read the motor strength grades</strong></p>
 
 * **What it is for:** the Medical Research Council grading of muscle strength used in the neurologic and musculoskeletal examination; the pattern of weakness matters as much as the grade.
-* **The grades:** 0 no movement; 1 flicker or trace contraction without movement at the joint; 2 movement with gravity eliminated; 3 movement against gravity but not against resistance; 4 movement against resistance (4− mild, 4 moderate, 4+ strong resistance); 5 full power.
-* **In words:** paralysis (0), severe weakness (2, gravity eliminated), moderate weakness (3, against gravity only), mild weakness (4, against moderate resistance), full strength (5).
+* **The grades:** 0 no movement; 1 flicker or trace contraction without movement at the joint; 2 movement with gravity eliminated; 3 movement against gravity but not against resistance; 4 movement against resistance (4− mild, 4 moderate, 4+ strong resistance); 5 full power [p. 3381].
+* **In words:** paralysis (0), severe weakness (2, gravity eliminated), moderate weakness (3, against gravity only), mild weakness (4, against moderate resistance), full strength (5) [p. 3381].
 * **Exam trap:** grade 3 is the gravity line: lifting the limb against gravity alone is 3, and only resistance moves the grade to 4; grade 2 needs the limb supported so gravity is removed.
 * **Memory hook:** count up from nothing: **0** nothing, **1** a flicker, **2** with no gravity, **3** beats gravity, **4** beats your hand, **5** beats you both (full).
 
@@ -88,7 +88,7 @@ Examine the **28 easily palpated joints** (PIPs, MCPs, wrists, elbows, shoulders
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Distinguish <strong>grade 0/5</strong> (no movement or flicker at all) from <strong>1/5</strong> (palpable twitch), and <strong>grade 3/5</strong> (active lift against gravity without resistance) from <strong>2/5</strong> (gravity eliminated) (p. 2942).</p></div>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 382, pp. 2941–2945; Table 382-3; Figs. 382-3, 382-4, 382-5.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 382, pp. 2941–2945; Table 382-3; Figs. 382-3, 382-4, 382-5; Harrison 22e, p. 3381.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-57c893ac288cd17663b1e3c3">Asked 1x · 2025</a></p>
 
 ## Laboratory tests, serology, and synovial fluid analysis
@@ -115,7 +115,7 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 - **Calcium pyrophosphate dihydrate (pseudogout):** short, **rhomboid-shaped**, **positively birefringent** (p. 2946).
 - **Infection and crystals can coexist.** Obtain a Gram stain and culture when joint infection is possible, even if crystals are present (p. 2946). June 2025 Q130 received credit for all choices. In nongonococcal bacterial arthritis, the infectious arthritis chapter describes neutrophil-rich fluid and **positive synovial cultures in most cases**. Glucose may be low and lactate dehydrogenase high, but neither finding is specific (pp. 1056–1057).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In an 80-year-old with visibly swollen, erythematous joints, <strong>never dismiss active synovitis as "normal aging"</strong>—yet recognize that <strong>ESR is less specific with age</strong> and <strong>low-titer RF/ANA appear in up to 15% of healthy older adults</strong>, so RF lacks high positive predictive value on its own (pp. 2941, 2945).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> In an older adult with visibly swollen, erythematous joints, <strong>never dismiss active synovitis as "normal aging"</strong>—yet recognize that <strong>ESR is less specific with age</strong> and <strong>low-titer RF/ANA appear in up to 15% of older adults</strong>, so RF lacks high positive predictive value on its own [pp. 2941, 2945].</p></div>
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Synovial fluid thresholds: 2k – 50k – 75%</strong></summary><div class="memory-hook-body"><ul><li><strong>&lt;2000/μL</strong> = noninflammatory (clear, strings).</li><li><strong>2000–50,000/μL</strong> = inflammatory (turbid, no string).</li><li><strong>&gt;50,000/μL and &gt;75% PMNs</strong> = septic until proven otherwise (Fig. 382-6, p. 2946).</li></ul></div></details>
 
@@ -175,7 +175,7 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 
 <details class="study-self-check" data-check-key="h382:recall-2"><summary>Why are RF, ANA, and ESR unreliable screening tests in older adults?</summary>
 
-<strong>ESR rises with normal aging</strong> (and renal insufficiency, hyperlipidemia, infection, malignancy), while <strong>low-titer RF and ANA appear in up to 15% of healthy older adults</strong>; meanwhile nearly 50% of active SLE or RA patients have normal ESR/CRP. Order serologies only to confirm a clinical suspicion, pairing RF with more specific anti-CCP for RA. (Harrison 22e, pp. 2941, 2945)
+<strong>ESR rises with normal aging</strong> (and renal insufficiency, hyperlipidemia, infection, malignancy), while <strong>low-titer RF and ANA appear in up to 15% of older adults</strong> [p. 2941]. Nearly 50% of active SLE or RA patients have normal ESR/CRP [p. 2945], so order serologies only to confirm a clinical suspicion, pairing RF with more specific anti-CCP for RA. (Harrison 22e, pp. 2941, 2945)
 
 </details>
 

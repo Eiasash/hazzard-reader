@@ -53,7 +53,7 @@ Table 15-2 (p. 209): a sample emergency department protocol for each of seven ge
 
 ![Table 15-2: Geriatric emergency department syndromes and sample policies or protocols (p. 209)](hazzard8e_ch15_table-15-2_p209.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a>; Rosenberg et al. 2014 (Geriatric Emergency Department Guidelines).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a>; Rosenberg et al. 2014 (Geriatric Emergency Department Guidelines); Brookdale 2024 and 2025 (Israeli ED visit and admission figures).</p>
 
 ## Delirium and cognitive screening
 
@@ -282,7 +282,7 @@ Generic tools fail to separate high- or low-risk subsets for return visits, decl
 - **ISAR and TRST (≥2):** fast checklist screens (ISAR >3 drugs; TRST ≥5 drugs), but meta-analysis shows poor discrimination (positive likelihood ratio 0.98–1.40) for return visits, decline, or death.
 - **CFS (≥5 = frail):** 9-point clinical judgment scale with strong 30-day mortality discrimination (AUC 0.81), though impact on return visits remains unproven.
 - **Decision rule:** do not rely on generic ED risk scores alone to gate care — pair baseline frailty judgment with universal delirium/fall bundles.
-- **Memory hook:** a likelihood ratio near **1** tells you nothing: the ED vulnerability tools sit at **1 to 1.5**, so "**one** means **none**".
+- **Memory hook:** pooled, ISAR, TRST and VIP have a positive likelihood ratio of **0.98 to 1.40**: a positive screen barely moves the risk.
 
 Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new tool derivation to test hybrid-effectiveness interventions. Option 2a refines screening with prehospital data, repeat exams, severity, and machine learning. Option 2b applies universal delirium and fall bundles. It reserves **Comprehensive Geriatric Assessment (CGA)** for high-resource settings or Plan-Do-Study-Act (PDSA) cycles.
 
@@ -371,7 +371,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 ![Figure 15-2 (continued): 4AT and Richmond Agitation-Sedation Scale panels of the emergency department delirium screening instruments (p. 211)](hazzard8e_ch15_figure-15-2-continued_p211.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>
+<p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a>; <a href="?chapter=58#p884">Hazzard Ch 58 p. 884</a> (CAM); Brookdale 2024 (p. 135; Table 2.21, p. 164); Ministry of Health Director-General circular 22/03; Han et al. 2013 (DTS, bCAM); Han et al. 2015 (RASS); Platts-Mills et al. 2020 (Senior Aid); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Kaeppeli et al. 2020 (CFS).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>
 
 ## Israeli context
@@ -421,7 +421,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <details class="study-self-check" data-check-key="15s:recall-14"><summary>Can generic post-ED vulnerability scores reliably separate all high- and low-risk patients?</summary>
 
-<strong>No</strong>; generic scores lack accuracy (LR+ ~0.98–1.40), and CFS (30-day mortality AUC 0.81) has undetermined benefit for returns or decline. (<a href="?chapter=15#p214">p. 214</a>)
+<strong>No</strong>; generic scores lack accuracy. Carpenter et al. pooled LR+ ~0.98–1.40 for ISAR, TRST and VIP. Kaeppeli et al. found CFS 30-day mortality AUC 0.81. Its benefit for returns or decline is undetermined. [<a href="?chapter=15#p214">p. 214</a>, <a href="?chapter=15#p217">217</a>]
 
 </details>
 
@@ -493,13 +493,13 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <details class="study-self-check" data-check-key="15s:recall-11"><summary>How did STRIDE, IMPROveFALL, and GAPcare compare on fall prevention outcomes?</summary>
 
-<strong>Only GAPcare (ED PT/pharmacy) cut 6-month revisits</strong> (all-cause IRR 0.47; fall-related 0.34); STRIDE and IMPROveFALL showed no significant fall reduction. (<a href="?chapter=15#p213">pp. 213–214</a>)
+<strong>Only GAPcare (ED PT/pharmacy) cut 6-month revisits</strong> (Goldberg et al.: all-cause IRR 0.47; fall-related 0.34). STRIDE did not prevent the first injurious fall. IMPROveFALL had no significant effect on time to first fall. (<a href="?chapter=15#p213">pp. 213–214</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="15s:recall-12"><summary>Which outcome does the Clinical Frailty Scale (CFS) predict well in the ED, and which outcomes remain unproven?</summary>
 
-<strong>CFS accurately predicts 30-day mortality (AUC 0.81)</strong>, while stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (<a href="?chapter=15#p217">p. 217</a>)
+<strong>CFS accurately predicts 30-day mortality.</strong> Kaeppeli et al. found AUC 0.81. Stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (<a href="?chapter=15#p217">p. 217</a>)
 
 </details>
 

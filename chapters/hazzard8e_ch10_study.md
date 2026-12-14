@@ -168,7 +168,7 @@ Most medical cases do not require documenting a formal cognitive test score. Ide
 - The condition, alternatives (including no treatment), and outcomes
 - Personal appreciation, reasoning, values, and expressed choice
 
-Under Israeli law, informed consent requires disclosing six core facts before treatment. Patients must understand these details before deciding:
+Under Israeli law, informed consent requires disclosing five items before treatment. Patients must understand these details before deciding:
 
 - Diagnosis and prognosis
 - Treatment nature and expected benefit

@@ -140,7 +140,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 
 | Israeli statute | Key thresholds | Clinical decision rules |
 | --- | --- | --- |
-| Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14) | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
+| Patient's Rights Law (1996). | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
 | Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a)); final stage **≤2 weeks** (§8(b)); capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment; allows withholding or non-renewal of cyclic treatment (§§19–21). Without capacity: food may be withheld only in the final stage; fluids only if they cause suffering or harm (§§16–17). |
 
@@ -243,8 +243,8 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | 75%–90% | Patients wanting to know difficult news (in studies) | — |
 | >50% | Frail older adults without prior talk wanting prognosis (in one study; ask permission first) | — |
 | 3rd | Hearing loss rank among chronic conditions reported by older adults | — |
-| 6 months | Temporary decision-maker validity (Patient's Rights Law §14) | — |
-| 1 year | Medical power of attorney not filed with the Administrator General (Legal Capacity Law §32) | — |
+| 6 months | Temporary decision-maker validity (Patient's Rights Law §14א) | — |
+| A year | Medical power of attorney not filed with the Administrator General (Legal Capacity Law §32יז(ב)) | — |
 | ≤6 months | Dying patient: life expectancy cutoff (Dying Patient Law 2005, §8(a)) | — |
 | ≤2 weeks | Final stage, several vital systems failed (Dying Patient Law §8(b)): in a suffering patient without capacity, food may be withheld according to known wishes; fluids stay mandatory unless they cause suffering or harm (§17) | — |
 | 17 years | Minimum age for medical capacity (Dying Patient Law, 2005) | — |
@@ -341,7 +341,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:12"><summary>How should clinicians communicate an uncertain prognosis in a multimorbid older adult?</summary>
 
-<strong>State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios</strong>, validate with NURSE, and focus on present steps. (<a href="?chapter=71#p1090">p. 1090</a>)
+<strong>State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios</strong>, validate with NURSE, and focus on present steps. [pp. <a href="?chapter=71#p1094">1094</a>, <a href="?chapter=71#p1090">1090</a>]
 
 </details>
 
