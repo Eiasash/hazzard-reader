@@ -218,7 +218,7 @@ In REDUCE (Reduction by Dutasteride of Prostate Cancer Events), 4-year progressi
 
 ### 5-ARI adverse effects and cancer risk
 
-Because 5-ARIs lower PSA by 40%–60%, establish a new PSA baseline after at least 6 months. Sexual adverse effects occur 8% more often than with placebo. These include reduced libido (~6%), impotence (~8%), decreased ejaculate volume, and gynecomastia.
+Because 5-ARIs lower PSA by 40%–60%, establish a new PSA baseline after at least 6 months. Sexual dysfunction with finasteride is 8 percentage points higher than with placebo (absolute difference). These include reduced libido (~6%), impotence (~8%), decreased ejaculate volume, and gynecomastia.
 
 Cohort data on depression conflict, and no link exists with osteoporosis or hip fracture. The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
 

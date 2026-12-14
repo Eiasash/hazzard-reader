@@ -74,7 +74,7 @@ Distinguish asymptomatic screening from diagnostic workup. Screening imposes an 
 
 Colonoscopy completion falls with age (78%–86% at 70 or older, 52%–95% at 80 or older). Capsule endoscopy requires bowel preparation (carrying electrolyte risk) and follow-up colonoscopy if positive.
 
-Hazzard's textbook schedule starts average-risk screening at age **50**. Options are flexible sigmoidoscopy, barium enema, or CT colonography every 5 years, or colonoscopy every 10 years. People with prior adenomas, CRC, or family history follow surveillance protocols. Because life expectancy at 80–85 varies by comorbidity and function, individualize when to stop screening.
+Hazzard's textbook schedule starts average-risk screening at age **50**. Options are flexible sigmoidoscopy, barium enema, or CT colonography every 5 years, or colonoscopy every 10 years. People with prior adenomas, CRC, or family history follow surveillance protocols. The US Preventive Services Task Force (USPSTF) suggests individualizing CRC screening at ages 76 to 85 and stopping at age 86 or older.
 
 **Algorithm — colorectal cancer screening stopping decision in older adults (p. 1440)**
 
@@ -302,7 +302,7 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | 70 years | Median age at pancreatic cancer presentation | 2023 |
 | 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter | — |
+| 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter. USPSTF suggests individualizing at ages 76–85 and stopping at ≥86 years | — |
 | 50–74 years | Average-risk annual fecal immunochemical test (FIT) screening range in Israel; colonoscopy if positive | — |
 | ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |

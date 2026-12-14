@@ -230,7 +230,7 @@ Institutional data from July 2015 to June 2016 highlight the severe clinical tol
 | :--- | :--- | :--- |
 | Mean hospital length of stay | 12 days | 4 days (8-day difference) |
 | Discharged home | 30% | 70% |
-| In-hospital mortality | 10% | Less than 1% |
+| Mortality | 10% | Less than 1% |
 
 These observational gaps may partly reflect differences in baseline frailty and illness severity rather than delirium alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days. The hospital has since taken steps to scale up the program, with potential expansion to post-acute and home care and a focus on underserved primary care clinics.
 

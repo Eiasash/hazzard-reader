@@ -55,13 +55,13 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 | **FRAIL** | **≥3/5** self-report (Fatigue, Resistance, Ambulation, Illnesses, Loss of weight) | Rapid interview/phone screen; no equipment |
 | **Edmonton (EFS)** | 9 domains, **0–17** (includes clock draw & Timed Up and Go [TUG]) | Multidomain bedside assessment |
 | **Vulnerable Elders Survey (VES-13)** | **≥3/10** (age, self-rated health, function) | Self-report oncology/community vulnerability |
-| **Gill / Brief Frailty** | Gill: **3-m walk >10 s** or chair stand; Brief: **0–3** (cognitive, ADL, mobility) | Fast gait/chair or clinic screen |
+| **Gill / Brief Frailty** | Gill: **10-ft walk back and forth >10 s** or cannot stand from the chair. Brief: **four levels** (cognitive, ADL, mobility) | Fast gait/chair or clinic screen |
 
 **How to read frailty scales and screening instruments**
 
 - **Continuous ratio vs bedside judgment:** **Frailty Index (FI)** divides deficits present by deficits considered (at least 30–40 deficits; ceiling **~0.7**); **CFS (1–9)** judges baseline dependence 2 weeks before the acute illness (1–3 fit, 4 vulnerable, 5 IADLs, 6 IADL + bathing/dressing, 7 total care stable, 8 end-of-life, 9 terminal <6 mo).
 - **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
-- **Performance & multidomain clinic screens:** **Edmonton (0–17)** includes clock draw and TUG; **Gill** flags 3-m walk >10 s or chair stand.
+- **Performance & multidomain clinic screens:** **Edmonton** includes clock draw and TUG; **Gill** flags a 10-ft walk back and forth >10 s or inability to stand from the chair.
 
 Table 42-3 (p. 621): items and scoring of eight frailty tools, with the wording of the original seven-category Clinical Frailty Scale (version 2.0 has nine).
 
@@ -155,7 +155,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-2"><summary>What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?</summary>
 
-<strong>Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity</strong>; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. (<a href="?chapter=42#p619">p. 619</a>)
+<strong>Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity</strong>; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. [<a href="?chapter=42#p619">pp. 619</a>, <a href="?chapter=42#p621">621</a>]
 
 </details>
 
@@ -185,7 +185,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-7"><summary>How is Rockwood&apos;s Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?</summary>
 
-<strong>Unweighted ratio of deficits present to total considered</strong> (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. (<a href="?chapter=42#p620">p. 620</a>)
+<strong>Unweighted ratio of deficits present to total considered</strong> (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. [<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p623">623</a>]
 
 </details>
 

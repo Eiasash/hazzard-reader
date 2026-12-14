@@ -98,7 +98,7 @@ Figure 58-2 (p. 887): flowchart for suspected delirium, from baseline and screen
 
 ![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
 
-> **Clinical distinction.** The flowchart ends *"Avoid benzodiazepines and other psychoactive drugs"* and gives starting doses only. The text on [p. 889](?chapter=58#p889) carries what the figure leaves out: benzodiazepines remain the treatment of choice for delirium from seizures and alcohol- or medication-related withdrawal, and the 24-hour maximum for each antipsychotic. The figure gives risperidone as 0.25 mg; the text gives 0.25–0.5 mg.
+> **Clinical distinction.** The flowchart ends *"Avoid benzodiazepines and other psychoactive drugs"* and gives starting doses only. The text [<a href="?chapter=58#p889">p. 889</a>] carries what the figure leaves out: benzodiazepines remain the treatment of choice for delirium from seizures and alcohol- or medication-related withdrawal, the 24-hour maximum for each atypical antipsychotic, and the limit on the total haloperidol loading dose. The figure gives risperidone as 0.25 mg; the text gives 0.25–0.5 mg.
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
@@ -139,7 +139,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 - **COVID-19:** In one study, delirium ranked 6th among ED presenting symptoms (sometimes without respiratory signs), and it may be prolonged by isolation, personal protective equipment, and deep sedation.
 - **Decision-making capacity:** Neither a delirium diagnosis nor Mini-Cog settles capacity; when a procedure can safely wait, return during a **lucid interval** and assess understanding, appreciation, reasoning, and choice (surrogate decision makers represent the patient when a decision cannot wait).
 - **Postacute rehab & long-term care (LTC):** In prior studies, **16%** of rehab admissions met full CAM and **50%** had subsyndromal delirium; **>50%** remained delirious at 1 month, and only those clearing within **2 weeks** regained prehospital function. In LTC, delirium heralds acute illness/hospitalization.
-- **End-of-life care:** Affects **>80%** (up to 83%). Align workup and sedation with care goals, treat reversible comfort triggers (meds, hypoxia, hypoglycemia, dehydration), use non-drug care and haloperidol first-line (although a recent randomized trial did not support haloperidol), and add short-acting **lorazepam 0.5–1.0 mg PO, IV or subcutaneously** for severe refractory agitated delirium.
+- **End-of-life care:** Affects **>80%** (up to 83%). Align workup and sedation with care goals, treat reversible comfort triggers (meds, hypoxia, hypoglycemia, dehydration), use non-drug care and haloperidol first-line (although a recent randomized trial did not support haloperidol), and add a short-acting agent titrated to effect (**lorazepam, starting dose 0.5–1.0 mg PO, IV or subcutaneously**) for severe refractory agitated delirium.
 
 > Current practice (not the book): A palliative trial favored placebo over haloperidol and risperidone for distressing delirium symptoms, with worse survival on haloperidol (hazard ratio 1.73); for palliative sedation the European Association for Palliative Care (EAPC) starts with midazolam (half the initial dose over age 60) — Agar et al., JAMA Internal Medicine, 2017; EAPC palliative sedation framework, 2024.
 
@@ -149,7 +149,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 ## Book quirks
 
 - Onset is listed as hours to days in the differential table vs hours to weeks in the evaluation algorithm.
-- The management algorithm bans benzodiazepines broadly and omits 24-hour antipsychotic caps, whereas the text allows withdrawal/seizure exceptions and lists maximums.
+- The management algorithm bans benzodiazepines broadly and omits 24-hour atypical antipsychotic caps and the haloperidol loading-dose cap, whereas the text allows withdrawal/seizure exceptions and lists those limits.
 
 ## Key numbers
 
@@ -157,7 +157,7 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 |---|---|---|
 | Bedside screens | 4 A's Test (4AT) ≥4 = possible delirium (1–3 = possible cognitive impairment); Ultra-Brief Confusion Assessment Method (UB-CAM): 2-item screen (weekday, months backward; ≥1 error) → 3-minute diagnostic CAM | [p. 884](?chapter=58#p884), [Ch. 15 p. 211](?chapter=15#p211) · 2026, 2024 |
 | Haloperidol & atypicals | Haloperidol 0.25 mg by mouth, intramuscularly or intravenously (IV only in monitored settings); may repeat every 30 min after rechecking vitals until awake and manageable (most antipsychotic-naive patients ≤2.5 mg total load; then ½ the load divided over 24 h, tapered over 48 h as agitation resolves); 24-h max: quetiapine 25, olanzapine 10, risperidone 1.5 mg | [p. 889](?chapter=58#p889) · 2026, 2024 |
-| End-of-life & lorazepam | >80% (up to 83%) at end of life; lorazepam 0.5–1.0 mg by mouth, IV or subcutaneously for severe refractory agitation | [p. 880](?chapter=58#p880), [p. 890](?chapter=58#p890) · 2026, 2025 |
+| End-of-life & lorazepam | >80% at end of life. Up to 83% in some estimates. Use a short-acting agent titrated to effect for severe refractory agitation. Lorazepam, starting dose 0.5–1.0 mg by mouth, IV or subcutaneously. | [<a href="?chapter=58#p880">pp. 880, 890</a>] · 2025. 2026 |
 | 5 hospital precipitants | 2–4× each: restraints, malnutrition, >3 medications added prior day, bladder catheter, iatrogenic event (2×); drugs ≥30% (anticholinergics 5–12×) | [p. 882](?chapter=58#p882) · 2023, 2021 |
 | Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); intensive care unit (ICU) 4× in-hospital and 6× 6-month mortality, emergency department 7× 6-month; raises later dementia risk; lumbar puncture, brain imaging or electroencephalography (EEG) probably indicated in <5%–10% of cases | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 884](?chapter=58#p884), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
 | Prevention & CAM | Up to 50% preventable; Hospital Elder Life Program (HELP) protocol and hip-fracture geriatric consultation each cut risk 40%; CAM 94%–100% sensitivity, 90%–95% specificity | [p. 880](?chapter=58#p880), [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887) · 2023 |
@@ -255,7 +255,7 @@ Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting
 
 <details class="study-self-check" data-check-key="58s:recall-7"><summary>How strongly does dementia predispose to delirium, and what are the 6-month resolution and 1-year cognitive outcomes after delirium?</summary>
 
-<strong>2–5-fold risk (~2/3 have dementia)</strong>; symptoms last ≥1 month, as few as 20% resolve at 6 months, impairing cognition ≤1 year (incident dementia risk). (<a href="?chapter=58#p881">p. 881</a>)
+<strong>Dementia confers a two- to fivefold risk of delirium</strong> [<a href="?chapter=58#p881">p. 881</a>]. <strong>Up to two-thirds of delirious patients have underlying dementia</strong> [<a href="?chapter=58#p881">p. 881</a>]. Symptoms typically last a month or more, with as few as 20% attaining complete resolution at 6 months [<a href="?chapter=58#p884">p. 884</a>]. Cognition can remain affected for up to a year, with increased risk of incident dementia [<a href="?chapter=58#p884">p. 884</a>].
 
 </details>
 
@@ -341,7 +341,7 @@ Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting
 
 <details class="study-self-check" data-check-key="58s:recall-15"><summary>When are benzodiazepines the treatment of choice in delirium, and what dose of lorazepam does Hazzard recommend for severe agitated delirium at the end of life?</summary>
 
-<strong>Seizures or alcohol/medication withdrawal</strong>; at end of life (>80%, up to 83%), add short-acting lorazepam 0.5–1.0 mg PO/IV/SQ for severe agitated delirium. (<a href="?chapter=58#p889">p. 889</a>)
+<strong>Seizures and alcohol- or medication-related withdrawal syndromes</strong> [<a href="?chapter=58#p889">p. 889</a>]. At the end of life, delirium affects >80% of patients [<a href="?chapter=58#p890">p. 890</a>]. Estimates reach up to 83% at the end of life [<a href="?chapter=58#p880">p. 880</a>]. When sedation is needed for severe agitated delirium, choose a short-acting agent titrated to effect [<a href="?chapter=58#p890">p. 890</a>]. Lorazepam (starting dose 0.5–1.0 mg PO, IV, or SQ) is the agent of choice [<a href="?chapter=58#p890">p. 890</a>].
 
 </details>
 
