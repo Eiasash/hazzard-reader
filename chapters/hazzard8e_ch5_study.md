@@ -16,18 +16,18 @@ Study summary of Chapter 5; the book and the full chapter are the reference.
 - Demographically, men and women age at similar rates. Adult mortality doubles at nearly the same pace in both sexes.
 - Women resist many fatal diseases better or develop them later. Defining aging by disease onset therefore shifts the interpretation.
 - Death certificates often misattribute chronic diseases. Evolving diagnostic definitions also complicate comparisons across decades.
-- Alzheimer disease and other dementias are key exceptions to the female survival advantage. Both longer survival and higher late-life prevalence contribute.
-- Menopause lowers ovarian hormones abruptly, whereas testosterone falls gradually in men. Hormone replacement does not extend longevity in either sex.
+- Alzheimer disease and other dementias are key exceptions to the female survival advantage. Both longer survival and greater susceptibility contribute.
+- Menopause lowers ovarian hormones abruptly, whereas testosterone falls gradually in men. Female hormone therapy does not extend longevity, and testosterone offers limited benefit in normal older men.
 
 **The health-survival paradox**
 - Women survive longer yet report more physical illness, symptoms, and functional limitations. They also use health services more often.
-- Symptom reporting may contribute to this pattern. However, it also holds across objective measures and diverse international settings.
+- Symptom reporting may contribute to this pattern. However, the same pattern holds in poor, culturally diverse countries, and evidence for the reporting explanation is uneven.
 - Income, education, race, behavior, and care access all interact with sex. One country's patterns cannot be generalized universally.
-- Mechanisms behind this paradox remain under study. Never assume an individual patient's health from sex alone.
+- Mechanisms behind this paradox remain under study. Sex alone does not predict an individual patient's health.
 
 ### Reading levels, slopes and causes of death
 
-In Sweden in 1773, period life expectancy at birth fell to 18 years. Half of all deaths occurred before age 5. Most adults who survived childhood lived into their 40s and 50s. Historical life expectancy at birth therefore reflects infant and childhood mortality more than adult survival.
+In Sweden in 1773, period life expectancy at birth fell to 18 years. About half of all deaths occurred before age 5. Most adults who survived childhood lived into their 40s and 50s. Historical life expectancy at birth therefore reflects infant and childhood mortality more than adult survival.
 
 On a logarithmic mortality plot, vertical height at a given age shows mortality level. The slope shows how fast mortality rises with age. From age 50, mortality rates double roughly every **8 years**, even across eras of improving survival. Distinguishing level from slope is essential when asking whether women age more slowly.
 
@@ -35,11 +35,11 @@ Women experience their first myocardial infarction roughly **8 years** later on 
 
 ### Start with the life table and its starting age
 
-The female survival advantage recurs across all 41 Human Mortality Database countries despite wide cultural and environmental differences. Sweden holds the longest demographic series, moderately reliable from 1751 and very reliable from 1860. Over that span, Swedish life expectancy rose from 18 to 83 years. Women outlived men in every single year both at birth and at age 50.
+The female survival advantage recurs across all 41 Human Mortality Database countries despite wide cultural and environmental differences. Sweden holds the longest demographic series, moderately reliable from 1751 and very reliable from 1860. Over that span, Swedish life expectancy dipped as low as 18 years in famine or epidemic years and has risen to 83 years today. Women outlived men in every single year both at birth and at age 50.
 
 Group-level patterns never guarantee that every woman outlives every man. They also cannot isolate the exact biological share of the gap. When interpreting mortality data, always specify the population, calendar period, and starting age. Compare older men and women using conditional survival at their current age rather than life expectancy at birth.
 
-Period life expectancy applies one calendar year's age-specific death rates to a hypothetical life course. In 2017 data, it reached **76 years** for men and 81 years for women. Life expectancy at age 50 removes infant mortality and early events like military combat. By contrast, cohort life expectancy tracks one birth year until every cohort member dies.
+Period life expectancy applies one calendar year's age-specific death rates to a hypothetical life course. In Israel in 2025, it was **81.4 years** for men and 85.9 years for women (Central Bureau of Statistics (CBS) release 344/2026). Life expectancy at age 50 removes infant mortality and early events like military combat. By contrast, cohort life expectancy tracks one birth year until every cohort member dies.
 
 ### Early-life shocks and cumulative survival
 
@@ -47,7 +47,7 @@ Figure 5-1 shows why starting age matters when early-life mortality is high. In 
 
 Today, 5% or fewer deaths in most industrialized countries occur before age 50. However, early-life catastrophes still leave lasting marks on older cohorts. Men in the French 1895 birth cohort suffered a **16-year** survival disadvantage. That deficit came from World War I casualties at ages 19–24.
 
-Cumulative survival steadily widens the female majority in very old age. In Sweden, surviving women outnumber men by 150 per 100 at age 80 and 200 per 100 at age 90. By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
+Cumulative survival steadily widens the female majority in very old age. In Sweden, there are roughly 150 surviving women per 100 men at age 80 and 200 per 100 at age 90. By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
 
 ```chart
 type: bar
@@ -63,13 +63,13 @@ National gaps narrow when the disadvantaged group improves faster, the advantage
 
 On an age-specific mortality curve, vertical separation reflects different mortality risk at a given age. Logarithmic slopes show how fast mortality multiplies with age. Two groups can show parallel slopes yet different survival because one carries lower risk at every age. Consequently, the demographic rate of aging and average lifespan can give different answers.
 
-Mortality drops sharply from birth to age 10. It then climbs log-linearly from age 35 onward, following the **Gompertz pattern**. From 1900 to 2000, male period life expectancy at birth rose from 46 to 74 years. Female expectancy rose from 49 to 79 years, widening the gap from 2.6 to 5.4 years.
+Mortality drops sharply from birth to age 10. It then climbs log-linearly from age 35 onward, following the **Gompertz pattern**. On the 1900 and 2000 curves (Figure 5-2), period life expectancy at birth rose by almost 30 years in both sexes. Women gained more, so the sex gap roughly doubled.
 
 Across that same century, mortality doubling time from age 50 remained virtually unchanged at about 8 years. Lower mortality levels, not slower aging slopes, drove the longevity gain. Both sexes achieved longer lives without altering their demographic rate of aging.
 
 ### Age patterns, rate ratios and early-life risk
 
-In 1900 Sweden and 1947 Japan, life expectancy neared 50 years, and post-infancy sex differences were small. Modern male mortality exceeds female mortality from **age 20** onward, peaking in the 20s–30s from accidents, homicides, and suicides. Always separate a mortality rate from a rate ratio. A high young-age ratio causes fewer total deaths than a smaller older-age ratio.
+In 1900 Sweden and 1947 Japan, life expectancy neared 50 years, and post-infancy sex differences were small. In many, but not all, countries, modern male mortality exceeds female mortality from **age 20** onward, peaking in the 20s–30s from accidents, homicides, and suicides. Always separate a mortality rate from a rate ratio. A high young-age ratio causes fewer total deaths than a smaller older-age ratio.
 
 Where the largest absolute mortality gap falls varies across countries and cohorts. In modern Japan, male mortality roughly doubles female mortality in the 20s and 30s. Yet the widest absolute differences occur at ages **60–80**.
 
@@ -81,44 +81,29 @@ Lower male survival in early infancy occurs before adult behaviors take effect. 
 
 Figure 5-3 shows how scale choice alters historical interpretation. A 3-year gap is proportionally larger against a male life expectancy of 40 years than 70 years. Once infant deaths decline, birth and age-50 gaps begin moving in parallel.
 
-In Sweden, the proportional gap was larger before 1850 and fell until the 1930s. It surged from 1950 to roughly 1980, then fell rapidly to **3.5 years**. Most high-income countries saw a similar postwar surge and narrowing since the 1980s or 1990s. Examples include Canada, Australia, Iceland, Sweden, and most of Europe.
+In Sweden, the proportional gap was larger before 1850 and fell until the 1930s. The absolute gap surged from 1950 to roughly 1980, then fell rapidly to **3.5 years**. Most high-income countries saw a similar postwar surge and narrowing since the 1980s or 1990s. Examples include Canada, Australia, Iceland, Sweden, and most of Europe.
 
-By contrast, Russia and former Soviet Union countries carry the world's largest gap, approaching **12 years**. Short-lived men (65 years), not long-lived women (77 years, barely above 1960s levels), drive this gap. One-quarter (25%) of Russian men die by age 55. Fewer than 10% of Russian women and 5% of Swedish or Japanese men die by age 55.
+By contrast, Russia and former Soviet Union countries carry the world's largest gap, approaching **12 years**. Short-lived men (65 years), not long-lived women (77 years, barely above 1960s levels), drive this gap. One-quarter (25%) of Russian men die by age 55. Fewer than 10% of Russian women die by age 55, and only 5% of Swedish or Japanese men.
 
 ### Smoking, alcohol and the biological floor
 
 Smoking and alcohol explain large international divergences with long lag times between exposure and death. Russia's 1985 vodka restrictions cut production, banned morning sales, and abruptly shrank the sex gap. Later liberalization widened the gap again. Renewed alcohol restrictions since 2006 shrank it once more.
 
-Figure 5-4 links delayed smoking mortality to lung cancer and respiratory deaths. After World War II, Japanese life expectancy rose nearly 5 years per decade. Low female smoking contributed to this rise. Japan's sex gap stabilized near **7.5 years** in the 2000s.
+Figure 5-4 links delayed smoking mortality to lung cancer and respiratory deaths. After World War II, Japanese life expectancy rose nearly 5 years per decade. Very low female smoking helps explain why Japan's sex gap has not closed. Japan's sex gap stabilized near **7.5 years** in the 2000s.
 
-A narrowing gap can accompany longevity gains in both sexes when male survival improves faster. Separate modifiable behaviors, chiefly smoking and alcohol, from an irreducible biological floor. That historical and biological floor sits at about **3 to 4 years**. National comparisons in the chapter reflect specific historical intervals rather than permanent rankings.
+A narrowing gap can accompany longevity gains in both sexes when male survival improves faster. Separate modifiable behaviors, chiefly smoking and alcohol, from an irreducible biological floor. History and biology suggest a likely floor of probably about **3 to 4 years**. National comparisons in the chapter reflect specific historical intervals rather than permanent rankings.
 
 ### Cause-specific mortality: use the right comparison
 
 Cause-of-death tables separate proportionate mortality (the death share from one cause) from age-adjusted death rates. When another major cause declines, one condition's share of deaths can rise without higher underlying risk. Always check which metric a table reports before inferring disease risk.
 
-Table 5-1 also requires methodological caution. Its 1960 rates used the 1940 standard population, whereas 2017 rates used the 2000 standard population. Only within-year comparisons and male-to-female ratios across years are valid. Never compare raw age-adjusted rates directly across decades.
+Table 5-1 also requires methodological caution. Its 1960 rates used the 1940 standard population, whereas 2017 rates used the 2000 standard population. Only within-year comparisons and male-to-female ratios across years are valid. Raw age-adjusted rates cannot be compared across years when the standard population differs.
 
-In 2017 heart-disease data, **24% of male deaths** and 22% of female deaths looked similar. Yet age-adjusted rates were 209 versus 130 per 100,000. Later onset lowers women's age-specific risk, even though older presentation worsens post-infarct survival. A late-life infarct also leaves more cardiovascular-disease-free years than an early event.
+Men and women have a similar share of deaths from heart disease. Yet men's age-adjusted death rate is far higher. Later onset lowers women's age-specific risk, even though older presentation worsens post-infarct survival. A late-life infarct also leaves more cardiovascular-disease-free years than an early event.
 
-Men died at higher age-adjusted rates for **8 of the top 10** causes in 1960 and 9 in 2017. Women resisted fatal infections like pneumonia, influenza, and tuberculosis, which killed twice as many Japanese men in 1960. Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
+Men died at higher age-adjusted rates from nearly all top causes of death in both 1960 and 2017, only slightly so for stroke. Women resisted fatal infections like pneumonia, influenza, and tuberculosis; in Japan in 1960, men died of tuberculosis at twice women's age-adjusted rate. Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
 
-**Male-to-female mortality ratios by cause, 1960 and 2017**
-
-| Cause of death | 1960 male-to-female ratio | 2017 male-to-female ratio |
-| --- | --- | --- |
-| Heart disease | 80% higher in men | 1.6 |
-| Cancer | - | 1.4 |
-| Chronic lower respiratory disease | - | 1.2 |
-| Stroke | - | 1.0 (38 versus 37 per 100,000) |
-| Accidents (#5 in 2017) | 1.3 | 2.0 |
-| Diabetes | 0.8 (25% female-biased) | 1.6 (57% male-biased) |
-| Chronic kidney disease | - | 1.4 |
-| Influenza and pneumonia | 60% higher in men | 1.3 |
-| Suicide (#10 in 2017) | - | 1.4 |
-| Cirrhosis / tuberculosis | 2.1 / 2.8 | - |
-
-Death certificates often misattribute chronic causes because complete autopsies are now rare. Diabetes deaths shifted from 25% female-biased in 1960 (ratio 0.8) to 57% male-biased in 2017 (ratio **1.6**). Similar male diabetes bias now appears in the European Union and Japan. Changing diagnostic criteria, reporting habits, and vascular disease overlap likely explain this shift.
+Death certificates often misattribute the cause of death, especially in chronic diseases, and complete autopsies are now rare. Diabetes deaths, female-biased in the first half of the 20th century, shifted steadily to a clear male bias by 2017. Similar male diabetes bias now appears in the European Union and Japan. Changing diagnostic criteria for diabetes and variable death-certificate reporting likely contribute to this shift.
 
 **Algorithm — interpreting sex differences in mortality metrics (p. 83–89)**
 
@@ -131,23 +116,17 @@ no: Separate proportionate mortality (% of deaths) from age-adjusted death rates
 
 ### Does the Alzheimer disease pattern represent an exception?
 
-Dementia is a prominent exception to the broad female survival advantage. From 1960 to 2017, deaths reported as Alzheimer disease rose over **250-fold in men** and over 150-fold in women. In 1960, clinicians often underdiagnosed it as "senile psychosis." In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
+Dementia is a prominent exception to the broad female survival advantage. Women die of Alzheimer disease more often than men, by share of deaths and by age-adjusted rate, both because they live longer and because they appear more susceptible. In 1960 the category was called "senile psychosis" and was dramatically underdiagnosed, so the 1960 figures cannot be interpreted. In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
 
-Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence diverges sharply above men after **age 80**. Longer survival into very old age explains part of this gap, because clinics serving the oldest-old see more women. Several additional factors also contribute:
-- Differential cardiovascular survival
-- Biological susceptibility
-- Case ascertainment differences
-- Disease duration
-
-Clinicians should evaluate dementia carefully in both sexes. Never use sex alone to determine an individual patient's prognosis.
+Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence diverges sharply above men after **age 80**. As populations grow older, Alzheimer disease will therefore likely become ever more female-biased.
 
 ### Hormonal observations and health inequalities
 
 Menopause triggers an abrupt drop in ovarian hormones, whereas testosterone falls gradually with male aging. A temporal link between hormone decline and later disease does not prove that maintaining youthful hormones extends life. Female hormone therapy shows mixed disease effects without enhanced longevity. Testosterone therapy offers limited benefits in normal older men.
 
-Historical studies of gonadal loss are provocative but nonrandomized and heavily confounded. Records of **81 Korean royal court eunuchs** from the 17th–18th centuries showed a 20-year average survival advantage over intact peers. An early 20th-century study compared nearly 300 castrated men with over 700 intact men. Earlier castration brought a greater than 13-year survival advantage.
+Historical studies of gonadal loss are provocative but nonrandomized and heavily confounded. Records of **81 Korean royal court eunuchs** from the 17th–18th centuries showed a 20-year average survival advantage over intact peers. An early 20th-century study compared nearly 300 castrated men with over 700 intact men. Castrated men lived more than 13 years longer, and the advantage was larger the earlier the surgery.
 
-However, these historical cohorts differed sharply in social selection, nutrition, hygiene, and care access. Their modern clinical relevance therefore remains unclear.
+However, these men lived without modern hygiene, diets, and medical monitoring. Their modern clinical relevance therefore remains unclear.
 
 ### Geographic and socioeconomic disparities
 
@@ -163,7 +142,7 @@ Figure 5-6 compares walking, bending, and stair-climbing limitations across high
 
 Two leading hypotheses for this paradox have mixed empirical support. One proposes greater symptom awareness and care-seeking among women. Selective survival proposes that early death removes frail men and leaves a healthier male cohort. However, selective survival predicts widening health divergence with age, which several cross-national studies failed to find.
 
-Tradeoffs between immune defense and chronic inflammation offer another plausible clue. Stronger immune responses protect against fatal infection yet drive autoimmune, bone, joint, and chronic pain conditions. Asking whether one sex **ages more slowly** therefore has no single answer. The answer depends on whether you measure mortality slope, disease onset, disability years, or physical performance.
+Tradeoffs between immune defense and chronic inflammation offer another plausible clue. Stronger immune responses may help protect against fatal infection yet may also raise susceptibility to autoimmune and inflammatory joint diseases. Asking whether one sex **ages more slowly** therefore has no single answer. The answer depends on whether you measure mortality slope, disease onset, disability years, or physical performance.
 
 **Framework — applying the health-survival paradox clinically (p. 89–90, 92–93)**
 
@@ -207,8 +186,9 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | ~150 / 200 / ~350 | Women per 100 men surviving to ages 80, 90, 100 (Sweden example; nearly 350 at 100) | — |
 | ~95% | Validated supercentenarians (age ≥110 years) who are women | — |
 | 3.5 vs ~12 years | Sweden vs Russia longevity sex gap (behavior and alcohol effect) | — |
-| ~7.5 years | Stabilized Japan sex gap; widest male excess at ages 60–80 | — |
+| ~7.5 years | Japan's sex gap, stable since the 2000s | — |
 | Age >80 | Age when Alzheimer disease prevalence diverges between sexes (European studies) | — |
+| 81.4 vs 85.9 years | Israel, life expectancy at birth, men vs women, 2025 (Central Bureau of Statistics (CBS) release 344/2026): a 4.5-year gap | — |
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a></p>
 
@@ -270,6 +250,6 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>Women tend to survive longer while experiencing more physical illness, functional limitations, and health-service use than men. (pp. 92–93)</details>
 
-**15. Why examine variation between US counties when considering sex and longevity?**
+**15. Why examine county-by-county variation when considering sex and longevity?**
 
-<details><summary>Answer</summary>Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)</details>
+<details><summary>Answer</summary>Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)</details>

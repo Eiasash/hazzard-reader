@@ -25581,7 +25581,7 @@
     "id": "ch7-study-12",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?",
-    "back": "Incurable ≤6-month prognosis plus incapacity; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (p. 111)",
+    "back": "Incurable ≤6-month prognosis plus incapacity; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (Dying Patient Act; see also p. 111)",
     "questionIds": [],
     "recallKeys": [
       "7s:12"
@@ -25594,7 +25594,7 @@
     "id": "ch7-study-13",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?",
-    "back": "Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish, continuing fluids unless harmful. (p. 113)",
+    "back": "Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish, continuing fluids unless harmful. (Dying Patient Act; see also p. 113)",
     "questionIds": [],
     "recallKeys": [
       "7s:13"
@@ -25607,7 +25607,7 @@
     "id": "ch7-study-14",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?",
-    "back": "Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted. Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (p. 111)",
+    "back": "Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted. Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (Dying Patient Act; see also p. 111)",
     "questionIds": [],
     "recallKeys": [
       "7s:14"
@@ -25620,14 +25620,14 @@
     "id": "ch7-study-15",
     "chapter": "7",
     "front": "In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?",
-    "back": "Non-terminal incapacity; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (p. 113)",
+    "back": "Non-terminal incapacity; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (Enduring Power of Attorney; see also p. 114)",
     "questionIds": [],
     "recallKeys": [
       "7s:15"
     ],
     "fromRecall": true,
-    "anchor": "p113",
-    "page": 113
+    "anchor": "p114",
+    "page": 114
   },
   {
     "id": "ch23-study-1",
@@ -28806,14 +28806,14 @@
     "id": "ch18-study-7",
     "chapter": "18",
     "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
-    "back": "Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact—preventing missed results or dropped chronic therapy. (p. 250)",
+    "back": "Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact—preventing missed results or dropped chronic therapy. (p. 253)",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
     ],
     "fromRecall": true,
-    "anchor": "p250",
-    "page": 250
+    "anchor": "p253",
+    "page": 253
   },
   {
     "id": "ch18-study-8",
@@ -28897,7 +28897,7 @@
     "id": "ch18-study-14",
     "chapter": "18",
     "front": "What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?",
-    "back": "SBAR communication, early warning, transfer review, and transfer form; RCT training alone did not cut hospitalizations, unlike engaged facilities with embedded NPs (30% drop). (p. 259)",
+    "back": "SBAR communication, early warning, transfer review, and transfer form; in a randomized trial, training alone did not cut hospitalizations; one site with on-site NPs saw a 30% drop. (p. 259)",
     "questionIds": [],
     "recallKeys": [
       "18s:14"
@@ -28910,14 +28910,14 @@
     "id": "ch18-study-15",
     "chapter": "18",
     "front": "What must be addressed during transitions for patients with dementia or nearing the end of life?",
-    "back": "Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement; spaced retrieval and advance planning may reduce burdensome transitions. (p. 253)",
+    "back": "Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement; spaced retrieval and advance planning may reduce burdensome transitions. (p. 259)",
     "questionIds": [],
     "recallKeys": [
       "18s:15"
     ],
     "fromRecall": true,
-    "anchor": "p253",
-    "page": 253
+    "anchor": "p259",
+    "page": 259
   },
   {
     "id": "ch25-study-1",
@@ -29235,7 +29235,7 @@
     "id": "ch17-study-10",
     "chapter": "17",
     "front": "Which activities of daily living (ADLs) are called late-loss ADLs?",
-    "back": "Bed mobility, toileting, transferring, and eating are late-loss ADLs; public LTSS best prevents institutionalization among elders without significant impairment in these four. (p. 245)",
+    "back": "Bed mobility, toileting, transferring, and eating are late-loss ADLs; greater public LTSS spending is associated with less institutionalization among elders without significant impairment in these four. (p. 245)",
     "questionIds": [],
     "recallKeys": [
       "17s:10"
@@ -29248,7 +29248,7 @@
     "id": "ch17-study-11",
     "chapter": "17",
     "front": "How do CAPABLE and MIND at Home differ in team composition and trial outcomes?",
-    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs; MIND at Home (CHWs, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (p. 239)",
+    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs; MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (p. 239)",
     "questionIds": [],
     "recallKeys": [
       "17s:11"
@@ -29274,7 +29274,7 @@
     "id": "ch17-study-13",
     "chapter": "17",
     "front": "Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?",
-    "back": "Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision; Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (p. 240)",
+    "back": "Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision; Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (Israeli context; see also p. 240)",
     "questionIds": [],
     "recallKeys": [
       "17s:13"
@@ -29287,7 +29287,7 @@
     "id": "ch17-study-14",
     "chapter": "17",
     "front": "In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?",
-    "back": "Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation; respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (p. 242)",
+    "back": "Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation; respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (Israeli context; see also p. 242)",
     "questionIds": [],
     "recallKeys": [
       "17s:14"
@@ -29300,7 +29300,7 @@
     "id": "ch17-study-15",
     "chapter": "17",
     "front": "In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?",
-    "back": "The resident's health fund covers specialist consults and hearing aids; end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (p. 237)",
+    "back": "The resident's health fund covers specialist consults and hearing aids; end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (Israeli context; see also p. 237)",
     "questionIds": [],
     "recallKeys": [
       "17s:15"
@@ -29638,7 +29638,7 @@
     "id": "ch12-study-11",
     "chapter": "12",
     "front": "When should clinicians screen older adults for depression, and which four instruments are supported by evidence?",
-    "back": "Screen annually, post-grief, or when symptomatic using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)",
+    "back": "Screen annually or when symptomatic using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)",
     "questionIds": [],
     "recallKeys": [
       "12s:11"
@@ -29729,7 +29729,7 @@
     "id": "ch24-study-3",
     "chapter": "24",
     "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
-    "back": "No reduction in major cardiovascular events or cancer at 840 mg/day over 5 years; 4 g/day omega-3 ethyl esters raise atrial fibrillation risk. (p. 334)",
+    "back": "No reduction in major cardiovascular events or cancer at 840 mg/day over 5 years; high-dose fish oil raises atrial fibrillation risk. (p. 334)",
     "questionIds": [],
     "recallKeys": [
       "24s:3"
@@ -29807,7 +29807,7 @@
     "id": "ch24-study-9",
     "chapter": "24",
     "front": "Which melatonin formulation and timing does the book describe for older adults?",
-    "back": "Immediate-release 0.3–2 mg, 1 hour before bedtime (max 9–10 mg); guidelines favor CBT-I first-line and avoid fluvoxamine or hepatic impairment. (p. 336)",
+    "back": "Immediate-release 0.3–2 mg, 1 hour before bedtime (max 9–10 mg); current European guidance puts CBT-I first, does not recommend fast-release melatonin, and avoids fluvoxamine or hepatic impairment. (p. 336)",
     "questionIds": [],
     "recallKeys": [
       "24s:9"
@@ -30405,7 +30405,7 @@
     "id": "ch21-study-10",
     "chapter": "21",
     "front": "Why distinguish telehealth availability from clinical suitability and digital equity?",
-    "back": "Availability does not guarantee appropriate virtual care because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (pp. 293–294, 300)",
+    "back": "Availability does not guarantee appropriate virtual care because of exam, sensory, and privacy limits (Israeli internet use: 73.7% aged 65+, 64.7% aged 75+, Brookdale 2025); preserve phone access. (pp. 293–294, 300)",
     "questionIds": [],
     "recallKeys": [
       "21s:10"
@@ -30457,7 +30457,7 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
+    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
@@ -31249,8 +31249,8 @@
   {
     "id": "ch5-study-15",
     "chapter": "5",
-    "front": "Why examine variation between US counties when considering sex and longevity?",
-    "back": "Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)",
+    "front": "Why examine county-by-county variation when considering sex and longevity?",
+    "back": "Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)",
     "questionIds": [],
     "recallKeys": [
       "5s:15"
