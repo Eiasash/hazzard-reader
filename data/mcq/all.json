@@ -32694,7 +32694,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Age raises the risk of thrombolysis-related hemorrhage, but this does not outweigh the benefit in older persons.\n\n**A. Start intravenous alteplase without further delay.** At 2.5 hours (within the 4.5-hour window) with a disabling National Institutes of Health Stroke Scale (NIHSS) score of 12 and a clear scan, earlier thrombolysis gives better outcomes.\n**B. Withhold alteplase given his age above 75 years.** Age may raise the risk of thrombolysis-related hemorrhage, but that risk did not outweigh the benefit of treatment in older persons.\n**C. Obtain brain magnetic resonance imaging before alteplase.** Magnetic resonance imaging helps select patients with unknown onset or beyond 4.5 hours, so with a known onset at 2.5 hours waiting for it delays thrombolysis.\n**D. Give aspirin now and defer reperfusion treatment.** Aspirin does not restore blood flow, rapid reperfusion is the cornerstone of acute treatment, and antithrombotic agents are avoided for 24 hours after thrombolysis.\n\nTrap: Withholding alteplase for age above 75 tempts because age raises bleeding risk, but that risk did not outweigh the benefit of thrombolysis in older persons.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3.",
+    "explanation": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Decisions rely on an individual assessment of benefits and risks rather than an upper age limit.\n\n**A. Start intravenous alteplase without further delay.** At 2.5 hours (within the 4.5-hour window) with a disabling National Institutes of Health Stroke Scale (NIHSS) score of 12 and a clear scan, earlier thrombolysis gives better outcomes.\n**B. Withhold alteplase given his age above 75 years.** Age may raise the risk of thrombolysis-related hemorrhage, but that risk did not outweigh the benefit of treatment in older persons.\n**C. Obtain brain magnetic resonance imaging before alteplase.** Magnetic resonance imaging helps select patients with unknown onset or beyond 4.5 hours, so with a known onset at 2.5 hours waiting for it delays thrombolysis.\n**D. Give aspirin now and defer reperfusion treatment.** Aspirin does not restore blood flow, rapid reperfusion is the cornerstone of acute treatment, and antithrombotic agents are avoided for 24 hours after thrombolysis.\n\nTrap: Withholding alteplase for age above 75 tempts out of fear of intracranial bleeding, yet older adults still derive net clinical benefit from early reperfusion.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3.",
     "ref": "Hazzard 8e, pp. 966–969, Figure 62-3",
     "images": [],
     "topic": 20,
@@ -32734,7 +32734,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Age raises the risk of thrombolysis-related hemorrhage, but this does not outweigh the benefit in older persons.\n"
+        "text": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Decisions rely on an individual assessment of benefits and risks rather than an upper age limit.\n"
       },
       {
         "options": [
@@ -32757,7 +32757,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding alteplase for age above 75 tempts because age raises bleeding risk, but that risk did not outweigh the benefit of thrombolysis in older persons.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3."
+        "text": "\nTrap: Withholding alteplase for age above 75 tempts out of fear of intracranial bleeding, yet older adults still derive net clinical benefit from early reperfusion.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3."
       }
     ],
     "sourceOptionOrder": true,
@@ -79812,7 +79812,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Below a creatinine clearance of 30 mL/min, duloxetine and extended-release tramadol are avoided, while gabapentin and pregabalin are given at reduced doses.**\n\n**A. Gabapentin 100 mg at bedtime.** The lowest starting dose leaves room for a slow rise within the 600 mg daily ceiling for her clearance, while she is watched for drowsiness.\n**B. Pregabalin 150 mg twice daily.** This gives 300 mg a day, twice the 150 mg ceiling for her clearance, which raises the risk of sedation and disorientation.\n**C. Duloxetine 60 mg once daily.** Duloxetine is avoided below a clearance of 30 because of increased nausea and diarrhea, and hers is 24.\n**D. Tramadol extended-release 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: Hazzard's drug table calls gabapentinoids contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel.",
+    "explanation": "**Below a creatinine clearance of 30 mL/min, duloxetine and extended-release tramadol are avoided, while gabapentin and pregabalin are given at reduced doses.**\n\n**A. Gabapentin 100 mg at bedtime.** The lowest starting dose leaves room for a slow rise within the 600 mg daily ceiling for her clearance, while she is watched for drowsiness.\n**B. Pregabalin 150 mg twice daily.** This gives 300 mg a day, twice the 150 mg ceiling for her clearance, which raises the risk of sedation and disorientation.\n**C. Duloxetine 60 mg once daily.** Duloxetine is avoided below a clearance of 30 because of increased nausea and diarrhea, and hers is 24.\n**D. Tramadol extended-release 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: In Hazzard, gabapentinoids are listed as contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel.",
     "ref": "American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel",
     "images": [],
     "topic": 14,
@@ -79883,7 +79883,7 @@
         ]
       },
       {
-        "text": "\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: Hazzard's drug table calls gabapentinoids contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel."
+        "text": "\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: In Hazzard, gabapentinoids are listed as contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel."
       }
     ],
     "content_changed": true
@@ -204175,7 +204175,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Mood recovers early after a hip fracture: recovery from depression peaks by about 4 months, and depressive symptoms may be reported for up to 6 months.**\n\n**A. הפרעות קוגניטיביות צפויות להשתפר תוך 9-10 חודשים.** Cognition reaches its peak by about 4 months, whereas 9 months belongs to balance and gait.\n**B. שיווי משקל צפוי להשתפר תוך 3-4 חודשים.** Balance and gait plateau at about 9 months rather than 3 to 4.\n**C. דיכאון צפוי להשתפר תוך כחצי שנה.** Recovery from depression peaks by about 4 months and symptoms may be reported for up to 6 months, so improvement within about half a year is expected.\n**D. קשיים בתפקודי הגפיים התחתונות צפויים להשתפר תוך כשנה.** Lower extremity activities are among the slowest to recover, at about a year, because they are more complex than balance and gait.\n\nTrap: Balance at 3 to 4 months is tempting as early, but balance and gait plateau at about 9 months.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Mood often improves within six months, with peak recovery around four months. Lower-limb activities may take about a year to recover.\n\nReference · Hazzard 8e, ch. 53, pp. 799–800, Figure 53-5.",
+    "explanation": "**Functional recovery after a hip fracture follows a predictable sequence: psychological and upper-limb gains precede mobility and complex tasks.** Mood and cognition improve first, whereas balance, gait and lower-limb activities recover months later.\n\n**A. הפרעות קוגניטיביות צפויות להשתפר תוך 9-10 חודשים.** Cognition reaches its peak by about 4 months, whereas 9 months belongs to balance and gait.\n**B. שיווי משקל צפוי להשתפר תוך 3-4 חודשים.** Balance and gait plateau at about 9 months rather than 3 to 4.\n**C. דיכאון צפוי להשתפר תוך כחצי שנה.** Recovery from depression peaks by about 4 months and symptoms may be reported for up to 6 months, so improvement within about half a year is expected.\n**D. קשיים בתפקודי הגפיים התחתונות צפויים להשתפר תוך כשנה.** Lower extremity activities are among the slowest to recover, at about a year, because they are more complex than balance and gait.\n\nTrap: Balance at 3 to 4 months is tempting as early, but balance and gait plateau at about 9 months.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Mood often improves within six months, with peak recovery around four months. Lower-limb activities may take about a year to recover.\n\nReference · Hazzard 8e, ch. 53, pp. 799–800, Figure 53-5.",
     "ref": "Hazzard 8e · p. 800 · Figure 53-5",
     "images": [],
     "topic": 36,
@@ -204234,7 +204234,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Mood recovers early after a hip fracture: recovery from depression peaks by about 4 months, and depressive symptoms may be reported for up to 6 months.**\n"
+        "text": "**Functional recovery after a hip fracture follows a predictable sequence: psychological and upper-limb gains precede mobility and complex tasks.** Mood and cognition improve first, whereas balance, gait and lower-limb activities recover months later.\n"
       },
       {
         "options": [
@@ -211512,7 +211512,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold and cause hoarseness from deposition in the throat. Upper gastrointestinal bleeding is not one of their effects, and falls are at most an indirect result of bone loss and cataract.**\n\n**A. עליה בשכיחות דלקות ריאה.** Inhaled steroids raise pneumonia risk 1.2- to 1.6-fold, most with high doses, older age, frailty and a low eosinophil count.\n**B. צרידות.** Between 60% and 90% of the dose settles in the oropharynx, where it causes hoarseness and candidiasis.\n**C. דימום מערכת עיכול עליונה.** Most of the swallowed dose is inactivated by first-pass metabolism, and the harms that matter are in the throat, lungs, bone, eyes and skin.\n**D. נפילות.** Inhaled steroids do not cause falls directly. Bone loss and cataract can raise the risk of injurious falls, so the link is an indirect one.\n\nTrap: Pneumonia is tempting as too serious an effect for an inhaler, but inhaled steroids raise its risk, whereas they do not cause upper gastrointestinal bleeding.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Pneumonia and hoarseness are recognized adverse effects. Falls are a possible indirect consequence of cataracts and bone loss. Upper gastrointestinal bleeding is not a typical direct effect of inhaled treatment.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254.",
+    "explanation": "**Inhaled corticosteroids affect the lungs, throat, eyes, bone and skin rather than directly causing upper gastrointestinal bleeding or falls.** Pneumonia and oropharyngeal hoarseness are recognized direct effects, whereas fall risk rises only indirectly via bone loss and cataracts.\n\n**A. עליה בשכיחות דלקות ריאה.** Inhaled steroids raise pneumonia risk 1.2- to 1.6-fold, most with high doses, older age, frailty and a low eosinophil count.\n**B. צרידות.** Between 60% and 90% of the dose settles in the oropharynx, where it causes hoarseness and candidiasis.\n**C. דימום מערכת עיכול עליונה.** Most of the swallowed dose is inactivated by first-pass metabolism, and the harms that matter are in the throat, lungs, bone, eyes and skin.\n**D. נפילות.** Inhaled steroids do not cause falls directly. Bone loss and cataract can raise the risk of injurious falls, so the link is an indirect one.\n\nTrap: Pneumonia is tempting as too serious an effect for an inhaler, but inhaled steroids raise its risk, whereas they do not cause upper gastrointestinal bleeding.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Pneumonia and hoarseness are recognized adverse effects. Falls are a possible indirect consequence of cataracts and bone loss. Upper gastrointestinal bleeding is not a typical direct effect of inhaled treatment.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254.",
     "ref": "Hazzard 8e · p. 1253-1254",
     "images": [],
     "topic": 21,
@@ -211562,7 +211562,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold and cause hoarseness from deposition in the throat. Upper gastrointestinal bleeding is not one of their effects, and falls are at most an indirect result of bone loss and cataract.**\n"
+        "text": "**Inhaled corticosteroids affect the lungs, throat, eyes, bone and skin rather than directly causing upper gastrointestinal bleeding or falls.** Pneumonia and oropharyngeal hoarseness are recognized direct effects, whereas fall risk rises only indirectly via bone loss and cataracts.\n"
       },
       {
         "options": [
@@ -213440,7 +213440,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**On the Clinical Frailty Scale, level 7, severe frailty, means complete dependence on others for personal care, from whatever cause. This is the level of a wheelchair-bound patient who depends on others for care.**\n\n**A. ציון 1.** Level 1 is very fit, robust and exercising regularly, which a person confined to a wheelchair is not.\n**B. ציון 3.** Level 3 is for people whose medical problems are well controlled and who manage without help, far from a wheelchair-bound patient who depends on others for care.\n**C. ציון 4.** Level 4 is for people slowed by symptoms who do not depend on others for daily help, whereas a dependent wheelchair-bound patient needs that help every day.\n**D. ציון 7.** Complete dependence on others for personal care, from whatever cause, defines level 7, severe frailty.\n\nTrap: Level 4 tempts because it suggests limited activity, but people at level 4 do not depend on others for daily help.\n\nKey note: The scale grades dependence rather than the wheelchair itself, and its 2020 scoring tips state it is not validated in stable single-system disabilities, so a wheelchair user who is independent in personal care would not score 7.\n\nReference · Hazzard 8e, ch. 42, pp. 621, 623, Table 42-3; Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020.",
+    "explanation": "**On the Clinical Frailty Scale, level 7, severe frailty, means complete dependence on others for personal care, from whatever cause. This is the level of a wheelchair-bound patient who depends on others for care.**\n\n**A. ציון 1.** Level 1 is very fit, robust and exercising regularly, which a person confined to a wheelchair is not.\n**B. ציון 3.** Level 3 is for people whose medical problems are well controlled and who manage without help, far from a wheelchair-bound patient who depends on others for care.\n**C. ציון 4.** Level 4 is for people slowed by symptoms who do not depend on others for daily help, whereas a dependent wheelchair-bound patient needs that help every day.\n**D. ציון 7.** A wheelchair-bound patient who requires full assistance for activities of daily living fits severe frailty at level 7.\n\nTrap: Level 4 tempts because it suggests limited activity, but people at level 4 do not depend on others for daily help.\n\nKey note: The scale grades dependence rather than the wheelchair itself, and its 2020 scoring tips state it is not validated in stable single-system disabilities, so a wheelchair user who is independent in personal care would not score 7.\n\nReference · Hazzard 8e, ch. 42, pp. 621, 623, Table 42-3; Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020.",
     "ref": "Hazzard 8e · p. 621 · Table 42-3",
     "images": [],
     "topic": 3,
@@ -213489,7 +213489,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ציון 7.** Complete dependence on others for personal care, from whatever cause, defines level 7, severe frailty."
+          "body": ". ציון 7.** A wheelchair-bound patient who requires full assistance for activities of daily living fits severe frailty at level 7."
         }
       ]
     ],
@@ -214269,7 +214269,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is correct.** Diabetes and cardiovascular disease promote hearing loss and cochlear pathology. Men develop age-related hearing loss earlier than women.\n\n**A. היא לא מושפעת ממחלות רקע כגון סוכרת ומחלות כלי דם.** Diabetes and cardiovascular disease are well-supported risk factors that promote hearing loss and cochlear pathology.\n**B. במעל 50% מהמקרים יש מרכיב תורשתי רלוונטי.** Family studies attribute about 55% of age-related hearing loss in older adults to heritability, although the condition is highly polygenic.\n**C. אין הבדל בין גברים לנשים בשכיחות האבחנה.** Men develop age-related hearing loss earlier than women, from their late 30s to early 40s, and women catch up only in later decades.\n**D. ניתן לבסס את האבחנה על בדיקת סקירה במרפאה גריאטרית.** A clinic can screen at the bedside with simple tests such as the whispered voice and the finger rub. Some degree of age-related hearing loss can also be inferred from age, symptoms of hearing loss and the absence of findings that suggest another cause.\n\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Heritability of about 55 percent describes variation across a population. A bedside screen can suggest hearing loss, but formal audiometry confirms and grades it.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507.",
+    "explanation": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is supported.** Comorbid vascular and metabolic conditions alongside male sex also influence onset.\n\n**A. היא לא מושפעת ממחלות רקע כגון סוכרת ומחלות כלי דם.** Diabetes and cardiovascular disease are well-supported risk factors that promote hearing loss and cochlear pathology.\n**B. במעל 50% מהמקרים יש מרכיב תורשתי רלוונטי.** Family studies attribute about 55% of age-related hearing loss in older adults to heritability, although the condition is highly polygenic.\n**C. אין הבדל בין גברים לנשים בשכיחות האבחנה.** Men develop age-related hearing loss earlier than women, from their late 30s to early 40s, and women catch up only in later decades.\n**D. ניתן לבסס את האבחנה על בדיקת סקירה במרפאה גריאטרית.** A clinic can screen at the bedside with simple tests such as the whispered voice and the finger rub. Some degree of age-related hearing loss can also be inferred from age, symptoms of hearing loss and the absence of findings that suggest another cause.\n\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Polygenic heritability contributes alongside vascular comorbidities, and bedside screening suggests impairment while pure tone audiometry formally confirms auditory thresholds.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507.",
     "ref": "Hazzard 8e",
     "images": [],
     "topic": 37,
@@ -214325,7 +214325,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is correct.** Diabetes and cardiovascular disease promote hearing loss and cochlear pathology. Men develop age-related hearing loss earlier than women.\n"
+        "text": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is supported.** Comorbid vascular and metabolic conditions alongside male sex also influence onset.\n"
       },
       {
         "options": [
@@ -214348,7 +214348,7 @@
         ]
       },
       {
-        "text": "\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Heritability of about 55 percent describes variation across a population. A bedside screen can suggest hearing loss, but formal audiometry confirms and grades it.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507."
+        "text": "\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Polygenic heritability contributes alongside vascular comorbidities, and bedside screening suggests impairment while pure tone audiometry formally confirms auditory thresholds.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507."
       }
     ],
     "sourceOptionOrder": true
@@ -220073,7 +220073,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Serotonin syndrome, with myoclonus, agitation and hyperpyrexia, is a recognized risk of SSRIs such as citalopram when serotonergic drugs are combined, and that answer was also accepted.\n\n**A. דליריום משני לטיפול ב- Paroxetine.** Paroxetine's anticholinergic effects may increase the risk of delirium, which is why it is avoided in older adults while other SSRIs are not.\n**B. הארכת QT ו- Torsades de Pointes משנית ל- Venlafaxine.** Venlafaxine's listed effects are dose-dependent hypertension and withdrawal symptoms, not QT prolongation and torsades.\n**C. Orthostatic Hypotension משני לטיפול ב- Bupropion.** Postural hypotension is listed for trazodone, while bupropion's effects are jitteriness, tachycardia and seizures in at-risk patients.\n**D. Serotonin Syndrome משני לטיפול ב- Citalopram.** Citalopram can cause serotonin syndrome, mainly when combined with other serotonergic drugs, so this choice was accepted as well.\n\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine can precipitate delirium through its anticholinergic effects. Citalopram can cause serotonin syndrome, especially when combined with another serotonergic drug.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1.",
+    "explanation": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Combined serotonergic therapy with SSRIs such as citalopram can also trigger serotonin syndrome.\n\n**A. דליריום משני לטיפול ב- Paroxetine.** Paroxetine's anticholinergic effects may increase the risk of delirium, which is why it is avoided in older adults while other SSRIs are not.\n**B. הארכת QT ו- Torsades de Pointes משנית ל- Venlafaxine.** Venlafaxine's listed effects are dose-dependent hypertension and withdrawal symptoms, not QT prolongation and torsades.\n**C. Orthostatic Hypotension משני לטיפול ב- Bupropion.** Postural hypotension is listed for trazodone, while bupropion's effects are jitteriness, tachycardia and seizures in at-risk patients.\n**D. Serotonin Syndrome משני לטיפול ב- Citalopram.** Hyperstimulation of brainstem serotonin receptors by selective serotonin reuptake inhibitors such as citalopram can cause myoclonus, agitation and hyperpyrexia, especially with concurrent serotonergic agents.\n\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine carries anticholinergic delirium risk, whereas citalopram can precipitate serotonin syndrome when paired with another serotonergic agent.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1.",
     "ref": "Beers Criteria; Hazzard 8e · p. 929 · Table 60-9",
     "images": [],
     "topic": 7,
@@ -220124,13 +220124,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serotonin Syndrome משני לטיפול ב- Citalopram.** Citalopram can cause serotonin syndrome, mainly when combined with other serotonergic drugs, so this choice was accepted as well."
+          "body": ". Serotonin Syndrome משני לטיפול ב- Citalopram.** Hyperstimulation of brainstem serotonin receptors by selective serotonin reuptake inhibitors such as citalopram can cause myoclonus, agitation and hyperpyrexia, especially with concurrent serotonergic agents."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Serotonin syndrome, with myoclonus, agitation and hyperpyrexia, is a recognized risk of SSRIs such as citalopram when serotonergic drugs are combined, and that answer was also accepted.\n"
+        "text": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Combined serotonergic therapy with SSRIs such as citalopram can also trigger serotonin syndrome.\n"
       },
       {
         "options": [
@@ -220153,7 +220153,7 @@
         ]
       },
       {
-        "text": "\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine can precipitate delirium through its anticholinergic effects. Citalopram can cause serotonin syndrome, especially when combined with another serotonergic drug.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1."
+        "text": "\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine carries anticholinergic delirium risk, whereas citalopram can precipitate serotonin syndrome when paired with another serotonergic agent.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1."
       }
     ]
   },
@@ -243596,7 +243596,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival drops from 69% below age 65 to 61% after age 65, so colorectal cancer carries a worse outlook once diagnosed.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Older and younger adults show the same performance status and incidence of tumor-related symptoms at presentation.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer.\n\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease. Tumor-related symptoms match younger adults, although older adults tend to lose more weight.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
+    "explanation": "**This question was cancelled; older adults with colon cancer have more right-sided (proximal) tumors, obstruction, perforation and perioperative mortality.** At diagnosis, stage distribution, performance status and tumor-related symptoms match younger adults, except for more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Credited when the question was cancelled; older adults present at diagnosis with the same probability of localized, regionalized or advanced colon cancer as younger adults.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Credited when the question was cancelled; more acute presentations with obstruction and perforation lead to a higher perioperative mortality rate in older adults.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Credited when the question was cancelled; older adults have the same performance status and tumor-related symptom incidence at presentation, yet tend to have more disease-related weight loss.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Proximal colonic lesions are more common in older adults and carry elevated rates of obstruction and perforation.\n\nTrap: Overlooking right-sided colon cancer when typical distal symptoms are absent is tempting, yet proximal tumors with acute obstruction or perforation occur more often in older adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only right-sided lesions with obstruction or perforation match older adults, whereas stage distribution is unchanged, perioperative mortality rises and weight loss is more common.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
     "ref": "Hazzard 8e · p. 1437",
     "images": [],
     "topic": 26,
@@ -243617,34 +243617,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival drops from 69% below age 65 to 61% after age 65, so colorectal cancer carries a worse outlook once diagnosed."
+          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Credited when the question was cancelled; older adults present at diagnosis with the same probability of localized, regionalized or advanced colon cancer as younger adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago."
+          "body": ". התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Credited when the question was cancelled; more acute presentations with obstruction and perforation lead to a higher perioperative mortality rate in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Older and younger adults show the same performance status and incidence of tumor-related symptoms at presentation."
+          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Credited when the question was cancelled; older adults have the same performance status and tumor-related symptom incidence at presentation, yet tend to have more disease-related weight loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer."
+          "body": ". בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Proximal colonic lesions are more common in older adults and carry elevated rates of obstruction and perforation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n"
+        "text": "**This question was cancelled; older adults with colon cancer have more right-sided (proximal) tumors, obstruction, perforation and perioperative mortality.** At diagnosis, stage distribution, performance status and tumor-related symptoms match younger adults, except for more disease-related weight loss.\n"
       },
       {
         "options": [
@@ -243667,7 +243667,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease. Tumor-related symptoms match younger adults, although older adults tend to lose more weight.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
+        "text": "\nTrap: Overlooking right-sided colon cancer when typical distal symptoms are absent is tempting, yet proximal tumors with acute obstruction or perforation occur more often in older adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only right-sided lesions with obstruction or perforation match older adults, whereas stage distribution is unchanged, perioperative mortality rises and weight loss is more common.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
       }
     ]
   },
@@ -279823,7 +279823,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Vitamin B12 deficiency causes ineffective red cell production: precursors die in the marrow, so the reticulocyte index stays low and lactate dehydrogenase rises.** The blood film shows oval macrocytes and neutrophils with more than five nuclear lobes.\n\n**A. Reticulocyte index = 1.1.** An index of 1.1 is low for a hemoglobin of 8.1 g/dL. It shows that the marrow is failing to produce red cells, rather than that they are being lost or destroyed in the circulation.\n**B. MCV=90.** The mean cell volume is usually above 100 fL in vitamin B12 deficiency. A value of 90 would need a second cause that makes cells small, such as iron deficiency or thalassemia trait.\n**C. LDH מוגבר.** Nucleated red cells that die in the marrow release lactate dehydrogenase and raise unconjugated bilirubin, while haptoglobin falls.\n**D. תאי מטרה במשטח דם.** Target cells are typical of thalassemia and cholestatic liver disease, and can be seen in iron deficiency. The film in vitamin B12 deficiency shows oval macrocytes instead.\n\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. In vitamin B12 deficiency, precursors die in the marrow. This raises lactate dehydrogenase while the reticulocyte response remains inappropriately low for the severity of anemia.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785.",
+    "explanation": "**Vitamin B12 deficiency causes ineffective red cell production: precursors die in the marrow, so the reticulocyte index stays low and lactate dehydrogenase rises.** The blood film shows oval macrocytes and neutrophils with more than five nuclear lobes.\n\n**A. Reticulocyte index = 1.1.** An index of 1.1 is low for a hemoglobin of 8.1 g/dL. It shows that the marrow is failing to produce red cells, rather than that they are being lost or destroyed in the circulation.\n**B. MCV=90.** The mean cell volume is usually above 100 fL in vitamin B12 deficiency. A value of 90 would need a second cause that makes cells small, such as iron deficiency or thalassemia trait.\n**C. LDH מוגבר.** Nucleated red cells that die in the marrow release lactate dehydrogenase and raise unconjugated bilirubin, while haptoglobin falls.\n**D. תאי מטרה במשטח דם.** Target cells are typical of thalassemia and cholestatic liver disease, and can be seen in iron deficiency. The film in vitamin B12 deficiency shows oval macrocytes instead.\n\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Ineffective erythropoiesis from selective apoptosis raises lactate dehydrogenase while blunting the reticulocyte response.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785.",
     "optionRationales": [
       [
         {
@@ -279879,7 +279879,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. In vitamin B12 deficiency, precursors die in the marrow. This raises lactate dehydrogenase while the reticulocyte response remains inappropriately low for the severity of anemia.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785."
+        "text": "\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Ineffective erythropoiesis from selective apoptosis raises lactate dehydrogenase while blunting the reticulocyte response.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785."
       }
     ]
   },
@@ -291429,7 +291429,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Aminoglycosides such as amikacin cause tubular necrosis. Vancomycin may also cause tubular injury, particularly when levels are high and it is used with other nephrotoxic antibiotics.** Ibuprofen and fluid loss add to the injury in kidneys with narrowed arteries. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others. All should be stopped or corrected.\n\n**A. VANCOMYCIN.** Vancomycin in the blood can injure the tubules, mainly at high levels and together with another nephrotoxic antibiotic such as amikacin.\n**B. AMIKACIN.** Aminoglycosides build up in the renal cortex and cause tubular necrosis. Injury usually appears after 5 to 7 days, but older age and low perfusion raise the risk.\n**C. IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and reduced volume, filtration falls.\n**D. דהידרציה.** A week of colitis with diarrhea can leave him short of volume, and low volume is one of the most common causes of prerenal injury. It also makes the drugs more toxic.\n\nTrap: Blaming a single drug is the error: older age and prerenal azotemia raise the risk of injury from nephrotoxic drugs, so every insult must be looked for and corrected.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection.",
+    "explanation": "**This question was cancelled; ibuprofen blocks renal prostaglandins in bilateral renal artery stenosis, impairing afferent arteriolar dilation and lowering filtration.** Oral vancomycin is minimally absorbed, whereas volume loss and nephrotoxic antibiotics further worsen kidney injury. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others.\n\n**A. VANCOMYCIN.** Credited when the question was cancelled; oral vancomycin is not absorbed systemically and is reserved for Clostridioides difficile infection. Systemic vancomycin may injure tubules, particularly when trough levels are high and when combined with other nephrotoxic antibiotics.\n**B. AMIKACIN.** Credited when the question was cancelled; aminoglycosides accumulate in the renal cortex and typically cause tubular necrosis after 5 to 7 days of therapy. Older age and prerenal azotemia still increase nephrotoxin susceptibility.\n**C. IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and lower perfusion pressure, filtration falls.\n**D. דהידרציה.** Credited when the question was cancelled; prior diarrhea can cause volume depletion and prerenal azotemia, although his diarrhea has resolved and he receives fluids.\n\nTrap: Blaming amikacin or oral vancomycin alone is tempting because both carry nephrotoxic warnings, yet ibuprofen impairs renal autoregulation directly when both renal arteries are narrowed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -291459,34 +291459,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". VANCOMYCIN.** Vancomycin in the blood can injure the tubules, mainly at high levels and together with another nephrotoxic antibiotic such as amikacin."
+          "body": ". VANCOMYCIN.** Credited when the question was cancelled; oral vancomycin is not absorbed systemically and is reserved for Clostridioides difficile infection. Systemic vancomycin may injure tubules, particularly when trough levels are high and when combined with other nephrotoxic antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". AMIKACIN.** Aminoglycosides build up in the renal cortex and cause tubular necrosis. Injury usually appears after 5 to 7 days, but older age and low perfusion raise the risk."
+          "body": ". AMIKACIN.** Credited when the question was cancelled; aminoglycosides accumulate in the renal cortex and typically cause tubular necrosis after 5 to 7 days of therapy. Older age and prerenal azotemia still increase nephrotoxin susceptibility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and reduced volume, filtration falls."
+          "body": ". IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and lower perfusion pressure, filtration falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". דהידרציה.** A week of colitis with diarrhea can leave him short of volume, and low volume is one of the most common causes of prerenal injury. It also makes the drugs more toxic."
+          "body": ". דהידרציה.** Credited when the question was cancelled; prior diarrhea can cause volume depletion and prerenal azotemia, although his diarrhea has resolved and he receives fluids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aminoglycosides such as amikacin cause tubular necrosis. Vancomycin may also cause tubular injury, particularly when levels are high and it is used with other nephrotoxic antibiotics.** Ibuprofen and fluid loss add to the injury in kidneys with narrowed arteries. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others. All should be stopped or corrected.\n"
+        "text": "**This question was cancelled; ibuprofen blocks renal prostaglandins in bilateral renal artery stenosis, impairing afferent arteriolar dilation and lowering filtration.** Oral vancomycin is minimally absorbed, whereas volume loss and nephrotoxic antibiotics further worsen kidney injury. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others.\n"
       },
       {
         "options": [
@@ -291509,7 +291509,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blaming a single drug is the error: older age and prerenal azotemia raise the risk of injury from nephrotoxic drugs, so every insult must be looked for and corrected.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection."
+        "text": "\nTrap: Blaming amikacin or oral vancomycin alone is tempting because both carry nephrotoxic warnings, yet ibuprofen impairs renal autoregulation directly when both renal arteries are narrowed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection."
       }
     ]
   },
@@ -294356,7 +294356,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**All four choices were credited; by the strict Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and aspirin use before the event earn a point.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Diabetes is one of the coronary risk factors that the score counts. That marker earns its point once at least three such factors are present.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** ST deviation on the presenting electrocardiogram is a marker, and ST depression is one form of such deviation. The scoring threshold is 0.5 mm.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
+    "explanation": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
@@ -294364,7 +294364,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רקע של סוכרת ללא גורמי סיכון אחרים.** Diabetes is one of the coronary risk factors that the score counts. That marker earns its point once at least three such factors are present."
+          "body": ". רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors."
         }
       ],
       [
@@ -294385,13 +294385,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** ST deviation on the presenting electrocardiogram is a marker, and ST depression is one form of such deviation. The scoring threshold is 0.5 mm."
+          "body": ". צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**All four choices were credited; by the strict Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and aspirin use before the event earn a point.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n"
+        "text": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n"
       },
       {
         "options": [
@@ -295028,7 +295028,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In myelodysplastic syndrome drugs mainly improve blood counts: decitabine does so in 30 to 50% of patients, for close to a year.** Lenalidomide and immunosuppression help selected groups of patients.\n\n**A. Decitabine משפר ספירות דם אך לא הוכח שמשפר פרוגנוזה.** Decitabine produces blood count responses in 30 to 50% of patients. A survival gain over supportive care is described for the related drug azacitidine, not for decitabine.\n**B. טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** The anti-CD52 antibody alemtuzumab is an effective immunosuppressive option that can bring lasting independence from transfusion and longer survival.\n**C. טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Decitabine improves blood counts, and lenalidomide reverses anemia and can normalize the karyotype in patients with the 5q deletion.\n**D. Lenalidomide גורם לקרישיות יתר.** Lenalidomide increases the risk of deep vein thrombosis and pulmonary embolism. It also suppresses the marrow, so blood counts must be monitored.\n\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine can improve blood counts. Alemtuzumab responses are strongest in selected patients under 60, and lenalidomide carries a thrombosis risk. Stem cell transplantation offers a chance of cure. The proposed drug combination has no established cure rate.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818.",
+    "explanation": "**This question was cancelled; in myelodysplastic syndrome decitabine improves blood counts in 30 to 50% of patients.** Lenalidomide and immunosuppression help selected groups of patients.\n\n**A. Decitabine משפר ספירות דם אך לא הוכח שמשפר פרוגנוזה.** Decitabine produces blood count responses in 30 to 50% of patients. A survival gain over supportive care is described for the related drug azacitidine, not for decitabine.\n**B. טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** Credited when the question was cancelled; alemtuzumab is especially effective in younger patients below 60 years old with more favorable prognostic scores, rather than older adults.\n**C. טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Credited when the question was cancelled; only hematopoietic stem cell transplantation offers cure of myelodysplastic syndrome, and drug combinations of decitabine with lenalidomide have no established cure rate.\n**D. Lenalidomide גורם לקרישיות יתר.** Lenalidomide increases the risk of deep vein thrombosis and pulmonary embolism. It also suppresses the marrow, so blood counts must be monitored.\n\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine and lenalidomide have genuine hematologic and thrombotic effects, whereas neither alemtuzumab superiority in older adults nor a drug-combination cure rate is supported.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
@@ -295043,14 +295043,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** The anti-CD52 antibody alemtuzumab is an effective immunosuppressive option that can bring lasting independence from transfusion and longer survival."
+          "body": ". טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** Credited when the question was cancelled; alemtuzumab is especially effective in younger patients below 60 years old with more favorable prognostic scores, rather than older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Decitabine improves blood counts, and lenalidomide reverses anemia and can normalize the karyotype in patients with the 5q deletion."
+          "body": ". טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Credited when the question was cancelled; only hematopoietic stem cell transplantation offers cure of myelodysplastic syndrome, and drug combinations of decitabine with lenalidomide have no established cure rate."
         }
       ],
       [
@@ -295063,7 +295063,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In myelodysplastic syndrome drugs mainly improve blood counts: decitabine does so in 30 to 50% of patients, for close to a year.** Lenalidomide and immunosuppression help selected groups of patients.\n"
+        "text": "**This question was cancelled; in myelodysplastic syndrome decitabine improves blood counts in 30 to 50% of patients.** Lenalidomide and immunosuppression help selected groups of patients.\n"
       },
       {
         "options": [
@@ -295086,7 +295086,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine can improve blood counts. Alemtuzumab responses are strongest in selected patients under 60, and lenalidomide carries a thrombosis risk. Stem cell transplantation offers a chance of cure. The proposed drug combination has no established cure rate.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818."
+        "text": "\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine and lenalidomide have genuine hematologic and thrombotic effects, whereas neither alemtuzumab superiority in older adults nor a drug-combination cure rate is supported.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818."
       }
     ]
   },

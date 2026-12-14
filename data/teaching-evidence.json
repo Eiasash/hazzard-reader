@@ -696,18 +696,6 @@
       "firstSix": "Therefore in a right hemisphere middle",
       "sha256": "9d1d80ecf8a95f9294e8975babe25fc57f08b9b9fb7d4f9996572ea75194045c"
     },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@0ea9bb3d7e49844d50b5d0384031d95ea4071151bfe07cdbfc8323b07aeed114": {
-      "source": "Hazzard 8e",
-      "locator": "p. 489",
-      "firstSix": "Men develop ARHL earlier than women",
-      "sha256": "a3bf2e05a36a2a2380470a60913a44df11ee8a1a43a873432eca7e125045cf46"
-    },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@22b8298782ab313569d1f1ee848c4441be132b64019b711b34b113c4dcf97a72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 489",
-      "firstSix": "Diabetes mellitus and cardiovascular disease two",
-      "sha256": "fcbf67f5043f9e3b913b90adaf99371fbcd7f25c01e41ad3a99450b06413093f"
-    },
     "question/mcq-db9b505b636e803c1bb580ce/option/3@555886dc3f5305a2dfded9be4bcd690af4f48c35e3a6910954d99181dbb98b72": {
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
       "locator": "p. 1507",
@@ -755,24 +743,6 @@
       "locator": "p. 3483",
       "firstSix": "Some patients provide a history of",
       "sha256": "cbe07981282f8f263972ad30b448ef81e6272b83dcc2de338504d4e3b589b911"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@de60687f6d66a09b2986c22b263003c63349bef7103f405f24ac7e4c4df71a9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "Studies suggest that older adults present",
-      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/1@264701836459c7bd202784f9f22ebaa3716316a6c7bd621a4ed2889b97ee174c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1442",
-      "firstSix": "Overall improvements in surgical technique and",
-      "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "The primary conclusion of this pooled",
-      "sha256": "474634c8af9667adf86d95ddb510d647d7b55e2d26307fef3e4cb122344e4fac"
     },
     "question/mcq-04af6922b6ce15ee08b5dde4/option/3@9b78f9b5a7f54f1417ee44973cdfe4f24dc26a0d811c75566b2558316614d6cf": {
       "source": "Harrison 22e",
@@ -1295,24 +1265,6 @@
       "locator": "p. 2053",
       "firstSix": "In patients with acute severe MR",
       "sha256": "045a3249fd2a7263de874f8b8067d1dc03d68fde79557da4db1a73f4710a10a9"
-    },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@769565db7bbdd87912203da7ebd289332bb651ff990cad0acc6f3b555ff41489": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "Aminoglycosides and amphotericin B both cause",
-      "sha256": "7ed3c1310800403d70ab2012d38c7b65b7460076a910f17023669ce812e2ab34"
-    },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@7a12b01e7af98cf6e25387afbbfe704a43a1c82375ba4fc37235575436bea6fc": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "Vancomycin may be associated with AKI",
-      "sha256": "66ee7e84dad97ac0d2a1567b5a51e6c4c6d6cba4e95a30d85e097920519d01f4"
-    },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/trap@02c3894cb3fcc2d79ff89c56b15931187a25e7be260bb1b1e583fa67c0ab2c68": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "As with other forms of AKI",
-      "sha256": "1787b798227a8a5a6b3f0dde5f66a1f138a7ce4fe495f712f9eed7ef1f843aec"
     },
     "question/mcq-f32d9fb1734647649c885c9b/key-note@3f556bad2d297ce317f07ebdd09312e4de3fefb619f49128556b50e4eb7cb523": {
       "source": "Harrison 22e",
@@ -3941,12 +3893,6 @@
       "locator": "p. 911",
       "firstSix": "AChEIs have not been shown to",
       "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
-    },
-    "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@8b834e6a90bb3bdd35582f88268b2252db5a1426585fcd765242aae875dba01d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Contraindicated in those with renal impairment",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
     },
     "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@bfb2764fd1ba8da4311808fe579aaba13744ff1ca4bcf5de5155affecaceb1c7": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
@@ -15660,24 +15606,6 @@
       "firstSix": "Furthermore magnesium levels should be monitored",
       "sha256": "eb405fd6efe79a4619664fd7a4e93b06eb20171bdceb33381a80523594edaf02"
     },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@1914818579d2cdbcb9518804003f518bc6864eab1fdb85577f6ef2c2199aa511": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "In randomized studies older adults are",
-      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/0@6f890a26aa8df51627a07ad634a9a3bfa943e2556733c46f494f51b2a02041e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "It is 69 for persons younger",
-      "sha256": "7b7c8b7bfeb1e2ad31718c702361b3bbc0cee19ddc62c2e39642cabc33b3e0cc"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@9a2bb750daec629dba8791e680c26dddc77b37d8bc77ed89dbfc15639de717f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "In randomized studies older adults are",
-      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
-    },
     "question/pq-5aa2db34b782a1c5/option/3@19a10c534756d7b3f70cd6b2c5598febfcf2fcfd5c4bd15c4ff6160dd0c969fd": {
       "source": "Harrison 22e",
       "locator": "p. 1842",
@@ -15695,6 +15623,241 @@
       "locator": "p. 2243",
       "firstSix": "ANTIBIOTIC TREATMENT Antibiotics targeting the causative",
       "sha256": "0849eb21b70265e49b71424abce3e538273d2a10e4332e71ced9cf491b48a9b5"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/opening@2f2a6c7473e5cbae39d5f72f1ceb0e2798602ef1c6f2a6759a86c530921fb71d": {
+      "firstSix": "Because of the risks of hemorrhage",
+      "locator": "p. 967",
+      "sha256": "67304cccca40fe14c91b920f5e12457ea2a6b1ab6928ebb1295d0d70b13aaf11",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-128e49cd60a18dd603a134ce/trap@44bf1bf568c682528bde96e22184b2571a5830e938b4e293915e3a4e1f2f4288": {
+      "firstSix": "There has been concern about treatment",
+      "locator": "p. 968",
+      "sha256": "bc2541691ec0d6298e8e608d2e92aa53d3578d0f1aea9275f1f2389883391eaa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2f9b0a4a271f750ea9bfb769/option/3@dc5558a8b07a469c96a14f88ddb1357f14eff113fd13490d3445d8937e6946c2": {
+      "firstSix": "Severely frail if meet both criteria",
+      "locator": "p. 621",
+      "sha256": "681fd598e023559b039c882e06594a9c044d2708ba4b917b84e187129fc3f1c8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4641bad3c4f4169ea022ed51/key-note@decac1ae6529fcee33584209f0969c88d1cec3ef37924cd97ae69043f5bc5fec": {
+      "firstSix": "Paroxetine CR 10 12.5 40 50",
+      "locator": "p. 929",
+      "sha256": "25453686afefeec2673f5f7dc7a5f84b94ab69728257c413df42f17990fe07fc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4641bad3c4f4169ea022ed51/opening@9ed5134b6e2c04838bad1dc12cdc6a89d9eb374317cef3800e9d043a21602a65": {
+      "firstSix": "Serotonergic agonists taken in combination should",
+      "locator": "p. 3667",
+      "sha256": "341f13836c4558304398584ccc7285635db072c0a2614567c32a749b674c6426",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-4641bad3c4f4169ea022ed51/option/3@c34fe3f86a66e8e53c60e1343c1213daf7e9fc36449790e2ca51dc76b2862da9": {
+      "firstSix": "One concern is the risk of",
+      "locator": "p. 3666",
+      "sha256": "5ddeb0c0b058cfd0ae0af3236a42b32167c55820ac52b4399e9e3f3504d778e7",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-49f4f88ebfc9a6a8c45bfc43/key-note@2f4e3b67f889053db9f82dc332662e5abd208d17d22ad8bbe7ef8c9dc7f34834": {
+      "firstSix": "Other evidence for this includes raised",
+      "locator": "p. 785",
+      "sha256": "859f3a174ffb5456e76f49ff4ab3aea18b736bacd26e39686616ad83a5811a4b",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-72e468cf141dda15964157c9/opening@294a9feb2c4b6b87ed3f3cb1ac271eda4851881d40d65669b45425d4bccc65f1": {
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "locator": "p. 800",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-72e468cf141dda15964157c9/opening@e4bb40a728f17d839515b7b5c6ec099aa0f61c085d17beffdb519418d88d3233": {
+      "firstSix": "Depression upper extremity ADL and cognitive",
+      "locator": "p. 800",
+      "sha256": "b24133962159630fdae6b28836970b40589715be982692813542ef116c0f4439",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@64b74755bc2e014fa510d2d3f0733f2e300c36b845f2ba8d623341c2636500be": {
+      "firstSix": "Contraindicated in those with renal impairment",
+      "locator": "p. 1063",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-87e574345e234de9dc82baf0/opening@767e74949e4c8833caae7ac5ceac31cd98d3dbf6723ed6f24f49a6166cd9db65": {
+      "firstSix": "TABLE 285-1 TIMI Risk Score for",
+      "locator": "p. 2107",
+      "sha256": "dc65c8dce1ddd6f7310a550cf191e2d1b4ae22250c0e43945daa83d0d1b16748",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-87e574345e234de9dc82baf0/option/0@6ff2f430f9568ff30ced27c2b20096d6dae5483a64478411244eaca968e1058c": {
+      "firstSix": "TABLE 285-1 TIMI Risk Score for",
+      "locator": "p. 2107",
+      "sha256": "dc65c8dce1ddd6f7310a550cf191e2d1b4ae22250c0e43945daa83d0d1b16748",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-87e574345e234de9dc82baf0/option/3@2a49f8f6050e4ca5be6a51a1fbbbee8a165f35c27f16525537f01f7fdeb9ce6b": {
+      "firstSix": "TABLE 285-1 TIMI Risk Score for",
+      "locator": "p. 2107",
+      "sha256": "dc65c8dce1ddd6f7310a550cf191e2d1b4ae22250c0e43945daa83d0d1b16748",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-8a61d27740b818d564cb66db/opening@77eb4ce79e521c19be75f41c38c093520fe2a2e1563f85d3b78ef0794c6f5a6a": {
+      "firstSix": "In particular ICS are associated with",
+      "locator": "p. 1253",
+      "sha256": "16bbf470fda7de56ac4f1cbcb8d854186fc52805f5a9c03b9504dfe70f4efca1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8a61d27740b818d564cb66db/opening@fee37d7cb98de4b60ec115ae573b18495d42ef344e040a820edad8f480fc6052": {
+      "firstSix": "In particular ICS are associated with",
+      "locator": "p. 1253",
+      "sha256": "16bbf470fda7de56ac4f1cbcb8d854186fc52805f5a9c03b9504dfe70f4efca1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b578cae21497c87587477f29/key-note@0c11f590f1587a23237ee6e52553586f2f82d7389c1626459600f129ad0a61f4": {
+      "firstSix": "Only hematopoietic stem cell transplantation offers",
+      "locator": "p. 817",
+      "sha256": "c06aa55bdf50bccf17f1aa2e130f20a5a16a2e4c2301080d35615764a5b729ab",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b578cae21497c87587477f29/opening@3b038d6bb94befb4e4c709805b6e301074680f4071c5538770c7730badd971f7": {
+      "firstSix": "Decitabine is closely related to azacitidine",
+      "locator": "p. 817",
+      "sha256": "ff72bd248ee67edf523228c682350db6c307a24259debb95990367f2e2ee9286",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b578cae21497c87587477f29/option/1@ecdff3c2dbaff88da78a547af811797dfd6fcda5b90e134dd394afb9612641a2": {
+      "continues": true,
+      "firstSix": "ATG cyclosporine and the 817 ersejdsápo",
+      "locator": "p. 817",
+      "sha256": "a99b14d029fa4e2b7ef0664040bcdcee067cd9ca4ac9849fa5593f9bacf3afa2",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b578cae21497c87587477f29/option/2@c15401f2ffb0c7aea412628bb43a00c23b814ff46274b978dfe5ef84d3e33c1e": {
+      "firstSix": "Only hematopoietic stem cell transplantation offers",
+      "locator": "p. 817",
+      "sha256": "c06aa55bdf50bccf17f1aa2e130f20a5a16a2e4c2301080d35615764a5b729ab",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-db9b505b636e803c1bb580ce/key-note@6223e6add0c0576f06ff375de34a0894356f01f869e7f171d5a4c3ec0fa65466": {
+      "firstSix": "Functional Assessment of Hearing From a",
+      "locator": "p. 493",
+      "sha256": "4dab404ed888688fd1892f28d5d113cba73d89cadc173c3a7a5c2141eef98d4e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-db9b505b636e803c1bb580ce/opening@22121696274d0fd71a3811b91cfe594b9ad945cd4459942ed14090d74aaed080": {
+      "firstSix": "Over 55 of ARHL in older",
+      "locator": "p. 489",
+      "sha256": "890d33df7ec1df74d7b2e2564a4579a20412713b03db6916c573c92b6dec2871",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-db9b505b636e803c1bb580ce/opening@85199cec6eedf8a09682b67cc1e540f817ad9d59f2134cf1cc3453b7c0d647cd": {
+      "firstSix": "Nevertheless good evidence exists for diabetes",
+      "locator": "p. 491",
+      "sha256": "b143024029324fde82464f365a64d805c7cadd6383b615b2525b1680c9dad892",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@2800ef31ea9cb6365ed4cd6e759cf4531667b242f17cab83cad1527adbecb013": {
+      "firstSix": "Oral vancomycin is not absorbed systemically",
+      "locator": "p. 1176",
+      "sha256": "361f9d99cc5ec775a6a924c0493f9737f25bd839e4ceb5e1b0926bf7b0f407e4",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@9e6c35f64f2d7176cb3f4e5aeaeaf5a5c74882dd7818b9f2127a5ed027eeacfc": {
+      "firstSix": "NSAIDs inhibit renal prostaglandin production limiting",
+      "locator": "p. 2374",
+      "sha256": "ff42a675d10af84182fe6cace5c88df362825719946021656cd9c1549807879f",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/0@8ddfb87f98045baab572e13abb5eea3f173cb75f39ef8bf2f2918caa841d66ec": {
+      "firstSix": "Vancomycin may be associated with AKI",
+      "locator": "p. 2377",
+      "sha256": "66ee7e84dad97ac0d2a1567b5a51e6c4c6d6cba4e95a30d85e097920519d01f4",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/0@f47e78f83148b2967cc183a8885da8bf3e640aeab6081de17abaa5bae7446bd2": {
+      "firstSix": "Oral vancomycin is not absorbed systemically",
+      "locator": "p. 1176",
+      "sha256": "361f9d99cc5ec775a6a924c0493f9737f25bd839e4ceb5e1b0926bf7b0f407e4",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/1@15c43295091092a40bd9d1f7e23f1527f856a7504a3d70b657082043b449ae2e": {
+      "firstSix": "As with other forms of AKI",
+      "locator": "p. 2377",
+      "sha256": "1787b798227a8a5a6b3f0dde5f66a1f138a7ce4fe495f712f9eed7ef1f843aec",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/1@bdde1d803ba092725913761c29446bf61bdd5c3b62c155461f3c6292bdd698ec": {
+      "firstSix": "AKI typically manifests after 5-7 days",
+      "locator": "p. 2377",
+      "sha256": "bdb1d0423ac0b466ae290701af5f3da9250d6d7503549bab5aac6d7abb77e052",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/2@82b149d7697223aea59b426bbd9293e0f39e75efbee8db43dc71bb0154d05962": {
+      "firstSix": "Angiotensin-converting enzyme ACE inhibi tors and",
+      "locator": "p. 2374",
+      "sha256": "698b42687d42e68c08658d22f1a3ea5f8a1db163b195e5902b302f590bac6c6b",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/option/3@7aa7ee47b25749d8f27018093dd87735e1964225e6fbd3cfe693a0c3b43ffc1e": {
+      "firstSix": "The most common clinical conditions associated",
+      "locator": "p. 2373",
+      "sha256": "a433a37bab751365f420d2b0aa5bbe9d9aca51e571e4767d0c452bda902886ff",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/trap@605095e7e50b28841c387eb70c30ccf283952d4809b6a9eb9085e508d4bd100f": {
+      "firstSix": "NSAIDs inhibit renal prostaglandin production limiting",
+      "locator": "p. 2374",
+      "sha256": "ff42a675d10af84182fe6cace5c88df362825719946021656cd9c1549807879f",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@d185c0242e617a087cada3b568b1da7360f711d60d25aef6c99cfcfe6dc41897": {
+      "firstSix": "Older adults also appear to have",
+      "locator": "p. 1437",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/opening@16913093d2e9c49c61a99678fea6f4b072fd1d818c3c6eb0ed4493b398b14838": {
+      "firstSix": "Older adults also appear to have",
+      "locator": "p. 1437",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/opening@94a88d0087d95d6e5bbde59f50a8fc0c50415449675dcfcfb6252fb88a61f260": {
+      "firstSix": "In randomized studies older adults are",
+      "locator": "p. 1437",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/0@0fd1f3865e150d1862313eea9dc2c57276ad31b3e4a9fa0d49b8da5aa735c085": {
+      "firstSix": "Studies suggest that older adults present",
+      "locator": "p. 1437",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/1@a141d86bba2b344a2fc1453d32988e386710441b73c91fc7faeba46741329a90": {
+      "firstSix": "This in turn results in a",
+      "locator": "p. 1437",
+      "sha256": "51c890bf90feefa6b36610356e5fd002d58b9aab68ffd6a61467abf4c68089cd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@93afb8ef9df9f210f4ac8a3ead9da3a55c90ec2b29cf0e10b7a9e5ebc93a07a5": {
+      "firstSix": "In randomized studies older adults are",
+      "locator": "p. 1437",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/3@201e49bfe21db6212fba0c2cbb6fb092454b7614ebb312afbbd4c07dd144481a": {
+      "firstSix": "Older adults also appear to have",
+      "locator": "p. 1437",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@396133b63a08c2b5c0909e5985f23ff4ddd680e7ff8c4500f7607af540239c6a": {
+      "firstSix": "Older adults also appear to have",
+      "locator": "p. 1437",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -15879,8 +16042,8 @@
       "change": "af4b6b8e5c2581dd7d3388402f87ee3f81eeac25be2ab8e464ebb78ee3d58a70"
     },
     "question/mcq-db9b505b636e803c1bb580ce": {
-      "issue": "explain-x3#30/explain-x3#31",
-      "change": "2d545f345e3be439688fd58dc2f35d6e9c54a40dd52c7f4ea72b5938f252eeb2"
+      "issue": "depth-d5-sweep",
+      "change": "b16561cda0b557161945540bd346ecb6a1e04a4ac7087fa027bd3e2ad139a9d8"
     },
     "question/mcq-e04066f84a3a95a8b9aab699": {
       "issue": "explain-x3#29",
@@ -15899,8 +16062,8 @@
       "change": "6aadcb131a2295ec7ca1387b6a1c09ca874fb844036867f798539f414a284152"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8": {
-      "issue": "depth-d5#11",
-      "change": "1038b0f59cad32bfb6bfd66fcf9dbc51801a4fe714b0c720218ded51fb06c469"
+      "issue": "depth-d5#17",
+      "change": "8beb1a536544787c4894a75de2f255a65f3d62d328b3e91cad750ebffff1cccf"
     },
     "question/mcq-04af6922b6ce15ee08b5dde4": {
       "issue": "explain-x5#51",
@@ -16035,8 +16198,8 @@
       "change": "03dbadd0d26f1ba73947a5119c0a579b0b42e3d2df5faa5f3f277df0558a4f34"
     },
     "question/mcq-b578cae21497c87587477f29": {
-      "issue": "explain-x5#55/explain-x5#56",
-      "change": "106dff126d379dfb5afc036770224bf27680ca032f5ac15f5fc30ccd31f3e9c9"
+      "issue": "depth-d5-sweep",
+      "change": "fbbad0e382e567e41486b21c782bad7fe0deea09bf577f388e317572b2cbcdbf"
     },
     "question/mcq-beb097c831ad72e5aa36d24b": {
       "issue": "explain-x5#48/explain-x5#49",
@@ -16063,8 +16226,8 @@
       "change": "6ccf7b9024604f9cb6fef444dfb2e85a0a91882803fe63107d853dae75584e72"
     },
     "question/mcq-edb56cc276c9ff8b92f5efb3": {
-      "issue": "explain-x5#45/explain-x5#46",
-      "change": "d25f3c7e872457dfa7dbd067b7d6a4ebbc3a671e9f05e83ae400028a2a7396ee"
+      "issue": "depth-d5-sweep",
+      "change": "622120ce396a9a524cee18b682da5e167b8862bc73185e924e947a4f17477067"
     },
     "question/mcq-f32d9fb1734647649c885c9b": {
       "issue": "explain-x6#16",
@@ -17187,8 +17350,8 @@
       "change": "13768eb426b8c9f1e21a424137cfb1971b05a08435bbdc29de61e8bb9c6fb64c"
     },
     "question/mcq-804f87a8a5d6935aa84f7f8f": {
-      "issue": "explain-q4#27",
-      "change": "4d1d820e932a92f5a2d2566099518943180ffdc2bdb65213a257d793b5ce4722"
+      "issue": "depth-d5-sweep",
+      "change": "d9b58772a473f355a93650b71323f4c5c9ae29d72d9564a969295e8e853e36ed"
     },
     "question/mcq-8064586f416183c775fe30ca": {
       "issue": "explain-q3#62",
@@ -20216,7 +20379,7 @@
     },
     "question/mcq-128e49cd60a18dd603a134ce": {
       "issue": "depth-d5#33",
-      "change": "c716e9b4b55e956161fca8af3e8c7523165fc0a5e255f53dd313fc65ab37e123"
+      "change": "699ac3f64c92022a30c085915fa894a3743f6befd4f66786bae25a08617d7e7b"
     },
     "question/mcq-2309bf33f65fc5f221b17565": {
       "issue": "depth-d5#36",
@@ -20269,6 +20432,30 @@
     "question/pq-edf8a59f6f6d49eb": {
       "issue": "depth-d5#48",
       "change": "4237686c48a25c686e04ea8c4cce5d60d6f1335f49b776591f415233569124f4"
+    },
+    "question/mcq-2f9b0a4a271f750ea9bfb769": {
+      "issue": "depth-d5-sweep",
+      "change": "b95bd329aec583b9b23ac3c088c1dfb5b65a1faa013c0cfd11b8f580f0e0ab31"
+    },
+    "question/mcq-4641bad3c4f4169ea022ed51": {
+      "issue": "depth-d5-sweep",
+      "change": "99e051e0d12ca2a1174ef542cfffe481939fa45ef40a79d81d44a492c2082fec"
+    },
+    "question/mcq-49f4f88ebfc9a6a8c45bfc43": {
+      "issue": "depth-d5-sweep",
+      "change": "940380ccb89a5a08cf2e779f5bae9742ff7c2553f597ca11e9de1390849df2c1"
+    },
+    "question/mcq-72e468cf141dda15964157c9": {
+      "issue": "depth-d5-sweep",
+      "change": "2b7604d728ca07ce9d6340f847dcb9ee20c98329a0a530b0d064658c90641e5e"
+    },
+    "question/mcq-87e574345e234de9dc82baf0": {
+      "issue": "depth-d5-sweep",
+      "change": "2dc5536b6bf1268c8485237a35bad1d194a6de1a8dc2836797d8baf78de9d6eb"
+    },
+    "question/mcq-8a61d27740b818d564cb66db": {
+      "issue": "depth-d5-sweep",
+      "change": "3889b2db31153e41e74532f5608c16ad72f54a02bbc664eb14eac55ff5b7be4a"
     }
   }
 }
