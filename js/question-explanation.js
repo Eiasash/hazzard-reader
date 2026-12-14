@@ -1,4 +1,4 @@
-window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, questionImagesHTML})=>{
+window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML})=>{
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
     const letters=questionScript(q).letters,display=new Map(order.map((original,i)=>[original,i]));
@@ -53,7 +53,9 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     const aside=new RegExp(String.raw`[([]((?:[^()[\]\n]|\([^()\n]*\)){1,${chapterBook?400:180}})[)\]]`,'gu');
     const links='a[href^="https://"],a[href^="http://"],a.mcq-ref-page,a.pg-cite,a.cite-line';
     // A page number in a clinical aside leaves the text without dropping its diagnosis, threshold or qualifier.
-    const plainPage=new RegExp(String.raw`(?<![\p{L}\d])(?:pp?\.|p(?=\d)|pages?\s+)\s*`+HazzardChapterContent.PAGE_LIST,'giu');
+    // P53, P450 and P2Y12 in clinical text are not page references.
+    // Compact page labels still belong to the final Reference line.
+    const plainPage=new RegExp(String.raw`(?<![\p{L}\d])(?:pp?\.|pages?\s+)\s*`+HazzardChapterContent.PAGE_LIST,'giu');
     for(const p of body.querySelectorAll('p,li')){
       if(p.closest('.mcq-ref-bar')||p.querySelector('p,li'))continue;
       const raw=p.textContent;
@@ -76,7 +78,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           if(end>offset&&end<=next){endNode=n;endOffset=end-offset;break;}
           offset=next;
         }
-        if(!startNode||!endNode)continue;
+        if(!startNode||!endNode||startNode.parentElement.closest('.mcq-option-lead'))continue;
         const range=document.createRange();range.setStart(startNode,startOffset);range.setEnd(endNode,endOffset);
         if(!isProseRange(range))continue;
         const hidden=document.createElement('span');hidden.append(range.extractContents());range.insertNode(hidden);hide(hidden);
@@ -99,7 +101,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         }else add(m[1],anchor?.getAttribute('href'));
       }
       const walk=proseWalker(p),texts=[];
-      while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a,.answer-source-original,.study-abbr,[data-reader-metadata]'))texts.push(walk.currentNode);
+      while(walk.nextNode())if(!walk.currentNode.parentElement.closest('a,.mcq-option-lead,.answer-source-original,.study-abbr,[data-reader-metadata]'))texts.push(walk.currentNode);
       for(const node of texts)for(const hit of [...node.data.matchAll(plainPage)].reverse()){
         const value=hit[0],before=node.data.slice(0,hit.index),after=node.data.slice(hit.index+value.length);
         // "p. 1645 prints ..." needs a subject after moving its locator into Sources.
@@ -110,7 +112,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
         if(subject){const at=document.createElement('span');at.dataset.readerMetadata='source-attribution';at.textContent='the cited page';hidden.after(at);}
       }
       for(const a of p.querySelectorAll(links)){
-        if(a.closest('.answer-source-original,[data-reader-metadata],.study-abbr'))continue;
+        if(a.closest('.mcq-option-lead,.answer-source-original,[data-reader-metadata],.study-abbr'))continue;
         if(a.matches('[href^="http"]')&&!/source|label|guid|guideline|study|trial|recommend|Harrison|Hazzard|et al|20\d{2}|MoH|Brookdale|ברוקדייל|משרד הבריאות|למ״ס|מקור/i.test(a.textContent))continue;
         add(a.textContent,a.getAttribute('href'));hide(a);
       }
@@ -610,7 +612,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
             part.remove();
           }
           const sourceIndex=Number(block.dataset.optionIndex),original=lead.textContent.trim();
-          const option=document.createElement('div');option.innerHTML=rich(q.o[sourceIndex]||'');
+          const option=document.createElement('div');option.innerHTML=optionHTML(q,sourceIndex);
           const actual=option.textContent.trim().replace(/\s+/g,' ');
           // The old wording is an anchor for previous highlights only. Display
           // the complete choice from the same source as its answer button.
@@ -705,7 +707,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     accepted.forEach((i,n)=>{
       if(n)answer.append(document.createTextNode(' · '));
       const label=document.createElement('bdi');label.dir=answer.dir;label.textContent=(script.letters[order.indexOf(i)]||String(order.indexOf(i)+1))+'. ';
-      const option=document.createElement('div');option.className='mcq-mixed';option.dir='auto';option.lang=questionScript({q:q.o[i]}).lang;option.style.display='inline-block';option.innerHTML=rich(q.o[i]);
+      const option=document.createElement('div');option.className='mcq-mixed';option.dir='auto';option.lang=questionScript({q:q.o[i]}).lang;option.style.display='inline-block';option.innerHTML=optionHTML(q,i);
       answer.append(label,option);
     });
     box.prepend(answer);return finish();
