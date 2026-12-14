@@ -24,17 +24,22 @@ Human muscle harbors three fiber types. They differ in contraction speed, myosin
 | --- | --- | --- |
 | Type I (slow-twitch) | Slow contraction, small diameter, low force and ATP activity | Aerobic, high fatigue resistance |
 | Type IIa (fast-twitch) | Fast contraction, intermediate diameter, high force and ATP activity | Combined aerobic and anaerobic, intermediate fatigue resistance |
-| Type IIx (fast-twitch, formerly IIb) | Very fast contraction, large diameter, very high force and ATP activity | Anaerobic (high glycolytic, low oxidative), rapid fatigue |
+| Type IIx (fast-twitch, formerly IIb) | Very fast contraction, large diameter, very high force, high ATP activity | Anaerobic (high glycolytic, low oxidative), rapid fatigue |
+
+**How to read the fiber types**
+
+- **Speed and force rise from Type I to IIa to IIx**, while fatigue resistance falls (Type I aerobic and fatigue-resistant; IIx anaerobic and quick to fatigue).
+- **Aging link:** the type II (fast) fibers are lost faster and drift toward slower behavior through reinnervation.
 
 ### Age-related motor-unit remodeling
 
 ![Figure 49-1: Motor unit remodeling in a denervation-innervation cycle (p. 731)](hazzard8e_ch49_figure-49-1_p731.webp)
 
-Aging alters every level of the motor unit. Muscle fiber loss removes nearly one-third of late-life mass, hitting **type II** fibers faster than type I. More than one-third of motor neurons are also lost. Motor units drop roughly 40% by age 70 compared with age 25.
+Aging alters every level of the motor unit. Muscle fiber loss removes nearly one-third of late-life mass and seems to hit **type II** fibers faster than type I. More than one-third of motor neurons are also lost. Motor units drop roughly 40% by age 70 compared with age 25.
 
 Even in healthy aging, nonagenarians may retain only one-third of young motor units. Motor-neuron apoptosis denervates fibers and causes weakness. Surviving nerves sprout in a compensatory **denervation-reinnervation cycle**, shifting fast fibers toward slower phenotypes. Remodeling reduces muscle force, power, and firing capacity.
 
-Older adults must therefore recruit more fibers near maximal effort to climb stairs or rise from a chair. Long-term exercise slows motor-neuron and fiber loss in animal models. In runners, regular exercise appears to delay part of motor-unit loss by enhancing reinnervation.
+Older adults must therefore recruit more fibers near maximal effort to climb stairs or rise from a chair. Long-term exercise slows motor-neuron and fiber loss in animal models. In runners, regular exercise appears to delay part of motor-unit loss, perhaps by enhancing reinnervation.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729–731</a>.</p>
 
@@ -44,23 +49,24 @@ Older adults must therefore recruit more fibers near maximal effort to climb sta
 
 Sarcopenia is a progressive, generalized skeletal-muscle disease linked to falls, frailty, disability, and mortality. It acts as **skeletal muscle insufficiency**, analogous to cardiac or renal insufficiency. Its Greek root means "poverty of flesh," and early work focused on mass. The concept shifted once strength and gait speed predicted disability better than muscle mass.
 
-Six consensus definitions from 2010 to 2014 added function to muscle mass. They showed that low mass plus low function predicts outcomes and responds to therapy. Disease recognition led to an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) code in **2016**. The assigned code is M62.84.
+Six consensus definitions from 2010 to 2014 added function to muscle mass. They showed that low mass plus low function predicts outcomes and may improve with interventions. Disease recognition led to an International Classification of Diseases, 10th Revision, Clinical Modification (ICD-10-CM) code in **2016**. The assigned code is M62.84 (cited in EWGSOP2, 2019).
 
 **Sarcopenia consensus groups and required diagnostic domains**
 
-| Consensus group (year) | Required diagnostic domains |
-| --- | --- |
-| European Society for Clinical Nutrition and Metabolism (ESPEN, 2010) | Muscle mass + physical performance |
-| International Working Group on Sarcopenia (IWGS, 2011) | Muscle mass + physical performance |
-| Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD, 2011) | Muscle mass + physical performance |
-| European Working Group on Sarcopenia in Older People (EWGSOP, 2010) | Muscle mass + strength + performance |
-| Asian Working Group for Sarcopenia (AWGS, 2014) | Muscle mass + strength + performance |
-| Foundation of the National Institutes of Health (FNIH, 2014) | Muscle mass + muscle strength |
+| Consensus group (year) | Required diagnostic domains | Cutoffs defined |
+| --- | --- | --- |
+| European Society for Clinical Nutrition and Metabolism (ESPEN, 2010) | Muscle mass + physical performance | Yes |
+| International Working Group on Sarcopenia (IWGS, 2011) | Muscle mass + physical performance | Yes |
+| Society on Sarcopenia, Cachexia and Wasting Disorders (SSCWD, 2011) | Muscle mass + physical performance | Yes |
+| European Working Group on Sarcopenia in Older People (EWGSOP, 2010) | Muscle mass + strength + performance | No |
+| Asian Working Group for Sarcopenia (AWGS, 2014) | Muscle mass + strength + performance | Yes |
+| Foundation of the National Institutes of Health (FNIH, 2014) | Muscle mass + muscle strength | Yes |
 
 **How to read sarcopenia consensus definitions**
 
 - **2010–2014 legacy consensus:** ESPEN, IWGS, and SSCWD pair **muscle mass + physical performance**; EWGSOP (2010) and AWGS (2014) add **muscle strength**; FNIH (2014) pairs **muscle mass + strength**.
-- **Clinical shift:** later function-first frameworks (EWGSOP2) put **low muscle strength first** because strength and gait speed predict disability better than mass alone.
+- **Cutoffs:** every group except the original **EWGSOP (2010)** defined cut-off points; AWGS (2014) is the only one requiring mass, strength, and performance with cutoffs.
+- **Clinical shift:** later function-first frameworks (the revised EWGSOP, EWGSOP2) put **low muscle strength first** because strength and gait speed predict disability better than mass alone.
 
 ### Function-first diagnostic frameworks
 
@@ -72,9 +78,9 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 - **AWGS 2019 (published 2020):** Screens via calf circumference, SARC-F, or SARC-CalF. SARC-F covers Strength, Assistance in walking, Rising from a chair, Climbing stairs, and Falls; SARC-CalF adds calf circumference. Specialized settings test strength first, then performance and mass. Sarcopenia requires low mass plus low strength or performance (all three = severe); primary care uses "possible sarcopenia."
 - **SDOC (2020, formerly FNIH):** Thirteen expert statements from the Sarcopenia Definition and Outcomes Consortium confirmed predictors. Low grip strength and slow gait speed independently predict falls, mobility limitation, hip fractures, and mortality. Dual-energy X-ray absorptiometry (DXA) lean mass did not predict outcomes. SDOC excludes DXA mass and issues no practice guidelines.
 
-> Current practice (not the book): AWGS 2025 updates AWGS 2019 by requiring concurrent low mass and low strength. It treats physical performance as an outcome and extends diagnosis to ages 50 to 64 years.
+> Current practice (not the book): AWGS 2025 updates AWGS 2019 by requiring concurrent low mass and low strength. It treats physical performance as an outcome and extends diagnosis to ages 50 to 64 years — AWGS (Chen et al.), 2025.
 
-> Current practice (not the book): In 2024, Global Leadership Initiative in Sarcopenia (GLIS) defined three conceptual components. These are mass, strength, and muscle-specific strength. Impaired physical performance is an outcome; cutoffs await consensus.
+> Current practice (not the book): In 2024, Global Leadership Initiative in Sarcopenia (GLIS) defined three conceptual components. These are mass, strength, and muscle-specific strength. Impaired physical performance is an outcome; cutoffs await an operational definition — GLIS (Kirk et al.), 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p730">Hazzard p. 730–734</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f6ef6ea91e391566fe18e81f">Asked 1x · 2021</a></p>
@@ -83,7 +89,7 @@ Muscle-mass estimates lacked uniform cutoffs and correlated weakly with clinical
 
 ### Prevalence across care settings
 
-Prevalence depends heavily on diagnostic criteria and care setting. With functional criteria, community prevalence is around **10% to 15%**, versus up to 40% by mass alone. New-case incidence may exceed 3% per year, though less studied, with no clear sex difference.
+Prevalence depends heavily on diagnostic criteria and care setting. With functional criteria, community prevalence is around **10% to 15%**, versus up to 40% by mass alone. New-case incidence may exceed 3% per year, though less studied; prevalence shows no clear sex difference.
 
 Rates rise sharply in hospitals, nursing homes, and rehabilitation units. The table below compares reported prevalence across settings.
 
@@ -114,16 +120,16 @@ Multiple long-term dietary and lifestyle factors shape sarcopenia risk. Adults i
 - **Healthy or Mediterranean diets:** High intake of fruits, vegetables, fatty fish, and whole grains helps muscle. These diets correlate with better function and less disability.
 - **Weak evidence:** Low vitamin D, omega-3 fatty acids, magnesium, selenium, and lifelong sedentariness show weak links to sarcopenia.
 
-Chronic diseases raise risk when limiting mobility or nutrition, while severe low-grade inflammation overlaps with cachexia. **Diabetes mellitus** shows a bidirectional link because low muscle mass and intramuscular fat alter glucose disposal. Sarcopenic obesity pairs excess adiposity with low lean mass. However, normal muscle mass may still lack sufficient strength for body load.
+Chronic diseases raise risk when limiting mobility or nutrition. Low-grade inflammation is associated with sarcopenia, and when inflammation is severe, sarcopenia blends into cachexia. **Diabetes mellitus** shows a bidirectional link because low muscle mass and intramuscular fat alter glucose disposal. Sarcopenic obesity pairs excess adiposity with low lean mass. However, normal muscle mass may still lack sufficient strength for body load.
 
-> Current practice (not the book): ESPEN/EASO 2022 screens high body mass index (BMI) or waist circumference. It tests function first, confirms excess adiposity and low mass, and stages complications (Stage I vs II).
+> Current practice (not the book): The ESPEN and European Association for the Study of Obesity (EASO) 2022 definition screens high body mass index (BMI) or waist circumference. It tests function first, confirms excess adiposity and low mass, and stages complications (Stage I vs II) — ESPEN/EASO (Donini et al.), 2022.
 
 ### Prognosis and clinical outcomes
 
 Sarcopenia carries **3 to 4 times higher mortality** than in peers of similar health. Mortality impact may rise even higher after age 80. Falls and fractures increase slightly, though evidence is not yet unequivocal. Effects on nursing-home admission and health-care costs remain unclear.
 
 - **Frailty and disability:** Sharply increases physical and cognitive frailty, functional decline, and disability.
-- **Hospital care and life quality:** Increases hospitalization, readmission, and poorer quality of life.
+- **Hospital care and life quality:** Seems to increase hospitalization, readmission, and poorer quality of life.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard p. 729</a>, <a href="?chapter=49#p732">p. 732–733</a></p>
 
@@ -133,7 +139,7 @@ Sarcopenia carries **3 to 4 times higher mortality** than in peers of similar he
 
 Sarcopenia arises from interacting muscular, neural, and hormonal pathways. Different mechanisms can produce the same phenotype across patients and guide tailored treatment. Aging blunts muscle protein uptake and probably increases catabolism.
 
-Aging also depletes myofibers, mainly type II, and reduces **satellite cells**, especially type II-associated progenitors. Fat infiltrates muscle extracellularly, intramuscularly, and intermuscularly in a process called myosteatosis. This adipose-muscle signaling links aging muscle to sarcopenic obesity.
+Aging also depletes myofibers, mainly type II, and reduces **satellite cells**, especially type II-associated progenitors. Fat infiltrates muscle extracellularly, intramuscularly, and intermuscularly in a process called myosteatosis. Metabolic and hormonal adipose-muscle interplay seems important and may help explain the link with obesity.
 
 Impaired mitochondrial integrity disrupts intracellular energy metabolism. Altered insulin-like growth factor 1 (IGF-1) and **mammalian target of rapamycin (mTOR)** pathways also contribute. Forkhead box O (FoxO) transcription factors and probable epigenetic gene-expression changes play further roles.
 
@@ -141,7 +147,7 @@ Impaired mitochondrial integrity disrupts intracellular energy metabolism. Alter
 
 Age-related changes in neurologic signaling and **central nervous system (CNS)** control contribute to an uncertain degree. Nutritional therapy alone shows mixed results, perhaps because it fails to repair these neural pathways. Exercise acts through both muscular and neural pathways.
 
-Osteoporosis and sarcopenia frequently coexist as **osteosarcopenia**. Together they exponentially increase the risk of adverse outcomes. Muscle-bone cross-talk via myostatin, irisin, and osteocalcin occurs, though its causal role remains unestablished.
+Osteoporosis and sarcopenia frequently coexist as **osteosarcopenia**. Together they exponentially increase the risk of some adverse outcomes. Muscle-bone cross-talk via myostatin, irisin, and osteocalcin occurs, though its causal role remains unestablished.
 
 **Pathophysiologic domains and age-related changes in sarcopenia**
 
@@ -160,23 +166,23 @@ Modern definitions combine at least two domains among muscle mass, strength, and
 
 ### Screening and case finding
 
-Screening for sarcopenia is not proved cost-effective overall or in defined settings. High-prevalence populations include geriatric clinics, hospitalized older patients, rehabilitation units, and nursing homes. Here, the self-administered five-item **SARC-F** questionnaire and SARC-CalF carry the strongest evidence.
+Screening for sarcopenia is not proved cost-effective overall or in defined settings. High-prevalence populations include geriatric clinics, hospitalized older patients, rehabilitation units, and nursing homes. Here, the self-administered five-item **SARC-F** questionnaire carries the strongest evidence; modified versions add calf circumference (SARC-CalF).
 
-> Current practice (not the book): In 2018, the International Conference on Frailty and Sarcopenia Research (ICFSR) conditionally recommended screening. Screen adults aged 65 and older yearly or after major events using gait speed or SARC-F.
+> Current practice (not the book): In 2018, the International Conference on Frailty and Sarcopenia Research (ICFSR) conditionally recommended screening. Screen adults aged 65 and older yearly or after major events using gait speed or SARC-F — ICFSR (Dent et al.), 2018.
 
 ![Table 49-3: Components of the SARC-F screening test (p. 734)](hazzard8e_ch49_table-49-3_p734.webp)
 
-SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated positive screen is **4 or more out of 10**. This cutoff gives roughly 95% specificity but low-to-moderate sensitivity. Four or more past-year falls score 2 points.
+SARC-F scores five tasks from 0 to 2, yielding a 0 to 10 total. A validated positive screen is **4 or more out of 10**. This cutoff gives roughly 95% specificity (Ch. 51) but low-to-moderate sensitivity (EWGSOP2). Falls score 1 for 1 to 3 and 2 for 4 or more.
 
 **SARC-F screening tasks and key testing details**
 
 | SARC-F task (0–2 each) | Testing detail or exam trap |
 | --- | --- |
-| Lifting 4.5 kg | Tests perceived upper-body strength |
+| Lifting 4.5 kg (10 lb) | Tests perceived upper-body strength |
 | Walking across a room | Tests assistance in walking |
 | Rising from a chair or bed | Repositioning in bed is not tested |
 | Climbing 10 steps | Tests going up, not descending |
-| Past-year falls | 4 or more falls score 2 |
+| Past-year falls | 1–3 falls score 1; 4 or more score 2 |
 
 **How to read SARC-F (0–10; Table 49-3)**
 
@@ -223,7 +229,7 @@ Low grip points to sarcopenia, though clinicians must exclude other causes. Howe
 Measuring muscle mass is the optional second step linking weakness to muscle. Not all experts require it because every tool relies on assumptions and shows high rater variability. Mass also correlates weakly with outcomes and falls in malnutrition or cachexia. Creatine dilution using oral deuterium-labeled D3-creatine in urine is emerging to measure active mass.
 
 - **DXA:** Has the widest evidence base and measures bone mineral density simultaneously. It estimates **appendicular skeletal muscle mass (ASM)**, usually height-adjusted.
-- **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations. Hazzard prints this method as "bioimpedance absorptiometry."
+- **BIA:** Estimates mass at the bedside from electrical conductivity using DXA-calibrated, device- and population-specific equations.
 - **CT, MRI, and ultrasound:** Opportunistic psoas or thigh computed tomography (CT) or magnetic resonance imaging (MRI) needs larger outcome studies. Sarcopenia through Ultrasound (SARCUS) lacks validated cutoffs. Very low mass plus low grip makes sarcopenia very likely, whereas borderline values are equivocal.
 - **Muscle quality:** Means either force per unit muscle mass or structural traits like fat infiltration and fiber-type ratios. It is not yet defined for routine care.
 
@@ -241,15 +247,17 @@ The SPPB adds three standing balance stances and five chair rises to a 4-m walk.
 | SPPB | Balance, 5 chair rises, 4-m walk | Score <10 signals disability risk |
 | Barthel Index | Basic ADLs | Does not test instrumental activities of daily living (IADLs) |
 | Functional Independence Measure (FIM) | Inpatient rehabilitation disability | Does not screen fall risk |
-| Timed Up and Go (TUG) | Rising, 3-m walk, turn, sit | Usual falls screen >15 s |
+| Timed Up and Go (TUG) | Rising, 3-m walk, turn, sit | Falls work-up if >12 s (Ch. 8) or 14 s (Ch. 51) |
 | 6-minute and 400-m walks | Endurance walking alternatives | Used in research or severe grading |
 
 **How to read functional performance tools in sarcopenia**
 
-- **Core cutoffs:** **SPPB <10** signals disability risk (≤8 marks severe sarcopenia in EWGSOP2); **TUG >15 s** flags fall risk (≥20 s severe sarcopenia); even a **0.1 m/s** drop in gait speed is clinically meaningful.
+- **Core cutoffs:** **SPPB <10** signals disability risk (≤8 marks severe sarcopenia in EWGSOP2); **TUG >12–14 s** flags fall risk (Ch. 8, Ch. 51; ≥20 s marks severe sarcopenia in EWGSOP2); even a **0.1 m/s** drop in gait speed is clinically meaningful.
 - **Exam trap:** **Barthel Index** measures basic ADLs (not IADLs) and **FIM** measures inpatient rehabilitation disability (not fall risk).
 
-> Current practice (not the book): EWGSOP2 adds five chair rises >15 s for low strength. Low mass is ASM <20/<15 kg or <7.0/<5.5 kg/m². Severe disease is SPPB ≤8, TUG ≥20 s, or 400-m ≥6 min.
+> Current practice (not the book): EWGSOP2 adds five chair rises >15 s for low strength. Low mass is ASM <20/<15 kg or <7.0/<5.5 kg/m². Severe disease is SPPB ≤8, TUG ≥20 s, or a 400-m walk not completed or taking ≥6 min — EWGSOP2 (Cruz-Jentoft et al.), 2019.
+
+> Current practice (not the book): AWGS 2019 low mass is <7.0/<5.4 kg/m² by DXA or <7.0/<5.7 kg/m² by BIA (men/women). Low performance is a 6-m walk <1.0 m/s, SPPB ≤9, or five chair stands ≥12 s; case finding uses calf circumference <34/<33 cm, SARC-F ≥4, or SARC-CalF ≥11 — AWGS (Chen et al.), 2019.
 
 ### Underlying causes: primary versus secondary sarcopenia
 
@@ -259,7 +267,7 @@ Confirmed sarcopenia warrants a **comprehensive geriatric assessment (CGA)** acr
 
 - **Diseases:** Arthritis, osteoporosis, cancer, heart failure, and chronic obstructive pulmonary disease (COPD). Also diabetes, hypoandrogenism, liver or kidney disease, and neurologic disorders.
 - **Inactivity:** Sedentariness and prolonged bed rest.
-- **Nutritional gaps:** Anorexia, low protein intake, and malabsorption.
+- **Nutritional gaps:** Anorexia, low protein intake, micronutrient deficiencies, and malabsorption.
 - **Iatrogenic triggers:** Corticosteroids, hospitalization, and bed-rest orders.
 
 **Algorithm — stepwise diagnosis and cause workup of sarcopenia (p. 734)**
@@ -284,9 +292,14 @@ Always evaluate **muscle function** before naming a wasting syndrome. Comparing 
 
 | Syndrome | Key diagnostic pattern | Distinction from sarcopenia |
 | --- | --- | --- |
-| Malnutrition | ≥1 of 3 phenotypic + ≥1 of 2 etiologic GLIM criteria | Low mass with normal function points to malnutrition |
-| Cachexia | Severe wasting in cancer, HIV, or end-stage organ failure | Excess catabolism; fails sarcopenia therapy |
+| Malnutrition | ≥1 of 3 phenotypic + ≥1 of 2 etiologic Global Leadership Initiative on Malnutrition (GLIM) criteria | Low mass with normal function points to malnutrition |
+| Cachexia | Severe wasting in cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure | Excess catabolism; fails sarcopenia therapy |
 | Physical frailty | Fried score ≥3 of 5 (1–2 prefrail, 0 robust) | Includes exhaustion and low activity; nonmuscular causes exist |
+
+**How to read the wasting-syndrome criteria**
+
+- **GLIM malnutrition:** needs at least one phenotypic criterion (weight loss, low BMI, low muscle mass) plus one etiologic criterion (low intake or assimilation, inflammation or disease burden); low mass with normal grip and gait points to malnutrition.
+- **Fried frailty:** count the five criteria (weight loss, weakness, slowness, exhaustion, low activity): 3 or more frail, 1–2 prefrail, 0 robust; three of them overlap with sarcopenia.
 
 ### Distinguishing overlapping syndromes
 
@@ -317,17 +330,17 @@ Treating causes uncovered by CGA may help manage sarcopenia and prevent relapse.
 
 ### Physical exercise
 
-Compelling evidence shows **resistance exercise** builds skeletal muscle function and mass across ages, including sarcopenia. Exercise is the only intervention able to prevent or even reverse sarcopenia. Bedbound mobility loss during brief hospitalization is a rehabilitation problem alongside acute and nutritional care. Begin progressive exercise once clinically stable under therapist guidance.
+Compelling evidence shows **resistance exercise** builds skeletal muscle function and mass across ages, including sarcopenia. Exercise is the best-established treatment and the only one with a strong guideline recommendation. Hospital admission and bed rest themselves cause sarcopenia (Table 49-5), so begin progressive exercise under a physical therapist once the patient is clinically stable.
 
 Prescribe repetitive movements against **weights or elastic bands** targeting upper and lower limbs at least twice weekly. Allow nearly 3 months for objective gain. Optimal exercise mode, duration, and intensity remain undefined.
 
-Start under an exercise expert or physical therapist to prevent injury before unsupervised or group work. Ordinary aerobic activities like walking, swimming, dancing, or bicycling without resistance work do not treat sarcopenia. Generic advice to stay active also fails to treat sarcopenia.
+Start under an exercise expert or physical therapist to prevent injury before unsupervised or group work. Ordinary aerobic activities like walking, swimming, dancing, or bicycling without resistance work do not treat sarcopenia. Generic advice to stay active is untested as sarcopenia treatment and should not replace a formal exercise program.
 
 ### Nutrition
 
-Nutritional evidence carries only conditional or weak support, and supplements supply no training stimulus. Protein targets rose from 0.8 to **1.0 to 1.2 g/kg/day in healthy older adults**.
+Nutritional evidence carries only conditional or weak support. Protein targets rose from 0.8 to **1.0 to 1.2 g/kg/day in healthy older adults**.
 
-That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/kg/day. Uncomplicated sarcopenia does not justify the 1.4 to 1.8 g/kg/day severe-stress or sepsis band.
+That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/kg/day. Uncomplicated sarcopenia does not justify the 1.4 to 1.8 g/kg/day severe-stress or sepsis band (Ch. 30).
 
 **Daily protein intake targets by clinical state**
 
@@ -336,15 +349,15 @@ That equals 70 to 84 g/day for a 70-kg adult. Disease targets reach up to 1.5 g/
 | Healthy older adult | 1.0 to 1.2 g/kg/day (formerly 0.8 g/kg/day) |
 | Acute or chronic disease | Up to 1.5 g/kg/day |
 | Severe stress or sepsis | 1.4 to 1.8 g/kg/day (not for uncomplicated sarcopenia) |
-| Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² without dialysis | Limit protein (PROT-AGE) |
+| Estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² without dialysis | May need to limit protein (PROT-AGE study group, 2013) |
 
-> Current practice (not the book): Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guides CKD stages G3–G5. It suggests 0.8 g/kg/day and avoiding >1.3 g/kg/day, with higher targets in frailty or sarcopenia.
+> Current practice (not the book): Kidney Disease: Improving Global Outcomes (KDIGO) 2024 guides chronic kidney disease (CKD) stages G3–G5. It suggests 0.8 g/kg/day and avoiding >1.3 g/kg/day when CKD may progress, but considers higher protein targets in older adults with frailty or sarcopenia — KDIGO, 2024.
 
 ### Supplements, nutrients, and timing
 
-Most older adults fall short of protein goals, so involve a clinical nutritionist. Use **high-protein complete oral nutritional supplements**, not protein-only products, when meals cannot close the gap. Aged muscle has a higher anabolic threshold and shorter incorporation window. Match extra carbohydrate and fat calories to exercise energy expenditure.
+Most older adults fall short of protein goals, so involve a clinical nutritionist. Consider **high-protein complete oral nutritional supplements**, not protein-only products, when meals cannot close the gap. Aged muscle has a higher anabolic threshold and shorter incorporation window. Match extra carbohydrate and fat calories to exercise energy expenditure.
 
-A timed protein boost immediately after exercise appears preferable to spreading intake evenly. However, PROT-AGE deems timing evidence insufficient for formal rules. **Vitamin D does not improve muscle function** in sarcopenia, and combined nutrition-exercise trials show rare synergy. Specific nutrient evidence includes:
+A timed protein boost immediately after exercise appears preferable to spreading intake evenly. However, PROT-AGE deems timing evidence insufficient for formal rules. **Vitamin D has not been shown to improve muscle function** in sarcopenia, and combined nutrition-exercise trials show rare synergy. Specific nutrient evidence includes:
 
 - **Leucine and beta-hydroxy beta-methylbutyric acid (HMB):** Show some RCT gains, especially in mild sarcopenia, inside complete oral supplements.
 - **Omega-3 polyunsaturated fatty acids (PUFA) and creatine:** Have limited supporting evidence.
@@ -352,7 +365,7 @@ A timed protein boost immediately after exercise appears preferable to spreading
 
 ### Pharmacologic treatments
 
-**No drug is approved for sarcopenia**, nor expected soon. Unsettled regulatory endpoints, target subgroups, and single-pathway targets stall drug approval. Large trials of hormones, metabolic drugs, and receptor modulators failed to show clear benefit.
+**No drug is approved for sarcopenia**, nor expected soon. Unsettled regulatory endpoints, target subgroups, and single-pathway targets stall drug approval. Trials of hormones, metabolic drugs, and receptor modulators have not shown clear benefit.
 
 - **Negative hormone trials:** Combined estrogen-progesterone, dehydroepiandrosterone (DHEA), growth hormone (GH), growth hormone-releasing hormone (GHRH), testosterone-GH, and IGF-1.
 - **Other negative agents:** Pioglitazone, angiotensin-converting enzyme (ACE) inhibitors, and selective androgen receptor modulators (SARMs) lacked clear efficacy.
@@ -368,11 +381,11 @@ A timed protein boost immediately after exercise appears preferable to spreading
 
 **Testosterone** may raise muscle mass in men with levels below 200 to 300 ng/dL. That equals 6.9 to 10.4 nmol/L, but function does not seem to improve and side effects occur.
 
-> Current practice (not the book): Trials show grip and function gains in hypogonadal men. In TRAVERSE (5,246 men), cardiac events were noninferior (7.0% vs 7.3%; hazard ratio 0.96). Atrial fibrillation, kidney injury, and pulmonary embolism rose.
+> Current practice (not the book): In hypogonadal men, trials show testosterone raises lean mass, muscle strength, and some measures of physical function. In TRAVERSE (5,246 men), major cardiac events were noninferior (7.0% vs 7.3%; hazard ratio 0.96), while atrial fibrillation, acute kidney injury, and pulmonary embolism rose — Harrison 22e ch. 411, 2025; TRAVERSE (Lincoff et al.), 2023.
 
 ### Assessing treatment response
 
-No consensus defines required endpoints, so clinicians recheck diagnostic parameters. **Physical performance** provides the strongest evidence of clinical response. Muscle-mass gains are insensitive and clinically irrelevant for most older adults. Strength gains are harder to achieve and lack a minimum clinically important difference (MCID).
+No consensus defines required endpoints, so clinicians recheck diagnostic parameters. **Physical performance** measures are the practical choice for judging response. Muscle-mass gains are hard to measure and do not seem relevant for most older patients. Strength gains are harder to achieve and lack a minimum clinically important difference (MCID).
 
 Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 0.05 m/s rise represents a small change. An SPPB gain of 1 point or more is also substantial. Older patients prioritize functional goals in this order:
 
@@ -386,36 +399,38 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 ## Book quirks
 
 - Table 49-1 prints "Slow" for Type IIx fatigue resistance, whereas the accompanying text states that Type IIx fibers fatigue rapidly (p. 730).
-- The text prints "low glycolytic capacity" for Type IIx fibers despite listing anaerobic energy; Type IIx fibers actually have high glycolytic and low oxidative capacity (p. 730).
+- The text prints "low glycolytic capacity" for Type IIx fibers, whereas Table 49-1 lists their energy source as anaerobic (p. 730).
 - The text states that long-term low protein intake is "associated with reduced muscle mass loss," reversing the association shown later where the lowest protein quartile loses more muscle mass (p. 730).
+- Hazzard calls bioelectrical impedance analysis "bioimpedance absorptiometry" (p. 735).
 - Hazzard prints "suspected sarcopenia" for low muscle strength before mass testing, whereas EWGSOP2 terms this stage probable sarcopenia (p. 732).
 - Hazzard prints the high-specificity SARC-F cutoff as "> 4" points rather than the validated positive screen of 4 or more out of 10 (p. 734).
+- Chapter 51 prints the SARC-F falls item as "≥ 3 falls = 2," overlapping its own "1 to 3 falls = 1"; 4 or more falls score 2 (p. 771).
 - Hazzard prints "over 0.1 m/s or over 1 point" for substantial gait-speed or SPPB improvement, rather than 0.10 m/s or more and 1.0 point or more (p. 738).
 
 ## Key numbers
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| GLIM malnutrition criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
+| Global Leadership Initiative on Malnutrition (GLIM) criteria | 5 criteria (3 phenotypic, 2 etiologic); low mass with normal strength/gait favors malnutrition | [p. 736](?chapter=49#p736) · 2026 |
 | Protein target, healthy older adults | 1–1.2 g/kg/day (up from 0.8 g/kg/day; ≈ 70–84 g/day for 70 kg, calculated) | [p. 737](?chapter=49#p737) · 2024 |
 | Resistance exercise prescription | Upper and lower limbs ≥2×/week (weights or elastic bands); ~3 mo minimum for objective gain (aerobic alone fails) | [p. 737](?chapter=49#p737) · 2024, 2020 |
-| SARC-F screen (5 items, 0–10) | ≥4 positive (~95% specificity; Ch. 49 prints >4, >1 high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
-| SPPB score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50, p. 743](?chapter=50#p743) · 2024, 2023 |
-| EWGSOP2 low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
+| SARC-F screen (Strength, Assistance, Rise, Climb, Falls; 0–10) | ≥4 positive (~95% specificity; >1 for high sensitivity); ≈ 4.5 kg lift (calculated), 10 steps up, 1–3 falls = 1 | [p. 734](?chapter=49#p734), [Ch. 51, p. 771](?chapter=51#p771) · 2024 |
+| Short Physical Performance Battery (SPPB) score & disability cutoff | 0–12 (4-m walk, 5 chair rises, 3 balance stands); <10 indicates disability risk | [p. 735](?chapter=49#p735), [Ch. 50, p. 743](?chapter=50#p743) · 2024, 2023 |
+| Revised European Working Group on Sarcopenia in Older People (EWGSOP2) low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
 | Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
-| Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 FNIH proxy; excludes DXA mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
+| Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 Foundation of the National Institutes of Health [FNIH] proxy; excludes dual-energy X-ray absorptiometry [DXA] mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
 | Gait speed (4–6 m track) | Desired >1.2 m/s; <1.0 m/s disability risk; <0.6 m/s slow; <0.4 m/s very slow; even 0.1 m/s loss predicts worse outcomes | [p. 735](?chapter=49#p735), [Ch. 50, p. 744](?chapter=50#p744) |
-| Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (>14 s falls screen) | [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
+| Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (falls work-up >12 s Ch. 8, >14 s Ch. 51) | [Ch. 8, p. 121](?chapter=8#p121), [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
 | Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42, p. 621](?chapter=42#p621) |
 | Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30, p. 415](?chapter=30#p415), [Ch. 30, p. 425](?chapter=30#p425) |
-| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point (Ch. 49 prints >0.1 m/s, >1 point) | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
+| Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
 | Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (≈ 6.9–10.4 nmol/L, calculated) may raise mass without clear functional gain; vitamin D not shown to help sarcopenia, may help in severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
 | Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
 | Inpatient & care prevalence | >20% hospitalized (acutely ill); >40% nursing homes; may exceed 50% post-acute/rehabilitation | [p. 733](?chapter=49#p733) |
 | Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
 | Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
 
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=8#p121">Ch. 8, p. 121</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context

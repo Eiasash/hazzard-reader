@@ -14,7 +14,7 @@ Pneumonia is acute parenchymal lung inflammation. It is the leading cause of inf
 - Interstitial (fibrous stromal inflammation)
 - Mixed diffuse alveolar damage
 
-Clinical diagnosis pairs respiratory symptoms and signs with a new **chest radiograph opacity**. Exclude mimics such as heart failure, vasculitis, pulmonary infarction, drug reactions, or atelectasis. Epidemiologic definitions require a new opacity, one physical sign, and at least two symptoms:
+Clinical diagnosis pairs respiratory symptoms and signs with a new **chest radiograph opacity**. Exclude mimics such as heart failure, vasculitis, pulmonary infarction, drug reactions, or atelectasis. Epidemiologic definitions require a new opacity, at least one physical sign, and at least two symptoms:
 
 - Fever
 - Chills
@@ -25,7 +25,7 @@ Overall incidence is 2 to 10 cases per 1,000 inhabitants yearly. Above age 65, i
 
 ### Routes of infection and physiologic aging
 
-Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Silent microaspiration occurs in up to half of hospitalized older adults. Less common infection routes include:
+Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Silent microaspiration occurs in up to half of older adults hospitalized for pneumonia. Less common infection routes include:
 
 - Direct inhalation (tubercle bacilli, viruses, fungi)
 - Hematogenous spread (post-influenza staphylococcal pneumonia)
@@ -39,7 +39,7 @@ Normal respiratory and immune aging blunt dyspnea, weaken vaccine responses, and
 | System | Decreased with aging | Increased with aging |
 | --- | --- | --- |
 | Respiratory mechanics and drive | Rib-cage mobility, muscle strength, hypoxemia and hypercapnia responses | Dead space, residual volume |
-| Immune cells and antibodies | Naive T cells, CD4+ ratios, B-cell antibody production | Chronic inflammatory activation |
+| Immune cells and antibodies | Naive T cells, CD4+ T cells, B-cell antibody production | CD8+ T cells |
 | Cytokine profile | Interleukin (IL)-1, IL-2, interferon | IL-4, IL-6, IL-8, IL-10, tumor necrosis factor (TNF) |
 
 ### Host risk and protective factors
@@ -65,13 +65,13 @@ Clinicians often focus on heart failure or age while overlooking **diabetes mell
 
 ### Usual bacterial and viral pathogens
 
-Pneumonia is usually monomicrobial. *Streptococcus pneumoniae* causes 20% to 65% of cases overall. With aging, conventional atypicals decline while *Haemophilus influenzae* and gram-negative bacilli (GNB) increase. Declining atypicals include:
+Pneumonia is usually monomicrobial. *Streptococcus pneumoniae* causes 20% to 65% of cases overall. With aging, conventional atypicals decline while *Haemophilus influenzae* and gram-negative bacilli (GNB) relatively increase. Declining atypicals include:
 
 - *Legionella pneumophila*
 - *Mycoplasma pneumoniae*
 - *Chlamydophila pneumoniae*
 
-Viruses contribute to 12% to 18% of pneumonia cases overall. Seasonal influenza, respiratory syncytial virus (RSV), and human metapneumovirus (HMPV) cause 8% to 14% in older adults. Polymerase chain reaction (PCR) panels confirm that influenza and RSV cause severe illness. Both act via primary viral pneumonia or bacterial superinfection with *Streptococcus pneumoniae*, *Staphylococcus aureus*, or *Haemophilus influenzae*.
+Viruses contribute to 12% to 18% of pneumonia cases overall. Seasonal influenza, respiratory syncytial virus (RSV), and human metapneumovirus (HMPV) may cause 8% to 14% in older adults. Polymerase chain reaction (PCR) panels increasingly detect viral causes, and influenza and RSV cause substantial morbidity and mortality in older adults. In institutional outbreaks, pneumonia arises from primary viral infection or bacterial superinfection with *Streptococcus pneumoniae*, *Staphylococcus aureus*, or *Haemophilus influenzae*.
 
 Other respiratory viruses usually cause milder disease in immunocompetent adults. Examples are parainfluenza, HMPV, adenovirus, and rhinovirus. Coronaviruses besides severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) behave similarly. Host immune defects also predict specific opportunistic infections:
 
@@ -80,7 +80,7 @@ Other respiratory viruses usually cause milder disease in immunocompetent adults
 | Host immune defect | Predominant opportunistic pathogens |
 | --- | --- |
 | Neutropenia | *Staphylococcus aureus*, *Pseudomonas aeruginosa*, *Aspergillus*, *Mucor*, *Candida* |
-| Cellular immunodeficiency (advanced HIV, transplant, immunosuppressants) | Tuberculosis, *Pneumocystis jiroveci*, cytomegalovirus (CMV), RSV, *Legionella pneumophila*, helminths, protozoa |
+| Cellular immunodeficiency (advanced human immunodeficiency virus [HIV] infection, transplant, immunosuppressants) | Tuberculosis, *Pneumocystis jiroveci*, cytomegalovirus (CMV), RSV, *Legionella pneumophila*, helminths, protozoa |
 
 ### Hospital-acquired and health care–associated pneumonia
 
@@ -106,11 +106,11 @@ Hazzard defines health care–associated pneumonia (HCAP) by meeting at least on
 - Home wound care
 - Family member carrying a multidrug-resistant (MDR) pathogen
 
-> Current practice (not the book): The health care–associated pneumonia category is retired. Add MRSA or Pseudomonas coverage only for severe illness plus validated risks. Main risks are prior isolation or hospital parenteral antibiotics within 90 days.
+> Current practice (not the book): The health care–associated pneumonia category is retired. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
 
 ### Individual multidrug-resistance and pathogen-specific risks
 
-Because HCAP ignores severity, individual risk tools guide empiric broadening better. On the Shorr multidrug-resistant organism (MDRO) score, a score of 0 carries an 84% negative predictive value. Under the Ewig and Brito–Niederman approach, having **at least two MDR factors** warrants empiric MDRO coverage. This raises MDRO frequency from 2% to 27% in severe cases.
+Because HCAP ignores severity, individual risk tools guide empiric broadening better. On the Shorr multidrug-resistant organism (MDRO) score, a score of 0 carries an 84% negative predictive value. Under the Ewig and Brito–Niederman approach, having **at least two MDR factors** warrants empiric MDRO coverage. In another study, severe pneumonia with two such risk factors was associated with a higher MDRO frequency (27% vs 2%).
 
 Six clinical and baseline risk factors define the Ewig and Brito–Niederman criteria. Meeting at least two triggers empiric coverage for resistant organisms:
 
@@ -130,7 +130,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 | Pathogen or exposure | Key clinical risk factors | Practical clue or exam point |
 | --- | --- | --- |
 | *Pseudomonas aeruginosa* | Severe COPD with forced expiratory volume in 1 second (FEV₁) below 35% predicted, over 4 antibiotic courses in the past year, bronchiectasis, nasogastric feeding, recent ICU | Causes 1% to 2% of geriatric pneumonia overall |
-| Extended-spectrum β-lactamase (ESBL)–producing *Enterobacteriaceae* | Prior antibiotics, hemodialysis, long-term urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections | Up to 35% of hospital *Klebsiella* isolates in Europe |
+| Extended-spectrum β-lactamase (ESBL)–producing *Enterobacteriaceae* | Prior antibiotics, hemodialysis, long-term urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections | 35% of *Klebsiella* isolates from European inpatients with pneumonia |
 | Enteric GNB and anaerobes | Functional dependence, dysphagia, gastroesophageal reflux, vomiting, stroke, dementia, poor oral hygiene, recent abdominal surgery | Functional status drives institutional colonization |
 | MRSA | Wound or ulcer care, prior colonization, severe illness with hospitalization and intravenous antibiotics, post-influenza superinfection | Shorr MRSA score 1 or less means low risk; check bilateral cavitary infiltrates |
 | *Legionella* species | Chronic corticosteroids, hematologic cancer, cooling towers, contaminated water, nosocomial outbreaks | Consider even in nonsevere community cases |
@@ -156,13 +156,13 @@ Physical examination alone is insensitive. Obtain chest radiography in every sus
 
 Reserve computed tomography (CT) for unclear radiographs or nonresponse. Use bedside ultrasound to evaluate effusions and guide thoracentesis.
 
-> Current practice (not the book): Lung ultrasound is conditionally suggested instead of chest radiography. Clinician expertise must be available.
+> Current practice (not the book): Lung ultrasound is conditionally suggested as an acceptable alternative to chest radiography where clinician expertise exists.
 
 ### Biomarkers and microbiologic workup
 
 Immunosenescence blunts C-reactive protein (CRP) and white blood cell (WBC) counts. Both markers are unreliable for assessing severity in older adults. Procalcitonin (PCT) aids prognosis, though it lacks sensitivity for diagnosing bacterial infection.
 
-A **serum lactate of 2 mmol/L or higher** predicts 30-day mortality. Mid-regional proadrenomedullin (MR-proADM) also predicts mortality risk.
+A **serum lactate of 2 mmol/L or higher** predicts 30-day mortality. Mid-regional proadrenomedullin (MR-proADM) also seems to predict prognosis in observational studies.
 
 Hazzard favors blood cultures for all older pneumonia patients because atypical presentations are common. Adequate sputum is obtained in about one-third of patients. A clean, high-quality Gram stain helps exclude *Staphylococcus aureus*, *Klebsiella pneumoniae*, and *Pseudomonas aeruginosa*.
 
@@ -177,7 +177,7 @@ Urinary antigens and viral panels complement cultures. Pneumococcal urinary anti
 
 ### Severity stratification and site of care
 
-Moderate-to-severe functional dependence independently increases short- and long-term pneumonia mortality. Both **CURB-65** and the Pneumonia Severity Index (PSI) predict 30-day mortality in community-acquired pneumonia (CAP). However, neither tool guides intensive care admission well.
+Moderate-to-severe functional dependence increases short- and long-term pneumonia mortality. Both **CURB-65** and the Pneumonia Severity Index (PSI) predict 30-day mortality in community-acquired pneumonia (CAP). However, neither tool guides intensive care admission well.
 
 CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or older. It omits hypoxemia and function, even though oxygenation may be the best geriatric predictor. PSI overweights age and omits several geriatric factors:
 
@@ -197,13 +197,13 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 | CURB-65 | 1 pt each: Confusion, urea >44 mg/dL, blood urea nitrogen (BUN) >20 mg/dL or >7 mmol/L, respiratory rate ≥30/min, systolic blood pressure (SBP) <90 or diastolic blood pressure (DBP) ≤60 mm Hg, age ≥65 y | Mortality: 0–1 = 0.7%–2.1% (outpatient), 2 = 9.2% (consider hospital), 3 = 15% (admit), 4–5 = >40% (admit, consider ICU) |
 | Severity of Community-Acquired Pneumonia (SCAP) | Major: **arterial pH <7.30** (13 pts), SBP <90 mm Hg (11 pts). Minor: respiratory rate >30 (9), partial pressure of arterial oxygen (PaO₂) <54 or PaO₂/fraction of inspired oxygen (FiO₂) <250 (6), confusion, BUN >30, multilobar radiograph, age ≥80 (5 each) | Low 0–1 (<10 pts), intermediate 2 (10–19 pts), high 3–4 (>20 pts) for ventilation or inotropes |
 | SMART-COP (SBP, multilobar, albumin, respiratory rate, tachycardia, confusion, oxygenation, pH) | SBP <90 (2), PaO₂ <60 or oxygen saturation (SpO₂) ≤90% or PaO₂/FiO₂ <250 at age ≥50 (2), arterial pH <7.35 (2), multilobar, albumin <3.5 g/dL, respiratory rate ≥30 at ≥50 y, heart rate ≥125, confusion (1 each) | Low 0–2, moderate 3–4, high 5–6, very high ≥7 for vasopressors or respiratory support |
-| ATS/IDSA ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45 (BUN ≥20), PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C | Intensive care admission for 1 major or 3 minor criteria |
+| American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45 (BUN ≥20), PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C | Intensive care admission for 1 major or 3 minor criteria |
 
 **How to read pneumonia severity scores (PSI, CURB-65, SCAP, SMART-COP, ATS/IDSA)**
 
 - **Admission decision line:** **PSI Class I–II** (≤70 pts) or **CURB-65 0–1** → outpatient; **PSI Class III** (71–90) or **CURB-65 2** → admit or short-stay unit (SSU); **PSI IV–V** (91–130 / >130) or **CURB-65 3–5** → hospital ward/ICU.
-- **ICU escalation tools:** **ATS/IDSA** triggers ICU for **1 major** (ventilation or septic shock) or **≥3 minor** criteria; **SCAP (>20 pts)** and **SMART-COP (≥5–7)** specifically predict need for vasopressors or ventilatory support.
-- **Geriatric caveat:** PSI heavily weights age and comorbidities (potentially over-admitting stable elders), so pair severity scores with frailty/CGA and goals of care.
+- **ICU escalation tools:** **ATS/IDSA** triggers ICU for **1 major** (ventilation or septic shock) or **≥3 minor** criteria; **SCAP (>20 pts)** and **SMART-COP (5–6 high, ≥7 very high)** specifically predict need for vasopressors or ventilatory support.
+- **Geriatric caveat:** PSI gives excessive weight to age (potentially over-admitting stable older adults), so pair severity scores with frailty screening or comprehensive geriatric assessment and goals of care.
 
 ### Site-of-care decisions and scoring traps
 
@@ -270,13 +270,13 @@ Non-frail patients without resistance risks receive standard adult regimens. Mil
 
 > Current practice (not the book): Healthy outpatients receive amoxicillin, doxycycline, or a macrolide where resistance is below 25%. Comorbid outpatients or nonsevere inpatients receive a β-lactam plus macrolide or doxycycline, or a respiratory fluoroquinolone.
 
-> Current practice (not the book): Guidelines suggest corticosteroids in severe non-influenza pneumonia, never nonsevere cases. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
+> Current practice (not the book): Guidelines suggest corticosteroids in severe non-influenza pneumonia and recommend against them in nonsevere cases. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
 
 ### Timing, renal dosing, and resistant-pathogen updates
 
-Give the first antibiotic dose promptly to lower mortality and hospital stay across all severities. Intensive care patients require combination therapy rather than fluoroquinolone monotherapy. Combine a β-lactam with a macrolide or fluoroquinolone. During influenza outbreaks, add oseltamivir even beyond 48 hours and cover *Staphylococcus aureus* until testing excludes MRSA.
+Give the first antibiotic dose as soon as possible; a shorter interval is associated with lower mortality and shorter hospital stay across all severities. Intensive care patients require combination therapy rather than fluoroquinolone monotherapy. Combine a β-lactam with a macrolide or fluoroquinolone. During influenza outbreaks, add oseltamivir even beyond 48 hours and cover *Staphylococcus aureus* until testing excludes MRSA.
 
-Pair a macrolide or respiratory fluoroquinolone with the β-lactam when *Legionella* cannot be excluded. Atypical pneumonia reaches 50% in some studies, with 10% to 15% mixed infections. **Never give fluoroquinolones** when pulmonary tuberculosis is suspected because they delay diagnosis.
+Pair a macrolide or respiratory fluoroquinolone with the β-lactam when *Legionella* cannot be excluded. Atypical pneumonia reaches 50% in some studies, with 10% to 15% mixed infections. **Do not prescribe fluoroquinolones** when pulmonary tuberculosis is suspected because their tuberculostatic activity may delay diagnosis.
 
 Adjust doses for body mass index (BMI), renal function, and drug interactions without underdosing. Azithromycin, linezolid, and moxifloxacin need no renal adjustment. Above 10 mL/min, ceftriaxone needs no adjustment. Below that threshold, cap ceftriaxone at 2 g per 24 hours.
 
@@ -324,10 +324,10 @@ Two classic exam traps stand out here. Persistent fever and tachycardia at day 3
 ```flow
 Day 0: give first antibiotic dose promptly; avoid fluoroquinolones if TB suspected (p. 1689)
 Day 1 onward: supportive care + mobilize out of bed ≥20 min/day if able (p. 1690)
-Days 3-4 (up to 7 if frail): check HR <100, RR <24, T <37.2 C, SBP >90, SpO2 >90% (p. 1687)
+Days 3-4 (up to 7 if frail): check heart rate <100, respiratory rate <24, temperature <37.2 °C, SBP >90, SpO2 >90% (p. 1687)
 Stable by days 3-4 without deterioration, respiratory failure, or shock ≤72 h (p. 1690)?
 yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant GNB) (p. 1690)
-no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, PE, or TB (p. 1690)
+no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, pulmonary embolism, or TB (p. 1690)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
@@ -341,11 +341,11 @@ Vaccination against influenza and pneumococcus is recommended for all adults age
 
 Hazzard describes sequential pneumococcal vaccination. Give 13-valent pneumococcal conjugate vaccine (PCV13) first. Follow at least 8 weeks later with 23-valent pneumococcal polysaccharide vaccine (PPSV23).
 
-> Current practice (not the book): Israel gives one 20-valent pneumococcal conjugate (PCV20) dose from age 65. Give it 1 year after PCV13 or PPSV23, and from age 18 for chronic risks.
+> Current practice (not the book): Israel gives one 20-valent pneumococcal conjugate (PCV20) dose from age 65. Give it at least 1 year after PCV13 or PPSV23, and from age 18 for chronic risks.
 
 ### Aspiration prevention, oral hygiene, and medication review
 
-In older adults at aspiration risk, **oral hygiene** may reduce pneumonia. However, a large nursing home randomized trial showed no reduction in the highest-risk residents. Elevating the head of the bed for 2 hours after meals is physiologically sensible. However, rigorous trials have not proven benefit.
+In older adults at aspiration risk, **oral hygiene** may reduce pneumonia. However, a high-quality randomized trial did not demonstrate efficacy in the highest-risk groups, such as nursing home residents. Elevating the head of the bed for 2 hours after meals is physiologically sensible. However, rigorous trials have not proven benefit.
 
 Medication review and comorbidity optimization further lower pneumonia risk. Avoid sedatives and antipsychotics. Stop **proton pump inhibitors** lacking clear indication because achlorhydria promotes gastric bacterial colonization.
 
@@ -360,7 +360,7 @@ Optimize diabetes, heart failure, and overall nutrition. Consider ACE inhibitors
 | Positioning | Elevate head of bed for 2 hours after meals | Physiologically sensible, lacks randomized trial proof |
 | Medications | Stop unneeded PPIs, sedatives, antipsychotics; consider ACE inhibitors | Achlorhydria promotes colonization; ACE inhibitors aid cough reflex |
 
-Watch two classic aspiration-prevention traps on exams. Maintaining **oral care** helps prevent aspiration pneumonia, whereas starting omeprazole increases risk. In addition, 2-hour post-meal head elevation lacks randomized trial proof despite common clinical use.
+Watch two classic aspiration-prevention traps on exams. Maintaining **oral care** may help prevent aspiration pneumonia, whereas starting omeprazole increases risk. In addition, 2-hour post-meal head elevation lacks randomized trial proof despite common clinical use.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1690">Hazzard pp. 1690–1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
@@ -375,7 +375,7 @@ Watch two classic aspiration-prevention traps on exams. Maintaining **oral care*
 - *Mycobacterium africanum*
 - *Mycobacterium microti*
 
-Worldwide, over 1.7 billion people, or about 25% of the population, carry the infection. Tuberculosis (TB) incidence is **bimodal**, peaking at ages 15 to 35 years and after age 65 years. Long-term care facilities carry increased transmission. High-burden regions exceed 100 cases per 100,000, whereas low-burden industrialized nations remain below 25 per 100,000.
+Worldwide, an estimated 1.7 billion or more people, about 25% of the population, carry the infection. Tuberculosis (TB) incidence is **bimodal**, peaking at ages 15 to 35 years and after age 65 years. Long-term care facilities carry increased transmission. High-burden regions reach 100 or more cases per 100,000, whereas low-burden industrialized nations remain below 25 per 100,000.
 
 Aging weakens delayed-type hypersensitivity, high-affinity antibodies, and the CD4+ to suppressor CD8+ T-cell balance. Asymptomatic parasitic coinfections can shift immunity from protective type 1 toward type 2 cytokines. Malnutrition, immobility, comorbidity, and polypharmacy also raise treatment failure and adverse drug events.
 
@@ -406,7 +406,7 @@ Healthy infected adults carry a **5% to 10% lifetime risk** of active TB. Betwee
 
 Older adults face high risks of disseminated, extrapulmonary, and cryptic TB. Diagnosis is often delayed until late disease or autopsy. **Tuberculous lymphadenopathy** is the most common extrapulmonary site, whereas tuberculous meningitis carries high mortality.
 
-Both miliary TB and meningitis occur more often in older adults than younger adults. Pulmonary TB in older adults cavitates less often. It frequently involves middle or lower lobes or bilateral patchy infiltrates rather than upper-lobe apices. Caseous granulomatous necrosis can cause serious thoracic complications:
+Miliary TB and tuberculous meningitis, once thought to affect mainly young children, are more common in older adults. Pulmonary TB in older adults cavitates less often. It frequently involves middle or lower lobes or bilateral patchy infiltrates rather than upper-lobe apices. Caseous granulomatous necrosis can cause serious thoracic complications:
 
 - Empyema or bronchopleural fistula
 - Pneumothorax or massive hemoptysis
@@ -433,7 +433,7 @@ Skin testing loses sensitivity with age because of cutaneous anergy. **Bacillus 
 
 Isoniazid hepatotoxicity affects up to 4% to 5% over age 65 versus under 1% below 65. Hazzard reserves geriatric prophylaxis mainly for a **TST increase of 15 mm or more** over a negative baseline. Close contacts and immunosuppressed patients may still receive treatment despite negative tests.
 
-Give preventive therapy for recent conversion within 2 years or untreated prior radiographic TB without active disease. Also treat HIV or drug immunosuppression and close contacts under age 5. Stop therapy immediately for unexplained fatigue, anorexia, or nausea. Standard latent TB regimens are:
+Give preventive therapy for recent conversion within 2 years or radiographic changes of prior TB without active disease. Also treat HIV or drug immunosuppression and close contacts under age 5. Advise patients to stop therapy if new symptoms appear, particularly unexplained fatigue, anorexia, or nausea. Standard latent TB regimens are:
 
 - 9 months of isoniazid
 - 4 months of rifampin (for isoniazid intolerance or resistance)
@@ -470,7 +470,7 @@ In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and
 
 ### Monitoring hepatotoxicity
 
-Isoniazid, rifampin, and pyrazinamide cause hepatotoxicity, whereas ethambutol does not. Obtain baseline bilirubin, alkaline phosphatase, and transaminases. Asymptomatic aspartate aminotransferase (AST) elevation occurs in about 20% of patients and usually resolves spontaneously.
+Isoniazid, rifampin, and pyrazinamide may cause hepatotoxicity, whereas ethambutol does not. Obtain baseline bilirubin, alkaline phosphatase, and transaminases. Asymptomatic aspartate aminotransferase (AST) elevation occurs in about 20% of patients and usually resolves spontaneously.
 
 **Stop all hepatotoxic drugs** if bilirubin reaches 3 mg/dL or higher. Also stop if transaminases exceed 5 times upper limit of normal (ULN), or 3 times ULN with symptoms. Restart agents one by one once liver tests normalize or fall below 2 times normal.
 
@@ -482,7 +482,7 @@ The main exam trap in geriatric TB involves skin testing. Never rely on a negati
 Check baseline bilirubin, alkaline phosphatase, and transaminases before starting therapy (p. 1696)
 2 mo intensive: isoniazid + rifampin + pyrazinamide + ethambutol (+ pyridoxine if risk) (p. 1695)
 Bilirubin ≥3 mg/dL, transaminases >5x ULN, or >3x ULN with symptoms (p. 1696)?
-yes: Stop all hepatotoxic drugs -> restart one by one when LFTs <2x normal (p. 1696)
+yes: Stop all hepatotoxic drugs -> restart one by one when liver tests <2x normal (p. 1696)
 no: Drop ethambutol once susceptible -> start isoniazid + rifampin continuation (p. 1694)
 Cavitary disease + positive month-2 culture, or pyrazinamide omitted (p. 1694)?
 yes: Extend continuation to 7 months for 9 months total therapy (p. 1694)
@@ -503,7 +503,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 - Table 105-5 sets intermediate SCAP risk at 10 to 19 points and high risk above 20 points, leaving a score of 20 unassigned (p1686).
 - Table 105-6 places age 50 in the older SMART-COP threshold group (50 years or older), whereas the derivation study grouped age 50 with younger patients (p1687).
 - Hazzard abbreviates 23-valent pneumococcal polysaccharide vaccine (PPSV23) as "PPS" (p1690).
-- Hazzard misprints atypical middle or lower lobe tuberculosis infiltrates in older adults as infiltrates "of the pleura" (p1692).
+- Hazzard misprints atypical middle or lower lobe tuberculosis infiltrates in older adults as infiltrates "of the pleura" (p1693).
 - Hazzard misprints sputum acid-fast bacilli smear sensitivity as 10⁴ to 10⁵ bacilli "per mm" instead of per mL (p1693).
 - Hazzard misprints "false negative" tuberculin skin test results from cutaneous anergy as "fast negative" (p1693).
 - Hazzard misprints the close-contact tuberculosis window-prophylaxis group as "children older than 5 years" instead of younger than 5 years (p1694).
@@ -515,26 +515,26 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| CURB-65 | 1 pt each: confusion, urea >44 mg/dL (BUN >20), RR ≥30/min, SBP <90 or DBP ≤60 mm Hg, age ≥65 y; mortality: 0–1 (0.7%–2.1%, home), 2 (9.2%, consider hospital), 3 (15%, admit), 4–5 (>40%, admit/ICU) | [p. 1686](?chapter=105#p1686) · 2026, 2024, 2023, 2022, 2020 |
+| CURB-65 | 1 pt each: confusion, urea >44 mg/dL (blood urea nitrogen [BUN] >20), respiratory rate (RR) ≥30/min, systolic blood pressure (SBP) <90 or diastolic ≤60 mm Hg, age ≥65 y; mortality: 0–1 (0.7%–2.1%, home), 2 (9.2%, consider hospital), 3 (15%, admit), 4–5 (>40%, admit, consider intensive care unit [ICU]) | [p. 1686](?chapter=105#p1686) · 2026, 2024, 2023, 2022, 2020 |
 | HAP windows | >48 h inpatient (10–14 d post-discharge); early <5 d vs late ≥5 d | [p. 1681](?chapter=105#p1681), [p. 1688](?chapter=105#p1688) · 2026 |
-| HCAP (Hazzard; ≥1) | Chronic dialysis ≤30 d, ≥2 d stay/90 d, nursing home, home infusion/wound, MDR contact (up to 50% ED may meet; 10%–30% resistant) | [p. 1682](?chapter=105#p1682) · 2024 |
-| Discharge criteria | HR <100/min, RR <24/min, axillary temp <37.2 °C, SBP >90 mm Hg, SpO₂ >90%, baseline awareness, oral intake | [p. 1687](?chapter=105#p1687) · 2022 |
-| SCAP score | Major: pH <7.30 (13), SBP <90 (11); minor (5–9): RR >30, PaO₂ <54, PaO₂/FiO₂ <250, confusion, BUN >30, multilobar, ≥80 y; high >20 | [p. 1686](?chapter=105#p1686) · 2021 |
-| *P. aeruginosa* risk | COPD FEV₁ <35%, >4 antibiotic courses/yr, bronchiectasis, nasogastric feeding, ICU | [p. 1682](?chapter=105#p1682) · 2021 |
-| Burden & outcomes | Estimated 2–10/1,000/yr (25–40 >65 y; registry mortality 7%–35%); hospitalized: 30-d mortality 23% (3× >85 vs 65–74 y), ICU 10%–20%, 30-d readmission ~20%, silent microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
+| HCAP (Hazzard; ≥1) | Chronic dialysis ≤30 d, ≥2 d stay/90 d, nursing home, home infusion/wound, family MDR carrier (up to 50% of emergency department patients may meet; 10%–30% resistant) | [p. 1682](?chapter=105#p1682) · 2024 |
+| Discharge criteria | Heart rate <100/min, RR <24/min, axillary temp <37.2 °C, SBP >90 mm Hg, oxygen saturation >90%, baseline awareness, oral intake | [p. 1687](?chapter=105#p1687) · 2022 |
+| SCAP score | Major: pH <7.30 (13), SBP <90 (11); minor (5–9): RR >30, arterial oxygen (PaO₂) <54 mm Hg or PaO₂/inspired oxygen fraction (FiO₂) <250, confusion, BUN >30, multilobar, ≥80 y; high >20 | [p. 1686](?chapter=105#p1686) · 2021 |
+| *P. aeruginosa* risk | Chronic obstructive pulmonary disease with forced expiratory volume in 1 second (FEV₁) <35%, >4 antibiotic courses/yr, bronchiectasis, nasogastric feeding, ICU | [p. 1682](?chapter=105#p1682) · 2021 |
+| Burden & outcomes | Estimated 2–10/1,000/yr (25–40 >65 y; registry mortality 7%–35%); hospitalized: mean stay 5 d, 30-d mortality 23% (3× >85 vs 65–74 y), ICU 10%–20%, 30-d readmission ~20%, silent microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
 | Pathogens | *S. pneumoniae* 20%–65%; viruses 12%–18% (influenza/RSV/HMPV may cause 8%–14%) | [p. 1681](?chapter=105#p1681) |
-| MDRO, MRSA, ESBL | Shorr MDRO 4/3/2/1 (0 = 84% NPV); severe + ≥2 risks (Barthel <50): 27% vs 2%; MRSA ≤1 low risk; *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [p. 1682](?chapter=105#p1682), [p. 1683](?chapter=105#p1683) |
-| CXR, sputum, antigens | CXR may miss up to 30% (repeat 24–48 h); sputum ~1/3; pneumococcal antigen >60% sens / >90% spec (up to 3 mo); *Legionella* I >90% sens; lactate ≥2 mmol/L | [p. 1684](?chapter=105#p1684), [p. 1685](?chapter=105#p1685) |
+| MDRO, MRSA, ESBL | Shorr MDRO score: recent hospitalization 4, long-term care 3, hemodialysis 2, critical illness 1 (0 = 84% negative predictive value); severe + ≥2 risks (Barthel <50): 27% vs 2%; MRSA ≤1 low risk; *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [p. 1682](?chapter=105#p1682), [p. 1683](?chapter=105#p1683) |
+| Chest radiograph, sputum, antigens | Radiograph may miss up to 30% (repeat 24–48 h); sputum ~1/3; pneumococcal antigen >60% sensitive / >90% specific (positive up to 3 mo); *Legionella* serogroup I antigen >90% sensitive; lactate ≥2 mmol/L | [p. 1684](?chapter=105#p1684), [p. 1685](?chapter=105#p1685) |
 | PSI 30-d mortality | I (≤50 y, no risks) 0.1%, II (≤70) 0.6%, III (71–90) 2.8%, IV (91–130) 8.2%, V (>130) 29.2% | [p. 1686](?chapter=105#p1686) |
-| Site, SMART-COP, ICU | Admit PSI ≥III or CURB-65 ≥2 (short stay III/2); SMART-COP ≥7 very high (<50 y: RR ≥25, PaO₂ <70, SpO₂ ≤93%, PaO₂/FiO₂ <333); ICU 1 major or 3 minor; stabilize 3–4 d (up to 7 d frail) | [p. 1687](?chapter=105#p1687) |
-| Failure, course, vaccine | Failure ≤72 h or 3–4 d = 5× mortality; course 5–7 d (extend if fever >72 h); mobilize ≥20 min/d; PCV13 → PPSV23 ≥8 wk | [p. 1690](?chapter=105#p1690) |
+| Site, SMART-COP, ICU | Admit PSI ≥III or CURB-65 ≥2 (short stay III/2); SMART-COP ≥7 very high (<50 y: RR ≥25, PaO₂ <70, oxygen saturation ≤93%, PaO₂/FiO₂ <333); ICU 1 major or 3 minor; stabilize 3–4 d (up to 7 d frail) | [p. 1687](?chapter=105#p1687) |
+| Failure, course, vaccine | Failure ≤72 h or 3–4 d = 5× mortality; course 5–7 d (extend if fever >72 h); out of bed ≥20 min from day 1; PCV13 → PPSV23 ≥8 wk | [p. 1690](?chapter=105#p1690) |
 | TB burden & peaks | >1.7 billion (~25% globally); high ≥100 vs low <25/100,000; peaks 15–35 and >65 y | [p. 1691](?chapter=105#p1691) |
-| TB latency & reactivation | ~95% halt at ~3 wk; healthy lifetime 5%–10% (50%–80% ≤2 y); untreated HIV 10%/yr | [p. 1692](?chapter=105#p1692) |
+| TB latency & reactivation | ~95% halt at ~3 wk; healthy lifetime 5%–10% (50%–80% ≤2 y); untreated human immunodeficiency virus (HIV) 10%/yr | [p. 1692](?chapter=105#p1692) |
 | Culture & two-step TST | Culture up to 6 wk (radiometric ≥8 d); repeat TST <10 mm at 2 wk (+ ≥10 mm and ≥6 mm rise) | [p. 1693](?chapter=105#p1693) |
 | Latent TB & toxicity | Prophylaxis generally if TST ≥15 mm rise; isoniazid 9 mo, rifampin 4 mo, isoniazid–rifapentine 12 wk; isoniazid hepatotoxicity up to 4%–5% (>65 y) vs <1% | [p. 1694](?chapter=105#p1694) |
-| Active TB & failure | 2 mo 4-drug (≥4% isoniazid resistance) + ≥4 mo isoniazid–rifampin (6 mo; 9 mo if no pyrazinamide or cavitary + month-2 + culture 10%); pyridoxine 10–50 mg/d; MDR 18–24 mo; failure: + culture 4–5 mo | [p. 1694](?chapter=105#p1694), [p. 1695](?chapter=105#p1695) |
-| TB hepatotoxicity | Asymptomatic AST ~20%; stop if bilirubin ≥3 mg/dL or transaminases >5× ULN (>3× symptomatic); restart <2× normal | [p. 1696](?chapter=105#p1696) |
-| Non-frail outpatient CAP | Cefuroxime (second-generation cephalosporin) or amoxicillin-clavulanate plus azithromycin or fluoroquinolone | [p. 1688](?chapter=105#p1688) · 2022 |
+| Active TB & failure | 2 mo 4-drug (where primary isoniazid resistance ≥4%) + ≥4 mo isoniazid–rifampin (6 mo; 9 mo if no pyrazinamide, or cavitary disease plus positive month-2 culture [10%]); pyridoxine 10–50 mg/d; MDR 18–24 mo; failure: positive culture at 4–5 mo | [p. 1694](?chapter=105#p1694), [p. 1695](?chapter=105#p1695) |
+| TB hepatotoxicity | Asymptomatic aspartate aminotransferase rise ~20%; stop if bilirubin ≥3 mg/dL or transaminases >5× upper limit of normal (>3× symptomatic); restart <2× normal | [p. 1696](?chapter=105#p1696) |
+| Non-frail outpatient CAP | Amoxicillin-clavulanate or a second-generation cephalosporin (such as cefuroxime) plus azithromycin or fluoroquinolone | [p. 1688](?chapter=105#p1688) · 2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -555,7 +555,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-1"><summary>Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?</summary>
 
-<strong>Male sex, dementia, COPD, antipsychotics, and PPIs</strong> increase microaspiration; ACE inhibitors protect by stimulating the cough reflex. (<a href="?chapter=105#p1680">p. 1680</a>)
+<strong>Male sex, dementia, COPD, antipsychotics, and PPIs</strong> increase microaspiration; ACE inhibitors may protect by stimulating the cough reflex. (<a href="?chapter=105#p1680">p. 1680</a>)
 
 </details>
 
@@ -563,7 +563,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-2"><summary>What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?</summary>
 
-<strong>Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1)</strong>; score 0 gives 84% NPV, making MDROs unlikely. (<a href="?chapter=105#p1682">p. 1682</a>)
+<strong>Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1)</strong>; score 0 gives 84% negative predictive value, making MDROs unlikely. (<a href="?chapter=105#p1682">p. 1682</a>)
 
 </details>
 
@@ -573,7 +573,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 
 <details class="study-self-check" data-check-key="105s:recall-3"><summary>Which patient risk factors predict extended-spectrum β-lactamase (ESBL)–producing <em>Enterobacteriaceae</em> in pneumonia, and what ESBL rate was found in European <em>Klebsiella</em> surveillance?</summary>
 
-<strong>Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent UTIs</strong>; 35% of European Klebsiella isolates produce ESBL. (<a href="?chapter=105#p1682">p. 1682</a>)
+<strong>Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections</strong>; 35% of European Klebsiella isolates produce ESBL. (<a href="?chapter=105#p1682">p. 1682</a>)
 
 </details>
 
@@ -621,7 +621,7 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-8"><summary>What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?</summary>
 
-<strong>HR &lt;100, RR &lt;24, axillary T &lt;37.2°C, SBP &gt;90, SpO₂ &gt;90%, baseline awareness, oral intake</strong>; most stabilize by day 3–4 (7 if frail). (<a href="?chapter=105#p1687">p. 1687</a>)
+<strong>Heart rate &lt;100, respiratory rate &lt;24, axillary temperature &lt;37.2 °C, SBP &gt;90, SpO₂ &gt;90%, baseline awareness, oral intake</strong>; most stabilize by day 3–4 (7 if frail). (<a href="?chapter=105#p1687">p. 1687</a>)
 
 </details>
 
@@ -633,7 +633,7 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-10"><summary>What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?</summary>
 
-<strong>5–7 days</strong> suffices (&lt;5, min 3 if stable); extend for Legionella, resistant gram-negatives, MRSA, fever &gt;72 h, &gtstability, inadequate coverage, or complications. (<a href="?chapter=105#p1690">p. 1690</a>)
+<strong>5–7 days</strong> suffices; extend for Legionella, resistant gram-negatives, MRSA, fever &gt;72 h, more than one instability criterion, inadequate coverage, or complications. (<a href="?chapter=105#p1690">p. 1690</a>)
 
 </details>
 
@@ -643,13 +643,13 @@ Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe
 
 <details class="study-self-check" data-check-key="105s:recall-11"><summary>What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?</summary>
 
-<strong>PCV13 then PPSV23 ≥8 weeks</strong> (or PCV20); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (<a href="?chapter=105#p1690">p. 1690</a>)
+<strong>PCV13 then PPSV23 ≥8 weeks</strong> (Israel now gives a single PCV20 dose); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (<a href="?chapter=105#p1690">p. 1690</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="105s:recall-12"><summary>Roughly what fraction of the world's population is estimated to be infected with <em>Mycobacterium tuberculosis</em>, and what is the bimodal age pattern of tuberculosis incidence?</summary>
 
-<strong>About 25% (&gt;1.7 billion); peaks at 15–35 and &gt;65 years</strong>, reflecting young-adult transmission and older-adult reactivation from waning immunity. (<a href="?chapter=105#p1691">p. 1691</a>)
+<strong>About 25% (&gt;1.7 billion); peaks at 15–35 and &gt;65 years</strong>, the later peak reflecting age-related immune decline. (<a href="?chapter=105#p1691">p. 1691</a>)
 
 </details>
 
