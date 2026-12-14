@@ -145,14 +145,27 @@ async function notebookSections(ch,items){
   HazzardStudyPage.mount(root,ch);
   return notebookPlacements(root,units,items);
 }
- async function fillNotebookHighlights(host,view,onCountChange,ticket){
+// The chapter list and search must agree before either offers a link.
+// Resolve only views actually opened or matched. A new notebook render builds
+// fresh views, so no cached placement can survive a restore, edit or removal.
+function placedSections(view){
+  if(!view.marks.length)return Promise.resolve([]);
+  if(!view.sections){
+    setNotebookBusy(true);
+    view.sections=notebookSections(view.ch,view.marks)
+      .catch(()=>[{heading:'Chapter unavailable · saved text',marks:view.marks.map(m=>({...m,number:null,unplaced:true})),unplaced:true}])
+      .then(sections=>{
+        view.placed=new Map();
+        for(const section of sections)for(const item of section.marks)view.placed.set(item.id,{item,heading:section.heading});
+        return sections;
+      }).finally(()=>setNotebookBusy(false));
+  }
+  return view.sections;
+}
+async function fillNotebookHighlights(host,view,onCountChange,ticket){
   const {ch,marks,places,history:earlier}=view;
   if(marks.length)host.append(notebookElement('p','meta','Loading chapter sections…'));
-  setNotebookBusy(true);
-  let sections;
-  try{sections=marks.length?await notebookSections(ch,marks):[];}
-  catch{sections=[{heading:'Chapter unavailable · saved text',marks:marks.map(m=>({...m,number:null,unplaced:true})),unplaced:true}];}
-  finally{setNotebookBusy(false);}
+  const sections=await placedSections(view);
   if(ticket!==notebookRenderTicket||!host.isConnected)return;
   const groups=new Map();
   function add(source,heading,row){
@@ -582,6 +595,7 @@ function applyNotebookSearch(){
    listHost.hidden=true;
     const results=notebookElement('div','nb-search-list'),chapters=new Map();
     const openGroups=new Set([...resultsHost.querySelectorAll('.nb-search-entry[open]')].map(el=>el.id));
+  const pending=new Set(),data=currentNotebookSearchData;
   let hits=0;
   const tagMap=new Map(HazzardPlan.TAGS);
   const savedTables=new Set(readJSON(BOOKMARK_KEY,[]).filter(b=>b.kind==='table').map(removals.bookmarkSignature));
@@ -622,7 +636,10 @@ function applyNotebookSearch(){
       }
        for(const m of v.marks){
          if(matchesText([m.displayText||m.text,m.note,g.title].filter(Boolean).join(' '))){
-            appendEntry(g,notebookSource(v.ch,m),notebookHighlightRow(v.ch,m));
+            if(!v.placed){pending.add(placedSections(v));continue;}
+            const {item,heading}=v.placed.get(m.id);
+            const source=notebookSource(v.ch,item)+(item.unplaced?' · '+heading:'');
+            appendEntry(g,source,notebookHighlightRow(v.ch,item,heading));
         }
       }
       for(const m of v.history){
@@ -658,6 +675,12 @@ function applyNotebookSearch(){
   resultsHost.hidden=!hits;
   status.hidden=false;
   status.textContent=hits?hits+' matching '+(hits===1?'item':'items'):'No matching notes or highlights.';
+  if(pending.size){
+    status.textContent='Finding saved passages…';
+    Promise.all(pending).then(()=>{
+      if(data===currentNotebookSearchData&&input.value.trim()===q)applyNotebookSearch();
+    });
+  }
 }
 function restoreNotebookSnapshot(snap){
   if(!snap)return;

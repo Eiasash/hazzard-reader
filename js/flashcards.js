@@ -77,7 +77,7 @@ window.HazzardFlashcards = (() => {
     }
     return records;
   }
-  let dataset, pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
+  let pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
   let currentRequest = 0, saving = false, pendingGrade = Promise.resolve();
   let chapterTitles = new Map();
   function chapterName(chapter) {
@@ -88,20 +88,28 @@ window.HazzardFlashcards = (() => {
     return title ? 'Ch ' + chapter + ' · ' + title : 'Chapter ' + chapter;
   }
   function loadYieldOrder() {
-    return manifestPromise ||= (window.HazzardEarlyFetch?.get('manifest.json') || fetch('manifest.json'))
-      .then(async response => {
-        if (!response.ok) throw Error('Manifest unavailable');
-        const data = await response.json();
+    return manifestPromise ||= (window.HazzardManifest||fetch('manifest.json').then(response=>response.json()))
+      .then(data => {
         chapterTitles = new Map(data.chapters.map(entry => [String(entry.number), entry.title]));
         return Array.isArray(data.examShareOrder) && data.examShareOrder.length ? data.examShareOrder.map(String) : Array.isArray(data.examYieldOrder) ? data.examYieldOrder.map(String) : [];
       })
       .catch(() => { manifestPromise = null; return []; });
   }
-  function loadCards() {
-    return dataset ||= fetch('data/flashcards.json').then(async response => {
-      if (!response.ok) throw Error('Flashcards could not load. Reconnect or update the offline copy.');
+  const parts=new Map();
+  async function cardText(card){
+    if(!card||card.front!=null)return card;
+    const part=card.part;
+    if(!parts.has(part))parts.set(part,fetch('data/flashcard-text/'+part+'.json').then(response=>{
+      if(!response.ok)throw Error('Flashcard unavailable. Reconnect or retry.');
       return response.json();
-    }).catch(error => {dataset = null; throw error;});
+    }).catch(error=>{parts.delete(part);throw error;}));
+    const entry=(await parts.get(part))[card.id];
+    if(!entry)throw Error('Flashcard unavailable. Check for an update.');
+    return Object.assign(card,entry);
+  }
+  async function readCard(id){
+    if(isPersonal(id))return progress().cards[id]?.passage;
+    return cardText((await index()).cards.find(c=>c.id===id));
   }
 
   const isShowing = () => pane && !pane.hidden && document.body.classList.contains('flashcards-open');
@@ -215,6 +223,16 @@ window.HazzardFlashcards = (() => {
   function render(focus = false) {
     if (!session || !catalog) return;
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
+    if(card&&card.front==null){
+      const active=session,position=session.position;
+      const current=()=>active===session&&position===active.position&&isShowing();
+      element('flashcardArticle').hidden=true;
+      element('flashcardCount').textContent='Opening card…';
+      cardText(card).then(()=>{if(current())render(focus);})
+        .catch(error=>{if(current())showError(error.message||'Reopen the deck to retry.');});
+      return;
+    }
+    if(card)cardText(lookup.get(session.ids[session.position+1])).catch(()=>{});
     const question = element('flashcardFront');
     const article = element('flashcardArticle'), completion = element('flashcardCompletion');
      const daily=dailyRoute(),hookHost=element('dailyMemoryHook');
@@ -350,8 +368,8 @@ window.HazzardFlashcards = (() => {
       if(request!==currentRequest||!isShowing())return;
       const matching = stored&&(!target.cardId||stored.cardId===target.cardId);
       const next = matching&&keepDeck(stored)?stored:matching?{scope:target.scope,order:target.order}:target;
-      const [bundled, yieldOrder] = await Promise.all([
-        loadCards(),
+      const [{cards:bundled}, yieldOrder] = await Promise.all([
+        index(),
         loadYieldOrder(),
         HazzardStorage.ready
       ]);
@@ -546,5 +564,5 @@ window.HazzardFlashcards = (() => {
     addEventListener('hazzard-plan-change', () => {if (isShowing()) render();});
   }
 
-  return {KEY,dailyCards,hookDue:()=>!dailyState().done,requestScope,buttonFor,highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, getState, restoreState, card: id => isPersonal(id)?Promise.resolve(progress().cards[id]?.passage):loadCards().then(cards => cards.find(c => c.id === id)), flush: () => pendingGrade};
+  return {KEY,dailyCards,hookDue:()=>!dailyState().done,requestScope,buttonFor,highlightId, hasHighlight, addHighlight, askKeep, progress, recallBlocks, foldRecall, empty, valid, merge, install, show, getState, restoreState, card:readCard, flush: () => pendingGrade};
 })();

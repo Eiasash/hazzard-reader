@@ -324,6 +324,21 @@ window.HazzardReading = (() => {
   }
   const sourceLine=/^(?:Sources?|References?|מקור(?:ות)?)\s*:/iu;
   const tested=/^(?:Tested|Asked|נשאל(?:ו)?)\s*:/i;
+  function askedYears(text){
+    const years=new Set();
+    for(const [,a,b=a] of text.matchAll(/(20\d{2})(?:\s*[-–—]\s*(20\d{2}))?/g)){
+      for(let year=Math.max(a,b);year>=Math.min(a,b);year--)years.add(String(year));
+    }
+    return years;
+  }
+  function yearLabel(years){
+    const runs=[];
+    for(const y of years.sort().reverse()){
+      const run=runs.at(-1);
+      if(run&&run.at(-1)-y===1)run.push(y);else runs.push([y]);
+    }
+    return runs.map(run=>run.length>2?run[0]+'–'+run.at(-1):run.join(', ')).join(', ');
+  }
   function tableSources(node,sources,exams){
     for(const table of [node,...node.querySelectorAll('table')]){
       if(!table.matches('table'))continue;
@@ -338,7 +353,7 @@ window.HazzardReading = (() => {
         if(!cell||!value)continue;
         const text=clean(cell.textContent),linked=questionIds(cell);
         const [refs,rawYears='']=combined?text.split(/\s*·\s*(?=(?:20\d{2}|Asked\b|נשאל|—$))/i):['',text];
-        const years=new Set(rawYears.match(/20\d{2}/g)||[]);
+        const years=askedYears(rawYears);
         const refsLinks=cell.querySelectorAll('a[href]:not([href*="chapter=bank"])');
         for(const a of refsLinks)addSource(sources,sourceLabel(a),a.getAttribute('href'));
         if(!refsLinks.length&&/[\p{L}\p{N}]/u.test(refs)&&!/^(?:20\d{2}|not asked|asked\b|none|no)/i.test(refs))addSource(sources,refs);
@@ -351,11 +366,11 @@ window.HazzardReading = (() => {
           // Bare years do not identify a question. Never turn all papers in a
           // year into a set for this row, or claim a year absent from the map.
           const permitted=scope&&new Set([...scope.values()].map(e=>e.sitting.slice(0,4)));
-          const display=[...years].filter(y=>!permitted||permitted.has(y)).sort().reverse();
+          const display=[...years].filter(y=>!permitted||permitted.has(y));
           if(!display.length)continue;
           const date=meta('small','reading-row-year',legal?'נשאל: ':'Asked in ');
           date.dir=legal?'rtl':'ltr';date.lang=legal?'he':'en';
-          const digits=meta('bdi','',display.join(', '));digits.dir='ltr';
+          const digits=meta('bdi','',yearLabel(display));digits.dir='ltr';
           date.append(digits);value.append(date);
         }
       }
@@ -945,7 +960,14 @@ window.HazzardReading = (() => {
       if(!node.querySelector('.reading-asked,[popover]'))node.hidden=true;
       else footers.push(node);
     }
-    sittings().then(()=>{
+    sittings().then(byId=>{
+      // Memory hooks render before the chapter map arrives. Resolve their links
+      // against the same scope once they are in the finished reading column.
+      const scope=HazzardEvidence.chapterExams(copy);
+      if(scope)for(const link of copy.querySelectorAll('.memory-hook a.reading-asked')){
+        const ids=new URL(link.href).searchParams.get('session')?.split(',');
+        if(ids?.length)labelAsked(link,ids,byId,scope);
+      }
       // The chapter and section may list the same questions in a different order.
       const session=link=>(new URL(link.href).searchParams.get('session')||'').split(',').sort().join(',');
       let seen=new Set(),previous,last;

@@ -51,15 +51,20 @@ def reading_coverage(page, records):
     # Compare the prose only. Point numbers and hidden metadata are controls.
     return page.evaluate(r"""records=>{
       const clean=s=>s.replace(/\s+/gu,' ').trim();
+      const proseOf=p=>{
+        const copy=p.cloneNode(true);
+        copy.querySelectorAll('[data-reader-metadata],.exam-page-badge').forEach(m=>m.remove());
+        return copy.textContent;
+      };
       const words=s=>s.toLowerCase().match(/[\p{L}\p{N}%]+/gu)||[];
       const figures=s=>s.replace(/\bone[ -]third\b/gi,'1/3').match(/[<>≤≥±+%−]|\d+(?:[.:,\/-]\d+)*/gu)?.join(' ')||'';
       const tableMatch=(m,text,parts)=>{
         const row=parts[0].closest('tr');
         if(!row||!parts.every(p=>row.contains(p)))return false;
-        const cells=[...row.cells].map(c=>clean(c.textContent)).join(' ');
+        const cells=[...row.cells].map(c=>clean(proseOf(c))).join(' ');
         const rules=document.querySelector('#copy')._passageAliases||[];
         return rules.some(r=>r.fromText===m.text.trim().replace(/[.,;:]+$/u,'')&&
-          cells.startsWith(r.anchor)&&text===r.toText);
+          cells.startsWith(r.anchor)&&text.replace(/\s+/gu,'')===r.toText.replace(/\s+/gu,''));
       };
       const samePassage=(quote,text)=>{
         const plain=s=>s.replace(/[\s\p{P}\p{Cf}]/gu,'');
@@ -79,11 +84,7 @@ def reading_coverage(page, records):
       for(const [id,m] of Object.entries(records)){
         const parts=[...document.querySelectorAll('#copy [data-range="'+CSS.escape(id)+'"],#copy [data-saved-unit="'+CSS.escape(id)+'"]')];
         if(!parts.length){missing.push(id);continue;}
-        const prose=parts.map(p=>{
-          const copy=p.cloneNode(true);
-          copy.querySelectorAll('[data-reader-metadata],.exam-page-badge').forEach(m=>m.remove());
-          return copy.textContent;
-        });
+        const prose=parts.map(proseOf);
         const readings=['',' '].map(sep=>clean(prose.join(sep)));
         if(readings.includes(clean(m.text)))exact.push(id);
         else if(readings.some(text=>samePassage(m.text,text)||tableMatch(m,text,parts)))relocated.push(id);

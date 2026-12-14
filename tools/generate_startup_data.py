@@ -295,8 +295,20 @@ def generate(out, paths):
     (out / home_file).write_text(json.dumps(compact,separators=(",",":")),encoding="utf-8",newline="\n")
     paths.add(home_file)
     cards = json.loads((src/'data/flashcards.json').read_bytes())
+    # The due index drives every deck. Fetch text only for the visible card and the next one.
+    parts = {}
+    for card in cards:
+        part = hashlib.sha256(card["id"].encode()).hexdigest()[0]
+        parts.setdefault(part, {})[card["id"]] = card
+    for part, rows in parts.items():
+        name = f"data/flashcard-text/{part}.json"
+        (out / name).parent.mkdir(parents=True, exist_ok=True)
+        (out / name).write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + chr(10), encoding="utf-8", newline=chr(10))
+        paths.add(name)
     index = {
         "chapters": sorted({str(c["chapter"]) for c in cards}),
+        "scope": [c["chapter"] for c in cards],
+        "part": "".join(hashlib.sha256(c["id"].encode()).hexdigest()[0] for c in cards),
         "ids": [c["id"] for c in cards],
         "legacy": {c["id"]: c["recallKeys"] for c in cards if c.get("recallKeys")},
     }
