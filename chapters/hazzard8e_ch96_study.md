@@ -61,7 +61,7 @@ Initial screening measures platelet count, hemoglobin, hematocrit, **prothrombin
 | Normal PT, prolonged aPTT | Subcutaneous (SC) heparin prophylaxis (#1 hospital cause), FVIII/FIX/FXI/FXII deficiency, von Willebrand disease (VWD), lupus anticoagulant, acquired FVIII inhibitors | VWD affects up to 1% of the population (mucocutaneous bleeding); factor XII (FXII) deficiency causes no clinical bleeding |
 | Prolonged PT and aPTT | Supratherapeutic VKA or heparin–VKA bridging (#1 older adult causes), end-stage liver disease, established DIC, systemic tPA, brodifacoum poisoning, common-pathway defects | Common-pathway deficiencies or inhibitors affect factors II, V, X, or fibrinogen |
 
-Unlike hemophilia A and B, **factor XI deficiency (hemophilia C)** causes a variable bleeding history. Bleeding often appears only after surgical or dental procedures. Prevalence is high in Ashkenazi and Iraqi Jewish populations, with 6% heterozygotes (Harrison 22e p. 932).
+Unlike hemophilia A and B, **factor XI deficiency (hemophilia C)** causes a variable bleeding history. Bleeding often appears only after surgical or dental procedures. Prevalence is high in Ashkenazi and Iraqi Jewish populations, with 6% heterozygotes.
 
 The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs the aPTT in vitro but causes thrombosis rather than bleeding.
 
@@ -69,9 +69,9 @@ The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs t
 
 By contrast, **acquired hemophilia A (AHA)** is a rare autoimmune bleeding disorder. Its incidence is about 1.5 cases per million/year, with a median age of 64–78 years. Immunoglobulin G (IgG) autoantibodies target endogenous FVIII.
 
-Up to 50% of AHA cases have no identifiable cause. Other cases reflect malignancy, autoimmune disease, or pregnancy. Suspect AHA in older adults without trauma or prior bleeding who develop acute bleeding with an isolated prolonged aPTT. Bleeding affects subcutaneous tissue, muscle, or the gastrointestinal (GI) tract, whereas hemarthrosis is rare (Harrison 22e p. 936).
+Up to 50% of AHA cases have no identifiable cause. Other cases reflect malignancy, autoimmune disease, or pregnancy. Suspect AHA in older adults without trauma or prior bleeding who develop acute bleeding with an isolated prolonged aPTT. Bleeding affects subcutaneous tissue, muscle, or the gastrointestinal (GI) tract, whereas hemarthrosis is rare.
 
-Delayed diagnosis carries **mortality exceeding 20%**. Per Harrison 22e p. 936, mixing studies with normal pooled plasma fail to correct. Harrison's treatment pairs immunosuppression with one of three bypassing agents:
+Delayed diagnosis carries **mortality exceeding 20%**. Mixing studies with normal pooled plasma fail to correct after incubation at 37 °C. Treatment pairs immunosuppression with one of three bypassing agents:
 
 - Activated prothrombin complex concentrate (aPCC)
 - Recombinant FVIIa
@@ -79,7 +79,7 @@ Delayed diagnosis carries **mortality exceeding 20%**. Per Harrison 22e p. 936, 
 
 ### Thrombocytopenia: primary ITP, drug-induced, HIT, and nonimmune causes
 
-Circulating platelets have a normal **lifespan of 7 to 10 days** — Harrison 22e p. 937; Hazzard prints a half-life of 8 to 10 days. Thrombocytopenia in older adults falls into three mechanistic groups.
+Circulating platelets have a normal **lifespan of 7 to 10 days**. Thrombocytopenia in older adults falls into three mechanistic groups.
 
 **Mechanisms and common causes of thrombocytopenia**
 
@@ -127,9 +127,9 @@ Secondary ITP arises from infections, autoimmune conditions, or immunodeficiency
 
 ### Heparin-induced thrombocytopenia (HIT)
 
-In **HIT**, IgG antibodies target platelet factor 4 (PF4)–heparin complexes. These complexes activate platelets via Fc receptors and drive thrombin generation. Platelet consumption causes both venous and arterial thrombosis, with venous events more common. The platelet nadir rarely drops below `20 × 10⁹/L` (Harrison 22e p. 923).
+In **HIT**, IgG antibodies target platelet factor 4 (PF4)–heparin complexes. These complexes activate platelets via Fc receptors and drive thrombin generation. Platelet consumption causes both venous and arterial thrombosis, with venous events more common. The platelet nadir rarely drops below `20 × 10⁹/L`.
 
-HIT typically appears **5 to 14 days** after starting heparin. Onset is faster after heparin exposure within 3 months (`<100` days). Risk is higher with unfractionated heparin (UFH) than low-molecular-weight heparin (LMWH). Surgical patients carry higher risk than medical patients — Harrison 22e pp. 923 and 948.
+HIT typically appears **5 to 14 days** after starting heparin. Onset is faster after heparin exposure within 3 months (`<100` days). Risk is higher with unfractionated heparin (UFH) than low-molecular-weight heparin (LMWH). Surgical patients carry higher risk than medical patients.
 
 Suspected HIT requires clinical scoring paired with laboratory confirmation. Use the 4Ts score or HIT Expert Probability Score to estimate pretest probability. Confirm with PF4 immunoassays and functional testing; the **serotonin release assay (SRA)** is most specific.
 
@@ -149,7 +149,7 @@ Qualitative platelet dysfunction impairs activation, adhesion, or aggregation de
 
 Underlying chronic liver disease and acute or chronic kidney disease also impair platelet function independently of platelet count. Renal dysfunction impairs platelet adhesion and aggregation mediated by adenosine diphosphate (ADP) and epinephrine.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a></p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a>; Harrison 22e p. 932 (factor XI), pp. 475 and 936 (acquired hemophilia A), p. 937 (platelet lifespan), pp. 923 and 948 (HIT).</p>
 
 ## Venous thromboembolism
 
@@ -255,13 +255,13 @@ Use **ventilation–perfusion (V/Q)** scanning when CTPA is contraindicated. Hig
 
 Uncomplicated DVT is usually treated safely at home unless comorbidities, bleeding risk, or limited support require admission. Low-risk acute PE may also be managed at home. Use the **Pulmonary Embolism Severity Index (PESI)** or simplified PESI alongside clinical judgment.
 
-**Unfractionated heparin** remains useful in renal insufficiency or high bleeding risk when rapid reversal may be needed. Its half-life is 30–60 minutes (Harrison 22e p. 947). Give an intravenous (IV) 80 U/kg bolus followed by 18 U/kg/h, monitored every 6 hours until stable. Target anti-Xa 0.35–0.7 U/mL or 1.5–2.5× control aPTT.
+**Unfractionated heparin** remains useful in renal insufficiency or high bleeding risk when rapid reversal may be needed. Its half-life is 30–60 minutes. Give an intravenous (IV) 80 U/kg bolus followed by 18 U/kg/h, monitored every 6 hours until stable. Target anti-Xa 0.35–0.7 U/mL or 1.5–2.5× control aPTT.
 
 Fixed-dose SC UFH (333 U/kg load, then 250 U/kg every 12 hours) is a less common alternative. **LMWH** provides weight-based SC dosing without routine monitoring. Compared with UFH, LMWH reduces thrombotic complications, major bleeding, and mortality, though it is renally cleared.
 
 **Warfarin** requires parenteral UFH or LMWH overlap to reach a target international normalized ratio (INR) of 2.0–3.0. Continue overlap for at least 5 days AND until INR remains `>2.0` for at least 24 hours.
 
-> Current practice (not the book): Routine warfarin loading doses are not recommended because they may increase bleeding without faster clot protection. Consider lower starting and maintenance doses in older or debilitated adults — warfarin (Jantoven) prescribing information, 2026.
+> Current practice (not the book): Routine warfarin loading doses are not recommended because they may increase bleeding without faster clot protection. Consider lower starting and maintenance doses in older or debilitated adults — Coumadin (warfarin) prescribing information, Bristol-Myers Squibb, 2011.
 
 Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. They reduced VTE recurrence (relative risk [RR] 0.55, 95% confidence interval [CI] 0.38–0.82). Major bleeding also fell (RR 0.39, 95% CI 0.17–0.90).
 
@@ -312,11 +312,11 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 | Anticoagulant | Reversal agent | Key clinical note |
 | :--- | :--- | :--- |
 | UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
-| Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h; 4F-PCC gives immediate reversal (Harrison 22e pp. 935, 952: parenteral vitamin K restores factors within 8–10 h; give IV vitamin K 5–10 mg with 4F-PCC for serious bleeding) |
+| Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h (IV partial in 8–10 h); give 4F-PCC with IV vitamin K 5–10 mg for immediate reversal |
 | Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
-| Factor Xa inhibitors | Andexanet alfa (book); 4F-PCC was usual care in ANNEXA-I | See current practice update below |
+| Factor Xa inhibitors | 4F-PCC (the book lists andexanet alfa, since withdrawn) | See current practice update below |
 
-> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes — Connolly et al., N Engl J Med, 2024.
+> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes — Connolly et al., N Engl J Med, 2024. Andexanet alfa was withdrawn in December 2025 for thromboembolic risk, so give 4F-PCC (25–50 U/kg) for a life-threatening or critical-site bleed on a factor Xa inhibitor — FDA safety communication, December 2025; European Society of Cardiology atrial fibrillation guideline, 2024; Harrison 22e p. 954.
 
 ### Primary VTE prophylaxis
 
@@ -339,7 +339,7 @@ Active peptic ulcer disease, **platelets `<50 × 10⁹/L`**, and age `>85 years`
 
 Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduated compression stockings. Use devices alone when bleeding risk is prohibitive. Combine mechanical and pharmacologic prophylaxis in high-risk orthopedic surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a></p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a>; Harrison 22e p. 947 (UFH half-life), pp. 935 and 952 (warfarin reversal).</p>
 
 ## Book quirks
 
@@ -353,9 +353,9 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ~100 × 10⁹/L | Unexplained chronic thrombocytopenia raising antiphospholipid syndrome (APS) suspicion (2026 exam stem) | 2026 |
+| ~100 × 10⁹/L | Unexplained chronic thrombocytopenia raising antiphospholipid syndrome (APS) suspicion | 2026 |
 | 3–10 days (day 5) | Anamnestic immune drug-induced thrombocytopenia onset after drug start | 2026 |
-| 5–14 days | Typical heparin-induced thrombocytopenia (HIT) onset after starting heparin (Harrison 22e p. 948) | 2022 |
+| 5–14 days | Typical heparin-induced thrombocytopenia (HIT) onset after starting heparin | 2022 |
 | HR >100 /min (1.5 pts) | Wells pulmonary embolism (PE) score: heart rate >100/min (deep vein thrombosis [DVT] signs or PE most likely = 3) | 2021 |
 | 3 pts / 2 pts (Padua) | Cancer, prior venous thromboembolism (VTE), immobility ≥3 d (3); surgery ≤1 mo (2) | 2021 |
 | <24 h / >2 wk | Drug-induced thrombocytopenia: preexisting antibody (<24 h) or marrow suppression (>2 wk) | — |
@@ -375,7 +375,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min) | — |
 | 3 mo / >3 mo | Transiently provoked VTE (3 mo); unprovoked (>3 mo if low–moderate bleed risk; ~20% 2-y recurrence) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a></p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>
 
 ## Israeli context

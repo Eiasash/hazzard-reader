@@ -212,7 +212,7 @@ A fan blowing air across the face, or an open window, can ease breathlessness wi
 
 **Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term oxygen (at least 16 hours a day) improves QoL and survival in COPD with resting saturation ≤88%. That threshold is ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis. Moderate resting or exercise-only desaturation shows no clear benefit in mortality or QoL.
 
-Less than half of dyspneic patients with advanced cancer are hypoxic. In two studies, hypoxic cancer patients gained more benefit from oxygen. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. The book sets no saturation cutoff for oxygen in cancer, so judge any oxygen trial by the patient's relief.
+Less than half of dyspneic patients with advanced cancer are hypoxic. In two studies, hypoxic cancer patients gained more benefit from oxygen. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. Judge any oxygen trial in cancer by the patient's relief.
 
 One trial confirmed that nonhypoxic patients gain no extra relief from oxygen. It enrolled 239 patients with arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg). Giving oxygen at 2 L/min for 7 days matched room air.
 
@@ -239,7 +239,7 @@ Low-dose opioids blunt respiratory center sensitivity, though trial results rema
 
 **Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both of which accumulate in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
 
-Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Combining opioids with benzodiazepines raises the risk of respiratory failure and needs close monitoring.
+Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines where possible, because the combination raises the risk of respiratory failure; if combined, monitor closely.
 
 **Algorithm — stepped management of breathlessness in older adults (p. 1074)**
 

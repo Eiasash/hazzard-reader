@@ -106,7 +106,7 @@ Severe stress or sepsis (up to) | 1.8 | p. 425
 
 ### Dietary pattern, fiber, and hydration
 
-**Mediterranean eating and fiber support bowel and vascular health.** Some experts support a Mediterranean-style pattern: olive oil, nuts, fatty fish and other seafood, and white meat, with little red or processed meat. Insoluble fiber adds stool bulk and shortens transit. Soluble fiber slows transit and lowers LDL cholesterol by 3% to 10%.
+**Mediterranean eating and fiber support bowel and vascular health.** Some experts support a Mediterranean-style pattern built on vegetables, fruit, legumes, and whole grains, with olive oil, nuts, fatty fish and other seafood, and white meat, and little red or processed meat. Insoluble fiber adds stool bulk and shortens transit. Soluble fiber slows transit and lowers LDL cholesterol by 3% to 10%.
 
 Impaired thirst and reduced urinary water conservation heighten dehydration risk in old age. Common clinical triggers include:
 
@@ -141,7 +141,7 @@ Always exclude B12 deficiency before giving folate alone. Giving folate alone in
 
 **Avoid routine high-dose vitamins and antioxidants.** Recommended vitamin D intake is 600 international units (IU)/day up to age 70 and 800 IU/day above 70. The tolerable upper limit (UL) is 4000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
 
-Hazzard advises 1000–1200 mg/day of elemental calcium; the Institute of Medicine (2011) sets 1000 mg/day for men aged 51–70. Women over 50 and all adults over 70 need 1200 mg/day (UL 2000 mg/day over age 50). Food sources are preferred over supplements. Calcium carbonate is cheapest but should be taken with food, calcium citrate is better absorbed, and calcium supplements can worsen constipation in some people.
+Hazzard advises 1000–1200 mg/day of elemental calcium (UL 2000 mg/day over age 50). Food sources are preferred over supplements. Calcium carbonate is cheapest but needs gastric acid, so take it with food; calcium citrate absorbs without acid, which suits achlorhydria or acid-suppressing drugs such as proton pump inhibitors. Calcium supplements can worsen constipation in some people.
 
 Patients with calcium-oxalate stones should not sharply restrict dietary calcium because gut calcium binds oxalate. Routine high-dose vitamins or antioxidants do not prevent cancer, cardiovascular disease, cataracts, or dementia in replete adults. Supplemental beta-carotene, vitamin E, and selenium are linked to harm.
 
@@ -149,9 +149,9 @@ The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progr
 
 > Current practice (not the book): In 10-year AREDS2 follow-up, beta-carotene nearly doubled lung-cancer odds (odds ratio 1.82). Lutein/zeaxanthin did not and beat beta-carotene for late AMD (hazard ratio 0.85); omega-3s remained ineffective.
 
-> Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides — American Diabetes Association Standards of Care 2026 (REDUCE-IT).
+> Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides — REDUCE-IT (Bhatt et al.), N Engl J Med, 2019.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425)</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425); Harrison 22e pp. 3262 and 3301 (calcium carbonate and citrate absorption)</p>
 
 ## Weight loss, BMI and serum proteins
 
@@ -294,7 +294,7 @@ Formulas provide at most 70%–80% free water, so add extra water (300–400 mL 
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="432" data-reader-metadata="exam"></span>
 
-**The first few days matter.** Restarting enteral or parenteral feeding after prolonged poor intake, such as post-stroke dysphagia, triggers insulin release from carbohydrates (mechanism from Harrison 22e, p. 2626; Hazzard describes the intracellular shifts). Insulin shifts phosphate, potassium, and magnesium into cells while retaining sodium and water.
+**The first few days matter.** Restarting enteral or parenteral feeding after prolonged poor intake, such as post-stroke dysphagia, triggers insulin release from carbohydrates. Insulin shifts phosphate, potassium, and magnesium into cells while retaining sodium and water.
 
 Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overload can follow. Hyperkalemia from muscle breakdown reflects a separate process.
 
@@ -313,7 +313,7 @@ High potassium and phosphorus needs arise in the first few days alongside fluid-
 
 > Current practice (not the book): During the first 3 days of enteral or parenteral feeding in malnourished older adults, watch phosphate, magnesium, potassium, and thiamine and supplement even mild deficiency — ESPEN geriatric nutrition guideline 2022. ASPEN defines refeeding syndrome by falls in these electrolytes within 5 days of feeding — ASPEN consensus 2020.
 
-<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a>; Harrison 22e p. 2626 (insulin release on refeeding)</p>
 
 ## Parenteral nutrition and special settings
 

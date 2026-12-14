@@ -123,7 +123,7 @@ After curative resection, lifetime risk is 3%–5% for another bowel cancer and 
 
 Selected older patients undergoing liver-metastasis resection at specialist centers achieve outcomes matching younger patients. However, those surgical series reflect careful patient selection.
 
-Despite restrictive indications, most adults aged 65 or older with stage IV CRC in one registry underwent primary resection, and perioperative mortality is higher in older adults. Primary-tumor resection in stage IV disease is indicated only for:
+Resecting an asymptomatic primary tumor with unresectable metastases does not improve survival. Despite restrictive indications, most adults aged 65 or older with stage IV CRC in one registry underwent primary resection, and perioperative mortality is higher in older adults. Primary-tumor resection in stage IV disease is indicated only for:
 
 - impending bowel obstruction
 - uncontrollable bleeding
@@ -153,7 +153,7 @@ Chemotherapy plus bevacizumab with prior thrombosis | 17.9% | p. 1444
 
 > Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; André et al. NEJM 2020 (KEYNOTE-177)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Kanemitsu et al. JCO 2021 (JCOG1007) and Rahbari et al. JCO 2024 (SYNCHRONOUS and CCRe-IV), primary-tumor resection; André et al. NEJM 2020 (KEYNOTE-177)</p>
 
 ## Pancreatic cancer: diagnosis, curative therapy and palliation
 
