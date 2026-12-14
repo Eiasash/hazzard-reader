@@ -93,7 +93,7 @@ Headache is responsible globally for more disability than any other neurologic d
 | Red-flag age threshold (Table 17-2) | New-onset headache **after age 55** | p. 114 · 2026 |
 | Subarachnoid hemorrhage thunderclap timing | Maximal in **<5 min**, lasting **>5 min**, with stiff neck and no fever | p. 114 |
 | Brain tumor headache frequencies | Chief complaint in **~30%**; disturbs sleep in **~10%** | p. 114 |
-| Temporal (giant cell) arteritis epidemiology & treatment | Incidence **77/100,000** (age ≥50); mean onset **70 y**; **65% women**; temporal pain in **50%**; **~50%** untreated blindness (>60 y); **prednisone 80 mg/d × 4–6 wk** | pp. 114–115 · 2023 |
+| Temporal (giant cell) arteritis epidemiology & treatment | Incidence **77/100,000** per year in the elderly. Mean onset **70 y**; **65% women**. Temporal pain in **50%**. **About half** of untreated patients go blind; major cause of rapidly developing bilateral blindness at >60 y. **Prednisone 80 mg/d × 4–6 wk** | [pp. 114–115] · <span class="exam-chip">2023</span> |
 | Chronic daily headache definition & adult prevalence | **≥15 days/month**; **~4%** of adults | p. 115 |
 | Outpatient MOH taper & inpatient DHE course | Taper **10% every 1–2 wk** (naproxen 500 mg bid bridge); inpatient **IV DHE q8h × 5 days** starting days 3–5 | pp. 115–116 |
 | Post-LP low CSF volume headache incidence, onset, & caffeine dose | Incidence **10–30%**; onset usually **≤48 h** (up to **12 d**); **IV caffeine 500 mg** in 500 mL saline over 2 h (try ≥2 infusions) | pp. 116–117 |

@@ -112,7 +112,7 @@ Avoid hospital indwelling catheters unless tracking hourly hemodynamic output or
 | **PFMT (Kegels)** | Intact cognition (stress, urgency, mixed, postprostatectomy): **3 sets of 15/day**, 3–10 s holds without Valsalva (add biofeedback if straining); squeeze before cough or rapidly to abort urge |
 | **Bladder training** | Intact cognition (urgency/mixed): diary + urge suppression + PFMT |
 | **Scheduled / habit / prompted voiding** | Impaired cognition/mobility: scheduled q2–3h; habit = tailored to diary; **prompted voiding** q2h day (ask wet/dry, praise dry; **25%–40%** of nursing home residents respond; 3-day trial; prompt only when awake at night) |
-| **Post-catheter bladder retraining** | Remove Foley **without clamping**, treat UTI, toilet q2h day / q4h night; if retention or 8-h output **≤240 mL**, check PVR q6–8h until ≤200 mL and **reinsert if >300–400 mL**; consider urology at 1–2 wk, urodynamics at 3–4 wk |
+| **Post-catheter bladder retraining** | Remove Foley **without clamping** and treat UTI. Toilet q2h day and evening. Toilet q4h night. If retention or 8-h output **≤240 mL**, check PVR. Check PVR q6–8h until ≤200 mL. **Reinsert if >300–400 mL**. If voiding difficulty persists at 1–2 wk, check for other reversible causes and consider urology if it persists. Consider urodynamics if high residuals persist at 3–4 wk |
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706–711</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08d1f5a8c0d9c28af969b1a0,mcq-93174381fd654b82b0cca672,mcq-16901cf73d684c18a48a5302,mcq-d332a08b6fe7baa4d221260c">Asked 4x · 2025, 2023, 2021, 2020</a></p>
@@ -177,7 +177,7 @@ Table 47-14 (p. 716): recommendations for chronic indwelling catheter care, by s
 
 > Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
 
-<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · Betmiga (mirabegron) EU product information (European Medicines Agency)</p>
+<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · <a href="?chapter=38#p566">Ch. 38 p. 566</a> · Betmiga (mirabegron) EU product information (European Medicines Agency) · Gemtesa (vibegron) FDA label (2025) · Botox (onabotulinumtoxinA) FDA label (2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
 ## Fecal incontinence

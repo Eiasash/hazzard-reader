@@ -120,7 +120,7 @@ Youth exercise may raise peak bone mass (~30% thicker dominant-arm humeral corte
 
 Prospective cohorts suggest ~50% lower hip fracture risk in the top activity quintile. Walking and standing both show dose–response reductions in fracture risk. An 11-trial pooled analysis found ~50% fewer total and ~40% fewer vertebral fractures, though the authors urged caution because publication bias was likely. The 12-year Erlangen study of 137 osteopenic women found fewer fractures without statistical significance.
 
-> Current practice (not the book): For osteoporosis or prior vertebral fracture, prescribe supervised multicomponent training with spine-sparing mechanics. Include progressive resistance, balance, back-extensor, and weight-bearing work. Avoid high-impact jumping, slouching, and loaded spinal flexion or twisting — UK consensus statement on exercise for osteoporosis, Br J Sports Med 2022.
+> Current practice (not the book): For osteoporosis, prescribe a multicomponent program with progressive resistance, balance, back-extensor strengthening, and impact or ground-reaction forces (BHOF Clinician's Guide). High-impact activities such as jumping are not recommended for people with vertebral osteoporosis (ICFSR consensus). Avoid extreme, end-range spinal flexion or rotation, especially when loaded; slow, controlled twisting with the spine supported is acceptable (BHOF Clinician's Guide).
 
 ### Cancer risk and survivorship
 
@@ -134,7 +134,7 @@ After cancer diagnosis, exercise is associated with better surgical outcomes, fe
 
 > Current practice (not the book): With primary or metastatic bone involvement, **avoid high-impact and high-intensity loading** because of fracture risk — International Conference on Frailty and Sarcopenia Research (ICFSR) consensus (Izquierdo et al.), 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a></p>
+<p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a>; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; ICFSR consensus (Izquierdo et al.), 2025</p>
 
 ## Mood, Cognition, Sleep, Parkinson Disease, and Stroke
 
@@ -174,7 +174,7 @@ Vigorous exertion transiently increases sudden cardiac death during exercise, es
 
 In diabetes, post-exercise insulin sensitivity lasts **24–48 hours**, causing delayed hypoglycemia risk (mainly with insulin or secretagogues).
 
-> Current practice (not the book): Delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones. On insulin or a secretagogue, take carbohydrate before exercising if glucose is below 5.0 mmol/L (90 mg/dL) — Harrison 22e, p. 3212, 2025.
+> Current practice (not the book): In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones. Take carbohydrate before exercising if glucose is below 5.0 mmol/L (90 mg/dL). [Harrison 22e, p. 3206]
 
 Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure.
 
@@ -184,7 +184,7 @@ Routine pre-exercise stress testing for all adults >60 is costly and unsupported
 
 Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it.
 
-> Current practice (not the book): Antihypertensives, insulin, sulfonylureas, and diuretics may need dose adjustment. Because beta-blockers blunt heart rate, judge intensity by perceived exertion (Borg scale) or the talk test, not by pulse — ICFSR consensus (Izquierdo et al.), 2025.
+> Current practice (not the book): Antihypertensives, insulin, sulfonylureas, and diuretics may need dose adjustment. Because beta-blockers blunt heart rate, judge intensity by perceived exertion (Borg scale), not by heart rate — ICFSR consensus (Izquierdo et al.).
 
 > Current practice (not the book): Screening uses activity level, symptoms, and cardiovascular, metabolic, or renal disease, not risk-factor counts. Inactive patients with these conditions or symptoms need medical clearance first. Chronic kidney disease (CKD) targets ≥150 minutes/week as tolerated — Kidney Disease: Improving Global Outcomes (KDIGO) CKD guideline, 2024.
 
@@ -197,7 +197,7 @@ yes: Defer exercise training and evaluate medically before initiating activity (
 no: Asymptomatic adults starting moderate exercise need no routine stress test; review medications, start low and go slow, and counsel diabetic patients on 24 to 48 hour delayed hypoglycemia, foot care, and avoiding Valsalva with proliferative retinopathy (p. 813–814)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Harrison 22e, p. 3206; ICFSR consensus (Izquierdo et al.), 2025; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
 
 ## Exercise Prescription, Progression, and Adherence
 
@@ -281,7 +281,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 | RPE 12–14; 15–18 | Borg rating of perceived exertion (RPE, 6–20 scale) for aerobic / resistance work when beta-blockers blunt heart rate | — |
 | 30% of sedentary | Overall sudden-death risk of active men relative to sedentary men | — |
 
-<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a>; Pahor et al. (LIFE), <em>JAMA</em>, 2014; Harrison 22e, p. 3212 (exercise and glucose); ICFSR consensus, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a>; Pahor et al. (LIFE), <em>JAMA</em>, 2014; Harrison 22e, p. 3206 (exercise and glucose); ICFSR consensus, 2025</p>
 
 ## Israeli context
 
@@ -304,7 +304,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 <details class="study-self-check" data-check-key="54s:3"><summary>Which group in LIFE showed the larger reduction in mobility disability?</summary>
 
-<strong>Participants with lower baseline physical function</strong> had HR 0.75 vs 0.95 with moderate impairment, but the difference was not significant (interaction P=0.19); overall HR 0.82 (P=0.03). (p. 807)
+<strong>Participants with lower baseline physical function</strong> had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807]. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).
 
 </details>
 
@@ -358,7 +358,7 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 <details class="study-self-check" data-check-key="54s:12"><summary>How should exercise intensity be judged in an older adult with low reserve?</summary>
 
-<strong>Relative to the person's own fitness level</strong>, starting low in the deconditioned and progressing to tolerance; use Borg RPE 6–20 or the talk test when beta-blockers blunt heart rate. (p. 814)
+<strong>Relative to the person's own fitness level</strong>, starting low and progressing gradually [p. 814]. When beta-blockers blunt heart rate, monitor intensity with perceived exertion rather than heart rate (ICFSR consensus). The Borg Scale of Perceived Exertion runs from 6 (easy) to 20 (maximal) (ICFSR consensus).
 
 </details>
 
@@ -370,12 +370,12 @@ Prevent injury and recidivism: use warm-ups, slow progression, flexible time-bas
 
 <details class="study-self-check" data-check-key="54s:14"><summary>Why can low blood glucose occur well after vigorous activity?</summary>
 
-<strong>Insulin sensitivity persists 24–48 h</strong> (risk: insulin/secretagogues); delay exercise if &gt;14 mmol/L (250 mg/dL) with ketones; carbohydrate first if &lt;5.0 (90); avoid isometric lifting with Valsalva in proliferative retinopathy. (p. 813)
+<strong>Insulin sensitivity persists 24–48 hours</strong> after vigorous exercise, risking delayed hypoglycemia [p. 813]. In type 1 diabetes, delay exercise if glucose is &gt;14 mmol/L (250 mg/dL) with ketones and ingest carbohydrate before exercising if &lt;5.0 mmol/L (90 mg/dL) (Harrison [p. 3206]). Avoid isometric lifting with Valsalva in proliferative retinopathy [p. 813].
 
 </details>
 
 <details class="study-self-check" data-check-key="54s:15"><summary>Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?</summary>
 
-<strong>No: asymptomatic people planning moderate-intensity exercise need no screening</strong>; start low and go slow, and tell the clinician because medications may need adjusting (on a beta-blocker, go by perceived exertion, not pulse). (pp. 813–814)
+<strong>No: asymptomatic people planning moderate-intensity exercise need no routine screening</strong>; start low and go slow, and tell the clinician because medications may need adjusting [pp. 813–814]. On a beta-blocker, monitor intensity by perceived exertion rather than heart rate (ICFSR consensus).
 
 </details>

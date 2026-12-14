@@ -204,7 +204,7 @@ Vitamin E comprises eight lipid-soluble antioxidants: α-, β-, γ-, and δ-toco
 
 **α-Tocopherol does not prevent progression from MCI to dementia**. It also does not improve cognition in MCI or Alzheimer disease. A 2017 Cochrane review noted possible slowing of functional decline in Alzheimer disease, requiring more study. The 800 IU/day nonalcoholic steatohepatitis (NASH) dose is a liver treatment, not a memory supplement.
 
-Cardiovascular and cancer meta-analyses generally show no benefit. Some suggest increased all-cause mortality at high doses. The Women's Genome Health Study (WGHS; N = 23,294, 10 years) examined catechol-O-methyltransferase (COMT) rs4680 genotypes. α-Tocopherol reduced cancer in met-allele homozygotes (28%) but not val-allele homozygotes (23%).
+Cardiovascular and cancer meta-analyses generally show no benefit. Some suggest increased all-cause mortality at high doses. The Women's Genome Health Study (WGHS; N = 23,294, 10 years) examined catechol-O-methyltransferase (COMT) rs4680 genotypes. α-Tocopherol was beneficial for cancer prevention among met-allele (28%) but not val-allele (23%) homozygotes.
 
 The guideline-supported use is **biopsy-proven, nondiabetic NASH**. Here, 2018 hepatology guidelines recommend 800 IU/day. This dose improves hepatic steatosis and inflammation, though fibrosis effects remain inconsistent.
 
