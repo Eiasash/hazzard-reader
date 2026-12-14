@@ -258,7 +258,7 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 Combine core exercise, weight loss, and assistive devices with topical NSAIDs first-line for hand, knee, or foot OA (p. 787)
 Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or cardiovascular contraindications (p. 788)?
 yes: Trial lowest-dose oral NSAID (add PPI or use COX-2 inhibitor for GI risk) with renal and cardiovascular monitoring (p. 788)
-no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for 1 to few painful knees or hips, short-term acetaminophen (max 3 g/day), or duloxetine (p. 789)
+no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for a single or a few painful knees or hips [p. 789]. Or use short-term acetaminophen (max 3 g/day) [p. 787]. Or use duloxetine [p. 788]
 Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
 ```
 
@@ -387,7 +387,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-8"><summary>How should exercise progress in advanced OA, what share of advanced knee OA patients improve with physical therapy, and which thermal modality applies to the hand?</summary>
 
-<strong>Mobilization/isometrics then isotonic/aerobic; two-thirds improve; ≤20-min heat/cold (warm water/paraffin)</strong>. Neuromuscular PT strengthens joints; aquatic exercise suits severe deconditioning; TENS is recommended against. (<a href="?chapter=52#p784">p. 784</a>)
+<strong>Mobilization/isometrics then isotonic/aerobic; two-thirds improve; ≤20-min heat/cold (warm water/paraffin)</strong>. Neuromuscular PT strengthens joints; aquatic exercise suits severe deconditioning; TENS is recommended against. [<a href="?chapter=52#p784">pp. 784, 787</a>]
 
 </details>
 

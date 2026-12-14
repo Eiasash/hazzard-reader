@@ -44,7 +44,7 @@ Loneliness rises in the late 80s compared with ages 60 to 80. Across nine longit
 
 During the coronavirus disease 2019 (COVID-19) pandemic, older adults faced greater physical morbidity, mortality, and isolation. Yet preliminary evidence showed **greater mental health resilience** and fewer negative mental health outcomes than younger age groups.
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard p. 1022–1025</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a>; APA, prolonged grief disorder patient page (DSM-5-TR criteria), 2026</p>
 
 ## Evaluation tools and recognizing delirium
 
@@ -98,7 +98,7 @@ Aging lowers total body water and muscle mass while raising adipose tissue. This
 
 Typical and atypical antipsychotics carry a **boxed warning for increased mortality and cerebrovascular adverse events**. This warning applies to older adults with dementia-related psychosis.
 
-A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanzapine, quetiapine, and risperidone. None showed significant symptom improvement. At 1 year, cumulative metabolic syndrome incidence reached 36% and nonserious adverse events reached 51%. Over half discontinued by 6 months, citing side effects (52%) or lack of efficacy (26%).
+A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanzapine, quetiapine, and risperidone. None showed significant symptom improvement. The 1-year cumulative incidence of metabolic syndrome was 36%, and nonserious adverse events occurred in 51% over the study. Over half discontinued by 6 months, citing side effects (52%) or lack of efficacy (26%).
 
 > Current practice (not the book): In Israel, brexpiprazole is indicated as scheduled once-daily treatment for agitation due to Alzheimer dementia, not as needed. It carries the same boxed warning of increased mortality in dementia-related psychosis — Rexulti leaflet, Israel Ministry of Health drug registry, 2024.
 
@@ -300,7 +300,7 @@ title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
 
 Alcohol is the most commonly misused substance across the lifespan. It is the **second most common psychiatric risk category for suicide**, yet ageism often hides late-life misuse. Older adults reach higher blood alcohol concentrations per drink from physiologic aging, comorbidities, and drug interactions.
 
-Safe alcohol amounts decline substantially with age. The National Institute on Alcohol Abuse and Alcoholism (NIAAA) limit for older adults is **no more than 3 drinks a day and 7 a week**. Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
+The National Institute on Alcohol Abuse and Alcoholism (NIAAA) limit for older adults was **no more than 3 drinks a day and 7 a week** [<a href="?chapter=23#p317">p. 317</a>]. The 2020–2025 Dietary Guidelines replace it with two drinks or less a day for men and one or less for women [<a href="?chapter=23#p317">p. 317</a>]. Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
 
 > Current practice (not the book): In Israel, older adults are advised to avoid alcoholic drinks as part of preventing falls — Israel Ministry of Health, 2026.
 
@@ -400,7 +400,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≥12 months | Minimum bereavement duration for prolonged grief disorder in adults | — |
+| ≥12 months | Minimum bereavement duration for prolonged grief disorder in adults [<a href="?chapter=4#p80">p. 80</a>] | — |
 | Up to 34% | Behavioral hospital admissions to which undetected medical illness may contribute (consider delirium first) | — |
 | 25%–50% | Starting antipsychotic dose in older adults (any condition) vs younger-adult dose | — |
 | ≤1 week | Maximum visit interval and prescription supply while suicidal ideation persists | — |
@@ -411,10 +411,10 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 | ≥3 nights/week, ≥3 months | Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) frequency and duration cutoff for insomnia disorder | — |
 | >5–10/h | Apneas plus hypopneas per hour defining sleep-disordered breathing | — |
 | AHI ≥5/h (or ≥15/h) | Current obstructive sleep apnea cutoff: with symptoms (≥5) or without (≥15) | — |
-| >15/h | Periodic limb movement disorder diagnostic threshold | — |
+| >15/h | Periodic limb movement disorder diagnostic threshold [<a href="?chapter=44#p651">p. 651</a>] | — |
 | 19:00–21:00 | Evening bright-light timing for advanced sleep phase | — |
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard pp. 1022–1041</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1022">Hazzard pp. 1022–1041</a>; <a href="?chapter=4#p80">Ch 4 p. 80</a> and APA prolonged grief disorder patient page (DSM-5-TR), 2026 (grief duration); Harrison 22e, p. 2277 (obstructive sleep apnea AHI); <a href="?chapter=44#p651">Ch 44 p. 651</a> and AASM RLS and PLMD guideline, 2025 (PLMD threshold)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a99db0fa2bd1efb781390683">Asked 1x · 2020</a></p>
 
 ## Israeli context
@@ -435,7 +435,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 <details class="study-self-check" data-check-key="66s:2"><summary>How does delusional disorder differ from schizophrenia?</summary>
 
-<strong>Persistent delusions (≥1 month) predominate without broader psychotic features</strong>, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (<a href="?chapter=66#p1026">p. 1026</a>)
+<strong>Persistent delusions (≥1 month) predominate without broader psychotic features</strong>, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms (Harrison [p. 3672]). (<a href="?chapter=66#p1026">p. 1026</a>)
 
 </details>
 
@@ -459,7 +459,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 <details class="study-self-check" data-check-key="66s:6"><summary>What symptom distinguishes generalized anxiety from ordinary transient concern?</summary>
 
-<strong>Excessive, uncontrollable, often irrational worry for ≥6 months</strong> about a broad range of life circumstances, with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning. (<a href="?chapter=66#p1032">p. 1032</a>)
+<strong>Excessive, uncontrollable, often irrational worry for ≥6 months</strong> about a broad range of life circumstances (Harrison [p. 3661]). It comes with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning (Harrison [p. 3661]). (<a href="?chapter=66#p1032">p. 1032</a>)
 
 </details>
 
@@ -568,7 +568,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Antidepressant trial length** | Acute late-life GAD trials evaluate SSRI response over **12 weeks** | Defines an adequate antidepressant trial as a sufficient dose for at least **4–6 weeks** before switching |
+| **Antidepressant trial length** | Maximal antianxiety effect of an SSRI is generally reached after **6 to 12 months** of treatment at a therapeutic dose [<a href="?chapter=66#p1034">p. 1034</a>]. | Defines an adequate antidepressant trial as a sufficient dose for at least **4–6 weeks** before switching |
 
 - **Severity-based stepped approach:** In the absence of universal late-life anxiety guidelines, Ham's highlights the Royal Australian & New Zealand College of Psychiatrists framework: **CBT alone** for mild cases, **CBT or medication (alone or combined)** for moderate cases, and **both medication and CBT** for severe cases.
 - **CBT evidence, persistence, and adjunctive modalities:** Primary-care studies show lower short-term response in older than younger adults (improvement at 12 months was not sustained at 18 months in one trial), and a Cochrane review confirmed worry reduction with uncertain long-term durability; however, a large German multicenter study showed outpatient CBT benefit even over age 75, and another study showed sustained benefit at **10 years**. Once older adults begin psychotherapy, dropout rates are **similar to or lower than** younger adults. Supportive nonpharmacological modalities with positive data include **yoga, music interventions, mindfulness, and aerobic exercise**. Beware **telehealth-only visits** inadvertently reinforcing agoraphobic avoidance.
@@ -582,7 +582,7 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Citalopram dose cap** | Caps citalopram at **20 mg/day over age 65** (stop if QTc >500 ms) | Notes the 2011 regulatory warning capping citalopram at **20 mg/day at age ≥60**, while noting several subsequent studies did not find increased QT prolongation above 20 mg |
+| **Citalopram dose cap** | Lists a **20 mg/day** maximum for citalopram, with QTc prolongation at doses >20 mg [<a href="?chapter=60#p929">p. 929</a>]. | Notes the 2011 regulatory warning capping the citalopram dose at **20 mg at age ≥60**, while noting several subsequent studies did not find increased QT prolongation above 20 mg |
 
 - **SSRI and SNRI safety nuances:**
   - **Paroxetine:** Has mild anticholinergic properties compared with other SSRIs/SNRIs (less than TCAs), though studies including adults >65 found it generally well tolerated.

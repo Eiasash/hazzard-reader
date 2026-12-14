@@ -331,7 +331,7 @@ By age 50: GBM thickening and some glomerulosclerosis appear in all examined aut
 With nephron loss: remaining proximal tubules hypertrophy, distal tubules form diverticula, and arteriovenous shunts preserve medullary flow (p. 1272)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a></p>
+<p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>; KDIGO CKD guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-ed04f987b65bb44e392ebaeb">Asked 3x · 2024, 2023, 2020</a></p>
 
 ## Consequences of impaired kidney function, kidney protection, and transplantation
@@ -476,7 +476,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-7"><summary>Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?</summary>
 
-<strong>No; sustained proteinuria needs a full work-up; transient (&lt;1 g/24 h) or orthostatic is benign; refer at stage 4 CKD (15–29 mL/min/1.73 m²)</strong> for complications and replacement-therapy planning. (<a href="?chapter=82#p1269">p. 1269</a>)
+<strong>No; sustained proteinuria needs a full work-up; transient (&lt;1 g/24 h) or orthostatic is benign; refer at stage 4 CKD (15–29 mL/min/1.73 m²)</strong> for complications and replacement-therapy planning. [<a href="?chapter=82#p1269">p. 1269</a>]; transient and orthostatic exceptions: Harrison [p. 2414].
 
 </details>
 
@@ -518,7 +518,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="82s:recall-14"><summary>What genetic and dietary findings distinguish disease progression from normal renal aging, and what do long-term kidney-donor data show about hyperfiltration?</summary>
 
-<strong>APOL1 drives progression, protein restriction (0.8 g/kg/day) treats uremia not aging, and donors (>20 years) stay stable</strong>, refuting hyperfiltration-driven kidney aging. (<a href="?chapter=82#p1273">p. 1273</a>)
+<strong>APOL1 variants drive progression</strong> [<a href="?chapter=82#p1273">p. 1273</a>]. <strong>Protein restriction eases uremia in established CKD, not normal kidney aging</strong> [<a href="?chapter=82#p1274">p. 1274</a>]. KDIGO suggests maintaining 0.8 g/kg/day protein in CKD G3–G5 (KDIGO CKD guideline). <strong>Living donors followed >20 years stay stable</strong>, challenging hyperfiltration-driven aging [<a href="?chapter=82#p1274">p. 1274</a>].
 
 </details>
 

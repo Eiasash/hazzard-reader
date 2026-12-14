@@ -52,7 +52,7 @@ title: Depression prevalence in adults aged 50 to 74 by physical condition count
 
 In high-income countries, **socioeconomic status (SES)** affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
 
-This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 80.6% to 82.9% by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
+This area-level disparity begins in the second decade of life and disappears in the eighth decade. Survival bias may explain why this gap narrows in very old age. All groups show a **steep rise at age 50**, reaching 82.9% in the most affluent decile versus 80.6% in the most deprived by age 85 and older. At ages 50 to 54, prevalence is 18.3% in the most affluent decile versus 36.8% in the most deprived.
 
 ### Global socioeconomic patterns
 
