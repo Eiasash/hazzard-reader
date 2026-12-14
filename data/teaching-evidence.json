@@ -15438,12 +15438,6 @@
       "firstSix": "In patients with a normal underlying",
       "sha256": "fab5c713b072194db7152ddbf0f057f7d36a561338d953244b44dc5c620487ab"
     },
-    "question/mcq-02bd4d5ac321fb03ca1d5e62/option/2@ab2cf08b1865b5f89fe0f39c2e694b6510f13c74e3d62c5483ff2a1f1a2ac1ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1547",
-      "firstSix": "Occasionally a destructive thyroiditis may occur",
-      "sha256": "5bad5a7b67aa0112bb71b8e22ba9a813a3de65c7c8c6eaf0242b5564b12ee506"
-    },
     "question/mcq-02bd4d5ac321fb03ca1d5e62/option/3@54500e279389c338a684767c7acc0ebdbd22624062bdc81f733ff6aed616fc02": {
       "source": "Hazzard 8e",
       "locator": "p. 1547",
@@ -15473,12 +15467,6 @@
       "locator": "p. 676",
       "firstSix": "Patients diagnosed with BPPV can be",
       "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
-    },
-    "question/mcq-0843216d1d80b289ce4c2fe0/option/3@f7eaa10870af1be7766af245f2c6bcefb61e0f2d99661525e55c653b9d88370b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 676",
-      "firstSix": "This maneuver can be repeated at",
-      "sha256": "2affd030e6564f31ca388bfce08892b9acfab6686e54823ead4bd03c4edfe5ad"
     },
     "question/mcq-1003c2e78dcf195a31c9d5a2/option/0@654a71b2ee49509afe70162605e5ec409e4222703bcfc042a491082ecec51217": {
       "source": "Hazzard 8e",
@@ -15954,12 +15942,6 @@
       "firstSix": "Glyburide has been associated with a",
       "sha256": "798e87ab546051d830653338073e382a2382851d9c5d2875d58efbf250e7572a"
     },
-    "question/mcq-7771823681e97f4145063540/option/1@d743540b6bcd39284c4f7709e3308538bf6c15cad0d54885c64b03ef6a4c2852": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Repaglinide should not be combined with",
-      "sha256": "c42516349b710fcef998581cf3b002e552a6d38eb79125582f69c2a53fc47a1d"
-    },
     "question/mcq-7771823681e97f4145063540/option/2@99ad13d08ac6413b30938bd5589a671e1bf32e65a6bf2feb6196f4d2f34adfc2": {
       "source": "Hazzard 8e",
       "locator": "p. 1580",
@@ -16134,12 +16116,6 @@
       "firstSix": "Inform neighbors fire department and police",
       "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
     },
-    "question/mcq-b56c5272ef1d1ca224d3f186/option/2@58bfce66270bb9e28d754c76f53925c4492010baa2c894e225148bfbd0d1029c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 926",
-      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
-      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
-    },
     "question/mcq-cfa314a96fbba37469d7c990/option/0@dac559896e8bf98abb234b437874b6d12ef9f2d4c36fdaf145cc99c288d6da89": {
       "source": "Hazzard 8e",
       "locator": "p. 945",
@@ -16272,18 +16248,6 @@
       "firstSix": "Leukocytosis alone stage 0 does not",
       "sha256": "580201dac97113d3198a6b2581805419b1b84b119e4af87dfad55fea1a82f0fc"
     },
-    "question/mcq-e5cc2cb095584f3c6b127a3d/option/0@56ed6e94bcdafff9078a7826b0d3b28ed8ec207a160f59ed682c76aecea68ab1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1119",
-      "firstSix": "In the CHS aortic sclerosis was",
-      "sha256": "56e834c6ec68188c21c75a6062c1951f0e2aae9ed1ed2ef11009d90208ec9542"
-    },
-    "question/mcq-e5cc2cb095584f3c6b127a3d/option/0@846c115100473b83c87acd2b4775f7280c31be49df9fca5770e86e829a137753": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1119",
-      "firstSix": "The relationship between age-related degenerative changes",
-      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
-    },
     "question/mcq-e5cc2cb095584f3c6b127a3d/option/1@00f0fff411739cee6758ab85ef7f82065d89efe2051bcce307903588863b22e0": {
       "source": "Hazzard 8e",
       "locator": "p. 1119",
@@ -16343,6 +16307,66 @@
       "locator": "p. 831",
       "firstSix": "Stroke Rehabilitation Rehabilitation after stroke can",
       "sha256": "eb3e4d2456fd7a88ca152da17d53cc8c849ccaa59480c5308e301940f2a921fb"
+    },
+    "question/mcq-02bd4d5ac321fb03ca1d5e62/option/2@72b71987b6d2771c0ff2946a162afaf3d8edfff3e771ade7784cb7187158e861": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "due to competition from the nonlabeled",
+      "sha256": "bc1e3d8379d556e1ebd0e2fddbe11b09784ade96b85388e9e877543d81c4d2cd"
+    },
+    "question/mcq-02bd4d5ac321fb03ca1d5e62/option/2@e850830526f3e5326fcc42c5fa8ceee4df04f628641080055f47d4f2c9c98f52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "Occasionally a destructive thyroiditis may occur",
+      "sha256": "5bad5a7b67aa0112bb71b8e22ba9a813a3de65c7c8c6eaf0242b5564b12ee506"
+    },
+    "question/mcq-0843216d1d80b289ce4c2fe0/option/3@74956860c9cbe6aec75ded47c6119aa445eec628bfa7ab0104ed357e74bfce30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "The patient should be told not",
+      "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
+    },
+    "question/mcq-0843216d1d80b289ce4c2fe0/option/3@f0c447bd64ed42831ca8c24d92f435e0bdc0eb215dc0a3eb461135d113acc564": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients diagnosed with BPPV can be",
+      "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
+    },
+    "question/mcq-7771823681e97f4145063540/option/1@4e1323cad3fedd6fdab13514ed64d8193a316a5b102a0b047cd8691c067717dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Nateglinide has no known drug interactions",
+      "sha256": "e9c70a5be788b4fad99138e44de38cdab4fdab297bb2be61d2a926fe81448876"
+    },
+    "question/mcq-7771823681e97f4145063540/option/1@a8ad56aeddbe64e770804fd6271dc376df71174397f1f7b58e9180da68f252c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Repaglinide should not be combined with",
+      "sha256": "c42516349b710fcef998581cf3b002e552a6d38eb79125582f69c2a53fc47a1d"
+    },
+    "question/mcq-b56c5272ef1d1ca224d3f186/option/2@3b5613c55b34a1c582dc2f4917d7c184f4e00d29ca57d0155e1b0f211e065fa1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
+    },
+    "question/mcq-b56c5272ef1d1ca224d3f186/option/2@d5e14c47de4249a3209ca119a4cfffadd323a62785c36a8fabf3c01d215e5002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-e5cc2cb095584f3c6b127a3d/option/0@a1601746a168ccca05a1478e51203aa477dab7bc79ca7b5022b0ded8a9c6a408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "This is associated microscopically with collagen",
+      "sha256": "1736e311415d0b2ef1cb1e1ec50069eef7e5a36f4ba8d63ac683df58cabad131"
+    },
+    "question/mcq-e5cc2cb095584f3c6b127a3d/option/0@b4f5defe639ae6b30fe5246448bac7c1b7207b2d0babe2bd51783e7da1d05b20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1119",
+      "firstSix": "The relationship between age-related degenerative changes",
+      "sha256": "daef89acf92f20c82df382e42330cd6889aac1e4675c19b5cf4048e089884d81"
     }
   },
   "corrections": {
@@ -18028,7 +18052,7 @@
     },
     "question/mcq-b56c5272ef1d1ca224d3f186": {
       "issue": "depth-w12#43",
-      "change": "de5c6a631a94a97eae5c4863ee0c86bff28fb57178056690b651eacf3aad5237"
+      "change": "4a599b4294abe5f3f95e1e6de2489e87010acc7ff0e49bf6cf95fd7426fe5d4a"
     },
     "question/mcq-b6b8e37a69431eee106c8841": {
       "issue": "explain-q3#7",
@@ -18200,7 +18224,7 @@
     },
     "question/mcq-e5cc2cb095584f3c6b127a3d": {
       "issue": "depth-w12#47",
-      "change": "06f4a5239d7de176f0fd339a85822a143900d51fef9987f1ac58689c8a3bc8ad"
+      "change": "e4cdda1633b2989e05df1bcb3c3a788601e66afeed2d0aa0e5539c514677799a"
     },
     "question/mcq-e7566d2859ab10458ccbf5b7": {
       "issue": "explain-q4#0",
@@ -20864,11 +20888,11 @@
     },
     "question/mcq-02bd4d5ac321fb03ca1d5e62": {
       "issue": "depth-w12#18",
-      "change": "1208ef458a42a76e93c76ca33c52bb7ad06dfdecda5212cf00902eac81c1a210"
+      "change": "121360f4c60c0cbe8b19d294d658331ac562482b7953e50d4f3d7648f12fe224"
     },
     "question/mcq-0843216d1d80b289ce4c2fe0": {
       "issue": "depth-w12#33",
-      "change": "4e2a61edca8f669ad23ad0f628b940ed8281192317ec98b9d0f1e2564845d94a"
+      "change": "a727ef83fd06eaf0da12eeeaf78ce4f1c9ed17029f1b2a1c14e0be2a48751135"
     },
     "question/mcq-1003c2e78dcf195a31c9d5a2": {
       "issue": "depth-w12#14",
@@ -20924,7 +20948,7 @@
     },
     "question/mcq-7771823681e97f4145063540": {
       "issue": "depth-w12#57",
-      "change": "f4ba7414ee332d6f42bcba2615bf5a2d97089144f305681c51b9d782815f0b72"
+      "change": "69ce0940f9cd862a2c4dd9299c1f5f9cac1cbf4f15d1e6749dd10ceec3fc14a3"
     },
     "question/mcq-9060bbec0619867e96a863b5": {
       "issue": "depth-w12#59",
