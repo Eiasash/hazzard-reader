@@ -367,6 +367,7 @@ window.HazzardMCQ = (() => {
   for(const id of ["mcq-cd6be951aac49e6e00a15063", "mcq-2c327c2b9f89ad81edc2adb4"])RETIRED_IDS.add(id);
   for(const id of ["mcq-2a0e19fa9b6faf6858428b34", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-b76c93838a260bf35155ca1f", "mcq-c896abd73d775364b49421ad"])RETIRED_IDS.add(id);
   for(const id of ["pq-64bbb64fddb70eea", "pq-dc13c51df95e9a1d", "pq-cb14bd17ee05e7b4", "pq-ae821b7a55192bb9", "pq-e41790f43737ac03"])RETIRED_IDS.add(id);
+  for(const id of ["mcq-74a0305090fcc330100088db", "mcq-59f7f6afbb89778d1f176255", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-689864a7022e7275995b1be0", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-db45546407640bceabe83264", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-a5e6caf253e655dda8018c77"])RETIRED_IDS.add(id);
 const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
