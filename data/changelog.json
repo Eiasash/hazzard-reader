@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v739",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 93, 89, 74, 50, 103, 34, 79 and 1: 119 questions to the question standard"
+      ]
+    },
+    {
       "version": "v738",
       "date": "2026-12-14",
       "changes": [
