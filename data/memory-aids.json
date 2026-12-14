@@ -8425,18 +8425,16 @@
       {
         "title": "Fall risk evidence hierarchy",
         "mnemonic": "Mind, Mood, and Meds earn three stars; Alcohol and Anti-inflammatories draw a dash.",
-        "page": "633–636",
+        "page": "634–636",
         "groups": [
           {
             "title": "",
             "items": [
-              "Community fall incidence is 32% to 40% at age 65 or older and 40% to 50% past 75. Residential-care rates are 30% to 56%, hospital rates 2% (general) to 27% (acute geriatric), and major injuries 10% to 15%.",
-              "Strong three-star risks include prior falls, stroke, Parkinson disease, dementia, depression, four or more drugs, and psychoactive drugs. Psychoactive drugs (benzodiazepines, antidepressants, antipsychotics) confer two- to threefold fall risk and twofold hip-fracture risk.",
-              "Alcohol, nonsteroidal anti-inflammatory drugs (NSAIDs), and external hazards draw a dash (little or no cohort evidence). Orthostatic hypotension and vestibular disorders are weak community predictors (one star), while fall risk rises for 24 hours after starting or changing an antihypertensive."
+              "Three stars: prior falls, dementia, depression, psychoactive or four or more drugs, poor gait, contrast sensitivity, and peripheral sensation; one star: orthostatic hypotension and vestibular disorders; a dash: alcohol and nonsteroidal anti-inflammatory drugs."
             ]
           }
         ],
-        "source": "Hazzard 8e, p633–636",
+        "source": "Hazzard 8e, Table 43-1, pp634–636",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -8474,18 +8472,16 @@
       {
         "title": "Sensorimotor and gait risks",
         "mnemonic": "Contrast spots the step; numb feet need eyes on the floor.",
-        "page": "635–637",
+        "page": "635–636",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fall-predictive gait shows slower speed, shorter steps, wider base, higher step-time variability, and more time in double support. Community fallers show weak knee extension, whereas residential-care fallers also show weak ankle dorsiflexion.",
-              "Reduced visual contrast sensitivity carries strong three-star evidence (above visual acuity or fields, two stars). Peripheral sensory loss (also three stars) forces patients to watch their feet on a wide base and stumble when looking away.",
-              "Extrinsic factors contribute to an estimated 35% to 45% of injurious falls. About one-quarter to one-half of all falls occur away from home, and falling on stairs carries a twofold injury risk."
+              "Fallers walk slower with shorter, wider, more variable steps and longer double support; community fallers have weak knee extension, care-home fallers weak ankle dorsiflexion as well; numb feet force a wide base and constant watching of the feet."
             ]
           }
         ],
-        "source": "Hazzard 8e, p635–637, 670; Swanson & Robinson 2020; Harrison 22e",
+        "source": "Hazzard 8e, Table 43-1, pp635–636; chapter 45, p673",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -8502,18 +8498,17 @@
       },
       {
         "title": "Timed Up and Go",
-        "mnemonic": "Timed Up and Go: Rise, Three, Turn, Return, Rest — no book cut-point.",
+        "mnemonic": "Timed Up and Go: Rise, Three, Turn, Return, Rest — no set cut-point.",
         "page": "637",
         "groups": [
           {
             "title": "",
             "items": [
-              "The Timed Up and Go (TUG) test times rising from a chair, walking 3 meters at normal pace with the usual assistive device, turning, returning, and sitting down.",
-              "Record both time and the quality of walking and transfers. Across 25 community studies, predictive value was limited and no cut-point could be recommended."
+              "Exam trap: Hazzard gives no cut-point; the 15-second threshold comes from the World Falls Guidelines (2022)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p637",
+        "source": "Hazzard 8e, p637; World Falls Guidelines 2022",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -8531,13 +8526,11 @@
           {
             "title": "",
             "items": [
-              "Ask community adults about falls in the past 12 months. Impaired screens take 10 seconds or more (book table prints over 10) for eight 18-centimeter alternate steps, or 12 seconds or more (table prints over 12) for five fast chair rises.",
-              "The Short Physical Performance Battery (SPPB) scores balance, chair rises, and gait out of 12 (0 to 4 each). Current guidelines (World Falls Guidelines 2022) flag gait speed below 0.8 meters per second or Timed Up and Go (TUG) over 15 seconds.",
-              "Hospitals automatically assess inpatients aged 65 or older (and 50 to 64 with risk conditions). In residential care, the 6-item Care Home Falls Risk Screen (CaHFRiS, including Mini-Mental State Examination below 17) predicts 6-month fall risk from zero (no items) to 100% (six or more items)."
+              "Community adults are screened first; hospital inpatients and most care-home residents are assumed at risk and go straight to assessment."
             ]
           }
         ],
-        "source": "Hazzard 8e, p637; World Falls Guidelines 2022; NICE NG249 2025; Tiedemann 2008",
+        "source": "Hazzard 8e, p637",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -8554,19 +8547,17 @@
       },
       {
         "title": "Exercise and vision prevention",
-        "mnemonic": "Community balance, first-eye cataract, and outdoor single-lens glasses (active multifocal wearers) cut falls; one post-discharge home exercise trial (+43%) and general vision updates (mixed, up to +50%) did not.",
-        "page": "638–640",
+        "mnemonic": "Balance, the first eye, and far lenses outdoors: yes; home exercise straight after discharge and new glasses for everyone: no.",
+        "page": "638–639",
         "groups": [
           {
             "title": "",
             "items": [
-              "Across 64 randomized controlled trials (RCTs), community exercise cut falls 23% (more with high balance challenge and 3 or more hours weekly), and rapid-stepping training cut falls 52% across seven trials.",
-              "Exercise alone helps in Parkinson disease and cognitive impairment but not in long-term stroke. One post-discharge home trial raised falls 43%, and care-facility single-exercise evidence is mixed (one 25-week resistance-balance trial cut falls 55%).",
-              "First-eye cataract surgery cut falls 34% (second-eye 32%, nonsignificant, keeping operated-eye lens power change under 0.75 diopter in either direction). Outdoor single-lens distance glasses cut falls 40% in active multifocal wearers and low-vision home safety 41%, whereas general vision treatment failed or raised falls about 50%."
+              "Exercise alone helps in Parkinson disease and cognitive impairment but not in long-term stroke; single-lens distance glasses help only wearers who are active outdoors."
             ]
           }
         ],
-        "source": "Hazzard 8e, p638–640; Haran 2010; World Falls Guidelines 2022",
+        "source": "Hazzard 8e, pp638–639",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -8589,18 +8580,16 @@
       {
         "title": "Multifactorial fall interventions",
         "mnemonic": "Pills-Off and Talk Alone Fail; Home Safety, Podiatry, Care-Home Vitamin D, and Pacing Win.",
-        "page": "633, 639–641",
+        "page": "639–641",
         "groups": [
           {
             "title": "",
             "items": [
-              "Deprescribing fall-risk drugs alone did not significantly cut falls over 6 to 12 months (five trials, rate ratio 0.98). Vitamin D does not prevent community falls even when deficient, may cut falls in care-home residents with low vitamin D, and most cognitive-behavioral therapy (CBT) alone has not prevented falls.",
-              "Intensive occupational therapy (OT) home safety can cut falls 21% overall and 39% in high-risk groups, and home modifications cut fall injuries 26% in one cluster trial. Multifaceted community podiatry can cut falls 23% (27% in multifactorial programs), and pacemakers cut falls in cardioinhibitory carotid sinus hypersensitivity.",
-              "Community multifactorial programs cut falls 23% across 43 trials and appear more effective when delivered directly than by routine referral. Geriatric rehabilitation applies to adults aged 60 or older, using multidisciplinary teams for complex disability."
+              "Deprescribing alone, stand-alone cognitive-behavioral therapy, and community vitamin D did not prevent falls; pacing helps cardioinhibitory carotid sinus hypersensitivity, and multifactorial care works best delivered directly rather than by referral."
             ]
           }
         ],
-        "source": "Hazzard 8e, Key Clinical Points & Conclusion, p633, 639–641; Clemson 2023; Swarnalatha 2026; Swanson & Robinson 2020",
+        "source": "Hazzard 8e, Key Clinical Points & Conclusion, pp633, 639–641",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -8625,9 +8614,7 @@
           {
             "title": "",
             "items": [
-              "Normal sleep cycles every 90 minutes between nonrapid eye movement (NREM, light N1–N2 to deep slow-wave N3) and rapid eye movement (REM) sleep, with paralysis sparing only the eyes and diaphragm during REM.",
-              "Normal aging lengthens sleep latency, increases wake after sleep onset (WASO), lowers sleep efficiency, and reduces deep N3 sleep (especially in men), while REM changes remain unclear.",
-              "More than two-thirds of multimorbid older adults report sleep problems: daytime naps track comorbidities (depression, pain, nocturia) rather than healthy aging (which lowers nap drive), longer WASO links to cognitive decline, and sleep duration shows a U- or J-shaped mortality curve."
+              "Normal aging lengthens sleep latency, increases wake after sleep onset (WASO), lowers sleep efficiency, and reduces deep N3 sleep (especially in men), while rapid eye movement (REM) changes remain unclear."
             ]
           }
         ],
@@ -8654,9 +8641,7 @@
           {
             "title": "",
             "items": [
-              "Sleep-disordered breathing means apneas or hypopneas lasting at least 10 seconds: obstructive sleep apnea (OSA) keeps respiratory effort, whereas central sleep apnea (CSA) loses central breathing effort (most often from heart failure).",
-              "Hazzard diagnoses OSA at an apnea-hypopnea index (AHI) above 15 per hour (above 5 with symptoms or comorbidities, severe above 30), while current guidelines use 5 or more, 15 or more, and 30 or more.",
-              "In most studies, OSA risk plateaus near age 70 (and the sex gap narrows), while CSA is 2 to 3 times commoner at ages 65 to 90 than 39 to 64 and an estimated upwards of 50% of stable heart failure patients have some sleep-disordered breathing."
+              "Obstructive sleep apnea (OSA) keeps respiratory effort against a closed airway; central sleep apnea (CSA) loses the effort itself, most often from heart failure (Cheyne-Stokes breathing), stroke, or opioids."
             ]
           }
         ],
@@ -8671,9 +8656,8 @@
           {
             "title": "",
             "items": [
-              "Older adults with obstructive sleep apnea (OSA) often lack classic obesity or loud snoring and instead present with nocturia (even refractory to bladder therapy), morning headaches, insomnia, or nocturnal confusion.",
-              "Neck circumference above 43 cm in men or 41 cm in women and Friedman palate positions III or IV suggest risk, though neck size and elevated body mass index (BMI) predict less well with aging.",
-              "Attended in-laboratory polysomnography (PSG) is the gold standard; home sleep apnea testing (HSAT) suits high-probability OSA without major cardiopulmonary comorbidity (peripheral arterial tone devices exclude alpha-blockers and atrial fibrillation) and never excludes OSA when negative."
+              "Older adults with OSA often lack classic obesity or loud snoring and instead present with nocturia (even refractory to bladder therapy), morning headaches, insomnia, or nocturnal confusion.",
+              "A negative home sleep apnea test never excludes OSA; it suits only high-probability patients without major cardiopulmonary disease, and peripheral arterial tone devices are invalid in atrial fibrillation or on alpha-blockers."
             ]
           }
         ],
@@ -8695,9 +8679,7 @@
           {
             "title": "",
             "items": [
-              "Continuous positive airway pressure (CPAP, usually 5 to 20 cm H2O) is first-line, has an estimated 50% to 70% 1-year adherence, and is well tolerated past age 80 and in mild-to-moderate dementia.",
-              "For central sleep apnea (CSA) in heart failure with ejection fraction below 45% (45% or less in SERVE-HF), adaptive servo-ventilation (ASV) increased mortality and Hazzard advises against it (2025 guidelines restrict it in reduced ejection fraction to experienced centers).",
-              "Mandibular advancement devices generally require native teeth; hypoglossal nerve stimulation trials used body mass index (BMI) below 32 kg/m² (later expanded), while weight loss, side sleeping, and tirzepatide (for moderate-to-severe OSA with obesity) also lower apneas."
+              "Trap: mandibular advancement devices need native teeth to anchor, which many older adults lack; tongue-retaining devices are a less studied, less effective fallback."
             ]
           }
         ],
@@ -8712,9 +8694,7 @@
           {
             "title": "",
             "items": [
-              "Restless legs syndrome (RLS) is a clinical diagnosis while awake—an evening calf urge to move, worsened by rest and relieved by walking—estimated to affect up to 8% of older adults.",
-              "RLS is 1.5 to 2 times commoner in women and 2 to 5 times commoner in chronic renal failure, whereas periodic leg movements in sleep (PLMS) occur on polysomnography in up to 45% of older adults.",
-              "Periodic limb movement disorder (PLMD) requires polysomnography showing at least 15 movements per hour (current guideline: over 15) plus clinical sleep disturbance, excluding RLS, untreated sleep apnea, and other sleep disorders."
+              "Restless legs syndrome (RLS) is diagnosed clinically while awake; periodic limb movement disorder (PLMD) needs polysomnography, and periodic leg movements alone are common and often harmless in older adults."
             ]
           }
         ],
@@ -8729,9 +8709,7 @@
           {
             "title": "",
             "items": [
-              "Check serum ferritin and give iron below 75 µg/L, or under current guidelines at ferritin 75 µg/L or less or transferrin saturation under 20% (oral iron absorbs poorly above 75, so use intravenous only when ferritin is above 75 up to 100 µg/L).",
-              "Alpha-2-delta calcium channel ligands (gabapentin enacarbil, gabapentin, pregabalin) are favored first-line, while magnesium is not a listed evidence-based treatment.",
-              "Long-acting dopamine agonists (taken about 2 hours before bed) cause augmentation in an estimated 2% to 15% yearly (far more often with levodopa; current guidelines advise against standard use); consider switching triggering antidepressants to bupropion and reserve low-dose opioids for refractory cases."
+              "Alpha-2-delta calcium channel ligands (gabapentin enacarbil, gabapentin, pregabalin) are favored first-line, while magnesium is not a listed evidence-based treatment."
             ]
           }
         ],
@@ -8753,9 +8731,7 @@
           {
             "title": "",
             "items": [
-              "Rapid eye movement (REM) sleep behavior disorder (RBD) causes dream enactment without muscle paralysis starting usually at least 90 minutes after sleep onset, and up to 90% develop Parkinson disease, Lewy body dementia, or multiple system atrophy over 10 to 15 years.",
-              "Attended in-laboratory polysomnography confirms REM sleep without atonia; ensure bedroom safety first, treat comorbid sleep-disordered breathing, and taper or switch triggering antidepressants to bupropion (the one exception).",
-              "Melatonin is the first-choice drug in older adults in most circumstances (avoiding benzodiazepine falls; immediate-release 3 to 15 mg per current guidelines, as prolonged-release lacks evidence), and in one retrospective study only melatonin was associated with reduced injuries and falls versus clonazepam."
+              "Make the bedroom safe first, treat sleep apnea, taper or switch triggering antidepressants (bupropion is the exception), and prefer melatonin over clonazepam in most older adults."
             ]
           }
         ],
@@ -8787,9 +8763,7 @@
           {
             "title": "",
             "items": [
-              "Nonrapid eye movement (NREM) parasomnias hit in the first part of the night with hard arousal and no dream recall, generally not starting in old age unless triggered rarely by Z-drugs (zolpidem, zaleplon, eszopiclone).",
-              "Circadian disorders require bothersome misalignment: evaluate irregular sleep-wake rhythms (dementia bouts generally under 4 hours) or non–24-hour blindness (treated with tasimelteon) using 1- to 2-week sleep logs and wrist actigraphy, reserving polysomnography for other suspected disorders.",
-              "Bright light resets the suprachiasmatic clock: morning bright light advances delayed sleep phase, whereas evening light delays advanced phase (wear morning sunglasses, spend late afternoons outdoors without them)."
+              "Advanced sleep phase: wear sunglasses in the morning and spend late afternoons outdoors without them."
             ]
           }
         ],
@@ -8804,9 +8778,7 @@
           {
             "title": "",
             "items": [
-              "Chronic insomnia lasts over 3 months per Hazzard (at least 3 nights weekly for at least 3 months in current criteria); insomnia affects about 30% to 48% over age 65, and over 80% of women over 85 report sleeping difficulties.",
-              "Apply the predisposing, precipitating, and perpetuating (3P) model and review alerting medications, especially beta-blockers, calcium channel blockers, corticosteroids, bronchodilators, and thyroid hormones.",
-              "Polysomnography is unnecessary unless another disorder such as obstructive sleep apnea (OSA) is suspected; evaluate with a 1- to 2-week sleep diary and add wrist actigraphy when needed."
+              "Alerting drugs: beta-blockers and calcium channel blockers (other antihypertensives sedate), corticosteroids, bronchodilators, thyroid hormone, central nervous system stimulants, alcohol and nicotine."
             ]
           }
         ],
@@ -8828,9 +8800,8 @@
           {
             "title": "",
             "items": [
-              "Cognitive behavioral therapy for insomnia (CBT-I) is first-line and outperforms hypnotics long-term, whereas sleep hygiene alone (such as limiting naps to at most 30 minutes) is not generally effective for chronic insomnia.",
               "Stimulus control leaves bed after about 20 awake minutes, while sleep restriction sets bed time to average sleep plus about 15 minutes and advances 15 minutes at 80% to 85% efficiency until roughly 8 hours.",
-              "Never abruptly stop or merely switch long-term benzodiazepines in patients with falls: use an individualized gradual taper supported by CBT-I."
+              "Never abruptly stop or merely switch long-term benzodiazepines in patients with falls: use an individualized gradual taper supported by CBT-I (cognitive behavioral therapy for insomnia)."
             ]
           }
         ],
@@ -8852,9 +8823,8 @@
           {
             "title": "",
             "items": [
-              "Avoid benzodiazepines, nonbenzodiazepine Z-drugs (delirium, falls, complex sleep behaviors), first-generation antihistamines, doxepin over 6 mg daily, barbiturates, and 3 or more central nervous system (CNS)-active drugs.",
-              "If cognitive behavioral therapy for insomnia fails, potentially safer short-term options are low-dose doxepin (3 to 6 mg for maintenance), ramelteon (8 mg), or dual orexin receptor antagonists (suvorexant, lemborexant, daridorexant).",
-              "Current guidelines find insufficient evidence for trazodone (in one study, benefit faded after 2 weeks without depression), mirtazapine, or melatonin; guidelines also advise against valerian and kava (hepatotoxicity), while routine antipsychotics raise dementia mortality."
+              "Avoid benzodiazepines, Z-drugs (delirium, falls, complex sleep behaviors), first-generation antihistamines, doxepin over 6 mg daily, and 3 or more central nervous system-active drugs.",
+              "If CBT-I fails, potentially safer short-term options are low-dose doxepin (3 to 6 mg, for maintenance), ramelteon (8 mg), or dual orexin receptor antagonists."
             ]
           }
         ],
@@ -8881,9 +8851,7 @@
           {
             "title": "",
             "items": [
-              "Nursing home sleep breaks down from damaged circadian pathways and dim days, and frequent nocturnal wandering with confusion is a leading cause of institutionalization.",
-              "Limit daytime time in bed and keep naps to 1 hour once in the early afternoon, pairing regular meals, bright daytime light, exercise, and dark quiet nights.",
-              "Recent data suggest daytime bright light, nighttime melatonin, and acupressure are most promising in nursing homes; continuous positive airway pressure (CPAP) works in mild-to-moderate dementia (and can improve cognition), whereas most hypnotics are relatively contraindicated."
+              "Recent data suggest the most promising nursing-home approaches are daytime bright light, nighttime melatonin, and acupressure; most hypnotics are relatively contraindicated in significant dementia."
             ]
           }
         ],
@@ -11654,9 +11622,7 @@
           {
             "title": "",
             "items": [
-              "Crystallized intelligence, sustained attention, real-world executive skills, basic syntax, phonemic fluency, simple copy, and remote, procedural, and semantic memory stay intact.",
-              "Fluid reasoning, reaction speed, complex copy, mental rotation, semantic (category) fluency, and spontaneous word finding decline, though cues markedly rescue word retrieval.",
-              "Learning new information slows—an 85-year-old learns and recalls roughly half as many list items as at 18—yet the proportion kept after 15 to 30 minutes generally stays stable, while pronounced inattention is not normal aging and warrants evaluation."
+              "Trap: age-related word-finding pauses improve markedly with cues, whereas pronounced inattention or impaired syntax is not normal aging and warrants evaluation."
             ]
           }
         ],
@@ -11688,9 +11654,7 @@
           {
             "title": "",
             "items": [
-              "Across life, 14 modifiable risks drive roughly 45% of worldwide dementia; cardiac surgery postoperative cognitive decline hits 30% to 70% at discharge and 15% to 25% at 12 months, while chronic kidney disease (CKD) impairs 10% to 40%.",
-              "Midlife hypertension raises dementia risk and SPRINT MIND favored systolic below 120 versus 140 millimeters of mercury for mild cognitive impairment (not dementia alone), yet abrupt lowering in older adults risks brain hypoperfusion.",
-              "Coronary artery disease, type 2 diabetes mellitus, and CKD raise Alzheimer, vascular, and Parkinson risk, whereas chronic obstructive pulmonary disease and obstructive sleep apnea raise Alzheimer and vascular risk."
+              "Trap: coronary artery disease, type 2 diabetes, and chronic kidney disease also raise Parkinson disease risk; chronic obstructive pulmonary disease and sleep apnea link to Alzheimer and vascular dementia."
             ]
           }
         ],
@@ -11699,15 +11663,13 @@
       },
       {
         "title": "Reversible cognitive mimics",
-        "mnemonic": "Delirium dims consciousness; clear Blues, vitamin B12, Thyroid, and Blockers before blaming dementia.",
+        "mnemonic": "Delirium dims consciousness; clear Blues (depression), vitamin B12, Thyroid, and anticholinergic Blockers before blaming dementia.",
         "page": "858, 860–862",
         "groups": [
           {
             "title": "",
             "items": [
-              "Delirium is marked primarily by altered consciousness with rapid onset, whereas depression affects 11% to 30% of older adults and can mimic or herald dementia.",
-              "Thyroid disease may impair cognition and raise dementia risk in younger and middle-aged adults, but that added dementia risk does not appear to extend to age 75 and older.",
-              "Check vitamin B12, cut anticholinergic drugs linked to dementia, and skip vitamin E—despite 2,000 international units daily slowing functional decline in one trial, the National Institute for Health and Care Excellence advises against it for dementia."
+              "Altered consciousness, not memory loss, is delirium's primary indicator, so never label dementia during active delirium."
             ]
           }
         ],
@@ -11722,9 +11684,7 @@
           {
             "title": "",
             "items": [
-              "Alzheimer disease (AD) pathology often starts 20 years or more before dementia, and clinical dementia requires insidious, progressive decline in at least 2 domains that impairs independence.",
-              "Rule out delirium and psychiatric mimics with complete blood count, metabolic panel, vitamin B12, thyroid testing, and head computed tomography (CT) or magnetic resonance imaging (MRI).",
-              "By 2024 criteria, one abnormal Core 1 test defines biological AD: amyloid positron emission tomography (PET), an approved cerebrospinal fluid (CSF) assay, or plasma phosphorylated tau-217 with at least 90% accuracy."
+              "One Core 1 test suffices in the 2024 criteria: amyloid positron emission tomography (PET), an approved cerebrospinal fluid assay, or plasma phosphorylated tau-217 with at least 90% accuracy."
             ]
           }
         ],
@@ -11739,13 +11699,11 @@
           {
             "title": "",
             "items": [
-              "Rapid forgetting impairs both free recall and recognition with frequent intrusions, while procedural memory and early remote memory stay intact; full testing needs at least a 10-item list.",
-              "Over 50% have semantic language loss at diagnosis—category fluency drops more than letter fluency and phonemic cues are unlikely to help—while syntax, repetition, simple copy, and primary span stay spared early.",
-              "Early hallucinations or nonfluent speech argue against Alzheimer disease; on the Montreal Cognitive Assessment (MoCA), 26 or higher is normal, adding 1 point for 12 years of education or fewer."
+              "Montreal Cognitive Assessment (MoCA): 26 or higher is normal, adding 1 point for 12 or fewer years of education, yet screeners can miss mild cognitive impairment in highly educated people."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 57-3, p863–868",
+        "source": "Hazzard 8e, Table 57-3, p863–868; MoCA cutoff (Nasreddine 2005) and education point (MoCA official FAQ, 2026)",
         "revisionGroup": "MCI and Alzheimer disease"
       },
       {
@@ -11756,9 +11714,7 @@
           {
             "title": "",
             "items": [
-              "Mild cognitive impairment (MCI) requires cognitive concern, objective decline in at least 1 domain (typically 1 to 1.5 standard deviations below norms, no formal cutoff), preserved independence, and no dementia.",
-              "Longitudinal studies cited in the book report 80% convert to Alzheimer disease within 5 to 8 years (10% to 15% yearly versus 1% to 2% baseline), while as many as 15% to 40% revert to normal.",
-              "Under 2024 criteria, one abnormal Core 1 biomarker with clinical Stage 3 defines MCI due to Alzheimer disease, and neither cholinesterase inhibitors nor memantine have proven efficacy."
+              "Lost daily independence means dementia, not mild cognitive impairment (MCI); cholinesterase inhibitors and memantine have no proven benefit in MCI."
             ]
           }
         ],
@@ -11780,9 +11736,7 @@
           {
             "title": "",
             "items": [
-              "The book places donepezil, galantamine, and rivastigmine in early-to-moderate disease and memantine in moderate-to-severe disease, whereas current labels extend donepezil and the rivastigmine patch through severe Alzheimer disease (galantamine stays mild to moderate).",
-              "Lecanemab and donanemab treat amyloid-confirmed mild cognitive impairment or mild Alzheimer disease, but risk amyloid-related imaging abnormalities (ARIA), requiring prior apolipoprotein E (APOE) epsilon-4 genotyping.",
-              "Every dementia eventually requires stopping driving; for agitation, address pain, infection, and sleep routines before using antipsychotics or sedatives."
+              "Anti-amyloid antibodies (lecanemab, donanemab) need amyloid confirmation, apolipoprotein E (APOE) ε4 genotyping, and magnetic resonance imaging (MRI) monitoring for amyloid-related imaging abnormalities."
             ]
           }
         ],
@@ -11797,13 +11751,11 @@
           {
             "title": "",
             "items": [
-              "By the 1-year rule, dementia over 1 year after established Parkinson motor onset is Parkinson disease dementia (PDD), whereas dementia before or within 1 year is dementia with Lewy bodies (DLB).",
-              "Upwards of 80% living 20 years or more with Parkinson disease develop PDD (30% to 40% mild cognitive impairment); probable DLB needs 2 core features or 1 core plus 1 indicative biomarker, never biomarkers alone.",
-              "DLB core signs are fluctuations, visual hallucinations, rapid eye movement (REM) sleep behavior disorder, and parkinsonism, with hallucinations above Mini-Mental State Examination (MMSE) 20 favoring DLB; cholinesterase inhibitors help cognitive symptoms in PDD."
+              "Treat Parkinson disease dementia (PDD) cognition with a cholinesterase inhibitor, not more levodopa; visual hallucinations with Mini-Mental State Examination (MMSE) above 20 point to dementia with Lewy bodies (DLB)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 57-3, Figure 57-3, p863, 870–872",
+        "source": "Hazzard 8e, Table 57-3, Figure 57-3, p863, 870–872; Ch. 61 p948",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -11821,9 +11773,7 @@
           {
             "title": "",
             "items": [
-              "Vascular cognitive impairment (VCI) pairs neuroimaging vascular disease with at least 1 impaired domain, preserving independence in mild VCI and losing it in major VCI (vascular dementia).",
-              "Small-vessel disease often progresses gradually without stepwise strokes, impairing executive function more than Alzheimer disease while showing better verbal learning and story recall with fewer intrusions.",
-              "Mixed Alzheimer and vascular pathology occurs in 20% to 40% of dementias (resembling vascular dementia cognitively), and 2025 VasCog-2 criteria set mild at 1 to 2 standard deviations and major at 2 or more."
+              "Gradual decline does not exclude vascular dementia: executive loss is worse than in Alzheimer disease, while verbal learning and story recall are better, with fewer intrusions."
             ]
           }
         ],
@@ -11838,9 +11788,7 @@
           {
             "title": "",
             "items": [
-              "Frontotemporal lobar degeneration (FTLD) progresses gradually from the late 50s to early 60s (second commonest dementia under 65), driven nearly equally by tau and transactive response DNA-binding protein 43 (TDP-43) with under 10% fused in sarcoma (FUS).",
-              "Behavioral variant frontotemporal dementia (50% to 60% of cases) needs 3 of 6 signs—disinhibition, apathy, lost empathy, compulsions, hyperorality, dysexecutive profile—with Mini-Mental State Examination (MMSE) often normal early.",
-              "Up to 75% meet clinical probable Alzheimer criteria; autosomal dominant mutations occur in 10% to 20% (C9orf72 commonest, plus granulin and tau genes, though the book states 30% to 40%)."
+              "Screeners mislead: the Mini-Mental State Examination is often normal early in behavioral variant frontotemporal dementia (bvFTD), so rely on informant history and executive testing."
             ]
           }
         ],
@@ -11867,9 +11815,7 @@
           {
             "title": "",
             "items": [
-              "In primary progressive aphasia, nonfluent (often tau) shows effortful agrammatism, semantic (often transactive response DNA-binding protein 43) loses word meaning while keeping repetition, and logopenic (primarily Alzheimer) repeats single words but fails sentences.",
-              "Frontotemporal dementia with motor neuron disease starts on average at ages 35 to 75 and typically leads to death in 3 to 5 years with bulbar dysphagia and motor neuron signs.",
-              "Progressive supranuclear palsy brings vertical gaze palsy and early falls, while corticobasal syndrome (early 60s) causes asymmetric rigidity, myoclonus, alien limb, and unilateral ideomotor apraxia."
+              "Primary progressive aphasia pathology map: nonfluent, tau; semantic, transactive response DNA-binding protein 43 (TDP-43), repetition kept; logopenic, Alzheimer, single words repeated but sentences fail."
             ]
           }
         ],
@@ -11896,13 +11842,11 @@
           {
             "title": "",
             "items": [
-              "Suspected non-Alzheimer disease pathophysiology (SNAP) shows neuroimaging neurodegeneration without amyloid—rare under age 50, rising after 60—and increases progression risk, especially in mild cognitive impairment.",
-              "Limbic-predominant age-related transactive response DNA-binding protein 43 encephalopathy (LATE) appears in 5% to 50% of autopsies aged 80 and older (2019 consensus above 20% and up to 50%).",
-              "LATE causes a slowly progressive amnestic syndrome mimicking Alzheimer disease and often co-occurs with Alzheimer, Lewy body, or vascular pathology, progressing more slowly in isolation than with mixed pathology."
+              "Limbic-predominant age-related TDP-43 encephalopathy (LATE) is the amnestic Alzheimer look-alike past 80: 5% to 50% of autopsies in the book; the 2019 consensus says over 20%, up to 50%."
             ]
           }
         ],
-        "source": "Hazzard 8e, p874–875",
+        "source": "Hazzard 8e, p874–875; LATE consensus (Nelson), 2019",
         "revisionGroup": "Frontotemporal degeneration and tauopathies"
       },
       {
@@ -11913,9 +11857,7 @@
           {
             "title": "",
             "items": [
-              "Thiamine deficiency drives alcohol-related cognitive loss; persistent alcohol dementia impairs executive and visuospatial skills across domains while sparing language and often recognition.",
-              "Acute Wernicke encephalopathy causes confusion, nystagmus, and ataxia that worsen rapidly without immediate thiamine replacement.",
-              "Chronic Korsakoff syndrome brings disproportionate anterograde and retrograde episodic amnesia with confabulation and spared semantic memory—the sole dementia in Hazzard's comparison table impairing both recognition and remote memory."
+              "Only Wernicke–Korsakoff loses both recognition and remote memory; persistent alcohol dementia spares language and often recognition."
             ]
           }
         ],
@@ -11930,9 +11872,7 @@
           {
             "title": "",
             "items": [
-              "Sporadic Creutzfeldt-Jakob disease (about 85% of prion cases) is generally diagnosed in the 60s (range 40 to 80) after vague memory and psychiatric symptoms, reaching advanced disease within months.",
-              "Advancing signs include hyperreflexia, incoordination, abnormal saccadic eye movements, and incontinence; book work-up uses electroencephalography (EEG), magnetic resonance imaging (MRI), and cerebrospinal fluid (CSF) 14-3-3 protein.",
-              "Today, CSF real-time quaking-induced conversion (RT-QuIC; about 90% to 95% sensitivity, 98% to 99% specificity) and diffusion-weighted MRI diagnose probable disease; with no cure, care centers on hospice."
+              "Exam sign: as prion disease advances over months, hyperreflexia, incoordination, abnormal saccades, and incontinence appear; care centers on hospice."
             ]
           }
         ],
@@ -11959,9 +11899,7 @@
           {
             "title": "",
             "items": [
-              "Normal pressure hydrocephalus (about 6% of dementias) hits wide-based gait and urinary incontinence before executive deficits; in one 5-year study, shunts improved 6-month gait 83% and memory 46%, falling among survivors to 39% and under 10% at 5 years.",
-              "With combination antiretroviral therapy, human immunodeficiency virus (HIV)-associated dementia is rare at 2% to 3%, while milder processing and motor-speed deficits remain common at 50% to 60% with early language intact.",
-              "Syphilitic dementia develops generally 5 to 25 years after infection, overlaps with HIV, spares early language, and yields only limited cognitive recovery after intravenous penicillin G (18 to 24 million units daily for 10 to 14 days)."
+              "Shunts help gait most and cognition least, best with the full triad; syphilitic dementia improves little with penicillin."
             ]
           }
         ],
@@ -14544,9 +14482,8 @@
           {
             "title": "",
             "items": [
-              "Chronic pain lasts >3 months (acute ≤3 months), affecting an estimated 25%–75% of older adults (higher in care homes; 60%–70% multisite, >60% multiple types). High-impact chronic pain limits daily life most days for ≥6 months; International Classification of Diseases, 11th Revision (ICD-11) separates chronic primary pain from 6 secondary subgroups.",
-              "Peripheral sensitization (bradykinin, histamine, cytokines, substance P, calcitonin gene-related peptide) lowers nociceptor thresholds → hyperalgesia; central sensitization weakens descending inhibition → allodynia. Nociceptive pain (injury, inflammation, ischemia—angina, arthritis, cellulitis) differs from neuropathic pain (somatosensory lesion: diabetic neuropathy, postherpetic neuralgia, phantom limb; 7%–10% prevalence).",
-              "Aging may subtly lower low-intensity heat sensitivity without strongly altering pain tolerance (clinically minimal vs vision, hearing, neuropathy, or cognitive barriers); care follows the biopsychosocial model."
+              "Trap: angina, arthritis and cellulitis are nociceptive (receptors driven by ischemia or inflammation); phantom limb pain and postherpetic neuralgia are neuropathic (somatosensory lesion).",
+              "Hyperalgesia: exaggerated pain from a painful stimulus (lowered nociceptor threshold). Allodynia: pain from nonpainful touch such as clothing, bedsheets or a cool breeze (rewired central pathways)."
             ]
           }
         ],
@@ -14568,9 +14505,8 @@
           {
             "title": "",
             "items": [
-              "Self-report is the gold standard (past-week range, falls, sleep, stressors, addiction history). In dementia, ask direct questions ('Does this hurt?') before caregiver baselines or Pain Assessment in Advanced Dementia (PAINAD: breathing, vocalization, face, body language, consolability) before and after an analgesic trial.",
-              "For dysphagia and weight loss in advanced dementia, exclude reversible causes (oral ulcers, dentures, depression, drugs) and favor assisted oral feeding over tube feeding (associated with pressure ulcers and restraints without survival or aspiration benefit); aspiration pneumonia antibiotics may prolong survival without comfort, so actively treat pain, dyspnea, and fever.",
-              "Periarticular disorders (e.g., bursitis) cause focal tenderness and active-motion pain sparing passive range, whereas intra-articular arthritis causes diffuse pain, effusion, and restricted active and passive motion."
+              "Pain Assessment in Advanced Dementia (PAINAD) scores five behaviors: breathing, vocalization, facial expression, body language, consolability. Ask ‘Does this hurt?’ first.",
+              "Advanced dementia with dysphagia: assisted oral feeding, not a feeding tube (no survival or aspiration benefit; associated with pressure ulcers and restraints)."
             ]
           }
         ],
@@ -14607,9 +14543,8 @@
           {
             "title": "",
             "items": [
-              "Avoid the 100-millimeter Visual Analog Scale (VAS) in older adults (high failure, low reliability); prefer a vertical Numeric Rating Scale (NRS) in intact cognition.",
-              "In cognitive decline, use Iowa Pain Thermometer (IPT), Colored Analog Scale (CAS), or six-face Faces Pain Scale–Revised (FPS-R)—all three require adequate vision—and switch to observational Pain Assessment in Advanced Dementia (PAINAD) when severe dementia prevents self-report.",
-              "Multidimensional scales track function: 3-item Pain Intensity, Enjoyment in Life, and General Activity (PEG) for routine benefit, 12-item Geriatric Pain Measure–Short Form for mobility/sleep, and 15-item Brief Pain Inventory–Short Form for interference and fall risk."
+              "Avoid the 100-mm Visual Analog Scale (VAS). Use a vertical Numeric Rating Scale (NRS); with cognitive impairment, the Iowa Pain Thermometer (IPT) or Colored Analog Scale (CAS); in severe dementia, observational PAINAD.",
+              "Trap: IPT, CAS and the Faces Pain Scale–Revised all need visual acuity."
             ]
           }
         ],
@@ -14625,19 +14560,18 @@
       },
       {
         "title": "Aging pharmacokinetics and opioid start",
-        "mnemonic": "Quarter-to-Half Immediate, Laxative Always — Reassess 1–4 wk, Pause at 50 MME, Stop under 90.",
+        "mnemonic": "Quarter-to-Half Immediate, Laxative Always — Reassess 1–4 wk, Pause at 50 MME, Stay under 90.",
         "page": "1059–1060",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aging narrows analgesic margins: slower gut transit and proton pump inhibitors alter absorption; higher fat and lower body water/albumin prolong clearance and raise free nonsteroidal anti-inflammatory drug and tricyclic levels; lower hepatic flow and glomerular filtration accumulate metabolites; stiff chest walls raise hypoventilation risk.",
-              "Start immediate-release opioids at 25%–50% of younger-adult doses, reassess in 1–4 weeks then every 3 months, re-weigh risk >50 morphine milligram equivalents (MME)/day (current guidelines offer naloxone), and avoid >90 MME/day; check controlled-substance history and fall risk (Israel mandates noncancer opioid monitoring).",
-              "Early nausea and drowsiness are usually transient (warn on driving), whereas constipation affects nearly all patients and requires standing prophylactic laxatives; taper gradually to avoid withdrawal from physical dependence."
+              "Tolerance to nausea and drowsiness develops within days (warn about driving until stable), but not to constipation: start a standing bowel regimen with the first dose.",
+              "Why lower doses: less albumin raises free drug, lower glomerular filtration accumulates metabolites, and a stiffer chest wall raises respiratory-depression risk."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1059–1060; Israel MoH 9/2022",
+        "source": "Hazzard 8e, p1059–1060; Ham's 8e pp. 322–326",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -14654,19 +14588,19 @@
       },
       {
         "title": "Opioid choice, hyperalgesia, and surgery",
-        "mnemonic": "Never Patch the Naive; More Opioid + More Pain = Hyperalgesia; O₂ hides CO₂ after Surgery.",
+        "mnemonic": "Avoid Patching the Naive; More Opioid + More Pain = Hyperalgesia; O₂ hides CO₂ after Surgery.",
         "page": "1060–1062",
         "groups": [
           {
             "title": "",
             "items": [
-              "Avoid extended-release opioids and transdermal fentanyl (25 mcg/hour every 72 hours) in opioid-naive patients (requires ≥1 week tolerance: ≥60 mg/day morphine, ≥30 mg oxycodone, or ≥8 mg hydromorphone). Use single-agent immediate-release oxycodone when acetaminophen is maxed; below creatinine clearance 30 mL/min extend immediate-release tramadol to every 12 hours (max 200 mg/day) and check sodium.",
-              "In opioid-induced hyperalgesia (highest risk with high-dose potent opioids or opioid use disorder), raising doses worsens pain and spreads diffuse allodynia unlike tolerance; gradually taper or stop opioids while adding nonopioids, buprenorphine, or N-methyl-D-aspartate antagonists.",
-              "Enhanced Recovery After Surgery uses multimodal opioid-sparing analgesia (acetaminophen, nonsteroidal anti-inflammatory drugs, intravenous lidocaine/ketamine, regional blocks). Supplemental oxygen may mask hypoventilation on oximetry, so consider continuous end-tidal carbon dioxide (CO₂) monitoring for 24 hours in sleep apnea, obesity, benzodiazepines, chronic obstructive pulmonary disease, or opioid-naive/tolerant inpatients."
+              "Already taking acetaminophen: add single-agent immediate-release oxycodone, not a combination tablet (its dose is capped by the acetaminophen).",
+              "Opioid-induced hyperalgesia, unlike tolerance: higher doses often bring more pain, with diffuse allodynia; taper and add nonopioids, buprenorphine or N-methyl-D-aspartate antagonists.",
+              "Supplemental oxygen keeps oximetry reassuring despite hypoventilation: in high-risk patients, consider end-tidal CO₂ monitoring for the first 24 hours after surgery."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1060–1062; AGS Beers 2023",
+        "source": "Hazzard 8e, p1060–1062",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -14689,13 +14623,12 @@
           {
             "title": "",
             "items": [
-              "Acetaminophen (500–1,000 mg every 6 hours via descending serotonergic inhibition) is capped at 4,000 mg/day across all oral, intravenous, over-the-counter, and combination sources (2,000–3,000 mg/day in liver disease or alcohol history; 1 g intravenously four times daily already hits 4,000 mg).",
-              "Nonselective nonsteroidal anti-inflammatory drugs (NSAIDs: ibuprofen ≤2,400, naproxen ≤1,000, diclofenac ≤150–200 mg/day, meloxicam 7.5–15 mg/day) risk peptic bleeding (worse with anticoagulants/aspirin), kidney injury, cardiovascular events, and confusion; avoid indomethacin and ketorolac outright.",
-              "Celecoxib (100–200 mg twice daily) reduces gastrointestinal/platelet harm yet keeps cardiovascular and renal risk; 2023 Beers Criteria avoid all systemic NSAIDs in heart failure or creatinine clearance <30 mL/min, favoring topical diclofenac 1% gel (2–4 g four times daily) for localized osteoarthritis."
+              "Count every source toward 4 g: 1 g intravenous four times daily already reaches the cap, so add no oral or combination acetaminophen.",
+              "Celecoxib spares the stomach and platelets, not the heart; topical diclofenac gel limits systemic exposure."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1062–1063; AGS Beers 2023; Harrison 22e p97",
+        "source": "Hazzard 8e, p1062–1063; AGS Beers 2023",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -14713,9 +14646,9 @@
           {
             "title": "",
             "items": [
-              "Serotonin-norepinephrine reuptake inhibitors (duloxetine 30→60 mg/day, venlafaxine 37.5–75 mg/day; 4-week taper) aid neuropathic and chronic low back pain: check blood pressure on duloxetine, avoid below creatinine clearance 30 mL/min, avoid antidepressants after falls/fractures, and avoid tricyclics (amitriptyline/nortriptyline 10–50 mg) for anticholinergic delirium, retention, and tachycardia.",
-              "Gabapentin (100 mg bedtime up to 900 mg three times daily) and pregabalin (25 mg bedtime up to 75 mg three times daily) treat diabetic/postherpetic neuropathy: book prints renal contraindication while current labeling reduces doses below creatinine clearance 60 mL/min; avoid combining opioids with gabapentinoids or benzodiazepines (>30 days daily may cause dependence).",
-              "Carbamazepine (max 1,200 mg/day) and oxcarbazepine (max 2,400 mg/day) treat trigeminal neuralgia: check sodium, drug levels, complete blood count, liver/renal panels, and human leukocyte antigen (HLA)-B*15:02 and HLA-A*31:01 (lowers warfarin; lithium neurotoxicity). Avoid muscle relaxants (baclofen below estimated glomerular filtration rate 60 mL/min risks encephalopathy), using topical lidocaine (1.8%–5%) or capsaicin 0.075% cream when oral drugs fail."
+              "Tricyclics (amitriptyline, nortriptyline) work at low doses but bring anticholinergic confusion, urinary retention, constipation and tachycardia: avoid in older adults.",
+              "Carbamazepine or oxcarbazepine: check sodium, drug levels, complete blood count, liver and renal tests; consider human leukocyte antigen (HLA)-B*15:02 and HLA-A*31:01 screening; carbamazepine induces cytochrome P450 (watch warfarin).",
+              "Avoid opioids with gabapentinoids or benzodiazepines. The kidney cutoffs in the hook come from the 2023 Beers Criteria."
             ]
           }
         ],
@@ -14762,13 +14695,12 @@
           {
             "title": "",
             "items": [
-              "Lumbar epidural steroid injections give short-term relief (weeks–months) in well-selected patients (transforaminal for radiculopathy; contraindicated in coagulopathy, anticoagulation, infection, uncontrolled diabetes). Achieving 80% relief after facet medial-branch or sacroiliac lateral-branch (L5, S1–S3) blocks supports radiofrequency denervation.",
-              "Vertebral compression fractures affect ~40%–50% of adults >80 years (fivefold repeat risk, mostly T12–L3, usually bending/lifting). Coagulopathy, burst fracture, or >66% height loss contraindicates vertebroplasty/kyphoplasty; 2019 bone guidelines oppose routine augmentation while anti-osteoporotics cut repeat fractures 40%–70%.",
-              "Arthritis/joint pain affects 60% of adults ≥65 (hip osteoarthritis: groin pain + pain on internal rotation): 40–80 mg intra-articular depot steroid helps knee pain <3 months (ultrasound for hip), whereas 2026 guidelines advise against hyaluronic acid and oppose platelet-rich plasma and stem cells."
+              "Most vertebral compression fractures follow bending or lifting, not falls (only a quarter); avoid cement with coagulopathy or a retropulsed burst fracture.",
+              "Hip osteoarthritis hallmark: groin pain with pain on internal rotation."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1065–1067; ASBMR 2019; ACR 2026",
+        "source": "Hazzard 8e, p1065–1067",
         "revisionGroup": "Interventional procedures and behavioral therapies"
       },
       {
@@ -14779,13 +14711,12 @@
           {
             "title": "",
             "items": [
-              "For refractory facial neuropathic pain impairing speech, chewing, or swallowing, obtain brain magnetic resonance imaging (MRI) first to exclude mass/compression before blocks: inferior alveolar (V3), posterior superior alveolar (V2), occipital nerve (occipital/cervicogenic headache), and sphenopalatine ganglion (cluster headache); refer refractory trigeminal neuralgia for microvascular decompression, rhizotomy, or gamma knife.",
-              "Physical therapy, home stretching, heat/ice, and low-impact aquatic exercise safely improve osteoarthritis, myofascial pain, and fibromyalgia.",
-              "Cognitive behavioral therapy (CBT), acceptance and commitment therapy, biofeedback, and mindfulness reduce distress; World Health Organization 2023 guidelines favor exercise, CBT, acupuncture, and massage for chronic primary low back pain while discouraging routine transcutaneous electrical nerve stimulation."
+              "Facial neuropathic pain: brain magnetic resonance imaging (MRI, trigeminal protocol) first to exclude a mass or vascular compression. V2 and V3 are the maxillary and mandibular trigeminal divisions; sphenopalatine ganglion block is for cluster headache.",
+              "Behavioral options: cognitive behavioral therapy (CBT), acceptance and commitment therapy, biofeedback, mindfulness; aquatic exercise for chronic pain with stiffness."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1067–1068; WHO 2023",
+        "source": "Hazzard 8e, p1067–1068",
         "revisionGroup": "Interventional procedures and behavioral therapies"
       }
     ],
@@ -15955,13 +15886,13 @@
           {
             "title": "",
             "items": [
-              "Severe aortic stenosis means valve area under 1.0 cm² (or 1.0 or less in current guidelines), velocity over 4 meters per second, and mean gradient over 40 mm Hg; 90% of cases past age 65 are calcific tricuspid (versus 25% sclerosis over 65 and 48% over 75).",
-              "Angina affects two-thirds (40% without significant coronary artery disease); untreated symptoms carry 50% 5-year survival with angina, 50% 3-year mortality with syncope, and 50% 2-year mortality with heart failure, while asymptomatic sudden death is under 1%.",
-              "Expect a harsh right-second-interspace systolic murmur radiating to the carotids and a delayed weak pulse (may be less obvious in older adults); in severe stenosis, platelet and von Willebrand factor defects may cause bleeding (20% may have epistaxis or ecchymoses; can also cause Heyde syndrome colonic angiodysplasias) that resolves after valve replacement."
+              "Sclerosis: thickened or calcified leaflets without meaningful obstruction; stenosis: outflow obstruction, severe below 1.0 cm².",
+              "Angina 5, Syncope 3, Failure 2: years until about half have died without valve replacement.",
+              "Trap: the bleeding of severe stenosis (impaired platelets, von Willebrand factor loss, Heyde colonic angiodysplasia) resolves after valve replacement; no left ventricular hypertrophy on the electrocardiogram does not exclude severe stenosis."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 75-1, Figure 75-1, p1149–1151",
+        "source": "Hazzard 8e, Table 75-1, Figure 75-1, p1149–1151; Harrison 22e pp. 2037–2038",
         "tested": [
           {
             "sitting": "2023-Jun-Basic",
@@ -15989,9 +15920,9 @@
           {
             "title": "",
             "items": [
-              "Repeat echocardiography every 6 to 12 months for severe stenosis, 1 to 2 years for moderate, and 3 to 5 years for mild; no drug (including statins) slows progression, and avoid diuretics with a small left ventricle.",
-              "Exercise testing is contraindicated if symptomatic; in asymptomatic severe stenosis, it unmasks symptoms in up to one-third, and symptoms, under 20 mm Hg blood pressure rise, or ST-segment changes drop 2-year symptom-free survival from 85% to 19%.",
-              "Replace the valve (surgical or transcatheter) when life expectancy is at least 1 year for symptoms, ejection fraction under 50%, or other heart surgery (consider in low-surgical-risk asymptomatic severe stenosis at velocity 5 meters per second or higher, or B-type natriuretic peptide over 3 times normal); balloon valvuloplasty restenoses in 6 to 12 months with 35% to 50% 1-year mortality."
+              "No drug, statins included, slows stenosis; avoid diuretics with a small left ventricle.",
+              "Exercise testing only for apparently asymptomatic severe stenosis, never when symptomatic; stop at any blood pressure fall, significant ST depression or arrhythmia.",
+              "Balloon valvuloplasty only bridges or palliates: restenosis within 6–12 months, 1-year mortality no better than untreated stenosis."
             ]
           }
         ],
@@ -16023,9 +15954,8 @@
           {
             "title": "",
             "items": [
-              "Transcatheter aortic valve replacement (TAVR) gives faster recovery and lower postoperative stroke, major bleeding, and atrial fibrillation than surgical replacement (SAVR), but raises paravalvular leak, vascular complications, and pacemaker implantation.",
-              "Favor SAVR for longer life expectancy, low frailty, or needed coronary bypass or other valve surgery; favor TAVR for severe organ disease, mobility limits, prior chest irradiation, or prohibitive Society of Thoracic Surgeons surgical risk over 50%.",
-              "Choose palliative care for life expectancy under 1 year, severe dementia, or severe frailty; age alone never bars SAVR (about 10% structural deterioration at 15 to 20 years), and TAVR lowers prohibitive-risk mortality despite higher stroke and vascular complications than medical care."
+              "Transcatheter (TAVR) versus surgical (SAVR) replacement: TAVR brings less stroke, major bleeding and atrial fibrillation and faster recovery, but more paravalvular leak, pacemakers and vascular complications.",
+              "Three-vessel coronary disease needing bypass favors SAVR; severe dementia or life expectancy under 1 year favors palliative care; age alone never bars surgery."
             ]
           }
         ],
@@ -16062,9 +15992,9 @@
           {
             "title": "",
             "items": [
-              "Acute aortic regurgitation from endocarditis or aortic dissection usually presents with cardiogenic shock and bars catheterization in dissection or large mobile vegetations; chronic disease brings a diastolic murmur, wide pulse pressure, collapsing Corrigan pulse, and leg-over-arm Hill sign.",
-              "Severe regurgitation means at least 65% jet-to-outflow width, 0.6 cm vena contracta, 60 mL/beat regurgitant volume, 50% fraction, and 30 mm² orifice area; avoid vasodilators in asymptomatic normotensive patients with normal ventricular function and avoid first-line beta-blockers for hypertension, and never use isometric exercise or an intra-aortic balloon pump.",
-              "Follow dilatation over 70 millimeters every 4 to 6 months; perform surgical replacement (Hazzard advises against transcatheter valves) for symptomatic severe regurgitation or ejection fraction under 50%, and consider it for end-systolic size over 50 millimeters or low-risk progressive dilatation over 65 millimeters (end-diastolic; confirm size or function triggers on two consecutive echoes)."
+              "Corrigan pulse rises and collapses abruptly; Hill sign: blood pressure higher in the legs than the arms.",
+              "Beta-blockers are not first-line for hypertension here (bradycardic effect); no vasodilator if normotensive with normal ventricular function.",
+              "The hook's 50s: replace at ejection fraction under 50%, consider at end-systolic dimension over 50 mm (confirm size or function triggers on two consecutive studies); Hazzard does not advise transcatheter valves for regurgitation."
             ]
           }
         ],
@@ -16091,9 +16021,9 @@
           {
             "title": "",
             "items": [
-              "Usually rheumatic (20 to 40 years after fever; one-third past 65 in some studies), severe mitral stenosis has valve area under 1.0 cm² (1.5 cm² or less in current guidelines), pulmonary artery pressure over 50 mm Hg, and mean gradient over 10 mm Hg; an enlarged atrium can cause Ortner hoarseness.",
-              "Atrial fibrillation hits 30% to 40% of older patients (10-year survival 25% versus 46% in sinus rhythm) and systemic emboli 20%; if fibrillation exceeds 24 to 48 hours, anticoagulate promptly and rule out left atrial thrombus by transesophageal echocardiography before cardioversion (rechecking after 3 weeks of anticoagulation if clot is found).",
-              "Slow sinus rate with beta-blockers; percutaneous mitral balloon valvuloplasty (low Wilkins score; contraindicated in left atrial clot or moderate-to-severe regurgitation) relieves 90% (0.5% to 4% perforation, 1% to 2% death), whereas surgical mortality can reach 20% in older patients with comorbidities and pulmonary hypertension and risks atrioventricular groove disruption with annular calcification."
+              "Ortner syndrome: an enlarged left atrium compresses the left recurrent laryngeal nerve, causing hoarseness.",
+              "Balloon valvuloplasty favors a low Wilkins score (mobile, thin leaflets, little calcium or subvalvular thickening); left atrial clot or moderate-to-severe regurgitation excludes it; patients over 65 have lower success.",
+              "Atrial fibrillation beyond 24–48 hours: anticoagulate promptly and exclude left atrial thrombus by transesophageal echocardiography before cardioversion."
             ]
           }
         ],
@@ -16115,9 +16045,8 @@
           {
             "title": "",
             "items": [
-              "Mitral valve prolapse (1% to 2.5%) tops chronic causes with an axillary apical holosystolic murmur; severe regurgitation reaches at least 0.7 cm vena contracta, 60 mL/beat regurgitant volume, 50% fraction, and 0.40 cm² orifice area.",
-              "Follow primary disease every 6 to 12 months if severe (1 to 2 years moderate, 3 to 5 years mild); operate for symptoms (ejection fraction over 30%) or asymptomatic ejection fraction 60% or less (Hazzard 30% to 60% or under 60%) or end-systolic dilatation 40 millimeters or more.",
-              "Repair beats replacement (2% versus 6% perioperative mortality; 0.7% versus 14% in one study over age 70); do not replace isolated primary regurgitation limited to under half of the posterior leaflet unless repair fails, and transcatheter edge-to-edge repair is reasonable in severely symptomatic primary regurgitation at high or prohibitive surgical risk."
+              "Repair beats replacement: about 2% versus 6% operative mortality (0.7% versus 14% in one study over age 70); repair preserves ventricular geometry and avoids lifelong anticoagulation.",
+              "Asymptomatic severe regurgitation: operate at ejection fraction under 60% or dilatation of 40 mm or more; do not replace disease limited to under half the posterior leaflet unless repair fails."
             ]
           }
         ],
@@ -16132,9 +16061,8 @@
           {
             "title": "",
             "items": [
-              "Mechanical valves require lifelong warfarin (never direct oral anticoagulants) at international normalized ratio (INR) 2 to 3 aortic (2.5 to 3.5 with risk factors) or 2.5 to 3.5 mitral — book adds aspirin 75 to 325 mg daily, whereas current guidelines target INR 2.5 aortic or 3.0 mitral without routine aspirin (add aspirin only for a separate indication); bioprostheses suit over age 65 aortic and 70 mitral (65 for both in current guidelines).",
-              "For surgery, Hazzard holds warfarin 48 to 72 hours unbridged for low-risk mechanical aortic valves (bridging mitral or high-risk valves below INR 2) and treats nonbleeding INR 5 to 10 with 1 to 2.5 mg oral vitamin K (current practice holds warfarin alone unless over 10 or bleeding).",
-              "Pair surgical risk scores with frailty and a heart valve team; require preoperative dental clearance and skip nondental prophylaxis without infection: book gives 2 grams oral amoxicillin 1 hour prior (penicillin allergy: clindamycin 600 mg or cephalexin 2 grams), whereas 2026 American Heart Association guidance drops clindamycin and uses cephalexin 2 grams (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30 to 60 minutes prior."
+              "Book: mechanical aortic INR 2–3 (2.5–3.5 with risk factors), mitral 2.5–3.5, plus aspirin. Current practice: INR 2.5 aortic or 3.0 mitral without routine aspirin; never direct oral anticoagulants for mechanical valves.",
+              "Book reversal: nonbleeding INR 5–10, hold warfarin and give oral vitamin K 1–2.5 mg; active bleeding, fresh frozen plasma (current practice prefers prothrombin complex concentrate)."
             ]
           }
         ],
@@ -16168,9 +16096,8 @@
           {
             "title": "",
             "items": [
-              "Heart failure (HF) prevalence doubles every decade after age 40, exceeds 10% after age 80, and involves more than 50% women in hospitalizations after age 65.",
-              "Healthy aging preserves resting left ventricular ejection fraction (LVEF), while atrial contraction supplies up to 30% to 40% of ventricular filling (a restrictive A-wave below 50% of the E-wave signals disease).",
-              "Beta-adrenergic receptor desensitization (not lower receptor density), stiff arteries and ventricles, and stress energy limits create narrow volume sensitivity, so atrial fibrillation or small fluid shifts rapidly trigger decompensation."
+              "Fine at rest: healthy aging keeps resting ejection fraction and cardiac output; reserve fails under exercise, hypertension or ischemia.",
+              "Beta-desensitized (high catecholamines, not fewer receptors), stiff-arteried, kick-reliant and energy-capped hearts are volume-sensitive: atrial fibrillation, a salty meal or intravenous fluids can tip them into failure."
             ]
           }
         ],
@@ -16186,9 +16113,9 @@
           {
             "title": "",
             "items": [
-              "Hypertension and coronary heart disease cause over 70% of heart failure (HF), while medication or diet nonadherence may contribute to up to two-thirds of exacerbations.",
-              "Wild-type transthyretin cardiac amyloidosis (ATTRwt) is found in 13% of older adults hospitalized for preserved-ejection-fraction HF with left ventricular walls over 12 mm, flagged by carpal tunnel syndrome (especially bilateral).",
-              "High-output HF follows HOT-AS (Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt), and roughly 30% to 50% take offending drugs like nonsteroidal anti-inflammatory drugs (NSAIDs), whose kidney and congestion harms proton-pump inhibitors do not prevent."
+              "Pressure and plaque build it: hypertension and coronary disease. Skipped pills break it: nonadherence is the commonest trigger.",
+              "Hot-blooded high output burns it: HOT-AS (Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt).",
+              "Carpal tunnel syndrome (often bilateral) flags transthyretin amyloid; nonsteroidal anti-inflammatory drugs retain sodium and blunt ACE inhibitors, which proton-pump inhibitors do not prevent."
             ]
           }
         ],
@@ -16235,9 +16162,8 @@
           {
             "title": "",
             "items": [
-              "Specific heart failure (HF) signs are pulsus alternans, an S3 gallop, and jugular venous distension (JVD) at rest or on abdominojugular reflux, while confusion or anorexia may be the only clue over age 80.",
-              "B-type natriuretic peptide (BNP) above 500 pg/mL strongly supports active HF and below 100 pg/mL (nonobese) makes it unlikely; levels rise modestly with age (especially women), kidney disease, and anemia, and fall with obesity.",
-              "Echocardiography separates heart failure with reduced ejection fraction (HFrEF, Hazzard chapter cutoff below 45%; displaced impulse, S3) from preserved ejection fraction (HFpEF, 45% or higher; preserved impulse, S4, hypertension; current guidelines ≥50%)."
+              "S3 sags and shifts: S3 with a displaced impulse favors reduced ejection fraction (HFrEF); S4 strikes stiff: S4, preserved impulse and hypertension favor preserved ejection fraction (HFpEF). Only imaging separates them.",
+              "Peptides 100 below, 500 above: BNP rises with age (especially in women), kidney disease and anemia, and falls with obesity."
             ]
           }
         ],
@@ -16269,13 +16195,12 @@
           {
             "title": "",
             "items": [
-              "Across 33 trials, coordinated multidisciplinary heart failure (HF) care cut HF readmissions by 42% and mortality by 20%, and influenza vaccination is associated with lower mortality.",
-              "Avoid over 2 to 3 g/day sodium (strict <1.5 g/day did not cut events in SODIUM-HF) and over 2 L/day fluid (especially if sodium is below 130 mEq/L), while treating malnutrition (PICNIC cut 1-year death or HF admission from 61% to 27%).",
-              "Start slow walking 2 to 5 minutes, adding 1 to 2 minutes weekly until 20 to 30 minutes (maximum heart rate 208 minus 0.7 × age off rate-lowering drugs, otherwise 5-level Borg scale; HF-ACTION cut adjusted events 11%)."
+              "Feed the frail: individualized nutrition after discharge (PICNIC) cut 1-year death or HF admission from 61% to 27%. Gentle salt, not starvation: sodium below 1.5 g/day did not cut events (SODIUM-HF).",
+              "Flu-shot the lungs: influenza vaccination is associated with lower HF mortality. Walk slow, team up: graded walking and one coordinating provider."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1176–1179; SODIUM-HF 2022; IVVE 2022",
+        "source": "Hazzard 8e, p1176–1179; SODIUM-HF 2022",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -16298,13 +16223,12 @@
           {
             "title": "",
             "items": [
-              "In reduced-ejection-fraction heart failure (HFrEF), use carvedilol, metoprolol succinate, or bisoprolol and avoid atenolol; contraindicated if heart rate is below 50/min or systolic pressure below 90 to 100 mm Hg.",
-              "Angiotensin receptor–neprilysin inhibitor (ARNI; sacubitril/valsartan) cuts cardiovascular death or heart failure hospitalization by 20% versus enalapril with less creatinine or potassium rise, requiring at least a 36-hour washout after angiotensin-converting enzyme (ACE) inhibitors.",
-              "Mineralocorticoid receptor antagonists (MRAs; contraindicated if creatinine ≥2.5 mg/dL or hyperkalemia) spare heart rate, and sodium-glucose cotransporter-2 (SGLT2) inhibitors (estimated glomerular filtration rate ≥20 mL/min/1.73 m²) cause yeast infections, not hypomagnesemia."
+              "Proven beta slows: carvedilol, metoprolol succinate or bisoprolol, not atenolol. 36-hour washout: from ACE inhibitor to sacubitril/valsartan, which raises creatinine and potassium less than enalapril.",
+              "Pulse-sparing aldosterone: mineralocorticoid receptor antagonists do not slow heart rate. Magnesium-sparing sugar-flush: SGLT2 (sodium-glucose cotransporter-2) inhibitors cause genital and urinary infections, not hypomagnesemia."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1179–1181; AHA/ACC/HFSA 2022 §7.3.3; KDIGO 2024; Harrison 22e p1995",
+        "source": "Hazzard 8e, p1179–1181; AHA/ACC/HFSA 2022 §7.3.3; Harrison 22e p1995",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -16347,9 +16271,8 @@
           {
             "title": "",
             "items": [
-              "Hydralazine plus nitrates replaces angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs) when intolerant, while loop diuretics relieve congestion without lowering mortality (metolazone risks severe hyponatremia and hypokalemia).",
-              "Digoxin (usually 0.125 mg daily, checked at 2 to 4 weeks; low target 0.5 to 0.9 ng/mL) cuts heart failure hospitalizations by 28% with neutral overall mortality, yet can cause toxicity even at therapeutic levels.",
-              "Consider ivabradine if ejection fraction stays ≤35% with sinus heart rate ≥70/min on optimal tolerated beta blockers, skip routine warfarin in sinus rhythm, and give intravenous iron when transferrin saturation falls below 20%."
+              "Drain without saving: loop diuretics relieve congestion, not mortality. Digoxin bites even normal: toxicity occurs at therapeutic levels.",
+              "Hydralazine substitutes: hydralazine plus nitrates when ACE inhibitors or angiotensin receptor blockers are not tolerated. Iron goes intravenous: for symptomatic iron deficiency (transferrin saturation below 20%); oral iron does not work."
             ]
           }
         ],
@@ -16381,9 +16304,8 @@
           {
             "title": "",
             "items": [
-              "An implantable cardioverter-defibrillator (ICD; ejection fraction ≤35%, New York Heart Association [NYHA] II–III) cuts sudden death without aiding quality of life; major implant complications double at age ≥80 (unlikely to benefit if <12–18 months).",
-              "Cardiac resynchronization therapy (CRT; NYHA II–IV, ejection fraction ≤35%, QRS ≥150 milliseconds, best in left bundle branch block and women) improves both quality of life and survival.",
-              "Transcatheter mitral valve repair (MitraClip, COAPT trial) lowers heart failure hospitalizations and all-cause mortality when moderate-to-severe or severe secondary mitral regurgitation stays symptomatic despite maximal medical therapy."
+              "Defibrillator saves only from sudden death: an implantable cardioverter-defibrillator gives no quality-of-life gain and doubles major complications at 80 or older. Resynchronization (CRT) improves symptoms, quality of life and survival, even in octogenarians.",
+              "MitraClip helps only moderate-to-severe or severe secondary mitral regurgitation persisting despite maximal therapy, not mild regurgitation."
             ]
           }
         ],
@@ -16405,13 +16327,13 @@
           {
             "title": "",
             "items": [
-              "Preserved-ejection-fraction heart failure (HFpEF; over 50% of older HF, at least 70%–80% hypertensive) needs personalized blood pressure below 130/90 mm Hg, cautious diuresis, and no routine nitrates or digoxin (unless atrial fibrillation rate control).",
-              "No Hazzard HFpEF trial cut all-cause mortality, yet 2026 guidelines make sodium-glucose cotransporter-2 (SGLT2) inhibitors (EMPEROR-Preserved composite hazard ratio 0.79) and mineralocorticoid receptor antagonists (MRAs; FINEARTS-HF rate ratio 0.84) Class I across ejection fractions.",
-              "In transthyretin cardiac amyloidosis (ATTR-ACT), early tafamidis cut all-cause mortality (29.5% vs 42.9%) and cardiovascular hospitalizations by 32%; meglumine 80 mg and free acid 61 mg are not milligram-for-milligram interchangeable."
+              "Preserved means picky: diurese gently; tight pressure (below 130/90 mm Hg may be reasonable, personalized for falls); digoxin only for atrial fibrillation rate control.",
+              "Sugar-plus-aldosterone blockers: in Hazzard only SGLT2 inhibitors clearly helped; current guidelines give them and mineralocorticoid receptor antagonists Class I.",
+              "Catch amyloid early: class III patients had more cardiovascular admissions on tafamidis."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1184–1189; FINEARTS-HF 2024; ESC 2026 HF Guideline",
+        "source": "Hazzard 8e, p1184–1189; ESC 2026 HF Guideline",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -16439,13 +16361,13 @@
           {
             "title": "",
             "items": [
-              "Five-year survival among older adults is below 50% overall and below 25% if hospitalized at age 80 or older; prognosis is worse in men and ischemic disease (female sex is favorable).",
-              "After checking adherence in refractory heart failure (HF), intravenous inotropes palliate without survival gain, while a left ventricular assist device (LVAD) improves comfort and survival in selected patients into their 70s and early 80s (higher gastrointestinal bleeding risk; pair with palliative consultation).",
-              "Isolated right HF targets the pulmonary or valvular cause, and hypertension treatment cuts incident HF by 50% or more (HYVET cut it 64% at ≥80 years; SPRINT cut acute HF 36%)."
+              "Under half survive five years; female sex is favorable.",
+              "Pressure control prevents half: treating hypertension cuts incident HF by 50% or more (HYVET 64% at 80 or older).",
+              "Destination pump restores life: a left ventricular assist device improves quality of life and survival into the 70s and early 80s; intravenous inotropes only palliate. Isolated right HF: treat the cause, diurese cautiously."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1189–1191; SPRINT 2021/2022",
+        "source": "Hazzard 8e, p1189–1191",
         "tested": [
           {
             "sitting": "2020",
@@ -16473,9 +16395,8 @@
           {
             "title": "",
             "items": [
-              "Israeli Ministry of Health Circular 54/2006 covers health-basket cardiac rehabilitation for stable heart failure (HF) with New York Heart Association (NYHA) class II–III or left ventricular ejection fraction below 35%.",
-              "A family physician or cardiologist refers the patient to a recognized institute for medical-functional evaluation, an exercise stress test, supervised training, and later community maintenance.",
-              "Remote rehabilitation through a full-risk institute delivers aerobic and resistance training with online feedback every 2 weeks; duration and copayments depend on the health fund (such as 9 months with quarterly copayment in Maccabi)."
+              "Stable heart, open basket: the health basket (Ministry of Health Circular 54/2006) covers cardiac rehabilitation for stable HF in New York Heart Association class II–III or ejection fraction below 35%.",
+              "Two-week remote: remote rehabilitation gives online feedback every 2 weeks; duration and copayment depend on the health fund."
             ]
           }
         ],
@@ -17478,31 +17399,27 @@
           {
             "title": "",
             "items": [
-              "Chronic obstructive pulmonary disease (COPD) is the third leading cause of death worldwide (projected fifth for disability by 2030), with an estimated 10 to 12 percent global prevalence and half aged 75 or older by 2030.",
-              "About 20 to 40 percent of patients never smoked; indoor biomass fuel caused roughly 2 million deaths versus 1.23 million from active smoking in 2017 estimates.",
-              "Dyspnea affects one-third of older adults, yet two-thirds with chronic bronchitis symptoms and half with physician-diagnosed emphysema or COPD still have normal spirometry."
+              "Beyond tobacco, look for biomass smoke, workplace dust, air pollution, and impaired early lung growth."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1235–1237; GOLD report 2023 onward, PDF p20; Harrison 22e, p2249",
+        "source": "Hazzard 8e, pp1235–1237",
         "tested": [],
         "revisionGroup": "Epidemiology & definitions"
       },
       {
         "title": "Aging lung vs COPD",
         "mnemonic": "Aging whispers, disease roars — oxygen drops to 89, carbon dioxide stays normal.",
-        "page": "1237–1238, 1240–1241, 1231",
+        "page": "1237–1238",
         "groups": [
           {
             "title": "",
             "items": [
-              "Healthy aging shifts lung mechanics in the same direction as chronic obstructive pulmonary disease (COPD), only milder: forced expiratory volume in 1 second (FEV1) falls roughly 30 milliliters yearly.",
-              "Residual volume and functional residual capacity rise, lowering the FEV1-to-forced vital capacity (FVC) ratio, whereas total lung capacity stays unchanged or falls with age rather than rising.",
-              "Resting arterial oxygen tension drops from an average of 100 millimeters of mercury (ages 18 to 24) to 89 (age 65 and older) with normal carbon dioxide even on exercise; COPD amplifies every shift, lowers diffusing capacity further, and can elevate carbon dioxide."
+              "Same direction, smaller size: aging lowers FEV₁/FVC and PaO₂ but keeps carbon dioxide normal even on exercise; COPD can raise it."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-1, p1237–1238, 1240–1241; chapter 80, p1231; Harrison 22e, p2224",
+        "source": "Hazzard 8e, Table 81-1, pp1237–1238",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17515,18 +17432,16 @@
       {
         "title": "COPD pathology and biology",
         "mnemonic": "Three-by-two bronchitis clogs cough, yet tiny two-millimeter airways create the main block.",
-        "page": "1238–1240",
+        "page": "1239–1240",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chronic bronchitis means cough and sputum at least 3 months yearly for 2 consecutive years, and bronchiectasis coexists in up to 30 percent of patients.",
-              "The main airflow obstruction in chronic obstructive pulmonary disease (COPD) sits in remodeled small bronchioles 2 millimeters or less wide, not the large airways.",
-              "Smoking typically causes centrilobular emphysema and alpha-1-antitrypsin deficiency panacinar disease, with bullae over 1 to 2 centimeters alongside shorter telomeres and cellular senescence."
+              "Chronic bronchitis is a clinical label (cough and sputum 3 months a year, 2 years running); the obstruction itself sits in small airways."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-2, Figure 81-1, p1238–1240",
+        "source": "Hazzard 8e, pp1239–1240",
         "tested": [],
         "revisionGroup": "Epidemiology & definitions"
       },
@@ -17538,13 +17453,11 @@
           {
             "title": "",
             "items": [
-              "Patients with chronic obstructive pulmonary disease (COPD) average 3.7 chronic conditions and 35 filled prescriptions yearly, with an estimated twofold higher frailty risk.",
-              "Skeletal muscle dysfunction affects roughly 30 percent, sarcopenia affects an estimated 22 percent (up to 63 percent in nursing homes), and an estimated 40 percent needing ventilation for hypercarbia have left ventricular dysfunction.",
-              "In a 43-patient autopsy study after exacerbation admission, deaths were heart failure 37 percent, pneumonia 28 percent, pulmonary embolism 21 percent, and respiratory failure 14 percent; opiates and benzodiazepines blunt breathing, statins can cause myopathy, and beta-blockers can worsen heart failure."
+              "Exam trap: aging lowers cardiac output yet raises peripheral resistance; opiates, benzodiazepines, statins, and beta-blockers each add risk."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-3 and 81-8, p1241–1242, 1247",
+        "source": "Hazzard 8e, Table 81-3, pp1241–1242, 1247",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -17557,18 +17470,16 @@
       {
         "title": "COPD spirometry thresholds",
         "mnemonic": "Fixed ratio fools you twice: old lungs look sick, stiff chests hide disease — trust the Z-score.",
-        "page": "1235–1236, 1242–1244",
+        "page": "1236, 1243–1244",
         "groups": [
           {
             "title": "",
             "items": [
-              "A fixed forced expiratory volume in 1 second (FEV1) to forced vital capacity (FVC) ratio below 0.70 labels 37.7 percent of older adults obstructed versus 19.2 percent by American Thoracic and European Respiratory Societies lower limit of normal and 15.4 percent by Global Lung Initiative (GLI) Z-score.",
-              "Normal aging lowers the ratio and widens spirometry spread at least 50 percent more at age 80 than age 40; true obstruction is an FEV1-to-FVC Z-score below minus 1.64, and severe obstruction is an FEV1 Z-score below minus 2.55.",
-              "Low FVC from kyphosis, obesity, or weak muscles raises the ratio and masks chronic obstructive pulmonary disease (COPD); serial pre-bronchodilator spirometry is acceptable in older adults."
+              "The fixed 0.70 ratio over-labels healthy older never-smokers, while a low forced vital capacity (kyphosis, obesity, weak muscles) pseudo-normalizes the ratio."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-5, p1235–1236, 1242–1244; Harrison 22e, pp2207, 2254, Table 303-1",
+        "source": "Hazzard 8e, Table 81-5, pp1236, 1243–1244",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -17581,53 +17492,47 @@
       {
         "title": "GOLD COPD grades (1–4) & ABE",
         "mnemonic": "GOLD FEV₁ steps 80–50–30: 1 ≥80%, 2 50–79%, 3 30–49%, 4 <30%; Group E = ≥1 moderate/severe flare last year (else A or B).",
-        "page": "1242–1244",
+        "page": "1244",
         "groups": [
           {
             "title": "",
             "items": [
-              "After post-bronchodilator FEV₁/FVC <0.70, GOLD grades airflow severity by percent predicted FEV₁ at 80, 50, and 30: Grade 1 ≥80%, Grade 2 50%–79%, Grade 3 30%–49%, and Grade 4 <30%.",
-              "Geriatric pitfall: fixed <0.70 labels 37.7% of older adults obstructed; age-adjusted GLI Z-score flags obstruction below −1.64 and severe obstruction below −2.55.",
-              "GOLD (since the 2023 report) uses groups A, B, E instead of ABCD: ≥1 moderate or severe exacerbation last year assigns Group E (LABA+LAMA; consider triple if eosinophils ≥300/µL); otherwise assign A (LAMA) or B (LABA+LAMA)."
+              "GOLD grades post-bronchodilator FEV₁ as grade 1 ≥80%, grade 2 50%–79%, grade 3 30%–49% and grade 4 below 30% (very severe); Table 81-5 prints only three bands (≥80%, 50%–79%, <50%). Anyone with at least one moderate or severe flare last year is Group E (otherwise A or B)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-5, pp. 1242–1244; GOLD report 2023 onward",
+        "source": "Hazzard 8e, Table 81-5, p1244; GOLD 2027 Report",
         "revisionGroup": "Diagnosis & spirometry"
       },
       {
         "title": "PRISm and COPD phenotypes",
         "mnemonic": "Normal ratio can still hide sick airways, and basilar emphysema by 45 screams alpha-one.",
-        "page": "1243–1247",
+        "page": "1244–1246",
         "groups": [
           {
             "title": "",
             "items": [
-              "Preserved ratio, impaired spirometry (PRISm) pairs a normal ratio with low forced expiratory volume in 1 second (FEV1), while body mass, obstruction, dyspnea, exercise (BODE) tracks multidimensional risk.",
-              "Check routine blood eosinophils (eosinophilic phenotype above 200 to 300 cells per microliter) and note frequent exacerbators have two or more flares yearly.",
-              "Suspect alpha-1-antitrypsin deficiency at age 45 or younger, in minimal smokers, or with basilar emphysema or unexplained liver disease, and treat homozygous ZZ (PI*ZZ) when plasma levels fall below 11 micromoles per liter with persistent airflow obstruction at age 18 or older."
+              "Preserved ratio, impaired spirometry (PRISm): normal ratio but low FEV₁ with inflamed airways, at risk of progression; think alpha-1-antitrypsin deficiency when emphysema is basilar or early."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-4, 81-6, and 81-7, pp1243–1247; GOLD report 2023 onward, PDF pp25, 56–57, 79; Harrison 22e, p2257",
+        "source": "Hazzard 8e, Table 81-7, pp1244–1246",
         "tested": [],
         "revisionGroup": "Diagnosis & spirometry"
       },
       {
         "title": "Inhaler devices and cognition",
         "mnemonic": "Dry powder demands forty-five liters; soft mist fits weak breath; nebulizers fit failing minds.",
-        "page": "1247–1248, 1255",
+        "page": "1248, 1255",
         "groups": [
           {
             "title": "",
             "items": [
-              "Inhaler nonadherence reaches 50 to 60 percent, so watch technique with teach-back whenever Mini-Mental State Examination (MMSE) is below 24, pentagons fail, or Executive Interview (EXIT-25) is 15 or higher.",
-              "Dry powder inhalers need peak inspiratory flow above 45 liters per minute (10 to 40 percent lung delivery, up to 80 percent throat), while pressurized metered-dose inhalers give 10 to 20 percent with spacers.",
-              "Soft-mist inhalers take a gentle breath for 40 to 60 percent lung delivery; when cognition is impaired with a caregiver helping, choose a nebulizer if the patient cannot follow commands or has low inspiratory flow."
+              "Exam trap: with a Mini-Mental score of 23, watch the technique with teach-back before blaming the drug; command failure plus a caregiver points to a nebulizer."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-9, Figure 81-2, p1247–1248, 1255",
+        "source": "Hazzard 8e, Figure 81-2, pp1248, 1255",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17645,18 +17550,16 @@
       {
         "title": "COPD maintenance bronchodilators",
         "mnemonic": "One muscarinic only—drop ipratropium when starting long-acting, and guard the heart 30 days.",
-        "page": "1247–1250, 1253–1254",
+        "page": "1250, 1253",
         "groups": [
           {
             "title": "",
             "items": [
-              "Short-acting beta2-agonists serve as needed for rescue, whereas ipratropium requires four-times-daily dosing and must be stopped once a long-acting muscarinic antagonist (LAMA) starts.",
-              "Aging does not blunt bronchodilator response; the book typically starts with a LAMA first and adds a long-acting beta2-agonist (LABA), monitoring cardiovascular events closely during the first 30 days.",
-              "Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2027 guidelines start Group A on a LAMA, start Groups B and E on combined LABA plus LAMA, and consider triple therapy in Group E at 300 or more eosinophils per microliter."
+              "A LAMA usually comes first because it cuts flares more than a LABA; keep the rescue SABA."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1247–1250, 1253–1254; GOLD report 2023 onward, PDF pp57, 79",
+        "source": "Hazzard 8e, Table 81-10, pp1250, 1253",
         "tested": [],
         "revisionGroup": "Pharmacologic management (stable COPD)"
       },
@@ -17668,13 +17571,11 @@
           {
             "title": "",
             "items": [
-              "Inhaled corticosteroids (ICS) are not recommended alone in chronic obstructive pulmonary disease (COPD); add them alongside long-acting bronchodilators when blood eosinophils reach 300 cells per microliter or more, or for frequent exacerbations (triple therapy improves survival above 2 flares yearly).",
-              "About 60 to 90 percent deposits in the throat, causing thrush and hoarseness unless patients rinse, gargle, and spit; pneumonia risk rises 1.2- to 1.6-fold, especially below 100 cells per microliter.",
-              "Doses above 1,000 micrograms daily of fluticasone-equivalent speed bone loss (consider osteoporosis prevention), and cataracts plus bone loss raise fall risk indirectly alongside bruising, atypical mycobacteria, and tracheobronchomalacia, though not upper gastrointestinal bleeding."
+              "Exam trap: bone loss, cataract, bruising, thrush, and pneumonia count; upper gastrointestinal bleeding does not."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 81-7 and 81-10, p1246, 1251, 1253–1254; Harrison 22e, p2256; GOLD report 2023 onward, PDF p79",
+        "source": "Hazzard 8e, Table 81-10, pp1251, 1253–1254",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17697,13 +17598,11 @@
           {
             "title": "",
             "items": [
-              "Oral roflumilast (500 micrograms daily) prevents flares when forced expiratory volume in 1 second (FEV1) is below 50 percent with chronic bronchitis and prior exacerbations, causing nausea, diarrhea, and weight loss more often at age 65 and older.",
-              "Azithromycin (250 milligrams daily or thrice weekly, avoiding calcium supplements) helps former smokers after excluding nontuberculous mycobacteria, arrhythmia, or prolonged corrected QT interval, carrying 5 percent hearing decrements; restrict mucolytics to refractory thick sputum.",
-              "Avoid theophylline due to arrhythmias and seizures; if used, target 8 to 12 milligrams per liter (micrograms per milliliter) and watch ciprofloxacin, which doubles hospitalization risk."
+              "Theophylline levels rise with heart failure, cirrhosis, hypothyroidism, cimetidine, and ciprofloxacin; azithromycin needs a hearing, rhythm, and mycobacteria check first."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-10, p1252, 1254–1255; GOLD report 2023 onward, PDF pp81, 182; Harrison 22e, pp2257–2258",
+        "source": "Hazzard 8e, Table 81-10, pp1252, 1254–1255",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17716,18 +17615,16 @@
       {
         "title": "COPD vaccines and cessation",
         "mnemonic": "Never too old to quit (Five A's); one 20-valent pneumonia shot retires the old two-step.",
-        "page": "1255–1256 (see also Ch 11 p165, Ch 105 p1690)",
+        "page": "1255–1256 (see also Ch 11 p165)",
         "groups": [
           {
             "title": "",
             "items": [
-              "Give yearly influenza vaccine (high dose 24.2 percent more effective at preventing flu at age 65 and older); a single 20- or 21-valent conjugate shot (20-valent in Israel) replaces the book's once-only 13-valent then 23-valent pneumococcal sequence.",
-              "Current guidelines also add one respiratory syncytial virus (RSV) vaccine dose for all adults 75 or older and those aged 50 to 74 with chronic lung disease.",
-              "Smoking cessation works at any age using the five A's (Ask, Advise, Assess, Assist, Arrange) plus nicotine replacement, varenicline, or bupropion, with varenicline plus nicotine highest short-term."
+              "Five A's: Ask, Advise, Assess, Assist, Arrange. Hazzard gives 13-valent then 23-valent once; Israel now gives one 20-valent conjugate dose from 65 (Ministry of Health, 2025)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p165, pp1255–1256, p1690; GOLD report 2023 onward, PDF pp73–75; Israeli Ministry of Health pneumococcal guide, May 2025",
+        "source": "Hazzard 8e, p165, pp1255–1256; Israeli Ministry of Health pneumococcal guide, May 2025",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17738,20 +17635,18 @@
         "revisionGroup": "Vaccination & smoking cessation"
       },
       {
-        "title": "Home oxygen and NIV",
+        "title": "Home oxygen and noninvasive ventilation",
         "mnemonic": "Fifty-five or eighty-eight wins oxygen straight; fifty-nine or eighty-nine needs heart strain or thick blood.",
         "page": "1256–1257",
         "groups": [
           {
             "title": "",
             "items": [
-              "Give daily oxygen at least 16 hours in the book (15 hours today) for resting arterial oxygen tension 55 millimeters of mercury or less, or saturation 88 percent or less.",
-              "Thresholds relax to 59 millimeters of mercury or 89 percent with heart failure or cor pulmonale, pulmonary hypertension, or hematocrit above 55 percent; isolated exertional desaturation carries no survival benefit.",
-              "Start acute bilevel ventilation when arterial carbon dioxide tension exceeds 45 millimeters of mercury with pH 7.35 or lower, and add home ventilation if carbon dioxide stays above 53 within 4 weeks after an acute hypercapnic flare (or consider nocturnal ventilation at daytime 50 or higher)."
+              "Exertional desaturation alone brings no survival gain and isolated nocturnal oxygen is of unclear value; acute hypercapnic acidosis gets bilevel ventilation, persistent post-flare hypercapnia home ventilation."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-11, p1256–1257; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp98, 101",
+        "source": "Hazzard 8e, Table 81-11, pp1256–1257",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -17774,13 +17669,11 @@
           {
             "title": "",
             "items": [
-              "Refer patients who remain symptomatic despite optimized therapy for pulmonary rehabilitation (patients over 70 benefit equally); starting within 90 days of hospitalization is associated with improved survival.",
-              "Volume reduction fits upper-lobe emphysema with forced expiratory volume in 1 second (FEV1) below 50 percent and residual volume over 150 to 200 percent, avoiding surgery if FEV1 is 20 percent or less with either homogeneous emphysema or diffusing capacity 20 percent or less.",
-              "Consider lung transplant (median survival 5 to 6 years; age over 65 is a relative contraindication) when FEV1 and diffusing capacity fall below 25 percent or body mass, obstruction, dyspnea, exercise (BODE) exceeds 5, avoiding body mass index over 35."
+              "Refer within 90 days of a flare admission; age over 70 is no reason to withhold rehabilitation."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp1257–1259; Harrison 22e, p2258; NETT Research Group, N Engl J Med 2001; Kaplan et al., Ann Thorac Surg 2014",
+        "source": "Hazzard 8e, pp1257–1259",
         "tested": [
           {
             "sitting": "2020",
@@ -17793,18 +17686,16 @@
       {
         "title": "COPD exacerbation diagnosis",
         "mnemonic": "Skip routine sputum and procalcitonin; positive viral swabs lie unless it's flu or coronavirus.",
-        "page": "1259–1261",
+        "page": "1259–1260",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older patients average 2 to 3 exacerbations yearly lasting up to 2 weeks, causing up to 20 percent of hospitalizations at age 75 or older.",
-              "Infections trigger roughly 70 percent (viruses up to two-thirds, bacteria 40 to 60 percent: Haemophilus influenzae, Moraxella catarrhalis, Streptococcus pneumoniae), while viral polymerase chain reaction (PCR) proves causality only for influenza or coronavirus disease 2019.",
-              "Skip routine sputum culture and procalcitonin (C-reactive protein may help), reserving culture for failed outpatient therapy or Pseudomonas risk such as hospitalization within 3 months, at least 4 antibiotic courses in the past year, or severe obstruction."
+              "In influenza season, test (direct fluorescent antibody or polymerase chain reaction) because antivirals change management; culture sputum only after outpatient failure or Pseudomonas risk."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-12, pp1259–1261; GOLD report 2023 onward, PDF pp114–116; IDSA seasonal influenza guideline, 2019",
+        "source": "Hazzard 8e, pp1259–1260",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -17822,13 +17713,11 @@
           {
             "title": "",
             "items": [
-              "Escalate short-acting bronchodilators in every flare; for moderate-to-severe flares, give oral prednisone 40 milligrams daily for 5 days, because delirium rises above 60 milligrams daily.",
-              "Give antibiotics for increased sputum purulence or volume for 3 to 7 days (5 to 7 currently), covering Pseudomonas or resistant Staphylococcus after nursing-home residence, acute or subacute care within 90 days, or forced expiratory volume in 1 second below 30 percent.",
-              "Titrate oxygen above 88 percent (88 to 92 percent currently) while monitoring carbon dioxide, use noninvasive ventilation for impending hypercapnic failure, and at discharge reconcile medications with a pharmacist and refer to pulmonary rehabilitation."
+              "Antibiotics follow sputum purulence or volume; cover resistant organisms after nursing-home or recent facility stays; discharge with pharmacist reconciliation and a rehabilitation referral."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261; Harrison 22e, p2259; GOLD report 2023 onward, PDF pp125–129",
+        "source": "Hazzard 8e, Table 81-13, p1236, pp1260–1261",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -17839,20 +17728,18 @@
         "revisionGroup": "Acute exacerbations"
       },
       {
-        "title": "Palliative COPD and COVID",
+        "title": "Palliative COPD care",
         "mnemonic": "No surprise at 12 months means palliate early — pair daily opioids with a laxative, and calm nausea with haloperidol.",
-        "page": "1261–1264",
+        "page": "1262–1264",
         "groups": [
           {
             "title": "",
             "items": [
-              "Average survival from diagnosis is 14 years versus 21 for heart disease; forced expiratory volume in 1 second (FEV1) below 30 percent alone is insufficient, so ask the 12-month surprise question alongside hospital visits, weight loss, or declining daily function.",
-              "Use a fan and cool air first; book-era oral sustained-release morphine (10 to 30 milligrams) needs a prophylactic laxative (the BEAMS trial showed no 1-week benefit at 8 to 16 milligrams), avoid benzodiazepines, and give haloperidol for refractory nausea.",
-              "Use SPIKES (Setting, Perception, Invitation, Knowledge, Empathy, Strategy and summary) to share news, ask what matters most outside crises, and continue usual inhalers during coronavirus disease 2019 (COVID-19)."
+              "A low FEV₁ alone does not trigger palliative care; refer for refractory symptoms, gas-exchange failure, weight loss, or repeated admissions."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 81-14, pp1261–1264, chapter 88 p1391; Ekström et al. (BEAMS), JAMA 2022; GOLD report 2023 onward, PDF p103; Beers Criteria, 2023",
+        "source": "Hazzard 8e, Table 81-14, pp1262–1264, chapter 88 p1391",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -19155,9 +19042,7 @@
           {
             "title": "",
             "items": [
-              "Only 1 to 7 percent of community-dwelling adults across ages pass 2 or fewer stools weekly, while in one community study self-reported constipation rose from 26 percent of women and 16 percent of men at age 65 and older to 34 and 26 percent at 84 and older.",
-              "Diagnosis requires at least 2 of 6 features (including Bristol types 1 to 2 hard stools or straining in over 25 percent of defecations): Hazzard lists 2 or fewer weekly for 12 weeks in 12 months, whereas Rome IV and V require under 3 spontaneous weekly for 3 months (onset 6 months earlier).",
-              "Screen routinely from age 65 and examine nursing-home residents objectively every 1 to 3 months, because 50 to 74 percent take daily laxatives and clinical constipation shows on rectal exam or abdominal radiograph."
+              "Trap: Hazzard's table prints 2 or fewer stools weekly over 12 weeks in 12 months, whereas Rome IV and V use under 3 spontaneous stools weekly over 3 months, with onset at least 6 months earlier."
             ]
           }
         ],
@@ -19188,9 +19073,7 @@
           {
             "title": "",
             "items": [
-              "Normal gut transit is under 72 hours with 75 percent stool water, stretching to 4 to 9 days in constipated older adults and 6 to over 14 days when institutionalized or bedridden.",
-              "Aging reduces enteric acetylcholine and nitric oxide signaling, increases left-colonic collagen, lowers circular-muscle inhibition, and raises gut beta-endorphin binding past age 60, while rectal sensation stays intact.",
-              "In rectal dysmotility, contractions were elicited in only 14 percent in one study after prior impaction alongside high compliance and blunted urge, whereas dyssynergia causes paradoxical contraction with under 20 percent resting sphincter relaxation and fecal incontinence involves weak sphincters and diminished rectal capacity."
+              "Aging reduces enteric acetylcholine and nitric oxide neurons, increases left-colonic collagen, lowers circular-muscle inhibition, and raises gut beta-endorphin binding past age 60, while rectal sensation stays intact."
             ]
           }
         ],
@@ -19221,9 +19104,7 @@
           {
             "title": "",
             "items": [
-              "Polypharmacy of 5 or more drugs and immobility (transit 3 days versus 3 weeks) drive risk, alongside anticholinergics (such as tricyclics, antihistamines, bladder drugs, and antipsychotics including quetiapine), opioids, verapamil, nifedipine, and nonsteroidal anti-inflammatory drugs.",
-              "Keep oral iron sulfate at or below 325 milligrams daily, note calcium raised constipation to 13 versus 9.1 percent in one 5-year trial in older women, and remember black coffee boosted rectosigmoid motility within 4 minutes in young healthy volunteers.",
-              "Parkinson constipation can precede motor signs by 10 to 20 years, immobile diabetic transit averages 200 hours (cap total metoclopramide at 12 weeks), hemodialysis reached 63 percent in one survey, and hypokalemia blunts acetylcholine stimulation."
+              "Hypokalemia blunts acetylcholine stimulation of gut muscle, so check potassium in pseudo-obstruction or volvulus; in a bedbound patient with fecal loading, taper the anticholinergic (such as quetiapine) first."
             ]
           }
         ],
@@ -19244,9 +19125,7 @@
           {
             "title": "",
             "items": [
-              "In one nursing-home study, overflow caused 52 percent of long-standing fecal incontinence with only 4 percent referred, and daily enemas until clear plus lactulose resolved 94 percent of adherent cases (another regimen required 2 months of complete rectal emptying).",
-              "Fecal impaction was a primary reason for 27 percent of admissions in a United Kingdom acute geriatric unit survey and can cause delirium, fever, leukocytosis (thought from microscopic stercoral ulcers), arrhythmias, and vasovagal syncope during evacuation.",
-              "Constipation raised urinary retention (postvoid residual over 100 milliliters) fourfold in hospitalized women aged 65 and older, a 4-month cohort study lowered mean residual from 85 to 30 milliliters after treatment, and constipation is linked to dementia agitation."
+              "Fecal impaction in frail patients can present as delirium, fever with leukocytosis (thought to come from microscopic stercoral ulcers), arrhythmias or tachypnea, and evacuation can trigger vasovagal syncope."
             ]
           }
         ],
@@ -19282,9 +19161,8 @@
           {
             "title": "",
             "items": [
-              "Ogilvie pseudo-obstruction starts at 10 centimeters cecal diameter (versus 12 centimeters for acute mechanical megacolon and over 6.5 centimeters for chronic megacolon), and perforation risk rises past 10 to 12 centimeters or 6 days (requiring surgery above 12 centimeters or with peritonitis).",
-              "After excluding mechanical obstruction, treat Ogilvie stepwise: nothing by mouth, flatus tube, and potassium plus magnesium correction for up to 48 to 72 hours, then intravenous neostigmine 2 milligrams with cardiac monitoring and atropine at hand, endoscopic decompression, and polyethylene glycol.",
-              "Sigmoid volvulus receives endoscopic deflation, with current guidelines recommending elective colectomy given up to 86 percent recurrence, whereas stercoral perforation causes sudden peritonitis from fecaloma necrosis needing urgent surgery."
+              "Sequence: nothing by mouth, flatus tube and potassium plus magnesium correction, then neostigmine unless a relative contraindication (recent myocardial infarction, asthma, bradycardia, beta-blockers) applies, then endoscopic decompression, then polyethylene glycol against recurrence.",
+              "Ischemia and perforation risk rises beyond a cecum of 10 to 12 centimeters or 6 days of distension."
             ]
           }
         ],
@@ -19305,9 +19183,7 @@
           {
             "title": "",
             "items": [
-              "Do a digital rectal exam on every patient (normal perineal descent under 4 centimeters; check women for posterior rectocele; retained stool may be soft), remembering an empty rectum never excludes proximal loading.",
-              "Use a plain abdominal radiograph when suspicion persists: no stool stops laxative escalation, colonic loading calls for lifestyle steps plus oral laxative escalation, and isolated rectal loading gets suppositories or enemas (rectal width over 4 centimeters signals dysmotility).",
-              "Trial fiber before balloon expulsion (1 to 5 minutes normal in Hazzard, within 1 minute today) and Hinton transit (5 or fewer of 24 markers on day 5), saving colonoscopy (avoiding sodium phosphate preparation in kidney impairment) for alarms like bleeding, anemia, or weight loss."
+              "Retained stool can be soft in laxative users with outlet delay, and an empty rectum does not exclude constipation: get a plain abdominal radiograph."
             ]
           }
         ],
@@ -19321,9 +19197,7 @@
           {
             "title": "",
             "items": [
-              "Aim for comfortable regularity, not daily stools: start fiber at 3 to 4 grams toward 20 to 35 grams daily, add two extra 240-milliliter drinks for 5 weeks in dependent residents, and use 10-minute right-to-left abdominal massage.",
-              "In individual trials, biofeedback beat diazepam (70 versus 23 percent at 3 months) and laxatives (80 versus 22 percent at 6 and 12 months) for dyssynergia, and sphincter squeezes (at least 5 seconds tight, 10 seconds rest) aid leakage, unless cognition is significantly impaired.",
-              "Schedule post-breakfast toileting with a footstool on a real toilet (avoid bedpans); a whole-grain campaign cut laxative sales 49 percent and daily 20-minute abdominal vibration for 12 weeks cut nursing-home transit 47 percent."
+              "Schedule unhurried toileting after breakfast to use the preserved gastrocolic reflex, with a footstool on a real toilet or sani-chair; avoid bedpans."
             ]
           }
         ],
@@ -19359,9 +19233,8 @@
           {
             "title": "",
             "items": [
-              "Polyethylene glycol (PEG) holds Level 1 evidence (1 liter with electrolytes daily for 3 days resolved impaction in 89 percent), lactulose and cheaper sorbitol add 1.9 stools weekly, and docusate fails even at 300 milligrams daily.",
-              "Bedtime senna acts in 8 to 12 hours and can cause melanosis coli, oral mineral oil risks lipoid pneumonia, long-term magnesium hydroxide is contraindicated in chronic kidney disease, and soapsuds enemas are forbidden.",
-              "Use tap-water enemas (avoiding regular phosphate enemas in kidney disease) plus glycerin then bisacodyl suppositories for outlet delay, and for refractory opioid constipation (41 to 94 percent) prefer naldemedine or naloxegol while saving alvimopan for postoperative ileus."
+              "Mechanisms: lactulose is a nonabsorbable sugar split by colonic bacteria, polyethylene glycol holds water osmotically and is not a fiber, and senna stimulates the myenteric plexus.",
+              "Signature harms: senna causes melanosis coli, oral mineral oil lipoid pneumonia, magnesium hydroxide hypermagnesemia even with normal creatinine, and phosphate enemas hyperphosphatemia in renal impairment."
             ]
           }
         ],
@@ -19375,9 +19248,7 @@
           {
             "title": "",
             "items": [
-              "Ambulatory patients start psyllium then bedtime senna and 15 milliliters of lactulose or sorbitol toward at least 3 comfortable stools weekly, whereas high-risk immobile patients start senna plus 30 milliliters of sorbitol or lactulose and add polyethylene glycol (PEG).",
-              "In colonic impaction with obstruction, give daily arachis oil enemas before any oral laxative; without obstruction, pair tap-water enemas with 0.5 to 2 liters daily of PEG when toilets are accessible, or gradual higher-dose senna plus osmotic laxative when stairs limit access.",
-              "For rectal outlet delay, clear firm plugs manually with enemas then give glycerin or bisacodyl suppositories (daily suppositories plus weekly enemas if high-risk), reserving oral laxatives for hard or infrequent stools and timing toileting after breakfast."
+              "Ambulant: psyllium, then bedtime senna, then lactulose or sorbitol 15 milliliters; high-risk (bedridden, neurologic disease, prior impaction): senna plus 30 milliliters from the start, adding polyethylene glycol (PEG) if needed."
             ]
           }
         ],
@@ -21657,14 +21528,12 @@
       {
         "title": "Aging TSH drift",
         "mnemonic": "Drift, never dip: aging lifts thyroid-stimulating hormone while free thyroxine stays flat.",
-        "page": "1545–1548, 1554",
+        "page": "1546",
         "groups": [
           {
             "title": "",
             "items": [
-              "In healthy aging without thyroid disease, the upper thyroid-stimulating hormone (TSH) reference limit rises from 3.6 mIU/L at ages 20 to 29 to 7.5 mIU/L at age 80 and older without changing free thyroxine (T4).",
-              "Thyroxine-binding globulin (TBG) stays unchanged, T4 half-life lengthens from 7 days up to 9 days at age 80 and older, and daily T4 production drops from 80 to 60 micrograms.",
-              "Triiodothyronine (T3) production falls from 30 to 20 micrograms per day; because only 0.04% of T4 and 0.4% of T3 circulate unbound, screen with TSH first and prefer free T4 over total T4."
+              "A mildly raised thyroid-stimulating hormone (TSH) with normal free thyroxine (T4) in a well older adult is expected aging, not occult thyroid failure; any other thyroid test abnormality needs a search for thyroid disease or drug effects."
             ]
           }
         ],
@@ -21691,9 +21560,9 @@
           {
             "title": "",
             "items": [
-              "Amiodarone is 37% organic iodide by weight (optimal intake 150 micrograms per day); it can cause destructive thyroiditis (corticosteroids) or excess synthesis (methimazole), so both may be started initially while usually continuing amiodarone.",
+              "Amiodarone can cause destructive thyroiditis (corticosteroids) or excess synthesis in nodular or Graves glands (methimazole); because the two are hard to separate, both may be started while amiodarone usually continues.",
               "Dopamine, glucocorticoids, octreotide, and bexarotene lower pituitary thyroid-stimulating hormone (TSH) secretion, whereas lithium alters gland secretion, tamoxifen raises thyroxine-binding globulin (TBG), and sertraline speeds hepatic clearance.",
-              "In nonthyroidal illness, low triiodothyronine (T3) (with elevated reverse T3, which need not be measured) precedes low free thyroxine (T4) and mildly low TSH with 80% mortality when all drop; withhold hormone replacement and recheck as an outpatient after recovery."
+              "In nonthyroidal illness, low triiodothyronine (T3) comes first (reverse T3 rises but need not be measured), then low free thyroxine (T4) and mildly low TSH; withhold hormone replacement and recheck as an outpatient after recovery, when a transient TSH rise is expected."
             ]
           }
         ],
@@ -21740,14 +21609,13 @@
       {
         "title": "Overt and subclinical hyperthyroidism",
         "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation replace sweat and tremor.",
-        "page": "1549–1551",
+        "page": "1550–1551",
         "groups": [
           {
             "title": "",
             "items": [
-              "Overt hyperthyroidism affects 1% to 2% of older adults (female excess narrows tenfold to twofold); in one 84-patient study, only tachycardia (71%), fatigue (56%), and weight loss (50%) reached 50%, while apathy and constipation rose.",
-              "Use beta-blockers for hyperadrenergic symptoms of any cause, treat thyroiditis with anti-inflammatories rather than antithyroid drugs, and prefer methimazole over propylthiouracil (PTU) (4% to 6% skin reactions, 0.1% to 0.5% agranulocytosis, over 60% recurrence).",
-              "Stop antithyroid drugs 3 to 5 days before radioactive iodine with 5 days of precautions, and treat persistent subclinical hyperthyroidism (1% to 6% initial prevalence; over 50% persist at 3 to 6 months), which is associated with increased risk of atrial fibrillation, heart failure, fracture, and dementia."
+              "Use beta-blockers for hyperadrenergic symptoms of any cause, treat thyroiditis with anti-inflammatories rather than antithyroid drugs, and prefer methimazole over propylthiouracil (PTU), which risks fulminant hepatic failure.",
+              "Treat persistent subclinical hyperthyroidism to euthyroidism: it is associated with atrial fibrillation, heart failure, cardiovascular mortality, fracture, and dementia."
             ]
           }
         ],
@@ -21764,14 +21632,13 @@
       {
         "title": "Hypothyroidism and levothyroxine",
         "mnemonic": "Start low, check slow, aim high past 80 — blame missed pills before raising doses.",
-        "page": "1551–1553",
+        "page": "1552–1553",
         "groups": [
           {
             "title": "",
             "items": [
-              "Overt hypothyroidism affects 1% to 2% of older adults (in one 121-patient study, only fatigue 68% and weakness 53% exceeded half); replace with levothyroxine—do not use triiodothyronine (T3) or desiccated thyroid in older adults.",
-              "Start 25 to 50 micrograms in heart disease (12.5 to 25 micrograms in current coronary disease guidance), recheck thyroid-stimulating hormone (TSH) in 6 weeks (7 to 8 weeks in older adults), aim up to 4 to 6 mU/L past age 80, and avoid overtreatment (up to 40%).",
-              "Usual full replacement in older adults is under 1.6 micrograms/kg/day (intravenous is 75% of oral); when TSH climbs, check adherence first (missing one 112-microgram daily dose per week averages 96 micrograms/day), then gut binders or proton pump inhibitors, liver inducers, or estrogens."
+              "Replace with levothyroxine alone; triiodothyronine (T3) or desiccated thyroid should not be used in older adults because of cardiac risk.",
+              "When TSH climbs on a stable dose, check adherence first, then gut binders or proton pump inhibitors (absorption), carbamazepine, phenytoin, phenobarbital, or rifampin (metabolism), or estrogens (more thyroxine-binding globulin)."
             ]
           }
         ],
@@ -21791,7 +21658,7 @@
         "revisionGroup": "Hypothyroidism"
       },
       {
-        "title": "Myxedema coma and SCH",
+        "title": "Myxedema coma and subclinical hypothyroidism",
         "mnemonic": "Myxedema needs no coma: Steroids first, Skip sedatives — and mild subclinical hypothyroidism waits.",
         "page": "1552–1554",
         "groups": [
@@ -21799,8 +21666,8 @@
             "title": "",
             "items": [
               "Myxedema coma causes hypothermia, bradycardia, and hypoventilation (altered mental status is common; coma is not required), and may also present with hyponatremia, hypoglycemia, and high creatine kinase, so especially avoid sedatives.",
-              "Draw serum cortisol first, give intravenous hydrocortisone before levothyroxine (200 to 400 micrograms initially, then 75 to 100 micrograms daily), and generally discourage triiodothyronine (T3).",
-              "Subclinical hypothyroidism affects about 10% past age 65: reconfirm thyroid-stimulating hormone (TSH) in 1 to 3 months (1 to 2 weeks if 15 mU/L or higher), then treat past 65 at 10 mU/L or higher (25 to 50 micrograms daily), consider at 7.0 to 9.9, and monitor annually below 7."
+              "Draw serum cortisol first and give intravenous hydrocortisone before levothyroxine; generally discourage triiodothyronine (T3).",
+              "In subclinical hypothyroidism past age 65, confirm persistence, then treat at TSH 10 mU/L or higher (25 to 50 micrograms daily), consider at 7.0 to 9.9, and monitor annually below 7."
             ]
           }
         ],
@@ -21822,14 +21689,13 @@
       {
         "title": "Thyroid nodules and cancer",
         "mnemonic": "Hot skips the needle; Medullary misses iodine, Anaplastic races the clock, Lymphoma skips the knife.",
-        "page": "1554–1556",
+        "page": "1555–1556",
         "groups": [
           {
             "title": "",
             "items": [
-              "Thyroid nodules (7% to 9% malignant; evaluation does not differ by age) need a thyroid-stimulating hormone (TSH) test and ultrasound: scan if TSH is low (hot nodules skip biopsy), otherwise use ultrasound-guided fine-needle aspiration (FNA) at 1 cm or larger if solid hypoechoic, 1.5 cm or larger if iso- or hyperechoic solid, or for abnormal cervical nodes.",
-              "Consider FNA or observation for mixed cystic-solid or spongiform nodules 2 cm or larger, skip FNA if purely cystic or under 1 cm, follow benign nodules at 12 to 18 months then every 2 to 5 years (stopping repeat FNA after two benign results), and surgery may be indicated for compressive goiters.",
-              "Overall thyroid cancer (mostly papillary) 5-year survival is 97% at ages 65 to 74 and 88% at 75 or older; medullary lacks the sodium-iodide symporter (no radioiodine; test RET gene), anaplastic carries a 5-month median survival, and lymphoma needs large-needle or surgical biopsy without thyroidectomy."
+              "Check TSH first: a low TSH calls for a radionuclide scan, and hot nodules skip biopsy. Palpability and multiplicity do not change malignancy risk; ultrasound features and size decide fine-needle aspiration (FNA).",
+              "Medullary carcinoma lacks the sodium-iodide symporter (radioiodine useless; test RET), anaplastic carcinoma has a 5-month median survival, and lymphoma needs large-needle or surgical biopsy without thyroidectomy."
             ]
           }
         ],
@@ -22625,13 +22491,11 @@
           {
             "title": "",
             "items": [
-              "Low back pain ranks second among physician visit reasons, affecting 27%–86% of older adults across studies (44% at age 70, 58% at 77 in an Israeli study; ~1 in 13 globally in 2020), while rising procedure spending has not improved outcomes.",
-              "Activity-restricting pain links to activities of daily living dependence (especially women), slower gait, worse chair stands, and slower foot tapping; recurrence rises with female sex, depression, arthritis, and ≥2 chronic conditions, while depression, anxiety, fear avoidance, and catastrophizing potentially mediate disability.",
-              "Duration is acute (<4 weeks), subacute (4–12 weeks), or chronic (>3 months, some >6 months), usually episodic in older adults; nonspecific low back pain is a diagnosis of exclusion after ruling out infection, tumor, fragility fracture, stenosis, and hip or inflammatory mimics."
+              "Trap: call low back pain 'nonspecific' only after infection, tumor, fragility fracture, stenosis, and hip or inflammatory mimics are excluded; in older adults it is usually episodic, not constant."
             ]
           }
         ],
-        "source": "Hazzard 8e, p1629–1630; WHO 2023",
+        "source": "Hazzard 8e, p1629–1630",
         "revisionGroup": "Epidemiology and classification"
       },
       {
@@ -22642,9 +22506,7 @@
           {
             "title": "",
             "items": [
-              "Visceral mimics—abdominal aortic aneurysm, pancreatic cancer, pancreatitis, cholecystitis, penetrating ulcer, nephrolithiasis, pyelonephritis, perinephric abscess, prostatitis, and lumbar fat herniation—usually cause progressive nonpositional pain with normal spine and hip exams.",
-              "Spinal tumors (myeloma, metastases, lymphoma, cord/retroperitoneal) typically cause progressive nonpositional pain >4 weeks worse at night with constitutional signs; early pain stretches periosteum while pathological fractures add neural compression and instability.",
-              "Vertebral osteomyelitis and septic discitis cause unremitting rest-unrelieved pain (top musculoskeletal complaint in infective endocarditis; fever may be absent—check prosthetic valves, venous catheters, intravenous drug use). Order contrast and noncontrast magnetic resonance imaging (MRI) of the entire neural axis to exclude tandem infection, plus 2 blood-culture sets, erythrocyte sedimentation rate, and C-reactive protein (withhold empiric antibiotics unless septic or neurologically compromised)."
+              "Night pain beyond 4 weeks suggests tumor; unremitting pain not relieved by rest suggests infection even without fever; a normal spine and hip exam points to a visceral source."
             ]
           }
         ],
@@ -22666,9 +22528,7 @@
           {
             "title": "",
             "items": [
-              "Only ~30%–40% of vertebral compression fractures are symptomatic (slow mid/upper thoracic fractures are often asymptomatic, with height loss and kyphosis); acute lower thoracic/lumbar fractures cause severe midline pain worse rolling, coughing, or lifting, initial X-rays can look normal, pain usually resolves in 4–6 weeks, and studies suggest >20% re-fracture within 5 years.",
-              "Because osteoporotic collapse lacks dislocation, new dermatomal sensory loss, focal weakness, or clonus may suggest retropulsed bone fragments—an emergency needing urgent magnetic resonance imaging (MRI) or computed tomography (CT) and urgent spine-surgeon consult.",
-              "Sacral insufficiency fractures usually affect older women with osteoporosis, low body weight, or glucocorticoids (~50% recall a fall; most have old pelvic/vertebral fractures): sudden/persistent low back, groin, or buttock pain with marked direct sacral tenderness, normal lumbar/motor exams, usually resolving in 4–6 weeks (pelvic X-ray first, MRI or CT if negative and suspicion stays high)."
+              "Osteoporotic collapse rarely causes neurologic signs, so new dermatomal sensory loss, focal weakness, or clonus may mean retropulsed fragments: urgent magnetic resonance imaging (MRI) or computed tomography (CT) and a spine surgeon."
             ]
           }
         ],
@@ -22683,9 +22543,7 @@
           {
             "title": "",
             "items": [
-              "Acquired lumbar spinal stenosis (LSS) typically starts ≥50 years from spinal osteoarthritis (spondylosis; congenital in 30s–50s), most often at L4–L5 compressing the L5 root (oval or narrow trefoil canal; anatomic stenosis <10 mm central, <3 mm lateral recess), and imaging matters only with classic history.",
-              "Extension (standing, walking, walking downhill, prone) narrows the canal and triggers bilateral asymmetric leg heaviness, numbness, cramping, or burning, whereas flexion (sitting, shopping cart sign, walking uphill, stationary bicycle) relieves symptoms; LSS should not hurt moving supine to sitting or bending.",
-              "Neurogenic claudication has variable distance, often eases in 15 minutes to over hours, worsens on treadmill and eases on bicycle with normal pulses (ankle-brachial index >0.90), whereas vascular claudication has fixed distance, eases promptly standing still (≤10 minutes), persists on both, and has diminished pulses (index ≤0.90); 50% of sciatica in younger adults resolves in 6 weeks (abrupt sciatica in older adults usually behaves similarly), whereas stenosis sciatica may persist."
+              "Trap: lumbar spinal stenosis should not hurt when moving from lying to sitting or when bending and lifting; that pattern means mechanical back pain."
             ]
           }
         ],
@@ -22727,9 +22585,7 @@
           {
             "title": "",
             "items": [
-              "Most older adults with low back pain have mechanical back pain ('unstable lumbar spine'); disc herniation declines past age 55 as nucleus pulposus loses water, while discogenic pain stems from posterior longitudinal ligament/dural irritation via the sinuvertebral nerve (plus nerve ingrowth in degenerated discs).",
-              "Mechanical pain causes intermittent sharp lumbar pain fading fast yet recurring, triggered by moving supine to sitting or bending, with asymmetric lumbar range-of-motion loss, paravertebral spasm, subtle L4–S1 weakness, and often one narrowed sclerotic disc with spondylolisthesis.",
-              "Diffuse idiopathic skeletal hyperostosis (DISH) shows flowing anterolateral ossification across ≥4 contiguous vertebral bodies with preserved disc height and no apophyseal ankylosis; most studies show no link to back pain (stiffness and rare cervical dysphagia occur), and no disease-modifying therapy is needed."
+              "Disc herniation becomes uncommon after 55 as the nucleus pulposus dries; diffuse idiopathic skeletal hyperostosis (DISH) mostly brings stiffness, not pain, and needs no specific therapy."
             ]
           }
         ],
@@ -22744,9 +22600,7 @@
           {
             "title": "",
             "items": [
-              "Rely on history, observation, and physical exam over imaging: insidious, gradual, poorly localized, or nonpositional pain fits spine osteoarthritis, silent compression fracture, degenerative disc disease, tumor, infection, or visceral disease, whereas supine-to-sitting favors mechanical pain and standing/walking favors stenosis.",
-              "Groin pain worse with weight bearing, sitting-to-standing pain, a limp, and limited internal rotation point to the hip; normal supine passive hip motion is 40° abduction (before pelvic tilt), >100° flexion, 50°–60° external rotation, and 20° internal rotation.",
-              "Test standing kyphosis, paraspinal spasm, 4-plane lumbar motion, straight leg raise (80% sensitive for L5–S1 herniation, crossed >85% specific, misses stenosis), and strength: L4–L5 (hip abduction, ankle dorsiflexion, great toe extension) and L5–S1 (hip extension, foot eversion). Persistent severe pain with normal spine, sacrum, hip, and motor exams mandates aggressive tumor/infection workup."
+              "Severe persistent pain with a normal spine, sacrum, hip, and motor exam is a warning: search for tumor or infection."
             ]
           }
         ],
@@ -22768,9 +22622,7 @@
           {
             "title": "",
             "items": [
-              "Nine American College of Radiology red flags: age >70, major trauma (or mild >50), unexplained fever/weight loss, immunosuppression (diabetes), cancer history, osteoporosis or prolonged glucocorticoids, progressive/disabling focal deficits, duration >6 weeks (2 weeks alone is not a red flag), and intravenous drug use (check complete blood count, erythrocyte sedimentation rate, C-reactive protein if tumor/infection suspected; cauda equina adds saddle anesthesia, incontinence, low rectal tone).",
-              "Across studies of asymptomatic lumbar magnetic resonance imaging (MRI), one found only 36% normal (52% bulge, 27% protrusion) and another found 56% annular tears; individual studies showed 93% disc degeneration, 36% herniation, and 21% stenosis past age 60, and 100% degeneration/desiccation, 83% bulge, and 38% facet degeneration past age 65.",
-              "Match modality: static/flexion-extension X-rays for fractures, hyperostosis, spondylolisthesis; MRI for stenosis/soft tissue; computed tomography (CT) for bone/pars defects; CT myelography for scoliosis or MRI intolerance; electromyography/nerve conduction for atypical cases; negative MRI plus bone scan makes occult fracture unlikely."
+              "Two weeks of pain alone is not a red flag, but over 6 weeks is; degenerative MRI findings are near-universal in pain-free older adults, so match the scan to the history."
             ]
           }
         ],
@@ -22802,9 +22654,7 @@
           {
             "title": "",
             "items": [
-              "Start multimodal nonpharmacologic care (cognitive behavioral therapy, mindfulness, exercise, tai chi, yoga, acupuncture, massage; nearly all trials <6 months) and physical/occupational therapy (strengthening, balance, mobility aids, caregiver coaching); spinal manipulation trials often exclude stenosis, grade ≥2 spondylolisthesis, scoliosis >20°, osteoporosis, prior vertebral fractures, and systemic, psychiatric, or cognitive illness.",
-              "For acute vertebral/sacral fractures, avoid bed rest and prolonged bracing (weakens core muscles, worsens disuse osteoporosis); combine early gait/core/aquatic activity, cautious analgesics, optional 2–4 weeks calcitonin, fall prevention, and antiresorptives (cut repeat vertebral fractures 40%–70%). Routine vertebroplasty equals placebo, kyphoplasty evidence is insufficient, and augmentation is avoided after stopping denosumab.",
-              "For chronic primary low back pain at age ≥60, World Health Organization 2023 guidelines prioritize biopsychosocial care and exercise while advising against routine opioids, tricyclics, serotonin-norepinephrine reuptake inhibitors, gabapentinoids, muscle relaxants, systemic steroids, and braces (acetaminophen no longer first-line; short-term nonsteroidal anti-inflammatory drugs only)."
+              "Avoid complete bed rest and long-term bracing; routine vertebroplasty is no better than placebo, and the World Health Organization (2023) advises against routine opioids, antidepressants, gabapentinoids, and muscle relaxants for chronic primary low back pain."
             ]
           }
         ],
@@ -22819,9 +22669,7 @@
           {
             "title": "",
             "items": [
-              "Start stenosis care with physical therapy (abdominal stabilization, posture); a 400-adult trial showed minimal or no 6-week epidural steroid gain over lidocaine alone. For refractory moderate-to-severe claudication, Spine Patient Outcomes Research Trial (SPORT; mean age ~64–66) showed decompression beat nonoperative care from 3 months to 2 years (52% crossover by 8 years; outcomes converged by 6–8 years; Maine gains faded >10 years).",
-              "Best surgical predictors are good preoperative self-reported health and low cardiovascular comorbidity; obtain flexion-extension X-rays, magnetic resonance imaging, and computed tomography to exclude instability (fusion without instability adds harm), noting 1.8%–18% complications (infection, durotomy, nerve/vascular injury, hematoma). Mechanical pain uses abdominal strengthening and knee-bent lifting, reserving fusion for deformity, dynamic instability, or pars defects.",
-              "Target modifiable risks—depression, poor grip/hip strength, high body mass index—plus multisite pain, building a 5-pillar therapeutic alliance: realistic expectations, availability during flares, mutual persistence, mutual respect, and reciprocal warmth."
+              "Epidural steroids add little over lidocaine; decompression does best with good self-rated health and low cardiovascular comorbidity, and the randomized Spine Patient Outcomes Research Trial (SPORT) benefit converged by years 6 to 8."
             ]
           }
         ],
@@ -23308,9 +23156,7 @@
           {
             "title": "",
             "items": [
-              "Past age 65, registry incidence reaches 25 to 40 per 1,000 yearly (2 to 10 overall) with 7% to 35% mortality, and 30-day mortality triples past age 85 versus ages 65 to 74.",
-              "Hospitalized patients average a 5-day stay, 10% to 20% intensive care unit (ICU) admission, 23% 30-day mortality, and about 20% 30-day readmission.",
-              "Silent oropharyngeal microaspiration occurs in up to half of hospitalized older pneumonia patients, raised by male sex, dementia, chronic obstructive pulmonary disease (COPD), antipsychotics, and proton pump inhibitors (PPIs). Vaccination and angiotensin-converting enzyme (ACE) inhibitors (cough stimulation) are protective."
+              "Comorbidities such as diabetes raise pneumonia risk, and silent microaspiration rises with male sex, dementia, chronic obstructive pulmonary disease (COPD), antipsychotics, and proton pump inhibitors (PPIs). Vaccination and angiotensin-converting enzyme (ACE) inhibitors (cough stimulation) are protective."
             ]
           }
         ],
@@ -23327,13 +23173,11 @@
       {
         "title": "Pneumonia pathogens and HAP",
         "mnemonic": "Pneumococcus leads, age adds gram-negatives, and hospital day 5 flips to resistant bugs.",
-        "page": "1681, 1683",
+        "page": "1683",
         "groups": [
           {
             "title": "",
             "items": [
-              "Streptococcus pneumoniae causes 20% to 65% of pneumonia, and aging lowers atypical bacteria while relatively increasing Haemophilus influenzae and gram-negative bacilli (GNB). Viruses appear in 12% to 18% overall (influenza, respiratory syncytial virus, and human metapneumovirus may account for 8% to 14% in older adults).",
-              "Book hospital-acquired pneumonia (HAP) begins past 48 hours in hospital or 10 to 14 days post-discharge (current guidelines restrict HAP to 48 hours or more after admission). Past day 5 (late HAP), Acinetobacter, Pseudomonas aeruginosa, and methicillin-resistant Staphylococcus aureus (MRSA) rise.",
               "Cooling towers signal Legionella, influenza precedes Staphylococcus aureus, chronic steroids risk Aspergillus, and birds carry Chlamydia psittaci. Per Harrison 22e (correcting Hazzard's swapped table), sheep or goats carry Coxiella burnetii and rabbits carry Francisella tularensis."
             ]
           }
@@ -23349,9 +23193,7 @@
           {
             "title": "",
             "items": [
-              "Health care-associated pneumonia (HCAP; retired in 2019 guidelines) includes 2 or more hospital days in 90 days, nursing home, home infusion, dialysis within 30 days, home wound care, or a resistant family contact. Up to 50% of emergency pneumonia patients qualify, yet only 10% to 30% carry resistant bacteria.",
-              "Shorr's multidrug-resistant organism (MDRO) score sums recent hospitalization (4), long-term care admission (3), hemodialysis (2), and critical illness (1). A score of zero gives 84% negative predictive value.",
-              "Methicillin-resistant Staphylococcus aureus (MRSA) risk is low at Shorr's separate MRSA score of 1 or less. Suspect Pseudomonas aeruginosa (1% to 2% overall) in severe chronic obstructive pulmonary disease (COPD) with forced expiratory volume in 1 second (FEV1) below 35% (figure prints below 30%) or over 4 yearly antibiotic courses (figure prints 4 or more)."
+              "Chronic dialysis within 30 days alone meets Hazzard's health care-associated pneumonia (HCAP) criteria. Severe COPD with forced expiratory volume in 1 second (FEV1) below 35% (Figure 105-1 prints below 30%) or bronchiectasis signals Pseudomonas aeruginosa."
             ]
           }
         ],
@@ -23378,14 +23220,12 @@
       {
         "title": "Atypical geriatric pneumonia",
         "mnemonic": "Breath and Brain beat Fever and Film — watch respiratory rate and consciousness.",
-        "page": "1683–1685",
+        "page": "1684",
         "groups": [
           {
             "title": "",
             "items": [
-              "Normal heart rate and temperature delay antibiotics and increase intensive care admission. Initial chest radiographs show no obvious signs in up to 30% of cases (especially with dehydration or neutropenia), so repeat imaging at 24 to 48 hours.",
-              "C-reactive protein (CRP) and white blood cell (WBC) counts miss severity, and procalcitonin (PCT) lacks bacterial diagnostic sensitivity in older adults, whereas serum lactate of 2 millimoles per liter (mmol/L) or higher predicts 30-day mortality.",
-              "Pneumococcal urinary antigen (estimated over 60% sensitive, over 90% specific) stays positive up to 3 months after resolution. Legionella urinary antigen detects only serogroup I (over 90% sensitive in Hazzard), and a positive viral panel may not allow stopping antibacterials."
+              "Normal heart rate and temperature delay antibiotics and raise intensive care admission, so a raised respiratory rate or altered consciousness, even without fever, should trigger a pneumonia work-up."
             ]
           }
         ],
@@ -23394,15 +23234,13 @@
       },
       {
         "title": "Pneumonia severity and admission",
-        "mnemonic": "PSI class III or CURB-65 score 2 → admit (or short-stay unit); for ICU risk, SCAP scores arterial pH <7.30 highest (13 points).",
-        "page": "1685–1687",
+        "mnemonic": "PSI class III or CURB-65 score 2 → admit (or short-stay unit); for intensive care risk, SCAP scores arterial pH <7.30 highest (13 points).",
+        "page": "1686–1687",
         "groups": [
           {
             "title": "",
             "items": [
-              "Admit for Pneumonia Severity Index (PSI) class III or higher (30-day mortality 0.1% in class I to 29.2% in class V) or confusion, urea, respiratory rate, blood pressure, age 65 or older (CURB-65) score 2 or higher (a short-stay unit is a safe alternative for PSI class III or CURB-65 score 2).",
-              "CURB-65 counts diastolic blood pressure 60 millimeters of mercury (mm Hg) or lower (30-day mortality: 0–1 is 0.7%–2.1%, 2 is 9.2%, 3 is 15%, 4–5 is over 40%). For intensive care, Severity of Community-Acquired Pneumonia (SCAP) gives 13 points for arterial pH below 7.30 and scores age 80 or older.",
-              "Discharge requires heart rate below 100 per minute, respiratory rate below 24 per minute, axillary temperature below 37.2 degrees Celsius, systolic blood pressure above 90 mm Hg, oxygen saturation above 90%, good awareness, and oral tolerance. Stabilization usually takes 3 to 4 hospital days, or may take up to 7 days if frail."
+              "Diastolic blood pressure 60 mm Hg or lower scores a CURB-65 point even when systolic pressure is normal, and age 65 or older alone (score 1) does not require admission."
             ]
           }
         ],
@@ -23447,33 +23285,14 @@
         "revisionGroup": "Severity and site of care"
       },
       {
-        "title": "PSI classes (I–V) & CURB-65 tiers",
-        "mnemonic": "PSI climbs 50–70–90–130 (I–II home, III 71–90 admit/SSU, IV 91–130 & V >130 admit); CURB-65: 0–1 home, 2 admit/SSU, 3–5 admit (4–5 consider ICU).",
-        "page": "1685–1687",
-        "groups": [
-          {
-            "title": "",
-            "items": [
-              "PSI 30-day mortality climbs by class: Class I (≤50 yr, no risks) 0.1%, Class II (≤70 pts) 0.6%, Class III (71–90) 2.8%, Class IV (91–130) 8.2%, and Class V (>130) 29.2%.",
-              "CURB-65 gives 1 point each for Confusion, Urea >44 mg/dL (BUN >20 mg/dL / >7 mmol/L), RR ≥30/min, SBP <90 or DBP ≤60 mm Hg, and age ≥65 yr (mortality: 0–1 is 0.7%–2.1%, 2 is 9.2%, 3 is 15%, 4–5 is >40%).",
-              "Admit at PSI Class III or higher or CURB-65 ≥2 (short-stay unit safe for PSI III or CURB-65 = 2); age ≥65 alone (CURB-65 = 1) does not require admission."
-            ]
-          }
-        ],
-        "source": "Hazzard 8e, Figure 105-2 & Table 105-4, pp. 1685–1687",
-        "revisionGroup": "Severity and site of care"
-      },
-      {
         "title": "Empiric CAP regimens",
         "mnemonic": "Ask Severity and Frailty first; avoid fluoroquinolones when tuberculosis lurks.",
-        "page": "1687–1689",
+        "page": "1688–1689",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ask two framing questions first—severe or unusual-pathogen risk, and frailty—and give the first antibiotic dose as soon as possible. During community influenza circulation, add oseltamivir even past 48 hours from symptom onset.",
-              "Non-frail and prefrail community-acquired pneumonia (CAP) take a beta-lactam plus azithromycin or a fluoroquinolone, and intensive care requires combination therapy (superior to fluoroquinolone monotherapy). Frail patients receive ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin.",
-              "Pair a macrolide or respiratory fluoroquinolone with a beta-lactam whenever Legionella cannot be excluded, and do not prescribe fluoroquinolones if pulmonary tuberculosis is suspected. Azithromycin, linezolid, and moxifloxacin require no renal dose adjustment."
+              "Non-frail and prefrail community-acquired pneumonia (CAP) take a beta-lactam plus azithromycin or a fluoroquinolone, while frail patients receive ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin. Intensive care needs combination therapy, which beats fluoroquinolone monotherapy."
             ]
           }
         ],
@@ -23495,9 +23314,7 @@
           {
             "title": "",
             "items": [
-              "For extended-spectrum beta-lactamase (ESBL) Enterobacteriaceae, Hazzard lists ertapenem (current guidelines prefer meropenem or imipenem in critical illness or hypoalbuminemia). For Pseudomonas aeruginosa, combine piperacillin-tazobactam, cefepime, imipenem, or meropenem (or ceftazidime in hospital-acquired pneumonia [HAP]) with a fluoroquinolone or aminoglycoside.",
-              "Add linezolid or vancomycin for methicillin-resistant Staphylococcus aureus (MRSA). Note that ceftazidime and cefepime cover Pseudomonas aeruginosa without covering MRSA, Legionella, or extended-spectrum beta-lactamase (ESBL) organisms.",
-              "Early hospital-acquired pneumonia (under 5 days without risk factors) uses ceftriaxone, cefotaxime, ceftaroline, or a fluoroquinolone. Day 5 onward or risk factors require two antipseudomonal drugs, with or without linezolid or vancomycin."
+              "Add linezolid or vancomycin for methicillin-resistant Staphylococcus aureus (MRSA). Note that ceftazidime and cefepime cover Pseudomonas aeruginosa without covering MRSA, Legionella, or extended-spectrum beta-lactamase (ESBL) organisms."
             ]
           }
         ],
@@ -23512,16 +23329,15 @@
         "revisionGroup": "Antibiotic treatment"
       },
       {
-        "title": "Pneumonia duration and failure",
+        "title": "Pneumonia duration, failure, and prevention",
         "mnemonic": "Five-to-seven-day cure, three-to-four-day fail means fivefold death; sit out twenty minutes day one.",
         "page": "1690–1691",
         "groups": [
           {
             "title": "",
             "items": [
-              "Switch intravenous to oral once stable (even with bacteremia) for 5 to 7 days total, extending for Legionella, resistant organisms, or fever past 72 hours. Treatment failure (no stability after 3 to 4 days, or deterioration within 72 hours) carries fivefold mortality.",
               "Seat out of bed at least 20 minutes from day 1, perform daily oral care (unproven in nursing-home trials), avoid sedatives and especially antipsychotics, justify proton pump inhibitors (PPIs), and consider angiotensin-converting enzyme (ACE) inhibitors.",
-              "Vaccinate adults aged 65 or older against influenza and pneumococcus: Hazzard gives 13-valent conjugate (PCV13) then 23-valent polysaccharide (PPSV23) at least 8 weeks later (6 to 12 months in Chapter 11), while Israeli policy uses single 20-valent conjugate (PCV20)."
+              "Hazzard gives 13-valent conjugate (PCV13) then 23-valent polysaccharide (PPSV23) vaccine at least 8 weeks later (6 to 12 months in Chapter 11); Israel now gives a single 20-valent conjugate (PCV20) dose from age 65 (Ministry of Health, 2025)."
             ]
           }
         ],
@@ -23543,13 +23359,11 @@
       {
         "title": "Geriatric tuberculosis presentation",
         "mnemonic": "With age, tuberculosis drops down and hides: fewer cavities, more lower-lobe and cryptic disease.",
-        "page": "1691–1693",
+        "page": "1692–1693",
         "groups": [
           {
             "title": "",
             "items": [
-              "An estimated 1.7 billion or more people (about 25% worldwide) are infected with Mycobacterium tuberculosis. Incidence shows bimodal peaks at ages 15 to 35 and past age 65, with long-term care facilities raising transmission.",
-              "About 95% of primary infections become latent. Healthy infected adults carry a 5% to 10% lifetime active risk (50% to 80% of active cases reactivating within 2 years), versus 10% yearly in untreated human immunodeficiency virus (HIV).",
               "Older adults show less cavitation and more middle- or lower-lobe, miliary, and extrapulmonary disease, risking delayed diagnosis. Tuberculous lymphadenopathy is the most common extrapulmonary site, and tuberculous meningitis is the most feared."
             ]
           }
@@ -23560,14 +23374,12 @@
       {
         "title": "Tuberculosis screening and LTBI",
         "mnemonic": "Under ten, test again at two weeks; blood tests spot infection, never latent versus active.",
-        "page": "1693–1694",
+        "page": "1693",
         "groups": [
           {
             "title": "",
             "items": [
-              "Because aging blunts skin reactivity, repeat an initial negative tuberculin skin test (TST) under 10 millimeters (mm) at 2 weeks. A positive two-step result requires 10 mm or more with at least a 6 mm rise.",
-              "Interferon-gamma release assay (IGRA) avoids bacillus Calmette-Guerin (BCG) and nontuberculous mycobacteria false positives, yet cannot separate latent from active tuberculosis. Standard sputum culture takes up to 6 weeks (radiometric systems in as few as 8 days).",
-              "Isoniazid hepatotoxicity reaches up to 4% to 5% past age 65 (under 1% below 65), so older prophylaxis mainly targets a 15 mm or greater rise. Book latent regimens are 9 months isoniazid, 4 months rifampin, or 12 weeks isoniazid plus rifapentine."
+              "Interferon-gamma release assay (IGRA) avoids bacillus Calmette-Guerin (BCG) and nontuberculous mycobacteria false positives, yet cannot separate latent from active tuberculosis."
             ]
           }
         ],
@@ -23589,9 +23401,7 @@
           {
             "title": "",
             "items": [
-              "Give 2 months of isoniazid, rifampin, pyrazinamide, and ethambutol, then at least 4 months of isoniazid and rifampin (6 months total). Extend to 9 months if both initial cavitary disease and positive month-2 sputum culture are present, or if pyrazinamide is omitted.",
-              "Add pyridoxine 10 to 50 milligrams (mg) daily for neuropathy risk. In untreated human immunodeficiency virus (HIV), start antiretroviral therapy within 2 weeks if CD4 T-cell count is below 50 cells per microliter without central nervous system (CNS) involvement, otherwise at 8 to 12 weeks.",
-              "Isoniazid, rifampin, and pyrazinamide (not ethambutol) may injure the liver, though ~20% asymptomatic aminotransferase elevation resolves spontaneously in most patients. Stop all three if bilirubin reaches 3 milligrams per deciliter (mg/dL) or transaminases exceed 5 times the upper limit of normal (3 times with hepatitis symptoms), restarting singly below twice normal."
+              "Of the four first-line drugs only ethambutol is not hepatotoxic; after stopping for hepatitis, restart isoniazid, rifampin, and pyrazinamide one at a time once liver tests fall below twice normal."
             ]
           }
         ],
@@ -23608,9 +23418,7 @@
           {
             "title": "",
             "items": [
-              "Pyuria is 10 or more white cells per high-power field, and asymptomatic bacteriuria requires at least 10⁵ colony-forming units per milliliter voided (two consecutive specimens in women, one in men) or at least 10² by catheter.",
-              "Acute simple cystitis stays in the bladder, while complicated urinary tract infection (UTI), including pyelonephritis, extends beyond the bladder with signs like fever or flank pain.",
-              "Catheter-associated UTI requires a catheter now or removed within 48 hours (at least 10³ clinically, 10⁵ surveillance), and recurrent UTI means at least 3 episodes in 12 months or 2 in 6 after resolution."
+              "Simple stays: acute simple cystitis stays in the bladder. Complicated climbs: fever, rigors, flank pain or pyelonephritis mean infection beyond the bladder, sometimes without cystitis symptoms."
             ]
           }
         ],
@@ -23637,9 +23445,7 @@
           {
             "title": "",
             "items": [
-              "Asymptomatic bacteriuria affects about 5% to 20% of healthy women aged 65 to 90 (nearly 45% after 90), about 5% of community men (20% after 80), and 15% to 50% in long-term care.",
-              "Essentially 100% of chronically catheterized older adults develop bacteriuria within 1 month, while nearly 30% of community asymptomatic bacteriuria clears spontaneously by 6 months.",
-              "Symptomatic urinary tract infection occurs at 0.07 episodes per person-year after menopause (in one large population-based study) and an estimated 0.15 in women or 0.11 in men per patient-year in postacute and long-term care."
+              "Bacteriuria balloons with age, care dependence and catheters, yet almost 30% of community bacteriuria clears without treatment by 6 months."
             ]
           }
         ],
@@ -23654,9 +23460,8 @@
           {
             "title": "",
             "items": [
-              "Voiding is the top defense and infection usually ascends, so consider hematogenous spread when Staphylococcus aureus grows without an indwelling catheter.",
-              "Prior urinary tract infection (UTI) is the commonest risk factor (odds ratio 4.20 in postmenopausal women with a prior premenopausal UTI), diabetes is the strongest comorbidity (odds ratio 2.78 in postmenopausal women), and low estrogen depletes protective lactobacilli.",
-              "High postvoid residual urine does not consistently predict symptomatic UTI, with no added risk above 200 mL versus below 50 mL in ambulatory women, or at 100 mL or more in nursing homes."
+              "Flush defends: voiding is the main defense; Staphylococcus hints blood: the rare hematogenous route.",
+              "Prior quadruples: a premenopausal UTI raised postmenopausal risk about fourfold (odds ratio 4.20); diabetes is the strongest comorbidity (odds ratio 2.78). Residual fails: postvoid residual does not consistently predict UTI."
             ]
           }
         ],
@@ -23678,9 +23483,8 @@
           {
             "title": "",
             "items": [
-              "Do not screen or treat asymptomatic bacteriuria across the 10 guideline groups, including diabetes, catheters, long-term care, spinal cord injury, renal transplant after 1 month, and elective nonurologic surgery.",
-              "Treating asymptomatic bacteriuria gives no morbidity or mortality benefit, does not prevent kidney failure or hypertension, and was associated with poor functional recovery in hospitalized delirium (relative risk 1.30).",
-              "The sole older-adult exception is an endoscopic urologic procedure with mucosal trauma: culture beforehand and start 1 or 2 targeted doses 30 to 60 minutes before the procedure."
+              "Screen none, treat none: not in diabetes, catheters, long-term care, spinal cord injury or before nonurologic surgery.",
+              "Unless a scope breaks mucosa: culture before endoscopic urologic procedures with mucosal trauma, such as transurethral prostate resection, and give targeted doses."
             ]
           }
         ],
@@ -23717,9 +23521,8 @@
           {
             "title": "",
             "items": [
-              "Cognitively intact older adults with new or worsening urinary symptoms get urinalysis, culture, and considered prompt antibiotics, whereas confusion, falls, anorexia, or functional decline alone should not trigger testing or treatment.",
-              "Without warning signs such as fever, rigors, acute delirium, or unstable vitals, hydrate, review diuretics or antipsychotics, and defer antibiotics for up to 1 week while seeking other causes.",
-              "If nonspecific symptoms persist, a dipstick negative for both leukocyte esterase and nitrite makes urinary tract infection unlikely, and a test-of-cure urinalysis or culture at the end of therapy is not recommended."
+              "Local signs, prompt treat: new urinary symptoms in a cognitively intact patient get urinalysis, culture and antibiotics.",
+              "Vague decline, hydrate and wait: without warning signs (fever, rigors, acute delirium, unstable vitals), give fluids and review drugs before any urine test."
             ]
           }
         ],
@@ -23741,9 +23544,7 @@
           {
             "title": "",
             "items": [
-              "In long-term care, behavioral change (excluding delirium), falls, functional decline, anorexia, or changed urine odor or color should not prompt urinary tract infection testing.",
-              "McGeer criteria are strictly for surveillance, while Loeb launches antibiotics without a catheter for acute dysuria alone or fever (37.8 °C or 1.3 °C rise) plus at least one new or worse local urinary sign.",
-              "With a catheter, Loeb requires at least one of fever, rigors, new delirium, or costovertebral angle tenderness, whereas vague cases get active monitoring and hydration, stopping work-up if both leukocyte esterase and nitrite are negative."
+              "McGeer monitors: surveillance only. Loeb launches: without a catheter, acute dysuria alone or fever (37.8 °C, or 1.3 °C above baseline) plus a new urinary sign; with a catheter, fever, rigors, new delirium or costovertebral angle tenderness."
             ]
           }
         ],
@@ -23770,9 +23571,7 @@
           {
             "title": "",
             "items": [
-              "Catheter-associated urinary tract infection requires a catheter now or removed within 48 hours (not a nonurinary drain), compatible signs (catheterized older adults often present with fever 33% or mental-status change 13%), and a qualifying culture.",
-              "Clinical criteria from the Infectious Diseases Society of America use at least 10³ colony-forming units per milliliter, whereas long-term care consensus and surveillance definitions use at least 10⁵ (some cases occur down to 10²).",
-              "Odor or cloudiness should not be used to distinguish colonization from infection, and if a catheter has been in place more than 2 weeks, replace or remove it before collecting the specimen."
+              "Cloudy colonizes: odor or cloudiness cannot separate colonization from infection; catheterized patients often present only with fever (33%) or mental-status change (13%). A surgical drain is not a catheter."
             ]
           }
         ],
@@ -23794,9 +23593,8 @@
           {
             "title": "",
             "items": [
-              "Escherichia coli causes 75% to 95% of urinary infections in ambulatory older women, and over 95% of uncomplicated cases are single-organism, so mixed skin flora usually means contamination.",
-              "In long-term care, Escherichia coli still leads (41% in nursing-home surveillance), followed by Proteus and Klebsiella, with polymicrobial bacteriuria in 10% to 25% of bacteriuric residents, 36% resistant pathogens, and 50% E. coli fluoroquinolone resistance.",
-              "When Staphylococcus aureus, including methicillin-resistant Staphylococcus aureus (MRSA), grows in urine (especially without a catheter), consider hematogenous spread from staphylococcal bacteremia."
+              "Mixed means mess: over 95% of uncomplicated UTIs grow one organism, so mixed skin flora suggests contamination.",
+              "Urinary Staphylococcus hints blood: Staphylococcus aureus, including methicillin-resistant strains (MRSA), in urine suggests staphylococcal bacteremia."
             ]
           }
         ],
@@ -23818,9 +23616,8 @@
           {
             "title": "",
             "items": [
-              "Give nitrofurantoin 100 mg twice daily for 5 days (avoid below creatinine clearance 30 mL/min) or trimethoprim-sulfamethoxazole 160/800 mg twice daily for 3 days (avoid empirically over 20% local resistance).",
-              "Reserve single-dose fosfomycin 3 g for resistant pathogens, use second-line beta-lactams 5 to 7 days, keep fluoroquinolones second-line for resistance and serious toxicities, and note Table 106-6 standard doses assume creatinine clearance above 60 mL/min.",
-              "Courses under 7 days work in simple cystitis, while complicating factors or older men (rule out upper-tract extension or prostatitis) need 7 days if improving within 72 hours, or 10 to 14 days if delayed."
+              "30 bars nitrofurantoin (creatinine clearance below 30 mL/min); 20% bars sulfa (local resistance above 20%); fluoroquinolones stay benched as second-line.",
+              "Under 7 days suffices for simple cystitis; complicating factors or older men need 7 days if improving within 72 hours, 10–14 days if delayed."
             ]
           }
         ],
@@ -23852,13 +23649,12 @@
           {
             "title": "",
             "items": [
-              "Admit complicated urinary tract infection or pyelonephritis for persistent vomiting, suspected sepsis, uncertain diagnosis, urinary obstruction, or significant frailty, and do not use nitrofurantoin or fosfomycin.",
-              "Fluoroquinolones (5 to 7 days) are the book's only empirical oral drug, but avoid them above 10% local resistance (or high multidrug-resistant risk) without a first long-acting parenteral dose like ceftriaxone or ertapenem.",
-              "Give an initial parenteral dose before empirical trimethoprim-sulfamethoxazole (7 to 14 days) or oral beta-lactams (10 to 14 days), though 2025 guidelines favor 7 days of non-fluoroquinolones when improving."
+              "Bladder drugs stay below: nitrofurantoin and fosfomycin do not reach the kidney. Past 10%, parenteral precedes pills: one long-acting parenteral dose (ceftriaxone or ertapenem) first where fluoroquinolone resistance exceeds 10%, and before any other empirical oral drug.",
+              "Admit for persistent vomiting, suspected sepsis, uncertain diagnosis, obstruction or significant frailty."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 106-6, p1709–1712; AGS Beers Criteria, 2023; IDSA complicated UTI guideline, 2025",
+        "source": "Hazzard 8e, Table 106-6, p1709–1712; AGS Beers Criteria, 2023",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -23876,9 +23672,8 @@
           {
             "title": "",
             "items": [
-              "In postacute and long-term care, dose by glomerular filtration rate, follow local resistance, and monitor the international normalized ratio closely on trimethoprim-sulfamethoxazole, usually cutting warfarin by at least 50% for the full course.",
-              "Evaluate fever, hypothermia, hypotension, hyperglycemia, or clear-cut delirium (using the Confusion Assessment Method), but use active monitoring rather than empirical antibiotics when falls, anorexia, or functional decline lack urinary criteria.",
-              "Treat low-risk simple cystitis for fewer than 7 days, higher-risk or complicated infection for 7 days if improving within 72 hours, and delayed response or bacteremia for 10 to 14 days."
+              "Warning signs work up: fever, hypothermia, hypotension, hyperglycemia or clear-cut delirium. Falls watch: falls, anorexia or functional decline without urinary criteria get active monitoring, not antibiotics.",
+              "Sulfa halves warfarin: trimethoprim-sulfamethoxazole usually needs at least a 50% warfarin cut for the whole course."
             ]
           }
         ],
@@ -23900,9 +23695,8 @@
           {
             "title": "",
             "items": [
-              "Vaginal estrogen (0.5 mg estriol cream or 2 mg estradiol ring) reduces postmenopausal recurrences (0.5 versus 5.9 episodes per patient-year in the estriol trial), coordinating with oncology if personal history or high risk of estrogen-dependent cancer exists.",
-              "Cranberry evidence is mixed (26% risk reduction in healthy women, unsupported in long-term care), while daily D-mannose failed in primary care and methenamine hippurate was non-inferior to low-dose antibiotic prophylaxis in women.",
-              "Avoid prolonged suppressive antibiotics because 30 days or more was associated in one cohort with more emergency or hospital visits (hazard ratio 1.33), resistance (1.31), Clostridioides difficile (1.56), and adverse events (1.62)."
+              "Local estrogen shields: topical vaginal estrogen reduces recurrences after menopause.",
+              "Long antibiotics backfire: 30 days or more of prophylaxis brought more admissions, resistance and Clostridioides difficile in one cohort. Methenamine matched low-dose antibiotics in women; D-mannose missed."
             ]
           }
         ],
@@ -23917,9 +23711,7 @@
           {
             "title": "",
             "items": [
-              "Avoid catheters and remove them promptly, inserting aseptically with the smallest diameter, keeping a closed system with the bag below the bladder, and avoiding routine irrigation.",
-              "Change catheters and bags only for clinical indications (infection, obstruction, or breached closed system) rather than fixed intervals, and skip antimicrobial-coated catheters because they did not prevent symptomatic infection.",
-              "Technical plus socioadaptive bundles cut nursing-home catheter-associated urinary tract infections from 6.42 to 3.33 per 1,000 catheter-days (incidence rate ratio 0.46), mainly when baseline rates are high."
+              "Best catheter is none: avoid it and remove it early. Small, closed, low: smallest catheter, closed system, bag below the bladder. Never swap by the calendar: change only for infection, obstruction or a breached system."
             ]
           }
         ],
@@ -23934,9 +23726,8 @@
           {
             "title": "",
             "items": [
-              "In hospitalized older adults, catheter-associated urinary tract infection (UTI) carries 19% versus 11% mortality (bacteremic UTI 14% to 33%), and UTI antibiotics give over 4 times the odds of resistance at 1 month, lasting up to 12 months.",
-              "Antibiotic stewardship uses 7 core elements in hospitals and nursing homes (4 in outpatients), matching decision aids to overdiagnosis or regimen guides to broad use and lowering Clostridioides difficile without raising death or hospitalization.",
-              "Hospice enrollment alone should not bar UTI work-up or treatment for distressing symptoms, whereas in advanced dementia or aphasia with comfort goals, deferring work-up and focusing on symptom palliation may be most appropriate."
+              "Fourfold resistance for a year: a UTI antibiotic makes a resistant organism over four times more likely at 1 month, lasting up to 12 months.",
+              "Seven-four stewards: 7 core elements for hospitals and nursing homes, 4 for outpatients. Goals guide hospice: hospice alone does not bar work-up."
             ]
           }
         ],
