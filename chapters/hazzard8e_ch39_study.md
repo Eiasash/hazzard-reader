@@ -179,7 +179,7 @@ Hyponatremia is a serum sodium **below 135 mmol/L**; the European hyponatraemia 
 
 ### Tonicity and urine osmolality
 
-First verify true hypotonicity, since hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison 22e uses a correction factor of 1.6 to 2.4 mmol/L. Hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality, so treat the underlying cause directly.
+First verify true hypotonicity, since hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison's textbook uses a correction factor of 1.6 to 2.4 mmol/L. Hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality, so treat the underlying cause directly.
 
 Next assess renal diluting capacity using urine osmolality or specific gravity plus volume status. Most patients show inappropriately high urine osmolality, an inability to excrete free water that points to antidiuretic hormone (ADH) excess. By contrast, **urine osmolality ≤100 mOsm/kg** indicates suppressed ADH (European hyponatraemia guideline, 2014).
 
@@ -226,7 +226,7 @@ Hyponatremia in hospitalized or institutionalized adults (up to) | 50% | p. 586
 
 Urine concentration separates extrarenal from renal water loss. Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access. Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg points to osmotic diuresis or diabetes insipidus. Diabetes insipidus is now termed arginine vasopressin deficiency or resistance.
 
-Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison 22e uses total body water fractions of 50% in women and 60% in men. Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours; Harrison 22e gives the deficit over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
+Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison's textbook uses total body water fractions of 50% in women and 60% in men. Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours; Harrison 22e gives the deficit over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
 
 **Initial fluid selection for hypernatremia by clinical presentation**
 
