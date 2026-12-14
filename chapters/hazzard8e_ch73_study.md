@@ -109,7 +109,7 @@ Normal aging regurgitation is always trivial or mild, central, and paired with a
 **How to read the valvular aging table**
 
 - **Normal aging:** only trivial or mild, central regurgitation with age-normal leaflets.
-- **Simulates disease:** aortic sclerosis has no significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg), yet its excess cardiovascular mortality questions calling it normal.
+- **Simulates disease:** aortic sclerosis has no significant obstruction (jet &lt;2.5 m/s, peak gradient &lt;25 mm Hg; Harrison [p. 2038]), yet its excess cardiovascular mortality questions calling it normal.
 - **Disease:** calcific aortic stenosis, isolated severe aortic regurgitation and gross MAC are not explained by aging.
 
 > Current practice (not the book): A peak aortic jet of **2.5 m/s or less** over thickened leaflets is sclerosis; mild stenosis starts at 2.6 m/s. — European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.), 2017.
@@ -128,7 +128,7 @@ Table 73-1 (p. 1116): every structural change of the aging heart on one list, fr
 
 ![Table 73-1: Age-related changes in the anatomy of the heart (p. 1116)](hazzard8e_ch73_table-73-1_p1116.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; <a href="https://doi.org/10.1093/ehjci/jew335">European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; Harrison 22e, p. 2038; <a href="https://doi.org/10.1093/ehjci/jew335">European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.)</a></p>
 
 ## Resting cardiac function and clinical implications
 
@@ -394,19 +394,19 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-2"><summary>How does normal aging alter sarcoplasmic reticulum calcium handling and cardiomyocyte size?</summary>
 
-<strong>SR Ca2+ reuptake falls (~50%), sparks rise, myocytes enlarge</strong> heterogeneously (50% loss, lower SERCA), slowing relaxation as largest cells become stress-vulnerable. (<a href="?chapter=73#p1116">p. 1116</a>)
+<strong>SR calcium reuptake falls almost 50% in old rats and mice, and SERCA content drops in old human hearts</strong>, while sparks rise and relaxation slows [<a href="?chapter=73#p1117">p. 1117</a>]. Total cardiomyocyte count may fall 50% across the lifespan, with surviving cells enlarging heterogeneously and the largest most vulnerable to stress [<a href="?chapter=73#p1116">p. 1116</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-3"><summary>How does age-related myocardial fibrosis differ from an infarct scar, and how is senile cardiac amyloidosis managed today?</summary>
 
-<strong>Diffuse interstitial fibrosis (~2× MRI) differs from focal scar</strong>; ATTRwt-CM (>90% >90y) uses 99mTc-PYP/DPD/HMDP SPECT (exclude AL) plus tafamidis, acoramidis, or vutrisiran. (<a href="?chapter=73#p1117">p. 1117</a>)
+<strong>Diffuse interstitial fibrosis differs from a focal infarct scar</strong>; senile cardiac amyloid deposits of varying degree occur in &gt;90% of hearts after age 90, whereas only some develop systemic senile amyloidosis (ATTRwt-CM) causing heart failure [<a href="?chapter=73#p1117">p. 1117</a>]. ATTRwt-CM is diagnosed with technetium-99m PYP/DPD/HMDP SPECT after excluding AL amyloidosis, and treated with tafamidis, acoramidis, or vutrisiran <span class="study-source-link">(Harrison 22e, pp. 2024, 2026–2027)</span>.
 
 </details>
 
 <details class="study-self-check" data-check-key="73s:recall-4"><summary>What happens to indexed LV mass, left atrial size, and the basal ventricular septum in healthy aging?</summary>
 
-<strong>Indexed LV mass is unchanged or slightly lower</strong>; LA enlarges (disease if <70 y); basal sigmoid septum (HTN) can confound HCM. (<a href="?chapter=73#p1118">p. 1118</a>)
+<strong>Indexed LV mass is unchanged or slightly lower</strong>; LA enlarges gradually with age, whereas frank LA enlargement before age 70 may reflect disease [<a href="?chapter=73#p1118">p. 1118</a>]. Basal septal thickening (sigmoid septum) may reflect hypertension and can confound HCM [<a href="?chapter=73#p1119">p. 1119</a>].
 
 </details>
 
@@ -442,7 +442,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-10"><summary>What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?</summary>
 
-<strong>Thickened/calcified leaflets without significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg)</strong> carry 1.5× cardiovascular mortality; statins do not slow AS progression. (<a href="?chapter=73#p1119">p. 1119</a>)
+<strong>Aortic sclerosis is leaflet thickening without significant obstruction</strong> [<a href="?chapter=73#p1119">p. 1119</a>]. Echo shows a jet velocity &lt;2.5 m/s and peak gradient &lt;25 mm Hg (Harrison [p. 2038]). It carries a 1.5-fold increased risk of cardiovascular mortality [<a href="?chapter=73#p1119">p. 1119</a>]. Statins do not slow calcific AS progression [<a href="?chapter=73#p1119">p. 1119</a>].
 
 </details>
 
@@ -466,7 +466,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 
 <details class="study-self-check" data-check-key="73s:recall-14"><summary>How fast does VO₂max decline after age 70, and by how much can endurance training improve it?</summary>
 
-<strong>VO₂max falls >20%/decade >70 y, yet training boosts it ≥15%</strong> (up from 3%–6%/decade to age 40; ~40% drop ages 20–76). (<a href="?chapter=73#p1125">p. 1125</a>)
+<strong>VO₂max falls >20%/decade >70 y, yet training boosts it ≥15%</strong> (up from 3%–6%/decade to age 40; ~40% drop ages 20–76). [<a href="?chapter=73#p1125">pp. 1125, 1129</a>]
 
 </details>
 

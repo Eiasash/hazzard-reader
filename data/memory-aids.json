@@ -9015,7 +9015,7 @@
           {
             "title": "",
             "items": [
-              "Match the dressing to the exudate: films fit minimal exudate, hydrocolloids or cooling hydrogels fit low-to-moderate, and alginates (never on low exudate), hydrofibers, or foams absorb moderate-to-heavy drainage.",
+              "Match the dressing to the exudate: films fit minimal exudate, cooling hydrogels fit dry or low-exudate wounds, hydrocolloids fit low-to-moderate, and alginates (never on low exudate), hydrofibers, or foams absorb moderate-to-heavy drainage.",
               "Clean healthy wounds with normal saline (never hydrogen peroxide), diagnose infection by tissue biopsy or Levine quantitative swab (never surface swabs), confirm Stage 4 osteomyelitis (palpable bone) using magnetic resonance imaging and bone biopsy, and treat a febrile septic patient with broad empirical cover of gram-positive cocci, gram-negative rods, and anaerobes, not a swab-guided or single-organism drug.",
               "For severe wound pain, give systemic opioids or nonsteroidal anti-inflammatory drugs before and after procedures (30 to 40 minutes before palliative turns), and apply topical metronidazole for odor when debridement is unfeasible."
             ]
@@ -20606,7 +20606,7 @@
       },
       {
         "title": "Tiered anemia workup and oral versus intravenous iron",
-        "mnemonic": "Tier 1 basics, Tier 2 rare, Biopsy for blasts; Skip a day for iron salts (hepcidin lasts 24 hours).",
+        "mnemonic": "First-tier basics, second-tier rare, biopsy for blasts; skip a day for iron salts (hepcidin stays raised for up to 24 hours).",
         "page": "1480",
         "groups": [
           {
@@ -24079,7 +24079,7 @@
     "laws": [
       {
         "title": "זכויות החולה והגבלה פיזית",
-        "mnemonic": "הסכמה בדעת, תוספת בדיו; סירוב בוועדה, חירום בשלושה, והגבלה כשאין ברירה.",
+        "mnemonic": "הסכמה בדעת, תוספת בדיו; סירוב בוועדה, תוספת בחירום ללא הסכמה בשלושה (אם הנסיבות מאפשרות), והגבלה כשאין ברירה.",
         "source": "חוק זכויות החולה, התשנ״ו–1996 (סעיפים 1–20); חוזר מינהל רפואה 15/2009",
         "revisionGroup": "זכויות המטופל והגבלה פיזית",
         "groups": [

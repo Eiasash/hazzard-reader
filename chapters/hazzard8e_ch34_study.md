@@ -317,7 +317,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 | ~44% (60s); 66% (70s); 90% (>80 yr) | Significant hearing loss prevalence by age; ~25% may have mixed pathology | — |
 | 10%–30% | Eligible older adults who continue wearing hearing aids | — |
 
-<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a></p>
+<p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a>; Lin, <em>N Engl J Med</em>, 2024 (WHO PTA4 hearing-loss grades and cochlear-implant/sudden-loss guidance)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69,mcq-ca570710752bad38efb708ba,mcq-db9b505b636e803c1bb580ce">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Israeli context
