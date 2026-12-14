@@ -227,9 +227,9 @@ no: Perform tissue biopsy to rule out oral squamous cell carcinoma, adding direc
 
 ### Bullous and mucous membrane pemphigoid
 
-**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
+<span id="ch32s-bullous-pemphigoid" data-practice-ids="mcq-2035d983cbbeddc401646b0e" data-reader-metadata="exam"></span>**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
 
-In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
+<span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
 
 Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
 
