@@ -241,6 +241,16 @@ Herniated nucleus pulposus (age > 60) | 36% | p. 1636
 Spinal stenosis (age > 60) | 21% | p. 1636
 ```
 
+Table 102-6 (p. 1634): which cause of back pain each examination finding points to.
+
+**Physical examination findings that help differentiate causes of back pain**
+
+| Examination finding | Points to |
+| --- | --- |
+| Paravertebral muscle spasm | mechanical low back pain, vertebral compression fracture |
+| Asymmetric loss of range of motion of lumbar spine | mechanical low back pain |
+| Weakness of great toe extensor and hip abductor (L4, L5) and hip extensors (L5, S1) | mechanical low back pain, lumbar spinal stenosis |
+
 <p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7">Asked 4x · 2024, 2022, 2021</a></p>
 

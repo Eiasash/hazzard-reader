@@ -347,6 +347,14 @@ no: Perform ultrasound-guided FNA if nodule meets size and risk criteria -> if F
 | Levothyroxine overtreatment & missed-dose math | Up to 40% may have low TSH (atrial fibrillation, bone loss); missing 1 of 112 μg/day weekly = 96 μg/day | [p. 1552](?chapter=98#p1552) |
 | Subclinical hypothyroidism prevalence & repeat testing | 4% overall (~10% ≥65 years); repeat 1–3 months (TSH 4.5–14.9 mU/L) or 1–2 weeks (≥15.0 mU/L) | [p. 1553](?chapter=98#p1553), [p. 1554](?chapter=98#p1554) |
 
+Figure 98-3 (p. 1548): reading thyroid-stimulating hormone (TSH) and free thyroxine (T4) together.
+
+![Figure 98-3: Classification of thyroid dysfunction using TSH and free T4 testing (p. 1548)](hazzard8e_ch98_figure98-3.webp)
+
+Figure 98-5 (p. 1555): what to do after each fine-needle aspiration result of a thyroid nodule.
+
+![Figure 98-5: Management algorithm for nodular thyroid disease based on FNA results (p. 1555)](hazzard8e_ch98_figure98-5.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=98#p1545">Hazzard pp. 1545–1556</a>, <a href="?chapter=98#book-table-98-3">Table 98-3</a>, <a href="?chapter=98#book-table-98-5">Table 98-5</a>, <a href="?chapter=98#book-table-98-8">Table 98-8</a>, <a href="?chapter=98#book-figure-98-4">Figure 98-4</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7400870fc10d03a49c2e9070,mcq-804b6ad2cccaa569c0b6acaf,mcq-614440aa6ac525d6d42ed6f2,mcq-cb89f90016ad0e9c97dcff99,mcq-b2542a05496f3c5c65789a5f,mcq-9bddccff96cb66a3829e208c,mcq-6593d3a8fd894eded1a95488,mcq-a9564119e3f03b2dcc342926,mcq-af57ecd77b2b3894df010e23,mcq-02bd4d5ac321fb03ca1d5e62,mcq-73208d3bcb5312abed0b44aa,mcq-7f4a3ed0b5c9a81e1780006a,mcq-453eb1451ecfa285a10933de,mcq-b9a15ea73b528886155ee992,mcq-efb2165a67b659aa508edeff,mcq-766aecb1c1359ae07b51af4b">Asked 16x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 

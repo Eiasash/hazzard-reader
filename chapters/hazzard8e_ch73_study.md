@@ -124,6 +124,10 @@ Lipomatous hypertrophy of the atrial septum creates a benign, dumbbell-shaped ps
 
 Epicardial coronary arteries grow dilated and tortuous with aging. **Coronary atherosclerosis** (atheroma formation) is always pathology, whereas Mönckeberg medial calcification likely reflects aging. Meanwhile, the senile calcification triad affects the aortic cusps, mitral annulus, and coronary arteries. This triad may lower coronary calcium-score specificity after age 75.
 
+Table 73-1 (p. 1116): every structural change of the aging heart on one list, from unchanged left ventricular mass to fibrosis of the conduction system.
+
+![Table 73-1: Age-related changes in the anatomy of the heart (p. 1116)](hazzard8e_ch73_table-73-1_p1116.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard p. 1116</a>, <a href="?chapter=73#p1118">pp. 1118–1121</a>, <a href="?chapter=73#p1131">1131</a>; <a href="https://doi.org/10.1093/ehjci/jew335">European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.)</a></p>
 
 ## Resting cardiac function and clinical implications
@@ -183,6 +187,10 @@ Depleted reserve (**homeostenosis**) raises mortality and heart failure after ac
 - Tumor necrosis factor-alpha (TNF-α)
 
 Older adults may require higher doses of atropine, dobutamine, and other β-adrenergic agents. Conversely, conduction degeneration heightens vulnerability to drug-induced bradycardia and AV block. Heart failure prevalence exceeds 10% in older adults. Heart failure with preserved ejection fraction (HFpEF), the predominant form, is likely facilitated by these myocardial and arterial changes.
+
+Table 73-2 (p. 1121): every functional change of normal cardiovascular aging, including longer PR, QRS and QT and higher aortic impedance.
+
+![Table 73-2: Age-related changes in cardiovascular physiology (p. 1121)](hazzard8e_ch73_table-73-2_p1121.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1125</a>; <a href="?chapter=27#p375">Hazzard Ch. 27 p. 375</a></p>
 

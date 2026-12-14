@@ -21,6 +21,14 @@ Screen with the two-item **PHQ-2** (**≥3** positive → complete **PHQ-9**), t
 - **PHQ-9 diagnostic rules (shaded columns):** items 1–8 score positive at **≥2**, item 9 (self-harm) at **≥1**, plus item 10 functional impairment → **≥5 symptoms** (including item 1 or 2) = **major depression**; **2–4 symptoms** (including item 1 or 2) = **minor depression** (no proven antidepressant benefit; watchful waiting and supportive counseling); **3–4 symptoms including depressed mood for 2 years** = **probable dysthymia**.
 - **Differentials & traps:** Rule out **delirium** (acute, fluctuating inattention) and medical causes (hypothyroidism, B12, malignancy, drugs) first. **Pseudodementia** (post-loss cognitive slowing, "I don't know" answers) **responds to antidepressants** but still warrants longitudinal cognitive follow-up (higher future dementia risk). **Normal grief** (longing to be reunited, **preserved self-worth**) differs from major depression (pervasive hopelessness, guilt, anhedonia, suicidality) and **persistent (complicated) grief** (lasting 6 or 12 months after the death; it develops in 9%–25% of older bereaved people, and complicated grief affects up to 7% of geriatric patients).
 
+Figure 65-2 (pp. 1010–1011): the Patient Health Questionnaire-9 form, how to score it, and the symptom count for each diagnosis.
+
+![Figure 65-2: Patient Health Questionnaire-9 (PHQ-9) form (p. 1010)](hazzard8e_ch65_figure65-2a_p1010.webp)
+
+![Figure 65-2 (continued): PHQ-9 scoring and diagnostic table (p. 1011)](hazzard8e_ch65_figure65-2.webp)
+
+> *[sic — Figure 65-2 labels a score of 15 to 19 “Moderate” and 20 “Severe” and prints “5 symptoms” for major depression; the chapter's own text (p. 1012) puts major depression at a score of 10 or higher, and the PHQ-9 developers' bands are 10–14 moderate, 15–19 moderately severe and 20–27 severe, with five or more symptoms for major depression. The minor-depression row adds an antidepressant after one or more months, while the chapter's own text (pp. 1012, 1015) finds no evidence of antidepressant benefit in minor or subsyndromal depression.]* [Kroenke 2001, PHQ-9 validity](https://doi.org/10.1046/j.1525-1497.2001.016009606.x).
+
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1009">pp. 1009–1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=4#p80">Hazzard Ch 4 p. 80</a>; <a href="?chapter=8#p123">Ch 8 p. 123</a>; <a href="?chapter=60#p923">Ch 60 p. 923</a>; <a href="?chapter=66#p1024">Ch 66 p. 1024</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): cutpoints 5, 10, 15, 20; PHQ-2 ≥3</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2375b0f8bb50a6874cdcb40d,mcq-8d11851067332e73d676c0a9,mcq-92a6c079601ca0714a4342c5,mcq-5b7cd8474f47b3387f03b012,mcq-4b2eecbd346cf984c3b9e3ed,mcq-d999fc66e84432d68688a775">Asked 6x · 2026, 2025, 2024, 2022, 2020</a></p>
 
@@ -55,6 +63,10 @@ Roughly **half** of nursing-home residents receive antidepressants (frequent ove
 **Assess every depressed older patient for suicide risk** and ask directly (asking does not plant the idea) — at minimum thoughts, intent, plans and access to lethal means; use the suicide risk checklist whenever **PHQ-9 item 9 ≥1**, Montgomery-Asberg Depression Rating Scale (**MADRS**) **item 10 ≥3**, or Quick Inventory of Depressive Symptomatology–Self Scale (**QIDS-SR**) **item 12 ≥1**. High-risk geriatric factors: **older male sex**, **uncontrolled pain (especially in men)**, **insomnia**, hopelessness, caregiving strain, isolation, alcohol use (Alcohol Use Disorders Identification Test-Consumption, **AUDIT-C**), command hallucinations, and **access to firearms/lethal medications**. **Exam trap:** a rehearsed plan or one close to action (especially with a firearm at hand) means especially high risk, and it is the **quality** of social support, not its amount, that decides whether others can help.
 
 In long-term care, offer choices, meaningful activity and social contact, manage noise, and use reminiscence therapy (good benefit there) over reflexive prescribing. Refer to **psychiatry/geriatric psychiatry** for active suicidality, psychotic or bipolar depression, refractory depression, ECT evaluation, or complex multimorbidity.
+
+Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger it and the full list of risk and protective factors.
+
+![Figure 65-3: Suicide risk checklist, risk and protective factors (p. 1013)](hazzard8e_ch65_figure65-3.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1013">p. 1013</a>, <a href="?chapter=65#p1016">pp. 1016–1019</a>; <a href="?chapter=66#p1030">Ch. 66, p. 1030</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8ba7d7954ed6189c4c1f69cc">Asked 1x · 2023</a></p>
