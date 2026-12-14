@@ -194,8 +194,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA: source unspecified (X)",
       "questionRef": "IMA: source unspecified (X)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -341,11 +341,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Use of the Functional Independence Measure",
       "questionRef": "Use of the Functional Independence Measure",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-fim",
+          "label": "אומדן FIM לעומת Barthel, לפי Cournan 2011"
+        }
+      ]
     },
     "mcq-e37ba64de1c10f62779e63e7": {
       "sitting": "2020",
@@ -431,11 +438,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Advanced Dementia",
       "questionRef": "Advanced Dementia",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-mitchell-advanced-dementia-2015",
+          "label": "Mitchell, Advanced Dementia, NEJM 2015"
+        }
+      ]
     },
     "mcq-a7176a5f42d0f58dc5e4419b": {
       "sitting": "2020",
@@ -475,11 +489,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "2019 AGS Beers Criteria / Pocket Guide",
       "questionRef": "2019 AGS Beers Criteria / Pocket Guide",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-beers-2023",
+          "label": "AGS Beers Criteria 2023, antipsychotics"
+        }
+      ]
     },
     "mcq-672a2233d40478f8ffec6636": {
       "sitting": "2020",
@@ -503,11 +524,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-capacity",
+          "label": "חוק החולה הנוטה למות, סעיפים 3, 6–7"
+        }
+      ]
     },
     "mcq-940e1a2218bb564522f838ea": {
       "sitting": "2020",
@@ -564,11 +592,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Management of Acute Hip Fracture",
       "questionRef": "Management of Acute Hip Fracture",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-acute-hip-fracture-2017",
+          "label": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017"
+        }
+      ]
     },
     "mcq-bcae0dab35a2e9279066d221": {
       "sitting": "2020",
@@ -593,11 +628,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-ng-0-2-1-6",
+          "label": "נוהל 0.2.1, הגדרות 4–6 ו־11: תשוש, סיעודי, תשוש נפש ונכה נפש"
+        }
+      ]
     },
     "mcq-0a63b1fdce0707c8e2c49e60": {
       "sitting": "2020",
@@ -793,11 +835,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Choosing Wisely",
       "questionRef": "Choosing Wisely",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ags-choosing-wisely-2014",
+          "label": "AGS Choosing Wisely 2014, feeding tubes in advanced dementia"
+        }
+      ]
     },
     "mcq-05456f388b60d0b72b35923e": {
       "sitting": "2020",
@@ -973,11 +1022,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "2019 AGS Beers Criteria / Pocket Guide",
       "questionRef": "2019 AGS Beers Criteria / Pocket Guide",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-beers-2023",
+          "label": "AGS Beers Criteria 2023, Z-drugs and insomnia"
+        }
+      ],
       "referenceNote": "The printed bibliography cites the 2019 AGS Beers pocket guide. Chapter 44 is related teaching about sleep medications. No Hazzard page is assigned by the examination."
     },
     "mcq-75d3bab7b0cbdfbc7293b06a": {
@@ -987,11 +1043,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Management of Acute Hip Fracture",
       "questionRef": "Management of Acute Hip Fracture",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-acute-hip-fracture-2017",
+          "label": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017"
+        }
+      ]
     },
     "mcq-9512d5398ddbd032e93d9aa1": {
       "sitting": "2020",
@@ -1032,11 +1095,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "ייפוי כוח מתמשך (חוק הכשרות המשפטית והאפוטרופסות) וחוק החולה הנוטה למות",
       "questionRef": "ייפוי כוח מתמשך (חוק הכשרות המשפטית והאפוטרופסות) וחוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "26",
+          "anchor": "ch26-medical-poa",
+          "label": "חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32יד–32טו"
+        }
+      ]
     },
     "mcq-1b9947447ef263b529e44bd0": {
       "sitting": "2020",
@@ -1045,11 +1115,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Standards of Medical Care in Diabetes—2020",
       "questionRef": "Standards of Medical Care in Diabetes—2020",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ada-older-adults-2026",
+          "label": "ADA Standards of Care, Older Adults (2026 card)"
+        }
+      ]
     },
     "mcq-85190c8c8b3e355b84d145cd": {
       "sitting": "2020",
@@ -1073,11 +1150,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-cycle",
+          "label": "חוק החולה הנוטה למות, סעיפים 15, 21, 23"
+        }
+      ]
     },
     "mcq-a699e7fd3c5f532783da5870": {
       "sitting": "2020",
@@ -1101,11 +1185,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
       "questionRef": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-enduring",
+          "label": "ייפוי כוח מתמשך: הפעלה, משרד הבריאות 07.08.2023, עמ׳ 1"
+        }
+      ]
     },
     "mcq-4b4070c930367032e194dba4": {
       "sitting": "2020",
@@ -1161,11 +1252,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "המלצות ועד המותב — חוק החולה הנוטה למות",
       "questionRef": "המלצות ועד המותב — חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "67",
+          "anchor": "ch67-il-feeding",
+          "label": "המלצות מותב הוועדה הארצית (PEG בקיהיון), עמ׳ 5–6"
+        }
+      ]
     },
     "mcq-766aecb1c1359ae07b51af4b": {
       "sitting": "2020",
@@ -1204,11 +1302,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Israel Ad Hoc COVID-19 Committee",
       "questionRef": "Israel Ad Hoc COVID-19 Committee",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "72",
+          "anchor": "ch72-il-triage",
+          "label": "Clarfield וחב׳, המלצות הוועדה הישראלית לקורונה, 2020"
+        }
+      ]
     },
     "mcq-0f379d4cc1e8545a79a292fb": {
       "sitting": "2020",
@@ -1253,11 +1358,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "קביעת הסטטוס של חולה לצורך העברתו למסגרת אשפוז אחרת",
       "questionRef": "קביעת הסטטוס של חולה לצורך העברתו למסגרת אשפוז אחרת",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "17",
+          "anchor": "ch17-il-authority",
+          "label": "חוזר 26/2010, סעיפים 3–4.1: סמכות ואישור לקוד"
+        }
+      ]
     },
     "mcq-985fc997b31032490b29395b": {
       "sitting": "2020",
@@ -1315,11 +1427,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Summative Effects of Vascular Risk Factors",
       "questionRef": "Summative Effects of Vascular Risk Factors",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "59s",
+          "anchor": "ch59s-lee-2020",
+          "label": "Lee et al., vascular risk factors and progression of Alzheimer disease, 2020"
+        }
+      ]
     },
     "mcq-f7cdd68518d6671b51791c12": {
       "sitting": "2020",
@@ -1328,11 +1447,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "בחירת מוסד האשפוז המתאים לקשיש ושיקום רפואי בקשיש",
       "questionRef": "בחירת מוסד האשפוז המתאים לקשיש ושיקום רפואי בקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.1–5.3: התוויות ומצבים שאינם התוויות נגד"
+        }
+      ]
     },
     "mcq-9af80dd50d3021366172470f": {
       "sitting": "2020",
@@ -1341,11 +1467,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות: בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "laws",
+          "anchor": "law-card-circular-8-2018",
+          "label": "חוזר מנכ״ל 8/2018, השתתפות המטופל וילדיו במימון אשפוז סיעודי"
+        }
+      ]
     },
     "mcq-c94fa29e4b2ba5f1c341cbc1": {
       "sitting": "2020",
@@ -1354,11 +1487,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "בני 65+ בישראל",
       "questionRef": "בני 65+ בישראל",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "2s",
+          "anchor": "ch2s-il-aging",
+          "label": "שנתון ברוקדייל, בני 80 ומעלה מתוך בני 65 ומעלה: 2015, 2023 ותחזית 2035"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: בני 65+ בישראל. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-aa26bdef996a98dd1c649114": {
@@ -1401,11 +1541,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "בני 65+ בישראל",
       "questionRef": "בני 65+ בישראל",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "17",
+          "anchor": "ch17-il-community",
+          "label": "ברוקדייל, רישום במחלקות לשירותים חברתיים וגמלת סיעוד"
+        }
+      ]
     },
     "mcq-ed04f987b65bb44e392ebaeb": {
       "sitting": "2020",
@@ -1430,11 +1577,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Choosing Wisely",
       "questionRef": "Choosing Wisely",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ags-choosing-wisely-2014",
+          "label": "AGS Choosing Wisely 2014, anorexia and weight loss"
+        }
+      ]
     },
     "mcq-7c2dad0adf8d1917ff506524": {
       "sitting": "2020",
@@ -1602,11 +1756,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "חוזר מינהל רפואה — מינוי אפוטרופוס על גופו של אדם",
       "questionRef": "חוזר מינהל רפואה — מינוי אפוטרופוס על גופו של אדם",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "26",
+          "anchor": "ch26-certificate",
+          "label": "חוזר מינהל רפואה 10/2006, סעיף 9.3.1"
+        }
+      ]
     },
     "mcq-5fc8a91de7d78511b9bbba72": {
       "sitting": "2021-Dec",
@@ -1660,11 +1821,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "חוק החולה הנוטה למות; section not specified",
       "questionRef": "חוק החולה הנוטה למות; section not specified",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-planning",
+          "label": "חוק החולה הנוטה למות, סעיפים 30–34, 37–38"
+        }
+      ]
     },
     "mcq-df7467a91c55e65d07e6d730": {
       "sitting": "2021-Dec",
@@ -1704,11 +1872,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "2s",
+          "anchor": "ch2s-il-income",
+          "label": "שנתון ברוקדייל, מקבלי השלמת הכנסה 2005–2024"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-88049e9258702f86458e6b46": {
@@ -1769,11 +1944,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
       "questionRef": "ייפוי כוח מתמשך — חוק הכשרות המשפטית והאפוטרופסות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-enduring",
+          "label": "ייפוי כוח מתמשך: הפעלה, משרד הבריאות 07.08.2023, עמ׳ 1"
+        }
+      ]
     },
     "mcq-7c85e40d5ccc8aaa1481c211": {
       "sitting": "2021-Dec",
@@ -1782,11 +1964,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Dementia prevention, intervention, and care",
       "questionRef": "Dementia prevention, intervention, and care",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-lancet-dementia-2024",
+          "label": "Lancet Commission on dementia, 2024 update of the 2020 report"
+        }
+      ]
     },
     "mcq-15cb6cf6f024d61f71bb1c94": {
       "sitting": "2021-Dec",
@@ -1875,11 +2064,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "חוק החולה הנוטה למות; section not specified",
       "questionRef": "חוק החולה הנוטה למות; section not specified",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-capacity",
+          "label": "חוק החולה הנוטה למות, סעיפים 3, 6–7"
+        }
+      ]
     },
     "mcq-dd84ab2a8a962111bd9b32b2": {
       "sitting": "2021-Dec",
@@ -1937,11 +2133,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "קביעת הסטטוס של חולה לצורך העברתו",
       "questionRef": "קביעת הסטטוס של חולה לצורך העברתו",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "17",
+          "anchor": "ch17-il-authority",
+          "label": "חוזר 26/2010, סעיפים 3–4.1: סמכות ואישור לקוד"
+        }
+      ]
     },
     "mcq-16901cf73d684c18a48a5302": {
       "sitting": "2021-Dec",
@@ -2127,12 +2330,19 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "FIM",
       "questionRef": "FIM",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "55"
+      "bankChapter": "55",
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-fim-limits",
+          "label": "אומדן FIM, פער מוטורי–קוגניטיבי"
+        }
+      ]
     },
     "mcq-584efd4ae05bbe5c48d0409f": {
       "sitting": "2021-Dec",
@@ -2141,11 +2351,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
       "questionRef": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.2–5.3: בעיה חריפה הדוחה שיקום"
+        }
+      ]
     },
     "mcq-5b3939c33f45491551d8ea87": {
       "sitting": "2021-Dec",
@@ -2154,11 +2371,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Management of Acute Hip Fracture",
       "questionRef": "Management of Acute Hip Fracture",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-acute-hip-fracture-2017",
+          "label": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017"
+        }
+      ]
     },
     "mcq-df5594e108f43358e8380f42": {
       "sitting": "2021-Dec",
@@ -2182,11 +2406,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Management of Acute Hip Fracture",
       "questionRef": "Management of Acute Hip Fracture",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-acute-hip-fracture-2017",
+          "label": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017"
+        }
+      ]
     },
     "mcq-7a1406b4b7eebfa0139f33f4": {
       "sitting": "2021-Dec",
@@ -2195,11 +2426,13 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Gait in the Elderly, Fall Prevention",
       "questionRef": "Gait in the Elderly, Fall Prevention",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "9"
+      ]
     },
     "mcq-d45a5cf2195ae867feb692a3": {
       "sitting": "2021-Dec",
@@ -2257,11 +2490,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Advanced Dementia",
       "questionRef": "Advanced Dementia",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-mitchell-advanced-dementia-2015",
+          "label": "Mitchell, Advanced Dementia, NEJM 2015"
+        }
+      ]
     },
     "mcq-e2f476b23df1d76c68961d12": {
       "sitting": "2021-Dec",
@@ -2520,11 +2760,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Standards of Medical Care in Diabetes—2020",
       "questionRef": "Standards of Medical Care in Diabetes—2020",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ada-older-adults-2026",
+          "label": "ADA Standards of Care, Older Adults (2026 card)"
+        }
+      ]
     },
     "mcq-8bb3225a8c4eb0919527c5c1": {
       "sitting": "2021-Dec",
@@ -2550,11 +2797,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "חוק החולה הנוטה למות; section not specified",
       "questionRef": "חוק החולה הנוטה למות; section not specified",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-close",
+          "label": "חוק החולה הנוטה למות, סעיפים 3, 5(ג)"
+        }
+      ]
     },
     "mcq-a7281baa9e47a1ae8a80819e": {
       "sitting": "2021-Dec",
@@ -2578,11 +2832,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
       "questionRef": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.2–5.3: פצע לחץ, זונדה וזיהום חריף"
+        }
+      ]
     },
     "mcq-392a084da2a4b39dd0a1eaed": {
       "sitting": "2021-Dec",
@@ -2607,11 +2868,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-road",
+          "label": "שנתון ברוקדייל 2024, עמ׳ 36: נפגעי תאונות דרכים"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-453eb1451ecfa285a10933de": {
@@ -2669,11 +2937,18 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "שיקום רפואי לקשיש",
       "questionRef": "שיקום רפואי לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיף 6: מי מחליט על שיקום"
+        }
+      ]
     },
     "mcq-91b98ca785a73e91ef64d8b4": {
       "sitting": "2021-Dec",
@@ -2826,11 +3101,18 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "בני 65+ בישראל",
       "questionRef": "בני 65+ בישראל",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "2s",
+          "anchor": "ch2s-il-living",
+          "label": "שנתון ברוקדייל, הסדרי מגורים: בני 65 ומעלה עם ילדים"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: בני 65+ בישראל. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-efb2165a67b659aa508edeff": {
@@ -2871,11 +3153,13 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Harrison · p. 860",
       "questionRef": "Harrison · p. 860",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "104"
+      ]
     },
     "mcq-81577a261d274597c2f04b65": {
       "sitting": "2021-Dec",
@@ -3288,11 +3572,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Pressure Ulcers — Wound Care Products",
       "questionRef": "GRS — Pressure Ulcers — Wound Care Products",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "46"
+      ]
     },
     "mcq-e3641c7ad953ca3a3d403746": {
       "sitting": "2022-Jun",
@@ -3301,11 +3587,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Hematology",
       "questionRef": "GRS — Hematology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": [],
+      "chapters": [
+        "27"
+      ],
       "bankChapter": "94",
       "bankChapterTitle": "Aging of the Hematopoietic System and Anemia"
     },
@@ -3334,8 +3622,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "IMA: חוק (law; title not specified in the reference row)",
       "questionRef": "IMA: חוק (law; title not specified in the reference row)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -3355,11 +3643,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Heart Failure",
       "questionRef": "GRS — Heart Failure",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "76"
+      ]
     },
     "mcq-f547478edb34790220a0c2ec": {
       "sitting": "2022-Jun",
@@ -3386,11 +3676,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Nephrology — Acute Kidney Injury",
       "questionRef": "GRS — Nephrology — Acute Kidney Injury",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "83s",
+          "anchor": "ch83s-sglt2-aki",
+          "label": "Drugs and acute kidney injury, KDIGO 2024"
+        }
+      ]
     },
     "mcq-7b6cc300fca7b2feb736490d": {
       "sitting": "2022-Jun",
@@ -3399,11 +3696,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Perioperative Care",
       "questionRef": "GRS — Perioperative Care",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "27",
+          "anchor": "ch27-stress-imaging",
+          "label": "Choosing a preoperative stress test, AHA/ACC 2024"
+        }
+      ]
     },
     "mcq-34851c7f12c60ea021445215": {
       "sitting": "2022-Jun",
@@ -3412,11 +3716,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "חוק הכשרות המשפטית והאפוטרופסות",
       "questionRef": "חוק הכשרות המשפטית והאפוטרופסות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "7",
+          "anchor": "ch7-law-enduring",
+          "label": "ייפוי כוח מתמשך: הפעלה, משרד הבריאות 07.08.2023, עמ׳ 1"
+        }
+      ]
     },
     "mcq-367e30a2ed9b80657da3ed48": {
       "sitting": "2022-Jun",
@@ -3425,11 +3736,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Hematology — Thrombocytopenia",
       "questionRef": "GRS — Hematology — Thrombocytopenia",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "96"
+      ]
     },
     "mcq-ad6d7a87fc32ca548731a09f": {
       "sitting": "2022-Jun",
@@ -3438,11 +3751,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Oncology",
       "questionRef": "GRS — Oncology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "11"
+      ]
     },
     "mcq-e67fa2aa6374604736fbf3dd": {
       "sitting": "2022-Jun",
@@ -3451,11 +3766,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-ng-0-2-1-6",
+          "label": "נוהל 0.2.1, הגדרות 4–6 ו־11: תשוש, סיעודי, תשוש נפש ונכה נפש"
+        }
+      ]
     },
     "mcq-d7379922f12176eafcb6759f": {
       "sitting": "2022-Jun",
@@ -3464,11 +3786,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Endocrinology — Adrenal Insufficiency",
       "questionRef": "GRS — Endocrinology — Adrenal Insufficiency",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": [],
+      "chapters": [
+        "97"
+      ],
       "bankChapter": "97",
       "bankChapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
       "referenceNote": "The bibliography names GRS Endocrinology, Adrenal Insufficiency. The bank topic is adrenal insufficiency in Chapter 97. No eighth-edition page is cited."
@@ -3480,11 +3804,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Pulmonology — Idiopathic Pulmonary Fibrosis",
       "questionRef": "GRS — Pulmonology — Idiopathic Pulmonary Fibrosis",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "67",
+          "anchor": "ch67-ipf",
+          "label": "Palliative care in idiopathic pulmonary fibrosis, NICE QS79"
+        }
+      ]
     },
     "mcq-0bc3f87851eec6c1dbe14f6a": {
       "sitting": "2022-Jun",
@@ -3493,11 +3824,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Preoperative Care",
       "questionRef": "GRS — Preoperative Care",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "27",
+          "anchor": "ch27-clopidogrel",
+          "label": "Clopidogrel before surgery after coronary stenting, AHA/ACC 2024"
+        }
+      ]
     },
     "mcq-709d9ab5d0c401eb1452d6ac": {
       "sitting": "2022-Jun",
@@ -3521,12 +3859,19 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Dermatology — Xerosis",
       "questionRef": "GRS — Dermatology — Xerosis",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null
+      "bankChapter": null,
+      "relatedTeaching": [
+        {
+          "chapter": "46s",
+          "anchor": "ch46s-asteatotic-eczema",
+          "label": "Asteatotic eczema, DermNet"
+        }
+      ]
     },
     "mcq-bec9f7bc700b6732cb9a08cd": {
       "sitting": "2022-Jun",
@@ -3550,11 +3895,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "חוזר משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
       "questionRef": "חוזר משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיף 7: מתי נדרש שיקום באשפוז"
+        }
+      ]
     },
     "mcq-fb38ffdddc5df94e127de7f1": {
       "sitting": "2022-Jun",
@@ -3563,11 +3915,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 3120 · Table 427-1",
       "questionRef": "Harrison · p. 3120 · Table 427-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "61"
+      ]
     },
     "mcq-f1b068fb860ad775dde65af8": {
       "sitting": "2022-Jun",
@@ -3621,11 +3975,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "2019 AGS Beers Criteria",
       "questionRef": "2019 AGS Beers Criteria",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-beers-2023",
+          "label": "AGS Beers Criteria 2023, proton pump inhibitors"
+        }
+      ]
     },
     "mcq-c0cc138e1a6ccfd5eaa9fa9d": {
       "sitting": "2022-Jun",
@@ -3664,11 +4025,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Syncope + Gastroenterology",
       "questionRef": "GRS — Syncope + Gastroenterology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "85"
+      ]
     },
     "mcq-4aa2c99dfcccf398fd3aa8c9": {
       "sitting": "2022-Jun",
@@ -3692,11 +4055,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Oncology",
       "questionRef": "GRS — Oncology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "88"
+      ]
     },
     "mcq-56a18f5157de81e337b3769d": {
       "sitting": "2022-Jun",
@@ -3705,11 +4070,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Older Adults: Standards of Medical Care in Diabetes",
       "questionRef": "Older Adults: Standards of Medical Care in Diabetes",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ada-older-adults-2026",
+          "label": "ADA Standards of Care, Older Adults (2026 card)"
+        }
+      ]
     },
     "mcq-96c14291d2e808ba8a7b3d45": {
       "sitting": "2022-Jun",
@@ -3718,11 +4090,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Prognostication — Table 1",
       "questionRef": "GRS — Prognostication — Table 1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "11"
+      ]
     },
     "mcq-c5345b7ff1fe72dfb2afcbb8": {
       "sitting": "2022-Jun",
@@ -3749,11 +4123,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "72",
+          "anchor": "ch72-il-emergency",
+          "label": "חוק החולה הנוטה למות, סעיפים 8(ב), 18"
+        }
+      ]
     },
     "mcq-f3014e4124339403b1e47209": {
       "sitting": "2022-Jun",
@@ -3841,11 +4222,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Rheumatology + Heart Failure",
       "questionRef": "GRS — Rheumatology + Heart Failure",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "101"
+      ]
     },
     "mcq-e2a9158c86980c885a07c5d2": {
       "sitting": "2022-Jun",
@@ -3934,11 +4317,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Psychology of Aging",
       "questionRef": "GRS — Psychology of Aging",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": [],
+      "chapters": [
+        "57"
+      ],
       "bankChapter": null
     },
     "mcq-b46cd8ffb128f21dac24b95e": {
@@ -3964,11 +4349,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · pp. 3126-3127",
       "questionRef": "Harrison · pp. 3126-3127",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "61"
+      ]
     },
     "mcq-22ad374d60860dc3b36fced5": {
       "sitting": "2022-Jun",
@@ -3977,11 +4364,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Mitchell SL. Advanced dementia. N Engl J Med.",
       "questionRef": "Mitchell SL. Advanced dementia. N Engl J Med.",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-mitchell-advanced-dementia-2015",
+          "label": "Mitchell, Advanced Dementia, NEJM 2015"
+        }
+      ]
     },
     "mcq-5b7cd8474f47b3387f03b012": {
       "sitting": "2022-Jun",
@@ -4005,11 +4399,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 404",
       "questionRef": "Harrison · p. 404",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": [],
+      "chapters": [
+        "102"
+      ],
       "referenceNote": "The 2022 list prints “Harrison 404.” Chapter 404 in Harrison 20e is Osteoporosis. This is a related topic in this reader, with no official Hazzard printed page."
     },
     "mcq-cae00a287bb5d67f443b04bb": {
@@ -4019,11 +4415,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Dementia prevention, intervention, and care: 2020 report",
       "questionRef": "Dementia prevention, intervention, and care: 2020 report",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-lancet-dementia-2024",
+          "label": "Lancet Commission on dementia, 2024 update of the 2020 report"
+        }
+      ]
     },
     "mcq-b50ef7b89d34aea2228e11f4": {
       "sitting": "2022-Jun",
@@ -4077,11 +4480,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Heart Failure",
       "questionRef": "GRS — Heart Failure",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch270",
+          "label": "Harrison 22e, ch. 270, extracardiac clues to ATTR amyloidosis"
+        }
+      ]
     },
     "mcq-58097bd742d304c155cd4494": {
       "sitting": "2022-Jun",
@@ -4090,11 +4500,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Hypertension — Table 1",
       "questionRef": "GRS — Hypertension — Table 1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "74"
+      ]
     },
     "mcq-d764e07a9fdb51c47a768144": {
       "sitting": "2022-Jun",
@@ -4118,11 +4530,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "קשרי בית חולים גריאטרי סיעודי עם קופות החולים",
       "questionRef": "קשרי בית חולים גריאטרי סיעודי עם קופות החולים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "17",
+          "anchor": "ch17-il-benefits",
+          "label": "נוהל 0.4.4, סעיפים 4.2 ו־5–6: שירותי קופת החולים"
+        }
+      ]
     },
     "mcq-b64b2a93425c5569d9a155e6": {
       "sitting": "2022-Jun",
@@ -4131,11 +4550,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Nephrology — Chronic Kidney Disease",
       "questionRef": "GRS — Nephrology — Chronic Kidney Disease",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "94",
+          "anchor": "ch94-intravenous",
+          "label": "Anemia in CKD, when to start an ESA (KDIGO 2026)"
+        }
+      ]
     },
     "mcq-e3c3ec0e57070e39c010d2fe": {
       "sitting": "2022-Jun",
@@ -4144,11 +4570,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "נוהל טיפול בזקנים נפגעי התעמרות",
       "questionRef": "נוהל טיפול בזקנים נפגעי התעמרות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "48",
+          "anchor": "ch48-il-interview",
+          "label": "חוזר מנכ״ל 22/03, סעיף 8.1 ונספח 1ב: סימני התעמרות נפשית"
+        }
+      ]
     },
     "mcq-45749d681803996f9d8c2392": {
       "sitting": "2022-Jun",
@@ -4157,11 +4590,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Pressure Injuries and Wound Care",
       "questionRef": "GRS — Pressure Injuries and Wound Care",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "46"
+      ]
     },
     "mcq-f121837cfb50e262575eef98": {
       "sitting": "2022-Jun",
@@ -4188,11 +4623,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "בני 65+ בישראל — לקט נתונים אינפוגרפי 2020",
       "questionRef": "בני 65+ בישראל — לקט נתונים אינפוגרפי 2020",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-care",
+          "label": "שנתון ברוקדייל, עמ׳ 41: גמלת סיעוד בגיל 85 ומעלה"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: בני 65+ בישראל — לקט נתונים אינפוגרפי 2020. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-644ec3dbed6cc9d59591d245": {
@@ -4234,11 +4676,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Heart Failure",
       "questionRef": "GRS — Heart Failure",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "76"
+      ]
     },
     "mcq-3cb8fac0718a2905aacae94c": {
       "sitting": "2022-Jun",
@@ -4293,11 +4737,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Rheumatology",
       "questionRef": "GRS — Rheumatology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "100"
+      ]
     },
     "mcq-a7798f290b31f35764fbf6d8": {
       "sitting": "2022-Jun",
@@ -4306,11 +4752,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 967",
       "questionRef": "Harrison · p. 967",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "104"
+      ]
     },
     "mcq-b12477251a8488577c30c601": {
       "sitting": "2022-Jun",
@@ -4319,11 +4767,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Infectious Diseases",
       "questionRef": "GRS — Infectious Diseases",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "11s",
+          "anchor": "ch11s-meningococcal",
+          "label": "Meningococcal vaccination in adults"
+        }
+      ]
     },
     "mcq-6ae30a391bf09c01f274cc21": {
       "sitting": "2022-Jun",
@@ -4332,11 +4787,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Oncology",
       "questionRef": "GRS — Oncology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "88"
+      ]
     },
     "mcq-d0c122ff80001a3a8a9c3490": {
       "sitting": "2022-Jun",
@@ -4425,11 +4882,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Gastroenterology — Gastroesophageal Reflux",
       "questionRef": "GRS — Gastroenterology — Gastroesophageal Reflux",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "85"
+      ]
     },
     "mcq-5b0c5d8693a2a6b69ff477c9": {
       "sitting": "2022-Jun",
@@ -4438,11 +4897,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Management of Acute Hip Fracture",
       "questionRef": "Management of Acute Hip Fracture",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-acute-hip-fracture-2017",
+          "label": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017"
+        }
+      ]
     },
     "mcq-75f20a243f65f847ffef005f": {
       "sitting": "2022-Jun",
@@ -4531,11 +4997,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · pp. 3127-3128",
       "questionRef": "Harrison · pp. 3127-3128",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "61"
+      ]
     },
     "mcq-ac5dbf93b93126b7b23d4967": {
       "sitting": "2022-Jun",
@@ -4575,11 +5043,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Pressure Injuries and Wound Care",
       "questionRef": "GRS — Pressure Injuries and Wound Care",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "46"
+      ]
     },
     "mcq-c6b00b5d138b700320dd560b": {
       "sitting": "2022-Jun",
@@ -4588,11 +5058,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · pp. 1356-1357",
       "questionRef": "Harrison · pp. 1356-1357",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "107"
+      ]
     },
     "mcq-39daaaaa01ff78a8a4d73bcf": {
       "sitting": "2022-Jun",
@@ -4617,11 +5089,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "17",
+          "anchor": "ch17-il-authority",
+          "label": "חוזר 26/2010, סעיפים 3–4.1: סמכות ואישור לקוד"
+        }
+      ]
     },
     "mcq-98b49863a810b2eb913c19a8": {
       "sitting": "2022-Jun",
@@ -4646,11 +5125,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות — בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-complex-nursing",
+          "label": "נוהל 0.2.1, הגדרה 7: מטופל סיעודי מורכב, שבעת המצבים"
+        }
+      ]
     },
     "mcq-4d0d80bd3f778a9252f39413": {
       "sitting": "2022-Jun",
@@ -4659,12 +5145,15 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Rheumatology",
       "questionRef": "GRS — Rheumatology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null
+      "bankChapter": null,
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-8c6249eede6e862a64792745": {
       "sitting": "2022-Jun",
@@ -4673,11 +5162,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Cardiovascular Disease",
       "questionRef": "GRS — Cardiovascular Disease",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "74"
+      ]
     },
     "mcq-76c3fe4d0034388d48825975": {
       "sitting": "2022-Jun",
@@ -4686,11 +5177,18 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Rehabilitation Clinical Handbook 2020 · p. 7",
       "questionRef": "Rehabilitation Clinical Handbook 2020 · p. 7",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ebrsr-2020-ch1",
+          "label": "Teasell, Stroke Rehabilitation Clinician Handbook 2020"
+        }
+      ]
     },
     "mcq-54dfe84830860d7279d79548": {
       "sitting": "2022-Jun",
@@ -4699,11 +5197,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 2956",
       "questionRef": "Harrison · p. 2956",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "51"
+      ]
     },
     "mcq-b53c26359f2994f24955cccd": {
       "sitting": "2022-Jun",
@@ -4712,12 +5212,19 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "GRS — Dermatology",
       "questionRef": "GRS — Dermatology",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null
+      "bankChapter": null,
+      "relatedTeaching": [
+        {
+          "chapter": "32s",
+          "anchor": "ch32s-pemphigoid-mucosa",
+          "label": "Bullous pemphigoid, mucosal involvement"
+        }
+      ]
     },
     "mcq-d852902c476364b525be2fb0": {
       "sitting": "2023-Jun",
@@ -4831,8 +5338,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12",
       "questionRef": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -4949,17 +5456,16 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Time to Clinical Benefit — JAMA, June 2022",
       "questionRef": "Time to Clinical Benefit — JAMA, June 2022",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "relatedTeaching": [
         {
-          "chapter": "79",
-          "page": 1223,
-          "anchor": "ch79-intensive-time",
-          "label": "Related Hazzard 8e teaching, p. 1223, individualizing the systolic target"
+          "chapter": "79s",
+          "anchor": "ch79s-time-to-benefit",
+          "label": "Chen, time to benefit of intensive blood pressure lowering, 2022"
         }
       ]
     },
@@ -5082,8 +5588,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "בחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "בחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -5306,8 +5812,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -5363,11 +5869,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "ADA Older Adults · Table 13-2",
       "questionRef": "ADA Older Adults · Table 13-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ada-older-adults-2026",
+          "label": "ADA Standards of Care, Older Adults (2026 card)"
+        }
+      ]
     },
     "mcq-6bdf0a9ecbc4429ad722fe0c": {
       "sitting": "2023-Jun",
@@ -5376,11 +5889,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-function",
+          "label": "שנתון ברוקדייל, קושי בהליכה בגיל 75 ומעלה"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-26e8f15baa3a145e21c8d533": {
@@ -6041,8 +6561,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17",
       "questionRef": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -6092,8 +6612,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Mobility Assessment in Older Adults",
       "questionRef": "Mobility Assessment in Older Adults",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -6685,11 +7205,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "ADA Older Adults · Figure 13.1",
       "questionRef": "ADA Older Adults · Figure 13.1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ada-older-adults-2026",
+          "label": "ADA Standards of Care, Older Adults (2026 card)"
+        }
+      ]
     },
     "mcq-2300745d4729a76c5c6eaf36": {
       "sitting": "2023-Jun",
@@ -7020,8 +7547,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "נוהל טיפול בזקנים נפגעי התעמרות",
       "questionRef": "נוהל טיפול בזקנים נפגעי התעמרות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7075,8 +7602,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7135,8 +7662,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "קביעת מצב תפקודי (סטטוס) של חולה המאושפז בבית חולים כללי",
       "questionRef": "קביעת מצב תפקודי (סטטוס) של חולה המאושפז בבית חולים כללי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7156,8 +7683,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "חוק החולה הנוטה למות; מינוי אפוטרופוס",
       "questionRef": "חוק החולה הנוטה למות; מינוי אפוטרופוס",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7207,11 +7734,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "אמות מידה למתן טיפול שיקומי לקשישים",
       "questionRef": "אמות מידה למתן טיפול שיקומי לקשישים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.2–5.3: שיתוף פעולה כתנאי"
+        }
+      ]
     },
     "mcq-4b44b39c5b0c8af6453401f9": {
       "sitting": "2023-Jun",
@@ -7220,8 +7754,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "קשרי בית חולים גריאטרי סיעודי עם קופות החולים",
       "questionRef": "קשרי בית חולים גריאטרי סיעודי עם קופות החולים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7241,8 +7775,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "פקודת התעבורה",
       "questionRef": "פקודת התעבורה",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7262,11 +7796,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-life",
+          "label": "שנתון ברוקדייל 2024, עמ׳ 131: תוחלת החיים של נשים וגברים"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-d916d6ad3dc4260447e9cfc6": {
@@ -7907,8 +8448,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA: source unspecified (X)",
       "questionRef": "IMA: source unspecified (X)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -8348,11 +8889,18 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA: source unspecified (X)",
       "questionRef": "IMA: source unspecified (X)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-mitchell-advanced-dementia-2015",
+          "label": "Mitchell, Advanced Dementia, NEJM 2015"
+        }
+      ],
       "referenceNote": "Earlier bank attribution (not printed in the IMA row; unverified): Mitchell SL. Advanced Dementia."
     },
     "mcq-f297a4ae2b83c4e68890a250": {
@@ -9216,11 +9764,18 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA: source unspecified (X)",
       "questionRef": "IMA: source unspecified (X)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.2–5.3: שיתוף פעולה כתנאי"
+        }
+      ],
       "referenceNote": "Earlier bank attribution (not printed in the IMA row; unverified): משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים"
     },
     "mcq-18490c5933b53a866c445587": {
@@ -9315,8 +9870,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA reference list: X (source not specified); see question paper",
       "questionRef": "IMA reference list: X (source not specified); see question paper",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -9499,8 +10054,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA: source unspecified (X)",
       "questionRef": "IMA: source unspecified (X)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -9628,11 +10183,14 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "IMA reference list: X (source not specified); see question paper",
       "questionRef": "IMA reference list: X (source not specified); see question paper",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "437"
+      ]
     },
     "mcq-5f192d8d33ffd433758e1fc3": {
       "sitting": "2024-May",
@@ -11116,11 +11674,18 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "לקט נתונים אינפוגרפי · p. 39",
       "questionRef": "לקט נתונים אינפוגרפי · p. 39",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "2s",
+          "anchor": "ch2s-il-income",
+          "label": "שנתון ברוקדייל, מקבלי השלמת הכנסה 2005–2024"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי · p. 39. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-de35ec8f8613614fad033467": {
@@ -11130,11 +11695,18 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 15",
       "questionRef": "Stroke Rehabilitation Clinician Handbook 2020 · p. 15",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-ebrsr-2020-ch1",
+          "label": "Teasell, Stroke Rehabilitation Clinician Handbook 2020"
+        }
+      ]
     },
     "mcq-ff32d387904a513e1d0cd5a1": {
       "sitting": "2024-Sep",
@@ -11161,8 +11733,8 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
       "questionRef": "ייפוי כוח מתמשך בחולים במקרים דחופים 2023; חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -11397,16 +11969,16 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "חוזר משרד הבריאות — קביעת סטטוס",
       "questionRef": "חוזר משרד הבריאות — קביעת סטטוס",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "relatedTeaching": [
         {
-          "chapter": "17",
-          "anchor": "ch17-il-mental",
-          "label": "סל שיקום בבריאות הנפש ומסגרות הדיור"
+          "chapter": "law",
+          "anchor": "law-ng-0-2-1-11",
+          "label": "נוהל 0.2.1, הגדרות 4–6 ו־11: תשוש, סיעודי, תשוש נפש ונכה נפש"
         }
       ],
       "referenceNote": "The bibliography labels this entry חוקים / חוק הגדרת סטטוס. The mental health rehabilitation pathway is related teaching."
@@ -11418,8 +11990,8 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 11",
       "questionRef": "Stroke Rehabilitation Clinician Handbook 2020 · p. 11",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -11669,11 +12241,18 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Advanced Dementia",
       "questionRef": "Advanced Dementia",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-mitchell-advanced-dementia-2015",
+          "label": "Mitchell, Advanced Dementia, NEJM 2015"
+        }
+      ]
     },
     "mcq-a02930b506592f438ff8cb02": {
       "sitting": "2024-Sep",
@@ -11682,8 +12261,8 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "חוזר משרד הבריאות — קביעת סטטוס",
       "questionRef": "חוזר משרד הבריאות — קביעת סטטוס",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -11946,13 +12525,20 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Harrison · ch. 59 · pp. 402-403",
       "questionRef": "Harrison · ch. 59 · pp. 402-403",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": null,
-      "bankChapterTitle": "Harrison · ch. 59 (printed reference)"
+      "bankChapterTitle": "Harrison · ch. 59 (printed reference)",
+      "relatedTeaching": [
+        {
+          "chapter": "32s",
+          "anchor": "ch32s-bullous-pemphigoid",
+          "label": "Bullous pemphigoid, skin signs"
+        }
+      ]
     },
     "mcq-a48ff09dba8d7490a501c290": {
       "sitting": "2024-Sep",
@@ -12178,11 +12764,18 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-hospital",
+          "label": "שנתון ברוקדייל 2024, עמ׳ 136: חלקם של בני 65 ומעלה באשפוזים"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-6830feff40ac5bbc0903e834": {
@@ -12411,11 +13004,18 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "אמות מידה למתן טיפול שיקומי לזקנים",
       "questionRef": "אמות מידה למתן טיפול שיקומי לזקנים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר 4/2009, אמות מידה לשיקום קשישים, סעיפים 5.2–5.3: שיתוף פעולה כתנאי"
+        }
+      ]
     },
     "mcq-e0b0fade0816cdb5edd41071": {
       "sitting": "2024-Sep",
@@ -12734,11 +13334,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
       "questionRef": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-lancet-dementia-2024",
+          "label": "Lancet Commission on dementia, 2024 update of the 2020 report"
+        }
+      ]
     },
     "mcq-2a6291bad9a3b4e07c81b32e": {
       "sitting": "2023-Jun",
@@ -12747,11 +13354,18 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
       "questionRef": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-lancet-dementia-2024",
+          "label": "Lancet Commission on dementia, 2024 update of the 2020 report"
+        }
+      ]
     },
     "mcq-a41da8d2368fbd84594bf843": {
       "sitting": "2022-Jun",
@@ -13195,11 +13809,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)",
       "questionRef": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-dementia-prevention-treatment-2024",
+          "label": "Reuben, Dementia Prevention and Treatment, JAMA Intern Med 2024"
+        }
+      ]
     },
     "mcq-9dcabfcf87a03b3d498fce3d": {
       "sitting": "2026-Jun",
@@ -13367,11 +13988,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
       "questionRef": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-aa-2024",
+          "label": "Jack, Alzheimer's Association revised criteria, 2024"
+        }
+      ]
     },
     "mcq-c67df43fb4f95364375f911d": {
       "sitting": "2026-Jun",
@@ -13380,8 +14008,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Brookdale statistical yearbook · p. 135",
       "questionRef": "Brookdale statistical yearbook · p. 135",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -13556,15 +14184,14 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Beers Criteria",
       "questionRef": "Beers Criteria",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "relatedTeaching": [
         {
           "chapter": "77",
-          "page": 1202,
           "anchor": "ch77-beers-anticoagulant",
           "label": "Hazzard 8e, p. 1202, older adults and anticoagulant bleeding risk"
         }
@@ -13802,8 +14429,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Supplied hearing-loss article; title not specified in IMA list or question paper",
       "questionRef": "Supplied hearing-loss article; title not specified in IMA list or question paper",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -13940,11 +14567,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)",
       "questionRef": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-iwg-2024",
+          "label": "Dubois, IWG recommendation, JAMA Neurol 2024"
+        }
+      ]
     },
     "mcq-c6b6b0376463f87b97f47931": {
       "sitting": "2026-Jun",
@@ -14036,8 +14670,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
       "questionRef": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -14309,11 +14943,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
       "questionRef": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-vascog-2-wso-2025",
+          "label": "VasCog-2-WSO criteria, JAMA Neurol 2025"
+        }
+      ]
     },
     "mcq-4c7f1796411e5742b15b4aea": {
       "sitting": "2026-Jun",
@@ -14482,11 +15123,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Brookdale statistical yearbook · p. 132",
       "questionRef": "Brookdale statistical yearbook · p. 132",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-life",
+          "label": "שנתון ברוקדייל 2024, עמ׳ 132: תוחלת החיים בגיל 65"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: Brookdale statistical yearbook · p. 132. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-ec5cbb9f7b28b3e7733522d9": {
@@ -14531,11 +15179,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
       "questionRef": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-vascog-2-wso-2025",
+          "label": "VasCog-2-WSO criteria, JAMA Neurol 2025"
+        }
+      ]
     },
     "mcq-f065ded45c3214b7bc02b061": {
       "sitting": "2026-Jun",
@@ -14745,11 +15400,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
       "questionRef": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-aa-2024",
+          "label": "Jack, Alzheimer's Association revised criteria, 2024"
+        }
+      ]
     },
     "mcq-36c1dda6663cb9192906f6ae": {
       "sitting": "2026-Jun",
@@ -14803,11 +15465,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Beers Criteria",
       "questionRef": "Beers Criteria",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-beers-2023",
+          "label": "AGS Beers Criteria 2023, clonidine"
+        }
+      ]
     },
     "mcq-5cc3bcb961bbfb9897e8af66": {
       "sitting": "2026-Jun",
@@ -15023,8 +15692,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "משרד הבריאות — חובת דיווח למרב״ד",
       "questionRef": "משרד הבריאות — חובת דיווח למרב״ד",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15158,8 +15827,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "קבלת החלטות נתמכת — חוק הכשרות המשפטית והאפוטרופסות; section not specified in IMA list",
       "questionRef": "קבלת החלטות נתמכת — חוק הכשרות המשפטית והאפוטרופסות; section not specified in IMA list",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15228,11 +15897,18 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "FIM",
       "questionRef": "FIM",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-fim",
+          "label": "אומדן FIM, רמות הדירוג 1–7"
+        }
+      ]
     },
     "mcq-7fbd59a824fc038d8fdb2a37": {
       "sitting": "2026-Jun",
@@ -15241,8 +15917,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "חוק החולה הנוטה למות — סעיף 17",
       "questionRef": "חוק החולה הנוטה למות — סעיף 17",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15297,8 +15973,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "חוק החולה הנוטה למות — סעיף 15",
       "questionRef": "חוק החולה הנוטה למות — סעיף 15",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15317,8 +15993,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד האשפוז המתאים לקשיש",
       "questionRef": "משרד הבריאות — קביעת סטטוס ובחירת מוסד האשפוז המתאים לקשיש",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15724,11 +16400,18 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "לקט נתונים אינפוגרפי",
       "questionRef": "לקט נתונים אינפוגרפי",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-brookdale-life",
+          "label": "שנתון ברוקדייל 2024, עמ׳ 35: דירוג תוחלת החיים בעולם"
+        }
+      ],
       "referenceNote": "Brookdale yearbook: לקט נתונים אינפוגרפי. Examined on an earlier edition; figures may differ from the required 2024 edition."
     },
     "mcq-67b7012b2c6b8397c06e1497": {
@@ -15839,8 +16522,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים",
       "questionRef": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -15883,11 +16566,18 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "van Dyck et al. Lecanemab in Early Alzheimer’s Disease.",
       "questionRef": "van Dyck et al. Lecanemab in Early Alzheimer’s Disease.",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "59s",
+          "anchor": "ch59s-lecanemab",
+          "label": "van Dyck, lecanemab in early Alzheimer disease, NEJM 2023"
+        }
+      ]
     },
     "mcq-c9d51b9f2f9b51f0a157938b": {
       "sitting": "2025-Jun",
@@ -16469,8 +17159,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -16543,8 +17233,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Cummings et al. Reduction and prevention of agitation in persons with neurocognitive disorders: an international psychogeriatric association consensus algorithm. · p. 6",
       "questionRef": "Cummings et al. Reduction and prevention of agitation in persons with neurocognitive disorders: an international psychogeriatric association consensus algorithm. · p. 6",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -16857,8 +17547,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -17073,8 +17763,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "חוק החולה הנוטה למות",
       "questionRef": "חוק החולה הנוטה למות",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -17128,11 +17818,18 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573",
       "questionRef": "Livingston et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet 2024;404:572–628. · p. 573",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-cited-lancet-dementia-2024",
+          "label": "Lancet Commission on dementia, 2024 update of the 2020 report"
+        }
+      ]
     },
     "mcq-57c893ac288cd17663b1e3c3": {
       "sitting": "2025-Jun",
@@ -17457,8 +18154,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9",
       "questionRef": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -17716,11 +18413,18 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים (IMA class: חוק)",
       "questionRef": "משרד הבריאות — קביעת סטטוס ובחירת מוסד אשפוז מתאים (IMA class: חוק)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "law",
+          "anchor": "law-mr-4-2009",
+          "label": "חוזר מינהל רפואה 4/2009, סעיפים 5 ו־7"
+        }
+      ]
     },
     "mcq-d3016371143763c986f9973c": {
       "sitting": "2025-Jun",
@@ -17800,11 +18504,18 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2",
       "questionRef": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-article-beers-2023",
+          "label": "AGS Beers Criteria 2023"
+        }
+      ]
     },
     "mcq-803bd75b3c3a8ecbbb228d97": {
       "sitting": "2025-Jun",
@@ -19467,11 +20178,18 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 308 · p. 2282",
       "questionRef": "Harrison · ch. 308 · p. 2282",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch326",
+          "label": "Harrison 22e, ch. 326 Glomerular Diseases"
+        }
+      ]
     },
     "mcq-9f445759f0fb24592f780558": {
       "sitting": "2025-Jun-Basic",
@@ -19732,11 +20450,18 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 131 · pp. 1040-1041",
       "questionRef": "Harrison · ch. 131 · pp. 1040-1041",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch135",
+          "label": "Harrison 22e, ch. 135 Infectious Arthritis"
+        }
+      ]
     },
     "mcq-a048ac58a4684acecde15357": {
       "sitting": "2025-Jun-Basic",
@@ -19908,11 +20633,18 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 239 · p. 1823 · Table 239-1",
       "questionRef": "Harrison · ch. 239 · p. 1823 · Table 239-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch246",
+          "label": "Harrison 22e, ch. 246 Physical Examination of the Cardiovascular System"
+        }
+      ]
     },
     "mcq-0aa5f686e3b59340f14db1f7": {
       "sitting": "2025-Jun-Basic",
@@ -20151,11 +20883,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 63 · p. 433 · Image 6",
       "questionRef": "Harrison · ch. 63 · p. 433 · Image 6",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch65",
+          "label": "Harrison 22e, ch. 65 Interpreting Peripheral Blood Smears"
+        }
+      ]
     },
     "mcq-41b1a62b093c33f3da636fb4": {
       "sitting": "2024-Sep-Basic",
@@ -20380,11 +21119,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 73 · pp. 573, 540",
       "questionRef": "Harrison · ch. 73 · pp. 573, 540",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch78",
+          "label": "Harrison 22e, ch. 78 Principles of Cancer Treatment"
+        }
+      ]
     },
     "mcq-4951f5b9e67db85f0a9ae213": {
       "sitting": "2024-Sep-Basic",
@@ -20473,11 +21219,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 293 · pp. 21,902,192 · Table 293-1",
       "questionRef": "Harrison · ch. 293 · pp. 21,902,192 · Table 293-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch304",
+          "label": "Harrison 22e, ch. 304 Interstitial Lung Disease"
+        }
+      ]
     },
     "mcq-13523c30343d2366ceefd494": {
       "sitting": "2024-Sep-Basic",
@@ -20502,11 +21255,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 337 · p. 2555",
       "questionRef": "Harrison · ch. 337 · p. 2555",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch348",
+          "label": "Harrison 22e, ch. 348 Evaluation of Liver Function"
+        }
+      ]
     },
     "mcq-116b6d95fc7148bc9c1ae24b": {
       "sitting": "2024-Sep-Basic",
@@ -20579,11 +21339,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 239 · pp. 1821-1822",
       "questionRef": "Harrison · ch. 239 · pp. 1821-1822",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch246",
+          "label": "Harrison 22e, ch. 246 Physical Examination of the Cardiovascular System"
+        }
+      ]
     },
     "mcq-fd62ae6e9175c023e5245b39": {
       "sitting": "2024-Sep-Basic",
@@ -20592,11 +21359,18 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 297 · pp. 2208-2209",
       "questionRef": "Harrison · ch. 297 · pp. 2208-2209",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch308",
+          "label": "Harrison 22e, ch. 308 Sleep Apnea"
+        }
+      ]
     },
     "mcq-6773688c3c44df05d7ecb0b5": {
       "sitting": "2024-Sep-Basic",
@@ -20974,11 +21748,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 298 · pp. 2208-2209",
       "questionRef": "Harrison · ch. 298 · pp. 2208-2209",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch308",
+          "label": "Harrison 22e, ch. 308 Sleep Apnea"
+        }
+      ]
     },
     "mcq-8b25bc06ab666f9e2b1a5628": {
       "sitting": "2024-May-Basic",
@@ -21029,11 +21810,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 73 · p. 535 · Table 73-3",
       "questionRef": "Harrison · ch. 73 · p. 535 · Table 73-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch78",
+          "label": "Harrison 22e, ch. 78 Principles of Cancer Treatment"
+        }
+      ]
     },
     "mcq-0faa79575e1a3909f7fe1a45": {
       "sitting": "2024-May-Basic",
@@ -21122,11 +21910,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 95 · pp. 737-740",
       "questionRef": "Harrison · ch. 95 · pp. 737-740",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch100",
+          "label": "Harrison 22e, ch. 100 Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment"
+        }
+      ]
     },
     "mcq-5eb4f45ce8b5cd0fcedf42b4": {
       "sitting": "2024-May-Basic",
@@ -21151,11 +21946,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 264 · pp. 1996-1997",
       "questionRef": "Harrison · ch. 264 · pp. 1996-1997",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch275",
+          "label": "Harrison 22e, ch. 275 Mitral Regurgitation"
+        }
+      ]
     },
     "mcq-939ad01531aebac54aa5551e": {
       "sitting": "2024-May-Basic",
@@ -21180,11 +21982,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 239 · p. 1823 · Table 239-1",
       "questionRef": "Harrison · ch. 239 · p. 1823 · Table 239-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch246",
+          "label": "Harrison 22e, ch. 246 Physical Examination of the Cardiovascular System"
+        }
+      ]
     },
     "mcq-018eecf946f6c4723e623f87": {
       "sitting": "2024-May-Basic",
@@ -21225,11 +22034,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2626",
       "questionRef": "Harrison · ch. 344 · p. 2626",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch353",
+          "label": "Harrison 22e, ch. 353 Alcohol-Associated Liver Disease"
+        }
+      ]
     },
     "mcq-798e5135a26163ef6dffd071": {
       "sitting": "2024-May-Basic",
@@ -21320,11 +22136,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 293 · p. 2193; Image 6",
       "questionRef": "Harrison · ch. 293 · p. 2193; Image 6",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch304",
+          "label": "Harrison 22e, ch. 304 Interstitial Lung Disease"
+        }
+      ]
     },
     "mcq-7b449356dc0715968d32c786": {
       "sitting": "2024-May-Basic",
@@ -21623,11 +22446,18 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 106 · p. 1709 · Table 106-6",
       "questionRef": "Harrison · ch. 106 · p. 1709 · Table 106-6",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch149",
+          "label": "Harrison 22e, ch. 149 Treatment and Prophylaxis of Bacterial Infections"
+        }
+      ]
     },
     "mcq-3db8f79d6c1ea4dc3c778d48": {
       "sitting": "2024-May-Basic",
@@ -21788,11 +22618,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 267",
       "questionRef": "הריסון עמוד 267",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch303",
+          "label": "Harrison 22e, ch. 303 Chronic Obstructive Pulmonary Disease"
+        }
+      ]
     },
     "mcq-d158b3d453ec914cde1d144f": {
       "sitting": "2023-Jun-Basic",
@@ -22042,11 +22879,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 537, 544",
       "questionRef": "הריסון עמודים 537, 544",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch78",
+          "label": "Harrison 22e, ch. 78 Principles of Cancer Treatment"
+        }
+      ]
     },
     "mcq-404df6b6e3e250f64badb08a": {
       "sitting": "2023-Jun-Basic",
@@ -22601,11 +23445,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון פרק 285, טבלה 285-6",
       "questionRef": "הריסון פרק 285, טבלה 285-6",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch296",
+          "label": "Harrison 22e, ch. 296 Disturbances of Respiratory Function"
+        }
+      ]
     },
     "mcq-348c8c04d2fba9a6387eecb4": {
       "sitting": "2023-Jun-Basic",
@@ -22646,11 +23497,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 289-290",
       "questionRef": "הריסון עמודים 289-290",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch47",
+          "label": "Harrison 22e, ch. 47 Dysphagia"
+        }
+      ]
     },
     "mcq-2e8b0536cb4bfe34d45e5e24": {
       "sitting": "2023-Jun-Basic",
@@ -22725,11 +23583,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 1820-1821",
       "questionRef": "הריסון עמודים 1820-1821",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch246",
+          "label": "Harrison 22e, ch. 246 Physical Examination of the Cardiovascular System"
+        }
+      ]
     },
     "mcq-e247c689f7a545bc6908eec6": {
       "sitting": "2023-Jun-Basic",
@@ -22738,11 +23603,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 424-425",
       "questionRef": "הריסון עמודים 424-425",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch65",
+          "label": "Harrison 22e, ch. 65 Interpreting Peripheral Blood Smears"
+        }
+      ]
     },
     "mcq-8089be13ac1cd692bafd6352": {
       "sitting": "2023-Jun-Basic",
@@ -22839,11 +23711,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 531-532",
       "questionRef": "הריסון עמודים 531-532",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch78",
+          "label": "Harrison 22e, ch. 78 Principles of Cancer Treatment"
+        }
+      ]
     },
     "mcq-6cdbfa9491aed8865e110cf1": {
       "sitting": "2023-Jun-Basic",
@@ -22900,11 +23779,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 279-280",
       "questionRef": "הריסון עמודים 279-280",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch44",
+          "label": "Harrison 22e, ch. 44 Approach to the Patient with a Heart Murmur"
+        }
+      ]
     },
     "mcq-2f1d2b2cbe993080e401288d": {
       "sitting": "2023-Jun-Basic",
@@ -22961,11 +23847,18 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 497",
       "questionRef": "הריסון עמוד 497",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch75",
+          "label": "Harrison 22e, ch. 75 Prevention and Early Detection of Cancer"
+        }
+      ]
     },
     "mcq-dd7ed65ce061caa70a48b6d8": {
       "sitting": "2022-Jun-Basic",
@@ -22974,12 +23867,15 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 316-320",
       "questionRef": "עמודים 316-320",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-710ddcd816a70973a65005c0": {
       "sitting": "2022-Jun-Basic",
@@ -22988,12 +23884,15 @@
       "source": "2022/references.pdf",
       "reference": "טבלה 17-2",
       "questionRef": "טבלה 17-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "22"
+      ]
     },
     "mcq-628243869b61e797288d9b73": {
       "sitting": "2022-Jun-Basic",
@@ -23002,12 +23901,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 313",
       "questionRef": "עמוד 313",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "57"
+      ]
     },
     "mcq-e18382ed19c0f2fa67ea791d": {
       "sitting": "2022-Jun-Basic",
@@ -23016,12 +23918,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1882",
       "questionRef": "עמוד 1882",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-c481ae0c879aa89cfc6a7097": {
       "sitting": "2022-Jun-Basic",
@@ -23030,11 +23935,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 126",
       "questionRef": "עמוד 126",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch23",
+          "label": "Harrison 22e, ch. 23 Syncope"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-aa5e3ea32669e116822f830b": {
@@ -23044,12 +23956,15 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 949-950",
       "questionRef": "עמודים 949-950",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "136"
+      ]
     },
     "mcq-beb097c831ad72e5aa36d24b": {
       "sitting": "2022-Jun-Basic",
@@ -23058,11 +23973,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2783",
       "questionRef": "עמוד 2783",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch416",
+          "label": "Harrison 22e, ch. 416 Diabetes Mellitus: Management and Therapies"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-0a415167188590e1dbe27db6": {
@@ -23072,11 +23994,18 @@
       "source": "2022/references.pdf",
       "reference": "ן עמוד 2710",
       "questionRef": "ן עמוד 2710",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch396",
+          "label": "Harrison 22e, ch. 396 Hyperthyroidism and Other Causes of Thyrotoxicosis"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-385de4387a7124400a6ad214": {
@@ -23086,12 +24015,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2103",
       "questionRef": "עמוד 2103",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-6a950d5f4736fd28245f3178": {
       "sitting": "2022-Jun-Basic",
@@ -23100,12 +24032,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2006-2007",
       "questionRef": "עמוד 2006-2007",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-072729c764414d1d0f52d12b": {
       "sitting": "2022-Jun-Basic",
@@ -23114,11 +24049,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1998",
       "questionRef": "עמוד 1998",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch303",
+          "label": "Harrison 22e, ch. 303 Chronic Obstructive Pulmonary Disease"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-24bf6927af24d24c65599ed0": {
@@ -23128,11 +24070,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2994 הריסון",
       "questionRef": "עמוד 2994 הריסון",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch340",
+          "label": "Harrison 22e, ch. 340 Mesenteric Vascular Insufficiency"
+        }
+      ]
     },
     "mcq-c5381e8148eef525ce5f1ed3": {
       "sitting": "2022-Jun-Basic",
@@ -23141,12 +24090,15 @@
       "source": "2022/references.pdf",
       "reference": "table 93-6 עמוד 688",
       "questionRef": "table 93-6 עמוד 688",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "102"
+      ]
     },
     "mcq-1dc986e49fd4e512f9a3ad6b": {
       "sitting": "2022-Jun-Basic",
@@ -23155,12 +24107,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 521-522.",
       "questionRef": "עמוד 521-522.",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-04af6922b6ce15ee08b5dde4": {
       "sitting": "2022-Jun-Basic",
@@ -23169,11 +24124,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2528",
       "questionRef": "עמוד 2528",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch370",
+          "label": "Harrison 22e, ch. 370 Rheumatoid Arthritis"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-3fc00342c2b33b3faf8524fe": {
@@ -23183,12 +24145,15 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 2057-2058",
       "questionRef": "עמודים 2057-2058",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "316"
+      ]
     },
     "mcq-6e91c4e856e00e206896813b": {
       "sitting": "2022-Jun-Basic",
@@ -23197,11 +24162,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1776",
       "questionRef": "עמוד 1776",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch265",
+          "label": "Harrison 22e, ch. 265 Heart Failure: Management"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-9a99d84c53c51ab5655c9e9f": {
@@ -23211,11 +24183,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1905",
       "questionRef": "עמוד 1905",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "79s",
+          "anchor": "ch79s-encephalopathy",
+          "label": "Hypertensive encephalopathy, how fast to lower blood pressure"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-d6c56dd7544c3a3d32fba186": {
@@ -23225,11 +24204,18 @@
       "source": "2022/references.pdf",
       "reference": "טבלה 124-1",
       "questionRef": "טבלה 124-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch134",
+          "label": "Harrison 22e, ch. 134 Infections of the Skin, Muscles, and Soft Tissues"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-de3ff0b489d44ce2c80f99b8": {
@@ -23239,11 +24225,18 @@
       "source": "2022/references.pdf",
       "reference": "פרק 173",
       "questionRef": "פרק 173",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch183",
+          "label": "Harrison 22e, ch. 183 Tuberculosis"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-5b24a87b943acb8c2ca491fa": {
@@ -23253,11 +24246,18 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 2867-2868",
       "questionRef": "עמודים 2867-2868",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch416",
+          "label": "Harrison 22e, ch. 416 Diabetes Mellitus: Management and Therapies"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-8ce9b449585f12091a83a5a0": {
@@ -23267,12 +24267,15 @@
       "source": "2022/references.pdf",
       "reference": "2114-2115",
       "questionRef": "2114-2115",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "322"
+      ]
     },
     "mcq-ef148976c34a2adcb6f4d8f2": {
       "sitting": "2022-Jun-Basic",
@@ -23281,12 +24284,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2411",
       "questionRef": "עמוד 2411",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-bcbe84b9e53edf0334e59617": {
       "sitting": "2022-Jun-Basic",
@@ -23295,11 +24301,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 797-798",
       "questionRef": "עמוד 797-798",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch116",
+          "label": "Harrison 22e, ch. 116 Plasma Cell Disorders"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-ef3426028fa6cb667671712a": {
@@ -23309,11 +24322,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2530",
       "questionRef": "עמוד 2530",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch370",
+          "label": "Harrison 22e, ch. 370 Rheumatoid Arthritis"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-3e675e33dfe397f0c65ed6b2": {
@@ -23323,12 +24343,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2632",
       "questionRef": "עמוד 2632",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-e74489c7121ffb6d28b68f86": {
       "sitting": "2022-Jun-Basic",
@@ -23337,12 +24360,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 76",
       "questionRef": "עמוד 76",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-b0d463488e7bc02505400fdc": {
       "sitting": "2022-Jun-Basic",
@@ -23351,12 +24377,15 @@
       "source": "2022/references.pdf",
       "reference": "FIGURE 299-3 עמוד 2064",
       "questionRef": "FIGURE 299-3 עמוד 2064",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "317"
+      ]
     },
     "mcq-87e574345e234de9dc82baf0": {
       "sitting": "2022-Jun-Basic",
@@ -23365,12 +24394,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1868",
       "questionRef": "עמוד 1868",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "285"
+      ]
     },
     "mcq-acdd092d3ca3895068d78bf9": {
       "sitting": "2022-Jun-Basic",
@@ -23379,12 +24411,15 @@
       "source": "2022/references.pdf",
       "reference": "טבלה 123-3 עמוד 925",
       "questionRef": "טבלה 123-3 עמוד 925",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-01c8254e450aebaf3421ecef": {
       "sitting": "2022-Jun-Basic",
@@ -23393,11 +24428,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2866 טבלה 397-5",
       "questionRef": "עמוד 2866 טבלה 397-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch416",
+          "label": "Harrison 22e, ch. 416 Diabetes Mellitus: Management and Therapies"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-82b747b1e7209a6b1d69c396": {
@@ -23407,11 +24449,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1903",
       "questionRef": "עמוד 1903",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch288",
+          "label": "Harrison 22e, ch. 288 Hypertension"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-57a3bb2bb945291877cd1880": {
@@ -23421,12 +24470,15 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 2057-2058",
       "questionRef": "עמודים 2057-2058",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "316"
+      ]
     },
     "mcq-e57a9d50d6eb5bd72f698eb9": {
       "sitting": "2022-Jun-Basic",
@@ -23435,12 +24487,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2117",
       "questionRef": "עמוד 2117",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "322"
+      ]
     },
     "mcq-45363f4df133dffa8246bc80": {
       "sitting": "2022-Jun-Basic",
@@ -23449,11 +24504,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2237",
       "questionRef": "עמוד 2237",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch335",
+          "label": "Harrison 22e, ch. 335 Peptic Ulcer Disease and Related Disorders"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-b578cae21497c87587477f29": {
@@ -23463,11 +24525,18 @@
       "source": "2022/references.pdf",
       "reference": "731-732",
       "questionRef": "731-732",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch107",
+          "label": "Harrison 22e, ch. 107 Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-fbf319bb022a4ec65f65f7d7": {
@@ -23477,12 +24546,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 409",
       "questionRef": "עמוד 409",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "121"
+      ]
     },
     "mcq-898666baf9496c7d8416520f": {
       "sitting": "2022-Jun-Basic",
@@ -23491,11 +24563,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 483",
       "questionRef": "עמוד 483",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch100",
+          "label": "Harrison 22e, ch. 100 Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-d6748657de083968f8b92b3a": {
@@ -23505,11 +24584,13 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1912-1913",
       "questionRef": "עמוד 1912-1913",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": [],
+      "chapters": [
+        "96"
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-2c7d999fca2f3dbc8f8a510d": {
@@ -23519,12 +24600,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 519",
       "questionRef": "עמוד 519",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-76f3b29a2645cc4b4f17fd4d": {
       "sitting": "2022-Jun-Basic",
@@ -23533,11 +24617,18 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 1769,1772,1773",
       "questionRef": "עמודים 1769,1772,1773",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch265",
+          "label": "Harrison 22e, ch. 265 Heart Failure: Management"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-bbdf22cee53921218b095602": {
@@ -23547,11 +24638,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1731",
       "questionRef": "עמוד 1731",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch252",
+          "label": "Harrison 22e, ch. 252 The Bradyarrhythmias: Disorders of the Atrioventricular Node"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-e0e8147be35a07d3aeafd2db": {
@@ -23561,12 +24659,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 878",
       "questionRef": "עמוד 878",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "127"
+      ]
     },
     "mcq-fdc8c662ef0d9ba8cca8ec07": {
       "sitting": "2022-Jun-Basic",
@@ -23575,12 +24676,15 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 992",
       "questionRef": "עמוד 992",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary that teaches the answer.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
+      "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
+      "harrisonChapters": [
+        "142"
+      ]
     },
     "mcq-d7ff82fae1e71a1c17a2a0fe": {
       "sitting": "2022-Jun-Basic",
@@ -23589,11 +24693,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 2881",
       "questionRef": "עמוד 2881",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch419",
+          "label": "Harrison 22e, ch. 419 Disorders of Lipoprotein Metabolism"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-d1c3b66dd4f9220043887b20": {
@@ -23603,11 +24714,18 @@
       "source": "2022/references.pdf",
       "reference": "2263-2264",
       "questionRef": "2263-2264",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch337",
+          "label": "Harrison 22e, ch. 337 Inflammatory Bowel Disease"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-ec9219ca017b0042d2b52e06": {
@@ -23617,11 +24735,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 734",
       "questionRef": "עמוד 734",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch108",
+          "label": "Harrison 22e, ch. 108 Polycythemia Vera and Other Myeloproliferative Neoplasms"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-157ca6a44bb9b9d829e0e656": {
@@ -23631,11 +24756,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 541",
       "questionRef": "עמוד 541",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch83",
+          "label": "Harrison 22e, ch. 83 Neoplasms of the Lung"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-ce1f4898cb83cd323c5be97e": {
@@ -23645,11 +24777,18 @@
       "source": "2022/references.pdf",
       "reference": "עמוד 1746",
       "questionRef": "עמוד 1746",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch258",
+          "label": "Harrison 22e, ch. 258 Atrial Fibrillation"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     },
     "mcq-d4c5ed16d4adcbcec8e93954": {
@@ -23659,11 +24798,18 @@
       "source": "2022/references.pdf",
       "reference": "עמודים 2852",
       "questionRef": "עמודים 2852",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "site-teaching",
+      "reason": "A passage on this site teaches the answer. The official source gives no Hazzard 8e page.",
       "pages": [],
       "tables": [],
       "chapters": [],
+      "relatedTeaching": [
+        {
+          "chapter": "articles",
+          "anchor": "law-card-ima-harrison-22e-ch415",
+          "label": "Harrison 22e, ch. 415 Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology"
+        }
+      ],
       "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e."
     }
   },
@@ -23764,12 +24910,13 @@
       "before": 5,
       "past": 4,
       "resolved": 2,
-      "fallback": 2,
+      "fallback": 1,
       "practice": 28,
-      "chapterLinked": 0
+      "chapterLinked": 1
     },
     "9": {
       "ids": [
+        "mcq-7a1406b4b7eebfa0139f33f4",
         "mcq-2424f3d42a504ae0a13087cd",
         "mcq-ff32d387904a513e1d0cd5a1",
         "mcq-6885558109e8e77f5cee7a87",
@@ -23778,11 +24925,11 @@
         "mcq-57c893ac288cd17663b1e3c3"
       ],
       "before": 0,
-      "past": 6,
+      "past": 7,
       "resolved": 4,
       "fallback": 2,
       "practice": 7,
-      "chapterLinked": 0
+      "chapterLinked": 1
     },
     "10": {
       "ids": [
@@ -23797,6 +24944,7 @@
     },
     "11": {
       "ids": [
+        "mcq-ad6d7a87fc32ca548731a09f",
         "mcq-96c14291d2e808ba8a7b3d45",
         "mcq-b12477251a8488577c30c601",
         "mcq-6a3a4989b7a53b19593f44a7",
@@ -23804,11 +24952,11 @@
         "mcq-a542a3a627e208dabd1e6265"
       ],
       "before": 7,
-      "past": 5,
+      "past": 6,
       "resolved": 3,
-      "fallback": 2,
-      "practice": 37,
-      "chapterLinked": 0
+      "fallback": 1,
+      "practice": 36,
+      "chapterLinked": 2
     },
     "12": {
       "ids": [],
@@ -23907,7 +25055,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 12,
+      "practice": 11,
       "chapterLinked": 0
     },
     "20": {
@@ -23948,9 +25096,9 @@
       "before": 39,
       "past": 14,
       "resolved": 4,
-      "fallback": 6,
+      "fallback": 4,
       "practice": 82,
-      "chapterLinked": 4
+      "chapterLinked": 6
     },
     "23": {
       "ids": [
@@ -24001,6 +25149,7 @@
       "ids": [
         "mcq-c69b8e39936a3e480b518b24",
         "mcq-77f06f1660813e299868c240",
+        "mcq-e3641c7ad953ca3a3d403746",
         "mcq-7b6cc300fca7b2feb736490d",
         "mcq-0bc3f87851eec6c1dbe14f6a",
         "mcq-368d1c6ff706583ac2c3f156",
@@ -24011,11 +25160,11 @@
         "mcq-18b0ad7f9e472a626caf7cbe"
       ],
       "before": 17,
-      "past": 10,
+      "past": 11,
       "resolved": 5,
       "fallback": 3,
       "practice": 23,
-      "chapterLinked": 2
+      "chapterLinked": 3
     },
     "28": {
       "ids": [],
@@ -24218,9 +25367,9 @@
       "before": 19,
       "past": 16,
       "resolved": 10,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 50,
-      "chapterLinked": 5
+      "chapterLinked": 6
     },
     "44": {
       "ids": [
@@ -24258,9 +25407,9 @@
       "before": 3,
       "past": 9,
       "resolved": 5,
-      "fallback": 2,
+      "fallback": 1,
       "practice": 28,
-      "chapterLinked": 2
+      "chapterLinked": 3
     },
     "46": {
       "ids": [
@@ -24296,9 +25445,9 @@
       "before": 26,
       "past": 28,
       "resolved": 18,
-      "fallback": 4,
+      "fallback": 1,
       "practice": 32,
-      "chapterLinked": 6
+      "chapterLinked": 9
     },
     "47": {
       "ids": [
@@ -24395,9 +25544,9 @@
       "before": 16,
       "past": 10,
       "resolved": 6,
-      "fallback": 2,
+      "fallback": 0,
       "practice": 34,
-      "chapterLinked": 2
+      "chapterLinked": 4
     },
     "52": {
       "ids": [
@@ -24503,6 +25652,7 @@
         "mcq-de043ba5e122226b81f19afc",
         "mcq-4f1b671f9d13f1ba7f55b9b9",
         "mcq-7b2b812163373e9d00543031",
+        "mcq-337fb16dd9a502a6454e5030",
         "mcq-6e959b7192d8e122edb0cdea",
         "mcq-d916d6ad3dc4260447e9cfc6",
         "mcq-84574748534649bfe7575675",
@@ -24515,11 +25665,11 @@
         "mcq-2a3ea14e94c9dbd28fcf1c08"
       ],
       "before": 1,
-      "past": 13,
+      "past": 14,
       "resolved": 10,
       "fallback": 0,
       "practice": 10,
-      "chapterLinked": 3
+      "chapterLinked": 4
     },
     "58": {
       "ids": [
@@ -24686,9 +25836,9 @@
       "before": 45,
       "past": 25,
       "resolved": 19,
-      "fallback": 3,
+      "fallback": 0,
       "practice": 46,
-      "chapterLinked": 3
+      "chapterLinked": 6
     },
     "62": {
       "ids": [
@@ -24894,7 +26044,7 @@
       "past": 8,
       "resolved": 3,
       "fallback": 5,
-      "practice": 13,
+      "practice": 12,
       "chapterLinked": 0
     },
     "73": {
@@ -24917,17 +26067,19 @@
     "74": {
       "ids": [
         "mcq-13e618f70748ac4d528540ae",
+        "mcq-58097bd742d304c155cd4494",
+        "mcq-8c6249eede6e862a64792745",
         "mcq-a4e3d6ba430e0534aff9d3e6",
         "mcq-50a8d3094541c315ba9859cf",
         "mcq-92fb4b43790e0815a2591e91",
         "mcq-fa33b286f3d03d33e2242529"
       ],
       "before": 0,
-      "past": 5,
+      "past": 7,
       "resolved": 4,
       "fallback": 0,
       "practice": 47,
-      "chapterLinked": 1
+      "chapterLinked": 3
     },
     "75": {
       "ids": [
@@ -24983,9 +26135,9 @@
       "before": 19,
       "past": 23,
       "resolved": 15,
-      "fallback": 3,
+      "fallback": 1,
       "practice": 71,
-      "chapterLinked": 5
+      "chapterLinked": 7
     },
     "77": {
       "ids": [
@@ -25021,9 +26173,9 @@
       "before": 0,
       "past": 6,
       "resolved": 3,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 24,
-      "chapterLinked": 2
+      "chapterLinked": 3
     },
     "79": {
       "ids": [
@@ -25037,9 +26189,9 @@
       "before": 5,
       "past": 6,
       "resolved": 3,
-      "fallback": 2,
+      "fallback": 1,
       "practice": 23,
-      "chapterLinked": 1
+      "chapterLinked": 2
     },
     "80": {
       "ids": [
@@ -25121,7 +26273,7 @@
       "past": 12,
       "resolved": 9,
       "fallback": 2,
-      "practice": 80,
+      "practice": 78,
       "chapterLinked": 1
     },
     "84": {
@@ -25141,14 +26293,16 @@
         "mcq-df7467a91c55e65d07e6d730",
         "mcq-dd84ab2a8a962111bd9b32b2",
         "mcq-0cd4f4f46a752c02ded1a842",
+        "mcq-34ff8f5428c6552af1c3341b",
+        "mcq-5148c45e20a14edc6b3c205b",
         "mcq-b9c4a66523aee26652ec01e3"
       ],
       "before": 0,
-      "past": 4,
+      "past": 6,
       "resolved": 1,
       "fallback": 0,
       "practice": 33,
-      "chapterLinked": 3
+      "chapterLinked": 5
     },
     "86": {
       "ids": [
@@ -25159,7 +26313,7 @@
       "past": 2,
       "resolved": 0,
       "fallback": 0,
-      "practice": 66,
+      "practice": 65,
       "chapterLinked": 2
     },
     "87": {
@@ -25191,17 +26345,18 @@
         "mcq-765f7737231c2578f2a85a38",
         "mcq-6592a4a2447a4a4222a125e5",
         "mcq-ad6d7a87fc32ca548731a09f",
+        "mcq-d197b64bdd5cccc4cb77d9b4",
         "mcq-6ae30a391bf09c01f274cc21",
         "mcq-3f018bbcbb31f1f29b15dfb4",
         "mcq-68050a5cca6b5c86ca5a1754",
         "mcq-1d48795cfd7c82a0d2603459"
       ],
       "before": 12,
-      "past": 7,
+      "past": 8,
       "resolved": 4,
-      "fallback": 2,
+      "fallback": 0,
       "practice": 55,
-      "chapterLinked": 1
+      "chapterLinked": 4
     },
     "89": {
       "ids": [
@@ -25239,7 +26394,7 @@
       "past": 1,
       "resolved": 0,
       "fallback": 1,
-      "practice": 25,
+      "practice": 24,
       "chapterLinked": 0
     },
     "92": {
@@ -25280,9 +26435,9 @@
       "before": 0,
       "past": 4,
       "resolved": 1,
-      "fallback": 3,
+      "fallback": 2,
       "practice": 53,
-      "chapterLinked": 0
+      "chapterLinked": 1
     },
     "95": {
       "ids": [
@@ -25310,14 +26465,15 @@
         "mcq-b80e76fc9d76538fb9789ac7",
         "mcq-3906ed2ba944bc31f884ba0c",
         "mcq-531c47b20663cad65778d880",
-        "mcq-08ad58cb588514eb5cb52bcb"
+        "mcq-08ad58cb588514eb5cb52bcb",
+        "mcq-d6748657de083968f8b92b3a"
       ],
       "before": 0,
-      "past": 7,
+      "past": 8,
       "resolved": 4,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 39,
-      "chapterLinked": 2
+      "chapterLinked": 4
     },
     "97": {
       "ids": [
@@ -25340,9 +26496,9 @@
       "before": 1,
       "past": 15,
       "resolved": 12,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 70,
-      "chapterLinked": 2
+      "chapterLinked": 3
     },
     "98": {
       "ids": [
@@ -25425,13 +26581,14 @@
       "before": 0,
       "past": 8,
       "resolved": 4,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 14,
-      "chapterLinked": 3
+      "chapterLinked": 4
     },
     "101": {
       "ids": [
         "mcq-01e5bcbd23cbdd830e31b724",
+        "mcq-55806966640834d88ff96fbd",
         "mcq-5bd556826b1d81bb1416aceb",
         "mcq-1e0a386f06ead1859e01f5c4",
         "mcq-cfab57b8fd5040313f58e263",
@@ -25443,17 +26600,18 @@
         "mcq-5e98e5b4f20aeaa91b485dcd"
       ],
       "before": 1,
-      "past": 10,
+      "past": 11,
       "resolved": 8,
       "fallback": 1,
       "practice": 87,
-      "chapterLinked": 1
+      "chapterLinked": 2
     },
     "102": {
       "ids": [
         "mcq-9512d5398ddbd032e93d9aa1",
         "mcq-1dbdcd14969d75c22327d1d7",
         "mcq-e2a9158c86980c885a07c5d2",
+        "mcq-f61f4503b91e103bbd6d96d0",
         "mcq-8a514bfc5ba51ab24031b86b",
         "mcq-5499a1a5873a040ffca8d896",
         "mcq-084128e675755a60218e946b",
@@ -25463,11 +26621,11 @@
         "mcq-79bfe3e8ec7ff4a5fc6fbe82"
       ],
       "before": 0,
-      "past": 10,
+      "past": 11,
       "resolved": 5,
       "fallback": 0,
       "practice": 23,
-      "chapterLinked": 5
+      "chapterLinked": 6
     },
     "103": {
       "ids": [
@@ -25498,9 +26656,9 @@
       "before": 2,
       "past": 11,
       "resolved": 6,
-      "fallback": 2,
+      "fallback": 0,
       "practice": 296,
-      "chapterLinked": 3
+      "chapterLinked": 5
     },
     "105": {
       "ids": [
@@ -25559,9 +26717,9 @@
       "before": 0,
       "past": 5,
       "resolved": 2,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 13,
-      "chapterLinked": 2
+      "chapterLinked": 3
     },
     "108": {
       "ids": [
