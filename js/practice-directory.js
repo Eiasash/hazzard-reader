@@ -468,7 +468,7 @@ window.HazzardPracticeDirectory = (() => {
       start.textContent=open.length?'Start questions':'All answered · Redo these';
       start.hidden=false;
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=selection.unansweredOnly?countLabel:countLabel+' · '+(open.length?number(open.length)+' not answered yet':'all answered');
+      status.textContent=selection.unansweredOnly||!open.length?countLabel:countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet');
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;

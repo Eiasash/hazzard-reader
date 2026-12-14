@@ -1,7 +1,7 @@
 """Build the first-user picture guide: guide.html and guide/NN.webp.
 
 Each step is a real screenshot of this checkout at 360 px (his phone) in both themes, in an empty
-browser profile (never a backup or personal data), with the control outlined in the screenshot.
+browser profile (never a backup or personal data), with the control outlined and a short arrow pointing to it.
 Run after a release changes a screen the guide shows (step numbers rebuild only those steps),
 then run tools/generate_asset_list.py:
 
@@ -22,8 +22,8 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-WIDTH, HEIGHT, SCALE = 360, 644, 2  # his phone
-LIMIT = 35_000          # bytes per picture
+WIDTH, HEIGHT, SCALE = 360, 700, 2  # his phone
+LIMIT = 33_000          # bytes per picture
 MARK = '#d9480f'
 
 
@@ -43,80 +43,224 @@ def settle(page, ms=900):
     page.wait_for_timeout(ms)
 
 
-def box(page, selector):
-    return page.locator(selector).first
-
-
 def metrics(page, targets):
-    for target in targets:
+    pointers = [item if isinstance(item,tuple) else (item,'auto') for item in targets]
+    for target, _ in pointers:
         target.scroll_into_view_if_needed()
     page.evaluate("async () => { await document.fonts.ready; await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))); }")
     boxes = []
-    for target in targets:
+    for target, direction in pointers:
         bounds = target.bounding_box()
         assert bounds and bounds['width'] > 0 and bounds['height'] > 0, f'guide target missing: {target}'
-        boxes.append(tuple(bounds[key] for key in ('x', 'y', 'width', 'height')))
+        # Some rows span the entire screen. Circle the actual label, keeping neighbours clear.
+        if target.evaluate("e=>e.matches('summary.all-topics,.directory-start,.exam-start-card [type=submit]')"):
+            bounds=target.evaluate('''e=>{
+                const label=document.createRange();label.selectNodeContents(e);
+                const r=label.getBoundingClientRect();
+                const marker=e.matches('summary') ? 16 : 0;
+                return {x:r.x-5-marker,y:r.y-4,width:r.width+10+marker,height:r.height+8};
+            }''')
+        boxes.append((bounds['x'],bounds['y'],bounds['width'],bounds['height'],direction))
     return boxes
 
 
-def steps(page, url):
-    def go(route, ms=900):
-        page.goto(url + route)
-        settle(page, ms)
+def visit(page, url, route, ms=370):
+    page.goto(url + route, wait_until='load')
+    page.evaluate('HazzardRouter.settled()')
+    settle(page, ms)
 
-    go('?home=1')
-    guide_link = '#desk a[href="guide.html"]'
-    page.locator(guide_link).scroll_into_view_if_needed()
-    guide = box(page, guide_link)
-    yield ('Reopen this guide',
-           'Tap How to use this site on Home. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
-           120, [guide], [])
 
-    go('?practice=1')
-    page.locator('[data-pane=practice] [data-review-link]').scroll_into_view_if_needed()
-    today = box(page, '[data-pane=practice] [data-review-link]')
-    create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
-    questions = box(page, '[data-pane="practice"] .practice-pools a[href*="kind=practice"]')
-    yield ('Today',
-           'Tap Today on Home or in Practice. Stop after a few questions and come back when you have time. At the end, choose Next questions for new ones, Review mistakes for this set, or Flashcards.',
-           530, [today, questions, create_test], None)
+def prepare(page, url):
+    """Build a study history through the reader only, without importing a notebook."""
+    go = functools.partial(visit, page, url)
     go('?chapter=bank&review=1&today=1')
-    for _ in range(50):
+    # Complete an actual Today set. A few missed questions populate the retry and topic views.
+    def answer(miss):
+        question = page.locator('#mcqViewport [data-bank-id]').first
+        question.locator('button[data-option]:enabled').first.wait_for()
+        choice = question.evaluate("""async (el, miss) => {
+            const q=(await HazzardStudyHome.catalog()).find(q=>q.id===el.dataset.bankId);
+            const available=[...el.querySelectorAll('button[data-option]')].map(b=>Number(b.dataset.option));
+            return (miss && available.find(i=>!q.accepted.includes(i))!==undefined)
+                ? available.find(i=>!q.accepted.includes(i)) : q.accepted[0];
+        }""", miss)
+        question.locator(f'button[data-option="{choice}"]').click()
+        page.locator('.mcq-result:visible').first.wait_for()
+
+    for i in range(40):
         page.locator('.today-complete h2,.mcq-stem').first.wait_for()
         if page.locator('.today-complete h2').is_visible():
             break
-        if not page.locator('.mcq-result').is_visible():
-            page.locator('.mcq-option:enabled').first.click()
-        page.locator('[data-mcq="next"]:visible').last.click()
-    complete=page.locator('.today-complete')
-    complete.wait_for()
-    yield (None, 'After the questions, Home and Practice show the day’s result. You can start Today again and keep your saved answers.', 380,
-           [box(page,'.today-complete h2'), box(page,'[data-mcq=today-reset]')], [])
-    go('?tab=flashcards&order=due&daily=1')
-    page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
-    for _ in range(16):
-        if page.locator('#flashcardCompletion').is_visible():
-            break
-        card=page.locator('#flashcardArticle').get_attribute('data-card-id')
-        reveal=page.locator('#flashcardReveal')
-        if reveal.get_attribute('aria-expanded')!='true':
-            reveal.click()
-        page.locator('[data-flash-grade="know"]:enabled').click()
-        page.wait_for_function("""id => !document.querySelector('#flashcardCompletion').hidden ||
-            document.querySelector('#flashcardArticle').dataset.cardId !== id""",arg=card)
-    finish=page.get_by_role('button', name='Finish today')
-    if finish.is_visible():
-        finish.click()
-    page.locator('.today-complete .mcq-score-value').wait_for()
-    yield (None, 'Finish today returns to the day’s finish screen: your score, the questions you missed and what is left to do.', 420,
-           [box(page,'.today-complete h2'), box(page,'.today-complete .mcq-score-value')], [])
+        answer(i % 2 == 0)
+        page.locator('[data-mcq=next]:visible').last.click()
+    page.locator('.today-complete [data-mcq=review-todays-mistakes]').wait_for()
 
-    go('?chapter=50s', 1500)
+    # Use the actual book link shown later, before photographing either score card.
+    go('?chapter=bank&q=mcq-811bbe2e4f19b983c1f44c2d')
+    if not page.locator('.mcq-result').is_visible():
+        page.locator('.mcq-options [data-option="0"]').click()
+    page.locator('.mcq-explanation').wait_for()
+
+    # A different daily draw may overlap a single topic.
+    for _ in range(6):
+        go('?stats=1')
+        page.locator('#weak-spots .topic-performance-row').first.wait_for()
+        extra = page.evaluate("""async () => {
+          const {rows,topics}=await HazzardStats.weakSpots();
+          if(rows.length===5)return null;
+          const answers=HazzardMCQ.readStore().answers;
+          const next=topics.find(row=>!row.misses.length&&row.list.some(q=>q.accepted.length===1&&!HazzardMCQ.answered(q,answers[q.id])));
+          return next.list.find(q=>q.accepted.length===1&&!HazzardMCQ.answered(q,answers[q.id])).id;
+        }""")
+        if not extra:
+            break
+        go('?chapter=bank&q='+extra)
+        answer(True)
+    assert page.locator('#weak-spots .topic-performance-row').count()==5
+    for chapter in ('50','43','59','46'):
+        go('?chapter='+chapter+'s&focus=full')
+        page.locator('#copy h1').first.wait_for()
+        page.mouse.move(WIDTH//2, HEIGHT//2)
+        page.mouse.wheel(0, 230)
+        page.wait_for_timeout(790)
+    go('?home=1')
+    page.locator('#homeRecent li').first.wait_for()
+    page.wait_for_function("document.querySelector('#desk .home-ring').innerText.includes('%')")
+    assert page.locator('#desk .home-bar').count()==2
+
+
+def steps(page, url):
+    prepare(page, url)
+    go = functools.partial(visit, page, url)
+    def control(selector):
+        return page.locator(selector).first
+
+    def centre(target):
+        target.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
+        page.wait_for_timeout(250)
+
+    yield ('Start on Home',
+           'Tap How to use this site on Home to reopen this guide. What’s new shows the latest changes. Tap Resume to pick up where you left off, or choose an earlier chapter under Recently read.',
+           558, [control('#homeGuide')])
+
+    go('?practice=1')
+    page.locator('#practiceSaved .practice-count').wait_for(state='attached', timeout=5500)
+    yield ('Start Today',
+           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews.',
+           362, [control('.practice-today [data-review-link]')])
+
+    go('?chapter=bank&browse=1&kind=past')
+    page.locator('.directory-question').first.wait_for()
+    only = control('#mcqViewport [data-filter-unanswered]')
+    only.click()
+    page.locator('.directory-start:visible').wait_for()
+    assert only.get_attribute('aria-pressed')=='true'
+    yield ('Find questions you haven’t answered',
+           'In Practice, open Past exams or Practice questions. Tap Not answered yet, then Start questions. Tap the filter again to see the full list. You can also use it in a chapter’s Questions tab.',
+           HEIGHT, [only, control('.directory-start')])
+
+    go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
+    cross=page.locator('#mcqViewport [data-cross]').nth(2)
+    cross.wait_for()
+    yield ('Answer a question',
+           'Tap the crossed circle to rule out a choice. Tap it again to undo. Choose your answer and scroll down to see why each choice is right or wrong. Tap Next to continue.',
+           546, [cross])
+
+    yield ('Save a question',
+           'Tap Save above a question. Find it later under Saved questions in Practice. Tap Saved to remove it from that list.',
+           (70,8), [(control('#mcqViewport [data-review-later]'),'left')])
+    control('#mcqViewport [data-review-later]').click()
+    page.locator('#mcqViewport [data-review-later][aria-pressed=true]').wait_for()
+
+    go('?chapter=bank&q=mcq-811bbe2e4f19b983c1f44c2d')
+    page.locator('.mcq-explanation').wait_for()
+    source=page.locator('.answer-sources').last
+    if not source.evaluate('e=>e.open'):
+        source.locator('summary').click()
+    ref=source.locator('a.mcq-ref-page').last
+    ref.wait_for()
+    source.locator('.answer-study-link').wait_for()
+    centre(source)
+    yield ('Check the source',
+           'Open Sources below the explanation. Tap a page number to read the book or Chapter summary to review the topic. Back to question returns you to the same line.',
+           (58,119), [ref])
+
+    go('?chapter=bank&review=1&today=1')
+    review=control('.today-complete [data-mcq=review-todays-mistakes]')
+    review.wait_for()
+    yield ('Review your mistakes',
+           'This score is for the set you just finished. Tap Review mistakes to try again. A correct answer clears the mistake and keeps your original score. Tap Next questions for a new set.',
+           306, [(review,'below')])
+
+    go('?stats=1')
+    page.locator('#weak-spots .topic-performance-row').first.wait_for()
+    assert page.locator('#weak-spots .topic-performance-row').count()==5
+    assert not page.locator('#weak-spots .all-topics').evaluate('e=>e.parentElement.open')
+    yield ('Practise your weak spots',
+           'In Practice, tap Progress & weak spots. The list shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions or tap Practice a mix of these.',
+           548, [control('#weak-spots [data-weak-drill]')])
+
+    centre(control('#stats-overview'))
+    yield ('Read your progress',
+           'Tap All topics for the full list. The ring on Home and Progress shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
+           (49,313), [control('#weak-spots .all-topics')])
+
+    go('?tab=flashcards&order=due')
+    page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
+    first=page.get_by_role('button',name='Learn 10 new cards')
+    first.wait_for()
+    yield ('Review flashcards',
+           'In Practice, open Flashcards. If nothing is due, tap Learn 10 new cards. Recall the answer before you tap Show answer. Then choose Again or Got it.',
+           303, [(first,'above-right')])
+    first.click()
+    page.locator('#flashcardReveal:visible').click()
+    page.locator('[data-flash-grade=know]:enabled').wait_for()
+
+    go('?chapter=mock&n=20')
+    page.locator('[data-mcq=start]:enabled').wait_for()
+    yield ('Create a timed test',
+           'In Practice, tap Create a test. Tap Choose questions to narrow the list. Set the number of questions and tap Start timed test. Submit the test to get your score.',
+           366, [control('[data-mcq=start]')])
+
+    go('?chapter=mock&simulation=1')
+    control('[data-exam-sitting]').click()
+    yield ('Sit a full past paper',
+           'In Practice, tap Create a test, then Full past papers. Choose the date and track. Check the time limit, then tap Start exam.',
+           373, [control('.exam-start-card [type=submit]')])
+
+    go('?tab=chapters')
+    page.locator('#chapterSearch').fill('Falls')
+    page.locator('#chapterResults .search-source').first.wait_for()
+    yield ('Search the reader',
+           'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open the passage. Use the filters to search in the book, summaries, questions or tables.',
+           420, [control('#chapterSearch')])
+
+    go('?chapter=43s&focus=revision')
+    page.locator('#chapterHeader .chapter-switch').wait_for()
     yield ('Read a chapter',
-           'Open a chapter for Revision. Tap Summary for more detail, Book for the original text or Questions to practice.',
-           440, [box(page, '#chapterHeader .chapter-switch')], [])
-    go('?chapter=59s&focus=revision')
-    yield (None, 'Key numbers in Revision', 560, [box(page, '#study-key-numbers > summary')], [])
+           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise.',
+           310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
+
+    go('?chapter=58s&focus=revision')
+    frame=control('#study-key-numbers .reading-table-frame')
+    centre(frame)
+    yield ('Open a table',
+           'In Revision, look under Key numbers. Tap the table title to see the rows, or tap Full screen for a larger view. The bookmark saves the table in Notebook.',
+           313, [(frame.locator('.open-table').first,'left')])
+
+    go('?chapter=59s&focus=full&chapterTop=1')
+    control('#copy .open-table:visible').click()
+    page.locator('#tableViewer[open]').wait_for()
+    yield ('Compare columns',
+           'In a full-screen table, tap Grid to compare values side by side. Use Fit to see the whole table or switch to Cards to read one row at a time.',
+           410, [control('#tableViewer .table-views [data-layout=grid]')])
+
+    go('?chapter=59&chapterTop=1')
+    control('#copy .open-printed-table:visible').click()
+    page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
+    yield ('Enlarge a printed table',
+           'In Book, tap Full screen beside a printed table. Tap Actual size and drag to read a section. Fit shows the whole table again.',
+           366, [(control('#imageZoom .zoom-actual'),'below-right')])
 
     go('?chapter=50', 1500)
     target = page.evaluate(r"""async () => {
@@ -136,150 +280,56 @@ def steps(page, url):
     page.mouse.move(*target['from']); page.mouse.down(); page.wait_for_timeout(250)
     page.mouse.move(*target['to'], steps=10); page.mouse.up(); page.wait_for_timeout(900)
     page.locator('#copy [data-marked], #copy [data-range]').first.click(); page.wait_for_timeout(900)
-    marked = box(page,'#copy :is([data-marked],[data-range]):visible')
-    editor = box(page, '#highlightEditor')
+    marked = control('#copy :is([data-marked],[data-range]):visible')
+    page.locator('#highlightEditor').wait_for()
     yield ('Highlight a passage',
-           'Press a word, drag across the passage and lift your finger. Tap the highlight for Note or Remove, or tap More for colours, numbering and Flashcard.',
-           420, [marked, editor], [])
+           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. More lets you change the colour, number the mark or make a flashcard.',
+           (38,HEIGHT), [marked])
 
-    go('?tab=notebook', 1200)
-    page.locator('#notebookSearch').wait_for(state='visible')
+    go('?tab=notebook')
+    page.locator('#notebookSearch').wait_for()
     for group in page.locator('#notebookChapterList>details[open]>summary').all():
         group.click()
-    chapter=page.locator('#notebookChapterList .nb-chapter-summary').first
-    chapter.click()
-    page.locator('#notebookChapterList .nb-highlight a.nb-quote').first.wait_for()
-    mark=box(page,'#notebookChapterList .nb-highlight a.nb-quote')
-    yield ('Find a saved passage',
-           'Open Notebook from the header. Open a chapter, then its Book, Summary, Revision, Tables or Questions group, or use Search notebook. Tap a highlight to open it in the book, summary or answer explanation.',
-           420, [box(page, '#notebookSearch'), mark], [])
+    control('#notebookChapterList .nb-chapter-summary').click()
+    mark=control('#notebookChapterList .nb-highlight a.nb-quote')
+    mark.wait_for()
+    yield ('Find a highlight',
+           'Tap the notebook icon at the top of the screen. Search for a word you marked or open the chapter. Tap the highlighted text to return to the passage.',
+           390, [mark])
 
-    go('?chapter=bank&q=mcq-834756aabc08598d8f45a7f5', 1500)
-    if not page.locator('.mcq-result').is_visible():
-        page.locator('.mcq-options [data-option="0"]').click()
-    page.locator('.mcq-explanation').wait_for()
-    settle(page, 300)
-    result = page.locator('.mcq-result').first
-    result.evaluate("element => element.scrollIntoView({block: 'center'})")
-    result_box = box(page, '.mcq-result')
-    yield ('Check an answer',
-           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the explanation and teaching figures. Open a link under Sources and tap Back to return to that line. Back goes to the previous question in a set, or to the list you opened the question from. Try again clears an answered question so you can answer it again.',
-           420, [result_box], [])
-
-    save = page.locator('[data-review-later]').first
-    if save.get_attribute('aria-pressed') != 'true':
-        save.click()
-    go('?tab=notebook')
-    saved = page.get_by_role('link', name='Saved questions', exact=True)
-    saved.wait_for()
-    yield ('Find saved questions',
-           'Tap Save on a question. Open Saved questions from Notebook. Tap the same Save button on the question to remove it.',
-           330, [saved], [])
-    go('?chapter=bank#saved')
-    practice_saved = page.locator('[data-mcq=practice-saved]')
-    practice_saved.wait_for()
-    yield (None, 'Practice from Saved questions',
-           420, [practice_saved], [])
-
-    go('?chapter=58s&focus=revision', 1500)
-    first_numbers = '#study-key-numbers > summary'
-    page.locator(first_numbers).first.wait_for()
-    page.locator(first_numbers).first.evaluate("e=>e.scrollIntoView({block:'center'})")
-    settle(page, 300)
-    key_controls='#study-key-numbers .reading-table-frame'
-    page.locator(key_controls).first.scroll_into_view_if_needed()
-    yield ('Review key numbers',
-           'Tables start closed. Tap a title to see the rows here, Full screen to enlarge the table, or the bookmark to save it in Notebook.',
-           HEIGHT, [box(page, key_controls)], [])
-
-    yield ('Create a test or sit a past exam',
-           'Open Questions to filter by source, topic or sitting, then tap Start questions at the bottom. Every list ends on a finish screen with your score. In Create a test, choose how many questions you have time for. Submit to record your score. A retry gives you a timed set of the questions you missed or skipped. Use Full past papers for an official sitting.',
-           0, [], 2)
-    go('?chapter=mock&simulation=1')
-    page.locator('[data-exam-sitting]').first.click()
-    yield (None,'Confirm the sitting, track and duration',HEIGHT,[box(page,'.exam-start-card [type="submit"]')],[])
-
-    go('?chapter=bank&browse=1')
-    page.locator('.directory-topic-line').click()
-    yield (None,'Choose chapters in Topics. All and None apply to the whole list. Use Find a chapter to narrow the list, then tap Done.',
-           HEIGHT,[box(page,'.directory-topic-header')],[])
-
-    go('?chapter=drugs&via=practice', 1500)
-    page.locator('#drugSearch').fill('Donepezil'); page.wait_for_timeout(1300)
-    page.locator('summary', has_text='Donepezil').first.click(); page.wait_for_timeout(1000)
-    yield ('Look up a medicine',
-           'Open Medicines in Practice. Search by name or tap or drag along the letters on the right. Expand a medicine for Israeli brands, book passages and linked questions.',
-           500, [box(page, '#drugSearch')], [])
     go('?chapter=drugs&via=practice')
-    page.locator('#drugSearch').fill('')
-    page.locator('#drugLetters [data-letter="D"]').click()
-    yield (None,'The A–Z rail',740,[box(page,'#drugLetters [data-letter="D"]')],[])
+    page.locator('#drugSearch').fill('Donepezil')
+    drug=page.locator('summary',has_text='Donepezil').first
+    drug.click()
+    page.wait_for_timeout(450)
+    yield ('Look up a medicine',
+           'Tap Medicines in Practice. Type a name, or use the letters on the right. Tap the medicine for Israeli brands, book passages and questions.',
+           411, [control('#drugSearch')])
 
-    go('?tab=settings', 1200)
-    theme = box(page, '#themeChoices')
-    yield ('Adjust the display',
-           'In Settings, choose your text size, font and colour theme. Tap Update when a new version is ready.',
-           510,
-           [box(page, '#sizeChoices'), box(page, '#fontChoices'), theme], [])
+    go('?tab=settings')
+    yield ('Make the text easier to read',
+           'Open Settings. Choose Small, Medium or Large, then pick the font and theme that feel comfortable on your phone. Device follows your phone’s theme.',
+           337, [control('#sizeChoices [data-size=large]')])
 
-    go('?tab=settings&panel=backup', 1200)
-    page.locator('#backupNotebook').scroll_into_view_if_needed()
-    page.wait_for_timeout(300)
-    save_button = box(page, '#backupNotebook')
-    restore_button = box(page, '#restoreNotebook')
+    go('?tab=settings&panel=backup')
+    save=control('#backupNotebook')
+    restore=control('#restoreNotebook')
+    centre(save)
     yield ('Back up your progress',
-           'Tap Save file to keep a copy of your progress. On a new phone, open Backup in Settings, tap Restore and choose that file.',
-           420, [save_button, restore_button], [])
-
-    go('?stats=1#weak-spots')
-    topic=page.locator('#weak-spots a.topic-performance-row').first
-    fold=page.locator('#weak-spots details.weak-concepts').first
-    if fold.count():
-        fold.locator('summary').click()
-    target=box(page,'#weak-spots a.topic-performance-row') if topic.count() else box(page,'.weak-empty')
-    yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to review open misses and saved questions. A correct retry lowers the missed count. Your first-try percentage stays the same. Open the Summary at the end of the set.',
-           580, [box(page,'#weak-spots .topic-pool'), target], [])
-    # An empty profile has no misses, so the card opens by its own address (the same screen Concept cards opens).
-    if fold.count():
-        page.locator('.weak-concepts[open] a').first.click()
-    else:
-        go('?chapter=bank&concept=dementia-behavioral-symptoms-dice-and-antipsychotics')
-    page.locator('.mistake-card h1').wait_for()
-    yield (None,'A Weak spots concept card',HEIGHT,[box(page,'.mistake-card h1')],[])
-
-    go('?chapter=59s&focus=full&chapterTop=1')
-    page.locator('#copy .open-table:visible').first.click()
-    page.locator('#tableViewer[open]').wait_for()
-    yield ('Compare values in a table',
-           'Tap Full screen. Cards is the phone view. Choose Grid to compare columns. Fit and the zoom buttons appear in Grid. Bookmark the table for Notebook or tap Close to return.',
-           640,[box(page,'#tableViewer .table-views'),box(page,'#tableViewer .table-close')],[])
-
-    go('?chapter=59&chapterTop=1')
-    page.locator('#copy .open-printed-table:visible').first.click()
-    page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
-    yield ('Read a printed table',
-           'Tap Full screen beside a printed table to enlarge it. Pan to read it, tap Fit for an overview or Actual size for the original scale. The bookmark and Close controls are at the top.',
-           440,[box(page,'#imageZoom .table-zoom-controls'),box(page,'#imageZoom .zoom-close')],[])
-
-    go('?tab=chapters')
-    page.locator('#chapterSearch').fill('FAST')
-    page.locator('#chapterResults .search-source').first.wait_for()
-    yield ('Search the reader',
-           'Search Chapters by name, number or abbreviation. Try CHF for Heart Failure. Choose a filter to narrow the results. Use Medicines for drug names and brands.',
-           650,[box(page,'.library-search')],[])
+           'In Settings, scroll to Backup and tap Save file. Keep the file somewhere you can reach from the new phone. On that phone, tap Restore in Backup and choose the file.',
+           228, [(save,'above-right'),restore])
 
 
 def webp(png, crop_height, top, boxes):
     full = Image.open(io.BytesIO(png)).convert('RGB').crop((0, top * SCALE, WIDTH * SCALE, (top + crop_height) * SCALE))
     pad = 4
     # A full-width control still needs padding on both sides of its outline.
-    margin = pad+2 if any(x<pad or x+w>WIDTH-pad for x,_,w,_ in boxes) else 0
+    margin = pad+2 if any(x<pad or x+w>WIDTH-pad for x,_,w,_,_ in boxes) else 0
     if margin:
         full=ImageOps.expand(full,border=(margin*SCALE,0,margin*SCALE,0),fill=full.getpixel((0,0)))
     draw = ImageDraw.Draw(full)
     right, low = WIDTH + 2 * margin, crop_height
-    for x, y, w, h in boxes:
+    for x, y, w, h, direction in boxes:
         x += margin
         y -= top
         assert 0 <= x and x + w <= right and 0 <= y and y + h <= low, (x, y, w, h)
@@ -287,17 +337,33 @@ def webp(png, crop_height, top, boxes):
         cx, cy, rx, ry = x + w / 2, y + h / 2, w / 2 * 1.06 + pad, h / 2 + pad + 2
         ring = (max(2, cx - rx), max(2, cy - ry), min(right - 2, cx + rx), min(low - 2, cy + ry))
         draw.ellipse(tuple(round(n * SCALE) for n in ring), outline=MARK, width=3 * SCALE)
-        # A short arrow from the upper left, where the picture has room for it.
-        tip = (ring[0] + (ring[2] - ring[0]) * 0.15, ring[1] + (ring[3] - ring[1]) * 0.15)
-        tail = (tip[0] - 18, tip[1] - 18)
-        if tail[0] > 2 and tail[1] > 2:
-            draw.line(tuple(round(n * SCALE) for n in (*tail, *tip)), fill=MARK, width=3 * SCALE)
-            head = [(tip[0], tip[1]), (tip[0] - 9, tip[1] - 2), (tip[0] - 2, tip[1] - 9)]
-            draw.polygon([tuple(round(n * SCALE) for n in pt) for pt in head], fill=MARK)
+        # Point to the outside of the ring. Keep the label and the tap area clear.
+        left, upper, end, lower = ring
+        if direction == 'auto':
+            direction = 'right' if right-end >= 36 else 'left' if left >= 36 else 'above'
+        if direction == 'right':
+            tail, tip = (end + 30, cy - 10), (end, cy)
+        elif direction == 'left':
+            tail, tip = (left - 30, cy - 10), (left, cy)
+        else:
+            sign = 1 if direction.startswith('above') else -1
+            # Stay away from the centred app header above a wide control.
+            inset = 0.75 if direction.endswith('-right') else 0.25 if w > 230 else 0.5
+            tip = (left + inset*(end-left), (upper+lower)/2 - sign*(lower-upper)/2*(0.866 if inset!=0.5 else 1))
+            run = 50 if direction=='above-right' and w<100 else 24
+            tail = (tip[0] + (run if direction.endswith('-right') else -22), tip[1] - sign * 24)
+        dx, dy = tip[0] - tail[0], tip[1] - tail[1]
+        length = (dx*dx + dy*dy)**.5
+        ux, uy = dx/length, dy/length
+        points = [tip, (tip[0]-10*ux+5*uy, tip[1]-10*uy-5*ux),
+                  (tip[0]-10*ux-5*uy, tip[1]-10*uy+5*ux)]
+        assert all(0<=px<=right and 0<=py<=low for px,py in [tail,*points]), 'arrow clipped'
+        draw.line(tuple(round(n * SCALE) for n in (*tail, *tip)), fill=MARK, width=3 * SCALE)
+        draw.polygon([tuple(round(n * SCALE) for n in pt) for pt in points], fill=MARK)
     # Sharpest first: twice the display width, then 1.5 times, then the display width itself for a text-heavy screen.
     for width in (full.width, full.width * 3 // 4, full.width // 2):
         image = full if width == full.width else full.resize((width, round(full.height * width / full.width)), Image.LANCZOS)
-        for quality in (70, 58, 46, 36, 28):
+        for quality in (76, 64, 52, 43, 34):
             data = io.BytesIO()
             image.save(data, 'WEBP', quality=quality, method=6)
             if data.tell() <= LIMIT:
@@ -362,8 +428,6 @@ def main():
     parser.add_argument('sections',type=int,nargs='*')
     args=parser.parse_args()
     only=set(args.sections)
-    if 2 in only:
-        only.add(9)
     kept = (ROOT / 'guide.html').read_text(encoding='utf-8') if only else ''
     out = ROOT / 'guide'
     out.mkdir(exist_ok=True)
@@ -379,37 +443,25 @@ def main():
             page = ctx.new_page()
             page.goto(url+'?tab=settings')
             page.locator('[data-theme-choice='+theme+']').click()
-            page.locator('[data-size=medium]').click()
-            number=0
-            for title, text, height, targets, reuse in steps(page, url):
-                if title is not None:
-                    number+=1
-                    suffix=''
-                    if theme=='light':
-                        anchor='step-%d' % number
-                        contents.append('<li><a class="reader-section-link" href="#%s">%d. %s</a></li>' % (anchor,number,html.escape(title)))
-                        if only and number not in only:
-                            sections[number]=re.search(r'<section id="%s"[^>]*>.*?</section>\n' % anchor,kept,re.S).group(0).removesuffix('</section>\n')
-                        else:
-                            sections[number]='<section id="%s" tabindex="-1"><h2>%d. %s</h2><p>%s</p>' % (anchor,number,html.escape(title),html.escape(text))
-                else:
-                    suffix='b' if not suffix else chr(ord(suffix)+1)
+            page.locator('[data-size=small]').click()
+            page.set_default_timeout(15_000)
+            for number,(title,text,height,targets) in enumerate(steps(page,url),1):
+                anchor='step-%d' % number
+                if theme=='light':
+                    contents.append('<li><a class="reader-section-link" href="#%s">%d. %s</a></li>' % (anchor,number,html.escape(title)))
+                    if only and number not in only:
+                        sections[number]=re.search(r'<section id="%s"[^>]*>.*?</section>\n' % anchor,kept,re.S).group(0).removesuffix('</section>\n')
+                    else:
+                        sections[number]='<section id="%s" tabindex="-1"><h2>%d. %s</h2><p>%s</p>' % (anchor,number,html.escape(title),html.escape(text))
                 if only and number not in only:
                     continue
-                name='guide/%02d%s%s.webp' % (reuse or number,suffix,'-dark' if theme=='dark' else '')
-                if reuse:
-                    data = pictures.get(name) or (ROOT / name).read_bytes()
-                    with Image.open(io.BytesIO(data)) as image:
-                        w, h = image.size
-                else:
-                    data, (w, h) = capture(page, name, height, targets)
-                    pictures[name]=data
-                alt=title or text
-                figures.setdefault((number,suffix),[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(alt),w,h))
+                name='guide/%02d%s.webp' % (number,'-dark' if theme=='dark' else '')
+                data,(w,h)=capture(page,name,height,targets)
+                pictures[name]=data
+                figures.setdefault(number,[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(title),w,h))
                 if theme=='dark':
-                    caption='<figcaption>'+html.escape(text)+'</figcaption>' if suffix else ''
-                    sections[number]+='<figure>'+''.join(figures.pop((number,suffix)))+caption+'</figure>'
-                print('%s %6d bytes  %s' % (name,len(data),alt),flush=True)
+                    sections[number]+='<figure>'+''.join(figures.pop(number))+'</figure>'
+                print('%s %6d bytes  %s' % (name,len(data),title),flush=True)
             ctx.close()
         browser.close()
     server.shutdown()
@@ -420,7 +472,7 @@ def main():
     total = len(page_html.encode('utf-8')) + sum(
         len(pictures[name]) if name in pictures else (ROOT / name).stat().st_size
         for name in assets)
-    assert assets and set(pictures) <= assets, 'Guide capture missing from the page'
+    assert len(assets)==2*len(sections) and set(pictures) <= assets, 'Guide capture missing from the page'
     assert total<1_350_000,'the two guide themes are over 1.35 MB'
     for name,data in pictures.items():
         (ROOT/name).write_bytes(data)
@@ -430,10 +482,17 @@ def main():
 
 def capture(page, name, height, targets):
     boxes=metrics(page,targets)
-    first=min(y for _,y,_,_ in boxes)
-    last=max(y+h for _,y,_,h in boxes)
-    bottom=min(HEIGHT,max(height,int(last+15)))
-    top=max(0,min(int(first-18),bottom-height))
+    first=min(y for _,y,_,_,_ in boxes)
+    last=max(y+h for _,y,_,h,_ in boxes)
+    if isinstance(height,tuple):
+        before,after=height
+        top=max(0,int(first-before))
+        bottom=min(HEIGHT,int(last+after))
+    else:
+        bottom=min(HEIGHT,max(height,int(last+33)))
+        top=max(0,min(int(first-36),bottom-height))
+    if top < 46:
+        top=0
     # No visible personal notes may intersect the crop.
     bottom=int(page.evaluate("""([top,bottom]) => {
         const notes=[...document.querySelectorAll(

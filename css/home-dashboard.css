@@ -9,8 +9,6 @@ body #desk.page {
   padding-block-start:calc(var(--active-header-height,var(--header-row,46px)) + var(--vv-top,0px) + 10px);
   color:var(--ink);background:var(--page);font-family:var(--ui)
 }
-#desk .dashboard-intro {margin:0 0 9px;font:400 var(--type-body)/1.5 var(--ui)}
-#desk[data-answered]:not([data-answered="0"]) .dashboard-intro {display:none}
 body #desk .dashboard-resume {
   position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
   gap:0 10px;min-height:0;margin:0;padding:6px 12px;border:0;border-inline-start:3px solid var(--accent);
@@ -20,28 +18,25 @@ body #desk .dashboard-resume {
 body #desk .dashboard-resume h2 {grid-column:1;margin:0;font:600 var(--type-body)/1.3 var(--ui);color:var(--ink)}
 #desk .dashboard-resume .resume-actions {grid-column:2;grid-row:1 / span 2}
 #desk .resume-actions {display:inline-flex;align-items:center;gap:4px;min-height:32px;font:600 var(--type-small)/1.3 var(--ui);color:var(--accent)}
-body #desk a.home-coverage {display:flex;align-items:center;gap:12px;margin:6px 0 0;padding:7px 12px;min-height:0;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);text-decoration:none;font:400 var(--type-small)/1.35 var(--ui)}
-#desk .home-ring {display:grid;flex:0 0 auto;min-width:60px;white-space:nowrap;justify-items:center;gap:2px;font:400 var(--type-small)/1.25 var(--ui);text-align:center}
-#desk .home-ring svg {display:block;width:60px;height:60px}
-#desk .home-ring circle {fill:none;stroke-width:10}
-#desk .home-ring .stats-ring {stroke:var(--rule)}
-#desk .home-ring .stats-arc {stroke:var(--accent);animation:home-ring-entry .75s ease-out}
-#desk .home-ring text {fill:var(--ink);font:600 23px var(--ui)}
-#desk .home-bars {flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
-#desk .home-bars-title {font:600 var(--type-small)/1.35 var(--ui);color:var(--muted)}
-#desk .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:1px 6px;align-items:center}
-#desk .home-bar>span {overflow-wrap:normal;word-break:normal}
-#desk .home-bar .ic {width:14px;height:14px;color:var(--muted)}
-#desk .home-bar [id$="Count"] {font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
-#desk .home-bar .home-meter {display:block;grid-column:1/-1;max-width:none;width:100%;height:4px;line-height:0;background:var(--rule);border-radius:3px;overflow:hidden}
-#desk .home-meter i {display:block;width:var(--home-fill,0%);height:100%;background:var(--accent);transform-origin:left;animation:home-bar-entry .7s ease-out}
-#desk .home-foot {margin:12px 0 0}
-#desk .home-foot a {color:var(--accent)}
-#desk .home-coverage:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;gap:12px;margin:0;padding:7px;min-height:0;color:var(--ink);text-decoration:none;font:400 var(--type-small)/1.35 var(--ui)}
+:is(#desk,#statsViewport) .home-ring {display:grid;flex:0 0 auto;min-width:60px;white-space:nowrap;justify-items:center;gap:2px;font:400 var(--type-small)/1.25 var(--ui);text-align:center}
+:is(#desk,#statsViewport) .home-ring svg {display:block;width:60px;height:60px}
+:is(#desk,#statsViewport) .home-ring circle {fill:none;stroke-width:10}
+:is(#desk,#statsViewport) .home-ring .stats-ring {stroke:var(--rule)}
+:is(#desk,#statsViewport) .home-ring .stats-arc {stroke:var(--accent);animation:home-ring-entry .75s ease-out}
+:is(#desk,#statsViewport) .home-ring text {fill:var(--ink);font:600 23px var(--ui)}
+:is(#desk,#statsViewport) .home-bars {flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
+:is(#desk,#statsViewport) .home-bars-title {font:600 var(--type-small)/1.35 var(--ui);color:var(--muted)}
+:is(#desk,#statsViewport) .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:1px 6px;align-items:center}
+:is(#desk,#statsViewport) .home-bar>span {overflow-wrap:normal;word-break:normal}
+:is(#desk,#statsViewport) .home-bar .ic {width:14px;height:14px;color:var(--muted)}
+:is(#desk,#statsViewport) .home-bar [id$="Count"] {font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
+:is(#desk,#statsViewport) .home-bar .home-meter {display:block;grid-column:1/-1;max-width:none;width:100%;height:4px;line-height:0;background:var(--rule);border-radius:3px;overflow:hidden}
+:is(#desk,#statsViewport) .home-meter i {display:block;width:var(--home-fill,0%);height:100%;background:var(--accent);transform-origin:left;animation:home-bar-entry .7s ease-out}
 @keyframes home-ring-entry {from {stroke-dasharray:0 100}}
 @keyframes home-bar-entry {from {transform:scaleX(0)} to {transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce) {
-  #desk .home-ring .stats-arc,#desk .home-meter i {animation:none;transition:none}
+  :is(#desk,#statsViewport) .home-ring .stats-arc,:is(#desk,#statsViewport) .home-meter i {animation:none;transition:none}
 }
 
 /* Keep the study actions together at the top of Home. */
@@ -53,40 +48,34 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 @media (min-width:900px) {
   body #desk.page {gap:var(--s3)}
 }
-/* An empty backup line takes no space between the cards. */
-body #desk.page:not([hidden])>:is(.home-foot:not(:has(:not([hidden]))),[hidden]) {display:none}
+body #desk.page:not([hidden])>[hidden] {display:none}
 #desk .home-priorities {display:contents}
-body #desk .dashboard-resume, body #desk a.home-coverage {padding-block:12px;margin:0}
-#desk .home-foot,#desk .dashboard-intro {margin:0}
-#desk .home-foot:not(:has(>:not([hidden]))) {display:none}
-#desk #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+body #desk .dashboard-resume {padding-block:12px;margin:0}
+#statsViewport #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+
 #desk .home-help {display:flex;justify-content:space-between;align-items:center;gap:8px;
   padding:0 12px}
 #desk .home-help a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);
   text-decoration:none;font:600 var(--type-small)/1.3 var(--ui)}
 #desk .home-help a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+#desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 
 #desk #homeRecent {padding:6px 0}
 #desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:4px var(--row-pad-inline) 3px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:clamp(44px,6.7dvh,64px);font:500 var(--type-body)/1.35 var(--ui);color:var(--accent);text-decoration:none}
 @media (min-width:900px) {
-  #desk .home-bars {gap:var(--s1)}
+  :is(#desk,#statsViewport) .home-bars {gap:var(--s1)}
   #desk #homeRecent a {min-block-size:44px}
 }
-#desk #homeExamPace {margin:0;padding:8px 12px;background:var(--accent-soft);border-radius:8px}
 #desk .dashboard-resume {flex:none}
-#desk .home-progress-card {flex:none;display:flex;flex-direction:column}
-#desk .home-progress-card:has(#homeCoverage[hidden]) {display:none}
-body #desk .home-progress-card #homeCoverage {border:0;background:transparent}
-#desk .home-meter i {transition:width .6s ease;background:var(--accent)!important}
-@media(prefers-reduced-motion:reduce){#desk .home-meter i{transition:none}}
+:is(#desk,#statsViewport) .home-progress-card {flex:none;display:flex;flex-direction:column}
+:is(#desk,#statsViewport) .home-meter i {transition:width .6s ease;background:var(--accent)!important}
+@media(prefers-reduced-motion:reduce){:is(#desk,#statsViewport) .home-meter i{transition:none}}
 
 /* The first screen can navigate while the reader modules download. */
 #bottomSlot #appTabs>a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;color:var(--muted);text-decoration:none;font:400 var(--type-small)/1.1 var(--ui)}
 #readerTools{visibility:hidden}#desk .dashboard-resume[hidden]{display:none}
-#desk .home-help:has(#homeGuideIntro:not([hidden])) {flex-wrap:wrap;column-gap:10px}
-#desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 
 /* The shell and the live cards use the same rows. Preserve space for Resume
    and the shelf until the notebook supplies real, usable links. */
@@ -94,26 +83,16 @@ html[data-initial-home][data-home-resume] #desk[hidden] .home-priorities {
   display:block;min-block-size:calc(24px + max(32px, 1.35 * var(--type-small) + 1.3 * var(--type-body)));
   background:var(--accent-soft);border-radius:8px
 }
-html[data-home-returning] #desk:not([data-answered]) .dashboard-intro {display:none}
 html[data-initial-home] #desk[hidden] #homeRecent[hidden] {
   display:block!important;min-block-size:calc(23px + 1.4 * var(--type-small) + 3 * var(--list-row-height,44px))
 }
 html[data-initial-home] #desk[hidden] #homeRecent[hidden] h2 {visibility:hidden}
-/* Leave the real Today link live while the reading rows and meters load. */
-html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after,
-#desk:not([data-answered]):not(:has(#homeRetry:not([hidden]))) .home-progress-card:has(#homeCoverage[hidden])::after {
+/* Keep Today live while the shelf loads. */
+html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
   content:"";display:block;margin:16px var(--row-pad-inline);width:57%;height:9px;
   border-radius:5px;background:var(--rule);box-shadow:0 44px var(--rule),0 88px var(--rule);opacity:.65
 }
-#desk:not([data-answered]):not(:has(#homeRetry:not([hidden]))) .home-progress-card:has(#homeCoverage[hidden])::after {
-  width:calc(100% - 110px);height:6px;margin:30px 12px 0 auto;
-  box-shadow:0 28px var(--rule),0 60px var(--rule),0 88px var(--rule)
-}
-#desk:not([data-answered]):not(:has(#homeRetry:not([hidden]))) .home-progress-card:has(#homeCoverage[hidden]) {
-  display:flex;min-block-size:calc(46px + 2.7 * var(--type-small) + 4 * var(--type-body) + 5 * clamp(4px,1.2dvh,12px))
-}
-#desk:not([data-answered]) #homeCoverage :is(.home-ring,.home-bar,.home-bars-title)[hidden] {
-  display:grid!important;visibility:hidden
-}
-html[data-home-returning] #desk:not([data-today-ready]):not(:has(#homeRetry:not([hidden]))) :is(#homeRecent,.home-progress-card),
-#desk:not([data-answered]):not(:has(#homeRetry:not([hidden]))) .home-help {visibility:hidden}
+#homeScore {display:block;min-width:0;color:inherit;text-decoration:none}
+#homeScore[hidden] {display:none}
+#stats-overview {display:grid;gap:var(--s1);min-width:0}
+#stats-overview>.meta {padding-inline:var(--s2)}

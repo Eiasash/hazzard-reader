@@ -22,7 +22,6 @@
 .stats-exam-weight{display:block;margin-block:2px}
 .stats-more>summary{cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:400}
 
-#homeExamPace{margin:0 0 6px}
 
 .cram-countdown{margin:0 0 8px;font:600 var(--type-control,1rem)/1.3 var(--ui)}
 .cram-section{margin:0 0 16px}

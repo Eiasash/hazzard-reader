@@ -9,7 +9,7 @@ body {background:var(--page);color:var(--ink)}
 #bottomSlot #appTabs [aria-current=page]{color:var(--accent);font-weight:600;background:transparent;box-shadow:inset 0 3px var(--accent)}
 #desk.page,#library.page{padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 18px)}
 #desk .dashboard-intro {margin:0 0 18px;color:var(--muted);font:400 var(--type-body)/1.5 var(--ui)}
-#desk[data-answered="0"] .home-foot:has(> :not([hidden])){margin-top:12px}#desk .dashboard-resume{box-sizing:border-box;display:flex;align-items:center;gap:14px;
+#desk .dashboard-resume{box-sizing:border-box;display:flex;align-items:center;gap:14px;
   min-height:56px;padding:14px 16px;margin:12px 0;border:1px solid var(--panel-edge);border-radius:var(--radius);
   background:var(--surface);color:var(--ink);text-decoration:none;font:600 var(--type-body)/1.4 var(--ui)}
 #desk .dashboard-resume{display:grid;gap:2px;color:var(--ink);border-inline-start:1px solid var(--panel-edge)}
@@ -17,9 +17,9 @@ body {background:var(--page);color:var(--ink)}
 #desk .dashboard-resume a{color:var(--accent);text-decoration:none;font:600 var(--type-body)/1.4 var(--ui)}
 #desk [hidden]{display:none!important}
 #panel #sendNotebook[hidden]{display:none!important}
-#desk .home-foot{margin-top:18px;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
-#desk .home-foot a{color:var(--accent)}
-#desk .home-foot [hidden]{display:none!important}
+
+
+
 
 #library .library-search{display:grid;gap:3px;padding:0;margin:0 0 6px;background:transparent;border:0}
 #library .chapter-search-label {display:block;margin-bottom:6px;color:var(--ink);font:600 var(--type-heading)/1.3 var(--ui)}
@@ -93,7 +93,7 @@ body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findTog
 #desk .dashboard-intro{max-width:36rem;margin-bottom:20px}
 #desk .dashboard-resume{grid-template-columns:1fr;gap:3px}
 #desk .dashboard-resume>a {justify-self:start}
-#desk .home-foot{margin-top:16px}
+
 body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
 #chapterHeader :is(.chapter-heading #chapterHeaderTitle,.library-header:is(div)>h1,.library-header>strong,.nav-page-title>h1) {font:600 var(--type-heading)/1.3 var(--ui)}
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
@@ -257,7 +257,7 @@ body #chapterRows{height:auto;max-height:none;overflow:visible}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport a.topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}
-#statsViewport .topic-performance-row progress{width:100%;height:5px;accent-color:var(--accent)}
+
 #statsViewport details.stats-more {max-height:none;overflow:visible}
 #statsViewport details.stats-more>summary {display:flex;align-items:center}
 #mcqViewport .sim-all-chapters>summary {display:flex;align-items:center;min-height:44px;cursor:pointer}
