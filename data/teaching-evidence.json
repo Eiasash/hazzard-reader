@@ -12,60 +12,6 @@
       "firstSix": "Influenza and pneumococcal vaccines should be",
       "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/key-note@dbb2be59b8da29e7b2628d8dc6f939a3a7644605e18cb064eb4c834f4ebed63d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "As RA has been linked to",
-      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@9a3fa621a35b02f80d4825a8fdef354a9cfe232f596628391333f5e0d8f44a22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "In a 2018 systematic review and",
-      "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "Because many older adults are taking",
-      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/1@3cb79a3c7e0d1df521f7ff9d75687503399983ddb596db5aa2998104b62c3e73": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "While this does not necessarily preclude",
-      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/1@9b31abf1ccc053a672c5bd4a7d6f50fdab7fc980dc7622372fbac44bdf6b65d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "As RA has been linked to",
-      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/2@8fc5b69da6c519f1cbd646159a867fa1108d7793372e4576c2ac6a214b8b404b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "The American Society of Regional Anesthesia",
-      "sha256": "2b5745fe0c240afaae44641cc68551a6d4fade5e81a5ca332d458980d1f54e2d"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/2@c2d8215bfe9036ee2ec3ea3d4d66c3e6ee688b9703be114910838e36298bb30d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 384",
-      "firstSix": "When either general or neuraxial anesthesia",
-      "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@90c023fbcde274891ac201175f0abafc02d7deed81f8b39d29baa0d5365c2b6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 385",
-      "firstSix": "Maintenance anesthesia is commonly provided with",
-      "sha256": "13fa0e69e67b2a2f62e6df3b081c9467f2b38f9b7dd1b674a04555a9653fa60b"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@fb936cd3c60dde6feeecd87efcf2d7f8ec7b0722d0cae417d71cc3deeffb6872": {
-      "source": "Hazzard 8e",
-      "locator": "p. 389",
-      "firstSix": "Indeed if the patient is not",
-      "sha256": "732418854e7fafc127c14f5d52dd45f097ec9856ab0272282274b5e7a67f0eb9"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/trap@bf089558341fce7b93ec19f298262d6d10f5420799987a329ddba8be4d755fdc": {
       "source": "Hazzard 8e",
       "locator": "p. 388",
@@ -101,12 +47,6 @@
       "locator": "p. 936",
       "firstSix": "The median age of onset is",
       "sha256": "f5eb1f62de93d51d5d4846216eff1a989286bade96fb72421b10ce0bcd7be992"
-    },
-    "question/mcq-14a74b272deb47e84ad4ed44/key-note@a02255f38cad575cc2e9e92a67977adfad79cae49c0e663a1fa716baf9fc6816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "The prevalence of postconcussive syndrome following",
-      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
     },
     "question/mcq-14a74b272deb47e84ad4ed44/option/1@f09357f1ffa834b984927052122ca7846b3eae05428255986cfdbd33211d6960": {
       "source": "Hazzard 8e",
@@ -221,18 +161,6 @@
       "locator": "p. 637",
       "firstSix": "Best practice guidelines recommend the Timed",
       "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/trap@1f7229790a8a43cd3426d916b1fba79ef243417016026af6509a44f85f71f62b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1688",
-      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
-      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/trap@558bb8cd26573012036dcc2a201a76082892a8a22bb2e8e823ccb8557c86670d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "This microorganism should be suspected in",
-      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
     },
     "question/mcq-3e85381471c86c4427c12e34/opening@73441f23bb6849bd4d18b989a423adab54582920c973019cf9e99600a460f0db": {
       "source": "Hazzard 8e",
@@ -4547,18 +4475,6 @@
       "locator": "p. 1062",
       "firstSix": "In patients with hepatic impairment or",
       "sha256": "ae889179f93a3935c625e670a4592def0177786205ffeffbeb8f9a2a9a35f837"
-    },
-    "question/mcq-cf95a85269819d934bae8808/key-note@0f5df8f839c56fe4382b6fd0788dd922f24cbd04a3cb6746b4a43e45b785bc42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "Based on evidence and known side",
-      "sha256": "182f10f33d6d42756ea5edcf23ee8313c5ac5dcab1acf1fd130af1961dd9f08a"
-    },
-    "question/mcq-cf95a85269819d934bae8808/key-note@d882d49d67c1fe2760cea8bfbd86cd388986bc3f1799fc131044cb059ce2dd88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1376",
-      "firstSix": "The current evidence base suggests that",
-      "sha256": "3bc284872a64bcedffeb637140d2d975e9f00805d7f1233375665e7efccb8702"
     },
     "question/mcq-d0f6fae5fcbe47628b8351c9/option/2@0c90e8b66be75cf007bdd51052ff7ec8bde5ef795d331541815d3cb8f8911965": {
       "source": "Hazzard 8e",
@@ -15426,11 +15342,29 @@
       "firstSix": "Separation surgery is the circumferential excision",
       "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c"
     },
+    "question/mcq-0a63208e45116303a0b0cff2/opening@6d661dc04bf3ebe0cefb3999c0364054d4ed2f3a2eb83de8ac74b9959dfebe08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 798",
+      "firstSix": "If antiresorptive therapy is being considered",
+      "sha256": "8570eace19c64a70bab256aeb1d4eb01aea24b9a85ad89374469b2e645d2000a"
+    },
     "question/mcq-0a63208e45116303a0b0cff2/opening@85cead3a57ffb5b85c4d353ea2ddce006ff52a2b39ccc51f315a876186498544": {
       "source": "Hazzard 8e",
       "locator": "p. 778",
       "firstSix": "Individuals with levels 30 nmol/L should",
       "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+    },
+    "question/mcq-0a63208e45116303a0b0cff2/opening@dbfb0f592d625983eb67cc214ddaa603694c92ca7f8ad8ab4839faaf4f84a2bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3295",
+      "firstSix": "However vitamin D does prevent progression",
+      "sha256": "8897f2f1fe35b5fa0eca4671e468681a6cc8373b87132f90c53eb76fd2fa7215"
+    },
+    "question/mcq-0a63208e45116303a0b0cff2/option/0@010ac47ccaa20c425aa4d456e55809307978a52f5bf3809e08762b42755943cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3295",
+      "firstSix": "However vitamin D does prevent progression",
+      "sha256": "8897f2f1fe35b5fa0eca4671e468681a6cc8373b87132f90c53eb76fd2fa7215"
     },
     "question/mcq-0a63208e45116303a0b0cff2/option/0@529e2f57c2b9a45fc2d9ca53d0c5e89eb400f38f042bf7a0e5e425f4742b49f2": {
       "source": "Hazzard 8e",
@@ -15438,11 +15372,65 @@
       "firstSix": "activity 70 mg weekly orally Men",
       "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
     },
-    "question/mcq-0a63208e45116303a0b0cff2/option/0@66dd386106c48d66e6d5a77cc59f6b9d31b09ca856ecfcfb97983e9536464e7b": {
+    "question/mcq-10163f2b99f5abe875d7d917/key-note@4434cd3fc3dfcf097b365133239e48a1ccab65a8ecd7d4fc7fb7771ac6589576": {
       "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
+      "locator": "p. 388",
+      "firstSix": "As RA has been linked to",
+      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/opening@59352b3587ac85f66b63d01b429c8330375c59d54b2da1e0270705d6d9b3100d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "Because many older adults are taking",
+      "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/opening@82e95a39c3b7fe561cde3ab0c076d3ac9d084b7b77d517c2c0ca8d12c17d68db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "In a 2018 systematic review and",
+      "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/0@a719d20aa280a9d4436c0e32d08c1eaf2c1f2108b5f66a83322b45655823b5b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "While this does not necessarily preclude",
+      "sha256": "a5419b2760717d8bc4ad9220d675a4eb3eb6ef8295460572721e5db183e5afac"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/1@f4ffef10eb023dac34d8fda1a69716bd2e597574fa2d9d16dd96324d9e15b47b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "As RA has been linked to",
+      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/2@01fddc9da2a14a9d7b29b281d48e3247b55df3e767de457f64fc11f48c909f05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "The American Society of Regional Anesthesia",
+      "sha256": "2b5745fe0c240afaae44641cc68551a6d4fade5e81a5ca332d458980d1f54e2d"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/2@b0914f0eecdd1598b0526460ffad208bb51b520513e6d67b554b2f569720bc9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 384",
+      "firstSix": "When either general or neuraxial anesthesia",
+      "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/3@c25180f539a4cd8ea24be7958cadc2fb49c1b1b3f95db79f790b2235c99368f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 389",
+      "firstSix": "Indeed if the patient is not",
+      "sha256": "732418854e7fafc127c14f5d52dd45f097ec9856ab0272282274b5e7a67f0eb9"
+    },
+    "question/mcq-10163f2b99f5abe875d7d917/option/3@f1eecc08cd5d49ca4605762c46e56f3bf2d913eb24207ee7e008cd1186e733a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 385",
+      "firstSix": "Maintenance anesthesia is commonly provided with",
+      "sha256": "13fa0e69e67b2a2f62e6df3b081c9467f2b38f9b7dd1b674a04555a9653fa60b"
+    },
+    "question/mcq-14a74b272deb47e84ad4ed44/key-note@7c054a16b4243209cbebb3e3515cafa27f31d00fab0d7cfe5152387a5bee99a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 995",
+      "firstSix": "The prevalence of postconcussive syndrome following",
+      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
     },
     "question/mcq-14a74b272deb47e84ad4ed44/option/1@4ad02d057ba199bb1814eb8a722c35622fb4e46c14e9d1da4aa23e9151795c62": {
       "source": "Hazzard 8e",
@@ -15462,6 +15450,24 @@
       "firstSix": "Age 70 y 1",
       "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296"
     },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@c5707bf104fc817d8e2abe2fc204ad8804e143f5f4cff573ad770595e701b496": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they are contraindicated if the",
+      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@ce6bb3955bc3a841effaf0d8c1fba066a5fee1e1969f53df191981c5f8e4e33a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Use when the eGFR is 30",
+      "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@e3145df7eb36451bbbb89b098d36fa34056fc4046c069e0055f9da11e71a369c": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
+      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
+    },
     "question/mcq-1dddbf5cbecf18ddb2743abe/option/0@9a26018462ce80f1376ea05e728cacdbfa1f657ee24a6c55b12d08c1c8e76a31": {
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
       "locator": "PDF p. 44",
@@ -15474,13 +15480,91 @@
       "firstSix": "However they are contraindicated if the",
       "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
     },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/3@357c16041c1db8aac6dddb88d8732a210f05f29074964658b4fdce106cee5bc4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3882",
+      "firstSix": "e Use with caution in patients",
+      "sha256": "2a9dbf1edcf338faffa54805640ebcf5ea78a8a554277346475d30b357fadc9d"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/3@82989602f4773e70f4079488c044db45a64ce7e393954c9c92df374129e4fe35": {
+      "source": "Harrison 22e",
+      "locator": "p. 3213",
+      "firstSix": "Most sulfonylureas are metabolized in the",
+      "sha256": "0e5bb873a3a5dfb3ece903655a11b8da2f9a893e4ab10b56c92da5ff8ca86973"
+    },
     "question/mcq-2375b0f8bb50a6874cdcb40d/option/0@a58502aa7f71393b1668c851bdd14041755d8b39e1ce2b729827b1a8c2540195": {
       "source": "Hazzard 8e",
       "locator": "p. 1012",
       "firstSix": "Scores of 5 to 9 indicate",
       "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb"
     },
-    "question/mcq-3877d8bf6c827ba155cc74d5/option/0@1dba1103e39f8e57485a21ffabf3301ee110758ea070eb98b630d418e553d5a5": {
+    "question/mcq-3877d8bf6c827ba155cc74d5/opening@08545d2cc8def5c195df931b96d91f9859fb797d85716f6d95acbb483a704400": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "This microorganism should be suspected in",
+      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/opening@7a00c9e39bf3dc16befb774c227f385d79557aaa3a98705ba3e755f1bd112fc2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "This microorganism should be suspected in",
+      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/0@4554471b1d84cbf82932235b20418d087dc5a815f8e38cd44af3bd3ec3577834": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/0@ec727dbb877a66e9db6673cf14b3eba487ddd8430f8dcee63cdcc6b8cc346262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/1@ba34a2895c5b735865da153c66573b1abcd0ac15652844d95630250645823992": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "d6cffd7ef28b577a9d4fec293407e6527e647c01071ffc40d074fdd0a05c66d4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/1@ff8af437a08396cbcc0fc62bb96ed2253c41119658f31a338e4ba85b48ec97f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "d6cffd7ef28b577a9d4fec293407e6527e647c01071ffc40d074fdd0a05c66d4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/2@a47dfafdb438bae780955cd263861339139aabeefc9c4817cf1e3fc81f4259de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "d6cffd7ef28b577a9d4fec293407e6527e647c01071ffc40d074fdd0a05c66d4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/2@f6400d6299d992e6f5bade1165ff621c600b76167dcf5db01e430002fa55284c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "d6cffd7ef28b577a9d4fec293407e6527e647c01071ffc40d074fdd0a05c66d4"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/3@03736b38b2b81f8db053c81ced1735c5dbda4ed3d76ba7ec09ebc0fc8482cd19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
+      "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/option/3@05c1409fdb3fc626422f1a346b7918279be1cf5c2b0c4cff2bb6af9771b1c852": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "This microorganism should be suspected in",
+      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/trap@29def9812bdccfd6d1f4fbf60d9095fc2410ef065c454be9aeb3dac7bf88b027": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1683",
+      "firstSix": "This microorganism should be suspected in",
+      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
+    },
+    "question/mcq-3877d8bf6c827ba155cc74d5/trap@8375c67f85d588cfeb977c8152952cd83abce8b992dce334dced33be2cf3a66c": {
       "source": "Hazzard 8e",
       "locator": "p. 1688",
       "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
@@ -15504,7 +15588,7 @@
       "firstSix": "Recommended target doses for selected ACE",
       "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
     },
-    "question/mcq-572354876b00f8cddc2fdaba/opening@6818aa0948e00766e2d19390f316a9c19ccad2c5683c8b31ad4099504584ddce": {
+    "question/mcq-572354876b00f8cddc2fdaba/opening@7a3ea1b6f878b96fdae56f28e551c6a60a98c0b0db67f52d52500e17ad070891": {
       "source": "Hazzard 8e",
       "locator": "p. 568",
       "firstSix": "A meta-analysis including 11 RCTs and",
@@ -15515,6 +15599,18 @@
       "locator": "p. 559",
       "firstSix": "Symptom Indices The International Prostate Symptom",
       "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
+    },
+    "question/mcq-572354876b00f8cddc2fdaba/option/3@788b5a74eb4fa93fb8035ecf679cc6d65b88957fffbfc0a82ad0c018dd21d833": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Concomitant use of phosphodiesterase type 5",
+      "sha256": "c4fcaeff8b91bd22ac249c3c677273a25690fd34a04414c99e3b4718ffae8bdc"
+    },
+    "question/mcq-572354876b00f8cddc2fdaba/option/3@f59ff89eafe1af86bf13f97c14808af323cc74e85ecd960d6f46a00427c90782": {
+      "source": "Harrison 22e",
+      "locator": "p. 3159",
+      "firstSix": "PDE-5i is contraindicated in men receiving",
+      "sha256": "4190ce0f6c276f24f8066fde6abe85b6541dff4a28878df0373acb6d9a0f1292"
     },
     "question/mcq-81d8197c678b6da5aa4f2747/option/0@115f77605642d147c4f268478b3ded028e9efe8c6c4e59204c486bc99c4a3371": {
       "source": "Hazzard 8e",
@@ -15563,6 +15659,12 @@
       "locator": "p. 1412",
       "firstSix": "Gleason score is currently the standard",
       "sha256": "f1f242798080a8ec8d64e9c200f8a19de91891212fa86e741ce3251535302b5d"
+    },
+    "question/mcq-b1a0508fd1512ba91b4e12d4/trap@ae1082f73d51e75689301a377c55932f27f54377aca7c17cb7257cd99b33f52c": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "About 25 of patients without spleens",
+      "sha256": "409bf0fbabd1afbae3560cdd30e8db360e98fce56214782cbe8ed981f31c4c50"
     },
     "question/mcq-bb49ac8ba5f8af952314258d/option/1@5dddf973bac61bc7fc02ef7ec176aab438280ff35389ed976611c6e24e9cd6ca": {
       "source": "Hazzard 8e",
@@ -15636,6 +15738,12 @@
       "firstSix": "For an atrial septal defect a",
       "sha256": "5a806f105094e71a99fcb56d79f4db3c0f6b99d05d048c51b55a0edb100945ab"
     },
+    "question/pq-b4f786c9d594b588/option/3@8daf4e72fe54b310cf9800484b307745022d5369d4e9f4e40f81c359289b0332": {
+      "source": "Harrison 22e",
+      "locator": "p. 2741",
+      "firstSix": "In acute pancreatitis the pancreas is",
+      "sha256": "9d1854adf89066541d09dd0c7950fa8b6d7ca1b750502152731dcbacde1e510b"
+    },
     "question/pq-ea29e2a42ff8aee6/opening@ee342595fb42c6e8612f29c85f692459e465e42d9821017edb49d6db05cf06da": {
       "source": "Harrison 22e",
       "locator": "p. 2200",
@@ -15667,8 +15775,8 @@
       "change": "d668fe97885684704beb60d3e2b4f57e68b22a00783cabbc2875a718c09a6fcc"
     },
     "question/mcq-10163f2b99f5abe875d7d917": {
-      "issue": "explain-x4#10/explain-x4#11/explain-x4#12/explain-x4#13/explain-x4#14",
-      "change": "f8fe5fe0726ccd03e72d9cc08484d629a05fbed88d37ee77c18db846b3de32a6"
+      "issue": "depth-d6#4",
+      "change": "7da200c617dcbedcaec514fdd0b4846b7bcba32b4ec95fc073690f3faaed7009"
     },
     "question/mcq-10f0de0773043fed8129feaf": {
       "issue": "explain-x4#35",
@@ -15680,7 +15788,7 @@
     },
     "question/mcq-14a74b272deb47e84ad4ed44": {
       "issue": "depth-d6#7",
-      "change": "2afb8702f54656a25d16e85c3dda85f8c9b2a936c3c0ce24da0375728ff04e9d"
+      "change": "f0bb5ccc6952bbcca368ebade9c16269b8ef5768c27b2a08a9118e3369159010"
     },
     "question/mcq-17e66840ae11bd49e4b668cf": {
       "issue": "explain-x4#16/explain-x4#17/explain-x4#18/explain-x4#19",
@@ -15704,7 +15812,7 @@
     },
     "question/mcq-3877d8bf6c827ba155cc74d5": {
       "issue": "depth-d6#0",
-      "change": "086fe29f0df7700f2b9dca9fbdbcec68712baab1e362d819caa5bca87594b21d"
+      "change": "ebc9b1868bdc4e1136c140373392a29d4235dbf0e8b15284d32acb0f3c1862e7"
     },
     "question/mcq-3e85381471c86c4427c12e34": {
       "issue": "explain-x3#1",
@@ -17444,7 +17552,7 @@
     },
     "question/mcq-cf95a85269819d934bae8808": {
       "issue": "depth-d6#39",
-      "change": "27bfcdb2b4200bf66ffcb6da74fbf9707fa79abcf4786f0d5e8b37ebd340cb9b"
+      "change": "cf6c6bcb1ed704f121086949fa2677106ec287378bfd47d299d174a9808c332e"
     },
     "question/mcq-cfcac3aa65af3f329a0f7f53": {
       "issue": "explain-q4#82",
@@ -20180,7 +20288,7 @@
     },
     "question/mcq-0a63208e45116303a0b0cff2": {
       "issue": "depth-d6#29",
-      "change": "185d458ffa3f3a8014d8a9f358eb8dbe82e0c833c891dda8d6dd9bae00222d76"
+      "change": "8139a675bad7af18198afbae069857bb893c8fd0289e9aa9b151b4c34e0ceb9d"
     },
     "question/mcq-15cb6cf6f024d61f71bb1c94": {
       "issue": "depth-d6#11",
@@ -20188,7 +20296,7 @@
     },
     "question/mcq-1dddbf5cbecf18ddb2743abe": {
       "issue": "depth-d6#44",
-      "change": "32e38d4bc86e922d78a83e38d12d988e283528f01e0ea19d2575a74330c49552"
+      "change": "4e63f628311add4e2d70c01629e60eb83a1f24a07f5cb6a221799ec79b7c20da"
     },
     "question/mcq-39050283680c77548f117011": {
       "issue": "depth-d6#12",
@@ -20200,7 +20308,7 @@
     },
     "question/mcq-572354876b00f8cddc2fdaba": {
       "issue": "depth-d6#24",
-      "change": "c666ffa76897f9ffa18dca21cf1e332ae40680f82a4e7c009d707635b152f83a"
+      "change": "9d61aabe17ae84d6c0ea9ac6b6154f810cf210a749992682f5312016d4d2764a"
     },
     "question/mcq-92fb4b43790e0815a2591e91": {
       "issue": "depth-d6#13",
@@ -20212,7 +20320,7 @@
     },
     "question/mcq-b1a0508fd1512ba91b4e12d4": {
       "issue": "depth-d6#16",
-      "change": "97a658a85a761ca9daff215acd7339926c700576580cd014a0cd49596852dab5"
+      "change": "a3b28bf77d4dda5523f5a876216ebfa676b775b7513bc27fd85e47b5fb98382f"
     },
     "question/mcq-bb49ac8ba5f8af952314258d": {
       "issue": "depth-d6#28",
@@ -20221,6 +20329,10 @@
     "question/pq-a9477a327a7a7240": {
       "issue": "depth-d6#46",
       "change": "f6ce48c93709480e13d48c9d214c4798872202da6338e3d172d74d9d285b6ea0"
+    },
+    "question/pq-b4f786c9d594b588": {
+      "issue": "depth-d6#51",
+      "change": "9a360d9bc2be9515d599ca7c1043536cc94018819a11a75d4454267a92bfe55a"
     },
     "question/pq-ea29e2a42ff8aee6": {
       "issue": "depth-d6#47",
