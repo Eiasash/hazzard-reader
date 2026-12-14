@@ -57287,7 +57287,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Its fall in symptom score is statistically significant but modest.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms but does not treat erectile dysfunction, and it is contraindicated with tadalafil if his erections are later treated.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 564, 567–568, and Ch. 47, p. 713, Table 47-12.",
+    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** The pooled symptom-score difference is -1.66 points, below the minimum clinically significant difference of 3 or more.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. On the International Prostate Symptom Score, 0 to 7 indicates mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms but does not treat erectile dysfunction, and it is contraindicated with tadalafil if his erections are later treated.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 567–568, and Ch. 47, p. 713, Table 47-12.",
     "ref": "Hazzard 8e, Ch. 38, pp. 564, 567–568, and Ch. 47, p. 713, Table 47-12",
     "images": [],
     "topic": 50,
@@ -57309,7 +57309,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet."
+          "body": ". Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. On the International Prostate Symptom Score, 0 to 7 indicates mild symptoms, 8 to 19 moderate, and 20 to 35 severe."
         }
       ],
       [
@@ -57336,7 +57336,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Its fall in symptom score is statistically significant but modest.\n"
+        "text": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** The pooled symptom-score difference is -1.66 points, below the minimum clinically significant difference of 3 or more.\n"
       },
       {
         "options": [
@@ -57359,7 +57359,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 564, 567–568, and Ch. 47, p. 713, Table 47-12."
+        "text": "\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 567–568, and Ch. 47, p. 713, Table 47-12."
       }
     ],
     "content_changed": true
@@ -59131,7 +59131,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Watchful waiting defers treatment until symptomatic disease; in high-risk disease it is reserved for asymptomatic men with a limited life expectancy of 5 years or less.** Prostatectomy needs a life expectancy above 10 years, and active surveillance suits low-risk disease with curative intent.\n\n**A. Radical prostatectomy with curative intent.** Radical prostatectomy is appropriate for confined disease with a life expectancy above 10 years and no contraindication to surgery, which excludes him.\n**B. Radiation with 2 to 3 years of androgen deprivation.** This high-risk radiation regimen spans his whole expected survival, whereas watchful waiting is the approach for asymptomatic high-risk disease with a life expectancy of 5 years or less.\n**C. Watchful waiting, treating symptoms if they arise.** His asymptomatic high-risk disease and a life expectancy of 2 to 3 years meet the condition for watchful waiting, with treatment deferred until symptoms.\n**D. Active surveillance with PSA every 3 months.** Active surveillance aims at delayed curative therapy and suits low-risk disease, not his Gleason 4 + 4 tumor and limited survival.\n\nTrap: Active surveillance tempts as a cautious middle course, but it aims at later cure in low-risk disease; with high-risk disease and 2 to 3 years to live, watchful waiting fits.\n\nReference · Hazzard 8e, pp. 1412–1415.",
+    "explanation": "**Watchful waiting defers treatment until symptomatic disease; in high-risk disease it is reserved for asymptomatic men with a limited life expectancy of 5 years or less.** Prostatectomy needs a life expectancy above 10 years, and active surveillance suits low-risk disease with curative intent.\n\n**A. Radical prostatectomy with curative intent.** Radical prostatectomy is appropriate for confined disease with a life expectancy above 10 years and no contraindication to surgery, which excludes him.\n**B. Radiation with 2 to 3 years of androgen deprivation.** This high-risk radiation regimen spans his whole expected survival, whereas watchful waiting is the approach for asymptomatic high-risk disease with a life expectancy of 5 years or less.\n**C. Watchful waiting, treating symptoms if they arise.** His asymptomatic high-risk disease and a life expectancy of 2 to 3 years meet the condition for watchful waiting, with treatment deferred until symptoms. High-risk prostate cancer includes a prostate-specific antigen above 20 ng/mL.\n**D. Active surveillance with PSA every 3 months.** Active surveillance aims at delayed curative therapy and suits low-risk disease, not his Gleason 4 + 4 tumor and limited survival. Grade group 1 is a Gleason score of 6 or less, whereas grade group 4 is a Gleason score of 8.\n\nTrap: Active surveillance tempts as a cautious middle course, but it aims at later cure in low-risk disease; with high-risk disease and 2 to 3 years to live, watchful waiting fits.\n\nReference · Hazzard 8e, pp. 1412–1415.",
     "ref": "Hazzard 8e, pp. 1412–1415",
     "images": [],
     "topic": 26,
@@ -59166,14 +59166,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Watchful waiting, treating symptoms if they arise.** His asymptomatic high-risk disease and a life expectancy of 2 to 3 years meet the condition for watchful waiting, with treatment deferred until symptoms."
+          "body": ". Watchful waiting, treating symptoms if they arise.** His asymptomatic high-risk disease and a life expectancy of 2 to 3 years meet the condition for watchful waiting, with treatment deferred until symptoms. High-risk prostate cancer includes a prostate-specific antigen above 20 ng/mL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Active surveillance with PSA every 3 months.** Active surveillance aims at delayed curative therapy and suits low-risk disease, not his Gleason 4 + 4 tumor and limited survival."
+          "body": ". Active surveillance with PSA every 3 months.** Active surveillance aims at delayed curative therapy and suits low-risk disease, not his Gleason 4 + 4 tumor and limited survival. Grade group 1 is a Gleason score of 6 or less, whereas grade group 4 is a Gleason score of 8."
         }
       ]
     ],
@@ -91446,7 +91446,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**In Parkinson disease with delirium, stop strongly anticholinergic bladder drugs such as oxybutynin, and avoid antipsychotics that block dopamine and worsen parkinsonism.** Clozapine, pimavanserin, and quetiapine are the exceptions least likely to worsen Parkinson disease. When behavioral measures fail and agitation threatens serious harm, brief low-dose quetiapine (starting at 12.5 mg) is the choice.\n\n**A. Discontinue the bladder antimuscarinic while giving low-dose oral quetiapine briefly for severe agitation.** Oxybutynin has the strongest evidence among bladder antimuscarinics for adverse cognitive effects, and quetiapine is among the three agents least likely to worsen parkinsonian motor symptoms when dangerous agitation requires brief pharmacotherapy.\n**B. Maintain the bladder antimuscarinic while administering low-dose parenteral haloperidol for severe agitation.** Continuing oxybutynin perpetuates central cholinergic blockade, while potent D2 antagonism from haloperidol precipitates severe extrapyramidal rigidity, akinesia, and neuroleptic sensitivity in Parkinson disease.\n**C. Substitute oral tolterodine for urgency while initiating low-dose oral risperidone for severe agitation.** Tolterodine remains a strong antimuscarinic avoided in delirium and dementia, and risperidone exerts substantial D2 receptor blockade that worsens parkinsonism.\n**D. Suspend scheduled carbidopa-levodopa while administering parenteral prochlorperazine for severe agitation.** Abruptly stopping dopaminergic therapy risks life-threatening akinetic crisis, and prochlorperazine is both a dopamine antagonist avoided in Parkinson disease and a strong anticholinergic.\n\nTrap: Substituting oral tolterodine and low-dose risperidone tempts as switching to newer bladder-selective and atypical agents, but all bladder antimuscarinics carry central anticholinergic risk (beta-3 agonists are safer non-anticholinergic alternatives for overactive bladder) and risperidone lacks the Parkinson disease safety exception shared by quetiapine, clozapine, and pimavanserin.\n\nReference · AGS 2023 Beers Criteria (J Am Geriatr Soc 2023;71:2066, 2074, Tables 3 and 7); AGS Beers Alternatives (J Am Geriatr Soc 2025, Tables 3 and 5); Hazzard 8e, ch. 58, pp. 883, 889, and ch. 61, p. 946.",
+    "explanation": "**In Parkinson disease with delirium, stop strongly anticholinergic bladder drugs such as oxybutynin, and avoid antipsychotics that block dopamine and worsen parkinsonism.** Clozapine, pimavanserin, and quetiapine are the exceptions least likely to worsen Parkinson disease. When behavioral measures fail and agitation threatens serious harm, brief low-dose quetiapine starting at 12.5 mg, with a 24-hour maximum of 25 mg, is the choice.\n\n**A. Discontinue the bladder antimuscarinic while giving low-dose oral quetiapine briefly for severe agitation.** Oxybutynin has the strongest evidence among bladder antimuscarinics for adverse cognitive effects, and quetiapine is among the three agents least likely to worsen parkinsonian motor symptoms when dangerous agitation requires brief pharmacotherapy.\n**B. Maintain the bladder antimuscarinic while administering low-dose parenteral haloperidol for severe agitation.** Continuing oxybutynin perpetuates central cholinergic blockade, while potent D2 antagonism from haloperidol precipitates severe extrapyramidal rigidity, akinesia, and neuroleptic sensitivity in Parkinson disease.\n**C. Substitute oral tolterodine for urgency while initiating low-dose oral risperidone for severe agitation.** Tolterodine remains a strong antimuscarinic avoided in delirium and dementia, and risperidone exerts substantial D2 receptor blockade that worsens parkinsonism.\n**D. Suspend scheduled carbidopa-levodopa while administering parenteral prochlorperazine for severe agitation.** Abruptly stopping dopaminergic therapy risks life-threatening akinetic crisis, and prochlorperazine is both a dopamine antagonist avoided in Parkinson disease and a strong anticholinergic.\n\nTrap: Substituting oral tolterodine and low-dose risperidone tempts as switching to newer bladder-selective and atypical agents, but all bladder antimuscarinics carry central anticholinergic risk (beta-3 agonists are safer non-anticholinergic alternatives for overactive bladder) and risperidone lacks the Parkinson disease safety exception shared by quetiapine, clozapine, and pimavanserin.\n\nReference · AGS 2023 Beers Criteria (J Am Geriatr Soc 2023;71:2066, 2074, Tables 3 and 7); AGS Beers Alternatives (J Am Geriatr Soc 2025, Tables 3 and 5); Hazzard 8e, ch. 58, pp. 883, 889, and ch. 61, p. 946.",
     "ref": "AGS 2023 Beers Criteria (J Am Geriatr Soc 2023;71:2066, 2074, Tables 3 and 7); AGS Beers Alternatives (J Am Geriatr Soc 2025, Tables 3 and 5); Hazzard 8e, ch. 58, pp. 883, 889, and ch. 61, p. 946",
     "images": [],
     "topic": 5,
@@ -91465,7 +91465,7 @@
     "content_changed": true,
     "explanationParts": [
       {
-        "text": "**In Parkinson disease with delirium, stop strongly anticholinergic bladder drugs such as oxybutynin, and avoid antipsychotics that block dopamine and worsen parkinsonism.** Clozapine, pimavanserin, and quetiapine are the exceptions least likely to worsen Parkinson disease. When behavioral measures fail and agitation threatens serious harm, brief low-dose quetiapine (starting at 12.5 mg) is the choice.\n"
+        "text": "**In Parkinson disease with delirium, stop strongly anticholinergic bladder drugs such as oxybutynin, and avoid antipsychotics that block dopamine and worsen parkinsonism.** Clozapine, pimavanserin, and quetiapine are the exceptions least likely to worsen Parkinson disease. When behavioral measures fail and agitation threatens serious harm, brief low-dose quetiapine starting at 12.5 mg, with a 24-hour maximum of 25 mg, is the choice.\n"
       },
       {
         "options": [
@@ -118397,7 +118397,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Exercise acts through muscular and neural pathways, mass gains are hard to measure, and a gait speed gain over 0.1 m/s is clinically relevant.**\n\n**A. Function improved through more than muscle mass.** His gait speed rose by 0.2 m/s, a clinically relevant gain through neural as well as muscular change.\n**B. Unchanged mass means the program failed.** Mass gains are difficult to assess and matter less than function, so the program has worked.\n**C. Better performance signals poorer muscle quality.** Better strength from the same mass means more strength per unit, rather than worse quality.\n**D. Unchanged mass favors switching to supplements.** Resistance exercise stays the cornerstone, whereas nutrition evidence is weaker.\n\nTrap: Unchanged mass is tempting as proof of failure, but function predicts outcomes better.\n\nReference · Hazzard 8e, ch. 49, pp. 730, 734–735, 738.",
+    "explanation": "**Exercise acts through muscular and neural pathways, mass gains are hard to measure, and a gait speed gain over 0.1 m/s is clinically relevant.**\n\n**A. Function improved through more than muscle mass.** His gait speed rose by 0.2 m/s, a clinically relevant gain through neural as well as muscular change. Slow gait speed is 0.8 m/s or less and low male grip strength is below 27 kg.\n**B. Unchanged mass means the program failed.** Mass gains are difficult to assess and matter less than function, so the program has worked.\n**C. Better performance signals poorer muscle quality.** Better strength from the same mass means more strength per unit, rather than worse quality.\n**D. Unchanged mass favors switching to supplements.** Resistance exercise stays the cornerstone, whereas nutrition evidence is weaker.\n\nTrap: Unchanged mass is tempting as proof of failure, but function predicts outcomes better.\n\nReference · Hazzard 8e, ch. 49, pp. 730, 734–735, 738.",
     "ref": "Hazzard 8e, ch. 49, pp. 730, 734–735, 738",
     "images": [],
     "topic": 3,
@@ -118421,7 +118421,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Function improved through more than muscle mass.** His gait speed rose by 0.2 m/s, a clinically relevant gain through neural as well as muscular change."
+          "body": ". Function improved through more than muscle mass.** His gait speed rose by 0.2 m/s, a clinically relevant gain through neural as well as muscular change. Slow gait speed is 0.8 m/s or less and low male grip strength is below 27 kg."
         }
       ],
       [
@@ -149208,7 +149208,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Switching from an angiotensin-converting enzyme inhibitor to sacubitril/valsartan needs a washout of at least 36 hours to mitigate angioedema.** Unless coming from high-dose therapy, start low, such as 24/26 mg twice daily, and uptitrate, with caution at low blood pressure.\n\n**A. Stop lisinopril, wait 36 hours, then start 24/26 mg twice daily.** The 36-hour washout prevents angioedema, and her modest lisinopril dose with a pressure of 102/58 mm Hg calls for the low starting dose of 24/26 mg twice daily.\n**B. Stop lisinopril, then start 24/26 mg twice daily within 12 hours.** Starting within 12 hours of the last lisinopril dose overlaps the two drugs, because the washout must last at least 36 hours to mitigate angioedema.\n**C. Stop lisinopril, wait 36 hours, then start the full target dose.** A higher starting dose is considered only after high-dose inhibitor therapy, whereas her modest lisinopril dose and pressure of 102/58 mm Hg call for a low start because hypotension is common.\n**D. Keep lisinopril, add 24/26 mg twice daily, review in 36 hours.** Continuing lisinopril alongside sacubitril/valsartan combines the two drugs without a washout, which raises the risk of angioedema.\n\nTrap: Starting within 12 hours of stopping lisinopril tempts as a quick switch, but the washout must last at least 36 hours, because overlapping the drugs raises the risk of angioedema.\n\nReference · Hazzard 8e, pp. 1180–1181.",
+    "explanation": "**Switching from an angiotensin-converting enzyme inhibitor to sacubitril/valsartan needs a washout of at least 36 hours to mitigate angioedema.** Unless coming from high-dose therapy, start low, such as 24/26 mg twice daily, and uptitrate, with caution at low blood pressure.\n\n**A. Stop lisinopril, wait 36 hours, then start 24/26 mg twice daily.** The 36-hour washout prevents angioedema, and her modest lisinopril dose with a pressure of 102/58 mm Hg calls for the low starting dose of 24/26 mg twice daily.\n**B. Stop lisinopril, then start 24/26 mg twice daily within 12 hours.** Starting within 12 hours of the last lisinopril dose overlaps the two drugs, because the washout must last at least 36 hours to mitigate angioedema.\n**C. Stop lisinopril, wait 36 hours, then start the full target dose.** A higher starting dose is considered only after high-dose inhibitor therapy, whereas her modest lisinopril dose and pressure of 102/58 mm Hg call for a low start because hypotension is common. The target lisinopril dose in heart failure is 20 to 40 mg daily.\n**D. Keep lisinopril, add 24/26 mg twice daily, review in 36 hours.** Continuing lisinopril alongside sacubitril/valsartan combines the two drugs without a washout, which raises the risk of angioedema.\n\nTrap: Starting within 12 hours of stopping lisinopril tempts as a quick switch, but the washout must last at least 36 hours, because overlapping the drugs raises the risk of angioedema.\n\nReference · Hazzard 8e, pp. 1180–1181.",
     "ref": "Hazzard 8e, pp. 1180–1181",
     "images": [],
     "topic": 18,
@@ -149243,7 +149243,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop lisinopril, wait 36 hours, then start the full target dose.** A higher starting dose is considered only after high-dose inhibitor therapy, whereas her modest lisinopril dose and pressure of 102/58 mm Hg call for a low start because hypotension is common."
+          "body": ". Stop lisinopril, wait 36 hours, then start the full target dose.** A higher starting dose is considered only after high-dose inhibitor therapy, whereas her modest lisinopril dose and pressure of 102/58 mm Hg call for a low start because hypotension is common. The target lisinopril dose in heart failure is 20 to 40 mg daily."
         }
       ],
       [
@@ -202876,7 +202876,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**The stem gives neither severity nor culture results, so each drug answers part of his risk: bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n\n**A. INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent, but it is not among the listed antipseudomonal drugs.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here.\n\nTrap: Giving any of these drugs alone tempts, but Pseudomonas aeruginosa should be suspected in severe obstructive disease and bronchiectasis. Its directed treatment is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
+    "explanation": "**The stem gives neither severity nor culture results, so each drug answers part of his risk: bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n\n**A. INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here.\n\nTrap: Giving any of these drugs alone tempts, but Pseudomonas aeruginosa should be suspected in severe obstructive disease and bronchiectasis. Its directed treatment is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
     "ref": "Hazzard 8e · p. 1682-1683 · Table 105-2,105-3",
     "images": [],
     "topic": 27,
@@ -202897,7 +202897,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent, but it is not among the listed antipseudomonal drugs."
+          "body": ". INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent."
         }
       ],
       [
@@ -207768,7 +207768,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury. Postconcussive symptoms generally resolve over time with supportive care, sometimes taking many months, though they may persist indefinitely.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Hazzard states that injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995.",
+    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Hazzard states that injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995.",
     "ref": "Hazzard 8e · p. 994-995",
     "images": [],
     "topic": 82,
@@ -207805,7 +207805,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury. Postconcussive symptoms generally resolve over time with supportive care, sometimes taking many months, though they may persist indefinitely."
+          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury."
         }
       ],
       [
@@ -228069,7 +228069,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**A Patient Health Questionnaire (PHQ-9) score of 5 with preserved enjoyment marks mild, generally subsyndromal depression, where antidepressants give no benefit, so nonpharmacologic approaches are used and explained.** Her distress centres on losing her family role, she declines medication, and in dementia antidepressants are of questionable use anyway.\n\n**A. להתחיל נוגד דיכאון כי סובלת מדמנציה עם פגיעה בתובנה.** Partial insight creates no indication; at a score of 5 antidepressants give no benefit, and in dementia their usefulness is questionable.\n**B. לשכנע להתחיל נוגד דיכאון כדי למנוע התקדמות לדיכאון מג’ורי.** Antidepressants do not benefit subsyndromal depression, and starting one for a condition that may resolve commits her to a drug that is hard to stop.\n**C. להימנע מתרופות נוגדות דיכאון ולהשתמש בהתערבויות לא תרופתיות.** Watchful waiting with nonpharmacologic support fits subsyndromal symptoms, respects her refusal and avoids the falls linked to antidepressants.\n**D. לחדש Donepezil בזהירות לייצוב מצב הרוח ומניעת החמרת דמנציה.** Donepezil was recently stopped when delirium developed, and cholinesterase inhibitors only delay the progression of dementia; they do not treat mood.\n\nTrap: Persuading her to start an antidepressant to prevent major depression tempts because her children ask for it, but antidepressants give no benefit in subsyndromal depression.\n\nReference · Hazzard 8e, pp. 911, 1009–1012, 1015.",
+    "explanation": "**A Patient Health Questionnaire (PHQ-9) score of 5 with preserved enjoyment marks mild, generally subsyndromal depression, where antidepressants give no benefit, so nonpharmacologic approaches are used and explained.** Her distress centres on losing her family role, she declines medication, and in dementia antidepressants are of questionable use anyway.\n\n**A. להתחיל נוגד דיכאון כי סובלת מדמנציה עם פגיעה בתובנה.** Partial insight creates no indication; at a score of 5 antidepressants give no benefit, and in dementia their usefulness is questionable. Scores of 5 to 9 indicate mild, generally subsyndromal depression, whereas scores of 10 or higher correlate with major depression.\n**B. לשכנע להתחיל נוגד דיכאון כדי למנוע התקדמות לדיכאון מג’ורי.** Antidepressants do not benefit subsyndromal depression, and starting one for a condition that may resolve commits her to a drug that is hard to stop.\n**C. להימנע מתרופות נוגדות דיכאון ולהשתמש בהתערבויות לא תרופתיות.** Watchful waiting with nonpharmacologic support fits subsyndromal symptoms, respects her refusal and avoids the falls linked to antidepressants.\n**D. לחדש Donepezil בזהירות לייצוב מצב הרוח ומניעת החמרת דמנציה.** Donepezil was recently stopped when delirium developed, and cholinesterase inhibitors only delay the progression of dementia; they do not treat mood.\n\nTrap: Persuading her to start an antidepressant to prevent major depression tempts because her children ask for it, but antidepressants give no benefit in subsyndromal depression.\n\nReference · Hazzard 8e, pp. 911, 1009–1012, 1015.",
     "ref": "Hazzard 8e · p. 1012",
     "images": [],
     "topic": 7,
@@ -228087,7 +228087,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". להתחיל נוגד דיכאון כי סובלת מדמנציה עם פגיעה בתובנה.** Partial insight creates no indication; at a score of 5 antidepressants give no benefit, and in dementia their usefulness is questionable."
+          "body": ". להתחיל נוגד דיכאון כי סובלת מדמנציה עם פגיעה בתובנה.** Partial insight creates no indication; at a score of 5 antidepressants give no benefit, and in dementia their usefulness is questionable. Scores of 5 to 9 indicate mild, generally subsyndromal depression, whereas scores of 10 or higher correlate with major depression."
         }
       ],
       [
@@ -255053,7 +255053,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.**\n\n**A. Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL is clearly low, so repletion comes first. The bisphosphonate follows, because a hip and a vertebral fracture put her at high risk of another.\n**B. Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it.\n**C. Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital.\n**D. Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group.\n\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, p. 772.",
+    "explanation": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.** Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n\n**A. Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL is clearly low, so repletion comes first. The bisphosphonate follows, because a hip and a vertebral fracture put her at high risk of another.\n**B. Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it.\n**C. Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital.\n**D. Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group.\n\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 778.",
     "ref": "Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, p. 772",
     "images": [],
     "topic": 48,
@@ -255095,7 +255095,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.**\n"
+        "text": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.** Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n"
       },
       {
         "options": [
@@ -255118,7 +255118,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, p. 772."
+        "text": "\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 778."
       }
     ],
     "sourceOptionOrder": true,
@@ -270270,7 +270270,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Oral azithromycin 500 mg is appropriate before dental extraction in this patient with a prosthetic valve and an immediate reaction to amoxicillin.** Prior urticaria also rules out cephalosporins for this prophylaxis.\n\n**A. Erythromycin במינון 1 גרם דרך הפה.** Erythromycin is absent from the recommended regimens. The oral macrolide options are azithromycin or clarithromycin at 500 mg.\n**B. Ampicillin במינון 2 גרם IM ביחד עם Prednisone במינון 20 מ\"ג למניעת תגובה אלרגית.** Ampicillin risks another immediate allergic reaction because it is a penicillin. Prednisone does not make that exposure safe.\n**C. Azithromycin במינון 500 מ\"ג דרך הפה.** Azithromycin 500 mg given 1 hour pre-extraction covers oral streptococci without beta-lactam cross-reactivity.\n**D. Clindamycin במינון 600 מ\"ג דרך הפה.** Clindamycin increases the risk of serious adverse reactions, including Clostridioides difficile infection, and is no longer recommended for this prophylaxis.\n\nTrap: Prednisone does not make ampicillin safe after urticaria and breathing difficulty with amoxicillin. Use a nonpenicillin regimen suitable for an immediate reaction.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. A prosthetic valve and dental extraction warrant prophylaxis. With immediate penicillin allergy, oral azithromycin 500 mg is appropriate. Clindamycin is no longer recommended because of serious adverse reactions.\n\nReference · Harrison 22e, ch. 133, p. 1048, Tables 133-8 and 133-9. American Heart Association, Prevention of Infective Endocarditis, dental prophylaxis regimens.",
+    "explanation": "**Oral azithromycin 500 mg is appropriate before dental extraction in this patient with a prosthetic valve and an immediate reaction to amoxicillin.** Prior urticaria also rules out cephalosporins for this prophylaxis.\n\n**A. Erythromycin במינון 1 גרם דרך הפה.** Erythromycin is absent from the recommended regimens. The oral macrolide options are azithromycin or clarithromycin at 500 mg.\n**B. Ampicillin במינון 2 גרם IM ביחד עם Prednisone במינון 20 מ\"ג למניעת תגובה אלרגית.** Ampicillin risks another immediate allergic reaction because it is a penicillin. Prednisone does not make that exposure safe.\n**C. Azithromycin במינון 500 מ\"ג דרך הפה.** Azithromycin 500 mg given 1 hour pre-extraction covers oral streptococci without beta-lactam cross-reactivity.\n**D. Clindamycin במינון 600 מ\"ג דרך הפה.** Clindamycin 600 mg given by mouth 1 hour before a dental procedure is a penicillin-allergy prophylaxis regimen in older recommendations.\n\nTrap: Prednisone does not make ampicillin safe after urticaria and breathing difficulty with amoxicillin. Use a nonpenicillin regimen suitable for an immediate reaction.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. A prosthetic valve and dental extraction warrant prophylaxis. With immediate penicillin allergy, oral azithromycin 500 mg is appropriate. Clindamycin is no longer recommended because of serious adverse reactions.\n\nReference · Harrison 22e, ch. 133, p. 1048, Tables 133-8 and 133-9; Hazzard 8e, ch. 75, p. 1161, Table 75-14; American Heart Association, Prevention of Infective Endocarditis, dental prophylaxis regimens.",
     "optionRationales": [
       [
         {
@@ -270297,7 +270297,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clindamycin במינון 600 מ\"ג דרך הפה.** Clindamycin increases the risk of serious adverse reactions, including Clostridioides difficile infection, and is no longer recommended for this prophylaxis."
+          "body": ". Clindamycin במינון 600 מ\"ג דרך הפה.** Clindamycin 600 mg given by mouth 1 hour before a dental procedure is a penicillin-allergy prophylaxis regimen in older recommendations."
         }
       ]
     ],
@@ -270326,7 +270326,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prednisone does not make ampicillin safe after urticaria and breathing difficulty with amoxicillin. Use a nonpenicillin regimen suitable for an immediate reaction.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. A prosthetic valve and dental extraction warrant prophylaxis. With immediate penicillin allergy, oral azithromycin 500 mg is appropriate. Clindamycin is no longer recommended because of serious adverse reactions.\n\nReference · Harrison 22e, ch. 133, p. 1048, Tables 133-8 and 133-9. American Heart Association, Prevention of Infective Endocarditis, dental prophylaxis regimens."
+        "text": "\nTrap: Prednisone does not make ampicillin safe after urticaria and breathing difficulty with amoxicillin. Use a nonpenicillin regimen suitable for an immediate reaction.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. A prosthetic valve and dental extraction warrant prophylaxis. With immediate penicillin allergy, oral azithromycin 500 mg is appropriate. Clindamycin is no longer recommended because of serious adverse reactions.\n\nReference · Harrison 22e, ch. 133, p. 1048, Tables 133-8 and 133-9; Hazzard 8e, ch. 75, p. 1161, Table 75-14; American Heart Association, Prevention of Infective Endocarditis, dental prophylaxis regimens."
       }
     ],
     "sourceOptionOrder": true
@@ -277397,7 +277397,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Before coronary intervention for a myocardial infarction, the patient needs aspirin, a second antiplatelet drug that blocks the platelet P2Y12 receptor, and one anticoagulant. Ticagrelor with heparin meets this.** The newer platelet blockers, ticagrelor and prasugrel, prevent more ischemic events than clopidogrel but cause more bleeding.\n\n**A. Aspirin, Heparin, Ticagrelor (Brilinta).** Ticagrelor is preferred to clopidogrel as the second antiplatelet drug because it prevents more ischemic events, at the cost of more bleeding. Unfractionated heparin is the usual anticoagulant during the procedure.\n**B. Aspirin, Enoxaparin, Clopidogrel (Plavix).** Clopidogrel is the alternative when ticagrelor or prasugrel cannot be given or the bleeding risk is high; otherwise ticagrelor is preferred before intervention for myocardial infarction. Enoxaparin is an accepted anticoagulant at the time of intervention, with the dose reduced in severe kidney impairment.\n**C. Aspirin, Heparin, Prasugrel (Effient).** Prasugrel is contraindicated after a stroke or transient ischemic attack and when bleeding risk is high. Above age 75 its maintenance dose is halved, so the other two drugs are easier choices here.\n**D. Aspirin, Enoxaparin, Fondaparinux (Arixtra).** Enoxaparin and fondaparinux are both anticoagulants, so this choice doubles that effect. It also leaves out the second antiplatelet drug that the procedure requires.\n\nTrap: Prasugrel is tempting because it is a potent drug approved for planned intervention, but at 85 the bleeding risk is high and the dose must be reduced.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Aspirin with ticagrelor and heparin is a standard combination for coronary intervention. Clopidogrel with enoxaparin and aspirin can be appropriate when bleeding risk or other factors limit more potent platelet inhibition.\n\nReference · Harrison 22e, Ch. 286, p. 2121; Harrison 22e, Ch. 285, pp. 2110–2112, Table 285-4; American College of Cardiology and American Heart Association 2025 guideline on acute coronary syndromes, section on oral P2Y12 inhibitors.",
+    "explanation": "**Before coronary intervention for a myocardial infarction, the patient needs aspirin, a second antiplatelet drug that blocks the platelet P2Y12 receptor, and one anticoagulant. Ticagrelor with heparin meets this.** The newer platelet blockers, ticagrelor and prasugrel, prevent more ischemic events than clopidogrel but cause more bleeding.\n\n**A. Aspirin, Heparin, Ticagrelor (Brilinta).** Ticagrelor is preferred to clopidogrel as the second antiplatelet drug because it prevents more ischemic events, at the cost of more bleeding. Unfractionated heparin is the usual anticoagulant during the procedure.\n**B. Aspirin, Enoxaparin, Clopidogrel (Plavix).** Clopidogrel is combined with aspirin when bleeding risk is high or ticagrelor and prasugrel cannot be given. Enoxaparin is an accepted anticoagulant at the time of intervention, with the dose reduced in severe kidney impairment.\n**C. Aspirin, Heparin, Prasugrel (Effient).** Prasugrel is contraindicated after a stroke or transient ischemic attack and when bleeding risk is high. Above age 75 the maintenance dose is reduced to 5 mg daily, so the other two drugs are easier choices here.\n**D. Aspirin, Enoxaparin, Fondaparinux (Arixtra).** Enoxaparin and fondaparinux are both anticoagulants, so this choice doubles that effect. It also leaves out the second antiplatelet drug that the procedure requires.\n\nTrap: Prasugrel is tempting because it is a potent drug approved for planned intervention, but at 85 the bleeding risk is high and the dose must be reduced.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Aspirin with ticagrelor and heparin is a standard combination for coronary intervention. Clopidogrel with enoxaparin and aspirin can be appropriate when bleeding risk or other factors limit more potent platelet inhibition.\n\nReference · Harrison 22e, Ch. 286, p. 2121; Harrison 22e, Ch. 285, pp. 2110–2112, Table 285-4; American College of Cardiology and American Heart Association 2025 guideline on acute coronary syndromes, section on oral P2Y12 inhibitors.",
     "optionRationales": [
       [
         {
@@ -277410,14 +277410,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Aspirin, Enoxaparin, Clopidogrel (Plavix).** Clopidogrel is the alternative when ticagrelor or prasugrel cannot be given or the bleeding risk is high; otherwise ticagrelor is preferred before intervention for myocardial infarction. Enoxaparin is an accepted anticoagulant at the time of intervention, with the dose reduced in severe kidney impairment."
+          "body": ". Aspirin, Enoxaparin, Clopidogrel (Plavix).** Clopidogrel is combined with aspirin when bleeding risk is high or ticagrelor and prasugrel cannot be given. Enoxaparin is an accepted anticoagulant at the time of intervention, with the dose reduced in severe kidney impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aspirin, Heparin, Prasugrel (Effient).** Prasugrel is contraindicated after a stroke or transient ischemic attack and when bleeding risk is high. Above age 75 its maintenance dose is halved, so the other two drugs are easier choices here."
+          "body": ". Aspirin, Heparin, Prasugrel (Effient).** Prasugrel is contraindicated after a stroke or transient ischemic attack and when bleeding risk is high. Above age 75 the maintenance dose is reduced to 5 mg daily, so the other two drugs are easier choices here."
         }
       ],
       [
@@ -279732,7 +279732,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**After splenectomy the risk of serious bacterial infection is highest in the first 3 years, and the defining danger is encapsulated bacteria, above all Streptococcus pneumoniae.** This organism causes 40 to 70% of cases of overwhelming sepsis in these patients. About 25% of patients without a spleen have a serious infection at some time in their life.\n\n**A. סיכון מוגבר לזיהומים ויראלים.** No increase in viral infections has been noted without a spleen. What is lost is the clearing of opsonized bacteria from the blood and the making of antibodies to bacterial capsules.\n**B. הסיכון לזיהומים גבוה יותר בשלוש השנים הראשונות לאחר הניתוח.** Serious infections are most frequent within the first 3 years after the operation, although some risk continues for life.\n**C. סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria. The most common cause of severe infection, however, is Streptococcus pneumoniae, which is gram-positive.\n**D. כ- 3-5% מהמטופלים יפתחו זיהום מסכן חיים במהלך חייהם.** The lifetime figure is much higher: about 25% develop a serious infection. Sepsis alone occurs in about 7% over 10 years.\n\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five times too low; roughly one patient in four has a serious infection.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990.",
+    "explanation": "**After splenectomy the risk of serious bacterial infection is highest in the first 3 years, and the defining danger is encapsulated bacteria, above all Streptococcus pneumoniae.** This organism causes 40 to 70% of cases of overwhelming sepsis in these patients. About 25% of patients without a spleen have a serious infection at some time in their life.\n\n**A. סיכון מוגבר לזיהומים ויראלים.** No increase in viral infections has been noted without a spleen. What is lost is the clearing of opsonized bacteria from the blood and the making of antibodies to bacterial capsules.\n**B. הסיכון לזיהומים גבוה יותר בשלוש השנים הראשונות לאחר הניתוח.** Serious infections are most frequent within the first 3 years after the operation, although some risk continues for life.\n**C. סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria.\n**D. כ- 3-5% מהמטופלים יפתחו זיהום מסכן חיים במהלך חייהם.** The lifetime figure is much higher: about 25% develop a serious infection. Sepsis alone occurs in about 7% over 10 years.\n\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five times too low; roughly one patient in four has a serious infection.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990.",
     "optionRationales": [
       [
         {
@@ -279752,7 +279752,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria. The most common cause of severe infection, however, is Streptococcus pneumoniae, which is gram-positive."
+          "body": ". סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria."
         }
       ],
       [
@@ -340659,7 +340659,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 249, Diagnostic Cardiac Catheterization and Coronary Angiography",
     "ref": "Harrison 22e review question · Harrison ch. 249, Diagnostic Cardiac Catheterization and Coronary Angiography",
-    "explanation": "**Pulmonary flow is about 1.58 times systemic flow. The rise in oxygen saturation is already evident in the right atrium, consistent with a left-to-right shunt at that level.**\n\n**A. 0.63 times systemic flow.** Dividing the pulmonary oxygen difference by the systemic difference gives the reciprocal of the requested ratio.\n**B. Equal to systemic flow.** Using pulmonary arterial blood as the preshunt venous sample erases the oxygen step up and falsely suggests equal flows.\n**C. 1.50 times systemic flow.** This is a clinically important shunt threshold, but using the right atrial saturation of 75% in place of the pulmonary arterial value gives this underestimate.\n**D. 1.58 times systemic flow.** The systemic saturation difference is 30 percentage points and the pulmonary difference is 19. Dividing 30 by 19 gives about 1.58.\n\nTrap: Equal flow appears to be the answer if the pulmonary arterial sample is used as mixed venous blood. The atrial shunt has already increased its oxygen content.\n\nReference · Harrison 22e, Ch. 249, p. 1907, Intracardiac shunts.",
+    "explanation": "**Pulmonary flow is about 1.58 times systemic flow. The rise in oxygen saturation is already evident in the right atrium, consistent with a left-to-right shunt at that level.** The pulmonary-to-systemic flow ratio divides systemic arterial minus mixed venous oxygen content by pulmonary vein minus pulmonary artery oxygen content. For an atrial septal defect, a shunt ratio of 1.5 is considered significant.\n\n**A. 0.63 times systemic flow.** Dividing the pulmonary oxygen difference by the systemic difference gives the reciprocal of the requested ratio.\n**B. Equal to systemic flow.** Using pulmonary arterial blood as the preshunt venous sample erases the oxygen step up and falsely suggests equal flows.\n**C. 1.50 times systemic flow.** This is a clinically important shunt threshold, but using the right atrial saturation of 75% in place of the pulmonary arterial value gives this underestimate.\n**D. 1.58 times systemic flow.** The systemic saturation difference is 30 percentage points and the pulmonary difference is 19. Dividing 30 by 19 gives about 1.58.\n\nTrap: Equal flow appears to be the answer if the pulmonary arterial sample is used as mixed venous blood. The atrial shunt has already increased its oxygen content.\n\nReference · Harrison 22e, Ch. 249, p. 1907, Intracardiac shunts.",
     "images": [],
     "topic": 17,
     "law": false,
@@ -340712,7 +340712,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Pulmonary flow is about 1.58 times systemic flow. The rise in oxygen saturation is already evident in the right atrium, consistent with a left-to-right shunt at that level.**\n"
+        "text": "**Pulmonary flow is about 1.58 times systemic flow. The rise in oxygen saturation is already evident in the right atrium, consistent with a left-to-right shunt at that level.** The pulmonary-to-systemic flow ratio divides systemic arterial minus mixed venous oxygen content by pulmonary vein minus pulmonary artery oxygen content. For an atrial septal defect, a shunt ratio of 1.5 is considered significant.\n"
       },
       {
         "options": [
@@ -453476,7 +453476,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 295, Approach to the Patient with Disease of the Respiratory System",
     "ref": "Harrison 22e review question · Harrison ch. 295, Approach to the Patient with Disease of the Respiratory System",
-    "explanation": "**Reduced total lung capacity confirms restriction when it is below the lower limit of normal. Impaired gas transfer favors parenchymal disease over an isolated chest-wall problem.**\n\n**A. 55% and 50%.** Markedly reduced lung capacity and impaired gas transfer favor interstitial involvement over isolated chest-wall restriction.\n**B. 55% and 90%.** Restriction with relatively preserved gas transfer is more consistent with limitation from the chest wall or respiratory muscles.\n**C. 90% and 100%.** Both measurements are near predicted values, offering little support for substantial restriction from parenchymal disease.\n**D. 120% and 60%.** The gas transfer is low, but lung capacity is increased rather than restricted. Emphysema can produce this combination.\n**E. 120% and 110%.** A large lung volume with preserved gas transfer argues against a restrictive interstitial process.\n\nTrap: The combination of 55% and 90% confirms low volume but preserves gas transfer, which is compatible with kyphoscoliosis.\n\nReference · Harrison 22e, Chs. 295 and 296, pp. 2200, 2206–2207. European Respiratory Society and American Thoracic Society, technical standard for routine lung function interpretation, 2022.",
+    "explanation": "**Reduced total lung capacity confirms restriction when it is below the lower limit of normal. Impaired gas transfer favors parenchymal disease over an isolated chest-wall problem.** A total lung capacity below 80% of the predicted value defines restrictive pathophysiology.\n\n**A. 55% and 50%.** Markedly reduced lung capacity and impaired gas transfer favor interstitial involvement over isolated chest-wall restriction.\n**B. 55% and 90%.** Restriction with relatively preserved gas transfer is more consistent with limitation from the chest wall or respiratory muscles.\n**C. 90% and 100%.** Both measurements are near predicted values, offering little support for substantial restriction from parenchymal disease. For most measures of lung function, 85% to 115% of the predicted value can be normal.\n**D. 120% and 60%.** The gas transfer is low, but lung capacity is increased rather than restricted. Emphysema can produce this combination.\n**E. 120% and 110%.** A large lung volume with preserved gas transfer argues against a restrictive interstitial process.\n\nTrap: The combination of 55% and 90% confirms low volume but preserves gas transfer, which is compatible with kyphoscoliosis.\n\nReference · Harrison 22e, Chs. 295 and 296, pp. 2200, 2206–2207. European Respiratory Society and American Thoracic Society, technical standard for routine lung function interpretation, 2022.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -453508,7 +453508,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 90% and 100%.** Both measurements are near predicted values, offering little support for substantial restriction from parenchymal disease."
+          "body": ". 90% and 100%.** Both measurements are near predicted values, offering little support for substantial restriction from parenchymal disease. For most measures of lung function, 85% to 115% of the predicted value can be normal."
         }
       ],
       [
@@ -453528,7 +453528,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Reduced total lung capacity confirms restriction when it is below the lower limit of normal. Impaired gas transfer favors parenchymal disease over an isolated chest-wall problem.**\n"
+        "text": "**Reduced total lung capacity confirms restriction when it is below the lower limit of normal. Impaired gas transfer favors parenchymal disease over an isolated chest-wall problem.** A total lung capacity below 80% of the predicted value defines restrictive pathophysiology.\n"
       },
       {
         "options": [
