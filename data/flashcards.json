@@ -18774,7 +18774,7 @@
     "id": "ch8-study-7",
     "chapter": "8",
     "front": "What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?",
-    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s (≥12 s) flags fall risk, prompting multifactorial evaluation. (p. 121)",
+    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. (p. 121)",
     "questionIds": [],
     "recallKeys": [
       "8s:7"
@@ -18878,14 +18878,14 @@
     "id": "ch8-study-15",
     "chapter": "8",
     "front": "In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?",
-    "back": "Inpatient geriatric units and preventive home assessments (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (p. 117)",
+    "back": "Inpatient geriatric units and preventive home assessments (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (p. 130)",
     "questionIds": [],
     "recallKeys": [
       "8s:15"
     ],
     "fromRecall": true,
-    "anchor": "p117",
-    "page": 117
+    "anchor": "p130",
+    "page": 130
   },
   {
     "id": "ch9-study-5",
@@ -20245,7 +20245,7 @@
     "id": "ch31-study-7",
     "chapter": "31",
     "front": "How do food consistency and timing distinguish mechanical from neuromuscular esophageal dysphagia, and which antibody test comes first when fatigable chewing and diplopia are present?",
-    "back": "Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (p. 446)",
+    "back": "Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (p. 446; Harrison 22e, p. 3627)",
     "questionIds": [],
     "recallKeys": [
       "31s:7"
@@ -20310,7 +20310,7 @@
     "id": "ch31-study-12",
     "chapter": "31",
     "front": "How are drink and food textures named today instead of \"nectar-thick\" and \"honey-thick\"?",
-    "back": "International Dysphagia Diet Standardisation Initiative (IDDSI) levels 0–7: drinks span 0–4 and foods 3–7 (liquidized, pureed, minced/moist, soft/bite-sized, regular) on one continuum. (p450)",
+    "back": "International Dysphagia Diet Standardisation Initiative (IDDSI) levels 0–7: drinks span 0–4 and foods 3–7 (liquidized, pureed, minced/moist, soft/bite-sized, regular) on one continuum. (p450; IDDSI, Israel Ministry of Health 2021)",
     "questionIds": [],
     "recallKeys": [
       "31s:12"
@@ -20349,14 +20349,14 @@
     "id": "ch31-study-15",
     "chapter": "31",
     "front": "What risks do nasogastric and gastrostomy tubes carry, and what does the evidence show in advanced dementia?",
-    "back": "NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; neither prolongs dementia survival; both worsen diarrhea and ulcers without stopping aspiration; use careful hand feeding. (p. 444)",
+    "back": "NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; no evidence either prolongs dementia survival; both raise diarrhea and pressure-ulcer risk without stopping aspiration; use careful hand feeding. (p. 451)",
     "questionIds": [],
     "recallKeys": [
       "31s:15"
     ],
     "fromRecall": true,
-    "anchor": "p444",
-    "page": 444
+    "anchor": "p451",
+    "page": 451
   },
   {
     "id": "ch85-study-1",
@@ -23005,7 +23005,7 @@
     "id": "ch38-study-13",
     "chapter": "38",
     "front": "How is nocturnal polyuria defined in older adults, and what non-prostate causes must be evaluated before escalating BPH therapy?",
-    "back": "≥33% (EAU >33%) of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
+    "back": ">33% of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
     "questionIds": [],
     "recallKeys": [
       "38s:13"
@@ -24853,14 +24853,14 @@
     "id": "ch66-study-1",
     "chapter": "66",
     "front": "What should be established before labeling new psychosis as primary?",
-    "back": "Establish baseline, time course, medical/substance exposures, mood, and cognition via collateral history, because delirium and secondary causes must be excluded first. (p. 1025)",
+    "back": "Establish baseline, time course, medical/substance exposures, mood, and cognition via collateral history, because delirium and secondary causes must be excluded first. (p. 1027)",
     "questionIds": [],
     "recallKeys": [
       "66s:1"
     ],
     "fromRecall": true,
-    "anchor": "p1025",
-    "page": 1025
+    "anchor": "p1027",
+    "page": 1027
   },
   {
     "id": "ch66-study-2",
@@ -24879,33 +24879,33 @@
     "id": "ch66-study-3",
     "chapter": "66",
     "front": "Why is an antipsychotic decision particularly consequential in dementia?",
-    "back": "Antipsychotics carry boxed warnings for mortality and cerebrovascular events plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (p. 1027)",
+    "back": "Antipsychotics carry boxed warnings for mortality and cerebrovascular events plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (p. 1028)",
     "questionIds": [],
     "recallKeys": [
       "66s:3"
     ],
     "fromRecall": true,
-    "anchor": "p1027",
-    "page": 1027
+    "anchor": "p1028",
+    "page": 1028
   },
   {
     "id": "ch66-study-4",
     "chapter": "66",
     "front": "What should an interview cover when suicide risk is suspected?",
-    "back": "Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports; direct inquiry clarifies risk without increasing suicidal ideation. (p. 1029)",
+    "back": "Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports; direct inquiry clarifies risk without increasing suicidal ideation. (p. 1030)",
     "questionIds": [],
     "recallKeys": [
       "66s:4"
     ],
     "fromRecall": true,
-    "anchor": "p1029",
-    "page": 1029
+    "anchor": "p1030",
+    "page": 1030
   },
   {
     "id": "ch66-study-5",
     "chapter": "66",
     "front": "What response is appropriate to high acute suicide risk?",
-    "back": "Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning (not no-suicide contracts), engaging supports to secure immediate safety. (p. 1030)",
+    "back": "Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning, engaging supports to secure immediate safety. (p. 1030)",
     "questionIds": [],
     "recallKeys": [
       "66s:5"
@@ -24918,7 +24918,7 @@
     "id": "ch66-study-6",
     "chapter": "66",
     "front": "What symptom distinguishes generalized anxiety from ordinary transient concern?",
-    "back": "Persistent, excessive, uncontrollable worry for ≥6 months plus ≥3 of 6 somatic/cognitive symptoms, distinguishing generalized anxiety by impairing daily functioning. (p. 1032)",
+    "back": "Excessive, uncontrollable, often irrational worry for ≥6 months about a broad range of life circumstances, with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning. (p. 1032)",
     "questionIds": [],
     "recallKeys": [
       "66s:6"
@@ -24931,27 +24931,27 @@
     "id": "ch66-study-7",
     "chapter": "66",
     "front": "Why investigate physical causes of newly appearing panic symptoms in late life?",
-    "back": "Panic disorder rarely begins after age 65, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (p. 1032)",
+    "back": "Panic disorder rarely begins after age 65, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (p. 1033)",
     "questionIds": [],
     "recallKeys": [
       "66s:7"
     ],
     "fromRecall": true,
-    "anchor": "p1032",
-    "page": 1032
+    "anchor": "p1033",
+    "page": 1033
   },
   {
     "id": "ch66-study-8",
     "chapter": "66",
     "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
-    "back": "An SSRI or SNRI (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p. 1033)",
+    "back": "An SSRI or SNRI (e.g. citalopram ≤20 mg/day) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p. 1034)",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
     ],
     "fromRecall": true,
-    "anchor": "p1033",
-    "page": 1033
+    "anchor": "p1034",
+    "page": 1034
   },
   {
     "id": "ch66-study-9",
@@ -24970,7 +24970,7 @@
     "id": "ch66-study-10",
     "chapter": "66",
     "front": "How does the chapter approach initial anxiolytic dosing in older adults?",
-    "back": "Start at half the younger-adult dose (citalopram ≤20 mg/day >65; escitalopram 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (p. 1034)",
+    "back": "Start at half the younger-adult dose (Chapter 60 caps citalopram at 20 mg/day and escitalopram at 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (p. 1034)",
     "questionIds": [],
     "recallKeys": [
       "66s:10"
@@ -25009,14 +25009,14 @@
     "id": "ch66-study-13",
     "chapter": "66",
     "front": "Which approaches have a durable role in insomnia management?",
-    "back": "First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes, avoiding Z-drugs because behavioral care gives durable sleep without sedative harms. (p. 1034)",
+    "back": "First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes, weighing Z-drug fall and cognitive risks, because behavioral care gives durable sleep without sedative harms. (p. 1036)",
     "questionIds": [],
     "recallKeys": [
       "66s:13"
     ],
     "fromRecall": true,
-    "anchor": "p1034",
-    "page": 1034
+    "anchor": "p1036",
+    "page": 1036
   },
   {
     "id": "ch66-study-14",
@@ -25035,14 +25035,14 @@
     "id": "ch66-study-15",
     "chapter": "66",
     "front": "What can successful aging mean in someone with chronic psychiatric illness?",
-    "back": "Resilience, adaptation, optimism, social participation, and functional or symptomatic gains can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (p. 1040)",
+    "back": "Resilience, adaptation, optimism, social participation, and functional or symptomatic gains can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (p. 1041)",
     "questionIds": [],
     "recallKeys": [
       "66s:15"
     ],
     "fromRecall": true,
-    "anchor": "p1040",
-    "page": 1040
+    "anchor": "p1041",
+    "page": 1041
   },
   {
     "id": "ch48-study-1",
@@ -25633,7 +25633,7 @@
     "id": "ch23-study-1",
     "chapter": "23",
     "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
-    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, now advising less alcohol given comorbidities or interacting drugs. (p. 317)",
+    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, with none at all given interacting drugs or certain illnesses; Israel now advises older adults to avoid alcohol. (p. 317)",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
@@ -25672,14 +25672,14 @@
     "id": "ch23-study-4",
     "chapter": "23",
     "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
-    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 318)",
+    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 319)",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
     ],
     "fromRecall": true,
-    "anchor": "p318",
-    "page": 318
+    "anchor": "p319",
+    "page": 319
   },
   {
     "id": "ch23-study-5",
@@ -25698,7 +25698,7 @@
     "id": "ch23-study-6",
     "chapter": "23",
     "front": "Which alcohol screens are suited to older adults, and what are their key cutoffs?",
-    "back": "AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3; ≥4 men/≥3 women), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET; CARET flags comorbidities, interacting drugs, and risky behaviors. (p. 322)",
+    "back": "AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET; CARET flags comorbidities, interacting drugs, and risky behaviors. (p. 322)",
     "questionIds": [],
     "recallKeys": [
       "23s:6"
@@ -25750,7 +25750,7 @@
     "id": "ch23-study-10",
     "chapter": "23",
     "front": "Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?",
-    "back": "Naltrexone; requires ≥7–10 opioid-free days (up to 14 after methadone/buprenorphine) because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (p. 324)",
+    "back": "Naltrexone; requires ≥7–10 opioid-free days because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (p. 324)",
     "questionIds": [],
     "recallKeys": [
       "23s:10"
@@ -25776,14 +25776,14 @@
     "id": "ch23-study-12",
     "chapter": "23",
     "front": "Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?",
-    "back": "Renal function (CrCl): 666 mg TID (>50 mL/min), 333 mg TID (>30–50), contraindicated ≤30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (p. 324)",
+    "back": "Renal function (CrCl): 666 mg TID, 333 mg TID at 30–50 mL/min, avoid below 30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (p. 325)",
     "questionIds": [],
     "recallKeys": [
       "23s:12"
     ],
     "fromRecall": true,
-    "anchor": "p324",
-    "page": 324
+    "anchor": "p325",
+    "page": 325
   },
   {
     "id": "ch23-study-13",
@@ -25802,14 +25802,14 @@
     "id": "ch23-study-14",
     "chapter": "23",
     "front": "How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?",
-    "back": "Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (p. 325)",
+    "back": "Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (p. 326)",
     "questionIds": [],
     "recallKeys": [
       "23s:14"
     ],
     "fromRecall": true,
-    "anchor": "p325",
-    "page": 325
+    "anchor": "p326",
+    "page": 326
   },
   {
     "id": "ch23-study-15",
@@ -27285,7 +27285,7 @@
     "id": "ch35-study-10",
     "chapter": "35",
     "front": "Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?",
-    "back": "Lubricants, moisturizers 2–3×/week, PT, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily; breast cancer: start nonhormonal (prasterone unstudied; ospemifene contraindicated, endometrial/stroke/DVT). (p. 522)",
+    "back": "Lubricants, moisturizers 2–3×/week, physical therapy, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily; breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT). (p. 522)",
     "questionIds": [],
     "recallKeys": [
       "35s:10"
@@ -27337,27 +27337,27 @@
     "id": "ch35-study-14",
     "chapter": "35",
     "front": "How should orgasmic difficulty be evaluated and managed in older women?",
-    "back": "Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening, noting acquired situational predominates and women ≥75 often have less prior experience. (p. 519)",
+    "back": "Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening, noting acquired situational predominates and women ≥75 often have less prior experience. (p. 523)",
     "questionIds": [],
     "recallKeys": [
       "35s:14"
     ],
     "fromRecall": true,
-    "anchor": "p519",
-    "page": 519
+    "anchor": "p523",
+    "page": 523
   },
   {
     "id": "ch35-study-15",
     "chapter": "35",
     "front": "Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?",
-    "back": "Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (p. 509)",
+    "back": "Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (p. 510)",
     "questionIds": [],
     "recallKeys": [
       "35s:15"
     ],
     "fromRecall": true,
-    "anchor": "p509",
-    "page": 509
+    "anchor": "p510",
+    "page": 510
   },
   {
     "id": "ch37-study-1",
@@ -28247,7 +28247,7 @@
     "id": "ch56-study-9",
     "chapter": "56",
     "front": "What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?",
-    "back": "Reduced glucose transport, mitochondrial loss, mtDNA damage, and oxidative stress deplete ATP and trigger excitotoxicity; AD and PD also show respiratory enzyme declines. (pp. 840–841)",
+    "back": "Reduced glucose transport, mitochondrial loss, mitochondrial DNA damage, and oxidative stress may deplete ATP and heighten excitotoxic vulnerability; AD and Parkinson disease also show respiratory enzyme declines. (pp. 840–841)",
     "questionIds": [],
     "recallKeys": [
       "56s:9"
@@ -28299,7 +28299,7 @@
     "id": "ch56-study-13",
     "chapter": "56",
     "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
-    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848)",
+    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848; Erickson et al., 2011)",
     "questionIds": [],
     "recallKeys": [
       "56s:13"
@@ -30781,8 +30781,8 @@
   {
     "id": "ch2-study-9",
     "chapter": "2",
-    "front": "What age contrast in US multiple chronic conditions did the chapter report for 2018?",
-    "back": "64% among adults 65 or older, compared with 33% among adults 45–64. (p. 31)",
+    "front": "How can a comorbidity change treatment of the index disease?",
+    "back": "It can make a standard therapy unsuitable, such as a diuretic for hypertension in a patient with gout. (p. 31)",
     "questionIds": [],
     "recallKeys": [
       "2s:9"
