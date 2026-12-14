@@ -2,13 +2,13 @@
 
 # Lung Cancer
 
-Lung cancer is predominantly a disease of older adults (median age at diagnosis **71 years**) and remains the leading cause of cancer-related death worldwide, with roughly **75%** of cases diagnosed at locally advanced (stage III) or metastatic (stage IV) stages. Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
+Lung cancer is predominantly a disease of older adults (median age at diagnosis **71 years**, <a href="?chapter=91#p1421">p. 1421</a>) and remains the leading cause of cancer-related death worldwide, with roughly **75%** of cases diagnosed at locally advanced (stage III) or metastatic (stage IV) stages. Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
 
 ## Epidemiology, risk factors, and screening
 
 ### Epidemiology
 
-Lung cancer is the second most common cancer and the **leading cause of cancer death** in both sexes. It kills more people than colon, breast, and prostate cancers combined. The median age at diagnosis is 71 years, and about 75% present at stage III or IV. Mortality has fallen due to less smoking, newer systemic therapies, and high-risk screening.
+Lung cancer is the **leading cause of cancer death** worldwide. Risk **rises with age**: the median age at diagnosis is 71 years, and about 75% are diagnosed after spread to regional lymph nodes or distant sites (stage III or IV). Falling lung cancer death rates reflect less smoking, newer systemic therapies, and screening of high-risk people.
 
 ### Risk factors and exposures
 
@@ -31,15 +31,15 @@ Two landmark randomized trials proved that **LDCT screening** lowers lung cancer
 | Trial | Population and protocol | Mortality outcomes and false positives |
 | --- | --- | --- |
 | National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | 20% lung cancer mortality reduction (16% in updated analysis), 6.7% all-cause mortality reduction, 12.3-year number needed to screen (NNS) = 303; 23.3% average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
-| NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%; 10-year hazard ratio [HR] 0.74 in men, 0.61 in women); 10.4% average false-positive rate per round, lowered further by Lung Imaging Reporting and Data System (Lung-RADS) criteria |
+| NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%); 10.4% average false-positive rate per round. Lung Imaging Reporting and Data System (Lung-RADS) criteria may give a somewhat lower false-positive rate than NLST's |
 
-Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Screening requires **shared decision-making** and differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:
+Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Weigh benefits and harms with each older adult in a **shared decision** before screening; screening differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:
 - Higher false-positive rates and biopsy or surgical complications
 - Competing mortality, lead-time bias, and overdiagnosis
 
-> Current practice (not the book): In Israel, LDCT screening targets adults aged 60–74 with ≥20 pack-years (current or quit within 15 years). Repeat every two years after a negative Lung-RADS 1 scan.
+> Current practice (not the book): In Israel, LDCT screening has been in the health basket since September 2025 for ages 65–74, and for ages 60–74 from 2026. Those eligible have ≥20 pack-years and smoke now or quit within the past 15 years. The scan is repeated every two years — Ministry of Health national screening programs, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a>; Bray et al. (GLOBOCAN 2022), <em>CA Cancer J Clin</em>, 2024; <a href="https://www.gov.il/he/pages/national-screening-programs-field?chapterIndex=4">Ministry of Health, national screening programs</a>; Maya et al. <em>Lung Cancer</em> 2026.</p>
 
 ## Pathology, clinical presentation, and paraneoplastic syndromes
 
@@ -67,13 +67,13 @@ Mediastinal disease can cause **superior vena cava (SVC) syndrome**, often from 
 
 ### Apical, chest wall, and metastatic disease
 
-**Superior sulcus (Pancoast) tumors** arise in the lung apex and invade the thoracic inlet. Brachial plexus invasion causes shoulder pain radiating along the ulnar arm. Sympathetic chain or stellate ganglion invasion causes Horner syndrome (miosis, ptosis, anhidrosis). Resectable Pancoast and chest-wall tumors require multimodal surgery, radiation, and chemotherapy.
+**Superior sulcus (Pancoast) tumors** arise in the lung apex and invade the thoracic inlet. Brachial plexus invasion causes shoulder pain radiating along the ulnar arm. Sympathetic chain or stellate ganglion invasion causes Horner syndrome (miosis, ptosis, anhidrosis). Pancoast and chest-wall tumors are treated with combinations of surgery, radiation, and chemotherapy.
 
 Over half of patients present with distant metastases. Common metastatic sites include:
 - Brain, pleura, and contralateral lung
 - Bone, liver, and adrenal glands
 
-For an asymptomatic solitary brain metastasis after curative-intent early NSCLC, **stereotactic radiosurgery (SRS)** is preferred. SRS avoids whole-brain radiation therapy (WBRT) cognitive toxicity and can be repeated. Resection plus SRS or WBRT suits symptomatic lesions or diagnostic need. Roughly 50% of patients develop brain recurrence.
+For an asymptomatic solitary brain metastasis after curative-intent early NSCLC, **stereotactic radiosurgery (SRS)** is preferred. SRS avoids whole-brain radiation therapy (WBRT) cognitive toxicity and can be repeated. Resection plus SRS or WBRT suits symptomatic lesions or diagnostic need. About half of patients treated with resection and postoperative radiation develop a brain recurrence.
 
 ### Paraneoplastic syndromes and thromboembolism
 
@@ -83,7 +83,7 @@ SCLC classically causes **syndrome of inappropriate antidiuretic hormone secreti
 
 Squamous cell carcinoma causes humoral hypercalcemia via **parathyroid hormone–related peptide (PTHrP)**. Hypertrophic pulmonary osteoarthropathy causes periostitis and clubbing in 1%–10%, predominantly with adenocarcinoma. Hypercoagulability also commonly causes venous thromboembolism (VTE) in advanced lung cancer.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1422">Hazzard pp. 1422–1424</a>, <a href="?chapter=91#p1431">1431</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1422">Hazzard pp. 1422–1424</a>, <a href="?chapter=91#p1431">1431</a>; Harrison 22e, Chaps. 83 and 459 (immunohistochemistry, hypercalcemia, osteoarthropathy, Lambert–Eaton details).</p>
 
 ## Diagnostic evaluation, staging, and molecular markers
 
@@ -107,8 +107,6 @@ Surgeons perform either wedge resection or lobectomy. Otherwise, choose the leas
 
 Staging begins with chest and abdominal CT covering the liver and adrenal glands. **Positron emission tomography/computed tomography (PET/CT)** mainly evaluates mediastinal (N2) nodes in potentially resectable early NSCLC. It covers stages I–II and select IIIA disease, rarely helping if CT already shows metastases. Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SCLC, stage III–IV NSCLC, or neurologic symptoms.
 
-> Current practice (not the book): For curative NSCLC, National Institute for Health and Care Excellence (NICE) advises no brain imaging in asymptomatic stage I. Order contrast CT in stage II (MRI if suspicious) and MRI in stage III.
-
 ### Eighth-edition tumor, node, metastasis (TNM) staging and physiologic evaluation
 
 **Preoperative risk assessment** integrates anatomic stage and cardiopulmonary thresholds with patient-level factors. Always evaluate:
@@ -122,14 +120,14 @@ Staging begins with chest and abdominal CT covering the liver and adrenal glands
 | Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative) | 5-year survival 68%–92% (IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) |
 | Stage II NSCLC | T2b N0 (`>4–≤5 cm`), T1a–T2b N1, or T3 N0 (`>5–≤7 cm` or chest wall invasion) | 5-year survival 53%–60% |
 | Stage III NSCLC | T3 N1–N3, T4 (`>7 cm` or mediastinal/great-vessel/spine invasion), or any N2–N3 | 5-year survival 13%–36% (IIIA, IIIB, IIIC) |
-| Stage IV NSCLC | M1a (contralateral lung or malignant effusion), M1b (single extrathoracic, IVA), or M1c (multiple extrathoracic, IVB) | Historical 5-year survival `<10%` |
-| Pulmonary reserve | Forced expiratory volume in 1 second (FEV1) `>2 L` (`>80%` predicted) tolerates pneumonectomy; `>1.5 L` tolerates lobectomy | Contraindicated if FEV1 `<1 L` (predicted postoperative `<0.8 L`), resting partial pressure of carbon dioxide (PCO2) `>45 mm Hg`, diffusing capacity of the lung for carbon monoxide (DLCO) `<40%`, or maximal oxygen uptake (VO2max) `<15 mL/kg/min` |
-| Cardiac contraindications | Myocardial infarction within 3 months (relative within 6 months), uncontrolled arrhythmias, or severe pulmonary hypertension | Preclude major thoracic resection |
+| Stage IV NSCLC | M1a (contralateral lung or malignant effusion), M1b (single extrathoracic, IVA), or M1c (multiple extrathoracic, IVB) | 5-year survival `<10%` |
+| Pulmonary reserve (Harrison 22e) | Forced expiratory volume in 1 second (FEV1) `>2 L` (`>80%` predicted) may tolerate pneumonectomy; `>1.5 L` may tolerate lobectomy | Contraindicated if FEV1 `<1 L`, resting partial pressure of carbon dioxide (PCO2) `>45 mm Hg`, or diffusing capacity of the lung for carbon monoxide (DLCO) `<40%`; predicted postoperative FEV1 `<0.8 L` or maximal oxygen uptake (VO2max) `<10–15 mL/kg/min` are surgical risk factors |
+| Cardiac contraindications (Harrison 22e) | Myocardial infarction within 3 months (relative within 6 months), uncontrolled arrhythmias, or severe pulmonary hypertension | Preclude major thoracic resection |
 
 **How to read NSCLC 8th-edition stages and operability thresholds**
 
-- **Anatomic survival ladder:** **Stage I** (≤4 cm, N0 M0: 68%–92% 5-yr survival) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: historical <10%).
-- **Pulmonary resection cutoffs:** **FEV₁ >2 L (>80%)** tolerates pneumonectomy and **>1.5 L** tolerates lobectomy; resection is contraindicated if **FEV₁ <1 L** (ppo <0.8 L), **PCO₂ >45 mm Hg**, **DLCO <40%**, or **VO₂max <15 mL/kg/min**.
+- **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 68%–92%) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
+- **Pulmonary resection cutoffs (Harrison 22e):** **FEV₁ >2 L (>80%)** may tolerate pneumonectomy and **>1.5 L** lobectomy; resection is contraindicated if **FEV₁ <1 L**, **PCO₂ >45 mm Hg**, or **DLCO <40%**; predicted postoperative FEV₁ <0.8 L or **VO₂max <10–15 mL/kg/min** flag high surgical risk.
 - **Cardiac contraindications:** MI within **3 months** (relative within 6 months), uncontrolled arrhythmia, or severe pulmonary hypertension preclude major thoracic resection.
 - **Memory hook:** "**I** is **I**n place, **II** reaches the **nodes** nearby, **III** the **mediastinum**, **IV** goes **far**"; small-cell is only "**limited** (one radiation field) or **extensive**".
 
@@ -139,9 +137,9 @@ Standard multigene **next-generation sequencing (NGS)** guides advanced NSCLC th
 - *EGFR*, *ALK*, *ROS1*, *RET*, *MET*, *NTRK*, and *BRAF*
 - *ERBB2* and *KRAS* (also encouraged)
 
-> Current practice (not the book): Comprehensive NGS guides approved therapies for *KRAS* G12C, *ERBB2* (*HER2*), and *EGFR* exon 20 insertions. *EGFR*, *ALK*, and PD-L1 testing is also essential in stage IB–III disease.
+> Current practice (not the book): Comprehensive NGS guides matched therapies for *KRAS* G12C, *ERBB2* (*HER2*), and *EGFR* exon 20 insertions. *EGFR*, *ALK*, and PD-L1 testing is also essential in stage IB–III disease — ADAURA (*NEJM*, 2023); ALINA (*NEJM*, 2024); PAPILLON (*NEJM*, 2023); KRYSTAL-12 (*Lancet*, 2025).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>–<a href="?chapter=91#p1425">1425</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>–<a href="?chapter=91#p1425">1425</a>; Harrison 22e, Chap. 83 (TNM size cut-offs, operability thresholds).</p>
 
 ## Non–small-cell lung cancer: early-stage and stage III management
 
@@ -151,15 +149,15 @@ Stages I and II comprise ~30% of NSCLC, with 5-year overall survival (OS) of 53%
 
 Some patients are medically inoperable due to severe chronic obstructive pulmonary disease (COPD), heart disease, or diabetes. In these patients, conventional radiotherapy or observation yielded only 20%–35% 3-year OS. **Stereotactic body radiotherapy (SBRT)** delivers ablative doses over 3–5 fractions for nodules `≤5 cm` with limited toxicity. SBRT achieves `>92%` local control, 48%–76% 3-year disease control, and 56%–60% 3-year OS.
 
-A small pooled operable analysis (STARS/ROSEL, *n* = 58) showed 3-year OS of 95% vs 79%. The HR was 0.14 (95% CI 0.017–1.190, *p* = 0.037), yet surgery remains standard for operable patients.
+A small pooled analysis in operable patients (STARS/ROSEL, *n* = 58) showed 3-year OS of 95% with SBRT vs 79% with lobectomy (HR 0.14, 95% CI 0.017–1.190, *p* = 0.037). The gap could reflect postsurgical deaths, and surgery remains standard for operable patients.
 
-> Current practice (not the book): In peripheral, pathologically node-negative stage IA NSCLC ≤2 cm, sublobar resection matched lobectomy (CALGB 140503). Five-year DFS was 63.6% vs 64.1% and OS 80.3% vs 78.9%.
+> Current practice (not the book): In peripheral, pathologically node-negative stage IA NSCLC ≤2 cm, sublobar resection matched lobectomy (CALGB 140503). Five-year DFS was 63.6% vs 64.1% and OS 80.3% vs 78.9% — CALGB 140503 (*NEJM*, 2023).
 
 ### Adjuvant chemotherapy and postoperative radiotherapy (PORT)
 
-Resected stage II NSCLC (tumor `>4 cm` or ipsilateral hilar N1 nodes) benefits most from **adjuvant cisplatin-based doublet chemotherapy**. The LACE meta-analysis demonstrated a +5.4% 5-year OS gain. Adjuvant chemotherapy is detrimental in stage IA or Eastern Cooperative Oncology Group (ECOG) PS 2.
+Resected stage II NSCLC (tumor `>4 cm` or ipsilateral hilar N1 nodes) benefits most from **adjuvant cisplatin-based doublet chemotherapy**. In the LACE meta-analysis, cisplatin-based adjuvant chemotherapy improved 5-year survival by 5.4%; the benefit was confined to stages II–III, and survival was worse in stage IA (Harrison 22e, Chap. 83).
 
-Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75` years. Carboplatin may substitute clinically when renal dysfunction contraindicates cisplatin. Delayed adjuvant chemotherapy after slow recovery remains effective in National Cancer Database data. No data support adjuvant chemotherapy after SBRT.
+Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75` years. Cisplatin may be harder to tolerate with age- or comorbidity-related renal dysfunction, and large trials of carboplatin-based regimens remain sparse. A large registry analysis found adjuvant chemotherapy still effective when delayed until recovery from surgery. No data support adjuvant chemotherapy after SBRT.
 
 **Postoperative radiotherapy (PORT)** is considered for positive surgical margins, not routinely after complete pathologic N2 (pN2) resection. In the Lung Adjuvant Radiotherapy Trial (Lung ART), PORT increased late grade 3–4 cardiopulmonary toxicity (11% vs 5%). It failed to improve 3-year disease-free survival (DFS; 47% vs 44%, HR 0.86, *p* = 0.18) or OS.
 
@@ -172,27 +170,27 @@ yes: Surgical lobectomy (VATS preferred), add adjuvant chemotherapy for stage II
 no: Stereotactic body radiotherapy (SBRT) achieving over 92% local control (p. 1425)
 ```
 
-> Current practice (not the book): Without *EGFR* or *ALK* drivers, neoadjuvant nivolumab (CheckMate 816: 5-year OS 65.4% vs 55.0%) improves survival in resectable stage II–IIIA disease. Perioperative pembrolizumab (KEYNOTE-671: 36-month OS 71% vs 64%) with chemotherapy also improves survival.
+> Current practice (not the book): Without *EGFR* or *ALK* drivers, neoadjuvant nivolumab (CheckMate 816: 5-year OS 65.4% vs 55.0%) improves survival in resectable stage II–IIIA disease. Perioperative pembrolizumab (KEYNOTE-671: 36-month OS 71% vs 64%) with chemotherapy also improves survival — CheckMate 816 (*NEJM*, 2025); KEYNOTE-671 (*Lancet*, 2024).
 
-> Current practice (not the book): Osimertinib improves *EGFR*-mutant IB–IIIA DFS (HR 0.17, ADAURA). Five-year OS is 85% vs 73% (II–IIIA; 88% vs 78% overall). Alectinib improves *ALK*-positive DFS (93.8% vs 63.0%; brain HR 0.22, ALINA).
+> Current practice (not the book): Osimertinib improves *EGFR*-mutant IB–IIIA DFS (HR 0.17, ADAURA). Five-year OS is 85% vs 73% (II–IIIA; 88% vs 78% overall). Alectinib improves *ALK*-positive 2-year DFS in stage II–IIIA (93.8% vs 63.0%; brain HR 0.22, ALINA) — ADAURA (*NEJM*, 2023); ALINA (*NEJM*, 2024).
 
 ### Stage III management and consolidation immunotherapy
 
 Tumors with chest wall invasion (T3) and limited or no nodal disease warrant surgical evaluation for local control. Mediastinal nodal (N2) disease usually precludes upfront surgery and requires PET/CT plus EBUS or mediastinoscopy staging. Selected lobectomy (not pneumonectomy) patients after chemoradiation reach 2–3 years median OS vs 12–18 months alone.
 
-In unresectable stage IIIA/IIIB NSCLC, **concurrent chemoradiation** retains a modest gain over sequential therapy at age `≥70` years. Acute esophagitis and neutropenia occur more often with concurrent therapy. Consolidation cytotoxic chemotherapy may not benefit older adults.
+In unresectable stage IIIA/IIIB NSCLC, fitter patients are offered **concurrent chemoradiation**; in subset analyses its modest gain over sequential therapy was still seen in select adults aged `≥70` years. Acute esophagitis and neutropenia occur more often with concurrent therapy. Consolidation cytotoxic chemotherapy may not benefit older adults.
 
-In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%). Comprehensive geriatric assessment is essential before intensive stage III multimodality treatment.
+In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%). Geriatric assessment helps select older adults for intensive stage III multimodality treatment, since no prospective data guide this choice.
 
-> Current practice (not the book): Five-year PACIFIC OS with durvalumab is 47.5 vs 29.1 months (42.9% vs 33.4%). In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16).
+> Current practice (not the book): At the 5-year PACIFIC update, median OS with durvalumab was 47.5 vs 29.1 months and 5-year OS 42.9% vs 33.4%. In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16) — PACIFIC (*J Clin Oncol*, 2022); LAURA (*NEJM*, 2024).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); trials named in the current-practice lines.</p>
 
 ## Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy
 
 ### Principles of metastatic therapy and targeted agents
 
-Over half of NSCLC patients present with distant metastases treated with palliative intent. Always separate **actionable oncogenic drivers** from PD-L1 expression. Matched targeted therapy beats chemotherapy and immunotherapy for drivers like *EGFR* or *ALK*, even when PD-L1 is high.
+Over half of NSCLC patients present with distant metastases treated with palliative intent. Always separate **actionable oncogenic drivers** from PD-L1 expression. For drivers like *EGFR* or *ALK*, matched targeted therapy gives better disease control, quality of life, and progression-free survival than standard chemotherapy.
 
 Drivers are usually mutually exclusive and enrich in light or never-smokers (`<15` pack-years), though smokers still carry them. *MET* exon 14 skipping is more common in older women. Oral **tyrosine kinase inhibitors (TKIs)** achieve high objective response rates (ORRs) and durable disease control. Newer-generation TKIs offer strong central nervous system (CNS) penetration and better tolerability in older adults:
 
@@ -208,9 +206,9 @@ Drivers are usually mutually exclusive and enrich in light or never-smokers (`<1
 | *MET* exon 14 skipping (3%–5%) | Capmatinib (GEOMETRY: first-line ORR 68%, pretreated 41%) or tepotinib | Peripheral edema, nausea, fatigue, dyspnea, interstitial lung disease (ILD), hepatotoxicity, photosensitivity |
 | *NTRK* 1–3 fusion (`<1%`) | Larotrectinib (ORR 75%, 12-month PFS 55%) or entrectinib (ORR 57.4%) | Anemia, transaminitis, weight gain, neutropenia, dizziness |
 
-> Current practice (not the book): First-line osimertinib plus chemotherapy prolongs OS (FLAURA2: 47.5 vs 37.6 months). Amivantamab plus lazertinib also improves 3-year OS (MARIPOSA: 60% vs 51%). Both roughly double severe toxicity, making geriatric assessment essential.
+> Current practice (not the book): First-line osimertinib plus chemotherapy prolongs OS (FLAURA2: 47.5 vs 37.6 months). Amivantamab plus lazertinib also improves 3-year OS (MARIPOSA: 60% vs 51%). Both raise grade ≥3 adverse events (70% vs 34%; 80% vs 52%), so weigh them with geriatric assessment — FLAURA2 (*NEJM*, 2025); MARIPOSA (*NEJM*, 2025).
 
-> Current practice (not the book): Approved therapies cover *EGFR* exon 20 insertions (first-line amivantamab plus chemotherapy) and second-line *KRAS* G12C (sotorasib, adagrasib). Trastuzumab deruxtecan treats prior *ERBB2* (*HER2*) mutations (12.9% ILD).
+> Current practice (not the book): Randomized trials support first-line amivantamab plus chemotherapy for *EGFR* exon 20 insertions and second-line sotorasib or adagrasib for *KRAS* G12C (longer PFS than docetaxel). Trastuzumab deruxtecan is active in pretreated *ERBB2* (*HER2*)-mutant disease (12.9% drug-related ILD at 5.4 mg/kg) — PAPILLON (*NEJM*, 2023); CodeBreaK 200 (*Lancet*, 2023); KRYSTAL-12 (*Lancet*, 2025); DESTINY-Lung02 (*J Clin Oncol*, 2023).
 
 ### Driver-negative immunotherapy and chemo-immunotherapy
 
@@ -248,7 +246,7 @@ Autoimmune toxicity from an **immune checkpoint inhibitor (ICI)** can affect mul
 
 ### Chemotherapy in older adults, maintenance, and second-line
 
-Age alone is not a contraindication to systemic therapy. Fit older adults benefit from 4–6 cycles of platinum doublet therapy. Favor **pemetrexed in nonsquamous NSCLC**, because squamous tumors express high thymidylate synthase. At age `≥70` years, weekly nab-paclitaxel plus carboplatin beat every-3-week solvent-bound paclitaxel (19.9 vs 10.4 months).
+Age alone is not a contraindication to systemic therapy. Fit older adults benefit from 4–6 cycles of platinum doublet therapy. Favor **pemetrexed in nonsquamous NSCLC**, because squamous tumors express high thymidylate synthase. In a subgroup analysis at age `≥70` years, overall survival was longer with weekly nab-paclitaxel plus carboplatin than with every-3-week solvent-bound paclitaxel (19.9 vs 10.4 months).
 
 Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older adults (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2). Adding ramucirumab to docetaxel showed no OS benefit at age `≥70` years (HR 0.96 vs 0.74 in `<70`). Second-line nivolumab, pembrolizumab, or atezolizumab all outperform docetaxel when no first-line ICI was given.
 
@@ -258,7 +256,7 @@ Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older
 
 ### Presentation and staging
 
-SCLC (`<15%` of lung cancers) grows rapidly and usually presents symptomatically. **All SCLC patients require an initial brain MRI**. Although highly chemo- and radiosensitive initially, SCLC relapses frequently and becomes refractory. Common presentations include:
+SCLC (`<15%` of lung cancers) grows rapidly and usually presents symptomatically. **All SCLC patients need brain imaging at staging**, preferably MRI. Although highly chemo- and radiosensitive initially, SCLC relapses frequently and becomes refractory. Common presentations include:
 - Chest pain, dyspnea, and hemoptysis
 - SVC syndrome, SIADH, and brain metastases
 
@@ -270,17 +268,17 @@ SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC
 
 In ES-SCLC, adding a PD-L1 inhibitor to platinum–etoposide improves OS regardless of PD-L1 score. **IMpower133** established atezolizumab followed by maintenance atezolizumab (median OS 12.3 vs 10.3 months, HR 0.70). Benefit persisted at age `≥65` years (46% of patients, HR 0.53). CASPIAN similarly proved survival benefit with durvalumab, including in older adults.
 
-> Current practice (not the book): In non-progressing LS-SCLC after concurrent chemoradiotherapy, consolidation durvalumab (1500 mg every 4 weeks × 24 months) improves outcomes (ADRIATIC). Median OS reached 55.9 vs 33.4 months (HR 0.73) and PFS 16.6 vs 9.2 months.
+> Current practice (not the book): In non-progressing LS-SCLC after concurrent chemoradiotherapy, consolidation durvalumab (1500 mg every 4 weeks × 24 months) improves outcomes (ADRIATIC). Median OS reached 55.9 vs 33.4 months (HR 0.73) and PFS 16.6 vs 9.2 months — ADRIATIC (*NEJM*, 2024).
 
 ### Prophylactic cranial irradiation (PCI) and relapse
 
-In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. Benefit extends to ages 70–80 with higher toxicity, but late neurocognitive decline is a major concern. Risk is especially high with baseline mild cognitive impairment. Conversely, PCI worsened survival in MRI-monitored ES-SCLC and is avoided.
+In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. Adults aged 70–80 may still gain survival but have more adverse events, and late neurocognitive decline is a major concern. Risk may be higher with baseline mild cognitive impairment. In ES-SCLC followed with brain imaging, one study linked PCI to worse survival, making its role controversial.
 
-Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus etoposide**. Resistant relapse (`≤3 months`) relies on topotecan (ORR 15%–30%, OS 4–8 months, high toxicity) or lurbinectedin. In phase II (*N* = 105), lurbinectedin achieved a 35.2% ORR with granulocyte colony-stimulating factor (G-CSF) prophylaxis. Toxicities include:
+Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus etoposide**. Resistant relapse (`<3 months`) relies on topotecan (ORR 15%–30%, OS 4–8 months, high toxicity) or lurbinectedin. In phase II (*N* = 105), lurbinectedin achieved a 35.2% ORR; its toxicity can be managed with granulocyte colony-stimulating factor (G-CSF) prophylaxis. Toxicities include:
 - Cytopenias, transaminitis, and elevated creatinine
 - Nausea and fatigue
 
-> Current practice (not the book): After platinum progression, the DLL3-directed T-cell engager tarlatamab prolongs OS over chemotherapy (DeLLphi-304: 13.6 vs 8.3 months, HR 0.60). It causes fewer grade ≥3 AEs, requiring cycle-1 cytokine-release syndrome monitoring.
+> Current practice (not the book): After platinum progression, the DLL3-directed T-cell engager tarlatamab prolongs OS over chemotherapy (DeLLphi-304: 13.6 vs 8.3 months, HR 0.60). It causes fewer grade ≥3 AEs (54% vs 80%) but needs cycle-1 cytokine-release syndrome monitoring — DeLLphi-304 (*NEJM*, 2025).
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>, <a href="?chapter=91#p1431">1431–1432</a></p>
 
@@ -288,7 +286,7 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 
 ### Early palliative care in metastatic NSCLC
 
-In the Temel trial (*n* = 151), **early palliative care** at diagnosis improved quality of life. Functional Assessment of Cancer Therapy–Lung (FACT-L) scores reached 98.0 vs 91.5, and depression halved (16% vs 38%). Aggressive end-of-life care fell (33% vs 54%), including intravenous (IV) chemotherapy near death (9.4% vs 50%). Accurate prognosis understanding rose (83% vs 60%), and median OS improved (11.6 vs 8.9 months).
+In the Temel trial (*n* = 151), **early palliative care** at diagnosis improved quality of life. Functional Assessment of Cancer Therapy–Lung (FACT-L) scores reached 98.0 vs 91.5, and depression halved (16% vs 38%). Aggressive end-of-life care fell (33% vs 54%). Accurate prognosis understanding rose (83% vs 60%), and median OS was longer (11.6 vs 8.9 months). Within early palliative care, patients with an accurate view of their prognosis less often received intravenous (IV) chemotherapy near death (9.4% vs 50%).
 
 Discuss chemotherapy intent explicitly because patient expectations often diverge from reality. In the Weeks cohort (*n* = 710 receiving palliative chemotherapy), 69% misunderstood that chemotherapy was unlikely to cure. This misunderstanding was unrelated to education or functional status. A trend toward higher misunderstanding appeared at ages 70–79 (odds ratio [OR] 1.68).
 
@@ -299,8 +297,8 @@ Depressive symptoms, early palliative | 16% | p. 1432
 Depressive symptoms, standard care | 38% | p. 1432
 Aggressive end-of-life care, early palliative | 33% | p. 1432
 Aggressive end-of-life care, standard care | 54% | p. 1432
-IV chemo near end of life, early palliative | 9.4% | p. 1433
-IV chemo near end of life, standard care | 50% | p. 1433
+IV chemo near end of life, early palliative + accurate prognosis | 9.4% | p. 1433
+IV chemo near end of life, early palliative + inaccurate prognosis | 50% | p. 1433
 ```
 
 ### Supportive care
@@ -317,13 +315,13 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 ### Comprehensive geriatric assessment (CGA)
 
-Chronological age, ECOG PS, and physician gestalt oversimplify physiologic reserve and risk under- or overtreatment. **Comprehensive geriatric assessment (CGA)** guides safer care by evaluating:
+Chronological age, Eastern Cooperative Oncology Group (ECOG) PS, and physician gestalt oversimplify physiologic reserve and risk under- or overtreatment. **Comprehensive geriatric assessment (CGA)** guides safer care by evaluating:
 - Comorbidity, polypharmacy, and nutrition
 - Cognition, physical function, and psychosocial support
 
 The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard OS with lower toxicity. In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity.
 
-> Current practice (not the book): American Society of Clinical Oncology (ASCO) advises CGA-guided management for adults aged ≥65 years starting systemic therapy. ASCO also recommends early interdisciplinary palliative care for advanced malignancies.
+> Current practice (not the book): Geriatric assessment, followed by management of the problems it finds, is recommended in older adults with cancer to guide treatment and supportive care — European Society for Medical Oncology/International Society of Geriatric Oncology (ESMO/SIOG) position paper (Loh et al.), 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 
@@ -331,6 +329,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 - Hazzard p. 1421 states that passive tobacco smoke accounts for 25% of all lung cancer cases, whereas it accounts for roughly 25% of lung cancers in never-smokers.
 - Hazzard p. 1423 misprints the multidisciplinary lung adenocarcinoma classification acronym (IASLC/ATS/ERS) as IASLC/ATC/ERSI.
+- Hazzard p. 1423 (Table 91-1) prints stage I 5-year survival as "54% (68%–92%)"; 54% lies outside its own substage range and below stage II at its best, so use 68%–92%.
 - Hazzard p. 1423 duplicates the 22% frequency across Stages II and III (making stage percentages sum to 116%) and omits stage IVB (M1c).
 - Hazzard p. 1424 erroneously links hypertrophic pulmonary osteoarthropathy to hypercalcemia rather than treating them as separate paraneoplastic syndromes.
 - Hazzard p. 1426 accidentally omits the word "not" in its opening sentence on postoperative radiotherapy after complete resection of N2 disease.
@@ -339,30 +338,28 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 - Hazzard p. 1427 refers to pembrolizumab as a PD-L1 inhibitor rather than a PD-1 inhibitor (corrected on p. 1431).
 - Hazzard p. 1428 misprints the FLAURA progression-free survival hazard ratio 95% confidence interval as 0.64–0.96 (p = 0.02) instead of 0.37–0.57.
 - Hazzard p. 1432 misprints the CASPIAN trial name as CAPSIAN.
-- Hazzard p. 1432 prints resistant small-cell lung cancer relapse as <3 months rather than ≤3 months.
 - Hazzard p. 1432 uses a double-negative phrasing when describing the Temel trial's reduction in aggressive end-of-life care (33% vs 54%).
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~85% | P/Q-type calcium channel antibodies in LEMS (~100% if paraneoplastic) | 2026 |
-| 60–74 yr; ≥20 pack-yr | LDCT screening eligibility (current smoker or quit ≤15 yr) | — |
-| Every 2 yr | Repeat LDCT interval after negative Lung-RADS 1 scan | — |
-| ≤2 cm | Stage IA peripheral node-negative NSCLC eligible for sublobar resection | — |
-| FEV1 >2 L | Minimum reserve required for pneumonectomy | — |
-| FEV1 >1.5 L | Minimum reserve required for lobectomy | — |
-| FEV1 <1 L; DLCO <40% | Pulmonary thresholds contraindicating surgical lung resection | — |
-| PCO2 >45 mm Hg | Hypercapnia contraindicating surgical lung resection | — |
-| VO2max <15 mL/kg/min | Low exercise capacity contraindicating surgical lung resection | — |
-| <3 mo | Recent myocardial infarction contraindicating lung resection | — |
-| 10 mg/kg q2w × 12 mo | Consolidation durvalumab after chemoradiation (unresectable stage III NSCLC) | — |
-| PD-L1 ≥50% | Single-agent pembrolizumab threshold in driver-negative stage IV NSCLC | — |
-| ≥70 yr | Fit: chemoradiation (stage III) or weekly nab-paclitaxel/carboplatin (stage IV) | — |
-| ≤3 mo | SCLC relapse interval defining platinum resistance (use tarlatamab) | — |
-| ≥65 yr | Age cutoff for comprehensive geriatric assessment before systemic therapy | — |
+| ~85% | P/Q-type calcium-channel antibodies in Lambert–Eaton myasthenic syndrome (LEMS); virtually all paraneoplastic cases (Harrison 22e, Chap. 459) | 2026 |
+| 20% / 24% | Lung cancer deaths cut by low-dose computed tomography (LDCT) screening: National Lung Screening Trial (NLST) / NELSON (men) | — |
+| 25% / <1% | NLST participants aged 65–74 / ≥75 years | — |
+| 71 years / 75% | Median age at diagnosis / share diagnosed at stage III or IV | — |
+| 60–74 yr; ≥20 pack-years | Israel: LDCT screening in the health basket for current smokers or those who quit ≤15 years ago | — |
+| Every 2 yr | Israel: LDCT screening interval | — |
+| >92% | Local control with stereotactic body radiotherapy in medically inoperable early non–small-cell lung cancer (NSCLC) | — |
+| 10 mg/kg every 2 weeks × 12 months | Consolidation durvalumab after concurrent chemoradiation, unresectable stage III NSCLC (PACIFIC) | — |
+| PD-L1 ≥50% | Programmed death-ligand 1 level for single-agent pembrolizumab in driver-negative metastatic NSCLC | — |
+| ≥70 yr | Subgroups: concurrent chemoradiation still helps select fit patients; weekly nab-paclitaxel with carboplatin gave longer survival (19.9 vs 10.4 months) | — |
+| >3 / <3 months | Small-cell lung cancer relapse: sensitive (repeat platinum–etoposide) / resistant | — |
+| 5.4% | 3-year survival gain from prophylactic cranial irradiation in limited-stage small-cell lung cancer | — |
+| 11.6 vs 8.9 months | Median survival, early palliative care vs standard care (Temel) | — |
+| 69% | Patients on palliative chemotherapy who did not understand it was very unlikely to cure | — |
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a>; Harrison 22e, Chap. 459; Ministry of Health national screening programs, 2025; Maya et al. <em>Lung Cancer</em> 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c74de0a0c671ce548b7cd01d">Asked 1x · 2026</a></p>
 
 ## Israeli context
@@ -375,7 +372,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:1"><summary>What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?</summary>
 
-<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel MoH screens ages 60–74, ≥20 pack-years, current or quit ≤15y (2y repeat). (<a href="?chapter=91#p1422">p. 1422</a>)
+<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (<a href="?chapter=91#p1422">p. 1422</a>)
 
 </details>
 
@@ -393,7 +390,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:4"><summary>How is a diagnostic tissue sampling route selected, and what is the rule for a negative pleural cytology?</summary>
 
-<strong>Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue</strong> (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology never excludes malignancy—repeat tap or thoracoscopy. (<a href="?chapter=91#p1424">p. 1424</a>)
+<strong>Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue</strong> (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology does not exclude pleural involvement—repeat tap or thoracoscopy. (<a href="?chapter=91#p1424">p. 1424</a>)
 
 </details>
 
@@ -417,13 +414,13 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:8"><summary>What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?</summary>
 
-<strong>Concurrent CRT improves survival (≥70) despite esophagitis/neutropenia</strong>; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (<a href="?chapter=91#p1426">p. 1426</a>)
+<strong>Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia</strong>; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (<a href="?chapter=91#p1426">p. 1426</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="91s:9"><summary>Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?</summary>
 
-<strong>Matched targeted therapy beats chemo/ICI regardless of PD-L1</strong>; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (<a href="?chapter=91#p1425">p. 1425</a>)
+<strong>Matched targeted therapy gives better control, quality of life and PFS than chemotherapy</strong>; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (<a href="?chapter=91#p1425">p. 1425</a>)
 
 </details>
 
@@ -447,7 +444,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:13"><summary>When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?</summary>
 
-<strong>Substitute carboplatin if cisplatin-intolerant</strong>; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum, ≤3 mo uses tarlatamab (13.6 vs 8.3 mo). (<a href="?chapter=91#p1431">p. 1431</a>)
+<strong>Substitute carboplatin if cisplatin-intolerant</strong>; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum; after platinum failure tarlatamab beat chemotherapy (DeLLphi-304: 13.6 vs 8.3 mo). (<a href="?chapter=91#p1431">p. 1431</a>)
 
 </details>
 

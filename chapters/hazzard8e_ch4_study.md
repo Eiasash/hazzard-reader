@@ -16,7 +16,7 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 - Prolonged stress can overwhelm regulation and harm physical health and decision-making. Assess both discrete events and ongoing strain.
 - Caregiving stress alters immune and neuroendocrine function. Personality and coping shape vulnerability and adjustment.
 - Emotional trajectories vary with age, health, and disability. Older age does not imply uniformly poorer mood or satisfaction.
-- Evaluate cognition in late-life depression (LLD). LLD carries higher chronicity, relapse, treatment resistance, and suicide risk than depression in younger adults.
+- Evaluate cognition in late-life depression (LLD). LLD is often associated with higher chronicity, relapse, treatment resistance, and suicide risk than depression in younger adults.
 - Retirement is not uniformly harmful. Control over timing, health, and adequate income shape adaptation.
 - Widowhood, caregiving, and raising grandchildren can create substantial strain. Assess support, finances, depressive symptoms, and burden.
 
@@ -32,19 +32,19 @@ Study summary of Chapter 4; the book and the full chapter are the reference.
 
 Socioemotional selectivity theory starts from a person's perception of remaining time. When time feels limited, emotionally meaningful ties and present-oriented goals take priority over new contacts. A smaller network can reflect deliberate selection rather than distressing loss. Ask whether the person has the relationships they want and someone to turn to for help.
 
-**Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. In the Women's Health and Aging Study I, 13% of women with moderate limitations had depressed mood. Depressed mood rose to 29% among women receiving personal assistance for activities of daily living (ADL) difficulty. These patterns prompt mood and support screening without assuming how any individual feels.
+**Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. In the Women's Health and Aging Study I (WHAS-I), 13% of women with moderate limitations had depressed mood. Depressed mood rose to 29% among women receiving personal assistance for activities of daily living (ADL) difficulty. These patterns prompt mood and support screening without assuming how any individual feels.
 
 **Dignity therapy** lets a person with life-limiting illness recount meaningful accomplishments and experiences. The resulting narrative is edited with the person and shared as they wish. It fosters meaning near the end of life. That goal differs from selecting medical treatments in advance care planning.
 
 ### Chronological age, social time and resilience
 
-No single biological threshold defines old age, although pensions often use age **65**. Same-age adults vary widely in aging biomarkers. Accelerated aging can reflect social determinants like adverse childhood events and poverty.
+No single biological threshold defines old age, although pension systems fix one: in Israel, **67** for men and 62 rising to 65 for women by birth year (National Insurance Institute, 2026). Same-age adults vary widely in aging biomarkers. Accelerated aging can reflect social determinants like adverse childhood events and poverty.
 
-Perceptions of old age shift across adulthood (Figure 4-1). Respondents around age 20 place old age for women at 45 to 50. Those in their 60s or 70s place it in the late 60s to early 70s. Women set this threshold 2 to 4 years later than men.
+Perceptions of old age shift across adulthood (Figure 4-1). Young adults place the start of old age for women far earlier than older respondents do. Respondents in their 60s and 70s push it much later. Women set this threshold later than men at every respondent age.
 
 Cultural frameworks and life-course trajectories shape how old age is experienced. **Ageism** means assuming disability or vulnerability from age rather than actual competencies. Grouping older adults with children can promote infantilization and baby talk.
 
-Education, work, migration, and hardship shape late-life resources. A finite lifespan under 80 to 90 years also shapes priorities. Cross-sectional studies compare distinct birth cohorts raised under different conditions. Observed age differences therefore do not automatically predict how younger adults will age.
+Education, work, migration, and hardship shape late-life resources. A finite lifespan, typically under 80 to 90 years, also shapes priorities. Cross-sectional studies compare distinct birth cohorts raised under different conditions. Observed age differences therefore do not automatically predict how younger adults will age.
 
 ### Biological resources and resilience
 
@@ -56,7 +56,7 @@ Cultural expectations vary around interdependence versus independent living. Ask
 
 **Resilience** means recovering, adapting, or growing after adversity through coping skills, stressor control, and external support. A patient who handled bereavement while mobile may struggle later if illness removes routines and transport. Framing distress as personal weakness misses chances to restore practical support or meaningful activity.
 
-### Biopsychosocial pathways in Figure 4-2
+### Biopsychosocial pathways
 
 Figure 4-2 links socioeconomic status, race, ethnicity, and gender with social resources and psychological factors. These shape health and quality of life through health behaviors and central nervous system and endocrine pathways.
 
@@ -64,7 +64,7 @@ No directional arrows appear in Figure 4-2 because causal pathways remain debate
 
 ### Network structure, emotional connection and giving as well as receiving
 
-Social integration describes participation in relationships and roles. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated.
+Social integration describes participation in relationships and roles. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
 
 Loneliness carries broad medical and psychiatric morbidity. Population studies link it to higher risk of:
 - Cardiovascular illness and coronary heart disease
@@ -78,7 +78,7 @@ Ask who listens, who helps in a crisis, and whom the patient supports. Also chec
 ```flow
 Assess social network size, contact frequency, and reciprocity of support (p. 68) -> Ask whether current relationships feel emotionally satisfying and dependable (p. 68)
 Perceived social isolation or unmet support needs (p. 68)?
-yes: Address sensory or mobility barriers, expand social support, and consider CBT for maladaptive social cognition (p. 68)
+yes: Address sensory or mobility barriers, expand social support, and consider cognitive behavioral therapy for maladaptive social cognition (p. 68)
 no: Recognize adaptive socioemotional selectivity prioritizing close familiar ties (p. 68)
 ```
 
@@ -86,7 +86,7 @@ no: Recognize adaptive socioemotional selectivity prioritizing close familiar ti
 
 Perceived time remaining also shapes network size. When time feels limited, people prioritize close companions over new contacts. Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
 
-Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. Formal services often complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
+Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. One view holds that formal services complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
 
 **Predictors of family caregiving patterns for older adults**
 
@@ -113,17 +113,17 @@ Chronic caregiving stress measurably impairs immune and cardiovascular health. O
 - Reduced **natural killer (NK)** cell responsiveness to cytokines and slower wound healing
 - Higher rates of infectious disease, hypertension, cardiovascular disease, and mortality
 
-Five-factor personality traits (openness, conscientiousness, extraversion, agreeableness, and neuroticism) stay stable into old age. Still, functional decline can erode mastery or optimism. Enduring negative affect increases morbidity and mortality. Positive affect links to lower morbidity, less pain, and greater longevity.
+Five-factor personality traits (openness, conscientiousness, extraversion, agreeableness, and neuroticism) stay relatively stable into old age. Still, functional decline can erode mastery or optimism. Enduring negative affect increases morbidity and mortality. Positive affect links to lower morbidity, less pain, and greater longevity.
 
 ### Late-life depression and emotional trajectories
 
-Late-life depression can involve inflammatory and hormonal abnormalities. Compared with younger adults, it carries higher chronicity, relapse, treatment resistance, and suicide risk. Always evaluate cognitive status because late-life depression often coexists with dementia.
+Late-life depression can involve inflammatory and hormonal abnormalities. Compared with younger adults, it is often associated with higher chronicity, relapse, treatment resistance, and suicide risk. Evaluate cognitive status because late-life depression may coexist with dementia.
 
 In women, declining and fluctuating estrogen during the perimenopausal transition can trigger depression, though not necessarily postmenopause. Under chronic stress, sustained cortisol elevation also promotes a proinflammatory state termed **inflammaging**.
 
-Positive and negative emotions do not always move together across adulthood. Across 72 countries (over 500,000 respondents), life satisfaction reaches its lowest point at ages **40 to 50** (Figure 4-4). Depressed mood also peaks at ages 40 to 50.
+Positive and negative emotions do not always move together across adulthood. Across 72 countries (over 500,000 respondents), life satisfaction reaches its lowest point at ages **40 to 50** (Table 4-1). Depressed mood also peaks at ages 40 to 50 (Figure 4-4).
 
-Hot emotions also decline with age. Feeling overjoyed drops from 71% (ages 18 to 29) to 56% (40 to 49) and 47% (70 or older). Fearfulness drops from 47% to 45% and 30%. Table 4-1 details the regional age of lowest life satisfaction.
+Hot emotions also decline with age. In cross-sectional surveys, fewer older than younger adults report feeling overjoyed or fearful, a contrast that mixes aging with birth-cohort effects. In Israel, 89.8% of people aged 65+ report being satisfied with their life (Brookdale 2025, social survey 2022–2024). Table 4-1 details the regional age of lowest life satisfaction.
 
 **Age of lowest life satisfaction by region and sex**
 
@@ -201,7 +201,7 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 - **Unintentional weight loss:** screen grief, poverty, isolation, shopping and cooking ability, substance use, and depressive symptoms plus physical disease
 - **Repeated falls:** ask who helps afterward, whether fear restricts activity, and whether the home allows safe movement
 
-<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard p. 65–80</a></p>
+<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard p. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 
 ## Exam traps
 
@@ -219,17 +219,17 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| **GDS > 13** | High depressive symptoms cutoff (tracks disability more than age) | — |
-| 65 years | Traditional pension age; WHAS I cohort minimum | — |
+| **GDS > 13** | Geriatric Depression Scale (GDS) cutoff for high depressive symptoms in the Women's Health and Aging Study I (WHAS-I); tracks disability more than age | — |
+| 67 / 62→65 years | Israeli pension age: men / women (rising by birth year) | — |
 | 40–50 years | Global nadir of life satisfaction and peak depressed mood | — |
-| 13% → 16% → 29% | High depressive symptoms (GDS > 13) in disabled older women (WHAS-I): moderate IADL → ADL no help → ADL help | — |
+| 13% → 16% → 29% | High depressive symptoms (GDS > 13) in disabled older women (WHAS-I): moderate limitation in instrumental activities of daily living (IADL) → difficulty with activities of daily living (ADL) without help → ADL with help | — |
 | 19% → 17% → 14% | High depressive symptoms (GDS > 13) in disabled women (WHAS-I) ages 65–74, 75–84, 85+ | — |
 | 76% (72% with ADL help) | Satisfaction with life meaning and purpose in disabled older women (WHAS-I) across age groups | — |
-| 71% → 47% | Feeling overjoyed declines from ages 18–29 to 70+ | — |
-| 47% → 30% | Fearfulness declines from ages 18–29 to 70+ | — |
+| 89.8% | Israelis aged 65+ satisfied with their life (social survey 2022–2024) | — |
+| 26.6% (women 32.2%, men 19.9%) | Israelis aged 65+ who feel lonely sometimes or often (social survey 2022–2024) | — |
 | 24-hour | Continuous care or advanced medical technology level where skilled nursing may be cost-effective vs home care | — |
 
-<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a></p>
+<p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 
 ## Test yourself
 

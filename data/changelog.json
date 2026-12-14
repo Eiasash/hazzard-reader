@@ -2,10 +2,115 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v754",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapter 22: 55 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v753",
+      "date": "2026-12-14",
+      "changes": [
+        "Reading r9: Summary and Revision fixes in 13 chapters"
+      ]
+    },
+    {
+      "version": "v752",
+      "date": "2026-12-14",
+      "changes": [
+        "Reading r7: Summary and Revision fixes in 12 chapters"
+      ]
+    },
+    {
+      "version": "v751",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 3, 15, 22, 42, 59, 80 and 95: 100 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v750",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 45, 49, 51, 82 and 104: 122 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v749",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 106, 97, 83, 101 and 53: 126 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v748",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 98, 75, 44 and 102: 118 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v747",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 99 and 68: 126 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v746",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block: second 100 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v745",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 103, 34, 79, 1, 86, 84, 11, 64, 70, 72, 94 and 3"
+      ]
+    },
+    {
+      "version": "v744",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 39, 108, 107, 78, 90, 85, 100, 88, 93, 89, 74 and 50"
+      ]
+    },
+    {
+      "version": "v743",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 76, 43, 105, 68, 87, 57, 81, 98, 75, 44, 102 and 106"
+      ]
+    },
+    {
+      "version": "v742",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 97, 83, 101, 53, 51, 104, 49, 82, 45, 27, 73 and 77"
+      ]
+    },
+    {
+      "version": "v741",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 52, 15, 80, 95, 22, 92, 96, 69, 30, 67, 62 and 9"
+      ]
+    },
+    {
+      "version": "v740",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block: 100 questions to the question standard"
+      ]
+    },
+    {
       "version": "v739",
       "date": "2026-12-14",
       "changes": [
-        "Questions for Constipation, Cognitive Changes in Normal and Pathologic Aging, Chronic Obstructive Pulmonary Disease: rewritten so every choice explains why it is right or wrong."
+        "Chapters 93, 89, 74, 50, 103, 34, 79 and 1: 119 questions to the question standard"
       ]
     },
     {
