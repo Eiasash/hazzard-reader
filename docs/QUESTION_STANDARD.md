@@ -4,7 +4,7 @@ Use this standard for the bank, the build, push and review. **Check** identifies
 
 ## Scope and source order
 
-Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. Use batches small enough for an individual read, usually 40–45. Keep published reviews and Harrison-sourced questions outside the case rewrite. Their explanations follow the same standard.
+Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. Use batches small enough for an individual read, usually 40–45. Apply this standard to Harrison review practice questions, including the case, choices and explanation. Preserve the original format of other published reviews.
 
 1. Read Hazzard 8e using `%USERPROFILE%/tools/hazzard/book.py` only. Use its printed page numbers.
 2. Check the IMA 2026 subspecialty syllabus and P005 required reading.

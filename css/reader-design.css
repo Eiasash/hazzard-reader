@@ -307,6 +307,14 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
   :root {--app-column:1180px}
 }
 
+/* Keep the first and last letters of markable prose clear of the system
+   Back gesture on touchscreens, including right-to-left paragraphs. */
+@media (pointer:coarse) {
+  #reader.page:has(#copy.reading-copy:not(.drug-index)) {
+    --app-gutter:max(24px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  }
+}
+
 body :is(#desk,#library).page:not([hidden]),
 body #readerViewport #readerScroll>#reader.page,
 body #readerViewport :is(#mcqViewport,#statsViewport)>.mcq-page {

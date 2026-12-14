@@ -79,8 +79,70 @@ def clean_source_checked(sc):
     return out
 
 
+def review_chapters(q):
+    """The teaching reference, not the older review pack's chapter order, owns the destination."""
+    if q.get('source') != 'harrison-rq' or q.get('retired'):
+        return []
+    line = q.get('explanation', '').strip().splitlines()[-1]
+    if not line.startswith('Reference · Harrison 22e'):
+        return []
+    chapters = []
+    for clause in line.split(';'):
+        clause = clause.strip().removeprefix('Reference · ')
+        hit = re.match(r'(?:Harrison 22e, )?Chs?\. (\d+(?:(?:, | and )\d+)*)', clause)
+        if not hit:
+            break
+        chapters.extend(int(n) for n in re.findall(r'\d+', hit[1]))
+    return list(dict.fromkeys(chapters))
+
+
+def align_review(q, titles):
+    cited = review_chapters(q)
+    if not cited:
+        return q
+    old = q.get('harrisonChapters', [])
+    primary = q.get('harrisonChapter')
+    if primary not in cited:
+        checked = (q.get('sourceChecked') or {}).get('source', '')
+        locators = re.findall(r'\bChs?\. (\d+)', checked)
+        preferred = [int(n) for n in locators] + old
+        primary = next((n for n in preferred if n in cited), cited[0])
+    # Do not expand secondary citations into unsolicited Summary links.
+    chapters = [primary] + [n for n in old if n in cited and n != primary]
+    if primary == q.get('harrisonChapter') and chapters == old:
+        return q
+    title = titles.get(primary)
+    label = f'Harrison 22e review question · Harrison ch. {primary}' + (f', {title}' if title else '')
+    return dict(q, harrisonChapter=primary, harrisonChapters=chapters, sourceLine=label, ref=label)
+
+
+def review_titles(bank):
+    titles = {}
+    for q in bank:
+        label = re.fullmatch(r'Harrison 22e review question · Harrison ch\. (\d+), (.+)', q.get('sourceLine', ''))
+        if label:
+            titles[int(label[1])] = label[2]
+    return titles
+
+
 def clean_question(question):
     cleaned = dict(question)
+    if cleaned.get('source') == 'harrison-rq' and cleaned.get('images'):
+        # Captions naming the source can also name the disease. Keep every
+        # attribution, but put it in Sources only, including in preview lists.
+        blocks = []
+        credits = []
+        for part in cleaned['q'].split('\n\n'):
+            body = re.sub(r'^\*+(?:Figure|Pictures A and B)\.?\*+\s*', '', part, flags=re.I)
+            if re.match(r'^[*(\s]*(?:Figure )?(?:(?:used|reproduced|reprinted) with permission|(?:images? |photos? )?(?:provided by|(?:reprinted )?courtesy of)|source:|©)|^\**\(\**from [A-Z]', body, re.I):
+                credits.append(body.replace('*', '').strip())
+            elif not re.fullmatch(r'\*\*(?:(?:First|Second) )?Figure(?: [IVX]+-\d+[A-Z]?)?\.?\*\*', part.strip(), re.I):
+                blocks.append(part)
+        if credits:
+            cleaned['imageCredit'] = ' · '.join(credits)
+        cleaned['q'] = '\n\n'.join(blocks).strip()
+        if not 0 <= cleaned.get('stemImageCount', len(cleaned['images'])) <= len(cleaned['images']):
+            raise ValueError(f"Invalid image split for {cleaned['id']}")
     if 'sourceChecked' in cleaned:
         cleaned['sourceChecked'] = clean_source_checked(cleaned['sourceChecked'])
     if isinstance(cleaned.get('explanationSource'), dict) and 'evidence' in cleaned['explanationSource']:
@@ -96,7 +158,9 @@ def generate(root=ROOT):
     if faults:
         raise ValueError(f'Question standard failed ({len(faults)}):\n' + '\n'.join(faults[:30]))
     print('Question standard PASS')
-    all_questions = [clean_question(q) for q in json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))]
+    bank = json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))
+    titles = review_titles(bank)
+    all_questions = [clean_question(align_review(q, titles)) for q in bank]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
     sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
     simulation = root / 'js/exam-attempt-store.js'
