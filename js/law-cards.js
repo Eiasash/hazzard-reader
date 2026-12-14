@@ -118,7 +118,7 @@ window.HazzardLawCards = (() => {
       const he = host.querySelector('.mcq-explanation')?.lang === 'he';
       const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
-        if (host.querySelector('[data-harrison-card="' + card.id + '"],.answer-study-link[href$="#law-card-' + card.id + '"]')) continue;
+        if (host.querySelector('[data-harrison-card="' + card.id + '"],a[href$="#law-card-' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
         link.href = sourceURL(card.id, true, true);
@@ -129,6 +129,7 @@ window.HazzardLawCards = (() => {
       const links = document.createElement('div'); links.className = 'exam-evidence law-question-links';
       const articleSet = new Set(data.articles?.cards || []);
       for (const card of [...data.cards, ...(data.articles?.cards || [])].filter(c => teaches(c) && !isHarrisonCard(c) && (c.imaItem || c.articleItem || c.citedInPastPapers || c.questions.some(q => q.id === id && q.showBasis)) && c.questions.some(q => q.id === id))) {
+        if (host.querySelector('a[href$="#law-card-' + card.id + '"]')) continue;
         const link = document.createElement('a'); link.dir = 'auto';
         const isArticle = !!card.articleItem || articleSet.has(card);
         link.href = isArticle ? '?chapter=articles&examBack=1#law-card-' + encodeURIComponent(card.id) : '?chapter=laws&examBack=1#law-card-' + encodeURIComponent(card.id);
