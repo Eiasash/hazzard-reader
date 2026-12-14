@@ -33,7 +33,7 @@ window.HazzardPracticeDirectory = (() => {
     let sliceStart=performance.now();
     for(const q of rows){
       if(!prepared.has(q.id)){
-        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       if(performance.now()-sliceStart>=8){
@@ -45,13 +45,13 @@ window.HazzardPracticeDirectory = (() => {
   }
   function matches(rows,kind,term){
     const query=HazzardSearchTerms.compile(term),pool=rows.filter(q=>kind==='all'||q.kind===kind);
-    if(query.chapter){const members=settledChapterIds.get(query.chapter);return pool.filter(q=>String(q.chapter)===query.chapter||members?.has(q.id));}
+    if(query.chapter){const members=settledChapterIds.get(query.chapter);return pool.filter(q=>String(HazzardMCQ.studyChapter(q))===query.chapter||members?.has(q.id));}
     if(!query.text)return pool;
     const ranked=[];
     for(const q of pool){
       let text=prepared.get(q.id);
       if(!text){
-        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,q.chapter&&'Chapter '+q.chapter].filter(Boolean).map(clean).join(' '));
+        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
         prepared.set(q.id,text);
       }
       const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});
@@ -199,7 +199,8 @@ window.HazzardPracticeDirectory = (() => {
     for(const [id,collection] of [['law','israeliLawEthics'],['articles','suppliedArticles']])
       map.set(id,new Set([...(map.get(id)||[]),...(context.collections[collection]?.ids||[])]));
     for(const q of context.catalog){
-      if(q.chapter!=null)map.get(String(q.chapter))?.add(q.id);
+      const chapter=HazzardMCQ.studyChapter(q);
+      if(chapter!=null)map.get(String(chapter))?.add(q.id);
     }
     return map;
   }

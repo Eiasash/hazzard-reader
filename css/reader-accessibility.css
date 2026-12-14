@@ -206,4 +206,4 @@ body:not(.reading-exam-links) #copy a.pg-integrated:has(~ .exam-count[data-case-
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */
 html[data-initial-home] #readerViewport {display:none;}
-html[data-initial-home] #desk[hidden] {display:block!important;}
+html[data-initial-home] #desk[hidden] {display:flex!important;}

@@ -70,7 +70,10 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     const elsewhere=regions.filter(r=>r!==original).flatMap(r=>{
       const found=quoteOnPage(r.ix,mark);return found?[{option:r.option,...found}]:[];
     });
-    return elsewhere.length===1?elsewhere[0]:null;
+    if(elsewhere.length)return elsewhere.length===1?elsewhere[0]:null;
+    // Word-based recovery is confined to the original question and option.
+    const nearby=bridge()?.nearestSavedPassage(mark,original?.ix,true);
+    return nearby?.end?{option,...nearby}:null;
   }
   function repaint(){
     if(!current||!bridge())return;clearPaint(current.root);

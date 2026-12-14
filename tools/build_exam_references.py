@@ -147,7 +147,15 @@ def build(write=True):
                 row['chapterLinked'] += 1
             else:
                 row['fallback'] += 1
-    result = dict(version=1, edition=8, tocSource='hazzard8e-toc.json', questions=entries, study=study)
+    # Exam results can link to a Harrison lesson only when the article reader
+    # has teaching for it. Keep the available keys with the already loaded
+    # references so showing a result does not fetch the entire card collection.
+    cards = read(ROOT / 'data/law-cards.json')
+    lessons = sorted(card['id'] for card in cards['cards']
+                     if card['id'].startswith('ima-harrison-') and card['id'] != 'ima-harrison-22e'
+                     and not card.get('companionOf') and not card.get('coverage', '').lower().startswith('not read')
+                     and any(line.strip() for line in card.get('bullets', [])))
+    result = dict(version=1, edition=8, tocSource='hazzard8e-toc.json', questions=entries, study=study, harrisonCards=lessons)
     if write:
         (DATA / 'exam-references.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n',
                                                   encoding='utf-8', newline='\n')

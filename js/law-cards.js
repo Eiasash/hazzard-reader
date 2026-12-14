@@ -116,7 +116,9 @@ window.HazzardLawCards = (() => {
       // The card itself still needs one visible destination, in both practice and exam review.
       const citations = host.querySelector('.mcq-citations:not([hidden])') || host.querySelector('details.answer-sources');
       const he = host.querySelector('.mcq-explanation')?.lang === 'he';
-      const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === question?.chapter || card.questions.some(q => q.id === id)));
+      // A review's source chapter alone does not cite a past-paper lesson.
+      const cardId = question?.source === 'harrison-rq' ? null : question?.chapter;
+      const harrisonCards = data.cards.filter(card => teaches(card) && isHarrisonCard(card) && (card.id === cardId || card.questions.some(q => q.id === id)));
       if (citations) for (const card of harrisonCards.filter(card => !harrisonCards.some(other => other.id === card.id + '-cited-pages'))) {
         if (host.querySelector('[data-harrison-card="' + card.id + '"],a[href$="#law-card-' + card.id + '"]')) continue;
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;

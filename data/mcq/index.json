@@ -131,7 +131,7 @@
   },
   "99": {
     "title": "Diabetes Mellitus",
-    "past": 32,
+    "past": 34,
     "practice": 54,
     "topicFallback": 22
   },
@@ -147,20 +147,20 @@
   },
   "104": {
     "title": "Infection and Appropriate Antimicrobial Selection",
-    "past": 83,
-    "practice": 389,
+    "past": 86,
+    "practice": 409,
     "topicFallback": 27
   },
   "105": {
     "title": "Bacterial Pneumonia and Tuberculosis",
-    "past": 83,
-    "practice": 389,
+    "past": 86,
+    "practice": 409,
     "topicFallback": 27
   },
   "108": {
     "title": "Influenza, COVID-19, and Other Respiratory Viruses",
-    "past": 83,
-    "practice": 389,
+    "past": 86,
+    "practice": 409,
     "topicFallback": 27
   },
   "law": {

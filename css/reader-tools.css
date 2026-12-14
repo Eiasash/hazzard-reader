@@ -18,15 +18,16 @@
 #readerDebug pre { white-space:pre-wrap; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; font:var(--type-label)/1.5 monospace; }
 #readerDebug textarea { box-sizing:border-box; width:100%; min-height:150px; direction:ltr; font:var(--type-label)/1.5 monospace; color:inherit; background:var(--page,#f8f5ed); }
 #readerDebug button:focus-visible,#readerDebug textarea:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
+#readerUpdateProgress[role="status"]{cursor:default;pointer-events:none}
 /* The waiting-update action has its own target, separate from Text settings. */
-#readerUpdateButton{position:fixed;left:calc(var(--vv-left,0px) + var(--vv-width,100vw) / 2);transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 6px);z-index:90;width:min(600px,calc(var(--vv-width,100vw) - 24px));min-height:48px;padding:10px 16px;border:2px solid #287aca;border-radius:24px;background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.4 var(--ui);box-shadow:0 2px 12px #0003;cursor:pointer}
-#readerUpdateButton[hidden]{display:none}
-:root[data-theme="dark"] #readerUpdateButton{border-color:#78baff}
+:is(#readerUpdateButton,#readerUpdateProgress){position:fixed;left:calc(var(--vv-left,0px) + var(--vv-width,100vw) / 2);transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 6px);z-index:90;width:min(600px,calc(var(--vv-width,100vw) - 24px));min-height:48px;padding:10px 16px;border:2px solid #287aca;border-radius:24px;background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.4 var(--ui);box-shadow:0 2px 12px #0003;cursor:pointer}
+:is(#readerUpdateButton,#readerUpdateProgress)[hidden]{display:none}
+:root[data-theme="dark"] :is(#readerUpdateButton,#readerUpdateProgress){border-color:#78baff}
 /* Reserve the update action's row, including when a sheet is open. */
 /* Inside a question set the update waits: no offer over the question, no reserved gap. */
-body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #readerUpdateButton{display:none!important}
-body:has(#readerUpdateButton:not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))){--update-gap:60px}
-body:has(#readerUpdateButton:not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
+body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) :is(#readerUpdateButton,#readerUpdateProgress){display:none!important}
+body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))){--update-gap:60px}
+body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]))) #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
 /* Floating #markBar sits above or below the active word without shrinking #readerViewport. */
 #panel[open]:not([data-primary="true"]){translate:0 calc(-1 * var(--update-gap,0px))}
 /* One handle for every pane; title/debug taps and Back retain their handlers. */
@@ -142,12 +143,12 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .edition-note>.note {margin:0 0 8px;padding:4px;border:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;pointer-events:none}
-body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),#readerUpdateButton:not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
+body:not(.answer-mark-bar-open):not(:has(#mcqViewport:not([hidden]),:is(#readerUpdateButton,#readerUpdateProgress):not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
 #readerViewport:has(>#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) {
   --question-top:var(--active-header-height,48px);
 }
 body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
-body:not(:has(#readerUpdateButton:not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot.bars-hidden {
+body:not(:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden]),#highlightEditor:not([hidden]),#markBar:not([hidden]),#readerActions #edgeSections:not([hidden]))) #bottomSlot.bars-hidden {
   visibility:hidden;
 }
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
