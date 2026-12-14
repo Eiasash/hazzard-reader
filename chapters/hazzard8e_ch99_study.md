@@ -103,7 +103,7 @@ Diabetic retinopathy may be the **most common microvascular complication**. It c
 | Diabetic retinopathy | Most common microvascular lesion | Can begin up to 7 years before T2D diagnosis |
 | Diabetic neuropathy | 50%–70% of older patients | Affects ~50% across all ages |
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1561">Hazzard pp. 1561–1563</a> (<a href="?chapter=99#book-figure-99-2">Figure 99-2</a>, <a href="?chapter=99#book-figure-99-3">Figure 99-3</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1561">Hazzard pp. 1561–1563</a>, <a href="?chapter=99#p1573">1573</a> (<a href="?chapter=99#book-figure-99-2">Figure 99-2</a>, <a href="?chapter=99#book-figure-99-3">Figure 99-3</a>; neuropathy in 50% to 70% of older patients, p. 1573)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d3d6c26e0d495cd5b61653e7">Asked 1x · 2025</a></p>
 
 ## Pathophysiology and prevention
@@ -272,9 +272,9 @@ All glucose values in the table above are in mg/dL, and shared decision-making m
 **How to read ADA 2026 older-adult diabetes goals**
 
 - **Group 1 (Healthy) vs Group 2 (Intermediate):** A1C **<7.0%–7.5%** (CGM time in range [TIR] ≥70%, ≤4% ≤70 mg/dL) vs **<8.0%** (CGM TIR ≥50%, <1% <70 mg/dL); both target BP **<130/80 mm Hg** if safely achievable.
-- **Group 3 (Poor):** **avoid A1C reliance**, target glucose **100–180** fasting / **110–200** bedtime and BP **<140/90**, focusing on preventing lows and symptomatic hyperglycemia (note ADA 2020–2022 used <140/90 for older exam items).
+- **Poor health (very complex):** **avoid A1C reliance**, target glucose **100–180** fasting / **110–200** bedtime and BP **<140/90**, focusing on preventing lows and symptomatic hyperglycemia.
 
-Exam editions: ADA 2020–2022 had A1C <7.5% and BP <140/90.
+Exam editions: the prior ADA older-adult table had healthy A1C <7.0–7.5% and BP <140/90 (healthy and intermediate), with BP <150/90 for very complex or poor health (see Sources for edition years).
 
 > Current practice (not the book): Postacute rehabilitation targets glucose 100–200 mg/dL rather than A1C.
 
@@ -289,7 +289,7 @@ Poor health floor (≥, hypo drug) | 8.0% | p. 1571
 Poor health ceiling (<) | 8.5% | p. 1571
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1571</a> (<a href="?chapter=99#book-table-99-5">Table 99-5</a>, <a href="?chapter=99#book-table-99-6">Table 99-6</a>, <a href="?chapter=99#book-figure-99-7">Figure 99-7</a>); ADA Standards of Care 2026, section 13</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1571</a> (<a href="?chapter=99#book-table-99-5">Table 99-5</a>, <a href="?chapter=99#book-table-99-6">Table 99-6</a>, <a href="?chapter=99#book-figure-99-7">Figure 99-7</a>); ADA Standards of Care 2026, section 13; ADA Standards of Care 2022, section 13, Table 13.1, and 2020, section 12, Table 12.1 (2020: healthy A1C &lt;7.5%, blood pressure &lt;140/90 healthy and intermediate, &lt;150/90 very complex or poor health)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-dfd19ed053a8fd2e83f6dd49,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-1b9947447ef263b529e44bd0">Asked 6x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Cardiovascular risk reduction and microvascular complications
@@ -518,9 +518,9 @@ Diabetic ketoacidosis and the hyperosmolar state require distinct urgent priorit
 
 In HHS, **intravenous volume and sodium replacement** alongside precipitant treatment leads priority while starting insulin. Monitor closely as hydration and kidney function recover because glucose can fall precipitously into hypoglycemia. Rehydrate older adults cautiously, in smaller boluses with frequent hemodynamic checks, because fluid overload and heart failure are a risk.
 
-> Current practice (not the book): DKA requires glucose ≥200 mg/dL (or prior diabetes), β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. HHS requires ≥600 mg/dL, effective osmolality >300 mOsm/kg, ketones <3.0, and pH ≥7.3 — Umpierrez et al., hyperglycemic crises consensus, 2024.
+> Current practice (not the book): DKA requires glucose ≥200 mg/dL (or prior diabetes), β-hydroxybutyrate ≥3.0 mmol/L, and pH <7.3 or bicarbonate <18 mmol/L. HHS requires glucose ≥600 mg/dL, effective osmolality >300 mOsm/kg or total osmolality >320 mOsm/kg, β-hydroxybutyrate <3.0 mmol/L, pH ≥7.3, and bicarbonate ≥15 mmol/L — Umpierrez et al., hyperglycemic crises consensus.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>); Umpierrez et al., hyperglycemic crises consensus, 2024; ADA Standards of Care 2026, section 6</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1583">Hazzard pp. 1583–1585</a> (<a href="?chapter=99#book-table-99-14">Table 99-14</a>, <a href="?chapter=99#book-table-99-15">Table 99-15</a>); Umpierrez et al., hyperglycemic crises consensus, 2024; ADA Standards of Care 2026, sections 6 and 16</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-120672035ba2e91f922d8ff3,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-eab9b27c6d0193e1d23c6a83">Asked 5x · 2026, 2025, 2023, 2021</a></p>
 
 ## Long-term care and end-of-life care
@@ -658,13 +658,13 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-16"><summary>What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?</summary>
 
-<strong>About 90% have type 2 diabetes</strong>, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. (<a href="?chapter=99#p1560">p. 1560</a>)
+<strong>About 90% have type 2 diabetes</strong>, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. [<a href="?chapter=99#p1560">pp. 1560</a>, <a href="?chapter=99#p1562">1562</a>, <a href="?chapter=99#p1563">1563</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="99s:recall-2"><summary>What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?</summary>
 
-<strong>eGFR &lt;60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine</strong>, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. (<a href="?chapter=99#p1562">p. 1562</a>)
+<strong>eGFR &lt;60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine</strong>, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. [<a href="?chapter=99#p1562">pp. 1562</a>, <a href="?chapter=99#p1567">1567</a>]
 
 </details>
 
@@ -724,7 +724,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 <details class="study-self-check" data-check-key="99s:recall-12"><summary>What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?</summary>
 
-<strong>Metformin: contraindicated eGFR &lt;30</strong> mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. (<a href="?chapter=99#p1576">p. 1576</a>)
+<strong>Metformin: contraindicated eGFR &lt;30</strong> mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. [<a href="?chapter=99#p1576">pp. 1576</a>, <a href="?chapter=99#p1578">1578</a>, <a href="?chapter=99#p1580">1580</a>]
 
 </details>
 
@@ -808,7 +808,7 @@ Past-exam questions linked to this chapter (31): [June 2026 Q6](?chapter=bank&q=
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Poor-health A1C and BP ceilings** | Poor health: A1C **<8.5%** (lower floor **≥8.0%** on hypoglycemia-risk drugs); BP **<140/90 mm Hg** (**<130/80** high risk) | Very complex / poor health: A1C **<8.5% or higher** (no lower A1C floor listed) and BP **<150/90 mm Hg** in Table 43.2 (hypertension prose advises **<140/80 mm Hg**, or **<130/80** in high 10-year CV risk) |
+| **Poor-health A1C and BP ceilings** | Poor health: A1C **<8.5%** (lower floor **≥8.0%** on hypoglycemia-risk drugs). BP **<140/90 mm Hg** for most older adults. A higher systolic target may be appropriate in poor health (no number given). | Very complex / poor health: A1C **<8.5% or higher** (no lower A1C floor listed) and BP **<150/90 mm Hg**. Hypertension prose advises **<140/80 mm Hg**, or **<130/80** in high 10-year CV risk |
 
 **Treatment goals for blood glucose and blood pressure based on health status**
 
@@ -891,7 +891,7 @@ no: Proceed with contrast and follow standard renal monitoring</code></pre>
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Long-term care blood glucose target** | Poor health: fasting **100–180 mg/dL**, bedtime **110–200** (**150–250** on hypo-risk drugs); postacute rehab **100–200 mg/dL** | Recommends **140–180 mg/dL** in LTC facilities (matching acute-care targets) to prioritize hypoglycemia avoidance |
+| **Long-term care blood glucose target** | Poor health: fasting **100–180 mg/dL**, bedtime **110–200** (**150–250** on hypo-risk drugs). | Recommends **140–180 mg/dL** in LTC facilities (matching acute-care targets) to prioritize hypoglycemia avoidance |
 
 - **LTC hypoglycemia risks:** Avoiding hypoglycemia is the top priority in LTC; the highest hypoglycemia rates occur with **prandial insulin**, **sliding-scale-only regimens**, and **sulfonylureas**, compounded by meal-timing mismatches, irregular eating, limited staff diabetes training, and lack of CGM access.
 - **Extreme heat and disaster preparedness:** Diabetes damages microvasculature and **sweat-gland nerves**, impairing sweating and thermoregulation during heat waves—compounded by **diuretics**, dehydration, hyperglycemia, heat stroke, acute renal failure, and heat-related severe hypoglycemia in insulin users. Natural disasters (floods, wildfires, storms) cause power outages and displacement that disrupt meals, hydration, glucose checks, and **refrigerated storage for insulin and GLP-1 agonists**, while temperature extremes can impair meters and test strips. Build disaster plans covering emergency supplies, closer glucose monitoring, cooling centers, and telemedicine continuity.

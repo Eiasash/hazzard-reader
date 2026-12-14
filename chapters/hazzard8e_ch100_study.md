@@ -74,7 +74,7 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 | Anti-Mi-2 | 5%–30% of IIMs | Classical DM, sudden onset, milder muscle disease, rare ILD or cancer, good treatment response |
 | Anti-p155/140 (transcriptional intermediary factor 1-gamma [TIF1-γ]) | 15%–25% of adult DM; 40%–75% of cancer-associated DM | Cancer-associated myositis (CAM) and severe cutaneous disease |
 | Anti-melanoma differentiation-associated protein 5 (anti-MDA5 / anti-CADM-140) | 50% of clinically amyopathic DM (CADM) | CADM (incidence 0.2 per 100,000/year in an older study, higher in women), rapidly progressive interstitial pneumonia, alopecia, panniculitis, oral and digital ulcers |
-| Anti-nuclear matrix protein 2 (anti-NXP-2 / anti-MJ) | <5% of adult DM; 25% of juvenile DM | Juvenile DM with calcinosis |
+| Anti-NXP-2 (anti-nuclear matrix protein NXP-2 / anti-MJ) | <5% of IIMs; 25% of juvenile DM | Juvenile DM with calcinosis |
 | Anti-small ubiquitin-like modifier activating enzyme (anti-SAE) | 5% | Adult DM; may present with CADM first |
 
 **Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM. About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
@@ -102,7 +102,7 @@ Supervised physical therapy and rehabilitation are safe and recommended across a
 - **Mycophenolate mofetil** or calcineurin inhibitors (cyclosporine or tacrolimus).
 - **Intravenous immunoglobulin (IVIG)** for DM and IMNM.
 
-Older adults with PM or DM have worse outcomes. In a 79-patient cohort (29% aged 65 years or older), malignancy (54%) and bacterial pneumonia (36%) drove deaths.
+Older adults with PM or DM have worse outcomes. Among the 11 deaths in older patients, malignancy caused 54% (6) and bacterial pneumonia 36% (4).
 
 **Polymyositis and dermatomyositis outcomes by age group**
 
@@ -353,7 +353,7 @@ Suspect GCA in an adult aged 50 years or older -> start glucocorticoids immediat
 Active visual symptoms present (p. 1605)?
 yes: Give IV pulse methylprednisolone 15 mg/kg (such as 1,000 mg/day) urgently to prevent irreversible blindness (p. 1605)
 no: Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks (p. 1605)
-Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 week; a negative biopsy (up to one-third) does not exclude GCA when other findings fit -> taper slowly over an average of 2 years, add early tocilizumab for relapse or high toxicity risk, and start bone protection plus PJP prophylaxis at 20 mg/day or higher (p. 1604–1606)
+Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm). Perform ideally within 1 week. An initial negative biopsy (up to one-third) does not exclude GCA when other findings fit. -> Taper slowly over an average of 2 years. Add early tocilizumab for relapse or high toxicity risk, start bone protection in all, and consider PJP prophylaxis at daily prednisone 20 mg or higher [pp. 1604–1606]
 ```
 
 > Current practice (not the book): The 2025 EULAR guidelines advise referral within 24 hours and immediate glucocorticoids. Selected GCA receives tocilizumab or upadacitinib 15 mg/day; interleukin-6 blockade normalizes CRP and ESR, masking flares.
@@ -556,7 +556,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 | **Glucocorticoid duration** | Averages **~2 years** | Typically **1–3 years** (initial 1 mg/kg PO maintained for 4–8 weeks or until symptom relief and ESR/CRP normalization) |
 
 - **Phenotypic subtypes:** Ham's distinguishes **cranial GCA (c-GCA)** (involving cranial arteries, where ophthalmic artery ischemia causes sudden painless vision loss) from **large-vessel GCA (LV-GCA)** (involving the aorta and its major branches).
-- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure. Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week, or 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations (holding methotrexate for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
+- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure (holding it for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week; Ham's rheumatoid arthritis table also lists 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations. Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 420, 422–424, 426–427</p>
 

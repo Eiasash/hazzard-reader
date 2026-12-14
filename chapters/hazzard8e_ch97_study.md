@@ -200,7 +200,7 @@ yes: Give 100 mg IM hydrocortisone immediately for vomiting or no oral intake, o
 no: Oral sick-day rule: if fever ≥38.6 °C on maintenance hydrocortisone or chronic prednisone ≤10 mg/day, triple oral hydrocortisone (60 mg/day) for 3 days and seek care if unimproved; chronic prednisone >10 mg/day needs no sick-day increase (taper >1 mo courses slowly) (p. 1532)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1531">Hazzard p. 1531–1532</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; Endocrine Society primary adrenal insufficiency guideline (Bornstein et al., J Clin Endocrinol Metab, 2016); ESE/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline (Beuschlein et al., 2024)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb">Asked 4x · 2026, 2023, 2022, 2020</a></p>
 
 ## Adrenal incidentaloma
@@ -228,7 +228,7 @@ Check 24-hour urine catecholamine metabolites or plasma free metanephrines when 
 
 > Current practice (not the book): Every patient gets a 1-mg overnight dexamethasone suppression test. Cortisol above 1.8 µg/dL (50 nmol/L) without Cushing signs defines mild autonomous cortisol secretion. Screen these patients for metabolic comorbidities — European Society of Endocrinology adrenal incidentaloma guideline, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532</a>; Fassnacht et al., ESE/ENSAT adrenal incidentaloma guideline (Eur J Endocrinol, 2023)</p>
 
 ## Endocrine hypertension: primary aldosteronism and pheochromocytoma
 
@@ -258,7 +258,7 @@ Because older adults benefit less reliably from surgery, starting **spironolacto
 
 **Pheochromocytoma** is very rare (under 5 per million yearly), though it appears more common after age 50. Suspect it with new severe headaches or paroxysmal tachycardia, diaphoresis, and chest pain. Screen with 24-hour urine catecholamines or plasma free metanephrines only at baseline health without acute stress. Refer positive screens promptly for localization and surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532–1533</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270–1271</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532–1533</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270–1271</a>; Harrison 22e, p. 3062</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f7f1da57f641c281b8dd1d40">Asked 1x · 2024</a></p>
 
 ## Male hypogonadism and ovarian aging
@@ -396,7 +396,7 @@ yes: PTH-dependent: check 24-h urine Ca/Cr and 25-OH vitamin D -> for confirmed 
 no: Suppressed PTH (non-parathyroid hypercalcemia): evaluate for malignancy, multiple myeloma, vitamin D/calcitriol excess, or culprit drugs (p. 1538)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="https://doi.org/10.1002/jbmr.4677">Fifth International Workshop on primary hyperparathyroidism (Bilezikian et al.)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1536">Hazzard p. 1536–1539</a>; <a href="?chapter=97#book-figure-97-1">Figure 97-1</a>; <a href="?chapter=97#book-table-97-8">Table 97-8</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="https://doi.org/10.1002/jbmr.4677">Fifth International Workshop on primary hyperparathyroidism (Bilezikian et al., 2022)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-474c586de9e8dcfbda4ad496,mcq-22e94436a9815853eed097a3,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49">Asked 5x · 2025, 2024, 2023</a></p>
 
 ## Vitamin D deficiency
@@ -405,7 +405,7 @@ no: Suppressed PTH (non-parathyroid hypercalcemia): evaluate for malignancy, mul
 
 Vitamin D deficiency affects 40% to 50% of community-dwelling older adults, though definitions differ. The Institute of Medicine (IOM) defines sufficiency as 25-hydroxyvitamin D above 20 ng/mL (50 nmol/L).
 
-IOM classifies 12 to 20 ng/mL as insufficiency and below 12 ng/mL as deficiency. For high fall or fracture risk in frail older adults, the American Geriatrics Society (AGS) sets a higher target. Aim for **above 30 ng/mL** (75 nmol/L).
+IOM classifies 12 to 20 ng/mL as insufficiency and below 12 ng/mL as deficiency. For high fall or fracture risk in frail older adults, the American Geriatrics Society (AGS) defines sufficiency as **above 30 ng/mL** (75 nmol/L). Hazzard's Key Clinical Point defines vitamin D deficiency in older patients as serum 25-hydroxyvitamin D **below 30 ng/mL** [<a href="?chapter=97#p1526">p. 1526</a>].
 
 > Current practice (not the book): Routine 25-hydroxyvitamin D testing is suggested against in the general population, and no threshold with outcome benefit is established. From age 75, empiric vitamin D is suggested (trial doses averaged about 900 international units daily) — Endocrine Society vitamin D guideline, 2024.
 
@@ -421,7 +421,7 @@ Reduced skin synthesis, malabsorption, and altered metabolism drive late-life de
 
 Mild-to-moderate deficiency (15 to 20 ng/mL) is usually asymptomatic. Yet secondary hyperparathyroidism occurs in 40% at 20 ng/mL and 50% at 10 ng/mL. Chronic severe deficiency below 15 ng/mL with secondary hyperparathyroidism may cause hypocalcemic cramps, bone pain, osteomalacia with pseudofractures, muscle weakness, and falls.
 
-When levels sit below 20 ng/mL with osteoporosis or falls, order a targeted workup. Check all of the following:
+When levels are below 20 ng/mL and the patient has, or is at risk for, osteoporosis or falls, order a targeted workup. Check all of the following:
 
 - Calcium, phosphate, PTH, and alkaline phosphatase (ALP).
 - DXA for bone mineral density.
@@ -454,7 +454,7 @@ Early biochemical toxicity (>90) | 90 | p. 1540
 Severe vitamin D toxicity (>150) | 150 | p. 1540
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1539">Hazzard p. 1539–1540</a>; <a href="?chapter=97#book-table-97-11">Table 97-11</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1526">Hazzard p. 1526</a>, <a href="?chapter=97#p1539">p. 1539–1540</a>; <a href="?chapter=97#book-table-97-11">Table 97-11</a></p>
 
 ## Paget disease of bone
 
@@ -584,19 +584,19 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-3"><summary>What is the sick-day glucocorticoid rule for a patient with known adrenal insufficiency?</summary>
 
-<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at ≥38.6°C (double &gt;38°C, triple &gt;39°C) or 100 mg IM if unable orally, preventing adrenal crisis. (<a href="?chapter=97#p1526">p. 1526</a>)
+<strong>Triple hydrocortisone (~60 mg/day) for 3 days</strong> at ≥38.6°C (double &gt;38°C, triple &gt;39°C) or 100 mg IM if unable orally, preventing adrenal crisis. [<a href="?chapter=97#p1531">pp. 1531–1532</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-4"><summary>What serum prolactin range defines mild hyperprolactinemia that generally does not need treatment, and what should still be checked?</summary>
 
-<strong>20–50 ng/mL (µg/L)</strong>; repeat after 15 minutes quiet sitting, checking TSH, renal function, and medications (no need to stop) to exclude secondary causes. (<a href="?chapter=97#p1525">p. 1525</a>)
+<strong>20–50 ng/mL (µg/L)</strong>; repeat after 15 minutes quiet sitting, checking TSH, renal function, and medications (no need to stop) to exclude secondary causes. [<a href="?chapter=97#p1528">p. 1528</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-7"><summary>Which drug interferes with the aldosterone-to-renin ratio, and what washout is used when clinically safe?</summary>
 
-<strong>Spironolactone; stop 4 weeks</strong> (4–6 weeks currently) if safe, correcting hypokalemia, keeping liberal sodium, and monitoring K+/BP for valid ARR testing. (<a href="?chapter=97#p1533">p. 1533</a>)
+<strong>Spironolactone; stop for 4 weeks</strong> if safe, keeping liberal sodium, correcting hypokalemia, and monitoring K+/BP for valid ARR testing [<a href="?chapter=97#p1533">p. 1533</a>]. Harrison [p. 3062] advises stopping spironolactone for 4–6 weeks with hypokalemia corrected.
 
 </details>
 
@@ -608,7 +608,7 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-12"><summary>What laboratory and skeletal thresholds does Hazzard give for parathyroidectomy, and how do current renal thresholds differ?</summary>
 
-<strong>Ca &gt;1 mg/dL above ULN, T-score &lt;−2.5/vertebral fracture, CrCl &lt;60 mL/min, stones, urine Ca &gt;400 mg</strong> (now &gt;300 men, &gt;250 women) prevents organ damage. (<a href="?chapter=97#p1526">p. 1526</a>)
+<strong>Ca &gt;1 mg/dL above ULN or T-score &lt;−2.5 / vertebral fracture</strong> meet Hazzard's calcium and skeletal surgical criteria [<a href="?chapter=97#p1539">p. 1539</a>]. Renal criteria are <strong>CrCl &lt;60 mL/min, stones, or 24-hour urine Ca &gt;400 mg</strong> [<a href="?chapter=97#p1539">p. 1539</a>]. The Fifth International Workshop lowers urine Ca cutoffs to &gt;300 mg/day in men and &gt;250 mg/day in women to prevent organ damage.
 
 </details>
 
@@ -644,25 +644,25 @@ Past-exam questions linked to this chapter (15):
 
 <details class="study-self-check" data-check-key="97s:recall-19"><summary>What is the most common cause of both Cushing syndrome and adrenal insufficiency in older adults, and how is the chronic prednisone >10 mg/day sick-day exemption qualified today?</summary>
 
-<strong>Exogenous steroids (and abrupt withdrawal)</strong>; &gt;10 mg prednisone exemptions cover only minor stable illness, as vomiting/major stress needs parenteral hydrocortisone unless ≥50 mg. (<a href="?chapter=97#p1526">p. 1526</a>)
+<strong>Exogenous steroids</strong> are the commonest cause of Cushing syndrome, and <strong>abrupt glucocorticoid withdrawal</strong> is the commonest cause of adrenal insufficiency [<a href="?chapter=97#p1526">p. 1526</a>]. Hazzard exempts chronic prednisone &gt;10 mg daily from sick-day increases [<a href="?chapter=97#p1532">p. 1532</a>]. Per the ESE/Endocrine Society guideline, ≥10 mg prednisone covers only minor stress without hemodynamic instability. Moderate or major stress needs stress dosing unless already on prednisone ≥50 mg daily, and persistent vomiting requires IV or IM glucocorticoids (ESE/Endocrine Society guideline).
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-20"><summary>How do Hazzard and the 2023 ESE/ENSAT guideline interpret CT attenuation and size in an adrenal incidentaloma?</summary>
 
-<strong>Homogeneous ≤10 HU is benign regardless of size</strong> (lipid-rich); resect &gt;4 cm if inhomogeneous/&gt;20 HU, plus 1-mg dexamethasone (≤1.8 µg/dL) to exclude hypercortisolism. (<a href="?chapter=97#p1532">p. 1532</a>)
+<strong>Hazzard:</strong> lipid-rich attenuation &lt;10 HU excludes malignancy and pheochromocytoma [<a href="?chapter=97#p1532">p. 1532</a>]. Masses &gt;4 cm are more likely to be malignant [<a href="?chapter=97#p1532">p. 1532</a>]. <strong>ESE/ENSAT guideline:</strong> homogeneous masses ≤10 HU on unenhanced CT are benign and need no follow-up regardless of size. Masses ≥4 cm with &gt;20 HU warrant multidisciplinary review for immediate surgery or staging (ESE/ENSAT guideline). Order a 1-mg overnight dexamethasone suppression test, where post-test cortisol &gt;1.8 µg/dL defines mild autonomous cortisol secretion (ESE/ENSAT guideline).
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-21"><summary>What are the absolute contraindications to testosterone therapy, the two hematocrit thresholds, and the PSA monitoring age cutoff?</summary>
 
-<strong>Active prostate or breast cancer</strong>; baseline Hct &gt;50% (caution), treatment &gt;54% (reduce/stop, check OSA), and no PSA/DRE at ≥70 or &lt;10-year survival avoiding overdiagnosis. (<a href="?chapter=97#p1534">p. 1534</a>)
+<strong>Active prostate or breast cancer</strong>; baseline Hct &gt;50% (caution), treatment &gt;54% (reduce/stop, check OSA), and no PSA/DRE at ≥70 or &lt;10-year survival avoiding overdiagnosis. [<a href="?chapter=97#p1534">pp. 1534–1536</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="97s:recall-22"><summary>How does intact PTH sort hypercalcemia, and what three printed textbook errors appear in Hazzard's calcium section?</summary>
 
-<strong>High/high-normal PTH means PTH-dependent (PHPT); low means PTH-independent (malignancy)</strong>, guiding workup; corrections: PTH increases phosphaturia, albumin uses g/dL, PTH/low phosphate induces 1α-hydroxylase. (<a href="?chapter=97#p1536">p. 1536</a>)
+<strong>High/high-normal PTH means PTH-dependent (PHPT); low means PTH-independent (malignancy)</strong>, guiding workup; corrections: PTH increases phosphaturia, albumin uses g/dL, PTH/low phosphate induces 1α-hydroxylase. [<a href="?chapter=97#p1536">pp. 1536, 1538, 1539</a>]
 
 </details>
 

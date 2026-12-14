@@ -2,7 +2,7 @@
 
 # Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production
 
-In older adults, **hypoproliferative anemias**—driven by **iron deficiency**, **anemia of inflammation**, and **anemia of aging**—frequently overlap, often lack classic microcytosis, and independently increase **muscle weakness, falls, fractures, and mortality**; distinguishing true iron deficiency despite inflammation (**ferritin <100 μg/L**; proposed cutoff **45–70 μg/L** in elderly) and excluding **gastrointestinal malignancy** are core ward priorities (pp. 762, 765, 768–769).
+In older adults, **hypoproliferative anemias**—driven by **iron deficiency**, **anemia of inflammation**, and **anemia of aging**—frequently overlap, often lack classic microcytosis, and independently increase **muscle weakness, falls, fractures, and mortality**; distinguishing true iron deficiency despite inflammation (**ferritin <100 μg/L**) and excluding **gastrointestinal malignancy** are core ward priorities [pp. 762, 765, 768–769].
 
 ## Iron metabolism and systemic hepcidin regulation
 
@@ -100,7 +100,7 @@ Both anemic patients and those with **symptomatic isolated iron deficiency** sho
 | Transferrin plasma iron load & NTBI threshold | 3–4 mg on transferrin; NTBI appears if TSAT >60% | p. 762 |
 | Uncomplicated absolute iron deficiency ferritin cutoff | <30 μg/L (92% sensitivity, 98% specificity) | p. 765 · 2022 |
 | Erythropoiesis iron-restriction TSAT cutoff | <15–20% (<10% in established IDA) | pp. 764–765, 767 |
-| Mixed ID + inflammation ferritin & sTfR/log ferritin cutoffs | Ferritin <100 μg/L (45–70 μg/L in elderly); sTfR/log ferritin >2 | pp. 767–769 · 2022 |
+| Mixed ID + inflammation ferritin & sTfR/log ferritin cutoffs | Ferritin <100 μg/L; sTfR/log ferritin >2. | [pp. 767–768] · 2022 |
 | Uncomplicated anemia of inflammation ferritin | Normal to high (>100 μg/L); sTfR/log ferritin <1 | pp. 767–768 · 2022, 2020 |
 | Oral iron duration & inadequate response criteria | ≥3 mo; no retics at 1 wk or <1 g/dL Hb rise at 2 wk | p. 766 |
 | IV iron indications (Hb & pre-op window) & reaction rate | Hb ≤8 g/dL; surgery <6 wk; infusion reactions <0.1% | pp. 766–767 |
@@ -130,7 +130,7 @@ High iron (<strong>BMP–SMAD</strong> via HFE/TfR2/HJV) and inflammation (<stro
 
 <details class="study-self-check" data-check-key="h102:recall-2"><summary>How do you separate uncomplicated anemia of inflammation from mixed iron deficiency + inflammation in an older adult with active RA or sepsis?</summary>
 
-Uncomplicated anemia of inflammation typically shows <strong>ferritin &gt;100 μg/L</strong> and <strong>sTfR/log ferritin &lt;1</strong>, whereas coexisting absolute iron deficiency shows <strong>ferritin &lt;100 μg/L</strong> (proposed <strong>45–70 μg/L</strong> in older adults) and <strong>sTfR/log ferritin &gt;2</strong>—which mandates both iron repletion and <strong>GI endoscopic evaluation</strong> to exclude malignancy. (Harrison 22e, pp. 765, 767–769)
+Uncomplicated anemia of inflammation typically shows <strong>ferritin &gt;100 μg/L</strong> and <strong>sTfR/log ferritin &lt;1</strong>, whereas coexisting absolute iron deficiency shows <strong>ferritin &lt;100 μg/L</strong> and <strong>sTfR/log ferritin &gt;2</strong>, which mandates both iron repletion and <strong>GI endoscopic evaluation</strong> to exclude malignancy. (Harrison 22e, pp. 765, 767–769)
 
 </details>
 

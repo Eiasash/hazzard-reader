@@ -163,11 +163,11 @@ In **SPRINT Memory and Cognition in Decreased Hypertension (SPRINT-MIND)**, the 
 
 ```chart
 type: bar
-title: SPRINT intensive SBP (<120 vs <140 mm Hg) risk reductions at age ≥75 (%)
-Primary composite cardiovascular events (NNT 27) | 34% | p. 1223
-All-cause mortality (NNT 41) | 33% | p. 1223
-Mild cognitive impairment (SPRINT-MIND) | 19% | p. 1223
-Composite MCI or probable dementia (SPRINT-MIND) | 15% | p. 1223
+title: SPRINT intensive SBP (<120 vs <140 mm Hg) risk reductions (%)
+Primary composite cardiovascular events (age ≥75). NNT 27 | 34% | [p. 1223]
+All-cause mortality (age ≥75). NNT 41 | 33% | [p. 1223]
+Mild cognitive impairment (SPRINT-MIND, all ages ≥50). | 19% | [p. 1223]
+Composite MCI or probable dementia (SPRINT-MIND, all ages ≥50). | 15% | [p. 1223]
 ```
 
 > Current practice (not the book): Extended SPRINT-MIND follow-up confirmed lower mild cognitive impairment (hazard ratio 0.87) but uncertain dementia reduction; a community program targeting below 130/80 mm Hg cut all-cause dementia by 15%.
@@ -192,7 +192,7 @@ Targeting below 140 versus below 150/160 mm Hg showed no significant reduction (
 
 Intensive lowering suits adults aged 60 or older with **life expectancy exceeding 3 years**. Harms likely outweigh benefits when life expectancy falls below 1 year. Study limitations include underrepresentation above age 80 and missing patient-level covariates in reconstructed curves. Time to harm was unmodeled, and SPRINT serious adverse events emerged 9 months before MACE reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al. JAMA 2016</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al. 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1223">Hazzard pp. 1223–1224</a> (Figure 79-2), <a href="?chapter=79#p1227">p. 1227</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/18378519/">Beckett et al. NEJM 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27195814/">Williamson et al. JAMA 2016</a>; Williamson et al., JAMA 2019 (SPRINT-MIND, ages ≥50, mean age 67.9); <a href="https://pubmed.ncbi.nlm.nih.gov/34491661/">Zhang et al. 2021</a>; Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); He et al., Nat Med 2025 (CRHCP)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7faf3ea2990c59570295210c,mcq-dac12cb3fa30972172b47803">Asked 2x · 2023, 2020</a></p>
 
 ## Treatment goals and follow-up
@@ -211,7 +211,7 @@ The Israeli Society of Hypertension and Israeli Geriatrics Society avoids target
 
 | Patient profile | Start threshold (mm Hg) | Target and key rules |
 | --- | --- | --- |
-| Ages 65–79, or ≥80 independent (ADL >5/6, no dementia) | Clinic ≥140/90; home/daytime ≥135/85 | Below 130/80 if tolerated; avoid <120/60 |
+| Independent ≥80 (ADL >5/6, no dementia). Ages 65–79 | Clinic ≥140/90; home/daytime ≥135/85. | Below 130/80 if tolerated; avoid <120/60. As a rule, do not lower below 120/70. At age ≥80, consider reducing well-tolerated therapy only below that floor. Diastolic around 60 is acceptable cautiously if systolic remains high. |
 | Age ≥80 without CKD, heart disease, or stroke | SBP ≥160 (140–160 by frailty); partial dependence >160 | Initial **140–150**, then 130–139 if tolerated; caution if DBP <60; start monotherapy |
 | Marked dependence and cognitive decline | Individualized | Base on symptoms, comorbidity, and polypharmacy; guide by standing BP if orthostatic |
 
@@ -235,11 +235,11 @@ A **hypertensive emergency** requires acute target-organ damage. Typical acute o
 
 Without acute organ damage, rapid lowering to normal is unnecessary and may be harmful. An **intermediate SBP goal of 160 mm Hg** may be appropriate, with gradual titration instead. Current guidelines rename "hypertensive urgency" as severe hypertension (>180/120 mm Hg without acute injury). Avoid reflexive intravenous (IV) or short-acting oral drugs in severe hypertension.
 
-<span id="ch79s-encephalopathy" data-practice-ids="mcq-9a99d84c53c51ab5655c9e9f" data-reader-metadata="exam"></span>For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by 20% to 25% over several hours.
+<span id="ch79s-encephalopathy" data-practice-ids="mcq-9a99d84c53c51ab5655c9e9f" data-reader-metadata="exam"></span>For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by no more than 20% to 25% over several hours.
 
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a></p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard p. 1220</a>, <a href="?chapter=79#p1223">pp. 1223–1224</a>; Israeli Society of Hypertension and Israeli Geriatrics Society position paper, 2026, pp. 3–5, 8; British and Irish Hypertension Society (BIHS) hypertensive crisis position document, J Hum Hypertens 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba95508abaa2e8c6c5b63ba6">Asked 1x · 2025</a></p>
 
 ## Lifestyle modification
@@ -258,7 +258,7 @@ Under the 2025 AHA/ACC guideline, a **3- to 6-month** lifestyle-only trial appli
 
 In a meta-analysis of 105 trials (few solely in older adults), four lifestyle steps each lowered SBP by an average of **5 mm Hg**. Weight loss, aerobic exercise, sodium restriction, and alcohol reduction each matched one drug.
 
-The Trial of Nonpharmacologic Intervention in the Elderly (TONE) tested sodium and weight reduction. Cutting sodium by 40 mmol/day and weight by 4 kg lowered drug restarts by **30%**. The hazard ratio was 0.69 for sodium reduction and 0.70 for weight loss.
+The Trial of Nonpharmacologic Intervention in the Elderly (TONE) tested sodium and weight reduction. Cutting sodium by 40 mmol/day and weight by 4 kg lowered drug restarts by **30%**. For the combined outcome (high BP, return to antihypertensive drugs, or a cardiovascular event), relative hazard ratios were 0.69 for sodium reduction and, in obese participants, 0.70 for weight loss.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1225</a> (Table 79-3); <a href="https://pubmed.ncbi.nlm.nih.gov/9515998/">Whelton et al. JAMA 1998</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7559bbef5d36d19293f61fdb">Asked 1x · 2023</a></p>
@@ -342,12 +342,12 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 
 **α1-Blockers** (such as doxazosin) cause postural hypotension. In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization (relative risk 2.04, 95% CI 1.79–2.32) and stopped early. Restrict monotherapy to men needing relief of benign prostatic hypertrophy (BPH) symptoms, or combine with another agent. Use α1-blockers with caution in patients with LV dysfunction.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4).</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1143">Hazzard p. 1143</a>, <a href="?chapter=79#p1224">pp. 1224–1226</a> (Tables 79-3, 79-4); Ishani et al., NEJM 2022;387:2401–2410 (Diuretic Comparison Project).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 3x · 2025, 2022, 2020</a></p>
 
 ## Barriers to blood pressure control
 
-Because hypertension has no cure, lifelong control relies on health-literacy-matched education and explicit lifestyle guidance. Once-daily regimens and home BP feedback also sustain adherence. Most older patients have **two or more** chronic conditions, making guideline prioritization difficult in frail adults.
+Because hypertension has no cure, lifelong control relies on health-literacy-matched education and explicit lifestyle guidance. Once-daily regimens and home BP feedback also sustain adherence. Older hypertensive patients are likely to have **two or more** additional chronic conditions, making guideline prioritization difficult in frail adults.
 
 Control remains poor because of system barriers such as limited access, short visits, and medication cost. **Clinical inertia** and physician overestimation of personal control rates also limit treatment. Three quality-improvement strategies are most effective:
 
@@ -377,7 +377,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | ≥140 / ≥90 mm Hg | Stage 2 hypertension; start two drugs at reduced doses | 2025 |
 | 6 months | Initial lifestyle trial in stage 1 hypertension without diabetes | 2025, 2023 |
 | 130–139 / 80–89 mm Hg | Stage 1 hypertension; assign higher category if readings differ | 2023 |
-| 150/110 mm Hg | Abrupt marked diastolic hypertension; order renal artery duplex | 2023 |
+| 150/110 mm Hg (exam example, not a cut-off). | Repeated reading in a healthy 85-year-old. Hazzard sets no numeric cut-off: primarily diastolic hypertension, especially abrupt-onset, merits renovascular evaluation [<a href="?chapter=79#p1222">p. 1222</a>]. | 2023 |
 | >90% | Older hypertensive cases that are essential, mostly systolic | 2023 |
 | 1 MACE / 100 / 3 years | Major adverse cardiovascular events (MACE) prevented by intensive blood pressure (BP) lowering at age ≥60 | 2023 |
 | 12–25% / 35% / 25% | Reduction in death, stroke, and myocardial infarction with active treatment | 2020 |
@@ -389,7 +389,7 @@ Future priorities include drugs targeting vascular stiffness directly and clarif
 | 150/80 mm Hg | Hypertension in the Very Elderly Trial (HYVET) goal (age ≥80); cut fatal stroke 39%, heart failure 64%, death 21% | — |
 | SBP <120 vs <140 mm Hg | Systolic Blood Pressure Intervention Trial (SPRINT, age ≥75): cut cardiovascular events 34%, death 33% | — |
 
-<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a></p>
+<p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-7559bbef5d36d19293f61fdb,mcq-5c4353506d173329433ddcfd,mcq-7faf3ea2990c59570295210c,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 6x · 2025, 2023, 2022, 2020</a></p>
 
 ## Israeli context
@@ -442,7 +442,7 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:6"><summary>In SPRINT-MIND, did intensive blood pressure treatment significantly reduce probable dementia or mild cognitive impairment?</summary>
 
-<strong>No for probable dementia (17%, NS); yes for MCI (19%, P=0.01)</strong> and composite (15%, P=0.02); CRHCP cut dementia 15% with 22 mm Hg drop. (<a href="?chapter=79#p1223">p. 1223</a>)
+<strong>No for probable dementia (17%, NS); yes for MCI (19%, P=0.01)</strong> and the MCI/dementia composite (15%, P=0.02) [<a href="?chapter=79#p1223">p. 1223</a>]. In CRHCP, a 22 mm Hg net systolic BP reduction lowered all-cause dementia by 15% (He et al., Nature Medicine).
 
 </details>
 
@@ -472,7 +472,7 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:11"><summary>Did switching from hydrochlorothiazide to chlorthalidone improve outcomes in older veterans?</summary>
 
-<strong>No; major CV events were unchanged (HR 1.04)</strong> among 13,523 veterans ≥65, with more hypokalemia (6.0% vs 4.4%, P<0.001) despite higher potency. (<a href="?chapter=79#p1225">p. 1225</a>)
+<strong>No; major CV events were unchanged (HR 1.04)</strong> (Ishani et al., NEJM). The pragmatic VA trial enrolled adults ≥65 years. A total of 13,523 patients were randomized. Hypokalemia was higher with chlorthalidone (6.0% vs 4.4%, P<0.001). Hazzard notes chlorthalidone has greater potency and a longer half-life [<a href="?chapter=79#p1225">p. 1225</a>].
 
 </details>
 
@@ -484,13 +484,13 @@ Past-exam questions linked to this chapter (6):
 
 <details class="study-self-check" data-check-key="79s:13"><summary>What event reductions are associated with a 10 mm Hg systolic and 5 mm Hg diastolic fall at age 65, and what share of older hypertensive adults are salt-sensitive?</summary>
 
-<strong>Up to 25% fewer MIs, 40% fewer strokes, 50% less HF, 10–20% lower mortality</strong>; up to two-thirds are salt-sensitive (MAP ≥5 mm Hg rise). (<a href="?chapter=79#p1219">p. 1219</a>)
+<strong>Up to 25% fewer MIs, 40% fewer strokes, 50% less HF, and 10–20% lower mortality</strong> [<a href="?chapter=79#p1219">p. 1219</a>]. Up to two-thirds of older hypertensive adults are salt-sensitive [<a href="?chapter=79#p1221">p. 1221</a>]. Salt sensitivity is defined as a MAP rise ≥5 mm Hg on high versus low sodium intake [<a href="?chapter=79#p1221">p. 1221</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="79s:14"><summary>In Chen et al. (2022, corrected), how long does intensive blood pressure lowering take to prevent 1 major cardiovascular event per 200 and per 100 older adults?</summary>
 
-<strong>19.1 months (1 per 200) and 34.4 months (1 per 100)</strong>, so target intensively if life expectancy >3 years, cautiously if <1 year. (<a href="?chapter=79#p1223">p. 1223</a>)
+<strong>19.1 months (1 per 200) and 34.4 months (1 per 100)</strong> (Chen et al., JAMA Internal Medicine). Target intensively if life expectancy >3 years, cautiously if <1 year (Chen et al., JAMA Internal Medicine). Hazzard summarizes intensive systolic BP lowering in SPRINT without reporting time-to-benefit estimates [<a href="?chapter=79#p1223">p. 1223</a>].
 
 </details>
 
@@ -606,7 +606,7 @@ Past-exam questions linked to this chapter (6):
 | **Physical activity** | At least 30 min/day (aerobic, interval, resistance, or isometric) | A | **~5 mm Hg** |
 | **Reduce salt intake** | Optimal <1.5 g/day; aim for at least <2.4 g/day (or 1 g reduction) | A | **~5 mm Hg** |
 | **Heart-healthy diet (e.g., DASH)** | Low-fat diet rich in fruits, vegetables, low-fat dairy, whole grains | A | **~11 mm Hg** |
-| **Potassium supplementation** | Preferably via diet (goal **3.5–5 g/day**; some trials ≥4.7 g/day) | A | **~4 mm Hg** |
+| **Potassium supplementation** | Preferably via diet (goal **3.5–5 g/day**). Text also cites a recommended intake of at least 4.7 g per day. | A | **~4 mm Hg** |
 | **Stop smoking** | — | A | **1–6 mm Hg** |
 | **Moderate alcohol consumption** | Limit to **≤2 drinks/day** for men and **≤1 drink/day** for women | A | **~4 mm Hg** |
 

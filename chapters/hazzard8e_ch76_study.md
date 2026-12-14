@@ -6,7 +6,7 @@ Heart failure (HF) occurs when structural or functional heart disease impairs ve
 
 ## Definition and epidemiology
 
-Globally, roughly 56.2 million people live with HF, and lifetime risk has reached 24%. Age-adjusted deaths from coronary artery disease (CAD) and stroke are falling, yet HF incidence climbs. Several factors expand the older at-risk population:
+Globally, roughly 56.2 million people live with HF, and lifetime risk has reached 24%. <span class="study-source-link">(Harrison 22e, p. 1976)</span> Age-adjusted deaths from coronary artery disease (CAD) and stroke are falling, yet HF incidence climbs. Several factors expand the older at-risk population:
 
 - Better survival after myocardial infarction (MI) and stroke
 - 60% lower stroke mortality from blood pressure (BP) control
@@ -17,7 +17,7 @@ Globally, roughly 56.2 million people live with HF, and lifetime risk has reache
 
 Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes after age 80. HF is the leading cause of hospitalization above age 65. Among cardiovascular clinic visits, it trails only hypertension (HTN). Most patients under 65 are men, whereas women account for over half of hospitalizations after 65.
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1168</a> (<a href="?chapter=76#book-table-76-1">Table 76-1</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1168</a> (<a href="?chapter=76#book-table-76-1">Table 76-1</a>); Harrison 22e, 2025, p. 1976 (global burden and lifetime risk, not in Hazzard)</p>
 
 ## Pathophysiology of cardiovascular and organ aging
 
@@ -178,7 +178,7 @@ Targeted tests help clarify specific causes or precipitants. Consider these stud
 
 Ventricular wall stress releases the 32-amino-acid hormone B-type natriuretic peptide (BNP). Both BNP and N-terminal pro-BNP (NT-proBNP) best separate cardiac dyspnea from noncardiac causes. A BNP above 500 pg/mL strongly supports active HF.
 
-A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise with declining renal function**, advancing age (especially in women), and anemia. Higher body mass index (BMI) lowers levels, reducing specificity in older adults.
+A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise with declining renal function**, advancing age (especially in women), and anemia, whereas higher body mass index (BMI) lowers them. As a result, an elevated natriuretic peptide level loses specificity for HF with advancing age.
 
 ![Figure 76-6: B-type natriuretic peptide levels by age and sex in healthy volunteers (p. 1174)](hazzard8e_ch76_figure76-6.webp)
 
@@ -237,7 +237,7 @@ HF care aims to improve quality of life (QoL), preserve independence, reduce exa
 
 Structured multidisciplinary care substantially improves these outcomes. Across 33 trials, programs cut HF readmissions by 42%, all-cause readmissions by 24%, and mortality by 20%. One designated provider should coordinate education, daily weights, medication simplification, and social support. Programs also add intensive follow-up, remote pulmonary artery pressure monitoring, palliative input, and 24-hour contact.
 
-Pneumonia, influenza, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) cause high morbidity in HF. Vaccines are safe and effective in older adults with HF: **influenza vaccination** is associated with lower HF mortality, and pneumococcal vaccination is also recommended. In a 5,129-patient trial, annual influenza vaccine did not cut overall study-period deaths. However, it lowered pneumonia, all-cause hospitalizations, and mortality during peak influenza season.
+Pneumonia, influenza, and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) cause high morbidity in HF. Vaccines are safe and effective in older adults with HF: **influenza vaccination** is associated with lower HF mortality, and pneumococcal vaccination is also recommended. In a 5,129-patient trial, annual influenza vaccine did not cut overall study-period deaths. <span class="study-source-link">(IVVE; Loeb et al., 2022, not from Hazzard)</span> However, it lowered pneumonia, all-cause hospitalizations, and mortality during peak influenza season.
 
 ![Table 76-8: Nonpharmacologic aspects of heart failure management (p. 1177)](hazzard8e_ch76_table76-8_p1177.webp)
 
@@ -255,13 +255,13 @@ In postmenopausal women with HF, the Dietary Approaches to Stop Hypertension (DA
 
 Prolonged inactivity worsens deconditioning in older adults. Structured exercise may significantly improve functional capacity and QoL. A trial of 200 patients aged 60 to 89 with HFrEF and three small trials in older patients with HFpEF support benefit in both phenotypes.
 
-HF-ACTION (2,331 patients, EF ≤35%) tested supervised exercise in HFrEF. Exercise cut adjusted all-cause death or hospitalization by 11% (7% unadjusted). It also delivered sustained health-status gains. Trials confirm improved New York Heart Association (NYHA) class, 6-minute walk distance, and QoL.
+HF-ACTION (2,331 patients, EF ≤35%) tested supervised exercise in HFrEF. Exercise cut adjusted all-cause death or hospitalization by 11% (p = 0.03). The unadjusted 7% reduction was not significant (p = 0.13), but exercise also delivered sustained health-status gains. Trials confirm improved New York Heart Association (NYHA) class, 6-minute walk distance, and QoL.
 
 **Heart failure exercise prescription and deferral contraindications**
 
 | Exercise component | Practical prescription | Contraindications to defer exercise |
 |---|---|---|
-| Schedule and mode | Flexibility, resistance bands or weights, walking or cycling **≥3 times weekly** | Recent MI or unstable angina (within 2 weeks) |
+| Schedule and mode | Flexibility, resistance bands or weights, walking or cycling **daily if possible, at least 3 times weekly**. | Recent MI or unstable angina (within 2 weeks) |
 | Progression | Start 2–5 min slow walking, adding 1–2 min weekly toward 20–30 min | Severe decompensated HF (NYHA class IV) |
 | Intensity target | Borg 5-level scale (very light to moderate), off rate drugs max HR = 208 − 0.7 × age | Uncontrolled arrhythmias, severe aortic stenosis, acute illness |
 
@@ -273,7 +273,7 @@ All-cause readmissions (33 trials) | 24% | p. 1176
 All-cause mortality (33 trials) | 20% | p. 1176
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1176">Hazzard pp. 1176–1179</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>); Loeb et al., Lancet Glob Health 2022;10:e1835–44 (IVVE trial, not in Hazzard)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0">Asked 2x · 2023, 2022</a></p>
 
 ## Pharmacologic treatment of heart failure with reduced ejection fraction
@@ -308,7 +308,7 @@ In the SENIORS trial, nebivolol also lowered death or cardiovascular hospitaliza
 
 ACE inhibitors lower mortality and hospitalizations even in asymptomatic systolic dysfunction. Trials excluded patients over 80, but available evidence indicates equal benefit in older patients. For ACE-inhibitor cough or intolerance, ARBs offer comparable protection (candesartan cut cardiovascular death or HF admission by 30%). Combining an ACE inhibitor with an ARB is not recommended because dual blockade raises adverse events without benefit.
 
-Sacubitril/valsartan pairs angiotensin blockade with neprilysin inhibition, which preserves natriuretic peptides. Compared with enalapril, it cut cardiovascular death or HF admission by 20% and all-cause mortality by 16%. Benefits persisted above age 75, and clinicians can start therapy in stabilized inpatients.
+Sacubitril/valsartan pairs angiotensin blockade with neprilysin inhibition, which preserves natriuretic peptides. Compared with enalapril, it cut cardiovascular death or HF admission by 20% and all-cause mortality by 16%. <span class="study-source-link">(Harrison 22e, p. 1995)</span> Benefits persisted above age 75, and clinicians can start therapy in stabilized inpatients.
 
 Versus enalapril, sacubitril/valsartan causes **less creatinine elevation**, hyperkalemia, and cough. However, it carries higher rates of hypotension and nonserious angioedema. Always require at least a 36-hour washout after stopping an ACE inhibitor.
 
@@ -320,7 +320,7 @@ Contraindications include serum creatinine ≥2.5 mg/dL or preexisting hyperkale
 
 > Current practice (not the book): Guidelines and the Israeli eplerenone label require estimated glomerular filtration rate (eGFR) >30 mL/min/1.73 m² and potassium <5.0 mmol/L. Check potassium before treatment, within 1 week, and at 1 month.
 
-SGLT2 inhibitors block roughly 90% of proximal-tubule glucose reabsorption. They cut worsening HF or cardiovascular death by about 25%. Benefits hold regardless of diabetes or age over 75. Loop or thiazide diuretics cause hypomagnesemia, **not SGLT2 inhibitors**, though watch for:
+SGLT2 inhibitors block roughly 90% of proximal-tubule glucose reabsorption. They cut worsening HF or cardiovascular death by about 25%. <span class="study-source-link">(Harrison 22e, p. 1996)</span> Benefits hold regardless of diabetes or age over 75. Loop or thiazide diuretics cause hypomagnesemia, **not SGLT2 inhibitors**, though watch for:
 
 - Genital yeast infections and urinary tract infections (UTIs)
 - Urinary frequency and volume depletion
@@ -367,7 +367,7 @@ PARADIGM-HF ARNI vs enalapril: CV death/admit | 20% | p. 1180
 EPHESUS eplerenone post-MI: mortality | 15% | p. 1181
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a></p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a>; Harrison 22e, 2025, pp. 1995–1996 (PARADIGM-HF 16% all-cause mortality; DAPA-HF 26% and EMPEROR-Reduced 25% in HFrEF)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-cb7d90148e8999fdf9097145,mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0,mcq-81577a261d274597c2f04b65">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Device and transcatheter therapy
@@ -559,7 +559,7 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 | B-type natriuretic peptide (BNP) cutoffs | >500 pg/mL likely; <100 pg/mL unlikely (nonobese) | [p. 1174](?chapter=76#p1174) |
 | LVEF phenotype cutoff | Working cutoff <45% vs ≥45% (range <40%–50%) | [p. 1175](?chapter=76#p1175) |
 | Multidisciplinary care | −42% HF readmissions, −20% mortality (33 trials) | [p. 1176](?chapter=76#p1176) |
-| Exercise prescription | ≥3×/wk, 2–5→20–30 min (+1–2 min/wk); maximum heart rate (HR) 208 − 0.7 × age (off HR-lowering drugs); defer ≤2 wk post-infarction | [p. 1178](?chapter=76#p1178) |
+| Exercise prescription | Daily if possible, at least 3×/wk. Start 2–5 min. Add 1–2 min/wk. Build to 20–30 min. Max heart rate (HR) 208 − 0.7 × age (off HR-lowering drugs). Defer ≤2 wk post-infarction. | [<a href="?chapter=76#p1178">p. 1178</a>] |
 | Beta blockers (HFrEF) | Carvedilol 3.125–6.25→25–50 mg 2×/d; metoprolol succinate 12.5–25→100–200, bisoprolol 1.25–2.5→10 mg/d; hold if HR <50/min, systolic blood pressure (BP) <90–100 mm Hg, >1st° atrioventricular block | [p. 1179](?chapter=76#p1179) |
 | ACE inhibitors (HFrEF) | Captopril 6.25–12.5→50 mg 3×/d; enalapril 2.5–5→10–20 mg 2×/d; lisinopril 20–40, ramipril 10, fosinopril 40, trandolapril 4 mg/d, quinapril 40 mg 2×/d; reduce/stop if persistent creatinine +≥1 mg/dL, potassium >5.5 mEq/L (cough stops therapy in 5%–10%) | [p. 1179](?chapter=76#p1179), [p. 1180](?chapter=76#p1180) |
 | Angiotensin receptor blockers (ARBs, HFrEF) | Valsartan 20–40→160 mg 2×/d; candesartan 4–8→32, losartan 25–50→150 mg/d (−30% CV death/admission with candesartan vs placebo in ACE-inhibitor-intolerant); no ACE-inhibitor combo | [p. 1180](?chapter=76#p1180) |
@@ -625,9 +625,9 @@ The Systolic Blood Pressure Intervention Trial (SPRINT) tested intensive systoli
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-538cb2dab0c6ea72540a81e9"><span>June 2026 Basic Q147</span> Finding that is NOT an SGLT2-inhibitor adverse effect (hypomagnesemia)</a> <a class="study-source-link" href="?chapter=76#p1181" aria-label="exam reference, p1181">p1181</a></p>
 
-<details class="study-self-check" data-check-key="76s:recall-16"><summary>How does heart failure prevalence change with age after 40, and how does the sex distribution of hospitalizations shift after age 65?</summary>
+<details class="study-self-check" data-check-key="76s:recall-16"><summary>How does heart failure prevalence change with age after 40? How does the sex distribution shift after age 65?</summary>
 
-<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80); hospitalizations shift from mostly men <65 to >50% women >65. (<a href="?chapter=76#p1166">p. 1166</a>)
+<strong>Prevalence doubles each decade after 40</strong> (>10% in both sexes >80). Most HF patients under 65 are men, whereas women make up over half of HF hospitalizations after 65. [<a href="?chapter=76#p1166">p. 1166</a>]
 
 </details>
 

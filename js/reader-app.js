@@ -1885,7 +1885,32 @@ const clinicalAliases = new Map([
   ['vascog','articles'],
   ['normal pressure hydrocephalus','59']
 ].map(([name,chapter,term])=>[name,{chapter,term}]));
-let librarySearch,chapterListY=null;
+let librarySearch,chapterListY=null,libraryQuestions;
+// Keep the filter only for this search visit, including Back from a result.
+// The search query and its scopes have their own persisted snapshot.
+function libraryQuestionFilter(active){
+  const visit=history.state?.hazzardTrail?.id;
+  if(!active||libraryQuestions?.visit!==visit){
+    libraryQuestions?.button.remove();
+    libraryQuestions=null;
+  }
+  if(!active)return;
+  if(!libraryQuestions){
+    const state={unansweredOnly:false};
+    const button=HazzardMCQ.unansweredToggle(state,()=>searchChapters());
+    libraryQuestions={visit,state,button};
+  }
+  const {button}=libraryQuestions;
+  if(librarySearch.scopes.length&&!librarySearch.scopes.includes('question'))button.remove();
+  else if(!button.isConnected)$('#librarySearchScope').after(button);
+}
+function refreshQuestionMenus(){
+  if(currentView==='library'&&libraryQuestions?.state.unansweredOnly&&libraryQuestions.button.isConnected){
+    const groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
+    searchChapters(groups);
+  }
+  if(currentView==='reader'&&cid==='drugs')copy._drugsRefreshQuestions?.();
+}
 function setLibrarySearch({scopes=[]}){
   scopes=scopes.filter(scope=>['summary','book','question','table'].includes(scope));
   librarySearch={scopes};
@@ -2012,6 +2037,7 @@ function renderLibraryHits(rows,host,groups){
     }
 }
 function showLibrarySearch(active){
+  libraryQuestionFilter(active);
   const library=$('#library');
   if(library.hasAttribute('data-searching')===active)return;
   if(active)chapterListY??=window.scrollY;
@@ -2162,7 +2188,10 @@ function showLibrarySearch(active){
      }
   });
   if(!chapterOnly&&wants('question'))load('Question search',async ()=>{
-    for(const {item,fields} of await bankSearchIndex()){
+    const unansweredOnly=libraryQuestions?.state.unansweredOnly;
+    const [rows]=await Promise.all([bankSearchIndex(),unansweredOnly&&HazzardLoadScript('js/changed-questions.js')]);
+    if(ticket!==searchTicket)return;
+    for(const {item,fields} of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row.item})){
       if(ticket!==searchTicket)return;
       let best=null;
       for(const text of fields){
@@ -5049,11 +5078,13 @@ function refreshReview(){
   }catch{paintTodayProgress(null);}
 }
 for(const eventName of ['hazzard-reader-ready','focus','pageshow','hazzard-review-day','hazzard-practice-settings-change','hazzard-review-change','hazzard-plan-change'])addEventListener(eventName,scheduleReviewRefresh);
+addEventListener('hazzard-answers-saved',refreshQuestionMenus);
 for(const name of ['hazzard-answers-saved','hazzard-today-reset','hazzard-review-day'])addEventListener(name,()=>{
   cacheTodayLine=true;
   refreshReview();
 });
 addEventListener('storage',event=>{
+  if(!event.key||event.key===HazzardMCQ.KEY)refreshQuestionMenus();
   if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();
   if(panel.open&&panel.dataset.currentPane==='practice'&&window.HazzardStats?.topicChange(event))showPracticeCounts();
 });
@@ -6036,7 +6067,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   const books=!opensOnHome&&!stats&&readingChapterId(routeChapter);
   const medicines=!opensOnHome&&!stats&&routeChapter==='drugs';
   const modules=[];
-  if(questions||books||stats||hub||tab==='chapters'||pane==='notebook'||pane==='flashcards')modules.push(HazzardMCQ.loadAliases());
+  if(questions||books||medicines||stats||hub||tab==='chapters'||pane==='notebook'||pane==='flashcards')modules.push(HazzardMCQ.loadAliases());
   const styles=[];
   if(questions||stats||hub||pane==='tools'||pane==='backup'||settingsParts.has(pane))styles.push('mcq');
   if(books||pane==='contents')styles.push('reader-sections');
@@ -6056,7 +6087,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!window.HazzardDrugs&&early&&!early.has(path)){
       const request=fetch(path,{priority:'high'});request.catch(()=>{});early.set(path,request);
     }
-    modules.push(scripts(['search-terms','drug-index']));
+    modules.push(scripts(['search-terms','drug-index','changed-questions']));
   }
   if(pane==='notebook')modules.push(scripts(['question-data','search-terms','question-explanation','answer-highlight-view']),loadNotebook());
   if(stats||hub||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));

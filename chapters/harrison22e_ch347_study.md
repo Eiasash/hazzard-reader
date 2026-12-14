@@ -161,7 +161,7 @@ Hepatocytes synthesize all clotting factors except <strong>factor VIII</strong>,
 
 </details>
 
-<details class="study-self-check" data-check-key="h347:recall-5"><summary>What defines Child-Pugh Class B (decompensated cirrhosis), and what four variables appear in MELD / MELD 3.0?</summary>
+<details class="study-self-check" data-check-key="h347:recall-5"><summary>What defines Child-Pugh Class B (decompensated cirrhosis), and which variables appear in MELD and MELD 3.0?</summary>
 
 <strong>Child-Pugh Class B = score 7–9</strong> (decompensation ≥7 across bilirubin, albumin, PT/INR, ascites, and encephalopathy; Class A = 5–6, Class C = 10–15). <strong>MELD</strong> uses objective <strong>INR, total bilirubin, and creatinine</strong>, modified with <strong>serum sodium</strong> (plus <strong>albumin</strong> in <strong>MELD 3.0</strong>). (Harrison 22e, Ch. 347, p. 2633; Ch. 348, p. 2636)
 
