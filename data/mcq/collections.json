@@ -135,26 +135,26 @@
     "99": {
       "topic": 22,
       "name": "Diabetes",
-      "past": 32,
+      "past": 34,
       "practice": 54
     },
     "104": {
       "topic": 27,
       "name": "Infections",
-      "past": 83,
-      "practice": 389
+      "past": 86,
+      "practice": 409
     },
     "105": {
       "topic": 27,
       "name": "Infections",
-      "past": 83,
-      "practice": 389
+      "past": 86,
+      "practice": 409
     },
     "108": {
       "topic": 27,
       "name": "Infections",
-      "past": 83,
-      "practice": 389
+      "past": 86,
+      "practice": 409
     }
   },
   "israeliLawEthics": {

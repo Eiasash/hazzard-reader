@@ -131,6 +131,14 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     document.documentElement.dataset.initialHome='';
   }
   const isHome=document.documentElement.hasAttribute('data-initial-home');
+  // Reserve the returning reader's space before the notebook and counts load.
+  // These hints never supply a score, a title or a navigation target.
+  if(isHome)try{
+    const hints=document.documentElement.dataset;
+    const place=JSON.parse(localStorage.getItem('hazzard-place-v1')||'null');
+    if(place?.last?.chapter||Object.keys(place?.chapters||{}).length)hints.homeResume='';
+    if(hints.homeResume!==undefined||localStorage.getItem('hazzard-today-line-v1'))hints.homeReturning='';
+  }catch{}
   if(!window.HazzardLoadScript){
     const loaded=new Map();
     window.HazzardLoadScript=src=>{
@@ -313,7 +321,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v775" integrity="sha256-iaFtak6v/H9wo4z+VZztv7aFI2S0iWPE5oUoLnEX8C0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v776" integrity="sha256-NyaGrySAxYBKvD/k+ae7o3J/QVNQymlA/Ub27wvMPtM="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -886,7 +894,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v775</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v776</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

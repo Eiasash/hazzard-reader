@@ -1,11 +1,13 @@
-window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML})=>{
+window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML})=>{
   function explanationLines(q,order){
     if(!q.explanationParts||!q.optionRationales)return [{line:q.explanation||'',label:-1}];
     const letters=questionScript(q).letters,display=new Map(order.map((original,i)=>[original,i]));
     // Prose naming an option by its paper letter ("Option B") names the letter it has on screen when options are shuffled.
     const source=new Map(q.optionRationales.flatMap((rows,i)=>rows.map(r=>[r.sourceLabel,i])));
     const onScreen=text=>order.every((n,i)=>n===i)?text:
-      text.replace(/\b(Options?\s+)([A-J])\b/g,(m,word,label)=>source.has(label)&&display.has(source.get(label))?word+letters[display.get(source.get(label))]:m);
+      text.replace(/((?:Key note: The key accepts |הערת מפתח: המפתח מקבל ))[A-Jא-י](?:, [A-Jא-י])+(?=\.)/gu,
+        (_,prefix)=>prefix+answerLabels(q,order))
+      .replace(/\b(Options?\s+)([A-J])\b/g,(m,word,label)=>source.has(label)&&display.has(source.get(label))?word+letters[display.get(source.get(label))]:m);
     const lines=[];
     for(const part of q.explanationParts){
       if(Object.hasOwn(part,'text')){lines.push({line:onScreen(part.text),label:-1});continue;}
@@ -353,16 +355,24 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
     for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
     const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
+    // Use the destination's book chapter, even for a supporting page that
+    // was absent from the original citation. Preserve the saved citation text.
+    const pageChapter=href=>new URL(href,location.href).searchParams.get('chapter');
+    const owner=String(targets.sourceChapter||targets.readChapter||'');
+    const chapterPrefix=href=>{
+      const chapter=pageChapter(href);
+      return /^\d+$/.test(chapter)&&chapter!==owner?'ch. '+chapter+', ':'';
+    };
     if(pages.length&&targets.supportOnly){
       // Supporting book pages belong to a separate work. Register one line, so both the
       // Sources count and the page links retain their identity beside the primary source.
       const support=document.createElement('p');
       support.dataset.answerCitation='';support.dir='ltr';support.lang='en';
-      support.append('Hazzard 8e, '+(pages.length>1?'pp. ':'p. '));
+      support.append('Hazzard 8e, ');
       for(const {href,page} of pages){
         if(shown.has(same(href)))continue;
         if(support.childElementCount)support.append(', ');
-        const link=document.createElement('a');link.href=href;link.textContent=page;
+        const link=document.createElement('a');link.href=href;link.textContent=chapterPrefix(href)+'p. '+page;
         link.className='mcq-ref-page';link.dataset.standaloneLink='';
         support.append(link);shown.add(link.href);
       }
@@ -399,6 +409,19 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]);
       return [first,last];
     }));
+    // A printed page or range may already be a link. Add its chapter only
+    // if the preceding citation has not already named the destination.
+    for(const link of line.querySelectorAll('a.mcq-ref-page')){
+      const id=pageChapter(link.href);
+      if(!chapterPrefix(link.href)||link.querySelector('[data-reader-metadata="page-owner"]'))continue;
+      const before=document.createRange();
+      before.setStart(line,0);before.setEndBefore(link);
+      const last=[...before.toString().matchAll(/\bch(?:apter)?\.?\s*(\d+)/gi)].at(-1);
+      if(last?.[1]===id)continue;
+      const tag=document.createElement('bdi');
+      tag.dataset.readerMetadata='page-owner';tag.dir='ltr';
+      tag.textContent=' (ch. '+id+')';link.append(tag);
+    }
     const extra=document.createElement('span');
     const he=section?.lang==='he';
     extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir=he?'rtl':'ltr';extra.lang=he?'he':'en';
@@ -408,7 +431,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       const link=document.createElement('a');
       const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
       if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
-      link.href=href;link.textContent=pageLabel?'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
+      link.href=href;link.textContent=pageLabel?chapterPrefix(href)+'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
       if(pageLabel){link.dir='ltr';link.lang='en';}
       link.setAttribute('data-standalone-link','');
       extra.append(' · ',link);

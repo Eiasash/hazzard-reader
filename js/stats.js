@@ -35,7 +35,7 @@ window.HazzardStats=(()=>{
   // A chapter's questions: the ones it cites (or its Israeli law / Required articles collection).
   function inChapter(chKey,evidence,lawIds,articleIds){
     const ids=new Set((chKey==='law'&&lawIds?lawIds:chKey==='articles'&&articleIds?articleIds:HazzardEvidence.studyIds(evidence,chKey)).map(M().currentId));
-    return q=>ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(q.chapter)===chKey);
+    return q=>ids.has(q.id)||(chKey!=='law'&&chKey!=='articles'&&String(M().studyChapter(q))===chKey);
   }
   function chapterQuestions(pool,chKey,evidence,m,lawIds,articleIds){
     const member=inChapter(chKey,evidence,lawIds,articleIds);
@@ -166,10 +166,11 @@ window.HazzardStats=(()=>{
   }
   function overview(m){
     if(!m.ready)return '<p>Saved progress is unavailable.</p>';
-    const {coverage,past,practice,today}=progressCounts(m);
+    const {coverage,past,practice,today}=progressCounts(m),firstTries=M().dailyScore(today);
     return '<p>Past-exam questions · '+ratio(past.answered,past.total)+' answered</p><p class="meta">Subspecialty '+
       ratio(coverage.subspecialty.answered,coverage.subspecialty.total)+' · Basic track '+ratio(coverage.basic.answered,coverage.basic.total)+
       '</p><p>Practice questions · '+ratio(practice.answered,practice.total)+' answered</p>'+
+      (firstTries?'<p class="daily-first-score">Today · '+firstTries+'</p>':'')+
       (today?'<p>'+M().attemptsLabel(today)+'</p>':'');
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
@@ -246,7 +247,10 @@ window.HazzardStats=(()=>{
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
     return {weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
   }
-  const rankedWeak=(data,m)=>m.ready?weakSpotRows(missedTopicRows(data,m)).filter(isWeak):[];
+  // Keep Progress and manual Weak spots intact. Only the automatic mix skips
+  // practice assigned to chapters outside the syllabus, before taking three topics.
+  const mixTopics=rows=>rows.filter(isWeak).map(row=>({...row,list:row.list.filter(M().inSyllabusMix)})).filter(row=>row.list.length);
+  const rankedWeak=(data,m)=>m.ready?mixTopics(weakSpotRows(missedTopicRows(data,m))):[];
   // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
   // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
@@ -298,7 +302,7 @@ window.HazzardStats=(()=>{
     const sort=topicSort(),performance=rankTopics(missedTopicRows(data,m).filter(r=>r.total>0),sort);
     const row=r=>topicRow(r,M().setURL(r.ids,r.name));
     // The mix link shows when the mix has topics to draw (the same weak rule as the mix and Today's weak draw).
-    const hasWeakTopics=performance.some(isWeak);
+    const hasWeakTopics=mixTopics(performance).length>0;
     const first=(sort==='weakest'?performance.filter(r=>r.answered>0):performance).slice(0,10);
     const remaining=performance.filter(r=>!first.includes(r));
     const order='<div class="choice-chips stats-topic-sort" role="group" aria-label="Topic order">'+TOPIC_SORTS.map(([key,label])=>'<button type="button" data-topic-sort="'+key+'" aria-pressed="'+(key===sort)+'">'+label+'</button>').join('')+'</div>';

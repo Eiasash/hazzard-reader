@@ -574,7 +574,7 @@ window.HazzardStorage = (() => {
   }
   // An answer writes its stores one after another in the same turn. They share one capture, taken as that
   // turn ends: every capture reads and checks the whole notebook, so one per write made each tap slow.
-  let turnCapture=null;
+  let turnCapture=null,pendingSnapshots=[];
   function snapshot(options){
     if(options?.preserveInvalid)return snapshotNow(options);
     return turnCapture ||= Promise.resolve().then(()=>{turnCapture=null;return snapshotNow();});
@@ -594,6 +594,23 @@ window.HazzardStorage = (() => {
     const payload=JSON.stringify(storage),at=Date.now();
     if(payload===queuedPayload&&!preserveInvalid)return tail;
     queuedPayload=payload;
+    // A safety copy before an import is a barrier. Neither it nor an earlier pending
+    // capture may be replaced by a change made after the import.
+    if(preserveInvalid){
+      pendingSnapshots=[];
+      return scheduleSnapshot([{storage,at}]);
+    }
+    // The database retains the newest KEEP copies. Bound the unwritten backlog the
+    // same way. Existing promises consume the newer rows in order, so a caller
+    // awaiting a superseded capture still waits for its replacement to commit.
+    pendingSnapshots.push({storage,at});
+    if(pendingSnapshots.length>KEEP){pendingSnapshots.shift();return tail;}
+    return scheduleSnapshot(pendingSnapshots);
+  }
+  function scheduleSnapshot(batch){
+    return tail=tail.then(()=>commitSnapshot(batch.shift()));
+  }
+  async function commitSnapshot({storage,at}){
     const writeRow=async()=>{
       if(!db)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
       const digest=await hash(storage);
@@ -605,9 +622,13 @@ window.HazzardStorage = (() => {
       await indexSnapshots();
       status.snapshotAt=at;errors.snapshot='';notify();
     };
-    tail=tail.then(()=>navigator.locks?.request?navigator.locks.request(DB_NAME,writeRow):writeRow()).catch(error=>{if(queuedPayload===payload)queuedPayload=null;
-      if(!db)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);});
-    return tail;
+    try{
+      if(navigator.locks?.request)await navigator.locks.request(DB_NAME,writeRow);
+      else await writeRow();
+    }catch(error){
+      if(queuedPayload===JSON.stringify(storage))queuedPayload=null;
+      if(!db)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);
+    }
   }
   const SLOW_START='Automatic snapshots are slow to start. Your notebook is saved on this phone.';
   let readySettled=false;

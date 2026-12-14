@@ -247,7 +247,8 @@ for(const entry of manifestChapters){
     if(!chapterCatalog.has(id))chapterCatalog.set(id,{...entry,number:id,title:entry.title.replace(/ — Study$/,'')});
   }
 }
-const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
+const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(manifestChapters.filter(c=>c.offSyllabus).map(c=>String(c.number)));
+const syllabusLabel='Not in the 2026 syllabus';
 const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrder(String(a.number),String(b.number)));
 // The chapters with a Summary and Questions, in the order Next chapter follows.
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
@@ -279,7 +280,7 @@ function ensureChapterRows(){
   }
   $('#chapterRows').append(frag);
   const group=document.createElement('li'),fold=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
-  group.id='offSyllabusGroup';summary.textContent='Not on the 2026 syllabus';list.className='rows';list.id='offSyllabusRows';
+  group.id='offSyllabusGroup';summary.textContent=syllabusLabel;list.className='rows';list.id='offSyllabusRows';
   fold.append(summary,list);group.append(fold);$('#chapterRows').append(group);
   placeChapterRows($$('#chapterRows [data-chapter-row]'));
 }
@@ -391,7 +392,7 @@ const libraryHeader=document.createElement('div');libraryHeader.className='libra
 let libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
 const flashHeader=document.createElement('div');flashHeader.className='flash-header';
 flashHeader.innerHTML='<strong>Flashcards</strong>';
-chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">⌕</button>';
+chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span><small id="chapterSyllabus"></small></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">⌕</button>';
 const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.className='skip-link';skipLink.href='#copy';skipLink.textContent='Skip to reading text';
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
@@ -2411,7 +2412,7 @@ function wrapIndexRange(ix,start,end,id,colour,pieces=new Map()){
   }
   return spans;
 }
-window.HazzardHighlighter={disableTextDrag,textIndex,wrapIndexRange,sentences,paintFlashcardMarks};
+window.HazzardHighlighter={disableTextDrag,textIndex,wrapIndexRange,sentences,paintFlashcardMarks,nearestSavedPassage};
 function bookContextScore(text,at,m){
   const prefix=m.prefix||'',suffix=m.suffix||'';
   let score=0;
@@ -2487,7 +2488,10 @@ function resolveRangeInIndex(mark,index,chapterId){
   const normalized={text:annotationText(mark.text).text,prefix:annotationText(mark.prefix||'').text,suffix:annotationText(mark.suffix||'').text};
   const p=uniqueAnnotationOffset(haystack.text,normalized,at=>boundary(haystack.map[at],haystack.map[at+normalized.text.length-1]+1));
   if(p>=0)return {start:haystack.map[p],end:haystack.map[p+normalized.text.length-1]+1,relocated:true};
-  return tableQuoteRange(mark,index)||rewordedQuoteRange(mark,index);
+  const legacy=tableQuoteRange(mark,index)||rewordedQuoteRange(mark,index);
+  if(legacy)return legacy;
+  const hit=nearestSavedPassage(mark,index);
+  return hit?.end&&boundary(hit.start,hit.end)?hit:null;
 }
 // Reworded text: at least 4 in 5 of the saved words (5 or more), in order, within one short stretch of the record's
 // chapter view (Revision, or the full Summary for a Summary record without one), and in no other stretch there;
@@ -2527,6 +2531,98 @@ function rewordedQuoteRange(mark,index){
   if(annotationFigures(mark.text)!==annotationFigures(index.s.slice(start,end)))return null;
   if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return null;
   return {start,end,relocated:true};
+}
+// Never replace stored words. A surviving passage must have one clear destination
+// in this reading view or this question's own answer region. Weaker context can
+// point to a section but cannot paint a selection.
+function nearestSavedPassage(mark,index,answer=false){
+  if(!index?.s||!mark.text)return null;
+  const tokens=value=>wordRuns(value).map(m=>({word:m[0].toLowerCase(),at:m.index,end:m.index+m[0].length}));
+  const quote=tokens(mark.text),near=tokens((mark.prefix||'')+' '+(mark.suffix||''));
+  // A leading option letter followed by a full stop can be segmented as its own
+  // sentence. Match the complete words across that break in the same option.
+  if(answer&&quote.length>=3){
+    const words=tokens(index.s),hits=[];
+    for(let i=0;i<=words.length-quote.length;i++){
+      if(!quote.every((t,j)=>t.word===words[i+j].word))continue;
+      const start=words[i].at,end=words[i+quote.length-1].end;
+      if(annotationFigures(index.s.slice(start,end))===annotationFigures(mark.text))hits.push({start,end,relocated:true});
+    }
+    if(hits.length===1)return hits[0];
+  }
+  const content=w=>w.length>2&&!/^(the|and|but|not|has|have|are|were|for|with|from|that|this|their|which|what|also|than|when|those|such|patients?|older|adults?)$/i.test(w);
+  const terms=new Set(quote.map(t=>t.word).filter(content));
+  const context=new Set(near.map(t=>t.word).filter(content));
+  const revision=mark.view==='revision'||mark.readingLayout==='quick';
+  const signature=s=>[annotationFigures(s),s.toLowerCase().match(/\b(?:no|not|never|without|except|avoid|increase\w*|decrease\w*|low\w*|high\w*|more|less|before|after|first|last|only|always|must)\b|[↑↓]/gu)?.join(' ')||''].join('|');
+  if(!index.savedSentences){
+    const groups=[];
+    let block;
+    for(let i=0;i<index.s.length;i++){
+      if(i&&index.nodes[i]===index.nodes[i-1])continue;
+      const el=index.nodes[i].parentElement;
+      const next=el?.closest('p,li,td,th,summary,h1,h2,h3,h4,h5,figcaption')||el;
+      if(block!==next){block=next;groups.push({block,at:i});}
+    }
+    index.savedSentences=groups.flatMap(({block,at},i)=>{
+      const text=index.s.slice(at,groups[i+1]?.at??index.s.length);
+      return sentences(text).map(s=>({block,at:at+s.start,words:tokens(s.text)})).filter(s=>s.words.length);
+    });
+  }
+  const best={paint:null,place:null};
+  const consider=(kind,hit)=>{
+    const prior=best[kind];
+    if(!prior||prior.score<hit.score)best[kind]=hit;
+    else if(prior.score===hit.score&&prior.start!==hit.start&&(kind==='paint'||prior.block!==hit.block))prior.tied=true;
+  };
+  for(const {block,at,words} of index.savedSentences){
+    if(!answer&&(!block||block.closest(revision?'[data-reading-full-only]':REVISION_TEXT)))continue;
+    if(!answer&&block.closest('.section-sources,.reading-source-former,.study-source-cite'))continue;
+    const shared=new Set(),neighbours=new Set();
+    for(const t of words){
+      if(terms.has(t.word))shared.add(t.word);
+      if(context.has(t.word))neighbours.add(t.word);
+    }
+    if(shared.size<1||shared.size+neighbours.size<2)continue;
+    let longest=0,first=-1,start=-1,end=-1,count=0;
+    for(let a=0;a<quote.length;a++){
+      for(let b=0;b<words.length;b++){
+        if(words[b].word!==quote[a].word)continue;
+        let n=1;
+        while(a+n<quote.length&&b+n<words.length&&words[b+n].word===quote[a+n].word)n++;
+        if(n>longest){longest=n;first=a;start=b;end=b+n;}
+      }
+    }
+    if(start<0)continue;
+    const score=4*shared.size+neighbours.size+longest;
+    if(!answer&&shared.size>=2&&longest>=2&&(neighbours.size||longest>=3)&&
+       [...new Set([...shared,...neighbours])].join('').length>=11){
+      consider('place',{score,start:at+words[start].at,block});
+    }
+    if(quote.length<3||shared.size<2)continue;
+    // Extend the best run inside this sentence. A match must preserve numbers
+    // and qualifiers, with at most two intervening words per step.
+    count=longest;
+    for(let i=first-1;i>=0;i--){
+      const k=words.slice(Math.max(0,start-3),start).findLastIndex(w=>w.word===quote[i].word);
+      if(k>=0){start=Math.max(0,start-3)+k;count++;}
+    }
+    for(let i=first+longest;i<quote.length;i++){
+      const k=words.slice(end,end+3).findIndex(w=>w.word===quote[i].word);
+      if(k>=0){end+=k+1;count++;}
+    }
+    const exact=longest===quote.length;
+    if(!exact&&(quote.length<5||shared.size<3||shared.size!==terms.size||
+       count<Math.ceil(.7*quote.length)||!neighbours.size||end-start>Math.ceil(1.25*quote.length)))continue;
+    const lo=at+words[start].at,hi=at+words[end-1].end;
+    const current=index.s.slice(lo,hi);
+    if(signature(mark.text)!==signature(current))continue;
+    if(!exact&&words.slice(start,end).some(t=>content(t.word)&&!terms.has(t.word)))continue;
+    consider('paint',{score:score+(exact?1000:0),start:lo,end:hi,block});
+  }
+  const hit=best.paint;
+  if(hit&&!hit.tied)return {start:hit.start,end:hit.end,relocated:true};
+  return best.place&&!best.place.tied?{near:best.place.start}:null;
 }
 function placeRange(id,m,ix,pieces){
   let resolved=resolveRangeInIndex(m,ix,cid);
@@ -3602,7 +3698,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
          table.classList.add('card-single-field');
       }
     }
-   if(!scan)phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
+   // Scores in a grouped comparison need shared column headings and row spans.
+   if(!scan&&!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
    const bar=document.createElement('div');
    bar.className='table-actions';bar.dataset.readerMetadata='table';
    const displayCaption=tableHeadings.get(table).caption;
@@ -3678,7 +3775,7 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true){
 window.HazzardTables={
   mount:mountTables,
   question(root,q){
-    const chapter=q.law?'law':(q.chapter||q.sourceType==='Article'&&'articles');
+    const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
     const route={chapter:'bank',q:q.id},stem=root?.querySelector('.mcq-stem');
     const lab=stem?.querySelector('.mcq-lab-scroll');
     mountTables(stem,chapter,route,lab?.getAttribute('aria-label'),'stem',false);
@@ -3811,7 +3908,7 @@ function showTable(table){
    const activeTableURL=new URL(location.href);
    const visit=history.state?.tableVisit?.url===activeTableURL.href?history.state.tableVisit:
      activeTableURL.searchParams.has('table')||activeTableURL.searchParams.has('savedTable')?HazzardScreenResume.get(tableResumeKey(activeTableURL)):null;
-   setTableLayout(visit?.layout||(phoneTables.matches?'cards':'grid'),visit?.scale);
+   setTableLayout(visit?.layout||(phoneTables.matches&&!table.querySelector('th[scope=rowgroup]')?'cards':'grid'),visit?.scale);
   if(visit)[...enlarged.querySelectorAll('.exam-count-toggle')].forEach((b,i)=>{if(Boolean(visit.expanded?.[i])!==(b.getAttribute('aria-expanded')==='true'))b.click();});
    stage.scrollTo(visit?.left||0,visit?.top||0);
   if(!tableDialog.contains(document.activeElement)||document.activeElement?.disabled)tableDialog.querySelector('.table-close').focus({preventScroll:true});
@@ -4910,7 +5007,8 @@ addEventListener('hazzard-notebook-restored',()=>{cacheTodayLine=true;try{localS
 function paintTodayProgress(daily){
    const left=daily?.left??null;
    const done=left===0;
-   const label=left===null?'Questions could not load':done&&daily.total?'Done · '+daily.right+' / '+daily.total+' right':left+' of '+daily.total+' left';
+   const firstTries=HazzardMCQ.dailyScore(daily);
+   const label=left===null?'Questions could not load':done&&daily.total?'Done'+(firstTries?' · '+firstTries:''):left+' of '+daily.total+' left';
   const overdue=window.HazzardMCQ?.overdueLine?.(daily?.overdue||0)||'';
   // Update and offline reload are reads. Only a study action changes the cold-start hint.
   if(daily&&cacheTodayLine){
@@ -4928,6 +5026,7 @@ function paintTodayProgress(daily){
     if(line&&line.dataset.todayOverdue!==String(daily?.overdue||0))line.remove();
     if(overdue&&!link.nextElementSibling?.matches('[data-today-overdue]'))link.insertAdjacentHTML('afterend',overdue);
   }
+  $('#desk').dataset.todayReady='';
   const answered=$('#homeAnsweredToday');
   answered.hidden=!daily?.answered;
   const dayLabel=answered.hidden?'':HazzardMCQ.attemptsLabel(daily);
@@ -5036,6 +5135,7 @@ function chapterNavigation(){
   $('#reader .chapter-nav.endcap')?.remove();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
    const title=$('#chapterHeaderTitle');
+   $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
      const chapterTitle=harrison?'Harrison ch. '+harrison:citation?'Harrison citation':base==='law'?'Israeli law':chapter?.title;
      title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');
@@ -5255,6 +5355,16 @@ function loadChapter(){
       await landOnMatch(tableOpener(table));done=true;
     }else flash('This saved table is no longer available here.');
   }
+  else if(h.startsWith('saved-context-')){
+    // A link to nearby words never pretends they are the original highlight.
+    const id=h.slice('saved-context-'.length),saved=readHighlights();
+    const mark=saved.ranges?.[id]||saved.marks?.[id];
+    const index=bookTextIndex(),hit=mark&&nearestSavedPassage(mark,index);
+    const target=index.nodes[hit?.near??hit?.start]?.parentElement;
+    if(target)await landOnMatch(target);
+    else scrollReadingTo(0);
+    done=true;
+  }
   else if(h.startsWith('hl-')){
     const id=h.slice(3),savedParts=unitParts(id),rawParts=savedParts,cardId=url.searchParams.get('cardSource');
     if(savedParts.length||(!cardId&&rawParts.length)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);done=true;}
@@ -5444,7 +5554,9 @@ function notebookTitle(ch,title=''){
   const chapter=orderedChapters.find(c=>String(c.number)===ch);
   return chapter?'Ch. '+ch+' · '+chapter.title:title||ch;
 }
-window.HazzardChapterLabel=notebookTitle;
+window.HazzardChapterLabel=Object.assign(notebookTitle,{
+  syllabus:chapter=>excludedSyllabusChapters.has(baseChapterId(chapter))?syllabusLabel:''
+});
 function notebookQuestionGroup(q,articles,sources){
   if(!q)return ['unassigned','Questions without a chapter'];
   const ch=String(q.chapter||'');
@@ -5461,7 +5573,7 @@ function notebookQuestionGroup(q,articles,sources){
   return ['unassigned','Questions without a chapter'];
 }
 async function loadNotebookChunks(ids){
-  const keys=[...new Set(ids.filter(id=>/^mcq-[a-f0-9]{24}$/.test(id)).map(id=>id.slice(4,6)))];
+  const keys=[...new Set(ids.filter(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)).map(id=>id.slice(4,6)))];
   if(!keys.length)return new Map();
   const [assignments,...chunks]=await Promise.all([
     readingJSON('data/mcq/reader-chapters.json'),

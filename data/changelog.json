@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v776",
+      "date": "2026-12-14",
+      "changes": [
+        "Update appears when the new version is ready. Past exams explain which answers earned credit after appeals. Daily practice follows the 2026 syllabus. Israeli law notes and exam tables have been corrected."
+      ]
+    },
+    {
       "version": "v775",
       "date": "2026-12-14",
       "changes": [
