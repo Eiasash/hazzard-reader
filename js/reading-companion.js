@@ -136,13 +136,36 @@ window.HazzardRouter=(()=>{
     if(request===generation)tail=finished;
     return tail;
   }
+  // popstate has already selected the parent. Return to the sitting's actual
+  // history entry before acting so its URL, choices and Back trail stay together.
+  let heldSet=null;
+  function trailIndex(ref){
+    return ref?.sessionId===trail.sessionId?trail.entries.findIndex(e=>e.id===ref.id):-1;
+  }
+  function keepSetEntry(parent,action){
+    const entry=trail.entries[trail.cursor],target=trailIndex(history.state?.hazzardTrail);
+    if(target>=0&&target!==trail.cursor){
+      heldSet={id:entry.id,action};
+      history.go(trail.cursor-target);
+      return;
+    }
+    // An older entry may predate this tab's recorded trail.
+    history.pushState({...history.state,hazzardPreviousURL:parent.href,
+      hazzardTrail:{sessionId:trail.sessionId,id:entry.id,index:trail.cursor}},'',entry.url);
+    action();
+  }
   function askToLeaveExam(url,back=false){
     const host=document.querySelector('#mcqViewport:is([data-timed-paper],[data-timed-exam]):not([hidden])');
     const exit=host?.querySelector('[data-sim="exit"]');
-    if(!exit||url.href===host.dataset.timedExam)return false;
-    host.dataset.exitTo=url.href;
-    if(back)history.pushState({...history.state,hazzardPreviousURL:url.href},'',host.dataset.timedExam||location.href);
-    if(exit.getAttribute('aria-expanded')!=='true')exit.click();
+    // The sitting and its start card can share an address but are different entries.
+    if(!exit||(!back&&url.href===host.dataset.timedExam))return false;
+    const ask=()=>{
+      if(!exit.isConnected)return;
+      if(url.href===location.href)delete host.dataset.exitTo;
+      else host.dataset.exitTo=url.href;
+      if(exit.getAttribute('aria-expanded')!=='true')exit.click();
+    };
+    if(back)keepSetEntry(url,ask);else ask();
     return true;
   }
   // A finished set (HazzardSetComplete): Back leaves it for the screen it was started from, never for one of its questions.
@@ -191,15 +214,14 @@ window.HazzardRouter=(()=>{
     else{trail.cursor=at;go('?stats=1#weak-spots',{replace:true});}
     return true;
   }
-  // The phone's Back inside a question set he started steps to the previous question and keeps the set's own entry;
+  // Header and browser Back step to the previous question and keep the set's own entry;
   // from a question opened from a list row it returns to the list (HazzardMCQ.openedFromList).
   function stepBackInsideSet(url){
     const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden])');
     if(!host||finishedSet()||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
     const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
     if(!prev)return false;
-    history.pushState({...history.state,hazzardPreviousURL:url.href},'',outgoing.url);
-    prev.click();
+    if(url)keepSetEntry(url,()=>{if(prev.isConnected)prev.click();});else prev.click();
     return true;
   }
   function isTransientSheetUrl(href){
@@ -247,20 +269,27 @@ window.HazzardRouter=(()=>{
     traversing=true;
     history.forward();
   }
-  function start(onRoute,onLeave,onCapture){
+  function start(onRoute,onLeave,onCapture,resumeParent){
     activate=onRoute;leave=onLeave;capture=onCapture;
     ensureInitialEntry();
+    // A new browser process can restore a deep screen without its Back trail.
+    // Only the plain reopen supplies a parent. Tab roots remain exit points.
+    if(resumeParent&&!trail.cursor)ensureParent(resumeParent);
     function restoreEntry(fromCache){
       const url=new URL(location.href);
-      if(!fromCache&&(askToLeaveExam(url,true)||stepBackInsideSet(url)||passFinishedSet())){traversing=false;return;}
+      if(heldSet){
+        const pending=heldSet;heldSet=null;
+        if(!fromCache&&history.state?.hazzardTrail?.id===pending.id){pending.action();return;}
+      }
       if(fromCache)readTrail();
-      const ref=history.state?.hazzardTrail;
+      const ref=history.state?.hazzardTrail,idx=trailIndex(ref);
+      // Forward from a question revisits the next screen, never the previous question.
+      if(!fromCache&&((idx<trail.cursor&&stepBackInsideSet(url))||askToLeaveExam(url,true)||passFinishedSet())){traversing=false;return;}
       const outgoing=trail.entries[trail.cursor];
       if(!fromCache&&!traversing&&outgoing&&outgoing.id!==ref?.id)saveCurrentSnapshot(outgoing.url);
       traversing=false;
       let snap=history.state?.hazzardSnapshot||null;
       if(ref&&ref.sessionId===trail.sessionId){
-        const idx=trail.entries.findIndex(e=>e.id===ref.id);
         if(idx>=0){
           trail.cursor=idx;
           snap=trail.entries[idx].snapshot||snap;
@@ -296,7 +325,7 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,finishedSet,ensureParent,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {

@@ -268,8 +268,16 @@ body #reader #copy.reading-copy details.reading-table>table {
 body #reader #copy.reading-copy details.reading-table>img {
   display:block;max-inline-size:100%;block-size:auto;padding:6px;box-sizing:border-box;margin:0 auto;
 }
+/* Let the longest word in each column set its minimum, then share the
+   remaining width. Unlike anywhere, break-word preserves intrinsic widths.
+   Cards can still wrap a URL that is longer than the whole record. */
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table {table-layout:auto}
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th),
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th) :where(*) {
+  word-break:normal;overflow-wrap:break-word;hyphens:manual;
+}
 body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) :is(td,th) {
-  min-inline-size:0;overflow-wrap:anywhere;padding:7px 9px;vertical-align:top;
+  min-inline-size:0;padding:7px 9px;vertical-align:top;
 }
 @media (width < 700px) {
   body #reader #copy.reading-copy details.reading-table>table.phone-records {
@@ -278,6 +286,5 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
   body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr:first-child {border-block-start:0}
 }
 @media (width >= 700px) {
-  body #reader #copy.reading-copy details.reading-table>table:has(th:nth-child(5)) {table-layout:fixed}
-  body #reader #copy.reading-copy details.reading-table>table :is(td,th) {min-inline-size:0;overflow-wrap:anywhere;padding:8px 12px}
+  body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table :is(td,th) {min-inline-size:0;padding:8px 12px}
 }

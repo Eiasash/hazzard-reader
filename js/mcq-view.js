@@ -6,7 +6,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
     json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,proseWalker,questionImageHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,proseWalker,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,
     standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
@@ -559,13 +559,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      function restoreSourceLink(content,q){
        const source=history.state?.answerSource;
        if(source?.id!==q.id)return;
-       const link=[...content.querySelectorAll('.answer-sources a[href],.mcq-explanation a[href]')].find(a=>a.href===source.href);
+       // The original reference is retained for saved quote offsets. Its hidden
+       // links have a zero rectangle, so restoring to one jumps up a screen.
+       const link=[...content.querySelectorAll('.answer-sources a[href],.mcq-explanation a[href]')]
+         .find(a=>a.href===source.href&&!a.closest('.answer-source-original,.reading-source-former,[hidden]'));
        if(!link)return;
        for(let fold=link.closest('details');fold;fold=fold.parentElement?.closest('details'))fold.open=true;
        if(!sourceFocusRestored){
          sourceFocusRestored=true;
          requestAnimationFrame(()=>requestAnimationFrame(()=>{
-           if(!link.isConnected||host.hidden||history.state?.answerSource?.href!==source.href)return;
+           if(!link.isConnected||host.hidden||!link.getClientRects().length||history.state?.answerSource?.href!==source.href)return;
            if(Number.isFinite(source.top))host.scrollTop+=link.getBoundingClientRect().top-host.getBoundingClientRect().top-source.top;
            link.focus({preventScroll:true});
          }));
@@ -1325,7 +1328,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }else{
        content.innerHTML=navigator+'<p class="meta mcq-topic-label"><span class="mcq-topic-text" dir="auto" title="'+escape(chapterLabel(q,chapterTitles)||topicLabel)+'">'+escape(topicLabel)+'</span></p><div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
-        (q.images||[]).map((url,i)=>questionImageHTML(url,i)).join('')+
+        questionImagesHTML(q)+
           answerOptions()+answerActions()+answerFeedback+(!timedRun()?notes.html(q,atErrorNote(q)):'');
       }
       content.dataset.bankId=q.id;

@@ -4,10 +4,10 @@
 #readerScroll,#mcqViewport.is-directory {touch-action:pan-y pinch-zoom}
 @media(width < 700px){
   /* A single long clinical term must not widen the entire inline grid. */
-  body :is(#reader #copy,#mcqViewport,#panel) table:not(.phone-records) {
+  body :is(#mcqViewport,#panel) table:not(.phone-records) {
     table-layout:fixed;inline-size:100%;
   }
-  body :is(#reader #copy,#mcqViewport,#panel) table:not(.phone-records) :is(td,th) {
+  body :is(#mcqViewport,#panel) table:not(.phone-records) :is(td,th) {
     min-inline-size:0;overflow-wrap:anywhere;
   }
 }

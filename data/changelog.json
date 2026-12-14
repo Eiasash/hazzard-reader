@@ -2,73 +2,80 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v773",
+      "date": "2026-12-14",
+      "changes": [
+        "Read tables without split words. Review clearer Harrison questions and see teaching diagrams after you answer. Back keeps your place, and retries keep your first score."
+      ]
+    },
+    {
       "version": "v772",
       "date": "2026-12-14",
       "changes": [
-        "v772-Harrison-review-questions-lane-h8"
+        "Harrison review questions on cancer, endocrine and symptom care rewritten: a clear opening, a reason for every choice, a Trap line and Harrison pages."
       ]
     },
     {
       "version": "v771",
       "date": "2026-12-14",
       "changes": [
-        "v771-Harrison-review-questions-lane-h6"
+        "Harrison review questions on liver, poisoning and kidney rewritten in the same layout; three duplicates retired."
       ]
     },
     {
       "version": "v770",
       "date": "2026-12-14",
       "changes": [
-        "v770-Harrison-review-questions-lane-h2"
+        "Harrison review questions on heart rhythm, sleep and drugs rewritten in the same layout."
       ]
     },
     {
       "version": "v769",
       "date": "2026-12-14",
       "changes": [
-        "v769-Official-basic-track-and-practice-explanations-lane-hb"
+        "Older basic-track past-exam explanations rewritten; where two answers were accepted, both are explained."
       ]
     },
     {
       "version": "v768",
       "date": "2026-12-14",
       "changes": [
-        "v768-Harrison-review-questions-lane-h7"
+        "Harrison review questions on blood, gut and endocrine disease rewritten in the same layout."
       ]
     },
     {
       "version": "v767",
       "date": "2026-12-14",
       "changes": [
-        "v767-Harrison-review-questions-lane-h5"
+        "Harrison review questions on heart, cancer and autoimmune disease rewritten; cervical cancer figures updated."
       ]
     },
     {
       "version": "v766",
       "date": "2026-12-14",
       "changes": [
-        "v766-Harrison-review-questions-lane-h3"
+        "Harrison review questions on lung, kidney, neurology and transplant rewritten in the same layout."
       ]
     },
     {
       "version": "v765",
       "date": "2026-12-14",
       "changes": [
-        "v765-Harrison-review-questions-lane-h1"
+        "Harrison review questions on infections and antibiotics rewritten; HPV vaccination follows the Israeli school schedule."
       ]
     },
     {
       "version": "v764",
       "date": "2026-12-14",
       "changes": [
-        "v764-Harrison-review-questions-lane-h4"
+        "Harrison review questions on rheumatology, nutrition and cancer rewritten in the same layout."
       ]
     },
     {
       "version": "v763",
       "date": "2026-12-14",
       "changes": [
-        "v763:"
+        "Every past-exam question now links to the page that teaches its answer; acetaminophen in Osteoarthritis cites the Israeli leaflet."
       ]
     },
     {
