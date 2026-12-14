@@ -9,12 +9,13 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK = "data/mcq/all.json"
 PENDING = "data/mcq/standard-pending.json"
-PAPER_ALLOWLIST = "tools/official-paper-v775.json"
+PAPER_ALLOWLIST = "tools/official-paper-v776.json"
 TRAP_EXEMPT = {
     "mcq-1b9947447ef263b529e44bd0",  # 2020, Q62
     "mcq-3d120d60b44ebbce0e55c23d",  # 2024 May basic, Q117
@@ -353,6 +354,12 @@ def names_distractor(q, trap):
     wrong = [i for i in range(len(q["o"])) if i not in q["accepted"]]
     if not wrong:
         return True  # No rejected option in an all-accepted sitting. Review the tempting error by hand.
+    # The immutable AS/MS/TR/MVP choices have no four-letter token.
+    # An exact, case-sensitive wrong abbreviation is still a specific trap.
+    if q["kind"] == "past" and all(re.fullmatch(r"[A-Z]{2,3}", o) for o in q["o"]):
+        tokens = set(re.findall(r"\b[A-Z]{2,3}\b", trap))
+        accepted = {q["o"][i] for i in q["accepted"]}
+        return any(q["o"][i] in tokens - accepted for i in wrong)
     # Source-language prose often translates the immutable Hebrew choices.
     # A lexical match across scripts cannot establish which one was named.
     if language(" ".join(q["o"])) != language(trap):
@@ -547,9 +554,19 @@ def explanation_rules(q, reference=None, *, revision=True):
     if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
                         for line in lines):
         bad.add("key-note")
+    multiple = q["kind"] == "past" and len(q["accepted"]) > 1
+    if revision and multiple and len(notes) != 1:
+        bad.add("key-note")
     for i in notes:
         note = lines[i].partition(":")[2].strip()
-        if not note or not lines[i].startswith(KEY_NOTE[he]) or (revision and not states_conflict(note)):
+        # A cancelled item or an additional credit can agree with the reading.
+        # Require the scoring decision and a separate teaching point.
+        if multiple:
+            credit, _, lesson = note.partition(". ")
+            valid = NOTE_SCORING.search(credit) and teaches(lesson)
+        else:
+            valid = states_conflict(note)
+        if not note or not lines[i].startswith(KEY_NOTE[he]) or (revision and not valid):
             bad.add("key-note")
         if q["kind"] == "practice" and not he and (
                 "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
@@ -729,39 +746,38 @@ def revision_errors(previous, q):
         if dt.tzinfo is None or dt >= datetime.now(timezone.utc):
             problems.append("changedAt must be timezone-aware and in the past")
         prior = (previous.get("sourceChecked") or {}).get("changedAt")
-        if prior and dt <= datetime.fromisoformat(prior.replace("Z", "+00:00")):
-            problems.append("the revised wording needs a later changedAt")
+        if prior:
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", prior):
+                # A date-only record covers the whole local day, including DST.
+                later = (dt.tzinfo is not None and dt.astimezone(ZoneInfo("Asia/Jerusalem")).date()
+                         > datetime.fromisoformat(prior).date())
+            else:
+                later = dt > datetime.fromisoformat(prior.replace("Z", "+00:00"))
+            if not later:
+                problems.append("the revised wording needs a later changedAt")
     except (ValueError, TypeError):
         problems.append("invalid changedAt")
     return problems
 
 
 def paper_fields(before, after, approvals):
-    """Only exact, one-way transcriptions approved in the independent base."""
-    entries = approvals.get(before["id"], {})
-
-    def approved(field, old, new):
-        row = entries.get(field)
-        return (isinstance(row, dict) and row.get("stored") == old
-                and row.get("restored", row.get("paper")) == new
-                and isinstance(new, str) and bool(new.strip())
-                and isinstance(row.get("paperFile"), str) and row["paperFile"].lower().endswith(".pdf")
-                and type(row.get("page")) is int and row["page"] > 0)
-
-    allowed = set()
-    if approved("q", before.get("q"), after.get("q")):
-        allowed.add("q")
-        # The table is a materialized copy of an approved span of the stem.
-        table = entries["q"].get("labTable")
-        if (table and not changed_fields(before["labTable"], table["stored"])
-                and not changed_fields(after["labTable"], table["paper"])
-                and table["paper"]["span"] in after["q"]):
-            allowed.add("labTable")
-    old, new = before.get("o"), after.get("o")
-    if (isinstance(old, list) and isinstance(new, list) and len(old) == len(new)
-            and all(a == b or approved(f"o{i}", a, b) for i, (a, b) in enumerate(zip(old, new), 1))):
-        allowed.add("o")
-    return allowed
+    """Compare the complete approved projection, including missing vs present fields."""
+    row = approvals.get(before["id"])
+    if not row:
+        return set()
+    old, new = row["stored"], row["paper"]
+    fields = old.keys() | new.keys()
+    if fields <= {"topic", "topics", "chapter", "chapterTitle"}:
+        if not row.get("basis") or old.keys() != new.keys():
+            return set()
+    elif (not fields <= {"q", "labTable", "optionTable", "keySource"}
+          or not row["paperFile"].lower().endswith(".pdf")
+          or type(row["page"]) is not int or row["page"] < 1):
+        return set()
+    for record, expected in ((before, old), (after, new)):
+        if changed_fields({k: record[k] for k in fields if k in record}, expected):
+            return set()
+    return changed_fields(old, new)
 
 
 def compare(old, bank, observed, *, approvals=None):
