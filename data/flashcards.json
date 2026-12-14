@@ -10630,7 +10630,7 @@
     "id": "ch43-study-recall-4",
     "chapter": "43",
     "front": "Which medication patterns carry strong evidence for falls, and how does antihypertensive timing affect fall risk?",
-    "back": "Psychoactives and ≥4 drugs (3 stars): benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (p. 634)",
+    "back": "Psychoactives and ≥4 drugs (3 stars): benzodiazepines, antidepressants, antipsychotics (2–3× falls, 2× hip fracture); antihypertensive risk rises ≤24 hours after start/dose change. (pp. 634–636)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-4"
@@ -10643,14 +10643,14 @@
     "id": "ch43-study-recall-5",
     "chapter": "43",
     "front": "Why is a carotid bruit not a strong-evidence fall risk factor, and which carotid-sinus condition benefits from cardiac pacing?",
-    "back": "Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (p. 635)",
+    "back": "Carotid bruit reflects stenosis; pacing treats cardioinhibitory carotid sinus hypersensitivity, cutting drop attacks, syncope, and falls (3 studies) in this reflex disorder. (p. 641)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p635",
-    "page": 635
+    "anchor": "p641",
+    "page": 641
   },
   {
     "id": "ch43-study-recall-6",
@@ -10721,7 +10721,7 @@
     "id": "ch43-study-recall-11",
     "chapter": "43",
     "front": "What are the protocols and impairment thresholds for the Alternate Step Test, Sit to Stand Test, and Short Physical Performance Battery?",
-    "back": "Alternate Step: 8 steps onto 18cm (≥10s); Sit to Stand: 5 fast chair rises (≥12s); SPPB: balance, rises, gait (0–4 each, max 12). (p. 637)",
+    "back": "Alternate Step: 8 steps onto 18cm (>10s); Sit to Stand: 5 fast chair rises (>12s); SPPB: balance, rises, gait (0–4 each, max 12). (p. 637)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-11"
@@ -10773,7 +10773,7 @@
     "id": "ch43-study-recall-15",
     "chapter": "43",
     "front": "Compare the fall-prevention evidence for drug withdrawal alone, vitamin D by setting, occupational therapy home safety, podiatry, cognitive-behavioral therapy, and multifactorial delivery.",
-    "back": "OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%) work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (p. 639)",
+    "back": "OT (-21%; -39% high-risk), podiatry (-23%), and direct multifactorial (-23%) work; drug withdrawal (RR 0.98), CBT, community vitamin D fail (may help deficient RACF). (pp. 639–641)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-15"
@@ -10864,7 +10864,7 @@
     "id": "ch44-study-recall-7",
     "chapter": "44",
     "front": "What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?",
-    "back": "Ferritin ≤75 µg/L (IV 75–100; TSAT <20%), α2δ ligands, no magnesium; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (p. 652)",
+    "back": "Ferritin ≤75 µg/L (IV 75–100; transferrin saturation <20%), α2δ ligands, no magnesium; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (p. 652)",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-7"
@@ -12554,7 +12554,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer ACh/NO neurons) slow propulsion. (p. 1356)",
+    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer acetylcholine and nitric oxide neurons) slow propulsion. (p. 1356)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -12580,7 +12580,7 @@
     "id": "ch87-study-recall-5",
     "chapter": "87",
     "front": "How prolonged is total gut transit time in bedridden or institutionalized older adults with constipation, versus normal?",
-    "back": "6 to >14 days (bedridden/institutionalized) vs <72 hours normally (4–9 days if ambulatory), because severe immobility slows colonic propulsion. (p. 1356)",
+    "back": "6 to >14 days (bedridden/institutionalized) vs <72 hours normally (4–9 days in constipated older adults), because severe immobility slows colonic propulsion. (p. 1356)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-5"
@@ -12593,7 +12593,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and iron >325 mg/day constipate. (p. 1358)",
+    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). (p. 1358)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -12710,7 +12710,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory OIC adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
+    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory opioid-induced constipation adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -13257,7 +13257,7 @@
     "id": "ch51-study-recall-12",
     "chapter": "51",
     "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?",
-    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
+    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit (3 max in Israel) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-12"
@@ -13517,7 +13517,7 @@
     "id": "ch57-study-recall-2",
     "chapter": "57",
     "front": "Which aspect of attention holds up well with normal aging, and which may decline?",
-    "back": "Sustained and primary attention hold up; divided attention may decline once sensory and speed changes are controlled; marked impairment is abnormal. (p. 854)",
+    "back": "Sustained attention (once speed and sensory changes are controlled) and primary span hold up; divided attention may decline; pronounced impairment is not typical of normal aging. (p. 854)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-2"
@@ -13530,14 +13530,14 @@
     "id": "ch57-study-recall-3",
     "chapter": "57",
     "front": "Which memory systems remain preserved in normal aging, and how does new learning change?",
-    "back": "Remote, sensory, procedural, and semantic memory hold; new acquisition slows with lower total recall, though 15–30-minute retention stays stable. (p. 854)",
+    "back": "Remote, sensory, procedural, and semantic memory hold; new acquisition slows with lower total recall, though 15–30-minute retention stays stable. (p. 855)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p854",
-    "page": 854
+    "anchor": "p855",
+    "page": 855
   },
   {
     "id": "ch57-study-recall-4",
@@ -13582,7 +13582,7 @@
     "id": "ch57-study-recall-8",
     "chapter": "57",
     "front": "What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?",
-    "back": "80% progress in 5–8 years while 15%–40% revert to normal; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (p. 869)",
+    "back": "80% progress in 5–8 years while up to 15%–40% may revert to normal; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (p. 869)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-8"
@@ -13647,7 +13647,7 @@
     "id": "ch57-study-recall-10",
     "chapter": "57",
     "front": "What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?",
-    "back": "Mixed (20%–40%) resembles vascular dementia; LATE (>20%–50%, 80+) mimics Alzheimer; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (p. 872)",
+    "back": "Mixed (20%–40%) resembles vascular dementia; LATE (5%–50% of autopsies, 80+) mimics Alzheimer; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (p. 872)",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-10"
@@ -13712,7 +13712,7 @@
     "id": "ch68-study-recall-3",
     "chapter": "68",
     "front": "How does normal aging affect pain thresholds and pain tolerance?",
-    "back": "Thresholds rise slightly (especially heat), while tolerance stays unchanged; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (p. 1057)",
+    "back": "Sensitivity to low-intensity pain may fall (especially heat), with no strong effect on tolerance; these subtle shifts matter little clinically compared with sensory or cognitive impairment. (p. 1057)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-3"
@@ -13738,20 +13738,20 @@
     "id": "ch68-study-recall-5",
     "chapter": "68",
     "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
-    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1058)",
+    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1059)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1058",
-    "page": 1058
+    "anchor": "p1059",
+    "page": 1059
   },
   {
     "id": "ch68-study-recall-6",
     "chapter": "68",
     "front": "How do physical exam findings differentiate periarticular bursitis from intra-articular arthritis?",
-    "back": "Bursitis spares passive motion; arthritis restricts active and passive. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (p. 1058)",
+    "back": "Bursitis spares passive motion; arthritis restricts active and passive. Periarticular disease causes focal tenderness, whereas intra-articular disease causes effusion and diffuse pain. (Harrison 22e, p. 2938; Hazzard's examination steps: p. 1058)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-6"
@@ -13764,7 +13764,7 @@
     "id": "ch68-study-recall-7",
     "chapter": "68",
     "front": "What starting dose, formulation, and follow-up schedule apply when initiating opioids in older adults?",
-    "back": "Start immediate-release at 25%–50% younger dose; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, offering naloxone at ≥50 MME/day. (p. 1060)",
+    "back": "Start immediate-release at 25%–50% younger dose; avoid extended-release/fentanyl if naive, give laxatives, reassess 1–4 weeks then every 3 months, weighing risks above 50 and avoiding above 90 MME/day. (p. 1060)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-7"
@@ -13842,14 +13842,14 @@
     "id": "ch68-study-recall-13",
     "chapter": "68",
     "front": "What baseline and follow-up laboratory tests are recommended when starting carbamazepine or oxcarbazepine?",
-    "back": "Check sodium, CBC with differential, drug levels, and liver/renal function to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (p. 1063)",
+    "back": "Check sodium, CBC with differential, drug levels, and liver/renal function to detect hyponatremia or marrow suppression; monitor early sedation and warfarin/lithium interactions. (p. 1065)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p1063",
-    "page": 1063
+    "anchor": "p1065",
+    "page": 1065
   },
   {
     "id": "ch68-study-recall-14",
@@ -13933,7 +13933,7 @@
     "id": "ch81-study-recall-5",
     "chapter": "81",
     "front": "What blood eosinophil thresholds guide adding or withdrawing an inhaled corticosteroid, and what level raises pneumonia risk?",
-    "back": "Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL, where pneumonia risk rises with minimal ICS benefit. (p. 1253)",
+    "back": "Add ICS at ≥300 cells/µL (frequent exacerbations); withdraw below 300, especially below 100 cells/µL, where pneumonia risk is greatest. (pp. 1253–1254)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-5"
@@ -13972,14 +13972,14 @@
     "id": "ch81-study-recall-9",
     "chapter": "81",
     "front": "At what prednisone-equivalent dose does delirium risk rise during a COPD exacerbation, and what shorter course matched a 7–14 day taper?",
-    "back": "Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day was noninferior to a 7–14 day taper and shortened hospital stay. (p. 1236)",
+    "back": "Delirium rises above 60 mg/day; 5-day oral prednisone 40 mg/day was noninferior to a 7–14 day taper and shortened hospital stay. (p. 1261)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p1236",
-    "page": 1236
+    "anchor": "p1261",
+    "page": 1261
   },
   {
     "id": "ch81-study-recall-10",
@@ -13998,7 +13998,7 @@
     "id": "ch81-study-recall-11",
     "chapter": "81",
     "front": "What PaO₂ and SpO₂ thresholds indicate daily long-term oxygen therapy, and how many hours per day are required for survival benefit?",
-    "back": "PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%) with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give ≥15–16 hours/day for survival. (p. 1256)",
+    "back": "PaO₂ ≤55 mm Hg (SpO₂ ≤88%), or ≤59 (≤89%) with cor pulmonale, pulmonary hypertension, or hematocrit above 55%; give at least 16 hours/day for survival. (p. 1256)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-11"
@@ -14011,7 +14011,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?",
-    "back": "FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted contraindicates volume-reduction surgery due to high early mortality (16% at 30 days). (p. 1258)",
+    "back": "FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted contraindicates volume-reduction surgery due to high early mortality (16% at 30 days in the NETT trial). (p. 1258)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -14063,7 +14063,7 @@
     "id": "ch81-study-recall-16",
     "chapter": "81",
     "front": "Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?",
-    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (p. 1251)",
+    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (pp. 1251, 1253–1254)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-16"
@@ -14375,7 +14375,7 @@
     "id": "ch98-study-recall-9",
     "chapter": "98",
     "front": "What levothyroxine dosing approach is recommended for a 70-year-old with cardiac disease starting hypothyroidism treatment, when should TSH be rechecked, and what is the target after age 80?",
-    "back": "Start low (25–50 μg, or 12.5–25 μg in CAD); recheck 6–8 weeks; target 4–6 mU/L (>80) to reach steady state safely. (p. 1552)",
+    "back": "Start low (25–50 μg; ATA 2014: 12.5–25 μg in known CAD); recheck 6–8 weeks; target 4–6 mU/L (>80) to reach steady state safely. (p. 1552)",
     "questionIds": [],
     "recallKeys": [
       "98s:recall-9"
@@ -14700,14 +14700,14 @@
     "id": "ch102-study-recall-7",
     "chapter": "102",
     "front": "How do treadmill and stationary bicycle tests—and bedside standing-still relief—separate neurogenic from vascular claudication?",
-    "back": "Neurogenic: worse on treadmill/standing, relieved cycling; vascular: persists on both, easing promptly standing still, as cycling flexion widens the canal. (p. 1632)",
+    "back": "Neurogenic: worse on treadmill/standing, relieved cycling; vascular: persists on both, easing promptly standing still, as cycling flexion widens the canal. (p. 1636)",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1632",
-    "page": 1632
+    "anchor": "p1636",
+    "page": 1636
   },
   {
     "id": "ch102-study-recall-8",
@@ -14764,7 +14764,7 @@
   {
     "id": "ch102-study-recall-13",
     "chapter": "102",
-    "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does ASBMR 2019 view vertebral augmentation?",
+    "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?",
     "back": "Avoided for immobility, weakness, disuse osteoporosis; calcitonin 2–4 wk; ASBMR 2019 opposes routine augmentation (no vertebroplasty benefit; insufficient kyphoplasty data). (p. 1638)",
     "questionIds": [],
     "recallKeys": [
@@ -14933,7 +14933,7 @@
   {
     "id": "ch104-study-recall-12",
     "chapter": "104",
-    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
+    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison's textbook refine the temperature threshold?",
     "back": "Classic: >38.3°C for ≥3 weeks (undiagnosed after 1 week); Harrison requires ≥38.3°C on ≥2 occasions over ≥3 weeks in immunocompetent patients after baseline workup. (p. 1675)",
     "questionIds": [],
     "recallKeys": [
@@ -14986,7 +14986,7 @@
     "id": "ch105-study-recall-1",
     "chapter": "105",
     "front": "Which host and medication factors increase microaspiration risk in older adults, and which drug class is protective?",
-    "back": "Male sex, dementia, COPD, antipsychotics, and PPIs increase microaspiration; ACE inhibitors protect by stimulating the cough reflex. (p. 1680)",
+    "back": "Male sex, dementia, COPD, antipsychotics, and PPIs increase microaspiration; ACE inhibitors may protect by stimulating the cough reflex. (p. 1680)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-1"
@@ -14999,7 +14999,7 @@
     "id": "ch105-study-recall-2",
     "chapter": "105",
     "front": "What four items make up the Shorr multidrug-resistant organism (MDRO) risk score, and what does a score of zero mean?",
-    "back": "Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1); score 0 gives 84% NPV, making MDROs unlikely. (p. 1682)",
+    "back": "Recent hospitalization (4 pts), long-term care (3), hemodialysis (2), critical illness (1); score 0 gives 84% negative predictive value, making MDROs unlikely. (p. 1682)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-2"
@@ -15012,7 +15012,7 @@
     "id": "ch105-study-recall-3",
     "chapter": "105",
     "front": "Which patient risk factors predict extended-spectrum β-lactamase (ESBL)–producing Enterobacteriaceae in pneumonia, and what ESBL rate was found in European Klebsiella surveillance?",
-    "back": "Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent UTIs; 35% of European Klebsiella isolates produce ESBL. (p. 1682)",
+    "back": "Prior antibiotics, hemodialysis, long-term indwelling urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections; 35% of European Klebsiella isolates produce ESBL. (p. 1682)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-3"
@@ -15064,7 +15064,7 @@
     "id": "ch105-study-recall-8",
     "chapter": "105",
     "front": "What vital-sign and clinical criteria define readiness for hospital discharge, and by what day do most patients stabilize?",
-    "back": "HR <100, RR <24, axillary T <37.2°C, SBP >90, SpO₂ >90%, baseline awareness, oral intake; most stabilize by day 3–4 (7 if frail). (p. 1687)",
+    "back": "Heart rate <100, respiratory rate <24, axillary temperature <37.2 °C, SBP >90, SpO₂ >90%, baseline awareness, oral intake; most stabilize by day 3–4 (7 if frail). (p. 1687)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-8"
@@ -15090,7 +15090,7 @@
     "id": "ch105-study-recall-10",
     "chapter": "105",
     "front": "What duration of antibiotic therapy is sufficient for most older adults with pneumonia, and when should it be extended?",
-    "back": "5–7 days suffices (<5, min 3 if stable); extend for Legionella, resistant gram-negatives, MRSA, fever >72 h, &gtstability, inadequate coverage, or complications. (p. 1690)",
+    "back": "5–7 days suffices; extend for Legionella, resistant gram-negatives, MRSA, fever >72 h, more than one instability criterion, inadequate coverage, or complications. (p. 1690)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-10"
@@ -15103,7 +15103,7 @@
     "id": "ch105-study-recall-11",
     "chapter": "105",
     "front": "What pneumococcal vaccine sequence does Hazzard give for adults aged 65 and older, what oral/medication measures reduce aspiration risk, and why are fluoroquinolones avoided if tuberculosis is suspected?",
-    "back": "PCV13 then PPSV23 ≥8 weeks (or PCV20); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (p. 1690)",
+    "back": "PCV13 then PPSV23 ≥8 weeks (Israel now gives a single PCV20 dose); daily oral care, avoid antipsychotics/sedatives, justify PPIs, consider ACE inhibitors; tuberculostatic fluoroquinolones delay TB diagnosis. (p. 1690)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-11"
@@ -15116,7 +15116,7 @@
     "id": "ch105-study-recall-12",
     "chapter": "105",
     "front": "Roughly what fraction of the world's population is estimated to be infected with Mycobacterium tuberculosis, and what is the bimodal age pattern of tuberculosis incidence?",
-    "back": "About 25% (>1.7 billion); peaks at 15–35 and >65 years, reflecting young-adult transmission and older-adult reactivation from waning immunity. (p. 1691)",
+    "back": "About 25% (>1.7 billion); peaks at 15–35 and >65 years, the later peak reflecting age-related immune decline. (p. 1691)",
     "questionIds": [],
     "recallKeys": [
       "105s:recall-12"
@@ -15220,14 +15220,14 @@
     "id": "ch108-study-recall-5",
     "chapter": "108",
     "front": "Why is a negative rapid antigen test insufficient to rule out influenza in an older adult, and what test should be used instead?",
-    "back": "Use RT-PCR (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (pp. 1734–1735)",
+    "back": "Use RT-PCR (>90%–95% sensitive, >95% specific); rapid antigen sensitivity can be as low as 20%, failing to rule out influenza. (pp. 1733, 1735)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-5"
     ],
     "fromRecall": true,
-    "anchor": "p1734",
-    "page": 1734
+    "anchor": "p1733",
+    "page": 1733
   },
   {
     "id": "ch108-study-recall-6",
@@ -15259,21 +15259,20 @@
     "id": "ch108-study-recall-8",
     "chapter": "108",
     "front": "Within what time window do neuraminidase inhibitors (zanamivir and oseltamivir) reduce clinical severity when used as treatment, and what is their approximate prophylactic effectiveness?",
-    "back": "Start within 48 hours of symptom onset to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (p. 1689)",
+    "back": "Start within 48 hours of symptom onset to curb severity (treat severe illness regardless of duration); prophylactic effectiveness is ~70%–90%. (p. 1736; Ch. 105 p. 1689)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p1689",
-    "page": 1689,
-    "readChapter": "105"
+    "anchor": "p1736",
+    "page": 1736
   },
   {
     "id": "ch108-study-recall-9",
     "chapter": "108",
     "front": "Which clinical features help distinguish RSV from influenza in older adults, and how do current adult RSV vaccine recommendations differ from Hazzard?",
-    "back": "RSV shows less fever, more wheezing (82% vs 68%); once unlicensed, a single non-annual vaccine now targets all ≥75 and high-risk 50–74. (p. 1737)",
+    "back": "RSV shows less fever and more wheezing (on examination 82% vs 68% in Walsh 2007); Hazzard lists no licensed vaccine, whereas Israel's Ministry of Health (2026) now advises one dose from age 60 by shared decision, especially with chronic heart or lung disease, frailty, or institutional residence. (p. 1737; Ministry of Health, 2026)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-9"
@@ -15299,7 +15298,7 @@
     "id": "ch108-study-recall-11",
     "chapter": "108",
     "front": "In the Rochester prospective cohorts (Falsey 2005), what proportion of high-risk adults (chronic heart or lung disease) developed RSV, and what fraction were hospitalized?",
-    "back": "10% (56/540; 4%–10% annually) developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (p. 1737)",
+    "back": "10% (56/540; 4%–10% annually) developed RSV, and 16% were hospitalized; chronic heart or lung disease conferred risk regardless of age ≥65. (p. 1737; Falsey 2005)",
     "questionIds": [],
     "recallKeys": [
       "108s:recall-11"
@@ -15767,7 +15766,7 @@
     "id": "ch76-study-recall-17",
     "chapter": "76",
     "front": "Why are heart failure incidence and prevalence rising despite falling coronary and stroke mortality, and what Doppler filling pattern signals advanced disease rather than normal aging?",
-    "back": "Improved survival (60% lower stroke mortality) and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (pp. 1165–1166)",
+    "back": "Improved survival (60% lower stroke mortality) and aging expand HF; restrictive Doppler (tall narrow E, rapid deceleration, A <50% E) marks high diastolic pressure. (pp. 1165–1170)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-17"
@@ -15780,7 +15779,7 @@
     "id": "ch76-study-recall-3",
     "chapter": "76",
     "front": "What are the four principal age-related cardiovascular changes that predispose older adults to heart failure?",
-    "back": "Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit raise HF risk as afterload rises and atrial contraction supplies 30%–40% of EDV. (pp. 1167–1170)",
+    "back": "Beta-receptor desensitization, arterial stiffness, impaired relaxation, mitochondrial ATP deficit raise HF risk as afterload rises and atrial contraction supplies up to 30%–40% of end-diastolic volume. (pp. 1167–1170)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-3"
@@ -15806,7 +15805,7 @@
     "id": "ch76-study-recall-5",
     "chapter": "76",
     "front": "How common is wild-type transthyretin cardiac amyloidosis in hospitalized older adults with thickened-wall HFpEF, what classic extracardiac clue points to it, and what did tafamidis achieve in ATTR-ACT?",
-    "back": "13% prevalence (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (p. 1171)",
+    "back": "13% prevalence (wall >12 mm; bilateral carpal tunnel); tafamidis (80 mg meglumine, 61 mg free acid) cut mortality 29.5% vs 42.9%, CV hospitalizations 32%. (pp. 1171, 1188)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-5"
@@ -15819,7 +15818,7 @@
     "id": "ch76-study-recall-6",
     "chapter": "76",
     "front": "Which physical examination findings are highly specific for heart failure in older adults, and which bedside findings favor HFpEF over HFrEF?",
-    "back": "Pulsus alternans, S3, and JVD (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (p. 1173)",
+    "back": "Pulsus alternans, S3, and JVD (abdominojugular reflux) are specific; HFpEF favors age >70, female, hypertension, preserved PMI, S4, LVH, absent JVD and edema. (pp. 1173–1175)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-6"
@@ -15897,7 +15896,7 @@
     "id": "ch76-study-recall-12",
     "chapter": "76",
     "front": "What serum digoxin target range may be associated with better survival in HFrEF, and what did the overall DIG trial show for mortality and hospitalizations?",
-    "back": "0.5–0.9 ng/mL associates with better survival; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (pp. 1182–1183)",
+    "back": "0.5–0.9 ng/mL may be associated with better survival; DIG cut HF hospitalizations 28% with neutral mortality (34.8% vs 35.1%), and toxicity occurs at therapeutic levels. (pp. 1182–1183)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-12"
@@ -15923,7 +15922,7 @@
     "id": "ch76-study-recall-14",
     "chapter": "76",
     "front": "What did EMPEROR-Preserved show for empagliflozin in HFpEF, and which two foundational drug classes now carry Class I recommendations across all symptomatic HF in the 2026 ESC guideline?",
-    "back": "Empagliflozin cut CV death/hospitalization (HR 0.79, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (p. 1185)",
+    "back": "Empagliflozin cut CV death/hospitalization (HR 0.79, 0.69–0.90; EF >40%) via fewer HF admissions regardless of diabetes; ESC 2026 gives Class I to SGLT2i, MRA. (pp. 1185, 1188)",
     "questionIds": [],
     "recallKeys": [
       "76s:recall-14"
@@ -16352,7 +16351,7 @@
     "id": "ch88-study-recall-2",
     "chapter": "88",
     "front": "How can loss of telomere function promote malignancy, and when does telomere shortening actually begin?",
-    "back": "Telomere loss drives instability and begins at birth (15–20 kb; >1 kb/year early), as unprotected ends cause oncogenic or tumor-suppressor mutations. (p. 1383)",
+    "back": "Telomeres shorten as cells age (in Hazzard, by about 1% a year from age 30), and the loss drives genetic instability, as unprotected ends cause oncogenic or tumor-suppressor mutations (newer data show shortening from early childhood — Frenck 1998). (p. 1383)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-2"
@@ -16365,7 +16364,7 @@
     "id": "ch88-study-recall-3",
     "chapter": "88",
     "front": "Why is cellular senescence called \"antagonistically pleiotropic,\" and what life-expectancy and time-to-benefit thresholds guide cancer screening?",
-    "back": "Senescence halts early tumors yet SASP fuels late cancer; screen only if life expectancy exceeds time to benefit (~10 yr mammography/CRC, >10 yr PSA). (p. 1383)",
+    "back": "Senescence halts early tumors yet SASP fuels late cancer; screen only if life expectancy exceeds time to benefit (~10 yr mammography/colorectal, >10 yr PSA). (p. 1383; Ch. 11 pp. 161–164)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-3"
@@ -16494,8 +16493,8 @@
   {
     "id": "ch88-study-recall-13",
     "chapter": "88",
-    "front": "Which drugs are preferred for refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, and depressed versus non-depressed cancer anorexia?",
-    "back": "Haloperidol (nausea), sertraline/citalopram (depression), mirtazapine (depressed), olanzapine 2.5 mg nightly (non-depressed anorexia), avoiding paroxetine and anticholinergic cardiac/BPH/glaucoma harm. (p. 1391)",
+    "front": "Which drugs fit refractory advanced-cancer nausea, cancer depression with cardiac disease/BPH/glaucoma, depression with poor appetite and sleep, and anorexia without depression?",
+    "back": "Haloperidol (nausea), an SSRI such as sertraline or citalopram (depression), mirtazapine (mood, appetite and sleep together), and low-dose olanzapine 2.5 mg nightly for anorexia without depression, sparing tricyclic cardiac, prostate and glaucoma harm; Beers 2023 adds: avoid paroxetine. (pp. 1391–1392; olanzapine: ASCO 2023)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-13"
@@ -16521,7 +16520,7 @@
     "id": "ch88-study-recall-15",
     "chapter": "88",
     "front": "What accelerated-aging outcomes affect older cancer survivors, and how does caregiver burden impact patients and caregivers?",
-    "back": "Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden raises patient mortality, hospitalizations, and caregiver comorbidities (nearly 40%) and depression. (p. 1393)",
+    "back": "Frailty, MI/CHF, disability, second cancers, poorer QoL; caregiver burden is linked to higher patient mortality and hospitalizations, while caregivers carry comorbidities (nearly 40%) and depression. (p. 1393)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-15"
@@ -17384,7 +17383,7 @@
     "id": "ch73-study-recall-10",
     "chapter": "73",
     "front": "What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?",
-    "back": "Thickened/calcified leaflets without obstruction (jet <2.5 m/s, gradient <25 mm Hg) carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
+    "back": "Thickened/calcified leaflets without significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg) carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-10"
@@ -17488,7 +17487,7 @@
     "id": "ch82-study-recall-7",
     "chapter": "82",
     "front": "Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?",
-    "back": "No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign; sustained proteinuria warrants workup and dialysis planning. (p. 1269)",
+    "back": "No; sustained proteinuria needs a full work-up; transient (<1 g/24 h) or orthostatic is benign; refer at stage 4 CKD (15–29 mL/min/1.73 m²) for complications and replacement-therapy planning. (p. 1269)",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-7"
@@ -17774,7 +17773,7 @@
     "id": "ch53-study-recall-14",
     "chapter": "53",
     "front": "How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?",
-    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (p. 801)",
+    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (p. 801)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-14"
@@ -17787,7 +17786,7 @@
     "id": "ch53-study-recall-15",
     "chapter": "53",
     "front": "How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?",
-    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (p. 800)",
+    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (p. 800)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-15"
@@ -18528,7 +18527,7 @@
     "id": "ch50-study-3",
     "chapter": "50",
     "front": "How do you interpret an SPPB score below 10, and what change is meaningful?",
-    "back": "<10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful; EWGSOP2 ≤8 defines low performance (severe sarcopenia with low strength and muscle quantity/quality). (p. 743)",
+    "back": "<10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful; EWGSOP2 (ch. 49, not this chapter) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality). (p. 743)",
     "questionIds": [],
     "recallKeys": [
       "50s:3"
@@ -18554,7 +18553,7 @@
     "id": "ch50-study-5",
     "chapter": "50",
     "front": "What does a TUG time between 20 and 30 seconds signify?",
-    "back": "Exceeds <20 s community mobility without >30 s dependence; meets fall-risk (≥12 s, >15 s) and severe-sarcopenia (≥20 s) cutoffs, warranting sub-task assessment. (p. 744)",
+    "back": "Exceeds <20 s community mobility without >30 s dependence; it also exceeds current cutoffs (fall risk >15 s, World Falls Guidelines 2022; severe sarcopenia ≥20 s, EWGSOP2), warranting sub-task assessment. (p. 744)",
     "questionIds": [],
     "recallKeys": [
       "50s:5"
@@ -18580,7 +18579,7 @@
     "id": "ch50-study-7",
     "chapter": "50",
     "front": "How is the long-distance corridor walk (LDCW) scored and interpreted?",
-    "back": "Record 2-minute distance and 400-m time on a 20-m course; each extra minute carries a 52% higher mobility-disability rate (HR 1.52), reflecting endurance reserve. (p. 744)",
+    "back": "Record 2-minute distance and 400-m time on a 20-m course; each extra minute is associated with a 52% higher mobility-disability rate, reflecting endurance reserve. (p. 744)",
     "questionIds": [],
     "recallKeys": [
       "50s:7"
@@ -18658,7 +18657,7 @@
     "id": "ch50-study-13",
     "chapter": "50",
     "front": "Which tasks can uncover subclinical loss of mobility reserve when usual walking appears normal?",
-    "back": "30-s single-foot stand, tandem walk, 6-min >450–500 m, dual-tasking, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (p. 749)",
+    "back": "30-s single-foot stand, tandem walk, 6-min >450–500 m, dual-tasking, obstacles, curved paths, and gait variability challenge reserve to unmask subclinical deficits. (p. 749, p. 751)",
     "questionIds": [],
     "recallKeys": [
       "50s:13"
@@ -18775,7 +18774,7 @@
     "id": "ch8-study-7",
     "chapter": "8",
     "front": "What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?",
-    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s (≥12 s) flags fall risk, prompting multifactorial evaluation. (p. 121)",
+    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. (p. 121)",
     "questionIds": [],
     "recallKeys": [
       "8s:7"
@@ -18879,14 +18878,14 @@
     "id": "ch8-study-15",
     "chapter": "8",
     "front": "In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?",
-    "back": "Inpatient geriatric units and preventive home assessments (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (p. 117)",
+    "back": "Inpatient geriatric units and preventive home assessments (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (p. 130)",
     "questionIds": [],
     "recallKeys": [
       "8s:15"
     ],
     "fromRecall": true,
-    "anchor": "p117",
-    "page": 117
+    "anchor": "p130",
+    "page": 130
   },
   {
     "id": "ch9-study-5",
@@ -19609,7 +19608,7 @@
     "id": "ch74-study-recall-3",
     "chapter": "74",
     "front": "How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
-    "back": "Prasugrel contraindicated in stroke/TIA, discouraged ≥75y (5 mg/d DM/MI) or <60 kg; ticagrelor unrestricted. POPular AGE (≥70y): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
+    "back": "Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y (ESC 2023: prior stroke contraindicates prasugrel; 5 mg if <60 kg, or at ≥75y if it must be used). POPular AGE (≥70y, Lancet 2020): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-3"
@@ -19621,8 +19620,8 @@
   {
     "id": "ch74-study-recall-4",
     "chapter": "74",
-    "front": "What are the 2026 ACC/AHA Dyslipidemia LDL-C goals and key older-adult updates from 2025–2026 guidelines and STAREE?",
-    "back": "LDL-C <55/<70/<100 mg/dL (very high-risk, ASCVD/HeFH, severe); PREVENT-ASCVD, Lp(a), statin >75y (≥2.5y); SCORE2-OP, bempedoic acid; STAREE (atorvastatin 40mg): MACE HR 0.70, no disability-free survival. (p. 1141)",
+    "front": "What does Hazzard teach about statins at age ≥75 for secondary versus primary prevention, and what did STAREE add?",
+    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (pp. 1141–1142)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-4"
@@ -19634,8 +19633,8 @@
   {
     "id": "ch74-study-recall-5",
     "chapter": "74",
-    "front": "What are the major Class 1 and Class 2a updates in the 2025 ACC/AHA ACS Guideline relevant to older adults?",
-    "back": "Class 1: transradial access, complete multivessel revascularization, IVUS/OCT, non-statin if LDL-C ≥70mg/dL, ticagrelor monotherapy ≥1mo (cuts bleeding); Class 2a: Impella CP in STEMI shock. (p. 1145)",
+    "front": "What does the ESC 2023 acute coronary syndrome guideline recommend on access, revascularization, and lipids for older adults?",
+    "back": "Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered; LDL-C <1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. (ESC 2023; p. 1145)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-5"
@@ -19648,14 +19647,14 @@
     "id": "ch74-study-recall-6",
     "chapter": "74",
     "front": "Why must creatinine clearance be calculated in every ACS patient aged ≥75 years, and what did GRACE show about renal decline?",
-    "back": "Low muscle mass makes creatinine misleading; CrCl guides renal dosing (enoxaparin daily if <30 mL/min). GRACE: every 10-mL/min drop equaled +10y age for mortality. (p. 1140)",
+    "back": "Low muscle mass makes creatinine misleading; CrCl guides renal dosing. GRACE: every 10-mL/min drop equaled +10y age for in-hospital mortality. (p. 1147)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p1140",
-    "page": 1140
+    "anchor": "p1147",
+    "page": 1147
   },
   {
     "id": "ch74-study-recall-7",
@@ -19674,7 +19673,7 @@
     "id": "ch74-study-recall-8",
     "chapter": "74",
     "front": "Why do older adults delay seeking emergency care for myocardial infarction?",
-    "back": "Angina perception takes >2× longer (>70y) and dyspnea/atypical symptoms predominate, so over two-thirds aged >65y miss the 6-hour emergency care window. (p. 1136)",
+    "back": "Angina perception takes >2× longer (>70y) and anginal equivalents (dyspnea, fatigue) are often misread as aging, so over two-thirds aged >65y miss the 6-hour emergency care window. (p. 1136)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-8"
@@ -19712,8 +19711,8 @@
   {
     "id": "ch74-study-recall-11",
     "chapter": "74",
-    "front": "What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years?",
-    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min. (p. 1140)",
+    "front": "What enoxaparin dose adjustment applies to STEMI patients aged ≥75 years who receive fibrinolysis?",
+    "back": "Omit IV bolus; give 0.75 mg/kg SC q12h (max 75 mg first 2 doses), or 1 mg/kg SC daily if CrCl <30 mL/min (enoxaparin EU summary of product characteristics; ESC 2023); Hazzard warns that renal clearance invites LMWH overdosing and bleeding. (p. 1140)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-11"
@@ -19739,7 +19738,7 @@
     "id": "ch74-study-recall-13",
     "chapter": "74",
     "front": "What did TACTICS-TIMI 18 versus SENIOR-RITA show for early invasive management in older NSTEMI patients?",
-    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
+    "back": "TACTICS-TIMI 18 (≤48h) cut 30-day death/MI by 44% (≥65y) and 56% (>75y); SENIOR-RITA (≥75y, 4.1y; current practice) was neutral (25.6% vs 26.3%) with fewer MIs/revascularizations. (p. 1144)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-13"
@@ -19752,14 +19751,14 @@
     "id": "ch74-study-recall-14",
     "chapter": "74",
     "front": "Which stable ischemic heart disease indications favor CABG, and what did ISCHEMIA show?",
-    "back": "CABG: left main CAD, LVEF <35% (viable), or diabetic multivessel disease; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (p. 1144)",
+    "back": "CABG: left main CAD, LVEF <35% (viable), or diabetic multivessel disease; ISCHEMIA (LVEF ≥35%) showed no mortality/CV benefit over medical therapy, but relieved angina. (p. 1138, p. 1144)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p1144",
-    "page": 1144
+    "anchor": "p1138",
+    "page": 1138
   },
   {
     "id": "ch74-study-recall-15",
@@ -19778,7 +19777,7 @@
     "id": "ch89-study-recall-1",
     "chapter": "89",
     "front": "When should screening mammography be considered in women aged 75 and older?",
-    "back": "Screen annually or biennially if life expectancy exceeds 10 years; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (p. 1397)",
+    "back": "Screen annually or biennially if life expectancy is at least 10 years; at 5 to 10 years, mortality benefit is unlikely, so use shared decision-making. (p. 1397)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-1"
@@ -19817,7 +19816,7 @@
     "id": "ch89-study-recall-4",
     "chapter": "89",
     "front": "In which older women is it generally acceptable to omit axillary assessment?",
-    "back": "Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy (or conserved postmenopausal ≥50, negative ultrasound, grade 1–2, HR+/HER2−). (p. 1400)",
+    "back": "Women ≥70 with ≤2 cm, clinically node-negative, ER+ cancer taking ≥5 years endocrine therapy (ASCO 2025 adds: breast conservation, postmenopausal ≥50, negative axillary ultrasound, grade 1–2, HR+/HER2−). (p. 1400)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-4"
@@ -19869,7 +19868,7 @@
     "id": "ch89-study-recall-8",
     "chapter": "89",
     "front": "What are the listed toxicities of trastuzumab, and how is the heart monitored?",
-    "back": "Cardiomyopathy and infusion reactions; assess left ventricular ejection fraction before starting and regularly (every 3 months) during treatment, most carefully after anthracyclines. (p. 1404)",
+    "back": "Cardiomyopathy and infusion reactions; cardiac toxicity is commonest after anthracyclines; the label adds ejection fraction checks before starting and every 3 months. (p. 1404)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-8"
@@ -19947,7 +19946,7 @@
     "id": "ch89-study-recall-14",
     "chapter": "89",
     "front": "A man with ER-positive breast cancer cannot take tamoxifen because of a previous pulmonary embolism. What adjuvant endocrine therapy fits?",
-    "back": "An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist); an AI alone is insufficient, and tamoxifen remains preferred when it can be given. (p. 1406)",
+    "back": "An aromatase inhibitor plus gonadal suppression (GnRH agonist or antagonist) per ASCO 2020; an aromatase inhibitor alone is insufficient, and Hazzard keeps tamoxifen as the preferred agent when it can be given. (p. 1406)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-14"
@@ -20246,7 +20245,7 @@
     "id": "ch31-study-7",
     "chapter": "31",
     "front": "How do food consistency and timing distinguish mechanical from neuromuscular esophageal dysphagia, and which antibody test comes first when fatigable chewing and diplopia are present?",
-    "back": "Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (p. 446)",
+    "back": "Solids only suggest mechanical; solids and liquids, neuromuscular; order AChR antibodies first (intermittent ring, progressive stricture/carcinoma; positive in 85% generalized, 50% ocular MG). (p. 446; Harrison 22e, p. 3627)",
     "questionIds": [],
     "recallKeys": [
       "31s:7"
@@ -20311,7 +20310,7 @@
     "id": "ch31-study-12",
     "chapter": "31",
     "front": "How are drink and food textures named today instead of \"nectar-thick\" and \"honey-thick\"?",
-    "back": "International Dysphagia Diet Standardisation Initiative (IDDSI) levels 0–7: drinks span 0–4 and foods 3–7 (liquidized, pureed, minced/moist, soft/bite-sized, regular) on one continuum. (p450)",
+    "back": "International Dysphagia Diet Standardisation Initiative (IDDSI) levels 0–7: drinks span 0–4 and foods 3–7 (liquidized, pureed, minced/moist, soft/bite-sized, regular) on one continuum. (p450; IDDSI, Israel Ministry of Health 2021)",
     "questionIds": [],
     "recallKeys": [
       "31s:12"
@@ -20350,14 +20349,14 @@
     "id": "ch31-study-15",
     "chapter": "31",
     "front": "What risks do nasogastric and gastrostomy tubes carry, and what does the evidence show in advanced dementia?",
-    "back": "NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; neither prolongs dementia survival; both worsen diarrhea and ulcers without stopping aspiration; use careful hand feeding. (p. 444)",
+    "back": "NG risks agitation, nasal/sinus infection; gastrostomy, cellulitis/fasciitis/bacteremia; no evidence either prolongs dementia survival; both raise diarrhea and pressure-ulcer risk without stopping aspiration; use careful hand feeding. (p. 451)",
     "questionIds": [],
     "recallKeys": [
       "31s:15"
     ],
     "fromRecall": true,
-    "anchor": "p444",
-    "page": 444
+    "anchor": "p451",
+    "page": 451
   },
   {
     "id": "ch85-study-1",
@@ -21039,7 +21038,7 @@
     "id": "ch107-study-17",
     "chapter": "107",
     "front": "Why is oral valacyclovir wrong for disseminated zoster in an immunocompromised host?",
-    "back": "Efficacy and safety are unestablished for disseminated or immunocompromised zoster; reserve oral therapy for mild transient immunosuppression or step-down after IV acyclovir. (Table 107-1, p. 1727; IDSA 2014; valacyclovir label)",
+    "back": "Efficacy and safety are unestablished for disseminated or immunocompromised zoster; reserve oral therapy for mild or low-risk immune compromise, or step-down after starting with IV acyclovir. (Table 107-1, p. 1727; Harrison 22e, p. 1507; valacyclovir label)",
     "questionIds": [],
     "recallKeys": [
       "107s:17"
@@ -21052,7 +21051,7 @@
     "id": "ch107-study-18",
     "chapter": "107",
     "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses 2–6 months apart from age 18 for high-risk immunocompromised adults (or ≥50 routinely), shortened to 4 weeks pre-immunosuppression to build timely protection. (p. 1730)",
+    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
@@ -21064,8 +21063,8 @@
   {
     "id": "ch107-study-19",
     "chapter": "107",
-    "front": "What efficacy did RZV show by age, and what does the book's efficacy chart misprint?",
-    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the adjuvanted vaccine preserves >91% protection even despite age-related immunosenescence. (pp. 1728–1729; Shingrix label, 2026)",
+    "front": "What efficacy did RZV show by age?",
+    "back": "96.6% (50–59), 97.4% (60–69), 91.3% (70–79), and 91.4% (≥80); the adjuvanted vaccine keeps >91% protection even in the oldest groups, despite age-related immunosenescence. (pp. 1728–1729; Shingrix EU summary of product characteristics)",
     "questionIds": [],
     "recallKeys": [
       "107s:19"
@@ -21365,7 +21364,7 @@
     "id": "ch93-study-recall-14",
     "chapter": "93",
     "front": "What proportion of melanomas arise de novo versus from preexisting nevi, and what are the standard wide-excision margins by Breslow depth?",
-    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464)",
+    "back": "~Two-thirds arise de novo, one-third from nevi; margins: 0.5–1.0 cm (in situ), 1 cm (≤1.0 mm), 1–2 cm (>1.0–2.0 mm), 2 cm (>2.0 mm). (p. 1464; margins: NCCN; Harrison 22e, p. 603)",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-14"
@@ -21378,7 +21377,7 @@
     "id": "ch93-study-recall-15",
     "chapter": "93",
     "front": "What virus is found in 80% of Merkel cell carcinomas, and how common is occult nodal metastasis even in small primary lesions?",
-    "back": "Merkel cell polyomavirus (MCPyV) occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity), warranting SLNB. (p. 1469)",
+    "back": "Merkel cell polyomavirus (MCPyV) occurs in 8 of 10 cases; even small primaries carry ≥15%–20% occult regional nodal spread (25% SLN positivity in Harrison 22e, p. 606), warranting SLNB. (pp. 1469–1470)",
     "questionIds": [],
     "recallKeys": [
       "93s:recall-15"
@@ -21404,14 +21403,14 @@
     "id": "ch78-study-recall-2",
     "chapter": "78",
     "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?",
-    "back": "ABI ≤0.90 abnormal, 0.91–0.99 borderline, 1.00–1.40 normal, >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in any heart failure (PDE-III inhibitor; ≤50% walking gain). (p. 1210)",
+    "back": "ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure (PDE-III inhibitor; ≤50% walking gain). (ESC 2024; cilostazol EU product information; Hazzard advises only caution in heart failure, p. 1211)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-2"
     ],
     "fromRecall": true,
-    "anchor": "p1210",
-    "page": 1210
+    "anchor": "p1211",
+    "page": 1211
   },
   {
     "id": "ch78-study-recall-3",
@@ -21430,7 +21429,7 @@
     "id": "ch78-study-recall-4",
     "chapter": "78",
     "front": "What are the surveillance intervals and elective repair thresholds for an asymptomatic AAA, and what overrides routine surveillance?",
-    "back": "Surveil 3.0–3.9 cm q3y, 4.0–4.9/4.0–4.4 q12mo, 5.0–5.4/≥4.5 q6mo (men/women, ACC/AHA); repair ≥5.5/≥5.0 or ≥0.5 cm/6mo; symptoms require prompt imaging (rupture risk). (p. 1215)",
+    "back": "Surveil 3.0–3.9 cm every 3 years, 4.0–4.9 cm yearly, 5.0–5.4 cm every 6 months; repair >5.5 cm (men), >5.0 cm (women) or growth >0.5 cm in 6 months; any possibly related symptom prompts repeat imaging (ESC 2024 repairs at ≥5.5 cm in men and ≥5.0 cm in women; the 2022 American aortic guideline scans women 6-monthly from 4.5 cm). (p. 1215)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-4"
@@ -21443,7 +21442,7 @@
     "id": "ch78-study-recall-5",
     "chapter": "78",
     "front": "What reflux duration is significant on venous duplex, and how should a venous stasis ulcer with superficial reflux be treated?",
-    "back": "Reflux ≥0.5 s is significant; confirm arterial perfusion, apply 30–40 mm Hg compression, elevation, and early endovenous ablation, speeding healing and extending ulcer-free time. (p. 1217)",
+    "back": "Reflux ≥0.5 s is significant; confirm arterial perfusion, apply compression and elevation, and offer early endovenous ablation, speeding healing and extending ulcer-free time. (p. 1217)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-5"
@@ -21534,7 +21533,7 @@
     "id": "ch78-study-recall-12",
     "chapter": "78",
     "front": "How does annual AAA rupture risk escalate from <4 cm to ≥7 cm?",
-    "back": "Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, ≥7.0 cm 30%/yr as wall tension escalates exponentially. (p. 1215)",
+    "back": "Annual rupture risk: <4 cm 0%–0.5%, 4.0–4.9 cm 0.5%–1.5%, 5.0–5.9 cm 1%–11%, 6.0–6.9 cm 11%–22%, >7.0 cm 30%/yr as wall tension escalates exponentially. (p. 1215)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-12"
@@ -21547,7 +21546,7 @@
     "id": "ch78-study-recall-13",
     "chapter": "78",
     "front": "How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?",
-    "back": "Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery (similar long-term survival/QoL); surveil endoleaks (1-mo CT, annual DUS). (p. 1215)",
+    "back": "Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery (similar long-term survival and quality of life); Hazzard prefers duplex follow-up whenever feasible. (p. 1215; Harrison 22e, p. 2169 for the rupture figure)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-13"
@@ -21573,7 +21572,7 @@
     "id": "ch78-study-recall-15",
     "chapter": "78",
     "front": "What graduated compression pressures are prescribed for varicose veins versus venous ulcers, and what must be verified first?",
-    "back": "20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first to prevent ischemia. (p. 1217)",
+    "back": "20–30 mm Hg for varicose veins, 30–40 mm Hg for active ulcers (~90% heal); verify arterial perfusion (pulses/ABI) first to prevent ischemia. (Harrison 22e, p. 2181 for the pressures; p. 1217)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-15"
@@ -22070,7 +22069,7 @@
     "id": "ch90-study-3",
     "chapter": "90",
     "front": "How do active surveillance and watchful waiting differ?",
-    "back": "Active surveillance uses scheduled testing for curative intent (PSA, exam, MRI, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (p. 1414)",
+    "back": "Active surveillance uses scheduled testing for curative intent (PSA, rectal exam, biopsy); watchful waiting omits testing and palliates symptoms if they develop. (p. 1414)",
     "questionIds": [],
     "recallKeys": [
       "90s:3"
@@ -22135,7 +22134,7 @@
     "id": "ch90-study-8",
     "chapter": "90",
     "front": "What is the therapeutic aim of ADT in advanced hormone-sensitive disease?",
-    "back": "Suppress testosterone-driven tumor growth via medical or surgical castration to palliate symptoms; fit metastatic patients add an androgen-receptor pathway inhibitor. (p. 1416)",
+    "back": "Suppress testosterone-driven tumor growth via medical or surgical castration to palliate symptoms; current practice adds an androgen-receptor pathway inhibitor in fit metastatic patients. (p. 1416)",
     "questionIds": [],
     "recallKeys": [
       "90s:8"
@@ -22148,7 +22147,7 @@
     "id": "ch90-study-9",
     "chapter": "90",
     "front": "Why cover an LHRH agonist with an antiandrogen in metastatic disease?",
-    "back": "Prevent flare from initial testosterone surge (7–10 days prior, 30+ days total); use degarelix, relugolix, or orchiectomy if cord compression or obstruction impends. (p. 1416)",
+    "back": "Prevent flare from initial testosterone surge (7–10 days prior, 30+ days total); current practice uses an LHRH antagonist (degarelix, relugolix) or orchiectomy if cord compression or obstruction impends. (p. 1416)",
     "questionIds": [],
     "recallKeys": [
       "90s:9"
@@ -22200,7 +22199,7 @@
     "id": "ch90-study-13",
     "chapter": "90",
     "front": "What does denosumab target, and what outcome did the comparison assess?",
-    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; noninferior to zoledronic acid, delaying first events longer with similar survival. (p. 1418)",
+    "back": "RANK ligand; skeletal-related event prevention in metastatic castration-resistant disease; superior to zoledronic acid in delaying the first event (Hazzard says noninferior), with similar survival. (p. 1418; Fizazi, Lancet 2011)",
     "questionIds": [],
     "recallKeys": [
       "90s:13"
@@ -22239,7 +22238,7 @@
     "id": "ch90-study-16",
     "chapter": "90",
     "front": "Can denosumab be given safely to a man with bone metastases and a creatinine clearance below 30 mL/min?",
-    "back": "No; CrCl below 30 mL/min risks severe, fatal hypocalcemia (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (p. 1418)",
+    "back": "Hazzard says it can be used safely in renal insufficiency, but the label warns that creatinine clearance below 30 mL/min risks severe, fatal hypocalcemia (also dialysis). If used, correct hypocalcemia first, supplement calcium/vitamin D, and monitor calcium early. (p. 1418)",
     "questionIds": [],
     "recallKeys": [
       "90s:16"
@@ -23006,7 +23005,7 @@
     "id": "ch38-study-13",
     "chapter": "38",
     "front": "How is nocturnal polyuria defined in older adults, and what non-prostate causes must be evaluated before escalating BPH therapy?",
-    "back": "≥33% (EAU >33%) of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
+    "back": ">33% of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
     "questionIds": [],
     "recallKeys": [
       "38s:13"
@@ -24256,7 +24255,7 @@
     "id": "ch94-study-recall-15",
     "chapter": "94",
     "front": "What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?",
-    "back": "Ferritin <45 ng/mL (45–70 µg/L older adults) diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (p. 1480)",
+    "back": "Ferritin <30 ng/mL diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (p. 1480).",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-15"
@@ -24295,7 +24294,7 @@
     "id": "ch100-study-recall-3",
     "chapter": "100",
     "front": "How do you distinguish corticosteroid myopathy from active inflammatory myositis relapse, and how is colchicine myopathy prevented?",
-    "back": "Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria >6%; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (p. 1597)",
+    "back": "Steroid myopathy has normal CK, noninflammatory EMG, type II/IIb atrophy, 24-h creatinuria >6%; prevent colchicine vacuolar myopathy (microtubule disruption) via renal dose adjustment. (pp. 1597–1598)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-3"
@@ -24308,7 +24307,7 @@
     "id": "ch100-study-recall-4",
     "chapter": "100",
     "front": "How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?",
-    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed (15–25 mg/day); add tocilizumab/sarilumab or upadacitinib (GCA). (p. 1601)",
+    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed in most (15–25 mg/day); add an IL-6 receptor inhibitor (PMR, GCA) or upadacitinib (GCA). Hazzard itself gives PMR 12.5–25 mg/day and GCA 1 mg/kg. (pp. 1601, 1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-4"
@@ -24360,7 +24359,7 @@
     "id": "ch100-study-recall-8",
     "chapter": "100",
     "front": "How do anti-Jo-1 versus anti-PL-7/PL-12 differ in antisynthetase syndrome (ASyS)?",
-    "back": "Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD, lowering 5-year survival (~90% vs 75% non-Jo-1). (p. 1592)",
+    "back": "Anti-Jo-1 (15%–20% of IIMs) causes more prominent myositis, whereas anti-PL-7/PL-12 cause more prevalent, severe ILD, and coexisting ILD worsens survival. (pp. 1592–1594)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-8"
@@ -24399,7 +24398,7 @@
     "id": "ch100-study-recall-11",
     "chapter": "100",
     "front": "How do hypothyroid and hyperthyroid myopathy differ on serum CK, and what distinguishes oculopharyngeal muscular dystrophy (OPMD)?",
-    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; AD OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (pp. 1596–1597)",
+    "back": "Hypothyroid myopathy usually raises CK (pseudomyotonia), whereas hyperthyroid CK is paradoxically normal/minimal; autosomal dominant OPMD (PABPN1, 5th–6th decade) causes ptosis/dysphagia before limb weakness. (pp. 1596, 1599)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-11"
@@ -24425,7 +24424,7 @@
     "id": "ch100-study-recall-13",
     "chapter": "100",
     "front": "What are the mandatory entry criteria and score thresholds of the 2012 EULAR/ACR PMR classification criteria?",
-    "back": "Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no US) or ≥5/8 (US) (stiffness >45min +2, hip +1, RF/CCP− +2, other-joints− +1). (pp. 1601–1602)",
+    "back": "Mandatory: age ≥50, bilateral shoulder aching, abnormal ESR/CRP; ≥4/6 (no ultrasound) or ≥5/8 (with ultrasound) (stiffness >45min +2, hip +1, RF/CCP− +2, other-joints− +1). (pp. 1601–1602)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-13"
@@ -24451,7 +24450,7 @@
     "id": "ch100-study-recall-15",
     "chapter": "100",
     "front": "What are the 1990 ACR GCA criteria, what temporal artery biopsy length is needed, and how do standard initial steroids differ from dosing for active visual symptoms?",
-    "back": "≥3/5: age ≥50, new headache, TA tenderness/low pulse, ESR ≥50, abnormal biopsy (≥1cm/>2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (pp. 1604–1605)",
+    "back": "≥3/5: age ≥50, new headache, temporal artery tenderness/low pulse, ESR ≥50, abnormal biopsy (≥1cm/>2cm ideal); prednisone 1mg/kg (40–60mg/d) vs IV methylprednisolone 15mg/kg (1,000mg/d) for visual symptoms. (pp. 1604–1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-15"
@@ -24659,7 +24658,7 @@
     "id": "ch91-study-1",
     "chapter": "91",
     "front": "What did NLST and NELSON show, and who qualifies for low-dose CT screening in Israel?",
-    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel MoH screens ages 60–74, ≥20 pack-years, current or quit ≤15y (2y repeat). (p. 1422)",
+    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (p. 1422)",
     "questionIds": [],
     "recallKeys": [
       "91s:1"
@@ -24698,7 +24697,7 @@
     "id": "ch91-study-4",
     "chapter": "91",
     "front": "How is a diagnostic tissue sampling route selected, and what is the rule for a negative pleural cytology?",
-    "back": "Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology never excludes malignancy—repeat tap or thoracoscopy. (p. 1424)",
+    "back": "Use the least invasive, highest-yield biopsy preserving NGS/PD-L1 tissue (central bronchoscopy, peripheral TTNA/EBUS, nodal EBUS); one negative cytology does not exclude pleural involvement—repeat tap or thoracoscopy. (p. 1424)",
     "questionIds": [],
     "recallKeys": [
       "91s:4"
@@ -24750,7 +24749,7 @@
     "id": "ch91-study-8",
     "chapter": "91",
     "front": "What is the geriatric trade-off of concurrent chemoradiation in unresectable stage III NSCLC, and how do PACIFIC and LAURA guide consolidation?",
-    "back": "Concurrent CRT improves survival (≥70) despite esophagitis/neutropenia; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (p. 1426)",
+    "back": "Concurrent CRT can still help select fit adults ≥70 (subset analyses) despite esophagitis/neutropenia; consolidate 12-mo durvalumab (PACIFIC mOS 47.5 vs 29.1) or EGFR+ osimertinib (LAURA PFS 39.1 vs 5.6 mo). (p. 1426)",
     "questionIds": [],
     "recallKeys": [
       "91s:8"
@@ -24763,7 +24762,7 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Matched targeted therapy beats chemo/ICI regardless of PD-L1; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (p. 1425)",
+    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; osimertinib boosts EGFR+ OS: FLAURA (38.6 vs 31.8 mo), ADAURA (85% vs 73% 5-yr); monitor pneumonitis/cardiomyopathy/QTc. (p. 1425)",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
@@ -24815,7 +24814,7 @@
     "id": "ch91-study-13",
     "chapter": "91",
     "front": "When can carboplatin replace cisplatin in SCLC, what guides PCI in older adults, and how is relapsed SCLC treated?",
-    "back": "Substitute carboplatin if cisplatin-intolerant; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum, ≤3 mo uses tarlatamab (13.6 vs 8.3 mo). (p. 1431)",
+    "back": "Substitute carboplatin if cisplatin-intolerant; LS-SCLC PCI (+5.4% 3y OS) risks MCI neurotoxicity; relapse >3 mo reuses platinum; after platinum failure tarlatamab beat chemotherapy (DeLLphi-304: 13.6 vs 8.3 mo). (p. 1431)",
     "questionIds": [],
     "recallKeys": [
       "91s:13"
@@ -24854,14 +24853,14 @@
     "id": "ch66-study-1",
     "chapter": "66",
     "front": "What should be established before labeling new psychosis as primary?",
-    "back": "Establish baseline, time course, medical/substance exposures, mood, and cognition via collateral history, because delirium and secondary causes must be excluded first. (p. 1025)",
+    "back": "Establish baseline, time course, medical/substance exposures, mood, and cognition via collateral history, because delirium and secondary causes must be excluded first. (p. 1027)",
     "questionIds": [],
     "recallKeys": [
       "66s:1"
     ],
     "fromRecall": true,
-    "anchor": "p1025",
-    "page": 1025
+    "anchor": "p1027",
+    "page": 1027
   },
   {
     "id": "ch66-study-2",
@@ -24880,33 +24879,33 @@
     "id": "ch66-study-3",
     "chapter": "66",
     "front": "Why is an antipsychotic decision particularly consequential in dementia?",
-    "back": "Antipsychotics carry boxed warnings for mortality and cerebrovascular events plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (p. 1027)",
+    "back": "Antipsychotics carry boxed warnings for mortality and cerebrovascular events plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (p. 1028)",
     "questionIds": [],
     "recallKeys": [
       "66s:3"
     ],
     "fromRecall": true,
-    "anchor": "p1027",
-    "page": 1027
+    "anchor": "p1028",
+    "page": 1028
   },
   {
     "id": "ch66-study-4",
     "chapter": "66",
     "front": "What should an interview cover when suicide risk is suspected?",
-    "back": "Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports; direct inquiry clarifies risk without increasing suicidal ideation. (p. 1029)",
+    "back": "Ask directly about thoughts, intent, plans, preparation, means, prior attempts, and supports; direct inquiry clarifies risk without increasing suicidal ideation. (p. 1030)",
     "questionIds": [],
     "recallKeys": [
       "66s:4"
     ],
     "fromRecall": true,
-    "anchor": "p1029",
-    "page": 1029
+    "anchor": "p1030",
+    "page": 1030
   },
   {
     "id": "ch66-study-5",
     "chapter": "66",
     "front": "What response is appropriate to high acute suicide risk?",
-    "back": "Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning (not no-suicide contracts), engaging supports to secure immediate safety. (p. 1030)",
+    "back": "Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning, engaging supports to secure immediate safety. (p. 1030)",
     "questionIds": [],
     "recallKeys": [
       "66s:5"
@@ -24919,7 +24918,7 @@
     "id": "ch66-study-6",
     "chapter": "66",
     "front": "What symptom distinguishes generalized anxiety from ordinary transient concern?",
-    "back": "Persistent, excessive, uncontrollable worry for ≥6 months plus ≥3 of 6 somatic/cognitive symptoms, distinguishing generalized anxiety by impairing daily functioning. (p. 1032)",
+    "back": "Excessive, uncontrollable, often irrational worry for ≥6 months about a broad range of life circumstances, with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning. (p. 1032)",
     "questionIds": [],
     "recallKeys": [
       "66s:6"
@@ -24932,27 +24931,27 @@
     "id": "ch66-study-7",
     "chapter": "66",
     "front": "Why investigate physical causes of newly appearing panic symptoms in late life?",
-    "back": "Panic disorder rarely begins after age 65, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (p. 1032)",
+    "back": "Panic disorder rarely begins after age 65, so new late-life panic attacks strongly suggest underlying cardiopulmonary, neurologic, or medication/substance causes. (p. 1033)",
     "questionIds": [],
     "recallKeys": [
       "66s:7"
     ],
     "fromRecall": true,
-    "anchor": "p1032",
-    "page": 1032
+    "anchor": "p1033",
+    "page": 1033
   },
   {
     "id": "ch66-study-8",
     "chapter": "66",
     "front": "Which medication class is the cornerstone pharmacotherapy for persistent generalized anxiety in an older adult after limited psychotherapy benefit?",
-    "back": "An SSRI or SNRI (e.g. citalopram ≤20 mg/day over age 65) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p. 1033)",
+    "back": "An SSRI or SNRI (e.g. citalopram ≤20 mg/day) alongside ongoing psychotherapy, offering better safety and tolerability after excluding aggravating drugs. (p. 1034)",
     "questionIds": [],
     "recallKeys": [
       "66s:8"
     ],
     "fromRecall": true,
-    "anchor": "p1033",
-    "page": 1033
+    "anchor": "p1034",
+    "page": 1034
   },
   {
     "id": "ch66-study-9",
@@ -24971,7 +24970,7 @@
     "id": "ch66-study-10",
     "chapter": "66",
     "front": "How does the chapter approach initial anxiolytic dosing in older adults?",
-    "back": "Start at half the younger-adult dose (citalopram ≤20 mg/day >65; escitalopram 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (p. 1034)",
+    "back": "Start at half the younger-adult dose (Chapter 60 caps citalopram at 20 mg/day and escitalopram at 10 mg/day), monitoring sodium to avoid toxicity and SIADH. (p. 1034)",
     "questionIds": [],
     "recallKeys": [
       "66s:10"
@@ -25010,14 +25009,14 @@
     "id": "ch66-study-13",
     "chapter": "66",
     "front": "Which approaches have a durable role in insomnia management?",
-    "back": "First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes, avoiding Z-drugs because behavioral care gives durable sleep without sedative harms. (p. 1034)",
+    "back": "First-line CBT-I and addressing perpetuating medical/drug or primary sleep causes, weighing Z-drug fall and cognitive risks, because behavioral care gives durable sleep without sedative harms. (p. 1036)",
     "questionIds": [],
     "recallKeys": [
       "66s:13"
     ],
     "fromRecall": true,
-    "anchor": "p1034",
-    "page": 1034
+    "anchor": "p1036",
+    "page": 1036
   },
   {
     "id": "ch66-study-14",
@@ -25036,14 +25035,14 @@
     "id": "ch66-study-15",
     "chapter": "66",
     "front": "What can successful aging mean in someone with chronic psychiatric illness?",
-    "back": "Resilience, adaptation, optimism, social participation, and functional or symptomatic gains can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (p. 1040)",
+    "back": "Resilience, adaptation, optimism, social participation, and functional or symptomatic gains can coexist with chronic diagnosis, reflecting better adherence and occasional sustained remission. (p. 1041)",
     "questionIds": [],
     "recallKeys": [
       "66s:15"
     ],
     "fromRecall": true,
-    "anchor": "p1040",
-    "page": 1040
+    "anchor": "p1041",
+    "page": 1041
   },
   {
     "id": "ch48-study-1",
@@ -25465,7 +25464,7 @@
     "id": "ch7-study-3",
     "chapter": "7",
     "front": "Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?",
-    "back": "Up to ~70% (70.3%) lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (p. 111)",
+    "back": "About 70% lack capacity, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
     "questionIds": [],
     "recallKeys": [
       "7s:3"
@@ -25529,7 +25528,7 @@
   {
     "id": "ch7-study-8",
     "chapter": "7",
-    "front": "What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?",
+    "front": "What is it called when a clinician puts a smorgasbord of options in front of a patient and tells them to choose?",
     "back": "Patient abandonment; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (p. 113)",
     "questionIds": [],
     "recallKeys": [
@@ -25582,7 +25581,7 @@
     "id": "ch7-study-12",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?",
-    "back": "Incurable ≤6-month prognosis plus incapacity; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (p. 111)",
+    "back": "Incurable ≤6-month prognosis plus incapacity; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (Dying Patient Act; see also p. 111)",
     "questionIds": [],
     "recallKeys": [
       "7s:12"
@@ -25595,7 +25594,7 @@
     "id": "ch7-study-13",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?",
-    "back": "Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish, continuing fluids unless harmful. (p. 113)",
+    "back": "Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish, continuing fluids unless harmful. (Dying Patient Act; see also p. 113)",
     "questionIds": [],
     "recallKeys": [
       "7s:13"
@@ -25608,7 +25607,7 @@
     "id": "ch7-study-14",
     "chapter": "7",
     "front": "Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?",
-    "back": "Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted. Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (p. 111)",
+    "back": "Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted. Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (Dying Patient Act; see also p. 111)",
     "questionIds": [],
     "recallKeys": [
       "7s:14"
@@ -25621,20 +25620,20 @@
     "id": "ch7-study-15",
     "chapter": "7",
     "front": "In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?",
-    "back": "Non-terminal incapacity; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (p. 113)",
+    "back": "Non-terminal incapacity; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (Enduring Power of Attorney; see also p. 114)",
     "questionIds": [],
     "recallKeys": [
       "7s:15"
     ],
     "fromRecall": true,
-    "anchor": "p113",
-    "page": 113
+    "anchor": "p114",
+    "page": 114
   },
   {
     "id": "ch23-study-1",
     "chapter": "23",
     "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
-    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, now advising less alcohol given comorbidities or interacting drugs. (p. 317)",
+    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, with none at all given interacting drugs or certain illnesses; Israel now advises older adults to avoid alcohol. (p. 317)",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
@@ -25673,14 +25672,14 @@
     "id": "ch23-study-4",
     "chapter": "23",
     "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
-    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 318)",
+    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 319)",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
     ],
     "fromRecall": true,
-    "anchor": "p318",
-    "page": 318
+    "anchor": "p319",
+    "page": 319
   },
   {
     "id": "ch23-study-5",
@@ -25699,7 +25698,7 @@
     "id": "ch23-study-6",
     "chapter": "23",
     "front": "Which alcohol screens are suited to older adults, and what are their key cutoffs?",
-    "back": "AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3; ≥4 men/≥3 women), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET; CARET flags comorbidities, interacting drugs, and risky behaviors. (p. 322)",
+    "back": "AUDIT (≥5 older; ≥8 AUD), AUDIT-C (≥3), MAST-G (≥5/24; SMAST-G ≥2/10), and CARET; CARET flags comorbidities, interacting drugs, and risky behaviors. (p. 322)",
     "questionIds": [],
     "recallKeys": [
       "23s:6"
@@ -25751,7 +25750,7 @@
     "id": "ch23-study-10",
     "chapter": "23",
     "front": "Which AUD medication precipitates opioid withdrawal, and what opioid-free interval is required?",
-    "back": "Naltrexone; requires ≥7–10 opioid-free days (up to 14 after methadone/buprenorphine) because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (p. 324)",
+    "back": "Naltrexone; requires ≥7–10 opioid-free days because opioid antagonism precipitates withdrawal; avoid in acute hepatitis or decompensated cirrhosis. (p. 324)",
     "questionIds": [],
     "recallKeys": [
       "23s:10"
@@ -25777,14 +25776,14 @@
     "id": "ch23-study-12",
     "chapter": "23",
     "front": "Which organ function guides acamprosate dosing, and what are the exact renal cutoffs?",
-    "back": "Renal function (CrCl): 666 mg TID (>50 mL/min), 333 mg TID (>30–50), contraindicated ≤30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (p. 324)",
+    "back": "Renal function (CrCl): 666 mg TID, 333 mg TID at 30–50 mL/min, avoid below 30 mL/min; safe in liver disease/opioids, but TID challenges adherence. (p. 325)",
     "questionIds": [],
     "recallKeys": [
       "23s:12"
     ],
     "fromRecall": true,
-    "anchor": "p324",
-    "page": 324
+    "anchor": "p325",
+    "page": 325
   },
   {
     "id": "ch23-study-13",
@@ -25803,14 +25802,14 @@
     "id": "ch23-study-14",
     "chapter": "23",
     "front": "How do methadone, buprenorphine–naloxone, and naltrexone differ for OUD, and why may buprenorphine be safer in older adults?",
-    "back": "Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (p. 325)",
+    "back": "Methadone full agonist, buprenorphine–naloxone (4:1) partial agonist, naltrexone antagonist; buprenorphine has a respiratory-depression ceiling, lower arrhythmia/QTc risk, and no renal adjustment. (p. 326)",
     "questionIds": [],
     "recallKeys": [
       "23s:14"
     ],
     "fromRecall": true,
-    "anchor": "p325",
-    "page": 325
+    "anchor": "p326",
+    "page": 326
   },
   {
     "id": "ch23-study-15",
@@ -25972,7 +25971,7 @@
     "id": "ch36-study-12",
     "chapter": "36",
     "front": "What distinction does the book make about systemic hormone use after 65?",
-    "back": "New starts are contraindicated, while earlier therapy may continue individually; starting after 60 or over 10 years postmenopause worsens benefit-risk, requiring periodic reassessment. (p. 540)",
+    "back": "New starts are contraindicated, while earlier therapy may continue individually at the lowest effective dose, never for disease prevention; current practice instead individualizes starts after 60 or over 10 years past menopause. (p. 540)",
     "questionIds": [],
     "recallKeys": [
       "36s:12"
@@ -26011,7 +26010,7 @@
     "id": "ch36-study-15",
     "chapter": "36",
     "front": "Who may need closer follow-up after pessary fitting?",
-    "back": "Those with limited mobility, impaired cognition, or poor self-care (higher complication risk); reassess in 1–3 months and remove at least every 6 months. (p. 545)",
+    "back": "Those with limited mobility, impaired cognition, or poor self-care (higher complication risk); may need review within 1–3 months (current practice: remove at least every 6 months). (p. 545)",
     "questionIds": [],
     "recallKeys": [
       "36s:15"
@@ -26141,7 +26140,7 @@
     "id": "ch36-study-25",
     "chapter": "36",
     "front": "Which nonhormonal drugs treat vasomotor symptoms?",
-    "back": "Paroxetine mesylate, fezolinetant, gabapentin, and clonidine; paroxetine and fezolinetant are approved, clonidine evidence is inconsistent, and side effects limit older-adult use. (p. 540)",
+    "back": "The book names paroxetine, clonidine, and gabapentin, each with significant side effects in older adults; current practice adds fezolinetant and finds clonidine evidence inconsistent. (p. 540)",
     "questionIds": [],
     "recallKeys": [
       "36s:25"
@@ -26336,7 +26335,7 @@
     "id": "ch26-study-recall-12",
     "chapter": "26",
     "front": "Is capacity the same as competence, and does a low cognitive screening score settle capacity?",
-    "back": "No to both: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (p. 152)",
+    "back": "No to both: capacity is clinical and decision-specific (competence is judicial), and no single cognitive screening cut-off score settles capacity. (pp. 152–153)",
     "questionIds": [],
     "recallKeys": [
       "26s:recall-12"
@@ -26402,14 +26401,14 @@
     "id": "ch28-study-2",
     "chapter": "28",
     "front": "Why should induction drugs be given slowly in smaller increments?",
-    "back": "Impaired initial distribution and reduced hepatic clearance heighten sensitivity in older adults, causing delayed and accentuated hemodynamic responses. (p. 385)",
+    "back": "Impaired initial distribution and reduced hepatic clearance heighten sensitivity in older adults, causing delayed and accentuated hemodynamic responses. (p. 386)",
     "questionIds": [],
     "recallKeys": [
       "28s:2"
     ],
     "fromRecall": true,
-    "anchor": "p385",
-    "page": 385
+    "anchor": "p386",
+    "page": 386
   },
   {
     "id": "ch28-study-3",
@@ -26441,7 +26440,7 @@
     "id": "ch28-study-5",
     "chapter": "28",
     "front": "Why verify recovery from a neuromuscular block before extubation?",
-    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia; confirm quantitative train-of-four ratio ≥0.9 at the adductor pollicis. (p. 385)",
+    "back": "Even minimal residual blockade impairs pharyngeal function, risking silent aspiration and pneumonia; confirm a quantitative train-of-four ratio ≥0.9 at the adductor pollicis before extubation. (p. 385)",
     "questionIds": [],
     "recallKeys": [
       "28s:5"
@@ -26519,7 +26518,7 @@
     "id": "ch28-study-11",
     "chapter": "28",
     "front": "What advantage of a regional technique is well supported in the chapter?",
-    "back": "Improved postoperative analgesia with reduced opioid needs and side effects; evidence shows no superiority over general anesthesia for mortality, walking, or delirium. (p. 388)",
+    "back": "Improved postoperative analgesia with reduced opioid needs and side effects; the evidence shows no clear superiority over general anesthesia for mortality or delirium. (p. 388)",
     "questionIds": [],
     "recallKeys": [
       "28s:11"
@@ -26545,7 +26544,7 @@
     "id": "ch28-study-13",
     "chapter": "28",
     "front": "Which preventive measures matter for postoperative delirium?",
-    "back": "Multicomponent nonpharmacologic care (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics prevents postoperative delirium. (p. 384)",
+    "back": "Multicomponent nonpharmacologic care (orientation, sensory aids, sleep protection, mobilization, pain control, hydration, catheter removal) plus avoiding benzodiazepines and anticholinergics is what consensus guidelines recommend to prevent postoperative delirium. (p. 384)",
     "questionIds": [],
     "recallKeys": [
       "28s:13"
@@ -26558,14 +26557,14 @@
     "id": "ch28-study-14",
     "chapter": "28",
     "front": "What may necessitate general anesthesia or conversion during TAVR?",
-    "back": "Intolerance of lying flat, TEE imaging, complications, or arterial cutdown require general anesthesia to maintain airway safety and immobility. (p. 393)",
+    "back": "Intolerance of lying flat, TEE imaging, complications, or arterial cutdown require general anesthesia to maintain airway safety and immobility. (p. 394)",
     "questionIds": [],
     "recallKeys": [
       "28s:14"
     ],
     "fromRecall": true,
-    "anchor": "p393",
-    "page": 393
+    "anchor": "p394",
+    "page": 394
   },
   {
     "id": "ch28-study-15",
@@ -26623,14 +26622,14 @@
     "id": "ch29-study-4",
     "chapter": "29",
     "front": "How should advanced chronological age influence consideration of a high-risk operation?",
-    "back": "Age alone should not deny surgery; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p. 399)",
+    "back": "Age alone should not deny surgery; assess frailty and goals because well-selected older adults benefit even from very high-risk operations. (p. 400)",
     "questionIds": [],
     "recallKeys": [
       "29s:4"
     ],
     "fromRecall": true,
-    "anchor": "p399",
-    "page": 399
+    "anchor": "p400",
+    "page": 400
   },
   {
     "id": "ch29-study-5",
@@ -26649,7 +26648,7 @@
     "id": "ch29-study-6",
     "chapter": "29",
     "front": "Which outcomes have been associated with geriatric co-management in surgical patients?",
-    "back": "Shorter stay, fewer complications, and lower mortality; in >1800 elective cancer surgeries (age ≥75), 90-day mortality fell (4.3% vs 8.9%) despite similar events. (p. 401)",
+    "back": "Shorter stay, fewer complications, and lower mortality; in >1800 elective cancer surgeries (age ≥75), 90-day mortality was lower (4.3% vs 8.9%) despite similar surgical events. (p. 401)",
     "questionIds": [],
     "recallKeys": [
       "29s:6"
@@ -26662,7 +26661,7 @@
     "id": "ch29-study-7",
     "chapter": "29",
     "front": "What changes define loss of independence (LOI) at hospital discharge?",
-    "back": "ADL decline, mobility drop needing a new aid, or higher care needs (new home support or nonhome discharge) define overlapping post-hospital functional loss. (p. 401)",
+    "back": "ADL decline, mobility drop needing a new aid, or higher care needs (new home support or nonhome discharge) define overlapping post-hospital functional loss. (pp. 401–402)",
     "questionIds": [],
     "recallKeys": [
       "29s:7"
@@ -26674,8 +26673,8 @@
   {
     "id": "ch29-study-8",
     "chapter": "29",
-    "front": "What proportion of older surgical patients experienced loss of independence at discharge in the geriatric surgery pilot cohort, and how did it vary with age?",
-    "back": "Common at discharge and rises steeply with age; overlapping categories mean the composite is neither the sum of components nor permanent nursing-home placement. (p. 402)",
+    "front": "What proportion of older surgical patients lost independence at discharge, and how did it vary with age?",
+    "back": "60% overall: 50% at 65–74, 67% at 75–84, and 84% at 85 or older; the categories overlap, so the composite is neither the sum of its components nor permanent nursing-home placement. (p. 402)",
     "questionIds": [],
     "recallKeys": [
       "29s:8"
@@ -26753,7 +26752,7 @@
     "id": "ch29-study-14",
     "chapter": "29",
     "front": "What patient-centered information does time at home add to a survival estimate after cancer surgery?",
-    "back": "Shows survival spent outside institutions; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (p. 402)",
+    "back": "Shows survival spent outside institutions; in >80,000 patients, >98% of 5 years was home, though half had >14 institution days/year by year 5. (pp. 402–403)",
     "questionIds": [],
     "recallKeys": [
       "29s:14"
@@ -26792,7 +26791,7 @@
     "id": "ch32-study-2",
     "chapter": "32",
     "front": "Which structures should be inspected when screening a patient who wears dentures?",
-    "back": "Remove dentures first; inspect gums, palate, uvula, tongue, mouth floor, cheeks, lips, and teeth to detect hidden mucosal lesions. (p. 459)",
+    "back": "Remove dentures first; inspect gums, palate, uvula, tongue, mouth floor, cheeks, lips, and teeth to detect hidden mucosal lesions. (p. 459, p. 465)",
     "questionIds": [],
     "recallKeys": [
       "32s:2"
@@ -26870,7 +26869,7 @@
     "id": "ch32-study-8",
     "chapter": "32",
     "front": "What drug doses does the chapter describe for salivary stimulation?",
-    "back": "Pilocarpine 5 mg TID–QID or cevimeline 30 mg TID (Sjögren only) if residual function remains; contraindicated in uncontrolled asthma, narrow-angle glaucoma, acute iritis. (p. 458)",
+    "back": "Pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily, when residual salivary function remains. (p. 458)",
     "questionIds": [],
     "recallKeys": [
       "32s:8"
@@ -27286,7 +27285,7 @@
     "id": "ch35-study-10",
     "chapter": "35",
     "front": "Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?",
-    "back": "Lubricants, moisturizers 2–3×/week, PT, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily; breast cancer: start nonhormonal (prasterone unstudied; ospemifene contraindicated, endometrial/stroke/DVT). (p. 522)",
+    "back": "Lubricants, moisturizers 2–3×/week, physical therapy, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily; breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT). (p. 522)",
     "questionIds": [],
     "recallKeys": [
       "35s:10"
@@ -27338,27 +27337,27 @@
     "id": "ch35-study-14",
     "chapter": "35",
     "front": "How should orgasmic difficulty be evaluated and managed in older women?",
-    "back": "Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening, noting acquired situational predominates and women ≥75 often have less prior experience. (p. 519)",
+    "back": "Classify lifelong/acquired, generalized/situational; offer skills/masturbation training, clitoral education, psychotherapy, and arousal/sleep screening, noting acquired situational predominates and women ≥75 often have less prior experience. (p. 523)",
     "questionIds": [],
     "recallKeys": [
       "35s:14"
     ],
     "fromRecall": true,
-    "anchor": "p519",
-    "page": 519
+    "anchor": "p523",
+    "page": 523
   },
   {
     "id": "ch35-study-15",
     "chapter": "35",
     "front": "Why and how should clinicians screen older women for intimate partner violence, trauma, or elder sexual abuse?",
-    "back": "Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (p. 509)",
+    "back": "Screen privately, normalize, note reporting limits, probe threats, forced sex, device/care interference, as 20%–26% face lifetime IPV (dyspareunia/vaginismus/anorgasmia), especially unpartnered, cognitively impaired, or institutionalized women. (p. 510)",
     "questionIds": [],
     "recallKeys": [
       "35s:15"
     ],
     "fromRecall": true,
-    "anchor": "p509",
-    "page": 509
+    "anchor": "p510",
+    "page": 510
   },
   {
     "id": "ch37-study-1",
@@ -27416,7 +27415,7 @@
     "id": "ch37-study-5",
     "chapter": "37",
     "front": "Which oral phosphodiesterase-5 (PDE-5) inhibitors does Hazzard direct on an empty stomach, which cause a \"blue haze,\" and what is the maximum constriction-ring time for a vacuum erection device?",
-    "back": "Sildenafil and vardenafil (both); ring max 30 minutes. Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or sGC stimulators are contraindicated. (p. 552)",
+    "back": "Sildenafil and vardenafil (both); ring max 30 minutes. Fat/alcohol delays absorption, PDE-6 cross-reaction causes haze, and nitrates or riociguat (an sGC stimulator) are contraindicated. (p. 552)",
     "questionIds": [],
     "recallKeys": [
       "37s:5"
@@ -27455,7 +27454,7 @@
     "id": "ch37-study-8",
     "chapter": "37",
     "front": "How common is partnered sexual activity in older men, and how common is inappropriate sexual behavior (ISB) in dementia?",
-    "back": "Nearly 40% (ages 75–80; >40% partnered, 80–91, dementia screen); ISB 7%–25%; sexual activity often persists despite cognitive decline. (p. 547)",
+    "back": "About 40% of men aged 75–79 in one population cohort; ISB 7%–25%; most partnered community-dwelling men with dementia remain sexually active. (pp. 547, 549)",
     "questionIds": [],
     "recallKeys": [
       "37s:8"
@@ -27468,7 +27467,7 @@
     "id": "ch37-study-9",
     "chapter": "37",
     "front": "How common is inability to climax/ejaculate with aging, and what proportion of men with multiple sclerosis present initially with erectile dysfunction?",
-    "back": "~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with MS present initially with ED from neurogenic dysfunction. (pp. 550–551)",
+    "back": "~16% (ages 57–64) to 33% (≥75) cannot climax; ~50% with multiple sclerosis (MS) present initially with ED, which may come and go with relapses. (pp. 550–551)",
     "questionIds": [],
     "recallKeys": [
       "37s:9"
@@ -27533,7 +27532,7 @@
     "id": "ch37-study-14",
     "chapter": "37",
     "front": "What serum testosterone thresholds define hypogonadism in EMAS and experimental suppression of sexual function?",
-    "back": "EMAS <10.5 nmol/L; suppression drops slightly <6.9 nmol/L (<200 ng/dL) and significantly <3.5 nmol/L (<100 ng/dL), showing graded androgen thresholds. (p. 551)",
+    "back": "EMAS <10.5 nmol/L; suppression drops slightly <6.9 nmol/L (<200 ng/dL) and significantly <3.5 nmol/L (<100 ng/dL), showing graded androgen thresholds. (pp. 551–552)",
     "questionIds": [],
     "recallKeys": [
       "37s:14"
@@ -27546,7 +27545,7 @@
     "id": "ch37-study-15",
     "chapter": "37",
     "front": "What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?",
-    "back": "Symptoms, ≥2 low morning testosterone, LH/FSH; exclude breast/prostate cancer, nodule, PSA >4.0 ng/mL, Hct >48%, severe OSA/LUTS, uncontrolled HF, MI/stroke <6 mo, thrombophilia. (p. 552)",
+    "back": "Symptoms and signs plus ≥2 low morning testosterone levels (p. 552); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) follows current practice (Endocrine Society, 2018).",
     "questionIds": [],
     "recallKeys": [
       "37s:15"
@@ -27585,7 +27584,7 @@
     "id": "ch54-study-3",
     "chapter": "54",
     "front": "Which group in LIFE showed the larger reduction in mobility disability?",
-    "back": "Participants with lower baseline function (SPPB <8) had HR 0.75 vs 0.95 (SPPB 8–9); overall HR 0.82 (P=0.03), interaction nonsignificant (P=0.19). (p. 807)",
+    "back": "Participants with lower baseline physical function had HR 0.75 vs 0.95 with moderate impairment, but the difference was not significant (interaction P=0.19); overall HR 0.82 (P=0.03). (p. 807)",
     "questionIds": [],
     "recallKeys": [
       "54s:3"
@@ -27598,7 +27597,7 @@
     "id": "ch54-study-4",
     "chapter": "54",
     "front": "Which walking program does the chapter describe for peripheral arterial disease?",
-    "back": "A supervised walking program advancing speed and distance is first-line therapy extending absolute claudication distance, guided by mild-to-maximal claudication pain. (p. 808)",
+    "back": "A supervised walking program advancing speed and distance is the initial noninvasive approach, extending absolute claudication distance, guided by mild-to-maximal claudication pain. (p. 808)",
     "questionIds": [],
     "recallKeys": [
       "54s:4"
@@ -27611,7 +27610,7 @@
     "id": "ch54-study-5",
     "chapter": "54",
     "front": "What blood-pressure changes were described in stage 1 hypertension?",
-    "back": "BP falls 4–10 mm Hg systolic and 3–8 diastolic with moderate aerobic training regardless of age/sex (~5 alone; ~6.5–7 combined resistance). (p. 809)",
+    "back": "BP falls 4–10 mm Hg systolic and 3–8 diastolic with moderate aerobic training regardless of age or sex; resistance training gives about 3 mm Hg. (p. 809)",
     "questionIds": [],
     "recallKeys": [
       "54s:5"
@@ -27624,7 +27623,7 @@
     "id": "ch54-study-6",
     "chapter": "54",
     "front": "Which cardiac conditions should prompt reassessment before prescribing exercise?",
-    "back": "Unstable angina, uncontrolled hypertension/arrhythmias, recent MI, severe AS/valvular disease, acute pericarditis, decompensated HF; refer stabilized ACS to rehab, avoid testing symptomatic Stage D1 AS. (p. 809)",
+    "back": "Unstable angina, uncontrolled hypertension or arrhythmias, recent myocardial infarction, severe aortic stenosis or other valvular disease, acute pericarditis, decompensated heart failure. (p. 809)",
     "questionIds": [],
     "recallKeys": [
       "54s:6"
@@ -27663,7 +27662,7 @@
     "id": "ch54-study-9",
     "chapter": "54",
     "front": "Why does a change in bone density leave uncertainty about fractures?",
-    "back": "Exercise BMD gains are modest (1%–3%, up to 5%), fracture trials are underpowered with publication bias, and falls/balance/alignment independently drive fractures. (pp. 810–811)",
+    "back": "Exercise BMD gains are modest (1%–3%, up to 5%), fracture trials are few and likely affected by publication bias, and the 12-year Erlangen trial was not significant. (pp. 810–811)",
     "questionIds": [],
     "recallKeys": [
       "54s:9"
@@ -27689,7 +27688,7 @@
     "id": "ch54-study-11",
     "chapter": "54",
     "front": "What is the usual adult activity target cited here?",
-    "back": "150–300 min/wk moderate or 75–150 vigorous activity, plus ≥2 d/wk strength (≥3 d/wk balance/strength; no 10-min minimum), or as active as conditions allow. (pp. 805, 813–814)",
+    "back": "150–300 min/wk moderate or 75–150 vigorous activity, plus ≥2 d/wk strength, balance work if at risk of falling, or as active as conditions allow. (pp. 805, 813–814)",
     "questionIds": [],
     "recallKeys": [
       "54s:11"
@@ -27702,7 +27701,7 @@
     "id": "ch54-study-12",
     "chapter": "54",
     "front": "How should exercise intensity be judged in an older adult with low reserve?",
-    "back": "Relative to fitness, reserve, and symptoms, starting low; use Borg RPE 6–20 or talk test when beta-blockers, arrhythmias, or pacemakers blunt heart rate. (p. 814)",
+    "back": "Relative to the person's own fitness level, starting low in the deconditioned and progressing to tolerance; use Borg RPE 6–20 or the talk test when beta-blockers blunt heart rate. (p. 814)",
     "questionIds": [],
     "recallKeys": [
       "54s:12"
@@ -27728,7 +27727,7 @@
     "id": "ch54-study-14",
     "chapter": "54",
     "front": "Why can low blood glucose occur well after vigorous activity?",
-    "back": "Insulin sensitivity persists 24–48 h (risk: insulin/secretagogues); delay if >14 mmol/L (250 mg/dL) plus ketones; carbs if <5.0 (90); avoid Valsalva in proliferative retinopathy. (p. 813)",
+    "back": "Insulin sensitivity persists 24–48 h (risk: insulin/secretagogues); delay exercise if >14 mmol/L (250 mg/dL) with ketones; carbohydrate first if <5.0 (90); avoid isometric lifting with Valsalva in proliferative retinopathy. (p. 813)",
     "questionIds": [],
     "recallKeys": [
       "54s:14"
@@ -27741,7 +27740,7 @@
     "id": "ch54-study-15",
     "chapter": "54",
     "front": "Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?",
-    "back": "No routine screening or stress test is needed without symptoms or CV/metabolic/renal disease; clear symptomatic or inactive affected patients and review medications. (pp. 813–814)",
+    "back": "No: asymptomatic people planning moderate-intensity exercise need no screening; start low and go slow, and tell the clinician because medications may need adjusting (on a beta-blocker, go by perceived exertion, not pulse). (pp. 813–814)",
     "questionIds": [],
     "recallKeys": [
       "54s:15"
@@ -27806,7 +27805,7 @@
     "id": "ch41-study-5",
     "chapter": "41",
     "front": "What are time to benefit and time to harm, and how do they guide prescribing?",
-    "back": "Intervals until meaningful benefit or adverse effect appear; avoid starting treatments when time to benefit (e.g. 5 years) exceeds likely life expectancy. (pp. 611–613)",
+    "back": "Intervals until meaningful benefit or adverse effect appear; starting a treatment may not help when its time to benefit (e.g. 5 years) exceeds likely life expectancy. (pp. 611–613)",
     "questionIds": [],
     "recallKeys": [
       "41s:5"
@@ -27923,7 +27922,7 @@
     "id": "ch41-study-14",
     "chapter": "41",
     "front": "How should clinicians partner with informal caregivers or care partners in multiple chronic conditions?",
-    "back": "Identify caregivers, assess capacity and needs, and connect to services while respecting privacy and autonomy, since almost half assist unasked. (p. 612)",
+    "back": "Identify caregivers, assess capacity and needs, and connect to services while respecting privacy and autonomy; almost half of caregivers help with health tasks, yet almost half are not asked whether they need help. (p. 612)",
     "questionIds": [],
     "recallKeys": [
       "41s:14"
@@ -27987,15 +27986,15 @@
   {
     "id": "ch71-study-4",
     "chapter": "71",
-    "front": "What are the three steps of ASK–TELL–ASK, and what misprint appears in Hazzard's text?",
-    "back": "Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary; repeat as needed to confirm true comprehension. (p. 1090)",
+    "front": "What are the three steps of ASK–TELL–ASK?",
+    "back": "Ask baseline understanding, Tell short jargon-free chunks, Ask patient summary; repeat as needed to confirm true comprehension. (p. 1091)",
     "questionIds": [],
     "recallKeys": [
       "71s:4"
     ],
     "fromRecall": true,
-    "anchor": "p1090",
-    "page": 1090
+    "anchor": "p1091",
+    "page": 1091
   },
   {
     "id": "ch71-study-5",
@@ -28040,7 +28039,7 @@
     "id": "ch71-study-8",
     "chapter": "71",
     "front": "How should you adapt communication for an older adult with hearing loss, and why must you avoid shouting?",
-    "back": "Face patient, eliminate noise, use amplifiers, speak slightly louder and slower; never shout because shouting raises pitch, reducing comprehension. (p. 1092)",
+    "back": "Face patient, eliminate noise, use amplifiers, speak slightly louder and slower; avoid shouting because it raises pitch, reducing comprehension. (p. 1092)",
     "questionIds": [],
     "recallKeys": [
       "71s:8"
@@ -28105,7 +28104,7 @@
     "id": "ch71-study-13",
     "chapter": "71",
     "front": "What evidence should guide discussions about feeding tubes versus careful hand feeding in advanced dementia?",
-    "back": "Prefer careful hand feeding over feeding tubes: Cochrane 2021 shows similar or better survival and comfort; tubes increase agitation, restraints, and pressure ulcers. (p. 1094)",
+    "back": "Prefer careful hand feeding over feeding tubes: outcomes such as survival and comfort are similar or better with hand feeding; tubes appear to increase agitation, restraints, and pressure ulcers. (p. 1094)",
     "questionIds": [],
     "recallKeys": [
       "71s:13"
@@ -28118,14 +28117,14 @@
     "id": "ch71-study-14",
     "chapter": "71",
     "front": "What are the six steps of SPIKES for delivering difficult news, and how long should you pause after giving the news?",
-    "back": "Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds after giving news so patients absorb it before empathizing and planning. (p. 1094)",
+    "back": "Setup, Perception, Invitation, Knowledge, Empathize, Summarize/Strategize; pause silently 10–15 seconds after giving news so patients absorb it before empathizing and planning. (p. 1095)",
     "questionIds": [],
     "recallKeys": [
       "71s:14"
     ],
     "fromRecall": true,
-    "anchor": "p1094",
-    "page": 1094
+    "anchor": "p1095",
+    "page": 1095
   },
   {
     "id": "ch71-study-15",
@@ -28248,7 +28247,7 @@
     "id": "ch56-study-9",
     "chapter": "56",
     "front": "What cellular energy and mitochondrial problems increase neuronal vulnerability with age and neurodegeneration?",
-    "back": "Reduced glucose transport, mitochondrial loss, mtDNA damage, and oxidative stress deplete ATP and trigger excitotoxicity; AD and PD also show respiratory enzyme declines. (pp. 840–841)",
+    "back": "Reduced glucose transport, mitochondrial loss, mitochondrial DNA damage, and oxidative stress may deplete ATP and heighten excitotoxic vulnerability; AD and Parkinson disease also show respiratory enzyme declines. (pp. 840–841)",
     "questionIds": [],
     "recallKeys": [
       "56s:9"
@@ -28300,7 +28299,7 @@
     "id": "ch56-study-13",
     "chapter": "56",
     "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
-    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848)",
+    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848; Erickson et al., 2011)",
     "questionIds": [],
     "recallKeys": [
       "56s:13"
@@ -28599,7 +28598,7 @@
     "id": "ch40-study-6",
     "chapter": "40",
     "front": "What did early human studies of a rapamycin analogue measure?",
-    "back": "Phase 2a trials measured influenza vaccine, antiviral, and infection outcomes (not lifespan) in older adults; phase 3 RTB101 missed its primary respiratory endpoint. (p. 599)",
+    "back": "Influenza vaccine response, general immune response, and reported infections (not lifespan) in community-dwelling older adults. (p. 599)",
     "questionIds": [],
     "recallKeys": [
       "40s:6"
@@ -28625,7 +28624,7 @@
     "id": "ch40-study-8",
     "chapter": "40",
     "front": "What was the dietary intervention studied in CALERIE?",
-    "back": "2-year randomized 25% calorie restriction (~12% achieved) in nonobese adults aged 21–51, evaluating cardiometabolic and aging biomarkers rather than survival. (pp. 599, 602)",
+    "back": "2-year randomized 25% calorie restriction in nonobese adults; it was safe and improved clinical measures of aging-related disease and biomarkers of aging, rather than measuring survival. (pp. 599, 602)",
     "questionIds": [],
     "recallKeys": [
       "40s:8"
@@ -28807,14 +28806,14 @@
     "id": "ch18-study-7",
     "chapter": "18",
     "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
-    "back": "Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact—preventing missed results or dropped chronic therapy. (p. 250)",
+    "back": "Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact—preventing missed results or dropped chronic therapy. (p. 253)",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
     ],
     "fromRecall": true,
-    "anchor": "p250",
-    "page": 250
+    "anchor": "p253",
+    "page": 253
   },
   {
     "id": "ch18-study-8",
@@ -28898,7 +28897,7 @@
     "id": "ch18-study-14",
     "chapter": "18",
     "front": "What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?",
-    "back": "SBAR communication, early warning, transfer review, and transfer form; RCT training alone did not cut hospitalizations, unlike engaged facilities with embedded NPs (30% drop). (p. 259)",
+    "back": "SBAR communication, early warning, transfer review, and transfer form; in a randomized trial, training alone did not cut hospitalizations; one site with on-site NPs saw a 30% drop. (p. 259)",
     "questionIds": [],
     "recallKeys": [
       "18s:14"
@@ -28911,14 +28910,14 @@
     "id": "ch18-study-15",
     "chapter": "18",
     "front": "What must be addressed during transitions for patients with dementia or nearing the end of life?",
-    "back": "Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement; spaced retrieval and advance planning may reduce burdensome transitions. (p. 253)",
+    "back": "Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement; spaced retrieval and advance planning may reduce burdensome transitions. (p. 259)",
     "questionIds": [],
     "recallKeys": [
       "18s:15"
     ],
     "fromRecall": true,
-    "anchor": "p253",
-    "page": 253
+    "anchor": "p259",
+    "page": 259
   },
   {
     "id": "ch25-study-1",
@@ -29028,7 +29027,7 @@
     "id": "ch25-study-9",
     "chapter": "25",
     "front": "How does cognitive impairment affect heart failure self-management?",
-    "back": "It impairs self-care ability, maintenance, management, and self-confidence in HFrEF (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p. 354)",
+    "back": "It impairs self-care ability, maintenance, management, and self-confidence in heart failure with reduced ejection fraction (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p. 354)",
     "questionIds": [],
     "recallKeys": [
       "25s:9"
@@ -29223,7 +29222,7 @@
     "id": "ch17-study-9",
     "chapter": "17",
     "front": "What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?",
-    "back": "Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care for informal care so costs exceed savings; no precise targeting tool exists. (p. 245)",
+    "back": "In theory, broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care for informal care so costs exceed savings; no precise targeting tool exists. (p. 245)",
     "questionIds": [],
     "recallKeys": [
       "17s:9"
@@ -29236,7 +29235,7 @@
     "id": "ch17-study-10",
     "chapter": "17",
     "front": "Which activities of daily living (ADLs) are called late-loss ADLs?",
-    "back": "Bed mobility, toileting, transferring, and eating are late-loss ADLs; public LTSS best prevents institutionalization among elders without significant impairment in these four. (p. 245)",
+    "back": "Bed mobility, toileting, transferring, and eating are late-loss ADLs; greater public LTSS spending is associated with less institutionalization among elders without significant impairment in these four. (p. 245)",
     "questionIds": [],
     "recallKeys": [
       "17s:10"
@@ -29249,7 +29248,7 @@
     "id": "ch17-study-11",
     "chapter": "17",
     "front": "How do CAPABLE and MIND at Home differ in team composition and trial outcomes?",
-    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs; MIND at Home (CHWs, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (p. 239)",
+    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs; MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (p. 239)",
     "questionIds": [],
     "recallKeys": [
       "17s:11"
@@ -29275,7 +29274,7 @@
     "id": "ch17-study-13",
     "chapter": "17",
     "front": "Under Israeli MoH rules, what separates Frail (תשוש), Mentally Frail (תשוש נפש), and Complex Nursing (סיעודי מורכב)?",
-    "back": "Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision; Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (p. 240)",
+    "back": "Frail: partial ADL (Welfare); Mentally Frail: ambulatory dementia, full ADL, 24h supervision; Complex: permanent Nursing/Mentally Frail plus stage 3–4 pressure injury, tracheostomy, prolonged IV/dialysis. (Israeli context; see also p. 240)",
     "questionIds": [],
     "recallKeys": [
       "17s:13"
@@ -29288,7 +29287,7 @@
     "id": "ch17-study-14",
     "chapter": "17",
     "front": "In an Israeli general hospital, who is authorized to classify a MoH Code (קוד), rehabilitation status, and chronic mechanical ventilation?",
-    "back": "Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation; respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (p. 242)",
+    "back": "Only the MoH District Geriatrician approves Code eligibility; geriatricians or PM&R classify Rehabilitation; respiratory ICU/pulmonology specialists classify chronic ventilation (hospital geriatricians handle Nursing/Mentally Frail/Complex). (Israeli context; see also p. 242)",
     "questionIds": [],
     "recallKeys": [
       "17s:14"
@@ -29301,7 +29300,7 @@
     "id": "ch17-study-15",
     "chapter": "17",
     "front": "In Israel, who funds a nursing-ward resident's hearing aid or urology consult, and what are the newest Israeli nursing-benefit, institutionalization, and welfare-registration figures?",
-    "back": "The resident's health fund covers specialist consults and hearing aids; end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (p. 237)",
+    "back": "The resident's health fund covers specialist consults and hearing aids; end-2025 figures: ~392,000 (~30%, OECD ~12%) BTL nursing, ~54,000 (~4%) institutionalized, ~201,200 welfare-registered (65+). (Israeli context; see also p. 237)",
     "questionIds": [],
     "recallKeys": [
       "17s:15"
@@ -29495,7 +29494,7 @@
   {
     "id": "ch14-study-11",
     "chapter": "14",
-    "front": "What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison 22e add?",
+    "front": "What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison's textbook add?",
     "back": "What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity; together they provide a structured framework for whole-person geriatric care across settings. (p. 192)",
     "questionIds": [],
     "recallKeys": [
@@ -29639,7 +29638,7 @@
     "id": "ch12-study-11",
     "chapter": "12",
     "front": "When should clinicians screen older adults for depression, and which four instruments are supported by evidence?",
-    "back": "Screen annually, post-grief, or when symptomatic using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)",
+    "back": "Screen annually or when symptomatic using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)",
     "questionIds": [],
     "recallKeys": [
       "12s:11"
@@ -29690,7 +29689,7 @@
   {
     "id": "ch12-study-15",
     "chapter": "12",
-    "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?",
+    "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when interpreting the Hartford ADAPT clinical data?",
     "back": "Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen); separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs <1% mortality) from ADAPT (16→10.6 days). (p. 177)",
     "questionIds": [],
     "recallKeys": [
@@ -29730,7 +29729,7 @@
     "id": "ch24-study-3",
     "chapter": "24",
     "front": "What did the VITAL trial find for major cardiovascular events and cancer?",
-    "back": "No reduction in major cardiovascular events or cancer at 840 mg/day over 5 years; 4 g/day omega-3 ethyl esters raise atrial fibrillation risk. (p. 334)",
+    "back": "No reduction in major cardiovascular events or cancer at 840 mg/day over 5 years; high-dose fish oil raises atrial fibrillation risk. (p. 334)",
     "questionIds": [],
     "recallKeys": [
       "24s:3"
@@ -29768,7 +29767,7 @@
   {
     "id": "ch24-study-6",
     "chapter": "24",
-    "front": "Does the book describe vitamin E as preventing progression from mild cognitive impairment?",
+    "front": "Does vitamin E prevent progression from mild cognitive impairment to dementia?",
     "back": "No. Vitamin E neither prevents dementia progression nor improves cognition, and high doses may raise mortality (800 IU/day applies only to nondiabetic NASH). (p. 335)",
     "questionIds": [],
     "recallKeys": [
@@ -29781,8 +29780,8 @@
   {
     "id": "ch24-study-7",
     "chapter": "24",
-    "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
-    "back": "Chondroitin 800 mg/day for hand osteoarthritis was conditionally supported in 2019 based on one trial, though 2026 osteoarthritis guidelines now strongly recommend against both. (p. 335)",
+    "front": "What was the one exception to the 2019 advice against glucosamine and chondroitin in osteoarthritis?",
+    "back": "Chondroitin 800 mg/day for hand osteoarthritis was conditionally supported in 2019 based on one trial. That guideline reversed it in 2026, while European guidance still lists it for symptom relief. (p. 335)",
     "questionIds": [],
     "recallKeys": [
       "24s:7"
@@ -29807,8 +29806,8 @@
   {
     "id": "ch24-study-9",
     "chapter": "24",
-    "front": "Which melatonin formulation and timing does the book describe for older adults?",
-    "back": "Immediate-release 0.3–2 mg, 1 hour before bedtime (max 9–10 mg); guidelines favor CBT-I first-line and avoid fluvoxamine or hepatic impairment. (p. 336)",
+    "front": "Which melatonin formulation, dose, and timing are suggested for older adults?",
+    "back": "Immediate-release 0.3–2 mg, 1 hour before bedtime (max 9–10 mg); current European guidance puts CBT-I first, does not recommend fast-release melatonin, and avoids fluvoxamine or hepatic impairment. (p. 336)",
     "questionIds": [],
     "recallKeys": [
       "24s:9"
@@ -29820,7 +29819,7 @@
   {
     "id": "ch24-study-10",
     "chapter": "24",
-    "front": "What cautions accompany valerian in the chapter?",
+    "front": "What cautions accompany valerian?",
     "back": "Severe liver disease, delayed benefit (several weeks), and conflicting efficacy due to variable extract quality; chronic insomnia guidelines suggest against its use. (pp. 336–337)",
     "questionIds": [],
     "recallKeys": [
@@ -29872,7 +29871,7 @@
   {
     "id": "ch24-study-14",
     "chapter": "24",
-    "front": "Which indication has the strongest evidence for acupuncture in this chapter?",
+    "front": "Which indication has the strongest evidence for acupuncture?",
     "back": "Chronic pain (musculoskeletal, headache, osteoarthritis), because a 39-trial meta-analysis (20,827 patients) showed durable relief exceeding placebo; do not generalize to untested conditions. (p. 341)",
     "questionIds": [],
     "recallKeys": [
@@ -29885,7 +29884,7 @@
   {
     "id": "ch24-study-15",
     "chapter": "24",
-    "front": "What should be reviewed alongside mind-body therapies in the chapter's fall case?",
+    "front": "What should be reviewed alongside mind-body therapies for Ms. S, who has falls?",
     "back": "Physical therapy, home safety, vitamin D3, orthostasis, nutrition, psychosocial care, and deprescribing sedating (gabapentin) or nonessential (vitamin E) drugs, preventing added polypharmacy. (pp. 342–343)",
     "questionIds": [],
     "recallKeys": [
@@ -29898,7 +29897,7 @@
   {
     "id": "ch19-study-1",
     "chapter": "19",
-    "front": "What two elements determine value in the chapter's framework?",
+    "front": "What two elements determine value in health care?",
     "back": "Patient health outcomes and their cost determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p. 263)",
     "questionIds": [],
     "recallKeys": [
@@ -30406,7 +30405,7 @@
     "id": "ch21-study-10",
     "chapter": "21",
     "front": "Why distinguish telehealth availability from clinical suitability and digital equity?",
-    "back": "Availability does not guarantee appropriate virtual care because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (pp. 293–294, 300)",
+    "back": "Availability does not guarantee appropriate virtual care because of exam, sensory, and privacy limits (Israeli internet use: 73.7% aged 65+, 64.7% aged 75+, Brookdale 2025); preserve phone access. (pp. 293–294, 300)",
     "questionIds": [],
     "recallKeys": [
       "21s:10"
@@ -30458,7 +30457,7 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
+    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
@@ -30587,8 +30586,8 @@
   {
     "id": "ch13-study-9",
     "chapter": "13",
-    "front": "What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?",
-    "back": "2 per 100,000 aged ≥75, consultative model (not ≥65/mixed); RCP cited 1/50,000 (~1/4,000 >75), BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)",
+    "front": "What denominator and service model underlie the Royal College of Physicians workforce benchmark?",
+    "back": "2 per 100,000 aged ≥75, consultative model (not ≥65/mixed); BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)",
     "questionIds": [],
     "recallKeys": [
       "13s:9"
@@ -30782,8 +30781,8 @@
   {
     "id": "ch2-study-9",
     "chapter": "2",
-    "front": "What age contrast in US multiple chronic conditions did the chapter report for 2018?",
-    "back": "64% among adults 65 or older, compared with 33% among adults 45–64. (p. 31)",
+    "front": "How can a comorbidity change treatment of the index disease?",
+    "back": "It can make a standard therapy unsuitable, such as a diuretic for hypertension in a patient with gout. (p. 31)",
     "questionIds": [],
     "recallKeys": [
       "2s:9"
@@ -31133,7 +31132,7 @@
   {
     "id": "ch5-study-6",
     "chapter": "5",
-    "front": "Which feature of a log mortality plot measures demographic aging in this chapter?",
+    "front": "Which feature of a log mortality plot measures demographic aging?",
     "back": "The rate at which age-specific mortality rises, represented by the slope. Vertical separation signals a difference in mortality level. (pp. 84–85, 87)",
     "questionIds": [],
     "recallKeys": [
@@ -31199,7 +31198,7 @@
     "id": "ch5-study-11",
     "chapter": "5",
     "front": "How does Alzheimer disease qualify the usual female advantage in mortality?",
-    "back": "Women live longer and the chapter also describes greater susceptibility. Longevity alone does not account for its mortality pattern. (p. 90)",
+    "back": "Women live longer and are also generally more susceptible. Longevity alone does not account for its mortality pattern. (p. 90)",
     "questionIds": [],
     "recallKeys": [
       "5s:11"
@@ -31224,8 +31223,8 @@
   {
     "id": "ch5-study-13",
     "chapter": "5",
-    "front": "Does hormone replacement establish a general longevity benefit in the groups reviewed?",
-    "back": "The chapter describes mixed disease-specific effects in women and limited benefits for age-related problems in normal older men. It does not establish general life extension. (p. 90)",
+    "front": "Does hormone replacement bring a general longevity benefit?",
+    "back": "No. In women, hormone therapy has mixed effects on age-related diseases and does not extend longevity. In normal older men, testosterone has limited benefits for age-related conditions. (p. 90)",
     "questionIds": [],
     "recallKeys": [
       "5s:13"
@@ -31250,8 +31249,8 @@
   {
     "id": "ch5-study-15",
     "chapter": "5",
-    "front": "Why examine variation between US counties when considering sex and longevity?",
-    "back": "Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across US counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)",
+    "front": "Why examine county-by-county variation when considering sex and longevity?",
+    "back": "Nonbiological factors (such as income, education, smoking, and demographics) vary geographically across counties and can reveal stalled or worsening survival in subgroups hidden by national averages. (pp. 90–92)",
     "questionIds": [],
     "recallKeys": [
       "5s:15"
@@ -31263,7 +31262,7 @@
   {
     "id": "ch6-study-1",
     "chapter": "6",
-    "front": "Which domains belong to the chapter's social-determinants framework?",
+    "front": "Which domains belong to the social-determinants framework?",
     "back": "Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)",
     "questionIds": [],
     "recallKeys": [
@@ -31276,7 +31275,7 @@
   {
     "id": "ch6-study-2",
     "chapter": "6",
-    "front": "How does the chapter define a health disparity?",
+    "front": "What is a health disparity?",
     "back": "A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)",
     "questionIds": [],
     "recallKeys": [
@@ -31432,7 +31431,7 @@
   {
     "id": "ch6-study-14",
     "chapter": "6",
-    "front": "When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?",
+    "front": "When advising someone to stop driving, what communication and practical steps matter most?",
     "back": "Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)",
     "questionIds": [],
     "recallKeys": [
