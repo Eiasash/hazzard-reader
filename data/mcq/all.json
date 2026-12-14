@@ -10610,7 +10610,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range.\n**B. למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Glycated hemoglobin of 6.2 percent falls in the prediabetes range even without fasting. A random glucose of 184 mg/dL does not establish diabetes, so follow-up testing is appropriate.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1.",
+    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range. Prediabetes also includes a fasting plasma glucose of 100 to 125 mg/dL or a 2-hour oral glucose tolerance value of 140 to 199 mg/dL.\n**B. למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes. Diabetes criteria require glycated hemoglobin of at least 6.5%, fasting glucose of at least 126 mg/dL, or a 2-hour value of at least 200 mg/dL.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Glycated hemoglobin of 6.2 percent falls in the prediabetes range even without fasting. A random glucose of 184 mg/dL does not establish diabetes, so follow-up testing is appropriate.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1.",
     "ref": "Hazzard 7e · p. 1640 · Table 110-1",
     "images": [],
     "topic": 22,
@@ -10636,14 +10636,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range."
+          "body": ". למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range. Prediabetes also includes a fasting plasma glucose of 100 to 125 mg/dL or a 2-hour oral glucose tolerance value of 140 to 199 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes."
+          "body": ". למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes. Diabetes criteria require glycated hemoglobin of at least 6.5%, fasting glucose of at least 126 mg/dL, or a 2-hour value of at least 200 mg/dL."
         }
       ],
       [
@@ -18417,7 +18417,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A minor stroke whose deficit does not interfere with daily life is not treated with thrombolysis; dual antiplatelet therapy with aspirin and clopidogrel, started within 24 hours and given for 21 days, is recommended.** Its benefit is greatest in the first 30 days, while bleeding risk builds after the first week.\n\n**A. Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes.\n**B. Aspirin with clopidogrel for 90 days, without alteplase.** A 90-day course of the same combination raised major hemorrhage, with its benefit concentrated in the first 30 days and bleeding risk building after a week.\n**C. Heparin infusion bridged to warfarin, without alteplase.** Anticoagulation is standard when a cardiac embolic source such as atrial fibrillation is definite, and he is in sinus rhythm; across stroke subtypes warfarin did not lower stroke risk compared with aspirin.\n**D. Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding.\n\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1.",
+    "explanation": "**A minor stroke whose deficit does not interfere with daily life is not treated with thrombolysis; dual antiplatelet therapy with aspirin and clopidogrel, started within 24 hours and given for 21 days, is recommended.** Its benefit is greatest in the first 30 days, while bleeding risk builds after the first week.\n\n**A. Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes. Intravenous alteplase within 4.5 hours of symptom onset reduces disability only in acute disabling stroke.\n**B. Aspirin with clopidogrel for 90 days, without alteplase.** A 90-day course of the same combination raised major hemorrhage, with its benefit concentrated in the first 30 days and bleeding risk building after a week.\n**C. Heparin infusion bridged to warfarin, without alteplase.** Anticoagulation is standard when a cardiac embolic source such as atrial fibrillation is definite, and he is in sinus rhythm; across stroke subtypes warfarin did not lower stroke risk compared with aspirin.\n**D. Aspirin with clopidogrel for 21 days, without alteplase.** After a high-risk transient ischemic attack or minor stroke without thrombolysis, aspirin with clopidogrel begun within 24 hours for 21 days cut recurrent stroke by 32% without a significant rise in bleeding.\n\nTrap: Intravenous alteplase now tempts because he arrived well within the treatment window, but his deficit does not interfere with daily life, and thrombolysis showed no benefit over aspirin for nondisabling stroke.\n\nReference · Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1.",
     "ref": "Hazzard 8e, pp. 961, 967–968, 971, 974, Table 62-1",
     "images": [],
     "topic": 20,
@@ -18438,7 +18438,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes."
+          "body": ". Intravenous alteplase now, then aspirin after 24 hours.** Alteplase showed no benefit over aspirin for deficits that do not interfere with daily life, and thrombolysis is not recommended for such nondisabling strokes. Intravenous alteplase within 4.5 hours of symptom onset reduces disability only in acute disabling stroke."
         }
       ],
       [
@@ -56732,7 +56732,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adding a phosphodiesterase-5 inhibitor to an alpha-blocker lowers the symptom score by only about 1.7 points, below the 3-point minimum that is clinically significant, and the pair can cause dangerous hypotension.**\n\n**A. Add tadalafil for a clinically meaningful extra gain.** The pooled added fall in score was statistically but not clinically significant, because it was smaller than the 3-point minimum clinically important difference.\n**B. Add tadalafil after changing tamsulosin to doxazosin.** Tadalafil is contraindicated with doxazosin, terazosin and prazosin, so switching to a nonselective alpha-blocker raises rather than removes the hypotension risk.\n**C. Continue tamsulosin alone without adding tadalafil.** Continuing tamsulosin keeps the relief he has, whereas the combination adds hypotension risk without a clinically meaningful symptom gain.\n**D. Add tadalafil and halve the tamsulosin dose.** Tamsulosin 0.4 mg is already the minimal dose, and adding tadalafil brings no clinically meaningful gain whatever the dose.\n\nTrap: Adding tadalafil for a clinically meaningful extra gain tempts because each drug eases urinary symptoms alone, but adding it to the alpha-blocker lowers the score by less than the 3-point clinical threshold.\n\nReference · Hazzard 8e, Ch. 38, pp. 566, 568, and Ch. 47, p. 713.",
+    "explanation": "**Adding a phosphodiesterase-5 inhibitor to an alpha-blocker lowers the symptom score by only about 1.7 points, below the 3-point minimum that is clinically significant, and the pair can cause dangerous hypotension.**\n\n**A. Add tadalafil for a clinically meaningful extra gain.** The pooled added fall in score was statistically but not clinically significant, because it was smaller than the 3-point minimum clinically important difference.\n**B. Add tadalafil after changing tamsulosin to doxazosin.** Tadalafil is contraindicated with doxazosin, terazosin and prazosin, so switching to a nonselective alpha-blocker raises rather than removes the hypotension risk.\n**C. Continue tamsulosin alone without adding tadalafil.** Continuing tamsulosin keeps the relief he has, whereas the combination adds hypotension risk without a clinically meaningful symptom gain. On the 0 to 35 symptom index, scores of 0 to 7 indicate mild, 8 to 19 moderate, and 20 to 35 severe symptoms.\n**D. Add tadalafil and halve the tamsulosin dose.** Tamsulosin 0.4 mg is already the minimal dose, and adding tadalafil brings no clinically meaningful gain whatever the dose.\n\nTrap: Adding tadalafil for a clinically meaningful extra gain tempts because each drug eases urinary symptoms alone, but adding it to the alpha-blocker lowers the score by less than the 3-point clinical threshold.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568, and Ch. 47, p. 713.",
     "ref": "Hazzard 8e, Ch. 38, pp. 566, 568, and Ch. 47, p. 713",
     "images": [],
     "topic": 11,
@@ -56767,7 +56767,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue tamsulosin alone without adding tadalafil.** Continuing tamsulosin keeps the relief he has, whereas the combination adds hypotension risk without a clinically meaningful symptom gain."
+          "body": ". Continue tamsulosin alone without adding tadalafil.** Continuing tamsulosin keeps the relief he has, whereas the combination adds hypotension risk without a clinically meaningful symptom gain. On the 0 to 35 symptom index, scores of 0 to 7 indicate mild, 8 to 19 moderate, and 20 to 35 severe symptoms."
         }
       ],
       [
@@ -56803,7 +56803,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding tadalafil for a clinically meaningful extra gain tempts because each drug eases urinary symptoms alone, but adding it to the alpha-blocker lowers the score by less than the 3-point clinical threshold.\n\nReference · Hazzard 8e, Ch. 38, pp. 566, 568, and Ch. 47, p. 713."
+        "text": "\nTrap: Adding tadalafil for a clinically meaningful extra gain tempts because each drug eases urinary symptoms alone, but adding it to the alpha-blocker lowers the score by less than the 3-point clinical threshold.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568, and Ch. 47, p. 713."
       }
     ],
     "content_changed": true
@@ -58394,7 +58394,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Active surveillance monitors low-risk disease closely, with prostate-specific antigen (PSA) testing every 3 months, examination every 6 months and repeat biopsies, expecting delayed but potentially curative therapy at progression.** Watchful waiting instead defers treatment until symptoms.\n\n**A. Radical prostatectomy now, then PSA follow-up.** Prostatectomy suits confined disease with a life expectancy above 10 years, but it is immediate treatment with incontinence as its primary side effect, which he wants to avoid for now.\n**B. Active surveillance with serial PSA and biopsies.** Regular PSA testing, examination and biopsies detect progression, such as a doubling time under 3 years, and treatment then has curative intent.\n**C. External beam radiation with androgen deprivation.** Androgen deprivation is added to radiation for intermediate- and high-risk disease, not for his low-risk tumor, and radiation is immediate treatment.\n**D. Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure.\n\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1413–1415.",
+    "explanation": "**Active surveillance monitors low-risk disease closely, with prostate-specific antigen (PSA) testing every 3 months, examination every 6 months and repeat biopsies, expecting delayed but potentially curative therapy at progression.** Watchful waiting instead defers treatment until symptoms.\n\n**A. Radical prostatectomy now, then PSA follow-up.** Prostatectomy suits confined disease with a life expectancy above 10 years, but it is immediate treatment with incontinence as its primary side effect, which he wants to avoid for now.\n**B. Active surveillance with serial PSA and biopsies.** Regular PSA testing, examination and biopsies detect progression, such as a doubling time under 3 years, and treatment then has curative intent. Grade group 1 tumors are Gleason score 6 or less on the 2 to 10 scale, fitting low-risk disease suited to active surveillance.\n**C. External beam radiation with androgen deprivation.** Androgen deprivation is added to radiation for intermediate- and high-risk disease, not for his low-risk tumor, and radiation is immediate treatment.\n**D. Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure. Guidelines consider watchful waiting in low- or intermediate-risk disease with life expectancy of at least 5 years, or asymptomatic high-risk disease with 5 years or less.\n\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1412–1415.",
     "ref": "Hazzard 8e, pp. 1413–1415",
     "images": [],
     "topic": 26,
@@ -58422,7 +58422,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Active surveillance with serial PSA and biopsies.** Regular PSA testing, examination and biopsies detect progression, such as a doubling time under 3 years, and treatment then has curative intent."
+          "body": ". Active surveillance with serial PSA and biopsies.** Regular PSA testing, examination and biopsies detect progression, such as a doubling time under 3 years, and treatment then has curative intent. Grade group 1 tumors are Gleason score 6 or less on the 2 to 10 scale, fitting low-risk disease suited to active surveillance."
         }
       ],
       [
@@ -58436,7 +58436,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure."
+          "body": ". Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure. Guidelines consider watchful waiting in low- or intermediate-risk disease with life expectancy of at least 5 years, or asymptomatic high-risk disease with 5 years or less."
         }
       ]
     ],
@@ -58465,7 +58465,7 @@
         ]
       },
       {
-        "text": "\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1413–1415."
+        "text": "\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1412–1415."
       }
     ],
     "content_changed": true
@@ -62085,7 +62085,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A resected tumor larger than 4 cm is stage II even without nodal spread, and stage II disease gains most from adjuvant platinum chemotherapy; reduced kidney function limits cisplatin, so carboplatin is substituted.** Benefit remains for older adults who recovered well from surgery with good performance status, although the trials largely excluded people aged 75 or older and carboplatin trials remain sparse.\n\n**A. Surveillance imaging alone, as node-negative disease gains little.** A tumor larger than 4 cm places him in stage II, the group at higher recurrence risk that benefits most from adjuvant chemotherapy.\n**B. Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate.\n**C. Adjuvant cisplatin doublet at full dose with intravenous hydration.** Cisplatin is harder for older adults to tolerate with age- or comorbidity-related renal dysfunction, and a clearance of 38 mL/min argues against it.\n**D. Postoperative radiotherapy to the bronchial stump and the hilum.** Postoperative radiotherapy is considered for a positive surgical margin, and his margins are clear.\n\nTrap: Surveillance imaging alone tempts because his nodes were benign, but a tumor larger than 4 cm is stage II, which carries a higher recurrence risk and benefits from adjuvant chemotherapy.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 624.",
+    "explanation": "**A resected tumor larger than 4 cm is stage II even without nodal spread, and stage II disease gains most from adjuvant platinum chemotherapy; reduced kidney function limits cisplatin, so carboplatin is substituted.** Benefit remains for older adults who recovered well from surgery with good performance status, although the trials largely excluded people aged 75 or older and carboplatin trials remain sparse.\n\n**A. Surveillance imaging alone, as node-negative disease gains little.** A tumor larger than 4 cm places him in stage II, the group at higher recurrence risk that benefits most from adjuvant chemotherapy.\n**B. Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate. Adjuvant cisplatin-based chemotherapy improved 5-year survival by 5.4% compared with surgery alone.\n**C. Adjuvant cisplatin doublet at full dose with intravenous hydration.** Cisplatin is harder for older adults to tolerate with age- or comorbidity-related renal dysfunction, and a clearance of 38 mL/min argues against it.\n**D. Postoperative radiotherapy to the bronchial stump and the hilum.** Postoperative radiotherapy is considered for a positive surgical margin, and his margins are clear.\n\nTrap: Surveillance imaging alone tempts because his nodes were benign, but a tumor larger than 4 cm is stage II, which carries a higher recurrence risk and benefits from adjuvant chemotherapy.\n\nReference · Hazzard 8e, p. 1426; Harrison 22e, p. 624.",
     "ref": "Hazzard 8e, p. 1426; Harrison 22e, p. 624",
     "images": [],
     "topic": 26,
@@ -62113,7 +62113,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate."
+          "body": ". Adjuvant platinum doublet with carboplatin in place of cisplatin.** Adjuvant platinum chemotherapy suits his stage II disease and good recovery, and carboplatin replaces cisplatin when reduced renal function makes cisplatin hard to tolerate. Adjuvant cisplatin-based chemotherapy improved 5-year survival by 5.4% compared with surgery alone."
         }
       ],
       [
@@ -115624,7 +115624,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Warfarin, recognized here by international normalized ratio (INR) monitoring, is reversed by vitamin K over about 24 hours, so immediate reversal needs four-factor prothrombin complex concentrate.** Each other antidote is matched to a different anticoagulant.\n\n**A. Intravenous idarucizumab, an antibody fragment.** Idarucizumab is an antibody fragment that binds dabigatran with higher affinity than thrombin, so it has no effect on warfarin.\n**B. Four-factor prothrombin complex concentrate.** Four-factor prothrombin complex concentrate reverses warfarin immediately, whereas vitamin K alone takes about 24 hours.\n**C. Intravenous andexanet alfa, a decoy protein.** Andexanet alfa is a factor Xa decoy approved for reversing rivaroxaban or apixaban, not a vitamin K antagonist.\n**D. Intravenous protamine sulfate infusion.** Protamine reverses heparin and, to some extent, low-molecular-weight heparin, not warfarin.\n\nTrap: Andexanet alfa tempts as the newest reversal agent for life-threatening bleeding, but it reverses factor Xa inhibitors, not warfarin.\n\nReference · Hazzard 8e, ch. 96, pp. 1520, 1522.",
+    "explanation": "**Warfarin, recognized here by international normalized ratio (INR) monitoring, is reversed by vitamin K over about 24 hours, so immediate reversal needs four-factor prothrombin complex concentrate.** Each other antidote is matched to a different anticoagulant.\n\n**A. Intravenous idarucizumab, an antibody fragment.** Idarucizumab is an antibody fragment that binds dabigatran with higher affinity than thrombin, so it has no effect on warfarin.\n**B. Four-factor prothrombin complex concentrate.** Four-factor prothrombin complex concentrate reverses warfarin immediately, whereas vitamin K alone takes about 24 hours. Warfarin has a narrow therapeutic window of 2.0 to 3.0, requiring close monitoring in older adults.\n**C. Intravenous andexanet alfa, a decoy protein.** Andexanet alfa is a factor Xa decoy approved for reversing rivaroxaban or apixaban, not a vitamin K antagonist.\n**D. Intravenous protamine sulfate infusion.** Protamine reverses heparin and, to some extent, low-molecular-weight heparin, not warfarin.\n\nTrap: Andexanet alfa tempts as the newest reversal agent for life-threatening bleeding, but it reverses factor Xa inhibitors, not warfarin.\n\nReference · Hazzard 8e, ch. 96, pp. 1520, 1522.",
     "ref": "Hazzard 8e, ch. 96, pp. 1520, 1522",
     "images": [],
     "topic": 8,
@@ -115652,7 +115652,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Four-factor prothrombin complex concentrate.** Four-factor prothrombin complex concentrate reverses warfarin immediately, whereas vitamin K alone takes about 24 hours."
+          "body": ". Four-factor prothrombin complex concentrate.** Four-factor prothrombin complex concentrate reverses warfarin immediately, whereas vitamin K alone takes about 24 hours. Warfarin has a narrow therapeutic window of 2.0 to 3.0, requiring close monitoring in older adults."
         }
       ],
       [
@@ -122365,7 +122365,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab, 60 mg subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas bisphosphonates are contraindicated below an eGFR of 35.**\n\n**A. Yearly intravenous zoledronic acid infusion.** Bisphosphonates are contraindicated below an eGFR of 35, and hers is 32.\n**B. Daily subcutaneous teriparatide.** Daily injections need intact cognition and motivation, whereas she forgets daily medication.\n**C. Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%.\n**D. Weekly oral alendronate tablets.** Alendronate is also a bisphosphonate, so her eGFR of 32 rules it out.\n\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below the bisphosphonate limit.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776, Table 51-5.",
+    "explanation": "**Denosumab, 60 mg subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas bisphosphonates are contraindicated below an eGFR of 35.**\n\n**A. Yearly intravenous zoledronic acid infusion.** Bisphosphonates are contraindicated below an eGFR of 35, and hers is 32.\n**B. Daily subcutaneous teriparatide.** Daily injections need intact cognition and motivation, whereas she forgets daily medication.\n**C. Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%. Unlike bisphosphonates, denosumab is not eliminated by the kidneys.\n**D. Weekly oral alendronate tablets.** Alendronate is also a bisphosphonate, so her eGFR of 32 rules it out.\n\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below the bisphosphonate limit.\n\nReference · Hazzard 8e, ch. 51, pp. 774, 776, Table 51-5.",
     "ref": "Hazzard 8e, ch. 51, pp. 774, 776, Table 51-5",
     "images": [],
     "topic": 15,
@@ -122400,7 +122400,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%."
+          "body": ". Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%. Unlike bisphosphonates, denosumab is not eliminated by the kidneys."
         }
       ],
       [
@@ -131040,7 +131040,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Neuropsychological assessment confirms impairment and clarifies its type, and Parkinson disease dementia requires cognitive impairment severe enough to impair daily living.**\n\n**A. Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive screening errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia.\n**B. Treat the MoCA result as establishing loss of decision-making capacity.** A screening score alone does not establish lost capacity, and he manages medicines, money and driving.\n**C. Diagnose Parkinson disease dementia from the screening result.** Parkinson disease dementia needs cognitive impairment severe enough to impair daily living, which he does not have.\n**D. Treat his independent function as excluding cognitive impairment.** Mild cognitive impairment in Parkinson disease means objective impairment without functional loss, so function does not exclude it.\n\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870.",
+    "explanation": "**Neuropsychological assessment confirms impairment and clarifies its type, and Parkinson disease dementia requires cognitive impairment severe enough to impair daily living.**\n\n**A. Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive screening errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia. Using a cutoff score of 26, the test detects 90% of mild cognitive impairment.\n**B. Treat the MoCA result as establishing loss of decision-making capacity.** A screening score alone does not establish lost capacity, and he manages medicines, money and driving.\n**C. Diagnose Parkinson disease dementia from the screening result.** Parkinson disease dementia needs cognitive impairment severe enough to impair daily living, which he does not have.\n**D. Treat his independent function as excluding cognitive impairment.** Mild cognitive impairment in Parkinson disease means objective impairment without functional loss, so function does not exclude it.\n\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870; Nasreddine et al., J Am Geriatr Soc 2005;53:695–699.",
     "ref": "Hazzard 8e, ch. 57, pp. 867, 870",
     "images": [],
     "topic": 40,
@@ -131061,7 +131061,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive screening errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia."
+          "body": ". Arrange formal neuropsychological assessment of the cognitive findings.** Formal testing confirms whether his visuospatial and executive screening errors are a true objective impairment, which with intact function would be mild cognitive impairment in Parkinson disease rather than dementia. Using a cutoff score of 26, the test detects 90% of mild cognitive impairment."
         }
       ],
       [
@@ -131111,7 +131111,7 @@
         ]
       },
       {
-        "text": "\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870."
+        "text": "\nTrap: Diagnosing Parkinson disease dementia from the score is tempting, but dementia needs functional impairment, whereas he functions well.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870; Nasreddine et al., J Am Geriatr Soc 2005;53:695–699."
       }
     ]
   },
@@ -139617,7 +139617,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Falling glomerular filtration raises the levels of renally cleared opioids and their metabolites. Below a filtration rate of 30, immediate-release tramadol is given at least 12 hours apart and extended-release forms are avoided.**\n\n**A. Tramadol 50 mg every 12 hours.** His clearance of 24 mL/min slows excretion of tramadol and its active metabolite, which explains the drowsiness. A 12-hour interval gives each dose more time to clear.\n**B. Tramadol 50 mg every 6 hours.** This cuts the daily total to 200 mg but still gives a dose every 6 hours. Below a clearance of 30 mL/min the interval has to be 12 hours.\n**C. Extended-release tramadol 200 mg daily.** Extended-release tramadol is avoided below a clearance of 30 mL/min, because of its central nervous system effects, and he is already drowsy and forgetful.\n**D. Codeine 60 mg every 6 hours.** Codeine metabolites can reach much higher levels in kidney failure, so a full 60 mg dose would replace one accumulating opioid with another.\n\nTrap: A dose every 6 hours is tempting because it brings the total down to 200 mg a day, but at his clearance the interval also has to lengthen to 12 hours.\n\nReference · Hazzard 8e, ch. 68, pp. 1059–1061, Tables 68-5 and 68-6; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, p. 14; Codeine sulfate tablets, prescribing information, 2025, section 8.7.",
+    "explanation": "**Falling glomerular filtration raises the levels of renally cleared opioids and their metabolites. Below a filtration rate of 30, immediate-release tramadol is given at least 12 hours apart and extended-release forms are avoided.**\n\n**A. Tramadol 50 mg every 12 hours.** His clearance of 24 mL/min slows excretion of tramadol and its active metabolite, which explains the drowsiness. Below a creatinine clearance of 30 mL/min, the dosing interval must increase to 12 hours with a maximum daily dose of 200 mg.\n**B. Tramadol 50 mg every 6 hours.** This cuts the daily total to 200 mg but still gives a dose every 6 hours. Below a clearance of 30 mL/min the interval has to be 12 hours.\n**C. Extended-release tramadol 200 mg daily.** Extended-release tramadol is avoided below a clearance of 30 mL/min, because of its central nervous system effects, and he is already drowsy and forgetful.\n**D. Codeine 60 mg every 6 hours.** Codeine metabolites can reach much higher levels in kidney failure, so a full 60 mg dose would replace one accumulating opioid with another.\n\nTrap: A dose every 6 hours is tempting because it brings the total down to 200 mg a day, but at his clearance the interval also has to lengthen to 12 hours.\n\nReference · Hazzard 8e, ch. 68, pp. 1059–1061, Tables 68-5 and 68-6; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, p. 14; Codeine sulfate tablets, prescribing information, 2025, section 8.7; Tramadol hydrochloride tablets, prescribing information, 2025, section 2.3.",
     "ref": "Hazzard 8e, ch. 68, pp. 1059–1061, Tables 68-5 and 68-6; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, p. 14; Codeine sulfate tablets, prescribing information, 2025, section 8.7",
     "images": [],
     "topic": 14,
@@ -139638,7 +139638,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tramadol 50 mg every 12 hours.** His clearance of 24 mL/min slows excretion of tramadol and its active metabolite, which explains the drowsiness. A 12-hour interval gives each dose more time to clear."
+          "body": ". Tramadol 50 mg every 12 hours.** His clearance of 24 mL/min slows excretion of tramadol and its active metabolite, which explains the drowsiness. Below a creatinine clearance of 30 mL/min, the dosing interval must increase to 12 hours with a maximum daily dose of 200 mg."
         }
       ],
       [
@@ -139688,7 +139688,7 @@
         ]
       },
       {
-        "text": "\nTrap: A dose every 6 hours is tempting because it brings the total down to 200 mg a day, but at his clearance the interval also has to lengthen to 12 hours.\n\nReference · Hazzard 8e, ch. 68, pp. 1059–1061, Tables 68-5 and 68-6; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, p. 14; Codeine sulfate tablets, prescribing information, 2025, section 8.7."
+        "text": "\nTrap: A dose every 6 hours is tempting because it brings the total down to 200 mg a day, but at his clearance the interval also has to lengthen to 12 hours.\n\nReference · Hazzard 8e, ch. 68, pp. 1059–1061, Tables 68-5 and 68-6; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, p. 14; Codeine sulfate tablets, prescribing information, 2025, section 8.7; Tramadol hydrochloride tablets, prescribing information, 2025, section 2.3."
       }
     ],
     "content_changed": true
@@ -148471,7 +148471,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The stroke score decides whether an anticoagulant is needed. A high bleeding score points to risks to correct and closer follow-up, and does not by itself rule out treatment.**\n\n**A. Start apixaban and stop the aspirin.** A stroke score of 5 means a clear need for an anticoagulant. His bleeding score points to what can be corrected, which here is the aspirin and the blood pressure.\n**B. Withhold apixaban and keep the aspirin.** Aspirin prevents far fewer strokes than an anticoagulant in atrial fibrillation, and it adds bleeding risk. His ulcer has healed, so the benefit of an anticoagulant outweighs the risk.\n**C. Start apixaban and keep the aspirin.** Aspirin with an anticoagulant raises bleeding risk, and he has no vascular disease that calls for it. After his ulcer bleed it should be stopped.\n**D. Occlude the atrial appendage and stop aspirin.** Closing the appendage is for patients who cannot take an anticoagulant long term, and a healed ulcer does not put him in that group. The device also needs months of antithrombotic drugs afterward.\n\nTrap: Withholding apixaban is tempting because he has bled before, but his healed ulcer does not outweigh his high stroke risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8, ch. 62, p. 973, and ch. 96, p. 1522, Table 96-9.",
+    "explanation": "**The stroke score decides whether an anticoagulant is needed. A high bleeding score points to risks to correct and closer follow-up, and does not by itself rule out treatment.** On the bleeding score, 0 to 2 points indicates low risk and 3 to 9 indicates high risk.\n\n**A. Start apixaban and stop the aspirin.** A stroke score of 5 carries a 6.7% annual stroke risk, scoring 2 points for age 75 or older and 1 point each for heart failure, hypertension and diabetes. His bleeding score points to what can be corrected, which here is the aspirin and the blood pressure.\n**B. Withhold apixaban and keep the aspirin.** Aspirin prevents far fewer strokes than an anticoagulant in atrial fibrillation, and it adds bleeding risk. His ulcer has healed, so the benefit of an anticoagulant outweighs the risk.\n**C. Start apixaban and keep the aspirin.** Aspirin with an anticoagulant raises bleeding risk, and he has no vascular disease that calls for it. After his ulcer bleed it should be stopped.\n**D. Occlude the atrial appendage and stop aspirin.** Closing the appendage is for patients who cannot take an anticoagulant long term, and a healed ulcer does not put him in that group. The device also needs months of antithrombotic drugs afterward.\n\nTrap: Withholding apixaban is tempting because he has bled before, but his healed ulcer does not outweigh his high stroke risk.\n\nReference · Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8, ch. 62, p. 973, and ch. 96, p. 1522, Table 96-9.",
     "ref": "Hazzard 8e, ch. 77, pp. 1202–1203, Tables 77-7 and 77-8, ch. 62, p. 973, and ch. 96, p. 1522, Table 96-9",
     "images": [],
     "topic": 17,
@@ -148492,7 +148492,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start apixaban and stop the aspirin.** A stroke score of 5 means a clear need for an anticoagulant. His bleeding score points to what can be corrected, which here is the aspirin and the blood pressure."
+          "body": ". Start apixaban and stop the aspirin.** A stroke score of 5 carries a 6.7% annual stroke risk, scoring 2 points for age 75 or older and 1 point each for heart failure, hypertension and diabetes. His bleeding score points to what can be corrected, which here is the aspirin and the blood pressure."
         }
       ],
       [
@@ -148519,7 +148519,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The stroke score decides whether an anticoagulant is needed. A high bleeding score points to risks to correct and closer follow-up, and does not by itself rule out treatment.**\n"
+        "text": "**The stroke score decides whether an anticoagulant is needed. A high bleeding score points to risks to correct and closer follow-up, and does not by itself rule out treatment.** On the bleeding score, 0 to 2 points indicates low risk and 3 to 9 indicates high risk.\n"
       },
       {
         "options": [
@@ -166008,7 +166008,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) such as sertraline is the first-line antidepressant in older adults with cancer once other causes are excluded.** Thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests come first; venlafaxine, mirtazapine and bupropion are second-line, and nortriptyline or desipramine third-line.\n\n**A. Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects.\n**B. Nortriptyline as initial antidepressant treatment.** Nortriptyline is a third-line drug, kept for severe melancholic depression, and is difficult to tolerate because of side effects.\n**C. Bupropion as initial antidepressant treatment.** Bupropion is a second-line antidepressant in older adults, used after an SSRI.\n**D. Venlafaxine as initial antidepressant treatment.** Venlafaxine is second-line, grouped with mirtazapine and bupropion after the SSRI drugs.\n\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392.",
+    "explanation": "**A selective serotonin reuptake inhibitor (SSRI) such as sertraline is the first-line antidepressant in older adults with cancer once other causes are excluded.** Thyroid-stimulating hormone (TSH), vitamin B12, calcium and liver tests come first; venlafaxine, mirtazapine and bupropion are second-line, and nortriptyline or desipramine third-line.\n\n**A. Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects. On the Patient Health Questionnaire-9, scores of 5, 10, 15 and 20 represent mild, moderate, moderately severe and severe depression.\n**B. Nortriptyline as initial antidepressant treatment.** Nortriptyline is a third-line drug, kept for severe melancholic depression, and is difficult to tolerate because of side effects.\n**C. Bupropion as initial antidepressant treatment.** Bupropion is a second-line antidepressant in older adults, used after an SSRI.\n**D. Venlafaxine as initial antidepressant treatment.** Venlafaxine is second-line, grouped with mirtazapine and bupropion after the SSRI drugs.\n\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392; Kroenke et al., J Gen Intern Med 2001;16:606–613.",
     "ref": "Hazzard 8e, pp. 929–930, 1392",
     "images": [],
     "topic": 7,
@@ -166030,7 +166030,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects."
+          "body": ". Sertraline as initial antidepressant treatment.** Selective serotonin reuptake inhibitors such as sertraline, citalopram and escitalopram are first-line for depression in older adults, whereas paroxetine is avoided because of its anticholinergic effects. On the Patient Health Questionnaire-9, scores of 5, 10, 15 and 20 represent mild, moderate, moderately severe and severe depression."
         }
       ],
       [
@@ -166080,7 +166080,7 @@
         ]
       },
       {
-        "text": "\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392."
+        "text": "\nTrap: Venlafaxine tempts because serotonin norepinephrine reuptake inhibitors are used in late-life depression, but it is second-line in older adults; an SSRI such as sertraline comes first.\n\nReference · Hazzard 8e, pp. 929–930, 1392; Kroenke et al., J Gen Intern Med 2001;16:606–613."
       }
     ],
     "content_changed": true
@@ -175788,7 +175788,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Ginkgo biloba taken with warfarin increases the risk of bleeding. Warfarin protects her from stroke while the benefit of ginkgo for memory is uncertain, so ginkgo is the one to stop.**\n\n**A. Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure.\n**B. Lower the warfarin and continue the ginkgo.** Less warfarin would weaken her protection against stroke and leave the effect of ginkgo in place.\n**C. Stop the ginkgo and continue the warfarin.** Stopping ginkgo removes the added bleeding risk, and continuing warfarin keeps her protected against stroke.\n**D. Change the warfarin to low-dose aspirin.** Aspirin with ginkgo also raises the risk of bleeding, and she would lose the stroke protection of warfarin.\n\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335.",
+    "explanation": "**Ginkgo biloba taken with warfarin increases the risk of bleeding. Warfarin protects her from stroke while the benefit of ginkgo for memory is uncertain, so ginkgo is the one to stop.**\n\n**A. Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure. Warfarin has a narrow therapeutic window of 2.0 to 3.0, requiring routine monitoring.\n**B. Lower the warfarin and continue the ginkgo.** Less warfarin would weaken her protection against stroke and leave the effect of ginkgo in place.\n**C. Stop the ginkgo and continue the warfarin.** Stopping ginkgo removes the added bleeding risk, and continuing warfarin keeps her protected against stroke.\n**D. Change the warfarin to low-dose aspirin.** Aspirin with ginkgo also raises the risk of bleeding, and she would lose the stroke protection of warfarin.\n\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, ch. 24, pp. 334–335, and ch. 96, p. 1520.",
     "ref": "Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335",
     "images": [],
     "topic": 8,
@@ -175809,7 +175809,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure."
+          "body": ". Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure. Warfarin has a narrow therapeutic window of 2.0 to 3.0, requiring routine monitoring."
         }
       ],
       [
@@ -175859,7 +175859,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335."
+        "text": "\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, ch. 24, pp. 334–335, and ch. 96, p. 1520."
       }
     ],
     "content_changed": true
@@ -202689,7 +202689,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting three or more of them defines frailty.\n\n**A. ירידה לא מתוכננת במשקל.** Unintentional loss of more than 4.5 kg in the prior year is the weight-loss criterion.\n**B. הליכה איטית.** Slowness is defined by a timed walk of about 4.6 metres in the slowest fifth, adjusted for sex and height.\n**C. יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype.\n**D. תשישות סובייקטיבית (EXHAUSTION).** Exhaustion is a self-reported criterion of poor endurance, so a subjective complaint does count.\n\nTrap: Subjective exhaustion tempts as the softest item, but self-reported exhaustion is one of the five criteria, whereas falls are not.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
+    "explanation": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting at least three of the five criteria defines frailty, while meeting two criteria out of five defines prefrailty.\n\n**A. ירידה לא מתוכננת במשקל.** Unintentional loss of more than 4.5 kg in the prior year is the weight-loss criterion.\n**B. הליכה איטית.** Slowness is defined by a timed walk of about 4.6 metres in the slowest fifth, adjusted for sex and height.\n**C. יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype. Low activity is the lowest 20%, below 383 kcal/wk in men or 270 kcal/wk in women.\n**D. תשישות סובייקטיבית (EXHAUSTION).** Exhaustion is a self-reported criterion of poor endurance, so a subjective complaint does count.\n\nTrap: Subjective exhaustion tempts as the softest item, but self-reported exhaustion is one of the five criteria, whereas falls are not.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -202729,7 +202729,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype."
+          "body": ". יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype. Low activity is the lowest 20%, below 383 kcal/wk in men or 270 kcal/wk in women."
         }
       ],
       [
@@ -202742,7 +202742,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting three or more of them defines frailty.\n"
+        "text": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting at least three of the five criteria defines frailty, while meeting two criteria out of five defines prefrailty.\n"
       },
       {
         "options": [
@@ -260567,7 +260567,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In normal aging filtration falls, but muscle mass and creatinine production fall too, so serum creatinine should stay fairly constant, and a rise should not be dismissed as aging.**\n\n**A. A slow rise, because his filtration keeps falling.** Falling filtration alone would raise creatinine, but falling production offsets it. A rise therefore means more loss than aging explains and should be taken seriously.\n**B. A slow fall, because he produces less creatinine.** Muscle loss lowers creatinine production, but filtration falls as well, so the level holds rather than drops.\n**C. A steady level, because his filtration is preserved.** His clearance of 50 mL/min shows that filtration is already reduced, so preserved filtration cannot explain a steady level.\n**D. A steady level, because he is losing muscle as well.** Shrinking muscle makes less creatinine while the kidneys clear less, so the two changes roughly balance.\n\nTrap: A slow rise is tempting because filtration falls with age, but creatinine production falls with it, so a rise means more than aging.\n\nReference · Hazzard 8e, ch. 82, p. 1268, Figure 82-1.",
+    "explanation": "**In normal aging filtration falls, but muscle mass and creatinine production fall too, so serum creatinine should stay fairly constant, and a rise should not be dismissed as aging.**\n\n**A. A slow rise, because his filtration keeps falling.** Falling filtration alone would raise creatinine, but falling production offsets it. A rise therefore means more loss than aging explains and should be taken seriously.\n**B. A slow fall, because he produces less creatinine.** Muscle loss lowers creatinine production, but filtration falls as well, so the level holds rather than drops.\n**C. A steady level, because his filtration is preserved.** His clearance of 50 mL/min shows that filtration is already reduced, so preserved filtration cannot explain a steady level.\n**D. A steady level, because he is losing muscle as well.** Shrinking muscle makes less creatinine while the kidneys clear less, so the two changes roughly balance. Most older adults lose about 10% of glomerular filtration rate and renal plasma flow per decade after the fourth decade.\n\nTrap: A slow rise is tempting because filtration falls with age, but creatinine production falls with it, so a rise means more than aging.\n\nReference · Hazzard 8e, ch. 82, p. 1268, Figure 82-1.",
     "ref": "Hazzard 8e, ch. 82, p. 1268, Figure 82-1",
     "images": [],
     "topic": 24,
@@ -260603,7 +260603,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A steady level, because he is losing muscle as well.** Shrinking muscle makes less creatinine while the kidneys clear less, so the two changes roughly balance."
+          "body": ". A steady level, because he is losing muscle as well.** Shrinking muscle makes less creatinine while the kidneys clear less, so the two changes roughly balance. Most older adults lose about 10% of glomerular filtration rate and renal plasma flow per decade after the fourth decade."
         }
       ]
     ],
@@ -268872,34 +268872,34 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Protect the airway first in life-threatening hemoptysis.** Bronchoscopy helps locate the bleeding and clear the airway. Bronchial artery embolization can control bleeding from the bronchial circulation.\n\n**A. אמבוליזציה של עורק ברונכיאלי.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries.\n**B. מתן טיפול בהקסקפרון תוך וורידי.** Tranexamic acid may help reduce bleeding but cannot secure the airway or identify the bleeding vessel.\n**C. ניתוח עם קשירה של העורקים.** Surgery may control refractory bleeding but generally requires localization and stabilization first.\n**D. ברונכוסקופיה.** Bronchoscopy locates the bleeding and is best done during the acute bleeding.\n\nTrap: Tranexamic acid may seem quick to give, but blood can obstruct the airway while bleeding continues.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. Airway protection comes first. Bronchoscopy can clear blood and locate bleeding. Embolization controls a bronchial source, but major bleeding through a tracheostomy also requires urgent evaluation for arterial erosion.\n\nReference · Harrison 22e, Ch. 41, pp. 275–276.",
+    "explanation": "**Protect the airway first in life-threatening hemoptysis.** Bronchoscopy helps locate the bleeding and clear the airway. Bronchial artery embolization can control bleeding from the bronchial circulation.\n\n**A. אמבוליזציה של עורק ברונכיאלי.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries. Computed tomographic angiography can identify the bleeding source and guide embolization.\n**B. מתן טיפול בהקסקפרון תוך וורידי.** Tranexamic acid may help reduce bleeding but cannot secure the airway or identify the bleeding vessel. Protecting the nonbleeding lung is paramount because asphyxiation can happen quickly.\n**C. ניתוח עם קשירה של העורקים.** Surgery may control refractory bleeding but generally requires localization and stabilization first. Controlling life-threatening bleeding can proceed from the airway lumen, the involved vessel, or surgical resection of both.\n**D. ברונכוסקופיה.** Flexible bronchoscopy during active bleeding is most useful and can locate the bleeding side and lobe even without seeing a specific lesion. Diagnostic bronchoscopy also complements imaging by detecting subtle mucosal lesions missed on scans.\n\nTrap: Tranexamic acid may seem quick to give, but blood can obstruct the airway while bleeding continues.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. Airway protection comes first. Bronchoscopy can clear blood and locate bleeding. Embolization controls a bronchial source, but major bleeding through a tracheostomy also requires urgent evaluation for arterial erosion.\n\nReference · Harrison 22e, Ch. 41, pp. 275–276.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". אמבוליזציה של עורק ברונכיאלי.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries."
+          "body": ". אמבוליזציה של עורק ברונכיאלי.** Bronchial-artery embolization is first-line hemostasis for severe intrapulmonary bleeding from bronchial arteries. Computed tomographic angiography can identify the bleeding source and guide embolization."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מתן טיפול בהקסקפרון תוך וורידי.** Tranexamic acid may help reduce bleeding but cannot secure the airway or identify the bleeding vessel."
+          "body": ". מתן טיפול בהקסקפרון תוך וורידי.** Tranexamic acid may help reduce bleeding but cannot secure the airway or identify the bleeding vessel. Protecting the nonbleeding lung is paramount because asphyxiation can happen quickly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ניתוח עם קשירה של העורקים.** Surgery may control refractory bleeding but generally requires localization and stabilization first."
+          "body": ". ניתוח עם קשירה של העורקים.** Surgery may control refractory bleeding but generally requires localization and stabilization first. Controlling life-threatening bleeding can proceed from the airway lumen, the involved vessel, or surgical resection of both."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ברונכוסקופיה.** Bronchoscopy locates the bleeding and is best done during the acute bleeding."
+          "body": ". ברונכוסקופיה.** Flexible bronchoscopy during active bleeding is most useful and can locate the bleeding side and lobe even without seeing a specific lesion. Diagnostic bronchoscopy also complements imaging by detecting subtle mucosal lesions missed on scans."
         }
       ]
     ],
@@ -276542,7 +276542,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**The bleeding score gives 1 point each for hypertension, abnormal kidney or liver function, stroke, bleeding history, labile ratio, age over 65, and drugs or alcohol.**\n\n**A. אי ספיקת לב.** Heart failure belongs to the stroke score rather than the bleeding score.\n**B. דיברטיקולוזיס.** Diverticulosis without bleeding is not an item, whereas a bleeding history is.\n**C. יתר לחץ דם.** Hypertension scores 1 point as the first item of the bleeding score.\n**D. עבר של חבלת ראש.** Past head trauma is not an item unless it caused bleeding.\n\nTrap: Heart failure is tempting as an anticoagulation item, but it belongs to the stroke score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
+    "explanation": "**The bleeding score gives 1 point each for hypertension, abnormal kidney or liver function, stroke, bleeding history, labile ratio, age over 65, and drugs or alcohol.** Scores of 0 to 2 reflect low bleeding risk and 3 to 9 reflect high risk.\n\n**A. אי ספיקת לב.** Heart failure belongs to the stroke score rather than the bleeding score.\n**B. דיברטיקולוזיס.** Diverticulosis without bleeding is not an item, whereas a bleeding history is.\n**C. יתר לחץ דם.** Hypertension scores 1 point as the first item of the bleeding score. Age over 65 also scores 1 point, while abnormal liver or renal function and antiplatelet drugs or alcohol each score 1 point per factor.\n**D. עבר של חבלת ראש.** Past head trauma is not an item unless it caused bleeding.\n\nTrap: Heart failure is tempting as an anticoagulation item, but it belongs to the stroke score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
     "optionRationales": [
       [
         {
@@ -276562,7 +276562,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". יתר לחץ דם.** Hypertension scores 1 point as the first item of the bleeding score."
+          "body": ". יתר לחץ דם.** Hypertension scores 1 point as the first item of the bleeding score. Age over 65 also scores 1 point, while abnormal liver or renal function and antiplatelet drugs or alcohol each score 1 point per factor."
         }
       ],
       [
@@ -276575,7 +276575,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The bleeding score gives 1 point each for hypertension, abnormal kidney or liver function, stroke, bleeding history, labile ratio, age over 65, and drugs or alcohol.**\n"
+        "text": "**The bleeding score gives 1 point each for hypertension, abnormal kidney or liver function, stroke, bleeding history, labile ratio, age over 65, and drugs or alcohol.** Scores of 0 to 2 reflect low bleeding risk and 3 to 9 reflect high risk.\n"
       },
       {
         "options": [
@@ -312263,7 +312263,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 21, Fever and Rash",
     "ref": "Harrison 22e review question · Harrison ch. 21, Fever and Rash",
-    "explanation": "**Shock, diffuse redness of palms and mucosa, and later peeling without an obvious infection point to staphylococcal toxic shock syndrome, an illness caused by toxin rather than bacteremia.** Mere colonization of a wound can supply the toxin.\n\n**A. Juvenile rheumatoid arthritis.** Systemic juvenile arthritis gives an evanescent salmon-colored rash that comes with fever spikes, with joint disease. It does not explain fixed redness of the palms, shock and peeling fingertips.\n**B. Leptospirosis.** Leptospirosis follows contact with water contaminated by animal urine and causes a maculopapular rash with muscle pain. She has had no outdoor exposure, and it does not cause a peeling redness of the palms.\n**C. Staphylococcal toxic shock syndrome.** Her clean ulcer can harbor a toxin-producing Staphylococcus aureus without looking infected. Fever, low blood pressure, red palms and conjunctivae, kidney, liver and platelet involvement, and peeling after the rash complete the picture.\n**D. Streptococcal toxic shock syndrome.** Streptococcal toxic shock usually accompanies a severe invasive infection such as necrotizing fasciitis, bacteremia or pneumonia. Her ulcer is clean and her blood cultures are negative.\n**E. Typhoid fever.** Typhoid fever gives a few transient 2-4 mm rose spots on the trunk, with abdominal pain, after contaminated food or water, usually during travel, which she has not had.\n\nTrap: The streptococcal form tempts because it also brings shock and organ failure, but it normally has a severe visible source of infection, whereas only colonization is found in the other form.\n\nReference · Harrison 22e, Ch. 21, pp. 139, 141, 145, 146; Ch. 152, p. 1201 (Table 152-2).",
+    "explanation": "**Shock, diffuse redness of palms and mucosa, and later peeling without an obvious infection point to staphylococcal toxic shock syndrome, an illness caused by toxin rather than bacteremia.** Mere colonization of a wound can supply the toxin.\n\n**A. Juvenile rheumatoid arthritis.** Systemic juvenile arthritis gives an evanescent salmon-colored rash that comes with fever spikes, with joint disease. It does not explain fixed redness of the palms, shock and peeling fingertips.\n**B. Leptospirosis.** Leptospirosis follows contact with water contaminated by animal urine and causes a maculopapular rash with muscle pain. She has had no outdoor exposure, and it does not cause a peeling redness of the palms.\n**C. Staphylococcal toxic shock syndrome.** Her clean ulcer can harbor a toxin-producing Staphylococcus aureus without looking infected. Case criteria require fever, systolic pressure at or below 90 mmHg, diffuse erythroderma with desquamation after 1 to 2 weeks, and at least 3 organ systems such as renal or hepatic involvement.\n**D. Streptococcal toxic shock syndrome.** Streptococcal toxic shock usually accompanies a severe invasive infection such as necrotizing fasciitis, bacteremia or pneumonia. Her ulcer is clean and her blood cultures are negative.\n**E. Typhoid fever.** Typhoid fever gives a few transient 2-4 mm rose spots on the trunk, with abdominal pain, after contaminated food or water, usually during travel, which she has not had.\n\nTrap: The streptococcal form tempts because it also brings shock and organ failure, but it normally has a severe visible source of infection, whereas only colonization is found in the other form.\n\nReference · Harrison 22e, Ch. 21, pp. 139, 141, 145, 146; Ch. 152, p. 1201 (Table 152-2).",
     "images": [],
     "topic": 27,
     "law": false,
@@ -312303,7 +312303,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Staphylococcal toxic shock syndrome.** Her clean ulcer can harbor a toxin-producing Staphylococcus aureus without looking infected. Fever, low blood pressure, red palms and conjunctivae, kidney, liver and platelet involvement, and peeling after the rash complete the picture."
+          "body": ". Staphylococcal toxic shock syndrome.** Her clean ulcer can harbor a toxin-producing Staphylococcus aureus without looking infected. Case criteria require fever, systolic pressure at or below 90 mmHg, diffuse erythroderma with desquamation after 1 to 2 weeks, and at least 3 organ systems such as renal or hepatic involvement."
         }
       ],
       [
@@ -344343,7 +344343,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
     "ref": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
-    "explanation": "**A small valve area with a low gradient and a weak ventricle is low-flow, low-gradient aortic stenosis, and dobutamine stress echocardiography shows whether the valve is truly tight.** Her area of 0.8 cm² says severe, but her gradient of 25 mmHg is under the 40 mmHg that defines it.\n\n**A. Cardiac magnetic resonance imaging to evaluate ventricular scar and aortic valve morphology.** It can show fibrosis in the heart muscle, but its use to guide care in aortic stenosis is still under study. It does not show how the valve behaves when flow rises.\n**B. Cardiac positron emission tomography to determine ventricular viability.** This looks for live muscle beyond blocked coronary arteries to help decide on revascularization. Her open point is whether the valve or the muscle is the main fault.\n**C. Coronary angiography to evaluate for the presence of obstructive coronary disease.** It is done to look for coronary disease once valve replacement is being planned. It says nothing about whether the stenosis is real.\n**D. Dobutamine stress echocardiography.** Dobutamine raises flow, so a truly stenotic valve stays tight while a valve that a weak ventricle was failing to open now opens wider. A rise in stroke volume of at least 20% also shows flow reserve and supports replacement.\n**E. Right heart catheterization to document cardiac output and filling pressures.** It would confirm the low output already suspected. A valve area calculated at low resting flow can look falsely small, so the flow still has to be raised to settle it.\n\nTrap: Coronary angiography tempts because she will need it before any valve procedure and ischemia could explain the poor ventricle, but it comes after deciding that the valve deserves treatment.\n\nReference · Harrison 22e, Ch. 248, pp. 1891, 1895; Ch. 249, p. 1907; Ch. 272, pp. 2037–2038, 2040.",
+    "explanation": "**A small valve area with a low gradient and a weak ventricle is low-flow, low-gradient aortic stenosis, and dobutamine stress echocardiography shows whether the valve is truly tight.** Her area of 0.8 cm² says severe, but her gradient of 25 mmHg is under the 40 mmHg that defines it. Severe aortic stenosis is defined by a valve area below 1 cm². Low flow is defined as a stroke volume index below 35 mL/m² with a mean gradient below 40 mmHg.\n\n**A. Cardiac magnetic resonance imaging to evaluate ventricular scar and aortic valve morphology.** It can show fibrosis in the heart muscle, but its use to guide care in aortic stenosis is still under study. It does not show how the valve behaves when flow rises.\n**B. Cardiac positron emission tomography to determine ventricular viability.** This looks for live muscle beyond blocked coronary arteries to help decide on revascularization. Her open point is whether the valve or the muscle is the main fault.\n**C. Coronary angiography to evaluate for the presence of obstructive coronary disease.** It is done to look for coronary disease once valve replacement is being planned. It says nothing about whether the stenosis is real.\n**D. Dobutamine stress echocardiography.** Dobutamine raises flow, so a truly stenotic valve stays tight while a valve that a weak ventricle was failing to open now opens wider. A rise in stroke volume of at least 20% also shows flow reserve and supports replacement.\n**E. Right heart catheterization to document cardiac output and filling pressures.** It would confirm the low output already suspected. A valve area calculated at low resting flow can look falsely small, so the flow still has to be raised to settle it.\n\nTrap: Coronary angiography tempts because she will need it before any valve procedure and ischemia could explain the poor ventricle, but it comes after deciding that the valve deserves treatment.\n\nReference · Harrison 22e, Ch. 248, pp. 1891, 1895; Ch. 249, p. 1907; Ch. 272, pp. 2037–2038, 2040.",
     "images": [],
     "topic": 52,
     "law": false,
@@ -344403,7 +344403,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A small valve area with a low gradient and a weak ventricle is low-flow, low-gradient aortic stenosis, and dobutamine stress echocardiography shows whether the valve is truly tight.** Her area of 0.8 cm² says severe, but her gradient of 25 mmHg is under the 40 mmHg that defines it.\n"
+        "text": "**A small valve area with a low gradient and a weak ventricle is low-flow, low-gradient aortic stenosis, and dobutamine stress echocardiography shows whether the valve is truly tight.** Her area of 0.8 cm² says severe, but her gradient of 25 mmHg is under the 40 mmHg that defines it. Severe aortic stenosis is defined by a valve area below 1 cm². Low flow is defined as a stroke volume index below 35 mL/m² with a mean gradient below 40 mmHg.\n"
       },
       {
         "options": [
@@ -397475,7 +397475,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 348, Evaluation of Liver Function",
     "ref": "Harrison 22e review question · Harrison ch. 348, Evaluation of Liver Function",
-    "explanation": "**Marked aminotransferase elevations above 1000 IU/L can result from ischemic hepatic injury.** Prolonged hypotension or acute cardiac failure is a clue. Acute viral injury and drug toxicity can also produce this pattern.\n\n**A. Alanine aminotransferase is primarily cardiac.** Alanine aminotransferase is concentrated in the liver. It is not primarily a cardiac marker.\n**B. Ischemia can raise both enzymes above 1000 IU/L.** Reduced liver perfusion can cause extensive hepatocyte injury and release large amounts of both aminotransferases.\n**C. Aspartate aminotransferase is more liver-specific.** Aspartate aminotransferase also occurs in skeletal muscle and heart, making it less specific for liver injury.\n**D. Acute viral hepatitis usually produces a ratio above 3.** In acute viral hepatitis, alanine aminotransferase is often at least as high as aspartate aminotransferase. A ratio of aspartate to alanine above 3 instead suggests alcohol-related injury.\n**E. Peak enzyme levels predict the chance of recovery.** Peak enzyme levels measure cellular leakage and correlate poorly with prognosis. Clotting measures and the clinical trajectory better reflect remaining function.\n\nTrap: Peak enzyme levels can look alarming, but a large rise does not by itself establish the degree of liver failure or the likelihood of recovery.\n\nReference · Harrison 22e, Ch. 348, pp. 2634, 2635, 2636.",
+    "explanation": "**Marked aminotransferase elevations above 1000 IU/L can result from ischemic hepatic injury.** Prolonged hypotension or acute cardiac failure is a clue. Acute viral injury and drug toxicity can also produce this pattern.\n\n**A. Alanine aminotransferase is primarily cardiac.** Alanine aminotransferase is concentrated in the liver. It is not primarily a cardiac marker.\n**B. Ischemia can raise both enzymes above 1000 IU/L.** Reduced liver perfusion can cause extensive hepatocyte injury and release large amounts of both aminotransferases. Striking elevations above 1000 IU/L occur almost exclusively in viral hepatitis, ischemic liver injury or toxin-induced injury.\n**C. Aspartate aminotransferase is more liver-specific.** Aspartate aminotransferase also occurs in skeletal muscle and heart, making it less specific for liver injury.\n**D. Acute viral hepatitis usually produces a ratio above 3.** In acute viral hepatitis, alanine aminotransferase is often at least as high as aspartate aminotransferase. An aspartate-to-alanine ratio above 2 to 1 is suggestive and above 3 to 1 is highly suggestive of alcohol-related liver disease.\n**E. Peak enzyme levels predict the chance of recovery.** Peak enzyme levels measure cellular leakage and correlate poorly with prognosis. Clotting measures and the clinical trajectory better reflect remaining function.\n\nTrap: Peak enzyme levels can look alarming, but a large rise does not by itself establish the degree of liver failure or the likelihood of recovery.\n\nReference · Harrison 22e, Ch. 348, pp. 2634, 2635, 2636.",
     "images": [],
     "topic": 62,
     "law": false,
@@ -397499,7 +397499,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ischemia can raise both enzymes above 1000 IU/L.** Reduced liver perfusion can cause extensive hepatocyte injury and release large amounts of both aminotransferases."
+          "body": ". Ischemia can raise both enzymes above 1000 IU/L.** Reduced liver perfusion can cause extensive hepatocyte injury and release large amounts of both aminotransferases. Striking elevations above 1000 IU/L occur almost exclusively in viral hepatitis, ischemic liver injury or toxin-induced injury."
         }
       ],
       [
@@ -397513,7 +397513,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute viral hepatitis usually produces a ratio above 3.** In acute viral hepatitis, alanine aminotransferase is often at least as high as aspartate aminotransferase. A ratio of aspartate to alanine above 3 instead suggests alcohol-related injury."
+          "body": ". Acute viral hepatitis usually produces a ratio above 3.** In acute viral hepatitis, alanine aminotransferase is often at least as high as aspartate aminotransferase. An aspartate-to-alanine ratio above 2 to 1 is suggestive and above 3 to 1 is highly suggestive of alcohol-related liver disease."
         }
       ],
       [
@@ -459370,7 +459370,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 296, Disturbances of Respiratory Function",
     "ref": "Harrison 22e review question · Harrison ch. 296, Disturbances of Respiratory Function",
-    "explanation": "**A box-shaped flow-volume loop, flat in both inspiration and expiration, means a fixed central airway obstruction, and here the cause is scarring after prolonged intubation.** The narrowing limits flow equally in both directions, which also explains the wheeze in both phases.\n\n**A. Aspirated foreign body.** Aspiration of food or another object that blocks a major airway usually causes breathing difficulty and collapse of the lung beyond it. No aspiration or collapse is described, but he did have 6 weeks of ventilation.\n**B. Chronic obstructive pulmonary disease.** Disease of the small airways gives a scooped expiratory limb, because flow falls faster as lung volume drops. His expiratory limb is flat.\n**C. Idiopathic pulmonary fibrosis.** Fibrosis lowers the vital capacity and gives a small loop of normal shape. His vital capacity is 94% of predicted and his ratio of 62.5% shows obstruction.\n**D. Subglottic stenosis.** Granulation tissue from a breathing tube can narrow the trachea, especially after more than 7 days of ventilation. A rigid narrowing flattens both limbs of the loop.\n**E. Unilateral vocal cord paralysis.** Intubation can also paralyze a cord. A variable narrowing above the thoracic inlet would flatten the inspiratory limb, whereas both of his limbs are flat.\n\nTrap: Chronic obstructive pulmonary disease tempts because he smoked and his ratio is below 70%, but that disease scoops the expiratory limb and leaves inspiration rounded.\n\nReference · Harrison 22e, Chs. 182, 295, 296 and 313, pp. 1375, 2200, 2203, 2205, 2207, 2307, Figure 296-4.",
+    "explanation": "**A box-shaped flow-volume loop, flat in both inspiration and expiration, means a fixed central airway obstruction, and here the cause is scarring after prolonged intubation.** The narrowing limits flow equally in both directions, which also explains the wheeze in both phases. For most lung function measures, 85% to 115% of the predicted value is normal.\n\n**A. Aspirated foreign body.** Aspiration of food or another object that blocks a major airway usually causes breathing difficulty and collapse of the lung beyond it. No aspiration or collapse is described, but he did have 6 weeks of ventilation.\n**B. Chronic obstructive pulmonary disease.** Disease of the small airways gives a scooped expiratory limb, because flow falls faster as lung volume drops. His expiratory limb is flat.\n**C. Idiopathic pulmonary fibrosis.** Fibrosis lowers the vital capacity and gives a small loop of normal shape. His vital capacity is 94% of predicted and his ratio of 62.5% shows obstruction.\n**D. Subglottic stenosis.** Granulation tissue from a breathing tube can narrow the trachea, especially after more than 7 days of ventilation. A rigid narrowing flattens both limbs of the loop.\n**E. Unilateral vocal cord paralysis.** Intubation can also paralyze a cord. A variable narrowing above the thoracic inlet would flatten the inspiratory limb, whereas both of his limbs are flat.\n\nTrap: Chronic obstructive pulmonary disease tempts because he smoked and his ratio is below 70%, but that disease scoops the expiratory limb and leaves inspiration rounded.\n\nReference · Harrison 22e, Chs. 182, 295, 296 and 313, pp. 1375, 2200, 2203, 2205, 2207, 2307, Figure 296-4.",
     "images": [
       "data/mcq/images/43fa2a4d323d08d5aa27.jpg",
       "data/mcq/images/02d597efea21a84de498.jpg"
@@ -459425,7 +459425,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A box-shaped flow-volume loop, flat in both inspiration and expiration, means a fixed central airway obstruction, and here the cause is scarring after prolonged intubation.** The narrowing limits flow equally in both directions, which also explains the wheeze in both phases.\n"
+        "text": "**A box-shaped flow-volume loop, flat in both inspiration and expiration, means a fixed central airway obstruction, and here the cause is scarring after prolonged intubation.** The narrowing limits flow equally in both directions, which also explains the wheeze in both phases. For most lung function measures, 85% to 115% of the predicted value is normal.\n"
       },
       {
         "options": [
@@ -459598,7 +459598,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 305, Disorders of the Pleura",
     "ref": "Harrison 22e review question · Harrison ch. 305, Disorders of the Pleura",
-    "explanation": "**A transudate with a high natriuretic peptide in a patient with heart failure is caused by the heart failure, so treat that and not the fluid.** Her protein ratio is below 0.5 and her lactate dehydrogenase ratio is below 0.6, so neither points to an exudate.\n\n**A. Chest computed tomography (CT) with intravenous (IV) contrast to evaluate for pulmonary embolism.** The fluid caused by pulmonary embolism is almost always an exudate. Hers is a transudate with a clear cause.\n**B. Initiate diuresis and optimize heart failure therapy.** A pleural fluid N-terminal pro-brain natriuretic peptide above 1500 pg/mL suggests heart failure, and hers is 2000 pg/mL. Treating the heart failure treats the effusion.\n**C. Perform a left-sided thoracentesis.** In heart failure, sampling is needed when the effusions differ in size or there is fever or pleuritic pain. She has effusions on both sides and neither warning sign, and one side has already given the answer.\n**D. Repeat thoracentesis to evaluate pleural fluid cytology.** Cytology looks for cancer, and malignant effusions are usually exudates. Another thoracentesis would be reasonable only if the effusion persisted despite treatment.\n**E. Start broad-spectrum antibiotics for possible parapneumonic effusion.** A parapneumonic effusion is an exudate that accompanies pneumonia, usually with fever, sputum and pleuritic pain. She is afebrile and has a transudate.\n\nTrap: Left-sided thoracentesis tempts because the second effusion has not been sampled, but bilateral transudates from heart failure do not need a tap on each side.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2270, Figure 305-1.",
+    "explanation": "**A transudate with a high natriuretic peptide in a patient with heart failure is caused by the heart failure, so treat that and not the fluid.** Her protein ratio is below 0.5 and her lactate dehydrogenase ratio is below 0.6, so neither points to an exudate.\n\n**A. Chest computed tomography (CT) with intravenous (IV) contrast to evaluate for pulmonary embolism.** The fluid caused by pulmonary embolism is almost always an exudate. An exudate meets at least one criterion, including a pleural-to-serum protein ratio above 0.5 or lactate dehydrogenase ratio above 0.6, and hers meets none.\n**B. Initiate diuresis and optimize heart failure therapy.** A pleural fluid N-terminal pro-brain natriuretic peptide above 1500 pg/mL suggests heart failure, and hers is 2000 pg/mL. Treating the heart failure treats the effusion.\n**C. Perform a left-sided thoracentesis.** In heart failure, sampling is needed when the effusions differ in size or there is fever or pleuritic pain. She has effusions on both sides and neither warning sign, and one side has already given the answer.\n**D. Repeat thoracentesis to evaluate pleural fluid cytology.** Cytology looks for cancer, and malignant effusions are usually exudates. Another thoracentesis would be reasonable only if the effusion persisted despite treatment.\n**E. Start broad-spectrum antibiotics for possible parapneumonic effusion.** A parapneumonic effusion is an exudate that accompanies pneumonia, usually with fever, sputum and pleuritic pain. She is afebrile and has a transudate.\n\nTrap: Left-sided thoracentesis tempts because the second effusion has not been sampled, but bilateral transudates from heart failure do not need a tap on each side.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2270, Figure 305-1.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -459616,7 +459616,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Chest computed tomography (CT) with intravenous (IV) contrast to evaluate for pulmonary embolism.** The fluid caused by pulmonary embolism is almost always an exudate. Hers is a transudate with a clear cause."
+          "body": ". Chest computed tomography (CT) with intravenous (IV) contrast to evaluate for pulmonary embolism.** The fluid caused by pulmonary embolism is almost always an exudate. An exudate meets at least one criterion, including a pleural-to-serum protein ratio above 0.5 or lactate dehydrogenase ratio above 0.6, and hers meets none."
         }
       ],
       [
@@ -459916,7 +459916,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 475, Altitude Illness",
     "ref": "Harrison 22e review question · Harrison ch. 475, Altitude Illness",
-    "explanation": "**Breathlessness, blood-tinged cough and crackles within days of a rapid climb above 2500 m suggest high-altitude pulmonary edema, a noncardiogenic lung flooding caused by uneven hypoxic vasoconstriction.** It is life-threatening: he needs oxygen and immediate descent.\n\n**A. Acute mountain sickness.** This is a neurologic syndrome of headache, nausea, fatigue and dizziness that begins 6 to 12 hours after ascent, with few physical findings. It does not cause crackles or bloody sputum.\n**B. Acute myocardial infarction.** It can flood the lungs, and his age and lipids are a reason to think of it, but pain is its usual leading complaint, and the setting explains his illness better.\n**C. Decompression sickness.** Gas bubbles form after surfacing from a compressed-gas dive, and occasionally on ascent in unpressurized aircraft. Limb pain and neurologic signs are typical, and he has not been diving.\n**D. High altitude pulmonary edema (HAPE).** Onset in the first days at altitude, fast ascent, male sex and cold all fit. Comet tails show extra lung water, a sensitive but not specific sign that supports the clinical picture.\n**E. Pulmonary embolism.** It belongs in the differential and may cause bloody sputum when lung tissue infarcts, but that is usually very painful, and it does not explain water in both lungs.\n\nTrap: Acute mountain sickness tempts because it is by far the commonest altitude illness, but its symptoms come from the brain, not the lungs, and pulmonary edema can occur without it.\n\nReference · Harrison 22e, Ch. 41, p. 275; Ch. 286, p. 2114; Ch. 290, p. 2159; Ch. 475, pp. 3754–3757, Table 475-1; Ch. 476, pp. 3766–3767.",
+    "explanation": "**Breathlessness, blood-tinged cough and crackles within days of a rapid climb above 2500 m suggest high-altitude pulmonary edema, a noncardiogenic lung flooding caused by uneven hypoxic vasoconstriction.** It is life-threatening: he needs oxygen and immediate descent.\n\n**A. Acute mountain sickness.** This is a neurologic syndrome of headache, nausea, fatigue and dizziness that begins 6 to 12 hours after ascent, with few physical findings. It does not cause crackles or bloody sputum.\n**B. Acute myocardial infarction.** It can flood the lungs, and his age and lipids are a reason to think of it, but pain is its usual leading complaint, and the setting explains his illness better.\n**C. Decompression sickness.** Gas bubbles form after surfacing from a compressed-gas dive, and occasionally on ascent in unpressurized aircraft. Limb pain and neurologic signs are typical, and he has not been diving.\n**D. High altitude pulmonary edema (HAPE).** Onset in the first days at altitude, fast ascent, male sex and cold all fit. It develops within 2 to 4 days of arrival and rarely after 4 or 5 days, with comet tails confirming extra lung water.\n**E. Pulmonary embolism.** It belongs in the differential and may cause bloody sputum when lung tissue infarcts, but that is usually very painful, and it does not explain water in both lungs.\n\nTrap: Acute mountain sickness tempts because it is by far the commonest altitude illness, but its symptoms come from the brain, not the lungs, and pulmonary edema can occur without it.\n\nReference · Harrison 22e, Ch. 41, p. 275; Ch. 286, p. 2114; Ch. 290, p. 2159; Ch. 475, pp. 3754–3757, Table 475-1; Ch. 476, pp. 3766–3767.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -459954,7 +459954,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". High altitude pulmonary edema (HAPE).** Onset in the first days at altitude, fast ascent, male sex and cold all fit. Comet tails show extra lung water, a sensitive but not specific sign that supports the clinical picture."
+          "body": ". High altitude pulmonary edema (HAPE).** Onset in the first days at altitude, fast ascent, male sex and cold all fit. It develops within 2 to 4 days of arrival and rarely after 4 or 5 days, with comet tails confirming extra lung water."
         }
       ],
       [
@@ -461620,7 +461620,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 315, Sepsis and Septic Shock",
     "ref": "Harrison 22e review question · Harrison ch. 315, Sepsis and Septic Shock",
-    "explanation": "**An acute increase of at least two points attributable to infection meets the organ dysfunction criterion for sepsis. A positive blood culture is unnecessary.**\n\n**A. A rise of zero points.** An unchanged score provides no evidence of new organ dysfunction by this operational criterion.\n**B. A rise of one point.** A single point signals a change that merits attention but falls below the specified threshold.\n**C. A rise of two points.** This is the minimum increase that captures acute organ dysfunction attributable to the suspected infection.\n**D. A rise of three points.** This would satisfy the criterion, but it exceeds the minimum rise required for classification.\n**E. A rise of four points.** A larger increase reflects greater dysfunction, but requiring four points would exclude patients who already meet the criterion.\n\nTrap: Waiting for a three-point increase raises the threshold too far. A two-point rise already meets the criterion when infection explains the change.\n\nReference · Harrison 22e, Ch. 315, pp. 2316–2317 and 2320. Singer et al., Sepsis-3, JAMA 2016, Clinical Criteria.",
+    "explanation": "**An acute increase of at least two points attributable to infection meets the organ dysfunction criterion for sepsis. A positive blood culture is unnecessary.**\n\n**A. A rise of zero points.** An unchanged score provides no evidence of new organ dysfunction by this operational criterion.\n**B. A rise of one point.** A single point signals a change that merits attention but falls below the specified threshold.\n**C. A rise of two points.** This is the minimum increase that captures acute organ dysfunction attributable to the suspected infection. The score quantifies dysfunction across six organ systems: neurologic, cardiovascular, respiratory, hepatic, renal and coagulation.\n**D. A rise of three points.** This would satisfy the criterion, but it exceeds the minimum rise required for classification.\n**E. A rise of four points.** A larger increase reflects greater dysfunction, but requiring four points would exclude patients who already meet the criterion.\n\nTrap: Waiting for a three-point increase raises the threshold too far. A two-point rise already meets the criterion when infection explains the change.\n\nReference · Harrison 22e, Ch. 315, pp. 2316–2317 and 2320. Singer et al., Sepsis-3, JAMA 2016, Clinical Criteria.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -461651,7 +461651,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A rise of two points.** This is the minimum increase that captures acute organ dysfunction attributable to the suspected infection."
+          "body": ". A rise of two points.** This is the minimum increase that captures acute organ dysfunction attributable to the suspected infection. The score quantifies dysfunction across six organ systems: neurologic, cardiovascular, respiratory, hepatic, renal and coagulation."
         }
       ],
       [
