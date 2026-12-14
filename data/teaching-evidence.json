@@ -15456,18 +15456,6 @@
       "firstSix": "Screening for and treatment of ASB",
       "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
     },
-    "question/mcq-09535b884d302be802aece78/option/1@a7cd6d9381aad4d5308e999095995cf1dae717e25eb2eb01da9744947a697f25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1699",
-      "firstSix": "Pyuria is generally defined by the",
-      "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8"
-    },
-    "question/mcq-09535b884d302be802aece78/option/1@f573864be55f986bd000fdf5b92bfb45969006a9e9d8b03708d0cba9aba91244": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for or treatment of ASB",
-      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
-    },
     "question/mcq-09535b884d302be802aece78/option/2@a8b4a2f2a29a175bda46c1339a30059c367de582f568ce39a371b1a16afaa144": {
       "source": "Hazzard 8e",
       "locator": "p. 1703",
@@ -15636,18 +15624,6 @@
       "firstSix": "Decreased 25-OH-vitamin D levels should be",
       "sha256": "f7755d5681327d63a7c95b376c765f2c99b62fcfd4ec2239a2f4a89ac2d744f4"
     },
-    "question/mcq-19200b160f41788c44c397e6/option/1@2508f47c00f01a023e89e677cbe6154961e7140c6c0ff4adfb58f0db2fd36ab7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "Oral phosphate binders such as calcium",
-      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4"
-    },
-    "question/mcq-19200b160f41788c44c397e6/option/1@756f61d1a16b7b0d53c1898b095cf5ec50490652f86e1e81d2e2682f55fed7e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1280",
-      "firstSix": "With worsening kidney function secondary hyperparathyroidism",
-      "sha256": "dba944a54f2f01d847b68edd382b4e1db6570484a7bb05ba485016f19a4367ff"
-    },
     "question/mcq-19200b160f41788c44c397e6/option/2@ba4ae4109b249973a20e17bc08b59fcc2e5d32aad7473cd1cbce33022c206e64": {
       "source": "Hazzard 8e",
       "locator": "p. 1280",
@@ -15726,18 +15702,6 @@
       "locator": "p. 1635",
       "firstSix": "onset back pain may suggest retropulsed",
       "sha256": "917ad5feb8d736522c8af37415d9a6deb84b9722e14a3391f4a83435a4b86016"
-    },
-    "question/mcq-24bedb4fc2743f9050842ceb/option/1@71ea76b427d9ec2350df859952bf0132af9710a5a2154a3c347c6a9fcb60fc8b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1635",
-      "firstSix": "New neurologic abnormalities dermatomal sensory deficits",
-      "sha256": "143e9a199c9b32ccf73284371e64021dcf18e5eea2164ba68c2b7d4ebdf729f8"
-    },
-    "question/mcq-24bedb4fc2743f9050842ceb/option/1@a1982a0304eef3139706370d676a062f0f46129c61b2976d7ba8dd55da27471e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1631",
-      "firstSix": "When osteomyelitis or discitis is discovered",
-      "sha256": "c8fa4322a6413fde4c027189b11e7059ca2857e4519e5665dd422e3fdf730429"
     },
     "question/mcq-24bedb4fc2743f9050842ceb/option/2@0e45a193caae9eb7d51bbb3dc2c8ae3a7195fbce9a4d8a433600edd3eabd9c86": {
       "source": "Hazzard 8e",
@@ -18042,6 +18006,48 @@
       "locator": "p. 2837",
       "firstSix": "The prevalence of APS in the",
       "sha256": "885ffc955358a86fc6d672077cdeef34546e4208862c1cf7bb3617423eabc2ec"
+    },
+    "question/mcq-09535b884d302be802aece78/option/1@269d4f031b7a247691b199137c0c6c70644304a245dc146891324ae6d555ea83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Pyuria is generally defined by the",
+      "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8"
+    },
+    "question/mcq-09535b884d302be802aece78/option/1@a758b5fbdef8ff747bba6710bbf4b9e62d7e5e30310a5eb96d8841d428e546d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Acute simple cystitis is the most",
+      "sha256": "3f5dd44e3647a7121b161075c2140e5b893a7e80c798700568cc28d2d311ca73"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@1632fd701ffdbfbf8d1f837d9388945dad6f5171f19558f1c44f084f9d6f4b79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1295",
+      "firstSix": "Hyperphosphatemia is treated with a low-phosphate",
+      "sha256": "a6a02d4d3c18d45a75c7a8e25b5165ba563d4b02a27f2d06b2d584e417f8673f"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@dd5841e78f03bf85b10937c3a07aa457b2e8f69443fa1b8e7e417214c6aef1c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1295",
+      "firstSix": "There is a higher incidence of",
+      "sha256": "5afb524fdb7009362946226a80a925f7c276b70a6351d9a1e934a4703cdbe1bd"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/1@6102fb4ee43404e26308afc8d7fc821a28c5602e691b591a8fa79b1b3ce04d49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Vertebral column tumors cause bone remodeling",
+      "sha256": "dadc65c4fd0177d02f8582b5e943baa065340cd31549c3528eaec4ce5869babf"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/1@b8a2e545603667422cca51ea2f33028addb4ee424b55a509a77c9b971f9e0a9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "When osteomyelitis or discitis is discovered",
+      "sha256": "c8fa4322a6413fde4c027189b11e7059ca2857e4519e5665dd422e3fdf730429"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/opening@dcc5b538218f3f5b159fc033880f523886ab5e874da26b8b0aefb80a9bb6b079": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "In one study overflow continuous fecal",
+      "sha256": "dac21bc7a170d0d4b9982aa43dcb01eb9600d9d0535c7c8c341be9a7f800bf24"
     }
   },
   "corrections": {
@@ -22567,7 +22573,7 @@
     },
     "question/mcq-09535b884d302be802aece78": {
       "issue": "depth-w14#25",
-      "change": "c2d4f465ff4e9fc692d854494690ba74f993bbe452554440f6d42287e2824245"
+      "change": "54dc816ef811f0a4646699138a680f89967b21fcc3e39bd383439742a5f1cab8"
     },
     "question/mcq-11e41b3874eda173c1930b02": {
       "issue": "depth-w14#57",
@@ -22579,11 +22585,11 @@
     },
     "question/mcq-19200b160f41788c44c397e6": {
       "issue": "depth-w14#50",
-      "change": "d33ae1f6ff1c11e3b41ace88bf81eceeeb0e68afdbf5b0e6ac1638bacf57feab"
+      "change": "88065c85e8c0f85ae13acf24c46bf2728d2f9b2fa5418c86f71b9d47376a8cf1"
     },
     "question/mcq-24bedb4fc2743f9050842ceb": {
       "issue": "depth-w14#24",
-      "change": "c9b9cd99b088095adaa23873aefb2bf2fed1b823b2c1420337ef1507dc623d9c"
+      "change": "441471aacf597a807fd9d8ca437ea78ba2f01c62ccf03ca6166191c481c2a8e7"
     },
     "question/mcq-28b6d2af7cf87462379ebe90": {
       "issue": "depth-w14#22",
@@ -22647,7 +22653,7 @@
     },
     "question/mcq-71c148e2566fe38e50c01d15": {
       "issue": "depth-w14#52",
-      "change": "358e7c673016014ddc94c4effb41223ce5f4b54cd1453e13d47aea8dc9360af5"
+      "change": "e1560c313eb686a9486fe979e03d8ec8830a03650e040a90b93de56eac76d4cc"
     },
     "question/mcq-804b6ad2cccaa569c0b6acaf": {
       "issue": "depth-w14#18",
