@@ -43,7 +43,18 @@ def build(write=True):
     official = {(r['sitting'], r['number']): r for r in read(DATA / 'exam-catalog.json')['records'].values()}
     historical = read(DATA / 'hazzard7e-chapter-links.json')['questions']
     toc = {row['chapter']: row for row in read(DATA / 'hazzard8e-toc.json')['chapters']}
-    pages, paragraphs = page_destinations(read(ROOT / 'manifest.json')['chapters'], toc)
+    chapters = read(ROOT / 'manifest.json')['chapters']
+    pages, paragraphs = page_destinations(chapters, toc)
+    # Older Harrison papers use different numbering. A reader chapter is eligible
+    # only when its own question list names the exact official ID.
+    harrison = {}
+    for chapter in chapters:
+        match = re.fullmatch(r'H(\d+)s', chapter['number'])
+        if not match:
+            continue
+        content = (ROOT / 'chapters' / chapter['file']).read_text(encoding='utf-8')
+        for ident in re.findall(r'<p class="study-question-row">.*?q=(mcq-[0-9a-f]{24})', content):
+            harrison.setdefault(ident, []).append(match[1])
     index = read(DATA / 'index.json')
     prev_study = read(DATA / 'exam-references.json').get('study', {}) if (DATA / 'exam-references.json').exists() else {}
     study = {}
@@ -113,6 +124,13 @@ def build(write=True):
                 status = 'topic-8e' if mapping.get('topicOnly') else 'chapter-only'
                 entry.update(status=status, reason='Topic match to the eighth edition.' if status=='topic-8e'
                              else 'The bibliography names the chapter without giving a printed page.')
+        if entry['status'] == 'unresolved' and record['type'] == 'Harrison' and ident in harrison:
+            # Chapter links are distinct from Hazzard page evidence. Prefer the
+            # actual 22e assignment when several summaries teach the topic.
+            assigned = str(question.get('chapter', '')).removeprefix('ima-harrison-22e-ch')
+            links = sorted(set(harrison[ident]), key=lambda n: (n != assigned, int(n)))
+            entry.update(status='harrison-22e', harrisonChapters=links,
+                         reason='Harrison 22e Summary linked by official question ID.')
         membership = {str(mapping.get('bankChapter', question.get('chapter'))), *entry['chapters']}
         for chapter in membership.intersection(study):
             row = study[chapter]

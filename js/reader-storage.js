@@ -494,7 +494,22 @@ window.HazzardStorage = (() => {
   // Remove the active key only when its committed copy has the same raw bytes.
   const retiredKeys=new Set(['hazzard-timer-v1','hazzard-timer-v2']),archived={};
   const archivedValues=()=>({...archived});
-  const archiveId='retired-notebook-values';
+  const archiveId='retired-notebook-values',screenId='installed-launch';
+  // Android can discard a recent localStorage write on a process kill. Keep a
+  // separate device-only launch record using the existing durable transaction.
+  // It never occupies one of the five snapshots or enters a notebook export.
+  const installed=window.matchMedia?.('(display-mode: standalone)').matches;
+  const snapshotRow=row=>row.id!==archiveId&&row.id!==screenId;
+  let launchValue=null;
+  function saveLaunch(value){
+    if(!installed||!db||value===launchValue)return;
+    try{
+      const tx=transaction('readwrite');
+      tx.objectStore(STORE).put({id:screenId,value});
+      launchValue=value;
+      tx.onabort=()=>{if(launchValue===value)launchValue=null;};
+    }catch{/* The original local record remains available. */}
+  }
   async function archiveRetired(previous={}){
     const active={};
     for(const key of retiredKeys){
@@ -528,7 +543,13 @@ window.HazzardStorage = (() => {
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
   function transaction(mode){try{return db.transaction(STORE,mode,{durability:'strict'});}catch{return db.transaction(STORE,mode);}}
-  function rows(){return new Promise((resolve,reject)=>{const tx=transaction('readonly'),request=tx.objectStore(STORE).getAll();request.onsuccess=()=>resolve(request.result.filter(row=>row.id!==archiveId));request.onerror=()=>reject(request.error);});}
+  function rows(){return new Promise((resolve,reject)=>{const tx=transaction('readonly'),request=tx.objectStore(STORE).getAll();request.onsuccess=()=>{
+    if(installed&&!readySettled){
+      const screen=request.result.find(row=>row.id===screenId);
+      if(typeof screen?.value==='string')launchValue=screen.value;
+    }
+    resolve(request.result.filter(snapshotRow));
+  };request.onerror=()=>reject(request.error);});}
   async function usable(row){
     if(!(row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&typeof row.hash==='string'))return false;
     let n=0;
@@ -578,7 +599,7 @@ window.HazzardStorage = (() => {
       const digest=await hash(storage);
       await new Promise((resolve,reject)=>{
         const tx=transaction('readwrite'),store=tx.objectStore(STORE);store.add({version:1,at,storage,hash:digest});
-        const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(row=>row.id!==archiveId).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
+        const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(snapshotRow).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
         tx.oncomplete=resolve;tx.onabort=()=>reject(tx.error||Error('Automatic snapshot could not be written'));tx.onerror=()=>{};
       });
       await indexSnapshots();
@@ -662,5 +683,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
+  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return db!==null;},setItem,removeItem,snapshot,flush:()=>turnCapture?turnCapture.then(()=>tail):tail,validate:validateNotebookValue,owns};
 })();

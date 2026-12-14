@@ -114,7 +114,7 @@ window.HazzardReview = (() => {
       }
     }
     v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?.at||0)+1)};
-    if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id)){
+    if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id) && !v.batch.answers[id]?.checked){
       v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
     }
     return write(v);
@@ -222,49 +222,36 @@ window.HazzardReview = (() => {
     }catch{}
     const hist=includeHistory?history.state?.hazzardDueQueue:null;
     const validHist=hist?.scope===scope&&hist?.day===today&&Array.isArray(hist.ids)&&hist.ids.length>0&&hist.ids.every(idOK)?hist:null;
-    const saved=stored||validHist;
+    const saved=validHist?.standalone?validHist:stored||validHist;
     if(!saved)return nextBatch(all,official);
     const ids=[...new Set(saved.ids.map(HazzardMCQ.currentId))],remaining=new Set(dueIds);
     let records={};try{records=HazzardMCQ.readStore().answers;}catch{}
-    const answers=cleanBatchAnswers(ids,stored?.answers);
+    const answers=cleanBatchAnswers(ids,saved.answers);
     for(const id of ids){
       if(!answers[id]?.checked&&!remaining.has(id)&&records[id]?.checked){
         answers[id]={selected:records[id].selected,checked:true,at:records[id].at};
       }
     }
     const allDone=ids.length>0&&ids.every(id=>answers[id]?.checked||!remaining.has(id));
-    const rawPos=allDone?ids.length:(validHist&&stored&&validHist.ids.length===stored.ids.length?Math.max(stored.position,validHist.position):saved.position);
+    const rawPos=allDone?ids.length:(!saved.standalone&&validHist&&stored&&validHist.ids.length===stored.ids.length?Math.max(stored.position,validHist.position):saved.position);
     const position=Number.isInteger(rawPos)?Math.max(0,Math.min(rawPos,ids.length)):0;
     const completedNonDue=Object.keys(answers).filter(id=>answers[id]?.checked&&!remaining.has(id)).length;
     return {scope,day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,...(saved.extra===true?{extra:true}:{})};
   }
-  function rememberToday(batch){
+  function rememberToday(batch,standalone=false){
     const {day:batchDay,ids:rawIds,position:rawPos,scope,answers:rawAnswers}=batch;
     const ids=[...new Set((rawIds||[]).map(HazzardMCQ.currentId))].filter(idOK).slice(0,50);
     const position=Math.max(0,Math.min(Number.isInteger(rawPos)?rawPos:0,ids.length));
     const extra=batch.extra===true?{extra:true}:{};
-    try{HazzardScreenResume.keep({hazzardDueQueue:{day:batchDay,ids,position,scope:scope||'today',...extra}});}catch{}
+    // The old Review queue and Review more keep their choices in this visit.
+    // They can fill a matching slot via set(), but cannot replace the daily set.
+    const queue={day:batchDay,ids,position,scope:scope||'today',...extra};
+    if(standalone)Object.assign(queue,{standalone,answers:cleanBatchAnswers(ids,rawAnswers)});
+    try{HazzardScreenResume.keep({hazzardDueQueue:queue});}catch{}
+    if(standalone)return;
     if(!ids.length)return;
     try{
       const v=read();
-      if(scope==='official'){
-        const idSet=new Set(ids);
-        const hasUnfinishedOther=v.batch?.day===batchDay&&v.batch.ids.some(id=>!idSet.has(id)&&!v.batch.answers[id]?.checked);
-        if(hasUnfinishedOther){
-          const mergedIds=[...v.batch.ids];
-          for(const id of ids){
-            if(rawAnswers?.[id]?.checked&&!mergedIds.includes(id)&&mergedIds.length<50)mergedIds.push(id);
-          }
-          const mergedAns={...v.batch.answers,...cleanBatchAnswers(mergedIds,rawAnswers)};
-          const updated={...v.batch,ids:mergedIds,answers:mergedAns,position:Math.min(v.batch.position,mergedIds.length)};
-          if(JSON.stringify(updated)!==JSON.stringify(v.batch)){
-            v.batch=updated;
-            v.batchAt=Math.max(Date.now(),(v.batchAt||0)+1);
-            write(v);
-          }
-          return;
-        }
-      }
       const incomingAns=cleanBatchAnswers(ids,rawAnswers),priorAns=v.batch?.day===batchDay?cleanBatchAnswers(ids,v.batch.answers):{};
       const mergedAns={...priorAns};
       for(const [qid,ans] of Object.entries(incomingAns)){

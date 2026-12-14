@@ -106,10 +106,6 @@ window.HazzardMistakeCards = (() => {
     writePractice(topic,saved);
     return saved;
   }
-  async function weakSpots(){
-    return (await HazzardStats.weakSpots()).rows;
-  }
-
   // A topic's practice set: the set still open from an earlier visit, else its open misses and saves. Its Weak spots row
   // and the Next weak spot of a finished set open it.
   function topicPractice(topic,{kind,track},sessions=savedPractice()){
@@ -151,13 +147,9 @@ window.HazzardMistakeCards = (() => {
       function draw({rows,topics,choice}){
         const scope=topic=>topic.id+':'+choice.kind+':'+choice.track;
         const items=rows.map(topic=>{
-          const parts=[topic.misses.length?topic.misses.length+' missed':'',topic.saved.length?topic.saved.length+' saved':''].filter(Boolean);
-          const note=parts.length?parts.join(' · '):'no misses left';
           const href=topicPractice(topic,choice,sessions)||HazzardMCQ.setURL(topic.ids,topic.name);
           const cards=concepts(topic.misses);
-          const summary=topic.saved.length&&HazzardStats.summaryURL(topic);
-          return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,note)+
-            (summary?'<a class="weak-summary" href="'+escape(summary)+'">Read the summary</a>':'')+
+          return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,{saves:true})+
             (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
               cards.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul></details>':'')+'</div>';
         });
@@ -279,5 +271,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, weakSpots, afterTopic, renderList, renderCard };
+  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, afterTopic, renderList, renderCard };
 })();

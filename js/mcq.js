@@ -573,7 +573,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
   }
   const plainText=value=>String(value??'');
-  function rich(value, {stem = false} = {}) {
+  function rich(value, {stem = false, explanation = false} = {}) {
     const box = document.createElement('div');
     const decoder = document.createElement('textarea');
     let text = String(value).replace(/\\n/g, '\n').replace(/\\t/g, ' ');
@@ -594,7 +594,7 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       const text = block.textContent;
       // A lone answer letter is a label; a prefix letter joined by a hyphen (ב-AORTIC) is Hebrew prose.
       const prose = (/[A-Za-z]/.test(text)?text.replace(/(?<![\p{L}])[אבגדה](?![\p{L}\u2060\u05be-])/gu,''):text).replace(/\b(?:options?|answers?|choices?)(?:\s+(?:is|are|correct|incorrect))*\s*[:\-]?\s*\(?[אבגדה]['׳]?/giu, '');
-      block.dir = /[\u05d0-\u05ea]/.test(prose) ? 'rtl' : 'ltr';
+      block.dir = explanation ? HazzardChapterContent.textDir(prose) : /[\u05d0-\u05ea]/.test(prose) ? 'rtl' : 'ltr';
       // A complete English quotation keeps its trailing Hebrew page cite outside.
       if (/^["\u201c][^\u05d0-\u05ea\n]+["\u201d]\s*\(\u05e2\u05de['\u05f3]\s*\d+(?:[-\u2013, ]\d+)*\)\.?$/.test(text.trim())) {
         block.dir='ltr';
@@ -779,7 +779,8 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
       for(const m of [...chars.map(c=>c.char).join('').matchAll(/[א-ת]+[-־](?=[~≈±<>≤≥]?[\p{Script=Latin}0-9])/gu)].reverse()){
         const last=chars[m.index+m[0].length-1],first=chars[m.index+m[0].length];
         last.node.insertData(last.offset+1,'\u2060');
-        const bdi=first.node.parentElement.closest('bdi');if(bdi)bdi.classList.add('mcq-prefix-run');
+        const bdi=first.node.parentElement.closest('bdi');
+        if(bdi&&/^[A-Z]{2,12} [A-Z]{2,12}$/.test(bdi.textContent)&&bdi.textContent.length<=21)bdi.classList.add('mcq-prefix-run');
       }
       if(block.dir==='rtl')for(const bdi of block.querySelectorAll('bdi')){
         if(!isProseNode(bdi))continue;
@@ -1081,7 +1082,14 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     if(run)for(const id of scheduled)if(oldSession.answers?.[id]?.checked)ownedDue.add(id);
     const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize();
     // Reviews cleared in the Overdue set count as Today's, up to the day's review slots.
-    const completedDue=batch.extra?new Set(batch.ids.map(currentId).filter(id=>ownedDue.has(id))):fixedReviews?ownedDue:new Set([...ownedDue].slice(0,dueCount));
+    // A restored notebook has the scheduled batch but no device cursor. Never let
+    // an additional review displace a graded slot merely because its log key is older.
+    const assigned=[...scheduled].filter(id=>ownedDue.has(id));
+    const completedDue=new Set(assigned);
+    if(!batch.extra&&!fixedReviews)for(const id of ownedDue){
+      if(completedDue.size>=dueCount)break;
+      if(available(byId.get(id)))completedDue.add(id);
+    }
     const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...fullDue]).map(currentId))].filter(id=>available(byId.get(id)));
     const pendingDue=fixedReviews?dueOrder.filter(id=>!ownedDue.has(id)):
       dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
@@ -1096,8 +1104,18 @@ const retired=id=>RETIRED_IDS.has(currentId(id));
     });
     // Another practice attempt can replace the bank answer. Keep this run's own
     // choices for both its question screens and its score on every Today card.
-    const answerFor=id=>batch.answers[id]?.checked?batch.answers[id]:
-      oldSession?.answers?.[id]?.checked?oldSession.answers[id]:answers[id];
+    function answerFor(id){
+      if(batch.answers[id]?.checked)return batch.answers[id];
+      if(oldSession?.answers?.[id]?.checked)return oldSession.answers[id];
+      const answer=answers[id],events=today.get(id);
+      // A backup can retain the outcome of Today's new question but only the
+      // latest choice. Never present a later retry as the original choice.
+      if(answer?.checked&&ownedNew.has(id)&&events?.length>1){
+        const original=events.find(e=>e[3].startsWith(newAttempt));
+        if(original&&(original!==events.at(-1)||(original[1]==='c')!==byId.get(id)?.accepted.includes(answer.selected)))return {checked:true,selected:null,right:original[1]==='c',at:original[0]*60000};
+      }
+      return answer;
+    }
     const newCount=run?oldSession.size-dueIds.length:10;
     return {byId,answerFor,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,dueIds,counts};
   }

@@ -78,7 +78,7 @@ def steps(page, url):
     create_test = box(page, '[data-pane="practice"] a[href*="chapter=mock"][href*="&n="]')
     questions = box(page, '[data-pane="practice"] .practice-pools a[href*="kind=practice"]')
     yield ('Today',
-           'Tap Today on Home or in Practice for your daily review and new questions. When the questions are complete, the finish screen shows your score, the questions you missed and your next step: the day’s flashcards, Next questions (new ones you have never answered) or Review mistakes.',
+           'Tap Today on Home or in Practice. Stop after a few questions and come back when you have time. At the end, choose Next questions for new ones, Review mistakes for this set, or Flashcards.',
            530, [today, questions, create_test], None)
     go('?chapter=bank&review=1&today=1')
     for _ in range(50):
@@ -193,7 +193,7 @@ def steps(page, url):
            HEIGHT, [box(page, key_controls)], [])
 
     yield ('Create a test or sit a past exam',
-           'Open Questions to filter by source, topic or sitting, then tap Start questions at the bottom. Every list ends on a finish screen with your score. Choose Create a test for a timed set (time left, Pause and Submit sit on one row), or Full past papers for an official sitting.',
+           'Open Questions to filter by source, topic or sitting, then tap Start questions at the bottom. Every list ends on a finish screen with your score. In Create a test, choose how many questions you have time for. Submit to record your score. A retry gives you a timed set of the questions you missed or skipped. Use Full past papers for an official sitting.',
            0, [], 2)
     go('?chapter=mock&simulation=1')
     page.locator('[data-exam-sitting]').first.click()
@@ -238,7 +238,7 @@ def steps(page, url):
         fold.locator('summary').click()
     target=box(page,'#weak-spots a.topic-performance-row') if topic.count() else box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to redo the questions you missed; open Concept cards for concepts missed more than once.',
+           'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to review open misses and saved questions. A correct retry lowers the missed count. Your first-try percentage stays the same. Open the Summary at the end of the set.',
            580, [box(page,'#weak-spots .topic-pool'), target], [])
     # An empty profile has no misses, so the card opens by its own address (the same screen Concept cards opens).
     if fold.count():
@@ -266,7 +266,7 @@ def steps(page, url):
     page.locator('#chapterSearch').fill('FAST')
     page.locator('#chapterResults .search-source').first.wait_for()
     yield ('Search the reader',
-           'On Chapters, enter a chapter or term. Use the chips to narrow the results. If no whole words match, partial matches appear automatically.',
+           'Search Chapters by name, number or abbreviation. Try CHF for Heart Failure. Choose a filter to narrow the results. Use Medicines for drug names and brands.',
            650,[box(page,'.library-search')],[])
 
 

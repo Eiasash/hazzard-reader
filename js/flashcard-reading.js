@@ -6,7 +6,7 @@ window.HazzardFlashcardReading=(()=>{
     return dueIndex ||= fetch('data/flashcard-due-index.json').then(async r=>{
       if(!r.ok)throw Error('Flashcard index unavailable');
       const data=await r.json();
-      return {chapters:new Set(data.chapters),cards:data.ids.map(id=>({id,recallKeys:data.legacy[id]}))};
+      return {chapters:new Set(data.chapters),cards:data.ids.map((id,i)=>({id,chapter:data.scope[i],part:data.part[i],recallKeys:data.legacy[id]}))};
     }).catch(e=>{dueIndex=null;throw e;});
   }
   function personalCards(records=progress().cards){

@@ -193,14 +193,14 @@ Studies linking age-related testosterone decline to ED show inconsistent results
 
 ### Diagnosing hypogonadism and addressing reversible functional causes
 
-Testosterone therapy is indicated only for men with confirmed hypogonadism. Per Endocrine Society guidelines, diagnosis requires both criteria:
+Hazzard requires both of the following for a diagnosis of hypogonadism:
 
 - **Compatible clinical manifestations:** Symptoms and signs such as low libido, loss of spontaneous erections, ED, and reduced sexual activity.
 - **Consistently low morning testosterone:** Low morning (preferably fasting) serum testosterone levels on at least two separate occasions.
 
-Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids. Screen for contraindications, including **untreated obstructive sleep apnea (OSA)** in men with loud snoring and poor sleep.
+Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
 
-> Current practice (not the book): Defer with breast/prostate cancer, nodule, prostate-specific antigen >4.0 ng/mL (>3.0 high risk), or hematocrit >48%. Also defer with severe OSA, International Prostate Symptom Score >19, uncontrolled heart failure, stroke/infarction ≤6 months, or thrombophilia — Endocrine Society guideline (Bhasin et al.), 2018.
+> Current practice (not the book): Check for prostate cancer, unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, thrombophilia and fertility plans. These may preclude treatment or require further assessment. Defer testosterone with active prostate or breast cancer. A baseline hematocrit of 48–50% calls for assessment, while **54% or more** rules out starting therapy — Maccabi and European Association of Urology (EAU), 2026.
 
 ### Trial evidence and limits of testosterone benefit
 
@@ -216,9 +216,9 @@ yes: Confirmed hypogonadism, testosterone therapy yields modest-to-moderate gain
 no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat ED directly instead (p. 553)
 ```
 
-> Current practice (not the book): In TRAVERSE, testosterone was noninferior for major cardiovascular events (**7.0% vs 7.3%**). It increased atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures (hazard ratio 1.43). Desire and activity improved, not erectile function — Lincoff et al., N Engl J Med 2023; Pencina et al., 2023.
+> Current practice (not the book): In TRAVERSE, men with hypogonadism and cardiovascular disease or high cardiovascular risk had similar rates of major cardiovascular events with testosterone and placebo (**7.0% vs 7.3%**). The testosterone group had more atrial fibrillation, acute kidney injury, pulmonary embolism and clinical fractures (fracture hazard ratio 1.43). Desire and activity improved, but erections did not — Lincoff et al., 2023, Pencina et al., 2024, and Snyder et al., 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a></p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=44#p647">Ch. 44 p. 647</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 
 ## Book quirks
 
@@ -342,7 +342,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 
 <details class="study-self-check" data-check-key="37s:15"><summary>What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?</summary>
 
-<strong>Symptoms and signs plus ≥2 low morning testosterone levels</strong> (<a href="?chapter=37#p552">p. 552</a>); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) follows current practice (Endocrine Society, 2018).
+<strong>Symptoms plus low morning testosterone on at least two occasions</strong> (<a href="?chapter=37#p552">p. 552</a>). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. A baseline hematocrit of 48–50% needs assessment. Do not start at 54% or higher (Maccabi and EAU, 2026).
 
 </details>
 

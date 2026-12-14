@@ -450,7 +450,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       .replace(/^\|.*\|[ \t]*$/gmu,row=>row
         .replace(/(\w)(?=\*[A-Z][^*|\n]{1,20}\*[a-z])/gu,'$1 ')
         .replace(/(\*[A-Z][^*|\n]{1,20}\*)(?=[a-z])/gu,'$1 '))
-      .replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'));
+      .replace(/(?<!\n)\n(?=["\u201c\u201e\u05f4']|Key note: )/gu,'\n\n').replace(guidanceBreak,'\n\n'),{explanation:true});
     let pending=[];
     const flush=()=>{if(pending.length){box.insertAdjacentHTML('beforeend',prose(pending.join('\n')));pending=[];}};
     for(const {line,label} of lines){

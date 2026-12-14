@@ -250,7 +250,7 @@ window.HazzardSimulation = (() => {
         const v=read(),session=currentSession(v);
         if(!linkedResult||!Object.hasOwn(v.history,linkedResult))linkedResult=null;
          const resume=place?.screen==='simulation'&&place.sessionId===(session?.id||null);
-          if(linkedResult){setup=false;reviewing=false;}
+          if(linkedResult){HazzardRouter.ensureParent(HazzardSetComplete.EXAMS);setup=false;reviewing=false;}
           else if(session?.status==='running'&&!session.pausedAt){setup=false;reviewing=false;gridOpen=false;}
           else if(session?.status==='submitted'&&resumeView?.simulationResult===session.id){setup=false;reviewing=resumeView.reviewing===true;}
           else if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}
@@ -311,7 +311,7 @@ window.HazzardSimulation = (() => {
     function summaryURL(q,target){
       const chapter=String(q.chapter||target.chapter||'');
       const summary=HazzardEvidence.summaryTarget(q,{chapters:[target.chapter,chapter,...(target.parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean),...(target.parsed?.pdfChapters||[])],readPage:target.page||0,
-        pages:[...new Set([...(target.page?[target.page]:[]),...(target.parsed?.pageSet||[])])],passages:studyPassages,harrison:harrisonSummaries});
+        pages:[...new Set([...(target.page?[target.page]:[]),...(target.parsed?.pageSet||[])])],passages:studyPassages,harrison:harrisonSummaries,ref:target.refEntry});
       if(summary||/^\d+$/.test(chapter))return summary;
       if(/^ima-harrison-/.test(chapter))return '?chapter=articles&examBack=1&lawCard='+encodeURIComponent(chapter)+'#law-card-'+encodeURIComponent(chapter);
       if(target.href&&/[?&]chapter=(laws?|articles)\b/.test(target.href))return target.href;
@@ -346,7 +346,7 @@ window.HazzardSimulation = (() => {
     const papersStep={label:'Back to Past exams',attrs:'data-sim="papers"'};
     function scoreHTML(r,session,notes,steps){
       return HazzardSetComplete.html({screen:'Past exam result',title:label(r.sitting),score:resultLabel(r,session),
-        notes:(blankSubmission(session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
+        notes:(blankResult(r,session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
     }
     function resultHTML(v){
       ensureRefs();
@@ -542,7 +542,7 @@ window.HazzardSimulation = (() => {
         }
         else if(action==='resume'){setup=false;reviewing=false;const s=read().session;if(s?.status==='submitted')listBehind=s.id;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
-        else if(action==='papers'){if(linkedResult)HazzardRouter.go(HazzardSetComplete.EXAMS);else HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
+        else if(action==='papers'){HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
         else if(action==='review'){enterReview(0);}
         else if(action==='result'){
           const current=history.state?.hazzardTrail,origin=resultPlace?.entry;

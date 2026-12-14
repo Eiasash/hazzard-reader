@@ -162,6 +162,15 @@ window.HazzardRouter=(()=>{
     saveCurrentSnapshot(trail.entries[trail.cursor]?.url,leave?.());
     traversing=true;history.go(index-trail.cursor);
   }
+  // A deep link has no parent entry. Put the list behind it once, preserving the
+  // original result entry so Android Back, the header and the return button agree.
+  function ensureParent(href){
+    const target=canonical(new URL(href,location.href)).href;
+    if(trail.entries[trail.cursor-1]?.url===target)return;
+    const here=location.href,state=history.state;
+    recordTransition(target,{},true);
+    recordTransition(here,state,false);
+  }
   function leaveSet(fallback){
     const index=entryBefore(trail.cursor);
     if(index<0)go(fallback,{replace:true});else stepTo(index);
@@ -287,11 +296,11 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,finishedSet,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,finishedSet,ensureParent,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
-  const key='hazzard-screen-resume-v1';
+  const key='hazzard-screen-resume-v1',last='hazzard-last-screen-v1';
   function read(store=key){try{return JSON.parse(localStorage.getItem(store))||{};}catch{return {};}}
   function write(store,name,value,limit){
     const state=read(store);
@@ -319,7 +328,18 @@ window.HazzardScreenResume = (() => {
     keep(fields={},url){history.replaceState({...history.state,...fields},'',url);},
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
+    lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
+    rememberScreen(record){
+      const raw=JSON.stringify(record);
+      try{if(localStorage.getItem(last)!==raw)localStorage.setItem(last,raw);}catch{}
+      HazzardStorage.saveLaunch(raw);
+    },
     get(name,store){return read(store)[name];},
+    changed(event,name){
+      if(event.key!==key)return false;
+      try{return JSON.stringify(JSON.parse(event.oldValue)?.[name])!==JSON.stringify(JSON.parse(event.newValue)?.[name]);}
+      catch{return true;}
+    },
     set(name,value){try{write(key,name,value,80);}catch{}},
     update(store,name,limit,update){
       const value=update(read(store)[name]||{});

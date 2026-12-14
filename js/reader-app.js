@@ -18,12 +18,11 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
 // screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
 // so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
-const LAST_SCREEN_KEY='hazzard-last-screen-v1';
 const SCREEN_STATE=['practiceSet','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt'];
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
-  try{launchScreen=JSON.parse(localStorage.getItem(LAST_SCREEN_KEY)||'null');}catch{launchScreen=null;}
+  try{launchScreen=JSON.parse(HazzardScreenResume.lastScreen()||'null');}catch{launchScreen=null;}
   if(!(launchScreen&&typeof launchScreen.url==='string'&&/^\?[^#]*[a-z]/i.test(launchScreen.url)&&!/[?&]panel=/.test(launchScreen.url)))launchScreen=null;
   if(launchScreen){const next=new URL(launchScreen.url,url);url.search=next.search;url.hash=next.hash;}
   else if(initialLast&&manifestData.chapters.some(c=>String(c.number)===initialLast)){
@@ -35,15 +34,13 @@ if(!location.search&&!location.hash){
   history.replaceState({...history.state,...saved},'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
 function rememberScreen(){
-  const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#reader:not([hidden]) #readerScroll');
+  const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#readerScroll:has(#reader:not([hidden]))');
   const scroller=host||reading||document.scrollingElement;
   // Written only when the screen, its place or its scroll changed, so an update or reload in place leaves it byte-identical.
   const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
   const kept=SCREEN_STATE.filter(k=>history.state?.[k]!=null);
   const record=kept.length?{url,scroll,state:Object.fromEntries(kept.map(k=>[k,history.state[k]]))}:{url,scroll};
-  const value=JSON.stringify(record);
-  if(localStorage.getItem(LAST_SCREEN_KEY)===value)return;
-  try{localStorage.setItem(LAST_SCREEN_KEY,value);}catch{}
+  HazzardScreenResume.rememberScreen(record);
 }
 addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});
@@ -250,17 +247,15 @@ for(const entry of manifestChapters){
     if(!chapterCatalog.has(id))chapterCatalog.set(id,{...entry,number:id,title:entry.title.replace(/ — Study$/,'')});
   }
 }
+const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
 const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrder(String(a.number),String(b.number)));
 // The chapters with a Summary and Questions, in the order Next chapter follows.
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
 const summaryChapters=()=>orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===summaryId(c)));
 function nextChapterQuestions(chapter){
-  const list=summaryChapters(),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
+  const list=summaryChapters().filter(c=>rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
   return next?'?chapter='+summaryId(next)+'&view=questions':'';
 }
-// Common Hebrew topic names also used in these chapters’ study pages.
-const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
-const chapterSearchNames={'42':'שבריריות','43':'נפילות TUG timed up and go','46':'פצעי לחץ','47':'אי נקיטת שתן urinary incontinence','51':'אוסטאופורוזיס','55':'FIM functional independence measure','76':'אי ספיקת לב','79':'יתר לחץ דם','58':'דליריום CAM confusion assessment method','59':'דמנציה DLB normal pressure hydrocephalus dementia with lewy bodies','61':'פרקינסון','99':'סוכרת','law':'חוק ישראל ברוקדייל','articles':'מאמרים P005 Beers AA IWG VASCOG'};
 let chapterRowsBuilt=false;
 function ensureChapterRows(){
   if(chapterRowsBuilt)return;
@@ -280,7 +275,7 @@ function ensureChapterRows(){
     info.className='chapter-row-body';info.append(label);
     const status=document.createElement('small');status.className='library-status';info.append(status);
     name.append(context,info);li.append(name);
-    li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;li.dataset.search=id+' '+entry.title+' '+name.textContent+' '+(chapterSearchNames[id]||'');frag.append(li);
+    li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;frag.append(li);
   }
   $('#chapterRows').append(frag);
   const group=document.createElement('li'),fold=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
@@ -318,6 +313,8 @@ async function sortChapterRows(){
   $('#chapterSortStatus').hidden=true;
 }
 function chapterNumberOrder(x,y){
+  const syllabus=Number(excludedSyllabusChapters.has(x))-Number(excludedSyllabusChapters.has(y));
+  if(syllabus)return syllabus;
   const numeric=id=>/^\d+$/.test(id);
   if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:nonNumericRank(x)-nonNumericRank(y)||x.localeCompare(y,'en',{numeric:true});
   return Number(x)-Number(y);
@@ -586,17 +583,11 @@ function wrapRanges(block,ranges,reserved){
   }
 }
 async function registerUnits(copy,unitMap,retainedMarkIds,sectionTargets=contentsTargets,shouldYield=false){
+copy._passageAliases=retainedMarkIds?.passageAliases;
 const markIdQueues=new Map(Object.entries(retainedMarkIds?.entries||{}).map(([key,ids])=>[key,[...ids]]));let nextUnit=retainedMarkIds?.maxId||0,maxAllocatedId=nextUnit;
+const sequential=new Set();
 function newUnit(text,parts=[],scope=''){
   const retained=markIdQueues.get(scope+'|'+text.replace(/\s+/g,' ').trim())?.shift();
-  // A corrected sentence may occupy several adjacent spans. Its published ID
-  // still refers to the entire passage for highlights, bookmarks and reading place.
-  const existing=retained&&unitMap.get(retained);
-  if(existing){
-    existing.text=existing.text.trimEnd()+' '+text.trimStart();
-    existing.parts.push(...parts);
-    return existing;
-  }
   // Moving a printed column reorders runs of sequential IDs. Registered IDs keep precedence.
   let id=retained;
   if(!id){
@@ -607,7 +598,22 @@ function newUnit(text,parts=[],scope=''){
       do{maxAllocatedId++;id='u'+maxAllocatedId;}while(unitMap.has(id));
     }
   }
-  const num=parseInt(id.slice(1),10);
+  if(!retained)sequential.add(id);
+  else if(unitMap.has(id)){
+    // An ID can occur in two registry queues, or in both an offset run and a
+    // later registered passage. Never join independent blocks. Keep the first
+    // registered owner, moving only the collision into a separate ID range.
+    let n=Number(id.slice(1));
+    do{n+=1000000;}while(unitMap.has('u'+n));
+    const split='u'+n;
+    if(sequential.delete(id)){
+      const prior=unitMap.get(id);
+      prior.id=split;unitMap.delete(id);unitMap.set(split,prior);
+      for(const part of copy.querySelectorAll('[data-unit="'+id+'"]'))part.dataset.unit=split;
+    }else id=split;
+  }
+  // Split IDs must never shift the sequential fallback for unrelated lines.
+  const num=Number((retained||id).slice(1));
   if(num>maxAllocatedId)maxAllocatedId=num;
   const unit={id,text,parts,marked:false,colour:null};
   unitMap.set(unit.id,unit);
@@ -901,7 +907,7 @@ function practiceCount(card,n){
    count.textContent=' ('+n+')';
 }
 function showPracticeCounts(){
-   HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.weakSpots()).then(rows=>{
+   Promise.all([HazzardLoadScript('js/stats.js'),HazzardLoadScript('js/mistake-cards.js')]).then(()=>HazzardStats.weakSpots()).then(({rows})=>{
       practiceCount($('#practiceWeakSpots'),rows.length);
    }).catch(()=>practiceCount($('#practiceWeakSpots'),null));
    // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
@@ -1568,7 +1574,7 @@ function rememberTabVisit(snapshot){
   delete state.hazzardPreviousURL;delete state.hazzardDepth;delete state.hazzardTabReturn;delete state.hazzardTrail;
   if(snapshot.readingAnchor)state.hazzardReadingAnchor=snapshot.readingAnchor;
   tabVisits[key]={href:location.pathname+location.search+location.hash,state,snapshot,y:snapshot.windowY,inner:snapshot.surfaceY};
-   if(!panel.open&&cid==='bank'&&state.bonusBatch&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'))tabVisits.bonus=tabVisits[key];
+   if(!panel.open&&cid==='bank'&&state.bonusBatch&&!state.bonusBatch.overdue&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'))tabVisits.bonus=tabVisits[key];
   // Only this tab's entry is written: another window (the installed app beside a browser tab) keeps its own visits.
   try{
     let stored={};try{stored=JSON.parse(localStorage.getItem(tabMemoryKey)||'{}')||{};}catch{}
@@ -1848,12 +1854,37 @@ function bankSearchIndex(){
     return rows;
   }).catch(error=>{bankTextIndex=null;throw error;});
 }
-const clinicalAliases = {
-  'פצעי לחץ':'pressure injuries','אי ספיקת לב':'heart failure','יתר לחץ דם':'hypertension',
-  'אי נקיטת שתן':'urinary incontinence','אוסטאופורוזיס':'osteoporosis',
-  cam:'confusion assessment method',tug:'timed up and go',dlb:'dementia with lewy bodies',fim:'functional independence measure',
-  aredia:'pamidronate'
-};
+// The heading and the term to search in the text for each clinical alias.
+const clinicalAliases = new Map([
+  ['שבריריות','42','frailty'],
+  ['נפילות','43','falls'],
+  ['פצעי לחץ','46','pressure injuries'],
+  ['אי נקיטת שתן','47','urinary incontinence'],
+  ['אוסטאופורוזיס','51','osteoporosis'],
+  ['דליריום','58','delirium'],
+  ['דמנציה','59','dementia'],
+  ['פרקינסון','61','parkinson'],
+  ['אי ספיקת לב','76','heart failure'],
+  ['יתר לחץ דם','79','hypertension'],
+  ['סוכרת','99','diabetes'],
+  ['tug','43','timed up and go'],
+  ['fim','55','functional independence measure'],
+  ['cam','58','confusion assessment method'],
+  ['dlb','59','dementia with lewy bodies'],
+  ['bpsd','60','behavioral and psychological symptoms of dementia'],
+  ['chf','76','heart failure'],
+  ['af','77','atrial fibrillation'],
+  ['aredia',null,'pamidronate'],
+  ['חוק','law'],
+  ['ישראל','law'],
+  ['ברוקדייל','law'],
+  ['מאמרים','articles'],
+  ['p005','articles'],
+  ['beers','articles'],
+  ['aa iwg','articles'],
+  ['vascog','articles'],
+  ['normal pressure hydrocephalus','59']
+].map(([name,chapter,term])=>[name,{chapter,term}]));
 let librarySearch,chapterListY=null;
 function setLibrarySearch({scopes=[]}){
   scopes=scopes.filter(scope=>['summary','book','question','table'].includes(scope));
@@ -1893,7 +1924,7 @@ $('#librarySearchScope').onclick=e=>{
 };
 const searchWord=/[\p{L}\p{N}\p{M}_]/u;
 function libraryMatcher(query,includePartial){
-  const literal=query.toLowerCase(),alias=clinicalAliases[literal],words=literal.split(' ');
+  const literal=query.toLowerCase(),alias=clinicalAliases.get(literal)?.term,words=literal.split(' ');
   function match(text,title=false){
     if(!text)return null;
     const lower=text.toLowerCase();
@@ -1935,7 +1966,7 @@ function renderLibraryHits(rows,host,groups){
       chapters.get(base).push(row);
     }
     const query=($('#chapterSearch')?.value||'').trim().toLowerCase();
-    const titleHit=hits=>query&&hits[0].label.toLowerCase().includes(query)?1:0;
+    const titleHit=hits=>hits.some(hit=>hit.titleMatch)?2:hits[0].label.toLowerCase().includes(query)?1:0;
     const ordered=[...chapters].sort((a,b)=>titleHit(b[1])-titleHit(a[1])||b[1].length-a[1].length);
     for(const [chapter,hits] of ordered){
       const fold=notebookElement('details','library-result-group search-chapter');
@@ -2011,11 +2042,11 @@ function showLibrarySearch(active){
   status.hidden=!query;status.textContent=query?'Searching…':'';
   showLibrarySearch(!!query);
   if(!query)return;
-  await scripts(['chapter-content','exam-evidence']);
+  await scripts(['chapter-content','exam-evidence','search-terms']);
   if(ticket!==searchTicket)return;
    const match=libraryMatcher(query,true),rows=[],seen=new Set(),problems=[];
    const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
-   const relevance=row=>row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
+   const relevance=row=>row.titleMatch?-1:row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
    const examRank=id=>examYieldRank.get(String(id))??9999;
    const compare=(a,b)=>relevance(a)-relevance(b)||Number(!!b.exam)-Number(!!a.exam)||examRank(a.chapter)-examRank(b.chapter)||
        bookOrder(a.chapter,b.chapter)||a.href.localeCompare(b.href);
@@ -2040,14 +2071,21 @@ function showLibrarySearch(active){
   const sources=[];
   const load=(name,fn)=>sources.push(Promise.resolve().then(fn).catch(()=>problems.push(name+' unavailable.')));
   if(wants('summary')||wants('book')){
+    const term=HazzardSearchTerms.compile(query),preferred=clinicalAliases.get(term.text)?.chapter;
     for(const entry of orderedChapters){
       const text=searchLabel(entry),base=String(entry.number),study=base==='law'?'laws':base==='articles'?base:base+'s';
-      const queryHit=chapterOnly&&base===String(Number(chapterNumber))?libraryMatcher(base,false)(text,true):match(text,true);
       const exactNumber=chapterOnly&&base===String(Number(chapterNumber));
+      let queryHit=exactNumber?libraryMatcher(base,false)(text,true):match(text,true);
+      // Fuzzy matches apply to title words only. Never send a misspelling to a passage anchor.
+      if(preferred===base&&(!queryHit||queryHit.partial))queryHit={at:0,length:text.length,exact:true};
+      if(!queryHit&&term.words.length===1&&term.text.length>=5){
+        const word=[...text.matchAll(/\p{L}+/gu)].find(m=>term.rank(m[0])===3);
+        if(word)queryHit={at:word.index,length:word[0].length};
+      }
       if(!queryHit||chapterOnly&&!exactNumber)continue;
       const useSummary=wants('summary')&&manifestChapters.some(e=>String(e.number)===study);
       if(useSummary||wants('book')){
-        add({...place(entry),text,hit:exactNumber?{...queryHit,exact:true}:queryHit,heading:true,source:useSummary?'Summary':'Book',href:'?chapter='+encodeURIComponent(useSummary?study:base)});
+        add({...place(entry),text,titleMatch:preferred===base||!queryHit.partial&&queryHit.at===text.indexOf(entry.title),hit:exactNumber?{...queryHit,exact:true}:queryHit,heading:true,source:useSummary?'Summary':'Book',href:'?chapter='+encodeURIComponent(useSummary?study:base)});
       }
     }
    }
@@ -2409,6 +2447,28 @@ function uniqueAnnotationOffset(text,mark,valid){
   // A unit number or nearest position is never evidence for choosing between repeated words.
   return !tied&&(hits===1||score>=8)?best:-1;
 }
+// Some Study paragraphs became tables. Accept only a complete former term
+// with matching neighbours and one exact replacement in its own named row.
+function tableQuoteRange(mark,index){
+  const aliases=index.root._passageAliases;
+  if(!aliases||mark.view==='revision'||mark.readingLayout==='quick')return null;
+  const text=mark.text.trim().replace(/[.,;:]+$/u,'');
+  const candidates=aliases.filter(rule=>rule.fromText===text&&
+    bookContextScore(rule.before+text+rule.after,rule.before.length,{...mark,text})>=8);
+  if(candidates.length!==1)return null;
+  const {anchor,toText}=candidates[0],at=index.s.indexOf(anchor);
+  if(at<0||index.s.indexOf(anchor,at+1)!==-1)return null;
+  const row=index.nodes[at]?.parentElement.closest('tr');
+  if(!row||row.closest(REVISION_TEXT))return null;
+  const start=index.s.indexOf(toText,at),end=start+toText.length;
+  if(start<0||!row.contains(index.nodes[start])||!row.contains(index.nodes[end-1]))return null;
+  const other=index.s.indexOf(toText,end);
+  if(other>=0&&row.contains(index.nodes[other]))return null;
+  return {start,end,relocated:true};
+}
+function annotationFigures(text){
+  return text.replace(/\bone[ -]third\b/gi,'1/3').match(/[<>≤≥±+%−]|\d+(?:[.:,/-]\d+)*/gu)?.join(' ')||'';
+}
 function resolveRangeInIndex(mark,index,chapterId){
   if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
   const boundary=(start,end)=>{
@@ -2428,7 +2488,7 @@ function resolveRangeInIndex(mark,index,chapterId){
   const normalized={text:annotationText(mark.text).text,prefix:annotationText(mark.prefix||'').text,suffix:annotationText(mark.suffix||'').text};
   const p=uniqueAnnotationOffset(haystack.text,normalized,at=>boundary(haystack.map[at],haystack.map[at+normalized.text.length-1]+1));
   if(p>=0)return {start:haystack.map[p],end:haystack.map[p+normalized.text.length-1]+1,relocated:true};
-  return rewordedQuoteRange(mark,index);
+  return tableQuoteRange(mark,index)||rewordedQuoteRange(mark,index);
 }
 // Reworded text: at least 4 in 5 of the saved words (5 or more), in order, within one short stretch of the record's
 // chapter view (Revision, or the full Summary for a Summary record without one), and in no other stretch there;
@@ -2465,6 +2525,7 @@ function rewordedQuoteRange(mark,index){
   const here=found.length>1?found.filter(inView):found;
   if(here.length!==1)return null;
   const start=words[here[0].first].start,end=words[here[0].last].end;
+  if(annotationFigures(mark.text)!==annotationFigures(index.s.slice(start,end)))return null;
   if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return null;
   return {start,end,relocated:true};
 }
@@ -3517,22 +3578,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
     if(!scan&&wrap.closest('.study-numbers')){
       table.classList.add('key-number-cards');
       const headings=[...table.tHead?.rows[0]?.cells||[]];
-      const askedColumn=headings.find(cell=>/^(?:Asked\?|נשאל)$/u.test(tableText(cell)));
-      if(askedColumn){
-        askedColumn.classList.add('numbers-original-years');
-        for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
-          const cell=row.cells[askedColumn.cellIndex],value=row.cells[askedColumn.cellIndex-1],text=tableText(cell);
-          if(!cell||!value)continue;
-          cell.classList.add('numbers-original-years');
-          const years=text.split(/[,،]/u).map(part=>part.match(/20\d{2}/g)?.sort().reverse().join('–')).filter(Boolean).sort().reverse();
-          if(!years.length)continue;
-          const label=document.createElement('small'),digits=document.createElement('bdi');
-          label.className='reading-row-year';label.dataset.readerMetadata='table';label.dir=he?'rtl':'ltr';
-          digits.dir='ltr';digits.textContent=years.join(', ');
-          label.append(he?'נשאל: ':'Asked in ',digits);value.append(label);
-        }
-      }
-      if(headings.filter(cell=>!cell.matches('.numbers-original-years,.reading-source-former')).length<=2){
+      if(headings.filter(cell=>!cell.matches('.reading-source-former')).length<=2){
          table.classList.add('card-single-field');
       }
     }
@@ -4800,10 +4846,10 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-// The Next questions set (or a Bonus set from before it) still open today; peek returns it without opening it.
+// The Next questions set (or a Bonus set from before it) still open across day changes; peek returns it without opening it.
 function resumeTodayBonus(peek=false){
   const visit=tabVisits.bonus,batch=visit?.state?.bonusBatch;
-  const open=batch?.day===HazzardReview.day()&&!batch.overdue&&batch.ids.some(id=>!batch.answers[id]?.checked);
+  const open=batch&&!batch.overdue&&(batch.next||batch.day===HazzardReview.day())&&batch.ids.some(id=>!batch.answers[id]?.checked);
   return peek?(open?batch:null):open&&openTabVisit(visit);
 }
 const TODAY_LINE_KEY='hazzard-today-line-v1';
@@ -4823,7 +4869,8 @@ function paintTodayProgress(daily){
   }
   for(const link of $$('[data-review-link]')){
     const count=link.querySelector('[data-practice-due]');
-    if(count.textContent!==label)count.textContent=label;
+    const text=left>0?label+' · Stop anytime':label;
+    if(count.textContent!==text)count.textContent=text;
     link.classList.toggle('nothing-due',done);
     // Under each Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
     const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
@@ -4858,7 +4905,7 @@ for(const name of ['hazzard-answers-saved','hazzard-today-reset','hazzard-review
 });
 addEventListener('storage',event=>{
   if(!event.key||[HazzardReview.KEY,HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY,HazzardMCQ.CURSORS_KEY].includes(event.key))refreshReview();
-  if(panel.open&&panel.dataset.currentPane==='practice'&&(!event.key||[HazzardMCQ.LOG_KEY,HazzardMCQ.SAVED_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SETTINGS_KEY].includes(event.key)))showPracticeCounts();
+  if(panel.open&&panel.dataset.currentPane==='practice'&&window.HazzardStats?.topicChange(event))showPracticeCounts();
 });
 
 function refreshResume(){
@@ -5832,7 +5879,13 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     modules.push(loadReadingModules(currentMode==='study'||pane==='notebook'||pane==='revision'||pane==='cram'),loadChapter());
   }
   if(questions)modules.push(scripts([...readerQuestionNames,...readerBookNames.filter(name=>name!=='reader-chapter'),'flashcard-reading','changed-questions',launchParams.get('simulation')==='1'?'exam-simulation':'mcq-view']));
-  if(medicines)modules.push(scripts(['search-terms','drug-index']));
+  if(medicines){
+    const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
+    if(!window.HazzardDrugs&&early&&!early.has(path)){
+      const request=fetch(path,{priority:'high'});request.catch(()=>{});early.set(path,request);
+    }
+    modules.push(scripts(['search-terms','drug-index']));
+  }
   if(pane==='notebook')modules.push(scripts(['question-data','search-terms','question-explanation','answer-highlight-view']),loadNotebook());
   if(stats||hub||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));
   if(books&&launchParams.has('cardSource'))modules.push(scripts(['flashcard-reading','flashcards']));

@@ -26,8 +26,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-question{border-block-start:0;padding-block-start:0}
 /* Tag line: sitting, topic and chapter in one small grey line, with Unsure, Save and the menu at its end. */
 #mcqViewport .mcq-topic-label{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;min-block-size:var(--tap-min);margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui)}
-#mcqViewport .mcq-topic-text{flex:1 1 auto;min-inline-size:0;overflow:visible;white-space:normal;text-overflow:clip}
-#mcqViewport .mcq-topic-label :is(.exam-badge,.mcq-practice-tag){display:inline;margin:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:600 1em/inherit var(--ui)}
+#mcqViewport .mcq-topic-text{flex:1 1 auto;min-inline-size:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 #mcqViewport .mcq-question-tools{display:inline-flex;flex:none;align-items:center;gap:2px;margin-inline-start:auto}
 #mcqViewport .mcq-question-tools>button{inline-size:auto;block-size:var(--tap-min);min-block-size:var(--tap-min)!important;min-inline-size:var(--tap-min)!important;padding:0 7px;border:0;border-radius:6px;background:transparent;color:var(--accent);font:600 var(--chrome)/1 var(--ui);white-space:nowrap}
 #mcqViewport .mcq-question-tools>button[aria-pressed="true"]{background:var(--tint);color:var(--accent)}
