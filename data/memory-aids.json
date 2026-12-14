@@ -783,7 +783,7 @@
           {
             "title": "",
             "items": [
-              "Women outlive men worldwide yet generally accumulate more years living with disability at young and middle ages; reporting and selection hypotheses fall short.",
+              "Women outlive men worldwide yet generally live more years with disability, particularly at young and middle ages; reporting and selection hypotheses fall short.",
               "Hormone-sensitive joints may drive 5 to 10 times more female athlete anterior cruciate ligament injuries and postmenopausal knee osteoarthritis; stronger immunity may risk osteo- and rheumatoid arthritis.",
               "Clinical studies now enroll roughly half women, but preclinical laboratory animal and cell studies remain heavily male-biased."
             ]
@@ -922,11 +922,11 @@
             "items": [
               "After transient ischemic attack with >70% Doppler stenosis, stop testing if carotid endarterectomy is declined; advanced dementia with poor function makes its benefit questionable.",
               "For 70%–99% stenosis versus intra-arterial angiography, contrast magnetic resonance angiography has 95% sensitivity (93% specificity); computed tomographic angiography has 95% specificity (77% sensitivity).",
-              "Doppler and noncontrast magnetic resonance angiography have the lowest specificity (84%); magnetic resonance angiography alone may lead to inappropriate surgery in up to 1 in 7, so expect intra-arterial angiography."
+              "Doppler and noncontrast magnetic resonance angiography have the lowest specificity (84%); magnetic resonance angiography alone may lead to inappropriate surgery in up to 1 in 7, so Hazzard expects intra-arterial angiography. Current practice confirms noninvasively and keeps digital subtraction angiography for discordant results."
             ]
           }
         ],
-        "source": "Hazzard 8e, p112–113",
+        "source": "Hazzard 8e, p112–113; European Society for Vascular Surgery carotid guideline, 2023",
         "tested": [],
         "revisionGroup": "Evaluation and diagnostic testing"
       },
@@ -3669,7 +3669,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p283–284 (elder abuse table, p283; mental health table, p284); Harrison 22e, p3895; Yon et al., 2017; USPSTF, 2025",
+        "source": "Hazzard 8e, p283–284 (elder abuse table, p283; mental health table, p284); Harrison 22e, p3895",
         "revisionGroup": "Abuse, cognition, mental health, and substance misuse"
       },
       {
@@ -3686,7 +3686,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p284–285 (mental health table, p284); USPSTF, 2018",
+        "source": "Hazzard 8e, p284–285 (mental health table, p284)",
         "revisionGroup": "Abuse, cognition, mental health, and substance misuse"
       }
     ],
@@ -4326,12 +4326,12 @@
           {
             "title": "",
             "items": [
-              "Glucosamine and chondroitin are recommended against for osteoarthritis; the one hand-osteoarthritis exception for chondroitin was reversed in 2026.",
+              "Glucosamine is advised against for osteoarthritis; the one 2019 exception, chondroitin for hand osteoarthritis, was reversed in 2026, though European guidance still lists it.",
               "S-adenosylmethionine may help treatment-resistant depression as an adjunct, but can trigger mania, so screen for bipolar disorder."
             ]
           }
         ],
-        "source": "Hazzard 8e, p335–336; ACR osteoarthritis guideline, 2026",
+        "source": "Hazzard 8e, p335–336; NICE NG226, 2022; EULAR hand osteoarthritis recommendations, 2018; ACR osteoarthritis guideline, 2026",
         "revisionGroup": "Memory, joint, mood, sleep, menopause, and urinary supplements"
       },
       {

@@ -25464,7 +25464,7 @@
     "id": "ch7-study-3",
     "chapter": "7",
     "front": "Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?",
-    "back": "Up to ~70% (70.3%) lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (p. 111)",
+    "back": "About 70% lack capacity, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
     "questionIds": [],
     "recallKeys": [
       "7s:3"
@@ -25528,7 +25528,7 @@
   {
     "id": "ch7-study-8",
     "chapter": "7",
-    "front": "What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?",
+    "front": "What is it called when a clinician puts a smorgasbord of options in front of a patient and tells them to choose?",
     "back": "Patient abandonment; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (p. 113)",
     "questionIds": [],
     "recallKeys": [
@@ -29222,7 +29222,7 @@
     "id": "ch17-study-9",
     "chapter": "17",
     "front": "What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?",
-    "back": "Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care for informal care so costs exceed savings; no precise targeting tool exists. (p. 245)",
+    "back": "In theory, broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care for informal care so costs exceed savings; no precise targeting tool exists. (p. 245)",
     "questionIds": [],
     "recallKeys": [
       "17s:9"
@@ -29689,7 +29689,7 @@
   {
     "id": "ch12-study-15",
     "chapter": "12",
-    "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?",
+    "front": "How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when interpreting the Hartford ADAPT clinical data?",
     "back": "Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen); separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs <1% mortality) from ADAPT (16→10.6 days). (p. 177)",
     "questionIds": [],
     "recallKeys": [
@@ -29767,7 +29767,7 @@
   {
     "id": "ch24-study-6",
     "chapter": "24",
-    "front": "Does the book describe vitamin E as preventing progression from mild cognitive impairment?",
+    "front": "Does vitamin E prevent progression from mild cognitive impairment to dementia?",
     "back": "No. Vitamin E neither prevents dementia progression nor improves cognition, and high doses may raise mortality (800 IU/day applies only to nondiabetic NASH). (p. 335)",
     "questionIds": [],
     "recallKeys": [
@@ -29780,8 +29780,8 @@
   {
     "id": "ch24-study-7",
     "chapter": "24",
-    "front": "Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?",
-    "back": "Chondroitin 800 mg/day for hand osteoarthritis was conditionally supported in 2019 based on one trial, though 2026 osteoarthritis guidelines now strongly recommend against both. (p. 335)",
+    "front": "What was the one exception to the 2019 advice against glucosamine and chondroitin in osteoarthritis?",
+    "back": "Chondroitin 800 mg/day for hand osteoarthritis was conditionally supported in 2019 based on one trial. That guideline reversed it in 2026, while European guidance still lists it for symptom relief. (p. 335)",
     "questionIds": [],
     "recallKeys": [
       "24s:7"
@@ -29806,7 +29806,7 @@
   {
     "id": "ch24-study-9",
     "chapter": "24",
-    "front": "Which melatonin formulation and timing does the book describe for older adults?",
+    "front": "Which melatonin formulation, dose, and timing are suggested for older adults?",
     "back": "Immediate-release 0.3–2 mg, 1 hour before bedtime (max 9–10 mg); current European guidance puts CBT-I first, does not recommend fast-release melatonin, and avoids fluvoxamine or hepatic impairment. (p. 336)",
     "questionIds": [],
     "recallKeys": [
@@ -29819,7 +29819,7 @@
   {
     "id": "ch24-study-10",
     "chapter": "24",
-    "front": "What cautions accompany valerian in the chapter?",
+    "front": "What cautions accompany valerian?",
     "back": "Severe liver disease, delayed benefit (several weeks), and conflicting efficacy due to variable extract quality; chronic insomnia guidelines suggest against its use. (pp. 336–337)",
     "questionIds": [],
     "recallKeys": [
@@ -29871,7 +29871,7 @@
   {
     "id": "ch24-study-14",
     "chapter": "24",
-    "front": "Which indication has the strongest evidence for acupuncture in this chapter?",
+    "front": "Which indication has the strongest evidence for acupuncture?",
     "back": "Chronic pain (musculoskeletal, headache, osteoarthritis), because a 39-trial meta-analysis (20,827 patients) showed durable relief exceeding placebo; do not generalize to untested conditions. (p. 341)",
     "questionIds": [],
     "recallKeys": [
@@ -29884,7 +29884,7 @@
   {
     "id": "ch24-study-15",
     "chapter": "24",
-    "front": "What should be reviewed alongside mind-body therapies in the chapter's fall case?",
+    "front": "What should be reviewed alongside mind-body therapies for Ms. S, who has falls?",
     "back": "Physical therapy, home safety, vitamin D3, orthostasis, nutrition, psychosocial care, and deprescribing sedating (gabapentin) or nonessential (vitamin E) drugs, preventing added polypharmacy. (pp. 342–343)",
     "questionIds": [],
     "recallKeys": [
@@ -29897,7 +29897,7 @@
   {
     "id": "ch19-study-1",
     "chapter": "19",
-    "front": "What two elements determine value in the chapter's framework?",
+    "front": "What two elements determine value in health care?",
     "back": "Patient health outcomes and their cost determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p. 263)",
     "questionIds": [],
     "recallKeys": [
@@ -30586,8 +30586,8 @@
   {
     "id": "ch13-study-9",
     "chapter": "13",
-    "front": "What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?",
-    "back": "2 per 100,000 aged ≥75, consultative model (not ≥65/mixed); RCP cited 1/50,000 (~1/4,000 >75), BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)",
+    "front": "What denominator and service model underlie the Royal College of Physicians workforce benchmark?",
+    "back": "2 per 100,000 aged ≥75, consultative model (not ≥65/mixed); BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)",
     "questionIds": [],
     "recallKeys": [
       "13s:9"
@@ -31132,7 +31132,7 @@
   {
     "id": "ch5-study-6",
     "chapter": "5",
-    "front": "Which feature of a log mortality plot measures demographic aging in this chapter?",
+    "front": "Which feature of a log mortality plot measures demographic aging?",
     "back": "The rate at which age-specific mortality rises, represented by the slope. Vertical separation signals a difference in mortality level. (pp. 84–85, 87)",
     "questionIds": [],
     "recallKeys": [
@@ -31198,7 +31198,7 @@
     "id": "ch5-study-11",
     "chapter": "5",
     "front": "How does Alzheimer disease qualify the usual female advantage in mortality?",
-    "back": "Women live longer and the chapter also describes greater susceptibility. Longevity alone does not account for its mortality pattern. (p. 90)",
+    "back": "Women live longer and are also generally more susceptible. Longevity alone does not account for its mortality pattern. (p. 90)",
     "questionIds": [],
     "recallKeys": [
       "5s:11"
@@ -31223,8 +31223,8 @@
   {
     "id": "ch5-study-13",
     "chapter": "5",
-    "front": "Does hormone replacement establish a general longevity benefit in the groups reviewed?",
-    "back": "The chapter describes mixed disease-specific effects in women and limited benefits for age-related problems in normal older men. It does not establish general life extension. (p. 90)",
+    "front": "Does hormone replacement bring a general longevity benefit?",
+    "back": "No. In women, hormone therapy has mixed effects on age-related diseases and does not extend longevity. In normal older men, testosterone has limited benefits for age-related conditions. (p. 90)",
     "questionIds": [],
     "recallKeys": [
       "5s:13"
@@ -31262,7 +31262,7 @@
   {
     "id": "ch6-study-1",
     "chapter": "6",
-    "front": "Which domains belong to the chapter's social-determinants framework?",
+    "front": "Which domains belong to the social-determinants framework?",
     "back": "Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)",
     "questionIds": [],
     "recallKeys": [
@@ -31275,7 +31275,7 @@
   {
     "id": "ch6-study-2",
     "chapter": "6",
-    "front": "How does the chapter define a health disparity?",
+    "front": "What is a health disparity?",
     "back": "A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)",
     "questionIds": [],
     "recallKeys": [
@@ -31431,7 +31431,7 @@
   {
     "id": "ch6-study-14",
     "chapter": "6",
-    "front": "When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?",
+    "front": "When advising someone to stop driving, what communication and practical steps matter most?",
     "back": "Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)",
     "questionIds": [],
     "recallKeys": [

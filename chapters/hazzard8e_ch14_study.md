@@ -45,7 +45,7 @@ Geriatrics models, quality improvement (QI) projects, and clinical research serv
 
 Payment structure strongly determines whether effective programs survive (<a href="?chapter=14#book-table-14-3">Table 14-3</a>). **Fee-for-service reimbursement** pays for each service used, so a model that saves money may not bring in enough to be sustainable. By contrast, episode-based, value-based, and capitated financing reward preventing emergency visits, readmissions, and institutional care.
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172; Harrison 22e, ch. 489.</p>
 
 ## Hospital-based models
 
@@ -97,7 +97,7 @@ The **Hospital Elder Life Program (American Geriatrics Society [AGS] CoCare: HEL
 | **Hearing impairment** | Amplifying devices, cerumen removal, and communication techniques |
 | **Dehydration** | Oral volume repletion and feeding assistance |
 
-In a matched trial of 852 patients aged 70 years and older, delirium fell from **15.0% to 9.9%**. The matched odds ratio (OR) was 0.60 (34% relative risk reduction; 40% reduction in text).
+In a matched trial of 852 patients aged 70 years and older, delirium fell from **15.0% to 9.9%**. The matched odds ratio (OR) was 0.60 (40% lower odds; 34% fewer cases).
 
 Delirious days (105 versus 161) and episodes (62 versus 90) declined, while severity and recurrence stayed unchanged. Across 14 pooled studies, HELP reduced delirium (OR 0.47) and falls (OR 0.58), with shorter-stay trends.
 
@@ -149,7 +149,7 @@ yes: Use AGS CoCare: Ortho for hip fracture co-management, Duke POSH for electiv
 no: Use an ACE unit (or MACE, ACE Consult, or ACE Tracker across general wards) for medical deconditioning, HELP for delirium prevention at age 70 or older, NICHE for unit nursing, or inpatient STRIDE for walking within 24 hours (p. 194, 197–200)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Landefeld et al. 1995; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
 ## Community-based models
 
@@ -257,7 +257,7 @@ Teams aim for a **first home visit within 24 to 72 hours** after discharge. They
 
 **Hospital at Home** provides episodic acute hospital-level care at home for selected acute illnesses. It delivers daily clinician visits, intravenous therapy, and monitoring instead of inpatient admission.
 
-> Current practice (not the book): In one small randomized trial (91 patients), Hospital at Home cut acute costs 38%, sedentary time, and 30-day readmissions (7% versus 23%). Across 20 trials, six-month residential care fell (RR 0.53), with little or no difference in mortality (RR 0.88). — Levine et al., 2020; Edgar et al. (Cochrane), 2024.
+> Current practice (not the book): In one small randomized trial (91 patients), Hospital at Home cut acute costs 38%, sedentary time, and 30-day readmissions (7% versus 23%). In a review of 20 trials, six-month residential care probably fell (RR 0.53), with probably little or no difference in mortality (RR 0.88). — Levine et al., 2020; Edgar et al. (Cochrane), 2024.
 
 ### Community Aging in Place: Advancing Better Living for Elders
 
@@ -275,7 +275,7 @@ CAPABLE improves ADLs and quality of life while reducing hospitalizations and fa
 
 ### UCLA Dementia Care Program and structured group exercise (Gerofit)
 
-Both programs below are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>). The chapter discusses them alongside home care.
+Both programs are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
 
 **UCLA Alzheimer's and Dementia Care (ADC) Program** pairs a dementia-specialist-supervised NP with primary and specialty clinicians. It serves patients with Alzheimer disease and related dementias (ADRD). Core elements span needs assessments, care plans, caregiver training, and support groups.
 
@@ -288,7 +288,7 @@ Teams provide at least **one phone contact every 4 months**. One-year outcomes s
 - Unstable cardiac disease
 - Moderate-to-severe cognitive impairment
 
-<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; De Jonge et al. 2014; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
 
 ## Implementation, sustainability, and dissemination
 
@@ -330,6 +330,7 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 
 - Table 14-4 (p. 194–195) lists reduced mortality for Acute Care for Elders units, whereas the chapter text (p. 194) reports no mortality effect (its most consistent outcomes are shorter stay and lower costs), and a 13-trial meta-analysis outside the book (Fox et al. 2012) found no mortality reduction.
 - Table 14-4 (p. 196) erroneously prints a significantly lower rate of first adjudicated serious fall injury for outpatient STRIDE, contradicting the chapter text (p. 202), which reports a nonsignificant primary outcome (hazard ratio 0.92, P = 0.25, in the trial report, Bhasin et al. 2020).
+- The chapter text (p. 198) says the Hospital Elder Life Program reduced the incidence of delirium by 40%, whereas in the trial report (Inouye et al. 1999) the odds fell 40% (matched odds ratio 0.60) and cases fell 34% (15.0% to 9.9%).
 
 ## Key numbers
 
@@ -340,7 +341,7 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 | 4 components | Acute Care for Elders (ACE): prepared environment, patient-centered nursing, medical care review, interdisciplinary rounds with transition planning | — |
 | ≥70 years + ≥1 risk factor | Hospital Elder Life Program (HELP) eligibility for delirium prevention | — |
 | 6 protocols | HELP: cognitive impairment, sleep deprivation, immobility, visual impairment, hearing impairment, dehydration | — |
-| 40% | HELP: fewer incident delirium cases in the Delirium Prevention Trial; severity and recurrence not lower | — |
+| 40% | HELP: 40% lower odds of incident delirium (15.0% → 9.9%, OR 0.60) in the Delirium Prevention Trial; severity and recurrence not lower | — |
 | Nearly 500 | Hospitals designated in Nurses Improving Care for Health System Elders (NICHE) | — |
 | Within 24 hours | Inpatient STRIDE supervised walking: gait and balance assessment after admission | — |
 | ≥65 years; 12 protocols | Geriatric Resources for Assessment and Care of Elders (GRACE): low-income patients who keep their own primary care physician | — |
@@ -352,7 +353,7 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 | ≥65 years | Gerofit group exercise; must function independently in a group | — |
 | 3 / 6 / 4 | Steps to launch a model / practices to sustain it / Project ECHO dissemination components | — |
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a></p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
 
 ## Israeli context
 

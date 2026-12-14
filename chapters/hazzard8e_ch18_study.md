@@ -21,7 +21,7 @@ Several clinical and social factors predict rehospitalization. Recognizable pati
 - Prior hospitalization and socioeconomic disadvantage
 - Difficulty with medication or treatment adherence
 
-Poorly managed transitions cause predictable, measurable harms. The table below summarizes the main postdischarge adverse outcomes.
+Poorly managed transitions cause predictable, measurable harms. The main ones are adverse events, uncommunicated test results, medication discrepancies, and early rehospitalization.
 
 **Postdischarge adverse events, frequency, and underlying mechanisms**
 
@@ -32,7 +32,9 @@ Poorly managed transitions cause predictable, measurable harms. The table below 
 | Medication discrepancies | **30%–50%** of posthospital patients; causes ED visits, readmission, or death | Incomplete reconciliation or inadequate caregiver preparation |
 | Early 30-day rehospitalization | Nearly half could be avoided with better transitional care | Fragmented follow-up in complex older adults |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares)</p>
+> Current practice (not the book): A systematic review of 34 studies found a median of **27.1%** of hospital readmissions judged avoidable. Estimates ranged from 5% to 79% and mostly rested on subjective criteria, so the true share remains unclear — van Walraven et al., CMAJ, 2011.
+
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares); <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
 ## Post-acute and long-term care clinical continuum
 
@@ -116,7 +118,7 @@ Many receiving facilities lack on-site pharmacies and central supply. Phone unav
 | Cognition, elimination, and nutrition | Dementia behaviors, safety attendant use, calming strategies; continence, perineal skin, last bowel movement (BM), catheter plan; swallowing, feeding devices, weight |
 | Follow-up and tests | Scheduled appointments (who, when, where, phone) plus all pending and needed laboratory tests |
 
-Fourth, perform **high-quality medication reconciliation** at every care interface. The next section details the required sources and five sequential steps.
+Fourth, perform **high-quality medication reconciliation** at every care interface. It rests on three history sources and five sequential steps.
 
 **Algorithm — safe hospital discharge and inter-team handoff pathway (p. 251–252, 255–257)**
 
@@ -136,7 +138,7 @@ Complete formal medication reconciliation and reinforce learning through early p
 
 Build an accurate preadmission medication history using **three complementary sources**. Combine patient and caregiver interviews, past medical records, and community pharmacy or external provider records.
 
-Document full regimen details and adherence patterns during the interview. Record every element below:
+Document full regimen details and adherence patterns during the interview. Record every one of these elements:
 
 - Exact administration times, prescribers, and dispensing pharmacies
 - Nonoral agents (eye drops, patches, inhalers, suppositories, creams)
@@ -170,7 +172,7 @@ Communicate the unified reconciled medication list to the patient, caregiver, an
 
 ## Evidence-based transitional care models
 
-Most proven transitional care programs position **nurses as clinical leaders** within interdisciplinary teams. These programs coordinate medication safety, self-management coaching, and early follow-up. Emerging post-acute clinical decision-support tools also show promise for matching patients to appropriate settings and potentially lowering readmissions.
+Many transitional care programs position **nurses as clinical leaders** within interdisciplinary teams. These programs coordinate medication safety, self-management coaching, and early follow-up. Emerging post-acute clinical decision-support tools also show promise for matching patients to appropriate settings and potentially lowering readmissions.
 
 **Hospital-to-community transitional care models and evidence**
 
@@ -191,7 +193,7 @@ Nursing-home residents frequently undergo burdensome, potentially avoidable hosp
 - A hospital transfer review tool
 - A standardized transfer form
 
-Observational studies suggest benefit in engaged facilities. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations.
+Data suggest the tools can decrease rehospitalizations in engaged facilities that implement them fully. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations.
 
 > Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training and implementation support alone did not significantly cut hospitalizations** (*P* = 0.25). 30-day readmissions (*P* = 0.36) and ED visits without admission (*P* = 0.83) also did not change significantly — Kane et al., JAMA Intern Med, 2017.
 
@@ -225,8 +227,8 @@ Four or more transitions (approximately) | 33% | p. 260
 Burdensome late-life transfers may not improve quality of life. They include three high-risk patterns:
 
 - Transfers in the last 3 days of life
-- Multiple hospitalizations within 90 days
-- Lost nursing-home continuity
+- Multiple hospitalizations in the last 90 days of life
+- Lost nursing-home continuity after hospitalization in the last 90 days of life
 
 Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV pressure ulcers. Early advance care planning may reduce these avoidable transitions.
 
@@ -245,7 +247,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | >50% | Avoidable postdischarge events due to poor communication between providers | — |
 | ~1/3 (≥10% actionable) | Patients discharged with pending laboratory tests not passed on | — |
 | 30%–50% | Patients with medication errors or discrepancies after hospital discharge | — |
-| Nearly half | Early rehospitalizations that better transitional care could avoid | — |
+| Nearly half | Early rehospitalizations that better transitional care could avoid (current practice: median 27% judged avoidable in a systematic review, range 5%–79%) | — |
 | Up to 30 days | Hospital discharge orders may direct nursing-facility care | — |
 | 3 sources, 5 steps | Medication reconciliation: history sources, then the reconciliation steps | — |
 | ~1/3 fewer | Rehospitalizations with the Care Transitions Intervention (CTI) and Transitional Care Model (TCM), lasting up to 180 days; 30-day drop in Coordinated-Transitional Care (C-TraC) pilot | — |
@@ -254,7 +256,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 | ~40% | Higher rehospitalization risk with dementia | — |
 | >80%; ~1/3 | Older adults with at least one transition, and with four or more, in the last 6 months of life | — |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
 ## Israeli context
 

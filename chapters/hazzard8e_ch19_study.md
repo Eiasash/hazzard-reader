@@ -2,7 +2,7 @@
 
 # Value-Based Care
 
-Value-based care aligns health system payment and clinical delivery around patient health outcomes achieved relative to cost, countering the volume incentives of traditional fee-for-service medicine (p263). Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263). There is no single silver bullet: the chapter moves from defining value and low-value care through the core elements of value-based models, major delivery and payment archetypes, quality measurement and implementation science, and the unresolved challenges of measurement burden and risk adjustment (p263–275).
+Value-based care aligns health system payment and clinical delivery around patient health outcomes achieved relative to cost, countering the volume incentives of traditional fee-for-service medicine (p263). Older adults with multiple chronic conditions are especially vulnerable to excess diagnostic testing, unnecessary interventions, and downstream complications, and geriatricians are well positioned to lead value-based models through interprofessional teamwork, care coordination across settings, critical appraisal of evidence, and person-centered care (p263). There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
 
 ## Defining value-based care and low-value care
 
@@ -54,7 +54,7 @@ Choosing Wisely unites **over 90** medical societies to identify low-value pract
 | Prescribing | Adding a medication without review | Conduct a drug regimen review before prescribing. |
 | Hospitalized delirium | Physical restraints for behavioral symptoms | Identify triggers and provide safe supportive care. |
 
-Set the glucose target by health, not age alone. In healthy older adults aim for **HbA1c below 7.0% to 7.5%** (<53–58 mmol/mol), and in complex or intermediate health below 8.0% (<64 mmol/mol). Israel's national community quality indicator also accepts up to 8% at ages 75–84. In very complex or poor health, avoid HbA1c targets and prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
+Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>). Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
 
 **Algorithm — avoiding low-value care in multimorbid older adults (p. 264)**
 
@@ -65,7 +65,7 @@ yes: Deliver evidence-based care while monitoring perceived benefits and adverse
 no: Avoid low-value practices (dementia feeding tubes, first-line benzodiazepines, antibiotics for asymptomatic bacteriuria, physical restraints) and use targeted alternatives (p. 264)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); American Diabetes Association Standards of Care, section 13, 2026; QICH Israel 2025 (Israeli context below).</p>
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); <a href="?chapter=99#p1571">Chapter 99, p. 1571</a>; American Geriatrics Society feeding tubes position statement, 2014; <a href="https://pubmed.ncbi.nlm.nih.gov/34689441/">Israeli National Diabetes Council guidelines for older people, <em>Harefuah</em> 2021</a>; Israel national community quality indicators (QICH), 2025 data.</p>
 
 ## Core elements of value-based care models
 
@@ -366,7 +366,7 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 No past-exam questions are currently linked to this chapter.
 
-<details class="study-self-check" data-check-key="19s:1"><summary>What two elements determine value in the chapter's framework?</summary>
+<details class="study-self-check" data-check-key="19s:1"><summary>What two elements determine value in health care?</summary>
 
 <strong>Patient health outcomes and their cost</strong> determine value (outcomes divided by cost), focusing care delivery on what matters to the patient. (p. 263)
 

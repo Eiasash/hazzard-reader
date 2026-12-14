@@ -273,7 +273,7 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 | 10%–30% | Estimated prevalence of depression in older adults | — |
 | 10 items | Culturally appropriate What Matters assessment checklist | — |
 
-<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a>; American Geriatrics Society Beers Criteria, 2023</p>
 
 ## Israeli context
 
@@ -372,7 +372,7 @@ No past-exam questions are currently linked to this chapter.
 
 </details>
 
-<details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?</summary>
+<details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when interpreting the Hartford ADAPT clinical data?</summary>
 
 <strong>Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen)</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p. 177)
 

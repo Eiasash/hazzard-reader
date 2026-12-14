@@ -91,7 +91,7 @@ Smoking and alcohol explain large international divergences with long lag times 
 
 Figure 5-4 links delayed smoking mortality to lung cancer and respiratory deaths. After World War II, Japanese life expectancy rose nearly 5 years per decade. Very low female smoking helps explain why Japan's sex gap has not closed. Japan's sex gap stabilized near **7.5 years** in the 2000s.
 
-A narrowing gap can accompany longevity gains in both sexes when male survival improves faster. Separate modifiable behaviors, chiefly smoking and alcohol, from an irreducible biological floor. History and biology suggest a likely floor of probably about **3 to 4 years**. National comparisons in the chapter reflect specific historical intervals rather than permanent rankings.
+A narrowing gap can accompany longevity gains in both sexes when male survival improves faster. Separate modifiable behaviors, chiefly smoking and alcohol, from an irreducible biological floor. History and biology suggest a floor of about **3 to 4 years**. Read each national gap as a snapshot of its period, not a permanent ranking.
 
 ### Cause-specific mortality: use the right comparison
 
@@ -116,7 +116,7 @@ no: Separate proportionate mortality (% of deaths) from age-adjusted death rates
 
 ### Does the Alzheimer disease pattern represent an exception?
 
-Dementia is a prominent exception to the broad female survival advantage. Women die of Alzheimer disease more often than men, by share of deaths and by age-adjusted rate, both because they live longer and because they appear more susceptible. In 1960 the category was called "senile psychosis" and was dramatically underdiagnosed, so the 1960 figures cannot be interpreted. In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
+Dementia is a prominent exception to the broad female survival advantage. Women die of Alzheimer disease more often than men, by share of deaths and by age-adjusted rate, both because they live longer and because they appear more susceptible. In 1960 the category was called "senile psychosis" and was dramatically underdiagnosed, so Alzheimer death trends since 1960 cannot be interpreted. In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
 
 Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence diverges sharply above men after **age 80**. As populations grow older, Alzheimer disease will therefore likely become ever more female-biased.
 
@@ -153,7 +153,7 @@ yes: Look beyond reporting style or selective male survival; assess osteoarthrit
 no: Account for earlier fatal disease onset in men (first myocardial infarction about 8 years earlier) alongside higher late-life dementia burden in women (p. 89–90)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard p. 83–93</a></p>
+<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard p. 83–93</a>; Central Bureau of Statistics press release 344/2026</p>
 
 ## Exam traps
 
@@ -190,7 +190,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | Age >80 | Age when Alzheimer disease prevalence diverges between sexes (European studies) | — |
 | 81.4 vs 85.9 years | Israel, life expectancy at birth, men vs women, 2025 (Central Bureau of Statistics (CBS) release 344/2026): a 4.5-year gap | — |
 
-<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a></p>
+<p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard pp. 83–93</a>; Central Bureau of Statistics press release 344/2026</p>
 
 ## Test yourself
 
@@ -214,7 +214,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>Men and women took up and stopped smoking at different times. Later differences in smoking-related mortality altered the gap across cohorts. (pp. 86–87)</details>
 
-**6. Which feature of a log mortality plot measures demographic aging in this chapter?**
+**6. Which feature of a log mortality plot measures demographic aging?**
 
 <details><summary>Answer</summary>The rate at which age-specific mortality rises, represented by the slope. Vertical separation signals a difference in mortality level. (pp. 84–85, 87)</details>
 
@@ -236,15 +236,15 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 **11. How does Alzheimer disease qualify the usual female advantage in mortality?**
 
-<details><summary>Answer</summary>Women live longer and the chapter also describes greater susceptibility. Longevity alone does not account for its mortality pattern. (p. 90)</details>
+<details><summary>Answer</summary>Women live longer and are also generally more susceptible. Longevity alone does not account for its mortality pattern. (p. 90)</details>
 
 **12. How do reproductive hormone trajectories differ in later life?**
 
 <details><summary>Answer</summary>Menopause entails a relatively abrupt fall in ovarian hormones, whereas testosterone generally declines more gradually in men. (p. 90)</details>
 
-**13. Does hormone replacement establish a general longevity benefit in the groups reviewed?**
+**13. Does hormone replacement bring a general longevity benefit?**
 
-<details><summary>Answer</summary>The chapter describes mixed disease-specific effects in women and limited benefits for age-related problems in normal older men. It does not establish general life extension. (p. 90)</details>
+<details><summary>Answer</summary>No. In women, hormone therapy has mixed effects on age-related diseases and does not extend longevity. In normal older men, testosterone has limited benefits for age-related conditions. (p. 90)</details>
 
 **14. What is the health-survival paradox?**
 

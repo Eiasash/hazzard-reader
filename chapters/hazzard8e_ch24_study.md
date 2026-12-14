@@ -64,7 +64,7 @@ Adding an integrative health history to the CGA (<a href="?chapter=24#book-table
 
 ### Clinical case: baseline comprehensive geriatric assessment
 
-The chapter follows Ms. S, an 81-year-old woman living alone. Her primary goal is maintaining independence. One year after a cerebrovascular accident (CVA), she has residual left-sided weakness. She uses a rolling walker, fears falling, and had **1 fall** in the past 6 months.
+Ms. S is an 81-year-old woman living alone. Her primary goal is maintaining independence. One year after a cerebrovascular accident (CVA), she has residual left-sided weakness. She uses a rolling walker, fears falling, and had **1 fall** in the past 6 months.
 
 She is independent in activities of daily living (ADLs). She needs help with instrumental activities of daily living (IADLs) such as shopping, heavy housework, and driving. A hired homemaker, her daughter, and limited church-group support assist her. Her comorbidities include:
 
@@ -82,7 +82,7 @@ She drinks wine only on holidays. Her eight daily medications are:
 
 On CGA, her **Timed Up and Go (TUG) is 15 seconds**. This exceeds the 12-second threshold for increased fall risk. Gait exam shows slowed speed with uneven stride length and step height. Base is normal without bradykinesia.
 
-Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan is synthesized at the chapter's end.
+Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan follows under Integrating care around what matters.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329–331, 342–343</a></p>
 
@@ -115,7 +115,7 @@ Botanicals can also trigger major herb-drug interactions, classically **St. John
 
 <a href="?chapter=24#book-table-24-2">Table 24-2</a> lists vetted clinical resources, such as Cochrane Complementary Medicine and David Rakel's *Integrative Medicine*. For composition, dosing, and interactions, consult the **Natural Medicines Database**. Interaction checkers include Medscape and NatMed.
 
-Independent third-party quality testing helps verify product purity and contents. However, third-party testing does not prove clinical efficacy. The chapter refers readers to Chapters 30 (Nutrition Disorders) and 46 (Pressure Injuries) for multivitamins.
+Independent third-party quality testing helps verify product purity and contents. However, third-party testing does not prove clinical efficacy. Multivitamins are covered in Chapters 30 (Nutrition Disorders) and 46 (Pressure Injuries).
 
 Appraising any supplement trial requires checking **four core details**. Separate these elements before applying results to patients:
 
@@ -144,7 +144,7 @@ Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and p
 
 Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
 
-> Current practice (not the book): For the general population aged 75+, empiric daily vitamin D is suggested (trial average about 900 international units [IU], or 23 micrograms) without routine 25-hydroxyvitamin D testing; for osteoarthritis (OA) it is conditionally recommended against — Endocrine Society, 2024; American College of Rheumatology (ACR), 2026.
+> Current practice (not the book): From age 65, the Israeli Ministry of Health advises getting enough vitamin D from food or supplements, and adding a supplement when it is deficient. UK advice is 10 micrograms (400 international units [IU]) daily all year for people who are frail, housebound, or in a care home. From age 75, empiric daily vitamin D may lower mortality (trial average about 900 IU, or 23 micrograms), without routine 25-hydroxyvitamin D testing. For osteoarthritis (OA), evidence of benefit is mostly low quality — Israeli Ministry of Health, 2023; UK Department of Health and Social Care advice (NHS), 2020.
 
 Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older adults face deficiency from poor intake and reduced intestinal absorption. **Serum magnesium poorly reflects intracellular or bone stores**, where most body magnesium resides. Status is therefore hard to assess.
 
@@ -159,7 +159,7 @@ Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fa
 - Dose, duration, and endpoints
 - Placebo type (olive versus mineral oil)
 
-Cited meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions. The chapter considers 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
+Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
 
 **Omega-3 trials, regimens, and key clinical findings**
 
@@ -172,7 +172,7 @@ Cited meta-analyses show slight reductions in cardiovascular mortality, cardiova
 
 For depression, formulations with at least 60% EPA relative to DHA appear most effective. However, debate continues, and monotherapy trials remain inconclusive against antidepressants. In rheumatoid arthritis, fish oil eases tender joints and morning stiffness. It also reduces **nonsteroidal anti-inflammatory drug (NSAID)** use.
 
-> Current practice (not the book): High-dose fish oil is associated with a higher risk of atrial fibrillation than placebo, and fish oil is conditionally recommended against for OA — Harrison's textbook, 2025; ACR, 2026.
+> Current practice (not the book): The UK National Institute for Health and Care Excellence (NICE) advises against omega-3 products to prevent cardiovascular disease, except icosapent ethyl added to a statin when triglycerides are raised. High-dose fish oil is associated with a higher risk of atrial fibrillation than placebo. In people with cardiovascular disease or its risk factors, the risk was highest at 4 g/day. For OA, pooled trials found only small gains in pain and function — NICE guideline NG238, 2023; UK Medicines and Healthcare products Regulatory Agency (MHRA), 2024.
 
 ### Coenzyme Q10
 
@@ -184,7 +184,7 @@ The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ej
 
 CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkinson disease, and kidney disease. Available data across these conditions remain limited and heterogeneous.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e, pp. 3926, 3934</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e, pp. 3926, 3934; vitamin D from age 75: Demay et al. 2024; osteoarthritis: Zhang et al. 2025 (vitamin D), Deng et al. 2023 (omega-3)</p>
 
 ## Memory, joint, and mood supplements
 
@@ -202,17 +202,17 @@ Ginkgo inhibits platelet-activating factor in vitro, and bleeding case reports e
 
 Vitamin E comprises eight lipid-soluble antioxidants: α-, β-, γ-, and δ-tocopherols and -tocotrienols. α-Tocopherol is the main human form. However, γ-tocopherol may have stronger anti-inflammatory and cardioprotective actions.
 
-**α-Tocopherol does not prevent progression from MCI to dementia**. It also does not improve cognition in MCI or Alzheimer disease. A 2017 Cochrane review noted possible slowing of functional decline in Alzheimer disease, requiring more study. The 800 IU/day dose below is a liver treatment, not a memory supplement.
+**α-Tocopherol does not prevent progression from MCI to dementia**. It also does not improve cognition in MCI or Alzheimer disease. A 2017 Cochrane review noted possible slowing of functional decline in Alzheimer disease, requiring more study. The 800 IU/day nonalcoholic steatohepatitis (NASH) dose is a liver treatment, not a memory supplement.
 
 Cardiovascular and cancer meta-analyses generally show no benefit. Some suggest increased all-cause mortality at high doses. The Women's Genome Health Study (WGHS; N = 23,294, 10 years) examined catechol-O-methyltransferase (COMT) rs4680 genotypes. α-Tocopherol reduced cancer in met-allele homozygotes (28%) but not val-allele homozygotes (23%).
 
-The guideline-supported use in the chapter is **biopsy-proven, nondiabetic nonalcoholic steatohepatitis (NASH)**. Here, 2018 hepatology guidelines recommend 800 IU/day. This dose improves hepatic steatosis and inflammation, though fibrosis effects remain inconsistent.
+The guideline-supported use is **biopsy-proven, nondiabetic NASH**. Here, 2018 hepatology guidelines recommend 800 IU/day. This dose improves hepatic steatosis and inflammation, though fibrosis effects remain inconsistent.
 
 ### Glucosamine and chondroitin
 
-Glucosamine and chondroitin are naturally occurring proteoglycan substrates with low toxicity. However, OA trials conflict due to study design, bias, and sulfate versus hydrochloride forms. The cited 2019 ACR/Arthritis Foundation guideline recommended against both for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
+Glucosamine and chondroitin are naturally occurring proteoglycan substrates with low toxicity. However, OA trials conflict due to study design, bias, and sulfate versus hydrochloride forms. The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against both for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
 
-> Current practice (not the book): The 2026 update reversed that hand-OA exception. It strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand OA. NICE also advises against glucosamine — ACR, 2026; National Institute for Health and Care Excellence (NICE) guideline NG226, 2022.
+> Current practice (not the book): NICE advises against glucosamine for OA. European hand-OA guidance lists chondroitin sulfate for symptom relief. The 2026 update of the 2019 guideline reversed that hand-OA exception: it strongly recommends against glucosamine, chondroitin, and their combination for knee, hip, and hand OA — NICE guideline NG226, 2022; European Alliance of Associations for Rheumatology (EULAR), 2018.
 
 ### S-adenosylmethionine
 
@@ -220,7 +220,7 @@ Glucosamine and chondroitin are naturally occurring proteoglycan substrates with
 
 Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic. Because SAM-e may **precipitate mania** in some cases, often in unrecognized bipolar disorder, screen for bipolar disorder before recommending it for depression.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a>; DeKosky et al. 2008</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a>; DeKosky et al. 2008; hand-osteoarthritis reversal: ACR guideline update, 2026</p>
 
 ## Sleep, menopause, and urinary supplements
 
@@ -236,9 +236,9 @@ Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours 
 
 ### Melatonin dosing and safety
 
-The chapter suggests **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime. This mimics normal physiology. A cited maximum is 9 to 10 mg, which is not a routine target. Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting.
+For older adults, **starting immediate-release melatonin at 0.3 to 2 mg** 1 hour before bedtime is suggested. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target. Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting.
 
-> Current practice (not the book): Cognitive behavioral therapy for insomnia (CBT-I) is first-line for chronic insomnia at any age. Fast-release melatonin and ramelteon are not recommended; prolonged-release melatonin (2 mg) can be used for up to 3 months from age 55. Avoid melatonin with fluvoxamine (raises melatonin exposure 17-fold) and in hepatic impairment. Most melatonin gummies tested were mislabeled — European Insomnia Guideline, 2023; Circadin product information, European Medicines Agency; Harrison's textbook, 2025.
+> Current practice (not the book): Cognitive behavioral therapy for insomnia (CBT-I) is first-line for chronic insomnia at any age. Fast-release melatonin and ramelteon are not recommended; prolonged-release melatonin (2 mg) can be used for up to 3 months from age 55. Avoid melatonin with fluvoxamine (raises melatonin exposure 17-fold) and in hepatic impairment. Most melatonin gummies tested were mislabeled — European Insomnia Guideline, 2023; Circadin product information, European Medicines Agency.
 
 ### Valerian
 
@@ -279,7 +279,7 @@ Ginkgo biloba EGb761 (dementia trials) | 240 | p. 334
 Black cohosh (Cochrane review median dose) | 40 | p. 337
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a></p>
+<p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a>; Harrison 22e, p. 3926</p>
 
 ## Mind-body practices
 
@@ -298,7 +298,7 @@ A 12-study meta-analysis evaluated 912 older adults, roughly 70% cognitively imp
 
 For chronic low back pain, a 2017 Cochrane review showed small-to-moderate functional gains at 3 and 6 months. Accordingly, the 2017 **American College of Physicians (ACP) guideline** strongly recommended yoga as an initial nonpharmacologic treatment.
 
-> Current practice (not the book): Yoga is also conditionally recommended for knee OA — ACR, 2026.
+> Current practice (not the book): Yoga is also one of the exercise options for knee OA, where trials show small to moderate gains in pain and function — EULAR, 2023.
 
 ### Yoga safety and referral
 
@@ -317,7 +317,7 @@ Stroke-prevention data remain mixed. However, growing evidence supports tai chi 
 - Cognition (normal and MCI)
 - Knee OA and chronic neck or back pain
 
-> Current practice (not the book): Tai chi is conditionally recommended for knee and hip OA — ACR, 2026.
+> Current practice (not the book): Tai chi is one of the exercise options for knee and hip OA; trials in knee OA show small to moderate gains in pain and function — EULAR, 2023.
 
 Systematic reviews (153 RCTs in 2014; 256 RCTs in 2019) confirm safety even for frail older adults. Inactive heart-failure controls experienced more serious adverse events than tai chi participants.
 
@@ -365,7 +365,7 @@ Its strongest evidence is for chronic pain. A 2018 individual participant data m
 
 Non-pain trials face sham-control challenges. Still, adding acupuncture to **stroke rehabilitation** may improve balance, spasticity, strength, and well-being. Internal medicine guidance also notes possible adjunctive value for chemotherapy-induced nausea and vomiting, cancer pain, and allergic rhinitis.
 
-> Current practice (not the book): For chronic primary low back pain, WHO conditionally recommends acupuncture, SMT, massage, structured exercise, and cognitive behavioral therapy, and conditionally recommends against routine opioids, traction, transcutaneous electrical nerve stimulation, and lumbar braces. For OA, guidelines disagree: ACR conditionally recommends acupuncture, whereas NICE advises against it — WHO, 2023; ACR, 2026; NICE NG226, 2022.
+> Current practice (not the book): For chronic primary low back pain, WHO conditionally recommends acupuncture, SMT, massage, structured exercise, and cognitive behavioral therapy, and conditionally recommends against routine opioids, traction, transcutaneous electrical nerve stimulation, and lumbar braces. For OA, NICE advises against acupuncture, because trials, mostly in knee OA, showed a lack of benefit — WHO, 2023; NICE NG226, 2022.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p340">Hazzard p. 340–341</a>; Harrison 22e, p. 3927</p>
 
@@ -383,11 +383,11 @@ Heavy-metal contamination is a major hazard. Prior studies found high lead level
 
 Whole-system RCT evidence is emerging. One trial enrolled women aged 25 to 55 with temporomandibular disorders. TCM reduced facial pain more than specialty care, with gains sustained at 3 months.
 
-Safety vigilance is critical because TCM products can be adulterated or mislabeled with undeclared animal or plant material. **Ephedra (*ma huang*)** contains ephedrine and pseudoephedrine alkaloids. It was banned after being linked to sudden cardiac death.
+Safety vigilance is critical because TCM products can be adulterated or mislabeled with undeclared animal or plant material. **Ephedra (*ma huang*)** contains ephedrine and pseudoephedrine alkaloids. Many countries ban or restrict it after links to sudden cardiac death.
 
 *Aristolochia* (birthwort) contains aristolochic acid, a potent nephrotoxin and human carcinogen. It is associated with chronic kidney disease and bladder cancer. It has also been linked to interstitial nephritis and other genitourinary cancers.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a>; Harrison 22e, p. 3926</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a>; Harrison 22e, p. 3926; European Union Regulation 2015/403 (ephedra)</p>
 
 ## Integrating care around what matters
 
@@ -431,7 +431,7 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 | 100 mg TID × 2 yr | Q-SYMBIO: CoQ10 three times daily (TID) cut death and hospitalization in moderate-to-severe heart failure with reduced ejection fraction | — |
 | 240 mg/day × 22–24+ wk | *Ginkgo* EGb761 (24% flavonoids, 6% terpenes); bleeding caution | — |
 | 800 IU/day | Vitamin E α-tocopherol, in international units (IU), for biopsy-proven nondiabetic nonalcoholic steatohepatitis | — |
-| 800 mg/day | Chondroitin hand osteoarthritis trial dose; 2019 conditional exception, reversed in 2026 | — |
+| 800 mg/day | Chondroitin hand osteoarthritis trial dose; 2019 conditional exception, reversed in 2026; European guidance still lists it | — |
 | 200–1,600 mg/day divided | S-adenosylmethionine (SAM-e) on an empty stomach; screen for bipolar disorder (mania) | — |
 | 0.3–2 mg IR (max 9–10 mg) | Immediate-release (IR) melatonin 1 h before bed (endogenous peak 2–4 am) | — |
 | 300–900 mg (0.8% valerenic) | Valerian 30 min–2 h before bed; needs weeks; caution in severe liver disease | — |
@@ -490,15 +490,15 @@ Ginkgo carries <strong>potential bleeding risk</strong> from antiplatelet-activa
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:6"><summary>Does the book describe vitamin E as preventing progression from mild cognitive impairment?</summary>
+<details class="study-self-check" data-check-key="24s:6"><summary>Does vitamin E prevent progression from mild cognitive impairment to dementia?</summary>
 
 <strong>No.</strong> Vitamin E neither prevents dementia progression nor improves cognition, and high doses may raise mortality (800 IU/day applies only to nondiabetic NASH). (p. 335)
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:7"><summary>Where does the book describe an exception to generally negative advice on glucosamine or chondroitin?</summary>
+<details class="study-self-check" data-check-key="24s:7"><summary>What was the one exception to the 2019 advice against glucosamine and chondroitin in osteoarthritis?</summary>
 
-<strong>Chondroitin 800 mg/day for hand osteoarthritis</strong> was conditionally supported in 2019 based on one trial, though 2026 osteoarthritis guidelines now strongly recommend against both. (p. 335)
+<strong>Chondroitin 800 mg/day for hand osteoarthritis</strong> was conditionally supported in 2019 based on one trial. That guideline reversed it in 2026, while European guidance still lists it for symptom relief. (p. 335)
 
 </details>
 
@@ -508,13 +508,13 @@ Ginkgo carries <strong>potential bleeding risk</strong> from antiplatelet-activa
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:9"><summary>Which melatonin formulation and timing does the book describe for older adults?</summary>
+<details class="study-self-check" data-check-key="24s:9"><summary>Which melatonin formulation, dose, and timing are suggested for older adults?</summary>
 
 <strong>Immediate-release 0.3–2 mg, 1 hour before bedtime</strong> (max 9–10 mg); current European guidance puts CBT-I first, does not recommend fast-release melatonin, and avoids fluvoxamine or hepatic impairment. (p. 336)
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:10"><summary>What cautions accompany valerian in the chapter?</summary>
+<details class="study-self-check" data-check-key="24s:10"><summary>What cautions accompany valerian?</summary>
 
 <strong>Severe liver disease, delayed benefit (several weeks), and conflicting efficacy</strong> due to variable extract quality; chronic insomnia guidelines suggest against its use. (pp. 336–337)
 
@@ -538,13 +538,13 @@ Ginkgo carries <strong>potential bleeding risk</strong> from antiplatelet-activa
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:14"><summary>Which indication has the strongest evidence for acupuncture in this chapter?</summary>
+<details class="study-self-check" data-check-key="24s:14"><summary>Which indication has the strongest evidence for acupuncture?</summary>
 
 <strong>Chronic pain</strong> (musculoskeletal, headache, osteoarthritis), because a 39-trial meta-analysis (20,827 patients) showed durable relief exceeding placebo; do not generalize to untested conditions. (p. 341)
 
 </details>
 
-<details class="study-self-check" data-check-key="24s:15"><summary>What should be reviewed alongside mind-body therapies in the chapter's fall case?</summary>
+<details class="study-self-check" data-check-key="24s:15"><summary>What should be reviewed alongside mind-body therapies for Ms. S, who has falls?</summary>
 
 <strong>Physical therapy, home safety, vitamin D3, orthostasis, nutrition, psychosocial care, and deprescribing</strong> sedating (gabapentin) or nonessential (vitamin E) drugs, preventing added polypharmacy. (pp. 342–343)
 

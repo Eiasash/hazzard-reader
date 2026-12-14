@@ -14,7 +14,7 @@ Medical decisions look different through each stakeholder's lens. Patients' and 
 - **Health care system:** may be eager for infusion revenue from therapy.
 - **Society:** may question high costs for marginal value.
 
-Modern patient-centered care rests on **autonomy**. Patients or surrogates hold the right to direct or refuse treatment via informed consent. From the early twentieth century, courts charged physicians with battery for nonconsensual operations, later softening this to negligence while continuing to affirm the right. See the Israeli context below for local statutory rules.
+Modern patient-centered care rests on **autonomy**. Patients or surrogates hold the right to direct or refuse treatment via informed consent. From the early twentieth century, courts charged physicians with battery for nonconsensual operations, later softening this to negligence while continuing to affirm the right. See the Israeli context section for local statutory rules.
 
 ### Cognitive framing and prospect theory
 
@@ -119,7 +119,7 @@ Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsi
 ```flow
 Older adult with TIA and >70% carotid stenosis on Doppler ultrasound: assess comorbidities, functional status, and surgical availability (p. 112)
 Would the patient consider carotid endarterectomy and benefit despite comorbidities (p. 112)?
-yes: Verify local imaging accuracy and counsel that intra-arterial angiography will likely be needed, because noninvasive testing alone cannot justify endarterectomy (pp. 112–113)
+yes: Verify local imaging accuracy and counsel that intra-arterial angiography will likely be needed, because noninvasive testing alone cannot justify endarterectomy (pp. 112–113) (current practice: confirm noninvasively; digital subtraction angiography [DSA] only for discordant results)
 no: Further confirmatory carotid imaging is not warranted, manage medically aligned with patient goals (p. 112)
 ```
 
@@ -147,7 +147,7 @@ Noncontrast MRA | 5.5 | p. 112
 
 > Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies. — European Society for Vascular Surgery carotid guideline (Recommendations 1, 2, 5), 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2)</p>
+<p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2); European Society for Vascular Surgery carotid guideline, 2023</p>
 
 ## Shared decision making and matching care to patient goals
 
@@ -173,7 +173,7 @@ Hearing, visual, and cognitive impairments are common. Use a **quiet, well-lit, 
 - Translating preferences into care plans
 - Documenting advance directives
 
-It may be appropriate to offer voluntary shared decision making to patients at risk of life-threatening events from serious illness or **advanced frailty**. Record actionable orders under local statutory rules, as detailed in the Israeli context below. Cover key treatment choices together:
+It may be appropriate to offer voluntary shared decision making to patients at risk of life-threatening events from serious illness or **advanced frailty**. Record actionable orders under local statutory rules, as detailed in the Israeli context section. Cover key treatment choices together:
 
 - Cardiopulmonary resuscitation (CPR)
 - Intensive care unit (ICU) care
@@ -254,7 +254,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
 | ≥18 years | Minimum age for Medical-only EPOA (Form D) | — |
 | ≤5 minutes | Often the time per advance care planning (ACP) step, across 4 steps | — |
-| 70%–99% | Symptomatic carotid stenosis range in the imaging review; confirm (book: intra-arterial angiography) only if endarterectomy would be considered and change management | — |
+| 70%–99% | Symptomatic carotid stenosis range in the imaging review; confirm only if endarterectomy would be considered and change management (Hazzard: intra-arterial angiography; current practice: noninvasive confirmation, with digital subtraction angiography only for discordant results) | — |
 | 89% / 84% | Carotid Doppler ultrasonography (DUS) sensitivity / specificity (positive likelihood ratio [+LR] 5.6, negative likelihood ratio [−LR] 0.13) | — |
 | 95% / 93% | Contrast-enhanced magnetic resonance angiography (MRA) sensitivity / specificity (+LR 13, −LR 0.06) | — |
 | 77% / 95% | Carotid computed tomographic angiography (CTA) sensitivity / specificity (+LR 15, −LR 0.24) | — |
@@ -266,7 +266,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | Responsible physician | Removes competence presumption; expired proxies guide consultation with a close person over a guardian | 2021 |
 | Continuous vs cyclic | Dying Patient Act forbids stopping continuous care if stopping could cause death, permits withholding cyclic dialysis; social workers witness medical EPOA | 2020 |
 
-<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–115</a></p>
+<p class="section-sources">Sources: <a href="?chapter=7#p109">Hazzard pp. 109–115</a>; Dying Patient Act 2005; Legal Capacity and Guardianship Law 1962; Ministry of Health and Administrator General guidance, 07.08.2023; European Society for Vascular Surgery carotid guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8ceb825522dee040d6bc0a79,mcq-7fbd59a824fc038d8fdb2a37,mcq-347194b95c71c6d4fcbb34f4,mcq-a5af01dd00d786e51c85ce5b,mcq-e72e8a76b8db84bd613defc5,mcq-ece2bd90f12d03c630b999f9,mcq-2420c29631c2ef60e0dcfac5,mcq-558754bdd0a7904a5c8cdd50,mcq-34851c7f12c60ea021445215,mcq-09467962fb342d44fd6b55fc,mcq-4f69e7c2f0d4c3517a8f1e6b,mcq-30ca809d5327e7a3f40fa96f,mcq-1491a19270cfe5e385a4c663,mcq-46770db589a259ce0b35d4b0,mcq-5ad0bdc999886ea23dd577f8,mcq-25977eff884454c1df2ec0a8,mcq-9356163afe4cd0cf36ad01a6">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -354,7 +354,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary>
 
-<strong>Up to ~70% (70.3%)</strong> lack capacity among the 42.5% of adults ≥60 needing final-days decisions, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>)
+<strong>About 70%</strong> lack capacity, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>; Silveira et al., 2010)
 
 </details>
 
@@ -382,7 +382,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 </details>
 
-<details class="study-self-check" data-check-key="7s:8"><summary>What does the chapter call putting a smorgasbord of options in front of a patient and telling them to choose?</summary>
+<details class="study-self-check" data-check-key="7s:8"><summary>What is it called when a clinician puts a smorgasbord of options in front of a patient and tells them to choose?</summary>
 
 <strong>Patient abandonment</strong>; decisions should instead be shared between two experts, combining the clinician's medical knowledge with the patient's self-expertise. (<a href="?chapter=7#p113">p. 113</a>)
 
