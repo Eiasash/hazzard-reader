@@ -28,6 +28,10 @@ Alongside classic laboratory pathways, physiologic clotting occurs on cell surfa
 
 Endothelial **tissue plasminogen activator (tPA)** converts plasminogen to plasmin. Plasmin then cleaves cross-linked fibrin into soluble degradation products, including D-dimer. Plasminogen activator inhibitor-1 (PAI-1) blocks tPA, whereas α2-antiplasmin (α2AP) inhibits plasmin.
 
+Figure 96-2 (p. 1511): the clotting cascade, showing which factors belong to the intrinsic, extrinsic and common pathways.
+
+![Figure 96-2: The clotting cascade: intrinsic, extrinsic and common pathways (p. 1511)](hazzard8e_ch96_figure-96-2_p1511.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1512</a>.</p>
 
 ## Bleeding disorders
@@ -148,6 +152,10 @@ Qualitative platelet dysfunction impairs activation, adhesion, or aggregation de
 - Other bleeding-risk drugs: **nitrates, calcium channel blockers, and selective serotonin reuptake inhibitors (SSRIs)**
 
 Underlying chronic liver disease and acute or chronic kidney disease also impair platelet function independently of platelet count. Renal dysfunction impairs platelet adhesion and aggregation mediated by adenosine diphosphate (ADP) and epinephrine.
+
+Table 96-4 (p. 1514): the drugs listed as definite or probable causes of drug-induced thrombocytopenia.
+
+![Table 96-4: Medications implicated as definite or probable causes of drug-induced thrombocytopenia (p. 1514)](hazzard8e_ch96_table-96-4_p1514.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard p. 1509–1515</a>; Harrison 22e p. 932 (factor XI), pp. 475 and 936 (acquired hemophilia A), p. 937 (platelet lifespan), pp. 923 and 948 (HIT).</p>
 

@@ -43,6 +43,14 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 
 > Current practice (not the book): Do not give antibiotics for asymptomatic bacteriuria in older adults — STOPP/START version 3, 2023; screening and treatment are kept for pregnancy and before high-risk urologic procedures — Infectious Diseases Society of America, 2019.
 
+Table 47-3 (p. 702): each reversible cause of incontinence paired with what to do about it.
+
+![Table 47-3: Reversible conditions that cause or contribute to urinary incontinence in older persons (p. 702)](hazzard8e_ch47_table47-3_p702.webp)
+
+Table 47-4 (p. 703): how each drug class, alcohol and caffeine can cause or worsen incontinence.
+
+![Table 47-4: Medications that can potentially affect continence (p. 703)](hazzard8e_ch47_table47-4_p703.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard p. 701–703</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p714">p. 714</a> · <a href="?chapter=47#p716">p. 716–717</a> · <a href="?chapter=36#p527">Ch. 36 p. 527</a> · <a href="?chapter=58#p879">Ch. 58 p. 879</a> · <a href="?chapter=87#p1353">Ch. 87 p. 1353</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-d3016371143763c986f9973c,mcq-2e7dd4430690d60bc89b80f4,mcq-c2ee36b048f810572296abfe,mcq-77e6ef73149271bca24a7601">Asked 8x · 2026, 2025, 2024, 2021</a></p>
 
@@ -64,6 +72,14 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 - **High-PVR (overflow):** small leaks with hesitancy/straining and **PVR >200 mL** — relieve obstruction or catheterize and stop culprit drugs.
 - **Functional & Mixed:** **Functional UI** stems from toilet access barriers (dementia, immobility); **Mixed UI** (commonest in older women) is managed by treating whichever symptom bothers the patient most first.
 
+Table 47-5 (p. 704): definition and common causes of stress, urgency, mixed, functional and high postvoid residual incontinence.
+
+![Table 47-5: Basic types and causes of persistent urinary incontinence (p. 704)](hazzard8e_ch47_table47-5_p704.webp)
+
+Table 47-9 (p. 709): first treatments for stress, urgency, functional and high postvoid residual incontinence.
+
+![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=47#p703">Hazzard p. 703–704</a> · <a href="?chapter=47#p714">p. 714</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7c2dad0adf8d1917ff506524">Asked 1x · 2020</a></p>
 
@@ -75,6 +91,14 @@ Basic workup for every persistent UI: **focused history** (bladder diary, 3 Inco
 - **PVR ≥200 mL** or difficulty passing a 14-French straight catheter.
 - Unexplained hematuria (**≥3 red blood cells per high-power field** without infection) or **≥2 symptomatic UTIs/12 mo**.
 - Pelvic/lower-tract surgery or radiation within 6–12 mo, full-height cystocele, marked/suspicious prostate (induration/asymmetry), or refractory symptoms.
+
+Table 47-6 (p. 705): tests for every patient with persistent incontinence and the extra tests kept for selected patients.
+
+![Table 47-6: Components of the diagnostic evaluation of persistent urinary incontinence (p. 705)](hazzard8e_ch47_table47-6_p705.webp)
+
+Figure 47-2 (p. 706): five steps from history and reversible causes to behavioral care, drugs and referral.
+
+![Figure 47-2: Summary of assessment and initial management of geriatric urinary incontinence (p. 706)](hazzard8e_ch47_figure47-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard p. 704–708</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
@@ -113,6 +137,46 @@ Pair drugs with behavioral care (in most studies, drugs cut urgency UI episodes 
 
 **Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (evidence mostly from younger paraplegic patients; hard to run in nursing homes). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
 
+Table 47-14 (p. 716): recommendations for chronic indwelling catheter care, by strength of recommendation.
+
+**Key principles of chronic indwelling catheter care**
+
+| Strength | Recommendation |
+|---|---|
+| Category I. Strongly Recommended for Adoption | Educate personnel in correct techniques of catheter insertion and care |
+| Category I. Strongly Recommended for Adoption | Catheterize only when necessary |
+| Category I. Strongly Recommended for Adoption | Emphasize hand washing |
+| Category I. Strongly Recommended for Adoption | Insert catheter using clean technique is an acceptable and more practical alternative to sterile technique |
+| Category I. Strongly Recommended for Adoption | Secure catheter properly |
+| Category I. Strongly Recommended for Adoption | Maintain closed sterile drainage |
+| Category I. Strongly Recommended for Adoption | Obtain urine samples aseptically |
+| Category I. Strongly Recommended for Adoption | Maintain unobstructed urine flow |
+| Category II. Moderately Recommended for Adoption | Periodically re-educate personnel in catheter care |
+| Category II. Moderately Recommended for Adoption | Avoid irrigation unless needed to prevent or relieve obstruction |
+| Category II. Moderately Recommended for Adoption | Refrain from daily meatal care with povidone–iodine solution as this may result in an increased infection rate |
+| Category II. Moderately Recommended for Adoption | Replace the catheter and collecting system using aseptic technique and sterile equipment when the sterile closed drainage has been violated |
+| Category III. Weakly Recommended for Adoption | Consider alternative techniques of urinary drainage before using an indwelling urethral catheter |
+| Category III. Weakly Recommended for Adoption | Use smallest suitable bore catheter |
+| Category III. Weakly Recommended for Adoption | Do not change catheters at arbitrary fixed intervals |
+
+> Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
+
+Table 47-12 (p. 712): doses, mechanism and adverse effects of every drug for urgency, stress and male bladder symptoms.
+
+![Table 47-12: Drugs commonly used to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
+
+![Table 47-12 (continued): Drugs commonly used to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
+
+> *[sic — The p712 row labels Estring as estradiol acetate. Estring contains estradiol and releases approximately 7.5 micrograms daily for 90 days.]* [Estring prescribing information, Description](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=110b9865-5a07-4d45-b560-e89947f12600).
+
+> *[sic — the p712 mirabegron row prints "CrCl 15–20"; the prescribing information caps the dose at 25 mg for eGFR 15–29 mL/min/1.73 m², and use is not recommended below eGFR 15, on dialysis or with Child-Pugh C.]* [Myrbetriq prescribing information, Tables 2–3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba9e9e15-e666-4c56-9271-2e24739cfa2d).
+
+> **Printed wording.** "Solifenancin (Vesicare)" (sic): the book spells the drug solifenacin elsewhere. Use the standard spelling when identifying the term.
+
+Table 47-13 (p. 715): the few situations that justify a long-term indwelling catheter.
+
+![Table 47-13: Indications for chronic indwelling catheter use (p. 715)](hazzard8e_ch47_table47-13_p715.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
@@ -137,6 +201,18 @@ Affects **30%–50%** of institutionalized older adults with frequent UI (consti
 | Intermittent cath & retraining | Straight catheterization 2–4+/d (keep <300–400 mL); post-Foley no clamping, reinsert if PVR >300–400 mL | [p. 711](?chapter=47#p711), [p. 715](?chapter=47#p715) · 2025 |
 | BPH & urgency drugs | Oral benign prostatic hyperplasia (BPH) drugs may fail if PVR >200–300 mL; finasteride 5 mg/d (type II, gynecomastia, sexual dysfunction) / dutasteride 0.5 mg/d (I–II); mirabegron 25–50 mg/d (avoid uncontrolled hypertension); antimuscarinics associated with 50% relative ↑ dementia odds | [p. 712](?chapter=47#p712), [p. 713](?chapter=47#p713), [p. 714](?chapter=47#p714) · 2024–2020 |
 | Behavioral & aging | Kegels 3×15/d (3–10 s holds); scheduled q2–3h daytime; prompted q2h daytime (25%–40% nursing home response); uninhibited contractions in 40%–75% incontinent elders | [p. 701](?chapter=47#p701), [p. 709](?chapter=47#p709), [p. 711](?chapter=47#p711) · 2022–2020 |
+
+Table 47-4 (p. 703): how each drug class affects continence.
+
+![Table 47-4: Medications that can potentially affect continence (p. 703)](hazzard8e_ch47_table47-4_p703.webp)
+
+Table 47-5 (p. 704): the types of persistent incontinence, with definition and common causes.
+
+![Table 47-5: Basic types and causes of persistent urinary incontinence (p. 704)](hazzard8e_ch47_table47-5_p704.webp)
+
+Table 47-9 (p. 709): first treatments for each type of incontinence.
+
+![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">pp. 707–708</a> · <a href="?chapter=47#p711">pp. 711–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-44ea7b7d5de2b617e3e9bfed,mcq-911d970243b87dbe2fe1c675,mcq-d3016371143763c986f9973c,mcq-30f0309dc8329f9569c19e59,mcq-2e7dd4430690d60bc89b80f4,mcq-08d1f5a8c0d9c28af969b1a0,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c2ee36b048f810572296abfe,mcq-e2d127b4b2b341b7154a9425,mcq-93174381fd654b82b0cca672,mcq-7b5f1873a64c120ce3892039,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617,mcq-77e6ef73149271bca24a7601,mcq-16901cf73d684c18a48a5302,mcq-7c2dad0adf8d1917ff506524,mcq-d332a08b6fe7baa4d221260c">Asked 25x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

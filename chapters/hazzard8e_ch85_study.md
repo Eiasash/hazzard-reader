@@ -228,6 +228,10 @@ Pantoprazole, rabeprazole, and lansoprazole lack formal contraindication with cl
 
 In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically.
 
+Figure 85-10 (p. 1323): possible mechanisms behind the adverse events linked to long-term proton pump inhibitors, organ by organ.
+
+![Figure 85-10: Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (p. 1323)](hazzard8e_ch85_figure-85-10_p1323.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324</a> (Key Clinical Point 4, Figure 85-10).</p>
 
 ## Peptic ulcer disease

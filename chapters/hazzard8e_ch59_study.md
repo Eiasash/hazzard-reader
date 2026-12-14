@@ -47,6 +47,14 @@ Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide
 
 Classic AD begins with recent memory loss (often unrecognized by the patient); nonamnestic variants (language, visuospatial, executive) face delayed diagnosis. Over 30% develop depression (irritability, withdrawal, sleep/appetite changes—separate from apathy because depression is treatable). Median survival from diagnosis is **7–10 years**; late stages bring immobility, falls, dysphagia, incontinence, and death from pneumonia, urosepsis, dehydration, or pressure ulcers.
 
+Table 59-1 (p. 895): full criteria for dementia and probable Alzheimer disease, with the five cognitive domains and the findings that rule the diagnosis out.
+
+![Table 59-1: NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to Alzheimer disease (p. 895)](hazzard8e_ch59_table59-1_p895.webp)
+
+Table 59-2 (p. 896): the four criteria for mild cognitive impairment, including preserved independence.
+
+![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard pp. 895–896</a> (<a href="?chapter=59#book-table-59-1">Table 59-1</a>, <a href="?chapter=59#book-table-59-2">Table 59-2</a>), <a href="?chapter=59#p900">pp. 900–901</a>, <a href="?chapter=59#p905">p. 905</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p916">p. 916</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6512e0a92fe1fe2be71f47ee,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-a0fa9b557074f9332ce13a1b,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2021, 2020</a></p>
 
@@ -93,6 +101,10 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 
 > Current practice (not the book): Validated plasma p-tau217 and Core 1 tests define biological AD (2024 AA), whereas 2024 IWG requires symptoms plus biomarkers.
 
+Figure 59-3 (p. 904): step-by-step questions that separate delirium, reversible causes, mild cognitive impairment, vascular, mixed and other dementias from Alzheimer disease.
+
+![Figure 59-3: Algorithm for the clinical diagnosis of Alzheimer disease (p. 904)](hazzard8e_ch59_figure59-3.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">pp. 901–910</a> (<a href="?chapter=59#book-table-59-3">Table 59-3</a>, <a href="?chapter=59#book-table-59-4">Table 59-4</a>, <a href="?chapter=59#book-figure-59-3">Figure 59-3</a>, <a href="?chapter=59#book-table-59-5">Table 59-5</a>, <a href="?chapter=59#book-table-59-6">Table 59-6</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-50913261c9d08f2875dc46ce,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-910c7b9e34f0328d4580d477,mcq-98ec853f03c4ddcd93ba163a">Asked 10x · 2026, 2024, 2023, 2022, 2021</a></p>
 
@@ -114,6 +126,14 @@ Disclose the diagnosis honestly using the term "Alzheimer disease." **Acetylchol
 **Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** (Describe, Investigate, Create, Evaluate) before drugs unless agitation threatens safety (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to the Medical Institute for Road Safety (Marvad) only when cognition impairs actual driving. SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant; SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
 
 > Current practice (not the book): Trials support treating hypertension to ≤130 mm Hg from age 40 and hearing aids in higher-risk adults; late-life statins and aspirin lack dementia-prevention proof — Livingston et al., Lancet Commission on dementia, 2024.
+
+Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of donepezil, galantamine, rivastigmine, memantine and the combination capsule; aducanumab, in the last row, was discontinued in 2024.
+
+![Table 59-7: FDA-approved medications for the treatment of Alzheimer disease (p. 912)](hazzard8e_ch59_table59-7_p912.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 913)](hazzard8e_ch59_table59-7_p913.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 914)](hazzard8e_ch59_table59-x_p914.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=59#p905">Hazzard p. 905</a>, <a href="?chapter=59#p910">pp. 910–916</a> (<a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#book-table-59-7">Table 59-7</a>); <a href="?chapter=laws#law-card-ima-2026-13">MoH driving circular</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-08e57c41fba38974834cfcc7,mcq-141fb224311d4c71ea10eacd,mcq-b779bb4d9377055ce33a959e,mcq-aa26bdef996a98dd1c649114,mcq-825df84a1ac736a4d39649d1,mcq-0971fea2ad0a50b32c98cc69">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -175,6 +195,18 @@ Advanced dementia (Global Deterioration Scale stage 7) brings minimal speech, in
 | Donepezil & memantine | Donepezil 5→10 mg/d (23 mg mod–severe; never crush 23 mg); memantine immediate-release (IR) 10 mg twice daily / extended-release (ER) 28 mg/d (creatinine clearance 5–29 mL/min: IR 5 mg twice daily / ER 14 mg/d; headache; combo not superior) | [p. 911](?chapter=59#p911), [p. 912](?chapter=59#p912), [p. 913](?chapter=59#p913), [p. 914](?chapter=59#p914) · 2026–2020 |
 | Lecanemab & familial AD | Lecanemab slowed 18-mo Clinical Dementia Rating–Sum of Boxes 0.45 pts (amyloid-related imaging abnormalities: edema [ARIA-E] 12.6%, hemorrhage [ARIA-H] 17.3%); familial AD (<65 yr) 1%–5% (*PSEN1* [presenilin 1] 78%, *APP* [amyloid precursor protein] chromosome 21 ~18%, *PSEN2* [presenilin 2] ~4%); >95% late-onset | [p. 897](?chapter=59#p897), [p. 898](?chapter=59#p898); Clarity AD 2023 · 2025–2022 |
 | 6-mo hospice & advanced | Functional Assessment Staging (FAST) ≥7c + ≥1 past-year event (aspiration pneumonia, pyelonephritis, sepsis, ≥2 stage 3–4 ulcers, recurrent fever, or tube-fed >10% 6-mo loss / albumin <2.5 g/dL); eating problems 86%, pneumonia 41%, median survival 1.3 yr | Mitchell NEJM 2015 · 2024, 2022, 2020 |
+
+Table 59-2 (p. 896): the four criteria for mild cognitive impairment.
+
+![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
+
+Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of donepezil, galantamine, rivastigmine, memantine and the combination capsule; aducanumab, in the last row, was discontinued in 2024.
+
+![Table 59-7: FDA-approved medications for the treatment of Alzheimer disease (p. 912)](hazzard8e_ch59_table59-7_p912.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 913)](hazzard8e_ch59_table59-7_p913.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 914)](hazzard8e_ch59_table59-x_p914.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -26,6 +26,12 @@ Always establish the **first symptom** from a reliable informant, because late-s
 
 Examine **saccades in all four directions** (vertical slowing/palsy = PSP; horizontal latency/apraxia = CBD), axial vs limb tone, primitive reflexes, and gait. Structural magnetic resonance imaging (MRI) rules out mimics and shows regional atrophy; **fluorodeoxyglucose positron emission tomography (FDG-PET)** differentiates frontotemporal hypometabolism (bvFTD) from temporoparietal/posterior cingulate hypometabolism (Alzheimer disease, AD) or occipital hypometabolism with a spared posterior cingulate (**cingulate island sign** in DLB).
 
+Table 63-5 (p. 993): ten neurodegenerative syndromes with their history clues, underlying protein and typical imaging, such as dorsal midbrain atrophy in progressive supranuclear palsy.
+
+![Table 63-5: Neurodegenerative disorders (p. 993)](hazzard8e_ch63_table63-5_p993.webp)
+
+> *[Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" (p. 987).] [Row "Logogenic variant": the book's own text (p. 987) gives logopenic.] [lvPPA "poor comprehension": the book's own text (p. 987) specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text (p. 986) and Harrison's textbook (p. 3549) place the hot cross bun sign in the pons.]*
+
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a></p>
 
 ## Disorders associated with α-synuclein deposition
@@ -35,6 +41,38 @@ Examine **saccades in all four directions** (vertical slowing/palsy = PSP; horiz
 **Parkinson disease dementia (PDD):** Dementia starting **>1 year** after established Parkinson disease (PD) (~1/3 of PD patients). Possible predictors of PDD include **bradykinesia**, older age at motor onset, bilateral/nontremor onset, and **waning levodopa response**; depression and visual hallucinations may add risk. Managed like DLB (rivastigmine/donepezil; avoid anticholinergics).
 
 **Multiple system atrophy (MSA):** Sporadic adult-onset (mean ~54 yr) α-synucleinopathy with glial cytoplasmic inclusions. **MSA-P** (80%, parkinsonism) and **MSA-C** (20%, cerebellar ataxia, dysarthria, dysphagia) share **early severe autonomic failure** (orthostatic hypotension: a 30 mm Hg systolic drop in the criteria; in practice ≥20 systolic or ≥10 diastolic without an appropriate heart-rate rise; urinary incontinence/retention, erectile dysfunction), **RBD (≤60%)**, pyramidal signs/brisk reflexes, inspiratory **nocturnal stridor**, and **relatively spared early cognition**. MRI may show (insensitive, nonspecific) the pontine **"hot cross bun"** sign and putaminal slit. Only **~1/3** show transient early levodopa benefit; treat orthostasis with salt/fluids, compression, **midodrine**, or **fludrocortisone**. Death typically within **6–10 years**.
+
+Table 63-3 (p. 984): the 2005 McKeith criteria for dementia with Lewy bodies, by central, core, suggestive and supportive features.
+
+**McKeith criteria for dementia with Lewy bodies (2005)**
+
+| Feature group | Feature |
+|---|---|
+| Central features | Progressive cognitive decline with functional impairment |
+| Central features | Prominent memory impairment may not occur early but is usually evident with progression |
+| Central features | Deficits in attention, executive functioning, and visuospatial ability may be prominent early |
+| Core features | Fluctuating cognition with prominent variations in attention and alertness |
+| Core features | Recurrent visual hallucinations |
+| Core features | Spontaneous parkinsonism |
+| Suggestive features | REM sleep behavior disorder |
+| Suggestive features | Neuroleptic sensitivity |
+| Suggestive features | Low dopamine transporter uptake in the basal ganglia (SPECT, PET) |
+| Supportive features | Repeated falls |
+| Supportive features | Transient, unexplained loss of consciousness |
+| Supportive features | Severe autonomic dysfunction |
+| Supportive features | Systematized delusions |
+| Supportive features | Depression |
+| Supportive features | Hallucinations in nonvisual modalities |
+| Supportive features | Relative preservation of medial temporal lobe structures on CT/MRI |
+| Supportive features | Generalized low uptake on SPECT/PET with reduced occipital activity |
+| Supportive features | Abnormal MIBG scintigraphy |
+| Supportive features | Prominent slow wave activity on EEG with temporal lobe transient sharp waves |
+
+Probable DLB requires two core features or one core feature and at least one suggestive feature. Possible DLB requires one or more suggestive features. *[sic — the book's own text (p. 984) also gives one core feature without suggestive features as possible DLB]* Probable DLB should not be based on suggestive features alone.
+
+CT, computed tomography; DLB, dementia with Lewy bodies; EEG, electroencephalogram; MIBG, metaiodobenzylguanidine scintigraphy; MRI, magnetic resonance imaging; PET, positron emission tomography; SPECT, single-photon emission computed tomography.
+
+> Current practice (not the book): Table 63-3 reproduces the 2005 criteria; in the 2017 criteria REM sleep behavior disorder is a core clinical feature, severe sensitivity to antipsychotic agents is a supportive clinical feature, and reduced dopamine transporter uptake and low uptake on MIBG myocardial scintigraphy are indicative biomarkers — McKeith et al., DLB Consortium fourth consensus report, 2017.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-4856c7ff9699788b6989204c,mcq-11cd4c7df5f06368806ea398">Asked 15x · 2025, 2024, 2023, 2022, 2020</a></p>

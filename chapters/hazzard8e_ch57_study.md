@@ -204,6 +204,18 @@ Annual MCI conversion to AD (up to) | 15% | p. 869
 General population annual conversion (up to) | 2% | p. 869
 ```
 
+Table 57-3 (pp. 863–866): onset, course, memory, language, executive, visuospatial, motor and behavior findings compared across every dementia type.
+
+![Table 57-3: Early cognitive symptoms associated with different dementia types (p. 863)](hazzard8e_ch57_table57-3_p863.webp)
+
+![Table 57-3: Early cognitive symptoms associated with different dementia types (continued) (p. 864)](hazzard8e_ch57_table57-3_p864.webp)
+
+![Table 57-3: Early cognitive symptoms associated with different dementia types (continued) (p. 865)](hazzard8e_ch57_table57-3_p865.webp)
+
+![Table 57-3: Early cognitive symptoms associated with different dementia types (continued) (p. 866)](hazzard8e_ch57_table57-3_p866.webp)
+
+*[sic — the table prints bvFTD progression as "Steady, rapid"; the book's own text (p. 873; "As with AD, FTLD patients show insidious onset of symptoms with a gradual progression"), and Table 59-5 (p. 908) give insidious onset and gradual progression.]*
+
 <p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862–870</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b2b812163373e9d00543031">Asked 1x · 2020</a></p>
 

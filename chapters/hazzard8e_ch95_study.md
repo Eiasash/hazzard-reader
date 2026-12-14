@@ -99,6 +99,16 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
+Table 95-3 (p. 1485): frailty measures that predict overall survival in myelodysplastic syndromes.
+
+![Table 95-3: Frailty measures for myelodysplastic syndromes (p. 1485)](hazzard8e_ch95_table-95-3_p1485.webp)
+
+*[sic — the book's own Figure 8-2 (p. 124) gives nine grades; the clinician selects one.]*
+
+Table 95-4 (p. 1486): treatment options in myelodysplastic syndromes by risk group, goal of therapy and fitness, including when to observe; luspatercept has since moved to first line.
+
+![Table 95-4: Treatment options for older adults with MDS based on disease and patient characteristics (p. 1486)](hazzard8e_ch95_table-95-4_p1486.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Harrison 22e pp. 816–817</p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
@@ -236,6 +246,16 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
+Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia from mantle cell lymphoma, hairy-cell leukemia and other mature B-cell neoplasms.
+
+![Table 95-6: Immunophenotype of mature B-cell neoplasms (p. 1491)](hazzard8e_ch95_table-95-6_p1491.webp)
+
+**How to read Table 95-6**
+
+- Chronic lymphocytic leukemia: CD5 positive, CD23 positive, CD43 positive, weak surface immunoglobulin (SIG).
+- Mantle cell lymphoma is also CD5 and CD43 positive but CD23 negative; confirm with cyclin D1 or t(11;14).
+- Hairy-cell leukemia: strongly CD103 positive, CD5 and CD23 negative. CD10 is negative in all five.
+
 <p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–855; ibrutinib (Imbruvica) US label</p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
@@ -318,6 +338,22 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 > Current practice (not the book): Polatuzumab frontline therapy, second-line CAR-T, and bispecific antibodies expand diffuse large B-cell lymphoma options. Phosphoinositide 3-kinase inhibitors are withdrawn in follicular lymphoma. Nivolumab–AVD outperforms brentuximab–AVD in advanced Hodgkin lymphoma.
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
+
+Table 95-10 (p. 1495): stages I to IV of nodal lymphoma, limited versus advanced, with the definition of bulky disease.
+
+![Table 95-10: Revised staging system for primary nodal lymphomas (p. 1495)](hazzard8e_ch95_table-95-10_p1495.webp)
+
+**How to read Table 95-10**
+
+- **Limited:** I is one node or a group of adjacent nodes; II is two or more nodal groups on the same side of the diaphragm.
+- **Advanced:** III is nodes on both sides of the diaphragm, or above it with spleen involvement; IV is additional noncontiguous extralymphatic involvement.
+- Tonsils, Waldeyer ring and spleen count as nodal sites. Bulky means 10 cm or more on CT or over one third of the transthoracic diameter; bulky stage II is limited or advanced by histology and prognostic factors.
+
+Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival attached to each score band.
+
+![Table 95-11: Various prognostic scores for lymphomas (p. 1496)](hazzard8e_ch95_table-95-11_p1496.webp)
+
+> **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison's textbook, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison's textbook, p. 869).
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e p. 865 (transformation rate)</p>
 
@@ -450,6 +486,18 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
 | Acute blood loss | Postoperative normocytic anemia reflects hemodilution before iron deficiency develops | 2022 |
 | Inflammation anemia | Requires treating underlying infection rather than giving iron | 2020 |
+
+Table 95-1 (p. 1485): points for each IPSS-R variable in myelodysplastic syndromes; read platelets and neutrophils in thousands per microliter.
+
+![Table 95-1: Revised International Prognostic Scoring System (IPSS) for myelodysplastic syndromes (p. 1485)](hazzard8e_ch95_table95-1_p1485.webp)
+
+Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia from the other B-cell neoplasms.
+
+![Table 95-6: Immunophenotype of mature B-cell neoplasms (p. 1491)](hazzard8e_ch95_table-95-6_p1491.webp)
+
+Table 95-7 (p. 1491): Rai stages 0 to 4 of chronic lymphocytic leukemia with the risk group and findings of each stage.
+
+![Table 95-7: CLL Rai clinical classification (p. 1491)](hazzard8e_ch95_table-95-7_p1491.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a>; Harrison 22e pp. 888, 892</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-39946414e0773be4fb99f910,mcq-d7ef5d7a467c8ade6436f4f5,mcq-834756aabc08598d8f45a7f5,mcq-356253b1a4c51ce96b4853a6,mcq-bd9893fe8c4027b4668a863e,mcq-e3641c7ad953ca3a3d403746,mcq-7f65ec8a88d55d3dce770791,mcq-bdd5fcf0889facd18a58bee9,mcq-e8b485ecde3675dc9786a734">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
