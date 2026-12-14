@@ -113,7 +113,7 @@ Nursing-home outbreaks are characteristically **explosive**, and at least one st
 
 In one LTC randomized controlled trial (RCT), influenza risk was **3% with zanamivir versus 8% with rimantadine** (*p* = 0.038). Crucially, four cluster-RCTs show that immunizing healthcare workers reduces mortality in LTC residents.
 
-> Current practice (not the book): For nursing-home outbreaks (two or more cases, one laboratory-confirmed), Israeli Ministry of Health guidance advises oseltamivir prophylaxis. Cover residents and unvaccinated staff for at least 7 days and until 7 days after the last case. The Infectious Diseases Society of America (2019) similarly advises prophylaxis for exposed residents regardless of vaccination, for 14 days and at least 7 days after symptom onset in the last case.
+> Current practice (not the book): Influenza outbreaks in long-term care facilities. The Infectious Diseases Society of America (2019) similarly advises prophylaxis for exposed residents regardless of vaccination, for 14 days and at least 7 days after symptom onset in the last case.
 
 Observational data suggest school-aged children play an important role in household and community spread. In one surveillance study, children were about twice as likely as adults to acquire and shed influenza. Studies documented **54% infection** in Seattle epidemics, >33% virus isolation in Tecumseh, and 14-fold higher influenza B serology.
 
@@ -306,7 +306,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 | 4× antigen (≥65 y) | High-dose annual influenza vaccine improves outcomes in older adults | — |
 | ≥60 y (1 dose); ≥75 y (2/y) | Israel: single RSV vaccine dose from 60 by shared decision (18–59 if at risk); COVID-19 2 doses a year, 6 months apart, from 75 (also ≥65 in institutions) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a></p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>
 
 ## Israeli context

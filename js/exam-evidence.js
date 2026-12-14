@@ -250,33 +250,42 @@ window.HazzardEvidence = (() => {
     if(pageLabel)badge.dataset.printedPages=pageInfo.pages.join(' ');
     toggle.setAttribute('aria-expanded','false');
     const list=document.createElement('span');list.className='exam-count-list';list.hidden=true;
+    const filters={};
     toggle.onclick=()=>{
-      if(list.hidden&&!list.childElementCount){
+      if(list.hidden){
+        list.replaceChildren();
         if(pageInfo?.notes.length){
           const annotation=document.createElement('span');annotation.className='exam-reference-annotation';
           annotation.textContent='Page annotation: '+pageInfo.notes.join(' · ');list.append(annotation);
         }
-        const categories=new Map();
-        for(const [id,entry] of unique){
-          const category=relations?[...relations.get(id)].sort().join(' · '):'';
-          let section=categories.get(category);
-          if(!section){
-            const target=category?document.createElement('span'):list;
-            if(category){
-              target.className='exam-reference-group';
-              const heading=document.createElement('strong');heading.className='exam-reference-type';
-              heading.textContent=category;target.append(heading);list.append(target);
+        const links=document.createElement('span');
+        function show(entries){
+          links.replaceChildren();
+          const categories=new Map();
+          for(const [id,entry] of entries){
+            const category=relations?[...relations.get(id)].sort().join(' · '):'';
+            let section=categories.get(category);
+            if(!section){
+              const target=category?document.createElement('span'):links;
+              if(category){
+                target.className='exam-reference-group';
+                const heading=document.createElement('strong');heading.className='exam-reference-type';
+                heading.textContent=category;target.append(heading);links.append(target);
+              }
+              section={target,sittings:new Map()};categories.set(category,section);
             }
-            section={target,sittings:new Map()};categories.set(category,section);
+            let group=section.sittings.get(entry.sitting);
+            if(!group){
+              const row=document.createElement('span'),title=document.createElement('strong');
+              row.className='asked-sitting';title.textContent=sittingLabel(entry.sitting);group=document.createElement('span');group.className='asked-question-links';
+              row.append(title,group);section.target.append(row);section.sittings.set(entry.sitting,group);
+            }
+            const link=document.createElement('a');link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));group.append(link);
           }
-          let group=section.sittings.get(entry.sitting);
-          if(!group){
-            const row=document.createElement('span'),title=document.createElement('strong');
-            row.className='asked-sitting';title.textContent=sittingLabel(entry.sitting);group=document.createElement('span');group.className='asked-question-links';
-            row.append(title,group);section.target.append(row);section.sittings.set(entry.sitting,group);
-          }
-          const link=document.createElement('a');link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));group.append(link);
         }
+        if(unique.length>1)list.append(HazzardMCQ.questionMenu(unique,entry=>entry[0],show,filters));
+        else show(unique);
+        list.append(links);
       }
       list.hidden=!list.hidden;toggle.setAttribute('aria-expanded',String(!list.hidden));
     };
@@ -368,17 +377,23 @@ window.HazzardEvidence = (() => {
     details.className='chapter-exam-membership';
     details.dir='ltr';details.lang='en';
     summary.id='chapter-exam-membership-summary';
-    summary.textContent='Past-exam questions linked to this chapter ('+ordered.length+')';
     details.append(summary);
     // One row per sitting (newest sitting first, Subspec before Basic): "June 2025: Q30, Q54"; each question keeps its own link.
-    const items=document.createElement('ul'),rows=new Map();
-    for(const [id,entry] of ordered){
-      let item=rows.get(entry.sitting);
-      if(!item){item=document.createElement('li');item.append(label(entry).replace(/\s*Q\d+$/,'')+': ');rows.set(entry.sitting,item);items.append(item);}
-      else item.append(', ');
-      const link=document.createElement('a');
-      link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));item.append(link);
+    const items=document.createElement('ul');
+    function show(entries){
+      summary.textContent='Past-exam questions linked to this chapter ('+entries.length+')';
+      items.replaceChildren();
+      const rows=new Map();
+      for(const [id,entry] of entries){
+        let item=rows.get(entry.sitting);
+        if(!item){item=document.createElement('li');item.append(label(entry).replace(/\s*Q\d+$/,'')+': ');rows.set(entry.sitting,item);items.append(item);}
+        else item.append(', ');
+        const link=document.createElement('a');
+        link.href=questionURL(id);link.textContent='Q'+entry.number;link.setAttribute('aria-label',label(entry));item.append(link);
+      }
     }
+    if(ordered.length>1)details.append(HazzardMCQ.questionMenu(ordered,entry=>entry[0],show));
+    else show(ordered);
     details.append(items);
     if(original){
       original.hidden=true;

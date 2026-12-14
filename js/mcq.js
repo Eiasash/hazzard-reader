@@ -1190,7 +1190,54 @@ window.HazzardMCQ = (() => {
     return q=>!!q&&!q.retired&&!retired(q.id)&&!flags[currentId(q.id)]?.bad&&!excluded(q.id)&&(includeHidden||!standoutHidden(q.id));
   }
   // The questions with no recorded answer (answered, the rule every count uses), in list order. answers: a Map or an object.
-  function unanswered(rows,answers){return rows.filter(q=>!answered(q,answers instanceof Map?answers.get(q.id):answers?.[q.id]));}
+  function unanswered(rows,answers,questionOf=row=>row){
+    const grades=answers??readStore().answers;
+    return rows.filter(row=>{
+      const item=questionOf(row),q=typeof item==='string'?{id:item}:item;
+      const id=currentId(q.id);
+      return !answered(q,grades instanceof Map?grades.get(id):grades[id]);
+    });
+  }
+  // A view filter, independent of the source chips and of any running attempt.
+  function unansweredToggle(state,onChange){
+    const button=document.createElement('button');
+    button.type='button';button.dataset.filterUnanswered='';
+    button.innerHTML=HazzardIcon('check');
+    button.append('Not answered yet');
+    const paint=()=>button.setAttribute('aria-pressed',String(!!state.unansweredOnly));
+    button.onclick=()=>{
+      state.unansweredOnly=!state.unansweredOnly;
+      paint();onChange();
+    };
+    paint();
+    return button;
+  }
+  // Link menus and jump lists keep the original row and its destination.
+  // Filtering them never changes the question order or the score in a sitting.
+  const menuRefresh=new WeakMap();
+  function refreshQuestionMenus(){
+    for(const bar of document.querySelectorAll('.question-menu-filters')){
+      if(bar.querySelector('[data-filter-unanswered][aria-pressed=true]'))menuRefresh.get(bar)?.();
+    }
+  }
+  document.addEventListener('reader-route-ready',refreshQuestionMenus);
+  addEventListener('hazzard-answers-saved',refreshQuestionMenus);
+  addEventListener('storage',event=>{if(!event.key||event.key===KEY)refreshQuestionMenus();});
+  function questionMenu(rows,questionOf,paint,state={}){
+    const bar=document.createElement('span'),count=document.createElement('span');
+    bar.className='question-menu-filters';
+    bar.dataset.readerMetadata='question-filter';
+    count.className='meta';count.setAttribute('role','status');
+    function update(){
+      const shown=pick('menu',{rows,questionOf,unansweredOnly:state.unansweredOnly});
+      count.textContent=!state.unansweredOnly?'':shown.length?shown.length+(shown.length===1?' question':' questions'):'No unanswered questions.';
+      paint(shown);
+    }
+    bar.append(unansweredToggle(state,update),count);
+    menuRefresh.set(bar,update);
+    update();
+    return bar;
+  }
   // A set's questions not answered right: stateOf gives this sitting's answer; with the attempt log, a question's first try
   // decides (a later right answer does not hide a first-try miss).
   // First-try credit is attached to the stable ID, even when the current
@@ -1208,6 +1255,8 @@ window.HazzardMCQ = (() => {
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
   const pickers={
+    // Keep the menu order and row identities, even for grouped and linked questions.
+    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
     // Today's new questions (and Next questions): drawTodayNew over never-attempted past questions.
     todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates.filter(inSyllabusMix),count,day,run,topics,weakSlots),
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
@@ -1438,7 +1487,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answerLabels,answered,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

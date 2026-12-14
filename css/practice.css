@@ -19,16 +19,27 @@
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--type-control)/1.4 var(--ui)}
 body :is(#mcqViewport,#statsViewport,#library) .directory-types {margin-block:var(--s2)}
 body :is(#mcqViewport,#statsViewport,#library) .directory-types button:disabled {opacity:.55}
-/* Every question-source filter (Questions, a chapter's Questions tab, and the topic pool of Weak spots, Progress topics and Chapters) is the same two toggles: on is a tinted pill with a check, off a plain outline. */
+/* Source and unanswered filters share the same checked and plain pills. */
+.question-filter-row,
 body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles button {
+body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles button,
+body button[data-filter-unanswered] {
   box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-block-size:44px;margin:0;padding:0 14px;
   border:1px solid var(--control);border-radius:999px;background:none;box-shadow:none;color:var(--ink);
   font:400 var(--type-control)/1.2 var(--ui);white-space:nowrap;
 }
-body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles button[aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
-body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
-body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles [aria-pressed=false] .ic {display:none}
+body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles button[aria-pressed=true],
+body button[data-filter-unanswered][aria-pressed=true] {background:var(--accent-soft);border-color:var(--accent);font-weight:700}
+body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles .ic,
+body button[data-filter-unanswered] .ic {inline-size:18px;block-size:18px;fill:none;stroke:var(--accent);stroke-width:2.6}
+body :is(#mcqViewport,#statsViewport,#library) .directory-types.source-toggles [aria-pressed=false] .ic,
+body button[data-filter-unanswered][aria-pressed=false] .ic,
+body button[data-filter-unanswered][hidden] {display:none!important}
+body button[data-filter-unanswered] {justify-self:start;align-self:center;inline-size:max-content}
+.question-menu-filters {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:var(--s2);direction:ltr}
+.question-menu-filters>.meta:empty {display:none}
+.question-search .question-search-heading {flex-wrap:wrap;gap:var(--s2)}
+#mcqViewport .question-navigator [data-filter-unanswered] {margin-block:var(--s2)}
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.practice-empty a,.directory-more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}

@@ -112,7 +112,9 @@ window.HazzardChanged = (() => {
     if (!wordingOnly(q.id, changedAt)) return {...answer,checked:false,olderVersion:true};
     if (!reorderedKeys.has(q.id)) return answer;
     // Distractors were rewritten. Only the old key has a known current equivalent.
-    if (answer.selected === reorderedKeys.get(q.id)) return {...answer,selected:q.c ?? q.accepted[0]};
+    // A link menu may have only the ID. Preserve the grade even when
+    // there is no current option index to display.
+    if (answer.selected === reorderedKeys.get(q.id)) return {...answer,selected:q.c ?? q.accepted?.[0] ?? null};
     return {...answer,selected:null,previouslyMissed:true};
   }
   const legacy=()=>[...V115,...V116,...V120,...V121,...V122,...V123,...V124,...V125,...V126];

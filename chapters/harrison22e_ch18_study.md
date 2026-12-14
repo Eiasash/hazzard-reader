@@ -105,7 +105,7 @@ Management follows a **biopsychosocial, stepped model** prioritizing nonpharmaco
 | :--- | :--- | :--- |
 | Chronic LBP duration cutoff & conversion rate | >3 months (~25% of acute LBP becomes chronic) | pp. 119, 126 |
 | Mixed pain / neuropathic / nociplastic shares | >50% mixed; >1/3 neuropathic (<10–55%); 10–20% nociplastic | pp. 118–119 |
-| Axial LBP generator shares (disk / SI / facet) | Discogenic 26–42%; SI 20–35%; Facet 10–15% | pp. 119, 127 |
+| Axial LBP generator shares (disk / SI / facet) | Discogenic 26–42% of chronic axial LBP. SI 20–35% of suspected lower axial LBP. Facet 10–15% of axial LBP | [pp. 119, 127] |
 | Asymptomatic vs symptomatic disk herniation | Asymptomatic 29–43% (rises with age); symptomatic 1.5–4% | p. 120 |
 | Herniated disk spontaneous retraction | >2/3 retract within 2 years (15–40% persistent pain at 6–12 mo) | pp. 119, 128 |
 | Spinal stenosis anatomic cutoffs & top levels | Central <10 mm AP; foraminal/lateral recess <3 mm; L4–5 (92%), L3–4 (66%) | p. 120 |
@@ -113,7 +113,7 @@ Management follows a **biopsychosocial, stepped model** prioritizing nonpharmaco
 | SLR vs crossed SLR vs femoral stretch | SLR ~80% sens (L5–S1, 30°–70°); crossed SLR >85% spec; femoral ≥50% sens (L2–L4) | pp. 120–121 |
 | SI provocation battery (≥3 positive tests) | Sensitivity potentially ≥90%; specificity potentially ≥80% | p. 121 |
 | Absent reflexes in older vs younger adults | >1/3 of older adults vs ~5% of younger adults (~25% asymmetrical) | p. 120 |
-| Age red-flag cutoffs | ≤18 years or >50 years (tumor, fracture, aortic aneurysm) | p. 126 · 2024 |
+| Age red-flag cutoffs | ≤18 years: congenital defect, tumor, spondylolysis/spondylolisthesis; >50 years: tumor, fracture, aortic aneurysm. | [p. 126] · 2024 |
 | Acute osteoporotic compression fracture window | Most improve in 6–8 wk; augmentation considered if <6 wk & severe pain | p. 128 |
 | Surgical decompression advantage fade-out | >1 year (herniated disk); >2 years (spinal stenosis) | p. 128 |
 
