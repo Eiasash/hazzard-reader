@@ -2,6 +2,48 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v768",
+      "date": "2026-12-14",
+      "changes": [
+        "v768-Harrison-review-questions-lane-h7"
+      ]
+    },
+    {
+      "version": "v767",
+      "date": "2026-12-14",
+      "changes": [
+        "v767-Harrison-review-questions-lane-h5"
+      ]
+    },
+    {
+      "version": "v766",
+      "date": "2026-12-14",
+      "changes": [
+        "v766-Harrison-review-questions-lane-h3"
+      ]
+    },
+    {
+      "version": "v765",
+      "date": "2026-12-14",
+      "changes": [
+        "v765-Harrison-review-questions-lane-h1"
+      ]
+    },
+    {
+      "version": "v764",
+      "date": "2026-12-14",
+      "changes": [
+        "v764-Harrison-review-questions-lane-h4"
+      ]
+    },
+    {
+      "version": "v763",
+      "date": "2026-12-14",
+      "changes": [
+        "v763:"
+      ]
+    },
+    {
       "version": "v762",
       "date": "2026-12-14",
       "changes": [
