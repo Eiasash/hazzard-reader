@@ -162,12 +162,6 @@
       "firstSix": "Despite their efficacy at low doses",
       "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
     },
-    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/3@657324e62ee7181e06854200525a6aeb7c037972438df4b5669415a2694c394f": {
-      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
-      "locator": "section: BEST PRACTICE ADVICE 7",
-      "firstSix": "BEST PRACTICE ADVICE 9 Prolonged low",
-      "sha256": "a7f65e2ccd88a5906857a22962a47762bb0ce84afd76e5d4698dff19d8479a73"
-    },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc/opening@3fad8005cfe2022d05f0903eeb10430d9d81adfe35788c731a9294e0c51fea6f": {
       "source": "Hazzard 8e",
       "locator": "p. 984",
@@ -6161,12 +6155,6 @@
       "locator": "p. 1418",
       "firstSix": "Docetaxel is the first chemotherapeutic agent",
       "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
-    },
-    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@8309da5b37353db0776593893f4ccabfd2c96ffce65da3ce53fbae069360c08f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
     },
     "question/mcq-e0bdc251ee2d28c1c47b0686/option/2@8d813af33c54d2dcb6c3dcdc8a297ae1e9225c377fc6b089d6ddd2de9a56db30": {
       "source": "Hazzard 8e",
@@ -15431,6 +15419,252 @@
       "locator": "p. 590",
       "firstSix": "Separation surgery is the circumferential excision",
       "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c"
+    },
+    "question/mcq-17bf23bbcbf8be6cf05a1a6f/option/1@e68b08cf00125cc49f231a8da14f5973d3a65fa201649250c4806d61c1f5284e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Avoid abrupt discontinuation slow taper over",
+      "sha256": "e6bb0ba21735b4bd7b4ba7288b989c24c5531d9b8fcdba516502d39fe3a5ed93"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/key-note@0f341c4ac21e3352c872f2c81f4b2370eb53b58419755c4fe40ca94cef4c75f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/key-note@5ee94670d1a105abfede75a2c84965f09e52be4a159666b6f25603f962ca19b1": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/0@85a6f973add574204fa22e95ae495d4e9bd84191ca56d5ba71c850e4d33271df": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/3@3190165b6581dd964b43586ca25cb9877e970a86d31e5f596a7d0a148fca589f": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035"
+    },
+    "question/mcq-1eb064d03b4a7940c7ca9ab5/option/3@3e24864d9b34268be091a7bd5f5074783b2c0f52076143dfa2a1350d95869784": {
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "firstSix": "BEST PRACTICE ADVICE 9 Prolonged low",
+      "sha256": "a7f65e2ccd88a5906857a22962a47762bb0ce84afd76e5d4698dff19d8479a73"
+    },
+    "question/mcq-31abbe68c0111e3db701578e/opening@e9a106b7e063c5655cd06521c95831a28ba4252a60090df493e61891af0fec20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
+    },
+    "question/mcq-4a11d13f17c9ea44607c6c01/option/1@28e6d6d58263a0a83204706f30070c77134d93f31cef71d6d458f4288e382ad5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "question/mcq-4a11d13f17c9ea44607c6c01/option/1@dccb330ccfc08292e6b712bedebf09c00d8858f140a361e07ca80efaaa54c37f": {
+      "source": "guidelines/FDA-label-OxyContin-oxycodone-ER-Knoa-2026-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "8.7 Renal Impairment In patients with",
+      "sha256": "59e10619f220fa004262cec2a993babc8c3d0751cd67b8d29aeed59940bf5f31"
+    },
+    "question/mcq-5a499e769081989f66f37ce2/opening@eca5ecd2fc9dba3859f31f208b7965dbae417ef0775be45963fd7ba178d68203": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
+    },
+    "question/mcq-62c2996ec9157c895f6f9d31/option/1@f2e81a005983a3510581c528048410804c55fd45aa7f41106b8a4ba4bc0a1e97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1708",
+      "firstSix": "It recommends avoiding using nitrofurantoin in",
+      "sha256": "b34050469920077cddbaa2fecadeed00012269456e943a62f2424f273522abcd"
+    },
+    "question/mcq-c5a00bbe977c93453b987289/option/3@2bfba3a5d63e7177013743c8d45ae6bf4b2b426db7bfb08bbcdb35e2942a229b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 788",
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f"
+    },
+    "question/mcq-ce098211e4e11d13990ecb09/option/3@656c5e57ca16b0c7a12e2d68e84d2accfa6541539650adff1b01c1d61dc6e9b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 325",
+      "firstSix": "Precipitates severe opioid withdrawal if concurrently",
+      "sha256": "d5556975c761c5e20d4c24790f1aed4540cec9fa2562fff6217bbd112adbe229"
+    },
+    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@6a8499e9c45400e1632a908a8eae072f07c67443b7322626ccee4d1e6bd91c43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/key-note@e796e0a0179284e86c74b3acb8034e83a6ee2d18b3cf6a379d9ffce94e1a2058": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/opening@5f7dbb7590c4cb911e7997dcb9f252040a49262c7005fdefc5ea3309b550e12c": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/option/1@894c5d556fa4db2f2dfa99f5e95df94f5a8262ef87c3d8452debc866895f304f": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/option/1@e9fab0ccca4831b59e0f779db8b2f7f5a8af591899c952880e3d415a132f6455": {
+      "source": "Harrison 22e",
+      "locator": "p. 368",
+      "firstSix": "TABLE 58-2 Clinical Examples of Mixed",
+      "sha256": "11efff651ece93d87d2814cf2baeed37f93d92b549945bb17f379c806bafd01d"
+    },
+    "question/pq-10cd2697079498c4/opening@76e0b664a51fb385d127a3f7799d6501b8254bd95bc03540d3d6b7595423cae8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2200",
+      "firstSix": "A diminished forced expiratory volume in",
+      "sha256": "5750678402ffe6d13a7abcd7d91e85baae3f718f031c5adbc6d9fb45bb547904"
+    },
+    "question/mcq-5a499e769081989f66f37ce2/option/1@ef61e9d06300af6bec9a33ddcc6aa6ceecb9c3bb5cb014887263f64b3db6b44b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "There is a consistent higher mortality",
+      "sha256": "5a2fc97f0db478f83da61631328ab9809382199f97cc191bf8f43b735012d29f"
+    },
+    "question/mcq-2d266bac558345e208370988/option/1@dfbe27de4862d8af53047c670def6d633eae4ccda8b2ec8e6e21c4401d86feed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "However they are contraindicated if the",
+      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/opening@a122e28b270dc36e02efad7b8d7070d4a22a8f699dccf4f4cc7fd14a6cfe5ce4": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78/opening@6e5b1330e3d180534b93402b42708e754c4fed699cc9458255210183c133fdde": {
+      "source": "Harrison 22e",
+      "locator": "p. 367",
+      "firstSix": "TABLE 58-1 Prediction of Compensatory Responses",
+      "sha256": "eb2afdbd4ad43db2b6e8a3141c17c65b9ec72957ab76d4d89204b13b8dadce0f"
+    },
+    "question/mcq-71855a80aea5e215de9f0fbf/option/0@8317f4ea982228b69bc94e9939ffe3112ee7298df4e2b70a48c5ba1283c07ffa": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Drug CrCl mL/min at which action",
+      "sha256": "f2b933a6bf972b88d0994e2097acec45e5330e0e195b145021fef6dbfe7cc5fb"
+    },
+    "question/mcq-71855a80aea5e215de9f0fbf/option/0@cfc30b0c540503e3f5e6c742af9bf6943ca91f5fa2eed9d0adf9146e100fd619": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Drug CrCl mL/min at which action",
+      "sha256": "f2b933a6bf972b88d0994e2097acec45e5330e0e195b145021fef6dbfe7cc5fb"
+    },
+    "question/mcq-ce098211e4e11d13990ecb09/option/3@4846388546921c8abbb04e78191ad87af51ba9f09b6c665cbaeba72354d01b33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 326",
+      "firstSix": "However initiating naltrexone requires that patients",
+      "sha256": "91295edd26c9c8b60feda8af3493bb4d15ee746c7a9769ba67d5a412194f0341"
+    },
+    "question/mcq-31abbe68c0111e3db701578e/option/0@ec61fa473de77d5762e45f7892c56dfc34d9bdf41a0b50ebcbc57961034d2ba5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
+    },
+    "question/mcq-31abbe68c0111e3db701578e/option/0@d23be703aa12a20c09e5f46e20525827913c1180b146067d5eddde751e78da0a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Men should be counseled on general",
+      "sha256": "a3afb4323081e2b116d234d8946b58447a9f33fa66d26f39005c05bd0c92f25a"
+    },
+    "question/mcq-4a11d13f17c9ea44607c6c01/option/0@c5812bfeb625f5c11b134b57a58a115d367c38c6b0d0d9edaed4a6db88367018": {
+      "source": "guidelines/FDA-label-OxyContin-oxycodone-ER-Knoa-2026-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "8.7 Renal Impairment In patients with",
+      "sha256": "59e10619f220fa004262cec2a993babc8c3d0751cd67b8d29aeed59940bf5f31"
+    },
+    "question/mcq-4a11d13f17c9ea44607c6c01/option/0@379de9cd7cd5312b108e60d1c0ef903758c86909c5f4dd389fae29f623a71bb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "release Roxicodone 5 10 mg every",
+      "sha256": "fd1471386133a292c5b1d0a20283fa76df2f5665f653241c4636f0df89634449"
+    },
+    "question/mcq-17bf23bbcbf8be6cf05a1a6f/option/1@8a9b1aea90dc0b5a05c4898a6cc6c24bbce989aa941f1eb372e0604dfacb116c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@a450969c2d0150dce49f04a9b2b96b9b5f0a913edd4912ed336230de1c095e61": {
+      "source": "guidelines/FDA-label-Xarelto-rivaroxaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "15 mg once daily Take with",
+      "sha256": "53275bdfb863289196e4b5b7bb6fa02942542dcd38b7d9db00e788c7ca2d3931"
+    },
+    "question/pq-6aa18570f9f6ff2f/option/4@3e5b60c985f72adfbd68e23be5a69705eb8c829a1a30951849c96f9c626dbe3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2223",
+      "firstSix": "TABLE 298-4 Goals of Asthma Therapy",
+      "sha256": "073b69c5f01b9a54c94989bed6df8b6002ab32fecb277ee701ab73d590d5748f"
+    },
+    "question/pq-6aa18570f9f6ff2f/option/4@e3f866720fa9397d97eb4e27535b315d3785f58c9dd178d37fae87cfb41cfbdb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2224",
+      "firstSix": "They are generally used regularly twice",
+      "sha256": "c7c4c71f9fb6474e5e26b3579ffbffb9e3aef5296e5faaaec719c1d6047c6cf7"
+    },
+    "question/pq-bc5079b260f24c13/option/3@dcf68edd4f4d5afc29b0e5aa2d3750f421dd1b4d7b2f63ef70ccd8f8284296bb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2286",
+      "firstSix": "It is char acterized by a",
+      "sha256": "d301f274a881738355c6d26f01b0725499eb6e30cbc8144cc944ad69178d267b"
+    },
+    "question/pq-eb614b5593e8c7ae/option/0@8eb6f4bd449c8778257d1b3344ba9b2660322ff85ab7cec38e8afde1d24f6477": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/pq-904ca7454205d396/option/1@3c9b0e0c21fb26adc2998a5be203654b9330a45638a7b3446dd82f102012ca53": {
+      "source": "Harrison 22e",
+      "locator": "p. 2656",
+      "firstSix": "Peak levels vary from 400 to",
+      "sha256": "1739ab367a45569eca0d047540968055fe7bacad4f7f5c4b804ed863f7cd7c35"
+    },
+    "question/pq-904ca7454205d396/option/1@e649f7649729b0ef2b3c38d54582efbc81a0c78306e2e1f61ed2754daa950437": {
+      "source": "Harrison 22e",
+      "locator": "p. 2656",
+      "firstSix": "When jaundice appears the serum bilirubin",
+      "sha256": "9ba328c196b6ecf2d90775cafa3b73ef58b9e40c1e5b822cbb783621b2916a50"
+    },
+    "question/pq-10cd2697079498c4/opening@6a806cffdce421611d39f7052d1049553fea0f58877bdb4f589d22eba9ae0654": {
+      "source": "Harrison 22e",
+      "locator": "p. 2200",
+      "firstSix": "A diminished forced expiratory volume in",
+      "sha256": "5750678402ffe6d13a7abcd7d91e85baae3f718f031c5adbc6d9fb45bb547904"
+    },
+    "question/pq-10cd2697079498c4/opening@1f34566bb749b0ef1e012edd70cba8bb5b77a949f8af822f069503bf1845de82": {
+      "source": "Harrison 22e",
+      "locator": "p. 2200",
+      "firstSix": "Severe kyphoscoliosis can result in restrictive",
+      "sha256": "7f2b06b9e846ed34ba20b17242f0040e0dedf546a8464ab8422b581c9d3faac1"
+    },
+    "question/mcq-5a499e769081989f66f37ce2/option/1@98bcf9c103a2c0807591cf676bc8d2a78cc9a1990d747d204e55a9145a833ae0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 411",
+      "firstSix": "Normal weight is considered to be",
+      "sha256": "9f3337fb87ae4059d3f92acda2f5ecd513e42e9552009b64cec5968b854ab751"
     }
   },
   "corrections": {
@@ -15459,8 +15693,8 @@
       "change": "2e3a7e59fcb1169e1941303dc0b4a412ed6c6f53046cc24628a8f578f56fb6f1"
     },
     "question/mcq-1eb064d03b4a7940c7ca9ab5": {
-      "issue": "explain-x4#43",
-      "change": "5fe018480b53dde4413d0fd16815f507ba69df24a2f9dfe9e83fbe0d6f66287e"
+      "issue": "depth-d3#0",
+      "change": "f795180bb82b683e790a58dadbe17e11a4b5b3ba828d667a782dc27821e36edc"
     },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc": {
       "issue": "explain-x4#20",
@@ -17187,8 +17421,8 @@
       "change": "4b5da37998f3490de68d647c6a8539e186294a24d15035ae330353fe1cd784f5"
     },
     "question/mcq-c5a00bbe977c93453b987289": {
-      "issue": "explain-q3#16",
-      "change": "320b358fc798a743a36f0c24924bd6fe4e17d36b3f264bf182ccea4ee2e1bbe3"
+      "issue": "depth-d3#29",
+      "change": "5110c6ff8e6e3699b11286a56070491efc0f7be8d2dfc2cb945ee5942977a59b"
     },
     "question/mcq-c8011072b9bc4a0d8d109047": {
       "issue": "explain-q4#61",
@@ -18123,8 +18357,8 @@
       "change": "016348ee05dfc0530bcfcf8b86c8d8bd4b95211896765c6e4706f1498e957e6c"
     },
     "question/mcq-df8cad7b04fb2c606cfc60df": {
-      "issue": "explain-q5#45",
-      "change": "67158b3baad57ae82a91da672d83e46589d11e493af3ab8e9ddefd8e6bddb7ae"
+      "issue": "depth-d3#44",
+      "change": "b18221d22f27a37e4fb87341afbfa9b52695cbd02c7f36a4231ae1b1b649b780"
     },
     "question/mcq-e0bdc251ee2d28c1c47b0686": {
       "issue": "explain-p1#9",
@@ -19949,6 +20183,62 @@
     "study/H80s": {
       "issue": "numbers-n3#174/175/176",
       "change": "419d32c64de6c42e5a7878273d65a42ac7b5f10a5b5aec52ba6a78c85ef2f40e"
+    },
+    "question/mcq-17bf23bbcbf8be6cf05a1a6f": {
+      "issue": "depth-d3#36",
+      "change": "22d32b25173facc66399143afb4bc2aa1f1613eaa7c4d5c12459dc3eb64d1242"
+    },
+    "question/mcq-2d266bac558345e208370988": {
+      "issue": "depth-d3#12",
+      "change": "f0b2dd96a789da487de95b601249d3d17664331dedb91b32741d0dc2871ad8c2"
+    },
+    "question/mcq-31abbe68c0111e3db701578e": {
+      "issue": "depth-d3#24",
+      "change": "8c345ff416fb282341de805899673a788e990cc0eeebb544e71bc3d82061c9ec"
+    },
+    "question/mcq-4a11d13f17c9ea44607c6c01": {
+      "issue": "depth-d3#35",
+      "change": "23e6bdaf29fa9a0a51763dc1c5f4943a9842b168617d045583b260580a3f823a"
+    },
+    "question/mcq-5a499e769081989f66f37ce2": {
+      "issue": "depth-d3#1",
+      "change": "2c445fc0e6e7b8a3660551af04cd80ee676d708f0d47096d947509b4d16176da"
+    },
+    "question/mcq-62c2996ec9157c895f6f9d31": {
+      "issue": "depth-d3#19",
+      "change": "de61e9f5fc9f3ef9ebeb56b5cb3f01c9aa0da4ad084f7903944ddf2fd9c41cec"
+    },
+    "question/mcq-71855a80aea5e215de9f0fbf": {
+      "issue": "depth-d3#21",
+      "change": "1b9d0e2d2dcbff5853a964c33a6d81c0c6575728790a6d58409793212eca239a"
+    },
+    "question/mcq-ce098211e4e11d13990ecb09": {
+      "issue": "depth-d3#22",
+      "change": "7e0d35b454fb72f5d4144251604c3a4cbfc12791791d8a7ed2010ce088bff691"
+    },
+    "question/mcq-f6b1235fad552c0a632e1a78": {
+      "issue": "depth-d3#16",
+      "change": "27438bf3dd808bfb0694fa5298dd2bf9215c58d4758fa368664c861478b1f092"
+    },
+    "question/pq-10cd2697079498c4": {
+      "issue": "depth-d3#52",
+      "change": "5e9442f22468ee5bcf941ff5d67ffd4bc82b6d74f9f64ad7a7f538661b6be81f"
+    },
+    "question/pq-6aa18570f9f6ff2f": {
+      "issue": "depth-d3#48",
+      "change": "7144ffc35eb17a32042e3c34f9aaeb5577da9df78452ab1cb5cd25bace2a2294"
+    },
+    "question/pq-904ca7454205d396": {
+      "issue": "depth-d3#51",
+      "change": "90f2cb46b4c029e5f048d82eff065098e3b3a2b176cb13a987f3b5c0c9f5e71b"
+    },
+    "question/pq-bc5079b260f24c13": {
+      "issue": "depth-d3#49",
+      "change": "af4c84bbe904c254a7643ce56177f20ba93cd2e5054183edd7d62cfb8cb7faab"
+    },
+    "question/pq-eb614b5593e8c7ae": {
+      "issue": "depth-d3#50",
+      "change": "1e482860fa4eccb2bd0540ce91cb1fb3ad40bd270292f810f67517f6d19adae3"
     }
   }
 }
