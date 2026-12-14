@@ -1,6 +1,13 @@
 /* Read-only navigation. Names/classes come from the book; no answer-store writes. */
 window.HazzardDrugs = (() => {
-  let pending;
+  let pending,questionVisit;
+  // Home can temporarily cover a mounted medicine list. Clear a prior visit's
+  // selection even when the router reuses the same entry's DOM.
+  document.addEventListener('reader-route-ready',()=>{
+    if(new URLSearchParams(location.search).get('chapter')==='drugs'){
+      document.querySelector('#copy.drug-index')?._drugsRefreshQuestions?.();
+    }
+  });
   const buckets = new Map();
   const normalize = text => text.normalize('NFKC').toLocaleLowerCase().replace(/[‐‑–—−]/g, '-');
   const el = (tag, text, className) => {
@@ -137,6 +144,18 @@ window.HazzardDrugs = (() => {
     };
     function summaryKey(node){return (node?.textContent||'').replace(/\s*·\s*\d+$/,'').trim();}
     const entriesById=new Map(),populatedRows=new WeakSet(),rowPromises=new WeakMap();
+    const visit=history.state?.hazzardTrail?.id;
+    if(!visit||visit!==questionVisit?.id)questionVisit={id:visit,filtered:new Set()};
+    const {filtered}=questionVisit,questionMenus=new WeakMap();
+    copy._drugsRefreshQuestions=()=>{
+      const active=history.state?.hazzardTrail?.id;
+      if(active!==questionVisit.id){
+        questionVisit.id=active;
+        if(filtered.size){filtered.clear();render();}
+        return;
+      }
+      for(const fold of results.querySelectorAll('[data-drug-section="questions"]'))questionMenus.get(fold)?.();
+    };
     let suppressRemember=false;
     function populateRow(row){
       if(populatedRows.has(row))return rowPromises.get(row)||Promise.resolve();
@@ -254,20 +273,29 @@ window.HazzardDrugs = (() => {
         }
         body.append(group);
       }
-      const questions = el('details', '', 'drug-links');
-      questions.dataset.drugSection = 'questions';
-      questions.append(el('summary', 'Linked questions · '+entry.questions.length));
-      if (!entry.questions.length) questions.append(el('p', 'No matching question in this bank.'));
-      else {
-        const list = el('ul');
-        for (const q of entry.questions) {
-           const row = el('li'), link = el('a', q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
-           link.href = HazzardEvidence.questionURL(q.id);link.dataset.standaloneLink=''; row.append(link);
-          list.append(row);
-        }
-        questions.append(list);
+      if(entry.questions.length){
+        const questions=el('details','','drug-links'),summary=el('summary'),list=el('ul');
+        questions.dataset.drugSection='questions';
+        const state={unansweredOnly:filtered.has(entry.id)};
+        const draw=()=>{
+          const rows=HazzardMCQ.pick('menu',{rows:entry.questions,unansweredOnly:state.unansweredOnly});
+          summary.textContent='Linked questions · '+rows.length;
+          list.replaceChildren();
+          for(const q of rows){
+            const row=el('li'),link=el('a',q.sitting&&q.number?HazzardEvidence.label(q):(q.label||'Practice question'));
+            link.href=HazzardEvidence.questionURL(q.id);link.dataset.standaloneLink='';
+            row.append(link);list.append(row);
+          }
+        };
+        const toggle=HazzardMCQ.unansweredToggle(state,()=>{
+          if(state.unansweredOnly)filtered.add(entry.id);else filtered.delete(entry.id);
+          draw();
+        });
+        questionMenus.set(questions,()=>{if(state.unansweredOnly)draw();});
+        questions.append(summary,toggle,list);
+        body.append(questions);
+        draw();
       }
-      if(entry.questions.length)body.append(questions);
       if(entry.kind==='drug'){
         const cls=data.entries.find(item=>item.kind==='class' && item.name===entry.class);
         if(cls){
@@ -522,7 +550,10 @@ window.HazzardDrugs = (() => {
     }
     function paintFilter(){for(const chip of kind.querySelectorAll('[data-kind]'))chip.setAttribute('aria-pressed',String(chip.dataset.kind===selectedKind));}
     kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip)return;clearTimeout(searchTimer);searchTimer=0;selectedKind=selectedKind===chip.dataset.kind?'all':chip.dataset.kind;paintFilter();remember('');render();};
-    input.oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);};
+    input.oninput=()=>{
+      if(!input.value.trim())filtered.clear();
+      clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);
+    };
     input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
     paintFilter();
     copy._drugsRemember=rememberOpenDrug;
