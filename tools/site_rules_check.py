@@ -297,8 +297,10 @@ def _views(page, size):
 # Exercise the two actual render paths: answer buttons and explanation headings.
 # Compare their DOM text literally, including invisible bidi marks. A pending
 # source header can still be rendered correctly, so no ID is skipped here.
-_HEADING_BATCH = r"""(questions, start) => {
+_HEADING_BATCH = r"""async (questions, start) => {
   const m = HazzardMCQ, host = document.createElement('div'), failures = [];
+  const live = document.querySelector('#mcqViewport .mcq-question');
+  const rtl = [];
   let count = 0, shuffled = 0;
   for (const q of questions.slice(start, start + 120)) {
     const order = m.optionOrder(q);
@@ -313,6 +315,8 @@ _HEADING_BATCH = r"""(questions, start) => {
       failures.push(q.id + ' option coverage');
       continue;
     }
+    const script = m.questionScript(q);
+    if (script.dir === 'rtl') rtl.push({id:q.id, section, blocks});
     for (const [position, index] of order.entries()) {
       const button = buttons[position], block = blocks[position];
       const heading = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
@@ -326,7 +330,7 @@ _HEADING_BATCH = r"""(questions, start) => {
       const reason = block.querySelector('.mcq-option-rationale');
       const issue = button.dataset.option !== String(index) || block.dataset.optionIndex !== String(index) ? 'order' :
           !name || !expected || name.textContent !== expected ? 'choice text' :
-          !label || letter.textContent !== label + '.' || label !== m.questionScript(q).letters[position] ? 'letter' :
+          !label || letter.textContent !== label + '.' || label !== script.letters[position] ? 'letter' :
           icon.textContent !== (q.accepted.includes(index) ? '\u2713' : '\u2717') ? 'mark' :
           heading.dir !== 'auto' ? 'direction' :
           !reason?.textContent.trim() ? 'missing rationale' : '';
@@ -334,13 +338,36 @@ _HEADING_BATCH = r"""(questions, start) => {
       count++;
     }
   }
-  return {count, shuffled, failures};
+  // A detached tree reports zero for every column. Lay out one batch in the
+  // real phone question container and compare CSS pixels after the fonts load.
+  live.replaceChildren(...rtl.map(item => item.section));
+  await document.fonts.ready;
+  for (const {id, blocks} of rtl) {
+    let first;
+    for (const block of blocks) {
+      const lead = block.querySelector('.mcq-option-lead:not(.answer-option-original),.answer-option-alias');
+      const icon = lead?.querySelector('.mcq-explanation-icon');
+      const reason = block.querySelector('.mcq-option-rationale');
+      if (!icon || !reason) continue; // Missing content was reported above.
+      const body = reason.getBoundingClientRect(), mark = icon.getBoundingClientRect();
+      const column = (mark.left + mark.right) / 2;
+      first ??= {body, column};
+      const issue = !body.width || !mark.width ? 'unmeasurable block' :
+          [block, lead, lead.parentElement].some(el => getComputedStyle(el).direction !== 'rtl') ? 'block direction' :
+          Math.abs(body.left - first.body.left) > 0.5 || Math.abs(body.right - first.body.right) > 0.5 ? 'rationale indent' :
+          Math.abs(column - first.column) > 0.5 ? 'marker column' : '';
+      if (issue) failures.push(id + ' option ' + block.dataset.optionIndex + ' ' + issue);
+    }
+  }
+  live.replaceChildren();
+  return {count, shuffled, hebrew:rtl.length, failures};
 }"""
 
 
 def _headings(page, root):
     page.goto(page.url.split("?", 1)[0] + "?chapter=bank&browse=1&kind=past")
-    page.locator("#mcqViewport .directory-question").first.wait_for()
+    page.locator("#mcqViewport .directory-question:visible").first.click()
+    page.locator("#mcqViewport .mcq-question .mcq-options").first.wait_for()
     bank = json.loads((root / "data/mcq/all.json").read_text(encoding="utf-8"))
     expected = {q["id"]: len(q["o"]) for q in bank if
                 not q.get("retired") and q.get("optionRationales") and q.get("explanationParts")}
@@ -349,16 +376,20 @@ def _headings(page, root):
     served = questions.evaluate("qs => qs.map(q => [q.id, q.o.length])")
     if not expected or len(served) != len(expected) or dict(served) != expected:
         return ["HEADINGS structured served IDs or option counts differ from the canonical bank"]
-    count = shuffled = 0
+    count = shuffled = hebrew = 0
     failures = []
     for start in range(0, len(served), 120):
         result = questions.evaluate(_HEADING_BATCH, start)
         failures.extend("HEADINGS " + f for f in result["failures"])
         count += result["count"]
         shuffled += result["shuffled"]
+        hebrew += result["hebrew"]
+    if not hebrew:
+        failures.append("HEADINGS no Hebrew items measured")
     if count != sum(expected.values()) or not shuffled:
         failures.append("HEADINGS incomplete option coverage or no shuffled questions")
-    print(f"Rendered {count} headings on {len(served)} served items, {shuffled} shuffled, {len(failures)} findings",
+    print(f"Rendered {count} headings on {len(served)} served items, {shuffled} shuffled, "
+          f"{hebrew} Hebrew layouts, {len(failures)} findings",
           flush=True)
     return failures
 
@@ -370,7 +401,8 @@ def rendered_headings_required(root, base_ref):
     files = ["data/mcq/all.json", "tools/question_standard.py", "tools/site_rules_check.py",
              "tools/site_rules_fixture.js", "js/question-explanation.js", "js/mcq.js",
              "js/mcq-view.js", "js/chapter-content.js", "js/reader-markdown.js",
-             "js/exam-simulation.js", "js/question-data.js", "tools/generate_question_data.py"]
+             "js/exam-simulation.js", "js/question-data.js", "tools/generate_question_data.py",
+             "css/mcq.css", "css/reader-overhaul.css", "css/reader-navigation.css"]
     diff = subprocess.run(["git", "diff", "--no-ext-diff", "--name-only", base_ref, "--", *files],
                           cwd=root, check=True, capture_output=True, encoding="utf-8")
     return bool(diff.stdout.strip())
