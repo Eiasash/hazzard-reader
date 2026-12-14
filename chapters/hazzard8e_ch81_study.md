@@ -265,6 +265,18 @@ Heart failure, cirrhosis, hypothyroidism, and cimetidine also raise theophylline
 
 > Current practice (not the book): For triple-therapy flares at eosinophils ≥300/µL, add dupilumab (chronic bronchitis) or mepolizumab. Ensifentrine eases dyspnea, and N-acetylcysteine or carbocysteine helps patients off ICS — GOLD 2027 Report.
 
+Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructive pulmonary disease, with device, dose, side effects and how much technique matters.
+
+![Table 81-10: COPD pharmacology, short-acting and long-acting beta-agonists (p. 1249)](hazzard8e_ch81_table81-10_p1249.webp)
+
+![Table 81-10: COPD pharmacology, anticholinergics and LABA plus LAMA combinations (p. 1250)](hazzard8e_ch81_table81-10_p1250.webp)
+
+![Table 81-10: COPD pharmacology, inhaled corticosteroids and LABA plus corticosteroid combinations (p. 1251)](hazzard8e_ch81_table81-10_p1251.webp)
+
+![Table 81-10: COPD pharmacology, roflumilast, theophylline, azithromycin and triple-inhaler therapy (p. 1252)](hazzard8e_ch81_table81-10_p1252.webp)
+
+*[sic — Asmanex Twisthaler (mometasone) is a dry powder inhaler]*
+
 <p class="section-sources">Sources: <a href="?chapter=81#p1247">Hazzard pp. 1247–1255</a>, <a href="?chapter=81#book-table-81-9">Tables 81-9</a>–<a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-9e6331f91eab9337062372ca">Asked 5x · 2024, 2023, 2020</a></p>
 
@@ -444,6 +456,22 @@ Titrate O2 to SaO2 >88%; use NPPV for impending respiratory failure unless contr
 Before discharge: refer to pulmonary rehabilitation, reconcile medications, assess O2/NIV, and review care goals (p. 1261)
 ```
 
+Table 81-12 (p. 1259): viruses and bacteria that commonly trigger acute flares of chronic obstructive pulmonary disease.
+
+**Common infectious pathogens in acute exacerbations of COPD**
+
+| Viral | Bacterial |
+|---|---|
+| Rhinovirus | *H. influenzae* |
+| Influenza | *M. catarrhalis* |
+| Parainfluenza | *S. pneumoniae* |
+| Adenovirus | *P. aeruginosa* |
+| Coronavirus | *Enterobacteriaceae* |
+| Respiratory syncytial virus | *M. pneumoniae* |
+| Human metapneumovirus | *C. pneumoniae* |
+| | *Legionella* spp. |
+| | *Staphylococcus* spp. |
+
 <p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard p. 1236</a>, <a href="?chapter=81#p1259">pp. 1259–1262</a>, <a href="?chapter=81#book-table-81-12">Table 81-12</a>, <a href="?chapter=81#book-table-81-13">Table 81-13</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc">Asked 2x · 2025, 2024</a></p>
 
@@ -504,6 +532,7 @@ Sleep disturbances | 40% | p. 1263
 - In healthy aging, text states total lung capacity is decreased whereas Table 81-1 lists it as unchanged or decreased (pp. 1237–1238).
 - Text states that kyphosis, obesity, and weak respiratory muscles lower FVC and hence reduce the FEV₁/FVC ratio, contradicting p. 1236 because a lower FVC raises the ratio (p. 1243).
 - Table 81-5 merges GOLD grades 3 and 4 into <50% predicted, omitting the <30% very severe band cited elsewhere in the chapter (p. 1244).
+- Table 81-10 lists Asmanex Twisthaler (mometasone) as a pressurized metered-dose inhaler instead of a dry powder inhaler (p. 1251).
 - Prose prints blood eosinophil thresholds (≥300 and <100) as cells/mL rather than cells/µL as used in Table 81-7 (pp. 1253–1254).
 - Pneumococcal vaccination text prints "history of invasive pneumococcal vaccine" instead of invasive pneumococcal disease (p. 1256).
 - Long-term oxygen prose states >16 hours/day, PaO₂ ≤60 mm Hg for survival benefit, and <88% or <55 mm Hg for exertion, whereas Table 81-11 specifies ≥16 hours/day and ≤55 mm Hg or ≤88% (pp. 1256–1257).
@@ -539,6 +568,11 @@ Sleep disturbances | 40% | p. 1263
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: soft-mist 40%–60%, DPI 10%–40%, pressurized metered-dose 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & long-acting bronchodilator watch | Add ICS ≥300/µL (nearly 40% eosinophilic in one cohort; >2 flares/yr survival benefit); cardiac watch 30 d after starting a long-acting β₂-agonist (LABA) or muscarinic antagonist (LAMA) | [p. 1253](?chapter=81#p1253) |
 | ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis + prior flares | [p. 1254](?chapter=81#p1254) |
+| Nocturnal and exertional LTOT | Asleep: PaO₂ ≤55 mm Hg or SpO₂ ≤88% for >5 min, or a fall in PaO₂ >10 mm Hg or SpO₂ >5% with symptoms; exertion: PaO₂ ≤55 mm Hg or SpO₂ ≤88% that improves with oxygen | [p. 1256](?chapter=81#p1256) |
+
+Figure 81-2 (p. 1248): choosing an inhaler by cognition, teach-back, help at home and inspiratory flow.
+
+![Figure 81-2: Algorithm for inhaler selection by cognition, teach-back, caregiver support, and PIF (p. 1248)](hazzard8e_ch81_figure81-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

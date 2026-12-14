@@ -241,6 +241,10 @@ Class IV (91-130 pts) | 8.2% | p. 1686
 Class V (>130 pts) | 29.2% | p. 1686
 ```
 
+Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admission; one major or three minor are enough.
+
+![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=105#p1683">Hazzard pp. 1683–1687</a> · <a href="?chapter=105#book-table-105-4">Table 105-4</a> · <a href="?chapter=105#book-table-105-5">Table 105-5</a> · <a href="?chapter=105#book-table-105-6">Table 105-6</a> · <a href="?chapter=105#book-table-105-7">Table 105-7</a> · <a href="?chapter=105#book-figure-105-2">Figure 105-2</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
@@ -535,6 +539,18 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 | Active TB & failure | 2 mo 4-drug (where primary isoniazid resistance ≥4%) + ≥4 mo isoniazid–rifampin (6 mo; 9 mo if no pyrazinamide, or cavitary disease plus positive month-2 culture [10%]); pyridoxine 10–50 mg/d; MDR 18–24 mo; failure: positive culture at 4–5 mo | [p. 1694](?chapter=105#p1694), [p. 1695](?chapter=105#p1695) |
 | TB hepatotoxicity | Asymptomatic aspartate aminotransferase rise ~20%; stop if bilirubin ≥3 mg/dL or transaminases >5× upper limit of normal (>3× symptomatic); restart <2× normal | [p. 1696](?chapter=105#p1696) |
 | Non-frail outpatient CAP | Amoxicillin-clavulanate or a second-generation cephalosporin (such as cefuroxime) plus azithromycin or fluoroquinolone | [p. 1688](?chapter=105#p1688) · 2022 |
+
+Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admission; one major or three minor are enough.
+
+![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
+
+Table 105-6 (p. 1687): SMART-COP items with their points, the age-adjusted limits and the four risk bands.
+
+![Table 105-6: Prognostic scales: SMART-COP (p. 1687)](hazzard8e_ch105_table105-6_p1687.webp)
+
+Figure 105-2 (p. 1686): Pneumonia Severity Index points, risk classes and mortality.
+
+![Figure 105-2: Pneumonia Severity Index scoring and 30-day mortality by risk class (p. 1686)](hazzard8e_ch105_figure105-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

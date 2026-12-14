@@ -618,6 +618,14 @@ If preferences remain unclear, review infection severity and life expectancy wit
 | Second-line cystitis (CrCl >60 mL/min) | Amoxicillin-clavulanate 500/125 mg or cefpodoxime 100 mg twice daily, or cefixime 400 mg, 5–7 days | [p. 1709](?chapter=106#p1709) |
 | Complicated UTI: ciprofloxacin | 500 mg twice daily, 5–7 days (avoid empiric without parenteral start if resistance >10%) | [p. 1709](?chapter=106#p1709), [p. 1711](?chapter=106#p1711) |
 
+Table 106-6 (p. 1709): oral antibiotics for urinary tract infection, with doses for simple cystitis and for complicated infection, side effects and limits; read trimethoprim-sulfamethoxazole as 160/800 mg.
+
+![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
+
+Table 106-3 (p. 1705): surveillance definition of urinary tract infection in long-term care residents without a catheter: symptoms needed plus culture counts.
+
+![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1717</a> · <a href="?chapter=106#book-table-106-1">Tables 106-1</a>–<a href="?chapter=106#book-table-106-7">106-7</a> · <a href="?chapter=106#book-figure-106-1">Figures 106-1</a>–<a href="?chapter=106#book-figure-106-2">106-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7b82a0ad50cab63832650a2,mcq-60d358f39722f9df5a3990cc,mcq-81abf0ac32298245ce5a44eb,mcq-d4b7c6cbda3fa63a7b531e1f,mcq-526291ef04bcef123eab45db,mcq-3cb8fac0718a2905aacae94c,mcq-ae154a823b266b763176fd45,mcq-88049e9258702f86458e6b46,mcq-c2587af5add4e2fcc0bfd570,mcq-6cd2288bce5f4bc9856bf941">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 

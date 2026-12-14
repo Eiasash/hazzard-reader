@@ -151,6 +151,14 @@ The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progr
 
 > Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides — REDUCE-IT (Bhatt et al.), N Engl J Med, 2019.
 
+Table 30-5 (p. 418): recommended daily intake and safe upper limit of each vitamin, calcium and selenium in adults.
+
+![Table 30-5: Adult dietary reference intakes and tolerable upper limits for selected vitamins and minerals (p. 418)](hazzard8e_ch30_table-30-5_p418.webp)
+
+*[sic — the book's own text (p. 420) gives a calcium upper limit of 2000 mg/day for people over age 50]*
+
+*[sic — the tolerable upper intake level for niacin is 35 mg/day (Harrison's textbook, p. 2608)]*
+
 <p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425); Harrison 22e pp. 3262 and 3301 (calcium carbonate and citrate absorption)</p>
 
 ## Weight loss, BMI and serum proteins
@@ -210,6 +218,10 @@ Cancer is rarely occult, as careful history, physical examination, and basic tes
 
 One approach starts hospital nutritional support after 5 to 7 days of severely limited intake or over 10% weight loss. In sepsis or major injury, lean-mass losses approach 0.6 kg/day. In one trial in major injury, enteral feeding started within 24 hours had clinical benefits over later tube feeding.
 
+Figure 30-8 (p. 427): step-by-step work-up of reported weight loss of 5% or more, starting with whether the patient eats enough.
+
+![Figure 30-8: Weight loss evaluation algorithm (p. 427)](hazzard8e_ch30_figure-30-8_p427.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=30#exam-p424-mcq-7b26cdc007e22b5187d35b3b">Hazzard Outpatient assessment, p. 424</a> · <a href="?chapter=30#ch30-albumin">Serum proteins, pp. 422–425</a> · <a href="?chapter=30#p424">p. 424</a> · <a href="?chapter=30#ch30-loss">Starvation and cachexia, pp. 424–425; Figure 30-8, p. 427</a> · Table 30-8 (p. 424)</p>
 
 ## Appetite, medicines and eating with others
@@ -245,6 +257,10 @@ Supplements produce modest (~2%) weight gain without proven functional or length
 **Combine activity with nutritional support.** Weight gained from stimulants or nutrition alone may be largely fat and water. Growth hormone fails to improve strength and raised mortality in intensive care and heart failure. Testosterone's benefit remains unclear, while physical activity improves both appetite and function.
 
 Oxandrolone has shown some benefit for weight loss with burns or acquired immunodeficiency syndrome (AIDS), with preliminary data in COPD. It risks hepatitis, hirsutism, and fluid retention, and is contraindicated in breast or prostate cancer.
+
+Table 30-2 (p. 410): the drug classes that can suppress appetite and change the sense of smell.
+
+![Table 30-2: Classes of medications that can suppress appetite and alter olfactory function (p. 410)](hazzard8e_ch30_table-30-2_p410.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-drugs">Hazzard Medication classes, p. 410</a> · <a href="?chapter=30#ch30-loss">Weight-loss algorithm, p. 427</a> · <a href="?chapter=30#ch30-oral">Oral approaches, pp. 427–429</a> · <a href="?chapter=30#ch30-supplement">Calorie density and timing, p. 428</a> · pp. 406, 422</p>
 
@@ -287,6 +303,27 @@ Formulas provide at most 70%–80% free water, so add extra water (300–400 mL 
 | Initiation & advancement | Start 10–30 mL/h; advance by 25 mL/h every 6–12 h outside ICU | Keep trophic 25%–30% for 6 days, or reach goal in 24–48 h in high-risk patients (American Society for Parenteral and Enteral Nutrition [ASPEN]) |
 | Gastric residual volume (GRV) | Do not check routinely; investigate > 250 mL; hold > 500 mL | Check only with pain, distension, nausea, or clinical change; avoid unpumped boluses in aspiration risk |
 | Diarrhea & tube care | Slow delivery rate for diarrhea; flush tube regularly with water | Evaluate for infection, especially *Clostridioides difficile*; reconfirm position after replacement |
+
+Table 30-12 (p. 431): complications of tube feeding and what to do for each, including refeeding and drug interactions.
+
+**Adverse effects of enteral nutrition and management approaches**
+
+| Adverse effects | Management |
+|---|---|
+| Poor tolerance<br>Frequent self-extubation<br>Agitation | Consider<br>Parenteral nutrition<br>Percutaneous gastrostomy tubes |
+| Pulmonary Aspiration | Elevate head of bed ≥ 30° (ideally 45°)<br>Good oral hygiene<br>Postpyloric feeding |
+| Gastrointestinal: gastric retention | Low-fat formula, metaclopramide *[sic — metoclopramide]* |
+| Gastrointestinal: nausea/vomiting | Postpyloric feeding |
+| Gastrointestinal: diarrhea | ↓Delivery rate, ↑fiber, antidiarrheals |
+| Metabolic complications: hyperglycemia | Routine monitoring glucose, electrolytes |
+| Metabolic complications: fluid and electrolytes | Monitor weight, volume status, free water |
+| Metabolic complications: refeeding syndrome | Monitor phosphate, magnesium, potassium |
+| Mechanical problems: insertion site irritation/infection | Local skin care |
+| Mechanical problems: tube plugging | Warm water or pancreatic enzyme flushes |
+| Mechanical problems: G-tube, J-tube extubation | First 2–3 weeks after placement: replacement by the original specialist<br>Well-established tract: patient or caregiver gently replaces the tube; a delay of more than 6–12 hours risks closure of the tract<br>No feeding until the position is confirmed by x-ray ([p. 432](?chapter=30#p432)) |
+| Mechanical problems: nasopharyngitis, sinusitis, local pain, epistaxis | Use small-bore flexible tube and avoid prolonged nasal intubation (> 4–6 wks) |
+| Drug interaction considerations: tube feeds ↓ bioavailability (eg, ciprofloxacin, azithromycin) | Hold feedings 15 min before and after medications |
+| Drug interaction considerations: frequent medications interrupt nutrition | Alternate medication routes (IV, IM, rectally, transdermal) |
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-route">Hazzard Choice of route, pp. 429–432</a> · <a href="?chapter=30#ch30-aspiration">Tubes &amp; formulas, pp. 430–431</a> · <a href="?chapter=30#ch30-delivery">Complications, pp. 431–432</a></p>
 
@@ -349,6 +386,29 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 **Item 9: Review the drug regimen before prescribing.** Polypharmacy in older adults impairs adherence and increases adverse drug reactions, cognitive impairment, falls, and functional decline. An annual structured medication review is a quality indicator for vulnerable older adults. It detects high-risk drugs, interactions, appetite-suppressing medications, and underuse.
 
 **Item 1: Avoid percutaneous feeding tubes in advanced dementia.** Offer assisted oral feeding instead, keeping food as the preferred nutrient. Careful hand-feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort. Percutaneous tubes increase agitation, physical and chemical restraints, and pressure ulcers.
+
+Table 30-15 (p. 434): complications of total parenteral nutrition (TPN) and how to prevent or correct each.
+
+**Parenteral nutrition complications and potential corrective measures**
+
+| Condition | Prevention/management |
+|---|---|
+| Metabolic: fluid overload | Restrict fluid by ↑ macronutrient concentrations |
+| Metabolic: hyperglycemia | ↓ Carbohydrate delivery (rate, concentration), insulin IV; consider ↑ proportion energy from fat |
+| Metabolic: hypoglycemia | Avoid sudden cessation/interruption of TPN |
+| Metabolic: refeeding syndrome | Start/titrate TPN slowly, avoid overfeeding |
+| Metabolic: hypertriglyceridemia | ↓ Fat infusion rates and/or frequency of lipids |
+| Metabolic: hyperchloremic metabolic acidosis | ↑ Acetate/↓ chloride; consider renal/gastrointestinal causes |
+| Metabolic: metabolic alkalosis | Consider renal/gastrointestinal causes; replete K+; ↓ acetate |
+| Metabolic: respiratory (hypercarbia) | ↓ Total calories, ↑ proportion energy from fat |
+| Nonmetabolic: line infection | Hand hygiene and maximal barrier precautions during insertion, single-lumen catheter; dedicated TPN line; aseptic line |
+| Nonmetabolic: catheter occlusion | Regular flushes; no line blood draws; urokinase |
+| Hepatic: steatosis/↑ liver function tests | Avoid carbohydrate overfeeding; rule out other causes |
+| Hepatic: biliary (cholestasis) | Enteral feed if possible; rule out other causes |
+
+Table 30-14 (p. 434): what to check, and how often, in a patient on total parenteral nutrition (TPN).
+
+![Table 30-14: Guidelines for monitoring patients on TPN (p. 434)](hazzard8e_ch30_table-30-14_p434.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–433</a> · <a href="?chapter=30#p433">PN monitoring, pp. 432–435</a> · <a href="?chapter=30#ch30-dementia">Special issues, p. 435</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b">Asked 1x · 2020</a></p>

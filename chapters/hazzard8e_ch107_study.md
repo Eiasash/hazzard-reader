@@ -199,6 +199,12 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 - Fatigue
 - Depression and social isolation
 
+Figure 107-3 (p. 1726): photograph of a zoster rash with vesicles and crusting in one band of skin.
+
+![Figure 107-3: Herpes zoster rash with lesions at different stages (p. 1726)](hazzard8e_ch107_figure-107-3_p1726.webp)
+
+*[sic — "populates" for papules]*
+
 <p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726</a>; Harrison 22e, p. 1506</p>
 
 ## Complications outside the skin
@@ -380,6 +386,7 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 - Hazzard prints "integrase strand transferase inhibitor" instead of "integrase strand transfer inhibitor" (p. 1721).
 - Hazzard prints CD4 counts as "cells/mL" on p. 1721 instead of "cells/µL" (p. 1720).
+- The Figure 107-3 caption prints "populates" instead of "papules" (p. 1726).
 - Hazzard misspells Ramsay Hunt syndrome as "Ramsey" (p. 1727).
 - Table 107-1 omits the intravenous route for acyclovir 10 mg/kg every 8 hours and misspells foscarnet as "Foscarnt" (p. 1727).
 - Hazzard p. 1728 cites "Figure 107-3" for the vaccine efficacy chart, which is actually Figure 107-4 (p. 1729).

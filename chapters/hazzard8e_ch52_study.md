@@ -148,6 +148,14 @@ yes: Perform arthrocentesis (OA shows under 2,000 WBC/mm3 and no crystals) and t
 no: Diagnose OA clinically without routine MRI or inflammatory blood tests and start multimodal care (p. 783)
 ```
 
+Figure 52-1 (p. 783): knee x-ray with severe narrowing of the lateral compartment, genu valgus and a joint effusion.
+
+![Figure 52-1: Knee x-ray with severe lateral compartment narrowing, genu valgus, and joint effusion (p. 783)](hazzard8e_ch52_figure52-1.webp)
+
+Figure 52-2 (p. 783): hand x-ray with narrowed finger joints and possible central erosions that suggest erosive osteoarthritis.
+
+![Figure 52-2: Hand x-ray with narrowed DIP and PIP joints and possible central erosions (p. 783)](hazzard8e_ch52_figure52-2.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
@@ -184,6 +192,22 @@ In **advanced OA**, rehabilitation starts with stretching and isometrics like ch
 For first MTP OA, a rocker sole or stiffening insert reduces pain. An occupational therapist (OT) fits hand orthoses and adaptive tools. Hold a cane opposite the painful limb at greater trochanter height with 15°–20° elbow flexion. A walker provides additional support when needed.
 
 > Current practice (not the book): 2026 ACR makes tai chi, knee braces, and first CMC orthoses conditional, and supports knee/hip massage. It grades TENS conditionally against. NICE opposes acupuncture and restricts braces to refractory instability.
+
+Figure 52-4 (p. 785): the 2019 recommendations for hand, knee and hip osteoarthritis, strong and conditional; the 2026 changes are in the Current practice lines.
+
+![Figure 52-4: Treatment options recommended for the management of OA of the hand, knee, and hip (p. 785)](hazzard8e_ch52_figure52-4.webp)
+
+**How to read Figure 52-4**
+
+- **Darker green** is strongly recommended, **pale** is conditionally recommended; the bar covers the joints it applies to, and the order has no ranking.
+- **Knee braces:** tibiofemoral (TF) is strongly, patellofemoral (PF) conditionally recommended. **Hand orthoses:** strong for the first carpometacarpal (CMC) joint, conditional for other hand joints.
+- **I-A** intra-articular, **RFA** radiofrequency ablation.
+
+Figure 52-5 (p. 786): treatments the 2019 guideline advises against for hand, knee and hip osteoarthritis; the 2026 changes are in the Current practice lines.
+
+![Figure 52-5: Treatment options recommended against for the management of OA of the hand, knee, and hip (p. 786)](hazzard8e_ch52_figure52-5.webp)
+
+*[sic — Figure 52-5B lists chondroitin as conditionally recommended against for hand OA; the book's own Figure 52-4 (p. 785) lists it as conditionally recommended for hand OA, as does the 2019 ACR/AF guideline text]*
 
 <p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard p. 784–787</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-06ed2999f88c1ab0c78b66e4">Asked 2x · 2025, 2022</a></p>
