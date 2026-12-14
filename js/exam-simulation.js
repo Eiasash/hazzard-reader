@@ -110,6 +110,7 @@ window.HazzardSimulation = (() => {
 
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
     const notes=HazzardMCQ.questionNotes(host,listen);
+    const restoreSourceLink=HazzardMCQ.bindSourceReturn(host,listen);
      let all=[],loaded=false,busy=false,error='',setup=!history.state?.hazzardSimulationSearch,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmAttempt=null,exitAttempt=null,selectedSitting=history.state?.hazzardSittingSetup||'',examRefs=null,studyPassages={},harrisonSummaries=new Set(),loadingRefs=false,tocChapters=[];
     function setupDuration(){
       const minutes=HazzardScreenResume.get('past-exam-setup:'+selectedSitting);
@@ -411,7 +412,13 @@ window.HazzardSimulation = (() => {
         if(resultSurface)HazzardScreenResume.restoreSurface(host,resultSurface);
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
-        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){const q=questions(s,all)[s.position],target=reviewTargetFor(q);linkifyReviewReferences(q,target);HazzardMCQ.finishExplanation(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),{accepted:scoreAccepted(q,s.sitting),summary:summaryURL(q,target),highlights:true});}
+        if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){
+          const q=questions(s,all)[s.position],target=reviewTargetFor(q);
+          linkifyReviewReferences(q,target);
+          HazzardMCQ.finishExplanation(host.querySelector('.mcq-explanation'),q,q.o.map((_,i)=>i),
+            {accepted:scoreAccepted(q,s.sitting),summary:summaryURL(q,target),highlights:true});
+          restoreSourceLink(host,q);
+        }
         if(host.querySelector('.mcq-question'))window.HazzardTables?.question(host,questions(s,all)[s.position]);
         HazzardMCQ.mountQuestionControls(host);
         const confirm=host.querySelector('.sim-submit-sheet');

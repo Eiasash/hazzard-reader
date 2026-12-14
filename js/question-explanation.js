@@ -288,11 +288,10 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
     const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
     label.textContent='Sources'+(shownWorks.size?' ('+shownWorks.size+')':'');
-    // Wrapped lesson links on adjacent lines have overlapping touch padding.
+    // Even a single wrapped lesson link can cover the page number above it.
     // Keep page numbers inline and give each named destination its own row.
     for(const group of fold.querySelectorAll('.mcq-ref-links')){
       const links=group.querySelectorAll('a[href]');
-      if(links.length<2)continue;
       let previous=group.closest('p')||group;
       for(const link of links){
         if(/^(?:p+\.|עמ[׳'])?\s*\d+(?:\s*[-–]\s*\d+)?$/u.test(link.textContent.trim()))continue;
@@ -329,7 +328,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     link.href=href;linkRow(link.parentElement);
   }
   // A Sources row that is one link keeps a 44 px row (css/reader-navigation.css); a link inside a line of text stays inline.
-  // The source line itself (mcq-view sourceLine adds its page links later) is always a line of text.
+  // The reference paragraph itself is always a line of text.
   function linkRow(row){
     const links=row.querySelectorAll('a[href]');
     row.classList.toggle('answer-source-link-row',!row.matches('.mcq-source-row,.answer-reference,.mcq-ref-bar')&&links.length===1&&row.textContent.trim()===links[0].textContent.trim());
