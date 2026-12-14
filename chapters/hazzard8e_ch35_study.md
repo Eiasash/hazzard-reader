@@ -41,11 +41,11 @@ Some report sexual problems, yet few discuss them with a partner or physician. S
 
 Serious illness in **palliative care** does not end the wish for closeness. When comfort and intimacy are primary goals, clinicians may offer sex hormone therapy. This option applies even with a history of an estrogen-sensitive cancer. Time breakthrough pain medication before sexual activity to ease nonhormonal dyspareunia.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p503">Hazzard p. 503</a>–<a href="?chapter=35#p507">507</a></p>
+<p class="section-sources">Sources: <a href="?chapter=35#p503">Hazzard p. 503</a>–<a href="?chapter=35#p507">507</a>; Israel Central Bureau of Statistics 2026 (demographic table)</p>
 
 ## Sexual partnership, activity, problems, STIs, and violence
 
-Partnership is the dominant determinant of late-life sexual activity. It falls steeply with age due to earlier male mortality. Only a minority of all women in their 80s are sexually active; in Israel about 70% of women aged ≥85 are widowed (Central Bureau of Statistics, end-2024). Always check the denominator: overall rates include all women, whereas activity-among-partnered rates exclude unpartnered women.
+Partnership is the dominant determinant of late-life sexual activity. It falls steeply with age due to earlier male mortality. Only a minority of all women in their 80s are sexually active; in Israel about 70% of women aged ≥85 are widowed. Always check the denominator: overall rates include all women, whereas activity-among-partnered rates exclude unpartnered women.
 
 Among sexually active partnered women, frequency matches younger adults. Masturbation persists regardless of partner status. Some partnered women also believe their partner has concurrent partners.
 
@@ -79,7 +79,7 @@ Screen privately at new and annual visits by normalizing the inquiry. State loca
 - Cover Elder Abuse Suspicion Index items: access to food, clothes, glasses, hearing aids, care, or unwanted touch.
 - In acute care, suspect abuse with unexplained injury, recurrent vague visits, acute mental status change, or an interfering companion.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard p. 507</a>–<a href="?chapter=35#p510">510</a>, <a href="?chapter=35#p520">520</a></p>
+<p class="section-sources">Sources: <a href="?chapter=35#p507">Hazzard p. 507</a>–<a href="?chapter=35#p510">510</a>, <a href="?chapter=35#p520">520</a>; Israel Central Bureau of Statistics 2026 (widowhood, end-2024)</p>
 
 ## Female sexual response models, menopause, and systemic physiology
 
@@ -87,7 +87,7 @@ The linear Masters and Johnson model, expanded by Kaplan to include desire, outl
 
 Aging causes **"feminization of the male sexual response cycle"**. Men need greater tactile foreplay, develop slower and less rigid erections, and experience longer orgasm and refractory times. Educating couples eases anxiety and shame and can facilitate simultaneous orgasm.
 
-Basson's cyclical intimacy-based model highlights overlapping phases where desire may follow rather than precede arousal. Hazzard's geriatric adaptation adds partner availability, partner capacity, and consent capacity. It covers sexual satisfaction (orgasm, pleasure, relaxation) and nonsexual satisfaction (closeness, pleasing a partner, obligation, or control).
+Basson's cyclical intimacy-based model highlights overlapping phases where desire may follow rather than precede arousal. A geriatric adaptation adds partner availability, partner capacity, and consent capacity. It covers sexual satisfaction (orgasm, pleasure, relaxation) and nonsexual satisfaction (closeness, pleasing a partner, obligation, or control).
 
 Natural menopause occurs at a median age of **~51 years**, leaving a third or more of life postmenopausal. Surgical menopause follows bilateral oophorectomy, or ovarian failure from chemotherapy or pelvic radiation, before natural menopause. Bilateral oophorectomy at any age causes abrupt, irreversible loss of ovarian androgen production.
 
@@ -95,7 +95,7 @@ Natural menopause occurs at a median age of **~51 years**, leaving a third or mo
 
 Estrogen preserves skin, vaginal, bladder, and rectal mucosa, musculoskeletal integrity, vaginal pH, microflora, genital blood flow, and sensation. After menopause, **skin collagen declines by nearly one-third in the first 5 years** and ~2.1% yearly over 15 years. Postmenopausal duration drives this loss rather than chronological age, and estrogen reverses it.
 
-After natural menopause, falling estrogen may leave a relative androgen excess. Endogenous testosterone and dehydroepiandrosterone (DHEA) support libido, arousal, sensation, and orgasm. Yet serum androgen levels do not predict female sexual function. Estrogen therapy lowers bioavailable testosterone by raising sex hormone-binding globulin (SHBG).
+After natural menopause, falling estrogen may leave a relative androgen excess. Endogenous testosterone and dehydroepiandrosterone (DHEA) support libido, arousal, sensation, and orgasm. Yet serum androgen levels do not predict female sexual function. Oral estrogen lowers bioavailable testosterone by raising sex hormone-binding globulin (SHBG).
 
 Centrally, dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone generally facilitate desire, excitement, or orgasm. In contrast, **serotonin (5-hydroxytryptamine, 5-HT)** and prolactin inhibit them. Peripherally, nitric oxide (NO), vasoactive intestinal peptide (VIP), prostaglandin E, and cholinergic fibers promote genital vasocongestion. Serotonin inhibits genital vasocongestion.
 
@@ -121,7 +121,7 @@ Parity, childbirth injury, trauma, obesity (confounded by body image and chronic
 
 Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids may bleed with sex, especially anal sex, meal timing reduces borborygmi, and treating constipation relieves constipation-related dyspareunia. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Basson 2000; Kamp et al. 2022 (skin collagen)</p>
+<p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Basson 2000; Kamp et al. 2022 (skin collagen); Shifren et al. 2007 (oral and transdermal estrogen)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
 
 ## Sexual history-taking, counseling models, and DSM-5 diagnosis
@@ -189,6 +189,8 @@ American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin 213
 
 A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women with microvascular disease. Vaginal lasers are not approved for vulvovaginal atrophy (VVA); despite promising short-term benefit, placebo-controlled trials are insufficient, and the US Food and Drug Administration warned of laser injuries in 2018.
 
+> Current practice (not the book): Do not offer vaginal laser treatment for genitourinary symptoms of menopause outside a randomized controlled trial — National Institute for Health and Care Excellence (NICE) menopause guideline NG23, 2024.
+
 **Vaginal lubricant types, properties, and condom compatibility**
 
 | Product type | Properties | Compatibility and cautions |
@@ -204,7 +206,7 @@ Acquired situational **orgasmic disorder** is most common and often accompanies 
 
 For moderate-to-severe GSM unrelieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended. Give 4 µg or 10 µg estradiol vaginal inserts or tablets daily for 2 weeks, then twice weekly. Another option is a 7.5 µg/day estradiol vaginal ring (Estring, not systemic Femring) every 90 days. Conjugated equine estrogen (CEE) cream, 0.5–1 g 1–3 times weekly, is a moderate-dose option.
 
-Routine progestogen is not indicated with low-dose vaginal estrogen. However, endometrial safety has not been studied in trials beyond 1 year, and any postmenopausal bleeding requires evaluation. In non-palliative breast cancer survivors, start with nonhormonal moisturizers and lubricants. If severe GSM persists, vaginal estrogen requires shared decision-making with the oncologist.
+Routine progestogen is not indicated with low-dose vaginal estrogen. However, endometrial safety has not been studied in trials beyond 1 year, and any postmenopausal bleeding requires evaluation. In non-palliative breast cancer survivors, start with nonhormonal moisturizers and lubricants. If severe GSM persists, vaginal estrogen requires shared decision-making with the oncologist, especially during aromatase inhibitor therapy.
 
 ### Systemic and intravaginal GSM alternatives
 
@@ -235,7 +237,7 @@ Systematic reviews show no efficacy for systemic DHEA in interest/arousal disord
 
 Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. For SSRI-induced sexual dysfunction, data are limited, but dose reduction, switching antidepressants, or adding bupropion may help some women. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because central nervous system (CNS) adverse effects may be exaggerated in older women.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p536">Ch 36 p. 536</a>; ACOG 2021; NAMS 2020; Davis et al. 2019 (Global Consensus on testosterone); FDA labels (ospemifene, prasterone, flibanserin, bremelanotide)</p>
+<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p534">Ch 36 pp. 534</a>, <a href="?chapter=36#p536">536</a>; NICE NG23 2024 (vaginal estrogen after breast cancer); ACOG 2021; NAMS 2020; Davis et al. 2019 (Global Consensus on testosterone); FDA labels (ospemifene, prasterone, flibanserin, bremelanotide)</p>
 
 ## Book quirks
 
@@ -249,7 +251,7 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 | Number | What it means | Asked? |
 |---|---|---|
-| ~1/3 in first 5 years | Rapid postmenopausal skin collagen loss (Kamp 2022) | 2021 |
+| ~1/3 in first 5 years | Rapid postmenopausal skin collagen loss | 2021 |
 | ~2.1%/year over 15 years | Ongoing postmenopausal skin collagen decline | 2021 |
 | ~51 years | Median age at natural menopause | — |
 | Within 1 week | Resuming sexual activity after uncomplicated acute myocardial infarction | — |

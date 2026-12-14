@@ -466,7 +466,7 @@
             "items": [
               "Half healthy: of the 20 to 23 years left at 65, only about 11 are healthy, and women have fewer healthy years than men despite living longer (11.0 vs 11.7, 2025).",
               "Walking or stair difficulty roughly doubles from ages 65–74 to 75+; long-term care benefit recipients more than doubled after the 2018 reform, to about 392,000 at end-2025.",
-              "Heavy on wards: about 13% of the population but almost 40% of general admissions, most often to internal medicine; trap: in Israel cancer, not heart disease as in the book, leads causes of death at 65+."
+              "Heavy on wards: about 13% of the population but almost 40% of general admissions, most often to internal medicine; trap: in Israel cancer, not heart disease, leads causes of death at 65+."
             ]
           }
         ],
@@ -1152,11 +1152,11 @@
             "title": "",
             "items": [
               "Weigh every visit; measure height once.",
-              "Meals, not blood: in hospital, use nurses' daily percentage eaten; albumin (half-life 18 days) is slow and falls with inflammation, prealbumin (2 days) may track response."
+              "Meals, not blood: in hospital, use nurses' daily percentage eaten; albumin (half-life 18 days) is slow and falls with inflammation, prealbumin (2 days) may track response; neither diagnoses malnutrition."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 8, p119–120",
+        "source": "Hazzard 8e, Chapter 8, p119–120; Harrison 22e, pp. 2617–2618",
         "tested": [],
         "revisionGroup": "Sensory and nutrition screens"
       },
@@ -1190,7 +1190,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 8, Table 8-3, p120–121; CDC STEADI TUG sheet, 2017; World Falls Guidelines, 2022",
+        "source": "Hazzard 8e, Chapter 8, Table 8-3, p120–121; World Falls Guidelines, 2022",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -2875,7 +2875,7 @@
           {
             "title": "",
             "items": [
-              "Assess medically within 72 hours (up to 1 week per table), follow monthly for 90 days, and plan care within 2 weeks then quarterly.",
+              "Assess medically within 72 hours (up to 1 week), follow monthly for 90 days, and plan care within 2 weeks then quarterly.",
               "Onsite acute evaluation by a physician, nurse practitioner, or physician assistant beats phone calls; infection, dehydration, and adverse drug effects top the differential.",
               "Send the clinical face sheet on transfer, write subjective, objective, assessment, and plan (SOAP) notes, and engage direct-care staff in continuous quality improvement."
             ]
@@ -2898,7 +2898,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p228, p231–232 (screening, health maintenance, and preventive practices table); Chapter 47, p715–716; Patel et al., 2022 CAUTI update (PMC11287483); Harrison 22e, pp1090–1092, 3882; Dooling et al., 2018 / 2024 RZV guidance; Israel MoH Pneumococcal Guide (May 2025); Sterling et al., 2020 (PMC7041302)",
+        "source": "Hazzard 8e, p228, p231–232 (screening, health maintenance, and preventive practices table); Chapter 47, p715–716; European Association of Urology urological infections guideline 2026; Harrison 22e, pp1090–1092, 3882; Dooling et al., 2018 / 2024 RZV guidance; Israel MoH Pneumococcal Guide (May 2025); Sterling et al., 2020 (PMC7041302)",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -4131,13 +4131,13 @@
           {
             "title": "",
             "items": [
-              "Limits shrank: healthy older adults on no medications, ≤3 drinks a day and ≤7 a week; then ≤2 (men) and ≤1 (women) for all adults; the 2025–2030 US guidance simply says less.",
+              "Limits shrank: healthy older adults on no medications, ≤3 drinks a day and ≤7 a week; then ≤2 (men) and ≤1 (women) for all adults; Israel's Ministry of Health now advises older adults to avoid alcohol.",
               "Zero if driving, on interacting drugs, with a contraindicating illness, in recovery, or unable to control intake.",
               "Prescription misuse in older adults: more often from their own physicians than in younger adults, and mostly unintentional (overprescription, dosing errors, mix-ups)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p317–319; Dietary Guidelines for Americans 2025–2030",
+        "source": "Hazzard 8e, p317–319; Israel Ministry of Health, 2026",
         "revisionGroup": "Spectrum of unhealthy substance use and epidemiology"
       },
       {
@@ -4167,7 +4167,7 @@
             "items": [
               "Exam 2026: alert 90-year-old on venlafaxine, mirtazapine, quetiapine and scheduled clonazepam: clonazepam goes first; intact cognition does not excuse a benzodiazepine (American Geriatrics Society Beers 2023).",
               "Beers exceptions: seizures, rapid eye movement sleep behavior disorder, benzodiazepine or alcohol withdrawal, severe generalized anxiety, periprocedural anesthesia; quetiapine is allowed as an adjunct in major depression.",
-              "Dependence is not addiction: regular use can cause physical dependence without a substance use disorder, so taper, never stop abruptly (ASAM 2025)."
+              "Dependence is not addiction: regular use can cause physical dependence without a substance use disorder, so taper, never stop abruptly."
             ]
           }
         ],
@@ -4224,7 +4224,7 @@
             "items": [
               "Screening, Brief Intervention, and Referral to Treatment (SBIRT): brief interventions (15 minutes to four 1-hour sessions) suit use without a disorder; a suspected disorder means referral.",
               "Cognitive-behavioral therapy (CBT) for older adults: notes, slower pace, summaries; motivational interviewing is harder when drinking is \"one last pleasure\".",
-              "Older adult in alcohol or benzodiazepine withdrawal: inpatient or closely monitored care. Alcohol withdrawal (Harrison 22e): starts in 5–10 hours, peaks on days 2–3; benzodiazepines plus thiamine, no antipsychotics (seizures)."
+              "Older adult in alcohol or benzodiazepine withdrawal: inpatient or closely monitored care. Alcohol withdrawal: starts in 5–10 hours, peaks on days 2–3; benzodiazepines plus thiamine, no antipsychotics (seizures)."
             ]
           }
         ],
@@ -6090,7 +6090,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 31-7, pp448–449; Harrison 22e, p296; 2026 AHA/ASA Adult Stroke Rehabilitation Guideline; Canadian Stroke Best Practice Recommendations 2019",
+        "source": "Hazzard 8e, Table 31-7, pp448–449; Harrison 22e, p296",
         "revisionGroup": "Assessment"
       },
       {
@@ -6514,7 +6514,7 @@
             "items": [
               "Chin-tucking to look over the reading segment worsens postural sway.",
               "Fall-prone? Ask the eye specialist about separate near and distance glasses.",
-              "Trial trap: distance-only glasses helped only regular outdoor walkers and raised outdoor falls in people who rarely go out (Haran 2010)."
+              "Trial trap: distance-only glasses helped only regular outdoor walkers and raised outdoor falls in people who rarely go out."
             ]
           }
         ],
@@ -6792,7 +6792,7 @@
           {
             "title": "",
             "items": [
-              "Check the denominator: partnered women stay active, but overall rates fall because partners die first (Israel: about 70% of women aged ≥85 are widowed, Central Bureau of Statistics, end-2024).",
+              "Check the denominator: partnered women stay active, but overall rates fall because partners die first (Israel: about 70% of women aged ≥85 are widowed).",
               "Viral sexually transmitted infections (herpes simplex virus 2, human papillomavirus, human immunodeficiency virus [HIV]) outnumber bacterial ones; atrophic mucosa tears, easing HIV entry.",
               "Skip spermicide condoms after menopause (shorter shelf-life; linked to urinary tract infection in younger women); barriers are single-use."
             ]
@@ -6888,13 +6888,13 @@
             "title": "",
             "items": [
               "Interview her alone first; the partner only with her permission.",
-              "The Derogatis distress scale is not validated in older women; the book recommends Patient-Reported Outcomes Measurement Information System (PROMIS) measures.",
+              "The Derogatis distress scale is not validated in older women; use Patient-Reported Outcomes Measurement Information System (PROMIS) measures.",
               "Orgasmic disorder: masturbation instruction ('sexual skills training'), mindful that women aged ≥75 often report little experience.",
-              "Vaginal lasers: not approved for vulvovaginal atrophy; 2018 US Food and Drug Administration injury warning."
+              "Vaginal lasers: not approved for vulvovaginal atrophy and offered only inside a randomized trial; a 2018 warning reported injuries."
             ]
           }
         ],
-        "source": "Hazzard 8e, p521–523; North American Menopause Society 2020",
+        "source": "Hazzard 8e, p521–523; North American Menopause Society 2020; NICE NG23 2024",
         "revisionGroup": "Clinical evaluation and tailored management"
       },
       {
@@ -6907,7 +6907,7 @@
             "items": [
               "Low-dose vaginal estrogen needs no routine progestogen, but any postmenopausal bleeding needs evaluation (endometrial trials go only to 1 year).",
               "Breast cancer history: nonhormonal first; avoid ospemifene; prasterone is unstudied.",
-              "Hazzard's three approved options for postmenopausal dysfunction: conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
+              "Three approved options for postmenopausal sexual dysfunction: conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
               "Testosterone: off-label; its only evidence-based female use is postmenopausal hypoactive sexual desire disorder; rare irreversible voice deepening and facial hair."
             ]
           }
@@ -7454,13 +7454,13 @@
           {
             "title": "",
             "items": [
-              "All alpha-blockers relieve symptoms equally, yet none shrinks the gland or prevents retention, and they do little for nocturia.",
+              "All alpha-blockers relieve symptoms equally, yet none shrinks the gland or prevents retention, and they do little for nocturia. Started during acute retention, one improves the chance of voiding once the catheter is removed.",
               "Prefer selective agents (tamsulosin, silodosin, alfuzosin within an hour of a meal) over terazosin or doxazosin to limit hypotension; avoid as first-line antihypertensives.",
               "Tamsulosin risks retrograde ejaculation and cataract floppy iris even months after stopping; any alpha-blocker plus phosphodiesterase type five inhibitors risks dangerous hypotension."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–566; Flomax and Uroxatral labels, 2024; EAU male LUTS guideline, 2026",
+        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–566; Flomax and Uroxatral labels, 2024; EAU male LUTS guideline, 2026; Fisher et al., Cochrane review, 2014",
         "tested": [],
         "revisionGroup": "Assessment and management points"
       },
@@ -11560,7 +11560,7 @@
             "items": [
               "Trajectories may beat snapshots: visit-to-visit blood pressure swings at ages 70 to 75 appear to outpredict stable moderate hypertension.",
               "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia; the Aβ42/Aβ40 ratio resolves it.",
-              "CSF phosphorylated tau is quite specific for Alzheimer disease; total tau only grades neurodegeneration; blood markers rank low in Hazzard."
+              "CSF phosphorylated tau is quite specific for Alzheimer disease; total tau only grades neurodegeneration; blood markers have low predicting power."
             ]
           }
         ],
@@ -14074,11 +14074,11 @@
             "items": [
               "Start with psychotherapy (fear of falling needs exercise and fall precautions) and deprescribe aggravating drugs like oxybutynin before adding anxiolytics.",
               "Selective serotonin or serotonin-norepinephrine reuptake inhibitors lead pharmacotherapy (2020 exam: citalopram, not donepezil, oxazepam or quetiapine, for anxiety in mild dementia); monitor sodium.",
-              "Buspirone is no rescue drug; use tricyclic antidepressants (cardiotoxic, anticholinergic) and benzodiazepines (falls, cognition, dependence) only with great caution."
+              "Buspirone is no rescue drug; avoid tricyclic antidepressants (cardiotoxic, anticholinergic) and benzodiazepines (falls, cognition, dependence)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1033–1034; Ch. 60, p. 929",
+        "source": "Hazzard 8e, Chapter 66, pp. 1033–1034; Ch. 60, p. 929; AGS Beers Criteria, 2023",
         "tested": [
           {
             "sitting": "2020",
@@ -14098,11 +14098,11 @@
             "items": [
               "Chronic insomnia needs cognitive behavioral therapy first; Z-drugs carry fall and cognitive risks, and antihistamines lack evidence.",
               "Sleep apnea may present with nocturia, confusion, or falls without obesity; confirm by polysomnography and treat with continuous positive airway pressure.",
-              "Trap: Hazzard prefers dopamine agonists for restless legs (newer guidance differs; see Summary); rapid eye movement sleep behavior disorder heralds synucleinopathies and needs video polysomnography."
+              "Trap: dopamine agonists are the textbook choice for restless legs, but current practice starts with gabapentinoids and iron; rapid eye movement sleep behavior disorder heralds synucleinopathies and needs video polysomnography."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1034–1036",
+        "source": "Hazzard 8e, Chapter 66, pp. 1034–1036; AASM guideline, 2025",
         "tested": [],
         "revisionGroup": "Anxiety & sleep"
       },

@@ -202,6 +202,8 @@ Around 70% of prostatic α1 receptors are the α1A subtype. Tamsulosin and silod
 
 Start at minimal doses at bedtime, and avoid using them as first-line antihypertensives. Expect 10%–15% trial withdrawal, and even higher rates in routine practice. Silodosin (34-hour half-life) and tamsulosin (15-hour half-life) may permit off-label less-than-daily dosing in frail men.
 
+Acute urinary retention needs urgent catheterization. Starting alfuzosin, tamsulosin, or silodosin before the catheter comes out makes a **trial without catheter** more likely to succeed. In randomized trials, 60% of men on an α1-blocker voided after catheter removal, versus 38% on placebo.
+
 All α1-blockers, especially tamsulosin, can cause **intraoperative floppy iris syndrome (IFIS)**. Stopping the drug does not reliably remove this risk. Alert the cataract surgeon to any current or prior exposure.
 
 > Current practice (not the book): Avoid starting an α1-blocker before scheduled cataract surgery, and tell the ophthalmologist about α1-blocker use — EAU male LUTS guideline, 2026.
@@ -236,7 +238,7 @@ Trials of saw palmetto show no consistent advantage over placebo for moderate-to
 
 > Current practice (not the book): Hexane-extracted *Serenoa repens* (saw palmetto) may be offered with modest benefit to men avoiding sexual side effects. Intraprostatic injections are not offered — EAU male LUTS guideline, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a>; not the book: Flomax label, 2024 (α1A share); Proscar label, 2026 (enzyme type, PLESS rates, PSA rebaseline, prevention); Cialis label, 2026 (nitrates); EAU male LUTS guideline, 2026 (40 mL cutoff, peak flow)</p>
+<p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a>; Flomax label, 2024 (α1A share); Proscar label, 2026 (enzyme type, PLESS rates, PSA rebaseline, prevention); Cialis label, 2026 (nitrates); EAU male LUTS guideline, 2026 (40 mL cutoff, peak flow, acute retention); <a href="https://pubmed.ncbi.nlm.nih.gov/24913721/">Fisher et al. Cochrane 2014</a> (trial without catheter)</p>
 
 ## Surgical options and their trade-offs
 
@@ -263,7 +265,7 @@ Transurethral needle ablation gave less durable relief than TURP, while microwav
 
 Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, clinical trials have not proved prevention.
 
-> Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. Current guidelines dropped needle ablation and microwave thermotherapy — EAU male LUTS guideline, 2026; AUA guideline amendment, 2023.
+> Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. Current guidelines dropped needle ablation and microwave thermotherapy — EAU male LUTS guideline, 2026.
 
 <p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a></p>
 
@@ -393,7 +395,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 <details class="study-self-check" data-check-key="38s:13"><summary>How is nocturnal polyuria defined in older adults, and what non-prostate causes must be evaluated before escalating BPH therapy?</summary>
 
-<strong>≥33% (EAU >33%) of 24-hour urine during sleep</strong> (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (<a href="?chapter=38#p561">pp. 561–563</a>)
+<strong>&gt;33% of 24-hour urine during sleep</strong> (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (<a href="?chapter=38#p561">pp. 561–563</a>)
 
 </details>
 

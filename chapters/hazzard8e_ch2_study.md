@@ -106,7 +106,7 @@ Leading outpatient diagnoses (Table 2-5):
 
 Heart disease is the leading cause of hospitalization at age 65+, and heart failure is its largest subtype because it recurs (Table 2-6). Cerebrovascular disease, pneumonia, cancer, fractures, osteoarthritis, septicemia and urinary tract infection follow.
 
-Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. **Cardiovascular disease (CVD)** rises sharply with age. Coronary heart disease (CHD) shows the steepest rise of the three in both sexes. Most cancers rise with age, though four common tumors plateau or decline in the oldest-old:
+Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. **Cardiovascular disease (CVD)** rises sharply with age. Coronary heart disease (CHD) rises more steeply than heart failure or stroke in both sexes. Most cancers rise with age, though four common tumors plateau or decline in the oldest-old:
 - Prostate cancer
 - Breast cancer
 - Uterine cancer
@@ -250,10 +250,10 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 | קופת חולים (נובמבר 2024) | שיעור בני 65+ בקופה | חלקה מכלל בני 65+ בישראל |
 | --- | --- | --- |
-| שירותי בריאות כללית | 14.4% (14% באינפוגרפיקה) | 55.5% מבני 65+ (ו־62.0% מבני 85+) |
-| מכבי שירותי בריאות | 12.9% (13% באינפוגרפיקה) | 26.9% מבני 65+ |
-| קופת חולים מאוחדת | 9.9% (10% באינפוגרפיקה) | 10.5% מבני 65+ |
-| קופת חולים לאומית | 12.3% (12% באינפוגרפיקה) | 7.1% מבני 65+ |
+| שירותי בריאות כללית | 14.4% | 55.5% מבני 65+ (ו־62.0% מבני 85+) |
+| מכבי שירותי בריאות | 12.9% | 26.9% מבני 65+ |
+| קופת חולים מאוחדת | 9.9% | 10.5% מבני 65+ |
+| קופת חולים לאומית | 12.3% | 7.1% מבני 65+ |
 
 <p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 37, 133–135)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 4.5–4.7)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026 (גמלת סיעוד)</a></p>
 

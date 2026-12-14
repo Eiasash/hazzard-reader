@@ -108,7 +108,7 @@ Supporters must hold documented meetings at least monthly (or as the court order
 
 ## Neurocognitive processes, assessment tools, and voluntarism
 
-Decisional incapacity is common and frequently overlooked. In one systematic review (Sessums et al., JAMA 2011), it affected **26%** of medical inpatients (95% confidence interval, 18%–35%). By contrast, only 2.8% of healthy older controls are affected (95% CI, 1.7%–3.9%). Clinicians recognize only 42% of cases (95% CI, 30%–53%).
+Decisional incapacity is common and frequently overlooked. In one systematic review, it affected **26%** of medical inpatients (95% confidence interval, 18%–35%). By contrast, only 2.8% of healthy older controls are affected (95% CI, 1.7%–3.9%). Clinicians recognize only 42% of cases (95% CI, 30%–53%).
 
 Clinicians evaluate decision making by testing cognitive dysfunction and directly observing the decision process. Three critical cortical functions support, but never substitute for, the four capacity elements. Immediate memory holds new facts over seconds, such as repeating three named words. Language comprehension predicts understanding, whereas expressive lesions cause paraphasic errors that misrepresent intent.
 
@@ -120,7 +120,7 @@ Clinicians evaluate decision making by testing cognitive dysfunction and directl
 
 ### Cognitive screens and structured capacity tools
 
-Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Hazzard recommends screens like the St Louis University Mental Status (SLUMS) examination or Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases. Hazzard names no structured capacity instrument: the table below comes from Sessums et al. (JAMA 2011), Grisso et al. (Psychiatric Services 1997) and Drane (JAMA 1984).
+Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Useful screens include the St Louis University Mental Status (SLUMS) examination and the Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases.
 
 **Capacity assessment instruments, accuracy, and bedside interpretation**
 
@@ -138,7 +138,7 @@ Brief cognitive screens trigger deeper evaluation, and item-level deficits help 
 - **Structured bedside tools:** ACE (LR+ 8.5, LR− 0.21) is the best-supported brief tool; MacCAT-T and CCTI are thorough but longer for acutely ill older adults.
 - **Sliding-scale rule:** apply Drane's three-level scale — higher-risk choices require a stricter capacity threshold, and no single cognitive score determines capacity.
 
-> Current practice (not the book): The MMSE is useful only at extreme scores, and the ACE is the best available bedside instrument; Drane's sliding scale makes the standard stricter as the decision's risk rises — Sessums et al., JAMA, 2011; Drane, JAMA, 1984.
+> Current practice (not the book): The MMSE is useful only at extreme scores, and the ACE is the best available bedside instrument; Drane's sliding scale makes the standard stricter as the decision's risk rises — Sessums, JAMA, 2011; Drane, JAMA, 1984.
 
 ### Voluntarism and the interaction context
 
@@ -157,7 +157,7 @@ Clinicians themselves can exert subtle or blatant coercion. Narrative ethics hel
 - Provider competence
 - Communication quality
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; not the book: Sessums et al., JAMA 2011; Grisso et al., Psychiatr Serv 1997; Drane, JAMA 1984 (abstracts).</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Sessums et al., JAMA 2011 (incapacity rates, capacity tools); Grisso et al., Psychiatr Serv 1997; Drane, JAMA 1984.</p>
 
 ## Task-specific capacities: medical decisions, self-care, and finances
 

@@ -46,9 +46,9 @@ no: Long-stay care: if life-limiting illness (time to benefit exceeds life expec
 
 ### Israeli long-term care scale and functional classification
 
-In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing (Central Bureau of Statistics, 2026). Nationally, 95% of older Israelis needing long-term care receive it at home (State Comptroller, 2026).
+In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing. Nationally, 95% of older Israelis needing long-term care receive it at home.
 
-Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents (Myers-JDC-Brookdale yearbook, 2025). Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
+Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents. Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
 
 **Israeli nursing home resident categories and defining criteria**
 
@@ -69,7 +69,7 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 - **Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
 - **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>; Central Bureau of Statistics 2026 (institution residents); State Comptroller 2026 (care at home); Myers-JDC-Brookdale yearbook 2025 (beds).</p>
 
 ## Clinical aspects of nursing home care
 
@@ -125,7 +125,7 @@ On admission, the team helps the resident or surrogate define the overall care g
 **Timeline — nursing home admission and ongoing assessment schedule (p. 225–226)**
 
 ```flow
-Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (table: up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
+Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
 ```
 
 ### Acute changes, daily care, and review schedule
@@ -175,7 +175,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 | Screening or monitoring area | Recommended schedule | Clinical action or threshold |
 |---|---|---|
 | **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | Persistent weight loss prompts workup; more frequent podiatry in diabetes or peripheral vascular disease (`PVD`); labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid |
-| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally); booster testing recommended for residents | Selected high-risk skin-test converters receive isoniazid prophylaxis (below) |
+| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally); booster testing recommended for residents | Exclude active TB first; selected high-risk skin-test converters then receive isoniazid prophylaxis (below) |
 | **Diabetes mellitus** | Fasting/postprandial glucose every 1–2 months when stable; glycosylated hemoglobin (`HbA1c`) every 4–6 months | **Avoid sliding-scale insulin** and excessive glucometer checks in stable residents |
 | **Diuretics or renal insufficiency** | Electrolytes, blood urea nitrogen (`BUN`), and creatinine every 2–3 months | High risk for dehydration, azotemia, hyponatremia, and hypokalemia |
 | **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | **Stop iron and erythropoietin** once hemoglobin stabilizes |
@@ -202,9 +202,9 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 
 When neurogenic bladder after paraplegia prevents emptying, **intermittent straight catheterization** lowers symptomatic urinary tract infection (`UTI`) risk. Perform it 2 to 4 or more times daily, keeping residual urine below 300 to 400 mL. Clean technique suffices at home and outperforms chronic indwelling drainage.
 
-Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
+Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care. Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
 
-> Current practice (not the book): Consider external collection devices before indwelling catheters, and remove catheters promptly once indications resolve. For catheters in place over 7 days, consider replacement before collecting a fresh urine specimen — SHEA/IDSA/APIC catheter-associated urinary tract infection prevention update, 2022.
+> Current practice (not the book): Keep catheter time as short as possible. If a catheter-associated infection is suspected, remove or replace the catheter, especially one in place over 7 days. Take the urine culture from the new catheter before starting antibiotics, but do not let the change delay treatment — European Association of Urology urological infections guideline, 2026; National Institute for Health and Care Excellence (NICE) guideline NG113, 2018.
 
 Ongoing physical and environmental safety measures complete daily prevention. Staff integrate these steps into routine care plans:
 
@@ -229,7 +229,7 @@ Recurring adverse events stem from flawed processes rather than individual carel
 
 Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They inspect handoff failures such as delayed medication reconciliation. Administrators and clinical leaders provide dedicated support to verify harm reduction.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a></p>
+<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Harrison 22e, p. 1403 (excluding active tuberculosis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
 
 ## Post-acute care and the hospital interface
@@ -272,7 +272,7 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 - **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
 - **Exam trap:** fever is often absent (next line) — do not wait for a temperature >38.1°C when mental status, SpO₂, or oral intake worsens.
 
-> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection. Infectious Diseases Society of America (`IDSA`) defines fever as single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — IDSA long-term care fever guideline, 2009; revised McGeer criteria, 2012.
+> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection. In long-term care, fever means a single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — European Centre for Disease Prevention and Control long-term care survey protocol, 2016.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the face sheet and acute summary, then reconcile all changes upon return.
 
@@ -386,7 +386,7 @@ Under Procedure 0.4.4, the **HMO** finances five domains for nursing and cogniti
 
 Facility doctors act like primary-care physicians without extra pre-authorization beyond community rules. Disputes escalate via the HMO coordinating clinic to the MoH Geriatrics Division or District Geriatrician.
 
-<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>; High et al., Clinical Infectious Diseases, 2009 (absent fever).</p>
 
 ## Ethical issues and outbreak preparedness
 
@@ -430,7 +430,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
 | 24 h/day safety supervision | Ambulatory dementia criterion for cognitively frail (תשוש נפש) | 2022, 2020 |
 | First 1–2 months | High-frequency window for adverse events after admission | — |
-| Within 72 h (table: 72 h–1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
+| Within 72 h (up to 1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
 | Monthly × 90 d, then every 1–2 mo | Periodic medical visits; major reassessment annually | — |
 | Within 1–2 wk, then every 3 mo | Interdisciplinary care-plan meeting and quarterly updates | — |
 | Monthly weight/vitals; annual exam | Long-stay vision, hearing, dental, podiatry, tuberculosis screening | — |
@@ -447,7 +447,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
 | White blood cells (WBC) >14,000/µL; neutrophils >90% | INTERACT complete blood count threshold for immediate clinician notification | — |
 | Vitals every 4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
-| ≥14 days (early coronavirus disease 2019 [COVID-19] pandemic) | Book-era nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
+| ≥14 days (early coronavirus disease 2019 [COVID-19] pandemic) | Nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

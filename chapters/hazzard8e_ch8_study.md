@@ -49,7 +49,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ### Preventive screening and life expectancy
 
-**Weigh life expectancy against time to benefit before screening.** Guidelines cited in Hazzard recommend screening everyone older than 65 for diabetes with fasting plasma glucose or hemoglobin A1c (HbA1c) (<a href="?chapter=99#p1561">p1561</a>). Breast and colorectal screening may be most appropriate above 10 years of expected survival (<a href="?chapter=11#p161">p161</a>). Modeling suggests biennial mammography stays cost-effective at a life expectancy of 9.5 years or more (<a href="?chapter=11#p161">p161</a>).
+**Weigh life expectancy against time to benefit before screening.** Guidelines recommend screening everyone older than 65 for diabetes with fasting plasma glucose or hemoglobin A1c (HbA1c) (<a href="?chapter=99#p1561">p1561</a>). Breast and colorectal screening may be most appropriate above 10 years of expected survival (<a href="?chapter=11#p161">p161</a>). Modeling suggests biennial mammography stays cost-effective at a life expectancy of 9.5 years or more (<a href="?chapter=11#p161">p161</a>).
 
 <p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=99#p1561">p. 1561</a></p>
 
@@ -65,7 +65,9 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition is associated with higher mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
 
-**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Hazzard notes albumin (half-life about 18 days) may reflect baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation, stress, trauma or surgery can lower albumin acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
+**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Serum albumin (half-life about 18 days) may give an idea of baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation, stress, trauma or surgery can lower albumin acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
+
+> Current practice (not the book): Do not use albumin or prealbumin to diagnose malnutrition. Both are negative acute-phase reactants: inflammation, injury or illness lowers them, and they have poor sensitivity and specificity for malnutrition — Harrison's Principles of Internal Medicine, 22nd ed., 2025, pp. 2617–2618.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a></p>
 
@@ -128,7 +130,7 @@ Reach ≤15 cm | 4.0 | p. 121
 Unable to reach | 8.1 | p. 121
 ```
 
-> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence — Montero-Odasso et al., World Falls Guidelines, *Age and Ageing*, 2022.
+> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence — World Falls Guidelines, 2022.
 
 ### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
@@ -138,7 +140,7 @@ Unable to reach | 8.1 | p. 121
 
 **Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
@@ -147,7 +149,7 @@ Unable to reach | 8.1 | p. 121
 
 **Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit. The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications.
 
-> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia — O'Mahony et al., STOPP/START version 3, 2023; AGS Beers Criteria, 2023.
+> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia — STOPP/START version 3, 2023; AGS Beers Criteria, 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
@@ -237,7 +239,7 @@ Unable to reach | 8.1 | p. 121
 | 1–3 | Very fit to managing well | 1: robust, exercises regularly; 2: fit, occasionally active; 3: controlled illness, limited to ordinary walking |
 | 4 | Living with very mild frailty | Not dependent for daily help, but symptoms limit activity; often feels "slowed up" or tired |
 | 5 | Mild frailty | Needs help with higher-order tasks (finances, transport, heavy housework); progressive limits in shopping, solo walking, meals, medicines |
-| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and minimal dressing assistance |
+| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and may need minimal dressing assistance |
 | 7 | Severe frailty | Completely dependent for personal care (physical or cognitive), yet stable without high 6-month mortality risk |
 | 8 | Very severe frailty | Completely dependent and approaching end of life; typically cannot recover even from minor illness |
 | 9 | Terminally ill | Expected survival under 6 months in someone not otherwise living with severe frailty |
@@ -245,7 +247,7 @@ Unable to reach | 8.1 | p. 121
 **How to read the Clinical Frailty Scale (CFS 1–9)**
 
 - **1–3 (fit to managing well) vs 4 (very mild frailty):** 1–3 are active or controlled; 4 is still independent for daily help but feels slowed up or symptom-limited.
-- **5 (mild) vs 6 (moderate):** 5 needs help with high-order IADLs (finances, transport, heavy housework); 6 needs help with all outside tasks, housekeeping, bathing, and minimal dressing (ADLs begin).
+- **5 (mild) vs 6 (moderate):** 5 needs help with high-order IADLs (finances, transport, heavy housework); 6 needs help with all outside tasks, housekeeping, and bathing, and may need minimal dressing help (ADLs begin).
 - **7–9 (severe to terminal):** 7 is completely dependent for personal care yet stable (<6-month death not imminent), 8 cannot recover even from minor illness, and 9 has <6-month survival without severe frailty.
 - **Exam trap:** age is not a CFS criterion, living alone does not rule out dependence, and walking slowly with a walker can still be independent.
 
@@ -273,7 +275,7 @@ Unable to reach | 8.1 | p. 121
 - **Objective vs self-report items:** weakness (grip strength by sex/BMI) and slowness (4.6-m walk ≥6 or ≥7 s by height/sex) require measurement; shrinking (>4.5 kg or 5%/yr, or BMI <19), exhaustion, and low kcal/wk capture weight, energy, and activity.
 - **Clinical trigger:** early weakness or slow gait prompts evaluation for underlying disease and intervention with strength, activity, and nutrition while the patient can still participate.
 
-**A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points; in the original study (Saliba 2001, not Hazzard), 3 or more carried 4.2 times the 2-year risk of death or functional decline.
+**A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points; in the original study, 3 or more carried 4.2 times the 2-year risk of death or functional decline.
 
 **VES-13 points come from age, health, physical tasks, and daily activities.** Points accumulate across three groups:
 
@@ -355,7 +357,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | Setting / model | Key outcomes | Notes |
 | --- | --- | --- |
 | Inpatient ACE / GEM units (29 trials) | More living at home at 3–12 months (relative risk [RR] 1.06); fewer in nursing homes (RR 0.80) | Little or no change in mortality or dependence |
-| Surgical / hip-fracture comanagement (8–12 trials) | Fewer discharged to higher care level (RR 0.71, Eamer Cochrane 2018); shorter stay, fewer complications | Mortality trend inconclusive; low-quality complication evidence |
+| Surgical / hip-fracture comanagement (8–12 trials) | Fewer discharged to higher care level (RR 0.71); shorter stay, fewer complications | Mortality trend inconclusive; low-quality complication evidence |
 | Posthospital & emergency department (ED) transitions | Lower readmissions and repeat ED visits | No clear 24-week gain in function or depression |
 | Outpatient CGA | Some gains in care quality and functional decline | No survival, hospitalization, or nursing-home benefit |
 | Preventive home visits (low-risk adults) | Reduced functional decline when clinical exam included; lower mortality at ages 73–78 | Aimed at primary/secondary prevention |
@@ -364,9 +366,9 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 **In oncology, chronological age does not reliably predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
 
-> Current practice (not the book): The American Society of Clinical Oncology recommends geriatric assessment for all patients over 65 with cancer to guide systemic therapy; in the GAP70+ trial (age 70 or older, advanced cancer), assessment-guided management cut grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls — Dale et al. 2023; Mohile et al. 2021.
+> Current practice (not the book): European and international oncology societies recommend geriatric assessment before cancer treatment, especially systemic treatment, at age 70 or older and from age 65 when possible; in the GAP70+ trial (age 70 or older, advanced cancer), assessment-guided management cut grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls — European medical oncology and international geriatric oncology societies (ESMO/SIOG) position paper, 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Eamer et al. Cochrane 2018</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Eamer et al. Cochrane 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al. 2021</a> (GAP70+)</p>
 
 ## Book quirks
 
@@ -383,7 +385,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| Clinical Frailty Scale (CFS) 6 | Moderate frailty: help with all outside activities, housekeeping and bathing | 2026 |
+| Clinical Frailty Scale (CFS) 6 | Moderate frailty: help with all outside activities, housekeeping and bathing; may need minimal help with dressing | 2026 |
 | ≥ 9.5 yr | Life expectancy keeping biennial mammography cost-effective (modeling; ch. 11) | 2024 |
 | > 10 yr | Life expectancy for which breast and colorectal screening may be most appropriate (ch. 11) | 2024 |
 | ≥ 65 yr | Age from which comprehensive geriatric assessment (CGA) identifies higher chemotherapy-toxicity risk (ch. 88) | 2022 |
@@ -393,10 +395,10 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | ≥ 5% / 30 d; ≥ 10% / 180 d | Nursing-home weight loss or gain triggering malnutrition evaluation | — |
 | ≥ 6 d/yr | Urinary leakage frequency screening positive for incontinence | — |
 | ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
-| > 12 sec | Timed Up and Go cutoff for further evaluation (Table 8-3 and World Falls: > 15 sec) | — |
+| > 12 sec | Timed Up and Go cutoff for further evaluation (at > 15 sec: 88% sensitivity, 94% specificity) | — |
 | < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
-| < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 (James 2021, not Hazzard) | — |
-| ≥ 10 | Patient Health Questionnaire-9 (PHQ-9) cutoff: 88% sensitivity and specificity (book prints > 10) | — |
+| < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 | — |
+| ≥ 10 | Patient Health Questionnaire-9 (PHQ-9) cutoff: 88% sensitivity and specificity | — |
 | ≥ 6 | Cornell Scale depression cutoff in dementia | — |
 | ≥ 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
 | ≥ 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |

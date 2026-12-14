@@ -126,7 +126,9 @@ Several microglial gene variants associate with neurodegenerative disease. Each 
 - **Parkinson disease:** `TLR2` and `LRRK2`
 - **Dementia with parkinsonism:** `CSF1R`
 
-These senescent-like microglia also appear to react to protein aggregates such as Aβ, NFTs, and α-synuclein.
+Senescent-like microglia also appear to react to protein aggregates such as Aβ, NFTs, and α-synuclein.
+
+> Current practice (not the book): Microglial activation does not justify broad anti-inflammatory prescribing. In trials, low-dose aspirin and other nonsteroidal anti-inflammatory drugs (NSAIDs) did not prevent dementia and caused harm, including major bleeding with aspirin — Jordan et al., Cochrane, 2020.
 
 <p class="section-sources">Sources: <a href="?chapter=56#p837">Hazzard p. 837–840</a></p>
 
@@ -169,7 +171,7 @@ These currents also amplify slow calcium-activated potassium AHPs. Neurons there
 
 Basal forebrain cholinergic neurons innervating the neocortex and hippocampus drive learning and memory. Normal aging may impair choline transport and acetylcholine synthesis and release. It may also weaken muscarinic coupling to guanosine triphosphate (GTP)-binding proteins.
 
-**AD causes far more severe cholinergic deficits** that differ qualitatively from normal aging. Particularly striking is the reduced ability of muscarinic agonists to activate GTP-binding proteins in cortical neurons. Membrane lipid peroxidation from Aβ, Fe²⁺, and 4-hydroxynonenal can also disrupt muscarinic coupling to Gq11.
+**AD causes far more severe cholinergic deficits** that differ qualitatively from normal aging. Particularly striking is the reduced ability of muscarinic agonists to activate GTP-binding proteins in cortical neurons. Neurons of the **nucleus basalis of Meynert** degenerate, so cortical **acetylcholine** and its synthetic enzyme, **choline acetyltransferase**, fall. Cholinesterase inhibitors treat this deficit by raising synaptic acetylcholine. Membrane lipid peroxidation from Aβ, Fe²⁺, and 4-hydroxynonenal can also disrupt muscarinic coupling to Gq11.
 
 **Striatal dopaminergic transmission declines prominently** both presynaptically and postsynaptically in normal aging. Striatal dopamine, dopamine transporters, and D2 receptor-binding sites fall alongside receptor coupling to GTP-binding proteins. The role of oxidative stress in normal dopaminergic aging remains unestablished.
 
@@ -183,7 +185,7 @@ Noradrenergic locus caeruleus and serotonergic raphe neurons project broadly acr
 
 Limited evidence suggests glutamate decarboxylase and γ-aminobutyric acid (GABA)-A binding sites decrease with age. In contrast, GABAergic interneurons, the primary inhibitory neurons, are typically spared in AD and other neurodegenerative disorders.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p842">Hazzard p. 842</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p842">Hazzard p. 842</a>; <a href="?chapter=59#p910">Ch. 59 p. 910</a> (cholinesterase inhibitors); Harrison 22e, p. 3479 (nucleus basalis of Meynert)</p>
 
 ## Neuroendocrine changes
 
@@ -263,7 +265,7 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 
 **Segmental progeroid syndromes, genes, inheritance, and lifespan**
 
-| Segmental progeroid syndrome | Gene & inheritance | Mean lifespan (Hazzard) & clinical note |
+| Segmental progeroid syndrome | Gene & inheritance | Mean lifespan & clinical note |
 | --- | --- | --- |
 | Werner syndrome | `WRN`, autosomal recessive | ~45 to 50 years |
 | Bloom syndrome | `BLM`, autosomal recessive | Unclear |
@@ -272,8 +274,8 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Cockayne syndrome | `ERCC8`, `ERCC6`; autosomal recessive | ~20 years |
 | Berardinelli–Seip syndrome | Autosomal recessive | ~40 years |
 | Trichothiodystrophy | Autosomal recessive | ~10 years |
-| Down syndrome | Trisomy 21 | ~60 years |
-| Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years printed (see note below) |
+| Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
+| Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years (see note below) |
 
 ```chart
 type: bar
@@ -286,7 +288,9 @@ Hutchinson-Gilford progeria (LMNA, approximately 10-15, up to) | 15 | p. 846
 Trichothiodystrophy (approximately) | 10 | p. 846
 ```
 
-In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Predisposition polymorphisms modify sporadic late-onset AD risk.
+> Current practice (not the book): In two large ataxia-telangiectasia cohorts, median survival was 19 and 25 years, with a wide range. Do not use the 45 to 50 years in the table for individual prognosis — *Archives of Disease in Childhood*, 2006.
+
+In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk.
 
 ### The brain as a regulator of lifespan
 
@@ -294,7 +298,7 @@ Animal models show that the nervous system actively regulates organismal lifespa
 
 Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO) adds 25% to 55% lifespan. Brain-specific insulin receptor substrate 2 (`IRS2`) disruption also extends lifespan. Neither finding supports GH manipulation in older humans.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; <a href="?chapter=59#p897">Ch. 59 p. 897</a> (familial AD share), <a href="?chapter=59#p900">p. 900</a> (Down syndrome and APP); Harrison 22e, p. 3479 (Down syndrome after age 40); <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al. 2006</a> (ataxia-telangiectasia survival)</p>
 
 ## Emerging areas: epigenetics and the glymphatic system
 
@@ -320,13 +324,13 @@ Deleting `AQP4` appears to impair Aβ clearance in mice, supporting this pathway
 
 Risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risks for AD, Parkinson disease, and stroke. <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
 
-- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. Outside the book, a randomized trial of 120 older adults (Erickson et al., *PNAS* 2011) found aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
+- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
 - **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity. They protect brain structure directly rather than merely relieving loneliness.
 - **Diet:** Modest calorie reduction and high fruit and vegetable intake, not high-protein diets, are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
 - **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
 - **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
 
-> Current practice (not the book): Intensive systolic blood pressure control may cut cognitive decline. The 2024 *Lancet* Commission lists 14 modifiable risk factors, adding high low-density lipoprotein (LDL) cholesterol and untreated vision loss — Williamson et al. (SPRINT MIND), *JAMA*, 2019; Livingston et al., *Lancet* Commission, 2024.
+> Current practice (not the book): Intensive systolic blood pressure control may cut cognitive decline. The 2024 *Lancet* Commission lists 14 modifiable risk factors, adding high low-density lipoprotein (LDL) cholesterol and untreated vision loss — SPRINT MIND trial, 2019; *Lancet* dementia commission, 2024.
 
 ### Calorie intake
 
@@ -346,7 +350,7 @@ Regular fruit and vegetable consumption correlates with lower neurodegenerative 
 
 Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836)</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (hippocampal volume trial); Williamson et al., <em>JAMA</em>, 2019 (SPRINT MIND); Livingston et al., <em>Lancet</em>, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Physical versus cognitive training
@@ -377,7 +381,7 @@ Clinical diagnostic criteria for AD have limited accuracy and weak autopsy corre
 
 **Alzheimer biomarkers, predictive power, and diagnostic specificity**
 
-| Biomarker | Book predicting power | Clinical performance & specificity |
+| Biomarker | Predicting power | Clinical performance & specificity |
 | --- | --- | --- |
 | Amyloid PET | High | Pairs with CSF markers to track progression |
 | CSF Aβ42 | High | Falls with plaque load, but also low in frontotemporal and Lewy body dementias |
@@ -385,12 +389,12 @@ Clinical diagnostic criteria for AD have limited accuracy and weak autopsy corre
 | CSF total tau | High | Tracks AD severity (released on neurodegeneration), but nonspecific |
 | CSF phosphorylated tau (phospho-tau) | High | Quite specific for AD; pairs with Aβ to detect prodromal AD |
 | CSF neurogranin & neurofilament light chain | Moderate | Cytosolic neurodegeneration markers rather than early toxicity |
-| Tau PET | Uncertain | See current practice update below |
-| Blood Aβ42, Aβ42/Aβ40, tau, neurofilament light chain | Low | Outperformed by CSF in the textbook table |
+| Tau PET | Uncertain | Predictive value not yet settled |
+| Blood Aβ42, Aβ42/Aβ40, tau, neurofilament light chain | Low | Outperformed by CSF |
 
 Each CSF analyte answers a distinct question, and no mechanism explains why CSF Aβ42 falls with plaque burden. Combining CSF Aβ and tau improves diagnosis even in **prodromal AD**. Pairing those CSF markers with amyloid PET reliably tracks disease progression. Among naturally secreted CSF neurotrophins, aging brings decreased BDNF and increased pro-NGF.
 
-> Current practice (not the book): The Alzheimer's Association 2025 guideline limits blood tests (plasma p-tau217, p-tau181, p-tau231 and Aβ42/Aβ40) to people with cognitive impairment in specialized memory care, not screening. Tests with ≥90% sensitivity and ≥75% specificity can triage; those reaching ≥90% for both can replace amyloid positron emission tomography (PET) or cerebrospinal fluid testing, but many commercial tests miss these thresholds — Palmqvist et al., *Alzheimer's & Dementia*, 2025.
+> Current practice (not the book): International guidance limits blood tests (plasma p-tau217, p-tau181, p-tau231 and Aβ42/Aβ40) to people with cognitive impairment in specialized memory care, not screening. Tests with ≥90% sensitivity and ≥75% specificity can triage; those reaching ≥90% for both can replace amyloid positron emission tomography (PET) or cerebrospinal fluid testing, but many commercial tests miss these thresholds — Alzheimer's Association guideline (Palmqvist et al.), *Alzheimer's & Dementia*, 2025.
 
 Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
 
@@ -410,7 +414,7 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 ## Book quirks
 
 - Hazzard Table 56-3 misspells Cockayne syndrome as "Cokayne" (p. 846).
-- Hazzard Table 56-3 lists mean survival in ataxia-telangiectasia as ~45 to 50 years, whereas clinical cohorts report median survival of 19 to 25 years with wide classic-versus-variant variation (p. 846).
+- Hazzard Table 56-3 lists mean survival in ataxia-telangiectasia as ~45 to 50 years, whereas two large clinical cohorts report median survival of 19 and 25 years, with a wide range (p. 846; Crawford et al., 2006).
 
 ## Key numbers
 
@@ -422,14 +426,16 @@ Pair CSF Aβ and tau with amyloid PET to track progression while remembering tot
 | 10%–15%/yr | Annual conversion rate from mild cognitive impairment to dementia | — |
 | MMSE 30 | Mini-Mental State Examination (MMSE) score of a healthy 80-year-old despite cortical atrophy on magnetic resonance imaging (MRI) | — |
 | ~60 yr | Down syndrome (trisomy 21) mean lifespan | — |
+| >40 yr | Age when Alzheimer disease pathology is consistently present in Down syndrome (extra amyloid precursor protein gene, `APP`) | — |
 | ~45–50 yr | Werner syndrome typical lifespan (WRN, autosomal recessive) | — |
 | ~40 yr | Berardinelli–Seip syndrome typical lifespan (autosomal recessive) | — |
 | ~20 yr | Cockayne syndrome typical lifespan (ERCC8/ERCC6, autosomal recessive) | — |
 | ~10–15 yr | Hutchinson–Gilford progeria typical lifespan (LMNA, autosomal dominant) | — |
 | ~10 yr | Trichothiodystrophy typical lifespan (autosomal recessive) | — |
+| +2% | Exercise reduces brain volume loss: in one trial, aerobic training grew the anterior hippocampus by 2%, reversing 1–2 yr of age-related loss | 2020 |
 | ~85%–90% | Mean cerebrospinal fluid (CSF) amyloid-β (Aβ) 42/40 ratio sensitivity and specificity for Alzheimer disease | — |
 
-<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a></p>
+<p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (+2%); Harrison 22e, p. 3479 (&gt;40 yr)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Test yourself
@@ -512,7 +518,7 @@ Past-exam questions linked to this chapter (1): [2020 Q53](?chapter=bank&q=mcq-b
 
 <details class="study-self-check" data-check-key="56s:13"><summary>Which brain-protective effects does the chapter attribute to physical exercise?</summary>
 
-<strong>Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis</strong>. (p. 848)
+<strong>Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis</strong>; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848; Erickson et al., 2011)
 
 </details>
 
