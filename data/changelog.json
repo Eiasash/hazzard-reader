@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v769",
+      "date": "2026-12-14",
+      "changes": [
+        "v769-Official-basic-track-and-practice-explanations-lane-hb"
+      ]
+    },
+    {
       "version": "v768",
       "date": "2026-12-14",
       "changes": [
