@@ -165,6 +165,7 @@ _INSPECT = r"""([view, retiredLabels]) => {
     }
   }
   check(document.documentElement.scrollWidth <= innerWidth + 1, 'LAYOUT horizontal overflow');
+  const split = HazzardRelease.version === 'v781';
   if (view === 'Home') {
     check(all('#appTabs [data-tab]').map(e => e.dataset.tab).join() === 'home,chapters,practice,tools',
           'ROUTES main navigation order');
@@ -172,8 +173,18 @@ _INSPECT = r"""([view, retiredLabels]) => {
           all('[data-pane=practice] [data-review-link]').length === 1 &&
           all('[data-review-link]').every(e => e.getAttribute('href') === '?chapter=bank&review=1&today=1'),
           'ROUTES Home and Practice must open the same Today set');
-    check(all('#desk .home-progress-card').length === 1 && all('#desk .home-ring').length === 1,
-          'ROUTES one progress card with one ring');
+    if (split) {
+      check(all('#desk .home-progress-card').length === 1 && all('#desk .home-ring').length === 1,
+            'ROUTES one progress card with one ring');
+    } else {
+      check(!all('#desk .home-progress-card,#desk .home-ring,#desk [data-practice-due],#desk [data-today-overdue]').length,
+            'ROUTES Home repeats progress or daily counts');
+    }
+  }
+  if (view === 'Progress' && !split) {
+    check(all('#statsViewport .home-progress-card').length === 1 && all('#statsViewport .home-ring').length === 1,
+          'ROUTES one progress card with one ring in Progress');
+    check(all('#weak-spots').length === 1 && !all('#stats-weak').length, 'ROUTES one topic list in Progress');
   }
   if (view === 'Practice') {
     const links = all('[data-pane=practice] a[href]').filter(visible);
@@ -182,7 +193,9 @@ _INSPECT = r"""([view, retiredLabels]) => {
     const sources = links.filter(e => new URL(e.href).searchParams.has('browse'));
     check(sameRow(sources) && sources.map(e => new URL(e.href).searchParams.get('kind')).join() === 'past,practice',
           'ROUTES two side-by-side question sources');
-    for (const route of ['?stats=1', '?stats=1#weak-spots', '?chapter=bank#saved', '?chapter=mock&n=20']) {
+    check(links.filter(e => new URL(e.href).searchParams.has('stats')).length === (split ? 2 : 1),
+          'ROUTES Progress and Weak spots share one Practice entry after v781');
+    for (const route of ['?stats=1', ...(split ? ['?stats=1#weak-spots'] : []), '?chapter=bank#saved', '?chapter=mock&n=20']) {
       check(links.filter(e => e.getAttribute('href') === route).length === 1, 'ROUTES one link to ' + route);
     }
   }
@@ -262,8 +275,9 @@ def _views(page, size):
     page.locator(f'#sizeChoices [data-size="{size}"]').click()
     if page.locator("html").get_attribute("data-text-size") != size:
         faults.append(f"CONTROLS could not select {size}")
-    visit("Home", "?home=1", "#desk .home-ring")
-    visit("Practice", "?practice=1", "#practiceWeakSpots")
+    visit("Home", "?home=1", "#desk [data-review-link]")
+    visit("Practice", "?practice=1", "#openStatistics")
+    visit("Progress", "?stats=1", "#stats-overview")
     visit("Saved", "?chapter=bank#changed", ".practice-empty")
     if page.evaluate("location.hash") != "#saved":
         faults.append("ROUTES legacy changed route must resolve to Saved")
