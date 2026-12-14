@@ -902,7 +902,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Estimated creatinine clearance equals 140 minus age times weight in kilograms divided by 72 times serum creatinine, multiplied by 0.85 in women.** Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss. With 140 minus 80 equals 60 for her age factor and 65 kg times 0.85, clearance at 1.5 falls to 0.8 divided by 1.5 equals 0.53 of baseline.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from a lower baseline than 0.8.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase. Dividing 3 by 5.5 equals 0.55, so clearance falls from an already low starting level.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
+    "explanation": "**Estimated creatinine clearance equals 140 minus age times weight in kilograms divided by 72 times serum creatinine, multiplied by 0.85 in women.** Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss. With 140 minus 80 equals 60 for her age factor and 65 kg times 0.85, clearance at 1.5 falls to 0.8 divided by 1.5 equals 0.53 of baseline.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from the lower baseline clearance present at a creatinine of 1.5 compared with 0.8.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase. Dividing 3 by 5.5 equals 0.55, so clearance falls from an already low starting level.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 73,
@@ -927,7 +927,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from a lower baseline than 0.8."
+          "body": ". בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from the lower baseline clearance present at a creatinine of 1.5 compared with 0.8."
         }
       ],
       [
@@ -107767,7 +107767,7 @@
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Systemic anti-inflammatory drugs, selective or nonselective, are avoided below a creatinine clearance of 30 mL/min because they can cause acute kidney injury. Acetaminophen replaces them for mild-to-moderate pain.**\n\n**A. Reduce ibuprofen to 200 mg three times daily with food.** At a clearance of 22 ibuprofen is avoided rather than reduced, and her creatinine has already risen on it.\n**B. Change ibuprofen to acetaminophen 1 g three times daily.** This removes the drug under which her creatinine rose, and 3 g a day of acetaminophen is within the 4 g maximum for mild-to-moderate pain.\n**C. Change ibuprofen to celecoxib 100 mg twice daily.** Celecoxib is also avoided below a clearance of 30, because selective drugs can cause acute kidney injury too.\n**D. Change ibuprofen to extended-release tramadol 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Celecoxib is tempting because it is gentler on the stomach, but at a clearance of 22 it is avoided because it can also cause acute kidney injury.\n\nKey note: Hazzard says celecoxib spares patients the organ toxicity of other anti-inflammatory drugs, whereas the Beers criteria and the Israeli prescribing information exclude it below a creatinine clearance of 30 mL/min.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1062–1063, Table 68-7; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 12, 14; Celcox physician leaflet, Israel, April 2022, section 4.3.",
+    "explanation": "**Systemic anti-inflammatory drugs, selective or nonselective, are avoided below a creatinine clearance of 30 mL/min because they can cause acute kidney injury. Acetaminophen replaces them for mild-to-moderate pain.**\n\n**A. Reduce ibuprofen to 200 mg three times daily with food.** At a clearance of 22 ibuprofen is avoided rather than reduced, and her creatinine has already risen on it.\n**B. Change ibuprofen to acetaminophen 1 g three times daily.** This removes the drug under which her creatinine rose, and 3 g a day of acetaminophen is within the 4 g maximum for mild-to-moderate pain.\n**C. Change ibuprofen to celecoxib 100 mg twice daily.** Selective cyclooxygenase-2 inhibitors can also precipitate acute kidney injury, so celecoxib is likewise avoided below a clearance of 30 mL/min.\n**D. Change ibuprofen to extended-release tramadol 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Celecoxib tempts for its lower gastrointestinal risk, yet at a creatinine clearance of 22 mL/min all systemic anti-inflammatory drugs remain contraindicated.\n\nKey note: In Hazzard, celecoxib spares patients the organ toxicity of other anti-inflammatory drugs, whereas the Beers criteria and the Israeli prescribing information exclude it below a creatinine clearance of 30 mL/min.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1062–1063, Table 68-7; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 12, 14; Celcox physician leaflet, Israel, April 2022, section 4.3.",
     "ref": "American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1062–1063, Table 68-7; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 12, 14; Celcox physician leaflet, Israel, April 2022, section 4.3",
     "images": [],
     "topic": 14,
@@ -107802,7 +107802,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change ibuprofen to celecoxib 100 mg twice daily.** Celecoxib is also avoided below a clearance of 30, because selective drugs can cause acute kidney injury too."
+          "body": ". Change ibuprofen to celecoxib 100 mg twice daily.** Selective cyclooxygenase-2 inhibitors can also precipitate acute kidney injury, so celecoxib is likewise avoided below a clearance of 30 mL/min."
         }
       ],
       [
@@ -107838,7 +107838,7 @@
         ]
       },
       {
-        "text": "\nTrap: Celecoxib is tempting because it is gentler on the stomach, but at a clearance of 22 it is avoided because it can also cause acute kidney injury.\n\nKey note: Hazzard says celecoxib spares patients the organ toxicity of other anti-inflammatory drugs, whereas the Beers criteria and the Israeli prescribing information exclude it below a creatinine clearance of 30 mL/min.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1062–1063, Table 68-7; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 12, 14; Celcox physician leaflet, Israel, April 2022, section 4.3."
+        "text": "\nTrap: Celecoxib tempts for its lower gastrointestinal risk, yet at a creatinine clearance of 22 mL/min all systemic anti-inflammatory drugs remain contraindicated.\n\nKey note: In Hazzard, celecoxib spares patients the organ toxicity of other anti-inflammatory drugs, whereas the Beers criteria and the Israeli prescribing information exclude it below a creatinine clearance of 30 mL/min.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1062–1063, Table 68-7; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 12, 14; Celcox physician leaflet, Israel, April 2022, section 4.3."
       }
     ],
     "content_changed": true
@@ -204278,7 +204278,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures, within the first 24 hours, are more common after hemorrhagic than after ischemic stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases sit beside cerebrovascular disease, trauma and tumors among the causes of seizures in older adults.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after the stroke and are associated with all forms of stroke, so ischemic stroke does not carry the higher rate.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** Hyperkalemia is an emergency through its effects on the heart, and its clinical features are arrhythmias and ascending paralysis rather than seizures.\n\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Early seizures are more common after hemorrhagic than ischemic stroke. Alzheimer disease is another recognized risk factor for seizures in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359.",
+    "explanation": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, brain tumors and degenerative disease.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n\n**A. פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures occurring within the first 24 hours are more common after hemorrhagic than after ischemic stroke.\n**B. דמנציה על רקע אלצהיימר מהווה גורם סיכון להופעת פרכוסים.** Alzheimer disease and other degenerative brain diseases sit beside cerebrovascular disease, trauma and tumors among the causes of seizures in older adults.\n**C. פרכוסים כרוניים שכיחים יותר לאחר שבץ מוחי איסכמי לעומת שבץ מוחי דימומי.** Chronic seizures appear months to years after the stroke and are associated with all forms of stroke, so ischemic stroke does not carry the higher rate.\n**D. היפרקלמיה מהווה גורם סיכון להופעת פרכוסים.** Hyperkalemia is an emergency through its effects on the heart, and its clinical features are arrhythmias and ascending paralysis rather than seizures.\n\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359.",
     "ref": "Harrison · ch. 425 · pp. 3310 · Harrison 425-4",
     "images": [],
     "topic": 79,
@@ -204305,7 +204305,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures, within the first 24 hours, are more common after hemorrhagic than after ischemic stroke."
+          "body": ". פרכוסים אקוטיים שכיחים יותר בזמן שבץ מוחי דימומי לעומת שבץ איסכמי.** Acute poststroke seizures occurring within the first 24 hours are more common after hemorrhagic than after ischemic stroke."
         }
       ],
       [
@@ -204332,7 +204332,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, tumors and degenerative disease, and acute seizures within 24 hours of stroke are more common after hemorrhagic than ischemic stroke.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n"
+        "text": "**In older adults, seizures arise mainly from cerebrovascular disease, trauma, brain tumors and degenerative disease.** Cerebrovascular disease may account for about 50% of new epilepsy after age 65, and chronic seizures follow all forms of stroke.\n"
       },
       {
         "options": [
@@ -204355,7 +204355,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Early seizures are more common after hemorrhagic than ischemic stroke. Alzheimer disease is another recognized risk factor for seizures in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359."
+        "text": "\nTrap: Chronic seizures after ischemic stroke tempt because ischemic stroke is commoner, but late seizures follow all forms of stroke; it is acute seizures that are more frequent after hemorrhage.\n\nKey note: The key accepts א, ב. The original key already credited multiple answers. Hemorrhagic stroke carries a higher rate of early seizures, and degenerative brain disease such as Alzheimer disease is also a recognized cause in older adults.\n\nReference · Harrison 22e, Ch. 436, pp. 3413–3414, Table 436-4, and Ch. 56, p. 359."
       }
     ],
     "sourceOptionOrder": true
@@ -204848,7 +204848,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Calcium carbonate, iron and proton pump inhibitors impair levothyroxine absorption, whereas carbamazepine speeds levothyroxine metabolism, and starting any of them may require a higher dose.**\n\n**A. התחלת טיפול ב- CARBAMAZEPINE בשל אירוע פרכוסי.** Carbamazepine speeds levothyroxine metabolism, so a previously stable dose may become too small once it is started.\n**B. תוספת טיפול בסידן CALCIUM CARBONATE בשל אוסטאופורוזיס.** Calcium carbonate binds levothyroxine in the gut, so less of each dose is absorbed and a higher dose may be needed.\n**C. תוספת טיפול בברזל פומי בשל אנמיה.** Iron supplements bind levothyroxine in the gut and decrease its absorption, so a higher dose may be needed.\n**D. תוספת טיפול ב- ESOMEPRAZOLE בשל גסטריטיס.** Esomeprazole is a proton pump inhibitor, and this class decreases levothyroxine absorption, so a higher dose may be needed.\n\nTrap: Looking for a single culprit is tempting, but calcium carbonate, iron and esomeprazole all reduce absorption, while carbamazepine raises the requirement by speeding metabolism.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Calcium, iron and esomeprazole can impair levothyroxine absorption. Carbamazepine can also increase dose requirements, but it acts by accelerating metabolism.\n\nReference · Hazzard 8e, ch. 98, p. 1553, Table 98-7.",
+    "explanation": "**Calcium carbonate, iron and proton pump inhibitors impair levothyroxine absorption, whereas carbamazepine speeds its metabolism, and all options received credit when this question was cancelled.**\n\n**A. התחלת טיפול ב- CARBAMAZEPINE בשל אירוע פרכוסי.** Credited when the question was cancelled; carbamazepine raises levothyroxine dose requirements by increasing hepatic metabolism rather than impairing gastrointestinal absorption.\n**B. תוספת טיפול בסידן CALCIUM CARBONATE בשל אוסטאופורוזיס.** Credited when the question was cancelled; calcium carbonate increases gastrointestinal binding of levothyroxine, reducing absorption and raising dose needs.\n**C. תוספת טיפול בברזל פומי בשל אנמיה.** Credited when the question was cancelled; oral iron supplements bind levothyroxine in the gut and impair absorption, so dose escalation may be required.\n**D. תוספת טיפול ב- ESOMEPRAZOLE בשל גסטריטיס.** Credited when the question was cancelled; esomeprazole is a proton pump inhibitor, a drug class that decreases levothyroxine absorption.\n\nTrap: Focusing only on mineral supplements and overlooking proton pump inhibitors misses acid-suppression effects on absorption.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Calcium carbonate, iron and proton pump inhibitors impair gut absorption while carbamazepine accelerates metabolism, leaving multiple valid mechanisms for higher dose requirements.\n\nReference · Hazzard 8e, ch. 98, p. 1553, Table 98-7.",
     "ref": "Hazzard 8e · p. 1553 · Table 98-7",
     "images": [],
     "topic": 23,
@@ -204869,34 +204869,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התחלת טיפול ב- CARBAMAZEPINE בשל אירוע פרכוסי.** Carbamazepine speeds levothyroxine metabolism, so a previously stable dose may become too small once it is started."
+          "body": ". התחלת טיפול ב- CARBAMAZEPINE בשל אירוע פרכוסי.** Credited when the question was cancelled; carbamazepine raises levothyroxine dose requirements by increasing hepatic metabolism rather than impairing gastrointestinal absorption."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תוספת טיפול בסידן CALCIUM CARBONATE בשל אוסטאופורוזיס.** Calcium carbonate binds levothyroxine in the gut, so less of each dose is absorbed and a higher dose may be needed."
+          "body": ". תוספת טיפול בסידן CALCIUM CARBONATE בשל אוסטאופורוזיס.** Credited when the question was cancelled; calcium carbonate increases gastrointestinal binding of levothyroxine, reducing absorption and raising dose needs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". תוספת טיפול בברזל פומי בשל אנמיה.** Iron supplements bind levothyroxine in the gut and decrease its absorption, so a higher dose may be needed."
+          "body": ". תוספת טיפול בברזל פומי בשל אנמיה.** Credited when the question was cancelled; oral iron supplements bind levothyroxine in the gut and impair absorption, so dose escalation may be required."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". תוספת טיפול ב- ESOMEPRAZOLE בשל גסטריטיס.** Esomeprazole is a proton pump inhibitor, and this class decreases levothyroxine absorption, so a higher dose may be needed."
+          "body": ". תוספת טיפול ב- ESOMEPRAZOLE בשל גסטריטיס.** Credited when the question was cancelled; esomeprazole is a proton pump inhibitor, a drug class that decreases levothyroxine absorption."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Calcium carbonate, iron and proton pump inhibitors impair levothyroxine absorption, whereas carbamazepine speeds levothyroxine metabolism, and starting any of them may require a higher dose.**\n"
+        "text": "**Calcium carbonate, iron and proton pump inhibitors impair levothyroxine absorption, whereas carbamazepine speeds its metabolism, and all options received credit when this question was cancelled.**\n"
       },
       {
         "options": [
@@ -204919,7 +204919,7 @@
         ]
       },
       {
-        "text": "\nTrap: Looking for a single culprit is tempting, but calcium carbonate, iron and esomeprazole all reduce absorption, while carbamazepine raises the requirement by speeding metabolism.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Calcium, iron and esomeprazole can impair levothyroxine absorption. Carbamazepine can also increase dose requirements, but it acts by accelerating metabolism.\n\nReference · Hazzard 8e, ch. 98, p. 1553, Table 98-7."
+        "text": "\nTrap: Focusing only on mineral supplements and overlooking proton pump inhibitors misses acid-suppression effects on absorption.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Calcium carbonate, iron and proton pump inhibitors impair gut absorption while carbamazepine accelerates metabolism, leaving multiple valid mechanisms for higher dose requirements.\n\nReference · Hazzard 8e, ch. 98, p. 1553, Table 98-7."
       }
     ]
   },
@@ -212068,7 +212068,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Mirtazapine and bupropion carry less risk of hyponatremia than sertraline or venlafaxine.** Check serum sodium in older adults taking selective serotonin reuptake inhibitors or serotonin and norepinephrine reuptake inhibitors.\n\n**A. Sertraline.** Sertraline lists hyponatremia and the syndrome of inappropriate antidiuretic hormone secretion among its adverse effects, like every selective serotonin reuptake inhibitor, so its risk is not the lowest.\n**B. Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia.\n**C. Venlafaxine.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor, lists hyponatremia alongside dose-dependent hypertension, so it shares the sodium risk of the serotonergic drugs.\n**D. Bupropion.** Bupropion inhibits norepinephrine and dopamine reuptake, and its listed adverse effects do not include hyponatremia.\n\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern, though mirtazapine may still exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia and sodium should be monitored closely.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4, PDF p. 17.",
+    "explanation": "**Mirtazapine and bupropion carry less risk of hyponatremia than sertraline or venlafaxine.** Check serum sodium in older adults taking selective serotonin reuptake inhibitors or serotonin and norepinephrine reuptake inhibitors.\n\n**A. Sertraline.** Sertraline lists hyponatremia and the syndrome of inappropriate antidiuretic hormone secretion among its adverse effects, like every selective serotonin reuptake inhibitor, so its risk is not the lowest.\n**B. Mirtazapine.** Its listed adverse effects include sedation, increased appetite, weight gain, elevated lipids and QT prolongation, giving it a lower hyponatremia risk than sertraline or venlafaxine. Because it is not risk-free, sodium levels are still monitored closely when starting or changing dosages.\n**C. Venlafaxine.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor, lists hyponatremia alongside dose-dependent hypertension, so it shares the sodium risk of the serotonergic drugs.\n**D. Bupropion.** Bupropion inhibits norepinephrine and dopamine reuptake, and its listed adverse effects do not include hyponatremia.\n\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern, though mirtazapine may still exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia and sodium should be monitored closely.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4, PDF p. 17.",
     "ref": "Hazzard 8e · p. 929 · Table 60-9",
     "images": [],
     "topic": 8,
@@ -212108,7 +212108,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia."
+          "body": ". Mirtazapine.** Its listed adverse effects include sedation, increased appetite, weight gain, elevated lipids and QT prolongation, giving it a lower hyponatremia risk than sertraline or venlafaxine. Because it is not risk-free, sodium levels are still monitored closely when starting or changing dosages."
         }
       ],
       [
@@ -214372,7 +214372,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Wounds on a foot with peripheral arterial disease need a vascular assessment before debridement, because debridement helps only when arterial supply can support healing.**\n\n**A. הטריה כירורגית.** Surgical debridement suits extensive necrosis or infection, but on an ischemic foot it follows a vascular assessment that shows adequate supply.\n**B. אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which must be present to justify them.\n**C. הפחתת לחץ ומעקב.** Keeping pressure off the foot and following the wound fits stable ischemic wounds, because their eschar is not debrided.\n**D. גרב אלסטית.** Compression stockings help venous ulcers of the leg heal. In a foot with arterial disease, a vascular assessment should first determine whether the supply can support healing.\n\nTrap: Starting local wound care before checking the arteries is tempting, but without arterial supply the wound cannot heal.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Relieve pressure and seek urgent vascular assessment. Check perfusion before compression or debridement of stable dry eschar. Clinical infection warrants antibiotics, and wet gangrene requires emergency care.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697; Harrison 22e, p. 2181.",
+    "explanation": "**Foot wounds in peripheral arterial disease require urgent vascular assessment before local interventions, though this question was cancelled so all options received credit.**\n\n**A. הטריה כירורגית.** Credited when the question was cancelled; surgical debridement is used for extensive necrosis, advancing cellulitis or sepsis after vascular assessment confirms sufficient arterial supply to heal.\n**B. אנטיביוטיקה סיסטמית רחבת טווח.** Credited when the question was cancelled; systemic antibiotics are warranted when sepsis, advancing cellulitis or osteomyelitis complicates the wound.\n**C. הפחתת לחץ ומעקב.** Credited when the question was cancelled; pressure offloading and monitoring suit stable ischemic wounds because dry eschar on an ischemic limb is not debrided.\n**D. גרב אלסטית.** Credited when the question was cancelled; graduated compression treats venous leg ulcers, whereas in peripheral arterial disease arterial supply must first be assessed.\n\nTrap: Starting local wound care before checking the arteries is tempting, but without arterial supply the wound cannot heal.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Relieve pressure and seek urgent vascular assessment. Check perfusion before compression or debridement of stable dry eschar. Clinical infection warrants antibiotics, and wet gangrene requires emergency care.\n\nReference · Hazzard 8e, ch. 46, pp. 696–697; Harrison 22e, p. 2181.",
     "ref": "Hazzard 8e · p. 696",
     "images": [
       "data/mcq/images/0fa467406a322d565887.png"
@@ -214395,34 +214395,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הטריה כירורגית.** Surgical debridement suits extensive necrosis or infection, but on an ischemic foot it follows a vascular assessment that shows adequate supply."
+          "body": ". הטריה כירורגית.** Credited when the question was cancelled; surgical debridement is used for extensive necrosis, advancing cellulitis or sepsis after vascular assessment confirms sufficient arterial supply to heal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". אנטיביוטיקה סיסטמית רחבת טווח.** Systemic antibiotics are indicated for sepsis, cellulitis or osteomyelitis, which must be present to justify them."
+          "body": ". אנטיביוטיקה סיסטמית רחבת טווח.** Credited when the question was cancelled; systemic antibiotics are warranted when sepsis, advancing cellulitis or osteomyelitis complicates the wound."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הפחתת לחץ ומעקב.** Keeping pressure off the foot and following the wound fits stable ischemic wounds, because their eschar is not debrided."
+          "body": ". הפחתת לחץ ומעקב.** Credited when the question was cancelled; pressure offloading and monitoring suit stable ischemic wounds because dry eschar on an ischemic limb is not debrided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". גרב אלסטית.** Compression stockings help venous ulcers of the leg heal. In a foot with arterial disease, a vascular assessment should first determine whether the supply can support healing."
+          "body": ". גרב אלסטית.** Credited when the question was cancelled; graduated compression treats venous leg ulcers, whereas in peripheral arterial disease arterial supply must first be assessed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Wounds on a foot with peripheral arterial disease need a vascular assessment before debridement, because debridement helps only when arterial supply can support healing.**\n"
+        "text": "**Foot wounds in peripheral arterial disease require urgent vascular assessment before local interventions, though this question was cancelled so all options received credit.**\n"
       },
       {
         "options": [
@@ -251104,7 +251104,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**For an acutely ill person, the Clinical Frailty Scale scores the baseline 2 weeks before the illness, and needing help with shopping without help in personal care is level 5, mild frailty.** Level 7 means complete dependence for personal care in a stable person.\n\n**A. Score her baseline before the illness: about 5.** Two weeks ago she needed help with shopping and felt slowed up but managed her personal care, which fits mild frailty rather than level 4, where people are not dependent on others.\n**B. Score today's state: 7, as she is fully dependent.** Complete dependence scores level 7 only when it is the stable baseline, whereas her dependence today comes from acute pneumonia and is not what the scale rates.\n**C. Score today's state: 8, as she is acutely ill.** Level 8 describes complete dependence approaching the end of life, and the scale rates her state 2 weeks before the pneumonia rather than her acute illness.\n**D. Defer any score until she has fully recovered.** Waiting for recovery is unnecessary because a careful history of her function 2 weeks before admission, checked with family, gives the baseline score now.\n\nTrap: Scoring today's state as 7 tempts because she now needs help with all care, but the scale rates the baseline 2 weeks before an acute illness, not the illness itself.\n\nKey note: Hazzard's frailty chapter prints the older Clinical Frailty Scale, scored 1–7, without a rule for acute illness. Its assessment chapter describes nine levels, from very fit at level 1 to terminally ill at level 9. The Top Tips say that an acutely unwell person is scored as they were 2 weeks ago, not as they are today.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 123, 621–623, Table 42-3.",
+    "explanation": "**For an acutely ill person, the Clinical Frailty Scale scores the baseline 2 weeks before the illness, and needing help with shopping without help in personal care is level 5, mild frailty.** Level 7 means complete dependence for personal care in a stable person.\n\n**A. Score her baseline before the illness: about 5.** Two weeks ago she needed help with shopping and felt slowed up but managed her personal care, which fits mild frailty rather than level 4, where people are not dependent on others.\n**B. Score today's state: 7, as she is fully dependent.** Complete dependence scores level 7 only when it is the stable baseline, whereas her dependence today comes from acute pneumonia and is not what the scale rates.\n**C. Score today's state: 8, as she is acutely ill.** Level 8 describes complete dependence approaching the end of life, and the scale rates her state 2 weeks before the pneumonia rather than her acute illness.\n**D. Defer any score until she has fully recovered.** Waiting for recovery is unnecessary because a careful history of her function 2 weeks before admission, checked with family, gives the baseline score now.\n\nTrap: Scoring today's state as 7 tempts because she now needs help with all care, but the scale rates the baseline 2 weeks before an acute illness, not the illness itself.\n\nKey note: In Hazzard, the frailty table lists the earlier 1–7 Clinical Frailty Scale without an acute-illness baseline rule. Elsewhere, Hazzard describes nine levels ranging from level 1 to level 9. Scale guidance specifies scoring an acutely unwell person as they were 2 weeks ago rather than as they are today.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 123, 621–623, Table 42-3.",
     "ref": "Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 123, 621–623, Table 42-3",
     "images": [],
     "topic": 3,
@@ -251177,7 +251177,7 @@
         ]
       },
       {
-        "text": "\nTrap: Scoring today's state as 7 tempts because she now needs help with all care, but the scale rates the baseline 2 weeks before an acute illness, not the illness itself.\n\nKey note: Hazzard's frailty chapter prints the older Clinical Frailty Scale, scored 1–7, without a rule for acute illness. Its assessment chapter describes nine levels, from very fit at level 1 to terminally ill at level 9. The Top Tips say that an acutely unwell person is scored as they were 2 weeks ago, not as they are today.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 123, 621–623, Table 42-3."
+        "text": "\nTrap: Scoring today's state as 7 tempts because she now needs help with all care, but the scale rates the baseline 2 weeks before an acute illness, not the illness itself.\n\nKey note: In Hazzard, the frailty table lists the earlier 1–7 Clinical Frailty Scale without an acute-illness baseline rule. Elsewhere, Hazzard describes nine levels ranging from level 1 to level 9. Scale guidance specifies scoring an acutely unwell person as they were 2 weeks ago rather than as they are today.\n\nReference · Rockwood et al., Clinical Frailty Scale v2.0 and Top Tips, Dalhousie University 2020; Hazzard 8e, pp. 123, 621–623, Table 42-3."
       }
     ],
     "content_changed": true
@@ -275386,41 +275386,41 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Joint fluid in nongonococcal bacterial arthritis is purulent, with a very high neutrophil count and, in most cases, a positive culture.** Counts average 100,000 per microliter with more than 90% neutrophils. Glucose and lactate dehydrogenase are not specific for infection, so they are not needed for the diagnosis.\n\n**A. רמות גלוקוז גבוהות.** Synovial glucose is not specific for infection, and measuring it is not necessary to diagnose bacterial arthritis.\n**B. תרבית חיובית במרבית המקרים.** Culture is positive in more than 90% of cases. Placing fluid in blood culture bottles increases the yield.\n**C. ספירת תאים לבנים 10-20,000/μL.** Cell counts of 10,000 to 20,000 leukocytes per microliter occur in infectious arthritis such as disseminated gonococcal disease, so a count in this range does not exclude joint infection.\n**D. רמות LDH נמוכות.** Synovial lactate dehydrogenase is not specific for infection, and its measurement is not needed for diagnosing septic arthritis.\n\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cultures of synovial fluid are positive in more than 90% of nongonococcal bacterial arthritis cases. Acute bacterial arthritis typically shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Total protein and lactate dehydrogenase are typically elevated and glucose is depressed, though those findings are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057.",
+    "explanation": "**Nongonococcal bacterial arthritis produces purulent synovial fluid with a positive culture in most cases, though this question was cancelled so all options received credit.** Diagnosis relies on Gram stain, synovial fluid culture and leukocyte counting.\n\n**A. רמות גלוקוז גבוהות.** Credited when the question was cancelled; synovial glucose is typically depressed rather than high in nongonococcal bacterial arthritis, though it is nonspecific and unnecessary for diagnosis.\n**B. תרבית חיובית במרבית המקרים.** Synovial fluid cultures are positive in over 90% of nongonococcal cases. Inoculating fluid into blood culture bottles further increases yield, especially with fastidious organisms or prior antibiotics.\n**C. ספירת תאים לבנים 10-20,000/μL.** Credited when the question was cancelled; acute bacterial arthritis typically averages 100,000 leukocytes per microliter (range 25,000 to 250,000). Lower counts of 10,000 to 30,000 per microliter with 50% to 70% neutrophils are common in mycobacterial and fungal infections.\n**D. רמות LDH נמוכות.** Credited when the question was cancelled; synovial lactate dehydrogenase is typically elevated rather than low in nongonococcal bacterial arthritis, though it is nonspecific and unnecessary for diagnosis.\n\nTrap: Delaying joint aspiration and empiric antibiotics while awaiting synovial glucose or lactate dehydrogenase is the clinical error, because only Gram stain, culture and leukocyte count guide immediate care.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Acute bacterial arthritis shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Gram stain is positive in 30% to 50% of cases. Elevated lactate dehydrogenase and depressed glucose are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רמות גלוקוז גבוהות.** Synovial glucose is not specific for infection, and measuring it is not necessary to diagnose bacterial arthritis."
+          "body": ". רמות גלוקוז גבוהות.** Credited when the question was cancelled; synovial glucose is typically depressed rather than high in nongonococcal bacterial arthritis, though it is nonspecific and unnecessary for diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תרבית חיובית במרבית המקרים.** Culture is positive in more than 90% of cases. Placing fluid in blood culture bottles increases the yield."
+          "body": ". תרבית חיובית במרבית המקרים.** Synovial fluid cultures are positive in over 90% of nongonococcal cases. Inoculating fluid into blood culture bottles further increases yield, especially with fastidious organisms or prior antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ספירת תאים לבנים 10-20,000/μL.** Cell counts of 10,000 to 20,000 leukocytes per microliter occur in infectious arthritis such as disseminated gonococcal disease, so a count in this range does not exclude joint infection."
+          "body": ". ספירת תאים לבנים 10-20,000/μL.** Credited when the question was cancelled; acute bacterial arthritis typically averages 100,000 leukocytes per microliter (range 25,000 to 250,000). Lower counts of 10,000 to 30,000 per microliter with 50% to 70% neutrophils are common in mycobacterial and fungal infections."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". רמות LDH נמוכות.** Synovial lactate dehydrogenase is not specific for infection, and its measurement is not needed for diagnosing septic arthritis."
+          "body": ". רמות LDH נמוכות.** Credited when the question was cancelled; synovial lactate dehydrogenase is typically elevated rather than low in nongonococcal bacterial arthritis, though it is nonspecific and unnecessary for diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Joint fluid in nongonococcal bacterial arthritis is purulent, with a very high neutrophil count and, in most cases, a positive culture.** Counts average 100,000 per microliter with more than 90% neutrophils. Glucose and lactate dehydrogenase are not specific for infection, so they are not needed for the diagnosis.\n"
+        "text": "**Nongonococcal bacterial arthritis produces purulent synovial fluid with a positive culture in most cases, though this question was cancelled so all options received credit.** Diagnosis relies on Gram stain, synovial fluid culture and leukocyte counting.\n"
       },
       {
         "options": [
@@ -275443,7 +275443,7 @@
         ]
       },
       {
-        "text": "\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cultures of synovial fluid are positive in more than 90% of nongonococcal bacterial arthritis cases. Acute bacterial arthritis typically shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Total protein and lactate dehydrogenase are typically elevated and glucose is depressed, though those findings are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057."
+        "text": "\nTrap: Delaying joint aspiration and empiric antibiotics while awaiting synovial glucose or lactate dehydrogenase is the clinical error, because only Gram stain, culture and leukocyte count guide immediate care.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Acute bacterial arthritis shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Gram stain is positive in 30% to 50% of cases. Elevated lactate dehydrogenase and depressed glucose are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057."
       }
     ]
   },
@@ -286219,14 +286219,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Pleural fluid beside a pneumonia with pH below 7.20 or glucose below 60 mg/dL is probably infected and usually has to be drained.** This man has both, after 3 days of antibiotics without improvement. Lack of response by day 3 also calls for a full reassessment, which is why each of the four steps can be defended.\n\n**A. שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Failure by about day 3 raises the question of a resistant organism or a hospital-acquired infection. Broader antibiotics are reasonable, together with drainage.\n**B. ניקור חוזר להוצאת כל הנוזל.** Removing all the fluid treats the infected collection directly. If thoracentesis cannot empty it, a chest tube is considered.\n**C. מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable when fluid overload from heart failure contributes to persistent pulmonary infiltrates.\n**D. ביצוע CT אנגיו.** Pulmonary embolism can also look like pneumonia that does not respond and can cause an exudate. Computed tomography also shows whether the fluid is loculated.\n\nTrap: Leaving this fluid undrained is the error: with a low pH and a low glucose it likely needs drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029.",
+    "explanation": "**Pleural fluid beside a pneumonia with pH below 7.20 usually requires drainage, though this question was cancelled on appeal so all steps were credited.** Lack of improvement at day 3 calls for reassessment of infection, fluid overload and embolism.\n\n**A. שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Credited when the question was cancelled; failure to improve by about day 3 raises concern for resistant or nosocomial pathogens alongside drainage.\n**B. ניקור חוזר להוצאת כל הנוזל.** Removing all the fluid treats the infected collection directly. If thoracentesis cannot empty it, a chest tube is considered.\n**C. מתן IV FUSID.** Credited when the question was cancelled; he has heart failure, and pulmonary edema can mimic nonresolving pneumonia when diuresis is warranted.\n**D. ביצוע CT אנגיו.** Credited when the question was cancelled; pulmonary embolism can mimic slow-resolving pneumonia and produce an exudate, while computed tomography also detects loculations.\n\nTrap: Leaving this fluid undrained is the clinical error, because pleural pH below 7.20 with glucose 40 mg/dL favors a complicated parapneumonic effusion requiring drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Failure by about day 3 raises the question of a resistant organism or a hospital-acquired infection. Broader antibiotics are reasonable, together with drainage."
+          "body": ". שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Credited when the question was cancelled; failure to improve by about day 3 raises concern for resistant or nosocomial pathogens alongside drainage."
         }
       ],
       [
@@ -286240,20 +286240,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable when fluid overload from heart failure contributes to persistent pulmonary infiltrates."
+          "body": ". מתן IV FUSID.** Credited when the question was cancelled; he has heart failure, and pulmonary edema can mimic nonresolving pneumonia when diuresis is warranted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ביצוע CT אנגיו.** Pulmonary embolism can also look like pneumonia that does not respond and can cause an exudate. Computed tomography also shows whether the fluid is loculated."
+          "body": ". ביצוע CT אנגיו.** Credited when the question was cancelled; pulmonary embolism can mimic slow-resolving pneumonia and produce an exudate, while computed tomography also detects loculations."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pleural fluid beside a pneumonia with pH below 7.20 or glucose below 60 mg/dL is probably infected and usually has to be drained.** This man has both, after 3 days of antibiotics without improvement. Lack of response by day 3 also calls for a full reassessment, which is why each of the four steps can be defended.\n"
+        "text": "**Pleural fluid beside a pneumonia with pH below 7.20 usually requires drainage, though this question was cancelled on appeal so all steps were credited.** Lack of improvement at day 3 calls for reassessment of infection, fluid overload and embolism.\n"
       },
       {
         "options": [
@@ -286276,7 +286276,7 @@
         ]
       },
       {
-        "text": "\nTrap: Leaving this fluid undrained is the error: with a low pH and a low glucose it likely needs drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029."
+        "text": "\nTrap: Leaving this fluid undrained is the clinical error, because pleural pH below 7.20 with glucose 40 mg/dL favors a complicated parapneumonic effusion requiring drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029."
       }
     ]
   },
@@ -342505,7 +342505,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 258, Atrial Fibrillation",
     "ref": "Harrison 22e review question · Harrison ch. 258, Atrial Fibrillation",
-    "explanation": "**A CHA₂DS₂-VASc score of 4 means a high stroke risk, so anticoagulation is the first decision in his atrial fibrillation.** It applies equally to paroxysmal and persistent fibrillation.\n\n**A. The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 scores two points and hypertension and diabetes one each, which already makes 4 (coronary disease counted as vascular disease would make 5); anticoagulation is recommended from a score of 2 and considered at 1, not counting female sex. It must also cover any attempt to restore sinus rhythm.\n**B. The patient's AF is most likely due to an ectopic focus in the pulmonary veins, and initial management should focus on catheter ablation to eliminate these ectopic foci.** Ectopic beats from the pulmonary veins do trigger fibrillation, but ablation is a rhythm strategy chosen mainly for symptoms, and it does not remove his need for anticoagulation.\n**C. The patient is more likely to have paroxysmal AF, as the irregular rhythm seen on ECG is characteristic of episodes that resolve spontaneously.** Every type of atrial fibrillation looks irregular on the tracing. Paroxysmal means that episodes end within 7 days, which one tracing cannot show.\n**D. The patient is at a low risk for developing congestive heart failure despite his history of coronary artery disease and diabetes.** Uncontrolled fast rates over time raise the risk of heart failure, and patients with coronary artery disease are particularly susceptible.\n**E. The patient's AF is most likely associated with high vagal tone, and management should initially focus on increasing sympathetic tone through the use of beta-blockers.** High vagal tone tends to slow the ventricles, not drive them at 140 beats per minute. Beta-blockers reduce sympathetic effect rather than increase it.\n\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951; Ch. 250, p. 1916; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342, Table 10.",
+    "explanation": "**A CHA₂DS₂-VASc score of 4 means a high stroke risk, so anticoagulation is the first decision in his atrial fibrillation.** It applies equally to paroxysmal and persistent fibrillation.\n\n**A. The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 or older scores 2 points (versus 1 point for age 65 to 74), with hypertension and diabetes adding 1 point each to make 4 (and coronary disease adding 1 for 5); anticoagulation is recommended from a score of 2 and considered at 1, excluding female sex alone. It must also cover any attempt to restore sinus rhythm.\n**B. The patient's AF is most likely due to an ectopic focus in the pulmonary veins, and initial management should focus on catheter ablation to eliminate these ectopic foci.** Ectopic beats from the pulmonary veins do trigger fibrillation, but ablation is a rhythm strategy chosen mainly for symptoms, and it does not remove his need for anticoagulation.\n**C. The patient is more likely to have paroxysmal AF, as the irregular rhythm seen on ECG is characteristic of episodes that resolve spontaneously.** Every type of atrial fibrillation looks irregular on the tracing. Paroxysmal means that episodes end within 7 days, which one tracing cannot show.\n**D. The patient is at a low risk for developing congestive heart failure despite his history of coronary artery disease and diabetes.** Uncontrolled fast rates over time raise the risk of heart failure, and patients with coronary artery disease are particularly susceptible.\n**E. The patient's AF is most likely associated with high vagal tone, and management should initially focus on increasing sympathetic tone through the use of beta-blockers.** High vagal tone tends to slow the ventricles, not drive them at 140 beats per minute. Beta-blockers reduce sympathetic effect rather than increase it.\n\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951; Ch. 250, p. 1916; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342, Table 10.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -342522,7 +342522,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 scores two points and hypertension and diabetes one each, which already makes 4 (coronary disease counted as vascular disease would make 5); anticoagulation is recommended from a score of 2 and considered at 1, not counting female sex. It must also cover any attempt to restore sinus rhythm."
+          "body": ". The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 or older scores 2 points (versus 1 point for age 65 to 74), with hypertension and diabetes adding 1 point each to make 4 (and coronary disease adding 1 for 5); anticoagulation is recommended from a score of 2 and considered at 1, excluding female sex alone. It must also cover any attempt to restore sinus rhythm."
         }
       ],
       [
