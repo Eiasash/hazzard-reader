@@ -762,23 +762,11 @@
       "firstSix": "Studies suggest that older adults present",
       "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
     },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/0@c2045c33f1d0fc707bf20f19aa6c1ca1c2be9c78fc5e300a5159d16e3d9d5551": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "It is 69 for persons younger",
-      "sha256": "7b7c8b7bfeb1e2ad31718c702361b3bbc0cee19ddc62c2e39642cabc33b3e0cc"
-    },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/1@264701836459c7bd202784f9f22ebaa3716316a6c7bd621a4ed2889b97ee174c": {
       "source": "Hazzard 8e",
       "locator": "p. 1442",
       "firstSix": "Overall improvements in surgical technique and",
       "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@102bc1ca460ecfe6f36d5743700922bc8c15564aa3e02bbc57d27da940e70081": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "In randomized studies older adults are",
-      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
       "source": "Hazzard 8e",
@@ -7249,6 +7237,66 @@
       "locator": "PDF p. 4",
       "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
       "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/0@6f890a26aa8df51627a07ad634a9a3bfa943e2556733c46f494f51b2a02041e8": {
+      "firstSix": "It is 69 for persons younger",
+      "locator": "p. 1437",
+      "sha256": "7b7c8b7bfeb1e2ad31718c702361b3bbc0cee19ddc62c2e39642cabc33b3e0cc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@9a2bb750daec629dba8791e680c26dddc77b37d8bc77ed89dbfc15639de717f6": {
+      "firstSix": "In randomized studies older adults are",
+      "locator": "p. 1437",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f9ddad4ce7003ed68fcf7bd8/key-note@1914818579d2cdbcb9518804003f518bc6864eab1fdb85577f6ef2c2199aa511": {
+      "firstSix": "In randomized studies older adults are",
+      "locator": "p. 1437",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0c646de8065c56f9848bc9c9/opening@2d410401b2edc6851fd27424356cc734e7f47b126c1ffdf7f77a0cd7b2dcf5a8": {
+      "firstSix": "Therefore nitrofurantoin remains a good option",
+      "locator": "p. 1709",
+      "sha256": "fe14c3ab6687ffbb71f5fd409cded7f7dfe052103fdd99404001913c72319b38",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6f28148135257446abfb6753/option/2@8199227fadb5ed72be459c1e3223baf925e2af4c31c03fe0d7db9d4349960bd0": {
+      "firstSix": "Zoledronic acid In postmenopausal women mean",
+      "locator": "p. 775",
+      "sha256": "d6711a385b34a1c758c88f7ca547fb1dbe481c9e60e82dc71cb595d2a494832a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/opening@bde243bed27d504585de45ff7516e7e576090946eea61ecf29b31a4b959649a1": {
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "locator": "section: dosage_and_administration",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628",
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json"
+    },
+    "question/mcq-a1dae018a6c6f55cc5b317e8/opening@1f16613537b7b153269e7513518158d5f53e5b22805a3ec57ec422419bba4302": {
+      "firstSix": "The moderate and severe groups were",
+      "locator": "section: What are the severity levels for the MoCA?",
+      "sha256": "39aca119241a75f4aeded1c872fa3395dc3af81e9ff61a0a07ab08ca709e9281",
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html"
+    },
+    "question/mcq-b4921993973602f5da0644cd/opening@505bbbd1b4b507b4e94cc102eecee3bc42bf990a0abc8e5b8e3dd86fa90ce36a": {
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "locator": "p. 2379",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b4921993973602f5da0644cd/opening@6cc207df841b6cc06125767e58d3513f220970989af89d9addb7c24a5fcf0285": {
+      "firstSix": "The commonly used definition of postural",
+      "locator": "p. 1222",
+      "sha256": "1215d61fe1606fee5504951081b25cf541191694c91692ac0359cf9142f2f60d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dff3932d57cdd2c37856a2fe/opening@c87924e57208674d879f6d23a666c26981b51b5fa42a1b44cf6fcf733d6b03bd": {
+      "firstSix": "Older adults taking daily benzodiazepines for",
+      "locator": "p. 1065",
+      "sha256": "bd9c4e94bb5a401fadc73f0bed589ee8de164958b02d62ab196ac7f72d8a083d",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -7453,8 +7501,8 @@
       "change": "6aadcb131a2295ec7ca1387b6a1c09ca874fb844036867f798539f414a284152"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8": {
-      "issue": "explain-x4#21/explain-x4#22/explain-x4#23/explain-x4#24",
-      "change": "bfe35c0e385db6f0b4f87dfe75679fb12cb5a554d54544336ddfac3c9c3d60f4"
+      "issue": "depth-d5#11",
+      "change": "1038b0f59cad32bfb6bfd66fcf9dbc51801a4fe714b0c720218ded51fb06c469"
     },
     "question/mcq-04af6922b6ce15ee08b5dde4": {
       "issue": "explain-x5#51",
@@ -8285,8 +8333,8 @@
       "change": "486acec557729d58b9a7a119ca74922f843f3ce267c585d3f99d359845e7855c"
     },
     "question/mcq-dff3932d57cdd2c37856a2fe": {
-      "issue": "explain-q1#16",
-      "change": "301997d1e3bbba034b6591a9f8dab4b754e9c5f07c6996b8bd7465f419f7efbb"
+      "issue": "depth-d5#20",
+      "change": "11d32fea28de97ad16e7125c0c842183b0c00a1252c7ffdf7ff6ad107ae59d1a"
     },
     "question/mcq-e080e3ccc24df041d622a648": {
       "issue": "explain-q1#51",
@@ -8925,8 +8973,8 @@
       "change": "b7a48ceb75d2b1be36b7a5f41ab6e126ee04588029714577778d880142c007dc"
     },
     "question/mcq-b4921993973602f5da0644cd": {
-      "issue": "explain-q3#6",
-      "change": "a6a67311f9079f253681ad4730f5138a2db851a5afd985c775d84c414a4e72cb"
+      "issue": "depth-d5#31",
+      "change": "647fa45be00875a52f30480bd5fee393a4a9a12faba987dcb70c6574293c1e6e"
     },
     "question/mcq-b4b851368cfd1976c5e26f8c": {
       "issue": "explain-q4#63",
@@ -9225,8 +9273,8 @@
       "change": "89063eff16e99b94bf707884191f1cb3a18cbf1c1e23308430e531d489074ccc"
     },
     "question/mcq-0c646de8065c56f9848bc9c9": {
-      "issue": "explain-p1#20",
-      "change": "0e489911cd1f31494417cb3183323fc64d7ccf75e600f011ac410cbfeb2c0c69"
+      "issue": "depth-d5#19",
+      "change": "4a2b74ea54ebb6303dbbc7a98a8144070702bd45c0510c49abcd056304c706f1"
     },
     "question/mcq-0e015d5218bea2dce9d6f10e": {
       "issue": "explain-q6#1",
@@ -10303,6 +10351,18 @@
     "concept/urgent-temporary-medical-decision-maker": {
       "issue": "check-concepts#6",
       "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91"
+    },
+    "question/mcq-a1dae018a6c6f55cc5b317e8": {
+      "issue": "depth-d5#6",
+      "change": "9691fb9bb8dab02d0cc7a4e95bca52065153295bf69062b171449381f4119501"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a": {
+      "issue": "depth-d5#26",
+      "change": "2c2601c1a343c6cc55cfa473e25beda983f075b2f5a5c1f79eb8f70ad33198ae"
+    },
+    "question/mcq-6f28148135257446abfb6753": {
+      "issue": "depth-d5#28",
+      "change": "01d6cf0cdcac854d2aa3080491633459eb03c661339893d559116458766df456"
     }
   }
 }
