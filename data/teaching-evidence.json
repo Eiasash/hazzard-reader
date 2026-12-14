@@ -1122,18 +1122,6 @@
       "firstSix": "Note that a subsequent larger study",
       "sha256": "c858e7063d950c65be84e38ab3bd2177f87984c7aa14108b699d4f1998006cc2"
     },
-    "question/mcq-893fbf6412a4368d0ddb5607/option/2@824a1d659243e8a00b46d5cd7891e62d628bd6fe2afa603aefe37b1ae13806e6": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-893fbf6412a4368d0ddb5607/option/2@d959b08f24dffda56da838a5d8bb2e4fa9a521c29958f66633259c18e889c3ec": {
-      "source": "Harrison 22e",
-      "locator": "p. 3267",
-      "firstSix": "Electrocardiographic abnormalities may include pro longed",
-      "sha256": "eea3c4ef54387ee30f004188c46c036a894e4f2892c773ab5f831f176bb99af0"
-    },
     "question/mcq-8d25a66a3df7ec66e248a685/option/3@261be5b59caf2e66d4d165b7a57b3a777fc827aacb9b57e9acf1295e1580b630": {
       "source": "Harrison 22e",
       "locator": "p. 344",
@@ -2796,12 +2784,6 @@
       "firstSix": "Absence of stool on rectal examination",
       "sha256": "ec5503fd2936fe77925f14ec8be8ee8685f61d763b4ac75a28692dc8fb4dd9f4"
     },
-    "question/mcq-ba951c6c22718c4a4e9c547d/option/1@8358b54af78a49fd4b2eaedab299b1a4ad64215a16e35d605df0cef803e00f04": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
-      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787"
-    },
     "question/mcq-bc24e7f8e5a730eac8743b21/option/0@3047a640a9c9dce5034172f858066fdbaf9a80223ff9c52041583fd68c8ed104": {
       "source": "Hazzard 8e",
       "locator": "p. 619",
@@ -3497,12 +3479,6 @@
       "locator": "p. 946",
       "firstSix": "If the psychosis is severe or",
       "sha256": "0236e18a15cf965bfeee1bba8df10979c34a57c33badeb7ae4d700d929b23651"
-    },
-    "question/mcq-15e7c8eebead17b5f8e9ab98/option/1@9bbe88229e183036602cc9edea77d2d6256ff4ed804fa6e9ffb4c865e27506ce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 947",
-      "firstSix": "Other antipsychotic agents be they typical",
-      "sha256": "4d92140db54084fc0aa90655a378c0c7dee6a5b88fe42feaebe2e136ae4a9495"
     },
     "question/mcq-19128471fccacb87ec9849ba/opening@8df15ec9a65e277ec7aa1c9972e90f383617e9bb17b785d1557d40ba7bc06565": {
       "source": "Hazzard 8e",
@@ -7754,18 +7730,6 @@
       "locator": "p. 2959",
       "firstSix": "A low-dose regi men 1.2 mg",
       "sha256": "ac323fce6c757dc077cccbb50fa18d7d15479b6230c3ff4721ef085ce3701a7c"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/0@5dbc8ecf8779c1463261aa962bfc75997ab27ef2a37567b7703b8b98bccbd6db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "question/mcq-4f755479112a3e00ce0716a7/option/0@a3a02031d20e5242416a37db0eed86130dbfca02b6015a137cb6f44aaebbeecc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In high-risk patients careful consideration for",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e"
     },
     "question/mcq-558754bdd0a7904a5c8cdd50/opening@257faf8341012a76cae2a50ad70628e92f6df4ca7ec3aaaa577c4c9be66e9de0": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
@@ -15431,6 +15395,2653 @@
       "locator": "p. 590",
       "firstSix": "Separation surgery is the circumferential excision",
       "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/0@1c39eb54dfee141928212c2617ee81de42f898f85b75d7decb50af456ebb8335": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Tadalafil 5 mg daily Orthostatic hypotension",
+      "sha256": "92ee0e0b876473287a928285d0764a1f506e1e9166f6c1f8e638f4f139fc7175"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/0@511c679611e112803b68bb76bc32ac7a769b1a97a99843184510472a9ef285aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Tamsulosin Flomax 0.4 0.8 mg qd",
+      "sha256": "7ef6ee8f930e6435e7ba77d0730da999de9694d9a688b6d27ef5049da4d4281a"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/1@97ea989bd8f7b71700b7fc6e5e02a7e577795d56638e67260e9fb7f520120e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Dutasteride 0.5 mg daily Inhibits type",
+      "sha256": "ed2f8e15ebe972b9ee659e9b3424f1d0f908d2d47efb4a6ee778c4e9f26a4436"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/1@edf3269844a75d5adc810655fcd4da898839bd304d09c31784b51c82c467a89c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/2@3f90975bd50b8aa5ae93a40bca036f26bd45c54be193f5d950ec50650f01a0d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/2@64e83bf0e5e5d29da5488167849ef41a444d24d3cbd9f8b42eb651db6c860ff7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Finasteride 5 mg daily Sexual dysfunction",
+      "sha256": "726fbeb570b718a14e6ce54fc796fb75ce28fd4cfeb7d8311ae5261d8d25b520"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/3@6b4bd2d4bccbff6abe627a1109bc4f7bbc18bc4bc52abb5d6bb2bd09be27c2da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "as generic 2.5 5.0 mg tid",
+      "sha256": "11b125f5279869986e68b73b100d47dc3e5c26e0d08d840ed4fd41ae92270b8f"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5/option/3@75369831b63bab0fef08675da307776584a07ffd37d87a20554da882f52e6c7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "TABLE 47-12 DRUGS COMMONLY USED IN",
+      "sha256": "eb7b202be75777febb8564bb14b0373bcb1e3cbc491f84ef5165580e52524c00"
+    },
+    "question/mcq-09535b884d302be802aece78/option/0@4cbb5e386306e7af9b94682a027e3c383a0b3d1c23008c0f6807efe626575076": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "question/mcq-09535b884d302be802aece78/option/0@5bde93c95b7a1238b89523787dfb89f336449ea3933b43406038222d13d3276b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+    },
+    "question/mcq-09535b884d302be802aece78/option/1@a7cd6d9381aad4d5308e999095995cf1dae717e25eb2eb01da9744947a697f25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Pyuria is generally defined by the",
+      "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8"
+    },
+    "question/mcq-09535b884d302be802aece78/option/1@f573864be55f986bd000fdf5b92bfb45969006a9e9d8b03708d0cba9aba91244": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "question/mcq-09535b884d302be802aece78/option/2@a8b4a2f2a29a175bda46c1339a30059c367de582f568ce39a371b1a16afaa144": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Acute simple cystitis is the most",
+      "sha256": "3f5dd44e3647a7121b161075c2140e5b893a7e80c798700568cc28d2d311ca73"
+    },
+    "question/mcq-09535b884d302be802aece78/option/2@d8b34afb3896cd396525159111d8027c72cf0f01c88abea07bc1cff3d19e8dba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "ASB asymptomatic bacteriuria",
+      "sha256": "60200134af390517a869dcbdfeda68a95bdb5cb7166d6439433aba90bb01cd3d"
+    },
+    "question/mcq-09535b884d302be802aece78/option/3@86e4ce2565601b618b63dadc11d2cb1e79e497729e851f97a6e8e94ee444095d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for or treatment of ASB",
+      "sha256": "52618dfd3a61648ab70f1416478424b82f9c31aa0a0354c34c0a18191d1e8cfe"
+    },
+    "question/mcq-09535b884d302be802aece78/option/3@e912575dbb179ca9dca8f57711a6361045ebb491b1ee311447051498b6d2fa3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Pyuria is generally defined by the",
+      "sha256": "a1e92876078c06b99098751fdde6b73037ce7c9cb89606526f427c002ab10bb8"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/0@428b75ee79689ba2c1fb88a0b161ad764884abddf43b6856566755cfa60e960b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "The panel recommended glucose control target",
+      "sha256": "72ea852b3939ee16c7e65359f70692092ea5800e0d3e41f6ef34d5f6257b5914"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/0@b517d70c09bbbf83f72d1379ff9d2745f3fb293141b6b4d7f14f6f6c9a9e5fab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Severe hyperglycemia such as 350 mg/dL",
+      "sha256": "e8b22c0a3e0dd64e112c2b01c2d9b03c1974ffdf2345f22eb32123b2888b5dcd"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/1@fc1e08f58dbc75dd1bee4cb45df2d4398be6a594182920ecf2e6ee75edc55221": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage D Final days/terminal care with",
+      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/2@6c0024f7f6668a6f03b912b9445e9bda5265896e29a4a54744a180b1e7601299": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage D Final days/terminal care with",
+      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/2@f25af201b64d4af92f1c0bd0eb32205f191c4854cb23a700aeeb4a4239db8d1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "The optimal glucose range will vary",
+      "sha256": "e4b65b0ad7b348e5852cab4731e4117ff5bbc7e46481668038dcfac7057609d0"
+    },
+    "question/mcq-11e41b3874eda173c1930b02/option/3@e57dfdd1386598e2b1e8d42dcaf6ac66442ad77be5f6dffb773906827e4cd922": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1586",
+      "firstSix": "Stage D Final days/terminal care with",
+      "sha256": "cdb250a0a085a5cd20b3d27c710c38d3cb3bbb80959248b7bdc86f7653f33e13"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/0@6c1277bb1fb111cd6edf8f04e2e1dd82d1404cc1a06bcdcf0a876a079b47b7d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Finally any complex drug regimen may",
+      "sha256": "fe4d3796ec94f629a0d5896ebe7a2013d1e2023de69164da4e0c9c117ad41839"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/0@e29ed274386752f6af896411fccf99e351417bab9bd86996653bcbacd95716b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "However normal aging is associated with",
+      "sha256": "431f4ab4b47139192b441c2cae73429bddb4fd9888eccfd29a80bde80903f253"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/1@3b26771d7b94a9991d2d775a8c258f70b4cd7716de09ebe6fd5391dd45063c54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "As a result the sympathoadrenal system",
+      "sha256": "63df49bd3fafb667ead7cc5c9d1168298f3536ab32d10fc5e5f5f550eeca4471"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/1@99c9716f730fb7815f74e61b80665fd60136e30f4d2059dd059f0d055b23153d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Finally any complex drug regimen may",
+      "sha256": "fe4d3796ec94f629a0d5896ebe7a2013d1e2023de69164da4e0c9c117ad41839"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/2@c4806b812bd6d37eea0cc328fb61f8d89a0092014d74375300bbb34017aec945": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "Epinephrine and cortisol responses are similar",
+      "sha256": "ecb4b991c102cc45fcf6529a9137ee129d85ad99ad3701eddff7e3705012b85c"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/2@d4bfc97610ddcf644583c26961cc1bd668c96fb0ab134c52f7ce226f7786238b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "The growth hormone response to hypoglycemia",
+      "sha256": "a873ca49984b8bbdd9220a1896c1273241d98d6daab46d01c9a4cc5c128b5d05"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/3@5bcb6a19f1883daf4f0134e4194c188563f392ea70856b2365d2d576861eee14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "TABLE 99-15 RISK FACTORS FOR HYPOGLYCEMIA",
+      "sha256": "0ba2b5a7094bf05d97b1f17766bd0f442095a1c490ed6fd3f764fc8653a40439"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3/option/3@9967df673ce2aa30324ebadf7e8e1978fae33b7f41f9f4277c86a7e81e0ba262": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1584",
+      "firstSix": "ED visit rates for hypoglycemia are",
+      "sha256": "c52d36a9f19894429b5a878b5770a7f07d9fb2bce183d92f21f695c3944e10e9"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/0@f8399d86c43086545d4e6a68a0e9f8df8e415e06ce4a2a6ed60291de9b9e717f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "These medications could even be withdrawn",
+      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/0@fa3d4edcb4af2ec958e9e7cebf4c992c589fe54691341154ce1f6872ed43ffef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "These medications could even be withdrawn",
+      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/1@1949907c3ad5b3a6dd222d6af369a6b30c370b3b042f13947efed6dd1424a2b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Adjunctive treatment can begin with the",
+      "sha256": "0c2d8ebee82a923723f90d8ef4e4731bd7bdc99fa6620e85dc60e1d0702a07f8"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/1@509d95a096bed3b8429172de9f949257af0e237bc684c8d1277a29cfb99b473f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 947",
+      "firstSix": "Other antipsychotic agents be they typical",
+      "sha256": "4d92140db54084fc0aa90655a378c0c7dee6a5b88fe42feaebe2e136ae4a9495"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/2@8b9984d5be168ec51d201889f72aee1614dfe8b8ef01457cc269a2fad2cedd0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "PDD and DLB patients are at",
+      "sha256": "766d2fc425fa6de9077890df4d210e5c1457cad4317aff51cf84d627d38ea9e0"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/2@b779d77836385f756323d39cd035f6f7a7a8aa2469353a911f6fe4c2b24eae98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Symptoms of delirium often involve profound",
+      "sha256": "f4f881867f4976d7f266d5b08c496767c00d39e0a348efb3eda832294774234d"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/3@14c7c10fb17f0def8bab6fd200852d33c22da8e363b7c2a876d59862eaeed8a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "A complete review of medications is",
+      "sha256": "41984da8eec383c85b9474699ac0a2ecbb94eccd3d58eaf570cc1d530898e066"
+    },
+    "question/mcq-15e7c8eebead17b5f8e9ab98/option/3@a5e6d63d8aadccd5a7d9c8477885c40321a6c9b7af8c5e8dec4baa1fe74fbb6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Mild cognitive symptoms can be seen",
+      "sha256": "48857692a8276c90df90191b000231ecf0ff5363e1069d76931333b212713e31"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/0@521c8412893a306b034152358a7ea76ae2b16717d779f60c0623d7626c92f4ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Oral phosphate binders such as calcium",
+      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/0@f1a5ddccfe80ba97bc4050ab1a5fce5a784a10368c2191b0985b8faf9d6cd707": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Decreased 25-OH-vitamin D levels should be",
+      "sha256": "f7755d5681327d63a7c95b376c765f2c99b62fcfd4ec2239a2f4a89ac2d744f4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@2508f47c00f01a023e89e677cbe6154961e7140c6c0ff4adfb58f0db2fd36ab7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Oral phosphate binders such as calcium",
+      "sha256": "1071aec65b53113e7c3e8ca82c8c8c6387ce93ce5a5a79cb6f51a1b42d9b97b4"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/1@756f61d1a16b7b0d53c1898b095cf5ec50490652f86e1e81d2e2682f55fed7e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "With worsening kidney function secondary hyperparathyroidism",
+      "sha256": "dba944a54f2f01d847b68edd382b4e1db6570484a7bb05ba485016f19a4367ff"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/2@ba4ae4109b249973a20e17bc08b59fcc2e5d32aad7473cd1cbce33022c206e64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Significantly elevated PTH levels unresponsive to",
+      "sha256": "f788653e24ca139bd0041a0ab85f96f3f0a290e1e1c71ba796756ed8f1d540c6"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/3@28de7e0867b6f603f724856c3222a035d86189075caa1a73ac83df85bddd5623": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1280",
+      "firstSix": "Hyperphosphatemia can be managed by low-phosphate",
+      "sha256": "b3e2b946ed5e1722cbc1918c2285271c1c17491b265603775f1fbb9da44e7800"
+    },
+    "question/mcq-19200b160f41788c44c397e6/option/3@b0d3466554e9c061a6210055e184b4c327a449c580f0d13ea33a8a85bac7cd25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1295",
+      "firstSix": "Refractory hyperparathyroidism can be treated with",
+      "sha256": "e6cf52f7a0a762b180315dc863fba895c2e1e53b82e69af4c7a21da4ea6ad20a"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/0@3da103183519cd263af09e88b255ce0d74c8d5b447dfbc10fe510be5306537c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "PIs also reduce the quality of",
+      "sha256": "4def8382ec5942b0504fea9a983028335061e19a030b0b8ac37fcba7151f8421"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/0@f8af7a45e25bdecccd27851748449a680a5cca26463310ccc5b69bc5c409dbb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Improvement rates for stage 3 and",
+      "sha256": "5f686ae2a09d51a32e1608d99f1e3e02d15ff95b9f0f02e2f0890a1e8741eb4e"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/1@b914b903f9dc0ae2fce67c8576b33b55505ef06c12eb4e11350e814461132b2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "A good practice method is to",
+      "sha256": "02b5bfbbe816da348d077a1fa9c747a8d5b9f1f6d80daa8b33c1cd64b8a4a534",
+      "continues": true
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/1@fa923935d9940ab60454910b4eaa0f8bccad9cc8d1d8aec37f28425b27ecee77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "The skin lyses off creating a",
+      "sha256": "612faadef64acdaf8649bc370ad80b12a5d70fb889b5ab073d7d8d3c996738b8"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/2@80a57a5bda689230a7fa910d4a601f492f196421681040e330b7289d5cc3422f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Unstable Eschar Wet tissue that is",
+      "sha256": "f04e660b36c635ddb147b139453ffc997be16ca3284d25fc103a67a8c91cc09b"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/2@dcb37667e8a439e25c7d7bbe39895eeb4247351619db3bc67f6eace6c423dba0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 689",
+      "firstSix": "Signs of healing include the wound",
+      "sha256": "058d87f9bbf9a6b9ae23ed34982b4a4dad2873173f0f728b4702059bf36936bc"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/3@276da61f1b1b9b4994049fee994cbf95a985b1802e3b4a2fbeb13db187fde146": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Assessment of Pressure Injury Stage PIs",
+      "sha256": "73d645c5452f8048cf3ba88894bf04a1361651838fec9c71595dd5b314493484"
+    },
+    "question/mcq-1c5c51979a3ce1b7c7e703b2/option/3@27c136d546f469682fcd507b09b8e554ff5c3d32c1dffaa0adf6712306c2544b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "If necrotic tissue subcutaneous tissue granulation",
+      "sha256": "50537372e950000b2d7dfeacca8dc4adabd84a5805fb3b0eac1ecf807db9e8cd"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/0@30401181d59528c91b448b910bd6c3526cda67c3ee2257a0038d202d8e4be4ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "As there is no dislocation with",
+      "sha256": "61032f25aad54dc17cf3c7c60982720cf9d302f97d2a3860f2c2c2a79a6b30c1"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/0@45156cc1f804098fcf343bf9d94d3b2a38adbca86f82c6fc11b4c4e8a99eb52e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "onset back pain may suggest retropulsed",
+      "sha256": "917ad5feb8d736522c8af37415d9a6deb84b9722e14a3391f4a83435a4b86016"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/1@71ea76b427d9ec2350df859952bf0132af9710a5a2154a3c347c6a9fcb60fc8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "New neurologic abnormalities dermatomal sensory deficits",
+      "sha256": "143e9a199c9b32ccf73284371e64021dcf18e5eea2164ba68c2b7d4ebdf729f8"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/1@a1982a0304eef3139706370d676a062f0f46129c61b2976d7ba8dd55da27471e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "When osteomyelitis or discitis is discovered",
+      "sha256": "c8fa4322a6413fde4c027189b11e7059ca2857e4519e5665dd422e3fdf730429"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/2@0e45a193caae9eb7d51bbb3dc2c8ae3a7195fbce9a4d8a433600edd3eabd9c86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Pain and muscle spasm if present",
+      "sha256": "edbcd140591ef373baa881529d97e2fe24ab8fe6d1cc9b2f93685aba2f9d75cb"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/2@451a119bbdc893cfeccc6125d475c44c62a3f203d78f430b431aec543a30f819": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "In the early stages of the",
+      "sha256": "37f803c6c66732a0af666c0b529184a3ca0d672287822c4c8d410a5bff7523c5"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/3@6f293e33dd5f4d5e6a917cffe85a9eac008bbad64bc5b8527270da74e5ebbf97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1631",
+      "firstSix": "Vertebral Compression Fractures The abrupt onset",
+      "sha256": "acc3c35246d228841706bf0a208363869f86693a1a63a84796973036ea714470"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb/option/3@871953a10897400eb456f5ebc4ecb7ffdc238bae44a172a69da9dc1fed269ed4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "A patient with persistent severe back",
+      "sha256": "1a864d27099570ca86577a226285e49efc26529af80248851be48f0fcfa9f852"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/0@22257393279d5bc29a88ee397aaf2c2d929bec5e56b8bf6745add14234a6d37c": {
+      "source": "Harrison 22e",
+      "locator": "p. 446",
+      "firstSix": "Spur cells are recognized as distorted",
+      "sha256": "d54cda1123a24ae113ba667925ee251111ad4a57146ae86901bdfd8a956c558b"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/0@edf2586ce2d798e4e89942ea7d7bece8652051c43b089b0487ec9037428a6b86": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "Spiculated red cells are of two",
+      "sha256": "9cbbb5540fe92c49b2fd17b5dbdf16cc87ff9cd219f47a144a34779a7e54bfdf"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/1@0895a1854f131912b258762bcc3881ce8b2881d8381b03d39bae832cb65bf6ae": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "TABLE 66-4 Classification of Anemia By",
+      "sha256": "11512cf3944cf703a78328feabeb300d4eb094a4d8a318146fbf536fd1674fff"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/1@32234a938bdf7e13dd853dd57ac07c9c94d4dbc650349d743e973663f4b7eb57": {
+      "source": "Harrison 22e",
+      "locator": "p. 449",
+      "firstSix": "Impaired production includes Nutritional deficiencies such",
+      "sha256": "431a6fd60cb64e43433bc0bb3a63911416f8874110289920327cd4faa4888716"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/2@06810150b4d2b77c326e7545371964b992c690eaf58c4608c3f8b99fe87f93e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 446",
+      "firstSix": "Target cells have a bull's-eye appearance",
+      "sha256": "d6738d0c3dae46742f9121a6b00eecfe17fb97c36364bbb39c2c328361c5771e"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/2@e5d26f22179e83372b74406dd0de0496b2f7b88db8c26f0f2599334181e8daaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "Small numbers of target cells are",
+      "sha256": "0b6f4dbff2735d719d77568d079f8097aa2688476127ece090b8c218412e71fe"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/3@3ea03985fddf6f889b95c3d8acc96e532a570464ca8e76b163a2160c8a83db3d": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "Howell-Jolly bodies are tiny nuclear remnants",
+      "sha256": "21a2cf831d75b9c32fc5c0ee6c0f4941b1573cfb6ea4b87787df782fa2d65a7b"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90/option/3@ec52c68751afe8283814bc8fde1a9bf792450db6a3c86d1fab6ccf1c0062bdf0": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "They appear in the blood after",
+      "sha256": "84f61a2e1ac15834ff986d36cfbc8b5fcb672356ba84f56bd5ff9444eccd88bb"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/0@a75e28c809758bfa3e0f9d6f93f1654fbaec065f1b8476e96d27579c4777be5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "However the symptoms and signs of",
+      "sha256": "6d2d4dc2227b48e68198eaeea29452f1e77e78e633f3c942d59f90d020ae27cb"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/1@4924ae700a64923de1ce326ab3f358da156041771dd8f4411bae0f28fa08e047": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Hypogonadism With the age-related decline in",
+      "sha256": "ddd2a2fa73082a62338699bc689f9b23b9711279731784471aabeedea1338178"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/1@ffaca80da2ca0b5c7142d45d0258112fd01943b00ba54e72d0a3035a3f0a7d29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Diagnosis According to Endocrine Society clinical",
+      "sha256": "553f2be871e4762a78c941f21423390444724d22d0b10c08888a858aa844876a"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/2@7ab7346ff417277bc4e15e68f4339727d42de334570d771e12633678b1019d48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Diagnosis According to Endocrine Society clinical",
+      "sha256": "553f2be871e4762a78c941f21423390444724d22d0b10c08888a858aa844876a"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/2@99a7d4138a089f741363b9c4a99c90a6e9cf7703211927943b1ea189731c0be1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Diagnosis According to Endocrine Society clinical",
+      "sha256": "553f2be871e4762a78c941f21423390444724d22d0b10c08888a858aa844876a"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685/option/3@177a4994dc6163d9bf2866330e565bd0baa41f707642d93d31997a3779b56b55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1533",
+      "firstSix": "Hypogonadism With the age-related decline in",
+      "sha256": "ddd2a2fa73082a62338699bc689f9b23b9711279731784471aabeedea1338178"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/0@818770060550a419e4c9713fa86616ab22b548f8a954c2f914f876d1dc72e28a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "Patients are taught pelvic muscle exercises",
+      "sha256": "018e696334fa1441531cabf7fc6b1d2a91b8707d5470cef5f9662c48ec6e7003"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/1@0b5237cbe51da1aac9e9bd9fee46bb182d576a2a6246ff58f2c59396189b599f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "4e2a042bb6c2a66c34667550ae514b9114d8d1953e886cdac8832ebf82426593"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/1@d1df771d0cf751235827b8a1fc74c76940e9a40ccd61944c1182a21f33dd876f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "The goal of caregiver-dependent interventions such",
+      "sha256": "e6210b99faa48923cc507621ac282e29930ad9f66bfe00d51b4e70203f5af8c2"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/2@31ead97662d31d60474d4d1d8ab36cbd081c0b7fbd603be8dc910dd8e208fc8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "00f8a25e67142e145e6ee517c12cd4b73fbe17107f978b144bee644f381b6956"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/2@f7c09789675f05016ed305aa387ec300a22ad74836a69b4de65364862fed9435": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "00f8a25e67142e145e6ee517c12cd4b73fbe17107f978b144bee644f381b6956"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/3@6bf797f10d418907969cdcdf7011315f49858169a1789b86505bd84bae0c8f94": {
+      "source": "Hazzard 8e",
+      "locator": "p. 711",
+      "firstSix": "If the postvoid residual is 300",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1/option/3@d4ca5ae141f600dba0e5b4edf15b104171ed735649a5f22548caae5f9920d2a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "4e2a042bb6c2a66c34667550ae514b9114d8d1953e886cdac8832ebf82426593"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/0@4561aeacefba16461fef5924b2bb259c66061c3f3241d16d6929ecc64107412a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Low sedation and anticholinergic effects compared",
+      "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/0@47f42ba20a6fb1e2cff7c9c9e154df722f9f1bb1ca4c69e06534219303975ee7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "By increasing the activity of serotonin",
+      "sha256": "cf8f21752802be052490a0fa57e8d2942fc6400eec29e5d19807e47702bd4f24"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/1@4fbaea8a0f995a5ac9da770328e054354fa65817e026b3f7fa8b9b945a76c297": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Exalgo 1 2 mg every 3",
+      "sha256": "68de581cb5ab58d3bd256ec1e0415ccbdbba2ed196b5d47ac1ca0874f24e9c28"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/1@e6a9940f66f9293a9823f50d4df5cc7758f2d7854454aa7ea7d0d2b7c7dd349e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Combination therapy with nonopioid analgesics opioids",
+      "sha256": "dae303cb6fc5ff729fe77b0c583233d41fa1df5f7211bce13dc2653cbf7f7035"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/2@21f64102d4a4ba6b7d5fab5a9ec5962ff9d42875dcf6ea6fcbf15306dccb40ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Tramadol Ultram 25 50 mg every",
+      "sha256": "aaa869bb3ff4d78fc66c32bae5a01f72b6385c039a51394d0d065a109d2ea983"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/2@78abaab737b72fdbdc42389d8a94dbd68ec3a4a6b564dcdf829cbd6340b7f991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/3@0a18cb05ad4b63bad7f5665055ec8ac1eb78f223c1de0c084a18b4e85ea2be3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Tricyclic antidepressants TCAs and serotoninnorepinephrine reuptake",
+      "sha256": "3e37460d5f9baf1dad03bda604f15068c8ffd7a293f899b474c79d1bb772e733"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5/option/3@2d5a11fa0ed143d811c3d4e9d19416115834323902a75e649438ced276c16a4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Duloxetine Cymbalta 37.5 75 mg QD",
+      "sha256": "0ecb852e33c9e9f7dacf175cb60741e71e5fc6a61e63b985e909358f3c38b4f5"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0/option/0@a1031e207d13d3c99b671c5878bfa0d01945a7387e567fc8d036de320c0c0dee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "In clinical studies the majority of",
+      "sha256": "f9ad395170f3fe76fe2f376cc51ffd48d0ab6281d1e15db33dbbc45b5140f18e"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0/option/1@91170a3b81e07d617ce9e95583b1e8666c8e994523f79bb43d496a1f508f28d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The bone marrow is typically hypercellular",
+      "sha256": "f629355c936e89080a5a09fb34e3132146872a61990282a50e0b57d7993d9817"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0/option/1@9ab3ecaf46946c4f1efa9300871cf089fd5d522a5a5d4edd9cb60def64ba32e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The bone marrow is typically hypercellular",
+      "sha256": "f629355c936e89080a5a09fb34e3132146872a61990282a50e0b57d7993d9817"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0/option/2@5e5a7db5b42852ba7d606018cedaab0fae399f4125a72e9b34bcba9df7e97e4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The differential diagnosis for suspected MDS",
+      "sha256": "932477d453112d7d1fb8d0c490dfaf9e25bc58dec3e147c0fb29680938301bd0"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0/option/3@323d102195ae86ca79db01704c5d28c69f7c30f7f250623d76acac335568bfe5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1484",
+      "firstSix": "The bone marrow is typically hypercellular",
+      "sha256": "f629355c936e89080a5a09fb34e3132146872a61990282a50e0b57d7993d9817"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/0@5d2135d3e817cc0d5f401717cf96819aa1ee292c0fb49281af006e27afc7b5a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "Association with chronologic age 2",
+      "sha256": "fcf52b475c9781f7063bed7380e923e2a46e4f2d96bab9d73443eae63c7b781a"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/0@5f4da02b7549325cdb6b4c2372587e6bdb2c798affb9c712229bcde753b4ec35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "These estimators can detect a myriad",
+      "sha256": "0bd4f18b9ebe22c940ff5015cc8606efd5c4872de89b45486f69977db974bae6"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/1@2088832b564b6eeed36f265e729e278df12db086b852f867c3d77b121b4c2740": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "Several candidate biomarkers outlined below reflect",
+      "sha256": "5885257340cf83fa58afa5b946d2e66314c0c3bea94d0772b98ece13cfb5bb4e"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/1@f4bf4072323892e4dd25408747b01f568eee861276a0091bcb70de5adbd49fca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "The link is so well established",
+      "sha256": "ff1746a8f18ebba20221d4466e4413b35dd846b2435ec63fdef5224b0fb3746c"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/2@5251a9ac2c6f6a377dc6a50fbe59956eb15d0e86f71a0e7d15fdddb516d84474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "For example several groups have applied",
+      "sha256": "071b0e8f743f17f0da1c312c94930a82324d83b75979064e511f54e68c575e75"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/2@db00096f14c205ea08046c5774514880106aa46266f999f7ba6ed2f77121cd36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "The link is so well established",
+      "sha256": "ff1746a8f18ebba20221d4466e4413b35dd846b2435ec63fdef5224b0fb3746c"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/3@3d72b8309303ec17af8b78443e548b11bded63eb5f3b19546143c2bedd9d7008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "This method was used in a",
+      "sha256": "f3a8b49453b5e2c27be436da610c2749a0b7defb9072a94dc6652aa1676b74ae"
+    },
+    "question/mcq-453c3346831ec3598d026dce/option/3@463eb8ac65aa683398801a0f19b800f616dd2acfb86029b862bfdecd4729a950": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "Longitudinal assessment of biomarkers not implicated",
+      "sha256": "3cbd058ac9b9789a72f6213e1665232e319a8fbc3b46892af9473b7fa5712797"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/0@496477a0268df1727f6040a9e456f7e1fba496cf481114a4b7acd7fd99c1c2b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "Overall collagen deposition in the left",
+      "sha256": "ea28e5f190baf85110c8c4567a4836a54c15b2a7395aefaa95c1d3a3f4438852"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/0@774596c7d955b0b7a5e46ada07e940e0553bc64c87b8f4d7e12c21ef00ad580c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-4 PATHOPHYSIOLOGICAL MECHANISMS FOR CONSTIPATION",
+      "sha256": "feba6ce29ec251a13e0c4c71645d5d4eb65cb7f87aa4a6f07b6c9594b5c7fbce"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/1@a7aba655efdcfe1b9e26f0e8899c3922c0fb99e9f4c9c059c119a861706739a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "Overall collagen deposition in the left",
+      "sha256": "ea28e5f190baf85110c8c4567a4836a54c15b2a7395aefaa95c1d3a3f4438852"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/1@cc86a66a23256791b3b8322c855908a8216bc8f5594ff978086a9bef8b59cfb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "Older people with chronic constipation do",
+      "sha256": "f084bb95d23c12398e2d8ef98ea730dc8799cdbb41fa29ad7dfa1b7c6ec50091"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/2@01604f9d538921a2bd0d43fb697be7e1a47b011943be5468dcece1d068f9d4ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "The total number of neurons in",
+      "sha256": "28b4267c3d58293829153659f1598da8bf6603e4f42c77718ee01c87532b22d4"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/2@65d9c7bb97321dc6502ac6b86167b03b2efcfff9e1fd11b22e5db5b22c6607b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-4 PATHOPHYSIOLOGICAL MECHANISMS FOR CONSTIPATION",
+      "sha256": "feba6ce29ec251a13e0c4c71645d5d4eb65cb7f87aa4a6f07b6c9594b5c7fbce"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/3@113a9f6559c429d2d765e1fb80d87c37a807bdb64359be9cfdf2053cc616f39f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "Direct electrophysiologic measurement of colonic motor",
+      "sha256": "74490a72440cc4e3d59a93f4d23ad24923467746caeecc7b7dec7b3d635179d9"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894/option/3@de6e27dbfe412dbfcd3cca7f3f5a770dab3e15bdc1ffe9ac2553750709d7c114": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1356",
+      "firstSix": "TABLE 87-4 PATHOPHYSIOLOGICAL MECHANISMS FOR CONSTIPATION",
+      "sha256": "feba6ce29ec251a13e0c4c71645d5d4eb65cb7f87aa4a6f07b6c9594b5c7fbce"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/0@00135d8d54bfbc6e71938516bc87e315025a54e3114ecb7ebec487e80e174c76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/0@7154f65cf27d8c6c3f1b7f64cb398d47a12d4a66dcda8055bd334c3e52cd1937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Findings from pooled analyses of three",
+      "sha256": "a62a1c89741d292d6a69ecdf296a81e2ae36357bcc7157f4e76c3682301dd1d5"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/1@bcee7a65238ada3f49b44bf9d6490ac8faf67984e1a410d78d830ec139acb075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "At present studies suggest that teriparatide",
+      "sha256": "668f312ba4b5d41b7b4f6a4bd3f81a15f65c4ca0bb61421e5ceb34dd8bfa22ee"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/1@d7e9b5e760ac97eeeb62e90a1b89504e4e03fab4cbd8cf4e2316e4685f46ad85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/2@51a39faab4366f04f02dedabf276b80be2c01b59bd2c0dd8e9e90849072e0075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Prolonged use of bisphosphonates is associated",
+      "sha256": "55b634d38d38f08402733e58659fc2dff85f1c3daa7aa94779c0bf726483434d"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/2@90b17164dbb0653a1f470688ee20f9ec4f8d19ea629ddc2d00278d0d51dea94f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "A drug holiday may be considered",
+      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/3@9b5273a736583077aee19605511699a0120220c1cbafab005414db83009d93e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
+    },
+    "question/mcq-4f755479112a3e00ce0716a7/option/3@eca1c43a455649b00c678ff5688ffb919c61026f81ddc3ba404d0d96243374f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Due to concerns regarding osteosarcoma in",
+      "sha256": "8c13b2bdf0ab35950526ea46cd2ba231c316a4136a5b2589e20a14d66d7d2fbe"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/0@5a5e1d05aa383314734c3eb2d0458f9d69f2403fb4227d9905d36b269be39782": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "The well-known higher risk of thromboembolic",
+      "sha256": "e4ca855ed91805f4b06d943ee3de5fcdc746372a4308a5544cd4c8fa8b600666"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/0@ac7b53193dbe64be288476dc3ac03bde7ade054f8d94507f8c5f617caa656eb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Hormone replacement therapy to treat postmenopausal",
+      "sha256": "6fb6058a7db88629a480759435141b5c570983bfe237f97b0d75e2c71f2303c1"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/1@10dfe3419da618b6930d1b7623b64bfb67b9bc9f80e12c07e15a288c2486d47c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "NEPHROTIC SYNDROME NS Definition NS is",
+      "sha256": "05b49bae6c194e49301cfd897cde54ed925ca8d29368255b8a85452000f03de3"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/2@877db334c3d8ecc07be448ac7a87f5cf8318d6039dd4918f2a63733f05a0b1c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Patients with malignancy have a four",
+      "sha256": "e3c5b5511eeeaf9077be8ab271db348b773726fa13a83ba90ed57c55c5cf98ac"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/2@9c54cd0881c0c3e5a1172a71f796b1866b3119796acf277b2beb947ed962fc37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1516",
+      "firstSix": "Cancer cells can directly activate the",
+      "sha256": "76144cd2ffac800aa17294e0a0b2b02e34c1c43d6d041506f00b7b9a38e1e443"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/3@21423bdc7f9b3cd675b21ff9e57a7584f5af0afe432c25c27b7e45f8accd766a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "Risk factors One or more clinical",
+      "sha256": "e6e8370860ed0bbcb46022dadb9f7d6e9fc020559407030b7143b0074cf921c9"
+    },
+    "question/mcq-531c47b20663cad65778d880/option/3@5ac0a5b2c7e3fd1008821a06362ea0c3cb3b99b7afe0b1bc2b168d2d3d387f96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "These include nitrates calcium channel blockers",
+      "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/0@0c57a2548cd7a5c9777c8d720063956532c25915f82b67cc2ad0d503dc993626": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "It is a group of rare",
+      "sha256": "df2e1656f16af4e5d23f035267ce4b44683e59bd2bf3cf1aacfd65bf58d06cc4"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/0@f80f356d6aa8f33e40c27810efaf522276648d4bee5a522e05bacb83369f4879": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Primarily a fibrotic disease IPF treatment",
+      "sha256": "5ec80ff816f0aee9afa37d2e1b4d2b0c5dbdf43eb9abe0a4d83c501b29240f1e"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/1@a75444fbcb9b858f61ffe4cd3db56cc6b22b4726557d4d6799570d75fcdd3eea": {
+      "source": "guidelines/PubMed-22607134-PANTHER-IPF-2012-NEJM-prednisone-azathioprine-NAC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "These observations coupled with no evidence",
+      "sha256": "9600444c3f84d2c3ff885b2bb8df1a36bc1dc9efa056c0f3237782c4665b7f23"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/1@c7ff1d7a7ad7a460c8121485e120a263261be9b902b602bca6f5653fe5be216f": {
+      "source": "guidelines/PubMed-22607134-PANTHER-IPF-2012-NEJM-prednisone-azathioprine-NAC-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "When approximately 50 of data had",
+      "sha256": "ae377eee1c6b8bbc4504d33f20d28c46fee55e0d490f90444e4f7004a163b1d2"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/2@8851092768a9fa92717bf39752a64a3d74b5d9582c6d97c6535823b1f44027b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "As such these medications may not",
+      "sha256": "212836cca9046871119d0e4c9bdd5c9b45a58cdbb36ce47339b41f88755fd094"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/2@f93048115eb09ee39811400d4c24dca544d309f5576526dc235685b384981a5f": {
+      "source": "guidelines/PubMed-24836312-ASCEND-2014-NEJM-pirfenidone-IPF-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In the pirfenidone group as compared",
+      "sha256": "77496366ced3e5a4131735da73c6d64aba990a37a3d54599cdbb54f30382ec95"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/3@8f0615c6393de16f9556c3a5d8e35a28d3a682cdd3ea2a38c25d329aae0ccd2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Even with therapies IPF is a",
+      "sha256": "59d3a299538996c4d6e8eb8fb0d42a85cb97cfdb9eabf7a1123a6e0f8d998ad7"
+    },
+    "question/mcq-541d754d4b0be259fbc19247/option/3@ec23194fb0c9c531213001fea9ec01eebf5179cc231aec10abb8da1ea8f2bf32": {
+      "source": "guidelines/NICE-QS79-idiopathic-pulmonary-fibrosis-quality-standard.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Statement 5 People with idiopathic pulmonary",
+      "sha256": "bb7fd28da492899ceaf11f7a266917bf26dfdcbba1aa9a7d6135689975feeade"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/0@366058c3df0c0b8dec33206ba5dbe782c523f59f11f02d9fbd25cbbaa44b9570": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "Estimated incidence is 5/10 000 patient-years",
+      "sha256": "7e30d28b4da06450aac44e1c36ec6a787d8fd68e4ce5dcdbd3c9adbd8d0390f7"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/0@bff7564a174377cefe83a8d9f90657b6cd6e5f48b60f0bd3c3d0f6e61d33e517": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "ONJ is defined as the presence",
+      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/1@11496c8e780826ffd61ec103b954c23f7b9a314b359a86e275f81b7063fa0411": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "In some postmarketing cases hypocalcemia persisted",
+      "sha256": "308a816971beca0aeff376fc565f03a8d94eb7d9c3beb2cf9cc1b0d588b6464c"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/1@c6c40b08a9dc0103b83bb50b6e465096bcddbab317be3f6b68810d285e51c885": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "activity 70 mg weekly orally Men",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/2@36e17aa6d2da25e6987ba29c58758bfbe1efcdfc31b4f36b94bf9349468d55ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "Denosumab can cause hypersensitivity reactions hypocalcemia",
+      "sha256": "24fee5c00827c671b3f8b45e46e32360aa98f3d1099f27dc669f2e3b3c4f236a"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/2@f65d6d0fbbd832c74c77fd70e479e85553d4f604016e1f0271f1a6bd810fa0ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Its use is currently restricted to",
+      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/3@0a8742509baa86a956e578555a0b6ced949274d92b20056bcbecb15d9f589d88": {
+      "source": "guidelines/FDA-label-Prolia-denosumab-Amgen-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Monitor serum calcium weekly for the",
+      "sha256": "456a62aa00163c8ff6a8c2c7a57f10d5fbe42c50626c70c00244ba053026569c"
+    },
+    "question/mcq-54dfe84830860d7279d79548/option/3@5ac1cd1ff908205a403f339af0ae7840c6f7380393064faa9f6ca8e7737faf29": {
+      "source": "Harrison 22e",
+      "locator": "p. 3307",
+      "firstSix": "Mode of Action Denosumab is a",
+      "sha256": "2a6f41482d5900dcc9808ee11ebedf218302dd645655cf0b729895f97ad11ca3"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/0@a9c4df4a7cb1e83421eed9745ebf98e674843034bdeb4460624281be168347d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "db752aeffcf404302a89b3dba3d7b0b4915da6e32bedafaae4327681f27812f6",
+      "continues": true
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/0@fdb9181c3d2ef16267b91d5ee5e8047e0fb4f3ab346690ebb7e9924744f78ab1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/1@17869a0788954e06740e0c96813500861d9ee70290a1338d4c2213ee88e680cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 941",
+      "firstSix": "TABLE 61-4 COMPARISON OF DIAGNOSTIC FEATURES",
+      "sha256": "40472a183cdae0e00f460dc070b5c2de5580e58ce08beb6578975f621697a407"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/1@96abc05ab6c7f38b2775f76b519e8d19ce265ad5b9eb3a2884c3549c4a02943b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/2@3cb15d55a5b3ac5ff837f0aa94e8a914ba31eb71af3fa646e450b2f348244b59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "Helpful in the diagnosis is that",
+      "sha256": "b4092cce036fa8042143bd2c68d8b3406e73efd8bd6ef9d5d7a5b14b9832e72f"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/2@845ed421ab9635decf2f86a81cb56aa1e4f50f33410841cd0a57fb2592f736dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/3@252a26a6ed5f5ca221e61f71ac9eeec700338b550c1aab6d374e4688a6dc19d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "e1b1cdf8584784c77479d1800329cc7ca1965508c4b44c2f34bf993b1af71084"
+    },
+    "question/mcq-592ed9671a2804086a3079b9/option/3@efc16f310a68dc58149fece7a662ec855c8efe0728142c3480e99165360a638c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "db752aeffcf404302a89b3dba3d7b0b4915da6e32bedafaae4327681f27812f6",
+      "continues": true
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/0@07df3eb29e3bd1086b771d4413beec01d602460987920de6fe6277c437e2897e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "Patients with significant speech gait depression",
+      "sha256": "f78f715391397f89429a11528ca0f887b4e0b073c9ebfaed8a75795046196a2d"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/0@b81b427b892530ef7bccc6fd8f37cff84b143bc884fe7627ffe61d0846c108da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "Patients with significant speech gait depression",
+      "sha256": "f78f715391397f89429a11528ca0f887b4e0b073c9ebfaed8a75795046196a2d"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/1@a6a16a7151448beab7c96754a1d30c67dafd224ef9078322bb6dbef00665d567": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "When stimulation is optimized patients will",
+      "sha256": "ad95d43f217626e7b5c95eeab9d9de610f51f4e0227dbccbc1631fe473b1c4dd"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/1@d6497f7b97328196433ad438ae32646804241712df520473885c80b6b061bfdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "In addition not all motor features",
+      "sha256": "580ac92eb2edb0ed244f3e6f9dd31140bf6ad39e53bbc039dff3c2f2dc42cfac"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/2@97c3c902a788f08bd1dc7ebfe1f9d4b121170188222b0c6d2b119d97a8a22fff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "With the exception of tremor motor",
+      "sha256": "4654d634c0188a0e5ce459869b2387e09bad926a15facfcc3e8a27d98bfb60d8"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/2@c0c3bf259b646362c3cf9347058c92409edd003003b60c9123299a3961991356": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS is not suggested for patients",
+      "sha256": "15eb460162757e13cd4eb39c99ace268c738fac27f91a5bd15906a1120e52392"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/3@397be4e769ef9742c2822d63b8a731fa9e8369ac77da5b6bce259c69cd2d90e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "DBS surgery is typically indicated for",
+      "sha256": "bfeaf8eb14f9595a8a4df5fe55735f4d83843cffa09a901b58f0cb746e04349e"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72/option/3@957387241d87d5af18da84bddde54857b0f35821cd0017473f9f1d2b8a336f96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 949",
+      "firstSix": "Currently DBS for PD is delivered",
+      "sha256": "a42e9fa075c86ffde75abaa43c67ae984b832b8802400609e2f135f7a83b1346"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/0@014e1c4e58f8bb1ecf830d4bff7acb9d6bfe7296b2776feb068e53c2b65ac147": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "In a small study of 23",
+      "sha256": "d089c7e2c9398bbce5ca5bdb257c559f32dcc84a2f3f34f9a0e9737234b0f216"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/0@a5fe197010669e7386e47bc27fd375acb959bfc59bbf1963200f4993c32ab8a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "Therapeutic inertia can also be avoided",
+      "sha256": "13c40c289496d75fab11ab3e89d2bbed6fcdb1b6f807ac2022e73a8ab2280a8b"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/1@9edfb4f1baf83aacb17157c7e7cb68a778c7d0b092391d1f46c8a2b08f8f0112": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "In a small study of 23",
+      "sha256": "d089c7e2c9398bbce5ca5bdb257c559f32dcc84a2f3f34f9a0e9737234b0f216"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/1@b89b9928bf006d0790201dd29c9a2f0acc0bc169d5c3e2d36972f3a6f84ea20b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "It is important to emphasize that",
+      "sha256": "e3de7c11d733bc61da63c56883dd4d0727ff0aabc1c76278d1b07f4c6ce727ee"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/2@82a1185daae755fe334bc9281d8da28c2bd90063f8aac0f07866563a9a92521e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 312",
+      "firstSix": "Medication review and reconciliation may indicate",
+      "sha256": "f0566dc97c41662a864a01509a749bbf969e2f67d6d377797737867306122755"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/2@fbe26d2d077568e769b2f9ed010dc88c834bc0314bf334ad12a1163b753b3534": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "To conduct a medication review the",
+      "sha256": "856b04619c8ae8cf297b8183b08dae452fbd1cf2d16152f7eecf7759fe07c6aa"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/3@714ba97d112951d80ab65280bb3a2f6c91e4afb966f0d99c1b7c4dfdc8cec5de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 312",
+      "firstSix": "These symptoms frequently result in prescriptions",
+      "sha256": "0433faf8e39d04990c0df6f478929d919f0488c34eecf1d3694029afe7e69e0b"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2/option/3@897627563e176222d3e1f7c95593523c92c4c7518dba26f29fd8d4bd3fbe63e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 313",
+      "firstSix": "respiratory illness or a urinary tract",
+      "sha256": "00911e0ef216cb3ae9252b07e1a96fbaf026567dcbd6f23f7be3283ca62b10ea"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/0@65ae61e0e08792460b392fab30380921f35d14c0e9daead54d85136c5fbbe8b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/0@c73219375bdcb2ec1ba5c77fb4293d0ade2dd5c993697e3ded6a3cfa9d903d1d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Therefore medical management is palliative and",
+      "sha256": "c81c2650ebee3c3d2be40a4df0f3255efc96ecf34f3beb59662126003c4aef64"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/1@09748095bb0febb31f397ee63fe09e75e861c3007e58e96fca21826f4736a82a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/1@8a9bbca1fc6a075a5606bb5c4bf08ac23f2c218d5f6d2dd0863906b3d664d896": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "In symptomatic patients with prohibitive SAVR",
+      "sha256": "4db612313246053f33f7c6c67c1584d0d1e016f87bc1aff07527f2aae00b864d"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/2@5e83726a168b8e667eff47395c5cf68ebb896052c222f4366793ef67f817c6de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/2@9fe312b6ee1468ca641eff173490fbc6e707f9805e0a5c1f4f7f307ac32a41a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1153",
+      "firstSix": "TABLE 75-3 FACTORS FAVORING SAVR TAVR",
+      "sha256": "766541a8ab711681438b2f486ef317791da46cd8e17cc53fd618542d8349fd8d"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/3@a08ff54ba4afe3cee1d3b78022c8a17fc2ba5a5950a2bdd5cfcac9ed18d477fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Untreated patients with aortic stenosis and",
+      "sha256": "3d0f357bec2608b6d7c5c6ca54a9f5eed6b2760ab65b6b0e488ec95423e54fd8"
+    },
+    "question/mcq-65b34859cab672fc287d6c20/option/3@be9f166b9693a4b9092f54657437bccb00cfe57388b72d4d1ce3038efa518f58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Monitoring by echocardiography should include annual",
+      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/0@4b82d3fe5e0a2c33a756967bc7f0bbbee6007482adcc66c5e2f3716a59fbcd27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 550",
+      "firstSix": "The likely mechanism is that penile",
+      "sha256": "013173828bb43486b9fcbf8306e42d3e786beae9e7c6925cc1fa4d2fa0c60485"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/0@afae24856c7c82f0822f9026c83a82318fb634af18d1585aef3c202cb2b14b12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 550",
+      "firstSix": "TABLE 37-2 MAJOR ETIOLOGIES OF ERECTILE",
+      "sha256": "4610a95ae217a94ef855c9e1783e9e8a2fb78602af32a8400bcfdd0b47aa6f1f"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/1@372ce264bc70874788dd510f46fb1c6c2d4af752ddd44b4781e3f648798a2633": {
+      "source": "Hazzard 8e",
+      "locator": "p. 551",
+      "firstSix": "The more common medications that have",
+      "sha256": "70a4ef1a6116572da572653573d69c1968ed2361098bc507da38ff76f1e64eaa"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/1@92e978d4040cb72f1e3520be13b7390246e75d3bda2a6571c2f5102e63ebabfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 551",
+      "firstSix": "In the Concord Health and Ageing",
+      "sha256": "6a3803fb0a9d8f928730d6af45fc0a82452ee2220141f2446397d75e39e889ba"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/2@262a50776247cbcda8baeee760bcc21e73e90b47f7dbabc5d05b4b492072e526": {
+      "source": "Hazzard 8e",
+      "locator": "p. 550",
+      "firstSix": "TABLE 37-2 MAJOR ETIOLOGIES OF ERECTILE",
+      "sha256": "a6cebf9373ed70671b95a87d7111c1860aa506a98d1926d1d0528ccc65c07559"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/3@825ff901e61b9998521ba7ac282d4247f8020cb35d7b991be75d13ab9fd47158": {
+      "source": "Hazzard 8e",
+      "locator": "p. 550",
+      "firstSix": "A man may become so preoccupied",
+      "sha256": "331c8bd46a2b6c60a1b16146e4841832780074c8c335a8127c9d9efe0d2c5cea"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332/option/3@8d1d6b7ee0c89243339dfedf9f00aa57d40cd9508b60b13f572762c3584330aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 551",
+      "firstSix": "In these men ED may be",
+      "sha256": "25b19b6c87252eb747a3bc2201459e3c72a0e678e78d2435482806dc94afeb14"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/0@c2d8a9e54cb9e01122df210e52720c6e617020b6a985c09125d687629fd80916": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Of note among patients with COPD",
+      "sha256": "091dcedf718af43689029d28c6e3dfefcf83fb79375eabdcafc59e9ab1033ad6"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/0@ee6fd321f2cbfbe03c3d6a62f70d715ce47633c3338c94a31dd7b0e339e74745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "Supplemental oxygen Supplemental oxygen should be",
+      "sha256": "01551fb1aa61491a0c7480420b41ef74efd7e2794ea0dd02da9ad3a754a5b2dd"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/1@e0989fcbaef484b12050ee6819a4a85782c6cee13cf294949314995bfe1684ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "Those with history of hypercarbia should",
+      "sha256": "aea346d57ad4c39e5254b8273f6e8c2d52df0141ee9dfa8a5a6e596f928c3d35"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/1@eb610c08187017750f525939555517cb69ced55b5ed7ba05c1a4add031644771": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "One Cochrane meta-analysis demonstrated that procalcitonin",
+      "sha256": "234f62c9f1a6156c7685ded3ef77181092b6329bf2220d0e9903d18ba2b75c39"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/2@91f527f5572480f9a91609b1ce93693564226721ffcaec21efc969180d319b4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "Those with history of hypercarbia should",
+      "sha256": "aea346d57ad4c39e5254b8273f6e8c2d52df0141ee9dfa8a5a6e596f928c3d35"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/2@dbea7b9aee2a11fc700f558c4a96b7e83a97f380cc8ee4b032f648809cee5937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1262",
+      "firstSix": "Of note among patients with COPD",
+      "sha256": "091dcedf718af43689029d28c6e3dfefcf83fb79375eabdcafc59e9ab1033ad6"
+    },
+    "question/mcq-7075f28f69d5395b2656a308/option/3@0c9dc3a77c5fd0d370fb055560bc037a5127ef3c336b16fa2516b8f1425dbca3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1261",
+      "firstSix": "Supplemental oxygen Supplemental oxygen should be",
+      "sha256": "01551fb1aa61491a0c7480420b41ef74efd7e2794ea0dd02da9ad3a754a5b2dd"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/0@1e666fbb2e0df7fb4473f62ada7c1ceb91dc31360e73c4315c49899cbd2c4af7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Current evidence suggests that docusate is",
+      "sha256": "63e081fa059b32cac634e908427d1645b26c4371f3deaa06fe3841a8cee38be6"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/0@74eddd725eadd13200627fd26297c05efae6af6543eb938a86174e530910d2c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Another nursing home study found that",
+      "sha256": "ebd832fee56a1f8cedb685d92b4ac8451bb5f1635deb99cf71a06c110420ed02"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/1@3937c23f4b62248ffaedd0cc97d4fc457aa654c265342ff50a07eddbbae32034": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "A therapeutic intervention consisting of enemas",
+      "sha256": "dc224e7a97dd3c0335833d8501105ae03b639403922a2aacda096f6d9d3582a9"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/1@87d21977030a776261f9a7dfb4174ff9eed87a5faff20ddf2b3c7ecc70687ac9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "In one study overflow continuous fecal",
+      "sha256": "dac21bc7a170d0d4b9982aa43dcb01eb9600d9d0535c7c8c341be9a7f800bf24"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/2@a39b473b2a98a8ad9ac5efeee79894432b17333c6c2b9ef01de0d4971fd14c90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Resin administration also places older inpatients",
+      "sha256": "574c6fdc7c6580904467f5e72920d04ce14b3a538456269982358c2db0888f55"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/2@c5ef4bd94bd140c154fb8c8f7e1875c33a565ffc4f4fc3a57da162e1809f4ce0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Stool Softeners Docusate sodium has been",
+      "sha256": "481ce626d73709af5eb95363c4d04648c3d4e2ffa4d73f076b789e6ecc28aa5f"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15/option/3@3e7aa7d1ad230cdc83ec1b02f2e3b8103cac98d3a2cc20a0fb2f12073fde137e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Notably this study showed that only",
+      "sha256": "402958c9be722340482b171f63f16a872828b51db3ccf2eb1189e9b4cf9204ed"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/0@323c3720d62f2202d20105e17555621384da7be7bb90be94b4a88c33285d60de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "In this setting when the patient",
+      "sha256": "7f4acf0ef8aab5cf17a1d3925bb6b9051cea7605e317b7476ecb9746eb0eb02e"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/1@93bb52182e7813618b954a1ff3f77462c0e4aa2ea7d3405b0456f5144e4f33e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "During recovery from nonthyroidal illness TSH",
+      "sha256": "615052ff4529d60f492f648b44a1c9c4defe30ea8769f248d672eac944821a18"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/1@abd8de8d60053f5cd70a9645b1f4369f72ba6188dec6c8676006e230d68331d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Thyroid hormone replacement with T4 or",
+      "sha256": "fe4d2157572e2c1766950997f565f2bcade10015b431b13697067cd391eec85a"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/2@038117b70783ecfe69b69c52417ea081b3394b13a8da3a7fb75d6d1a6bd12594": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Central hypothyroidism is a rare cause",
+      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/2@716acd23592e980d882735b37ff80ee9f50529ca40aa7683b7b7c8240cb45868": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Central hypothyroidism is a rare cause",
+      "sha256": "ba2f6054ddca70140dd578aec4ae9ac709ad4f9bb5f881a72b5bcb990bfdd0ca"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/3@453e8dbf11f93520a279c05487457889aacfd18b2b7b5253803c3cd807793ffe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Additional diagnostic testing does not need",
+      "sha256": "660b1ed27c3c6716a7248778ec7b06c7cc18a37e1e4459ef9770697449f5e1c2"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf/option/3@f859527905cdefcdb3d87df6fa4d5c52e6c2115913f1f20a91b6cc879032bbd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "This altered pattern of thyroid function",
+      "sha256": "128eff8daa9b88c6f3762c43b96e479786c339d25e077eff1b952921f6c63f03"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/0@0940eedc22e0c3f72582805c118fa8df56b1409dfc3cd65bef7c7fbe0a856a9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "It is nearly universally found in",
+      "sha256": "6115ac2f5b24f764ce64373b057d4d77c1cfc5fbdafdeb15437ae90de46e0e89"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/0@b12ec788a3214a90fdc84b529ad084a4cf3eac24f101bf51aedd065088495eae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The atrial septum becomes less mobile",
+      "sha256": "06a9ae7d3594c711ec7f4b0abd7337913a5a8f398def9462fcb2c51ec56ea9e4"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/1@5cf4c65bfc84331d813702ed47596cd7e4375a7be045c75ecd42223d050e4274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "A patent foramen ovale is seen",
+      "sha256": "c7b5b2140972a7e62418e1ae7beee59b352030f235bd78926b2b7dcdcd57a397"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/1@f724b948ca2de45d50bef600ce15cf37ccd363d199b6ab9305e16a41f9d21c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "If on echocardiography a thin hypermobile",
+      "sha256": "3b429ae36e208a781f4f1837e9a0c248580b644cb6969d643bed7578cec82d3f"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/2@85a7dc240b14ee5735a43b5ff98dbda5c8084a3ab01736ee76c2e76086b4ed8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Age-related changes in the anatomy of",
+      "sha256": "f3b1f308768b6e65920b29492db13ca34077f92717cf3dd6200c8ef61c8fd192"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/2@a3d2223db8657c2619b3a2fcbbca902cf4dc01ef8e809a288795678b5db9ab6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Atrial septum The atrial septum thickens",
+      "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/3@0cfcdd723ce6536e75d9493e4cc80b2651b18cc11981ff793b7343e6884f095e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "Atrial septum The atrial septum thickens",
+      "sha256": "cf46259d3079a8dc7210773de419f9aa5e5fb34d4e3fb8a6785566e632cb6d53"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc/option/3@50ffab40bcbfd270edfbb2d1c19d37c93059e73724db66ff45b964129e5f6306": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "An exaggerated form of the age-related",
+      "sha256": "d2fa227e2d80959ef3ded999e7feaa17b289ac86b16878398829199f9be52506"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/0@32504eef80bd4dfde6678d352975ab546877f8f768e7fb7cf0b20aaf667283da": {
+      "source": "Harrison 22e",
+      "locator": "p. 1970",
+      "firstSix": "E BRUGADA SYNDROME Brugada syndrome is",
+      "sha256": "48e18ab4716f8eaeeee0ac7244b686b7d33967109233d276e0305d49c0cb3d83"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/0@a5f7b9ebffae6e78685a42fbfd482c448209efb77ff5b9a37b1cea09918829f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/1@753f1b5f054666ef5e7998ea27f3215055dc0757c90af3e9cde4799a2192e56d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/1@7d795b0ecc09e38c3a0b0d5649aa401a03d88213b094d6e9b2de97dd36b14c39": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/2@3434a9d13ae64a8792b1986b14baadac550fe46260cfaf3375c174f8791e1c3f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3267",
+      "firstSix": "Malabsorptive states often compounded by vitamin",
+      "sha256": "3fdd7da084eb8ef83ac7e35980835eb208d87e0b232c43d5a77c4727826cd616"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/2@6de8b81cf704fed0e44a94436d6e22207bb9da8955c6980d767c84a611a59cdd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/3@7e929b9b38ff465d1b7e6703a8a09456c3613e947ec7f906ec67c652f4010d61": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/3@df04ee1335b877d704e53fd076dfd10df4255754ad6e6b74c18521e43ad83997": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/0@0f55f2d947e1d3edb6e393e176c140af67f924e599bb318880dbfff145cab2ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "MCD is encountered in approximately 15",
+      "sha256": "09ece09dbd265ee236cdb00ab8977086ed4cd65936ce841460faa1188f38f653"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/0@df9052fcb6e85dddf137db07fac4ba70f242e2630e3cf74ee94337934795c93c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1286",
+      "firstSix": "Absence of or less than nephrotic",
+      "sha256": "45c473e5f426eb281f530f792458cbdf56506ac3656e312a8f48882f1df1165f"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/1@60d1851bd3144930ed831f9ce34e1425d321659004ac6330389dfcbe8208991a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1286",
+      "firstSix": "Epidemiology About 30 of patients with",
+      "sha256": "5e22cfee5fe3b92ebb184d08bec7d5aa803e534e33746a596fd18e28c3442d76"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/1@898b4f7938616497489bdbf2cb69da0faafd9b1d3e5a095fa83f2a15a2dbf301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "DN is less commonly encountered on",
+      "sha256": "b19a420af90360fa591445b9ce300fcccff64db87674746d00183a0e64c29e1a"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/2@9d467e85c243aa83a5900b573090c531ac9d0f231c61c6bda5471a27d0bd9774": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "The most common diseases identified by",
+      "sha256": "09598009c9408aebb4ac150d55594778f4c5bebacf92b126af19e307b2699c83"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/2@c157232b1f4d4c0a19198c1a6a47a00a9adcd376cc7f24eafede6997e7cebeb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "Less common causes among older patients",
+      "sha256": "8b42f5f3ef47053074e7a835aaa679d26d0f8665f2411079e8d78dfd08c31b04"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/3@416fef01fa9624c88ab6f59aee28be58100538b37a1041bfa8b370bfcdc1846a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "DN is less commonly encountered on",
+      "sha256": "b19a420af90360fa591445b9ce300fcccff64db87674746d00183a0e64c29e1a"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0/option/3@fc4a4dee369e0118a597fc94064e2f71b4ba9286b3f9c74d81bbbaee68628f8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1285",
+      "firstSix": "MCD is encountered in approximately 15",
+      "sha256": "09ece09dbd265ee236cdb00ab8977086ed4cd65936ce841460faa1188f38f653"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/0@86236645cbf76472e317725561404c22f6a2ba84adf2b77b325339f80bd75411": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "Both of these interventions however are",
+      "sha256": "3f087f0af20bd2c635954c8ad20f683fd933551b93aea3229e36c1bc904fb1c8"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/0@ea2b576343cab0d9091a508ffed3920bb4803f2721fadb75072554def4fe7254": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "Both programs utilize posthospital in-home visits",
+      "sha256": "19f205478bf6588a8a05c36dd96a2d306e59370433f2658757b84e5575ef30ba"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/1@d3a6a7958a8c0f033f5d2b477b626ed585aceba82b27345a2e7c70154d76af89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "It uses a nurse case manager",
+      "sha256": "27f45644aa66e3f99cb59c19015c55d157178ea6e1425ef9f89904b23db519f3"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/1@df0b99d92571da9559e57ee7cb82ac480f435b7ffc24402c14f135356535c94d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "In preliminary testing the C-TraC intervention",
+      "sha256": "ad7937847c15e1e12738a56a98598e99e7a8f96743e7ba34284341a7db5effbc"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/2@78e06c6d3cc3fce5bcc9e002571dc4b329aaaf5b7487285a2e0391ee85da697d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "The average age of the population",
+      "sha256": "0ce3f20118d5be147d3f407f391365f77a93514dd8d44338ff81ce701da99494"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/2@f64a767b298b89c9f3cab4de4d42b101ebadccde969dc18a132d4a5084617dfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "A randomized controlled trial of Project",
+      "sha256": "6b7b9cabf8a10720bb154db5934d303426fb23501554a1f232b1fd3c86b618e5"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/3@9160b703b62eb8b53cc0f160d2c1a97b427ebcfbf82c4b0ce0fe3154f52a1151": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "While contact with patients in these",
+      "sha256": "a0efc0cd2da7c9b1bd2a01dce36d1321d70565c47286ce8a2e50f46324536d5b"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c/option/3@ebfb220d1d94d95fe42ce1aad283ba03ceb1202d9769cae7c6b07dd6ccabedb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 258",
+      "firstSix": "Interventions to Improve Hospital-to-Community Transitional Care",
+      "sha256": "97d9df1235eee00e8f3c6ebf580afd3a90d5b41a3c6302e489f240c242d2d8c2"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/0@5df538b6ecd235acadae55fe9de4948267e162fc601bd61b1e9027ee85147054": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/0@8b7b70e2daba3b78dfab41cc48ec1b43f016fc56304c557730eeaf61c942858d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Patch Oxytrol 3.9 mg qd Patch",
+      "sha256": "739f6a46b99f644686334344489cc8f8228703265f1c38b96ce590a8730dec62"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/1@50ee1cc6834976d4e5437cff8735e7e165f0df070fb176643318246cea8301f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/1@f3763876da57513cb60bd4a97120a17a6ecbc6665f202367d9f6e038f8d8813e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Mirabegron Myrbetriq 25 50 mg qd",
+      "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/2@c548c522bb782a365ff6879ad6ed34f69e81fc1de3a9822aa779eea6aa564b38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Oxybutynin gel Gelnique 3 pump or",
+      "sha256": "66a3fff8b8c4a3a436ed797fd42b3aeb1620da446574f7a050965bc156925b2f"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/2@e64e26ac2f3a265a662a96684a560f8ec0fcac2d9dc59259e374a8126713c1fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Although no specific topical treatment regimen",
+      "sha256": "0b4b92fcecee6219e2cba2bb5746e27d3b3a6992998450eaa3212f0efe330a16"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/3@02724c29715c7f70a43c9a6d5baaaa60f7ec5f6621a1034e502407982dddc762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Fesoterodine Toviaz 4 8 mg qd",
+      "sha256": "0658759cf20f0c4a86be40b2df8c5df7bb57ce278da038ccabd885c2720d6de9"
+    },
+    "question/mcq-91774f31cea353009ae41738/option/3@37d4cd073a235f83db7ede38cbdaa3fa630668ec43d6ebef1ab48d082b1b973e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Antimuscarinic drugs may have recognizable bothersome",
+      "sha256": "d2661da1db25413e28472d6ebc9720991c2d38099503e3c51753b2b85a2de458"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/0@621d51f3cc8b71296582b6ce29b6f9471904adc2d033b9a875c1030dbf4d4b21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/0@fbbf201c665d882eb95d4936e77154a3b8fc46d48024d1a6571f128a974cad08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "TABLE 102-4 CHARACTERISTICS OF MECHANICAL LOW",
+      "sha256": "32117b8db6d68bb42a990960e3095e1ead55697346ac2be64ff141a9c75980da",
+      "continues": true
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@4baab001b94d6c389813378f268df03ab50ea14de1fdeb3d6c65695fc667d685": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Extension of the lumbar spine causes",
+      "sha256": "a97cfdef619b8679c3fb9c117e0342b3d286021ef67e0545ff544d44eda31ad0"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/1@d48483902ca84dcfde0fa5fdca33402e7292f8fbf4c4e09fba85bbdb7c2b0fbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Positions that extend the spine standing",
+      "sha256": "1aec7ad2d03f932a9051d6a325f8c459cef9352c6ec30007e13983169ad3c490"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/2@621c70d89ea676050117de99fc8dfed1bf7163d8efeb4a2f458b6a52c21d6913": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Rarely do lower extremity symptoms follow",
+      "sha256": "1806d45674efd3242e6bd5f769b9e169808dfb4895afb294027de240394f62a0"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/2@8dae48fe4d8211b0a95f6e7a5dc47257b113d268ba270288bcbdf58afc95c2fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1632",
+      "firstSix": "Lumbar spinal stenosis should not produce",
+      "sha256": "4031fb3a47663fa55765b9fc9f19b77b449de82d4be142915897d072270bb163"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1/option/3@548be13019669049e6dfb5a7faf177e11e7b9c7898fbcf09d40731f54b600ebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Before considering major interventions it is",
+      "sha256": "23a1edc1c12ae8c9fd1092dfb1a393f965c93ad823a6ca96a3e9b2ed20f01664"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/0@3a298c0d1cf6ba3c19e228f377009a485ca64fa5cedeec98a448144b5ae769a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/0@3edc692d89d87c73a75923836ea42ac9e6e96c7a0884045d7abe0781bc858106": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1379",
+      "firstSix": "For rectal outlet delay or a",
+      "sha256": "a7a301458857ca890ded2f6c6daa140a3d6bf84ea4efd8a39fbdea8c4cc27ee8"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/1@f8d87f920e093ad131c2a73a9585d5778ded03da60f86c328ba3ee5f212e1842": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "Stool Softeners Docusate sodium has been",
+      "sha256": "481ce626d73709af5eb95363c4d04648c3d4e2ffa4d73f076b789e6ecc28aa5f"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/1@fd26cc92f27977351d42e1cd5fa1a20523bdadb4013c7c5f724015a76a1d4577": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1379",
+      "firstSix": "For rectal outlet delay or a",
+      "sha256": "a7a301458857ca890ded2f6c6daa140a3d6bf84ea4efd8a39fbdea8c4cc27ee8"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/2@2e54228524bae62509004632df3f3c4e84bf84e6a3040fbe091e790668320e8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1376",
+      "firstSix": "In patients who have a firm",
+      "sha256": "c537c700730a278e8c14802b53fa2a6bf9db470d299bde65e6589ae1eb421ef4"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/3@6f5bdfd10d88039b1351a2e352e6f070b275b2707652b47904db3df4b3854300": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "91e2abe825951dd77782f55887e727d78d30c40e1335c501ce74f68d5374ef8d"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4/option/3@dec3e6008852bf4bb49c8c33651801b4e76ecc78a7c8ea960230dc76786186e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1379",
+      "firstSix": "For rectal outlet delay or a",
+      "sha256": "a7a301458857ca890ded2f6c6daa140a3d6bf84ea4efd8a39fbdea8c4cc27ee8"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/0@5931bd9617de6415ce203fb6214aa77865f7fc4bcddff95d82f76411b8588863": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Results have been conflicting in clinical",
+      "sha256": "b35dfad6de8cfd0af917aa7dd4cbefceec9b13e9eca661b39e63ab15f18d125f"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/0@719b6750de8aedb3be295b0fa5ce970dc8b2a7b1a5cae4fa0b58dfb6676933f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Despite it being a commonly used",
+      "sha256": "2a6f99e6369fc3fe26bbddccda7749ad5fd23ea53e4f3b1a422575d9014242cb"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/1@2e3a5bcb945b77c2efaade73bcdba1bca6680f0ae95c220803ca317c04237b0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "This is due to a single",
+      "sha256": "11c29d24835be34bf72784ddd3165e5e449545f159f977a5441f6348b4b7e9e3"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/1@46015d7add0170509bf88e47b00892ac99bb176cdb85042a56471dc691154c8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Glucosamine and chondroitin have been found",
+      "sha256": "82ef925c4d068025a906dceb85fbfb9c2458184202c4603519c1444639e0e99a"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/2@08bd61038e06c9bc5911ef12a273f242e9fc5c6817bde12103e047d283b85b1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Despite it being a commonly used",
+      "sha256": "2a6f99e6369fc3fe26bbddccda7749ad5fd23ea53e4f3b1a422575d9014242cb"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/2@71201d78d0dc98f7eb384c0dbce220d1809872cc92da2af15d1067c80e70fe09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "Despite it being a commonly used",
+      "sha256": "2a6f99e6369fc3fe26bbddccda7749ad5fd23ea53e4f3b1a422575d9014242cb"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5/option/3@36140ffd5fd8bf1bdeb3891fa4990b495ccf3ef19af65c9bd978946ad1ec22a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 335",
+      "firstSix": "The one exception is chondroitin in",
+      "sha256": "0e4e17e4cdfb23bc3d85f0f5a05df659ef8084d91c9219924aa875997f1bdfb4"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/0@08afa6524da847fc579e5d1faf5d4ae06fa70e3af5091d519af66ec0a4e3e4b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "TABLE 51-5 PHARMACOLOGIC AGENTS FOR THE",
+      "sha256": "bf04d5bad85a832a4efcba7df2bbc41e19534fe910aad528ddb10fa092856dd4"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/0@b315cf5b0e7518c9e58ef6d3338b58e122a23e348751e047198e3fdbab077f20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "Therefore limited life expectancy in older",
+      "sha256": "1ed5142ae54252f61077c84df29ba75922d336d49c99f58b25d7c256183f71dd"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/1@be4d9728961618c61d25e669e4ff189c65f8baef5748997b9abe51bb905b72d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "ONJ is defined as the presence",
+      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/1@fa6314cbc1fe9fcc41199aded0e4514af5f50524d5799f52fa3ab7b3c48fb50c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "maximum of 24 months Men and",
+      "sha256": "8d035acbaafb048cb8c39a5907a65a1740feb177fa8cc32d012e99e9ca543953"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/2@30f8b19c602dbcdf1e3ff2ab4293e4cabdc6a52a5c220b5f4cacf4fe8e77bfa8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "TABLE 51-5 PHARMACOLOGIC AGENTS FOR THE",
+      "sha256": "bf04d5bad85a832a4efcba7df2bbc41e19534fe910aad528ddb10fa092856dd4"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/2@60d17ef383d99668f758bf43640cfd6a5dc71f44589390ec51e40ff3a22e80f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The risk of ONJ in patients",
+      "sha256": "aebbea5d3c2a3fa5eb4318e7eb4267e0784ef6b2fcf782352200d89632c09df6"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/3@a2055ae6ad7c6cfa045d564b850ac93acb494ca50f4671543be78a63aaf8a927": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The risk of ONJ in patients",
+      "sha256": "aebbea5d3c2a3fa5eb4318e7eb4267e0784ef6b2fcf782352200d89632c09df6"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565/option/3@d239655381a28772077d2ded2ad528fc96463da8b01870a751cc263ee4bddb45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The absolute risk of AFFs in",
+      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/0@a2f31225fe1c84f4082861496273408f96460f354f3bc25d358f2d959860d129": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Pill boxes electronic reminders or other",
+      "sha256": "4d95e227ea7668af53e98db21b298804393fcc69d80db95f0aaad0831157c518"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/0@ccb43ec30b1522fc0e18202e440aeb0ee2b4a3d5ecff585b3bb370b02d3fd145": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "The physical examination should include assessment",
+      "sha256": "e4dc0f3329af7feb0898c85cf582e94b8477c8d5543c1d2f57d3e1b5d34e1c00"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/1@1fd305a7df4bf93569657f03940dcfbdcc0dd2f9d258ae9cd6a8b234f25c61c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "PREVENTION The Systolic Blood Pressure Intervention",
+      "sha256": "969bbf5d5cbc4a5370c62ab2c948086cbba6f66e176f90385bdc380ba01e836e"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/1@72c684e0cd0fb6f716251c2598cede49f78d160b5a04029fc6f1fbb64fc2cb19": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Pill boxes electronic reminders or other",
+      "sha256": "4d95e227ea7668af53e98db21b298804393fcc69d80db95f0aaad0831157c518"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/2@1e6d1ba5eb03960c08644c46d75b8b4ef980ef02f1eb01e78ef8a6076e3e51a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Evidence supports that therapies that either",
+      "sha256": "be302c0bac03935477502d83b8498fe22a5f603d11497136b849bebd406b61b1"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/2@952f4e24a07046e205339ea6b9329a0987e232b87467a64a9467699faab5478a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "A thorough medication review should be",
+      "sha256": "4072e71f7adc671ba28e776ada41f1f59e966fa24e79fb530b18d7894124be8e"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/3@49d0d14ff8ca24d05d38c42637a9385cbc208c9285436417975b9e69f16569d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Pill boxes electronic reminders or other",
+      "sha256": "4d95e227ea7668af53e98db21b298804393fcc69d80db95f0aaad0831157c518"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e/option/3@9479c1ec1f4871aec107dbb0bb3d462f0540e968a3d5b0f1ffa64be37bb3dc58": {
+      "source": "Hazzard 8e",
+      "locator": "p. 915",
+      "firstSix": "Safety Management Reviewing common safety concerns",
+      "sha256": "3304975b5f7c9214744e4a3d8c0d0a2f0263b2b770a6b0c4357ba0a911978c21"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/0@6a72bd70151a6afe57b7de9f114c577c638bbe21a24bce001f76126e1faf3a74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "In the emergency department delirium is",
+      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/0@dffe9ef9aa8aac55c3da527b3ce660e1b565677ae7da777b4c719539d96cefd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "Delirium in the intensive care unit",
+      "sha256": "4d6e907019a3ac97ac63aaf64597f9794a14991f0bf8be815a16529b09bdf18d"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/1@230e1215833eb4dad351b14d01453a9a43f37c216d57bbe64e02436af895a97f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Prognosis Delirium is an important independent",
+      "sha256": "954e6f54cd0b081e1b263b9efe3875a86a720e335fd29e0942c72bacda0cd9b6"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/1@82004c85a859000b9e3aa40a1d1ad8d535991d596983c553b0477eda08c708f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 884",
+      "firstSix": "Delirium symptoms generally persist for a",
+      "sha256": "0e7c73f6cfbd42021eb9f0c18aa7a82e66a7faf46229ea5b2e2806a8c2141b49"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/2@3ffc393cd06a3468180f7a3bbebef984b3c330696714dc3bf43c596cd3f9e5be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "Delirium in the intensive care unit",
+      "sha256": "4d6e907019a3ac97ac63aaf64597f9794a14991f0bf8be815a16529b09bdf18d"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/2@e5101fc9f27189bd92ab04773bccf017d31523f84463249733b17ae0e6f5c048": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "In the emergency department delirium is",
+      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/3@241172a0d694091a61ee80cd2d2641a77eccaf81f0a91ce97f566c29a1631ca3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 879",
+      "firstSix": "Recognize that delirium is preventable in",
+      "sha256": "e32f3bf4a5a492f9eba74096fd0a77342547b1cd8cbdd41c4756e097608ef6cf"
+    },
+    "question/mcq-aaaff8a7e448bd8cbc4f3b98/option/3@36408c8fa7d2079a29393f935f4d85336157bc2846cb54bd084f11cb5391a9c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "In the emergency department delirium is",
+      "sha256": "fac5269b8e84fb5ee1096f8687577a4684617fea597a750124318cfdc8008d47"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/0@22b31335fdfa57ef3a67f8fb47cc005ba7cf60734fe35ea3a6bff4c9dc457a0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Table 46-2 presents general characteristics of",
+      "sha256": "892341f8884fb824d42c7cadeca083bfa09d289be0b7594a67643ced1eaeebd9"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/0@9fccaeba6b0f8d252e2cce4bfad324250bd078c09b9da1344328cc36c66d7e59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Clinicians should institute systemic antibiotics for",
+      "sha256": "4b864bb9a153aa4819223db06aaed4424c2d2437a8bb3fa66358414656c8781b"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/1@dd73bfe3914cec54b28d61cf8f59417e247ce695242e0f367a7fb13762456aa9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Systemic antibiotics should be initiated for",
+      "sha256": "e2b5d8559f9292e5cbed3fb3bebb6f5bb86a91cbb64af1c6cff2403a1da295cb"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/2@5bcdb6ff83757908edf9fe0c1a6da5d00f613c321880b5fc7a202797d317d29d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Topical cadexomer iodine silver honey or",
+      "sha256": "611082be07be252c179c7473155422f5160ed2d2debd5b245a1e8ce032f6db30"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/2@ad7d5c02a96d87764fed3a0216bd658b38a2697af388bb3bec1244986b2377e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 680",
+      "firstSix": "Clinicians should be aware that transient",
+      "sha256": "b00e4548c1fcfa3625c9e71cafd2ba0282427e089c053e8d3f74d97e65f134c8"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/3@0e758b6ea688a68240c34c57909bec3b07fb7b76ba8f815782d6dc9fb3cc3644": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "NPWT is intended for use in",
+      "sha256": "3b1a415f0dc60ce62eb8ccffd1c93b49e0230940ca7fded3dcfb9046135c2e43"
+    },
+    "question/mcq-b6dba79002ef943bf98178b8/option/3@ebb15b8a017ad753c5d0cba77b97c07123a5c20705aa2c136abfb5435a9db17d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "PIs are typically colonized with greater",
+      "sha256": "1e2ef366a52a625612d98f99a896e4622e6843e6611157229e3273764a9ed37f"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/0@1c022af7fb846db2711b793cc2acfabbeaf4b526bc93f5358c05d73f9d6fc1d5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "If one of the drugs must",
+      "sha256": "88f50ce7238078f8e7687ceb746e64f2754bc9eee96d046771d4ebac6696097b"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/0@277bee6b7af5457bd1a0e39235ac6a97e48ff7eee9d47cc93c627780ee6c617a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid antipsychotics for behavioral problems of",
+      "sha256": "66123922209482439c664451d56a2ff81882c37e5e81c255ecd8f497a8d026b1"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/1@5df92008698495ec407804f7bbd4c125c53ef6e937c784fed070e6f4990260da": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "This criterion does not apply to",
+      "sha256": "9294690a7ca6bcca8a45f9eccb82235c16210b373ecc88b4026004e13c949c30"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/1@e7a77b8213e57d36b7fd41af528e5d0cda24f5139834f87f4cdeac6cf7cdb064": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Organ system therapeutic category drug s",
+      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/2@de08a610473ddc04b55ad2a4806d002a6986d7df107f79569d5647f3595611d7": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "2023 American Geriatrics Society Beers Criteria",
+      "sha256": "469c8a05e8c456d2858f777b5d0f7845bd7d6f12bc8738f5b87a6d1c88bf51e7"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/2@eb6b41aa1963c0f94bf8b55bbc683f4faf6946a850a1f7f6e421a3aab266adb6": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/3@15e16c08c4d5f4089fe80882dda903d1845f2949ee12324fa812af39a93359b4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid except in situations listed under",
+      "sha256": "a6dd04584ec48c98430a58c3841d33ea182853b9205da54ee6bb378fa288be6c"
+    },
+    "question/mcq-ba951c6c22718c4a4e9c547d/option/3@5493f8f42f7b9eb733f0c6d1ab190e34351aaa5bb46ba01efaee2722b06c5f3a": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Organ system therapeutic category drug s",
+      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/1@86ea3eb5d0a0e21176ab93898314b80c63cc5424b87e518018d185cf93f4c6b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "Antipsychotics chronic and as-needed use",
+      "sha256": "84b831ce9ae0a0043ee79a18efd7f5ef7cfb83be6eb64741d283916d41a53bc1"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/1@93295155aba35c1bb636e41c92ddf747081adc25898af254aa8edcbd2847adf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "TABLE 58-2 MEDICATIONS ASSOCIATED WITH INDUCING",
+      "sha256": "02da3851af7ec63df422baaad27b0ce5b8060b890c6c061f28dd26d1d9430630"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/2@22abb6b242e380441007419fcb840032bf68c624571a47f1cde0e228b42fb26e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 882",
+      "firstSix": "Drug Use and Delirium In 30",
+      "sha256": "2edbde80eae85d5fbde5b7ca5cd41903a28f41c4f0de7b504c03c6dfc01fd612"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/2@4428e4855e1667a30509b7bc8850965cb9b28fe064cec3ec3061c5194918e5c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 882",
+      "firstSix": "Suboptimal medication management ranging from inappropriate",
+      "sha256": "c8d74200f246e11565cfb6755af05236a0efbf1e4cee4cd285fa99a53f4c2597"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/3@2ddfbb816bd1e46f53ade46084d5291b5ea495c19a4ad661f40ba193c99936f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Clonidine an α2-agonist has been shown",
+      "sha256": "251276c9d2ce790de2419731de959687a28a178ae93f1c3feeb428f286636a62"
+    },
+    "question/mcq-baa689278d944175f77ff81b/option/3@eba2e89e9dee14814fb526ab8854f4fcfd3fb7a50d11d3600a9c75e36bbd5b14": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "H2-receptor antagonists cimetidine famotidine nizatidine and",
+      "sha256": "b6de8b1e43e01890068426864c715e5581e5bbd2883686e88f63b42766853f9a"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/0@2d08e03080ea2c0dd54cd9354365a486f5c59ef5e78d7f756a6d9caef4173a2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "This is in part because traditional",
+      "sha256": "5d219a5bbbe1eef7c1b43532234971d095c3c4079b7b158e94032bfba191b9c2"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/0@986b684445e696d77c8395ba25b864aae9fecbdce71b055197227739475943fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Moreover prevalence of frailty increases with",
+      "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/1@1ee743a71bc59519e27cba26096516bc72f1ba1123d4c985a27bddcaa754d7d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "In addition physical frailty indicators are",
+      "sha256": "265e6ec8a69b6700b1174304c1362bf39c5da4813884cb52ef3d9e5c14a05444"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/1@b5fc07d6382f7f255fcfc372b68a24e7ef8c46dccbe66df66977523ce8ba70d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Among community-dwelling adults aged 65 and",
+      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/2@27316649d2e44228fcb76d19396a06351705b2ed015314cb44e8a87cd720d5a7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Indeed the subgroup of older patients",
+      "sha256": "733d3865627a5aacf4677ad014798d12980334346fa0c8f0e3277eda860eda6c"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/2@e1272b70da808ca5b4b2d91fc16d4676c051f6ea1e0194cdcc767fb9c10ec7cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "Moreover frailty increases the risk of",
+      "sha256": "07a5a7d186b7b341cacf2a464b304b6b6342888bd9fc4d7154012b36b7290931"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/3@723893460ed881cde8a314d0b5210e7de33fb314912bd5ee7ead64f7bf2c43a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "This is in part because traditional",
+      "sha256": "5d219a5bbbe1eef7c1b43532234971d095c3c4079b7b158e94032bfba191b9c2"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d/option/3@fe0aa7c1217367856d88b1b51ee7fd95440ae3c8b954d57a9540805c1b0b98d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Specific guidelines on how the presence",
+      "sha256": "21e3bc4a7934c6c4947bc0086180818903033f1a39fd6db476818725694faad8"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/0@14bdc13ac33601ac9167b301cddb29e089a77070fbc6963cd43284c6d928d8d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "Benzodiazepines do decrease the time to",
+      "sha256": "33200af93fc62615cb5a1dad78c0fa4b8632d65d8c2bfdb725914bb41e793bc8"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/0@f858fece5ab12020722038ccdb329b98e8e801f7ba76ea7f9029f59d4786bfb7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "The side effects associated with this",
+      "sha256": "9d735aa5e5464f42a99424945bcf7e6e1872ec40d46b2bdbcadea52a270e4322"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/1@54ccb3150ef037fee701ca115468f544b315aab03bddd8d2ac45f023034ae1cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "CBT-I usually combines sleep hygiene stimulus",
+      "sha256": "15b645e0586918b2910a931eb8657d91666f4056457cbc1c947884dc7cc03346"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/1@7183f6e304e689d383e167ff65567b3a347b1d7ac7e11c2e3fd94f02da9a8600": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "In at least two randomized trials",
+      "sha256": "272189563a48ae430f6edf48ce49c6fa737293789b5f96682354790ff300154e"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/2@4cf0664858f34836b0e728e02aaf91753ba18e087187e143225e586ff917263b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 659",
+      "firstSix": "The emergence of complex sleep-related behaviors",
+      "sha256": "00956355855a2c80c663d670af2980b20fb6b49528a4fd35d790bd24eb08b538"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/2@684fcc953f96b3d483c147da6b67109c4fc1001e03dc9ccacd74fd6aaf2fb0bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "It is the recommended first-line treatment",
+      "sha256": "86d9ab99fadd1ea727e2c4ee3eab57ce91f19f18aaac577138436b3851f9fbf5"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/3@3f8f650c955b98768a0d64edc3e47abcf65a0d12101a607e253129c3b728e008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "Several randomized trials and systematic reviews",
+      "sha256": "5570290ecfab3542f01b5d2d51a02517658c2d8a9489ecc470bcca2d0ecd14e0"
+    },
+    "question/mcq-bd69a2a859d2a4a77c763ebc/option/3@cbb036edd5a53c9aa1dcce905a8a52afe0402c157ca265d0d159c8ad61630e53": {
+      "source": "Hazzard 8e",
+      "locator": "p. 661",
+      "firstSix": "TABLE 44-6 SLEEP HYGIENE RULES FOR",
+      "sha256": "b3adb00b176592bccc6ab78b77fcc463e3c1fca96f6693d824dbcef944d46f73"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/0@39b1ece28082d795d80d5b21c0cc633c67902382942d974d6ce29bd27929657a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Pressure ulcers are common after hip",
+      "sha256": "34329cd8d9248c9af7dc53537da230a2417c4fdaaaaf5ec2f271995381e78d44"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/0@a4af759299474d0fa6cf877e46739a1e1fcf1c9a374b13c9470f78b5603d5881": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Despite ongoing therapy by rehabilitation professionals",
+      "sha256": "f12d7d3f245109dadf72521f316d6afd4ff677a5ca6517a8e5b5252c78a14d63"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/1@61944f9ba48a16bb935b69e25c6ae9e509cdc1810c051d291ee47a9072c9704a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Compared to younger patients those who",
+      "sha256": "f486b9f69b7a6c3a30e9c746f0fd330f8584529f9c6b50bc677cc3ef0e0b92df"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/2@bd761854012ac9f2fc397a41049a2f22458a235d5a8bc5b01668c78d17ac0a6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Based on current recommendations DVT prophylaxis",
+      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/3@b3ce2e788adcd9e50c085fee5bc22f9e196875174321afb21cd1914d0cfc5891": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Based on current recommendations DVT prophylaxis",
+      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb/option/3@c5c485be7cd25bba23f10725aec9df7f044dc25fca50140143d920778d42065c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 801",
+      "firstSix": "Based on current recommendations DVT prophylaxis",
+      "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/0@033d2299f0e3a357c5ddb47473e5c991acd8042527c32666069264277ac7b62c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 448",
+      "firstSix": "That is the underlying movement disorder",
+      "sha256": "d55d758ff5a01263b1b445a9d983d26edb74218d47df907f4501a9939be19b20"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/0@0b24a7e1a08b8eef2600252cb0b8de9a5a0f6cf26bedb5a76e76b5945a38421b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "The entire eating process which includes",
+      "sha256": "42594d9a25bb7720f28759a55410c7db21f10c82e471868e6e68f19d054f009a"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/1@ab47072ef843d3ac9a8e197d6508469892512eb74011344d302b06d4444ff9dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+      "sha256": "f95618780d1c760724acb5b8d088776ae2b40aa4b9114e5012de5066e6c78d1c"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/1@d65b1700e05456ee260e2e8fea023f20d1e7cef457d9af6a40ce410d3194f6bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 438",
+      "firstSix": "Signs of bolus flow abnormality in",
+      "sha256": "1a6897fa63bd2c06178912ffb727e728af8b2d11ded95888f161c77a9ee0a9cc"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/2@2bfe331a70cf8dc9078050eddc1580d75ad4119acfd3dd32acd3c06170607fb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 447",
+      "firstSix": "When such a team is not",
+      "sha256": "61951e8fecd27855e2cdaa24be56784d3944e449887218b55a8d088482f4a206"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/2@77c1b0ae9a01bcb561aa5ec985ffc0b1b6a4acc91a96928c309487049cfa4964": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+      "sha256": "f95618780d1c760724acb5b8d088776ae2b40aa4b9114e5012de5066e6c78d1c"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/3@325472647b10f7b47c28b9e44d26450c744c9788f433618eced9e9458415ce17": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+      "sha256": "f95618780d1c760724acb5b8d088776ae2b40aa4b9114e5012de5066e6c78d1c"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08/option/3@be158d267326feea5d6cf4b8982139967ecf0517213c40f2f11f2840bec45e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 445",
+      "firstSix": "TABLE 31-4 WARNING SIGNS ASSOCIATED WITH",
+      "sha256": "f95618780d1c760724acb5b8d088776ae2b40aa4b9114e5012de5066e6c78d1c"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/0@9cd305d55afa619a02372687583c267bb2d5f1e92bb2ff3663cd418672175031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "However full-dose dabigatran and rivaroxaban are",
+      "sha256": "48bfee846a39676de32a498ecccc4f5ed14a7585268b9b1dfbaca7139cd32287"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/0@f71b396341a881322f7fb9943b5a52de9df23008f8c47699dfe43bf0fda7cfb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "For patients 75 years or older",
+      "sha256": "e32201d38984b314cca46b290f5f8672f56e60efa00447dd3c80fbbfed6014f0"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/1@2b08b9fda29a48430176fbd27e66fe4ae1f40e197684452dc9ad13e573bfd80d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Patients 75 years or older represent",
+      "sha256": "9b68de342317131242af198e3528671530833d1b33846cbb693d5cbe303cdba1"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/2@49c627b22421a50c19662e17c6b03c24c3b240439ea04a37d1020beb0031283d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "The disadvantages of warfarin therapy include",
+      "sha256": "8171bf97ea6dcbdc6f42d59244ebe78da41dcdf0043c61cef9630c6994a598bd"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/3@12245c979a4d395aafc431e2e8ecc38401b247127716f24c77416d34fa69c507": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "There was consistent evidence of at",
+      "sha256": "6a3fffd5d3fb479c19d007ed177a1672429c6049b340c5958b0f9b88c72ac013"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc/option/3@e36bd56b5bc8777eadbf706345581be874c7fff97d7908c16605f22398752dc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "For patients 75 years or older",
+      "sha256": "e32201d38984b314cca46b290f5f8672f56e60efa00447dd3c80fbbfed6014f0"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/0@26714ba134a5c239a82445519639b3d4034b7449d3614c6f627a8ec98da05174": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Surgical debridement extends into viable tissue",
+      "sha256": "af2531afcfac3b51495993d034dbf6b954ecb45bdb5778db979c9528589b992a"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/0@fd507d1caa2de6710826c65e08716dcb73138754953fa8a38418f1e270e520dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/1@b2d27a280e892014bf590b0521056b8623e66f251841d7d7a5749cbdd97939c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Odorous drainage should be treated with",
+      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/1@c22e8aa5238841f6e03b26f3a274c4d3ee6e94d74347838f4b924b34cf528548": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Indicated for minimal exudate does not",
+      "sha256": "976c401970ec3d413401529d90d53c102b2b00611035f5d9dcc26fea24ce3840"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/2@4d4b7a158b03ae155130d70c9ef5085a113a266707bcedf9039f572d20bfb324": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "Wet-todry and wet-to-moist gauze dressings continue",
+      "sha256": "7e9605a50ea9f9c57bcb529f0a28f540969dd1d07a7bc19923bad4f89da56556"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/2@c2c79e14432997dfafb2c483960268c71dcc41690d67462e3f39b7d1a25b280a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "It is not recommended in clinical",
+      "sha256": "3cd4f25ba38e8a191a2ab916a12753d2e35594d2c6826f5a0a5dd68f4bf885e1"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/3@0c9082337770f5c48f6ca870959c589859886217a7c142708430c4ed6d43edae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "question/mcq-d62027de720f4bc81315d771/option/3@823e536d31c24fd8dd5b2e8ac6c1e4222e707acfd21d97fc1c0573416b171890": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Not indicated for moderate to heavy",
+      "sha256": "8d81afcec4ee931360e36c61e3552b48c7a9230f911cb7de1238effbf532573b"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/0@3b54643d4171f9a8157e1673b38c9c432d137c6ff3e6f27195b4a0dab4c2db0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "While the short-term cognitive effects of",
+      "sha256": "72f012724f93bf9bc5db09ae6481a3f371bd3f3301c5ca506afa5087d2ef4bb5"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/0@87934552c8ea832ee6c67fa8f94cbc7b39ac8fd46c676fb44039d4814f757a76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "Silodosin Rapaflo 4 8 mg qd",
+      "sha256": "34953f9c6fdcbcac9f90a5d22a56b2894729c1d2510a192f7f2ed68634f26d41"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/1@026025d5f0b7a05ff512a73351e9788a50bb4a250615cac733bf88576130a4dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "The procedure can be a safe",
+      "sha256": "29a0ad0da287a47bc18ed0c5c0b94d66ce5816638a3e701f9cf9c0de029d06a3"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/1@51b2dd05d97d921ec6cf2fc314176add54db3d2d5d545bfb85e010b2109d1a55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "While the short-term cognitive effects of",
+      "sha256": "72f012724f93bf9bc5db09ae6481a3f371bd3f3301c5ca506afa5087d2ef4bb5"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/2@062526adcf0d104f087e0c952fd79a7a97c4fe1e4f13c97690d573dc309f5afa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 713",
+      "firstSix": "While the short-term cognitive effects of",
+      "sha256": "72f012724f93bf9bc5db09ae6481a3f371bd3f3301c5ca506afa5087d2ef4bb5"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/2@3b56750662b65fffd044f5c2e68c2a90418ec839b3219eaaae73e7160637fb4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/3@82f829beee9000bc4c72a5832ad966e099674989acd1bfa28d1aa16b0ec35f36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Although alphaadrenergic blockers and 5-alpha reductase",
+      "sha256": "1a6e68b18b8e0cdfec52ed35c77f866e9472bd135812744237b5a18d7e419765"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc/option/3@d8d661576349dfa2ceace0a63640765e1b92d739b1309dcda6c9b991c8677765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "however preclude a treatment trial in",
+      "sha256": "891fc78dd87d8df530c0340237d429447acbceb37214f3e1344050814e301405"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/0@81951efd526e5ff4e9c21c140aab10bd8feb75f1bb696688bc4f172d8f378e5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Patients are good candidates for knee",
+      "sha256": "ef7c4f685f095ca0cd8690295e7186a03dca809ff990dfda3e130fc67cc4cbbb"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/1@256a9757ac1fa762b7be1d053bad1f4f5a5a71f24003e92a9123ee2dcf25a4e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "PRP injections for knee OA especially",
+      "sha256": "6fdf762c751d07291d54d2f7139ae1aa9ea53d12481d229c79237f20268b8e7d"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/1@25837acea0ab9548484cd56bd8341ae5f1052444c1993b5981f6a4af0ab6b193": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "In the short term 3 months",
+      "sha256": "b96fad25082267560247788d86e8c7428559023c07ebc5100503c4b481f555b0"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/2@4422eb624227389c4fed80111d75ae701bdc3ac57c8f83439bf23c2432eaf5e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Corticosteroid medications usually contain 40 to",
+      "sha256": "80bc0b9df06698d888cff05c25c7bb18c59a2fb3c1d6673c55e70b087fcc717a"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/2@817acfcc2d73871abaf9229cb6ac30d11cab8cf3ed3b2e2821aeaa5be65ae2ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "In the short term 3 months",
+      "sha256": "b96fad25082267560247788d86e8c7428559023c07ebc5100503c4b481f555b0"
+    },
+    "question/mcq-dc8106f603658454fb8dba52/option/3@6908dcc263f7249e5bcfab2aac30c04944f2bc0c6262ec46dcbe7e6c0cac10d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Corticosteroid medications usually contain 40 to",
+      "sha256": "80bc0b9df06698d888cff05c25c7bb18c59a2fb3c1d6673c55e70b087fcc717a"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/0@c9423c92ce8afcd49cb936810d8b0ef9a22ff45414513306b737ddf6763b88e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/0@f824be0dae0249d7085197e89e4d88bff53f6781fde5be2db84c567c753bbbb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/1@0b6d3ec1b4616a7f9bcf6f520d5ee2f729d1059a1371668122f671f9f0b25955": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/1@3c8a5fb46b1125b1c12a8428ca3f4e1b9ffa50086173cacb45632f7df900e0d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/2@99b3184ac056fe31aa053f1f758723d6b4cc4cb83d915e6998e111daedd212ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "Although perceptual disturbances such as illusions",
+      "sha256": "5231bf79b2e3432540a155b81cc8e0f792bd4f8e71b32f4dc52c509c5d22bc10"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/2@ad8b8cbf4ae91bd50ea1f0eefed557f0fd4fb1f295286c7f16187284363f632e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/3@bc4b1907269323d32a605b7d4dfadc505447e55d805f25b06fa4426a0315d7d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "Algorithm for the Evaluation of Altered",
+      "sha256": "cce1a2695d3a9b38130f0f5dce85263a49601c68de2e8340db0bcd2537cd26ee"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb/option/3@db51d3ac762e3ce045b93a6ddb9acf28551bb8558fe59e8642b4332b97ab282d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/0@7a480bedd88b5e26edc16d85234dffa109c32891705f8b017a9a424b6208ee88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/0@f4977c47bfb3acc4458efa5491ac4dfad6344faebb2948eee2f6b7a7d9c51f87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 895",
+      "firstSix": "Initial and most prominent cognitive deficits",
+      "sha256": "3f48d9b8e49bbcc583aa6aa17b95357bbabf78dff734f7e2d31b4f33a145acd5"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/1@9d9b767f707bc2cf90ae986103c2e371fd65aa64e7af20089f366969d7a904de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/1@a736e34a8dab19b50e2468c94d4efcc457166066e54e328f16d01f18f8dbe3c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/2@09be37106543a3585d9c56f11b9608d6ff28b9ca23afcf7494711404099c55c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "397e391002b64a7b7c35be1a877ae56b17f789504b1d96d7eea6aa9238b4ca6f"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/2@3d7fc1d37266cc9b8b6c7c491974928793068bf07962840b27ea6c829bd85ec7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "167d7ffaf0f2f9c3f24f8c1421ea1ab2e9746615c961672b5c5c1a2bfc4d32e6",
+      "continues": true
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/3@89913aff643706734c44130d699d9f34f87cea55206f9c217602b35ed499da8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495/option/3@a0b44ccb46737989687a0b8995b67be41ae5565b411b473bc78729c0fd3a9337": {
+      "source": "Hazzard 8e",
+      "locator": "p. 982",
+      "firstSix": "Recent research criteria for bvFTD require",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/0@3078982560f557d8bee9266df845397f2b217e2f39074da7bf4f41d362c1e18a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Hydrocortisone may be stopped if the",
+      "sha256": "f11cd7e1e0501010db0fd98e527201fe30b1abfe57305c14fd6fc3512f04ed39"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/0@8b410aff604c0ad229c170a09f82b17457f935451bf017850e7f6e8c83e248b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Serum should be obtained for cortisol",
+      "sha256": "997286b506ae97d20296f6b583df86ca6e23883f7b95531bf893572c4d7bf978"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/1@2a92ceeb674833adef52e6130590a60c9aac5b0d3a0637d90799d07f203ad8b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "An initial dose of 200 to",
+      "sha256": "42af389dcd148334bf2e1113007fedd7215cc23d198c267e3eb96ea3d4cb10dd"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/2@7a5fe1e0dd9a78ac3aa4067c40f84636eeaab394c0bd459daa90936fffbecc35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Serum should be obtained for cortisol",
+      "sha256": "997286b506ae97d20296f6b583df86ca6e23883f7b95531bf893572c4d7bf978"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/2@a56039a6c0954f542ac4e0211e9fce4020240ef0692121af52b1e0e93cd3f30d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Hydrocortisone may be stopped if the",
+      "sha256": "f11cd7e1e0501010db0fd98e527201fe30b1abfe57305c14fd6fc3512f04ed39"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228/option/3@d5d1f53eee059e8a564ab2a95f451b9d02b8835c53fdcc323b4b888d61a47305": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Treatment with thyroid hormone without hydrocortisone",
+      "sha256": "70ed2e5dc5cd1f88be777aba09e5a5e9a81550cf314e6a2cd751d1ecc7b8ee99"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/0@313906eb8c838a73aa02369c31e57068664ac95c1ddff71a8d5cfba77a725893": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Note also that the lower HbA1C",
+      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/0@fc725235274645a418ace87ae66fc7bbad5cfe1d47a019ca3c329d333516e15a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/1@50b6735acfb2ba9681ac4f642778121eefa40a3210f3a95dfd6989b1fac22db0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/1@dd89c6f125e9560954628a29ed2de990a7c3f1eb3e115858c0d4e6b0403ef62d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/2@2104036a8e7bfe26617f679e5948698073b14538671e4c741f1f0fbc627d4041": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Clinical complexity and mortality in middle-aged",
+      "sha256": "8349c69c0606adf9eef76a54c64d016f3c660df898f97b99c8e93e724077a8a5"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/2@2b05566007f29a1876f09c88936d4e88c7f800fee0504fd62366baaaee44a546": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/3@25bcdd88cb07bb299cb0b188096986959c837672711fe40bf154006e607830b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/3@5b0fbb4e821c3c926a9e457898ea7e49ba0989f5d8b47b2524f62db8c89b454b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "Higher targets than this may result",
+      "sha256": "d8648930b287cb6b1a752e3546f5e2b9f936cd9e940e051a48d47421b65f5724"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/0@29ecc69d9a785c2a6332caff05f44be073f62e0cc0b8cad43fde897309dfe0c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 938",
+      "firstSix": "It is estimated that with every",
+      "sha256": "b2591e549e9d0c70170ca4b395459347b8358f519bf708ac670e576c7ad96092"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/0@b594c012181151fc3bbde37db577feeb774069254ae56ced318420fa37721eb4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 938",
+      "firstSix": "By the time motor symptoms of",
+      "sha256": "7e0967221e08b5ef9cdde822ffb8d660d1d57af52d1c44d652d9701a5415be58"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/1@112c9cdb0f08378aa0c86162b543ac8541d1633f4cf2d383b734e7a883bfa334": {
+      "source": "Hazzard 8e",
+      "locator": "p. 938",
+      "firstSix": "When stimulated these latter two nuclei",
+      "sha256": "b6e7fd84e8f2d2dc6452e83c9d38925aec0ed0e545438059ddf299d7efb4bbeb"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/1@69d12264e930bce7c4d1ab374e8e87189fe171547990027041674944546716e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "TABLE 61-3 CRITERIA TO EXCLUDE THE",
+      "sha256": "db752aeffcf404302a89b3dba3d7b0b4915da6e32bedafaae4327681f27812f6",
+      "continues": true
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/2@5a95a728d4e87e22930d04c2f35224078001400c86d300e87295c3751f5279ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "The presence of mixed and asymmetric",
+      "sha256": "ea90f15cc89eb843778a03c8eee991f63e15b05d33bf7e4054e646add1c2f1a3"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/2@8ce926b158114e08712c72a31a6c7946b3daf08fe1dac100bad07646b9f898cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "Dopamine transporter imaging through SPECT I-123",
+      "sha256": "2eabbe73350b271fa0bfbcb6bf495c93ecaace02cd19ad9e5cdedcb4b9066571"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/3@320eda8313236a52cbb6664138a848a259016cf54361f031f83de2aa8243b798": {
+      "source": "Hazzard 8e",
+      "locator": "p. 940",
+      "firstSix": "Although the diagnosis of PD rests",
+      "sha256": "2b2e1e7674d2bcb2e6c3a06e180405e7a0dbf6d61b2a8b57f241d3c13f8a4b69"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44/option/3@e106c3f4ea335999b110c117f597ddf63789c38e43440c2177d892fa88f359a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 938",
+      "firstSix": "Although in this way PD could",
+      "sha256": "849f2baa922c646ede209d06dbb834f1536fa754a218eb8d6fd1c40fe0024c19"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/0@4e6d6f00efebaa48295ab835bbb16b02ef680e9c762f01fda84fbef5f3874de5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "With a two-wheeled rolling walker the",
+      "sha256": "5c9bd1fef5a539209153a29f4eb2cc1fde244f481aa1306e09b7e1f186c0cd52"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/0@af66ec6cb37e168fd181668afef6192ac5707e2b1b06c5089c4a02f3fe3f1638": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "a12c7b14d391ee4a21b374089ff65fc16e314a3c4a1392034b84f6fe5200beda"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/1@567982df4acc24c5814ac48505c1a791d87a685725ec82a16ea62f93bf9c5e48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "a12c7b14d391ee4a21b374089ff65fc16e314a3c4a1392034b84f6fe5200beda"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/1@9b55b43e7d16872505877f41a730c3dfc22d247bef07f860608f00617108119c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/2@07a889751ff11d4b90929bf0e1ed8be7960f429c667e0cd9d6fe500940e9c593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/2@d463d22acaac90b1704f8ecb563b46c7162761945e84a62219a3664bc82ce684": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/3@6b4644932863b1d27bb0daaaa8f304e3f8021e360999158ab2717e3027e48931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "A four-wheeled walker called a rollator",
+      "sha256": "7a551b3cc28fd0d3279dc655a8801f8d240558a2f5c9158fe78e187373c3f02b"
+    },
+    "question/mcq-f36a867b1cc82a728769c382/option/3@fa072acb0cbc5a6d035343c80c205bff531eb3bfaa4023edf582a5a932f66899": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/0@241667a85da0054f8ae821304f4d24b14876266a53e020a8689a3cd86cb9c128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "Clinicians should NOT screen older adults",
+      "sha256": "cdf51f831ce0495053e879204c31be68fffb964668dcb89e820de91f696aa1e3"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/0@e4875195583e33124a38ea3cad6495c2729717dc171d6432ac339184a78fa81f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/1@5d84b223f2aaa0f27c01e47b3085982998e39130ca3b136b66b6bc4ec3adfe8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "Residents in these settings often do",
+      "sha256": "b20a5936b7891aa36a001f1fa8ac29ad50ed8be58dc78bba89d6fcead4dc6a17"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/1@657d49b8274f323c2010c5ad2b6beb43dbf0b1322a2dbd07fdf8b0549ade0dfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1705",
+      "firstSix": "It is recommended that in the",
+      "sha256": "490f973ca610149d2129130a2109af2cc5624d731dfbe79c68f8a442667e0f6a"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/2@971f37f28af4349ad665a7a5c42db42db978e3024debca5dfa9824efc9acb214": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Acute simple cystitis is the most",
+      "sha256": "3f5dd44e3647a7121b161075c2140e5b893a7e80c798700568cc28d2d311ca73"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/2@b4c3aaaf15a3542d9d98338d92c3a55926efda31dadbb9a34959704a08f3ad07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Over half of women who delayed",
+      "sha256": "c011c237ce54cbf94193c6fc073acd27cfc63ea0b7b87faf83f983b6b077523d"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/3@6ae022039122a24e7dad6ff62d77b3e59a013704140fb613bf65c0823a30e4ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Evaluation and diagnosis In younger women",
+      "sha256": "afc9bc65716b76b9e5bf9644b3f0cbde60ef304f8bbdcf2dcf24c5b1e212fd27"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2/option/3@8d159a3c70abb7899e0701bac5439ea18718c0b90b6c71bf66c3acd77de93f9e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1699",
+      "firstSix": "In asymptomatic women the accepted definition",
+      "sha256": "0d20dc0783391781d9cc5475fcc91bd3aa2d9076282680a83fb2bac7cb8ab260"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/0@717bc0eb02901bd679310bd35b17ad7db94f9c471cfe469785e697733d680cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/0@87f28e503db277025ac3dbeddd577b625ac72957d44801b36665addebb0b6e62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Inform neighbors fire department and police",
+      "sha256": "0236029ee321faef77d67c91d0fc905c4144215227902b52bec40170a313afe9"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/1@97f8a806e59d2b3f29e3e240ac768608684aaa96e715387afd34f77b094199d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "A 2020 Cochrane review of pharmacotherapies",
+      "sha256": "f9dffbc94fe049bdd1adfb0a6dd8bc2702e8edcbfdee1d998f9f83fb19e6198b"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/2@0781c0ddd72141ba350e6dd1ea0aa50a34953d2a180125ebdb6daa038ed64519": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "They should be avoided due to",
+      "sha256": "d67b0ff7153b3cad04edf31c973c2ee1bc25db6c676567c1e56dc82cc80cad87"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/2@8ef2f7100e248a83e8ee43fa0f328fc8a461803e49155d2b0c27ed4d79c67f2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "While they are used in late-life",
+      "sha256": "b5c6f4e690304f2454f884d2194fa0558e77d61c3265e2069e26f269bff26a5d"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a/option/3@65fcdf7754799ab5cc745b1a97e5c4a9ef09c992d320006280ac467759b97480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "However a more recent randomized placebo-controlled",
+      "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/0@175476bfe4c2ec20f090ff217d1e33c69545f31e61b96dc317348191178d3d34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Studies suggest that older adults present",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/0@8676c5130a0f9184a8fe746696832a6abc4c1c839898349473c19ac622343aad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Studies suggest that older adults present",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/1@2b2f7b360e7d0d387e6ae9e2d586e2a6428f4c5dfe438fdeffb7b9507dd8cac5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Older adults also appear to have",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/1@c71ebd993f55b5ea052976df356bff9fb6e334ff91ba45a447b59098d6e05469": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "However reduced rates of screening in",
+      "sha256": "be993724b6a21f8e906121e6bc1398f648c4015aafef3eb00bc6446c35a21125"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/2@4f7e031777327c0b7d5f3e7b4eed300025fb049bc73a75bdfe677017cfef6aee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Studies suggest that older adults present",
+      "sha256": "bf2c107fab42c86cd885ec055eb490a43ef62d28e41b412f7f1a54b2f673b627"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/3@1f5f56e09aef47f3f5a0886c84ad0f34efea817fc11ff184d549182bb726f007": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "Older adults also appear to have",
+      "sha256": "49b2a22c0f8bed445dff3182e680ca77e5ec462dc506e195449144c82a264a91"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8/option/3@c9076cf583a2a7e68fa42ec2cdc487da8994d62c0fd50fa96c09688bda8a11e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1437",
+      "firstSix": "In randomized studies older adults are",
+      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
+    },
+    "question/pq-e3cfc869ac435070/option/0@4452dd64c4640aa51b04b14df803cb11d480f6ee1f3383d3ebffb8aa442505ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "Antiphospholipid Syndrome 369 Haralampos M Moutsopoulos",
+      "sha256": "6de6160a7c34a174da0d10939f7d7b307ce6e63bcd31264f8a96a84bf216c381"
+    },
+    "question/pq-e3cfc869ac435070/option/0@b3749ac18e95579a7e2949fb235c40a00536c34d101f947fcc9d932eadc2c687": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "In patients receiv ing anticoagulation treatment",
+      "sha256": "db286b1fe90e3814866873ae197f25bd218294bebd0541adca088df322ba371b"
+    },
+    "question/pq-e3cfc869ac435070/option/1@97341425588bead636a3a7a12fdee9a6b6efc0e049e83d3ca1c4e29a4918ea29": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "Another group of antibodies against phospholipid-binding",
+      "sha256": "1c86f722abddf21e6a9afbe1fea12dfc1046ebb1ef5431b210a896968657f436"
+    },
+    "question/pq-e3cfc869ac435070/option/2@3f350d4da987ad7f156bc05af7f055a5ab6be0815565553659d78dfd37873f79": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "Musculoskeletal 2837 aworspudg pidyoydsoydguy TINEA a",
+      "sha256": "18551b9c1f8fe1ef368380aef37e0a40f42a1584595d5f1b3a2ccc19d01f5837",
+      "continues": true
+    },
+    "question/pq-e3cfc869ac435070/option/2@6d686676ef1d6ce574e2c1d5b441ded8f7222a5cab093e4d32c4965e95f306af": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "Recently type I interferon pathway activation",
+      "sha256": "35c901811de0f7207458b56d813d281d677ffce3c919cdc3e0145dd2fbaa48c9"
+    },
+    "question/pq-e3cfc869ac435070/option/3@82ea30343c8070966f32835d7577850e0157b523fc539bb365e74ec01121af6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "APL antibodies occur in 1-5 of",
+      "sha256": "082e2568a24ead3a2364eeed90f06a92da2397df13c80266a912b8afe3f864f6"
+    },
+    "question/pq-e3cfc869ac435070/option/3@dd426b193d1ad07f6dc78581fec05e27ff5adf39712ff823426dc97f234c14ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 2837",
+      "firstSix": "The prevalence of APS in the",
+      "sha256": "885ffc955358a86fc6d672077cdeef34546e4208862c1cf7bb3617423eabc2ec"
     }
   },
   "corrections": {
@@ -15747,8 +18358,8 @@
       "change": "a823096ed7debdc6de7734ffab2869b4dcda9cd23a55736a2f7c1ca6a6a9a90e"
     },
     "question/mcq-893fbf6412a4368d0ddb5607": {
-      "issue": "explain-x6#8",
-      "change": "3aa61500cf73b0283b8bebebf7f4fe00c4bc4d1b9e2b3db3d6ecc95381f45fb9"
+      "issue": "depth-w14#20",
+      "change": "e2e155f5e92916b1cbccac1fe460bd9f2924cfb77f30c74c59c673a897d01c35"
     },
     "question/mcq-8d25a66a3df7ec66e248a685": {
       "issue": "explain-x6#28/explain-x6#29",
@@ -15927,8 +18538,8 @@
       "change": "f06e1cc5bb13ad3d74eb8ee2d679aa53a7807ddaf4f8906bcddf2598ac081447"
     },
     "question/mcq-1c5c51979a3ce1b7c7e703b2": {
-      "issue": "explain-q2#117",
-      "change": "9a444324044407feca95a5472a76b3bbd896ca4f216dfcde7e28557136aed55a"
+      "issue": "depth-w14#33",
+      "change": "ad533c2b274f3d308bb3c782b7e8303b7e998f9e5604bff70ecd7414c21a28aa"
     },
     "question/mcq-1d921a34ae87cecff9f722b5": {
       "issue": "explain-q1#18",
@@ -16343,8 +18954,8 @@
       "change": "362a49335fcf3e2d7f98b9de9bbf5d7f913785996a535b03ea3d74f49a6e8296"
     },
     "question/mcq-b6dba79002ef943bf98178b8": {
-      "issue": "explain-q2#122",
-      "change": "92f2db9a8875348785e2900c99a37084bead8033294d78107291f91f7c3ae856"
+      "issue": "depth-w14#34",
+      "change": "1bf3386a0c8d4890a6501717875368434585b379ece1ef3a8c07afebfbf008e6"
     },
     "question/mcq-b6f41cad8235bede4cb3d302": {
       "issue": "explain-q1#5",
@@ -16367,8 +18978,8 @@
       "change": "f6b83a3fb09ed98dfa75a827c205cade3590bed3fca2d17441d2e985a73e7483"
     },
     "question/mcq-ba951c6c22718c4a4e9c547d": {
-      "issue": "explain-q1#40",
-      "change": "b1d8a4a923a17518ea89655029fb33bb5ef596d2c4f4a7016a958b631c336638"
+      "issue": "depth-w14#27",
+      "change": "5de6cc54565487c0766d3a9b7d30579750ed1e6881ae06cbc3aab454318f4a4d"
     },
     "question/mcq-bc24e7f8e5a730eac8743b21": {
       "issue": "explain-q2#72",
@@ -16383,8 +18994,8 @@
       "change": "f9bd2a61f0e481dcecd783668eaca4fdeb5fea82b76499adf1169c8332fcc9d2"
     },
     "question/mcq-bd69a2a859d2a4a77c763ebc": {
-      "issue": "explain-q2#98",
-      "change": "5cde321efd4fc64fdbe5e34ee549c079db73101cd983f2255306bd6513946c9a"
+      "issue": "depth-w14#32",
+      "change": "98208851dba67f94b0cc22bf1c2f48fad74accfdb852c84182298b4bb3afcea6"
     },
     "question/mcq-be04d5b59eb559879338920a": {
       "issue": "explain-q2#51/explain-q2#52",
@@ -16631,8 +19242,8 @@
       "change": "7c514f719b9aec7506064d6e1f82489e78d023a21c304ba299a2063e592174f6"
     },
     "question/mcq-15e7c8eebead17b5f8e9ab98": {
-      "issue": "explain-q3#25",
-      "change": "4626bcfb1e5b00fbdc4b21d7cfdb02e1ffc28a48d16752f13311696d5aeb6b6f"
+      "issue": "depth-w14#44",
+      "change": "4001e0431e43108b67e42d867f18bd3527f6a75875610df04c5010f6e1110f71"
     },
     "question/mcq-19128471fccacb87ec9849ba": {
       "issue": "explain-q3#44",
@@ -16879,8 +19490,8 @@
       "change": "67744e0ffd2dc10cb52a5ddaf44695ebe27e949dc0cd561caca702fad9569cff"
     },
     "question/mcq-7075f28f69d5395b2656a308": {
-      "issue": "explain-q4#58",
-      "change": "e5260edfa0519b2a9e06f4ceb94fa3390255fd74cd3f16d1c5401b0eb70e8e79"
+      "issue": "depth-w14#49",
+      "change": "806f8318637e9589b3fdc9ebb66e2e6626e3b1141b39ce3b683bcd1c7d544ef2"
     },
     "question/mcq-72690290a42b0d9f8e7d1739": {
       "issue": "explain-q3#76",
@@ -17063,8 +19674,8 @@
       "change": "894b9c2cd478b633e47f55de4c711608aa3e52fbdbf51472b060092b9e4c0143"
     },
     "question/mcq-aaaff8a7e448bd8cbc4f3b98": {
-      "issue": "explain-q3#90",
-      "change": "048cff7f95c891a3bc373c0d441667aba849d5d08fbf8969f66645a206848423"
+      "issue": "depth-w14#41",
+      "change": "22b78e79c30e3c63027db65b0e0ba30083551b8d6b322b1adf3b95cb0dc34e8d"
     },
     "question/mcq-aab446babb95527aeafccf25": {
       "issue": "explain-q3#141",
@@ -17135,8 +19746,8 @@
       "change": "1ef68337f4e8110f959d63b379b1016475a19c6fda58b0fbbf0c36f4d577aad2"
     },
     "question/mcq-baa689278d944175f77ff81b": {
-      "issue": "explain-q3#94",
-      "change": "fbe7ff277edf429ac8d7690b4b782e21f954aac6404c07b1ab2cc5d475a2fc2c"
+      "issue": "depth-w14#40",
+      "change": "8c87f1b0a0b45bcebe10243469f4b0a37723560c4f8d687e77dd4ca2975e6035"
     },
     "question/mcq-bc3e27a0c54ceae4aa84e83f": {
       "issue": "explain-q3#57",
@@ -17915,8 +20526,8 @@
       "change": "dc1622699cea446e816e093b933c2015e398bdf442bd79671fb474ed91e4b5d3"
     },
     "question/mcq-98fa37c7cae78dc45438c565": {
-      "issue": "explain-p1#7",
-      "change": "1e0b3e4a11c8d9bfc3c00e73df35f642860ea3707dd0b80a8a9d13086a2eb7ad"
+      "issue": "depth-w14#38",
+      "change": "4393d155858be9b50c78664a8e47b06e93782779c4b4dc2b013b56f6ee6aa774"
     },
     "question/mcq-9a5521c0b305a823a1c95ef5": {
       "issue": "explain-p1#2",
@@ -18603,8 +21214,8 @@
       "change": "c198ed4b69fceda779158fae0cb067911ac1bae51dc819aaab46319e4ddd9770"
     },
     "question/mcq-4f755479112a3e00ce0716a7": {
-      "issue": "explain-x1#32",
-      "change": "4c9d6a12ed029a83f4fc22429d5f591da2ba41ad9c6d2a18c9fa7e8d2b5edf3d"
+      "issue": "depth-w14#6",
+      "change": "4762fc6343d0f698450c8d05e7738ed238350f9244a64b70207b0c2c8a1f5ef0"
     },
     "question/mcq-558754bdd0a7904a5c8cdd50": {
       "issue": "explain-x2#60",
@@ -19949,6 +22560,198 @@
     "study/H80s": {
       "issue": "numbers-n3#174/175/176",
       "change": "419d32c64de6c42e5a7878273d65a42ac7b5f10a5b5aec52ba6a78c85ef2f40e"
+    },
+    "question/mcq-01cdc59c55369cf2a42ea5c5": {
+      "issue": "depth-w14#5",
+      "change": "0e089e68be6603ba6a239ca36a3f86a7027e1b8e27b4e7c150ecab1e5b4bab7f"
+    },
+    "question/mcq-09535b884d302be802aece78": {
+      "issue": "depth-w14#25",
+      "change": "c2d4f465ff4e9fc692d854494690ba74f993bbe452554440f6d42287e2824245"
+    },
+    "question/mcq-11e41b3874eda173c1930b02": {
+      "issue": "depth-w14#57",
+      "change": "aef1ebe50dc491a15831dbb8fc385b03e7f9c0508303ec7dbbb0f18c7a456aac"
+    },
+    "question/mcq-120672035ba2e91f922d8ff3": {
+      "issue": "depth-w14#19",
+      "change": "c7a21837cbb5bfe86ca895cfba040646b00e3bc1512196787c9c474dd0fe15a4"
+    },
+    "question/mcq-19200b160f41788c44c397e6": {
+      "issue": "depth-w14#50",
+      "change": "d33ae1f6ff1c11e3b41ace88bf81eceeeb0e68afdbf5b0e6ac1638bacf57feab"
+    },
+    "question/mcq-24bedb4fc2743f9050842ceb": {
+      "issue": "depth-w14#24",
+      "change": "c9b9cd99b088095adaa23873aefb2bf2fed1b823b2c1420337ef1507dc623d9c"
+    },
+    "question/mcq-28b6d2af7cf87462379ebe90": {
+      "issue": "depth-w14#22",
+      "change": "64a15bf3c94bc751f93e9fb5ae963b087edba4bb37c209b6bf2f6f94a7bb7a0d"
+    },
+    "question/mcq-2cbf8556de75fa3fc6be3685": {
+      "issue": "depth-w14#55",
+      "change": "dfbf0a836e026f17185a479e294b77dd21e4b7e271f6a6ebf60256a633ce4620"
+    },
+    "question/mcq-366fd4063c9e6294acdb98d1": {
+      "issue": "depth-w14#35",
+      "change": "e6a7602ae70a6ca67e866a01d30da98f3ff447d4a674f4eea0e0f6e7eeced51d"
+    },
+    "question/mcq-3e123a9bd8bb77dc77805cf5": {
+      "issue": "depth-w14#12",
+      "change": "5df041cc1822f46be73034788c19b8634b922858087d8b269a9dc75430e528e5"
+    },
+    "question/mcq-4271c5ffacb53f38c3b5f4a0": {
+      "issue": "depth-w14#54",
+      "change": "f201b237849cb3e819933fd66ffcc00bf2d6a6fbd082e66aacea8ec021969130"
+    },
+    "question/mcq-453c3346831ec3598d026dce": {
+      "issue": "depth-w14#31",
+      "change": "eec6ae3ef4d6c30419048465c3e0f99a01a4fb0cdfa273f5ff33226a5ea70282"
+    },
+    "question/mcq-4e388b7f6e0adb26bcb83894": {
+      "issue": "depth-w14#16",
+      "change": "1832eed86d822a30988cc7b00a683fae439a902e4658fb5d8db0ac0a28915dd2"
+    },
+    "question/mcq-531c47b20663cad65778d880": {
+      "issue": "depth-w14#17",
+      "change": "138d1ed895d6ead1c87ae6a6313449ee092a662ddb8d43fe9709d8001c98dc32"
+    },
+    "question/mcq-541d754d4b0be259fbc19247": {
+      "issue": "depth-w14#14",
+      "change": "e76472701333364f10ac2aa8b02b5ae180766fea30331cddf12a1c3d107b542f"
+    },
+    "question/mcq-54dfe84830860d7279d79548": {
+      "issue": "depth-w14#21",
+      "change": "50bd498c9d8527f85da59dfcef387abfa555e263da52168cae276366032a038e"
+    },
+    "question/mcq-592ed9671a2804086a3079b9": {
+      "issue": "depth-w14#11",
+      "change": "d18d607500149ef6a4c0ba4e9f30ab86ab033cbd7107a76ebf0b2a249ba77b32"
+    },
+    "question/mcq-5fc8a91de7d78511b9bbba72": {
+      "issue": "depth-w14#10",
+      "change": "834af2eb7382d1062883b04a7f491532faef08977f2084157b910f92144dd4e3"
+    },
+    "question/mcq-6394b74a1a69f2de3bcda7b2": {
+      "issue": "depth-w14#2",
+      "change": "0b8a99a3919f08790d501abd5fb08f40aa8985348910b8ed1848143e6c292ffe"
+    },
+    "question/mcq-65b34859cab672fc287d6c20": {
+      "issue": "depth-w14#13",
+      "change": "09581cf4653e16f4d5dd276927bc6e6944dd99e90997df3c70efe01ecb08bb32"
+    },
+    "question/mcq-6e2f45da87be7cb81e1d5332": {
+      "issue": "depth-w14#30",
+      "change": "fd7d6aafd251ea199f7a2f16fdba00185806fe8951fa1bc18a85bf78e88d1261"
+    },
+    "question/mcq-71c148e2566fe38e50c01d15": {
+      "issue": "depth-w14#52",
+      "change": "358e7c673016014ddc94c4effb41223ce5f4b54cd1453e13d47aea8dc9360af5"
+    },
+    "question/mcq-804b6ad2cccaa569c0b6acaf": {
+      "issue": "depth-w14#18",
+      "change": "eb5293108978be0e63528c70999bfcb29053a8eb7ad59069520d9cfd0836f6b4"
+    },
+    "question/mcq-80ebf76499cac92efe4e4ffc": {
+      "issue": "depth-w14#47",
+      "change": "9e74484d49d7a0d72e6b41b1383edbe184911e7e9cac47e5e3ac5aa2a71e938c"
+    },
+    "question/mcq-8d91e921a4f3e6b38cc30ba0": {
+      "issue": "depth-w14#15",
+      "change": "d5a0d290b72134ad7656d33691c86fd01ddb32ebcede95108f1afdac2501c91f"
+    },
+    "question/mcq-915e246fbcac9a6b7d47d12c": {
+      "issue": "depth-w14#26",
+      "change": "1ede4d61e51f4aec7185a660306d3e39b6327f521b7eee45298e742d80ad75f9"
+    },
+    "question/mcq-91774f31cea353009ae41738": {
+      "issue": "depth-w14#36",
+      "change": "5027e0d846cb28209d6eba556099b9ad29ee9f0f4b55430cff9c56edca015ee1"
+    },
+    "question/mcq-9512d5398ddbd032e93d9aa1": {
+      "issue": "depth-w14#0",
+      "change": "2aa5db093af2886618bf1709c42ce625cc7bf90190ee48c6e4d2877380b6e08c"
+    },
+    "question/mcq-97a3c8e68cd7ff9065a45ca4": {
+      "issue": "depth-w14#51",
+      "change": "1fc041336dc76e7acf36a740f6bb97480d121491f45f4928952fcd244caca62e"
+    },
+    "question/mcq-97c5fa0b3ec221087360f1c5": {
+      "issue": "depth-w14#28",
+      "change": "b2a92d72968c4c3411af81b8836f3208949af61ad7bd466f4df1950ccb5c3649"
+    },
+    "question/mcq-a132ea2ef16a4189accca19e": {
+      "issue": "depth-w14#42",
+      "change": "a29b0ee32f664250f9050ebf85625b0d0ae001b97eb058cd57af597bb4d7437c"
+    },
+    "question/mcq-bbf366bf4045abbb79de704d": {
+      "issue": "depth-w14#3",
+      "change": "47a239c98a6ecfa38c97a961753ce4bc3406029dafa5524d65da344678339a29"
+    },
+    "question/mcq-ccd2711cf256f7a096138cdb": {
+      "issue": "depth-w14#39",
+      "change": "6975be0d7980afce44dba2cd8af70d826b554a04949a4ce696686711743f5bbc"
+    },
+    "question/mcq-ce329094e0912a01fff7fc08": {
+      "issue": "depth-w14#29",
+      "change": "802b2331a6a90deefd24d040112e325f84440664d2509098328f8575371e60b1"
+    },
+    "question/mcq-d58384cc64a8ced5ef57dacc": {
+      "issue": "depth-w14#48",
+      "change": "88e714f8a0937bb4f2b7a21b0101d5b50fef69450ba3198cbc3a24f5da911503"
+    },
+    "question/mcq-d62027de720f4bc81315d771": {
+      "issue": "depth-w14#4",
+      "change": "abced316ea641ff5c7925abf95cfac6c47cd04a472db3cfa98e2acebad8760de"
+    },
+    "question/mcq-d8e5f7837ad3358c5a4da4dc": {
+      "issue": "depth-w14#37",
+      "change": "ddc8fc96f90eb00c153f9b96d2a203a63074cc57f347ddf885376f39b24b0f31"
+    },
+    "question/mcq-dc8106f603658454fb8dba52": {
+      "issue": "depth-w14#46",
+      "change": "f6f548c1490d79c6ba352f601a257d9540e75e37d27ba3e25d279d637169d31f"
+    },
+    "question/mcq-dfc6865b46f8f70ea32d00cb": {
+      "issue": "depth-w14#8",
+      "change": "575c4f36b50e674a67a5554e394d0d54bdec44ad5063ab8271d39d444ad68adb"
+    },
+    "question/mcq-e571d83442c0d0404eb7e495": {
+      "issue": "depth-w14#9",
+      "change": "834f42f47985f01a031e8b17e14ce11218c49f465db19df0135dca376a5dc6b3"
+    },
+    "question/mcq-e6f1e4eac23c567a4fc25228": {
+      "issue": "depth-w14#56",
+      "change": "7613241e576ddaddae4465e4f543cabd12282e8085ba722501100cb8b119ccb4"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd": {
+      "issue": "depth-w14#58",
+      "change": "68e54fa690a3f9aaafaadd5bd946d2d6bb5155e64ecb4df48237149ddcfd84b5"
+    },
+    "question/mcq-f112528238099ce7ce5e3a44": {
+      "issue": "depth-w14#45",
+      "change": "1d0dc36858aa5431a8f3e75e1cd5beb6b3c6b327ed532213c5efbab228925cda"
+    },
+    "question/mcq-f36a867b1cc82a728769c382": {
+      "issue": "depth-w14#7",
+      "change": "f7d41f7495a55cfa7252e0cca1fd14dae55e8620cc536e8ed206c21ddeb69141"
+    },
+    "question/mcq-f7b82a0ad50cab63832650a2": {
+      "issue": "depth-w14#1",
+      "change": "2626dee93e1bad066c31f4640b3c0419a1b6995b3931817dc63f8f637153649f"
+    },
+    "question/mcq-f7d35dd38a1848bdd00d204a": {
+      "issue": "depth-w14#43",
+      "change": "615ab45277bb94b938b86962a7eefdfc0fb33a662fafd908eba7e18a82ea7af9"
+    },
+    "question/mcq-f82b5f107f1f166a5facf5c8": {
+      "issue": "depth-w14#53",
+      "change": "02e7236548e0ee2865a7bf9b401efde5986a3add12c606d16da2b88212fc8c9b"
+    },
+    "question/pq-e3cfc869ac435070": {
+      "issue": "depth-w14#59",
+      "change": "817de2e2277c1b9f7a0a32551677dddeb3943171f9b4df5031c2caf1d52d2b9c"
     }
   }
 }
