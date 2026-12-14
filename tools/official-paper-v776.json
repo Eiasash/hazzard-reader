@@ -3,7 +3,12 @@
     "paperFile": "2021_paper.pdf",
     "page": 23,
     "stored": {
-      "q": "בן 84, סובל מדמנציה, אושפז במחלקת שיקום לאחר נפילה ושבר בצוואר הירך עם תיקון ניתוחי. מצורפת טבלה עם ערכי FIM בקבלה לשיקום ולאחר חודש. תחום מדד בקבלה לאחר חודש בשיקום ADL אכילה 2 4 טיפוח אישי והיגיינה 2 4 רחצה 1 3 לבוש פלג גוף עליון 2 4 לבוש פלג גוף תחתון 1 1 התארגנות בשירותים 1 3 שליטה על סוגרים- שתן 1 4 שליטה על סוגרים- יציאות 1 5 סה\"כ FIM ADL 11 28 מוטורי מעברים ממיטה לכיסא 3 6 מעברים לשירותים 3 6 מעברים למקלחת 3 6 ניידות הליכה 3 6 ניידות מדרגות 3 6 סה\"כ FIM מוטורי 15 30 קוגניטיבי הבנה שמיעתית 2 2 יכולת ביטוי 2 3 התנהגות חברתית 2 2 פיתרון בעיות 2 2 זיכרון 2 3 סה\"כ קוגניטיבי 10 12 כללי סה\"כ 36 70 מה המשקף את מצבו של המטופל לפי ערכי ה-FIM?"
+      "q": "בן 84, סובל מדמנציה, אושפז במחלקת שיקום לאחר נפילה ושבר בצוואר הירך עם תיקון ניתוחי. מצורפת טבלה עם ערכי FIM בקבלה לשיקום ולאחר חודש. תחום מדד בקבלה לאחר חודש בשיקום ADL אכילה 2 4 טיפוח אישי והיגיינה 2 4 רחצה 1 3 לבוש פלג גוף עליון 2 4 לבוש פלג גוף תחתון 1 1 התארגנות בשירותים 1 3 שליטה על סוגרים- שתן 1 4 שליטה על סוגרים- יציאות 1 5 סה\"כ FIM ADL 11 28 מוטורי מעברים ממיטה לכיסא 3 6 מעברים לשירותים 3 6 מעברים למקלחת 3 6 ניידות הליכה 3 6 ניידות מדרגות 3 6 סה\"כ FIM מוטורי 15 30 קוגניטיבי הבנה שמיעתית 2 2 יכולת ביטוי 2 3 התנהגות חברתית 2 2 פיתרון בעיות 2 2 זיכרון 2 3 סה\"כ קוגניטיבי 10 12 כללי סה\"כ 36 70 מה המשקף את מצבו של המטופל לפי ערכי ה-FIM?",
+      "topics": [
+        48
+      ],
+      "chapter": "53",
+      "chapterTitle": "HIP FRACTURES"
     },
     "paper": {
       "labTable": {
@@ -157,8 +162,12 @@
           1
         ]
       },
-      "q": "בן 84, סובל מדמנציה, אושפז במחלקת שיקום לאחר נפילה ושבר בצוואר הירך עם תיקון ניתוחי. מצורפת טבלה עם ערכי FIM בקבלה לשיקום ולאחר חודש. תחום מדד בקבלה לאחר חודש בשיקום ADL אכילה 2 4 טיפוח אישי והיגיינה 2 4 רחצה 1 3 לבוש פלג גוף עליון 2 4 לבוש פלג גוף תחתון 1 1 התארגנות בשירותים 1 3 שליטה על סוגרים- שתן 1 4 שליטה על סוגרים- יציאות 1 5 סה\"כ FIM ADL 11 28 מוטורי מעברים ממיטה לכיסא 3 6 מעברים לשירותים 3 6 מעברים למקלחת 3 6 ניידות הליכה 3 6 ניידות מדרגות 3 6 סה\"כ FIM מוטורי 15 30 קוגניטיבי הבנה שמיעתית 2 2 יכולת ביטוי 2 3 התנהגות חברתית 2 2 פיתרון בעיות 2 2 זיכרון 2 3 סה\"כ קוגניטיבי 10 12 כללי סה\"כ 36 70 מה המשקף את מצבו של המטופל לפי ערכי ה-FIM?"
-    }
+      "q": "בן 84, סובל מדמנציה, אושפז במחלקת שיקום לאחר נפילה ושבר בצוואר הירך עם תיקון ניתוחי. מצורפת טבלה עם ערכי FIM בקבלה לשיקום ולאחר חודש. תחום מדד בקבלה לאחר חודש בשיקום ADL אכילה 2 4 טיפוח אישי והיגיינה 2 4 רחצה 1 3 לבוש פלג גוף עליון 2 4 לבוש פלג גוף תחתון 1 1 התארגנות בשירותים 1 3 שליטה על סוגרים- שתן 1 4 שליטה על סוגרים- יציאות 1 5 סה\"כ FIM ADL 11 28 מוטורי מעברים ממיטה לכיסא 3 6 מעברים לשירותים 3 6 מעברים למקלחת 3 6 ניידות הליכה 3 6 ניידות מדרגות 3 6 סה\"כ FIM מוטורי 15 30 קוגניטיבי הבנה שמיעתית 2 2 יכולת ביטוי 2 3 התנהגות חברתית 2 2 פיתרון בעיות 2 2 זיכרון 2 3 סה\"כ קוגניטיבי 10 12 כללי סה\"כ 36 70 מה המשקף את מצבו של המטופל לפי ערכי ה-FIM?",
+      "topics": [],
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching. Remove duplicate or unrelated additional topics."
   },
   "mcq-36c1dda6663cb9192906f6ae": {
     "paperFile": "2026_paper.pdf",
@@ -208,23 +217,27 @@
     "paperFile": "stage-a-basic-track/2022/key_after_appeal.pdf",
     "page": 3,
     "stored": {
-      "keySource": "IMA 2022-Jun Subspecialty official answer key, Q95"
+      "keySource": "IMA 2022-Jun Subspecialty official answer key, Q95",
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
     },
     "paper": {
-      "keySource": "IMA 2022-Jun Basic official answer key after appeals, Q95"
-    }
+      "keySource": "IMA 2022-Jun Basic official answer key after appeals, Q95",
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
   },
   "mcq-ae0d624a5184f046705b0afe": {
-    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery.",
     "stored": {
       "topic": 38
     },
     "paper": {
       "topic": 36
-    }
+    },
+    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery."
   },
   "mcq-59f85952926fe582c920abfa": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 3,
       "topics": [
@@ -234,28 +247,50 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-8d91e921a4f3e6b38cc30ba0": {
-    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 87
-    }
+    },
+    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria."
   },
   "mcq-f37f1403dad31e7fe082843a": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 15
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
+  },
+  "mcq-ece2bd90f12d03c630b999f9": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-d99b606239fb4820b0b484db": {
+    "stored": {
+      "chapter": "11",
+      "chapterTitle": "PREVENTION AND SCREENING"
+    },
+    "paper": {
+      "chapter": "107",
+      "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
   },
   "mcq-3000a3b52a1c7be7af13bd6b": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 24,
       "chapter": "83",
@@ -265,10 +300,21 @@
       "topic": 73,
       "chapter": "82",
       "chapterTitle": "Aging of the Kidney"
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-754300e4e14e133ec8506c3d": {
+    "stored": {
+      "chapter": "11",
+      "chapterTitle": "PREVENTION AND SCREENING"
+    },
+    "paper": {
+      "chapter": "89",
+      "chapterTitle": "Breast Disease"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
   },
   "mcq-12c69c59f425d3c5e2eb601a": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "68",
       "chapterTitle": "Pain Management"
@@ -276,10 +322,43 @@
     "paper": {
       "chapter": "100",
       "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
+  },
+  "mcq-e37ba64de1c10f62779e63e7": {
+    "stored": {
+      "chapter": "68",
+      "chapterTitle": "Pain Management"
+    },
+    "paper": {
+      "chapter": "23",
+      "chapterTitle": "Substance Use and Disorders"
+    },
+    "basis": "The cited chapter is 23."
+  },
+  "mcq-9356163afe4cd0cf36ad01a6": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-6cd2288bce5f4bc9856bf941": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "106",
+      "chapterTitle": "Urinary Tract Infections"
+    },
+    "basis": "The cited chapter is 106."
   },
   "mcq-bcae0dab35a2e9279066d221": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "31",
       "chapterTitle": "DISORDERS OF SWALLOWING"
@@ -287,10 +366,32 @@
     "paper": {
       "chapter": "55",
       "chapterTitle": "Rehabilitation"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
+  },
+  "mcq-08f6970a2d4d053f15197beb": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-0a63b1fdce0707c8e2c49e60": {
+    "stored": {
+      "chapter": "61",
+      "chapterTitle": "Parkinson Disease and Related Disorders"
+    },
+    "paper": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "basis": "The cited chapter is 55."
   },
   "mcq-de043ba5e122226b81f19afc": {
-    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 6,
       "chapter": "59",
@@ -300,10 +401,10 @@
       "topic": 75,
       "chapter": "57",
       "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging"
-    }
+    },
+    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-31782ec7576d24363ccf2c35": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 36,
       "topics": [
@@ -313,10 +414,10 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-aef3c629ece2ab30b9a741de": {
-    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care.",
     "stored": {
       "topic": 4,
       "topics": [
@@ -326,10 +427,87 @@
     "paper": {
       "topic": 48,
       "topics": []
-    }
+    },
+    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care."
+  },
+  "mcq-775eea0fe2be25460871ab1d": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "100",
+      "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
+    },
+    "basis": "The cited chapter is 100."
+  },
+  "mcq-11cd4c7df5f06368806ea398": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-1c14df9a7f211b844a328592": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-c2587af5add4e2fcc0bfd570": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "106",
+      "chapterTitle": "Urinary Tract Infections"
+    },
+    "basis": "The cited chapter is 106."
+  },
+  "mcq-a99db0fa2bd1efb781390683": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "66",
+      "chapterTitle": "General Topics in Geriatric Psychiatry"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-c982624ebb3a0cc1c5b9af74": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
+  },
+  "mcq-1ad50c81f4e5e743efca813b": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "58",
+      "chapterTitle": "Delirium"
+    },
+    "basis": "The cited chapter is 58."
   },
   "mcq-ba2c6c8f21675ae60319c03f": {
-    "basis": "The decision concerns preservation of brain function during aging. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -339,10 +517,10 @@
       "topic": 75,
       "chapter": "56",
       "chapterTitle": "The Aging Brain"
-    }
+    },
+    "basis": "The decision concerns preservation of brain function during aging. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-9512d5398ddbd032e93d9aa1": {
-    "basis": "The question is about evaluating back pain or spinal stenosis. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 14,
       "chapter": "68",
@@ -352,10 +530,65 @@
       "topic": 55,
       "chapter": "102",
       "chapterTitle": "Back Pain and Spinal Stenosis"
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-4f1b671f9d13f1ba7f55b9b9": {
+    "stored": {
+      "chapter": "61",
+      "chapterTitle": "Parkinson Disease and Related Disorders"
+    },
+    "paper": {
+      "chapter": "57",
+      "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-25977eff884454c1df2ec0a8": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-5ad0bdc999886ea23dd577f8": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-46770db589a259ce0b35d4b0": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-e30d5b23a9f65b0c495739e2": {
+    "stored": {
+      "chapter": "67",
+      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-0f379d4cc1e8545a79a292fb": {
-    "basis": "The item asks about physiologic reserve and age-related regulation of body systems. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -365,10 +598,43 @@
       "topic": 76,
       "chapter": "97",
       "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
-    }
+    },
+    "basis": "The item asks about physiologic reserve and age-related regulation of body systems. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-7b2b812163373e9d00543031": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "57",
+      "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging"
+    },
+    "basis": "The cited chapter is 57."
+  },
+  "mcq-64017e896e68192670a11fe2": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-b6010174acb8db2434926ba0": {
+    "stored": {
+      "chapter": "88",
+      "chapterTitle": "Cancer and Aging: General Principles"
+    },
+    "paper": {
+      "chapter": "90",
+      "chapterTitle": "Prostate Cancer"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
   },
   "mcq-5eb797ed9d3cec22b634c30d": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -378,10 +644,56 @@
       "topic": 81,
       "chapter": "73",
       "chapterTitle": "The Aging Cardiovascular System"
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-f7cdd68518d6671b51791c12": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-9af80dd50d3021366172470f": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-aa26bdef996a98dd1c649114": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "basis": "The cited chapter is 59."
+  },
+  "mcq-265a3f4cda33cedc748cb1e7": {
+    "stored": {
+      "topic": 35,
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "topic": 1,
+      "chapter": "law",
+      "chapterTitle": "Brookdale yearbook — Israeli required reading"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication. The Brookdale figures concern the distribution of services used by the older population."
   },
   "mcq-ed04f987b65bb44e392ebaeb": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 24,
       "chapter": "83",
@@ -391,10 +703,21 @@
       "topic": 73,
       "chapter": "82",
       "chapterTitle": "Aging of the Kidney"
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-7c2dad0adf8d1917ff506524": {
+    "stored": {
+      "chapter": "38",
+      "chapterTitle": "BENIGN PROSTATE DISORDERS"
+    },
+    "paper": {
+      "chapter": "47",
+      "chapterTitle": "Incontinence"
+    },
+    "basis": "The cited chapter is 47."
   },
   "mcq-1fc7887b9f88109afaaaf18b": {
-    "basis": "The question asks about prevention of aspiration pneumonia. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 42,
       "chapter": "31",
@@ -404,10 +727,10 @@
       "topic": 27,
       "chapter": "105",
       "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
-    }
+    },
+    "basis": "The question asks about prevention of aspiration pneumonia. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-658204486ccbe771d799fa34": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -417,10 +740,21 @@
       "topic": 81,
       "chapter": "73",
       "chapterTitle": "The Aging Cardiovascular System"
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-2a733ae05cc2358d92d04f65": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "LEGAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-863c990591ff2eedbfe5e922": {
-    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care.",
     "stored": {
       "topic": 38,
       "topics": [
@@ -430,10 +764,43 @@
     "paper": {
       "topic": 48,
       "topics": []
-    }
+    },
+    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care."
+  },
+  "mcq-1491a19270cfe5e385a4c663": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-df7467a91c55e65d07e6d730": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "85",
+      "chapterTitle": "Upper Gastrointestinal Disorders"
+    },
+    "basis": "The cited chapter is 85."
+  },
+  "mcq-88049e9258702f86458e6b46": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "106",
+      "chapterTitle": "Urinary Tract Infections"
+    },
+    "basis": "The cited chapter is 106."
   },
   "mcq-464ec512c4048c136965e84e": {
-    "basis": "The question specifically tests immune senescence and neutrophil response. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -443,10 +810,21 @@
       "topic": 51,
       "chapter": "3",
       "chapterTitle": "Immunology and Inflammation"
-    }
+    },
+    "basis": "The question specifically tests immune senescence and neutrophil response. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-30ca809d5327e7a3f40fa96f": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-15cb6cf6f024d61f71bb1c94": {
-    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 38,
       "chapter": "27",
@@ -456,10 +834,21 @@
       "topic": 80,
       "chapter": "96",
       "chapterTitle": "Coagulation Disorders"
-    }
+    },
+    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-4f69e7c2f0d4c3517a8f1e6b": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-dd84ab2a8a962111bd9b32b2": {
-    "basis": "The item asks about an upper gastrointestinal disorder or its management. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 25,
       "chapter": "94",
@@ -469,10 +858,10 @@
       "topic": 57,
       "chapter": "85",
       "chapterTitle": "Upper Gastrointestinal Disorders"
-    }
+    },
+    "basis": "The item asks about an upper gastrointestinal disorder or its management. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-79233eb27b6824ea7b609f8d": {
-    "basis": "The item asks about an upper gastrointestinal disorder or its management. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 38,
       "chapter": "27",
@@ -482,10 +871,58 @@
       "topic": 57,
       "chapter": "86",
       "chapterTitle": "Hepatic, Pancreatic, and Biliary Diseases"
-    }
+    },
+    "basis": "The item asks about an upper gastrointestinal disorder or its management. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-914ae4da60a23fa3609f9656": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-436c68e83cfd3b4ab7732abc": {
+    "stored": {
+      "chapter": "67",
+      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
+    },
+    "paper": {
+      "chapter": "69",
+      "chapterTitle": "Management of Common Nonpain Symptoms"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-07d5f0df11465a7265260599": {
+    "stored": {
+      "chapter": "67",
+      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
+    },
+    "paper": {
+      "chapter": "69",
+      "chapterTitle": "Management of Common Nonpain Symptoms"
+    },
+    "basis": "The cited chapter is 69."
+  },
+  "mcq-5a499e769081989f66f37ce2": {
+    "stored": {
+      "topics": [
+        47
+      ],
+      "chapter": "49",
+      "chapterTitle": "MUSCLE AGING AND SARCOPENIA"
+    },
+    "paper": {
+      "topics": [],
+      "chapter": "30",
+      "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation"
+    },
+    "basis": "The cited chapter is 30. Remove duplicate or unrelated additional topics."
   },
   "mcq-87f221efa3f09f65bf3d1d7a": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 5,
       "chapter": "58",
@@ -495,10 +932,10 @@
       "topic": 49,
       "chapter": "60",
       "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-73968351b84a111fae178765": {
-    "basis": "The tested effect of estrogen loss is declining dermal collagen. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -508,10 +945,43 @@
       "topic": 74,
       "chapter": "35",
       "chapterTitle": "Sexuality, Sexual Function, and the Aging Woman"
-    }
+    },
+    "basis": "The tested effect of estrogen loss is declining dermal collagen. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-80b1b47e42e14b119b805b9f": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "104",
+      "chapterTitle": "Infection and Appropriate Antimicrobial Selection"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-584efd4ae05bbe5c48d0409f": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-7a1406b4b7eebfa0139f33f4": {
+    "stored": {
+      "chapter": "43",
+      "chapterTitle": "Falls"
+    },
+    "paper": {
+      "chapter": "9",
+      "chapterTitle": "Mental Status and Neurologic Examination"
+    },
+    "basis": "The cited chapter is 9."
   },
   "mcq-d45a5cf2195ae867feb692a3": {
-    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 17,
       "chapter": "74",
@@ -521,34 +991,188 @@
       "topic": 80,
       "chapter": "96",
       "chapterTitle": "Coagulation Disorders"
-    }
+    },
+    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-7edac86c45eaf0d742915980": {
+    "stored": {
+      "chapter": "88",
+      "chapterTitle": "Cancer and Aging: General Principles"
+    },
+    "paper": {
+      "chapter": "92",
+      "chapterTitle": "Gastrointestinal Malignancies"
+    },
+    "basis": "The decision is taught in the cited chapter 92."
+  },
+  "mcq-e2f476b23df1d76c68961d12": {
+    "stored": {
+      "chapter": "68",
+      "chapterTitle": "Pain Management"
+    },
+    "paper": {
+      "chapter": "107",
+      "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-0bb518af51e4c54d65f5c097": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
+  },
+  "mcq-a68f3e9d6b27e3350372761f": {
+    "stored": {
+      "chapter": "58",
+      "chapterTitle": "Delirium"
+    },
+    "paper": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-8c2e249d7c54762ff2a08ac6": {
+    "stored": {
+      "chapter": "62",
+      "chapterTitle": "CEREBROVASCULAR DISEASE"
+    },
+    "paper": {
+      "chapter": "78",
+      "chapterTitle": "Peripheral Vascular Disease"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-ae154a823b266b763176fd45": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "106",
+      "chapterTitle": "Urinary Tract Infections"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-7892555b8057c689d6d7f8d4": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-09467962fb342d44fd6b55fc": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-6ba05d11f3ef3af2f94b0786": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-392a084da2a4b39dd0a1eaed": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "58",
+      "chapterTitle": "Delirium"
+    },
+    "basis": "The cited chapter is 58."
+  },
+  "mcq-5d2910508d3a03b9779ece99": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
+  },
+  "mcq-e9726c2e2313e5408517930a": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-91b98ca785a73e91ef64d8b4": {
-    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 86
-    }
+    },
+    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy."
   },
-  "mcq-e8b485ecde3675dc9786a734": {
-    "basis": "The question asks for the mechanism of anemia in inflammation. The linked Harrison summary and the explanation point to ch. 102. Drop the old unrelated secondary category.",
+  "mcq-77e6ef73149271bca24a7601": {
     "stored": {
-      "chapter": "95",
-      "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS",
-      "topics": [
-        53
-      ]
+      "chapter": "38",
+      "chapterTitle": "BENIGN PROSTATE DISORDERS"
     },
     "paper": {
+      "chapter": "47",
+      "chapterTitle": "Incontinence"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-1dfbf73e2dc873a06712d01b": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
+  },
+  "mcq-e8b485ecde3675dc9786a734": {
+    "stored": {
+      "topics": [
+        53
+      ],
+      "chapter": "95",
+      "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS"
+    },
+    "paper": {
+      "topics": [],
       "chapter": "ima-harrison-22e-ch102",
-      "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
-      "topics": []
-    }
+      "chapterTitle": "Harrison 22e ch. 102 – Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production"
+    },
+    "basis": "The question asks for the mechanism of anemia in inflammation. The linked Harrison summary and the explanation point to ch. 102. Drop the old unrelated secondary category."
   },
   "mcq-bbadbe9e5282d5e1d70af0eb": {
-    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 4,
       "chapter": "43",
@@ -558,10 +1182,10 @@
       "topic": 71,
       "chapter": "97",
       "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
-    }
+    },
+    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-2f8468da786ef8f8b77c15fe": {
-    "basis": "The decision is treatment of C. difficile colitis. Both explanations identify Harrison Table 139-2.",
     "stored": {
       "chapter": "104",
       "chapterTitle": "Infection and Appropriate Antimicrobial Selection"
@@ -569,10 +1193,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch139",
       "chapterTitle": "Harrison 22e ch. 139 – Clostridioides difficile Infection, Including Pseudomembranous Colitis"
-    }
+    },
+    "basis": "The decision is treatment of C. difficile colitis. Both explanations identify Harrison Table 139-2."
   },
   "mcq-81577a261d274597c2f04b65": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "77",
       "chapterTitle": "Cardiac Arrhythmias"
@@ -580,19 +1204,19 @@
     "paper": {
       "chapter": "76",
       "chapterTitle": "Heart Failure"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
   },
   "mcq-9534df35cf56acbc6bcb3f35": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-7f65ec8a88d55d3dce770791": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "51",
       "chapterTitle": "Osteoporosis"
@@ -600,10 +1224,10 @@
     "paper": {
       "chapter": "95",
       "chapterTitle": "Hematologic Malignancies (Leukemia/Lymphoma) and Plasma Cell Disorders"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
   },
   "mcq-d9237aba5608ead24fbab02e": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "52",
       "chapterTitle": "Osteoarthritis"
@@ -611,10 +1235,21 @@
     "paper": {
       "chapter": "100",
       "chapterTitle": "Myopathies, Polymyalgia Rheumatica, and Giant Cell Arteritis"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
+  },
+  "mcq-d9dad11b70ff02c71e9f53e4": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
   },
   "mcq-a607490c61c3576b8a25b473": {
-    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 5,
       "chapter": "58",
@@ -624,10 +1259,32 @@
       "topic": 69,
       "chapter": "39",
       "chapterTitle": "Systems Physiology of Aging and Selected Disorders of Homeostasis"
-    }
+    },
+    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-863336ec5faa197f470aa3e6": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "104",
+      "chapterTitle": "Infection and Appropriate Antimicrobial Selection"
+    },
+    "basis": "The cited chapter is 104."
+  },
+  "mcq-a783600c347387919b4a077a": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
   },
   "mcq-1dbdcd14969d75c22327d1d7": {
-    "basis": "The question is about evaluating back pain or spinal stenosis. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 15,
       "chapter": "51",
@@ -637,10 +1294,43 @@
       "topic": 55,
       "chapter": "102",
       "chapterTitle": "Back Pain and Spinal Stenosis"
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-ffcc81375b777601f194e52e": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
+  },
+  "mcq-0cd4f4f46a752c02ded1a842": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "85",
+      "chapterTitle": "Upper Gastrointestinal Disorders"
+    },
+    "basis": "The cited chapter is 85."
+  },
+  "mcq-f9e01c5c473afd5df4957617": {
+    "stored": {
+      "chapter": "38",
+      "chapterTitle": "BENIGN PROSTATE DISORDERS"
+    },
+    "paper": {
+      "chapter": "47",
+      "chapterTitle": "Incontinence"
+    },
+    "basis": "The cited chapter is 47."
   },
   "mcq-f6ef6ea91e391566fe18e81f": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 3,
       "topics": [
@@ -650,10 +1340,10 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-01e5bcbd23cbdd830e31b724": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "52",
       "chapterTitle": "Osteoarthritis"
@@ -661,10 +1351,10 @@
     "paper": {
       "chapter": "101",
       "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
   },
   "mcq-96ca17572f1dc65de0f78ebe": {
-    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension.",
     "stored": {
       "topic": 4,
       "topics": [
@@ -674,19 +1364,67 @@
     "paper": {
       "topic": 46,
       "topics": []
-    }
+    },
+    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension."
+  },
+  "mcq-e3641c7ad953ca3a3d403746": {
+    "stored": {
+      "topics": [
+        53
+      ],
+      "chapter": "95",
+      "chapterTitle": "HEMATOLOGIC MALIGNANCIES (LEUKEMIA/LYMPHOMA) AND PLASMA CELL DISORDERS"
+    },
+    "paper": {
+      "topics": [],
+      "chapter": "94",
+      "chapterTitle": "Aging of the Hematopoietic System and Anemia"
+    },
+    "basis": "The decision is taught in the cited chapter 94. Remove duplicate or unrelated additional topics."
+  },
+  "mcq-7425037b62dd263eb00a7790": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "LEGAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-f547478edb34790220a0c2ec": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
   },
   "mcq-7e475d72d1c6b9b8c726614b": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
+  },
+  "mcq-34851c7f12c60ea021445215": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-367e30a2ed9b80657da3ed48": {
-    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. Drop the old unrelated secondary category.",
     "stored": {
       "topic": 25,
       "topics": [
@@ -696,10 +1434,21 @@
     "paper": {
       "topic": 80,
       "topics": []
-    }
+    },
+    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism. Drop the old unrelated secondary category."
+  },
+  "mcq-e67fa2aa6374604736fbf3dd": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-d7379922f12176eafcb6759f": {
-    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 39,
       "chapter": "15",
@@ -709,19 +1458,45 @@
       "topic": 71,
       "chapter": "97",
       "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
-    }
+    },
+    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement. The existing verified reader assignment already identifies this chapter."
   },
-  "mcq-afc82d0e912ff00e3c80ab3e": {
-    "basis": "The treatment decision concerns xerotic eczema.",
+  "mcq-541d754d4b0be259fbc19247": {
     "stored": {
-      "topic": 0
+      "chapter": "67",
+      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
     },
     "paper": {
-      "topic": 74
-    }
+      "chapter": "80",
+      "chapterTitle": "Respiratory System and Selected Pulmonary Disorders"
+    },
+    "basis": "The cited chapter is 80."
+  },
+  "mcq-afc82d0e912ff00e3c80ab3e": {
+    "stored": {
+      "topic": 0,
+      "chapter": null,
+      "chapterTitle": ""
+    },
+    "paper": {
+      "topic": 74,
+      "chapter": "83",
+      "chapterTitle": "Kidney Diseases"
+    },
+    "basis": "The treatment decision concerns xerotic eczema. The cited printed page 1296 covers xerosis and local treatment in the renal chapter. File the clinical topic under skin disorders."
+  },
+  "mcq-fda71abd73e488940f33d8a8": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-fb38ffdddc5df94e127de7f1": {
-    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446.",
     "stored": {
       "chapter": "61",
       "chapterTitle": "Parkinson Disease and Related Disorders"
@@ -729,10 +1504,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch446",
       "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease"
-    }
+    },
+    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446."
   },
   "mcq-c0cc138e1a6ccfd5eaa9fa9d": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -742,10 +1517,10 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-34ff8f5428c6552af1c3341b": {
-    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension.",
     "stored": {
       "topic": 4,
       "topics": [
@@ -755,10 +1530,21 @@
     "paper": {
       "topic": 46,
       "topics": []
-    }
+    },
+    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension."
+  },
+  "mcq-d197b64bdd5cccc4cb77d9b4": {
+    "stored": {
+      "chapter": "8",
+      "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT"
+    },
+    "paper": {
+      "chapter": "88",
+      "chapterTitle": "Cancer and Aging: General Principles"
+    },
+    "basis": "The decision is taught in the cited chapter 88."
   },
   "mcq-c5345b7ff1fe72dfb2afcbb8": {
-    "basis": "The adverse effect is attributed to treatment of prostatic enlargement. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 11,
       "topics": [
@@ -772,10 +1558,32 @@
       "topics": [],
       "chapter": "47",
       "chapterTitle": "Incontinence"
-    }
+    },
+    "basis": "The adverse effect is attributed to treatment of prostatic enlargement. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-da1e76694d63f5b833729f75": {
+    "stored": {
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-f3014e4124339403b1e47209": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "105",
+      "chapterTitle": "Bacterial Pneumonia and Tuberculosis"
+    },
+    "basis": "The cited chapter is 105."
   },
   "mcq-f36a867b1cc82a728769c382": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "61",
       "chapterTitle": "Parkinson Disease and Related Disorders"
@@ -783,19 +1591,23 @@
     "paper": {
       "chapter": "55",
       "chapterTitle": "Rehabilitation"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
   },
   "mcq-55806966640834d88ff96fbd": {
-    "basis": "The diagnosis being tested is drug-induced lupus.",
     "stored": {
-      "topic": 8
+      "topic": 8,
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
     },
     "paper": {
-      "topic": 54
-    }
+      "topic": 54,
+      "chapter": "101",
+      "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases"
+    },
+    "basis": "The diagnosis being tested is drug-induced lupus. The cited chapter is 101."
   },
   "mcq-e2a9158c86980c885a07c5d2": {
-    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision.",
     "stored": {
       "chapter": "52",
       "chapterTitle": "Osteoarthritis"
@@ -803,10 +1615,10 @@
     "paper": {
       "chapter": "102",
       "chapterTitle": "Back Pain and Spinal Stenosis"
-    }
+    },
+    "basis": "The verified eighth-edition chapter assignment already resolves the earlier-edition citation for this decision."
   },
   "mcq-72e3ae0b41e7da23ee8ad9df": {
-    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -816,19 +1628,45 @@
       "topic": 72,
       "chapter": "80",
       "chapterTitle": "Respiratory System and Selected Pulmonary Disorders"
-    }
+    },
+    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes. The existing verified reader assignment already identifies this chapter."
   },
-  "mcq-337fb16dd9a502a6454e5030": {
-    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging.",
+  "mcq-77b00818873a0ab6f67a6a08": {
     "stored": {
-      "topic": 0
+      "chapter": "65",
+      "chapterTitle": "Major Depression"
     },
     "paper": {
-      "topic": 75
-    }
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60. The safety decision concerns antidepressant therapy."
+  },
+  "mcq-663fcbfa80f7875e874f04c2": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
+  },
+  "mcq-337fb16dd9a502a6454e5030": {
+    "stored": {
+      "topic": 0,
+      "chapter": null,
+      "chapterTitle": ""
+    },
+    "paper": {
+      "topic": 75,
+      "chapter": "57",
+      "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging"
+    },
+    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging. The cognitive aging reference on p. 855 belongs to ch. 57."
   },
   "mcq-b46cd8ffb128f21dac24b95e": {
-    "basis": "Anterior cerebral artery localization is taught in the linked Harrison cerebrovascular chapter.",
     "stored": {
       "chapter": "62",
       "chapterTitle": "CEREBROVASCULAR DISEASE"
@@ -836,10 +1674,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch437",
       "chapterTitle": "Harrison 22e ch. 437 – Introduction to Cerebrovascular Diseases"
-    }
+    },
+    "basis": "Anterior cerebral artery localization is taught in the linked Harrison cerebrovascular chapter."
   },
   "mcq-229f23d07885f884509c55bc": {
-    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446.",
     "stored": {
       "chapter": "61",
       "chapterTitle": "Parkinson Disease and Related Disorders"
@@ -847,10 +1685,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch446",
       "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease"
-    }
+    },
+    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446."
   },
   "mcq-f61f4503b91e103bbd6d96d0": {
-    "basis": "The question concerns fracture risk or antiresorptive therapy in osteoporosis. The corresponding 22e chapter is 423.",
     "stored": {
       "chapter": "51",
       "chapterTitle": "Osteoporosis"
@@ -858,10 +1696,32 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch423",
       "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis"
-    }
+    },
+    "basis": "The question concerns fracture risk or antiresorptive therapy in osteoporosis. The corresponding 22e chapter is 423."
+  },
+  "mcq-f5025ceee46f239e675bf3b4": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-e3c3ec0e57070e39c010d2fe": {
+    "stored": {
+      "chapter": "48",
+      "chapterTitle": "ELDER MISTREATMENT"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-f121837cfb50e262575eef98": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -871,10 +1731,10 @@
       "topic": 81,
       "chapter": "73",
       "chapterTitle": "The Aging Cardiovascular System"
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-644ec3dbed6cc9d59591d245": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -884,10 +1744,10 @@
       "topic": 73,
       "chapter": "82",
       "chapterTitle": "Aging of the Kidney"
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine. The existing verified reader assignment already identifies this chapter."
   },
   "mcq-7d142f5429d687f80e6f9eef": {
-    "basis": "The item asks about age-related pancreatic changes. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 0,
       "chapter": "1",
@@ -897,10 +1757,21 @@
       "topic": 57,
       "chapter": "86",
       "chapterTitle": "Hepatic, Pancreatic, and Biliary Diseases"
-    }
+    },
+    "basis": "The item asks about age-related pancreatic changes. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-3cb8fac0718a2905aacae94c": {
+    "stored": {
+      "chapter": "3",
+      "chapterTitle": "IMMUNOLOGY AND INFLAMMATION"
+    },
+    "paper": {
+      "chapter": "106",
+      "chapterTitle": "Urinary Tract Infections"
+    },
+    "basis": "The cited chapter is 106."
   },
   "mcq-a7798f290b31f35764fbf6d8": {
-    "basis": "The decision is treatment of C. difficile colitis. Both explanations identify Harrison Table 139-2.",
     "stored": {
       "chapter": "104",
       "chapterTitle": "Infection and Appropriate Antimicrobial Selection"
@@ -908,10 +1779,32 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch139",
       "chapterTitle": "Harrison 22e ch. 139 – Clostridioides difficile Infection, Including Pseudomembranous Colitis"
-    }
+    },
+    "basis": "The decision is treatment of C. difficile colitis. Both explanations identify Harrison Table 139-2."
+  },
+  "mcq-d0c122ff80001a3a8a9c3490": {
+    "stored": {
+      "chapter": "67",
+      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
+    },
+    "paper": {
+      "chapter": "69",
+      "chapterTitle": "Management of Common Nonpain Symptoms"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-e912594a9fb26110b2414061": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
   },
   "mcq-5e8b2616064c7017b1a9e357": {
-    "basis": "The question asks about appetite suppression and impaired food intake. The existing verified reader assignment already identifies this chapter.",
     "stored": {
       "topic": 8,
       "chapter": "22",
@@ -921,10 +1814,56 @@
       "topic": 9,
       "chapter": "30",
       "chapterTitle": "Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation"
-    }
+    },
+    "basis": "The question asks about appetite suppression and impaired food intake. The existing verified reader assignment already identifies this chapter."
+  },
+  "mcq-5148c45e20a14edc6b3c205b": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
+    },
+    "paper": {
+      "chapter": "85",
+      "chapterTitle": "Upper Gastrointestinal Disorders"
+    },
+    "basis": "The decision is taught in the cited chapter 85."
+  },
+  "mcq-75f20a243f65f847ffef005f": {
+    "stored": {
+      "chapter": "61",
+      "chapterTitle": "Parkinson Disease and Related Disorders"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching."
+  },
+  "mcq-5bf331fde8ae2c6f9f86f24b": {
+    "stored": {
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-6c76daed1c0fae0916954643": {
+    "stored": {
+      "topic": 7,
+      "chapter": "65",
+      "chapterTitle": "Major Depression"
+    },
+    "paper": {
+      "topic": 48,
+      "chapter": "53",
+      "chapterTitle": "Hip Fractures"
+    },
+    "basis": "The existing verified eighth-edition assignment is consistent with the cited teaching. Use the chapter’s topic Hip Fractures for the decision tested."
   },
   "mcq-3ed537d091c4ac13b638e895": {
-    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446.",
     "stored": {
       "chapter": "61",
       "chapterTitle": "Parkinson Disease and Related Disorders"
@@ -932,10 +1871,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch446",
       "chapterTitle": "Harrison 22e ch. 446 – Parkinson’s Disease"
-    }
+    },
+    "basis": "The cited Parkinson chapter covers nonmotor features and dopaminergic treatment complications. Its 22e counterpart is ch. 446."
   },
   "mcq-c659381a9b8442881efcb5a1": {
-    "basis": "The cited risk score is in Harrison 22e Table 438-5 on ischemic stroke.",
     "stored": {
       "chapter": "62",
       "chapterTitle": "CEREBROVASCULAR DISEASE"
@@ -943,10 +1882,10 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch438",
       "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke"
-    }
+    },
+    "basis": "The cited risk score is in Harrison 22e Table 438-5 on ischemic stroke."
   },
   "mcq-c6b00b5d138b700320dd560b": {
-    "basis": "The official Harrison zoster citation maps to the existing varicella-zoster source card.",
     "stored": {
       "chapter": "107",
       "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster"
@@ -954,19 +1893,80 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch198",
       "chapterTitle": "Harrison 22e ch. 198 – Varicella-Zoster Virus Infections"
-    }
+    },
+    "basis": "The official Harrison zoster citation maps to the existing varicella-zoster source card."
   },
-  "mcq-4d0d80bd3f778a9252f39413": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
+  "mcq-39daaaaa01ff78a8a4d73bcf": {
     "stored": {
-      "topic": 54
+      "chapter": "59",
+      "chapterTitle": "Dementia Including Alzheimer Disease"
     },
     "paper": {
-      "topic": 77
-    }
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-ddef9cf1f78256b78075c984": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-98b49863a810b2eb913c19a8": {
+    "stored": {
+      "chapter": "61",
+      "chapterTitle": "Parkinson Disease and Related Disorders"
+    },
+    "paper": {
+      "chapter": "63",
+      "chapterTitle": "Other Neurodegenerative Disorders"
+    },
+    "basis": "The cited chapter is 63."
+  },
+  "mcq-fb612354b8ab97a21a687655": {
+    "stored": {
+      "topic": 10,
+      "chapter": "46",
+      "chapterTitle": "Pressure Injuries"
+    },
+    "paper": {
+      "topic": 35,
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication. The Ministry criteria determine eligibility for complex nursing placement."
+  },
+  "mcq-4d0d80bd3f778a9252f39413": {
+    "stored": {
+      "topic": 54,
+      "chapter": null,
+      "chapterTitle": ""
+    },
+    "paper": {
+      "topic": 77,
+      "chapter": "ima-harrison-22e-ch384",
+      "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies"
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition. The cited chapter is Harrison 22e 384."
+  },
+  "mcq-8c6249eede6e862a64792745": {
+    "stored": {
+      "chapter": "78",
+      "chapterTitle": "PERIPHERAL VASCULAR DISEASE"
+    },
+    "paper": {
+      "chapter": "74",
+      "chapterTitle": "Coronary Heart Disease and Dyslipidemia"
+    },
+    "basis": "The cited chapter is 74."
   },
   "mcq-54dfe84830860d7279d79548": {
-    "basis": "The question concerns fracture risk or antiresorptive therapy in osteoporosis. The corresponding 22e chapter is 423.",
     "stored": {
       "chapter": "51",
       "chapterTitle": "Osteoporosis"
@@ -974,28 +1974,43 @@
     "paper": {
       "chapter": "ima-harrison-22e-ch423",
       "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis"
-    }
+    },
+    "basis": "The question concerns fracture risk or antiresorptive therapy in osteoporosis. The corresponding 22e chapter is 423."
   },
   "mcq-b53c26359f2994f24955cccd": {
-    "basis": "The item tests bullous pemphigoid and its clinical features.",
     "stored": {
-      "topic": 54
+      "topic": 54,
+      "chapter": null,
+      "chapterTitle": ""
     },
     "paper": {
-      "topic": 74
-    }
+      "topic": 74,
+      "chapter": "32",
+      "chapterTitle": "Oral Health"
+    },
+    "basis": "The item tests bullous pemphigoid and its clinical features. The reference on p. 460 supplies the oral manifestations of pemphigoid."
   },
   "mcq-d852902c476364b525be2fb0": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 81
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed."
+  },
+  "mcq-1c216c76c7ca78a420618afe": {
+    "stored": {
+      "chapter": "62",
+      "chapterTitle": "CEREBROVASCULAR DISEASE"
+    },
+    "paper": {
+      "chapter": "ima-harrison-22e-ch32",
+      "chapterTitle": "Harrison 22e ch. 32 – Aphasia, Memory Loss, and Other Cognitive Disorders"
+    },
+    "basis": "The cited chapter is Harrison 22e 32."
   },
   "mcq-c6a327d1e984cf14664a4c22": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1005,28 +2020,50 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-2f6126281b7935fddb54098c": {
-    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery.",
     "stored": {
       "topic": 40
     },
     "paper": {
       "topic": 36
-    }
+    },
+    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery."
+  },
+  "mcq-693f1143542d4d4e9cf87a06": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-03e515ea1394f1b7d0176064": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 73
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine."
+  },
+  "mcq-452a5972839367e2dbab3541": {
+    "stored": {
+      "chapter": "62",
+      "chapterTitle": "CEREBROVASCULAR DISEASE"
+    },
+    "paper": {
+      "chapter": "ima-harrison-22e-ch442",
+      "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease"
+    },
+    "basis": "The cited chapter is Harrison 22e 442."
   },
   "mcq-a476927383fb7c173d729ef2": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 36,
       "topics": [
@@ -1036,63 +2073,85 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-76624b03e2c62f9093ab0142": {
-    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement."
+  },
+  "mcq-558754bdd0a7904a5c8cdd50": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-5ca3f594502cdce2347b4070": {
-    "basis": "The decision concerns a neuromuscular junction disorder, covered by the linked Harrison ch. 459. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome.",
     "stored": {
+      "topic": 42,
       "chapter": "31",
-      "chapterTitle": "DISORDERS OF SWALLOWING",
-      "topic": 42
+      "chapterTitle": "DISORDERS OF SWALLOWING"
     },
     "paper": {
+      "topic": 56,
       "chapter": "ima-harrison-22e-ch459",
-      "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
-      "topic": 56
-    }
+      "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction"
+    },
+    "basis": "The decision concerns a neuromuscular junction disorder, covered by the linked Harrison ch. 459. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome."
   },
   "mcq-7e29198920ca95a14795d359": {
-    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger.",
     "stored": {
+      "topic": 46,
       "chapter": "45",
-      "chapterTitle": "Syncope and Dizziness",
-      "topic": 46
+      "chapterTitle": "Syncope and Dizziness"
     },
     "paper": {
+      "topic": 79,
       "chapter": "ima-harrison-22e-ch436",
-      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
-      "topic": 79
-    }
+      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy"
+    },
+    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger."
+  },
+  "mcq-7bd5c333fb742a1192c41f33": {
+    "stored": {
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-7edc67e3460bd7dcaca620c0": {
-    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery.",
     "stored": {
       "topic": 18
     },
     "paper": {
       "topic": 36
-    }
+    },
+    "basis": "The decision concerns rehabilitation, assisted mobility or weight bearing after surgery."
   },
   "mcq-b80e76fc9d76538fb9789ac7": {
-    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism.",
     "stored": {
       "topic": 38
     },
     "paper": {
       "topic": 80
-    }
+    },
+    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism."
   },
   "mcq-8a514bfc5ba51ab24031b86b": {
-    "basis": "The question is about evaluating back pain or spinal stenosis.",
     "stored": {
       "topic": 14,
       "topics": [
@@ -1102,116 +2161,226 @@
     "paper": {
       "topic": 55,
       "topics": []
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis."
   },
   "mcq-eea29e0984ea5088b834d159": {
-    "basis": "The target is the indication for an implantable defibrillator to prevent fatal arrhythmia.",
     "stored": {
       "topic": 18
     },
     "paper": {
       "topic": 41
-    }
+    },
+    "basis": "The target is the indication for an implantable defibrillator to prevent fatal arrhythmia."
   },
   "mcq-5687d58f50abb0a5affaee3d": {
-    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 72
-    }
+    },
+    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes."
   },
   "mcq-b68785058ba8da505dadd1b0": {
-    "basis": "Guillain–Barré treatment is covered by the linked Harrison neuropathy chapter. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome.",
     "stored": {
+      "topic": 17,
       "chapter": "74",
-      "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA",
-      "topic": 17
+      "chapterTitle": "CORONARY HEART DISEASE AND DYSLIPIDEMIA"
     },
     "paper": {
+      "topic": 56,
       "chapter": "ima-harrison-22e-ch458",
-      "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
-      "topic": 56
-    }
+      "chapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies"
+    },
+    "basis": "Guillain–Barré treatment is covered by the linked Harrison neuropathy chapter. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome."
+  },
+  "mcq-e8ba38432f0a33923c977eb3": {
+    "stored": {
+      "chapter": "48",
+      "chapterTitle": "ELDER MISTREATMENT"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-77439aa8a979ace4bbc4db8e": {
+    "stored": {
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-971cda5e21170c33b0d0b53a": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-b548e0a478043a7ca7d21e89": {
+    "stored": {
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-f6c1d45922e1027bb5ab4324": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-4b44b39c5b0c8af6453401f9": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-892e75ca458f60b67b249129": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "LEGAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-b345342fb42d42167d25ca2b": {
-    "basis": "The item tests a particular cognitive assessment instrument or domain.",
     "stored": {
       "topic": 2
     },
     "paper": {
       "topic": 75
-    }
+    },
+    "basis": "The item tests a particular cognitive assessment instrument or domain."
   },
   "mcq-3877d8bf6c827ba155cc74d5": {
-    "basis": "The choice is empiric antibiotic treatment for respiratory infection.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 27
-    }
+    },
+    "basis": "The choice is empiric antibiotic treatment for respiratory infection."
   },
   "mcq-2424f3d42a504ae0a13087cd": {
-    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit.",
     "stored": {
+      "topic": 20,
       "chapter": "9",
-      "chapterTitle": "Mental Status and Neurologic Examination",
-      "topic": 20
+      "chapterTitle": "Mental Status and Neurologic Examination"
     },
     "paper": {
+      "topic": 78,
       "chapter": "ima-harrison-22e-ch433",
-      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
-      "topic": 78
-    }
+      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
+    },
+    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit."
+  },
+  "mcq-274382e2c38144a8f8c22a15": {
+    "stored": {
+      "chapter": "58",
+      "chapterTitle": "Delirium"
+    },
+    "paper": {
+      "chapter": "60",
+      "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy"
+    },
+    "basis": "The cited chapter is 60."
+  },
+  "mcq-2420c29631c2ef60e0dcfac5": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-e093e5a4b6fbeef11a52e246": {
-    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger.",
     "stored": {
+      "topic": 20,
       "chapter": "62",
-      "chapterTitle": "CEREBROVASCULAR DISEASE",
-      "topic": 20
+      "chapterTitle": "CEREBROVASCULAR DISEASE"
     },
     "paper": {
+      "topic": 79,
       "chapter": "ima-harrison-22e-ch436",
-      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
-      "topic": 79
-    }
+      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy"
+    },
+    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger."
   },
   "mcq-7f71419177e54d446b41de5d": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-34619531f641d311ae985624": {
-    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The distinction being tested is articular, periarticular or crystal disease.",
     "stored": {
+      "topic": 14,
       "chapter": "68",
-      "chapterTitle": "Pain Management",
-      "topic": 14
+      "chapterTitle": "Pain Management"
     },
     "paper": {
+      "topic": 77,
       "chapter": "ima-harrison-22e-ch382",
-      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
-      "topic": 77
-    }
+      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders"
+    },
+    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The distinction being tested is articular, periarticular or crystal disease."
   },
   "mcq-122d9fc74517c768b3d882c2": {
-    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 72
-    }
+    },
+    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes."
+  },
+  "mcq-bdc90ebe3c1c31ceaf06284d": {
+    "stored": {
+      "topics": [
+        49
+      ]
+    },
+    "paper": {
+      "topics": []
+    },
+    "basis": "Remove duplicate or unrelated additional topics."
   },
   "mcq-d59bcda0cc381a35cc3134db": {
-    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care.",
     "stored": {
       "topic": 38,
       "topics": [
@@ -1221,64 +2390,86 @@
     "paper": {
       "topic": 48,
       "topics": []
-    }
+    },
+    "basis": "The question tests hip fracture identification, prognosis or the orthogeriatric model of care."
   },
   "mcq-16df878cdfb1631a3395a00d": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 81
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed."
   },
   "mcq-beb6eeb9a6b97998b481179e": {
-    "basis": "The question tests odor control in a pressure wound.",
     "stored": {
       "topic": 28
     },
     "paper": {
       "topic": 10
-    }
+    },
+    "basis": "The question tests odor control in a pressure wound."
+  },
+  "mcq-23789e6a7328c5cff1a43570": {
+    "stored": {
+      "topics": [
+        51
+      ]
+    },
+    "paper": {
+      "topics": []
+    },
+    "basis": "Remove duplicate or unrelated additional topics."
   },
   "mcq-d0fbd7b7469793665d39657d": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 26
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-f7f1da57f641c281b8dd1d40": {
-    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings.",
     "stored": {
       "topic": 19
     },
     "paper": {
       "topic": 69
-    }
+    },
+    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings."
   },
   "mcq-14a74b272deb47e84ad4ed44": {
-    "basis": "The item tests the postconcussive syndrome after head trauma.",
     "stored": {
       "topic": 36
     },
     "paper": {
       "topic": 82
-    }
+    },
+    "basis": "The item tests the postconcussive syndrome after head trauma."
   },
   "mcq-93ccedd90799481334f485da": {
-    "basis": "The clinical decision concerns surveillance in ulcerative colitis.",
     "stored": {
       "topic": 26
     },
     "paper": {
       "topic": 57
-    }
+    },
+    "basis": "The clinical decision concerns surveillance in ulcerative colitis."
+  },
+  "mcq-92187e5ab10d4fe7ecd14771": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-18490c5933b53a866c445587": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1288,28 +2479,39 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-b9c4a66523aee26652ec01e3": {
-    "basis": "The item asks about an upper gastrointestinal disorder or its management.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 57
-    }
+    },
+    "basis": "The item asks about an upper gastrointestinal disorder or its management."
   },
   "mcq-50ec9e1a09b76ec99af22266": {
-    "basis": "The problem is withdrawal after stopping an antidepressant, discussed in the depression chapter.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 7
-    }
+    },
+    "basis": "The problem is withdrawal after stopping an antidepressant, discussed in the depression chapter."
+  },
+  "mcq-ab246d8a80dcfd2a5a047994": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-4ea0e38022bf9d5645f8e014": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 5,
       "topics": [
@@ -1319,23 +2521,23 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-39fad91c5b4510f05efdb072": {
-    "basis": "The item tests calcium oxalate crystal deposition. The dialysis history is context for the crystal arthropathy. The distinction being tested is articular, periarticular or crystal disease.",
     "stored": {
+      "topic": 24,
       "chapter": "83",
-      "chapterTitle": "Kidney Diseases",
-      "topic": 24
+      "chapterTitle": "Kidney Diseases"
     },
     "paper": {
+      "topic": 77,
       "chapter": "ima-harrison-22e-ch384",
-      "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
-      "topic": 77
-    }
+      "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies"
+    },
+    "basis": "The item tests calcium oxalate crystal deposition. The dialysis history is context for the crystal arthropathy. The distinction being tested is articular, periarticular or crystal disease."
   },
   "mcq-482e5db0580ad7a0c6dcd21c": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1345,19 +2547,19 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-2c222ff05e233d6a6fe09f61": {
-    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 75
-    }
+    },
+    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging."
   },
   "mcq-9fd00abfaa6396324e34c1d1": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1367,10 +2569,10 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-b83da14732e3306ed9970cce": {
-    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension.",
     "stored": {
       "topic": 4,
       "topics": [
@@ -1380,19 +2582,19 @@
     "paper": {
       "topic": 46,
       "topics": []
-    }
+    },
+    "basis": "The presentation is evaluated as vertigo, syncope or orthostatic hypotension."
   },
   "mcq-e3a98b6ee3b58c73a12e6ed4": {
-    "basis": "The item tests a particular cognitive assessment instrument or domain.",
     "stored": {
       "topic": 2
     },
     "paper": {
       "topic": 75
-    }
+    },
+    "basis": "The item tests a particular cognitive assessment instrument or domain."
   },
   "mcq-e04066f84a3a95a8b9aab699": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 2,
       "topics": [
@@ -1402,10 +2604,10 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-5499a1a5873a040ffca8d896": {
-    "basis": "The question is about evaluating back pain or spinal stenosis.",
     "stored": {
       "topic": 16,
       "topics": [
@@ -1415,68 +2617,105 @@
     "paper": {
       "topic": 55,
       "topics": []
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis."
   },
   "mcq-ff32d387904a513e1d0cd5a1": {
-    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit.",
     "stored": {
+      "topic": 20,
       "chapter": "9",
-      "chapterTitle": "Mental Status and Neurologic Examination",
-      "topic": 20
+      "chapterTitle": "Mental Status and Neurologic Examination"
     },
     "paper": {
+      "topic": 78,
       "chapter": "ima-harrison-22e-ch433",
-      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
-      "topic": 78
-    }
+      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
+    },
+    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit."
+  },
+  "mcq-e72e8a76b8db84bd613defc5": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-e2505429368dfde81cea15ac": {
-    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 72
-    }
+    },
+    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes."
   },
   "mcq-9d2304f27d614fa4907fbfd2": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 73
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine."
+  },
+  "mcq-3743629a1b555477421d2cd9": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-4c92bbd3cca86626e195a256": {
-    "basis": "The immediate question is diagnosis or management of a sleep disturbance.",
     "stored": {
       "topic": 40
     },
     "paper": {
       "topic": 13
-    }
+    },
+    "basis": "The immediate question is diagnosis or management of a sleep disturbance."
+  },
+  "mcq-a02930b506592f438ff8cb02": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-a1aa8dc766d2c3afb2e30713": {
-    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 69
-    }
+    },
+    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings."
   },
   "mcq-2035d983cbbeddc401646b0e": {
-    "basis": "The item tests bullous pemphigoid and its clinical features.",
     "stored": {
-      "topic": 54
+      "topic": 54,
+      "chapter": null,
+      "chapterTitle": "Harrison · ch. 59 (printed reference)"
     },
     "paper": {
-      "topic": 74
-    }
+      "topic": 74,
+      "chapter": "ima-harrison-22e-ch62",
+      "chapterTitle": "Harrison 22e ch. 62 – Immunologically Mediated Skin Diseases"
+    },
+    "basis": "The item tests bullous pemphigoid and its clinical features. The cited chapter is Harrison 22e 62."
   },
   "mcq-e8a56f26a86525647deb9581": {
-    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training.",
     "stored": {
       "topic": 3,
       "topics": [
@@ -1486,10 +2725,10 @@
     "paper": {
       "topic": 47,
       "topics": []
-    }
+    },
+    "basis": "The question tests muscle loss, sarcopenia screening, measurement or resistance training."
   },
   "mcq-eb1d5bba9a6717079d54d5d1": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1499,10 +2738,21 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
+  },
+  "mcq-3cb7ddba4d5a84d56620fbae": {
+    "stored": {
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-089f5e7bee6ff0439beb7058": {
-    "basis": "The decision concerns timing of methotrexate for a patient with inflammatory arthritis.",
     "stored": {
       "topic": 44,
       "topics": [
@@ -1512,36 +2762,47 @@
     "paper": {
       "topic": 54,
       "topics": []
-    }
+    },
+    "basis": "The decision concerns timing of methotrexate for a patient with inflammatory arthritis."
+  },
+  "mcq-b68a3e95e9873facb2f5f6cc": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-0102d7d6e5b1cbbe232c2184": {
-    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The distinction being tested is articular, periarticular or crystal disease.",
     "stored": {
+      "topic": 16,
       "chapter": "52",
-      "chapterTitle": "Osteoarthritis",
-      "topic": 16
+      "chapterTitle": "Osteoarthritis"
     },
     "paper": {
+      "topic": 77,
       "chapter": "ima-harrison-22e-ch382",
-      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
-      "topic": 77
-    }
+      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders"
+    },
+    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The distinction being tested is articular, periarticular or crystal disease."
   },
   "mcq-a71b7ae51235fd1aa80e4961": {
-    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The diagnosis being tested is drug-induced lupus.",
     "stored": {
+      "topic": 8,
       "chapter": "22",
-      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
-      "topic": 8
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
     },
     "paper": {
+      "topic": 54,
       "chapter": "ima-harrison-22e-ch382",
-      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
-      "topic": 54
-    }
+      "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders"
+    },
+    "basis": "The official articular evaluation chapter is ch. 382 in Harrison 22e. Preserve the individual test or drug topic. The diagnosis being tested is drug-induced lupus."
   },
   "mcq-084128e675755a60218e946b": {
-    "basis": "The question is about evaluating back pain or spinal stenosis.",
     "stored": {
       "topic": 14,
       "topics": [
@@ -1551,171 +2812,206 @@
     "paper": {
       "topic": 55,
       "topics": []
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis."
   },
   "mcq-22e94436a9815853eed097a3": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 15
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-8e48e83c0431ef1068a73da5": {
-    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging.",
     "stored": {
       "topic": 6
     },
     "paper": {
       "topic": 75
-    }
+    },
+    "basis": "The question asks which cognitive abilities are preserved or altered in ordinary aging."
   },
   "mcq-3906ed2ba944bc31f884ba0c": {
-    "basis": "The item tests immune drug-induced thrombocytopenia.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The item tests immune drug-induced thrombocytopenia."
   },
   "mcq-2375b0f8bb50a6874cdcb40d": {
-    "basis": "The decision concerns management of mild depressive symptoms.",
     "stored": {
       "topic": 6
     },
     "paper": {
       "topic": 7
-    }
+    },
+    "basis": "The decision concerns management of mild depressive symptoms."
   },
   "mcq-e138ae4c54e9bc2b8f8c2a9d": {
-    "basis": "The task is to examine or localize a neurologic deficit.",
     "stored": {
       "topic": 20
     },
     "paper": {
       "topic": 78
-    }
+    },
+    "basis": "The task is to examine or localize a neurologic deficit."
   },
   "mcq-0dd3353be9d7e981544cb1cf": {
-    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The diagnosis or management decision concerns adrenal insufficiency and cortisol replacement."
   },
   "mcq-10f0de0773043fed8129feaf": {
-    "basis": "Both the official locator and the answer identify the frozen shoulder section of Harrison ch. 387. The operation is background. The distinction being tested is articular, periarticular or crystal disease.",
     "stored": {
+      "topic": 38,
       "chapter": "27",
-      "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
-      "topic": 38
+      "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT"
     },
     "paper": {
+      "topic": 77,
       "chapter": "ima-harrison-22e-ch387",
-      "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
-      "topic": 77
-    }
+      "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities"
+    },
+    "basis": "Both the official locator and the answer identify the frozen shoulder section of Harrison ch. 387. The operation is background. The distinction being tested is articular, periarticular or crystal disease."
+  },
+  "mcq-c67df43fb4f95364375f911d": {
+    "stored": {
+      "topic": 39,
+      "chapter": "15",
+      "chapterTitle": "EMERGENCY DEPARTMENT CARE"
+    },
+    "paper": {
+      "topic": 1,
+      "chapter": "law",
+      "chapterTitle": "Brookdale yearbook — Israeli required reading"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication. The cited Brookdale counts describe service use by age."
+  },
+  "mcq-632ba530eb4611e16d60adfe": {
+    "stored": {
+      "chapter": "48",
+      "chapterTitle": "Elder Mistreatment"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-34b4e39adec6e653936a4380": {
-    "basis": "The management question concerns uremic pruritus in a dialysis patient.",
     "stored": {
       "topic": 36
     },
     "paper": {
       "topic": 24
-    }
+    },
+    "basis": "The management question concerns uremic pruritus in a dialysis patient."
   },
   "mcq-b14f606286b7110d9c822ade": {
-    "basis": "The question asks how delirium affects subsequent cognitive decline.",
     "stored": {
       "topic": 6
     },
     "paper": {
       "topic": 5
-    }
+    },
+    "basis": "The question asks how delirium affects subsequent cognitive decline."
   },
   "mcq-6885558109e8e77f5cee7a87": {
-    "basis": "The task is to examine or localize a neurologic deficit.",
     "stored": {
       "topic": 20
     },
     "paper": {
       "topic": 78
-    }
+    },
+    "basis": "The task is to examine or localize a neurologic deficit."
   },
   "mcq-b51ad3fe1826ffb8741047b1": {
-    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 72
-    }
+    },
+    "basis": "The question tests the effects of aging on respiratory mechanics and lung volumes."
+  },
+  "mcq-ecd64ab60c729ac9474151bc": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "LEGAL ISSUES"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-9cd512aa5d4da9861ca5104a": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed.",
     "stored": {
       "topic": 17
     },
     "paper": {
       "topic": 81
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed."
   },
   "mcq-26395cd7bc1ac5981b1b7da5": {
-    "basis": "The question distinguishes low muscle mass in malnutrition from sarcopenia.",
     "stored": {
       "topic": 3
     },
     "paper": {
       "topic": 9
-    }
+    },
+    "basis": "The question distinguishes low muscle mass in malnutrition from sarcopenia."
   },
   "mcq-c74de0a0c671ce548b7cd01d": {
-    "basis": "The decision concerns a neuromuscular junction disorder, covered by the linked Harrison ch. 459. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome.",
     "stored": {
+      "topic": 26,
       "chapter": "91",
-      "chapterTitle": "LUNG CANCER",
-      "topic": 26
+      "chapterTitle": "LUNG CANCER"
     },
     "paper": {
+      "topic": 56,
       "chapter": "ima-harrison-22e-ch459",
-      "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
-      "topic": 56
-    }
+      "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction"
+    },
+    "basis": "The decision concerns a neuromuscular junction disorder, covered by the linked Harrison ch. 459. The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome."
   },
   "mcq-4c7f1796411e5742b15b4aea": {
-    "basis": "The item asks about physiologic reserve and age-related regulation of body systems.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 76
-    }
+    },
+    "basis": "The item asks about physiologic reserve and age-related regulation of body systems."
   },
   "mcq-4ec2512c26a7775166980a4b": {
-    "basis": "The treatment question is about palliative care or the goals of treatment in advanced illness.",
     "stored": {
       "topic": 26
     },
     "paper": {
       "topic": 28
-    }
+    },
+    "basis": "The treatment question is about palliative care or the goals of treatment in advanced illness."
   },
   "mcq-f065ded45c3214b7bc02b061": {
-    "basis": "The question asks about aspiration risk specifically after surgery.",
     "stored": {
       "topic": 42
     },
     "paper": {
       "topic": 38
-    }
+    },
+    "basis": "The question asks about aspiration risk specifically after surgery."
   },
   "mcq-6391efa1061274125cfe4d1b": {
-    "basis": "The impaired compensatory response to postural blood pressure changes is the focus of the syncope chapter.",
     "stored": {
       "topic": 0,
       "topics": [
@@ -1725,50 +3021,94 @@
     "paper": {
       "topic": 46,
       "topics": []
-    }
+    },
+    "basis": "The impaired compensatory response to postural blood pressure changes is the focus of the syncope chapter."
+  },
+  "mcq-1003c2e78dcf195a31c9d5a2": {
+    "stored": {
+      "chapter": "22",
+      "chapterTitle": "Medication Prescribing and De-Prescribing"
+    },
+    "paper": {
+      "chapter": "79",
+      "chapterTitle": "Hypertension"
+    },
+    "basis": "The cited chapter is 79."
   },
   "mcq-7049069651d5b4f5ebce9c85": {
-    "basis": "The immediate question is diagnosis or management of a sleep disturbance.",
     "stored": {
       "topic": 6
     },
     "paper": {
       "topic": 13
-    }
+    },
+    "basis": "The immediate question is diagnosis or management of a sleep disturbance."
   },
   "mcq-6394b74a1a69f2de3bcda7b2": {
-    "basis": "The decision is whether to deprescribe a specific drug because of adverse effects or lack of indication.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 8
-    }
+    },
+    "basis": "The decision is whether to deprescribe a specific drug because of adverse effects or lack of indication."
   },
   "mcq-969d468917902ea022b54f50": {
-    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The item tests a particular cognitive assessment instrument or domain.",
     "stored": {
+      "topic": 6,
       "chapter": "59",
-      "chapterTitle": "Dementia Including Alzheimer Disease",
-      "topic": 6
+      "chapterTitle": "Dementia Including Alzheimer Disease"
     },
     "paper": {
+      "topic": 75,
       "chapter": "ima-harrison-22e-ch433",
-      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
-      "topic": 75
-    }
+      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
+    },
+    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The item tests a particular cognitive assessment instrument or domain."
+  },
+  "mcq-b057a2ce63d661c48b469edf": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "Legal Issues"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-37ef49b08af5012046c10790": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
+  },
+  "mcq-9976242ecf825d241593f4bd": {
+    "stored": {
+      "chapter": "26",
+      "chapterTitle": "Legal Issues"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-7fbd59a824fc038d8fdb2a37": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-92f1bc01da4974c018371e81": {
-    "basis": "The decision concerns prognosis after aortic valve replacement.",
     "stored": {
       "topic": 38,
       "topics": [
@@ -1778,19 +3118,41 @@
     "paper": {
       "topic": 52,
       "topics": []
-    }
+    },
+    "basis": "The decision concerns prognosis after aortic valve replacement."
+  },
+  "mcq-8ceb825522dee040d6bc0a79": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-f236daa600ddb2c31e2d699f": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "Community-Based Long-Term Services and Support, and Home-Based Medical Care"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-be0342d1614ce894a9a67d87": {
-    "basis": "The item tests a particular cognitive assessment instrument or domain.",
     "stored": {
       "topic": 5
     },
     "paper": {
       "topic": 75
-    }
+    },
+    "basis": "The item tests a particular cognitive assessment instrument or domain."
   },
   "mcq-c0958b48b6b8fb43106b759b": {
-    "basis": "The decision concerns prognosis in myelodysplastic syndrome.",
     "stored": {
       "topic": 25,
       "topics": [
@@ -1800,64 +3162,75 @@
     "paper": {
       "topic": 53,
       "topics": []
-    }
+    },
+    "basis": "The decision concerns prognosis in myelodysplastic syndrome."
   },
   "mcq-f6a934085589d01c76d9730c": {
-    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 81
-    }
+    },
+    "basis": "The tested change is normal cardiac or vascular aging, with no specific heart disease presumed."
   },
   "mcq-379839aaebec0e3a1494bbd7": {
-    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 73
-    }
+    },
+    "basis": "The item tests normal renal aging, filtration or interpretation of creatinine."
+  },
+  "mcq-ff5dff1131122d86e4378271": {
+    "stored": {
+      "chapter": "17",
+      "chapterTitle": "COMMUNITY-BASED LONG-TERM SERVICES AND SUPPORT, AND HOME-BASED MEDICAL CARE"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-c9d51b9f2f9b51f0a157938b": {
-    "basis": "The task is to examine or localize a neurologic deficit.",
     "stored": {
       "topic": 6
     },
     "paper": {
       "topic": 78
-    }
+    },
+    "basis": "The task is to examine or localize a neurologic deficit."
   },
   "mcq-120672035ba2e91f922d8ff3": {
-    "basis": "The item asks about hypoglycemia in older patients with diabetes.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 22
-    }
+    },
+    "basis": "The item asks about hypoglycemia in older patients with diabetes."
   },
   "mcq-e3d703443b76b9de6cb9b9b3": {
-    "basis": "The item asks about physiologic reserve and age-related regulation of body systems.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 76
-    }
+    },
+    "basis": "The item asks about physiologic reserve and age-related regulation of body systems."
   },
   "mcq-c35e64bb9f1ba0dc91fc878d": {
-    "basis": "The therapeutic decision targets impaired bowel motility.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 12
-    }
+    },
+    "basis": "The therapeutic decision targets impaired bowel motility."
   },
   "mcq-60e7630654ad0fc27ec35f4e": {
-    "basis": "The question is about evaluating back pain or spinal stenosis.",
     "stored": {
       "topic": 14,
       "topics": [
@@ -1867,28 +3240,39 @@
     "paper": {
       "topic": 55,
       "topics": []
-    }
+    },
+    "basis": "The question is about evaluating back pain or spinal stenosis."
   },
   "mcq-0e047bf953f0e6f426a35fb0": {
-    "basis": "The immediate question is diagnosis or management of a sleep disturbance.",
     "stored": {
       "topic": 40
     },
     "paper": {
       "topic": 13
-    }
+    },
+    "basis": "The immediate question is diagnosis or management of a sleep disturbance."
+  },
+  "mcq-a5af01dd00d786e51c85ce5b": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-caa086c8705cdeb3606c5536": {
-    "basis": "The treatment question is about palliative care or the goals of treatment in advanced illness.",
     "stored": {
       "topic": 42
     },
     "paper": {
       "topic": 28
-    }
+    },
+    "basis": "The treatment question is about palliative care or the goals of treatment in advanced illness."
   },
   "mcq-9fd9a6436651576bca84dab2": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1898,19 +3282,30 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
   "mcq-28f16301f638acf0121222dd": {
-    "basis": "The item asks about physiologic reserve and age-related regulation of body systems.",
     "stored": {
       "topic": 0
     },
     "paper": {
       "topic": 76
-    }
+    },
+    "basis": "The item asks about physiologic reserve and age-related regulation of body systems."
+  },
+  "mcq-347194b95c71c6d4fcbb34f4": {
+    "stored": {
+      "chapter": "7",
+      "chapterTitle": "DECISION MAKING AND ADVANCE CARE PLANNING: WHAT MATTERS MOST"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-b6e0367710cf1836980a73db": {
-    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them.",
     "stored": {
       "topic": 6,
       "topics": [
@@ -1920,815 +3315,903 @@
     "paper": {
       "topic": 49,
       "topics": []
-    }
+    },
+    "basis": "The question tests dementia-related behavioral symptoms or safety of the drugs used for them."
   },
-  "mcq-57c893ac288cd17663b1e3c3": {
-    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit.",
+  "mcq-c96af8d727732c9078673e23": {
     "stored": {
-      "chapter": "9",
-      "chapterTitle": "Mental Status and Neurologic Examination",
-      "topic": 20
+      "chapter": "72",
+      "chapterTitle": "ETHICAL ISSUES"
     },
     "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
+  },
+  "mcq-57c893ac288cd17663b1e3c3": {
+    "stored": {
+      "topic": 20,
+      "chapter": "9",
+      "chapterTitle": "Mental Status and Neurologic Examination"
+    },
+    "paper": {
+      "topic": 78,
       "chapter": "ima-harrison-22e-ch433",
-      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
-      "topic": 78
-    }
+      "chapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
+    },
+    "basis": "The question tests the neurologic examination, corresponding to Harrison 22e ch. 433. The task is to examine or localize a neurologic deficit."
+  },
+  "mcq-d6cc2532e17ec18447c17651": {
+    "stored": {
+      "chapter": "57",
+      "chapterTitle": "Cognitive Changes in Normal and Pathologic Aging"
+    },
+    "paper": {
+      "chapter": "61",
+      "chapterTitle": "Parkinson Disease and Related Disorders"
+    },
+    "basis": "The cited chapter is 61."
   },
   "mcq-755606bb446afd8eb85ee844": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 8
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-f2448541fe026f7c28b9ebe5": {
-    "basis": "The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome.",
     "stored": {
       "topic": 42
     },
     "paper": {
       "topic": 56
-    }
+    },
+    "basis": "The decision concerns myasthenia, Guillain–Barré or Lambert–Eaton syndrome."
+  },
+  "mcq-1bbe7663ed422d20fc60e429": {
+    "stored": {
+      "chapter": "55",
+      "chapterTitle": "Rehabilitation"
+    },
+    "paper": {
+      "chapter": "law",
+      "chapterTitle": "Israeli law & ethics"
+    },
+    "basis": "The source is an Israeli law, public directive or Brookdale publication."
   },
   "mcq-803bd75b3c3a8ecbbb228d97": {
-    "basis": "The question asks how to adjust diabetes treatment near the end of life.",
     "stored": {
       "topic": 28
     },
     "paper": {
       "topic": 22
-    }
+    },
+    "basis": "The question asks how to adjust diabetes treatment near the end of life."
   },
   "mcq-531c47b20663cad65778d880": {
-    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism.",
     "stored": {
       "topic": 17
     },
     "paper": {
       "topic": 80
-    }
+    },
+    "basis": "The target is a coagulation abnormality, heparin-associated platelet fall or venous thromboembolism."
   },
   "mcq-65f5eec19ad7458727bceca1": {
-    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger.",
     "stored": {
+      "topic": 8,
       "chapter": "22",
-      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
-      "topic": 8
+      "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING"
     },
     "paper": {
+      "topic": 79,
       "chapter": "ima-harrison-22e-ch436",
-      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
-      "topic": 79
-    }
+      "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy"
+    },
+    "basis": "The Harrison seizure chapter covers the distinction from syncope, causes and drug triggers. The question tests seizure recognition or a seizure trigger."
   },
   "mcq-987cf6b109f3fe9f8d976b83": {
-    "basis": "The decision is whether to deprescribe a specific drug because of adverse effects or lack of indication.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 8
-    }
+    },
+    "basis": "The decision is whether to deprescribe a specific drug because of adverse effects or lack of indication."
   },
   "mcq-cfd98ef908bbf2b458fbb15a": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-e4d4cdf5ba8492cf53bbcc39": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-dd8a6916acbe8fc57738d783": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   },
   "mcq-1a4e979963aa66178e69cf90": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-81e4d8927f1ecf0631f09377": {
-    "basis": "Harrison is testing pulmonary sarcoidosis and the need for treatment.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "Harrison is testing pulmonary sarcoidosis and the need for treatment."
   },
   "mcq-d8222a690714331a4dd2ad76": {
-    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 86
-    }
+    },
+    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy."
   },
   "mcq-893fbf6412a4368d0ddb5607": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-4ceb1bbc94ee937405d5172a": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-3e1cf137417f803d9cf2d20d": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
+  },
+  "mcq-aaf51ceb70488796bdcb790d": {
+    "stored": {
+      "chapter": "ima-harrison-22e-ch355",
+      "chapterTitle": "Harrison 22e ch. 355 – Cirrhosis and Its Complications"
+    },
+    "paper": {
+      "chapter": "ima-harrison-22e-ch53",
+      "chapterTitle": "Harrison 22e ch. 53 – Abdominal Swelling and Ascites"
+    },
+    "basis": "The cited chapter is Harrison 22e 53."
   },
   "mcq-95d11526a0e907c4a8a6c4ab": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-235a744b6fd4b73d0c43befc": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-fad034956fd71425a16d52ea": {
-    "basis": "The item tests the Glasgow Coma Scale.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 70
-    }
+    },
+    "basis": "The item tests the Glasgow Coma Scale."
   },
   "mcq-356a725ed4d5740e9dda54d3": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-2da83a695fa3bbab96638b5c": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-f32d9fb1734647649c885c9b": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-2b3c688b819a97deb4fefcf6": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-5a3f7ae1a23329873b4b243a": {
-    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 87
-    }
+    },
+    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria."
   },
   "mcq-9f445759f0fb24592f780558": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-86b262840f3c7de29023078e": {
-    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 86
-    }
+    },
+    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy."
   },
   "mcq-84e06ede8812b083fb7a09a9": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-474c586de9e8dcfbda4ad496": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 15
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-dffd76e21eb073a03b58b671": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-a404384acf5a3f4a03d0ef23": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   },
   "mcq-9a0eec1f9659eda83a93a932": {
-    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation."
   },
   "mcq-1fde009618dd32afd7dc7b73": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-db4e8050ad93439ad1ce865f": {
-    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation."
   },
   "mcq-b2378c344ed1bd7ea7a2ff1e": {
-    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation."
   },
   "mcq-5e224d34c3d2b7e3865cd3c8": {
-    "basis": "The Harrison item asks for the cause or distribution of edema.",
     "stored": {
       "topic": 18
     },
     "paper": {
       "topic": 60
-    }
+    },
+    "basis": "The Harrison item asks for the cause or distribution of edema."
   },
   "mcq-41b1a62b093c33f3da636fb4": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-9c45c2dfe9afcd77d15bccc5": {
-    "basis": "The item tests cardiac examination or cardiomyopathy.",
     "stored": {
-      "topic": 18
+      "topic": 18,
+      "chapter": "ima-harrison-22e-ch316",
+      "chapterTitle": "Harrison 22e ch. 316 – Cardiogenic Shock and Pulmonary Edema"
     },
     "paper": {
-      "topic": 17
-    }
+      "topic": 17,
+      "chapter": "ima-harrison-22e-ch269",
+      "chapterTitle": "Harrison 22e ch. 269 – Dilated Cardiomyopathies"
+    },
+    "basis": "The item tests cardiac examination or cardiomyopathy. The decision is taught in the cited chapter Harrison 22e 269."
   },
   "mcq-6655a23a9c4d6fc4c36f3cf9": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-99f116fb26b48e73ef681993": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
-      "topic": 21
+      "topic": 21,
+      "chapter": "ima-harrison-22e-ch295",
+      "chapterTitle": "Harrison 22e ch. 295 – Approach to the Patient with Disease of the Respiratory System"
     },
     "paper": {
-      "topic": 63
-    }
+      "topic": 63,
+      "chapter": "ima-harrison-22e-ch39",
+      "chapterTitle": "Harrison 22e ch. 39 – Dyspnea"
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange. The decision is taught in the cited chapter Harrison 22e 39."
   },
   "mcq-78e0bbcea65b6268cdc5f630": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-5e0d865396bef443de4396cf": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   },
   "mcq-ba7b8c206bebd10cd84cf627": {
-    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 86
-    }
+    },
+    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy."
   },
   "mcq-13523c30343d2366ceefd494": {
-    "basis": "The Harrison item asks for the cause or distribution of edema.",
     "stored": {
       "topic": 18
     },
     "paper": {
       "topic": 60
-    }
+    },
+    "basis": "The Harrison item asks for the cause or distribution of edema."
   },
   "mcq-8fc278ae8ded616197869d2e": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-842d3e1ee5c32df82a7895ae": {
-    "basis": "The item tests cardiac examination or cardiomyopathy.",
     "stored": {
       "topic": 18
     },
     "paper": {
       "topic": 17
-    }
+    },
+    "basis": "The item tests cardiac examination or cardiomyopathy."
   },
   "mcq-ad5e40222d6e98cf8f064436": {
-    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 69
-    }
+    },
+    "basis": "The question tests electrolyte or water balance and the interpretation of laboratory findings."
   },
   "mcq-64093ba091c33962019fbf0d": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-29cea06ed47e0ce87e53113e": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-c10d7a955fd917f1b3791c4b": {
-    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 87
-    }
+    },
+    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria."
   },
   "mcq-a38c34c51c5e040a331dd488": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-590fd27e073f24bf2d056d2b": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-785a4230600c05c8a0444ab0": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-615da4372f3d7cd89c632fe0": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-ec6a8c1e79c5bc694523e012": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-018eecf946f6c4723e623f87": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   },
   "mcq-3d120d60b44ebbce0e55c23d": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-30a2e6835201b355520bb643": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-00b9b9822a9b7b24da0bd91d": {
-    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 86
-    }
+    },
+    "basis": "The item concerns idiopathic pulmonary fibrosis and antifibrotic therapy."
   },
   "mcq-15ddfa8d760efc194c98842e": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-952ebd403345094b6fb69606": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-02c78be8cd00ab0dea389f6c": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-c03b21422191034ebf49396f": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-50bd99fe129b98545fb2a618": {
-    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation."
   },
   "mcq-719f2a5a1968c48e7786228a": {
-    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 87
-    }
+    },
+    "basis": "The question asks about nephrotic syndrome or complications of marked proteinuria."
   },
   "mcq-0ef5e6301b0ed69bac58a18d": {
-    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation.",
     "stored": {
       "topic": 39
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison item tests shock physiology, organ failure or critical care resuscitation."
   },
   "mcq-c97d4d9e4b8d84832ba06d5f": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-966284c984d29dce05cbf04e": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-99a09e2d50e660d6aa264a73": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-8af38ea7cc6ef7cd16c20dde": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-ad02c00722b5838e95603651": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
+  },
+  "mcq-28b6d2af7cf87462379ebe90": {
+    "stored": {
+      "topic": 24,
+      "chapter": "83",
+      "chapterTitle": "Kidney Diseases"
+    },
+    "paper": {
+      "topic": 85,
+      "chapter": "ima-harrison-22e-ch65",
+      "chapterTitle": "Harrison 22e ch. 65 – Interpreting Peripheral Blood Smears"
+    },
+    "basis": "The referenced smear interpretation on Harrison pp. 440 and 445–446 belongs to ch. 65. The test is recognition of a specific red blood cell morphology on a smear."
   },
   "mcq-d12eab8258f56c4efbb24244": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 43
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-cbefe6f6ea86d7a584e4cf49": {
-    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment.",
     "stored": {
       "topic": 43
     },
     "paper": {
       "topic": 71
-    }
+    },
+    "basis": "The question asks about an endocrine or metabolic bone disorder, hormone testing or parathyroid treatment."
   },
   "mcq-c4febd7011941016300c7113": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-16698237bb30901d28c0e493": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-65910adada8721d69854960e": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-ee73ea858c1d1c10cde961d1": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-3e4e1b390481aacf895fd038": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-9f0c84ea3ff158eef97c2d8b": {
-    "basis": "The item tests cardiac examination or cardiomyopathy.",
     "stored": {
       "topic": 52
     },
     "paper": {
       "topic": 17
-    }
+    },
+    "basis": "The item tests cardiac examination or cardiomyopathy."
   },
   "mcq-e247c689f7a545bc6908eec6": {
-    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 85
-    }
+    },
+    "basis": "The question tests erythrocytosis, neutropenia, thrombocytopenia or interpretation of multiple cell lines."
   },
   "mcq-6cdbfa9491aed8865e110cf1": {
-    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality.",
     "stored": {
       "topic": 41
     },
     "paper": {
       "topic": 84
-    }
+    },
+    "basis": "The task is to interpret electrocardiographic features or explain a repolarization abnormality."
   },
   "mcq-edb56cc276c9ff8b92f5efb3": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
+  },
+  "mcq-aa5e3ea32669e116822f830b": {
+    "stored": {
+      "chapter": "ima-harrison-22e-ch135",
+      "chapterTitle": "Harrison 22e ch. 135 – Infectious Arthritis"
+    },
+    "paper": {
+      "chapter": "ima-harrison-22e-ch136",
+      "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis"
+    },
+    "basis": "The cited chapter is Harrison 22e 136."
   },
   "mcq-385de4387a7124400a6ad214": {
-    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis.",
     "stored": {
       "topic": 24
     },
     "paper": {
       "topic": 83
-    }
+    },
+    "basis": "The decision concerns acute kidney injury, its cause, complications or acute dialysis."
   },
   "mcq-6a950d5f4736fd28245f3178": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-04af6922b6ce15ee08b5dde4": {
-    "basis": "The diagnosis tested by the distal interphalangeal joint findings is osteoarthritis.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 16
-    }
+    },
+    "basis": "The diagnosis tested by the distal interphalangeal joint findings is osteoarthritis."
+  },
+  "mcq-3fc00342c2b33b3faf8524fe": {
+    "stored": {
+      "chapter": "ima-harrison-22e-ch265",
+      "chapterTitle": "Harrison 22e ch. 265 – Heart Failure: Management"
+    },
+    "paper": {
+      "chapter": "ima-harrison-22e-ch316",
+      "chapterTitle": "Harrison 22e ch. 316 – Cardiogenic Shock and Pulmonary Edema"
+    },
+    "basis": "The decision is taught in the cited chapter Harrison 22e 316."
   },
   "mcq-3e675e33dfe397f0c65ed6b2": {
-    "basis": "The question concerns gout or calcium pyrophosphate deposition.",
     "stored": {
       "topic": 54
     },
     "paper": {
       "topic": 77
-    }
+    },
+    "basis": "The question concerns gout or calcium pyrophosphate deposition."
   },
   "mcq-e74489c7121ffb6d28b68f86": {
-    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange.",
     "stored": {
       "topic": 21
     },
     "paper": {
       "topic": 63
-    }
+    },
+    "basis": "The Harrison question tests pulmonary examination, asthma, pleural disease, hemoptysis or gas exchange."
   },
   "mcq-acdd092d3ca3895068d78bf9": {
-    "basis": "Duke diagnostic criteria concern infective endocarditis.",
     "stored": {
       "topic": 52
     },
     "paper": {
       "topic": 27
-    }
+    },
+    "basis": "Duke diagnostic criteria concern infective endocarditis."
   },
   "mcq-fbf319bb022a4ec65f65f7d7": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 25
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   },
   "mcq-d6748657de083968f8b92b3a": {
-    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease.",
     "stored": {
       "topic": 17
     },
     "paper": {
       "topic": 58
-    }
+    },
+    "basis": "Harrison tests clotting factors, the coagulation cascade or thromboembolic disease."
   }
 }
