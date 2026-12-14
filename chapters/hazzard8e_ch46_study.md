@@ -23,7 +23,7 @@ Ischemic muscle is more deformation-sensitive than skin, so irreversible deep da
 
 > Current practice (not the book): Turn every 2–3 h on a redistributing mattress (a 40° tilt may be needed in obesity, head of bed ≤30°, dedicated heel offloading devices); initially limit sitting out of bed to ≤2 h per session on a pressure-redistributing cushion, never a ring or donut cushion — International Pressure Injury Guideline (NPIAP/EPUAP/PPPIA), 4th ed., 2026.
 
-**Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
+**Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. <span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
 
 Table 46-1 (p. 683): what to do for each risk factor, from immobility to dry skin.
 
