@@ -683,18 +683,21 @@ window.HazzardEvidence = (() => {
     addEventListener('hazzard-saved-change',refresh,{signal});
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();},{signal});
   }
-  function backControl(viewport) {
-    const existing = viewport.querySelector(':scope > .exam-return');
-    if (new URL(location.href).searchParams.get('examBack') !== '1') {
-      existing?.remove();
-      viewport.classList.remove('has-exam-return');
-      return;
+  // Share the existing controls row. Reparent the same button if the
+  // sections outline takes the place of the phone's Sections strip.
+  function backControl(host) {
+    let control=document.querySelector('.exam-return');
+    if(new URL(location.href).searchParams.get('examBack')!=='1'){
+      control?.remove();return;
     }
-    if (existing) return;
-    const bar = document.createElement('div');bar.className = 'exam-return';
-    const button = document.createElement('button');button.type = 'button';button.textContent = 'Back to question';
-    button.onclick = () => { if (window.HazzardRouter?.canBack?.()) HazzardRouter.back(); else history.back(); };
-    bar.append(button);viewport.append(bar);viewport.classList.add('has-exam-return');
+    if(!control){
+      control=document.createElement('span');control.className='exam-return';
+      const button=document.createElement('button');
+      button.type='button';button.textContent='Back to question';
+      button.onclick=()=>{if(window.HazzardRouter?.canBack?.())HazzardRouter.back();else history.back();};
+      control.append(button);
+    }
+    if(control.parentElement!==host)host.append(control);
   }
   const NON_HAZZARD_SOURCE_RE=/\b(?:Harrison|Beers|NEJM|N\s+Engl\s+J\s+Med|Lancet|JAMA|Blood|Haematologica|BMJ|FDA|AGS|ATS|ASRA|NICE|WHS|WHO|AHA|ESC|GOLD|KDIGO|NPIAP|USPSTF|ASCO|ESPEN|Brookdale|VasCog|ADA|CDC|ACR|EULAR|Endocrine\s+Society|Warden|JAMDA|Stroke\s+Rehab|DSM-5|STEP-HFpEF|Choosing\s+Wisely|IDSA|ACG|AAN|APA|AUA|MASCC|AHRQ|EAU)\b|\u05d7\u05d5\u05e7|\u05d7\u05d5\u05d6\u05e8|\u05e0\u05d5\u05d4\u05dc|\u05de\u05e9\u05e8\u05d3\s+\u05d4\u05d1\u05e8\u05d9\u05d0\u05d5\u05ea/i;
   const HAZZARD_CONTINUATION_RE=/^(?:and\s+|also\s+)?(?:pp?\.?\s*\d|pages?\s*\d|ch(?:apter)?\.?\s*\d|tables?\s+\d+[-–]\d+|fig(?:ure)?s?\.?\s*\d+[-–]\d+|\u05e2\u05de[\u05f3']?\s*\d|\u05e4\u05e8\u05e7\s*\d)/i;
