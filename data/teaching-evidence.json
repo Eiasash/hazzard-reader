@@ -15492,18 +15492,6 @@
       "firstSix": "With foot OA footwear known as",
       "sha256": "068b3e93e6bd3e21603c585c05065c17a2eae25098e0a4b294b1f1c6ba5fc8d0"
     },
-    "question/mcq-0c8e7ec61c14eecf23b07482/option/2@7cf3764c506a3943f107af0b9fb9a3a0eead4937a68ed16ca1cc439e287d8c1c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 784",
-      "firstSix": "Indeed a physical therapy regimen that",
-      "sha256": "a5abbfae6885f2684eff967423bf6e92792290e64da16e56834756b7aa162aa9"
-    },
-    "question/mcq-0c8e7ec61c14eecf23b07482/option/2@b5b566aaf0b18e61e2b8877dc639fee53f52b5a26b52fc3898cb0d81f20ae8cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 784",
-      "firstSix": "During isometric exercises muscle length does",
-      "sha256": "a17df891e500a8c3b94d519090c08cb85c80f3a9b14a8ec46c50574689df4d48"
-    },
     "question/mcq-0c8e7ec61c14eecf23b07482/option/3@3995a077968cbc309c9988a7f7f1c771ed999a87d8ba66709f68ff540342fb19": {
       "source": "Hazzard 8e",
       "locator": "p. 789",
@@ -15576,18 +15564,6 @@
       "locator": "p. 874",
       "firstSix": "Unilateral apraxia most commonly ideomotor is",
       "sha256": "4326463d1304146eaef369524c19118f0d9ed295fe01fa23a8b2a451866fcbd6"
-    },
-    "question/mcq-2123175e42ed252688cfa361/option/1@c528314c2e29bc83a7c44761368b3e5db8972022d84a52258ed231cdf0fa82af": {
-      "source": "Hazzard 8e",
-      "locator": "p. 874",
-      "firstSix": "CBS is characterized by progressive asymmetric",
-      "sha256": "b842f19958b9fd084cb5ce6ef58d81a954ff0cf4c1921b379d590908bebe8c0b"
-    },
-    "question/mcq-2123175e42ed252688cfa361/option/1@d0d08c80be6d611c69bb3c4a511297ecbbb0825e857bfad4d709a283478a572a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 874",
-      "firstSix": "Corticobasal Syndrome Corticobasal syndrome CBS is",
-      "sha256": "09aeeed460109a1fde4e06732e6ce0395e001e3d744e964d8f49d4511e6d32c8"
     },
     "question/mcq-2123175e42ed252688cfa361/option/2@0a32fcc865f8f9c8fb75a83863056ee832cd8e80be097fb19e7811874d371abd": {
       "source": "Hazzard 8e",
@@ -16453,18 +16429,6 @@
       "firstSix": "Avoid routinely using 2 or more",
       "sha256": "2157338b2b33eb7fa81f9cba6038878049514b90565d3cee898be6d6413d1f99"
     },
-    "question/mcq-9a888e0024833f33db7adea9/option/2@aab984f3a52bdf988e07cb4c79b5cad2a5958ebefd46472a5899a41951291723": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "Moderate Strong ARBs ARNIs Lithium Loop",
-      "sha256": "44ff0c3110d888d186271988c665a286955f4aa8c60212102017b6e255e9c2ee"
-    },
-    "question/mcq-9a888e0024833f33db7adea9/option/2@e61fcdf900135d0cd55eb4eb59295e75c892b9fb6156b17c0ceebf99160011ba": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "TABLE 5 2023 American Geriatrics Society",
-      "sha256": "882fa574694edb29e48fd8da64d2861da87fab95df7884d1345aeb61087a9958"
-    },
     "question/mcq-9a888e0024833f33db7adea9/option/3@159673425ea9c1e61190e7c7c9af73eed2abdba209c90d119dd4582ca4757b3a": {
       "source": "articles/1_AGS-Beers-2023.pdf",
       "locator": "PDF p. 19",
@@ -16998,6 +16962,48 @@
       "locator": "p. 3235",
       "firstSix": "It is most common among health",
       "sha256": "8406020f6afa57fb79b3a43a9687977b2b19ae36ead2dc0d68b4535e819789d1"
+    },
+    "question/mcq-0c8e7ec61c14eecf23b07482/option/2@53e6be177983bf123c1848eb3c15e58754aefc3b36a566a10899450d9076c522": {
+      "firstSix": "For patients with advanced OA mobilization",
+      "locator": "p. 784",
+      "sha256": "77f9ee3e1f061c7c3445fcc91e8f2e813ce038bec8f47f7a6b3139b92e274952",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0c8e7ec61c14eecf23b07482/option/2@c17a68f97cc1d52e5e003fbf4c78d086b3d3d0934821a867bdd08fbb5afe4a9a": {
+      "firstSix": "In general there is no significant",
+      "locator": "p. 784",
+      "sha256": "2d017ba49ad5028612440c30f1c39a549e7823e47dc0bfff73b024c142ff77ca",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2123175e42ed252688cfa361/option/1@adf3e31d1b56eb60d322b4d46d696128ca853a0df19b7d208f4a6d767420a5fb": {
+      "firstSix": "Corticobasal Syndrome Corticobasal syndrome CBS is",
+      "locator": "p. 874",
+      "sha256": "09aeeed460109a1fde4e06732e6ce0395e001e3d744e964d8f49d4511e6d32c8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2123175e42ed252688cfa361/option/1@d36a4f4966680ef2c057188c6c44fd91b1092d23ccfde0bb0fbc5dda8193497a": {
+      "firstSix": "In contrast to AD memory is",
+      "locator": "p. 874",
+      "sha256": "7ecec6130f5ecec09fa6380ff67ed51dab9e4caac600c7c9e7ca143da8a6f84d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9a888e0024833f33db7adea9/opening@91b39b0e6e7acac5e0fe04a5464076675de4f5827a32b5106147016568a27063": {
+      "firstSix": "Moderate Strong ARBs ARNIs Lithium Loop",
+      "locator": "PDF p. 19",
+      "sha256": "44ff0c3110d888d186271988c665a286955f4aa8c60212102017b6e255e9c2ee",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-9a888e0024833f33db7adea9/option/2@232a265a90f034bb9e62f138a0c9bbb9e30c867d3ce12f97625df4137938d8bc": {
+      "firstSix": "Avoid monitor lithium concentrations",
+      "locator": "PDF p. 19",
+      "sha256": "9e6774024baa29404a3fc4bf40616e00ddbb2efb3e7bb3275a641236c35a0b7e",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-9a888e0024833f33db7adea9/option/2@f61eddd895829ddce4d2d7ae5f1af3d6f2d60b1bd91030c16ac3048a40bbadd9": {
+      "firstSix": "High Strong Lithium ACEIs Increased risk",
+      "locator": "PDF p. 19",
+      "sha256": "e9c410e47ef962684e2430cb5c09c26c588c8ed63acacf8e049af63dd9f0e5ac",
+      "source": "articles/1_AGS-Beers-2023.pdf"
     }
   },
   "corrections": {
@@ -18183,7 +18189,7 @@
     },
     "question/mcq-0c8e7ec61c14eecf23b07482": {
       "issue": "depth-w3#39",
-      "change": "5573f40c2e3d97dcceb9e826d9221301abd52576a6a3556d5784cc4fbf7da763"
+      "change": "42807c8c4c37b67944ef96a0ced4add00c1bccd4256ac9fecf538143f34f2223"
     },
     "question/mcq-0e0f6104914f1574748f70fe": {
       "issue": "explain-q4#44",
@@ -21523,7 +21529,7 @@
     },
     "question/mcq-2123175e42ed252688cfa361": {
       "issue": "depth-w3#8",
-      "change": "efd210c5984da2999eb8504e77a0573d4e58339d964c67d63bf3108299569eeb"
+      "change": "de4c4e1621b15bca2722c810a2445b5762a8c440a9860308a977e3366b2583ba"
     },
     "question/mcq-2ef31d2fbe6112c80bee5926": {
       "issue": "depth-w3#32",
@@ -21567,7 +21573,7 @@
     },
     "question/mcq-9a888e0024833f33db7adea9": {
       "issue": "depth-w3#28",
-      "change": "a62822c8f61fb578fda3dc0ff30a879cbe8a7e820c076929341b523fe7ac7c66"
+      "change": "d0c541a8af524c6ce116746a530ed5c6ea0aa0bd645272be7352162f83ddc496"
     },
     "question/mcq-a06a249f42d8488cf43481df": {
       "issue": "depth-w3#38",
