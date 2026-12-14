@@ -71983,7 +71983,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.**\n\n**A. Switch to diazepam at bedtime.** Diazepam is another benzodiazepine, long-acting and cleared slowly by older adults, so it adds risk.\n**B. Add memantine and keep the temazepam.** Adding memantine leaves an avoided benzodiazepine in place, whereas cognitive impairment is a reason to remove it.\n**C. Assess dependence and taper slowly.** Tapering after assessing dependence removes the drug while limiting withdrawal after a year of use.\n**D. Stop it abruptly on admission.** Abrupt stopping after a year of nightly use risks withdrawal, because dependence is likely.\n\nTrap: Stopping abruptly is tempting to remove the fall risk at once, but it risks withdrawal.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065.",
+    "explanation": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.** Taking daily benzodiazepines for more than 30 days can cause physiologic dependence and requires a gradual taper.\n\n**A. Switch to diazepam at bedtime.** Diazepam is another benzodiazepine, long-acting and cleared slowly by older adults, so it adds risk.\n**B. Add memantine and keep the temazepam.** Adding memantine leaves an avoided benzodiazepine in place, whereas cognitive impairment is a reason to remove it.\n**C. Assess dependence and taper slowly.** Tapering after assessing dependence removes the drug while limiting withdrawal after a year of use.\n**D. Stop it abruptly on admission.** Abrupt stopping after a year of nightly use risks withdrawal, because dependence is likely.\n\nTrap: Stopping abruptly is tempting to remove the fall risk at once, but it risks withdrawal.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065",
     "images": [],
     "topic": 8,
@@ -72031,7 +72031,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.**\n"
+        "text": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.** Taking daily benzodiazepines for more than 30 days can cause physiologic dependence and requires a gradual taper.\n"
       },
       {
         "options": [
@@ -150682,7 +150682,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min.\n\n**A. Stop gabapentin and switch to baclofen.** Baclofen is avoided when the estimated glomerular filtration rate is below 60 mL/min because of encephalopathy requiring hospitalization, and gabapentin at this clearance needs a lower dose rather than withdrawal.\n**B. Keep the dose until clearance is below 30 mL/min.** The gabapentin threshold for dose reduction is a creatinine clearance below 60 mL/min, so at 40 mL/min her drowsiness reflects a dose too high for her kidneys.\n**C. Lower the gabapentin dose for this clearance.** Gabapentin needs a reduced dose once creatinine clearance is below 60 mL/min because of central nervous system adverse effects, which fit her drowsiness and unsteadiness.\n**D. Switch to pregabalin at the usual full dose.** Pregabalin carries the same rule, a reduced dose below a creatinine clearance of 60 mL/min for central nervous system adverse effects, so a full dose repeats the problem.\n\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
+    "explanation": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min. For creatinine clearance above 30 to 59 mL/min, the gabapentin daily dose range is 400 to 1400 mg given twice daily.\n\n**A. Stop gabapentin and switch to baclofen.** Baclofen is avoided when the estimated glomerular filtration rate is below 60 mL/min because of encephalopathy requiring hospitalization, and gabapentin at this clearance needs a lower dose rather than withdrawal.\n**B. Keep the dose until clearance is below 30 mL/min.** The gabapentin threshold for dose reduction is a creatinine clearance below 60 mL/min, so at 40 mL/min her drowsiness reflects a dose too high for her kidneys.\n**C. Lower the gabapentin dose for this clearance.** Gabapentin needs a reduced dose once creatinine clearance is below 60 mL/min because of central nervous system adverse effects, which fit her drowsiness and unsteadiness.\n**D. Switch to pregabalin at the usual full dose.** Pregabalin carries the same rule, a reduced dose below a creatinine clearance of 60 mL/min for central nervous system adverse effects, so a full dose repeats the problem.\n\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6; Neurontin (gabapentin) prescribing information, Dosage and Administration.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6",
     "images": [],
     "topic": 4,
@@ -150730,7 +150730,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min.\n"
+        "text": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min. For creatinine clearance above 30 to 59 mL/min, the gabapentin daily dose range is 400 to 1400 mg given twice daily.\n"
       },
       {
         "options": [
@@ -150753,7 +150753,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6."
+        "text": "\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6; Neurontin (gabapentin) prescribing information, Dosage and Administration."
       }
     ],
     "content_changed": true
@@ -154480,7 +154480,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show the opposite problem.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
+    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show the opposite problem.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
     "ref": "Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2",
     "images": [],
     "topic": 5,
@@ -154528,7 +154528,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n"
+        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n"
       },
       {
         "options": [
@@ -154551,7 +154551,7 @@
         ]
       },
       {
-        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2."
+        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2."
       }
     ],
     "content_changed": true
@@ -223104,7 +223104,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Estrogen is not recommended for osteoporosis in older women, particularly at least 5 to 10 years after menopause, because better options exist, such as zoledronic acid, which also lowers hip fractures.**\n\n**A. Low-dose estrogen with a progestin.** Low doses reduce bone loss, but at 28 years past menopause estrogen is not recommended, and with progestin its overall risks outweighed the benefits.\n**B. Raloxifene tablets taken once daily.** Raloxifene reduces vertebral fractures but has no proven benefit at the hip, and because of clot and stroke risks it is not usually recommended above age 70.\n**C. Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug.\n**D. Yearly infusion of zoledronic acid.** Yearly zoledronic acid reduced hip fractures by 41% over 3 years, and her normal kidney function allows a bisphosphonate.\n\nTrap: Low-dose estrogen is tempting because it reduces bone loss and she asks for it, but it is not recommended this long after menopause.\n\nReference · Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303.",
+    "explanation": "**Estrogen is not recommended for osteoporosis in older women, particularly at least 5 to 10 years after menopause, because better options exist, such as zoledronic acid, which also lowers hip fractures.**\n\n**A. Low-dose estrogen with a progestin.** Low doses reduce bone loss, but at 28 years past menopause estrogen is not recommended, and with progestin its overall risks outweighed the benefits.\n**B. Raloxifene tablets taken once daily.** Raloxifene reduces vertebral fractures but has no proven benefit at the hip, and because of clot and stroke risks it is not usually recommended above age 70.\n**C. Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug. Drug therapy for osteoporosis is established for a bone mineral density T-score of −2.5 or below, such as with zoledronic acid.\n**D. Yearly infusion of zoledronic acid.** Yearly zoledronic acid reduced hip fractures by 41% over 3 years, and her normal kidney function allows a bisphosphonate.\n\nTrap: Low-dose estrogen is tempting because it reduces bone loss and she asks for it, but it is not recommended this long after menopause.\n\nReference · Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303.",
     "ref": "Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303",
     "images": [],
     "topic": 15,
@@ -223140,7 +223140,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug."
+          "body": ". Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug. Drug therapy for osteoporosis is established for a bone mineral density T-score of −2.5 or below, such as with zoledronic acid."
         }
       ],
       [
@@ -233455,7 +233455,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities.\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Stage 2 is transitional decline with performance in the expected range and full independence, which fits if his score is judged normal for him.\n**C. שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits if his score is judged abnormal.\n**D. שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering.\n\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table.",
+    "explanation": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities. On the Montreal Cognitive Assessment (MoCA), normal cognitive performance is 26 and above, and 18 to 25 marks mild impairment.\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Stage 2 is transitional decline with performance in the expected range and full independence, which fits if his score is judged normal for him.\n**C. שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits if his score is judged abnormal.\n**D. שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering.\n\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -233510,7 +233510,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities.\n"
+        "text": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities. On the Montreal Cognitive Assessment (MoCA), normal cognitive performance is 26 and above, and 18 to 25 marks mild impairment.\n"
       },
       {
         "options": [
@@ -233533,7 +233533,7 @@
         ]
       },
       {
-        "text": "\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table."
+        "text": "\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ."
       }
     ]
   },
@@ -243596,7 +243596,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival declines after age 65, so colorectal cancer carries a worse outlook in older adults once it is diagnosed.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Tumor-related symptoms are equally common in older and younger adults, although older adults tend to lose more weight from the disease.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer.\n\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
+    "explanation": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival drops from 69% below age 65 to 61% after age 65, so colorectal cancer carries a worse outlook once diagnosed.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Older and younger adults show the same performance status and incidence of tumor-related symptoms at presentation.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer.\n\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease. Tumor-related symptoms match younger adults, although older adults tend to lose more weight.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
     "ref": "Hazzard 8e · p. 1437",
     "images": [],
     "topic": 26,
@@ -243617,7 +243617,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival declines after age 65, so colorectal cancer carries a worse outlook in older adults once it is diagnosed."
+          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival drops from 69% below age 65 to 61% after age 65, so colorectal cancer carries a worse outlook once diagnosed."
         }
       ],
       [
@@ -243631,7 +243631,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Tumor-related symptoms are equally common in older and younger adults, although older adults tend to lose more weight from the disease."
+          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Older and younger adults show the same performance status and incidence of tumor-related symptoms at presentation."
         }
       ],
       [
@@ -243667,7 +243667,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
+        "text": "\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease. Tumor-related symptoms match younger adults, although older adults tend to lose more weight.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
       }
     ]
   },
@@ -267313,7 +267313,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.**\n\n**A. Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line, and 7 days is adequate with a prompt response.\n**B. Intravenous ceftriaxone for 7 days.** Parenteral treatment is for infection extending beyond the bladder, and he has no fever, rigors, nausea or flank pain.\n**C. Oral ciprofloxacin for 4 weeks.** Longer treatment is for prostatitis, suspected with fever or with pelvic or perineal pain, and he has neither.\n**D. Oral amoxicillin–clavulanate for 14 days.** Courses of 10 to 14 days with this drug are for complicated infection, and in simple cystitis it is second-line because of resistance.\n\nTrap: Four weeks of ciprofloxacin is tempting because prostatitis is feared in any man, but he has no fever or perineal pain.\n\nReference · Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7.",
+    "explanation": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.** Nitrofurantoin remains a good option for acute simple cystitis in older adults when creatinine clearance is at least 30 mL/min.\n\n**A. Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line, and 7 days is adequate with a prompt response.\n**B. Intravenous ceftriaxone for 7 days.** Parenteral treatment is for infection extending beyond the bladder, and he has no fever, rigors, nausea or flank pain.\n**C. Oral ciprofloxacin for 4 weeks.** Longer treatment is for prostatitis, suspected with fever or with pelvic or perineal pain, and he has neither.\n**D. Oral amoxicillin–clavulanate for 14 days.** Courses of 10 to 14 days with this drug are for complicated infection, and in simple cystitis it is second-line because of resistance.\n\nTrap: Four weeks of ciprofloxacin is tempting because prostatitis is feared in any man, but he has no fever or perineal pain.\n\nReference · Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7.",
     "ref": "Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7",
     "images": [],
     "topic": 27,
@@ -267355,7 +267355,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.**\n"
+        "text": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.** Nitrofurantoin remains a good option for acute simple cystitis in older adults when creatinine clearance is at least 30 mL/min.\n"
       },
       {
         "options": [
