@@ -14933,7 +14933,7 @@
   {
     "id": "ch104-study-recall-12",
     "chapter": "104",
-    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?",
+    "front": "What is the classic definition of fever of unknown origin (FUO), and how does Harrison's textbook refine the temperature threshold?",
     "back": "Classic: >38.3°C for ≥3 weeks (undiagnosed after 1 week); Harrison requires ≥38.3°C on ≥2 occasions over ≥3 weeks in immunocompetent patients after baseline workup. (p. 1675)",
     "questionIds": [],
     "recallKeys": [
@@ -24255,7 +24255,7 @@
     "id": "ch94-study-recall-15",
     "chapter": "94",
     "front": "What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?",
-    "back": "Ferritin <45 ng/mL (45–70 µg/L older adults) diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD requires <100 ng/mL or TSAT <20%. (p. 1480)",
+    "back": "Ferritin <30 ng/mL diagnoses uncomplicated deficiency; chronic inflammation, heart failure, or CKD uses <100 ng/mL with TSAT <20% (Israeli Medical Association guideline, 2025). Hazzard lists ferritin in the first-tier anemia work-up but gives no cut-off (p. 1480).",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-15"
@@ -29494,7 +29494,7 @@
   {
     "id": "ch14-study-11",
     "chapter": "14",
-    "front": "What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison 22e add?",
+    "front": "What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison's textbook add?",
     "back": "What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity; together they provide a structured framework for whole-person geriatric care across settings. (p. 192)",
     "questionIds": [],
     "recallKeys": [
