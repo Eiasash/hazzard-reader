@@ -14,9 +14,26 @@ Start with past-paper explanations and the questions readers miss or save. Work 
 6. Use Harrison 22e.
 7. Check the newest applicable guidelines and articles, including updates to exam-cited papers. Check the unused-source list from `tools/hazzard/audit/sweep/unused_sources.py`. Never open or cite UpToDate. GRS is not a teaching source.
 
-**Read.** Start with `python tools/generate_question_data.py --editorial-input CHAPTER`. Read the stem, choices, accepted answers and cited page before drafting from those inputs. Verify every claim against its page and a second source while writing. An abstract supports only what it states. Use Israeli law where it governs. Prefer current guidance over a superseded book recommendation. Before push, verify each fact phrase and printed page locally with `%USERPROFILE%/tools/hazzard/audit/fix78/build78c.py`. The book is outside the repository.
+**Read.** Start with `python tools/generate_question_data.py --editorial-input CHAPTER`. Read the stem, choices, accepted answers and cited page before drafting from those inputs. Verify every claim against its page and a second source while writing. An abstract supports only what it states. Use Israeli law where it governs. Prefer current guidance over a superseded book recommendation. Before push, use the local evidence check below. The book is outside the repository.
 
 **Check and read.** Record the actual source and locator. A matching source and page appear on `mcq-38291965ee27947e59371896`. The Hazzard label on `mcq-06a15a9053f355094b929a71` disagrees with its final citation. An immutable exam attribution such as GRS on `mcq-186034b9ada01a15d0310a5d` does not authorize citing it as teaching evidence.
+
+## Evidence for a correction
+
+**Eias’s ruling, 14.12.2026.** Verify every new or changed factual claim, including every number, dose, threshold and criterion. This applies to explanation openings and option reasons, Key notes, Traps, current practice, Study sentences and table rows, flashcards and concept cards. The v777 correction list follows this rule in full. Unchanged legacy prose needs no retrospective submission. Treat each clinical assertion as its own sentence if it needs different evidence.
+
+Use the local release tool from a reader worktree after fetching main and rebuilding the generated copies.
+
+1. Run `python %USERPROFILE%/ai-relay/ext-write/ext_write.py evidence changes`. The local output names each changed unit and its claim hash. Include those identifiers and the supporting records in the fix list. Remove superseded records named under `remove`. Keep the text of the claim in its teaching material only.
+2. Use `evidence cite --source "Hazzard 8e" --locator "p. 637" --find "Timed Up"` with the same tool. Read the actual source before choosing a result. For either book use the printed folio. The lookup is confined to that page. Use `--continues` only for an unfinished final sentence completed at the top of the following page. A table in a clean chapter needs a verified printed-page anchor.
+3. Under `claims` in [teaching-evidence.json](../data/teaching-evidence.json), map each changed identifier to the returned object. It contains `source`, `locator`, `firstSix` and `sha256`. The key binds it to the authored sentence. Keep full quotations, scans, personal paths and source files out of the repository. The tool normalizes Unicode, quotes, line breaks and spacing before calculating the sentence hash. Keep the prefix and hash exactly as returned.
+4. Every numeral must occur in the same source sentence. For an exact change of units, add `"conversions": [{"from":"1000 mg","to":"1 g"}]` to that record. The gate checks both endpoints, dimension and arithmetic. Preserve the source units when there is no exact supported conversion. Run `evidence check` before pushing.
+
+For a file, give its exact relative name under `guidelines/`, `law/`, `law-sources-2026/`, `hams/`, `errata/`, `exam-cited/`, `articles/`, `required-reading/`, `subspecialty/` or `basic/`. Use `PDF p. N` for a file page, `p. N` for an explicit printed PDF label or `section: Exact heading` for text. An openFDA field such as `section: warnings_and_cautions` is a locator. With multiple records include the zero-based record index. A missing or ambiguous source fails. Only a resolved source with no machine text can use `cite --manual` with a single local transcription on standard input. Its exact claim key, source, locator and record digest need prior coordinator approval under `unreadable` in [the protected allowlist](../tools/content-allowlist.json).
+
+**Read the meaning.** A sentence match establishes location and numerical support. Check the population, comparator, direction, exceptions, and whether the wording changes an association into a cause. The reviewer decides whether the source actually supports the claim.
+
+**Freeze after v777.** Correct a reported or discovered error only. In `corrections`, give the item or chapter key returned by `changes`, with `issue` set to the finding identifier and `change` to its exact edit digest. A new practice question, Study section, sentence or row, flashcard or concept card requires the exact item key and digest under `additions` on an independently approved main branch. Appending a practice item must preserve all earlier IDs and their order. Generate recall cards and search with the release build. Both push and vet compare them with a fresh trusted regeneration.
 
 ## Cases and decisions
 
@@ -93,9 +110,9 @@ Only `mcq-1b9947447ef263b529e44bd0` (2020 Q62) and `mcq-3d120d60b44ebbce0e55c23d
 
 A previous date without a time covers that whole date in Israel. A replacement timestamp must fall on a later Israeli date. When the previous value includes a time zone, compare the two instants.
 
-**Read.** Record VERIFIED when checked. For CONTRADICTED, quote the source and re-key or retire the practice item. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
+**Read.** Record VERIFIED when checked. For CONTRADICTED, record the evidence locator and re-key or retire the practice item. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
 
-**Check.** The generator runs the repository check against the base. Push and vet use the trusted copy from main, with the independent official guard pinned in `ext_write.py`. A branch cannot relax its own gate. Changing either standards checker requires coordinator approval.
+**Check.** The generator runs the repository check against the base. Push and vet use the trusted copy from main, with the independent official guard pinned in `ext_write.py`. A branch cannot relax its own gate. Changing a protected checker or its allowlist requires coordinator approval of the exact base and head.
 
 The [pending file](../data/mcq/standard-pending.json) lists non-retired failures by rule and ID. An edited explanation must pass the explanation rules. Rewritten choices and stems must pass their own rules. Adding, transferring or retaining a resolved entry fails. Fixing the italic header on `pq-cc5f0ce5d1a2506f` removes its listing. Moving that listing to `mcq-38291965ee27947e59371896` fails.
 

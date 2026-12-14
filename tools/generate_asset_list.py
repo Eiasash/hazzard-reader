@@ -72,6 +72,9 @@ if has_syllabus:
     paths.add(syllabus_path)
 from generate_law_layout import generate as generate_law_layout
 paths.add(generate_law_layout())
+# Refresh search and the recall deck before deriving the flashcard index and text chunks.
+from generate_search_index import generate as generate_search_index
+generate_search_index()
 paths.update({'css/reader-accessibility.css', 'css/reader-theme.css', 'css/reader-design.css', 'css/home-dashboard.css', 'css/reading-layout.css', 'js/reading-layout.js'})
 paths.add('css/reader-fonts.css')
 paths.add('css/reader-navigation.css')
