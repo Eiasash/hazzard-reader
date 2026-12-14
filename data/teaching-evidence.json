@@ -120,42 +120,6 @@
       "firstSix": "Severity of head injury is defined",
       "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e"
     },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/1@20165bbf8c41e7bfe3e7d72b61316effca34195f6fff0e353dd57210944dd8dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Venlafaxine IR 37.5 25 50 225",
-      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/1@9ddc0bce6ac7171813e527808e6bd6b36841135580fa7eb13f17b40f4df3418d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3604",
-      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
-      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/2@082396c6b8521f3e3bd0c14dccc5a684db77e9d577a3eaa8d3c34eb8f3d80d19": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Duloxetine 30 120 GI distress dry",
-      "sha256": "08a9cffc29db5e06c44fc6d2fc573b8a6faf5c780c6cc020cff9c2c99ece65fd"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/2@1fa80e704ab0f4d3cc98f02e4dd639b8693cffd143b20293d6e6f779a570e48b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3604",
-      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
-      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@05d4b571d6fc249f7ac435903ef1a92a7f01f99817034699c5d6018f1b4da5a3": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: adverse_reactions",
-      "firstSix": "Adverse Reactions in Pooled Placebo-Controlled Trials",
-      "sha256": "f5d05acfb71e6e3b6e264e979f9303081dd83bde35a14f9a9af4eedd2d3ca34b"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@a1c6c9a8af0b870824e4c3e312bbef7aaad5f64c8af6522765c57b01f7baae42": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1064",
-      "firstSix": "These medications have a high risk",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
-    },
     "question/mcq-17e66840ae11bd49e4b668cf/trap@237107fb80956df52aac8d712d8ab36734306095de39fca3dc5c855ddfe2155b": {
       "source": "Hazzard 8e",
       "locator": "p. 1064",
@@ -347,42 +311,6 @@
       "locator": "p. 1291",
       "firstSix": "Some propose that advanced dementia metastatic",
       "sha256": "ad685a77442713c169f50ab67b945ab223047c7faa29f420ad182b30c72c2a90"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/key-note@b287aa61173d7c40b282551d1bb82d83472da3fb2e311a1bcefe2eb1845ebe92": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/opening@3df3ff3add90330ad52c471619818c0864bcdaf5dfc77bdf0890723272177635": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/opening@567ac6d60b78df1f06554d75913e666454f31fefa3df6cfd7f6baea722a42592": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Individuals receiving enteral nutrition via a",
-      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/option/0@3d1cad7e304ef96bb041bfd6b6f45efe4cb39abcb139cfdd73489892a307e6c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/option/0@9893bf9d53a0e465afb27fe981d911233d4810abba2b2ceb39b778e11950d548": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Another common complication seen in this",
-      "sha256": "8c6a13523bf7c661318c94305c33e8c2ffaccd16ec761b5c3f3f1ac0e631b2b5"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/trap@46466f7ec85f7892ce8b015fc3075aee92d395ef556edfca25cf0cbd9d8e6e69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
     },
     "question/mcq-5967f5970f29d909cde6fe19/option/0@9967699c2a18d824c5b90f51e07d64eb84e8b36113e67dcd4bcc7aa130ccf0d9": {
       "source": "Harrison 22e",
@@ -2286,18 +2214,6 @@
       "firstSix": "Atrial fibrillation heart failure low Dosage",
       "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
     },
-    "question/mcq-723d1e36937ce93b26dd50b4/opening@bd0d03d0295ad3386a020f8529a2ce56bec5763005ddde74bdde4f115393cb62": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "Most cognitive behavioral programs when implemented",
-      "sha256": "dd282e99ba0260c841a8775b9efbfd036eedc51ab24cb5f7ee405877aa6823a0"
-    },
-    "question/mcq-723d1e36937ce93b26dd50b4/opening@d5ad71bada99314397cb98d1f31f892e978ae3e88c4b3a9996719fda491f38ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "However the addition of cognitive behavioral",
-      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e"
-    },
     "question/mcq-72a136f4a9ba1ace859fd966/option/1@92436b0e0a1e72e8b2d011e8022eb6459832286097978b9cc2c22b385fc30cff": {
       "source": "Hazzard 8e",
       "locator": "p. 735",
@@ -4019,12 +3935,6 @@
       "locator": "section: TABLE 3",
       "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
       "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787"
-    },
-    "question/mcq-850edf61e2f74862653cbfb5/option/0@e3693ffaca9ed27a3ce37475af9a762e68675a1e190cd6c9d17582f4baa2bc38": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid scheduled use for 8 weeks",
-      "sha256": "e8f24675d7d967d1a7a6ab908b72fb8c37d1c665a976cfff3f961cd15f3b7550"
     },
     "question/mcq-89aeb9862614a5d1971d95fa/opening@11a9dc2be68abcba1e6a2bd1ebe8a19e7a9713248bac65bf30223c490a493f5a": {
       "source": "Hazzard 8e",
@@ -15474,12 +15384,6 @@
       "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-04ea2ac93db30b1025979f93/option/0@fd15850e211e3dfe9cb661d795cbe07782a4d066ffcfe3971cca7f2a59d7e9f9": {
-      "firstSix": "Those individuals who meet at least",
-      "locator": "p. 619",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-6ba05d11f3ef3af2f94b0786/option/2@5db0fa8dd760dcdb3ca7872a606bd260d2ed1308c20da8eb1580a8c0ce077966": {
       "firstSix": "שיקוםJבעקבותJי רידהJתפקודיתJעקבJמחלהJ JJ econditioning D JJ",
       "locator": "PDF p. 4",
@@ -15492,12 +15396,6 @@
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
-    "question/mcq-ef2bb73ec06eb89fbd6291e8/option/0@4bfd3d1665961c119494d204e7aa3c6ef8bf865e2b21ccbe823da5ff27749ea8": {
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "locator": "p. 1202",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1fde009618dd32afd7dc7b73/option/3@a2c5eacedaf573ae6f11e7620ba47c1735061c4b2d7c5fce6b4a2eaf418dff60": {
       "firstSix": "The synovial fluid should be examined",
       "locator": "p. 1057",
@@ -15509,6 +15407,270 @@
       "locator": "p. 567",
       "sha256": "2f85b8a17930fa834ff643d585ab0256a0c175aa35060d06941ac36ad7222ef5",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-04ea2ac93db30b1025979f93/option/0@f542743b32f1ee35d3988bbefab258af4863a6c1075429bf11cf7f67e9a03697": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-08365612ee9cd565c6be52ce/option/2@616142acb0d837f508cd8ce4328e6f2d5b291ccf22115e968e5b17527549031b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1567",
+      "firstSix": "To confirm a diagnosis of increased",
+      "sha256": "43eb2752d4a2b2f0890dd19b9cf8811631a357265a06d78f283261bf9d66762a"
+    },
+    "question/mcq-0910e10fe1a100fe8f4d8c25/opening@cdbef2ec73cf54f3277bbb1cfd8529fecc8f2aba0708a1a02b5810ee2520fdf7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 148",
+      "firstSix": "In Alzheimer disease the individual typically",
+      "sha256": "7bb0f7e412544266fc41144d6acdb33701aadce782616d61d529f0190e6205ef"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4/trap@9f8259a064c777c0ec99e92a5585da2339f2219c0d10a7bde8084e56313bbf1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/key-note@7e031a0ff0c39e231a7877441aabdac2750b8048bde8eb7d0e9de5c044f4ddb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "The bipyridine phosphodiesterase-3 inhibitors inodilators such",
+      "sha256": "21e384c45aedb933cf370da4b46525d7641f5bb807005376464153ae8e2cbc71"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/opening@419b92807728e2fc6d8f70a5d01f8e993cf6ec1ff6cc6c80f0fc76f192c16535": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "The bipyridine phosphodiesterase-3 inhibitors inodilators such",
+      "sha256": "21e384c45aedb933cf370da4b46525d7641f5bb807005376464153ae8e2cbc71"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/opening@e4d6f1a237a8d58ea400df7a14a6125586e7ac83ed04cad3d447baa29952b306": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Furosemide is also a venodilator that",
+      "sha256": "58cd9c4f23a2cc3073dbfd281db1a9aadcf6ecac528799e48ad07954ac6e5faa"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/0@31b40d40c308f78491bef5cb2940bbe1be3233d761c14092455f9100394b3696": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Sublingual nitroglycerin 0.4 mg x 3",
+      "sha256": "42782326e13deb9c9bca985f4acc4563af5c9d1974ff3db5ab28f34a59d935b2"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/0@daadc2c8689a04b04a22e0dba218965e4897c00d437c70c1cd992d562fe5d008": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Nitrates Nitroglycerin and isosorbide dinitrate act",
+      "sha256": "09f2b245288bfc3936dfe79c91206242e5387141ef562402840e76fe646827cd"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/1@1e523a03f3fa93e59bd54b80d2f046023919fa3a704f235840c9e41943af6e96": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Furosemide is also a venodilator that",
+      "sha256": "58cd9c4f23a2cc3073dbfd281db1a9aadcf6ecac528799e48ad07954ac6e5faa"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/1@8cf45395841cc4b906664a49b71bcf286e7fc1739b2616bb7802358279fb2c0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Furosemide is also a venodilator that",
+      "sha256": "58cd9c4f23a2cc3073dbfd281db1a9aadcf6ecac528799e48ad07954ac6e5faa"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/2@3944b493f332633f8ebb5063dd8546eca9be82fe3c07be1c734ba3e5332b51f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Angiotensin-Converting Enzyme ACE Inhibitors ACE inhibi",
+      "sha256": "f2568aefd94a68f751087d15351a0f259381fefc19bd6f2f0dfce5acfbb810e5"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/2@c78722af8a5a16fa0bff479548fee5f4cae3a883d0837e5ac009e92e3d819c81": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Angiotensin-Converting Enzyme ACE Inhibitors ACE inhibi",
+      "sha256": "f2568aefd94a68f751087d15351a0f259381fefc19bd6f2f0dfce5acfbb810e5"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/3@d993f890d1884a4e406ff8ff1ea09a8b3cfdfad93bfc07f17fad1c5853385092": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "The bipyridine phosphodiesterase-3 inhibitors inodilators such",
+      "sha256": "21e384c45aedb933cf370da4b46525d7641f5bb807005376464153ae8e2cbc71"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/option/3@db48cdabc6e6f815af5c627d4e00d98f4a8099043ff3a580ec2ada3174801224": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "Inodilators may be helpful in selected",
+      "sha256": "6e5039c320f1762b77e23f6a34eb36d61494c80bdadb25a737416caf8b6391bf"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49/trap@59f941be0044b596a59e75654061855274c96cd20142c050649a1df5d1929a88": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "The bipyridine phosphodiesterase-3 inhibitors inodilators such",
+      "sha256": "21e384c45aedb933cf370da4b46525d7641f5bb807005376464153ae8e2cbc71"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/key-note@528533fabbe2b47214b2793545afcf5071c7f63f9eb3dc4643079f1857ffcd60": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "Despite their efficacy at low doses",
+      "sha256": "f3b66324c72e714dde7e97cf1a6b0e2b3a2a826de39ca96fdec41582c3e6c05b"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/1@4e2dd29fd4dd7b734f6a3f28eec59335df2249192422964288f60b1b2eaff97e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Venlafaxine IR 37.5 25 50 225",
+      "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/1@801f15b016d6793d1f5ceeeeb45bb04c21b7d022a7e5db7bdeb452cbeaef9094": {
+      "source": "Harrison 22e",
+      "locator": "p. 3604",
+      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
+      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/2@351cbed2e7c8830a72afd89ce44b885a77eb352ab1ff1c4e0c36357ac7ed1fb4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3604",
+      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
+      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/2@d80a685997a82abe84265e07bfff8598e275ca636a4a4ce58f7d9c704d1d658a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Low sedation and anticholinergic effects compared",
+      "sha256": "980bc9ad69c9bf0e51cf86c7698db3807664985d98118ccbea9afab26e029990"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/3@7a7c1397cdfeab38f680b40816467602a6faf691a3ac172d833a619c83ea33e6": {
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
+      "locator": "section: adverse_reactions",
+      "firstSix": "Adverse Reactions in Pooled Placebo-Controlled Trials",
+      "sha256": "f5d05acfb71e6e3b6e264e979f9303081dd83bde35a14f9a9af4eedd2d3ca34b"
+    },
+    "question/mcq-17e66840ae11bd49e4b668cf/option/3@a9f8ceb01fde621e5ab1f0551e572ba4541f7b33c9120ecb9fdcd80d26446fc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1064",
+      "firstSix": "These medications have a high risk",
+      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead"
+    },
+    "question/mcq-1fde009618dd32afd7dc7b73/key-note@7bbf6cf713c631d761f0197c1b6330dcb7abdd0200225b6cd26073b8a8226687": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "The synovial fluid should be examined",
+      "sha256": "1a3c66c9b3583bc94a84b6fa85d84569a5feaefb9037e07edf5a01c61b305c8d"
+    },
+    "question/mcq-3db8f79d6c1ea4dc3c778d48/key-note@e5050a7aef5b385e464ced5a72a224c7040073227077c245ebdc592050dcb459": {
+      "source": "Harrison 22e",
+      "locator": "p. 1121",
+      "firstSix": "TABLE 143-2 Cerebrospinal Fluid CSF Abnormalities",
+      "sha256": "81c212b48e9da5ed12493a1ae539f00c5e2d44a20c8db0a55161f12241f8c434"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/key-note@e54f9570a1321198a2bb5d95311c0c01f316fc0d7037fa0d26d7058c4dd45f8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/opening@812b06578f3f4d08f185eec87e3080b0b44529ab2e8ec41b67cf29d0c09e04c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/opening@fc7415e42d605a0789a8576f24e09d880f1907fc2e5d312f8fe3dea73ae47f1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/option/0@ad358811235fa1efadc6930ff21e57229e4f6ba059eeee1d770089e6a4e891c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Enteral nutrition Constipation is a recognized",
+      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/option/0@fa5dc5f23641126108e790ebb6c739e02b9a1e04712ea77ba97a617fca9c88e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Another common complication seen in this",
+      "sha256": "8c6a13523bf7c661318c94305c33e8c2ffaccd16ec761b5c3f3f1ac0e631b2b5"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/option/1@9075f05edb8c50bff3967753e908308759d6b5d599d9feeed5e04e23de91e776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/option/2@6ba9469dc1135034ce511a12c80aefbaf02d90d13cc3ed031ef3dad52ee81390": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/option/3@b158165fdf727d45f76de5cbaeb2871d2f22004d2967389c54cde795e8fc5506": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Individuals receiving enteral nutrition via a",
+      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
+    },
+    "question/mcq-57e9758f76f4b86d937420c0/trap@69635560ff176a1555b6441b857365ea69ebdda373cee224e092d156bf8db7f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "Enteral nutrition Constipation is a recognized",
+      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
+    },
+    "question/mcq-6ba05d11f3ef3af2f94b0786/key-note@3c2f02d549db63f632082c4fd7eeced624b488931af20951f4c0f60e8d87d34a": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+      "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
+    },
+    "question/mcq-6ba05d11f3ef3af2f94b0786/key-note@7e271b6c4a465d36d6934b0ba1426a0a4c3b0db63c51cbb2795838c25355862b": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "שיקוםJבעקבותJי רידהJתפקודיתJעקבJמחלהJ JJ econditioning D JJ",
+      "sha256": "7d93cc37d4ca068a12a8fcdcef04fce4bce727661c51cffa821ad47a94de15d0"
+    },
+    "question/mcq-6eae0b94430e060f01c44971/opening@8ddc8e850a81a26b4dbc2bbc33a0481f9c4bc48fd18c08767580bb7df2923e7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Although bleeding risk scoring systems to",
+      "sha256": "c305df7400b5c620f15422d4b357e33f30ec9e6cf03665c380218b17e6cd89ca"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/opening@4676db093a5311b9d466183d3386116c1cae9b33577982306ed038e2264ac988": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "However the addition of cognitive behavioral",
+      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/opening@dd4c910d5d020479d6dc256870ff61290a73fa70c4ff96e0d9b43884c5f46f54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 641",
+      "firstSix": "Most cognitive behavioral programs when implemented",
+      "sha256": "dd282e99ba0260c841a8775b9efbfd036eedc51ab24cb5f7ee405877aa6823a0"
+    },
+    "question/mcq-850edf61e2f74862653cbfb5/option/0@303581de54f97ae1fbfc380eecd62c358aa87703ccd64cc04334e1f37749f7da": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid scheduled use for 8 weeks",
+      "sha256": "e8f24675d7d967d1a7a6ab908b72fb8c37d1c665a976cfff3f961cd15f3b7550"
+    },
+    "question/mcq-9a09fc2b9a67a17116383026/key-note@4213123909e4ebeb7c6eff663b391ce115d7b78c6fd471f068aa3ed46cf0a8ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2574",
+      "firstSix": "In the presence of alarm features",
+      "sha256": "9ed117b37580bc72fe2072f3548f8760f8ad401e3146101e8aa43498b392af55"
+    },
+    "question/mcq-cb89f90016ad0e9c97dcff99/option/0@932950378be59733662932dab8fc41f2b9605a5ff426464e2e856e84840b288b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "All compounds containing iodine including amiodarone",
+      "sha256": "39d00231a65867b351991bfff3c9c6806d93140c7ed24bd23e3c5fc8584477f1"
+    },
+    "question/mcq-ef2bb73ec06eb89fbd6291e8/option/0@2b59eb1aab9c62fd0fc328154b987d45395b0e2a343e03ac55855882f13b85fd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "question/mcq-f6a71ecfcb071e0bd0b70bca/key-note@e014fe79a3a68edef0198dfb501209663ce1da3c912cc8eb3f88bb4dc823373a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3483",
+      "firstSix": "Some patients provide a history of",
+      "sha256": "cbe07981282f8f263972ad30b448ef81e6272b83dcc2de338504d4e3b589b911"
     }
   },
   "corrections": {
@@ -15533,8 +15695,8 @@
       "change": "4d7366d5397c966df987930eee970966d5af01a05abb54253ea91e78ff521571"
     },
     "question/mcq-17e66840ae11bd49e4b668cf": {
-      "issue": "explain-x4#16/explain-x4#17/explain-x4#18/explain-x4#19",
-      "change": "2e3a7e59fcb1169e1941303dc0b4a412ed6c6f53046cc24628a8f578f56fb6f1"
+      "issue": "depth-d1#9",
+      "change": "44967505ac306c077408991204714952b1e6845be6ba0a39b6f0b6e56df0412b"
     },
     "question/mcq-1eb064d03b4a7940c7ca9ab5": {
       "issue": "explain-x4#43",
@@ -15589,8 +15751,8 @@
       "change": "4be1583d2ca8e7b828cf1d976b7d5d9efbde00c875dc8888994dc952862fbafe"
     },
     "question/mcq-57e9758f76f4b86d937420c0": {
-      "issue": "explain-x4#27/explain-x4#28/explain-x4#29",
-      "change": "9393dafaf2130fb3df80a5b636c8b3f27291d8b734f32b40718e9c80899059b9"
+      "issue": "depth-d1#4",
+      "change": "abc0cad36f1a6ec3235d1a2b277de295a2d5477da51455c1aca166a9156bf682"
     },
     "question/mcq-5967f5970f29d909cde6fe19": {
       "issue": "explain-x3#9",
@@ -15709,8 +15871,8 @@
       "change": "bb25e96969c33b08838b25900367ed2baa12d329aeb2d7ddc0af3fad612433c5"
     },
     "question/mcq-f6a71ecfcb071e0bd0b70bca": {
-      "issue": "explain-x3#15",
-      "change": "6aadcb131a2295ec7ca1387b6a1c09ca874fb844036867f798539f414a284152"
+      "issue": "depth-d1#8",
+      "change": "fd1db532430ce610069529757ae0a192636de1b0aa110622d8f79def8473dc0b"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8": {
       "issue": "explain-x4#21/explain-x4#22/explain-x4#23/explain-x4#24",
@@ -15837,8 +15999,8 @@
       "change": "88eb59458b49e301fa25b6d7b372651e0598922452cb9e9cbf8b53c9af8e4ef2"
     },
     "question/mcq-9a09fc2b9a67a17116383026": {
-      "issue": "explain-x5#0",
-      "change": "28cee6381741752863b1fc0b1ea8ca3a9388a9041989aab786b11b16bafc00a3"
+      "issue": "depth-d1#16",
+      "change": "527b4f96eb14be9ccc4526bb63d00cab5e67606ab4adc51a0f6c066b2d179fa9"
     },
     "question/mcq-9f42d74bd26f15ffdb55fe39": {
       "issue": "explain-x5#7",
@@ -16245,8 +16407,8 @@
       "change": "c95893d13ab5c30bdf015d2d3948f65e267bd6acfd1e7cce566db1f1c54774fd"
     },
     "question/mcq-723d1e36937ce93b26dd50b4": {
-      "issue": "explain-q2#84",
-      "change": "df85c4f91986ab68e33b87d79149e224278bbdcb212b52b5a34be28bd448222c"
+      "issue": "depth-d1#26",
+      "change": "711e4725fea9edf318c58e74229bec43c7d3a891ae98d9af474daa7a169bd243"
     },
     "question/mcq-72a136f4a9ba1ace859fd966": {
       "issue": "explain-q2#177",
@@ -17030,7 +17192,7 @@
     },
     "question/mcq-850edf61e2f74862653cbfb5": {
       "issue": "depth-d1#31",
-      "change": "ec706b6726ef5374a456eaf505e084ff0a89fa4ac9c48e8b5ba39fed55f46b93"
+      "change": "bb9e4f7bf535d2012181942ff822b63e359afb9283fb6f5dd3f3cef9fd9d4257"
     },
     "question/mcq-88c4378e0c63d9e3a8f15e19": {
       "issue": "explain-q3#139",
@@ -20030,7 +20192,7 @@
     },
     "question/mcq-ef2bb73ec06eb89fbd6291e8": {
       "issue": "depth-d1#10",
-      "change": "853aed89e4725304cbd6b39cfff2eaaa581599d1180a85fd87e724121ff97ee1"
+      "change": "43cab4ccff6b31ce87460011501cb47004fd57ddccf6fdfc5a8ac06ed1c2b913"
     },
     "question/mcq-4856c7ff9699788b6989204c": {
       "issue": "depth-d1#7",
@@ -20046,7 +20208,7 @@
     },
     "question/mcq-6ba05d11f3ef3af2f94b0786": {
       "issue": "depth-d1#17",
-      "change": "ef65c5ed59f0810b802ec15a66fefe7871b80c7981d2016d00af822ff3928fe1"
+      "change": "f84fc5a6b001711a87818d3407b2213cf30c7781845516c3d4464895ab3056ee"
     },
     "question/pq-6ed59a06dced98c4": {
       "issue": "depth-d1#51",
@@ -20054,15 +20216,43 @@
     },
     "question/mcq-1fde009618dd32afd7dc7b73": {
       "issue": "depth-d1#15",
-      "change": "7cf5791eba06281db6cb04ff8a584777fb65bda0face1c6d12238cffeae43a89"
+      "change": "3cd268ecf372454cf4121514080f96ee33598295dd5b302122aea7b52aa5dace"
     },
     "question/mcq-04ea2ac93db30b1025979f93": {
       "issue": "depth-d1#2",
-      "change": "efee660eef2441fe18b324391866fd05b5990d64a6a2d3ffb91650664b29518e"
+      "change": "b4fd3072e261180a478dd4e43645c6ed8721f723138e706ab81a33f0914c550b"
     },
     "question/pq-c7c3a397c080ba97": {
       "issue": "depth-d1#46",
       "change": "e9a1a7ffa8f6234b676e7a201e409679b918bc445467d423f9a60366b975db79"
+    },
+    "question/mcq-08365612ee9cd565c6be52ce": {
+      "issue": "depth-d1#45",
+      "change": "4fe45a2b802984ad1a77a236914e166a27fd1e344271402a5e3668e9426d63f1"
+    },
+    "question/mcq-0910e10fe1a100fe8f4d8c25": {
+      "issue": "depth-d1#42",
+      "change": "4aa434501aa51dd0ed15b4aad23b4ff9f3667ace83b9feab715d7e6bcfbee3dc"
+    },
+    "question/mcq-0e6d84b15f6cc59dec2289b4": {
+      "issue": "depth-d1#3",
+      "change": "29936f112788649556d989f190d189303155146da30287543a7e1c489a1ba177"
+    },
+    "question/mcq-125cbe852f9fa44d57dadc49": {
+      "issue": "depth-d1#14",
+      "change": "a8794be23413f0b63ff172ccc0ac131913ec2f640b08c9b3c8c7e08dab28c991"
+    },
+    "question/mcq-3db8f79d6c1ea4dc3c778d48": {
+      "issue": "depth-d1#13",
+      "change": "f43a8b6aa1f88d62c8cd6e91f2281611b7c00f24ce4be9c9f9058072eceaab27"
+    },
+    "question/mcq-6eae0b94430e060f01c44971": {
+      "issue": "depth-d1#44",
+      "change": "c42dc54b0e44b572681215fa4fa51912cfb8725043e04317241eb159c1c5e44c"
+    },
+    "question/mcq-cb89f90016ad0e9c97dcff99": {
+      "issue": "depth-d1#12",
+      "change": "b85b3abacbb81313a0ad5152bc5d949c024ae6956614b810782eacfc92cd6cf8"
     }
   }
 }
