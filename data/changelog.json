@@ -2,6 +2,41 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v740",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block: 100 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v739",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 93, 89, 74, 50, 103, 34, 79 and 1: 119 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v738",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 9, 39, 108, 107, 78, 90, 85, 100 and 88: 144 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v737",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: law block and chapters 58, 59, 47, 46, 61, 63, 99, 60, 65, 42 and 55"
+      ]
+    },
+    {
+      "version": "v736",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 92, 96, 69, 30, 67 and 62: 151 questions to the question standard"
+      ]
+    },
+    {
       "version": "v735",
       "date": "2026-12-14",
       "changes": [
