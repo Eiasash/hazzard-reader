@@ -249,7 +249,7 @@ no: Portable FEES: suitable for long-term care, bariatric, or unstable patients 
 Target underlying biomechanics with compensatory postures, diet modification, and rehab exercises (p. 449)
 ```
 
-> Current practice (not the book): Perform validated screening within 24 hours of admission for acute stroke, before oral intake or medications (Class 1). Use videofluoroscopy or FEES over bedside testing alone for suspected dysphagia (Class 1) — AHA/ASA adult stroke rehabilitation guideline, 2026.
+> Current practice (not the book): Nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician. In acute stroke, screen swallowing on admission, before any oral food, fluid or medication. If the screen suggests a problem, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours; if aspiration is still suspected, consider videofluoroscopy or FEES — Israel Ministry of Health aspiration-prevention safety letter; National Institute for Health and Care Excellence (NICE) stroke guideline NG128, 2022.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
 
@@ -330,7 +330,7 @@ Deciding between oral feeding and enteral nutrition cannot rely solely on swallo
 | :--- | :--- |
 | **Nasogastric (NG) tube** | Agitation, nasal irritation, sinusitis, frequent self-removal in delirium or dementia (physical or chemical restraints are not justified solely to maintain an NG tube) |
 | **Gastrostomy tube** | Cellulitis, fasciitis, bacteremia |
-| **Both routes** | Diarrhea, new or poorly healing pressure ulcers, and persistent aspiration risk (tube feeding is associated with more aspiration, mostly of oropharyngeal or gastric secretions rather than the feed; Ch. 30, p. 430) |
+| **Both routes** | Diarrhea, new or poorly healing pressure ulcers, and persistent aspiration risk (tube feeding is associated with more aspiration, mostly of oropharyngeal or gastric secretions rather than the feed) |
 
 There is **no evidence** that feeding tubes prolong survival in dementia with dysphagia. Nor is there evidence that early placement improves functional recovery or length of stay in poststroke dysphagia. Careful hand feeding is the preferred alternative.
 
@@ -362,9 +362,9 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| Up to 1/3 | Silent aspiration in poststroke dysphagia (Ch. 55, p. 831) | 2020 |
-| ~1/3 | Advanced dementia patients developing swallowing disorders (2020 exam stem; not in Hazzard) | 2020 |
-| ≤24 hours of admission | Validated dysphagia screen in acute stroke before oral intake (current guideline) | — |
+| Up to 1/3 | Silent aspiration in poststroke dysphagia | 2020 |
+| ~1/3 | Advanced dementia patients developing swallowing disorders (Israel Ministry of Health estimate: up to 90%) | 2020 |
+| ≤24 hours of admission (72 at most) | Specialist swallowing assessment in acute stroke when the admission screen, done before any oral intake, suggests a problem | — |
 | ≈ 90 mL (calculated) | Bedside water swallow screening test volume | — |
 | ≤2 seconds | Normal swallow duration | — |
 | >65 years | Age when senescent swallow timing delays appear | — |
@@ -381,9 +381,9 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | 2 mm in 2 min | MG ice-pack test positive lid elevation threshold | — |
 | 10%–15% | Thymoma prevalence in myasthenia gravis | — |
 | ~2/3 for ≥6 months | Achalasia dysphagia response to botulinum toxin | — |
-| Hiatal hernia | Raises perioperative aspiration risk alongside weaker airway reflexes and lower esophageal sphincter tone (Ch. 27, p. 376) | 2026 |
+| Hiatal hernia | Raises perioperative aspiration risk alongside weaker airway reflexes and lower esophageal sphincter tone | 2026 |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a></p>
+<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3627 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>
 
 ## Israeli context

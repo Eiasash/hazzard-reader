@@ -35,7 +35,7 @@ Visually impaired older adults face communication barriers and complete fewer pr
 
 Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression.
 
-> **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (relative risk 1.47). In one cohort it cites, cataract extraction was associated with lower dementia risk (hazard ratio 0.71) — Livingston et al., *Lancet* Commission, 2024.
+> **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (relative risk 1.47). In one cohort, cataract extraction was associated with lower dementia risk (hazard ratio 0.71) — Livingston et al., *Lancet* Commission, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a>; Livingston et al. 2024 (Lancet Commission)</p>
 
@@ -134,7 +134,7 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
-> **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for intermediate AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain — Chew et al., AREDS2 report 28, 2022; Heier et al. (TENAYA and LUCERNE), 2022; Lanzetta et al. (PULSAR), 2024; Heier et al. (OAKS and DERBY), 2023; Khanani et al. (GATHER2), 2023.
+> **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for intermediate AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain — AREDS2 report 28, 2022; TENAYA and LUCERNE trials, 2022; PULSAR trial, 2024; OAKS and DERBY trials, 2023; GATHER2 trial, 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA/LUCERNE 2022; PULSAR 2024; OAKS/DERBY and GATHER2 2023</p>
 
@@ -179,7 +179,7 @@ A pre-visit telephone interview clarifies task-specific goals before the appoint
 
 The specialist exam assesses refraction, eye health, acuities, visual fields, color, contrast, glare, and optical devices. Eye health checks use retinoscopy, tonometry, slit-lamp biomicroscopy, ophthalmoscopy, and ophthalmometry. Careful refraction and updated spectacles alone often yield major functional gains.
 
-Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints. Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home (State Comptroller, 2026), so family caregivers also need education.
+Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints. Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home, so family caregivers also need education.
 
 ### Functional visual assessment
 
@@ -197,7 +197,7 @@ A comprehensive functional assessment evaluates real-world vision. It spans eigh
 
 Specialists also teach nonvisual strategies whenever vision becomes unsafe or inefficient. Examples include voice-over software, Braille tags, and a long white cane at night.
 
-<p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a></p>
+<p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a>; Israel State Comptroller 2026 (care at home)</p>
 
 ## Vision rehabilitation, low-vision devices, and reading training
 
@@ -357,7 +357,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 | 2–3x | Extra illumination older adults need versus younger adults | — |
 | ~6/12 | Acuity target required to read standard newsprint | — |
 | ≥70 words/min | Fluent-reader threshold in a Swedish low-vision rehabilitation study | — |
-| Odds ratio 2.29 | Multifocal glasses more than double fall risk (Lord 2002) | — |
+| Odds ratio 2.29 | Multifocal glasses more than double fall risk | — |
 | 40% fewer falls | Single-vision distance glasses in regular outdoor walkers (VISIBLE subgroup; no overall effect; more outdoor falls with little outdoor activity) | — |
 | 20%–40% | Stroke patients with visual disorders; screen with perimetry | — |
 | 1 in 4 (>85 yr) | Visual impairment prevalence after age 85 (rises after 75) | — |

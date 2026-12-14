@@ -23005,7 +23005,7 @@
     "id": "ch38-study-13",
     "chapter": "38",
     "front": "How is nocturnal polyuria defined in older adults, and what non-prostate causes must be evaluated before escalating BPH therapy?",
-    "back": "≥33% (EAU >33%) of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
+    "back": ">33% of 24-hour urine during sleep (including first morning void); check late fluids, edema/edema drugs, uncontrolled diabetes, sleep-disrupting disorders, OSA. (pp. 561–563)",
     "questionIds": [],
     "recallKeys": [
       "38s:13"
@@ -24866,7 +24866,7 @@
     "id": "ch66-study-2",
     "chapter": "66",
     "front": "How does delusional disorder differ from schizophrenia?",
-    "back": "Persistent delusions predominate without broader psychotic features, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (p. 1026)",
+    "back": "Persistent delusions (≥1 month) predominate without broader psychotic features, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (p. 1026)",
     "questionIds": [],
     "recallKeys": [
       "66s:2"
@@ -24918,7 +24918,7 @@
     "id": "ch66-study-6",
     "chapter": "66",
     "front": "What symptom distinguishes generalized anxiety from ordinary transient concern?",
-    "back": "Excessive, uncontrollable, often irrational worry about a broad range of life circumstances, with physical symptoms, severely interfering with daily functioning. (p. 1032)",
+    "back": "Excessive, uncontrollable, often irrational worry for ≥6 months about a broad range of life circumstances, with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning. (p. 1032)",
     "questionIds": [],
     "recallKeys": [
       "66s:6"
@@ -25633,7 +25633,7 @@
     "id": "ch23-study-1",
     "chapter": "23",
     "front": "How much pure ethanol is in a standard drink, and how have drinking guidelines evolved?",
-    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, now advising less alcohol given comorbidities or interacting drugs. (p. 317)",
+    "back": "14 g (~18 mL) ethanol; limits shifted from ≤3/day (≤7/wk) to ≤2 men/≤1 woman, with none at all given interacting drugs or certain illnesses; Israel now advises older adults to avoid alcohol. (p. 317)",
     "questionIds": [],
     "recallKeys": [
       "23s:1"
@@ -25672,7 +25672,7 @@
     "id": "ch23-study-4",
     "chapter": "23",
     "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
-    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks; ASAM 2025) to avoid withdrawal; dependence ≠ SUD. (p. 319)",
+    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 319)",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
@@ -28299,7 +28299,7 @@
     "id": "ch56-study-13",
     "chapter": "56",
     "front": "Which brain-protective effects does the chapter attribute to physical exercise?",
-    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis. (p. 848)",
+    "back": "Improves cardiovascular function, reduces volume loss, and stimulates neurogenesis; aerobic training increased anterior hippocampal volume by 2% (reversing 1 to 2 years of loss). (p. 848; Erickson et al., 2011)",
     "questionIds": [],
     "recallKeys": [
       "56s:13"
