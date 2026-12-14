@@ -120,7 +120,6 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b9b38f575ac30a9c"><span>Harrison Review</span> Imaging for abdominal swelling: ultrasound sensitivity, CT for malignancy, and MRI not required</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b5a47e812c0dd8ff"><span>Harrison Review</span> Constitutional symptoms and Virchow's node signaling metastatic abdominal malignancy</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-364edbf2685e29d7"><span>Harrison Review</span> Right heart failure with pulsatile liver and Kussmaul's sign: venous pressure elevations</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-23abe77085e0962a"><span>Harrison Review</span> Initial management of high-SAAG, low-protein ascites with Na⁺ restriction and diuretics</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c6567a674151d4f4"><span>Harrison Review</span> Low-SAAG (&lt;1.1 g/dL) ascites identifying peritoneal carcinomatosis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c3476b24d5d1d8d2"><span>Harrison Review</span> Gum-chewing aerophagia increasing swallowed nitrogen gas</a></p>
 
