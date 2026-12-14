@@ -313,6 +313,29 @@ Universal ovarian failure causes rapid BMD loss during the **first 3 to 5 years*
 
 > Current practice (not the book): Image the spine at a historical height loss of **4 cm or more**, a lower threshold than 10 cm — UK National Osteoporosis Guideline Group (NOGG), 2022.
 
+Table 97-4 (p. 1533): sexual, psychological and physical signs that fit low testosterone, none of them specific.
+
+**Common nonspecific symptoms and signs of testosterone deficiency in older men**
+
+| Sexual | Psychological | Physical |
+|---|---|---|
+| ↓ Libido (sex drive) | ↓ Vitality, fatigue | ↓ Male hair |
+| ↓ Spontaneous erections | Depressed mood, irritability | ↓ Muscle mass and strength |
+| ↓ Sexual activity | ↓ Concentration, memory | ↓ Bone mineral density |
+| Erectile dysfunction (ED) | Sleep disturbance, hot flashes | ↓ Hemoglobin, anemia; ↑ Breast size |
+
+Table 97-6 (p. 1534): what testosterone treatment improves in the short term and what it can harm.
+
+**Short-term benefits and risks of testosterone treatment**
+
+| Benefits | Risks |
+|---|---|
+| ↑ Sexual function | Erythrocytosis |
+| ↑ Mood, ↓ depressed mood | ↑ Prostate biopsy (with excessive monitoring) |
+| ↑ Muscle mass and strength | Gynecomastia (uncommon) |
+| ↑ Bone mineral density | Formulation-related adverse effect |
+| ↑ Hemoglobin | Obstructive sleep apnea (rare) |
+
 <p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">UK National Osteoporosis Guideline Group (NOGG)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f4c9254576a742f22bfe7d34">Asked 1x · 2025</a></p>
 
@@ -523,6 +546,10 @@ Proximal tibia and humerus (approx.) | 30% | p. 1541
 | Testosterone PSA/digital rectal exam (DRE) | Skip routine PSA/DRE if ≥70 y or <10 y survival; if <70 y stop if PSA >4.0 ng/mL, rise >1.4 ng/mL/12 mo, or IPSS >19 | [p. 1536](?chapter=97#p1536) |
 | Menopause bone & height | Rapid bone mineral density (BMD) loss first 3–5 y; query women ≥65 y for height loss ≥10 cm (4 in) | [p. 1536](?chapter=97#p1536) |
 | Calcium fractions & ionized | 40% protein-bound, 15% anion, 45% free ionized; process ionized anaerobically ≤1 h | [p. 1536](?chapter=97#p1536) |
+
+Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormone (PTH) is high or low.
+
+![Table 97-9: PTH-dependent and PTH-independent causes of hypercalcemia in older patients (p. 1538)](hazzard8e_ch97_table97-9_p1538.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard pp. 1525–1542</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="?chapter=82#p1271">Ch. 82, p. 1271</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-474c586de9e8dcfbda4ad496,mcq-f4c9254576a742f22bfe7d34,mcq-755606bb446afd8eb85ee844,mcq-22e94436a9815853eed097a3,mcq-f37f1403dad31e7fe082843a,mcq-f7f1da57f641c281b8dd1d40,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49,mcq-d12eab8258f56c4efbb24244,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb,mcq-0f379d4cc1e8545a79a292fb">Asked 15x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>

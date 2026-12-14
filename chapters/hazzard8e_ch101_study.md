@@ -85,6 +85,23 @@ Subcutaneous **rheumatoid nodules** occur over pressure points in up to 40% of s
 | **Felty syndrome** | Chronic erosive RA, splenomegaly, neutropenia, lymphoproliferative cancer risk, splenic-sequestration thrombocytopenia |
 | Hematologic anemia | Mild normocytic anemia common; exclude methotrexate toxicity or nonsteroidal anti-inflammatory drug (NSAID) bleeding |
 
+Table 101-3 (p. 1611): the four functional classes in rheumatoid arthritis, by what the patient can still do.
+
+**Classes of global functional status in rheumatoid arthritis (American College of Rheumatology, 1991)**
+
+| Class | What the patient can do |
+|---|---|
+| Class I | Completely able to perform usual activities of daily living (self-care, vocational, and avocational) |
+| Class II | Able to perform usual self-care and vocational activities, but limited in avocational activities |
+| Class III | Able to perform usual self-care activities, but limited in vocational and avocational activities |
+| Class IV | Limited in ability to perform usual self-care, vocational, and avocational activities |
+
+**How to read Table 101-3**
+
+- **Class I** keeps self-care, work (vocational) and leisure (avocational) activities; **class II** loses leisure only.
+- **Class III** keeps self-care only; **class IV** is limited in self-care as well.
+- In an older patient another illness may be the cause of the limitation, so the class is harder to apply.
+
 <p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1613</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-3">Table 101-3</a>; <a href="?chapter=101#book-figure-101-1">Figure 101-1</a>; <a href="?chapter=101#book-figure-101-2">Figure 101-2</a>; <a href="?chapter=101#book-figure-101-3">Figure 101-3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd417a7bb5968ba747380bb0,mcq-345208681a53f5565b36e6b5">Asked 2x · 2024</a></p>
 
@@ -279,6 +296,26 @@ Overall cancer risk may be lower in LOL, except for non-Hodgkin lymphoma (NHL). 
 
 > Current practice (not the book): Give hydroxychloroquine 5 mg/kg actual body weight daily to all patients with lupus and keep maintenance glucocorticoids ≤5 mg/day or off. For active lupus nephritis, anchor on glucocorticoids with mycophenolate or low-dose intravenous cyclophosphamide, and consider adding belimumab or a calcineurin inhibitor — EULAR SLE recommendations (Fanouriakis et al.), 2024.
 
+Table 101-7 (p. 1620): the items of the 2019 lupus classification criteria, starting with the antinuclear antibody (ANA) titer needed for entry.
+
+**2019 EULAR/ACR classification criteria for systemic lupus erythematosus**
+
+| Item | Criterion |
+|---|---|
+| ANA (entry criterion) | ≥ 1:80 titer on HEp-2 cells or an equivalent positive test |
+| Fever | Temperature > 38.3°C |
+| Hematologic abnormalities | Hemolytic anemia, leukopenia/lymphopenia, or thrombocytopenia |
+| Neuropsychiatric illness | Seizures or psychosis |
+| Oral or nasal ulceration | Oral ulcers are often painless and occur in unusual parts of the oral cavity |
+| Cutaneous manifestations | Subacute/acute cutaneous or discoid lupus |
+| Serositis | Pleuritis, acute pericarditis, or peritonitis, pleural or pericardial effusion |
+| Arthritis | Nonerosive polyarthritis involving the small joints |
+| Renal disease | Proteinuria (> 0.5 g/d), lupus nephritis on biopsy according to ISN/RPS 2003 classification |
+| Immunologic abnormalities | Anti-dsDNA, anti-Sm, or antiphospholipid antibody |
+| Low complement | Low C3 and/or low C4 |
+
+_ANA, antinuclear antibody; dsDNA, double-stranded deoxyribonucleic acid; Sm, Smith (antigen). Data from Aringer M, Costenbader K, Daikh D, et al. 2019 European League Against Rheumatism/American College of Rheumatology Classification Criteria for Systemic Lupus Erythematosus. Arthritis Rheumatol. 2019;71(9):1400–1412._
+
 <p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 
@@ -338,6 +375,20 @@ Dry-mouth care uses humidification, smoking cessation, fluoride care, sugar-free
 | Lymphoma surveillance | Monitor for monoclonal IgM spike, then hypogammaglobulinemia and disappearing autoantibodies |
 
 Sjögren carries the highest lymphoma risk among autoimmune diseases, historically 44 times controls. Chronic B-cell stimulation with t(14;18) often drives extranodal marginal zone lymphoma. A monoclonal IgM spike followed by hypogammaglobulinemia and disappearing autoantibodies signals malignant transformation.
+
+Table 101-9 (p. 1623): what Sjögren syndrome does outside the glands, organ by organ.
+
+**Extraglandular manifestations of Sjögren syndrome**
+
+| Organ | Manifestations |
+|---|---|
+| Cutaneous | Xerosis (including dryness of nasal passage, skin, and vagina); Raynaud phenomenon; cutaneous vasculitis |
+| Pulmonary | Desiccation of the tracheobronchial tree; lymphocytic infiltration (alveolitis, interstitial pneumonitis, pseudolymphoma, lymphoma); pleuritis/pleural effusion; vasculitis; pulmonary hypertension |
+| Gastrointestinal | Dysphagia; atrophic gastritis; malabsorption; pancreatic dysfunction and pancreatitis; hepatomegaly and hepatitis; primary biliary cirrhosis |
+| Renal | Interstitial nephritis; glomerulonephritis; distal renal tubular acidosis; kidney stones |
+| Hematologic | Anemia; cryoglobulinemia |
+| Neuromuscular | Sensory and trigeminal neuralgia; vasculitis; mononeuritis multiplex; neuropsychiatric disorders; seizures; encephalopathy; myelitis; aseptic meningitis; dementia; myopathy and myositis |
+| Endocrine | Autoimmune thyroid disease |
 
 <p class="section-sources">Sources: <a href="?chapter=101#p1622">Hazzard pp. 1622–1624</a>, <a href="?chapter=101#p1626">p. 1626</a>; <a href="?chapter=101#book-table-101-9">Table 101-9</a>; ACR/EULAR Sjögren criteria 2017; BSR Sjögren guideline 2025 (renal tubular acidosis, negative anti-TNF trials)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dc6cb801b618efb366d202a9">Asked 1x · 2026</a></p>

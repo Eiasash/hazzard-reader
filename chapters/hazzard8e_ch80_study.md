@@ -24,6 +24,10 @@ Evaluating an older adult's lungs requires weighing childhood development, cumul
 - Keeping vaccinations current
 - Providing supplemental oxygen when hypoxic
 
+Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an accelerated decline, and when each crosses the threshold for symptoms.
+
+![Figure 80-1: Lung function over time with the threshold for symptoms (p. 1230)](hazzard8e_ch80_figure-80-1_p1230.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229–1230</a>; <a href="?chapter=81#p1237">Chapter 81, p. 1237</a>; Harrison 22e, p. 2253</p>
 
 ## Cellular aging: senescence, immune defense, cilia and extracellular matrix
@@ -149,6 +153,10 @@ no: Tailor supportive care, give oxygen if hypoxic (p. 1229), manage flares, and
 > Current practice (not the book): Guidelines advise against antacids or antireflux surgery in IPF. They suggest nintedanib for progressive pulmonary fibrosis (fibrotic ILD other than IPF) after standard management fails. Progression means at least two of three within 1 year: worse symptoms, imaging progression, or an absolute drop of ≥ 5% predicted in FVC or ≥ 10% in DLCO — ATS/ERS/JRS/ALAT guideline, 2022.
 
 > Current practice (not the book): Nerandomilast 18 mg twice daily slowed 52-week FVC loss (−114.7 vs −183.5 mL). Diarrhea rose (41.3% vs 16.0%), without cutting exacerbation, hospitalization, or death (~15 months; composite hazard ratio 0.99; death hazard ratio 0.66, not significant) — FIBRONEER-IPF, 2025 and 2026.
+
+Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with subpleural honeycombing, traction bronchiectasis and worse disease in the lower lungs.
+
+![Figure 80-2: Idiopathic pulmonary fibrosis on CT scan (p. 1232)](hazzard8e_ch80_figure-80-2_p1232.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1231–1232</a>; Harrison 22e, pp. 2262–2263</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-91b98ca785a73e91ef64d8b4">Asked 3x · 2026, 2025, 2021</a></p>

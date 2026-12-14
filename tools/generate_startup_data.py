@@ -53,6 +53,8 @@ def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
             body_md,
             flags=re.I,
         ).strip()
+        # Printed tables and figures stay on the chapter's own Revision page: drop each lead-in line with its pictures.
+        body_md = re.sub(r"^(?:(?:Table|Figure) \d[^\n]*\n+)?(?:!\[[^\n]*\]\([^\n)]*\)(?:\n+|\Z))+", "", body_md, flags=re.M).strip()
         if body_md:
             title = "Israeli law" if ch_num == "law" else titles.get(ch_num, f"Chapter {ch_num}")
             cram_rows.append({"id": ch_num, "title": title, "md": body_md})

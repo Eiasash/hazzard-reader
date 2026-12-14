@@ -10,6 +10,10 @@ Parkinsonism comprises six motor features — **bradykinesia (central)**, rest t
 
 Over **90% of PD is sporadic**. Suggested risk factors include aging, **manganese** and other heavy metals, pesticides (paraquat, rotenone), MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), industrial solvents, rural well water, and **head trauma** (cumulative concussion/boxing; Chapter 64), whereas cigarette smoking, caffeinated coffee, higher uric acid, and endogenous estrogen exposure show inverse associations. Monogenic PD (<10%) includes autosomal dominant *SNCA* (α-synuclein) and *LRRK2* (common in Ashkenazi Jews and North Africans), recessive young-onset *PRKN*/*PINK1*/*DJ-1*, and the strong susceptibility gene ***GBA1*** (frequent in Ashkenazi Jews; higher dementia risk). Motor progression slows slightly in tremor-dominant disease; dementia raises mortality, the life-expectancy gap versus age-matched peers is largest in early-onset disease, and neurologist follow-up is linked to lower mortality.
 
+Table 61-1 (p. 936): the causes of parkinsonism sorted into primary, secondary, parkinsonism-plus and other degenerative disorders.
+
+![Table 61-1: Classification of the parkinsonian states (p. 936)](hazzard8e_ch61_table61-1_p936.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–938</a> (<a href="?chapter=61#book-table-61-2">Table 61-2</a>), <a href="?chapter=64#p999">Chapter 64 p. 999</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a">Asked 2x · 2024</a></p>
 
@@ -41,6 +45,54 @@ Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **les
   - **CBS:** markedly asymmetric rigidity/dystonia, **alien limb**, cortical sensory loss, apraxia, myoclonus.
 - **DLB vs PDD (1-year rule):** dementia before or **≤1 year** after motor onset = **DLB** (fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism, extreme neuroleptic sensitivity); dementia **>1 year** after established PD = **PDD** (~50% by 10 years).
 
+Table 61-3 (p. 940): findings that argue against Parkinson disease, each with the diagnosis it points to.
+
+**Criteria to exclude Parkinson disease in favor of another cause of parkinsonism**
+
+| Finding | Likely diagnosis |
+|---|---|
+| History of: encephalitis | Postencephalitic |
+| History of: exposure to carbon monoxide, manganese, or other toxins | Toxin induced |
+| History of: recent exposure to neuroleptic medications or metoclopramide | Drug induced |
+| Onset of parkinsonian symptoms following: head trauma | Posttraumatic |
+| Onset of parkinsonian symptoms following: stroke | Vascular |
+| Presence on examination of: cerebellar ataxia | MSA, primary ataxic disorders |
+| Presence on examination of: loss of downward ocular movements | PSP |
+| Presence on examination of: pronounced postural hypotension not because of concurrent medication | MSA |
+| Presence on examination of: pronounced unilateral rigidity with or without dystonia, apraxia, cortical sensory loss, alien limb | CBS |
+| Presence on examination of: myoclonus | CBS, MSA |
+| Presence on examination of: falling or freezing of gait early in the course of the disease | PSP |
+| Presence on examination of: autonomic dysfunction not because of medications | MSA |
+| Presence on examination of: excessive drooling of saliva | MSA |
+| Presence on examination of: early dementia or hallucinations from medications | DLB |
+| Presence on examination of: dystonia induced with low-dose levodopa | MSA |
+| Neuroimaging (MRI or CT scan) revealing: lacunar infarcts | Vascular parkinsonism |
+| Neuroimaging (MRI or CT scan) revealing: capacious cerebral ventricles | Normal pressure hydrocephalus |
+| Neuroimaging (MRI or CT scan) revealing: cerebellar atrophy | MSA, primary ataxic disorders |
+| Neuroimaging (MRI or CT scan) revealing: atrophy of the midbrain or other parts of the brain stem | PSP, MSA |
+| Effect of medication: poor response to levodopa | PSP, MSA, CBS, vascular, NPH |
+| Effect of medication: no dyskinesias despite high-dose levodopa | Same as above |
+
+**How to read Table 61-3**
+
+- **Left column** is the finding in the history, examination, scan or drug response; **right column** is the diagnosis to think of instead.
+- **CBS** corticobasal syndrome, **DLB** dementia with Lewy bodies, **MSA** multiple system atrophy, **NPH** normal pressure hydrocephalus, **PSP** progressive supranuclear palsy.
+
+Table 61-4 (p. 941): side-by-side features for and against Parkinson disease and its four atypical look-alikes.
+
+![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
+
+*[sic — Table 61-4 lists REM sleep behavior disorder among the DLB criteria “supportive of the diagnosis”; the book's own text (p. 942) lists it as one of the four core features of the 2017 DLB criteria (McKeith 2017, Table 1: REM sleep behavior disorder “may precede cognitive decline” and is a core clinical feature).]*
+
+**How to read Table 61-4**
+
+- **Plus and minus signs** show how strongly a feature is tied to that disorder; more plus signs mean a stronger link.
+- **Not a checklist:** a diagnosis does not need every inclusion feature, and one exclusion feature does not rule it out.
+
+Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B).
+
+![Figure 61-1: Dopamine transporter SPECT scans, normal in essential tremor (A) and abnormal in primary parkinsonism (B) (p. 942)](hazzard8e_ch61_figure61-1.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a> (<a href="?chapter=61#book-table-61-1">Table 61-1</a>), <a href="?chapter=61#p939">pp. 939–943</a> (<a href="?chapter=61#book-table-61-3">Tables 61-3</a> and <a href="?chapter=61#book-table-61-4">61-4</a>, <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>); Harrison 22e, p. 3509 (essential tremor drugs).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-592ed9671a2804086a3079b9,mcq-639704ca0a2e07b231f57fca,mcq-a107f1d68006598cfe6fe356,mcq-13fabc9f0d6f8fd34d20852e,mcq-c1a3dda929d99ddfdddc6b5c">Asked 8x · 2026, 2025, 2024, 2023, 2021</a></p>
 
@@ -61,6 +113,10 @@ Classic PD begins with **asymmetric rest tremor** (4–6 Hz, pill-rolling, **les
 
 **Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS). **Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable.
 
+Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental changes that develop in Parkinson disease.
+
+![Table 61-6: Pattern of development of response fluctuations, dyskinesias, and other complications (p. 945)](hazzard8e_ch61_table61-6_p945.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); Sinemet (carbidopa-levodopa) label, 2026; Ham's 8e, ch. 53.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-7c399ddd1ed048f9ccb52dbf,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-16cdb9d2de9f736383dda397,mcq-991b3e62e78d2629cd03bad6,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-5fc8a91de7d78511b9bbba72">Asked 9x · 2026, 2025, 2024, 2022, 2021</a></p>
 
@@ -72,6 +128,14 @@ Nonmotor symptoms — hyposmia, constipation, RBD, depression, anxiety, apathy, 
 - **Depression & anxiety:** common intrinsic PD features (NOT a dopaminergic side effect — **lowering dopamine does NOT treat PD depression**); treat with selective serotonin reuptake inhibitors (SSRIs, e.g., sertraline, citalopram/escitalopram), serotonin-norepinephrine reuptake inhibitors (SNRIs), bupropion, nortriptyline, or cognitive behavioral therapy.
 - **RBD (dream enactment):** secure bedroom safety first, remove exacerbating antidepressants if feasible, and treat severe episodes with **melatonin** (less effective, may be tried first) or **clonazepam 0.5–2 mg at bedtime** (the mainstay; caution falls and cognition).
 - **Cognition & autonomic care:** **rivastigmine** (or donepezil) for PDD/DLB; fluids/salt, compression stockings, head-up tilt, **midodrine**, **fludrocortisone**, or droxidopa for orthostatic hypotension; polyethylene glycol (macrogol) for constipation; sublingual atropine drops or botulinum toxin for sialorrhea.
+
+Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
+
+![Table 61-7: Nondopaminergic agents (p. 947)](hazzard8e_ch61_table61-7_p947.webp)
+
+> **Note — table against text.** The table lists antimuscarinics (trihexyphenidyl, benztropine) for tremor without restriction. The text (p. 947) says antimuscarinics should be avoided in patients older than 70 years (cognitive impairment, hallucinations) and links them to freezing of gait.
+
+> **Note — table against text.** The psychosis row lists clozapine and quetiapine only. The text (p. 946) adds pimavanserin (17 mg 1–2 times daily) and says that, unlike quetiapine, it has prospective clinical trial data supporting its efficacy for psychosis in PD.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>
@@ -159,6 +223,10 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 | Psychosis & clozapine | Start quetiapine 25 mg at bedtime (after dose cut); clozapine ~1%–2% agranulocytosis (weekly blood counts) | [p. 946](?chapter=61#p946) · 2021 |
 | Nigral loss & sporadic PD | >60%–80% loss of posterior putamen dopaminergic terminals at motor onset; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938) |
 | Wearing-off & dyskinesia drugs | Entacapone 200 mg/dose; amantadine 100–200 mg twice daily (300–400 mg/d antidyskinetic); REM sleep behavior disorder: clonazepam 0.5–2 mg at bedtime or melatonin | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946), [p. 947](?chapter=61#p947) |
+
+Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
+
+![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

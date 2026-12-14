@@ -10,6 +10,10 @@ Up to **98%** of people with dementia develop NPS across the disease course; **m
 
 Circuit disruption (frontal-subcortical, limbic, cholinergic, monoaminergic) lowers stress tolerance so physical discomfort (pain, constipation), unmet needs, medical illness, over- or understimulation, or unrealistic caregiver expectations precipitate NPS. NPS are associated with higher mortality, faster progression to severe dementia, worse quality of life, and caregiver burden; difficult behaviors and psychosis are among the strongest drivers of nursing-home placement.
 
+Table 60-1 (p. 921): the 12 neuropsychiatric symptom domains with examples of each.
+
+![Table 60-1: Neuropsychiatric symptoms (p. 921)](hazzard8e_ch60_table60-1_p921.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#book-table-60-1">Table 60-1</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
 
@@ -20,6 +24,10 @@ Gather an informant history (exact trigger, time of day, context, safety risk), 
 - **Delirium first:** Exclude delirium (acute onset over hours to days, fluctuating inattention) with any acute change in cognition before labeling BPSD. Short-term, low-dose antipsychotics can be considered for significant agitation in delirium only when non-drug measures have failed and the agitation is dangerous (starting doses, every 6 hours as needed): **haloperidol 0.25–0.5 mg oral or intravenous**, **quetiapine 12.5–25 mg oral**, **olanzapine 2.5 mg oral** (1.25–2.5 mg intramuscular), or **risperidone 0.25–0.5 mg oral only** (no intravenous form).
 - **Depression & anxiety:** depression affects **up to 50%** over the course of dementia and often presents as agitation, irritability or anxiety; the Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help, and new anxiety is usually part of the dementia.
 - **Psychosis:** **20%–30%** in Alzheimer disease (AD; paranoid/theft delusions) vs **>50%** in **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)** (well-formed visual hallucinations + fluctuations + falls → try a cholinesterase inhibitor such as **donepezil**, avoid dopamine blockers).
+
+Table 60-3 (p. 922): drugs with anticholinergic activity that raise the risk of delirium.
+
+![Table 60-3: Medications with anticholinergic activity, which have increased risk of causing delirium (p. 922)](hazzard8e_ch60_table60-3_p922.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-9fd00abfaa6396324e34c1d1,mcq-57825e4b2e4819d0b41d9393">Asked 3x · 2025, 2024</a></p>
@@ -33,6 +41,29 @@ Nonpharmacologic care is **first-line** for almost all BPSD via **DICE**: **Desc
 **Three early psychotropic exceptions** (start drugs alongside non-drug care): (1) **clear-cut major depression**, (2) **psychosis causing harm or with significant potential for harm**, and (3) **aggression causing harm or risk of harm** to self or others. Outside these exceptions and emergencies where safety is compromised, psychotropics come only after non-drug efforts have been tried.
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
+
+Table 60-5 (p. 925): supportive care for a patient with dementia, from safety and driving to end-of-life wishes.
+
+**Supportive care for the patient with dementia**
+
+| # | Supportive care |
+|---|---|
+| 1 | Carefully evaluate the patient’s dementia-related needs. |
+| 2 | Provide education about the diagnosis and trajectory of dementia to the patient (if appropriate) and caregiver. |
+| 3 | Manage medical comorbidities: Encourage routine follow-up with primary care, dental, vision, and hearing specialists. Assist with medical decision making. |
+| 4 | Address safety needs, particularly regarding falls, wandering, driving, ability to live alone, environmental hazards (eg, access to weapons, removing items patients may stumble upon), and medication management. Consider obtaining a home safety evaluation and driving evaluation. Encourage the use of monitoring devices. |
+| 5 | Provide comfort and emotional support. |
+| 6 | Provide meaningful activities, stimulation, and socialization. This may be achieved through adult day care, senior centers, and in-home activities. |
+| 7 | Maintain and document wishes for end-of-life care and distribution of finances after death. These should be addressed while individuals still have decision-making capacity. |
+| 8 | Provide quality nursing care in advanced stages. |
+
+Table 60-4 (p. 924): what belongs to each step of DICE (Describe, Investigate, Create, Evaluate).
+
+![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach (p. 924)](hazzard8e_ch60_table60-4.webp)
+
+Table 60-6 (p. 926): what to do for each behavior, from wandering and night waking to delusions and apathy.
+
+![Table 60-6: General behavioral strategies for common neuropsychiatric symptoms (p. 926)](hazzard8e_ch60_table60-6.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=60#p924">Hazzard pp. 924–927</a>; <a href="?chapter=60#book-table-60-4">Table 60-4</a>; <a href="?chapter=60#book-table-60-5">Table 60-5</a>; <a href="?chapter=60#book-table-60-6">Table 60-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9fd9a6436651576bca84dab2,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-c0cc138e1a6ccfd5eaa9fa9d">Asked 4x · 2025, 2024, 2023, 2022</a></p>
@@ -55,6 +86,30 @@ Start low, go slow, target one measurable symptom, and document shared decision-
 
 In **DLB or Parkinson disease psychosis**, avoid haloperidol, risperidone, and olanzapine — use **quetiapine**, **pimavanserin 34 mg/d**, or **clozapine 6.25–75 mg/d** (weekly blood counts for the first 6 months for agranulocytosis).
 
+Table 60-7 (p. 927): rules for starting a psychotropic drug for neuropsychiatric symptoms.
+
+**General guidelines for starting psychotropic medications for neuropsychiatric symptoms**
+
+| # | Guideline |
+|---|---|
+| 1 | Explore potential contributing factors for neuropsychiatric symptoms. Consider the need for a medical work-up. |
+| 2 | Define specific targets for intervention |
+| 3 | Implement nonpharmacologic interventions concomitantly |
+| 4 | Be mindful that isolated neuropsychiatric disturbances are unlikely to respond to medications |
+| 5 | Use medications sparingly, starting at a low dose, monitoring for adverse effects (particularly delirium, sedation, orthostasis, falls), and using the lowest effective dose |
+| 6 | Change one medication at a time to allow for a clearer picture of how it affects target symptoms and to minimize adverse effects |
+| 7 | Be aware of potential drug–drug interactions |
+| 8 | Consider timing doses around difficult behaviors (eg, administering a dose half an hour prior to morning care) |
+| 9 | Psychotropic use (particularly antipsychotics) should be time-limited, as symptoms may resolve |
+| 10 | Obtain informed consent prior to starting medications. Routinely review the risk–benefit ratio of treatment with patients and caregivers |
+| 11 | Have a plan in place to manage after-hours crisis |
+
+Table 60-8 (p. 928): antipsychotic formulations, daily doses and full side-effect lists in dementia.
+
+![Table 60-8: Select antipsychotic dosages and side effects (p. 928)](hazzard8e_ch60_table60-8_p928.webp)
+
+> *[sic — the book's own Table 60-8 (p. 928) gives every other dose in this "recommended daily dose" column in mg, and its text (p. 923) doses haloperidol in mg: read haloperidol 0.5–5 mg/day]*
+
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-4ea0e38022bf9d5645f8e014,mcq-663fcbfa80f7875e874f04c2,mcq-87f221efa3f09f65bf3d1d7a,mcq-96e73d093ad671f5ad7ae40e">Asked 6x · 2026, 2024, 2022, 2021, 2020</a></p>
 
@@ -65,6 +120,12 @@ In **DLB or Parkinson disease psychosis**, avoid haloperidol, risperidone, and o
 - **Mood stabilizers:** **Valproate is ineffective** for dementia agitation and causes sedation, ataxia and thrombocytopenia; carbamazepine has severe drug interactions. **Lithium** has a narrow geriatric window — **thiazides, loop diuretics, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, angiotensin receptor–neprilysin inhibitors, and nonsteroidal anti-inflammatory drugs** precipitate **lithium toxicity**.
 - **Cognitive enhancers & apathy:** Cholinesterase inhibitors (donepezil, galantamine) and memantine modestly reduce emergence of NPS (the combination more than either alone), so they suit chronic NPS but are not first-line for acute moderate-to-severe NPS; **methylphenidate** reduced **apathy** in AD in 6- and 12-week trials (modafinil did not; avoid stimulants with schizophrenia, bipolar disorder or impulse-control disorders).
 - **Benzodiazepines & sleep:** Used in **8.5%–20%** of patients with AD despite falls, fractures, delirium, and cognitive decline — **deprescribe first**. If truly unavoidable (emergency with severe agitation and risk of harm, or failure of other drugs), use sparingly and prefer short-acting glucuronidated agents (**lorazepam, oxazepam, temazepam**). For insomnia, use **cognitive behavioral therapy for insomnia (CBT-I) and sleep hygiene first** (melatonin up to 10 mg may have little or no effect on sleep in dementia); avoid Z-drugs and antihistamines; avoid **central nervous system (CNS) polypharmacy (≥3 CNS-active drugs)**.
+
+Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antidepressant in older adults.
+
+![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
+
+> *[sic — Table 60-9's bupropion row (mild anticholinergic effects, hypotension, high sedation, serotonin syndrome, increased appetite) is contradicted by Harrison's textbook, p. 3666 ("no anticholinergic, sedating, or orthostatic side effects") and by the US label, which lists insomnia, agitation, anxiety, anorexia and dry mouth among the common reactions and warns of raised blood pressure and dose-related seizures. Use formulation-specific dosing and labeling.]* [Bupropion prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004d8121-59d4-46c4-acb8-b2dd097bf556).
 
 <p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -83,6 +144,14 @@ In **DLB or Parkinson disease psychosis**, avoid haloperidol, risperidone, and o
 | 3 early drug exceptions | Clear-cut major depression, or psychosis/aggression causing or risking harm; otherwise non-drug first | [p. 925](?chapter=60#p925) · 2026, 2023 |
 | Antipsychotic rules & doses | Taper/stop if no significant gain at 4 wk (assess ≥monthly on taper, ≥4 mo after stopping); boxed mortality warning (haloperidol > atypicals); risperidone 0.25–1, olanzapine 2.5–10, aripiprazole 5–10, quetiapine 12.5–150, haloperidol 0.5–5, clozapine 6.25–75, pimavanserin 34 mg/d | [p. 927](?chapter=60#p927), [p. 928](?chapter=60#p928) · 2026–2021 |
 | Antidepressants (start–max, >60 y) & benzodiazepines | Citalopram ≤20 mg/d (corrected QT prolongation >20 mg); sertraline 25–200; escitalopram 5–10; paroxetine 10–40 (avoid); bupropion XL 150–450 (avoid with seizures); mirtazapine 7.5 to 30–45 mg/d; benzodiazepines used in 8.5%–20% of AD | [p. 929](?chapter=60#p929), [p. 930](?chapter=60#p930), [p. 931](?chapter=60#p931) · 2026–2022 |
+
+Table 60-4 (p. 924): the steps of DICE (Describe, Investigate, Create, Evaluate).
+
+![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach (p. 924)](hazzard8e_ch60_table60-4.webp)
+
+Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antidepressant in older adults; ignore its bupropion side effects, since bupropion is not sedating or anticholinergic.
+
+![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p922">pp. 922–925</a>, <a href="?chapter=60#p927">pp. 927–932</a>, <a href="?chapter=60#book-table-60-3">Table 60-3</a>, <a href="?chapter=60#book-table-60-4">Table 60-4</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-2da4c054f7061a52e843c385,mcq-b6e0367710cf1836980a73db,mcq-9fd9a6436651576bca84dab2,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-eb1d5bba9a6717079d54d5d1,mcq-63bf3798074f1dec36283b45,mcq-9fd00abfaa6396324e34c1d1,mcq-482e5db0580ad7a0c6dcd21c,mcq-4ea0e38022bf9d5645f8e014,mcq-57825e4b2e4819d0b41d9393,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-663fcbfa80f7875e874f04c2,mcq-c0cc138e1a6ccfd5eaa9fa9d,mcq-87f221efa3f09f65bf3d1d7a,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc,mcq-96e73d093ad671f5ad7ae40e">Asked 24x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

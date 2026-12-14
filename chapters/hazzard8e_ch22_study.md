@@ -202,6 +202,10 @@ no: Evaluate as a new condition using the minimum effective dose if drug therapy
 Repeat comprehensive medication review at follow-up and health transitions (p. 313)
 ```
 
+Figure 22-1 (p. 305): how a drug side effect read as a new condition leads to another drug, an over-the-counter product or a medical device.
+
+![Figure 22-1: The prescribing cascade (p. 305)](hazzard8e_ch22_figure-22-1_p305.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=22#p304">Hazzard pp. 304–306</a> (Table 22-2, Figures 22-1 &amp; 22-2)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6e143cb30a2a136307230c2d,mcq-95f642a729895dc17239d748,mcq-9ede49a4be37835024268ced">Asked 3x · 2023, 2022</a></p>
 

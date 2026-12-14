@@ -199,6 +199,12 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 - Fatigue
 - Depression and social isolation
 
+Figure 107-3 (p. 1726): photograph of a zoster rash with vesicles and crusting in one band of skin.
+
+![Figure 107-3: Herpes zoster rash with lesions at different stages (p. 1726)](hazzard8e_ch107_figure-107-3_p1726.webp)
+
+> **[sic]** The skin-lesion term in this caption is papules. The page prints “populates”.
+
 <p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726</a>; Harrison 22e, p. 1506</p>
 
 ## Complications outside the skin

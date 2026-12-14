@@ -129,6 +129,12 @@ Serum CK is normal in about 20% and at or below 12 times the upper limit of norm
 
 Standard immunosuppression does not halt progression, accelerates type II fiber atrophy, and may worsen walking decline. Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap. **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing. Dysphagia therapy includes IVIG, esophageal dilation, botulinum toxin, or cricopharyngeal myotomy.
 
+Table 100-2 (p. 1592): frequency and clinical picture for every myositis autoantibody, including the full antisynthetase group.
+
+![Table 100-2: Associations of myositis-specific autoantibodies in inflammatory myopathies (p. 1592)](hazzard8e_ch100_table-100-2_p1592.webp)
+
+*Note: The Table 100-2 footnote prints "CADM, cancer-associated dermatomyositis" [sic — clinically amyopathic dermatomyositis, as defined on p. 1593; CAM denotes cancer-associated myositis].*
+
 <p class="section-sources">Sources: <a href="?chapter=100#p1589">Hazzard p. 1589</a>, <a href="?chapter=100#p1592">p. 1592–1596</a></p>
 
 ## Endocrine, metabolic, and infiltrative myopathies
@@ -353,6 +359,10 @@ Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm) ideally within 1 
 > Current practice (not the book): The 2025 EULAR guidelines advise referral within 24 hours and immediate glucocorticoids. Selected GCA receives tocilizumab or upadacitinib 15 mg/day; interleukin-6 blockade normalizes CRP and ESR, masking flares.
 
 > Current practice (not the book): Hazzard notes that low-dose aspirin reduced cranial ischemic events. However, the 2021 ACR/Vasculitis Foundation guideline conditionally recommends aspirin only for critical or flow-limiting vertebral or carotid stenosis.
+
+Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lowers the likelihood of giant cell arteritis.
+
+![Table 100-4: Likelihood ratios for single symptoms and in combination for giant cell arteritis (p. 1604)](hazzard8e_ch100_table-100-4_p1604.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard p. 1603–1606</a></p>
 

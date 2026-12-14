@@ -169,6 +169,10 @@ Significant **orthostatic hypotension** is uncommon in healthy aging and warrant
 
 > Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion is best established for young exertional heatstroke — Harrison 22e, p. 3775, 2025.
 
+Table 39-6 (p. 585): diseases, drugs and situations that predispose an older adult to orthostatic hypotension.
+
+![Table 39-6: Risk factors for orthostatic hypotension (p. 585)](hazzard8e_ch39_table-39-6_p585.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581, 584–585</a> (Tables 39-5, 39-6).</p>
 
 ## Low sodium: measure tonicity, then assess the kidney's response
