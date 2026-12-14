@@ -306622,12 +306622,12 @@
     "id": "pq-48c15466195b8e11",
     "sourceIndex": 5331,
     "kind": "practice",
-    "q": "A 79-year-old man with treated prostate cancer and polymyalgia rheumatica on prednisone has new low back pain that is worst lying down at night. He has had two episodes of urinary incontinence, and weakness of the left leg began today. Which set is the most complete list of his red flags for a serious cause?",
+    "q": "A 79-year-old man with obesity, treated prostate cancer and polymyalgia rheumatica on prednisone has new low back pain that is worst lying down at night, with morning stiffness. He has had two episodes of urinary incontinence, and weakness of the left leg began today. The muscles beside his lower spine are tender. Which set consists entirely of red flags for a serious cause of his back pain?",
     "o": [
-      "His age and cancer history",
-      "His urinary incontinence and leg weakness",
-      "His age and leg weakness",
-      "Age, cancer, incontinence and leg weakness"
+      "His age, cancer history, muscle tenderness and night pain",
+      "His morning stiffness, incontinence, night pain and prednisone use",
+      "His prednisone use, obesity, cancer history and new leg weakness",
+      "His age, cancer history, incontinence and new leg weakness"
     ],
     "c": 3,
     "accepted": [
@@ -306637,7 +306637,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**Red flags for a serious cause of back pain include age above 50, a history of cancer, urinary incontinence and rapidly progressive neurologic symptoms, and he has all four.** Night pain and immune suppression are also on the list, and red flags like these warrant imaging.\n\n**A. His age and cancer history.** Both raise concern for a tumor in the spine. This set leaves out the incontinence and new weakness, the findings that suggest cauda equina syndrome and risk permanent deficit if treatment is late.\n**B. His urinary incontinence and leg weakness.** Together they suggest cauda equina syndrome, which needs a rectal examination, a check of perianal sensation and urgent imaging. Age and past cancer are missing, and they point to tumor as a likely cause.\n**C. His age and leg weakness.** Age above 50 raises the chance of tumor, fracture or aortic aneurysm, and the weakness is a red flag too. This set misses both the cancer history and the incontinence.\n**D. Age, cancer, incontinence and leg weakness.** This set covers both dangers at once: tumor, from his age and prostate cancer, and cauda equina compression, from the incontinence and the weakness that began today.\n\nTrap: Urinary incontinence with leg weakness tempts as the full list because it is the emergency, but age above 50 and a past cancer are red flags too, and they point to tumor as the likely cause.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 122, 126, Table 18-4.",
+    "explanation": "**Red flags for a serious cause of back pain include age above 50, a history of cancer, urinary incontinence and rapidly progressive neurologic symptoms; he has these four, as well as night pain and glucocorticoid use.** Glucocorticoids suppress immunity and so raise concern for infection. Red flags like these warrant imaging.\n\n**A. His age, cancer history, muscle tenderness and night pain.** Age above 50, past cancer and night pain all raise concern for tumor. Tenderness beside the spine is not a red flag: it can come from muscle spasm or facet joint pain.\n**B. His morning stiffness, incontinence, night pain and prednisone use.** Incontinence points to cauda equina syndrome, and night pain and prednisone use raise concern for infection. Morning stiffness is not a red flag, because it can come from ordinary facet joint arthritis.\n**C. His prednisone use, obesity, cancer history and new leg weakness.** Prednisone use, past cancer and the new weakness are red flags. Obesity is a risk factor for chronic low back pain, not a sign of a dangerous cause.\n**D. His age, cancer history, incontinence and new leg weakness.** Age and past cancer raise concern for tumor, and incontinence with weakness that began today points to cauda equina syndrome. He needs a rectal examination, a check of perianal sensation and urgent imaging, because the deficit can become permanent.\n\nTrap: The set with morning stiffness tempts because its other three items are true warnings and stiffness sounds like inflammatory disease, but stiffness on rising is also a feature of facet joint arthritis and is not a red flag.\n\nReference · Harrison 22e, Ch. 18, pp. 118–120, 122, 126, Table 18-4; Ch. 75, p. 512, Table 75-1.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -306655,34 +306655,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His age and cancer history.** Both raise concern for a tumor in the spine. This set leaves out the incontinence and new weakness, the findings that suggest cauda equina syndrome and risk permanent deficit if treatment is late."
+          "body": ". His age, cancer history, muscle tenderness and night pain.** Age above 50, past cancer and night pain all raise concern for tumor. Tenderness beside the spine is not a red flag: it can come from muscle spasm or facet joint pain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His urinary incontinence and leg weakness.** Together they suggest cauda equina syndrome, which needs a rectal examination, a check of perianal sensation and urgent imaging. Age and past cancer are missing, and they point to tumor as a likely cause."
+          "body": ". His morning stiffness, incontinence, night pain and prednisone use.** Incontinence points to cauda equina syndrome, and night pain and prednisone use raise concern for infection. Morning stiffness is not a red flag, because it can come from ordinary facet joint arthritis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His age and leg weakness.** Age above 50 raises the chance of tumor, fracture or aortic aneurysm, and the weakness is a red flag too. This set misses both the cancer history and the incontinence."
+          "body": ". His prednisone use, obesity, cancer history and new leg weakness.** Prednisone use, past cancer and the new weakness are red flags. Obesity is a risk factor for chronic low back pain, not a sign of a dangerous cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Age, cancer, incontinence and leg weakness.** This set covers both dangers at once: tumor, from his age and prostate cancer, and cauda equina compression, from the incontinence and the weakness that began today."
+          "body": ". His age, cancer history, incontinence and new leg weakness.** Age and past cancer raise concern for tumor, and incontinence with weakness that began today points to cauda equina syndrome. He needs a rectal examination, a check of perianal sensation and urgent imaging, because the deficit can become permanent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Red flags for a serious cause of back pain include age above 50, a history of cancer, urinary incontinence and rapidly progressive neurologic symptoms, and he has all four.** Night pain and immune suppression are also on the list, and red flags like these warrant imaging.\n"
+        "text": "**Red flags for a serious cause of back pain include age above 50, a history of cancer, urinary incontinence and rapidly progressive neurologic symptoms; he has these four, as well as night pain and glucocorticoid use.** Glucocorticoids suppress immunity and so raise concern for infection. Red flags like these warrant imaging.\n"
       },
       {
         "options": [
@@ -306705,16 +306705,16 @@
         ]
       },
       {
-        "text": "\nTrap: Urinary incontinence with leg weakness tempts as the full list because it is the emergency, but age above 50 and a past cancer are red flags too, and they point to tumor as the likely cause.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 122, 126, Table 18-4."
+        "text": "\nTrap: The set with morning stiffness tempts because its other three items are true warnings and stiffness sounds like inflammatory disease, but stiffness on rising is also a feature of facet joint arthritis and is not a red flag.\n\nReference · Harrison 22e, Ch. 18, pp. 118–120, 122, 126, Table 18-4; Ch. 75, p. 512, Table 75-1."
       }
     ],
     "sourceChecked": {
       "release": "v763",
       "route": "harrison-standard",
       "source": "Harrison 22e, Ch. 18",
-      "locator": "pp. 120, 122, 126, Table 18-4",
+      "locator": "pp. 118–120, 122, 126, Table 18-4; Ch. 75, p. 512, Table 75-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:35:22+00:00"
+      "changedAt": "2026-12-14T11:02:48+00:00"
     },
     "content_changed": true
   },
@@ -308471,7 +308471,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**Pain down the back of the thigh that is reproduced by straight-leg raising points to the lowest lumbar and first sacral roots, L5 and S1.** The test is about 80% sensitive there and much less so for roots above L4.\n\n**A. Second lumbar (L2).** Compression of this root causes pain in the anterior thigh, brought out by the femoral stretch test with the patient prone. His pain is posterior and comes with leg raising.\n**B. Third lumbar (L3).** This is also a mid-lumbar root, tested by femoral stretch rather than straight-leg raising. Its pain is felt in the front of the thigh.\n**C. Fourth lumbar (L4).** Femoral stretch is the test for this root too, and the patellar reflex is its main marker. His reflexes are normal, and straight-leg raising loses sensitivity for the higher roots.\n**D. Fifth lumbar (L5).** Straight-leg raising at 30° stretches the lowest roots and reproduced his pain exactly. L5 and S1 are the roots most often affected by a herniated disk.\n\nTrap: The fourth lumbar root tempts because disk and canal disease at that level is common, but posterior thigh pain on straight-leg raising localizes lower, while mid-lumbar roots hurt in front on femoral stretch.\n\nReference · Harrison 22e, Ch. 18, pp. 120–121, Table 18-2.",
+    "explanation": "**Pain down the back of the thigh that is reproduced by straight-leg raising points to the lowest lumbar and first sacral roots, L5 and S1.** The test is about 80% sensitive there and much less so for roots above L4.\n\n**A. Second lumbar (L2).** Compression of this root causes pain in the anterior thigh, brought out by the femoral stretch test with the patient prone. His pain is posterior and comes with leg raising.\n**B. Third lumbar (L3).** This is also a mid-lumbar root, tested by femoral stretch rather than straight-leg raising. Its pain is felt in the front of the thigh.\n**C. Fourth lumbar (L4).** Femoral stretch is the test for this root too, and the patellar reflex is its main marker. His reflexes are normal, and straight-leg raising loses sensitivity for the higher roots.\n**D. Fifth lumbar (L5).** Straight-leg raising at 30 degrees stretches the lowest roots and reproduced his pain exactly. L5 and S1 are the roots most often affected by a herniated disk.\n\nTrap: The fourth lumbar root tempts because disk and canal disease at that level is common, but posterior thigh pain on straight-leg raising localizes lower, while mid-lumbar roots hurt in front on femoral stretch.\n\nReference · Harrison 22e, Ch. 18, pp. 120–121, Table 18-2.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -308510,7 +308510,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Fifth lumbar (L5).** Straight-leg raising at 30° stretches the lowest roots and reproduced his pain exactly. L5 and S1 are the roots most often affected by a herniated disk."
+          "body": ". Fifth lumbar (L5).** Straight-leg raising at 30 degrees stretches the lowest roots and reproduced his pain exactly. L5 and S1 are the roots most often affected by a herniated disk."
         }
       ]
     ],
@@ -309475,7 +309475,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 2, Promoting Good Health",
     "ref": "Harrison 22e review question · Harrison ch. 2, Promoting Good Health",
-    "explanation": "**The pattern of a healthy diet is similar through life, but the recommended amounts change with age, sex and physical activity.** Calorie needs peak in late adolescence or early adulthood and then fall gradually over the decades.\n\n**A. Added sugars should be below 10% of calories per day.** This limit is correct and applies from age 2. Children under 2 should avoid foods and drinks with added sugars altogether.\n**B. Alcohol recommendations vary between men and women.** They do: at most two drinks a day for men and one for women. Drinking less is better than drinking more, and pregnant women should not drink.\n**C. Recommended intakes are the same at every age.** Daily calories range from about 1000 for an inactive 2-year-old to 3200 for an active boy of 16 to 18. Sodium limits are also lower in children under 14.\n**D. Saturated fat should be below 10% of calories per day.** This limit is correct from age 2 and supports healthier oils, such as olive or canola, in place of saturated fat.\n**E. Sodium should be below 2300 mg per day.** This is the correct adult ceiling. Processed and packaged food is the main thing to cut, because high sodium is its hallmark.\n\nTrap: Different alcohol recommendations for men and women tempt as a false statement because diet advice sounds universal, but the daily limit for women is half that for men.\n\nReference · Harrison 22e, Ch. 2, pp. 10–11, Table 2-1.",
+    "explanation": "**The pattern of a healthy diet is similar through life, but the recommended amounts change with age, sex and physical activity.** Calorie needs peak in late adolescence or early adulthood and then fall gradually over the decades.\n\n**A. Added sugars should be below 10% of calories per day.** This limit is correct and applies from age 2. Children under 2 should avoid foods and drinks with added sugars altogether.\n**B. Alcohol recommendations vary between men and women.** They do: at most two drinks a day for men and one for women. Drinking less is better than drinking more, and pregnant women should not drink.\n**C. Recommended intakes are the same at every age.** Daily calories range from about 1000 for an inactive 2-year-old to 3200 for an active boy of 16 to 18. Sodium limits are also lower in children under 14.\n**D. Saturated fat should be below 10% of calories per day.** This limit is correct from age 2 and supports healthier oils, such as olive or canola, in place of saturated fat.\n**E. Sodium should be below 2300 mg per day.** This is the adult ceiling taught here. Processed and packaged food is the main thing to cut, because high sodium is its hallmark.\n\nTrap: Different alcohol recommendations for men and women tempt as a false statement because diet advice sounds universal, but the daily limit for women is half that for men.\n\nCurrent practice: The 2300 mg ceiling and the two-drink and one-drink limits are American figures. In Israel the adult ceiling is 5 to 6 g of salt a day, about 2000 to 2400 mg of sodium, and the advice on alcohol is to cut down, since no amount is safe (Israel Ministry of Health, 2026). The World Health Organization sets sodium below 2000 mg a day, less than 5 g of salt (2026).\n\nReference · Harrison 22e, Ch. 2, pp. 10–11, Table 2-1; Israel Ministry of Health, Efsharibari healthy-living site, pages on sodium and on alcohol, read December 2026; World Health Organization, Sodium reduction fact sheet, 2026.",
     "images": [],
     "topic": 44,
     "law": false,
@@ -309529,7 +309529,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Sodium should be below 2300 mg per day.** This is the correct adult ceiling. Processed and packaged food is the main thing to cut, because high sodium is its hallmark."
+          "body": ". Sodium should be below 2300 mg per day.** This is the adult ceiling taught here. Processed and packaged food is the main thing to cut, because high sodium is its hallmark."
         }
       ]
     ],
@@ -309562,7 +309562,7 @@
         ]
       },
       {
-        "text": "\nTrap: Different alcohol recommendations for men and women tempt as a false statement because diet advice sounds universal, but the daily limit for women is half that for men.\n\nReference · Harrison 22e, Ch. 2, pp. 10–11, Table 2-1."
+        "text": "\nTrap: Different alcohol recommendations for men and women tempt as a false statement because diet advice sounds universal, but the daily limit for women is half that for men.\n\nCurrent practice: The 2300 mg ceiling and the two-drink and one-drink limits are American figures. In Israel the adult ceiling is 5 to 6 g of salt a day, about 2000 to 2400 mg of sodium, and the advice on alcohol is to cut down, since no amount is safe (Israel Ministry of Health, 2026). The World Health Organization sets sodium below 2000 mg a day, less than 5 g of salt (2026).\n\nReference · Harrison 22e, Ch. 2, pp. 10–11, Table 2-1; Israel Ministry of Health, Efsharibari healthy-living site, pages on sodium and on alcohol, read December 2026; World Health Organization, Sodium reduction fact sheet, 2026."
       }
     ]
   },
@@ -319376,11 +319376,11 @@
     "kind": "practice",
     "q": "You are a resident on rounds, and your attending is discussing whether a patient’s mitral regurgitation (MR) is “primary” or “secondary.” What is your attending talking about?",
     "o": [
-      "In primary MR the leaflets/chordae are responsible for abnormal valve function, whereas in secondary MR the valve dysfunction is usually caused by ventricular remodeling.",
-      "Primary MR occurs early (usually prior to age 18), whereas secondary MR occurs later in life.",
-      "Primary MR is caused by leaflet tethering in a remodeled ventricle, whereas secondary MR is caused by rupture of the chordae.",
-      "Primary MR is due to a congenital valvular abnormality, whereas secondary MR is not.",
-      "Primary MR is caused by infectious endocarditis, whereas secondary MR is not."
+      "In primary MR the leaflets or chordae are diseased; in secondary MR a remodeled ventricle distorts a normal valve.",
+      "In primary MR the leak first appears in childhood or the teens; in secondary MR it first appears in later adult life.",
+      "In primary MR the leak begins abruptly over hours or days; in secondary MR it develops gradually over many years.",
+      "In primary MR the valve has been malformed since birth; in secondary MR it was normal at birth and damaged later.",
+      "In primary MR the leaflets were damaged by infection; in secondary MR they were damaged by a noninfectious disease."
     ],
     "c": 0,
     "accepted": [
@@ -319390,7 +319390,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 275, Mitral Regurgitation",
     "ref": "Harrison 22e review question · Harrison ch. 275, Mitral Regurgitation",
-    "explanation": "**Primary mitral regurgitation is a disease of the valve itself, the leaflets or chordae, whereas in secondary regurgitation the valve is usually normal and a remodeled left ventricle or left atrium pulls it open.** The split matters because assessment, treatment and prognosis differ.\n\n**A. In primary MR the leaflets/chordae are responsible for abnormal valve function, whereas in secondary MR the valve dysfunction is usually caused by ventricular remodeling.** Myxomatous prolapse is a typical primary cause. Secondary regurgitation follows ischemic or dilated cardiomyopathy, where the ring widens and the papillary muscles shift.\n**B. Primary MR occurs early (usually prior to age 18), whereas secondary MR occurs later in life.** Age does not separate them. Prolapse, a primary lesion, is often seen at 15 to 30 years but also leads to surgery in patients over 50.\n**C. Primary MR is caused by leaflet tethering in a remodeled ventricle, whereas secondary MR is caused by rupture of the chordae.** This is the pair turned around. Tethering by a remodeled ventricle is the secondary mechanism, and chordal rupture is a primary valve lesion.\n**D. Primary MR is due to a congenital valvular abnormality, whereas secondary MR is not.** A congenital cleft leaflet is one primary cause, but so are acquired ones such as rheumatic fever, healed endocarditis and radiation.\n**E. Primary MR is caused by infectious endocarditis, whereas secondary MR is not.** Endocarditis damages leaflets and so causes primary regurgitation, but it is one cause among several. Myxomatous and rheumatic disease are primary too.\n\nTrap: The congenital definition tempts because \"primary\" sounds like \"born with it\". The word refers to where the fault lies, in the valve tissue, and most such faults on the list are acquired.\n\nReference · Harrison 22e, Ch. 275, p. 2052, Table 275-1; Ch. 276, pp. 2057–2058.",
+    "explanation": "**Primary mitral regurgitation is a disease of the valve itself, the leaflets or chordae, whereas in secondary regurgitation the valve is usually normal and a remodeled left ventricle or left atrium pulls it open.** The split matters because assessment, treatment and prognosis differ.\n\n**A. In primary MR the leaflets or chordae are diseased; in secondary MR a remodeled ventricle distorts a normal valve.** Myxomatous prolapse is a typical primary cause. Secondary regurgitation follows ischemic or dilated cardiomyopathy, where the ring widens and the papillary muscles shift.\n**B. In primary MR the leak first appears in childhood or the teens; in secondary MR it first appears in later adult life.** Age does not separate them. Prolapse, a primary lesion, is often seen at 15 to 30 years but also leads to surgery in patients over 50.\n**C. In primary MR the leak begins abruptly over hours or days; in secondary MR it develops gradually over many years.** Pace does not separate them, because both types can be chronic. Sudden regurgitation comes from events such as rupture of a papillary muscle or chordae, or leaflet destruction in endocarditis.\n**D. In primary MR the valve has been malformed since birth; in secondary MR it was normal at birth and damaged later.** A congenital cleft leaflet is one primary cause, but so are acquired ones such as rheumatic fever, healed endocarditis and radiation. In secondary regurgitation the leaflets are usually not damaged at all.\n**E. In primary MR the leaflets were damaged by infection; in secondary MR they were damaged by a noninfectious disease.** Endocarditis damages leaflets and so causes primary regurgitation, but noninfectious myxomatous and radiation damage is primary too. In secondary regurgitation the fault lies in the heart muscle or the ring, not in the leaflets.\n\nTrap: A malformation present since birth tempts because \"primary\" sounds like \"born with it\". The word refers to where the fault lies, in the leaflets or chordae, and most such faults are acquired.\n\nReference · Harrison 22e, Ch. 275, p. 2052, Table 275-1; Ch. 276, pp. 2057–2058.",
     "images": [],
     "topic": 52,
     "law": false,
@@ -319409,42 +319409,42 @@
       "source": "Harrison 22e, Ch. 275",
       "locator": "p. 2052, Table 275-1; Ch. 276, pp. 2057–2058",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:35:22+00:00"
+      "changedAt": "2026-12-14T11:02:48+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". In primary MR the leaflets/chordae are responsible for abnormal valve function, whereas in secondary MR the valve dysfunction is usually caused by ventricular remodeling.** Myxomatous prolapse is a typical primary cause. Secondary regurgitation follows ischemic or dilated cardiomyopathy, where the ring widens and the papillary muscles shift."
+          "body": ". In primary MR the leaflets or chordae are diseased; in secondary MR a remodeled ventricle distorts a normal valve.** Myxomatous prolapse is a typical primary cause. Secondary regurgitation follows ischemic or dilated cardiomyopathy, where the ring widens and the papillary muscles shift."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Primary MR occurs early (usually prior to age 18), whereas secondary MR occurs later in life.** Age does not separate them. Prolapse, a primary lesion, is often seen at 15 to 30 years but also leads to surgery in patients over 50."
+          "body": ". In primary MR the leak first appears in childhood or the teens; in secondary MR it first appears in later adult life.** Age does not separate them. Prolapse, a primary lesion, is often seen at 15 to 30 years but also leads to surgery in patients over 50."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primary MR is caused by leaflet tethering in a remodeled ventricle, whereas secondary MR is caused by rupture of the chordae.** This is the pair turned around. Tethering by a remodeled ventricle is the secondary mechanism, and chordal rupture is a primary valve lesion."
+          "body": ". In primary MR the leak begins abruptly over hours or days; in secondary MR it develops gradually over many years.** Pace does not separate them, because both types can be chronic. Sudden regurgitation comes from events such as rupture of a papillary muscle or chordae, or leaflet destruction in endocarditis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Primary MR is due to a congenital valvular abnormality, whereas secondary MR is not.** A congenital cleft leaflet is one primary cause, but so are acquired ones such as rheumatic fever, healed endocarditis and radiation."
+          "body": ". In primary MR the valve has been malformed since birth; in secondary MR it was normal at birth and damaged later.** A congenital cleft leaflet is one primary cause, but so are acquired ones such as rheumatic fever, healed endocarditis and radiation. In secondary regurgitation the leaflets are usually not damaged at all."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Primary MR is caused by infectious endocarditis, whereas secondary MR is not.** Endocarditis damages leaflets and so causes primary regurgitation, but it is one cause among several. Myxomatous and rheumatic disease are primary too."
+          "body": ". In primary MR the leaflets were damaged by infection; in secondary MR they were damaged by a noninfectious disease.** Endocarditis damages leaflets and so causes primary regurgitation, but noninfectious myxomatous and radiation damage is primary too. In secondary regurgitation the fault lies in the heart muscle or the ring, not in the leaflets."
         }
       ]
     ],
@@ -319477,7 +319477,7 @@
         ]
       },
       {
-        "text": "\nTrap: The congenital definition tempts because \"primary\" sounds like \"born with it\". The word refers to where the fault lies, in the valve tissue, and most such faults on the list are acquired.\n\nReference · Harrison 22e, Ch. 275, p. 2052, Table 275-1; Ch. 276, pp. 2057–2058."
+        "text": "\nTrap: A malformation present since birth tempts because \"primary\" sounds like \"born with it\". The word refers to where the fault lies, in the leaflets or chordae, and most such faults are acquired.\n\nReference · Harrison 22e, Ch. 275, p. 2052, Table 275-1; Ch. 276, pp. 2057–2058."
       }
     ]
   },
@@ -320224,7 +320224,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
     "ref": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
-    "explanation": "**Bicuspid aortic valve is a disease of men more than women, by 2 to 4 to 1.** It is found in about 0.5 to 1.4% of people and runs in families, so a female predominance is the false statement.\n\n**A. A mutation in the *NOTCH1* gene is responsible for BAV in some families.** This is true, and GATA4 and GATA5 mutations are described as well. No single gene explains most cases.\n**B. Ascending aortic aneurysm formation occurs commonly among patients with BAV disease.** This is true. The aortic wall itself degenerates, and it does so regardless of how tight or leaky the valve is, so the aorta needs measuring as well as the valve.\n**C. BAV has a female to male predominance.** The ratio runs the other way, with 2 to 4 affected men for each woman. It is frequent in Turner syndrome, which hints at an X-linked part, but that does not make it a female disease.\n**D. BAV is the most common congenital heart valve defect.** This is true among valve defects. Among all congenital heart anomalies, ventricular septal defects are the most common at birth.\n**E. Each of the other four statements is true.** One of the four is false, because the sex ratio has been turned around.\n\nTrap: The NOTCH1 statement tempts as the false one because no single gene explains most bicuspid valves, but it claims only some families, and that is accurate.\n\nReference · Harrison 22e, Ch. 272, p. 2036; Ch. 280, p. 2071.",
+    "explanation": "**Bicuspid aortic valve is a disease of men more than women, with two to four men affected for every woman.** It is found in about 0.5 to 1.4% of people and runs in families, so a female predominance is the false statement.\n\n**A. A mutation in the *NOTCH1* gene is responsible for BAV in some families.** This is true, and GATA4 and GATA5 mutations are described as well. No single gene explains most cases.\n**B. Ascending aortic aneurysm formation occurs commonly among patients with BAV disease.** This is true. The aortic wall itself degenerates, and it does so regardless of how tight or leaky the valve is, so the aorta needs measuring as well as the valve.\n**C. BAV has a female to male predominance.** The ratio runs the other way, with two to four affected men for each woman. It is frequent in Turner syndrome, which hints at an X-linked part, but that does not make it a female disease.\n**D. BAV is the most common congenital heart valve defect.** This is true. Ventricular septal defect is the most common defect recognized at birth, if bicuspid aortic valve is set aside.\n**E. Each of the other four statements is true.** One of the four is false, because the sex ratio has been turned around.\n\nTrap: The NOTCH1 statement tempts as the false one because no single gene explains most bicuspid valves, but it claims only some families, and that is accurate.\n\nReference · Harrison 22e, Ch. 272, p. 2036; Ch. 280, p. 2071.",
     "images": [],
     "topic": 52,
     "law": false,
@@ -320264,14 +320264,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". BAV has a female to male predominance.** The ratio runs the other way, with 2 to 4 affected men for each woman. It is frequent in Turner syndrome, which hints at an X-linked part, but that does not make it a female disease."
+          "body": ". BAV has a female to male predominance.** The ratio runs the other way, with two to four affected men for each woman. It is frequent in Turner syndrome, which hints at an X-linked part, but that does not make it a female disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". BAV is the most common congenital heart valve defect.** This is true among valve defects. Among all congenital heart anomalies, ventricular septal defects are the most common at birth."
+          "body": ". BAV is the most common congenital heart valve defect.** This is true. Ventricular septal defect is the most common defect recognized at birth, if bicuspid aortic valve is set aside."
         }
       ],
       [
@@ -320284,7 +320284,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Bicuspid aortic valve is a disease of men more than women, by 2 to 4 to 1.** It is found in about 0.5 to 1.4% of people and runs in families, so a female predominance is the false statement.\n"
+        "text": "**Bicuspid aortic valve is a disease of men more than women, with two to four men affected for every woman.** It is found in about 0.5 to 1.4% of people and runs in families, so a female predominance is the false statement.\n"
       },
       {
         "options": [
@@ -322262,7 +322262,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
     "ref": "Harrison 22e review question · Harrison ch. 272, Aortic Stenosis",
-    "explanation": "**In cardiogenic shock from severe aortic stenosis, balloon valvuloplasty can open the valve enough to serve as a bridge to definitive valve replacement.** His organs are failing because too little blood gets past the valve, so the valve has to be opened.\n\n**A. Atorvastatin 80 mg.** Statins do not slow the progression of aortic stenosis. They are given to prevent atherosclerotic events and would do nothing for shock today.\n**B. Digoxin 250 mcg IV once and 125 mcg orally daily thereafter.** Digoxin has just a mild inotropic effect and is a late addition in chronic heart failure. Stronger squeezing against a nearly closed valve would not restore his output.\n**C. Metoprolol 5 mg IV serial dosing targeting a resting heart rate of 60–70 beats/min.** Beta blockers are generally safe in aortic stenosis without symptoms and with normal systolic function. In shock, drugs that weaken contraction should be stopped, and his fast rate is holding up what output he has.\n**D. Percutaneous aortic balloon valvuloplasty.** It relieves the obstruction without open surgery and buys time for his kidneys and liver to recover. It is not lasting treatment, since the valve narrows again in about 80% within 1 year.\n**E. Phenylephrine continuous IV infusion titrated to a mean arterial pressure above 65 mmHg.** A vasoconstrictor raises the pressure reading by tightening the arteries. The ventricle then faces a second resistance on top of the tight valve, so forward flow can fall further.\n\nTrap: Phenylephrine tempts because his pressure is 82/68 and vasopressors are standard in shock, but his limbs are already cool and constricted, and the block is at the valve.\n\nReference · Harrison 22e, Ch. 265, p. 1996; Ch. 272, pp. 2037–2040; Ch. 316, p. 2327.",
+    "explanation": "**In cardiogenic shock from severe aortic stenosis, balloon valvuloplasty can open the valve enough to serve as a bridge to definitive valve replacement.** His organs are failing because too little blood gets past the valve, so the valve has to be opened.\n\n**A. Atorvastatin 80 mg.** Statins do not slow the progression of aortic stenosis. They are given to prevent atherosclerotic events and would do nothing for shock today.\n**B. Digoxin 250 mcg IV once and 125 mcg orally daily thereafter.** Digoxin has just a mild inotropic effect and is a late addition in chronic heart failure. Stronger squeezing against a nearly closed valve would not restore his output.\n**C. Metoprolol 5 mg IV serial dosing targeting a resting heart rate of 60–70 beats/min.** Beta blockers are generally safe in aortic stenosis without symptoms and with normal systolic function. In shock, drugs that weaken contraction should be stopped, and his fast rate is holding up what output he has.\n**D. Percutaneous aortic balloon valvuloplasty.** It relieves the obstruction without open surgery and buys time for his kidneys and liver to recover. It is not lasting treatment, since the valve narrows again in about 80% within 1 year.\n**E. Phenylephrine continuous IV infusion titrated to a mean arterial pressure above 65 mmHg.** A vasopressor can hold up his blood pressure and coronary perfusion for hours, but it does nothing to the fixed obstruction, so output stays too low for his kidneys and liver to recover before surgery.\n\nTrap: Phenylephrine tempts because his pressure is 82/68 and a pressor is reasonable while he waits, but only opening the valve raises forward flow enough to act as a bridge.\n\nReference · Harrison 22e, Ch. 265, p. 1996; Ch. 272, pp. 2038–2040; Ch. 316, p. 2327; 2020 ACC/AHA valvular heart disease guideline, section 15.3; 2025 ESC/EACTS valvular heart disease guidelines, section 6.5.",
     "images": [],
     "topic": 52,
     "law": false,
@@ -322316,7 +322316,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Phenylephrine continuous IV infusion titrated to a mean arterial pressure above 65 mmHg.** A vasoconstrictor raises the pressure reading by tightening the arteries. The ventricle then faces a second resistance on top of the tight valve, so forward flow can fall further."
+          "body": ". Phenylephrine continuous IV infusion titrated to a mean arterial pressure above 65 mmHg.** A vasopressor can hold up his blood pressure and coronary perfusion for hours, but it does nothing to the fixed obstruction, so output stays too low for his kidneys and liver to recover before surgery."
         }
       ]
     ],
@@ -322349,7 +322349,7 @@
         ]
       },
       {
-        "text": "\nTrap: Phenylephrine tempts because his pressure is 82/68 and vasopressors are standard in shock, but his limbs are already cool and constricted, and the block is at the valve.\n\nReference · Harrison 22e, Ch. 265, p. 1996; Ch. 272, pp. 2037–2040; Ch. 316, p. 2327."
+        "text": "\nTrap: Phenylephrine tempts because his pressure is 82/68 and a pressor is reasonable while he waits, but only opening the valve raises forward flow enough to act as a bridge.\n\nReference · Harrison 22e, Ch. 265, p. 1996; Ch. 272, pp. 2038–2040; Ch. 316, p. 2327; 2020 ACC/AHA valvular heart disease guideline, section 15.3; 2025 ESC/EACTS valvular heart disease guidelines, section 6.5."
       }
     ]
   },
@@ -337068,7 +337068,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 75, Prevention and Early Detection of Cancer",
     "ref": "Harrison 22e review question · Harrison ch. 75, Prevention and Early Detection of Cancer",
-    "explanation": "**Screening is for people without symptoms, at an age when the test has been shown to save lives, and mammography from age 50 meets both conditions.** Screening every 1 to 2 years lowers breast cancer deaths in women at normal risk.\n\n**A. A 34-year-old man with no family history of colon cancer: Fecal occult blood test.** The test itself is good, and yearly stool testing lowers colorectal cancer deaths. At average risk, though, screening starts at 45 to 50 years, so he is too young.\n**B. A 50-year-old woman at average risk of breast cancer: Mammography every year.** Trials of yearly or two-yearly mammography cut breast cancer deaths by 15 to 30% in most studies. Guidelines differ on the interval at this age, and yearly is one accepted choice.\n**C. A 66-year-old woman at average risk of cervical cancer, with no prior history of cervical cancer or abnormal Pap smears: Pap screening every 3 years.** Every 3 years is the right interval for younger women. After 65, a woman whose earlier smears were adequate and normal can stop.\n**D. A 70-year-old male former smoker who smoked two packs of cigarettes a day for 30 years and who quit smoking at the age of 60: Annual chest x-ray.** He does qualify for lung screening, with 60 pack-years and 10 years since quitting, but the test is low-dose CT. Yearly chest x-ray did not lower lung cancer deaths.\n**E. A 74-year-old man with dysuria, hematuria, and urinary frequency and urgency: Prostate-specific antigen (PSA) testing.** He has symptoms, so any test is a diagnostic work-up and not screening. Routine prostate screening is also advised against from age 70.\n\nTrap: The annual chest x-ray tempts because a heavy smoker who quit 10 years ago really should be screened, but x-ray finds cancers without saving lives, whereas low-dose CT does save some.\n\nReference · Harrison 22e, Ch. 75, pp. 514–518, Table 75-3.",
+    "explanation": "**Screening is for people without symptoms, at an age when the test has been shown to save lives, and mammography from age 50 meets both conditions.** Screening every 1 to 2 years lowers breast cancer deaths in women at normal risk.\n\n**A. A 34-year-old man with no family history of colon cancer: Fecal occult blood test.** The test itself is good, and yearly stool testing lowers colorectal cancer deaths. At average risk, though, screening starts at 45 to 50 years, so he is too young.\n**B. A 50-year-old woman at average risk of breast cancer: Mammography every year.** Trials of yearly or two-yearly mammography cut breast cancer deaths by 15 to 30% in most studies. Guidelines differ on the interval at this age, and yearly is one accepted choice.\n**C. A 66-year-old woman at average risk of cervical cancer, with no prior history of cervical cancer or abnormal Pap smears: Pap screening every 3 years.** Every 3 years is the right interval for younger women. After 65, a woman whose earlier smears were adequate and normal can stop.\n**D. A 70-year-old male former smoker who smoked two packs of cigarettes a day for 30 years and who quit smoking at the age of 60: Annual chest x-ray.** He does qualify for lung screening, with 60 pack-years and 10 years since quitting, but the test is low-dose CT. Yearly chest x-ray did not lower lung cancer deaths.\n**E. A 74-year-old man with dysuria, hematuria, and urinary frequency and urgency: Prostate-specific antigen (PSA) testing.** He has symptoms, so any test is a diagnostic work-up and not screening. Routine prostate screening is also advised against from age 70.\n\nTrap: The annual chest x-ray tempts because a heavy smoker who quit 10 years ago really should be screened, but x-ray finds cancers without saving lives, whereas low-dose CT does save some.\n\nCurrent practice: In Israel a woman at average risk is offered mammography every 2 years from age 50 to 74, and stool is tested for occult blood every year from age 50 to 75 (Israel Ministry of Health, 2026). Mammography every year from age 50 is the American option.\n\nReference · Harrison 22e, Ch. 75, pp. 514–518, Table 75-3; Israel Ministry of Health, periodic checkups for older adults page, September 2026.",
     "images": [],
     "topic": 44,
     "law": false,
@@ -337146,7 +337146,7 @@
         ]
       },
       {
-        "text": "\nTrap: The annual chest x-ray tempts because a heavy smoker who quit 10 years ago really should be screened, but x-ray finds cancers without saving lives, whereas low-dose CT does save some.\n\nReference · Harrison 22e, Ch. 75, pp. 514–518, Table 75-3."
+        "text": "\nTrap: The annual chest x-ray tempts because a heavy smoker who quit 10 years ago really should be screened, but x-ray finds cancers without saving lives, whereas low-dose CT does save some.\n\nCurrent practice: In Israel a woman at average risk is offered mammography every 2 years from age 50 to 74, and stool is tested for occult blood every year from age 50 to 75 (Israel Ministry of Health, 2026). Mammography every year from age 50 is the American option.\n\nReference · Harrison 22e, Ch. 75, pp. 514–518, Table 75-3; Israel Ministry of Health, periodic checkups for older adults page, September 2026."
       }
     ]
   },
@@ -338966,7 +338966,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 75, Prevention and Early Detection of Cancer",
     "ref": "Harrison 22e review question · Harrison ch. 75, Prevention and Early Detection of Cancer",
-    "explanation": "**Epstein-Barr virus (EBV) is a carcinogen linked to two lymphomas: Burkitt's lymphoma and nasal T-cell lymphoma.** In the nasal tumor, the malignant cells themselves are usually infected with the virus.\n\n**A. Aromatic amines and prostate cancer.** Aromatic amines come from industrial dyes and raise the risk of bladder cancer. The promoters linked to prostate cancer are androgens.\n**B. Arsenic and gastric cancer.** Arsenic is linked to cancers of the lung and skin, and arsenic in drinking water also raises bladder cancer risk. The classic gastric carcinogen is *Helicobacter pylori*.\n**C. Epstein-Barr virus and nasal t-cell lymphoma.** EBV infection is strongly associated with nasal T-cell lymphoma, a tumor seen mainly in Asia and South America that usually arises in the nasal cavity.\n**D. *Helicobacter pylori*–colon cancer.** This bacterium is linked to tumors of the stomach, not the colon: gastric adenocarcinoma and gastric mucosa-associated lymphoid tissue lymphoma.\n**E. Vinyl chloride–skin cancer.** Vinyl chloride is linked to angiosarcoma of the liver. Skin cancer follows ultraviolet light, arsenic and polycyclic hydrocarbons.\n\nTrap: Aromatic amines with prostate cancer tempts because it names a common urologic tumor in men, but these dye chemicals act on the bladder, while prostate cancer is promoted by androgens.\n\nReference · Harrison 22e, Ch. 75, pp. 512, 514, Table 75-1; Ch. 91, p. 691; Ch. 113, p. 857; Ch. 115, p. 874.",
+    "explanation": "**Epstein-Barr virus (EBV) is a carcinogen linked to several tumors, including Burkitt's lymphoma and nasal T-cell lymphoma.** In the nasal tumor, the malignant cells themselves are usually infected with the virus.\n\n**A. Aromatic amines and prostate cancer.** Aromatic amines come from industrial dyes and raise the risk of bladder cancer. The promoters linked to prostate cancer are androgens.\n**B. Arsenic and gastric cancer.** Arsenic is linked to cancers of the lung and skin, and arsenic in drinking water also raises bladder cancer risk. The classic gastric carcinogen is *Helicobacter pylori*.\n**C. Epstein-Barr virus and nasal t-cell lymphoma.** EBV infection is strongly associated with nasal T-cell lymphoma, a tumor seen mainly in Asia and South America that usually arises in the nasal cavity.\n**D. *Helicobacter pylori*–colon cancer.** This bacterium is linked to tumors of the stomach, not the colon: gastric adenocarcinoma and gastric mucosa-associated lymphoid tissue lymphoma.\n**E. Vinyl chloride–skin cancer.** Vinyl chloride is linked to angiosarcoma of the liver. Skin cancer follows ultraviolet light, arsenic and polycyclic hydrocarbons.\n\nTrap: Aromatic amines with prostate cancer tempts because it names a common urologic tumor in men, but these dye chemicals act on the bladder, while prostate cancer is promoted by androgens.\n\nReference · Harrison 22e, Ch. 75, pp. 512, 514, Table 75-1; Ch. 91, p. 691; Ch. 113, p. 857; Ch. 115, p. 874; Ch. 199, p. 1508.",
     "images": [],
     "topic": 44,
     "law": false,
@@ -339017,7 +339017,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Epstein-Barr virus (EBV) is a carcinogen linked to two lymphomas: Burkitt's lymphoma and nasal T-cell lymphoma.** In the nasal tumor, the malignant cells themselves are usually infected with the virus.\n"
+        "text": "**Epstein-Barr virus (EBV) is a carcinogen linked to several tumors, including Burkitt's lymphoma and nasal T-cell lymphoma.** In the nasal tumor, the malignant cells themselves are usually infected with the virus.\n"
       },
       {
         "options": [
@@ -339044,7 +339044,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aromatic amines with prostate cancer tempts because it names a common urologic tumor in men, but these dye chemicals act on the bladder, while prostate cancer is promoted by androgens.\n\nReference · Harrison 22e, Ch. 75, pp. 512, 514, Table 75-1; Ch. 91, p. 691; Ch. 113, p. 857; Ch. 115, p. 874."
+        "text": "\nTrap: Aromatic amines with prostate cancer tempts because it names a common urologic tumor in men, but these dye chemicals act on the bladder, while prostate cancer is promoted by androgens.\n\nReference · Harrison 22e, Ch. 75, pp. 512, 514, Table 75-1; Ch. 91, p. 691; Ch. 113, p. 857; Ch. 115, p. 874; Ch. 199, p. 1508."
       }
     ]
   },
@@ -339633,7 +339633,9 @@
       {
         "text": "\nTrap: Needing the prevalence tempts because positive and negative predictive values cannot be worked out without it, but the two measures asked for here come directly from the diseased and healthy groups.\n\nReference · Harrison 22e, Ch. 75, p. 514, Table 75-2."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Duplicate of pq-00b4d18afb99d687: the same screening-test stem and the same numbers, keyed on specificity (94%) instead of sensitivity (80%). The kept item works out both values (Harrison 22e, Ch. 75, p. 514, Table 75-2)."
   },
   {
     "id": "pq-0f542af76d96ad86",
@@ -340748,7 +340750,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 343, Nutrient Requirements and Dietary Assessment",
     "ref": "Harrison 22e review question · Harrison ch. 343, Nutrient Requirements and Dietary Assessment",
-    "explanation": "**Carbohydrates supply the largest share of calories in a usual diet, about 45 to 65%, ahead of fat and protein.** Carbohydrate gives 4 kcal per gram, so it leads by the amount eaten, not by energy density.\n\n**A. Alcohol.** Alcohol supplies 7 kcal per gram but is not a nutrient, so it can add calories without being a source of nutrition.\n**B. Carbohydrates.** At least 45 to 55% of calories should come from carbohydrates. They also supply the glucose that the brain needs, about 100 g a day.\n**C. Fat.** Fat is the most concentrated fuel at 9 kcal per gram, but its healthy range is only 20 to 35% of calories, which puts it second.\n**D. Protein.** Protein gives 4 kcal per gram, and a healthy diet needs only about 10 to 14% of calories from it. Its main job is to supply amino acids.\n\nTrap: Alcohol tempts because each gram carries nearly twice the energy of carbohydrate, but it is not a nutrient. Fat is even denser at 9 kcal per gram and still comes second, because less of it is eaten.\n\nReference · Harrison 22e, Ch. 343, pp. 2598–2599.",
+    "explanation": "**Carbohydrates supply the largest share of a usual diet, about 45 to 65% of calories, ahead of fat and protein.** Carbohydrate gives 4 kcal per gram, so it leads by the amount eaten, not by energy density.\n\n**A. Alcohol.** Alcohol supplies 7 kcal per gram but is not a nutrient, so it can add calories without being a source of nutrition.\n**B. Carbohydrates.** In a healthy diet about 45 to 65% of calories come from carbohydrates. They also supply the glucose that the brain needs, about 100 g a day.\n**C. Fat.** Fat is the most concentrated fuel at 9 kcal per gram, but its healthy range is only 20 to 35% of calories, which puts it second.\n**D. Protein.** Protein gives 4 kcal per gram, but its healthy range is only 10 to 35% of calories, below that of carbohydrate. Its main job is to supply amino acids.\n\nTrap: Alcohol tempts because each gram carries nearly twice the energy of carbohydrate, but it is not a nutrient. Fat is even denser at 9 kcal per gram and still comes second, because less of it is eaten.\n\nReference · Harrison 22e, Ch. 343, pp. 2598–2599.",
     "images": [],
     "topic": 9,
     "law": false,
@@ -340772,7 +340774,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Carbohydrates.** At least 45 to 55% of calories should come from carbohydrates. They also supply the glucose that the brain needs, about 100 g a day."
+          "body": ". Carbohydrates.** In a healthy diet about 45 to 65% of calories come from carbohydrates. They also supply the glucose that the brain needs, about 100 g a day."
         }
       ],
       [
@@ -340786,13 +340788,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Protein.** Protein gives 4 kcal per gram, and a healthy diet needs only about 10 to 14% of calories from it. Its main job is to supply amino acids."
+          "body": ". Protein.** Protein gives 4 kcal per gram, but its healthy range is only 10 to 35% of calories, below that of carbohydrate. Its main job is to supply amino acids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Carbohydrates supply the largest share of calories in a usual diet, about 45 to 65%, ahead of fat and protein.** Carbohydrate gives 4 kcal per gram, so it leads by the amount eaten, not by energy density.\n"
+        "text": "**Carbohydrates supply the largest share of a usual diet, about 45 to 65% of calories, ahead of fat and protein.** Carbohydrate gives 4 kcal per gram, so it leads by the amount eaten, not by energy density.\n"
       },
       {
         "options": [
@@ -343734,7 +343736,7 @@
     "q": "Which of the following statements regarding the methodologies for determining body composition and nutritional status is true?",
     "o": [
       "Albumin is useful in assessing nutritional status because of its long half-life.",
-      "Anthropomorphic analyses such as measuring skinfolds and circumferences are reliable and reproducible.",
+      "Anthropometric analyses such as measuring skinfolds and circumferences are reliable and reproducible.",
       "Bioelectrical impedance can be readily applied and interpreted in individuals of different races and ethnic groups.",
       "C-reactive protein is a specific marker for malnutrition.",
       "Dual energy x-ray absorptiometry scanning can be used to compare truncal and appendicular soft tissue."
@@ -343747,7 +343749,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 345, Malnutrition and Nutritional Assessment",
     "ref": "Harrison 22e review question · Harrison ch. 345, Malnutrition and Nutritional Assessment",
-    "explanation": "**Dual-energy x-ray absorptiometry (DXA) measures soft tissue region by region, so it can compare the trunk with the limbs.** It gives regional and total fat mass and the lean mass of the limbs, although its accuracy for muscle mass is less certain.\n\n**A. Albumin is useful in assessing nutritional status because of its long half-life.** Albumin falls with inflammation, liver or kidney disease and protein-losing gut disease, so it is not recommended as a marker of malnutrition. It is better at predicting clinical outcome.\n**B. Anthropomorphic analyses such as measuring skinfolds and circumferences are reliable and reproducible.** Upper-arm circumference needs training to be measured reliably, and its reference values are population specific. Calf circumference needs less training.\n**C. Bioelectrical impedance can be readily applied and interpreted in individuals of different races and ethnic groups.** The device is portable, but it relies on equations that are specific to the population and the device. Fever and fluid shifts also distort the result.\n**D. C-reactive protein is a specific marker for malnutrition.** C-reactive protein shows inflammation, which may accompany malnutrition. It lacks specificity for malnutrition and only supports the diagnosis.\n**E. Dual energy x-ray absorptiometry scanning can be used to compare truncal and appendicular soft tissue.** DXA reports fat by region, and limb lean mass on DXA is an accepted measure of reduced muscle mass when grading malnutrition.\n\nTrap: Bioelectrical impedance tempts because it is portable and easy to use in almost any clinic, but its equations do not transfer from one population to another.\n\nReference · Harrison 22e, Ch. 345, pp. 2616–2618, Tables 345-1, 345-2.",
+    "explanation": "**Dual-energy x-ray absorptiometry (DXA) measures soft tissue region by region, so it can compare the trunk with the limbs.** It gives regional and total fat mass and the lean mass of the limbs, although its accuracy for muscle mass is less certain.\n\n**A. Albumin is useful in assessing nutritional status because of its long half-life.** Albumin falls with inflammation, liver or kidney disease and protein-losing gut disease, so it is not recommended as a marker of malnutrition. It is better at predicting clinical outcome.\n**B. Anthropometric analyses such as measuring skinfolds and circumferences are reliable and reproducible.** Upper-arm circumference needs training to be measured reliably, and its reference values are population specific. Calf circumference needs less training.\n**C. Bioelectrical impedance can be readily applied and interpreted in individuals of different races and ethnic groups.** The device is portable, but it relies on equations that are specific to the population and the device. Fever and fluid shifts also distort the result.\n**D. C-reactive protein is a specific marker for malnutrition.** C-reactive protein shows inflammation, which may accompany malnutrition. It lacks specificity for malnutrition and only supports the diagnosis.\n**E. Dual energy x-ray absorptiometry scanning can be used to compare truncal and appendicular soft tissue.** DXA reports fat by region, and limb lean mass on DXA is an accepted measure of reduced muscle mass when grading malnutrition.\n\nTrap: Bioelectrical impedance tempts because it is portable and easy to use in almost any clinic, but its equations do not transfer from one population to another.\n\nReference · Harrison 22e, Ch. 345, pp. 2616–2618, Tables 345-1, 345-2.",
     "images": [],
     "topic": 9,
     "law": false,
@@ -343771,7 +343773,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anthropomorphic analyses such as measuring skinfolds and circumferences are reliable and reproducible.** Upper-arm circumference needs training to be measured reliably, and its reference values are population specific. Calf circumference needs less training."
+          "body": ". Anthropometric analyses such as measuring skinfolds and circumferences are reliable and reproducible.** Upper-arm circumference needs training to be measured reliably, and its reference values are population specific. Calf circumference needs less training."
         }
       ],
       [
@@ -343827,7 +343829,16 @@
       {
         "text": "\nTrap: Bioelectrical impedance tempts because it is portable and easy to use in almost any clinic, but its equations do not transfer from one population to another.\n\nReference · Harrison 22e, Ch. 345, pp. 2616–2618, Tables 345-1, 345-2."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "harrison-standard",
+      "source": "Harrison 22e, Ch. 345",
+      "locator": "pp. 2616–2618, Tables 345-1, 345-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:02:48+00:00"
+    }
   },
   {
     "id": "pq-18ba01a6c6374e40",
@@ -349901,7 +349912,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 2, Promoting Good Health",
     "ref": "Harrison 22e review question · Harrison ch. 2, Promoting Good Health",
-    "explanation": "**Pneumococcal vaccine is for older adults and people with a risk condition, so travel alone is no reason to give it to a healthy 28-year-old.** Haiti does call for hepatitis A vaccine, malaria tablets and protection from mosquito bites.\n\n**A. Malaria prophylaxis with chloroquine.** *Plasmodium falciparum* is the main malaria parasite in Haiti. Chloroquine is no longer reliable against it in most of the world, but is still used for prevention in Caribbean countries.\n**B. Recommend use of oil of lemon eucalyptus.** Repellent on any skin left exposed is part of malaria prevention, alongside long sleeves and long trousers, so advice on one belongs in his visit. Most experts prefer products with diethyltoluamide (DEET).\n**C. Recommend use of diethyltoluamide (DEET)-containing insect repellents with a concentration of 50%.** Products with 20 to 50% DEET are preferred by most experts, so 50% is at the top of the advised range.\n**D. Pneumococcal vaccine.** He has no heart, lung or liver disease, diabetes or immune problem and is far below the age for routine vaccination at 50. Among travelers it matters for those at higher risk of severe illness.\n**E. Vaccination for hepatitis A.** Hepatitis A is one of the more common vaccine-preventable infections in travelers and spreads through contaminated food and water. One dose before departure protects a healthy young adult.\n\nTrap: Chloroquine tempts as the wrong advice because resistance has made it useless in most malarious regions, but Caribbean malaria remains an exception.\n\nReference · Harrison 22e, Ch. 130, pp. 1013–1014, 1017; Ch. 129, pp. 1004–1005, Figure 129-1; Ch. 231, pp. 1761, 1775.",
+    "explanation": "**Pneumococcal vaccine is for older adults and people with a risk condition, so travel alone is no reason to give it to a healthy 28-year-old.** Haiti does call for hepatitis A vaccine, malaria tablets and protection from mosquito bites.\n\n**A. Malaria prophylaxis with chloroquine.** *Plasmodium falciparum* is the main malaria parasite in Haiti. Chloroquine is no longer reliable against it in most of the world, but is still used for prevention in Caribbean countries.\n**B. Recommend use of oil of lemon eucalyptus.** Repellent on any skin left exposed is part of malaria prevention, alongside long sleeves and long trousers, so advice on one belongs in his visit. Most experts prefer products with diethyltoluamide (DEET).\n**C. Recommend use of diethyltoluamide (DEET)-containing insect repellents with a concentration of 50%.** Products with 20 to 50% DEET are preferred by most experts, so 50% is at the top of the advised range.\n**D. Pneumococcal vaccine.** He has no heart, lung or liver disease, diabetes or immune problem and is far below the routine age of 65 in Israel (50 in current US advice). Among travelers it matters for those at higher risk of severe illness.\n**E. Vaccination for hepatitis A.** Hepatitis A is one of the more common vaccine-preventable infections in travelers and spreads through contaminated food and water. One dose before departure protects a healthy young adult.\n\nTrap: Chloroquine tempts as the wrong advice because resistance has made it useless in most malarious regions, but Caribbean malaria remains an exception.\n\nReference · Harrison 22e, Ch. 130, pp. 1013–1014, 1017; Ch. 129, pp. 1004–1005, Figure 129-1; Ch. 231, pp. 1761, 1775; Israel Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025.",
     "images": [],
     "topic": 44,
     "law": false,
@@ -349940,7 +349951,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pneumococcal vaccine.** He has no heart, lung or liver disease, diabetes or immune problem and is far below the age for routine vaccination at 50. Among travelers it matters for those at higher risk of severe illness."
+          "body": ". Pneumococcal vaccine.** He has no heart, lung or liver disease, diabetes or immune problem and is far below the routine age of 65 in Israel (50 in current US advice). Among travelers it matters for those at higher risk of severe illness."
         }
       ],
       [
@@ -349980,7 +349991,7 @@
         ]
       },
       {
-        "text": "\nTrap: Chloroquine tempts as the wrong advice because resistance has made it useless in most malarious regions, but Caribbean malaria remains an exception.\n\nReference · Harrison 22e, Ch. 130, pp. 1013–1014, 1017; Ch. 129, pp. 1004–1005, Figure 129-1; Ch. 231, pp. 1761, 1775."
+        "text": "\nTrap: Chloroquine tempts as the wrong advice because resistance has made it useless in most malarious regions, but Caribbean malaria remains an exception.\n\nReference · Harrison 22e, Ch. 130, pp. 1013–1014, 1017; Ch. 129, pp. 1004–1005, Figure 129-1; Ch. 231, pp. 1761, 1775; Israel Ministry of Health, Immunization guide: pneumococcal vaccines, May 2025."
       }
     ]
   },
@@ -363806,7 +363817,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 372, Systemic Sclerosis (Scleroderma) and Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 372, Systemic Sclerosis (Scleroderma) and Related Disorders",
-    "explanation": "**Mycophenolate improved both skin thickening and interstitial lung disease in controlled trials of systemic sclerosis, and it was well tolerated.** It slows the fall in lung function and is generally preferred to cyclophosphamide, which has more side effects.\n\n**A. Cyclosporine.** Its use in systemic sclerosis is not well supported by the literature. It has not been shown to help either the skin or the lungs.\n**B. Hydroxychloroquine.** It may ease joint pain and stiffness early in the disease. Its use against the disease itself is poorly supported.\n**C. Methotrexate.** It had only a modest effect on the skin in small studies. This patient also needs a drug that helps the lung.\n**D. Mycophenolate.** It blocks the multiplication of B and T cells. Both skin and lung improved in open-label and randomized trials, which matches her two active problems.\n**E. Thalidomide.** Evidence for this drug in systemic sclerosis is also weak, and it is not an established treatment for skin or lung disease.\n\nTrap: Methotrexate tempts because it is the usual steroid-sparing drug in rheumatology and does help the skin a little. It fails because the benefit was modest and limited to skin, while this patient also has lung disease.\n\nReference · Harrison 22e, Ch. 372, pp. 2873–2875.",
+    "explanation": "**Mycophenolate improved both skin thickening and interstitial lung disease in controlled trials of systemic sclerosis, and it was well tolerated.** It slows the fall in lung function and is generally preferred to cyclophosphamide, which has more side effects.\n\n**A. Cyclosporine.** Its use in systemic sclerosis is not well supported by the literature. It has not been shown to help either the skin or the lungs.\n**B. Hydroxychloroquine.** It may ease joint pain and stiffness early in the disease. Its use against the disease itself is poorly supported.\n**C. Methotrexate.** It had only a modest effect on the skin in small studies. This patient also needs a drug that helps the lung.\n**D. Mycophenolate.** It blocks the multiplication of B and T cells. Both skin and lung improved in open-label and randomized trials, which matches the patient's two active problems.\n**E. Thalidomide.** Evidence for this drug in systemic sclerosis is also weak, and it is not an established treatment for skin or lung disease.\n\nTrap: Methotrexate tempts because it is the usual steroid-sparing drug in rheumatology and does help the skin a little. It fails because the benefit was modest and limited to skin, while this patient also has lung disease.\n\nReference · Harrison 22e, Ch. 372, pp. 2873–2875.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -363844,7 +363855,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mycophenolate.** It blocks the multiplication of B and T cells. Both skin and lung improved in open-label and randomized trials, which matches her two active problems."
+          "body": ". Mycophenolate.** It blocks the multiplication of B and T cells. Both skin and lung improved in open-label and randomized trials, which matches the patient's two active problems."
         }
       ],
       [
@@ -364322,7 +364333,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 386, Arthritis Associated with Systemic Disease, and Other Arthritides",
     "ref": "Harrison 22e review question · Harrison ch. 386, Arthritis Associated with Systemic Disease, and Other Arthritides",
-    "explanation": "**A hot, tense knee within a day of a minor bump, in someone who bruises and bleeds easily, is bleeding into the joint. The missing clotting factor eight (VIII) is given at once.** Lack of this factor is hemophilia A, which makes up 85% of hemophilia.\n\n**A. Factor eight (VIII) infusion.** Her nosebleeds and hematomas after minor injury point to a clotting disorder, and the swelling is blood. Replacing the factor at the first sign of joint bleeding stops it and protects the joint from later damage.\n**B. Intra-articular corticosteroids.** Injecting the joint means putting a needle into a patient who is still bleeding. Clotting must be corrected before any joint puncture, and the steroid would not stop the bleed.\n**C. Oral corticosteroids.** Steroids calm inflammatory arthritis such as an acute gout flare. Her swelling is caused by bleeding, which they do not treat.\n**D. Ketorolac.** Pain relief is needed, but this nonselective anti-inflammatory drug weakens platelet function and can worsen bleeding. Splinting and an analgesic without that effect are safer.\n**E. Vancomycin.** Septic arthritis is rare in hemophilia, and she has no fever. Fever above 38.3°C would raise concern for infection and call for aspiration after the clotting factor is replaced.\n\nTrap: Vancomycin tempts because a hot, tender, tense knee looks like septic arthritis. It fails because acute joint bleeding looks the same, she has no fever, and her long-standing bleeding tendency explains it.\n\nReference · Harrison 22e, Ch. 386, p. 2967; Ch. 121, p. 929; Ch. 14, p. 96; Ch. 384, p. 2959.",
+    "explanation": "**A hot, tense knee within a day of a minor bump, in someone who bruises and bleeds easily, is bleeding into the joint. The missing clotting factor eight (VIII) is given at once.** In a young woman with nosebleeds the cause may be severe von Willebrand disease, or carrying the hemophilia A gene with a low factor level. Von Willebrand factor carries factor eight in the blood and protects it, so factor eight is low in both conditions and is replaced in both. If she has severe von Willebrand disease, the concentrate must supply von Willebrand factor as well.\n\n**A. Factor eight (VIII) infusion.** Her nosebleeds and hematomas after minor injury point to a clotting disorder, and the swelling is blood. Replacing the factor at the first sign of joint bleeding stops it and protects the joint from later damage.\n**B. Intra-articular corticosteroids.** Injecting the joint means putting a needle into a patient who is still bleeding. Clotting must be corrected before any joint puncture, and the steroid would not stop the bleed.\n**C. Oral corticosteroids.** Steroids calm inflammatory arthritis such as an acute gout flare. Her swelling is caused by bleeding, which they do not treat.\n**D. Ketorolac.** Pain relief is needed, but this nonselective anti-inflammatory drug weakens platelet function and can worsen bleeding. Splinting and an analgesic without that effect are safer.\n**E. Vancomycin.** She has no fever or recent illness, and blood in the joint explains the heat and swelling. Fever above 38.3°C would raise concern for infection and call for aspiration after the clotting factor is replaced.\n\nTrap: Vancomycin tempts because a hot, tender, tense knee looks like septic arthritis. It fails because acute joint bleeding looks the same, she has no fever, and her long-standing bleeding tendency explains it.\n\nReference · Harrison 22e, Ch. 386, p. 2967; Ch. 120, pp. 926–927; Ch. 121, pp. 929, 932; Ch. 14, p. 96; Ch. 384, p. 2959.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -364376,13 +364387,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Vancomycin.** Septic arthritis is rare in hemophilia, and she has no fever. Fever above 38.3°C would raise concern for infection and call for aspiration after the clotting factor is replaced."
+          "body": ". Vancomycin.** She has no fever or recent illness, and blood in the joint explains the heat and swelling. Fever above 38.3°C would raise concern for infection and call for aspiration after the clotting factor is replaced."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A hot, tense knee within a day of a minor bump, in someone who bruises and bleeds easily, is bleeding into the joint. The missing clotting factor eight (VIII) is given at once.** Lack of this factor is hemophilia A, which makes up 85% of hemophilia.\n"
+        "text": "**A hot, tense knee within a day of a minor bump, in someone who bruises and bleeds easily, is bleeding into the joint. The missing clotting factor eight (VIII) is given at once.** In a young woman with nosebleeds the cause may be severe von Willebrand disease, or carrying the hemophilia A gene with a low factor level. Von Willebrand factor carries factor eight in the blood and protects it, so factor eight is low in both conditions and is replaced in both. If she has severe von Willebrand disease, the concentrate must supply von Willebrand factor as well.\n"
       },
       {
         "options": [
@@ -364409,7 +364420,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vancomycin tempts because a hot, tender, tense knee looks like septic arthritis. It fails because acute joint bleeding looks the same, she has no fever, and her long-standing bleeding tendency explains it.\n\nReference · Harrison 22e, Ch. 386, p. 2967; Ch. 121, p. 929; Ch. 14, p. 96; Ch. 384, p. 2959."
+        "text": "\nTrap: Vancomycin tempts because a hot, tender, tense knee looks like septic arthritis. It fails because acute joint bleeding looks the same, she has no fever, and her long-standing bleeding tendency explains it.\n\nReference · Harrison 22e, Ch. 386, p. 2967; Ch. 120, pp. 926–927; Ch. 121, pp. 929, 932; Ch. 14, p. 96; Ch. 384, p. 2959."
       }
     ]
   },
@@ -366419,7 +366430,7 @@
     "id": "pq-0e300c65822fb618",
     "sourceIndex": 6674,
     "kind": "practice",
-    "q": "Autoantibodies or fusion proteins that inhibit the following molecules are effective treatment for rheumatoid arthritis EXCEPT:",
+    "q": "Monoclonal antibodies, fusion proteins or recombinant receptor antagonists that inhibit the following molecules are effective treatment for rheumatoid arthritis EXCEPT:",
     "o": [
       "B-cell surface antigen CD20",
       "Cytotoxic T-lymphocyte antigen (CTLA-4)",
@@ -366454,7 +366465,7 @@
       "source": "Harrison 22e, Ch. 370",
       "locator": "p. 2851; Ch. 360, pp. 2777, 2783; Ch. 367, p. 2827",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:35:22+00:00"
+      "changedAt": "2026-12-14T11:02:48+00:00"
     },
     "optionRationales": [
       [
@@ -367604,7 +367615,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 376, Behçet Syndrome",
     "ref": "Harrison 22e review question · Harrison ch. 376, Behçet Syndrome",
-    "explanation": "**Recurrent oral ulcers with uveitis and superficial vein thrombosis point to Behçet syndrome, a clinical diagnosis with no specific laboratory test.** Oral ulcers occur in about 98% of patients, but genital ulcers are absent in about one in five.\n\n**A. Behçet syndrome.** Recurrent mouth ulcers need two more features from genital ulcers, skin lesions, eye lesions and a positive pathergy test, a pustule at a needle prick. She has uveitis, and the thrombosed saphenous vein counts among the nodular skin lesions of this disease.\n**B. Bullous pemphigoid.** Bullous pemphigoid causes tense blisters on the lower abdomen, groin and flexor limbs, usually in the elderly. It does not cause uveitis or vein thrombosis.\n**C. Discoid lupus erythematosus.** Discoid lupus gives scarring plaques with pale atrophic centers and dark rims on the face and scalp. Her skin is clear.\n**D. Sjögren syndrome.** Sjögren disease gives a dry mouth and gritty dry eyes from gland destruction. Painful recurrent ulcers with an inflamed anterior chamber are a different process.\n**E. Systemic lupus erythematosus.** Lupus can cause mouth ulcers, but antinuclear antibody is positive in about 95%. Hers is negative, anti-dsDNA is negative and complement is normal.\n\nTrap: Systemic lupus erythematosus tempts because mouth ulcers and thrombosis occur in a young woman, but a negative antinuclear antibody makes it unlikely. Behçet syndrome is not typically linked with autoantibodies or sun sensitivity, which matches her.\n\nReference · Harrison 22e, Ch. 376, pp. 2908–2909, Table 376-1; Ch. 62, pp. 411, 415; Ch. 373, p. 2877; Ch. 368, pp. 2831–2832.",
+    "explanation": "**Recurrent oral ulcers with uveitis and superficial vein thrombosis point to Behçet syndrome, a clinical diagnosis with no specific laboratory test.** Oral ulcers occur in about 98% of patients, but genital ulcers are absent in about one in five.\n\n**A. Behçet syndrome.** By the International Criteria for Behçet's Disease, her mouth ulcers score 2 points, the eye lesion 2 and the superficial vein thrombosis 1, a total of 5 where 4 are enough. Vascular disease with superficial and deep vein thrombosis affects up to 40% of patients.\n**B. Bullous pemphigoid.** Bullous pemphigoid causes tense blisters on the lower abdomen, groin and flexor limbs, usually in the elderly. It does not cause uveitis or vein thrombosis.\n**C. Discoid lupus erythematosus.** Discoid lupus gives scarring plaques with pale atrophic centers and dark rims on the face and scalp. Her skin is clear.\n**D. Sjögren syndrome.** Sjögren disease gives a dry mouth and gritty dry eyes from gland destruction. Painful recurrent ulcers with an inflamed anterior chamber are a different process.\n**E. Systemic lupus erythematosus.** Lupus can cause mouth ulcers, but antinuclear antibody is positive in about 95%. Hers is negative, anti-dsDNA is negative and complement is normal.\n\nTrap: Systemic lupus erythematosus tempts because mouth ulcers and thrombosis occur in a young woman, but a negative antinuclear antibody makes it unlikely. Behçet syndrome is not typically linked with autoantibodies or sun sensitivity, which matches her.\n\nReference · Harrison 22e, Ch. 376, pp. 2908–2909, Table 376-1; Ch. 62, pp. 411, 415; Ch. 373, p. 2877; Ch. 368, pp. 2831–2832; International Team for the Revision of the International Criteria for Behçet's Disease, J Eur Acad Dermatol Venereol 2014;28:338–347.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -367630,7 +367641,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Behçet syndrome.** Recurrent mouth ulcers need two more features from genital ulcers, skin lesions, eye lesions and a positive pathergy test, a pustule at a needle prick. She has uveitis, and the thrombosed saphenous vein counts among the nodular skin lesions of this disease."
+          "body": ". Behçet syndrome.** By the International Criteria for Behçet's Disease, her mouth ulcers score 2 points, the eye lesion 2 and the superficial vein thrombosis 1, a total of 5 where 4 are enough. Vascular disease with superficial and deep vein thrombosis affects up to 40% of patients."
         }
       ],
       [
@@ -367691,7 +367702,7 @@
         ]
       },
       {
-        "text": "\nTrap: Systemic lupus erythematosus tempts because mouth ulcers and thrombosis occur in a young woman, but a negative antinuclear antibody makes it unlikely. Behçet syndrome is not typically linked with autoantibodies or sun sensitivity, which matches her.\n\nReference · Harrison 22e, Ch. 376, pp. 2908–2909, Table 376-1; Ch. 62, pp. 411, 415; Ch. 373, p. 2877; Ch. 368, pp. 2831–2832."
+        "text": "\nTrap: Systemic lupus erythematosus tempts because mouth ulcers and thrombosis occur in a young woman, but a negative antinuclear antibody makes it unlikely. Behçet syndrome is not typically linked with autoantibodies or sun sensitivity, which matches her.\n\nReference · Harrison 22e, Ch. 376, pp. 2908–2909, Table 376-1; Ch. 62, pp. 411, 415; Ch. 373, p. 2877; Ch. 368, pp. 2831–2832; International Team for the Revision of the International Criteria for Behçet's Disease, J Eur Acad Dermatol Venereol 2014;28:338–347."
       }
     ]
   },
@@ -368000,7 +368011,7 @@
     "id": "pq-f3279b79725853a3",
     "sourceIndex": 6699,
     "kind": "practice",
-    "q": "A 60-year-old Caucasian man with a history of psoriasis presents to the clinic for a follow-up appointment. He has been treated with infliximab (a tumor necrosis factor inhibitor) for about a year. Since his last infusion of infliximab, he has been experiencing aching in his muscles and joints and a new facial rash. On examination you note a raised erythematous malar rash, but there is no synovitis in any joints and there is no weakness on neurologic examination. Laboratory testing shows a positive anti-nuclear antibody at a titer of 1:320. Which specific autoantibody is most likely to be present?",
+    "q": "A 60-year-old man with resistant hypertension presents to the clinic for a follow-up appointment. He has been treated with hydralazine for about a year. Over the past few weeks, he has been experiencing aching in his muscles and joints and a new facial rash. On examination you note a raised erythematous malar rash, but there is no synovitis in any joints and there is no weakness on neurologic examination. Laboratory testing shows a positive anti-nuclear antibody at a titer of 1:320. Which specific autoantibody is most likely to be present?",
     "o": [
       "Anti-β-2-glycoprotein",
       "Anti-cyclic citrullinated protein antibodies",
@@ -368016,7 +368027,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 368, Systemic Lupus Erythematosus",
     "ref": "Harrison 22e review question · Harrison ch. 368, Systemic Lupus Erythematosus",
-    "explanation": "**New rash, muscle and joint aches and a positive antinuclear antibody on infliximab suggest drug-induced lupus, in which antihistone antibodies are the typical finding.** They are positive in about 75% of cases, and symptoms usually settle within weeks of stopping the drug.\n\n**A. Anti-β-2-glycoprotein.** These antibodies belong to antiphospholipid syndrome, with arterial or venous clots, low platelets or recurrent pregnancy loss. He has none of these.\n**B. Anti-cyclic citrullinated protein antibodies.** These are typical of rheumatoid arthritis, but he has no synovitis. Even in psoriatic arthritis fewer than 10% have them, and then at low titer.\n**C. Anti-dsDNA antibodies.** These are specific for spontaneous lupus and follow nephritis. In drug-induced lupus they are less frequent, and the kidneys and brain are rarely involved.\n**D. Anti-histone antibodies.** Infliximab is one of the biologic drugs known to induce lupus. A new butterfly rash with aches and an antinuclear titer of 1 to 320, without organ damage, fits the drug-induced form.\n**E. Anti-thyroid peroxidase antibodies.** These mark Hashimoto thyroiditis, where they help destroy thyroid cells. That would not cause a butterfly rash after an infusion.\n\nTrap: Anti-cyclic citrullinated protein antibodies tempt because psoriasis with joint aches suggests an inflammatory arthritis, but there is no synovitis and the new malar rash points to lupus. Anti-dsDNA is the next pitfall: it marks spontaneous lupus, while antibodies other than antihistone are rarely seen when a drug is the cause.\n\nReference · Harrison 22e, Ch. 368, pp. 2832, 2835; Ch. 367, p. 2825; Ch. 374, p. 2888.",
+    "explanation": "**New rash, muscle and joint aches and a positive antinuclear antibody on hydralazine suggest drug-induced lupus, in which antihistone antibodies are the typical finding.** Symptoms usually settle within weeks of stopping the drug.\n\n**A. Anti-β-2-glycoprotein.** These antibodies belong to antiphospholipid syndrome, with arterial or venous clots, low platelets or recurrent pregnancy loss. He has none of these.\n**B. Anti-cyclic citrullinated protein antibodies.** These are quite specific for rheumatoid arthritis, which inflames the joints. He has aches without synovitis, and a malar rash is not part of that disease.\n**C. Anti-dsDNA antibodies.** These are specific for spontaneous lupus and follow nephritis. In drug-induced lupus they are less frequent, and the kidneys and brain are rarely involved.\n**D. Anti-histone antibodies.** They are found in about 75% of drug-induced lupus overall and in more than 90% when hydralazine or procainamide is the cause. Hydralazine was the first drug recognized to cause lupus, and his rash, aches and antinuclear titer of 1 to 320 after a year of treatment fit.\n**E. Anti-thyroid peroxidase antibodies.** These mark Hashimoto thyroiditis, where they help destroy thyroid cells. That would not cause a butterfly rash in a man taking hydralazine.\n\nTrap: Anti-cyclic citrullinated protein antibodies tempt because aching joints suggest rheumatoid arthritis, but there is no synovitis and the new malar rash points to lupus. Anti-dsDNA is the next pitfall: it marks spontaneous lupus, while after a year of hydralazine the drug is the likely cause, and antibodies other than antihistone are then uncommon.\n\nReference · Harrison 22e, Ch. 368, pp. 2832, 2835; Ch. 367, p. 2825; Hazzard 8e, Ch. 101, p. 1625.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -368040,7 +368051,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anti-cyclic citrullinated protein antibodies.** These are typical of rheumatoid arthritis, but he has no synovitis. Even in psoriatic arthritis fewer than 10% have them, and then at low titer."
+          "body": ". Anti-cyclic citrullinated protein antibodies.** These are quite specific for rheumatoid arthritis, which inflames the joints. He has aches without synovitis, and a malar rash is not part of that disease."
         }
       ],
       [
@@ -368054,20 +368065,20 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anti-histone antibodies.** Infliximab is one of the biologic drugs known to induce lupus. A new butterfly rash with aches and an antinuclear titer of 1 to 320, without organ damage, fits the drug-induced form."
+          "body": ". Anti-histone antibodies.** They are found in about 75% of drug-induced lupus overall and in more than 90% when hydralazine or procainamide is the cause. Hydralazine was the first drug recognized to cause lupus, and his rash, aches and antinuclear titer of 1 to 320 after a year of treatment fit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Anti-thyroid peroxidase antibodies.** These mark Hashimoto thyroiditis, where they help destroy thyroid cells. That would not cause a butterfly rash after an infusion."
+          "body": ". Anti-thyroid peroxidase antibodies.** These mark Hashimoto thyroiditis, where they help destroy thyroid cells. That would not cause a butterfly rash in a man taking hydralazine."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New rash, muscle and joint aches and a positive antinuclear antibody on infliximab suggest drug-induced lupus, in which antihistone antibodies are the typical finding.** They are positive in about 75% of cases, and symptoms usually settle within weeks of stopping the drug.\n"
+        "text": "**New rash, muscle and joint aches and a positive antinuclear antibody on hydralazine suggest drug-induced lupus, in which antihistone antibodies are the typical finding.** Symptoms usually settle within weeks of stopping the drug.\n"
       },
       {
         "options": [
@@ -368094,9 +368105,18 @@
         ]
       },
       {
-        "text": "\nTrap: Anti-cyclic citrullinated protein antibodies tempt because psoriasis with joint aches suggests an inflammatory arthritis, but there is no synovitis and the new malar rash points to lupus. Anti-dsDNA is the next pitfall: it marks spontaneous lupus, while antibodies other than antihistone are rarely seen when a drug is the cause.\n\nReference · Harrison 22e, Ch. 368, pp. 2832, 2835; Ch. 367, p. 2825; Ch. 374, p. 2888."
+        "text": "\nTrap: Anti-cyclic citrullinated protein antibodies tempt because aching joints suggest rheumatoid arthritis, but there is no synovitis and the new malar rash points to lupus. Anti-dsDNA is the next pitfall: it marks spontaneous lupus, while after a year of hydralazine the drug is the likely cause, and antibodies other than antihistone are then uncommon.\n\nReference · Harrison 22e, Ch. 368, pp. 2832, 2835; Ch. 367, p. 2825; Hazzard 8e, Ch. 101, p. 1625."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "harrison-standard",
+      "source": "Harrison 22e, Ch. 368",
+      "locator": "pp. 2832, 2835; Ch. 367, p. 2825; Hazzard 8e, Ch. 101, p. 1625",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:02:48+00:00"
+    }
   },
   {
     "id": "pq-0ba4aabb55d02325",
@@ -368473,7 +368493,7 @@
     "id": "pq-b56898af8b09c861",
     "sourceIndex": 6707,
     "kind": "practice",
-    "q": "Which of the following cardiovascular conditions can occur in sarcoidosis as a result of granulomatous infiltration?",
+    "q": "Which of the following is the most characteristic cardiovascular consequence of granulomatous infiltration in sarcoidosis?",
     "o": [
       "Abdominal aortic aneurysm",
       "Coronary artery disease",
@@ -368489,7 +368509,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 379, Sarcoidosis",
     "ref": "Harrison 22e review question · Harrison ch. 379, Sarcoidosis",
-    "explanation": "**Granulomas in the heart muscle and conduction system cause ventricular arrhythmias, heart block and heart failure in sarcoidosis.** Sudden death is the most common cause of death once the heart is involved and can be the first sign.\n\n**A. Abdominal aortic aneurysm.** At least 90% of sizable abdominal aortic aneurysms are related to atherosclerosis. Sarcoid granulomas infiltrate the heart, not typically the aortic wall.\n**B. Coronary artery disease.** Coronary disease comes from atherosclerosis. Ventricular tachycardia or heart block with heart failure and no coronary disease is what should raise suspicion of sarcoidosis.\n**C. Heart failure with preserved ejection fraction.** Sarcoid heart failure is usually due to myocardial damage with reduced systolic function and regional wall motion defects, so the ejection fraction falls.\n**D. Pericardial tamponade.** Granulomas can cause a pericardial effusion, but tamponade is not among the usual presentations. Rhythm disturbance and heart failure dominate.\n**E. Ventricular arrhythmia.** Patchy granulomas in the myocardium disturb the rhythm, and ventricular tachycardia is the most frequent tachyarrhythmia. Every patient with sarcoidosis needs an electrocardiogram and questions about cardiac symptoms.\n\nTrap: Heart failure with preserved ejection fraction tempts because sarcoidosis is traditionally listed with restrictive cardiomyopathies, but in practice it more often gives a dilated or regionally weak ventricle with poor systolic function.\n\nReference · Harrison 22e, Ch. 379, pp. 2925–2926; Ch. 266, p. 2002; Ch. 268, p. 2014; Ch. 291, p. 2167.",
+    "explanation": "**Patchy granulomas in the heart muscle and conduction system make ventricular arrhythmia a hallmark of cardiac sarcoidosis, often together with heart block or heart failure.** Sudden death is the most common cause of death once the heart is involved and can be the first sign.\n\n**A. Abdominal aortic aneurysm.** At least 90% of sizable abdominal aortic aneurysms are related to atherosclerosis. Sarcoid granulomas infiltrate the heart, not typically the aortic wall.\n**B. Coronary artery disease.** Coronary disease comes from atherosclerosis. Ventricular tachycardia or heart block with heart failure and no coronary disease is what should raise suspicion of sarcoidosis.\n**C. Heart failure with preserved ejection fraction.** Sarcoidosis is one of its recognized causes, and function can be preserved early in mild disease, but this is the less typical picture. Sarcoid heart failure more often comes with regional wall motion defects or a dilated ventricle and a reduced ejection fraction.\n**D. Pericardial tamponade.** Granulomas can reach the pericardium and cause an effusion, so tamponade is conceivable. It is much less characteristic, because patients typically present with ventricular tachyarrhythmia, conduction block or heart failure.\n**E. Ventricular arrhythmia.** Granulomas and the scars they leave disturb the rhythm, and ventricular tachycardia is the most frequent tachyarrhythmia. Every patient with sarcoidosis needs an electrocardiogram and questions about cardiac symptoms.\n\nTrap: Heart failure with preserved ejection fraction tempts because sarcoidosis can cause it and is traditionally listed with the restrictive cardiomyopathies. It is less characteristic, since the ventricle more often becomes dilated or regionally weak with poor systolic function, and ventricular tachycardia or heart block without coronary disease is the pattern that points to sarcoidosis.\n\nReference · Harrison 22e, Ch. 379, pp. 2925–2926; Ch. 264, p. 1977, Table 264-2; Ch. 266, p. 2002; Ch. 268, p. 2014; Ch. 291, p. 2167.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -368520,27 +368540,27 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Heart failure with preserved ejection fraction.** Sarcoid heart failure is usually due to myocardial damage with reduced systolic function and regional wall motion defects, so the ejection fraction falls."
+          "body": ". Heart failure with preserved ejection fraction.** Sarcoidosis is one of its recognized causes, and function can be preserved early in mild disease, but this is the less typical picture. Sarcoid heart failure more often comes with regional wall motion defects or a dilated ventricle and a reduced ejection fraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pericardial tamponade.** Granulomas can cause a pericardial effusion, but tamponade is not among the usual presentations. Rhythm disturbance and heart failure dominate."
+          "body": ". Pericardial tamponade.** Granulomas can reach the pericardium and cause an effusion, so tamponade is conceivable. It is much less characteristic, because patients typically present with ventricular tachyarrhythmia, conduction block or heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Ventricular arrhythmia.** Patchy granulomas in the myocardium disturb the rhythm, and ventricular tachycardia is the most frequent tachyarrhythmia. Every patient with sarcoidosis needs an electrocardiogram and questions about cardiac symptoms."
+          "body": ". Ventricular arrhythmia.** Granulomas and the scars they leave disturb the rhythm, and ventricular tachycardia is the most frequent tachyarrhythmia. Every patient with sarcoidosis needs an electrocardiogram and questions about cardiac symptoms."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Granulomas in the heart muscle and conduction system cause ventricular arrhythmias, heart block and heart failure in sarcoidosis.** Sudden death is the most common cause of death once the heart is involved and can be the first sign.\n"
+        "text": "**Patchy granulomas in the heart muscle and conduction system make ventricular arrhythmia a hallmark of cardiac sarcoidosis, often together with heart block or heart failure.** Sudden death is the most common cause of death once the heart is involved and can be the first sign.\n"
       },
       {
         "options": [
@@ -368567,9 +368587,18 @@
         ]
       },
       {
-        "text": "\nTrap: Heart failure with preserved ejection fraction tempts because sarcoidosis is traditionally listed with restrictive cardiomyopathies, but in practice it more often gives a dilated or regionally weak ventricle with poor systolic function.\n\nReference · Harrison 22e, Ch. 379, pp. 2925–2926; Ch. 266, p. 2002; Ch. 268, p. 2014; Ch. 291, p. 2167."
+        "text": "\nTrap: Heart failure with preserved ejection fraction tempts because sarcoidosis can cause it and is traditionally listed with the restrictive cardiomyopathies. It is less characteristic, since the ventricle more often becomes dilated or regionally weak with poor systolic function, and ventricular tachycardia or heart block without coronary disease is the pattern that points to sarcoidosis.\n\nReference · Harrison 22e, Ch. 379, pp. 2925–2926; Ch. 264, p. 1977, Table 264-2; Ch. 266, p. 2002; Ch. 268, p. 2014; Ch. 291, p. 2167."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "harrison-standard",
+      "source": "Harrison 22e, Ch. 379",
+      "locator": "pp. 2925–2926; Ch. 264, p. 1977, Table 264-2; Ch. 266, p. 2002; Ch. 268, p. 2014; Ch. 291, p. 2167",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:02:48+00:00"
+    }
   },
   {
     "id": "pq-5f135448f850acdb",
@@ -368722,7 +368751,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 375, The Vasculitis Syndromes",
     "ref": "Harrison 22e review question · Harrison ch. 375, The Vasculitis Syndromes",
-    "explanation": "**New headache, jaw claudication and intermittent visual loss at 84 is giant cell arteritis threatening sight: start glucocorticoids at once, before any test.** Untreated ischemic optic neuropathy can cause sudden blindness.\n\n**A. Aspirin 975 mg orally daily.** Low-dose aspirin, 81 mg daily, may be added because it seems to reduce cranial ischemic complications. This high dose is not the treatment and does not stop the vasculitis.\n**B. Measurement of erythrocyte sedimentation rate.** The rate is raised in most patients and supports the diagnosis, but other illnesses raise it too. Blood can be drawn on the way to treatment, not instead of it.\n**C. Immediate initiation of glucocorticoid treatment.** Treatment begins with prednisone 40 to 60 mg daily. With eye symptoms, methylprednisolone 1000 mg daily for 3 days should be considered to protect the remaining vision.\n**D. Referral for temporal artery biopsy.** Biopsy can confirm the diagnosis, but it can still show vasculitis after about 14 days of glucocorticoids. It can therefore follow treatment, and a normal result does not rule the disease out because the lesions are patchy.\n**E. Referral for ultrasound of temporal artery.** A noncompressible halo around the artery supports the diagnosis. Waiting for a scan while vision comes and goes risks the eye.\n\nTrap: Referral for biopsy tempts because tissue confirms the diagnosis, but treatment must not wait for it. The specimen stays useful for about two weeks on glucocorticoids, whereas sight can be lost suddenly while she waits.\n\nReference · Harrison 22e, Ch. 375, pp. 2902–2903.",
+    "explanation": "**New headache, jaw claudication and intermittent visual loss at 84 is giant cell arteritis threatening sight: start glucocorticoids at once, before any test.** Untreated ischemic optic neuropathy can cause sudden blindness.\n\n**A. Aspirin 975 mg orally daily.** Low-dose aspirin, 75 to 100 mg daily, may be added because it seems to reduce cranial ischemic complications. This high dose is not the treatment and does not stop the vasculitis.\n**B. Measurement of erythrocyte sedimentation rate.** The rate is raised in most patients and supports the diagnosis, but other illnesses raise it too. Blood can be drawn on the way to treatment, not instead of it.\n**C. Immediate initiation of glucocorticoid treatment.** Treatment begins with prednisone 40 to 60 mg daily. With eye symptoms, methylprednisolone 1000 mg daily for 3 days should be considered to protect the remaining vision.\n**D. Referral for temporal artery biopsy.** Biopsy can confirm the diagnosis, but it can still show vasculitis after about 14 days of glucocorticoids. It can therefore follow treatment, and a normal result does not rule the disease out because the lesions are patchy.\n**E. Referral for ultrasound of temporal artery.** A noncompressible halo around the artery supports the diagnosis. Waiting for a scan while vision comes and goes risks the eye.\n\nTrap: Referral for biopsy tempts because tissue confirms the diagnosis, but treatment must not wait for it. The specimen stays useful for about two weeks on glucocorticoids, whereas sight can be lost suddenly while she waits.\n\nReference · Harrison 22e, Ch. 375, pp. 2902–2903; Ch. 123, p. 943.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -368739,7 +368768,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aspirin 975 mg orally daily.** Low-dose aspirin, 81 mg daily, may be added because it seems to reduce cranial ischemic complications. This high dose is not the treatment and does not stop the vasculitis."
+          "body": ". Aspirin 975 mg orally daily.** Low-dose aspirin, 75 to 100 mg daily, may be added because it seems to reduce cranial ischemic complications. This high dose is not the treatment and does not stop the vasculitis."
         }
       ],
       [
@@ -368800,7 +368829,7 @@
         ]
       },
       {
-        "text": "\nTrap: Referral for biopsy tempts because tissue confirms the diagnosis, but treatment must not wait for it. The specimen stays useful for about two weeks on glucocorticoids, whereas sight can be lost suddenly while she waits.\n\nReference · Harrison 22e, Ch. 375, pp. 2902–2903."
+        "text": "\nTrap: Referral for biopsy tempts because tissue confirms the diagnosis, but treatment must not wait for it. The specimen stays useful for about two weeks on glucocorticoids, whereas sight can be lost suddenly while she waits.\n\nReference · Harrison 22e, Ch. 375, pp. 2902–2903; Ch. 123, p. 943."
       }
     ]
   },
@@ -369204,7 +369233,7 @@
       "Activation of calcium-dependent phospholipases and proteases",
       "Coupling of oxidative phosphorylation to adenosine triphosphate (ATP) generation",
       "Increased oxygen consumption due to a hypermetabolic state",
-      "Increased production of ß-hydroxybutyrate",
+      "Increased production of β-hydroxybutyrate",
       "Transition from aerobic to anaerobic metabolism with lactate production"
     ],
     "c": 4,
@@ -369215,7 +369244,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 314, Approach to the Patient with Shock",
     "ref": "Harrison 22e review question · Harrison ch. 314, Approach to the Patient with Shock",
-    "explanation": "**In shock too little oxygen reaches the cells, so they switch from aerobic to anaerobic metabolism and turn pyruvate into lactate.** Far less adenosine triphosphate (ATP) is made, and organs begin to fail.\n\n**A. Activation of calcium-dependent phospholipases and proteases.** This happens later, as a result of the energy failure and not its cause. When ATP runs short, calcium enters the cell and activates these enzymes, and the cell swells and dies.\n**B. Coupling of oxidative phosphorylation to adenosine triphosphate (ATP) generation.** This is how a well-oxygenated cell makes ATP from pyruvate in the mitochondria. It is the step that fails when oxygen is short.\n**C. Increased oxygen consumption due to a hypermetabolic state.** High oxygen demand can contribute to shock, but the usual fault is poor delivery from circulatory failure. Low pressure, mottled skin and delayed capillary refill show that here.\n**D. Increased production of ß-hydroxybutyrate.** This ketone accumulates in diabetic, alcoholic or starvation ketoacidosis. His acidosis is explained by a lactate of 6.5 mmol/L.\n**E. Transition from aerobic to anaerobic metabolism with lactate production.** Without oxygen the mitochondria cannot use pyruvate, so lactate dehydrogenase converts it to lactate. A lactate of 6.5 mmol/L with pH 7.25 is lactic acidosis, common in shock and linked to a worse outcome.\n\nTrap: Increased oxygen consumption tempts because fever and a pulse of 120 suggest a high metabolic rate, but the low blood pressure and poor skin perfusion show that supply is what has failed.\n\nReference · Harrison 22e, Ch. 314, pp. 2310, 2312–2313; Ch. 58, p. 369, Table 58-4.",
+    "explanation": "**In shock too little oxygen reaches the cells, so they switch from aerobic to anaerobic metabolism and turn pyruvate into lactate.** Far less adenosine triphosphate (ATP) is made, and organs begin to fail.\n\n**A. Activation of calcium-dependent phospholipases and proteases.** This happens later, as a result of the energy failure and not its cause. When ATP runs short, calcium enters the cell and activates these enzymes, and the cell swells and dies.\n**B. Coupling of oxidative phosphorylation to adenosine triphosphate (ATP) generation.** This is how a well-oxygenated cell makes ATP from pyruvate in the mitochondria. It is the step that fails when oxygen is short.\n**C. Increased oxygen consumption due to a hypermetabolic state.** High oxygen demand can contribute to shock, but the usual fault is poor delivery from circulatory failure. Low pressure, mottled skin and delayed capillary refill show that here.\n**D. Increased production of β-hydroxybutyrate.** This ketone accumulates in diabetic, alcoholic or starvation ketoacidosis. His acidosis is explained by a lactate of 6.5 mmol/L.\n**E. Transition from aerobic to anaerobic metabolism with lactate production.** Without oxygen the mitochondria cannot use pyruvate, so lactate dehydrogenase converts it to lactate. A lactate of 6.5 mmol/L with pH 7.25 is lactic acidosis, common in shock and linked to a worse outcome.\n\nTrap: Increased oxygen consumption tempts because fever and a pulse of 120 suggest a high metabolic rate, but the low blood pressure and poor skin perfusion show that supply is what has failed.\n\nReference · Harrison 22e, Ch. 314, pp. 2310, 2312–2313; Ch. 58, p. 369, Table 58-4.",
     "images": [],
     "topic": 39,
     "law": false,
@@ -369234,7 +369263,7 @@
       "source": "Harrison 22e, Ch. 314",
       "locator": "pp. 2310, 2312–2313; Ch. 58, p. 369, Table 58-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:35:22+00:00"
+      "changedAt": "2026-12-14T11:02:48+00:00"
     },
     "optionRationales": [
       [
@@ -369262,7 +369291,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Increased production of ß-hydroxybutyrate.** This ketone accumulates in diabetic, alcoholic or starvation ketoacidosis. His acidosis is explained by a lactate of 6.5 mmol/L."
+          "body": ". Increased production of β-hydroxybutyrate.** This ketone accumulates in diabetic, alcoholic or starvation ketoacidosis. His acidosis is explained by a lactate of 6.5 mmol/L."
         }
       ],
       [
@@ -370439,7 +370468,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 374, Spondyloarthritis",
     "ref": "Harrison 22e review question · Harrison ch. 374, Spondyloarthritis",
-    "explanation": "**Reactive arthritis after a diarrheal outbreak in a daycare center points to *Shigella flexneri*, which spreads easily among children.** About 3% of infected patients later develop arthritis, eye inflammation and urethritis.\n\n**A. *Campylobacter jejuni*.** *Campylobacter* is a true trigger, with reactive arthritis in up to 2.5% of cases. The daycare outbreak and the burning urination fit shigellosis better.\n**B. *Clostridium difficile*.** This colitis follows antibiotics, mostly in hospitals and nursing homes. He is healthy and takes no medicines.\n**C. *Escherichia coli*.** Its strains cause traveler's diarrhea or bloody colitis with hemolytic uremic syndrome. It is not among the typical triggers of reactive arthritis.\n**D. *Helicobacter pylori*.** This organism lives in the stomach and leads to peptic ulcer, gastric cancer and gastric lymphoma. It does not cause outbreaks of diarrhea.\n**E. *Shigella flexneri*.** Shigella needs only about 100 organisms to infect, and attack rates in daycare outbreaks reach 33 to 73%. Of all the shigellae, only the flexneri species is followed by reactive arthritis, and his knee arthritis, dactylitis and urethritis 3 to 4 weeks later match it.\n\nTrap: *Campylobacter jejuni* tempts because it is a recognized trigger of reactive arthritis, but an outbreak among daycare children with later arthritis and urethritis is the pattern of shigellosis.\n\nReference · Harrison 22e, Ch. 172, pp. 1322–1324; Ch. 169, p. 1305; Ch. 139, p. 1082; Ch. 166, p. 1285; Ch. 168, p. 1298; Ch. 374, p. 2890.",
+    "explanation": "**Reactive arthritis after a diarrheal outbreak in a daycare center points to *Shigella flexneri*, which spreads easily among children.** About 3% of infected patients later develop arthritis, eye inflammation and urethritis.\n\n**A. *Campylobacter jejuni*.** *Campylobacter* is a true trigger, with reactive arthritis in up to 2.5% of cases. The daycare outbreak fits shigellosis better, because a very small dose of *Shigella* infects and attack rates among the children are high.\n**B. *Clostridium difficile*.** This colitis follows antibiotics, mostly in hospitals and nursing homes. He is healthy and takes no medicines.\n**C. *Escherichia coli*.** Its strains cause traveler's diarrhea or bloody colitis with hemolytic uremic syndrome. It is not among the typical triggers of reactive arthritis.\n**D. *Helicobacter pylori*.** This organism lives in the stomach and leads to peptic ulcer, gastric cancer and gastric lymphoma. It does not cause outbreaks of diarrhea.\n**E. *Shigella flexneri*.** Shigella needs only about 100 organisms to infect, and attack rates in daycare outbreaks reach 33 to 73%. Of all the shigellae, only the flexneri species is followed by reactive arthritis, and his knee arthritis, dactylitis and urethritis 3 to 4 weeks later match it.\n\nTrap: *Campylobacter jejuni* tempts because it is a recognized trigger of reactive arthritis, but it is usually caught from undercooked food or infected animals, while an outbreak among daycare children is the pattern of shigellosis.\n\nReference · Harrison 22e, Ch. 172, pp. 1322–1324; Ch. 169, pp. 1304–1305; Ch. 139, p. 1082; Ch. 166, p. 1285; Ch. 168, p. 1298; Ch. 374, p. 2890.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -370456,7 +370485,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". *Campylobacter jejuni*.** *Campylobacter* is a true trigger, with reactive arthritis in up to 2.5% of cases. The daycare outbreak and the burning urination fit shigellosis better."
+          "body": ". *Campylobacter jejuni*.** *Campylobacter* is a true trigger, with reactive arthritis in up to 2.5% of cases. The daycare outbreak fits shigellosis better, because a very small dose of *Shigella* infects and attack rates among the children are high."
         }
       ],
       [
@@ -370517,7 +370546,7 @@
         ]
       },
       {
-        "text": "\nTrap: *Campylobacter jejuni* tempts because it is a recognized trigger of reactive arthritis, but an outbreak among daycare children with later arthritis and urethritis is the pattern of shigellosis.\n\nReference · Harrison 22e, Ch. 172, pp. 1322–1324; Ch. 169, p. 1305; Ch. 139, p. 1082; Ch. 166, p. 1285; Ch. 168, p. 1298; Ch. 374, p. 2890."
+        "text": "\nTrap: *Campylobacter jejuni* tempts because it is a recognized trigger of reactive arthritis, but it is usually caught from undercooked food or infected animals, while an outbreak among daycare children is the pattern of shigellosis.\n\nReference · Harrison 22e, Ch. 172, pp. 1322–1324; Ch. 169, pp. 1304–1305; Ch. 139, p. 1082; Ch. 166, p. 1285; Ch. 168, p. 1298; Ch. 374, p. 2890."
       }
     ]
   },
@@ -372223,7 +372252,7 @@
     "q": "All of the following are risk factors for developing systemic amyloidosis as a complication of familial Mediterranean fever (FMF) syndrome EXCEPT:",
     "o": [
       "Difficulty accessing colchicine therapy",
-      "Family history of FMF",
+      "Family history of amyloidosis",
       "Female gender",
       "Growing up in the Middle East",
       "SAA1 genotype"
@@ -372236,7 +372265,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 381, Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 381, Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases",
-    "explanation": "**In familial Mediterranean fever (FMF), amyloidosis is more likely in men, so female sex is not a risk factor.** The danger is kidney amyloid made from serum amyloid A, and daily colchicine prevents it.\n\n**A. Difficulty accessing colchicine therapy.** Amyloidosis was common before colchicine. Missing the drug, for whatever reason, removes the main protection and is a recognized risk.\n**B. Family history of FMF.** A positive family history raises the risk whichever FMF mutation the patient carries.\n**C. Female gender.** The recognized risk runs the other way, since male patients are the ones more likely to develop amyloidosis.\n**D. Growing up in the Middle East.** National origin matters beyond the gene itself. The risk of amyloid follows the infant mortality rate of the country.\n**E. SAA1 genotype.** This gene encodes serum amyloid A, the acute-phase protein whose fragment forms the deposits. The genotype is a risk factor in addition to being homozygous for the M694V mutation.\n\nTrap: Growing up in the Middle East tempts because it looks like a mere marker of ancestry, but national origin is a recognized risk for amyloid in its own right.\n\nReference · Harrison 22e, Ch. 381, pp. 2935–2936.",
+    "explanation": "**In familial Mediterranean fever (FMF), amyloidosis is more likely in men, so female sex is not a risk factor.** The danger is kidney amyloid made from serum amyloid A, and daily colchicine prevents it.\n\n**A. Difficulty accessing colchicine therapy.** Amyloidosis was common before colchicine. Missing the drug, for whatever reason, removes the main protection and is a recognized risk.\n**B. Family history of amyloidosis.** A relative with amyloidosis raises the risk whichever FMF mutation the patient carries.\n**C. Female gender.** The recognized risk runs the other way, since male patients are the ones more likely to develop amyloidosis.\n**D. Growing up in the Middle East.** National origin matters beyond the gene itself. The risk of amyloid follows the infant mortality rate of the country.\n**E. SAA1 genotype.** This gene encodes serum amyloid A, the acute-phase protein whose fragment forms the deposits. The genotype is a risk factor in addition to being homozygous for the M694V mutation.\n\nTrap: Growing up in the Middle East tempts because it looks like a mere marker of ancestry, but national origin is a recognized risk for amyloid in its own right.\n\nReference · Harrison 22e, Ch. 381, pp. 2935–2936.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -372260,7 +372289,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Family history of FMF.** A positive family history raises the risk whichever FMF mutation the patient carries."
+          "body": ". Family history of amyloidosis.** A relative with amyloidosis raises the risk whichever FMF mutation the patient carries."
         }
       ],
       [
@@ -372316,7 +372345,16 @@
       {
         "text": "\nTrap: Growing up in the Middle East tempts because it looks like a mere marker of ancestry, but national origin is a recognized risk for amyloid in its own right.\n\nReference · Harrison 22e, Ch. 381, pp. 2935–2936."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "harrison-standard",
+      "source": "Harrison 22e, Ch. 381",
+      "locator": "pp. 2935–2936",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:02:48+00:00"
+    }
   },
   {
     "id": "pq-1670cde551234f06",
@@ -372519,7 +372557,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 374, Spondyloarthritis",
     "ref": "Harrison 22e review question · Harrison ch. 374, Spondyloarthritis",
-    "explanation": "**Human leukocyte antigen (HLA)-B27 is found in 85% to 90% of patients with ankylosing spondylitis, against about 5% of healthy people of European descent.** The closest figure offered is 80%. A negative test therefore makes the disease less likely but does not exclude it.\n\n**A. 10%.** This is close to the background rate. Between 7% and 9% of the general population carries the gene in Spain and Norway.\n**B. 30%.** No form of axial disease has a rate this low. The nearest true figure is the 20% seen in psoriatic arthritis as a whole.\n**C. 50%.** This is the rate in psoriatic arthritis that affects the spine, and the lower end of the range in axial disease not yet visible on radiographs. Established ankylosing spondylitis is well above it.\n**D. 80%.** The gene is the strongest genetic risk factor for spinal spondyloarthritis. Its frequency of 85% to 90% in ankylosing spondylitis is nearest to this figure.\n**E. 100%.** Between 10% and 15% of patients do not carry the gene. The reverse is also true, since only about 5% of carriers develop axial disease.\n\nTrap: A figure of 100% tempts because the link is so strong, but at least 1 patient in 10 is negative, so the diagnosis still rests on symptoms and imaging of the sacroiliac joints.\n\nReference · Harrison 22e, Ch. 374, pp. 2880, 2883, 2888.",
+    "explanation": "**Human leukocyte antigen (HLA)-B27 is found in 85% to 90% of patients with ankylosing spondylitis, against about 5% of healthy people of European descent.** The closest figure offered is 80%. A negative test therefore makes the disease less likely but does not exclude it.\n\n**A. 10%.** This is nearer to the background rate than to the rate in patients. About 5% of healthy people of European descent carry the gene.\n**B. 30%.** No form of axial disease has a rate this low. The nearest true figure is the 20% seen in psoriatic arthritis as a whole.\n**C. 50%.** This is the rate in psoriatic arthritis that affects the spine, and the lower end of the range in axial disease not yet visible on radiographs. Established ankylosing spondylitis is well above it.\n**D. 80%.** The gene is the strongest genetic risk factor for spinal spondyloarthritis. Its frequency of 85% to 90% in ankylosing spondylitis is nearest to this figure.\n**E. 100%.** Between 10% and 15% of patients do not carry the gene. The reverse is also true, since only about 5% of carriers develop axial disease.\n\nTrap: A figure of 100% tempts because the link is so strong, but at least 1 patient in 10 is negative, so the diagnosis still rests on symptoms and imaging of the sacroiliac joints.\n\nReference · Harrison 22e, Ch. 374, pp. 2880, 2883, 2888.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -372545,7 +372583,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 10%.** This is close to the background rate. Between 7% and 9% of the general population carries the gene in Spain and Norway."
+          "body": ". 10%.** This is nearer to the background rate than to the rate in patients. About 5% of healthy people of European descent carry the gene."
         }
       ],
       [
@@ -372774,7 +372812,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 368, Systemic Lupus Erythematosus",
     "ref": "Harrison 22e review question · Harrison ch. 368, Systemic Lupus Erythematosus",
-    "explanation": "**Hydroxychloroquine modulates the immune system without suppressing it, so it does not add a meaningful infection risk in systemic lupus erythematosus.** Its main concern is the retina, which needs checking at baseline and every year.\n\n**A. Azathioprine.** This drug suppresses the bone marrow and carries a risk of severe and opportunistic infections. Severe marrow suppression is likelier when the enzyme thiopurine methyltransferase is lacking.\n**B. Belimumab.** It blocks the factor that B cells need to multiply and mature, so it belongs with the immunosuppressive drugs. It is held for 1 to 2 weeks after a coronavirus vaccine dose, which is not needed with antimalarials.\n**C. Hydroxychloroquine.** All patients should take it unless it is contraindicated, because it prevents flares and improves survival. Its side effects are retinal damage, rash, stomach upset and skin darkening, not infection.\n**D. Methotrexate.** It can cause severe and opportunistic infections as well as bone marrow suppression, lung inflammation and liver damage.\n**E. Mycophenolate mofetil.** It blocks purine synthesis in lymphocytes and suppresses the bone marrow. Severe and opportunistic infections are among its major toxic effects.\n\nTrap: Belimumab tempts because it is a targeted antibody and seems gentler than older drugs, but it still works by suppressing B cells, which make protective antibodies.\n\nReference · Harrison 22e, Ch. 368, pp. 2833–2835; Ch. 367, p. 2827; Ch. 375, p. 2896, Table 375-4; Ch. 361, p. 2792; Hazzard 8e, Ch. 101, pp. 1621, 1628.",
+    "explanation": "**Hydroxychloroquine modulates the immune system without suppressing it, so it does not add a meaningful infection risk in systemic lupus erythematosus.** Its main concern is the retina, which needs checking at baseline and every year.\n\n**A. Azathioprine.** This drug suppresses the bone marrow and carries a risk of severe and opportunistic infections. Severe marrow suppression is likelier when the enzyme thiopurine methyltransferase is lacking.\n**B. Belimumab.** It blocks the factor that B cells need to multiply and mature, so it is classed with the immunosuppressive drugs. Serious and sometimes fatal infections have occurred on it, and in trials fatal infections were more frequent than with placebo.\n**C. Hydroxychloroquine.** All patients should take it unless it is contraindicated, because it prevents flares and improves survival. Its side effects are retinal damage, rash, stomach upset and skin darkening, not infection.\n**D. Methotrexate.** It can cause severe and opportunistic infections as well as bone marrow suppression, lung inflammation and liver damage.\n**E. Mycophenolate mofetil.** It blocks purine synthesis in lymphocytes and suppresses the bone marrow. Severe and opportunistic infections are among its major toxic effects.\n\nTrap: Belimumab tempts because it is a targeted antibody and seems gentler than older drugs, but it still works by suppressing B cells, which make protective antibodies.\n\nReference · Harrison 22e, Ch. 368, pp. 2833–2835; Ch. 367, p. 2827; Ch. 375, p. 2896, Table 375-4; Ch. 361, p. 2792, Table 361-5; Hazzard 8e, Ch. 101, p. 1621; Benlysta (belimumab) prescribing information, 2026, sections 5.1 and 6.1.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -372798,7 +372836,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Belimumab.** It blocks the factor that B cells need to multiply and mature, so it belongs with the immunosuppressive drugs. It is held for 1 to 2 weeks after a coronavirus vaccine dose, which is not needed with antimalarials."
+          "body": ". Belimumab.** It blocks the factor that B cells need to multiply and mature, so it is classed with the immunosuppressive drugs. Serious and sometimes fatal infections have occurred on it, and in trials fatal infections were more frequent than with placebo."
         }
       ],
       [
@@ -372852,7 +372890,7 @@
         ]
       },
       {
-        "text": "\nTrap: Belimumab tempts because it is a targeted antibody and seems gentler than older drugs, but it still works by suppressing B cells, which make protective antibodies.\n\nReference · Harrison 22e, Ch. 368, pp. 2833–2835; Ch. 367, p. 2827; Ch. 375, p. 2896, Table 375-4; Ch. 361, p. 2792; Hazzard 8e, Ch. 101, pp. 1621, 1628."
+        "text": "\nTrap: Belimumab tempts because it is a targeted antibody and seems gentler than older drugs, but it still works by suppressing B cells, which make protective antibodies.\n\nReference · Harrison 22e, Ch. 368, pp. 2833–2835; Ch. 367, p. 2827; Ch. 375, p. 2896, Table 375-4; Ch. 361, p. 2792, Table 361-5; Hazzard 8e, Ch. 101, p. 1621; Benlysta (belimumab) prescribing information, 2026, sections 5.1 and 6.1."
       }
     ]
   },
@@ -373155,7 +373193,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 375, The Vasculitis Syndromes",
     "ref": "Harrison 22e review question · Harrison ch. 375, The Vasculitis Syndromes",
-    "explanation": "**Giant cell arteritis without eye symptoms is treated with prednisone 40 to 60 mg daily, and adding tocilizumab makes lasting steroid-free remission more likely.** That matters most in a patient with diabetes and hypertension.\n\n**A. Infliximab and prednisone 40−60 mg daily.** Infliximab blocks tumor necrosis factor. It was tested in a randomized trial in giant cell arteritis and gave no benefit.\n**B. Methotrexate.** Two randomized trials of methotrexate reached opposite conclusions. It is kept for selected patients with steroid toxicity who cannot take tocilizumab, and it cannot replace prednisone at the start.\n**C. Methylprednisolone 1000 mg daily.** This dose is given for 3 days when there are eye symptoms, to protect the remaining vision. She has headache and jaw claudication but no visual complaint.\n**D. Prednisone 40−60 mg daily alone.** The dose is right, but symptoms return in 60% to 85% of patients during the taper, so prednisone alone would mean long exposure. Steroid toxicity affects 35% to 65%, and steroids raise both glucose and blood pressure, which she can least afford.\n**E. Tocilizumab and prednisone 40−60 mg daily.** Tocilizumab blocks the interleukin 6 receptor. Combined with a 26-week prednisone taper, it gave more steroid-free remission than prednisone alone, which suits her comorbidities.\n\nTrap: Methylprednisolone 1000 mg tempts because blindness is the feared complication, but pulse treatment is for patients who already have eye symptoms. After tocilizumab, normal inflammatory markers no longer prove that the disease is quiet.\n\nReference · Harrison 22e, Ch. 375, pp. 2896, 2902–2903, Table 375-4.",
+    "explanation": "**Giant cell arteritis without eye symptoms is treated with prednisone 40 to 60 mg daily, and adding tocilizumab makes lasting steroid-free remission more likely.** That matters most in a patient with diabetes and hypertension.\n\n**A. Infliximab and prednisone 40−60 mg daily.** Infliximab blocks tumor necrosis factor. It was tested in a randomized trial in giant cell arteritis and gave no benefit.\n**B. Methotrexate.** Two randomized trials of methotrexate reached opposite conclusions. It is kept for selected patients with steroid toxicity who cannot take tocilizumab, and it cannot replace prednisone at the start.\n**C. Methylprednisolone 1000 mg daily.** This dose is given for 3 days when there are eye symptoms, to protect the remaining vision. She has headache and jaw claudication but no visual complaint.\n**D. Prednisone 40−60 mg daily alone.** The dose is right, but symptoms return in 60% to 85% of patients during the taper, so prednisone alone would mean long exposure. Steroid toxicity affects 35% to 65%, and steroids raise both glucose and blood pressure, which she can least afford.\n**E. Tocilizumab and prednisone 40−60 mg daily.** Tocilizumab, which blocks the interleukin 6 receptor, gave more steroid-free remission with a 26-week prednisone taper than prednisone alone, which suits her comorbidities. During this treatment normal inflammatory markers no longer prove that the disease is quiet.\n\nTrap: Methylprednisolone 1000 mg tempts because blindness is the feared complication, but pulse treatment is for patients who already have eye symptoms.\n\nReference · Harrison 22e, Ch. 375, pp. 2896, 2902–2903, Table 375-4.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -373200,7 +373238,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Tocilizumab and prednisone 40−60 mg daily.** Tocilizumab blocks the interleukin 6 receptor. Combined with a 26-week prednisone taper, it gave more steroid-free remission than prednisone alone, which suits her comorbidities."
+          "body": ". Tocilizumab and prednisone 40−60 mg daily.** Tocilizumab, which blocks the interleukin 6 receptor, gave more steroid-free remission with a 26-week prednisone taper than prednisone alone, which suits her comorbidities. During this treatment normal inflammatory markers no longer prove that the disease is quiet."
         }
       ]
     ],
@@ -373233,7 +373271,7 @@
         ]
       },
       {
-        "text": "\nTrap: Methylprednisolone 1000 mg tempts because blindness is the feared complication, but pulse treatment is for patients who already have eye symptoms. After tocilizumab, normal inflammatory markers no longer prove that the disease is quiet.\n\nReference · Harrison 22e, Ch. 375, pp. 2896, 2902–2903, Table 375-4."
+        "text": "\nTrap: Methylprednisolone 1000 mg tempts because blindness is the feared complication, but pulse treatment is for patients who already have eye symptoms.\n\nReference · Harrison 22e, Ch. 375, pp. 2896, 2902–2903, Table 375-4."
       }
     ]
   },
@@ -373257,7 +373295,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 373, Sjögren’s Disease",
     "ref": "Harrison 22e review question · Harrison ch. 373, Sjögren’s Disease",
-    "explanation": "**In Sjögren disease limited to dryness and joint pain, treatment relieves symptoms: tear substitutes, drugs that stimulate saliva, and hydroxychloroquine for the joints.** Oral cyclosporine has no proven role here.\n\n**A. Cevimeline.** Taken as 30 mg three times a day, it stimulates the glands to secrete and improves dryness. Pilocarpine 5 mg three times a day works in the same way, and both are well tolerated.\n**B. Cyclosporine eye drops.** Used on the eye, cyclosporine is recommended when dryness has led to corneal ulcers. It treats the eye surface locally.\n**C. Hydroxychloroquine.** At 200 to 400 mg daily it helps joint pain and mild arthritis, which match her pain and morning stiffness. Weekly methotrexate can be used with it or instead of it.\n**D. Methylcellulose eye drops.** Artificial tears such as 0.5% methylcellulose replace the missing tears and are the basic treatment for dry eyes.\n**E. Oral cyclosporine.** There is little evidence that conventional systemic immunosuppressants help in this disease. She has no vasculitis or other organ disease, for which glucocorticoids or rituximab would be considered.\n\nTrap: Cyclosporine eye drops tempt because they contain the same drug as the capsules, but as drops they are an accepted local treatment when the cornea is ulcerated, whereas swallowing the drug exposes the whole body without proven benefit.\n\nReference · Harrison 22e, Ch. 373, pp. 2878–2879.",
+    "explanation": "**In Sjögren disease limited to dryness and joint pain, treatment relieves symptoms: tear substitutes, drugs that stimulate saliva, and hydroxychloroquine for the joints.** Oral cyclosporine has no proven role here.\n\n**A. Cevimeline.** Taken as 30 mg three times a day, it stimulates the glands to secrete and improves dryness. Pilocarpine 5 mg three times a day works in the same way, and both are well tolerated.\n**B. Cyclosporine eye drops.** On the eye, cyclosporine is an accepted anti-inflammatory treatment for dry eye that persists despite tear substitutes. It calms the inflamed surface and can raise tear production.\n**C. Hydroxychloroquine.** At 200 to 400 mg daily it helps joint pain and mild arthritis, which match her pain and morning stiffness. Weekly methotrexate can be used with it or instead of it.\n**D. Methylcellulose eye drops.** Artificial tears such as 0.5% methylcellulose replace the missing tears and are the basic treatment for dry eyes.\n**E. Oral cyclosporine.** There is little evidence that conventional systemic immunosuppressants help in this disease. She has no vasculitis or other organ disease, for which glucocorticoids or rituximab would be considered.\n\nTrap: Cyclosporine eye drops tempt because they contain the same drug as the capsules, but used on the eye they are an accepted local treatment, whereas cyclosporine by mouth has no proven benefit in this disease.\n\nReference · Harrison 22e, Ch. 373, pp. 2878–2879; British Society for Rheumatology guideline on Sjögren disease, 2025.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -373281,7 +373319,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cyclosporine eye drops.** Used on the eye, cyclosporine is recommended when dryness has led to corneal ulcers. It treats the eye surface locally."
+          "body": ". Cyclosporine eye drops.** On the eye, cyclosporine is an accepted anti-inflammatory treatment for dry eye that persists despite tear substitutes. It calms the inflamed surface and can raise tear production."
         }
       ],
       [
@@ -373335,7 +373373,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cyclosporine eye drops tempt because they contain the same drug as the capsules, but as drops they are an accepted local treatment when the cornea is ulcerated, whereas swallowing the drug exposes the whole body without proven benefit.\n\nReference · Harrison 22e, Ch. 373, pp. 2878–2879."
+        "text": "\nTrap: Cyclosporine eye drops tempt because they contain the same drug as the capsules, but used on the eye they are an accepted local treatment, whereas cyclosporine by mouth has no proven benefit in this disease.\n\nReference · Harrison 22e, Ch. 373, pp. 2878–2879; British Society for Rheumatology guideline on Sjögren disease, 2025."
       }
     ]
   },
@@ -373906,7 +373944,7 @@
     "id": "pq-e31014b1ddf49014",
     "sourceIndex": 6794,
     "kind": "practice",
-    "q": "A 40-year-old woman of African descent presents to the clinic with a facial rash. The rash has lasted for several months and is raised and erythematous (see the figure). She also reports a new dry cough. Chest radiograph shows bilateral hilar lymphadenopathy. What type of skin rash is present?",
+    "q": "A 40-year-old woman of African descent presents to the clinic with a facial rash. The rash has lasted for several months and consists of raised, indurated violaceous plaques on the nose and cheeks (see the figure). She also reports a new dry cough. Chest radiograph shows bilateral hilar lymphadenopathy. What type of skin rash is present?",
     "o": [
       "Acne vulgaris",
       "Acute cutaneous lupus",
@@ -373922,7 +373960,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 379, Sarcoidosis",
     "ref": "Harrison 22e review question · Harrison ch. 379, Sarcoidosis",
-    "explanation": "**Lasting raised, violaceous plaques on the nose and cheeks, with enlarged hilar nodes, are lupus pernio, a skin form of chronic sarcoidosis.** Despite the name, it is not a form of lupus erythematosus.\n\n**A. Acne vulgaris.** The hallmark of acne is the comedone, a blackhead or whitehead, mostly in teenagers and young adults. Acne does not explain enlarged hilar nodes and cough.\n**B. Acute cutaneous lupus.** The malar rash of lupus is only slightly raised, follows sun exposure and spares the folds beside the nose. Her plaques are indurated and have lasted for months.\n**C. Erythema nodosum.** This is the other classic skin sign of sarcoidosis, but it gives tender red nodules on the front of the legs. It belongs to the acute form and usually clears within 6 weeks.\n**D. Heliotrope rash.** This is a discoloration of the eyelids with swelling around the eyes, seen in dermatomyositis. No muscle weakness is described, and her lesions are plaques on the nose and cheeks.\n**E. Lupus pernio.** Indurated violaceous plaques on the nose, cheeks, lips or ears are distinctive of sarcoidosis, and her hilar nodes and cough fit. It signals more severe disease, with bone cysts and lung fibrosis.\n\nTrap: Erythema nodosum tempts because it is strongly linked to sarcoidosis with hilar adenopathy, but it appears on the shins as painful nodules and not as plaques on the face.\n\nReference · Harrison 22e, Ch. 379, pp. 2927–2928; Ch. 60, p. 390; Ch. 368, p. 2829; Ch. 377, p. 2911.",
+    "explanation": "**Lasting raised, violaceous plaques on the nose and cheeks, with enlarged hilar nodes, are lupus pernio, a skin form of chronic sarcoidosis.** Despite the name, it is not a form of lupus erythematosus.\n\n**A. Acne vulgaris.** The hallmark of acne is the comedone, a blackhead or whitehead, mostly in teenagers and young adults. Acne does not explain enlarged hilar nodes and cough.\n**B. Acute cutaneous lupus.** The malar rash of lupus is only slightly raised, follows sun exposure and spares the folds beside the nose. Her plaques are indurated and have lasted for months.\n**C. Erythema nodosum.** This is the other classic skin sign of sarcoidosis, but it gives tender red nodules on the front of the legs. It belongs to the acute form and usually clears within 6 weeks.\n**D. Heliotrope rash.** This is a discoloration of the eyelids with swelling around the eyes, seen in dermatomyositis. No muscle weakness is described, and her lesions are separate firm plaques, mainly on the nose and cheeks.\n**E. Lupus pernio.** Indurated violaceous plaques on the nose, cheeks, lips or ears are distinctive of sarcoidosis, and her hilar nodes and cough fit. It signals more severe disease, with bone cysts and lung fibrosis.\n\nTrap: Erythema nodosum tempts because it is strongly linked to sarcoidosis with hilar adenopathy, but it appears on the shins as painful nodules and not as plaques on the face.\n\nReference · Harrison 22e, Ch. 379, pp. 2927–2928; Ch. 60, p. 390; Ch. 368, p. 2829; Ch. 377, p. 2911.",
     "images": [
       "data/mcq/images/e4ea97a4bc0e43339111.jpg"
     ],
@@ -373943,7 +373981,7 @@
       "source": "Harrison 22e, Ch. 379",
       "locator": "pp. 2927–2928; Ch. 60, p. 390; Ch. 368, p. 2829; Ch. 377, p. 2911",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:35:22+00:00"
+      "changedAt": "2026-12-14T11:02:48+00:00"
     },
     "optionRationales": [
       [
@@ -373971,7 +374009,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Heliotrope rash.** This is a discoloration of the eyelids with swelling around the eyes, seen in dermatomyositis. No muscle weakness is described, and her lesions are plaques on the nose and cheeks."
+          "body": ". Heliotrope rash.** This is a discoloration of the eyelids with swelling around the eyes, seen in dermatomyositis. No muscle weakness is described, and her lesions are separate firm plaques, mainly on the nose and cheeks."
         }
       ],
       [
