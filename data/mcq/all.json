@@ -305026,11 +305026,11 @@
     "kind": "practice",
     "q": "Which of the following drugs can be associated with a phototoxic reaction?",
     "o": [
-      "Diclofenac",
+      "Amoxicillin",
       "Halogenated salicylanilide",
       "Hydrochlorothiazide",
-      "Piroxicam",
-      "St. John's wort"
+      "Warfarin",
+      "Oxybenzone (benzophenone) sunscreen"
     ],
     "c": 2,
     "accepted": [
@@ -305040,7 +305040,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 69, Bleeding and Thrombosis",
     "ref": "Harrison 22e review question · Harrison ch. 69, Bleeding and Thrombosis",
-    "explanation": "**Thiazides can cause a phototoxic reaction, a nonimmunologic injury in which the light-activated drug damages skin directly and looks like an exaggerated sunburn.** Photoallergy is much less common and depends on a delayed-type hypersensitivity response.\n\n**A. Diclofenac.** Diclofenac taken by mouth is linked to photoallergy, in which an intensely itchy eczematous rash predominates rather than a sunburn-like reaction.\n**B. Halogenated salicylanilide.** This topical chemical causes photoallergy, because light turns it into a hapten that binds skin proteins and triggers delayed-type hypersensitivity.\n**C. Hydrochlorothiazide.** As a thiazide it can produce phototoxicity, with sunburn-like redness that peels within several days and sometimes swelling, vesicles and bullae.\n**D. Piroxicam.** Piroxicam is linked to photoallergy, which is immunologic, whereas phototoxicity needs no immune response.\n**E. St. John's wort.** Its active component, hypericin, is linked to photoallergy through both topical and systemic exposure.\n\nTrap: Piroxicam tempts because it is a well-known cause of light-induced rash, but that rash is a photoallergy, whereas hydrochlorothiazide causes direct phototoxic injury.\n\nReference · Harrison 22e, Ch. 64, p. 434, Tables 64-3 and 64-4.",
+    "explanation": "**Thiazides can cause a phototoxic reaction, a nonimmunologic injury in which the light-activated drug damages skin directly and looks like an exaggerated sunburn.** Photoallergy is much less common and depends on a delayed-type hypersensitivity response.\n\n**A. Amoxicillin.** Amoxicillin commonly causes a morbilliform rash, with symmetric red macules and papules that often start on the trunk and do not depend on light.\n**B. Halogenated salicylanilide.** This topical chemical causes photoallergy, because light turns it into a hapten that binds skin proteins and triggers delayed-type hypersensitivity.\n**C. Hydrochlorothiazide.** As a thiazide it can produce phototoxicity, with sunburn-like redness that peels within several days and sometimes swelling, vesicles and bullae.\n**D. Warfarin.** Warfarin can cause skin necrosis, because clots block small skin vessels, usually between days 3 and 10 of treatment. It favors the breasts, thighs and buttocks, not sun-exposed skin.\n**E. Oxybenzone (benzophenone) sunscreen.** After light exposure, sunscreen benzophenones act as haptens and cause an itchy eczematous photoallergic rash, not direct phototoxic injury.\n\nTrap: Oxybenzone sunscreen tempts because its rash also needs light, but that rash is an itchy allergic reaction, whereas hydrochlorothiazide injures the skin directly without an immune response.\n\nReference · Harrison 22e, Ch. 64, pp. 434, 436, Tables 64-3, 64-4 and 64-5; Ch. 61, p. 400; Ch. 63, pp. 420–422.",
     "images": [],
     "topic": 58,
     "law": false,
@@ -305057,16 +305057,16 @@
       "release": "v763",
       "route": "redo1p-h2",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 64",
-      "locator": "p. 434, Tables 64-3 and 64-4",
+      "locator": "pp. 434, 436, Tables 64-3, 64-4 and 64-5; Ch. 61, p. 400; Ch. 63, pp. 420–422",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Diclofenac.** Diclofenac taken by mouth is linked to photoallergy, in which an intensely itchy eczematous rash predominates rather than a sunburn-like reaction."
+          "body": ". Amoxicillin.** Amoxicillin commonly causes a morbilliform rash, with symmetric red macules and papules that often start on the trunk and do not depend on light."
         }
       ],
       [
@@ -305087,14 +305087,14 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Piroxicam.** Piroxicam is linked to photoallergy, which is immunologic, whereas phototoxicity needs no immune response."
+          "body": ". Warfarin.** Warfarin can cause skin necrosis, because clots block small skin vessels, usually between days 3 and 10 of treatment. It favors the breasts, thighs and buttocks, not sun-exposed skin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". St. John's wort.** Its active component, hypericin, is linked to photoallergy through both topical and systemic exposure."
+          "body": ". Oxybenzone (benzophenone) sunscreen.** After light exposure, sunscreen benzophenones act as haptens and cause an itchy eczematous photoallergic rash, not direct phototoxic injury."
         }
       ]
     ],
@@ -305127,7 +305127,7 @@
         ]
       },
       {
-        "text": "\nTrap: Piroxicam tempts because it is a well-known cause of light-induced rash, but that rash is a photoallergy, whereas hydrochlorothiazide causes direct phototoxic injury.\n\nReference · Harrison 22e, Ch. 64, p. 434, Tables 64-3 and 64-4."
+        "text": "\nTrap: Oxybenzone sunscreen tempts because its rash also needs light, but that rash is an itchy allergic reaction, whereas hydrochlorothiazide injures the skin directly without an immune response.\n\nReference · Harrison 22e, Ch. 64, pp. 434, 436, Tables 64-3, 64-4 and 64-5; Ch. 61, p. 400; Ch. 63, pp. 420–422."
       }
     ]
   },
@@ -306951,7 +306951,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
     "ref": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
-    "explanation": "**Vesicles on the ear with acute vertigo and an abnormal head impulse test mean a peripheral lesion from herpes zoster oticus (Ramsay Hunt syndrome), so thrombolysis has no role.**\n\n**A. Antiviral therapies.** Antivirals have no proven benefit in ordinary vestibular neuritis, but they are given when there is evidence of herpes zoster oticus, such as the vesicles on and behind her ear.\n**B. Glucocorticoids.** Glucocorticoids may help, although results in vestibular neuritis conflict; in localized zoster, an early course given with an antiviral sped the return to usual activity in one study.\n**C. Thrombolytic therapy.** Thrombolysis treats acute ischemic stroke; her corrective saccade after rightward rotation, normal strength and sensation, and ear rash place the lesion in the right labyrinth or vestibular nerve.\n**D. Vestibular suppressant medications.** Vestibular suppressants can ease the acute symptoms, but they should be stopped after the first several days because they may delay central compensation.\n**E. Vestibular rehabilitation.** Directed vestibular rehabilitation, with an early return to normal activity, may speed her recovery.\n\nTrap: Glucocorticoids tempt because their benefit in vestibular neuritis is uncertain, but uncertain benefit still leaves them a reasonable option, whereas thrombolysis treats a stroke she shows no sign of.\n\nReference · Harrison 22e, Ch. 24, p. 163; Ch. 198, p. 1507; Ch. 438, p. 3441.",
+    "explanation": "**Vesicles on the ear with acute vertigo and an abnormal head impulse test mean a peripheral lesion from herpes zoster oticus (Ramsay Hunt syndrome), so thrombolysis has no role.**\n\n**A. Antiviral therapies.** Antivirals have no proven benefit in ordinary vestibular neuritis, but they are given when there is evidence of herpes zoster oticus, such as the vesicles on her external ear.\n**B. Glucocorticoids.** Glucocorticoids may help, although results in vestibular neuritis conflict; in localized zoster, an early course given with an antiviral sped the return to usual activity in one study.\n**C. Thrombolytic therapy.** Thrombolysis treats acute ischemic stroke; her corrective saccade after rightward rotation, normal strength and sensation, and ear rash place the lesion in the right labyrinth or vestibular nerve.\n**D. Vestibular suppressant medications.** Vestibular suppressants can ease the acute symptoms, but they should be stopped after the first several days because they may delay central compensation.\n**E. Vestibular rehabilitation.** Directed vestibular rehabilitation, with an early return to normal activity, may speed her recovery.\n\nTrap: Glucocorticoids tempt because their benefit in vestibular neuritis is uncertain, but uncertain benefit still leaves them a reasonable option, whereas thrombolysis treats a stroke she shows no sign of.\n\nReference · Harrison 22e, Ch. 24, p. 163; Ch. 198, p. 1507; Ch. 438, p. 3441.",
     "images": [
       "data/mcq/images/4a7aad516f0f30621056.jpg"
     ],
@@ -306979,7 +306979,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Antiviral therapies.** Antivirals have no proven benefit in ordinary vestibular neuritis, but they are given when there is evidence of herpes zoster oticus, such as the vesicles on and behind her ear."
+          "body": ". Antiviral therapies.** Antivirals have no proven benefit in ordinary vestibular neuritis, but they are given when there is evidence of herpes zoster oticus, such as the vesicles on her external ear."
         }
       ],
       [
@@ -310841,11 +310841,11 @@
     "kind": "practice",
     "q": "Mr. Garibolldy, a 58-year-old former professional badminton champion, presents to your clinic for evaluation of palpitations. Since his badminton career ended 25 years ago, he has not kept up his physical fitness. He has hypertension, hyperlipidemia, and tobacco abuse. Two weeks ago, he decided to take your advice and start jogging to increase his aerobic exercise. However, at your clinic visit with him today, he notes that every time he starts to jog, he senses a rapid heart rate with fluttering in his chest, feels very short of breath, and feels like he is going to pass out. Once, he thinks he may have lost consciousness briefly after sitting at the side of the jogging track. These sensations last for several minutes after he stops to rest. What is the most appropriate response to this patient?",
     "o": [
-      "“Most palpitations are benign, but this warrants further investigation.”",
-      "“Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit.”",
-      "“Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms.”",
-      "“This is probably just in your head because most common causes are psychiatric.”",
-      "“This is worrisome because most arrhythmias are associated with palpitations.”"
+      "“Most palpitations are benign, but this warrants further investigation”.",
+      "“Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit”.",
+      "“Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms”.",
+      "“This is probably just in your head because most common causes are psychiatric”.",
+      "“This is worrisome because most arrhythmias are associated with palpitations”."
     ],
     "c": 0,
     "accepted": [
@@ -310855,7 +310855,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 45, Palpitations",
     "ref": "Harrison 22e review question · Harrison ch. 45, Palpitations",
-    "explanation": "**Most palpitations are benign, but palpitations with exertion, breathlessness and possible loss of consciousness may signal a dangerous arrhythmia and need investigation.**\n\n**A. “Most palpitations are benign, but this warrants further investigation.”.** Fainting or near-fainting with palpitations, in a man with coronary risk factors, raises concern for a ventricular arrhythmia, so he needs an examination, an electrocardiogram and further testing.\n**B. “Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit.”.** Losing consciousness in the water could kill him, and changing the exercise leaves a possibly dangerous arrhythmia uninvestigated.\n**C. “Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms.”.** Holter monitoring has limited clinical utility, and because exertion reliably brings on his symptoms, exercise electrocardiography is the more direct test.\n**D. “This is probably just in your head because most common causes are psychiatric.”.** Psychiatric causes account for 31% of palpitations, fewer than cardiac causes at 43%, and near-fainting on exertion should not be put down to anxiety.\n**E. “This is worrisome because most arrhythmias are associated with palpitations.”.** His symptoms are worrying, but the stated reason is wrong, because most arrhythmias are not associated with palpitations.\n\nTrap: The 24-hour Holter monitor tempts as the familiar test for palpitations, but his occur every time he jogs, so exercise electrocardiography is more likely to capture the rhythm.\n\nReference · Harrison 22e, Ch. 45, p. 291.",
+    "explanation": "**Most palpitations are benign, but palpitations with exertion, breathlessness and possible loss of consciousness may signal a dangerous arrhythmia and need investigation.**\n\n**A. “Most palpitations are benign, but this warrants further investigation”.** Fainting or near-fainting with palpitations, in a man with coronary risk factors, raises concern for a ventricular arrhythmia, so he needs an examination, an electrocardiogram and further testing.\n**B. “Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit”.** Losing consciousness in the water could kill him, and changing the exercise leaves a possibly dangerous arrhythmia uninvestigated.\n**C. “Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms”.** Holter monitoring has limited clinical utility, and because exertion reliably brings on his symptoms, exercise electrocardiography is the more direct test.\n**D. “This is probably just in your head because most common causes are psychiatric”.** Psychiatric causes account for 31% of palpitations, fewer than cardiac causes at 43%, and near-fainting on exertion should not be put down to anxiety.\n**E. “This is worrisome because most arrhythmias are associated with palpitations”.** His symptoms are worrying, but the stated reason is wrong, because most arrhythmias are not associated with palpitations.\n\nTrap: The 24-hour Holter monitor tempts as the familiar test for palpitations, but his occur every time he jogs, so exercise electrocardiography is more likely to capture the rhythm.\n\nReference · Harrison 22e, Ch. 45, p. 291.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -310872,35 +310872,35 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". “Most palpitations are benign, but this warrants further investigation.”.** Fainting or near-fainting with palpitations, in a man with coronary risk factors, raises concern for a ventricular arrhythmia, so he needs an examination, an electrocardiogram and further testing."
+          "body": ". “Most palpitations are benign, but this warrants further investigation”.** Fainting or near-fainting with palpitations, in a man with coronary risk factors, raises concern for a ventricular arrhythmia, so he needs an examination, an electrocardiogram and further testing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". “Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit.”.** Losing consciousness in the water could kill him, and changing the exercise leaves a possibly dangerous arrhythmia uninvestigated."
+          "body": ". “Perhaps you should try swimming; jogging is an intense orthostatic challenge for the physically unfit”.** Losing consciousness in the water could kill him, and changing the exercise leaves a possibly dangerous arrhythmia uninvestigated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". “Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms.”.** Holter monitoring has limited clinical utility, and because exertion reliably brings on his symptoms, exercise electrocardiography is the more direct test."
+          "body": ". “Since the palpitations are infrequent, a 24-hour Holter monitor is the best way to diagnose the cause of these symptoms”.** Holter monitoring has limited clinical utility, and because exertion reliably brings on his symptoms, exercise electrocardiography is the more direct test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". “This is probably just in your head because most common causes are psychiatric.”.** Psychiatric causes account for 31% of palpitations, fewer than cardiac causes at 43%, and near-fainting on exertion should not be put down to anxiety."
+          "body": ". “This is probably just in your head because most common causes are psychiatric”.** Psychiatric causes account for 31% of palpitations, fewer than cardiac causes at 43%, and near-fainting on exertion should not be put down to anxiety."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". “This is worrisome because most arrhythmias are associated with palpitations.”.** His symptoms are worrying, but the stated reason is wrong, because most arrhythmias are not associated with palpitations."
+          "body": ". “This is worrisome because most arrhythmias are associated with palpitations”.** His symptoms are worrying, but the stated reason is wrong, because most arrhythmias are not associated with palpitations."
         }
       ]
     ],
@@ -310935,7 +310935,16 @@
       {
         "text": "\nTrap: The 24-hour Holter monitor tempts as the familiar test for palpitations, but his occur every time he jogs, so exercise electrocardiography is more likely to capture the rhythm.\n\nReference · Harrison 22e, Ch. 45, p. 291."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 45",
+      "locator": "p. 291",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:29:27+00:00"
+    }
   },
   {
     "id": "pq-23759d81c9f297a2",
@@ -312058,7 +312067,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 61, Skin Manifestations of Internal Disease",
     "ref": "Harrison 22e review question · Harrison ch. 61, Skin Manifestations of Internal Disease",
-    "explanation": "**Diffuse shedding of normal hairs after a severe illness or high fever, with a healthy scalp, is telogen effluvium, which reverses without treatment.**\n\n**A. Observation.** Her febrile illness pushed many growing hairs into the dying phase at the same time; observation is enough once causative drugs and thyroid disease have been excluded.\n**B. Oral terbinafine.** Oral terbinafine treats tinea capitis, which shows scaling, black dots of broken infected hairs or a boggy plaque, and her scalp has none of these.\n**C. Psychotherapy.** Psychotherapy may be needed for trichotillomania, which leaves broken hairs of varying lengths in an irregular outline, whereas her hairs come out whole.\n**D. Topical anthralin.** Topical anthralin is an option for alopecia areata, which causes well-circumscribed circular bald areas rather than diffuse shedding.\n**E. Topical minoxidil.** Topical minoxidil treats androgenetic alopecia, in which hairs along the midline of the scalp become miniaturized; hers are shed diffusely after an illness.\n\nTrap: Topical minoxidil tempts because she is a middle-aged woman with thinning hair, but diffuse shedding months after a high fever points to telogen effluvium, which recovers by itself.\n\nReference · Harrison 22e, Ch. 61, pp. 394–395, Table 61-5.",
+    "explanation": "**Diffuse shedding of normal hairs after a severe illness or high fever, with a healthy scalp, is telogen effluvium, which reverses without treatment.**\n\n**A. Observation.** Her febrile illness pushed many growing hairs into the resting (telogen) phase at the same time, and they shed about 3 months later; observation is enough once causative drugs and thyroid disease have been excluded.\n**B. Oral terbinafine.** Oral terbinafine treats tinea capitis, which shows scaling, black dots of broken infected hairs or a boggy plaque, and her scalp has none of these.\n**C. Psychotherapy.** Psychotherapy may be needed for trichotillomania, which leaves broken hairs of varying lengths in an irregular outline, whereas her hairs come out whole.\n**D. Topical anthralin.** Topical anthralin is an option for alopecia areata, which causes well-circumscribed circular bald areas rather than diffuse shedding.\n**E. Topical minoxidil.** Topical minoxidil treats androgenetic alopecia, in which hairs along the midline of the scalp become miniaturized; hers are shed diffusely after an illness.\n\nTrap: Topical minoxidil tempts because she is a middle-aged woman with thinning hair, but diffuse shedding months after a high fever points to telogen effluvium, which recovers by itself.\n\nReference · Harrison 22e, Ch. 61, pp. 394–395, Table 61-5; Malkud, Journal of Clinical and Diagnostic Research, 2015, 9(9), article WE01.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -312084,7 +312093,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Observation.** Her febrile illness pushed many growing hairs into the dying phase at the same time; observation is enough once causative drugs and thyroid disease have been excluded."
+          "body": ". Observation.** Her febrile illness pushed many growing hairs into the resting (telogen) phase at the same time, and they shed about 3 months later; observation is enough once causative drugs and thyroid disease have been excluded."
         }
       ],
       [
@@ -312145,7 +312154,7 @@
         ]
       },
       {
-        "text": "\nTrap: Topical minoxidil tempts because she is a middle-aged woman with thinning hair, but diffuse shedding months after a high fever points to telogen effluvium, which recovers by itself.\n\nReference · Harrison 22e, Ch. 61, pp. 394–395, Table 61-5."
+        "text": "\nTrap: Topical minoxidil tempts because she is a middle-aged woman with thinning hair, but diffuse shedding months after a high fever points to telogen effluvium, which recovers by itself.\n\nReference · Harrison 22e, Ch. 61, pp. 394–395, Table 61-5; Malkud, Journal of Clinical and Diagnostic Research, 2015, 9(9), article WE01."
       }
     ]
   },
@@ -312405,7 +312414,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
     "ref": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
-    "explanation": "**Nystagmus from an acute peripheral vestibular lesion is horizontal and beats in one direction, with the fast phase away from the affected ear.**\n\n**A. Downbeat nystagmus.** Downbeat nystagmus is purely vertical, with downward fast phases, and is characteristic of lesions of the cerebellar pathways.\n**B. Gaze-evoked nystagmus.** Gaze-evoked nystagmus changes direction as the gaze shifts, which marks a central lesion, characteristically in the cerebellar pathways.\n**C. Pure torsional nystagmus.** Pure torsional nystagmus is a central sign; benign positional vertigo, which is peripheral, gives a transient mixture of vertical and torsional movement instead.\n**D. Rebound nystagmus.** This is not the one-way horizontal beating that a peripheral lesion typically causes. Nystagmus that changes direction with gaze comes from a central lesion.\n**E. Unidirectional horizontal nystagmus.** Fast phases that keep the same horizontal direction are typical of a peripheral lesion, and visual fixation may suppress them, which does not happen with central nystagmus.\n\nTrap: Pure torsional nystagmus tempts because benign positional vertigo has a torsional component, but there it is mixed with vertical movement, and torsion alone is a central sign.\n\nReference · Harrison 22e, Ch. 24, p. 163, Table 24-1.",
+    "explanation": "**Nystagmus from an acute peripheral vestibular lesion is horizontal and beats in one direction, with the fast phase away from the affected ear.**\n\n**A. Downbeat nystagmus.** Downbeat nystagmus is purely vertical, with downward fast phases, and is characteristic of lesions of the cerebellar pathways.\n**B. Gaze-evoked nystagmus.** Gaze-evoked nystagmus changes direction as the gaze shifts, which marks a central lesion, characteristically in the cerebellar pathways.\n**C. Pure torsional nystagmus.** Pure torsional nystagmus is a central sign; benign positional vertigo, which is peripheral, gives a transient mixture of vertical and torsional movement instead.\n**D. Rebound nystagmus.** Rebound nystagmus is a brief nystagmus beating in the opposite direction when the eyes return to center after sustained eccentric gaze, a sign of cerebellar disease.\n**E. Unidirectional horizontal nystagmus.** Fast phases that keep the same horizontal direction are typical of a peripheral lesion, and visual fixation may suppress them, which does not happen with central nystagmus.\n\nTrap: Pure torsional nystagmus tempts because benign positional vertigo has a torsional component, but there it is mixed with vertical movement, and torsion alone is a central sign.\n\nReference · Harrison 22e, Ch. 24, p. 163, Table 24-1; Otero-Millan et al., Progress in Brain Research, 2019, volume 249, abstract.",
     "images": [],
     "topic": 46,
     "law": false,
@@ -312443,7 +312452,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rebound nystagmus.** This is not the one-way horizontal beating that a peripheral lesion typically causes. Nystagmus that changes direction with gaze comes from a central lesion."
+          "body": ". Rebound nystagmus.** Rebound nystagmus is a brief nystagmus beating in the opposite direction when the eyes return to center after sustained eccentric gaze, a sign of cerebellar disease."
         }
       ],
       [
@@ -312483,7 +312492,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pure torsional nystagmus tempts because benign positional vertigo has a torsional component, but there it is mixed with vertical movement, and torsion alone is a central sign.\n\nReference · Harrison 22e, Ch. 24, p. 163, Table 24-1."
+        "text": "\nTrap: Pure torsional nystagmus tempts because benign positional vertigo has a torsional component, but there it is mixed with vertical movement, and torsion alone is a central sign.\n\nReference · Harrison 22e, Ch. 24, p. 163, Table 24-1; Otero-Millan et al., Progress in Brain Research, 2019, volume 249, abstract."
       }
     ]
   },
@@ -313906,7 +313915,7 @@
     "kind": "practice",
     "q": "A 65-year-old man presents to the clinic due to a concerning new skin lesion on his face. He is worried that he may have skin cancer. He is fair skinned and reports burning frequently (Fitzpatrick type II skin). He grew up in Aruba where he worked as a lifeguard in his youth. He now resides in Florida. He has a family history of heart disease and breast cancer. All of the following are risk factors for nonmelanoma skin cancer EXCEPT:",
     "o": [
-      "Family history or heart disease and breast cancer",
+      "Family history of heart disease and breast cancer",
       "Latitude of residence near the equator",
       "Male sex",
       "Skin type",
@@ -313920,7 +313929,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 69, Bleeding and Thrombosis",
     "ref": "Harrison 22e review question · Harrison ch. 69, Bleeding and Thrombosis",
-    "explanation": "**The major risk factors for nonmelanoma skin cancer are sun exposure, fair skin, older age and male sex, not a family history of heart disease or breast cancer.**\n\n**A. Family history or heart disease and breast cancer.** Heart disease and breast cancer in relatives are not among the major risk factors, unlike his fair skin, age, sex and sun exposure in youth.\n**B. Latitude of residence near the equator.** Living close to the equator is a major risk factor, because the intensity of ultraviolet light increases as latitude decreases.\n**C. Male sex.** Male sex is itself one of the major risk factors, alongside older age.\n**D. Skin type.** His fair, easily burned skin raises his risk, whereas people with darker pigmented skin have a lower risk.\n**E. Sun exposure as a child.** Childhood sun exposure is a major risk factor, and he grew up in Aruba and worked outdoors as a lifeguard in his youth.\n\nTrap: Male sex tempts because sun and skin type seem to explain the whole risk, but being male is an established major risk factor in its own right.\n\nReference · Harrison 22e, Ch. 64, pp. 429, 432.",
+    "explanation": "**The major risk factors for nonmelanoma skin cancer are sun exposure, fair skin, older age and male sex, not a family history of heart disease or breast cancer.**\n\n**A. Family history of heart disease and breast cancer.** Heart disease and breast cancer in relatives are not among the major risk factors, unlike his fair skin, age, sex and sun exposure in youth.\n**B. Latitude of residence near the equator.** Living close to the equator is a major risk factor, because the intensity of ultraviolet light increases as latitude decreases.\n**C. Male sex.** Male sex is itself one of the major risk factors, alongside older age.\n**D. Skin type.** His fair, easily burned skin raises his risk, whereas people with darker pigmented skin have a lower risk.\n**E. Sun exposure as a child.** Childhood sun exposure is a major risk factor, and he grew up in Aruba and worked outdoors as a lifeguard in his youth.\n\nTrap: Male sex tempts because sun and skin type seem to explain the whole risk, but being male is an established major risk factor in its own right.\n\nReference · Harrison 22e, Ch. 64, pp. 429, 432.",
     "images": [],
     "topic": 58,
     "law": false,
@@ -313937,7 +313946,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Family history or heart disease and breast cancer.** Heart disease and breast cancer in relatives are not among the major risk factors, unlike his fair skin, age, sex and sun exposure in youth."
+          "body": ". Family history of heart disease and breast cancer.** Heart disease and breast cancer in relatives are not among the major risk factors, unlike his fair skin, age, sex and sun exposure in youth."
         }
       ],
       [
@@ -314000,7 +314009,16 @@
       {
         "text": "\nTrap: Male sex tempts because sun and skin type seem to explain the whole risk, but being male is an established major risk factor in its own right.\n\nReference · Harrison 22e, Ch. 64, pp. 429, 432."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 64",
+      "locator": "pp. 429, 432",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:29:27+00:00"
+    }
   },
   {
     "id": "pq-a02fc2bd015342ad",
@@ -316840,7 +316858,7 @@
       "Amiodarone 400 mg daily",
       "Aspirin 325 mg daily",
       "Flecainide 600 mg as needed for palpitations",
-      "Systemic anticoagulation with warfarin or a novel oral anticoagulant",
+      "Systemic anticoagulation with warfarin or a direct oral anticoagulant",
       "Transesophageal echocardiography followed by direct current cardioversion"
     ],
     "c": 3,
@@ -316851,7 +316869,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 253, Approach to Supraventricular Arrhythmias",
     "ref": "Harrison 22e review question · Harrison ch. 253, Approach to Supraventricular Arrhythmias",
-    "explanation": "**New atrial fibrillation in a patient over 75 with heart failure and hypertension carries a high stroke risk, so oral anticoagulation is clearly indicated.** The strip shows an irregular rhythm without consistent P waves; he has no symptoms and his rate is already controlled.\n\n**A. Amiodarone 400 mg daily.** Amiodarone helps keep sinus rhythm, but that strategy is chosen mainly for symptoms, difficult rate control or worsening heart failure. He has no new complaints, and more than 40% of patients have toxicity with long-term use.\n**B. Aspirin 325 mg daily.** Aspirin is inferior to warfarin for preventing stroke in atrial fibrillation and does not carry a lower risk of bleeding.\n**C. Flecainide 600 mg as needed for palpitations.** Flecainide should be avoided in coronary artery disease or heart failure, because it weakens contraction and can provoke arrhythmias. He has both conditions.\n**D. Systemic anticoagulation with warfarin or a novel oral anticoagulant.** Heart failure and hypertension give him 1 point each and his age 2, so he scores at least 4 on the usual stroke score (CHA2DS2-VASc). Anticoagulation is already recommended from a score of 1, unless that point is for female sex alone.\n**E. Transesophageal echocardiography followed by direct current cardioversion.** Urgent cardioversion is for hemodynamic compromise, pulmonary edema or coronary ischemia, and he is stable. This route also needs anticoagulation started before it and continued for at least 4 weeks after it.\n\nTrap: Transesophageal echocardiography followed by cardioversion tempts because the arrhythmia is new, but he is stable and free of symptoms, and his stroke risk would call for anticoagulation even if sinus rhythm returned.\n\nReference · Harrison 22e, Ch. 258, pp. 1949–1952, Figure 258-3.",
+    "explanation": "**New atrial fibrillation in a patient over 75 with heart failure and hypertension carries a high stroke risk, so oral anticoagulation is clearly indicated.** The strip shows an irregular rhythm without consistent P waves; he has no symptoms and his rate is already controlled.\n\n**A. Amiodarone 400 mg daily.** Amiodarone helps keep sinus rhythm, but that strategy is chosen mainly for symptoms, difficult rate control or worsening heart failure. He has no new complaints, and more than 40% of patients have toxicity with long-term use.\n**B. Aspirin 325 mg daily.** Aspirin is inferior to warfarin for preventing stroke in atrial fibrillation and does not carry a lower risk of bleeding.\n**C. Flecainide 600 mg as needed for palpitations.** Flecainide should be avoided in coronary artery disease or heart failure, because it weakens contraction and can provoke arrhythmias. He has both conditions.\n**D. Systemic anticoagulation with warfarin or a direct oral anticoagulant.** Heart failure and hypertension give him 1 point each and his age 2, so he scores at least 4 on the usual stroke score (CHA2DS2-VASc). Oral anticoagulation is a class I recommendation from a score of 2 in men or 3 in women; one point lower, it is only considered.\n**E. Transesophageal echocardiography followed by direct current cardioversion.** Urgent cardioversion is for hemodynamic compromise, pulmonary edema or coronary ischemia, and he is stable. This route also needs anticoagulation started before it and continued for at least 4 weeks after it.\n\nTrap: Transesophageal echocardiography followed by cardioversion tempts because the arrhythmia is new, but he is stable and free of symptoms, and his stroke risk would call for anticoagulation even if sinus rhythm returned.\n\nReference · Harrison 22e, Ch. 258, pp. 1949–1952, Figure 258-3; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342; American College of Cardiology and American Heart Association guideline for atrial fibrillation, 2023, section 6.3.1.",
     "images": [
       "data/mcq/images/38d00ee66de9bab100e8.jpg"
     ],
@@ -316872,7 +316890,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 258",
       "locator": "pp. 1949–1952, Figure 258-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -316900,7 +316918,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Systemic anticoagulation with warfarin or a novel oral anticoagulant.** Heart failure and hypertension give him 1 point each and his age 2, so he scores at least 4 on the usual stroke score (CHA2DS2-VASc). Anticoagulation is already recommended from a score of 1, unless that point is for female sex alone."
+          "body": ". Systemic anticoagulation with warfarin or a direct oral anticoagulant.** Heart failure and hypertension give him 1 point each and his age 2, so he scores at least 4 on the usual stroke score (CHA2DS2-VASc). Oral anticoagulation is a class I recommendation from a score of 2 in men or 3 in women; one point lower, it is only considered."
         }
       ],
       [
@@ -316940,7 +316958,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transesophageal echocardiography followed by cardioversion tempts because the arrhythmia is new, but he is stable and free of symptoms, and his stroke risk would call for anticoagulation even if sinus rhythm returned.\n\nReference · Harrison 22e, Ch. 258, pp. 1949–1952, Figure 258-3."
+        "text": "\nTrap: Transesophageal echocardiography followed by cardioversion tempts because the arrhythmia is new, but he is stable and free of symptoms, and his stroke risk would call for anticoagulation even if sinus rhythm returned.\n\nReference · Harrison 22e, Ch. 258, pp. 1949–1952, Figure 258-3; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342; American College of Cardiology and American Heart Association guideline for atrial fibrillation, 2023, section 6.3.1."
       }
     ]
   },
@@ -317591,7 +317609,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 254, Physiologic and Nonphysiologic Sinus Rhythm",
     "ref": "Harrison 22e review question · Harrison ch. 254, Physiologic and Nonphysiologic Sinus Rhythm",
-    "explanation": "**A heart rate above 120 beats per minute within 10 minutes of standing, with steady blood pressure, is postural orthostatic tachycardia syndrome; volume expansion, compression stockings and midodrine can each help, often together.** It can follow a viral illness and may settle by itself within 3 to 12 months.\n\n**A. Compression stockings.** Compression stockings are one of the helpful measures, but they are usually combined with the others and are not the single reasonable option.\n**B. Oral fludrocortisone.** Fludrocortisone expands plasma volume and is a reasonable choice, but it is not the only one for her.\n**C. Oral midodrine.** Midodrine, an alpha agonist, is also reasonable. It is one part of a combined approach, not the only valid treatment.\n**D. Sodium chloride tablets.** Extra salt expands plasma volume and improves tolerance of standing, yet the other three measures are equally acceptable.\n**E. Any of the above.** Each of the four treatments is used for this syndrome, often in combination, and exercise training should be added.\n\nTrap: Midodrine alone tempts because it acts directly on alpha receptors, but salt, fludrocortisone and compression stockings are also accepted treatments, so singling out one drug is wrong.\n\nReference · Harrison 22e, Ch. 254, pp. 1936–1937; Ch. 451, p. 3547.",
+    "explanation": "**A rise in heart rate of at least 30 beats per minute (here to 135) within 10 minutes of standing, without a fall in blood pressure, is postural orthostatic tachycardia syndrome, treated with salt, fludrocortisone, compression stockings or midodrine.** These measures are often combined. The syndrome can follow a viral illness and may settle by itself within 3 to 12 months.\n\n**A. Compression stockings.** Compression stockings reduce venous pooling in the legs, so more blood returns to the heart on standing. They are usually combined with the other measures and are not the single reasonable option.\n**B. Oral fludrocortisone.** Fludrocortisone expands plasma volume and is a reasonable choice, but it is not the only one for her.\n**C. Oral midodrine.** Midodrine, an alpha agonist, is also reasonable. It is one part of a combined approach, not the only valid treatment.\n**D. Sodium chloride tablets.** Extra salt expands plasma volume and improves tolerance of standing, yet the other three measures are equally acceptable.\n**E. Any of the above.** Each of the four treatments is used for this syndrome, often in combination, and exercise training should be added.\n\nTrap: Midodrine alone tempts because it acts directly on alpha receptors, but salt, fludrocortisone and compression stockings are also accepted treatments, so singling out one drug is wrong.\n\nReference · Harrison 22e, Ch. 254, pp. 1936–1937; Ch. 451, pp. 3547–3548.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -317608,7 +317626,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Compression stockings.** Compression stockings are one of the helpful measures, but they are usually combined with the others and are not the single reasonable option."
+          "body": ". Compression stockings.** Compression stockings reduce venous pooling in the legs, so more blood returns to the heart on standing. They are usually combined with the other measures and are not the single reasonable option."
         }
       ],
       [
@@ -317642,7 +317660,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A heart rate above 120 beats per minute within 10 minutes of standing, with steady blood pressure, is postural orthostatic tachycardia syndrome; volume expansion, compression stockings and midodrine can each help, often together.** It can follow a viral illness and may settle by itself within 3 to 12 months.\n"
+        "text": "**A rise in heart rate of at least 30 beats per minute (here to 135) within 10 minutes of standing, without a fall in blood pressure, is postural orthostatic tachycardia syndrome, treated with salt, fludrocortisone, compression stockings or midodrine.** These measures are often combined. The syndrome can follow a viral illness and may settle by itself within 3 to 12 months.\n"
       },
       {
         "options": [
@@ -317669,7 +317687,7 @@
         ]
       },
       {
-        "text": "\nTrap: Midodrine alone tempts because it acts directly on alpha receptors, but salt, fludrocortisone and compression stockings are also accepted treatments, so singling out one drug is wrong.\n\nReference · Harrison 22e, Ch. 254, pp. 1936–1937; Ch. 451, p. 3547."
+        "text": "\nTrap: Midodrine alone tempts because it acts directly on alpha receptors, but salt, fludrocortisone and compression stockings are also accepted treatments, so singling out one drug is wrong.\n\nReference · Harrison 22e, Ch. 254, pp. 1936–1937; Ch. 451, pp. 3547–3548."
       }
     ]
   },
@@ -317825,7 +317843,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 290, Deep-Venous Thrombosis and Pulmonary Thromboembolism",
     "ref": "Harrison 22e review question · Harrison ch. 290, Deep-Venous Thrombosis and Pulmonary Thromboembolism",
-    "explanation": "**A positive D-dimer is useful only when no other condition explains it, so it should lead to imaging in the otherwise healthy man with calf pain after a long flight.** A high level is sensitive for embolism but not specific.\n\n**A. A 24-year-old woman who is 32-weeks pregnant.** D-dimer rises in the second and third trimesters of pregnancy, so a positive result at 32 weeks does not point to embolism.\n**B. A 48-year-old man with no past medical history who presents with calf pain following prolonged air travel; the alveolar-arterial oxygen gradient is normal.** He has no cancer, recent surgery, infarction or pregnancy to raise the level, and long-haul travel is a risk factor. A widened oxygen gradient is common in embolism, but it is not part of the clinical score, so a normal one does not settle the question.\n**C. A 56-year-old woman undergoing chemotherapy for breast cancer.** Cancer itself raises D-dimer, so a positive result adds little. Active cancer also adds to her clinical likelihood score, and a high score means going straight to imaging.\n**D. A 62-year-old man who underwent hip replacement surgery 4 weeks previously.** D-dimer stays raised in the postoperative state, so a positive result is not informative. Surgery within 4 weeks also adds to the clinical likelihood of embolism.\n**E. A 72-year-old man who had an acute myocardial infarction 2 weeks ago.** Recent myocardial infarction raises D-dimer by itself, so a positive result would not separate embolism from the infarct.\n\nTrap: The man who underwent hip replacement surgery tempts because surgery is a strong risk factor, but surgery itself raises D-dimer, so the decision to image him rests on clinical likelihood, not on this test.\n\nReference · Harrison 22e, Ch. 290, pp. 2156, 2158–2159, Table 290-2.",
+    "explanation": "**A positive D-dimer is useful only when no other condition explains it, so it should lead to imaging in the otherwise healthy man with calf pain after a long flight.** A high level is sensitive for embolism but not specific.\n\n**A. A 24-year-old woman who is 32-weeks pregnant.** D-dimer rises steadily through pregnancy and is positive in most women by 32 weeks, so a positive result says little. Pregnancy-adapted rules use it mainly to rule embolism out.\n**B. A 48-year-old man with no past medical history who presents with calf pain following prolonged air travel; the alveolar-arterial oxygen gradient is normal.** He has no cancer, recent surgery, infarction or pregnancy to raise the level, and long-haul travel is a risk factor. A widened oxygen gradient is common in embolism, but it is not part of the clinical score, so a normal one does not settle the question.\n**C. A 56-year-old woman undergoing chemotherapy for breast cancer.** Cancer itself raises D-dimer, so a positive result adds little. Active cancer also adds to her clinical likelihood score, and a high score means going straight to imaging.\n**D. A 62-year-old man who underwent hip replacement surgery 4 weeks previously.** D-dimer stays raised in the postoperative state, so a positive result is not informative. Surgery within 4 weeks also adds to the clinical likelihood of embolism.\n**E. A 72-year-old man who had an acute myocardial infarction 2 weeks ago.** Recent myocardial infarction raises D-dimer by itself, so a positive result would not separate embolism from the infarct.\n\nTrap: The man who underwent hip replacement surgery tempts because surgery is a strong risk factor, but surgery itself raises D-dimer, so the decision to image him rests on clinical likelihood, not on this test.\n\nReference · Harrison 22e, Ch. 290, pp. 2156, 2158–2159, Table 290-2; Gutiérrez García and colleagues, Scandinavian Journal of Clinical and Laboratory Investigation, 2018, p. 439; pregnancy-adapted YEARS study, New England Journal of Medicine, 2019, p. 1139.",
     "images": [],
     "topic": 58,
     "law": false,
@@ -317842,7 +317860,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A 24-year-old woman who is 32-weeks pregnant.** D-dimer rises in the second and third trimesters of pregnancy, so a positive result at 32 weeks does not point to embolism."
+          "body": ". A 24-year-old woman who is 32-weeks pregnant.** D-dimer rises steadily through pregnancy and is positive in most women by 32 weeks, so a positive result says little. Pregnancy-adapted rules use it mainly to rule embolism out."
         }
       ],
       [
@@ -317903,7 +317921,7 @@
         ]
       },
       {
-        "text": "\nTrap: The man who underwent hip replacement surgery tempts because surgery is a strong risk factor, but surgery itself raises D-dimer, so the decision to image him rests on clinical likelihood, not on this test.\n\nReference · Harrison 22e, Ch. 290, pp. 2156, 2158–2159, Table 290-2."
+        "text": "\nTrap: The man who underwent hip replacement surgery tempts because surgery is a strong risk factor, but surgery itself raises D-dimer, so the decision to image him rests on clinical likelihood, not on this test.\n\nReference · Harrison 22e, Ch. 290, pp. 2156, 2158–2159, Table 290-2; Gutiérrez García and colleagues, Scandinavian Journal of Clinical and Laboratory Investigation, 2018, p. 439; pregnancy-adapted YEARS study, New England Journal of Medicine, 2019, p. 1139."
       }
     ]
   },
@@ -319820,7 +319838,7 @@
     "id": "pq-0367ce65bb5e977d",
     "sourceIndex": 5574,
     "kind": "practice",
-    "q": "A 64-year-old woman with a history of paroxysmal atrial fibrillation presents with recurrent fatigue and episodes of near-syncope. Ambulatory monitoring reveals episodes of atrial fibrillation with rapid ventricular response alternating with long sinus pauses after conversion to sinus rhythm. Which of the following is the most appropriate next step in management?",
+    "q": "A 64-year-old woman with a history of paroxysmal atrial fibrillation presents with recurrent fatigue and episodes of near-syncope. Ambulatory monitoring reveals episodes of atrial fibrillation with rapid ventricular response alternating with long sinus pauses after conversion to sinus rhythm. Between episodes her resting sinus rate is 38 beats/min, and her heart rate rises only to 85 beats/min on exercise testing. Which of the following is the most appropriate next step in management?",
     "o": [
       "Discontinue beta-blocker therapy and observe",
       "Implant a permanent pacemaker",
@@ -319836,7 +319854,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
     "ref": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
-    "explanation": "**Long sinus pauses when atrial fibrillation stops, with near-syncope, are symptomatic tachycardia-bradycardia syndrome, which is an indication for a permanent pacemaker.** The drugs needed to slow the fast phase would otherwise deepen the pauses.\n\n**A. Discontinue beta-blocker therapy and observe.** She is not recorded as taking a beta-blocker, and rate-slowing drugs are what her fast episodes may need. Observation alone leaves her near-syncope untreated.\n**B. Implant a permanent pacemaker.** Her symptoms fit the recorded pauses, and pacing is the main treatment for sinus node dysfunction once bradycardia explains the symptoms.\n**C. Initiate oral theophylline therapy.** Theophylline is a temporary measure when pacing has to wait, or a trial when it is unclear whether bradycardia causes the symptoms. Neither applies here.\n**D. Refer for atrial fibrillation ablation.** Controlling the fibrillation can reduce the pauses, so ablation may be considered later, but it does not directly support her heart rate during the symptomatic pauses she has now.\n**E. Repeat monitoring to confirm diagnosis.** Monitoring has already shown the diagnosis, with fibrillation followed by long pauses on return to sinus rhythm.\n\nTrap: Referral for fibrillation ablation tempts because fewer episodes mean fewer pauses, but the symptomatic bradycardia is itself the pacing indication and needs reliable treatment now.\n\nReference · Harrison 22e, Ch. 251, pp. 1919–1920, 1922–1923, Table 251-2.",
+    "explanation": "**Near-syncope with long sinus pauses when atrial fibrillation stops, and a sinus rate of 38 beats/min between episodes, is symptomatic tachycardia-bradycardia syndrome, an indication for a permanent pacemaker.** The drugs needed to slow the fast phase would otherwise deepen the bradycardia.\n\n**A. Discontinue beta-blocker therapy and observe.** She is not recorded as taking a beta-blocker, so there is none to stop, and observation alone leaves her near-syncope untreated. Her fast episodes may need a rate-slowing drug, which would slow her resting rate further unless she is paced first.\n**B. Implant a permanent pacemaker.** Her symptoms fit the recorded pauses, the slow resting rate and the poor rise on exercise. Pacing is the main treatment for sinus node dysfunction once bradycardia explains the symptoms.\n**C. Initiate oral theophylline therapy.** Theophylline is a temporary measure when pacing has to wait, or a trial when it is unclear whether bradycardia causes the symptoms. Neither applies here.\n**D. Refer for atrial fibrillation ablation.** Ablation can spare a pacemaker when pauses occur only as fibrillation ends, but it cannot be relied on to correct her slow sinus rate between episodes or the poor rise on exercise.\n**E. Repeat monitoring to confirm diagnosis.** Monitoring has already shown the diagnosis, with fibrillation followed by long pauses on return to sinus rhythm and a slow sinus rate between episodes.\n\nTrap: Referral for fibrillation ablation tempts because fewer episodes mean fewer pauses, but her sinus node is slow between episodes as well, and that symptomatic bradycardia needs reliable pacing now.\n\nReference · Harrison 22e, Ch. 251, pp. 1919–1920, 1922–1923, Table 251-2; European Society of Cardiology guidelines for atrial fibrillation, 2024, p. 3359.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -319853,14 +319871,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Discontinue beta-blocker therapy and observe.** She is not recorded as taking a beta-blocker, and rate-slowing drugs are what her fast episodes may need. Observation alone leaves her near-syncope untreated."
+          "body": ". Discontinue beta-blocker therapy and observe.** She is not recorded as taking a beta-blocker, so there is none to stop, and observation alone leaves her near-syncope untreated. Her fast episodes may need a rate-slowing drug, which would slow her resting rate further unless she is paced first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Implant a permanent pacemaker.** Her symptoms fit the recorded pauses, and pacing is the main treatment for sinus node dysfunction once bradycardia explains the symptoms."
+          "body": ". Implant a permanent pacemaker.** Her symptoms fit the recorded pauses, the slow resting rate and the poor rise on exercise. Pacing is the main treatment for sinus node dysfunction once bradycardia explains the symptoms."
         }
       ],
       [
@@ -319874,20 +319892,20 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer for atrial fibrillation ablation.** Controlling the fibrillation can reduce the pauses, so ablation may be considered later, but it does not directly support her heart rate during the symptomatic pauses she has now."
+          "body": ". Refer for atrial fibrillation ablation.** Ablation can spare a pacemaker when pauses occur only as fibrillation ends, but it cannot be relied on to correct her slow sinus rate between episodes or the poor rise on exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Repeat monitoring to confirm diagnosis.** Monitoring has already shown the diagnosis, with fibrillation followed by long pauses on return to sinus rhythm."
+          "body": ". Repeat monitoring to confirm diagnosis.** Monitoring has already shown the diagnosis, with fibrillation followed by long pauses on return to sinus rhythm and a slow sinus rate between episodes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Long sinus pauses when atrial fibrillation stops, with near-syncope, are symptomatic tachycardia-bradycardia syndrome, which is an indication for a permanent pacemaker.** The drugs needed to slow the fast phase would otherwise deepen the pauses.\n"
+        "text": "**Near-syncope with long sinus pauses when atrial fibrillation stops, and a sinus rate of 38 beats/min between episodes, is symptomatic tachycardia-bradycardia syndrome, an indication for a permanent pacemaker.** The drugs needed to slow the fast phase would otherwise deepen the bradycardia.\n"
       },
       {
         "options": [
@@ -319914,9 +319932,18 @@
         ]
       },
       {
-        "text": "\nTrap: Referral for fibrillation ablation tempts because fewer episodes mean fewer pauses, but the symptomatic bradycardia is itself the pacing indication and needs reliable treatment now.\n\nReference · Harrison 22e, Ch. 251, pp. 1919–1920, 1922–1923, Table 251-2."
+        "text": "\nTrap: Referral for fibrillation ablation tempts because fewer episodes mean fewer pauses, but her sinus node is slow between episodes as well, and that symptomatic bradycardia needs reliable pacing now.\n\nReference · Harrison 22e, Ch. 251, pp. 1919–1920, 1922–1923, Table 251-2; European Society of Cardiology guidelines for atrial fibrillation, 2024, p. 3359."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 251",
+      "locator": "pp. 1919–1920, 1922–1923, Table 251-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:29:27+00:00"
+    }
   },
   {
     "id": "pq-10b0b169b9b9e136",
@@ -321628,7 +321655,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 257, Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias",
     "ref": "Harrison 22e review question · Harrison ch. 257, Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias",
-    "explanation": "**At least three P-wave shapes with flat baseline between them, in severe lung disease, mean multifocal atrial tachycardia.** Treat the lung illness and metabolic disturbances, and use verapamil or diltiazem to slow the rate.\n\n**A. Amiodarone.** Amiodarone may work, but long-term use is usually avoided because of toxicity, especially pulmonary fibrosis, which matters in a man with severe lung disease.\n**B. Anticoagulation.** The embolic risk of this rhythm is unclear and is not considered equal to that of atrial fibrillation, so anticoagulation does not treat the problem he has.\n**C. Beta-blocker.** Patients with severe pulmonary disease often do not tolerate beta-blockers well, so a calcium channel blocker suits him better.\n**D. Electrical cardioversion.** The rhythm is attributed to triggered firing from several atrial sites, and electrical cardioversion is ineffective.\n**E. Verapamil.** Verapamil can slow both the atrial and the ventricular rate, and it avoids the poor tolerance of beta-blockers in severe lung disease.\n\nTrap: A beta-blocker tempts because it slows many fast atrial rhythms, but his severe obstructive lung disease makes it likely to be poorly tolerated.\n\nReference · Harrison 22e, Ch. 257, p. 1946.",
+    "explanation": "**At least three P-wave shapes with flat baseline between them, in severe lung disease, mean multifocal atrial tachycardia.** Treat the lung illness and metabolic disturbances, and use verapamil or diltiazem to slow the rate.\n\n**A. Amiodarone.** Amiodarone may work, but long-term use is usually avoided because of toxicity, especially pulmonary fibrosis, which matters in a man with severe lung disease.\n**B. Anticoagulation.** The embolic risk of this rhythm is unclear and is not considered equal to that of atrial fibrillation, so anticoagulation does not treat the problem he has.\n**C. Beta-blocker.** A beta-blocker can worsen bronchospasm, so verapamil or diltiazem is preferred while he is acutely breathless; cardioselective beta-blockers are generally tolerated in stable chronic obstructive pulmonary disease.\n**D. Electrical cardioversion.** The rhythm is attributed to triggered firing from several atrial sites, and electrical cardioversion is ineffective.\n**E. Verapamil.** Verapamil can slow both the atrial and the ventricular rate, without the risk of bronchospasm that a beta-blocker carries while he is acutely breathless.\n\nTrap: A beta-blocker tempts because it slows many fast atrial rhythms and a cardioselective one is generally safe in stable lung disease, but he has severe disease and is acutely breathless, when it is often poorly tolerated.\n\nReference · Harrison 22e, Ch. 257, p. 1946; Ch. 284, p. 2102; Global Initiative for Chronic Obstructive Lung Disease report, 2027, pp. 129–130.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -321659,7 +321686,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Beta-blocker.** Patients with severe pulmonary disease often do not tolerate beta-blockers well, so a calcium channel blocker suits him better."
+          "body": ". Beta-blocker.** A beta-blocker can worsen bronchospasm, so verapamil or diltiazem is preferred while he is acutely breathless; cardioselective beta-blockers are generally tolerated in stable chronic obstructive pulmonary disease."
         }
       ],
       [
@@ -321673,7 +321700,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Verapamil.** Verapamil can slow both the atrial and the ventricular rate, and it avoids the poor tolerance of beta-blockers in severe lung disease."
+          "body": ". Verapamil.** Verapamil can slow both the atrial and the ventricular rate, without the risk of bronchospasm that a beta-blocker carries while he is acutely breathless."
         }
       ]
     ],
@@ -321706,7 +321733,7 @@
         ]
       },
       {
-        "text": "\nTrap: A beta-blocker tempts because it slows many fast atrial rhythms, but his severe obstructive lung disease makes it likely to be poorly tolerated.\n\nReference · Harrison 22e, Ch. 257, p. 1946."
+        "text": "\nTrap: A beta-blocker tempts because it slows many fast atrial rhythms and a cardioselective one is generally safe in stable lung disease, but he has severe disease and is acutely breathless, when it is often poorly tolerated.\n\nReference · Harrison 22e, Ch. 257, p. 1946; Ch. 284, p. 2102; Global Initiative for Chronic Obstructive Lung Disease report, 2027, pp. 129–130."
       }
     ]
   },
@@ -321718,7 +321745,7 @@
     "o": [
       "Perform electrophysiologic evaluation for consideration of a pacemaker.",
       "He should not compete in the upcoming race due to concern for bradycardia and will need a tilt-table test.",
-      "No further follow-up is needed. Good luck with the race!",
+      "No further follow-up is needed. Good luck with the race.",
       "Obtain a 48-hour Holter monitor tracing.",
       "Undergo a cardiac CT to assess for his calcium score."
     ],
@@ -321730,7 +321757,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
     "ref": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
-    "explanation": "**A slow resting rate and short pauses during expiration, with normal conduction intervals, are expected vagal effects in a trained athlete.** Without symptoms they need no tests, treatment or restriction.\n\n**A. Perform electrophysiologic evaluation for consideration of a pacemaker.** An electrophysiology study has no role in symptom-free sinus bradycardia, and a pacemaker is meant for bradycardia that causes symptoms.\n**B. He should not compete in the upcoming race due to concern for bradycardia and will need a tilt-table test.** He trains hard without fainting or near-fainting, so nothing supports keeping him out. A tilt-table test looks for a reflex cause of syncope, which he has not had.\n**C. No further follow-up is needed. Good luck with the race!.** Well-conditioned athletes can have resting sinus rates below 40 beats per minute, and slowing on expiration reflects the return of vagal tone. His PR interval and ventricular complex are normal.\n**D. Obtain a 48-hour Holter monitor tracing.** Ambulatory recording is used to link symptoms with slow rates or pauses, and he has no symptoms to link.\n**E. Undergo a cardiac CT to assess for his calcium score.** A calcium score helps decide on preventive statin treatment when cardiovascular risk is uncertain. It does not evaluate a slow sinus rhythm.\n\nTrap: A 48-hour Holter monitor tempts because pauses of 2.2 seconds look worrying on paper, but they follow his breathing, cause no symptoms and are physiologic.\n\nReference · Harrison 22e, Ch. 251, pp. 1918, 1922; Ch. 254, p. 1935; Ch. 247, p. 1869; Ch. 250, p. 1915; Ch. 420, p. 3257.",
+    "explanation": "**A slow resting rate and short pauses during expiration, with normal conduction intervals, are expected vagal effects in a trained athlete.** Without symptoms they need no tests, treatment or restriction.\n\n**A. Perform electrophysiologic evaluation for consideration of a pacemaker.** An electrophysiology study has no role in symptom-free sinus bradycardia, and a pacemaker is meant for bradycardia that causes symptoms.\n**B. He should not compete in the upcoming race due to concern for bradycardia and will need a tilt-table test.** He trains hard without fainting or near-fainting, so nothing supports keeping him out. A tilt-table test looks for a reflex cause of syncope, which he has not had.\n**C. No further follow-up is needed. Good luck with the race.** Well-conditioned athletes can have resting sinus rates below 40 beats per minute, and slowing on expiration reflects the return of vagal tone. His PR interval and ventricular complex are normal.\n**D. Obtain a 48-hour Holter monitor tracing.** Ambulatory recording is used to link symptoms with slow rates or pauses, and he has no symptoms to link.\n**E. Undergo a cardiac CT to assess for his calcium score.** A calcium score helps decide on preventive statin treatment when cardiovascular risk is uncertain. It does not evaluate a slow sinus rhythm.\n\nTrap: A 48-hour Holter monitor tempts because pauses of 2.2 seconds look worrying on paper, but they follow his breathing, cause no symptoms and are physiologic.\n\nReference · Harrison 22e, Ch. 251, pp. 1918, 1922; Ch. 254, p. 1935; Ch. 247, p. 1869; Ch. 250, p. 1915; Ch. 420, p. 3257.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -321749,7 +321776,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 251",
       "locator": "pp. 1918, 1922",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -321770,7 +321797,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". No further follow-up is needed. Good luck with the race!.** Well-conditioned athletes can have resting sinus rates below 40 beats per minute, and slowing on expiration reflects the return of vagal tone. His PR interval and ventricular complex are normal."
+          "body": ". No further follow-up is needed. Good luck with the race.** Well-conditioned athletes can have resting sinus rates below 40 beats per minute, and slowing on expiration reflects the return of vagal tone. His PR interval and ventricular complex are normal."
         }
       ],
       [
@@ -322689,7 +322716,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 290, Deep-Venous Thrombosis and Pulmonary Thromboembolism",
     "ref": "Harrison 22e review question · Harrison ch. 290, Deep-Venous Thrombosis and Pulmonary Thromboembolism",
-    "explanation": "**A pulmonary embolism with normal blood pressure but a failing right ventricle is submassive, also called intermediate risk.** Raised troponin together with right ventricular dysfunction marks a high risk of deterioration.\n\n**A. Catastrophic.** Catastrophic is not one of the risk groups, which are massive, submassive and low risk.\n**B. Low risk.** A low-risk embolism leaves both blood pressure and right ventricular function normal, with an excellent prognosis. His right ventricle is dilated and hypokinetic.\n**C. Massive.** A massive embolism usually causes systemic hypotension, often with syncope, cyanosis or shock. His blood pressure is 127/83 mmHg.\n**D. Saddle.** Saddle describes how a clot sits across a vessel, not how the patient is coping, and nothing is said about where his clot lies.\n**E. Submassive.** His systemic pressure is normal while the right ventricle is dilated and hypokinetic, and the raised troponin confirms strain, so he needs close watching for collapse.\n\nTrap: Massive embolism tempts because the right ventricle is failing and troponin is raised, but that label usually requires systemic hypotension, which he does not have.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162; Ch. 291, p. 2170.",
+    "explanation": "**A pulmonary embolism with normal blood pressure but a failing right ventricle is submassive, also called intermediate risk.** Raised troponin together with right ventricular dysfunction marks a high risk of deterioration.\n\n**A. Catastrophic.** Catastrophic is not one of the risk groups, which are massive, submassive and low risk.\n**B. Low risk.** A low-risk embolism leaves both blood pressure and right ventricular function normal, with an excellent prognosis. His right ventricle is dilated and hypokinetic.\n**C. Massive.** A massive embolism is defined by sustained hypotension (systolic pressure below 90 mm Hg for 15 minutes) or the need for vasopressors. His blood pressure is 127/83 mm Hg.\n**D. Saddle.** Saddle describes how a clot sits across a vessel, not how the patient is coping, and nothing is said about where his clot lies.\n**E. Submassive.** His systemic pressure is normal while the right ventricle is dilated and hypokinetic, and the raised troponin confirms strain, so he needs close watching for collapse.\n\nTrap: Massive embolism tempts because the right ventricle is failing and troponin is raised, but that label requires systemic hypotension, which he does not have.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162; Ch. 291, p. 2170; Pulmonary Embolism Response Team (PERT) Consortium consensus, Clinical and Applied Thrombosis/Hemostasis, 2019.",
     "images": [],
     "topic": 58,
     "law": false,
@@ -322720,7 +322747,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Massive.** A massive embolism usually causes systemic hypotension, often with syncope, cyanosis or shock. His blood pressure is 127/83 mmHg."
+          "body": ". Massive.** A massive embolism is defined by sustained hypotension (systolic pressure below 90 mm Hg for 15 minutes) or the need for vasopressors. His blood pressure is 127/83 mm Hg."
         }
       ],
       [
@@ -322767,7 +322794,7 @@
         ]
       },
       {
-        "text": "\nTrap: Massive embolism tempts because the right ventricle is failing and troponin is raised, but that label usually requires systemic hypotension, which he does not have.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162; Ch. 291, p. 2170."
+        "text": "\nTrap: Massive embolism tempts because the right ventricle is failing and troponin is raised, but that label requires systemic hypotension, which he does not have.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162; Ch. 291, p. 2170; Pulmonary Embolism Response Team (PERT) Consortium consensus, Clinical and Applied Thrombosis/Hemostasis, 2019."
       }
     ]
   },
@@ -323364,7 +323391,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 258, Atrial Fibrillation",
     "ref": "Harrison 22e review question · Harrison ch. 258, Atrial Fibrillation",
-    "explanation": "**A CHA₂DS₂-VASc score of 4 means a high stroke risk, so anticoagulation is the first decision in his atrial fibrillation.** It applies equally to paroxysmal and persistent fibrillation.\n\n**A. The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age, hypertension, diabetes and coronary disease give him his score, and anticoagulation is recommended from a score of 1 unless female sex is the only factor. It must also cover any attempt to restore sinus rhythm.\n**B. The patient's AF is most likely due to an ectopic focus in the pulmonary veins, and initial management should focus on catheter ablation to eliminate these ectopic foci.** Ectopic beats from the pulmonary veins do trigger fibrillation, but ablation is a rhythm strategy chosen mainly for symptoms, and it does not remove his need for anticoagulation.\n**C. The patient is more likely to have paroxysmal AF, as the irregular rhythm seen on ECG is characteristic of episodes that resolve spontaneously.** Every type of atrial fibrillation looks irregular on the tracing. Paroxysmal means that episodes end within 7 days, which one tracing cannot show.\n**D. The patient is at a low risk for developing congestive heart failure despite his history of coronary artery disease and diabetes.** Uncontrolled fast rates over time raise the risk of heart failure, and patients with coronary artery disease are particularly susceptible.\n**E. The patient's AF is most likely associated with high vagal tone, and management should initially focus on increasing sympathetic tone through the use of beta-blockers.** High vagal tone tends to slow the ventricles, not drive them at 140 beats per minute. Beta-blockers reduce sympathetic effect rather than increase it.\n\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951, Figure 258-3; Ch. 250, p. 1916.",
+    "explanation": "**A CHA₂DS₂-VASc score of 4 means a high stroke risk, so anticoagulation is the first decision in his atrial fibrillation.** It applies equally to paroxysmal and persistent fibrillation.\n\n**A. The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 scores two points and hypertension and diabetes one each, which already makes 4 (coronary disease counted as vascular disease would make 5); anticoagulation is recommended from a score of 2 and considered at 1, not counting female sex. It must also cover any attempt to restore sinus rhythm.\n**B. The patient's AF is most likely due to an ectopic focus in the pulmonary veins, and initial management should focus on catheter ablation to eliminate these ectopic foci.** Ectopic beats from the pulmonary veins do trigger fibrillation, but ablation is a rhythm strategy chosen mainly for symptoms, and it does not remove his need for anticoagulation.\n**C. The patient is more likely to have paroxysmal AF, as the irregular rhythm seen on ECG is characteristic of episodes that resolve spontaneously.** Every type of atrial fibrillation looks irregular on the tracing. Paroxysmal means that episodes end within 7 days, which one tracing cannot show.\n**D. The patient is at a low risk for developing congestive heart failure despite his history of coronary artery disease and diabetes.** Uncontrolled fast rates over time raise the risk of heart failure, and patients with coronary artery disease are particularly susceptible.\n**E. The patient's AF is most likely associated with high vagal tone, and management should initially focus on increasing sympathetic tone through the use of beta-blockers.** High vagal tone tends to slow the ventricles, not drive them at 140 beats per minute. Beta-blockers reduce sympathetic effect rather than increase it.\n\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951; Ch. 250, p. 1916; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342, Table 10.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -323381,7 +323408,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age, hypertension, diabetes and coronary disease give him his score, and anticoagulation is recommended from a score of 1 unless female sex is the only factor. It must also cover any attempt to restore sinus rhythm."
+          "body": ". The patient is at a high risk for thromboembolic events, and anticoagulation should be started before any rate or rhythm control interventions.** Age 75 scores two points and hypertension and diabetes one each, which already makes 4 (coronary disease counted as vascular disease would make 5); anticoagulation is recommended from a score of 2 and considered at 1, not counting female sex. It must also cover any attempt to restore sinus rhythm."
         }
       ],
       [
@@ -323442,7 +323469,7 @@
         ]
       },
       {
-        "text": "\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951, Figure 258-3; Ch. 250, p. 1916."
+        "text": "\nTrap: Initial catheter ablation of pulmonary vein foci tempts because these foci often start the arrhythmia, but anticoagulation is still guided by his stroke score even if sinus rhythm returns.\n\nReference · Harrison 22e, Ch. 258, pp. 1947, 1949–1951; Ch. 250, p. 1916; European Society of Cardiology guidelines for atrial fibrillation, 2024, pp. 3341–3342, Table 10."
       }
     ]
   },
@@ -324238,7 +324265,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 260, Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm",
     "ref": "Harrison 22e review question · Harrison ch. 260, Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm",
-    "explanation": "**In cardiomyopathy, drugs that suppress nonsustained ventricular tachycardia have not been shown to improve survival.** An implantable defibrillator is the main protection against sudden death in patients at high risk.\n\n**A. Amiodarone.** Amiodarone suppresses ventricular ectopy and reduces sudden death, but it does not improve overall survival.\n**B. Dofetilide.** Dofetilide can be used in heart failure, mainly for atrial arrhythmias, but it does not change the course of the heart disease and can provoke torsades de pointes.\n**C. Flecainide.** Flecainide blocks the sodium channel and is avoided in structural heart disease, because it can provoke arrhythmia and weaken contraction.\n**D. Propafenone.** Propafenone is also a sodium channel blocker. Some drugs of this group were linked to higher mortality when given long term after myocardial infarction.\n**E. No drug on this list.** No drug here lowers his overall mortality. With an ejection fraction of 25% and class 2 or 3 heart failure, a defibrillator does, cutting deaths from 36% to 29% over 5 years.\n\nTrap: Amiodarone tempts because it reduces ectopy and even sudden death, but total mortality is unchanged.\n\nReference · Harrison 22e, Ch. 260, p. 1961; Ch. 259, p. 1958; Ch. 265, p. 1998.",
+    "explanation": "**In cardiomyopathy, drugs that suppress nonsustained ventricular tachycardia have not been shown to improve survival.** An implantable defibrillator is the main protection against sudden death in patients at high risk.\n\n**A. Amiodarone.** Amiodarone suppresses ventricular ectopy and reduces sudden death, but it does not improve overall survival.\n**B. Dofetilide.** Dofetilide can be used in heart failure, mainly for atrial arrhythmias, but it does not change the course of the heart disease and can provoke torsades de pointes.\n**C. Flecainide.** Flecainide blocks the sodium channel and is avoided in structural heart disease, because it can provoke arrhythmia and weaken contraction.\n**D. Propafenone.** Propafenone is also a sodium channel blocker. Some drugs of this group were linked to higher mortality when given long term after myocardial infarction.\n**E. No drug on this list.** No drug here lowers his overall mortality. With an ejection fraction of 25% and heart failure of New York Heart Association class II or III (symptoms on ordinary or lighter effort), a defibrillator does, cutting deaths from 36% to 29% over 5 years.\n\nTrap: Amiodarone tempts because it reduces ectopy and even sudden death, but total mortality is unchanged.\n\nReference · Harrison 22e, Ch. 260, p. 1961; Ch. 259, p. 1958; Ch. 264, p. 1982, Table 264-4; Ch. 265, p. 1998.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -324292,7 +324319,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". No drug on this list.** No drug here lowers his overall mortality. With an ejection fraction of 25% and class 2 or 3 heart failure, a defibrillator does, cutting deaths from 36% to 29% over 5 years."
+          "body": ". No drug on this list.** No drug here lowers his overall mortality. With an ejection fraction of 25% and heart failure of New York Heart Association class II or III (symptoms on ordinary or lighter effort), a defibrillator does, cutting deaths from 36% to 29% over 5 years."
         }
       ]
     ],
@@ -324325,7 +324352,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amiodarone tempts because it reduces ectopy and even sudden death, but total mortality is unchanged.\n\nReference · Harrison 22e, Ch. 260, p. 1961; Ch. 259, p. 1958; Ch. 265, p. 1998."
+        "text": "\nTrap: Amiodarone tempts because it reduces ectopy and even sudden death, but total mortality is unchanged.\n\nReference · Harrison 22e, Ch. 260, p. 1961; Ch. 259, p. 1958; Ch. 264, p. 1982, Table 264-4; Ch. 265, p. 1998."
       }
     ]
   },
@@ -324993,11 +325020,11 @@
     "kind": "practice",
     "q": "A 72-year-old woman with symptomatic sinus node dysfunction is undergoing evaluation for permanent pacemaker implantation. The physician decides to implant a dual-chamber pacemaker programmed to a standard four-letter pacing mode (DDDR). Which of the following accurately describes the programming of the DDDR pacemaker?",
     "o": [
-      "The pacemaker will pace both the atrium and ventricle, sense atrial and ventricular activity, inhibit or trigger pacing based on sensed events, and provide rate responsiveness to activity.",
-      "The pacemaker will pace the atrium alone, sense both atrial and ventricular activity, and provide rate responsiveness to activity.",
-      "The pacemaker will pace both the atrium and ventricle, but sense ventricular activity alone, and will provide rate responsiveness to activity.",
-      "The pacemaker will pace both the atrium and ventricle but will not provide rate responsiveness to activity.",
-      "The pacemaker will pace the ventricle alone, sense ventricular activity, and provide rate responsiveness to activity."
+      "The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide rate responsiveness to activity.",
+      "The pacemaker will pace the atrium alone, sense both chambers, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.",
+      "The pacemaker will pace both chambers, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.",
+      "The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide no rate responsiveness to activity.",
+      "The pacemaker will pace the ventricle alone, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity."
     ],
     "c": 0,
     "accepted": [
@@ -325007,7 +325034,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
     "ref": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
-    "explanation": "**A four-letter pacing mode (DDDR) names, in order, the chambers paced, the chambers sensed, the response to a sensed beat, and rate response.** The first two Ds mean both chambers, the third means that a sensed beat can inhibit or trigger pacing, and the R means that rate response is on.\n\n**A. The pacemaker will pace both the atrium and ventricle, sense atrial and ventricular activity, inhibit or trigger pacing based on sensed events, and provide rate responsiveness to activity.** Both chambers are paced and sensed, a sensed beat can inhibit or trigger pacing, and a built-in activity or breathing sensor raises the rate with exertion.\n**B. The pacemaker will pace the atrium alone, sense both atrial and ventricular activity, and provide rate responsiveness to activity.** Pacing of the atrium alone would put an A in the first position, whereas a D there means that atrium and ventricle are both paced.\n**C. The pacemaker will pace both the atrium and ventricle, but sense ventricular activity alone, and will provide rate responsiveness to activity.** Sensing of the ventricle alone would put a V in the second position, whereas a D there means that atrial beats are sensed as well.\n**D. The pacemaker will pace both the atrium and ventricle but will not provide rate responsiveness to activity.** The final R shows that rate response is switched on, which matters when a diseased sinus node cannot raise the rate with exertion.\n**E. The pacemaker will pace the ventricle alone, sense ventricular activity, and provide rate responsiveness to activity.** Pacing and sensing of the ventricle alone describes a single-chamber device whose code would start with V, not D.\n\nTrap: A mode that will pace the atrium alone tempts because her fault is in the sinus node, but the first D means both chambers are paced. Older patients usually receive a dual-chamber device because many go on to develop disease of the atrioventricular node.\n\nReference · Harrison 22e, Ch. 251, pp. 1923–1924.",
+    "explanation": "**A four-letter pacing mode (DDDR) names, in order, the chambers paced, the chambers sensed, the response to a sensed beat, and rate response.** The first two Ds mean both chambers, the third means that a sensed beat can inhibit or trigger pacing, and the R means that rate response is on.\n\n**A. The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide rate responsiveness to activity.** Both chambers are paced and sensed, a sensed beat can inhibit or trigger pacing, and a built-in activity or breathing sensor raises the rate with exertion.\n**B. The pacemaker will pace the atrium alone, sense both chambers, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Pacing of the atrium alone would put an A in the first position, whereas a D there means that atrium and ventricle are both paced. Inhibition alone would put an I in the third position.\n**C. The pacemaker will pace both chambers, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Sensing of the ventricle alone would put a V in the second position, whereas a D there means that atrial beats are sensed as well. Inhibition alone would put an I in the third position.\n**D. The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide no rate responsiveness to activity.** The first three letters fit, but the final R shows that rate response is switched on. It matters when a diseased sinus node cannot raise the rate with exertion.\n**E. The pacemaker will pace the ventricle alone, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Pacing and sensing of the ventricle alone, with inhibition after a sensed beat, describes a single-chamber device. Its code would start with V, V and I instead of three Ds.\n\nTrap: A mode that will pace the atrium alone tempts because her fault is in the sinus node, but the first D means both chambers are paced. Older patients usually receive a dual-chamber device because many go on to develop disease of the atrioventricular node.\n\nReference · Harrison 22e, Ch. 251, pp. 1923–1924.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -325024,44 +325051,44 @@
       "release": "v763",
       "route": "redo1p-h2",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 251",
-      "locator": "pp. 1923-1924",
+      "locator": "pp. 1923–1924",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The pacemaker will pace both the atrium and ventricle, sense atrial and ventricular activity, inhibit or trigger pacing based on sensed events, and provide rate responsiveness to activity.** Both chambers are paced and sensed, a sensed beat can inhibit or trigger pacing, and a built-in activity or breathing sensor raises the rate with exertion."
+          "body": ". The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide rate responsiveness to activity.** Both chambers are paced and sensed, a sensed beat can inhibit or trigger pacing, and a built-in activity or breathing sensor raises the rate with exertion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The pacemaker will pace the atrium alone, sense both atrial and ventricular activity, and provide rate responsiveness to activity.** Pacing of the atrium alone would put an A in the first position, whereas a D there means that atrium and ventricle are both paced."
+          "body": ". The pacemaker will pace the atrium alone, sense both chambers, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Pacing of the atrium alone would put an A in the first position, whereas a D there means that atrium and ventricle are both paced. Inhibition alone would put an I in the third position."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The pacemaker will pace both the atrium and ventricle, but sense ventricular activity alone, and will provide rate responsiveness to activity.** Sensing of the ventricle alone would put a V in the second position, whereas a D there means that atrial beats are sensed as well."
+          "body": ". The pacemaker will pace both chambers, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Sensing of the ventricle alone would put a V in the second position, whereas a D there means that atrial beats are sensed as well. Inhibition alone would put an I in the third position."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The pacemaker will pace both the atrium and ventricle but will not provide rate responsiveness to activity.** The final R shows that rate response is switched on, which matters when a diseased sinus node cannot raise the rate with exertion."
+          "body": ". The pacemaker will pace both chambers, sense both chambers, inhibit or trigger pacing after a sensed beat, and provide no rate responsiveness to activity.** The first three letters fit, but the final R shows that rate response is switched on. It matters when a diseased sinus node cannot raise the rate with exertion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". The pacemaker will pace the ventricle alone, sense ventricular activity, and provide rate responsiveness to activity.** Pacing and sensing of the ventricle alone describes a single-chamber device whose code would start with V, not D."
+          "body": ". The pacemaker will pace the ventricle alone, sense the ventricle alone, inhibit pacing after a sensed beat, and provide rate responsiveness to activity.** Pacing and sensing of the ventricle alone, with inhibition after a sensed beat, describes a single-chamber device. Its code would start with V, V and I instead of three Ds."
         }
       ]
     ],
@@ -327450,7 +327477,7 @@
     "q": "Which of the following statements about the sinoatrial (SA) node's response to autonomic nervous system modulation is correct?",
     "o": [
       "The intrinsic heart rate of the SA node is typically around 100–110 beats/min in a denervated heart.",
-      "Parasympathetic tone decreases with age, leading to an increase in resting heart.",
+      "Parasympathetic tone decreases with age, leading to an increase in resting heart rate.",
       "Parasympathetic tone predominates at baseline and increases the rate of depolarization in the SA node.",
       "Removal of parasympathetic tone results in a decrease in the intrinsic heart rate of the SA node.",
       "Sympathetic tone has a minimal effect on the rate of spontaneous depolarization in the SA node."
@@ -327463,7 +327490,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
     "ref": "Harrison 22e review question · Harrison ch. 251, The Bradyarrhythmias: Disorders of the Sinoatrial Node",
-    "explanation": "**At rest the vagus holds the sinoatrial node back. Without any nerve supply the node fires at its own intrinsic rate of about 100 to 110 beats/min, which is faster than the usual resting rate.**\n\n**A. The intrinsic heart rate of the SA node is typically around 100–110 beats/min in a denervated heart.** Loss of the nerve supply, as in a transplanted heart, reveals the node's own faster rate of about 100 beats/min or slightly more.\n**B. Parasympathetic tone decreases with age, leading to an increase in resting heart.** Parasympathetic tone does fall with age, but the intrinsic rate also falls by 5–6 beats/min per decade. The resting rate therefore normally stays the same.\n**C. Parasympathetic tone predominates at baseline and increases the rate of depolarization in the SA node.** Parasympathetic tone does predominate at rest, but it slows depolarization of the node rather than speeding it up.\n**D. Removal of parasympathetic tone results in a decrease in the intrinsic heart rate of the SA node.** Taking away parasympathetic tone releases the brake, so the rate rises toward the intrinsic rate instead of falling.\n**E. Sympathetic tone has a minimal effect on the rate of spontaneous depolarization in the SA node.** Sympathetic input clearly speeds phase 4 depolarization of the node, which is how the heart rate rises with exercise or stress.\n\nTrap: The fall in parasympathetic tone with age tempts because it is real and should speed the heart, but the node's intrinsic rate declines at the same time and the resting rate does not change.\n\nReference · Harrison 22e, Ch. 250, p. 1913; Ch. 251, pp. 1917–1918, 1920; Ch. 254, p. 1936.",
+    "explanation": "**At rest the vagus holds the sinoatrial node back. Without any nerve supply the node fires at its own intrinsic rate of about 100 to 110 beats/min, which is faster than the usual resting rate.**\n\n**A. The intrinsic heart rate of the SA node is typically around 100–110 beats/min in a denervated heart.** Loss of the nerve supply, as in a transplanted heart, reveals the node's own faster rate of about 100 beats/min or slightly more.\n**B. Parasympathetic tone decreases with age, leading to an increase in resting heart rate.** Parasympathetic tone does fall with age, but the intrinsic rate also falls by 5–6 beats/min per decade. The resting rate therefore normally stays the same.\n**C. Parasympathetic tone predominates at baseline and increases the rate of depolarization in the SA node.** Parasympathetic tone does predominate at rest, but it slows depolarization of the node rather than speeding it up.\n**D. Removal of parasympathetic tone results in a decrease in the intrinsic heart rate of the SA node.** Taking away parasympathetic tone releases the brake, so the rate rises toward the intrinsic rate instead of falling.\n**E. Sympathetic tone has a minimal effect on the rate of spontaneous depolarization in the SA node.** Sympathetic input clearly speeds phase 4 depolarization of the node, which is how the heart rate rises with exercise or stress.\n\nTrap: The fall in parasympathetic tone with age tempts because it is real and should speed the heart, but the node's intrinsic rate declines at the same time and the resting rate does not change.\n\nReference · Harrison 22e, Ch. 250, p. 1913; Ch. 251, pp. 1917–1918, 1920; Ch. 254, p. 1936.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -327487,7 +327514,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Parasympathetic tone decreases with age, leading to an increase in resting heart.** Parasympathetic tone does fall with age, but the intrinsic rate also falls by 5–6 beats/min per decade. The resting rate therefore normally stays the same."
+          "body": ". Parasympathetic tone decreases with age, leading to an increase in resting heart rate.** Parasympathetic tone does fall with age, but the intrinsic rate also falls by 5–6 beats/min per decade. The resting rate therefore normally stays the same."
         }
       ],
       [
@@ -327543,7 +327570,16 @@
       {
         "text": "\nTrap: The fall in parasympathetic tone with age tempts because it is real and should speed the heart, but the node's intrinsic rate declines at the same time and the resting rate does not change.\n\nReference · Harrison 22e, Ch. 250, p. 1913; Ch. 251, pp. 1917–1918, 1920; Ch. 254, p. 1936."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 251",
+      "locator": "pp. 1917–1918",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:29:27+00:00"
+    }
   },
   {
     "id": "pq-40b5902e59f43333",
@@ -328707,7 +328743,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 247, Electrocardiography",
     "ref": "Harrison 22e review question · Harrison ch. 247, Electrocardiography",
-    "explanation": "**No standard lead faces the posterior wall, so transmural posterior ischemia shows up as a mirror image: ST depression in V1 to V3. Treat it as equivalent to ST-elevation infarction.** Extra posterior leads, V7 to V9, can show the acute changes directly.\n\n**A. In acute transmural myocardial ischemia, Q waves typically precede ST-segment elevation by 4–6 hours.** The order is reversed. ST elevation is usually the earliest sign, and Q waves often follow within hours to days in the same leads.\n**B. ST-segment elevation is less helpful in localizing myocardial ischemia to anatomic areas of the heart than ST depression.** The leads are more helpful for locating ST elevation than for locating ischemia without it, so ST depression is the poorer guide to the site.\n**C. Subendocardial ischemia alone results in ST-segment elevation in the leads corresponding to the anatomic area of ischemia.** Ischemia limited to the subendocardium shifts the current toward the ventricular cavity, which gives ST depression in the overlying leads. ST elevation means transmural injury.\n**D. Transmural posterior wall ischemia can result in ST depressions in leads V1–V3.** Reciprocal ST depression in V1 to V3 can be the indirect sign of posterior wall ischemia, which is almost always accompanied by lateral or inferior involvement.\n**E. Transmural ST-segment elevation in leads II and aVF indicate acute transmural ischemia in the anterior wall.** These are inferior leads, so ST elevation there points to the inferior wall. Anterior wall ischemia shows in V1 to V6 and in leads I and aVL.\n\nTrap: The statement that subendocardial ischemia alone results in ST-segment elevation tempts because elevation is the best-known ischemic sign, but that pattern needs the full thickness of the wall. Subendocardial ischemia depresses the segment.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1872–1873.",
+    "explanation": "**No standard lead faces the posterior wall, so transmural posterior ischemia shows up as a mirror image: ST depression in V1 to V3. Treat it as equivalent to ST-elevation infarction.** Extra posterior leads, V7 to V9, can show the acute changes directly.\n\n**A. In acute transmural myocardial ischemia, Q waves typically precede ST-segment elevation by 4–6 hours.** The order is reversed. ST elevation is usually the earliest sign, and Q waves often follow within hours to days in the same leads.\n**B. ST-segment elevation is less helpful in localizing myocardial ischemia to anatomic areas of the heart than ST depression.** ST elevation points to the ischemic territory through the leads that face it, whereas ST depression does not reliably localize the ischemic area.\n**C. Subendocardial ischemia alone results in ST-segment elevation in the leads corresponding to the anatomic area of ischemia.** Ischemia limited to the subendocardium shifts the current toward the ventricular cavity, which gives ST depression in the overlying leads. ST elevation means transmural injury.\n**D. Transmural posterior wall ischemia can result in ST depressions in leads V1–V3.** Reciprocal ST depression in V1 to V3 can be the indirect sign of posterior wall ischemia, which is almost always accompanied by lateral or inferior involvement.\n**E. Transmural ST-segment elevation in leads II and aVF indicate acute transmural ischemia in the anterior wall.** These are inferior leads, so ST elevation there points to the inferior wall. Anterior wall ischemia shows in V1 to V6 and in leads I and aVL.\n\nTrap: The statement that subendocardial ischemia alone results in ST-segment elevation tempts because elevation is the best-known ischemic sign, but that pattern needs the full thickness of the wall. Subendocardial ischemia depresses the segment.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1872–1873.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -328740,7 +328776,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ST-segment elevation is less helpful in localizing myocardial ischemia to anatomic areas of the heart than ST depression.** The leads are more helpful for locating ST elevation than for locating ischemia without it, so ST depression is the poorer guide to the site."
+          "body": ". ST-segment elevation is less helpful in localizing myocardial ischemia to anatomic areas of the heart than ST depression.** ST elevation points to the ischemic territory through the leads that face it, whereas ST depression does not reliably localize the ischemic area."
         }
       ],
       [
@@ -330954,7 +330990,7 @@
     "id": "pq-0985abc0a1a5e856",
     "sourceIndex": 5761,
     "kind": "practice",
-    "q": "A 62-year-old man comes to the clinic with his spouse complaining of erectile dysfunction. He has a 10-year history of moderately controlled diabetes mellitus and uses insulin. Over the last year, despite intact libido, he has been unable to attain or sustain an erection when attempting sexual intercourse with his wife. He reports that over this time he no longer awakes with an erection as he did previously. Serum chemistries are normal, hemoglobin A1c is 5.8%, and serum testosterone is normal for his age. Which class of drug is most likely to improve his ability to achieve and maintain erection?",
+    "q": "A 62-year-old man comes to the clinic with his spouse complaining of erectile dysfunction. He has a 10-year history of moderately controlled diabetes mellitus and uses insulin. Over the last year, despite intact libido, he has been unable to attain or sustain an erection when attempting sexual intercourse with his wife. He reports that over this time he no longer awakes with an erection as he did previously. Serum chemistries are normal, hemoglobin A1c is 7.8%, and serum testosterone is normal for his age. Which class of drug is most likely to improve his ability to achieve and maintain erection?",
     "o": [
       "5α-Reductase inhibitor",
       "Androgen",
@@ -331050,7 +331086,16 @@
       {
         "text": "\nTrap: An androgen tempts because testosterone increases libido and supports erections, but his libido is intact and his testosterone is normal, so a supplement would add risk without benefit.\n\nReference · Harrison 22e, Ch. 409, pp. 3155, 3157–3160, Table 409-1."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 409",
+      "locator": "pp. 3157–3160",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:29:27+00:00"
+    }
   },
   {
     "id": "pq-eb614b5593e8c7ae",
@@ -333828,7 +333873,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 403, Disorders of the Testes and Male Reproductive System",
     "ref": "Harrison 22e review question · Harrison ch. 403, Disorders of the Testes and Male Reproductive System",
-    "explanation": "**Marijuana disturbs testicular function mainly through increased estrogen effect and poorer sperm quality, and its effect on testosterone levels in humans has been inconsistent.** The other four lower testosterone itself.\n\n**A. Alcohol.** Large quantities of alcohol lower testosterone even without liver disease or malnutrition, through effects on the hypothalamus, pituitary and liver. Small to moderate amounts raise it modestly.\n**B. Cirrhosis.** Cirrhosis causes a combined testicular and pituitary abnormality that lowers testosterone production, separate from the direct toxic effect of alcohol.\n**C. Ketoconazole.** Ketoconazole directly inhibits testosterone synthesis.\n**D. Marijuana.** Marijuana is the exception, because studies have not shown a consistent fall in testosterone. Heavy use is linked to lower sperm density, motility and quality, and plant estrogens in crude preparations can cause gynecomastia.\n**E. Radiation therapy during adolescence.** Most boys given direct testicular radiation for acute lymphoblastic leukemia have permanently low testosterone levels.\n\nTrap: Radiation therapy tempts because lasting testosterone deficiency is uncommon in irradiated adult men, but boys treated with direct testicular radiation are usually left with permanently low levels.\n\nReference · Harrison 22e, Ch. 403, pp. 3113–3115.",
+    "explanation": "**Marijuana disturbs testicular function mainly through increased estrogen effect and poorer sperm quality, and its effect on testosterone levels in humans has been inconsistent.** The other four lower testosterone itself.\n\n**A. Alcohol.** Large quantities of alcohol lower testosterone even without liver disease or malnutrition, through effects on the hypothalamus, pituitary and liver.\n**B. Cirrhosis.** Cirrhosis causes a combined testicular and pituitary abnormality that lowers testosterone production, separate from the direct toxic effect of alcohol.\n**C. Ketoconazole.** Ketoconazole directly inhibits testosterone synthesis.\n**D. Marijuana.** Marijuana is the exception, because studies have not shown a consistent fall in testosterone. Heavy use is linked to lower sperm density, motility and quality, and plant estrogens in crude preparations can cause gynecomastia.\n**E. Radiation therapy during adolescence.** Most boys given direct testicular radiation for acute lymphoblastic leukemia have permanently low testosterone levels.\n\nTrap: Radiation therapy tempts because lasting testosterone deficiency is uncommon in irradiated adult men, but boys treated with direct testicular radiation are usually left with permanently low levels.\n\nReference · Harrison 22e, Ch. 403, pp. 3113–3115.",
     "images": [],
     "topic": 43,
     "law": false,
@@ -333845,7 +333890,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Alcohol.** Large quantities of alcohol lower testosterone even without liver disease or malnutrition, through effects on the hypothalamus, pituitary and liver. Small to moderate amounts raise it modestly."
+          "body": ". Alcohol.** Large quantities of alcohol lower testosterone even without liver disease or malnutrition, through effects on the hypothalamus, pituitary and liver."
         }
       ],
       [
@@ -337714,7 +337759,7 @@
     "id": "pq-696d4aa2c30af918",
     "sourceIndex": 5874,
     "kind": "practice",
-    "q": "A 33-year-old previously healthy woman presents to the emergency department with malaise, confusion, and fever of 37.8°C. She had no preceding diarrheal illness. CT of the head is unremarkable. She is found to have platelets of 13,000/cu, hemoglobin of 9.0 g/dL, creatinine of 2.3 mg/dL. Urinalysis: pH 5.0; protein 1+, 11 red blood cells per high-power field. Which of the following laboratory findings would be expected with her diagnosis?",
+    "q": "A 33-year-old previously healthy woman presents to the emergency department with malaise, confusion, and fever of 37.8°C. She had no preceding diarrheal illness. CT of the head is unremarkable. She is found to have platelets of 13,000/μL, hemoglobin of 9.0 g/dL, creatinine of 2.3 mg/dL. Urinalysis: pH 5.0; protein 1+, 11 red blood cells per high-power field. Which of the following laboratory findings would be expected with her diagnosis?",
     "o": [
       "ADAMTS13 activity below 10%",
       "Antiglomerular basement membrane antibodies",
@@ -337750,7 +337795,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 120",
       "locator": "pp. 924–925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -342664,7 +342709,7 @@
       "Diameter above 5 mm",
       "Age above 45 years",
       "Current smoker",
-      "Scalloped borders."
+      "Scalloped borders"
     ],
     "c": 2,
     "accepted": [
@@ -342693,7 +342738,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 83",
       "locator": "p. 623, Table 83-7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -343264,7 +343309,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
     "ref": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
-    "explanation": "**Yearly low-dose computed tomography lowers lung cancer mortality in people at high risk, and her 40 pack-years with quitting only 5 years ago put her in that group.**\n\n**A. Yearly sputum cytology.** Sputum cytology added to screening chest x-rays had no effect on lung cancer mortality in high-risk smokers.\n**B. Supplementation with beta-carotene.** Beta-carotene increased both lung cancer incidence and mortality in smokers, so it has no place in prevention.\n**C. Supplementation with vitamin E.** Vitamin E in the form of α-tocopherol had no effect on lung cancer mortality in smokers, and those who took it had more hemorrhagic strokes.\n**D. Yearly chest x-rays.** Screening chest x-rays, with or without sputum cytology, did not lower lung cancer mortality.\n**E. Yearly low-dose CT scans.** Compared with yearly chest x-rays, it cut lung cancer mortality by 20%. It is advised at age 50–80 with at least 20 pack-years in people who smoke or quit within 15 years, after discussing frequent false-positive results.\n\nTrap: Yearly chest x-rays tempt because they are simple and find some tumors, but trials showed no fall in lung cancer deaths.\n\nReference · Harrison 22e, Ch. 75, pp. 512–513; Ch. 83, pp. 617–618.",
+    "explanation": "**Yearly low-dose computed tomography lowers lung cancer mortality in people at high risk, and her 40 pack-years with quitting only 5 years ago put her in that group.**\n\n**A. Yearly sputum cytology.** Sputum cytology added to screening chest x-rays had no effect on lung cancer mortality in high-risk smokers.\n**B. Supplementation with beta-carotene.** Beta-carotene increased both lung cancer incidence and mortality in smokers, so it has no place in prevention.\n**C. Supplementation with vitamin E.** Vitamin E in the form of α-tocopherol had no effect on lung cancer mortality in smokers, and those who took it had more hemorrhagic strokes.\n**D. Yearly chest x-rays.** Screening chest x-rays, with or without sputum cytology, did not lower lung cancer mortality.\n**E. Yearly low-dose CT scans.** Compared with yearly chest x-rays, it cut lung cancer mortality by 20%. It is advised at age 50–80 with at least 20 pack-years in people who smoke or quit within 15 years, after discussing frequent false-positive results.\n\nTrap: Yearly chest x-rays tempt because they are simple and find some tumors, but trials showed no fall in lung cancer deaths.\n\nCurrent practice: In Israel the next scan after a normal one is in 2 years, not yearly. The national program (Ministry of Health, 2026) covers people aged 60–74 with at least 20 pack-years who smoke now or quit within the past 15 years, so she is eligible; after a lung finding that proves not to be cancer, the next scan is at 1 year.\n\nReference · Harrison 22e, Ch. 75, pp. 512–513; Ch. 83, pp. 617–618; Israeli Ministry of Health, circular 1/2026, p. 3.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -343342,7 +343387,7 @@
         ]
       },
       {
-        "text": "\nTrap: Yearly chest x-rays tempt because they are simple and find some tumors, but trials showed no fall in lung cancer deaths.\n\nReference · Harrison 22e, Ch. 75, pp. 512–513; Ch. 83, pp. 617–618."
+        "text": "\nTrap: Yearly chest x-rays tempt because they are simple and find some tumors, but trials showed no fall in lung cancer deaths.\n\nCurrent practice: In Israel the next scan after a normal one is in 2 years, not yearly. The national program (Ministry of Health, 2026) covers people aged 60–74 with at least 20 pack-years who smoke now or quit within the past 15 years, so she is eligible; after a lung finding that proves not to be cancer, the next scan is at 1 year.\n\nReference · Harrison 22e, Ch. 75, pp. 512–513; Ch. 83, pp. 617–618; Israeli Ministry of Health, circular 1/2026, p. 3."
       }
     ]
   },
@@ -344501,7 +344546,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
     "ref": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
-    "explanation": "**Mutations of the epidermal growth factor receptor are typically found in lung adenocarcinoma in younger people who have smoked little or not at all.** Such tumors respond well to oral tyrosine kinase inhibitors.\n\n**A. A 23-year-old man with a hamartoma.** A hamartoma is a benign nodule, often with popcorn calcification, so it does not call for drugs aimed at this receptor.\n**B. A 33-year-old woman with a carcinoid tumor.** A carcinoid is a neuroendocrine tumor, whereas these mutations belong to non-small-cell lung cancer, typically adenocarcinoma.\n**C. A 45-year-old woman with an adenocarcinoma and no history of smoking.** She has all three typical features, namely adenocarcinoma, a fairly young age and no smoking.\n**D. A 56-year-old man with a 100-pack-year history of tobacco use with small-cell lung carcinoma.** Small-cell carcinoma is closely tied to tobacco, and nearly 90% of these tumors carry TP53 and RB1 mutations instead. His 100 pack-years also make a receptor mutation less likely.\n**E. A 76-year-old man with squamous cell carcinoma and a history of asbestos exposure.** Squamous tumors are more often tobacco related and carry these driver mutations less often. Asbestos raises the risk of lung cancer but does not point to this mutation.\n\nTrap: The carcinoid tumor tempts because she is a young woman, but histology matters most, and these mutations belong to adenocarcinoma.\n\nReference · Harrison 22e, Ch. 83, pp. 615–617, 622, 627, Table 83-1; Ch. 98, p. 736.",
+    "explanation": "**Mutations of the epidermal growth factor receptor are typically found in lung adenocarcinoma in people who have smoked little or not at all, and more often in women and in people of East Asian origin.** Such tumors respond well to oral tyrosine kinase inhibitors.\n\n**A. A 23-year-old man with a hamartoma.** A hamartoma is a benign nodule, often with popcorn calcification, so it does not call for drugs aimed at this receptor.\n**B. A 33-year-old woman with a carcinoid tumor.** A carcinoid is a neuroendocrine tumor, whereas these mutations belong to non-small-cell lung cancer, typically adenocarcinoma.\n**C. A 45-year-old woman with an adenocarcinoma and no history of smoking.** She has adenocarcinoma, has never smoked and is a woman, the features most linked to this mutation.\n**D. A 56-year-old man with a 100-pack-year history of tobacco use with small-cell lung carcinoma.** Small-cell carcinoma is closely tied to tobacco, and nearly 90% of these tumors carry TP53 and RB1 mutations instead. His 100 pack-years also make a receptor mutation less likely.\n**E. A 76-year-old man with squamous cell carcinoma and a history of asbestos exposure.** Squamous tumors are more often tobacco related and carry these driver mutations less often. Asbestos raises the risk of lung cancer but does not point to this mutation.\n\nTrap: The carcinoid tumor tempts because she is a woman, but histology matters most, and these mutations belong to adenocarcinoma.\n\nReference · Harrison 22e, Ch. 83, pp. 615–618, 622, 627, Table 83-1; Ch. 98, p. 736; Shigematsu and colleagues, Journal of the National Cancer Institute, 2005, p. 339.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -344541,7 +344586,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A 45-year-old woman with an adenocarcinoma and no history of smoking.** She has all three typical features, namely adenocarcinoma, a fairly young age and no smoking."
+          "body": ". A 45-year-old woman with an adenocarcinoma and no history of smoking.** She has adenocarcinoma, has never smoked and is a woman, the features most linked to this mutation."
         }
       ],
       [
@@ -344561,7 +344606,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Mutations of the epidermal growth factor receptor are typically found in lung adenocarcinoma in younger people who have smoked little or not at all.** Such tumors respond well to oral tyrosine kinase inhibitors.\n"
+        "text": "**Mutations of the epidermal growth factor receptor are typically found in lung adenocarcinoma in people who have smoked little or not at all, and more often in women and in people of East Asian origin.** Such tumors respond well to oral tyrosine kinase inhibitors.\n"
       },
       {
         "options": [
@@ -344588,7 +344633,7 @@
         ]
       },
       {
-        "text": "\nTrap: The carcinoid tumor tempts because she is a young woman, but histology matters most, and these mutations belong to adenocarcinoma.\n\nReference · Harrison 22e, Ch. 83, pp. 615–617, 622, 627, Table 83-1; Ch. 98, p. 736."
+        "text": "\nTrap: The carcinoid tumor tempts because she is a woman, but histology matters most, and these mutations belong to adenocarcinoma.\n\nReference · Harrison 22e, Ch. 83, pp. 615–618, 622, 627, Table 83-1; Ch. 98, p. 736; Shigematsu and colleagues, Journal of the National Cancer Institute, 2005, p. 339."
       }
     ]
   },
@@ -344894,7 +344939,7 @@
     "id": "pq-cba76a3417918614",
     "sourceIndex": 6012,
     "kind": "practice",
-    "q": "A 54-year-old woman presents acutely with alterations in mental status and fever. She was well until 4 days previously when she began to develop complaints of myalgia and fever. Her symptoms progressed rapidly, and today her husband noted her to be lethargic and unresponsive when he awakened. She has recently felt well otherwise. Her only current medication is atenolol 25 mg daily for hypertension. On physical examination, she is responsive only to sternal rub and does not vocalize. Her vital signs are as follows: blood pressure 165/92, heart rate 114 beats/min, temperature 38.7°C, respiratory rate 26 breaths/min, and oxygen saturation 92% on room air. Her cardiac examination shows a regular tachycardia. Her lungs have bibasilar crackles. The abdominal examination is unremarkable. No hepatosplenomegaly is present. There are petechiae on the lower extremities. Her complete blood count shows a hemoglobin of 8.8 g/dL, hematocrit of 26.4%, white blood cell count of 10.2/μL (89% polymorphonuclear cells, 10% lymphocytes, and 1% monocytes), and a platelet count of 54,000/μL. A peripheral blood smear is shown in Figure II-87. Her basic metabolic panel shows a sodium of 137 mEq/L, potassium of 5.4 mEq/L, chloride of 98 mEq/L, bicarbonate of 18 mEq/L, blood urea nitrogen of 89 mg/dL, and creatinine of 2.9 mg/dL. Which of the following most correctly describes the pathogenesis of the patient’s condition?\n\n**Figure II-87**",
+    "q": "A 54-year-old woman presents acutely with alterations in mental status and fever. She was well until 4 days previously when she began to develop complaints of myalgia and fever. Her symptoms progressed rapidly, and today her husband noted her to be lethargic and unresponsive when he awakened. She has recently felt well otherwise. Her only current medication is atenolol 25 mg daily for hypertension. On physical examination, she is responsive only to sternal rub and does not vocalize. Her vital signs are as follows: blood pressure 165/92, heart rate 114 beats/min, temperature 38.7°C, respiratory rate 26 breaths/min, and oxygen saturation 92% on room air. Her cardiac examination shows a regular tachycardia. Her lungs have bibasilar crackles. The abdominal examination is unremarkable. No hepatosplenomegaly is present. There are petechiae on the lower extremities. Her complete blood count shows a hemoglobin of 8.8 g/dL, hematocrit of 26.4%, white blood cell count of 10,200/μL (89% polymorphonuclear cells, 10% lymphocytes, and 1% monocytes), and a platelet count of 54,000/μL. A peripheral blood smear is shown in Figure II-87. Her basic metabolic panel shows a sodium of 137 mEq/L, potassium of 5.4 mEq/L, chloride of 98 mEq/L, bicarbonate of 18 mEq/L, blood urea nitrogen of 89 mg/dL, and creatinine of 2.9 mg/dL. Which of the following most correctly describes the pathogenesis of the patient’s condition?\n\n**Figure II-87**",
     "o": [
       "Development of autoantibodies to a metalloproteinase that cleaves von Willebrand factor",
       "Development of autoantibodies to the heparin/platelet factor 4 complex",
@@ -344930,7 +344975,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 120",
       "locator": "pp. 924–925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -344995,12 +345040,12 @@
     "id": "pq-930e7b981dc39e0d",
     "sourceIndex": 6013,
     "kind": "practice",
-    "q": "Mr. Blank is a 75-year-old man with a 40-pack year smoking history. He finally quit last year when he started to develop shortness of breath. His shortness of breath has continued to progress to the point where he is short of breath even at rest. He didn’t want to go to the doctor but his daughter finally convinced him to go to the emergency room. A chest CT revealed a 3-cm left-sided peripheral nodule with three ipsilateral enlarged lymph nodes and a larger left pleural effusion. Which of the following is the next best step in management?",
+    "q": "Mr. Blank is a 75-year-old man with a 40-pack year smoking history. He finally quit last year when he started to develop shortness of breath. His shortness of breath has continued to progress to the point where he is short of breath even at rest. He didn’t want to go to the doctor but his daughter finally convinced him to go to the emergency room. A chest CT revealed a 3-cm left-sided peripheral nodule with three ipsilateral enlarged lymph nodes and a large left pleural effusion. Which of the following is the next best step in management?",
     "o": [
-      "Obtain cytopathology of the pleural effusion.",
+      "Obtain sputum cytology.",
       "Obtain core biopsy of the lung nodule.",
       "Send a blood sample for ctDNA testing to avoid invasive procedures.",
-      "Consult medical oncology for emergent chemotherapy therapy while hospitalized.",
+      "Consult medical oncology for emergent chemotherapy while hospitalized.",
       "Consult surgical oncology for lobectomy as this is likely to be sufficient therapy."
     ],
     "c": 1,
@@ -345011,7 +345056,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
     "ref": "Harrison 22e review question · Harrison ch. 83, Neoplasms of the Lung",
-    "explanation": "**Suspected lung cancer needs a tissue diagnosis before treatment, and a core biopsy is preferred because it gives enough tissue for cell type, molecular and immunotherapy marker testing.**\n\n**A. Obtain cytopathology of the pleural effusion.** Malignant cells in the effusion could confirm cancer and its stage, but cytology may not give enough tissue for the molecular testing that guides treatment. Draining the fluid may still ease his breathlessness.\n**B. Obtain core biopsy of the lung nodule.** A peripheral nodule is suited to biopsy through the chest wall, and a core sample can separate small-cell from non-small-cell cancer and supply tissue for marker testing.\n**C. Send a blood sample for ctDNA testing to avoid invasive procedures.** Circulating tumor DNA (deoxyribonucleic acid) in blood is most useful when a tissue biopsy is difficult or not feasible. His nodule can be reached, so tissue comes first.\n**D. Consult medical oncology for emergent chemotherapy therapy while hospitalized.** Chemotherapy cannot be chosen yet, because treatment differs by cell type and molecular findings, and cancer is not yet proven.\n**E. Consult surgical oncology for lobectomy as this is likely to be sufficient therapy.** If the effusion is malignant, the disease is already metastatic and lobectomy would not be enough. Surgery is the treatment of choice for stage 1 and 2 disease.\n\nTrap: Cytopathology of the pleural effusion tempts because it is easy to obtain and could show spread, but a core biopsy is more likely to supply the tissue needed to choose treatment.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620–621, 623.",
+    "explanation": "**Suspected lung cancer needs a tissue diagnosis before treatment, and a core biopsy is preferred because it gives enough tissue for cell type, molecular and immunotherapy marker testing.**\n\n**A. Obtain sputum cytology.** Sputum cytology has a low yield for a peripheral nodule, missing about half of such tumors, and it gives no tissue for molecular testing.\n**B. Obtain core biopsy of the lung nodule.** A peripheral nodule is suited to biopsy through the chest wall, and a core sample can separate small-cell from non-small-cell cancer and supply tissue for marker testing.\n**C. Send a blood sample for ctDNA testing to avoid invasive procedures.** Circulating tumor DNA (deoxyribonucleic acid) in blood is most useful when a tissue biopsy is difficult or not feasible. His nodule can be reached, so tissue comes first.\n**D. Consult medical oncology for emergent chemotherapy while hospitalized.** Chemotherapy cannot be chosen yet, because treatment differs by cell type and molecular findings, and cancer is not yet proven.\n**E. Consult surgical oncology for lobectomy as this is likely to be sufficient therapy.** If the effusion is malignant, the disease is already metastatic and lobectomy would not be enough. Surgery is the treatment of choice for stage 1 and 2 disease.\n\nTrap: Sputum cytology tempts because it is simple and needs no needle, but it often misses a peripheral tumor and cannot supply the tissue needed to choose treatment.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620–621, 623; McLean and colleagues, Journal of Clinical Medicine, 2018, Table 1; American College of Chest Physicians guideline for lung cancer diagnosis, 2013, p. e142S.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -345030,14 +345075,14 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 83",
       "locator": "p. 620",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Obtain cytopathology of the pleural effusion.** Malignant cells in the effusion could confirm cancer and its stage, but cytology may not give enough tissue for the molecular testing that guides treatment. Draining the fluid may still ease his breathlessness."
+          "body": ". Obtain sputum cytology.** Sputum cytology has a low yield for a peripheral nodule, missing about half of such tumors, and it gives no tissue for molecular testing."
         }
       ],
       [
@@ -345058,7 +345103,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Consult medical oncology for emergent chemotherapy therapy while hospitalized.** Chemotherapy cannot be chosen yet, because treatment differs by cell type and molecular findings, and cancer is not yet proven."
+          "body": ". Consult medical oncology for emergent chemotherapy while hospitalized.** Chemotherapy cannot be chosen yet, because treatment differs by cell type and molecular findings, and cancer is not yet proven."
         }
       ],
       [
@@ -345098,7 +345143,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cytopathology of the pleural effusion tempts because it is easy to obtain and could show spread, but a core biopsy is more likely to supply the tissue needed to choose treatment.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620–621, 623."
+        "text": "\nTrap: Sputum cytology tempts because it is simple and needs no needle, but it often misses a peripheral tumor and cannot supply the tissue needed to choose treatment.\n\nReference · Harrison 22e, Ch. 83, pp. 616, 620–621, 623; McLean and colleagues, Journal of Clinical Medicine, 2018, Table 1; American College of Chest Physicians guideline for lung cancer diagnosis, 2013, p. e142S."
       }
     ]
   },
@@ -345431,7 +345476,7 @@
     "id": "pq-48a45d64594324a6",
     "sourceIndex": 6022,
     "kind": "practice",
-    "q": "A 54-year-old woman presents acutely with alterations in mental status and fever. She was well until 4 days previously when she began to develop complaints of myalgia and fever. Her symptoms progressed rapidly, and today her husband noted her to be lethargic and unresponsive when he awakened. She has recently felt well otherwise. Her only current medication is atenolol 25 mg daily for hypertension. On physical examination, she is responsive only to sternal rub and does not vocalize. Her vital signs are as follows: blood pressure 165/92, heart rate 114 beats/min, temperature 38.7°C, respiratory rate 26 breaths/min, and oxygen saturation 92% on room air. Her cardiac examination shows a regular tachycardia. Her lungs have bibasilar crackles. The abdominal examination is unremarkable. No hepatosplenomegaly is present. There are petechiae on the lower extremities. Her complete blood count shows a hemoglobin of 8.8 g/dL, hematocrit of 26.4%, white blood cell count of 10.2/μL (89% polymorphonuclear cells, 10% lymphocytes, and 1% monocytes), and a platelet count of 54,000/μL. A peripheral blood smear is shown in Figure II-87. Her basic metabolic panel shows a sodium of 137 mEq/L, potassium of 5.4 mEq/L, chloride of 98 mEq/L, bicarbonate of 18 mEq/L, blood urea nitrogen of 89 mg/dL, and creatinine of 2.9 mg/dL.\n\nWhich of the following is the best initial treatment for the patient?\n\n**Figure II-87**",
+    "q": "A 54-year-old woman presents acutely with alterations in mental status and fever. She was well until 4 days previously when she began to develop complaints of myalgia and fever. Her symptoms progressed rapidly, and today her husband noted her to be lethargic and unresponsive when he awakened. She has recently felt well otherwise. Her only current medication is atenolol 25 mg daily for hypertension. On physical examination, she is responsive only to sternal rub and does not vocalize. Her vital signs are as follows: blood pressure 165/92, heart rate 114 beats/min, temperature 38.7°C, respiratory rate 26 breaths/min, and oxygen saturation 92% on room air. Her cardiac examination shows a regular tachycardia. Her lungs have bibasilar crackles. The abdominal examination is unremarkable. No hepatosplenomegaly is present. There are petechiae on the lower extremities. Her complete blood count shows a hemoglobin of 8.8 g/dL, hematocrit of 26.4%, white blood cell count of 10,200/μL (89% polymorphonuclear cells, 10% lymphocytes, and 1% monocytes), and a platelet count of 54,000/μL. A peripheral blood smear is shown in Figure II-87. Her basic metabolic panel shows a sodium of 137 mEq/L, potassium of 5.4 mEq/L, chloride of 98 mEq/L, bicarbonate of 18 mEq/L, blood urea nitrogen of 89 mg/dL, and creatinine of 2.9 mg/dL.\n\nWhich of the following is the best initial treatment for the patient?\n\n**Figure II-87**",
     "o": [
       "Acyclovir 10 mg/kg IV every 8 hours",
       "Ceftriaxone 2 g IV daily plus vancomycin 1 g IV twice daily",
@@ -345468,7 +345513,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 120",
       "locator": "pp. 924–925",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -346328,7 +346373,7 @@
     "id": "pq-3ca20be97578d30c",
     "sourceIndex": 6042,
     "kind": "practice",
-    "q": "When heparin-induced thrombocytopenia (HIT) is suspected, one should not delay treatment for laboratory testing as no currently available test has adequate sensitivity or specificity for the diagnosis. The anti-heparin/PF4 antibody test is positive in many individuals who have been exposed to heparin regardless of whether HIT is present. The platelet activation assay is more specific but less sensitive for HIT. HIT remains a clinical diagnosis.\n\nFor a patient on a heparin infusion in whom HIT is suspected, which of the following is the most appropriate action?",
+    "q": "When heparin-induced thrombocytopenia (HIT) is suspected, one should not delay treatment for laboratory testing as no currently available test has adequate sensitivity or specificity for the diagnosis. The anti-heparin/platelet factor 4 (PF4) antibody test is positive in many individuals who have been exposed to heparin regardless of whether HIT is present. The platelet activation assay is more specific but less sensitive for HIT. HIT remains a clinical diagnosis.\n\nFor a patient on a heparin infusion in whom HIT is suspected, which of the following is the most appropriate action?",
     "o": [
       "Continue heparin infusion at the current dose and assess for anti-heparin/platelet factor 4 antibodies.",
       "Stop anticoagulation while awaiting results of anti-heparin/platelet factor 4 antibodies.",
@@ -346363,7 +346408,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 120 and Ch. 123",
       "locator": "p. 923; pp. 948, 950, Table 123-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -348060,7 +348105,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 123, Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
     "ref": "Harrison 22e review question · Harrison ch. 123, Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
-    "explanation": "**Apixaban is a direct oral anticoagulant that inhibits factor Xa, as do rivaroxaban and edoxaban.** The picture shows a different route to the same target: heparins and the pentasaccharide act on factor Xa through antithrombin.\n\n**A. Antithrombin.** Antithrombin is the target of heparin, low-molecular-weight heparin and fondaparinux, which bind it through a pentasaccharide sequence and speed up its action on clotting enzymes.\n**B. Factor Xa.** Apixaban blocks factor Xa itself. It barely changes the prothrombin time, so an assay of anti-factor Xa activity is needed when its effect has to be measured.\n**C. Glycoprotein IIb/IIIa.** This platelet receptor is the target of abciximab, eptifibatide and tirofiban, which stop fibrinogen and von Willebrand factor from linking platelets together.\n**D. Thrombin.** Thrombin is the target of dabigatran, which is also taken by mouth, and of the injectable drugs argatroban and bivalirudin.\n\nTrap: Thrombin tempts because dabigatran is grouped with apixaban among the direct oral anticoagulants, but dabigatran is the one that inhibits thrombin.\n\nReference · Harrison 22e, Ch. 123, pp. 943, 946, 950, 952–953, Fig. 123-5.",
+    "explanation": "**Apixaban is a direct oral anticoagulant that inhibits factor Xa, as do rivaroxaban and edoxaban.** Heparins and fondaparinux reach the same target indirectly, through antithrombin.\n\n**A. Antithrombin.** Antithrombin is the target of heparin, low-molecular-weight heparin and fondaparinux, which bind it through a pentasaccharide sequence and speed up its action on clotting enzymes.\n**B. Factor Xa.** Apixaban blocks factor Xa itself. It barely changes the prothrombin time, so an assay of anti-factor Xa activity is needed when its effect has to be measured.\n**C. Glycoprotein IIb/IIIa.** This platelet receptor is the target of abciximab, eptifibatide and tirofiban, which stop fibrinogen and von Willebrand factor from linking platelets together.\n**D. Thrombin.** Thrombin is the target of dabigatran, which is also taken by mouth, and of the injectable drugs argatroban and bivalirudin.\n\nTrap: Thrombin tempts because dabigatran is grouped with apixaban among the direct oral anticoagulants, but dabigatran is the one that inhibits thrombin.\n\nReference · Harrison 22e, Ch. 123, pp. 943, 946, 950, 952–953, Fig. 123-5.",
     "images": [
       "data/mcq/images/cd33ff384dcafb486372.jpg"
     ],
@@ -348106,7 +348151,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Apixaban is a direct oral anticoagulant that inhibits factor Xa, as do rivaroxaban and edoxaban.** The picture shows a different route to the same target: heparins and the pentasaccharide act on factor Xa through antithrombin.\n"
+        "text": "**Apixaban is a direct oral anticoagulant that inhibits factor Xa, as do rivaroxaban and edoxaban.** Heparins and fondaparinux reach the same target indirectly, through antithrombin.\n"
       },
       {
         "options": [
@@ -348575,7 +348620,7 @@
     "id": "pq-3a086a7db3f60f33",
     "sourceIndex": 6101,
     "kind": "practice",
-    "q": "A 55-year-old woman presents to her dermatologist with a lesion on her leg that is 8 mm in largest diameter and irregular in shape. She reports this mole has become larger and darker and she wants to have it evaluated. Biopsy confirms melanoma that extends 0.5 mm from the surface and into the dermis with fewer than 1 mitosis per millimeter. Which of the following factors has the greatest impact on the patient’s prognosis?",
+    "q": "A 55-year-old woman presents to her dermatologist with a lesion on her leg that is 8 mm in largest diameter and irregular in shape. She reports this mole has become larger and darker and she wants to have it evaluated. Biopsy confirms melanoma that extends 0.5 mm from the surface and into the dermis with fewer than one mitosis per square millimeter. Which of the following factors has the greatest impact on the patient’s prognosis?",
     "o": [
       "Anatomic site",
       "Breslow thickness",
@@ -348610,7 +348655,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 81",
       "locator": "pp. 601–602",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -349256,7 +349301,9 @@
       {
         "text": "\nTrap: The 33-year-old woman with a carcinoid tumor tempts because of her age, but histology matters most, and the mutation is a feature of adenocarcinoma.\n\nReference · Harrison 22e, Ch. 83, pp. 615–617, 620, 622, 627, Table 83-1."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Duplicate of pq-c8538fe8ddc54c4b: the same stem, the same five patients and the same key (the never-smoking woman with adenocarcinoma)."
   },
   {
     "id": "pq-2f700a514ad0951b",
@@ -354405,7 +354452,7 @@
     "id": "pq-776e9ee90faf90fc",
     "sourceIndex": 6259,
     "kind": "practice",
-    "q": "You are seeing a 17-year-old adolescent with no notable past medical history or medication allergies. He states that for the past 3 days he has noticed an increasingly sore throat, cough, runny nose, and painful “knots” on his neck. On examination, he is afebrile, has pharyngeal erythema, tonsillar exudate, and bilateral posterior tender cervical adenopathy (nodes under 1.5 cm). A rapid latex agglutination test for group A streptococci is negative. Which of the following statements is true in this patient?",
+    "q": "You are seeing a 25-year-old man with no notable past medical history or medication allergies. He states that for the past 3 days he has noticed an increasingly sore throat, cough, runny nose, and painful “knots” on his neck. On examination, he is afebrile, has pharyngeal erythema, tonsillar exudate, and bilateral posterior tender cervical adenopathy (nodes under 1.5 cm). A rapid latex agglutination test for group A streptococci is negative. Which of the following statements is true in this patient?",
     "o": [
       "Azithromycin orally should be initiated given the clinical suspicion for streptococcal pharyngitis.",
       "If antibiotic therapy is initiated, a 5-day duration is generally sufficient.",
@@ -354421,7 +354468,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
     "ref": "Harrison 22e review question · Harrison ch. 24, Dizziness and Vertigo",
-    "explanation": "**Cough, runny nose, no fever and a single Centor criterion make streptococcal pharyngitis very unlikely, so a negative rapid test settles the matter without culture or antibiotics.** Most sore throats are viral.\n\n**A. Azithromycin orally should be initiated given the clinical suspicion for streptococcal pharyngitis.** With one criterion the probability is only about 3% in adults, and antibiotics are not advised. Azithromycin is an alternative for penicillin allergy, which he does not have.\n**B. If antibiotic therapy is initiated, a 5-day duration is generally sufficient.** Penicillin, the antibiotic of choice, is given for 10 days to clear the organism and prevent rheumatic fever. A 5-day course applies to azithromycin.\n**C. Pharyngeal swab for culture should be performed.** Culture after a negative rapid test is kept for people at higher risk, such as those with past rheumatic fever, immunocompromise or a proven case at home. None of these is described here.\n**D. The clinical scenario is classic for streptococcal pharyngitis.** The classic picture is fever, no cough, tender anterior neck nodes and tonsillar exudate. He has only the exudate; he coughs, has no fever, and his nodes are posterior.\n**E. The negative rapid test effectively rules out streptococcal pharyngitis.** Rapid tests detect about 80% of cases. When the starting probability is only about 3%, a negative result leaves streptococcal infection very unlikely.\n\nTrap: A pharyngeal swab for culture tempts because culture is more sensitive than the rapid test, but the small gain does not justify it in a low-risk patient with viral features.\n\nReference · Harrison 22e, Ch. 37, pp. 257–258, Table 37-4; Ch. 153, p. 1208.",
+    "explanation": "**Cough, runny nose, no fever and a single Centor criterion make streptococcal pharyngitis very unlikely, so a negative rapid test settles the matter without culture or antibiotics.** Most sore throats are viral.\n\n**A. Azithromycin orally should be initiated given the clinical suspicion for streptococcal pharyngitis.** With one criterion the probability is only about 3% in adults, and antibiotics are not advised. Azithromycin is an alternative for penicillin allergy, which he does not have.\n**B. If antibiotic therapy is initiated, a 5-day duration is generally sufficient.** Penicillin, the antibiotic of choice, is given for 10 days to clear the organism and prevent rheumatic fever. A 5-day course applies to azithromycin.\n**C. Pharyngeal swab for culture should be performed.** A backup culture after a negative rapid test is advised for children and adolescents, but not routinely for adults like him. In adults it is kept for higher risk, such as past rheumatic fever, immunocompromise or a proven case at home, none of which is described here.\n**D. The clinical scenario is classic for streptococcal pharyngitis.** The classic picture is fever, no cough, tender anterior neck nodes and tonsillar exudate. He has only the exudate; he coughs, has no fever, and his nodes are posterior.\n**E. The negative rapid test effectively rules out streptococcal pharyngitis.** Rapid tests detect about 80% of cases. When the starting probability is only about 3%, a negative result leaves streptococcal infection very unlikely.\n\nTrap: A pharyngeal swab for culture tempts because culture is more sensitive than the rapid test, but the small gain does not justify it in a low-risk patient with viral features.\n\nReference · Harrison 22e, Ch. 37, pp. 257–258, Table 37-4; Ch. 153, p. 1208; Infectious Diseases Society of America guideline for group A streptococcal pharyngitis, 2012 update, recommendations 1 and 2.",
     "images": [],
     "topic": 46,
     "law": false,
@@ -354442,7 +354489,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 37",
       "locator": "pp. 257–258, Table 37-4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
@@ -354463,7 +354510,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pharyngeal swab for culture should be performed.** Culture after a negative rapid test is kept for people at higher risk, such as those with past rheumatic fever, immunocompromise or a proven case at home. None of these is described here."
+          "body": ". Pharyngeal swab for culture should be performed.** A backup culture after a negative rapid test is advised for children and adolescents, but not routinely for adults like him. In adults it is kept for higher risk, such as past rheumatic fever, immunocompromise or a proven case at home, none of which is described here."
         }
       ],
       [
@@ -354510,7 +354557,7 @@
         ]
       },
       {
-        "text": "\nTrap: A pharyngeal swab for culture tempts because culture is more sensitive than the rapid test, but the small gain does not justify it in a low-risk patient with viral features.\n\nReference · Harrison 22e, Ch. 37, pp. 257–258, Table 37-4; Ch. 153, p. 1208."
+        "text": "\nTrap: A pharyngeal swab for culture tempts because culture is more sensitive than the rapid test, but the small gain does not justify it in a low-risk patient with viral features.\n\nReference · Harrison 22e, Ch. 37, pp. 257–258, Table 37-4; Ch. 153, p. 1208; Infectious Diseases Society of America guideline for group A streptococcal pharyngitis, 2012 update, recommendations 1 and 2."
       }
     ]
   },
@@ -363780,7 +363827,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 467, Opioid-Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 467, Opioid-Related Disorders",
-    "explanation": "**Naloxone wears off before most opioids do, so a patient who sinks back after a good response needs a continuous naloxone infusion with close monitoring.** The aim is safe breathing, not full reversal of every opioid effect.\n\n**A. Administer IV flumazenil.** Flumazenil reverses benzodiazepines, and he was given an opioid. It can also provoke seizures and raise intracranial pressure.\n**B. Check serum electrolytes.** Waking up and breathing normally after naloxone shows that the tenfold hydromorphone dose is the cause. Waiting for a blood test would delay the antagonist he needs now.\n**C. Intubate and transfer to the intensive care unit.** Intubation is part of overdose care when the airway or breathing cannot be secured otherwise, but his breathing has already normalized with naloxone, so restoring the antagonist comes first.\n**D. Obtain emergent head CT.** His full response to naloxone explains the coma, and relapse after 10 minutes fits the drug wearing off rather than a brain lesion.\n**E. Start a naloxone drip.** An infusion keeps antagonism steady for 24 to 72 hours, depending on the opioid. The hourly dose is one-half to two-thirds of the dose that restored breathing.\n\nTrap: Intubation and transfer to intensive care tempt because he is again barely breathing, but the cause is known and reversible, and more naloxone works within 1 to 2 minutes.\n\nReference · Harrison 22e, Ch. 467, pp. 3690–3691, Table 467-2.",
+    "explanation": "**Naloxone wears off before most opioids do, so a patient who sinks back after a good response needs a continuous naloxone infusion with close monitoring.** The aim is safe breathing, not full reversal of every opioid effect.\n\n**A. Administer IV flumazenil.** Flumazenil reverses benzodiazepines, and he was given an opioid. It can also provoke seizures and raise intracranial pressure.\n**B. Check serum electrolytes.** Waking up and breathing normally after naloxone shows that the tenfold hydromorphone dose is the cause. Waiting for a blood test would delay the antagonist he needs now.\n**C. Intubate and transfer to the intensive care unit.** Intubation is part of overdose care when the airway or breathing cannot be secured otherwise, but his breathing responded fully to naloxone, so restoring the antagonist comes first.\n**D. Obtain emergent head CT.** His full response to naloxone explains the coma, and relapse after 10 minutes fits the drug wearing off rather than a brain lesion.\n**E. Start a naloxone drip.** An infusion keeps antagonism steady for 24 to 72 hours, depending on the opioid. The hourly dose is one-half to two-thirds of the dose that restored breathing.\n\nTrap: Intubation and transfer to intensive care tempt because he is again barely breathing, but the cause is known and reversible, and more naloxone works within 1 to 2 minutes.\n\nReference · Harrison 22e, Ch. 467, pp. 3690–3691, Table 467-2.",
     "images": [],
     "topic": 67,
     "law": false,
@@ -363811,7 +363858,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intubate and transfer to the intensive care unit.** Intubation is part of overdose care when the airway or breathing cannot be secured otherwise, but his breathing has already normalized with naloxone, so restoring the antagonist comes first."
+          "body": ". Intubate and transfer to the intensive care unit.** Intubation is part of overdose care when the airway or breathing cannot be secured otherwise, but his breathing responded fully to naloxone, so restoring the antagonist comes first."
         }
       ],
       [
@@ -364448,7 +364495,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 464, Alcohol and Alcohol Use Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 464, Alcohol and Alcohol Use Disorders",
-    "explanation": "**Acamprosate and naltrexone each modestly help prevent relapse in alcohol use disorder, whereas disulfiram is dangerous for someone with a past stroke and hypertension.** Either drug works best alongside cognitive-behavioral treatment.\n\n**A. Acamprosate.** Acamprosate blocks excitatory glutamate receptors and eases the mild symptoms of prolonged withdrawal. It is suitable for her, but so is naltrexone.\n**B. Disulfiram.** Disulfiram lets acetaldehyde build up after any drink, causing vomiting and autonomic instability. That reaction can be dangerous in patients with stroke or hypertension, and she has had both.\n**C. Naltrexone.** Naltrexone blocks opioid receptors and dulls the pleasure of drinking, and it can be taken by mouth or as a monthly injection. It is suitable, but so is acamprosate.\n**D. A and C.** Both drugs have modest proven benefit and neither relies on a reaction to alcohol. Trials of the two together found the combination well tolerated and possibly better than either alone.\n**E. Any of the above.** This would include disulfiram, whose reaction with alcohol could be harmful after her stroke during a hypertensive crisis.\n\nTrap: Any of the above tempts because all three drugs are used to prevent relapse, but her stroke and hypertension rule out disulfiram.\n\nReference · Harrison 22e, Ch. 464, pp. 3675, 3680–3681.",
+    "explanation": "**Acamprosate and naltrexone each modestly help prevent relapse in alcohol use disorder, whereas disulfiram is dangerous for someone with a past stroke and hypertension.** Either drug works best alongside cognitive-behavioral treatment.\n\n**A. Acamprosate.** Acamprosate blocks excitatory glutamate receptors and eases the mild symptoms of prolonged withdrawal. It is suitable for her, but so is naltrexone.\n**B. Disulfiram.** Disulfiram lets acetaldehyde build up after any drink, causing vomiting and autonomic instability. That reaction can be dangerous in patients with stroke or hypertension, and she has had both.\n**C. Naltrexone.** Naltrexone blocks opioid receptors and dulls the pleasure of drinking, and it can be taken by mouth or as a monthly injection. It is suitable, but so is acamprosate.\n**D. A and C.** Both drugs have modest proven benefit and neither relies on a reaction to alcohol. Trials of the two together found the combination well tolerated, without a clear gain over naltrexone alone.\n**E. Any of the above.** This would include disulfiram, whose reaction with alcohol could be harmful after her stroke during a hypertensive crisis.\n\nTrap: Any of the above tempts because all three drugs are used to prevent relapse, but her stroke and hypertension rule out disulfiram.\n\nReference · Harrison 22e, Ch. 464, pp. 3675, 3680–3681; Anton and colleagues, randomized trial of naltrexone, acamprosate and behavioral treatment for alcohol dependence, JAMA, 2006, pp. 2003–2017.",
     "images": [],
     "topic": 67,
     "law": false,
@@ -364486,7 +364533,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A and C.** Both drugs have modest proven benefit and neither relies on a reaction to alcohol. Trials of the two together found the combination well tolerated and possibly better than either alone."
+          "body": ". A and C.** Both drugs have modest proven benefit and neither relies on a reaction to alcohol. Trials of the two together found the combination well tolerated, without a clear gain over naltrexone alone."
         }
       ],
       [
@@ -364526,7 +364573,7 @@
         ]
       },
       {
-        "text": "\nTrap: Any of the above tempts because all three drugs are used to prevent relapse, but her stroke and hypertension rule out disulfiram.\n\nReference · Harrison 22e, Ch. 464, pp. 3675, 3680–3681."
+        "text": "\nTrap: Any of the above tempts because all three drugs are used to prevent relapse, but her stroke and hypertension rule out disulfiram.\n\nReference · Harrison 22e, Ch. 464, pp. 3675, 3680–3681; Anton and colleagues, randomized trial of naltrexone, acamprosate and behavioral treatment for alcohol dependence, JAMA, 2006, pp. 2003–2017."
       }
     ]
   },
@@ -367169,7 +367216,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 465, Nicotine Addiction",
     "ref": "Harrison 22e review question · Harrison ch. 465, Nicotine Addiction",
-    "explanation": "**A smoker ready to quit should be offered medication, usually nicotine replacement or varenicline, together with counseling and follow-up.** Combining advice, a drug and counseling can raise success nearly threefold compared with no intervention.\n\n**A. Close follow-up with ongoing counseling.** Counseling and a follow-up contact around the quit date do help, but she has failed more than once, and success is greater when a drug is added.\n**B. Nicotine replacement therapy with patches or nasal inhaler.** Nicotine replacement roughly doubles success, and one failed attempt with patches does not rule it out. Given without counseling and follow-up, it leaves out half of the plan.\n**C. Varenicline orally.** Varenicline, a partial agonist at the nicotinic receptor, multiplies success about threefold, but it too should come with counseling and support.\n**D. A and B, but not C.** This is a sound plan as far as it goes, but it leaves out varenicline, an equally recommended first-line drug that she has not tried.\n**E. A combined with either B or C is an acceptable option.** Follow-up with counseling plus either nicotine replacement or varenicline matches current advice, and the choice of drug can follow her preference and past attempts.\n\nTrap: Nicotine replacement with follow-up but not varenicline tempts because it is the familiar plan, but both drugs are first-line, and a new attempt is a good time to try a different aid.\n\nReference · Harrison 22e, Ch. 465, pp. 3684–3685, Table 465-2.",
+    "explanation": "**A smoker ready to quit should be offered medication, usually nicotine replacement or varenicline, together with counseling and follow-up.** Combining advice, a drug and counseling can raise success nearly threefold compared with no intervention.\n\n**A. Close follow-up with ongoing counseling.** Counseling and a follow-up contact around the quit date do help, but she has failed more than once, and success is greater when a drug is added.\n**B. Nicotine replacement therapy with patches or nasal inhaler.** Nicotine replacement roughly doubles success, and one failed attempt with patches does not rule it out. Given without counseling and follow-up, it leaves out half of the plan.\n**C. Varenicline orally.** Varenicline, a partial agonist at the nicotinic receptor, multiplies success about threefold, but it too should come with counseling and support. Her past depression does not rule it out, because in a large trial of smokers with and without psychiatric illness it did not significantly increase neuropsychiatric events compared with placebo or a nicotine patch.\n**D. A and B, but not C.** This is a sound plan as far as it goes, but it leaves out varenicline, an equally recommended first-line drug that she has not tried.\n**E. A combined with either B or C is an acceptable option.** Follow-up with counseling plus either nicotine replacement or varenicline matches current advice, and the choice of drug can follow her preference and past attempts.\n\nTrap: Nicotine replacement with follow-up but not varenicline tempts because it is the familiar plan, but both drugs are first-line, and a new attempt is a good time to try a different aid.\n\nReference · Harrison 22e, Ch. 465, pp. 3684–3685, Table 465-2; Anthenelli and colleagues, randomized trial of varenicline, bupropion and nicotine patch in smokers with and without psychiatric disorders, Lancet, 2016, pp. 2507–2520.",
     "images": [],
     "topic": 67,
     "law": false,
@@ -367209,7 +367256,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Varenicline orally.** Varenicline, a partial agonist at the nicotinic receptor, multiplies success about threefold, but it too should come with counseling and support."
+          "body": ". Varenicline orally.** Varenicline, a partial agonist at the nicotinic receptor, multiplies success about threefold, but it too should come with counseling and support. Her past depression does not rule it out, because in a large trial of smokers with and without psychiatric illness it did not significantly increase neuropsychiatric events compared with placebo or a nicotine patch."
         }
       ],
       [
@@ -367256,7 +367303,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nicotine replacement with follow-up but not varenicline tempts because it is the familiar plan, but both drugs are first-line, and a new attempt is a good time to try a different aid.\n\nReference · Harrison 22e, Ch. 465, pp. 3684–3685, Table 465-2."
+        "text": "\nTrap: Nicotine replacement with follow-up but not varenicline tempts because it is the familiar plan, but both drugs are first-line, and a new attempt is a good time to try a different aid.\n\nReference · Harrison 22e, Ch. 465, pp. 3684–3685, Table 465-2; Anthenelli and colleagues, randomized trial of varenicline, bupropion and nicotine patch in smokers with and without psychiatric disorders, Lancet, 2016, pp. 2507–2520."
       }
     ]
   },
@@ -369747,7 +369794,7 @@
     "id": "pq-78caa2cafe9cbbd0",
     "sourceIndex": 6624,
     "kind": "practice",
-    "q": "A 27-year-old woman is admitted to the intensive care unit after recent delivery of a full-term infant 3 days prior. The patient was found to have right hemiparesis and a blue left hand. Physical examination is also notable for livedo reticularis. Her laboratories were notable for a white blood cell count of 10.2/μL, hematocrit of 35%, and platelet count of 13,000/μL. Her blood urea nitrogen is 36 mg/dL, and her creatinine is 2.3 mg/dL. Although this pregnancy was uneventful, the three prior pregnancies resulted in early losses. A peripheral smear shows no evidence of schistocytes. Which of the following laboratory studies will best confirm the underlying etiology of her presentation?",
+    "q": "A 27-year-old woman is admitted to the intensive care unit after recent delivery of a full-term infant 3 days prior. The patient was found to have right hemiparesis and a blue left hand. Physical examination is also notable for livedo reticularis. Her laboratories were notable for a white blood cell count of 10,200/μL, hematocrit of 35%, and platelet count of 13,000/μL. Her blood urea nitrogen is 36 mg/dL, and her creatinine is 2.3 mg/dL. Although this pregnancy was uneventful, the three prior pregnancies resulted in early losses. A peripheral smear shows no evidence of schistocytes. Which of the following laboratory studies will best confirm the underlying etiology of her presentation?",
     "o": [
       "Anticardiolipin antibody panel",
       "Antinuclear antibody",
@@ -369782,7 +369829,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 369",
       "locator": "pp. 2837–2838, Tables 369-1 and 369-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:06+00:00"
+      "changedAt": "2026-12-14T11:29:27+00:00"
     },
     "optionRationales": [
       [
