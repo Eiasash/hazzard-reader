@@ -368,8 +368,7 @@ function parentDestination(route){
 navBack.onclick=()=>{
   const route=new URLSearchParams(location.search);
   if(router.finishedSet()){router.leaveSet(parentDestination(route)||'?practice=1');return;}
-  const setPrev=!route.has('weakTopic')&&!window.HazzardMCQ?.openedFromList(location.href)&&document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden]) .mcq-actions [data-mcq=prev]:not(:disabled)');
-  if(setPrev){setPrev.click();return;}
+  if(router.stepBackInsideSet())return;
   if(route.has('weakTopic')&&Number(route.get('weakStep')||1)===1){
     if(new URL(router.trail().previousURL||location.href).hash==='#weak-spots')router.back();
     else router.go('?stats=1#weak-spots',{replace:true});
@@ -3469,9 +3468,25 @@ function reopenSavedTable(root,route){
     else showTable(item);
   }else if(!id.startsWith('private-')||root.matches('.private-notes'))flash('This saved table is no longer available here.',4000);
 }
+// Clinical lists such as successive drug names have no spaces at the slashes.
+ // A word-break opportunity keeps each name and the saved text intact in both
+ // the reading table and the viewer's clone.
+function allowTableListBreaks(table){
+  if(!table.textContent.includes('/'))return;
+  const walker=document.createTreeWalker(table,NodeFilter.SHOW_TEXT);
+  for(let node;node=walker.nextNode();){
+    if(node.parentElement.closest('code,pre')||!node.data.includes('/'))continue;
+    const points=[...node.data.matchAll(/\/(?=\p{L}{2})/gu)];
+    for(const point of points.reverse()){
+      const tail=node.splitText(point.index+1);
+      tail.before(document.createElement('wbr'));
+    }
+  }
+}
 // Keep the table itself and its cell nodes intact. The title and controls are
 // reader metadata, outside the saved text index and the full-screen copy.
 function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCaption){
+  if(!scan)allowTableListBreaks(table);
   const fold=HazzardChapterContent.disclosure('','reading-table');
   fold.dataset.longKey=record.tableId;
   const summary=fold.firstElementChild;
@@ -3668,11 +3683,37 @@ window.HazzardTables={
     if(root)reopenSavedTable(root,route);
   }
 };
+// Keep a grid wherever its words fit. When they cannot fit side by side,
+ // reuse the viewer's card layout without moving a cell or its highlights.
+ // Reconsider a folded grid only when space or type changes.
+const tableCardSizes=new WeakMap();
+function fitReadingTable(wrap){
+  const fold=wrap.querySelector(':scope > details.reading-table[open]');
+  const table=fold?.querySelector(':scope > table');
+  if(!table||!fold.clientWidth)return;
+  const key=[fold.clientWidth,document.documentElement.dataset.textSize,document.documentElement.dataset.font,phoneTables.matches].join('/');
+  if(tableCardSizes.get(table)===key)return;
+  if(tableCardSizes.delete(table)){
+    fold.classList.remove('fit-cards');
+    if(table.dataset.fitLabels!==undefined)table.classList.remove('phone-records');
+  }
+  if(table.offsetWidth<=fold.clientWidth+1)return;
+  if(!table.classList.contains('phone-records')){
+    phoneTableRows(table,true);
+    table.dataset.fitLabels='';
+  }
+  tableCardSizes.set(table,key);
+  fold.classList.add('fit-cards');
+}
 const tableWidths=new ResizeObserver(entries=>{
   const widths=new Map();
   for(const {target} of entries){
     const wrap=target.closest('.table-wrap');
-    if(wrap&&!widths.has(wrap))widths.set(wrap,{view:wrap.clientWidth,content:wrap.scrollWidth});
+    if(!target.clientWidth)continue;
+    if(wrap&&!widths.has(wrap)){
+      fitReadingTable(wrap);
+      widths.set(wrap,{view:wrap.clientWidth,content:wrap.scrollWidth});
+    }
   }
   for(const [wrap,{view,content}] of widths){
     wrap.classList.toggle('table-wide',view>0&&content>view+1);
@@ -3831,7 +3872,7 @@ readerScroll.addEventListener('click',event=>{
   if(matchMedia('(hover:hover) and (pointer:fine)').matches)return;
   const table=event.target.closest('table');
   if(!table||!copy.contains(table)||!markBar.hidden||!getSelection().isCollapsed||event.target.closest('a,button,summary,input,img,svg,abbr.study-abbr,[data-marked]'))return;
-   if(table.classList.contains('phone-records')&&phoneTables.matches)return;
+   if(getComputedStyle(table).display==='block')return;
   showTable(table);
 });
 const lawCitationSize=new ResizeObserver(entries=>{
@@ -3859,7 +3900,12 @@ const nearbyTables=new IntersectionObserver(entries=>{
 function measureTables(){
   lawCitationSize.disconnect();if(cid==='law'||cid==='laws')lawCitationSize.observe(copy);
   tableWidths.disconnect();nearbyTables.disconnect();
-  for(const wrap of copy.querySelectorAll('.table-wrap'))nearbyTables.observe(wrap);
+  for(const wrap of copy.querySelectorAll('.table-wrap')){
+    if(wrap.classList.contains('reading-table-frame')){
+      const table=wrap.querySelector('table');
+      if(table)tableWidths.observe(table);
+    }else nearbyTables.observe(wrap);
+  }
 }
 
 // ---------- top / end ----------
@@ -5603,11 +5649,15 @@ function leaveRoute(){
   rememberTabVisit(snapshot);
   return snapshot;
 }
+// A focused Harrison lesson and the full list share the articles route.
+function differentLesson(id,article,params){
+  return (id==='laws'||id==='articles')&&(params.get('lawCard')||'')!==(article.dataset.lawSource||'');
+}
 async function loadArticle(id,force,isCurrent,superseded){
   const nextKey='stage-a-highlights-v1:'+id,raw=localStorage.getItem(nextKey);
   if(force)evictCachedArticle(id);
   const cached=force?null:articleCache.get(id);
-  const reusable=cached&&cached.saved===raw;
+  const reusable=cached&&cached.saved===raw&&!differentLesson(id,cached.copy,launchParams);
   if(cached&&!reusable)evictCachedArticle(id);
   const readingRoute=readingChapterId(id)&&(!manifestLoaded||manifestChapters.some(c=>String(c.number)===id||String(c.number)===id.replace(/s$/,'')));
   let articleRequest=reusable?cached.copy:null;
@@ -5904,7 +5954,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   delete document.documentElement.dataset.initialChapter;
    let freshArticle=false;
    if(!opensOnHome&&!stats){
-    const sourceChanged=(routeChapter==='laws'||routeChapter==='articles')&&(url.searchParams.get('lawCard')||'')!==(copy.dataset.lawSource||'');
+    const sourceChanged=mountedId===routeChapter&&differentLesson(routeChapter,copy,url.searchParams);
     const drugChanged=routeChapter==='drugs'&&mountedId==='drugs'&&copy.dataset.drugRoute!==HazzardDrugs.routeKey(url.searchParams);
      if(mountedId!==routeChapter||force||sourceChanged||drugChanged)freshArticle=await loadArticle(routeChapter,force||sourceChanged||drugChanged,isCurrent,superseded);
   }
@@ -6089,7 +6139,7 @@ document.addEventListener('reader-route-error',event=>{
 });
 
 wideReader.addEventListener('change',()=>{if(wideReader.matches&&(readingPage||mcq?.active))Promise.resolve(loadCompanion()).then(value=>value.scheduleCompanion()).catch(()=>{});});
-await router.start(renderRoute,leaveRoute,captureRouteSnapshot);
+await router.start(renderRoute,leaveRoute,captureRouteSnapshot,launchScreen&&parentDestination(launchParams));
 window.HazzardPrepareUpdate=prepareReaderUpdate;
 delete document.documentElement.dataset.resolvingRoot;
  dispatchEvent(new Event('hazzard-reader-ready'));

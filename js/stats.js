@@ -84,9 +84,8 @@ window.HazzardStats=(()=>{
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
     const eligible=q=>!q.retired&&!M().retired(q.id)&&!s.bad.value?.[q.id]?.bad&&!(q.kind!=='past'&&!s.settings.value?.includeStandout&&M().standoutHidden(q.id));
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
-    // A rewording restarts a question's first try only for answers given after it: an answer from before it still
-    // counts (HazzardMCQ.answered) with the right or wrong recorded at the time (the attempt log; the reworded options
-    // may be in another order).
+    // Wording gates which choice may be shown, not the outcome logged on the first try.
+    // A revision timestamp matters only for a legacy record without a first grade.
     const changedAt=q=>{
       const at=changes.get(q.id),a=s.answers.value?.[q.id];
       return q.content_changed&&!HazzardChanged.wordingOnly(q.id,at)&&!(a?.checked===true&&a.at<at)?at:undefined;
@@ -98,33 +97,19 @@ window.HazzardStats=(()=>{
     const clean=q=>{
       const a=standing(q),r=s.review.value[q.id],changed=changedAt(q);
       if(!a?.checked)return false;
-      const rawEvents=s.log.ok?(s.log.value?.[q.id]||[]):[];
-      if(!changed){
-        const events=rawEvents.filter(e=>!e[5]);
-        const firstIdx=events.findIndex(e=>e[4]==='answer'&&e[2]===1);
-        if(firstIdx>=0){
-          const nextIdx=events.findIndex((e,i)=>i>firstIdx&&e[4]==='answer');
-          const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
-          return events[firstIdx][1]==='c'&&!unsureOnFirst;
-        }
-        if(!rightNow(q,a))return false;
-        if(!r?.unsure&&!r?.active&&!(r?.step>0))return true;
-        if(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length>0&&events.every(e=>e[2]===0&&e[0]*60000>=a.at))return true;
-        return false;
+      const rawEvents=s.log.ok?s.log.value?.[q.id]||[]:[];
+      const first=M().firstAttempt(rawEvents);
+      if(first){
+        const index=rawEvents.indexOf(first);
+        const next=rawEvents.findIndex((e,i)=>i>index&&e[4]==='answer'&&!e[5]);
+        const unsure=rawEvents.some((e,i)=>!e[5]&&e[4]==='unsure'&&(next<0||i<next));
+        return first[1]==='c'&&!unsure;
       }
-      const events=rawEvents.filter(e=>!e[5]&&(e[0]+1)*60000>changed);
-      const firstIdx=events.findIndex(e=>e[4]==='answer'&&e[2]===1);
-      if(firstIdx>=0){
-        const nextIdx=events.findIndex((e,i)=>i>firstIdx&&e[4]==='answer');
-        const unsureOnFirst=events.slice(0,nextIdx<0?events.length:nextIdx).some(e=>e[4]==='unsure');
-        return events[firstIdx][1]==='c'&&!unsureOnFirst;
-      }
-      if(!q.accepted.includes(a.selected))return false;
-      if(r?.at>=changed&&(r.unsure||r.active||r.step>0)){
-        if(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length>0&&events.every(e=>e[2]===0&&e[0]*60000>=a.at))return true;
-        return false;
-      }
-      return true;
+      if(!rightNow(q,a))return false;
+      if(!r?.unsure&&!r?.active&&!(r?.step>0)||changed&&!(r?.at>=changed))return true;
+      const events=rawEvents.filter(e=>!e[5]&&(!changed||(e[0]+1)*60000>changed));
+      return !!(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length&&
+        events.every(e=>e[2]===0&&e[0]*60000>=a.at));
     };
     const live=new Set(questions.map(q=>q.id));
     // The one count every screen shows (Home, Chapters, Progress, Weak spots, exam tracks): total is every question in
@@ -135,8 +120,7 @@ window.HazzardStats=(()=>{
     };
     const missedFirst=q=>{
       if(!answered(q))return false;
-      const cutoff=changedAt(q)||0;
-      const first=s.log.value?.[q.id]?.find(event=>event[4]==='answer'&&event[2]===1&&!event[5]&&(event[0]+1)*60000>cutoff);
+      const first=M().firstAttempt(s.log.value?.[q.id]);
       if(first)return first[1]==='w';
       return !rightNow(q,standing(q));
     };

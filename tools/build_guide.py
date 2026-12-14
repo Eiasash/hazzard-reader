@@ -163,7 +163,7 @@ def steps(page, url):
     result.evaluate("element => element.scrollIntoView({block: 'center'})")
     result_box = box(page, '.mcq-result')
     yield ('Check an answer',
-           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the result and explanation. Back goes to the previous question in a set, or to the list you opened the question from. Try again clears an answered question so you can answer it again.',
+           'Tap the crossed-circle icon to cross out or restore an option. Choose an answer, then scroll down for the explanation and teaching figures. Open a link under Sources and tap Back to return to that line. Back goes to the previous question in a set, or to the list you opened the question from. Try again clears an answered question so you can answer it again.',
            420, [result_box], [])
 
     save = page.locator('[data-review-later]').first
@@ -375,7 +375,7 @@ def main():
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=CHROME, headless=True)
         for theme in ('light','dark'):
-            ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,service_workers='block')
+            ctx = browser.new_context(viewport={'width':WIDTH,'height':HEIGHT},device_scale_factor=SCALE,color_scheme=theme,has_touch=True,service_workers='block')
             page = ctx.new_page()
             page.goto(url+'?tab=settings')
             page.locator('[data-theme-choice='+theme+']').click()
