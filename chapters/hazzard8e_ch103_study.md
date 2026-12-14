@@ -70,7 +70,7 @@ In older adults, the 2016 allowance for coexisting diagnoses matters. Osteoarthr
 
 **Prevalence and the female-to-male ratio depend on the criteria used.** Estimated prevalence ranges from 1.7% under 1990 criteria to 5.4% on the modified 2011 scale. Under 1990 criteria, women are 4 to 7 times as likely as men to have fibromyalgia. Prevalence peaks between ages 60 and 79 years.
 
-On the 2011 survey, the female-to-male ratio drops to 1.8:1 overall and **3.4:1** at age 60 and older. Dropping tender points and adding somatic symptoms likely identifies more men. Harrison 22e puts worldwide prevalence at about 2%, affecting 4% of women and under 1% of men. Its population ratios are 3:1 female-to-male, compared with 8:1 in clinics.
+On the 2011 survey, the female-to-male ratio drops to 1.8:1 overall and **3.4:1** at age 60 and older. Dropping tender points and adding somatic symptoms likely identifies more men. Harrison's textbook puts worldwide prevalence at about 2%, affecting 4% of women and under 1% of men. Its population ratios are 3:1 female-to-male, compared with 8:1 in clinics.
 
 **Fibromyalgia overlapping pain conditions and comorbidity prevalence**
 
@@ -152,7 +152,7 @@ Clinical complaints mirror trouble falling asleep, staying asleep, and early-mor
 - **Rheumatic and articular disease:** Generalized osteoarthritis, pseudogout, gout, RA, SLE, and polymyalgia rheumatica.
 - **Metabolic, neuropathic, and systemic disease:** Hypothyroidism, vitamin D deficiency, demyelinating polyneuropathies, and paraneoplastic syndromes.
 
-A targeted laboratory panel may help clarify the diagnosis. Harrison 22e lists routine tests: erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP), complete blood count, and thyroid-stimulating hormone. Guide further tests by history and examination. <a href="?chapter=103#book-table-103-5">Table 103-5</a> summarizes key differential features.
+A targeted laboratory panel may help clarify the diagnosis. Harrison's textbook lists routine tests: erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP), complete blood count, and thyroid-stimulating hormone. Guide further tests by history and examination. <a href="?chapter=103#book-table-103-5">Table 103-5</a> summarizes key differential features.
 
 **Differential diagnosis of fibromyalgia and rheumatic disorders**
 
@@ -248,7 +248,7 @@ If a patient cannot walk safely after a dose increase, review the drug before tr
 
 Aside from tramadol, no evidence supports analgesics in fibromyalgia. Tramadol is a weak mu-receptor agonist with serotonin and norepinephrine reuptake inhibition. Three randomized trials showed efficacy. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists **50–100 mg every 6 hours** as needed.
 
-Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison 22e advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
+Table 103-6 warns against seizure disorders, serotonin syndrome with antidepressants, sedation, confusion, and renal impairment. Review the entire drug list before adding tramadol to an antidepressant. Harrison's textbook advises avoiding strong opioids, which lack efficacy in fibromyalgia. It also generally discourages tramadol because of opioid adverse effects.
 
 > Current practice (not the book): Cap immediate-release tramadol at 300 mg/day over age 75, or 200 mg/day every 12 hours below CrCl 30 mL/min. Avoid extended-release forms below 30 mL/min and watch for hyponatremia (AGS Beers Criteria).
 

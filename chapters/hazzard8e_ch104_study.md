@@ -545,7 +545,7 @@ Carriage is <strong>2% (community), 10% (outpatient-exposed), and 20%–50% (hos
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c8b02247f79a908e51cd5f6b"><span>June 2026 Q81</span> Age-specific differences in FUO</a> <a class="study-source-link" href="?chapter=104#p1675" aria-label="exam reference, p1675">p1675</a></p>
 
-<details class="study-self-check" data-check-key="104s:recall-12"><summary>What is the classic definition of fever of unknown origin (FUO), and how does Harrison 22e refine the temperature threshold?</summary>
+<details class="study-self-check" data-check-key="104s:recall-12"><summary>What is the classic definition of fever of unknown origin (FUO), and how does Harrison's textbook refine the temperature threshold?</summary>
 
 Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Harrison requires ≥38.3°C on ≥2 occasions over ≥3 weeks in immunocompetent patients after baseline workup. (<a href="?chapter=104#p1675">p. 1675</a>)
 

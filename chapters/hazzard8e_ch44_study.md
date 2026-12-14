@@ -113,7 +113,7 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 | Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
 | Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
 
-> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy. Harrison 22e lists AHI 15–65 and BMI <35 kg/m².
+> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m².
 
 > Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with diet and exercise. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
 
@@ -168,7 +168,7 @@ Off-label gabapentin and pregabalin are widely used and also treat comorbid neur
 | Benzodiazepines | Clonazepam 0.25–2 mg, temazepam 15–30 mg | Limited evidence, falls and cognitive risk |
 | Low-dose opioids | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid with other central nervous system depressants |
 
-> Current practice (not the book): AASM 2025 strongly recommends gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose. It conditionally suggests extended-release oxycodone. It suggests against standard levodopa, pramipexole, ropinirole, rotigotine, and clonazepam. Harrison 22e lists pramipexole 0.25–0.5 mg.
+> Current practice (not the book): AASM 2025 strongly recommends gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose. It conditionally suggests extended-release oxycodone. It suggests against standard levodopa, pramipexole, ropinirole, rotigotine, and clonazepam. Harrison's textbook lists pramipexole 0.25–0.5 mg.
 
 ### Medication review and lifestyle measures
 
