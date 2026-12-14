@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v778",
+      "version": "v779",
       "date": "2026-12-14",
       "changes": [
         "Choose Not answered yet to show only questions you have never answered. You can use it in chapter questions, Practice, Saved, search and test setup."
+      ]
+    },
+    {
+      "version": "v778",
+      "date": "2026-12-14",
+      "changes": [
+        "Source-checked corrections to 742 questions and explanations: past-exam explanations, practice questions, Israeli law items and concept cards"
       ]
     },
     {
