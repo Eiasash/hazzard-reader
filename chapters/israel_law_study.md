@@ -256,9 +256,9 @@
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-892e75ca458f60b67b249129"><span>יוני 2023 Q91</span> חובת דיווח למרב״ד על נהג משאית עם דמנציה והפרעת שיפוט</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ba59a9ce44a01ad7c2566471"><span>2020 Q73</span> ברוקדייל: אחוז הזקנים המתגוררים עם ילדיהם</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ba59a9ce44a01ad7c2566471"><span>2020 Q73</span> ברוקדייל: אחוז הזקנים המתגוררים עם ילדיהם</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-living" aria-label="ברוקדייל">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-c94fa29e4b2ba5f1c341cbc1"><span>2020 Q86</span> ברוקדייל: אחוז בני 80+ מכלל בני 65+ והצפי לעתיד</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-c94fa29e4b2ba5f1c341cbc1"><span>2020 Q86</span> ברוקדייל: אחוז בני 80+ מכלל בני 65+ והצפי לעתיד</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-aging" aria-label="ברוקדייל">ברוקדייל</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-b43997ccbaf4ab24fb543218"><span>דצמבר 2021 Q15</span> ברוקדייל: מאפיינים כלכליים של הזקנים בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
 
