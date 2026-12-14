@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v762",
+      "date": "2026-12-14",
+      "changes": [
+        "Keep your score when you review mistakes or clear overdue questions. Find topics and book passages faster, and see which saved passages changed."
+      ]
+    },
+    {
       "version": "v761",
       "date": "2026-12-14",
       "changes": [

@@ -230,11 +230,10 @@ window.HazzardStats=(()=>{
     const stillMissed=q=>m.missedFirst(q)&&!answeredRight(q)&&!(cleared.get(q.id)>=Math.max(m.changes.get(q.id)||0,m.s.answers.value[q.id]?.at||0));
     // Weak spots includes saves once alongside open misses. Only actual open
     // first-try misses qualify a topic for the daily draw and the weak mix.
-    const saved=M().savedQuestions(m.all);
+    const saved=new Set(M().savedQuestions(m.all).map(q=>q.id));
     return topicRows(data,m).map(row=>{
       const misses=row.list.filter(stillMissed).map(q=>q.id),open=new Set(misses);
-      const member=row.chapter?inChapter(row.chapter,data.evidence,data.lawIds,data.articleIds):q=>M().membership(q).map(String).includes(row.id);
-      const savedIds=saved.filter(q=>!open.has(q.id)&&member(q)).map(q=>q.id);
+      const savedIds=row.ids.filter(id=>saved.has(id)&&!open.has(id));
       return {...row,misses,saved:savedIds,missed:[...misses,...savedIds]};
     });
   }
@@ -250,8 +249,11 @@ window.HazzardStats=(()=>{
   };
   const rankTopics=(rows,sort='weakest')=>rows.sort(sort==='most'?(a,b)=>b.total-a.total||weakestFirst(a,b):sort==='fewest'?(a,b)=>a.total-b.total||weakestFirst(a,b):weakestFirst);
   // Weak spots: the topics Weakest first ranks by a first-try percentage, in that order.
-  const weakSpotRows=(data,m)=>rankTopics(missedTopicRows(data,m).filter(row=>row.answered>=MIN_FIRST_TRY));
-  async function weakSpots(){const data=await files(),m=model(data);return {rows:weakSpotRows(data,m),topics:missedTopicRows(data,m),all:m.all,choice:poolChoice()};}
+  const weakSpotRows=topics=>rankTopics(topics.filter(row=>row.answered>=MIN_FIRST_TRY));
+  async function weakSpots(){
+    const data=await files(),m=model(data),topics=missedTopicRows(data,m);
+    return {rows:weakSpotRows(topics),topics,all:m.all,choice:poolChoice()};
+  }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).
   function todayDrawTopics(data){
@@ -260,7 +262,7 @@ window.HazzardStats=(()=>{
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
     return {weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
   }
-  const rankedWeak=(data,m)=>m.ready?weakSpotRows(data,m).filter(isWeak):[];
+  const rankedWeak=(data,m)=>m.ready?weakSpotRows(missedTopicRows(data,m)).filter(isWeak):[];
   // One rule across Chapters' Most marks lost and Cram: off-syllabus chapters last; chapters with enough answers
   // first by expected exam share lost (65% Bayesian prior); the others follow strictly
   // by their share of past exam questions (2023-26 cited pages, 2020-22 chapter label), highest first.
@@ -297,20 +299,22 @@ window.HazzardStats=(()=>{
   }
   const topicSort=()=>{const saved=HazzardScreenResume.get('progress-topics')?.sort;return TOPIC_SORTS.some(([key])=>key===saved)?saved:'weakest';};
   // The one topic row (Progress and Weak spots): answered / total and its bar; the first-try percentage from ten answers
-  // (MIN_FIRST_TRY), a plain note until then; note adds a secondary label.
-  function topicRow(r,href,note=''){
+  // (MIN_FIRST_TRY). A repeat closes a miss without changing the first-try percentage.
+  function topicRow(r,href,{saves=false}={}){
     const rate=firstTry(r);
-    return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="'+esc(href)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered · '+(rate.enough?rate.label:'right-first-time shown from '+MIN_FIRST_TRY+' answers')+(note?' · '+esc(note):'')+'</small>'+
+    const note=[r.misses.length?r.misses.length+' missed':r.missedIds.length?'No misses left':'',
+      saves&&r.saved.length?r.saved.length+' saved':''].filter(Boolean).join(' · ');
+    return '<a class="topic-performance-row'+(r.answered?'':' topic-unanswered')+'" href="'+esc(href)+'"><span dir="auto">'+esc(r.name)+'</span><small>'+ratio(r.answered,r.total)+' answered · '+(rate.enough?rate.label:'right-first-time shown from '+MIN_FIRST_TRY+' answers')+(note?' · <strong>'+esc(note)+'</strong>':'')+'</small>'+
       '<progress value="'+r.answered+'" max="'+r.total+'" aria-label="Answered"></progress></a>';
   }
   const poolTitle=choice=>choice.kind==='practice'?'Practice questions by topic':choice.kind==='all'?'Questions by topic':choice.track==='Basic'?'Basic track exams by topic':'Past exams by topic';
   function weakTopics(data,m){
     if(!m.ready)return '<p>Topic results unavailable.</p>';
     // A topic with no question in the pool has nothing to count here.
-    const sort=topicSort(),performance=rankTopics(topicRows(data,m).filter(r=>r.total>0),sort);
+    const sort=topicSort(),performance=rankTopics(missedTopicRows(data,m).filter(r=>r.total>0),sort);
     const row=r=>topicRow(r,M().setURL(r.ids,r.name));
     // The mix link shows when the mix has topics to draw (the same weak rule as the mix and Today's weak draw).
-    const hasWeakTopics=rankedWeak(data,m).length>0;
+    const hasWeakTopics=performance.some(isWeak);
     const first=(sort==='weakest'?performance.filter(r=>r.answered>0):performance).slice(0,10);
     const remaining=performance.filter(r=>!first.includes(r));
     const order='<div class="choice-chips stats-topic-sort" role="group" aria-label="Topic order">'+TOPIC_SORTS.map(([key,label])=>'<button type="button" data-topic-sort="'+key+'" aria-pressed="'+(key===sort)+'">'+label+'</button>').join('')+'</div>';
@@ -376,12 +380,17 @@ window.HazzardStats=(()=>{
       if(snap)restoreState(snap);dispatchEvent(new Event('hazzard-saved-change'));}catch{if(ticket===openTicket&&host.isConnected)host.innerHTML='<div class="mcq-page"><h1 class="stats-screen-title">Progress</h1>'+recovery()+'<p>Progress could not be loaded.</p></div>';}
   }
   async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
+  // The pool and fold state share a storage key. Only a pool switch changes the list.
+  function topicChange(event){
+    if(!event.key||[M().KEY,M().LOG_KEY,M().SAVED_KEY,M().BAD_KEY,M().SETTINGS_KEY,HazzardReview.KEY,'hazzard-weak-practice-v1'].includes(event.key))return true;
+    return HazzardScreenResume.changed(event,POOL_KEY);
+  }
   // An answer saved in another window (the installed app and a browser tab share storage): count again, as the sets do.
   addEventListener('storage',event=>{
     const host=document.getElementById('statsViewport');
-    if(!active||!host?.isConnected||host.hidden||![M().KEY,M().LOG_KEY,HazzardReview.KEY,null].includes(event.key))return;
+    if(!active||!host?.isConnected||host.hidden||!topicChange(event))return;
     open(host.parentElement,captureState());
   });
   addEventListener('hazzard-saved-change',()=>{const host=document.getElementById('statsViewport');if(!active||!host)return;try{const saved=M().readSaved();for(const b of host.querySelectorAll('[data-revision="topics"]')){const on=!!saved.topics[b.dataset.revisionIds]?.saved;b.textContent=on?'\u2605':'\u2606';b.setAttribute('aria-label',on?'Topic saved':'Save topic');b.title=on?'Topic saved':'Save topic';b.setAttribute('aria-pressed',String(on));}}catch{}});
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
+  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakDrillURL,weakSpots,topicChange,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();

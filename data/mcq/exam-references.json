@@ -10,11 +10,14 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison 20e · p. 3076",
       "questionRef": "Harrison 20e · p. 3076",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "437"
+      ]
     },
     "mcq-ae0d624a5184f046705b0afe": {
       "sitting": "2023-Jun",
@@ -2345,11 +2348,13 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Hazzard 7e · p. 1831,1438,1439",
       "questionRef": "Hazzard 7e · p. 1831,1438,1439",
-      "status": "unresolved",
-      "reason": "Question spans depression in cancer and hip fracture; no single clear chapter",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "88"
+      ]
     },
     "mcq-04351e8011b5f96dae499b8d": {
       "sitting": "2021-Dec",
@@ -2758,13 +2763,16 @@
       "source": "מראה מקום גריאטריה 2020.pdf",
       "reference": "Harrison · pp. 629-630",
       "questionRef": "Harrison · pp. 629-630",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "94",
-      "bankChapterTitle": "Aging of the Hematopoietic System and Anemia"
+      "bankChapterTitle": "Aging of the Hematopoietic System and Anemia",
+      "harrisonChapters": [
+        "102"
+      ]
     },
     "mcq-bdd5fcf0889facd18a58bee9": {
       "sitting": "2020",
@@ -2986,11 +2994,15 @@
       "source": "מראה מקום גריאטריה 2021.pdf",
       "reference": "Hazzard 7e · p. 1532 · Table 104-4",
       "questionRef": "Hazzard 7e · p. 1532 · Table 104-4",
-      "status": "unresolved",
-      "reason": "7e White Cell Disorders includes nonmalignant neutropenia; 8e hematologic malignancy chapter is not a clear successor for this item",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "60"
+      ],
+      "chapter7": "104",
+      "title7": "White Cell Disorders"
     },
     "mcq-a607490c61c3576b8a25b473": {
       "sitting": "2021-Dec",
@@ -3936,11 +3948,14 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 3071",
       "questionRef": "Harrison · p. 3071",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "437"
+      ]
     },
     "mcq-229f23d07885f884509c55bc": {
       "sitting": "2022-Jun",
@@ -4395,11 +4410,13 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Hazzard 7e · pp. 500-505; GRS — Heart Failure",
       "questionRef": "Hazzard 7e · pp. 500-505; GRS — Heart Failure",
-      "status": "unresolved",
-      "reason": "Mixed Hazzard/GRS official reference; left untouched",
+      "status": "topic-8e",
+      "reason": "Eighth-edition topic or chapter match. Seventh-edition page numbers are not transferable.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [
+        "76"
+      ]
     },
     "mcq-5148c45e20a14edc6b3c205b": {
       "sitting": "2022-Jun",
@@ -4542,11 +4559,14 @@
       "source": "refs_2022_subspec.pdf",
       "reference": "Harrison · p. 3087 · Table 420.5",
       "questionRef": "Harrison · p. 3087 · Table 420.5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "438"
+      ]
     },
     "mcq-fd9d0f637d71d1ae1ad4cae6": {
       "sitting": "2022-Jun",
@@ -5396,8 +5416,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Harrison · p. 3511",
       "questionRef": "Harrison · p. 3511",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -5410,7 +5430,10 @@
           "label": "Hazzard 8e, p. 445, Table 31-3 · neurologic causes of dysphagia"
         }
       ],
-      "referenceNote": "The IMA cites Harrison p. 3511. In 21e this is ch. 448, Table 448-1. The corresponding 22e assay table is 459-1, p. 3627."
+      "referenceNote": "The IMA cites Harrison p. 3511. In 21e this is ch. 448, Table 448-1. The corresponding 22e assay table is 459-1, p. 3627.",
+      "harrisonChapters": [
+        "459"
+      ]
     },
     "mcq-7e29198920ca95a14795d359": {
       "sitting": "2023-Jun",
@@ -5419,8 +5442,8 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Harrison · pp. 3315-3316",
       "questionRef": "Harrison · pp. 3315-3316",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -5431,6 +5454,9 @@
           "anchor": "ch45-convulsive-faint",
           "label": "Hazzard 8e, p. 669, brief movements and recovery during vasovagal syncope"
         }
+      ],
+      "harrisonChapters": [
+        "436"
       ]
     },
     "mcq-b278a02fd7eb7f2e75f74912": {
@@ -6897,14 +6923,17 @@
       "source": "refs_2023_subspec.pdf (shared Basic + Subspecialty reference list; first 100 rows)",
       "reference": "Harrison · p. 3504",
       "questionRef": "Harrison · p. 3504",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch458",
       "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
-      "referenceNote": "The bibliography prints Harrison p3504. That page is the treatment of Guillain–Barré syndrome in Harrison 21e, ch. 447. The corresponding 22e question collection is ch. 458."
+      "referenceNote": "The bibliography prints Harrison p3504. That page is the treatment of Guillain–Barré syndrome in Harrison 21e, ch. 447. The corresponding 22e question collection is ch. 458.",
+      "harrisonChapters": [
+        "458"
+      ]
     },
     "mcq-95f642a729895dc17239d748": {
       "sitting": "2023-Jun",
@@ -7949,8 +7978,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "Harrison · ch. 425 · pp. 3310 · Harrison 425-4",
       "questionRef": "Harrison · ch. 425 · pp. 3310 · Harrison 425-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -7960,6 +7989,9 @@
           "anchor": "ch62-seizure",
           "label": "Harrison 21e, p3310, Table 425-4 and adjacent stroke text."
         }
+      ],
+      "harrisonChapters": [
+        "436"
       ]
     },
     "mcq-81abf0ac32298245ce5a44eb": {
@@ -8076,11 +8108,14 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "Harrison · ch. 370 · pp. 2844",
       "questionRef": "Harrison · ch. 370 · pp. 2844",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "382"
+      ]
     },
     "mcq-73208d3bcb5312abed0b44aa": {
       "sitting": "2024-May",
@@ -8687,13 +8722,16 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "Harrison · ch. 447 · pp. 3501-3502",
       "questionRef": "Harrison · ch. 447 · pp. 3501-3502",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch458",
-      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies"
+      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+      "harrisonChapters": [
+        "458"
+      ]
     },
     "mcq-1e0a386f06ead1859e01f5c4": {
       "sitting": "2024-May",
@@ -9567,8 +9605,8 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "Harrison · ch. 372 · pp. 2867",
       "questionRef": "Harrison · ch. 372 · pp. 2867",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -9578,6 +9616,9 @@
           "anchor": "ch83-harrison-oxalate",
           "label": "Harrison 21e, ch. 372, p. 2867"
         }
+      ],
+      "harrisonChapters": [
+        "384"
       ]
     },
     "mcq-e99c30e151c2dfdafec0020e": {
@@ -9944,13 +9985,16 @@
       "source": "refs_2024May_subspec.pdf",
       "reference": "Harrison · ch. 447 · pp. 3504",
       "questionRef": "Harrison · ch. 447 · pp. 3504",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch458",
-      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies"
+      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+      "harrisonChapters": [
+        "458"
+      ]
     },
     "mcq-5e44f7b9b75a76f17420c999": {
       "sitting": "2024-May",
@@ -11099,12 +11143,16 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Harrison · ch. 422 · p. 3280",
       "questionRef": "Harrison · ch. 422 · p. 3280",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "9"
+      "bankChapter": "9",
+      "harrisonChapters": [
+        "30",
+        "433"
+      ]
     },
     "mcq-e72e8a76b8db84bd613defc5": {
       "sitting": "2024-Sep",
@@ -12545,13 +12593,16 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Harrison · ch. 448 · p. 3511",
       "questionRef": "Harrison · ch. 448 · p. 3511",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch459",
-      "bankChapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction"
+      "bankChapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+      "harrisonChapters": [
+        "459"
+      ]
     },
     "mcq-0102d7d6e5b1cbbe232c2184": {
       "sitting": "2024-Sep",
@@ -12560,8 +12611,8 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Harrison · ch. 370 · no page supplied",
       "questionRef": "Harrison · ch. 370 · no page supplied",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -12576,6 +12627,9 @@
           "anchor": "exam-p1610-mcq-0102d7d6e5b1cbbe232c2184",
           "passage": "Erythrocyte sedimentation rate (ESR) normally increases with age, especially in women."
         }
+      ],
+      "harrisonChapters": [
+        "382"
       ]
     },
     "mcq-a71b7ae51235fd1aa80e4961": {
@@ -12585,13 +12639,16 @@
       "source": "refs_2024Sep_subspec.pdf",
       "reference": "Harrison · ch. 370 · p. 2847; Table 370-2 (Q97)",
       "questionRef": "Harrison · ch. 370 · p. 2847; Table 370-2 (Q97)",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-21e-ch370",
-      "bankChapterTitle": "Harrison 21e ch. 370 - Approach to Articular and Musculoskeletal Disorders"
+      "bankChapterTitle": "Harrison 21e ch. 370 - Approach to Articular and Musculoskeletal Disorders",
+      "harrisonChapters": [
+        "382"
+      ]
     },
     "mcq-084128e675755a60218e946b": {
       "sitting": "2024-Sep",
@@ -13210,13 +13267,16 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Harrison · ch. 433 · p. 3382 · Table 433-1",
       "questionRef": "Harrison · ch. 433 · p. 3382 · Table 433-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch433",
-      "bankChapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease"
+      "bankChapterTitle": "Harrison 22e ch. 433 – Approach to the Patient with Neurologic Disease",
+      "harrisonChapters": [
+        "433"
+      ]
     },
     "mcq-0dd3353be9d7e981544cb1cf": {
       "sitting": "2026-Jun",
@@ -13259,8 +13319,8 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Harrison · ch. 387 · pp. 2974-2975",
       "questionRef": "Harrison · ch. 387 · pp. 2974-2975",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -13271,6 +13331,9 @@
           "anchor": "ch27-harrison-shoulder",
           "label": "Harrison 22e, ch. 387, pp. 2974–2975"
         }
+      ],
+      "harrisonChapters": [
+        "387"
       ]
     },
     "mcq-20ec42c28a8afefb8a0ba9b1": {
@@ -13545,13 +13608,16 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Harrison · ch. 439 · p. 3454",
       "questionRef": "Harrison · ch. 439 · p. 3454",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch439",
-      "bankChapterTitle": "Harrison 22e ch. 439 – Intracerebral Hemorrhage"
+      "bankChapterTitle": "Harrison 22e ch. 439 – Intracerebral Hemorrhage",
+      "harrisonChapters": [
+        "439"
+      ]
     },
     "mcq-34b4e39adec6e653936a4380": {
       "sitting": "2026-Jun",
@@ -14196,11 +14262,14 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Harrison · ch. 459 · p. 3628",
       "questionRef": "Harrison · ch. 459 · p. 3628",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "459"
+      ]
     },
     "mcq-1a35ec921b0a54fb337bf6ae": {
       "sitting": "2026-Jun",
@@ -14892,11 +14961,14 @@
       "source": "מראה מקום גריאטריה 2026.pdf",
       "reference": "Harrison · ch. 433 · p. 3380",
       "questionRef": "Harrison · ch. 433 · p. 3380",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "433"
+      ]
     },
     "mcq-704a1bc1d1352115cfd1c494": {
       "sitting": "2026-Jun",
@@ -16492,13 +16564,16 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Harrison · ch. 447 · p. 3504",
       "questionRef": "Harrison · ch. 447 · p. 3504",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-22e-ch458",
-      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies"
+      "bankChapterTitle": "Harrison 22e ch. 458 – Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+      "harrisonChapters": [
+        "458"
+      ]
     },
     "mcq-3929e741ee0d01c333a58865": {
       "sitting": "2025-Jun",
@@ -17066,12 +17141,16 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Harrison · ch. 422 · p. 3280",
       "questionRef": "Harrison · ch. 422 · p. 3280",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "9"
+      "bankChapter": "9",
+      "harrisonChapters": [
+        "382",
+        "433"
+      ]
     },
     "mcq-8b2cfa55422f88f802142d29": {
       "sitting": "2025-Jun",
@@ -17572,8 +17651,8 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Harrison · ch. 448 · pp. 3510-3511",
       "questionRef": "Harrison · ch. 448 · pp. 3510-3511",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
@@ -17586,7 +17665,10 @@
           "label": "Hazzard 8e, p. 445, Table 31-3 · neurologic causes of dysphagia"
         }
       ],
-      "referenceNote": "The IMA cites Harrison 21e, ch. 448, pp. 3510–3511. The corresponding 22e chapter is 459, pp. 3626–3627."
+      "referenceNote": "The IMA cites Harrison 21e, ch. 448, pp. 3510–3511. The corresponding 22e chapter is 459, pp. 3626–3627.",
+      "harrisonChapters": [
+        "459"
+      ]
     },
     "mcq-17e66840ae11bd49e4b668cf": {
       "sitting": "2025-Jun",
@@ -18138,13 +18220,16 @@
       "source": "מראה מקום גריאטריה 2025.pdf",
       "reference": "Harrison · ch. 425 · p. 3311 · Table 425-5",
       "questionRef": "Harrison · ch. 425 · p. 3311 · Table 425-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
       "chapters": [],
       "bankChapter": "ima-harrison-21e-ch425",
-      "bankChapterTitle": "Harrison 21e ch. 425 - Seizures and Epilepsy"
+      "bankChapterTitle": "Harrison 21e ch. 425 - Seizures and Epilepsy",
+      "harrisonChapters": [
+        "436"
+      ]
     },
     "mcq-ed2a0da2f8ae215035e5f7ec": {
       "sitting": "2026-Jun-Basic",
@@ -18153,11 +18238,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 136 · p. 1062",
       "questionRef": "Harrison · ch. 136 · p. 1062",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "136"
+      ]
     },
     "mcq-987cf6b109f3fe9f8d976b83": {
       "sitting": "2026-Jun-Basic",
@@ -18203,11 +18291,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 70 · p. 482",
       "questionRef": "Harrison · ch. 70 · p. 482",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "70"
+      ]
     },
     "mcq-ab8aa14b6cb35dc299bb7f20": {
       "sitting": "2026-Jun-Basic",
@@ -18238,11 +18329,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 41 · p. 275",
       "questionRef": "Harrison · ch. 41 · p. 275",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "41"
+      ]
     },
     "mcq-b0d89d8a46116a81fe73db67": {
       "sitting": "2026-Jun-Basic",
@@ -18251,11 +18345,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 133 · p. 1045",
       "questionRef": "Harrison · ch. 133 · p. 1045",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-08ad58cb588514eb5cb52bcb": {
       "sitting": "2026-Jun-Basic",
@@ -18298,11 +18395,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 315 · pp. 2322-3 · Table 315-2",
       "questionRef": "Harrison · ch. 315 · pp. 2322-3 · Table 315-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "315"
+      ]
     },
     "mcq-cfd98ef908bbf2b458fbb15a": {
       "sitting": "2026-Jun-Basic",
@@ -18311,11 +18411,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 247 · p. 1871",
       "questionRef": "Harrison · ch. 247 · p. 1871",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-e4d4cdf5ba8492cf53bbcc39": {
       "sitting": "2026-Jun-Basic",
@@ -18324,11 +18427,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 41 · p. 276",
       "questionRef": "Harrison · ch. 41 · p. 276",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "41"
+      ]
     },
     "mcq-29b94bc724f6421fbec55cec": {
       "sitting": "2026-Jun-Basic",
@@ -18337,11 +18443,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 79 · p. 580",
       "questionRef": "Harrison · ch. 79 · p. 580",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "79"
+      ]
     },
     "mcq-31ec977cb2495b73a5590d00": {
       "sitting": "2026-Jun-Basic",
@@ -18350,11 +18459,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 57 · pp. 362-4",
       "questionRef": "Harrison · ch. 57 · pp. 362-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "57"
+      ]
     },
     "mcq-fd83624f98f072b4ab4ae5a9": {
       "sitting": "2026-Jun-Basic",
@@ -18363,11 +18475,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 66 · p. 449 · הריסון פרק 102 עמוד 765",
       "questionRef": "Harrison · ch. 66 · p. 449 · הריסון פרק 102 עמוד 765",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-76c6fc011173e3943b9fbd22": {
       "sitting": "2026-Jun-Basic",
@@ -18376,11 +18491,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 147 · p. 1148",
       "questionRef": "Harrison · ch. 147 · p. 1148",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "147"
+      ]
     },
     "mcq-3a4fe19958392ba99c0e9130": {
       "sitting": "2026-Jun-Basic",
@@ -18389,11 +18507,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 30 · p. 189",
       "questionRef": "Harrison · ch. 30 · p. 189",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "30"
+      ]
     },
     "mcq-6a914458cacf7c8f2fe7390b": {
       "sitting": "2026-Jun-Basic",
@@ -18426,11 +18547,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 51 · p. 317 · Figure 51-1",
       "questionRef": "Harrison · ch. 51 · p. 317 · Figure 51-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "51"
+      ]
     },
     "mcq-891ca11c27d0cfbbf3df0573": {
       "sitting": "2026-Jun-Basic",
@@ -18439,11 +18563,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 15 · pp. 105-6 · Figure 15-2",
       "questionRef": "Harrison · ch. 15 · pp. 105-6 · Figure 15-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "15"
+      ]
     },
     "mcq-7400870fc10d03a49c2e9070": {
       "sitting": "2026-Jun-Basic",
@@ -18476,11 +18603,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 285 · p. 2111 · Figure 285-4",
       "questionRef": "Harrison · ch. 285 · p. 2111 · Figure 285-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "285"
+      ]
     },
     "mcq-9bc7ff98319ad08c34d203e7": {
       "sitting": "2026-Jun-Basic",
@@ -18489,11 +18619,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 133 · p. 1037",
       "questionRef": "Harrison · ch. 133 · p. 1037",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-dd8a6916acbe8fc57738d783": {
       "sitting": "2026-Jun-Basic",
@@ -18502,11 +18635,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 121 · p. 935",
       "questionRef": "Harrison · ch. 121 · p. 935",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "121"
+      ]
     },
     "mcq-46adf59b2d4bb0b09587a2b3": {
       "sitting": "2026-Jun-Basic",
@@ -18515,11 +18651,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 17 · p. 114 · Table 17-2",
       "questionRef": "Harrison · ch. 17 · p. 114 · Table 17-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "17"
+      ]
     },
     "mcq-1a4e979963aa66178e69cf90": {
       "sitting": "2026-Jun-Basic",
@@ -18528,11 +18667,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 321 · p. 2372",
       "questionRef": "Harrison · ch. 321 · p. 2372",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-39050283680c77548f117011": {
       "sitting": "2026-Jun-Basic",
@@ -18541,11 +18683,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 133 · p. 1048 · Table 133-8",
       "questionRef": "Harrison · ch. 133 · p. 1048 · Table 133-8",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-2d103bb25f66fd57f375f554": {
       "sitting": "2026-Jun-Basic",
@@ -18576,11 +18721,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 66 · p. 449",
       "questionRef": "Harrison · ch. 66 · p. 449",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-81e4d8927f1ecf0631f09377": {
       "sitting": "2026-Jun-Basic",
@@ -18589,11 +18737,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 379 · p. 2929",
       "questionRef": "Harrison · ch. 379 · p. 2929",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "379"
+      ]
     },
     "mcq-313c055dd99194f3657961dc": {
       "sitting": "2026-Jun-Basic",
@@ -18602,11 +18753,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 347 · p. 2630 · Table 347-3",
       "questionRef": "Harrison · ch. 347 · p. 2630 · Table 347-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "347"
+      ]
     },
     "mcq-354d74ff31d21666ea940f05": {
       "sitting": "2026-Jun-Basic",
@@ -18615,11 +18769,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 56 · p. 348 · Figure 56-5",
       "questionRef": "Harrison · ch. 56 · p. 348 · Figure 56-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-d8222a690714331a4dd2ad76": {
       "sitting": "2026-Jun-Basic",
@@ -18667,11 +18824,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 133 · p. 1043 · Table 133-5",
       "questionRef": "Harrison · ch. 133 · p. 1043 · Table 133-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-893fbf6412a4368d0ddb5607": {
       "sitting": "2026-Jun-Basic",
@@ -18680,11 +18840,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 247 · pp. 1874-5 · Figure 247-15",
       "questionRef": "Harrison · ch. 247 · pp. 1874-5 · Figure 247-15",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-2784f21c9ce37ffb19273f5d": {
       "sitting": "2026-Jun-Basic",
@@ -18693,11 +18856,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 30 · pp. 186-7",
       "questionRef": "Harrison · ch. 30 · pp. 186-7",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "30"
+      ]
     },
     "mcq-4ceb1bbc94ee937405d5172a": {
       "sitting": "2026-Jun-Basic",
@@ -18706,11 +18872,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 66 · pp. 451-2",
       "questionRef": "Harrison · ch. 66 · pp. 451-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-3e1cf137417f803d9cf2d20d": {
       "sitting": "2026-Jun-Basic",
@@ -18719,11 +18888,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 384 · pp. 2959-60",
       "questionRef": "Harrison · ch. 384 · pp. 2959-60",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-aaf51ceb70488796bdcb790d": {
       "sitting": "2026-Jun-Basic",
@@ -18732,11 +18904,15 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 355 · p. 2715 · פרק 53, עמוד 329",
       "questionRef": "Harrison · ch. 355 · p. 2715 · פרק 53, עמוד 329",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355",
+        "53"
+      ]
     },
     "mcq-ee6477061bffbce186548a21": {
       "sitting": "2026-Jun-Basic",
@@ -18777,11 +18953,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 58 · p. 368 · Table 58-2",
       "questionRef": "Harrison · ch. 58 · p. 368 · Table 58-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-2e6edcd872d337889103d051": {
       "sitting": "2026-Jun-Basic",
@@ -18790,11 +18969,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 375 · p. 2900",
       "questionRef": "Harrison · ch. 375 · p. 2900",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "375"
+      ]
     },
     "mcq-dd3ca4e7f3e974c9a3ac3e3f": {
       "sitting": "2026-Jun-Basic",
@@ -18828,11 +19010,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 286 · p. 2126",
       "questionRef": "Harrison · ch. 286 · p. 2126",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-95d11526a0e907c4a8a6c4ab": {
       "sitting": "2026-Jun-Basic",
@@ -18841,11 +19026,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 321 · p. 2382",
       "questionRef": "Harrison · ch. 321 · p. 2382",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-2f108a771e027a49d0986f2e": {
       "sitting": "2026-Jun-Basic",
@@ -18906,11 +19094,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 247 · p. 1875",
       "questionRef": "Harrison · ch. 247 · p. 1875",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-538cb2dab0c6ea72540a81e9": {
       "sitting": "2026-Jun-Basic",
@@ -18949,11 +19140,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 127 · p. 991 · Table 127-1",
       "questionRef": "Harrison · ch. 127 · p. 991 · Table 127-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "127"
+      ]
     },
     "mcq-79201e3cb138819edd15513d": {
       "sitting": "2026-Jun-Basic",
@@ -18962,11 +19156,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 80 · pp. 588-9",
       "questionRef": "Harrison · ch. 80 · pp. 588-9",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-fad034956fd71425a16d52ea": {
       "sitting": "2026-Jun-Basic",
@@ -18975,11 +19172,14 @@
       "source": "2026/references.pdf",
       "reference": "Harrison · ch. 311 · p. 2292",
       "questionRef": "Harrison · ch. 311 · p. 2292",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "311"
+      ]
     },
     "mcq-356a725ed4d5740e9dda54d3": {
       "sitting": "2025-Jun-Basic",
@@ -18988,11 +19188,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 64 · pp. 438-439",
       "questionRef": "Harrison · ch. 64 · pp. 438-439",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-5d5e6bceb2d9ff0127364f73": {
       "sitting": "2025-Jun-Basic",
@@ -19001,11 +19204,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 131 · pp. 1046-1047",
       "questionRef": "Harrison · ch. 131 · pp. 1046-1047",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "136"
+      ]
     },
     "mcq-904f270b9ec501a587e9861b": {
       "sitting": "2025-Jun-Basic",
@@ -19014,11 +19220,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 50 · p. 323 · Figure 50-3",
       "questionRef": "Harrison · ch. 50 · p. 323 · Figure 50-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "53"
+      ]
     },
     "mcq-9bddccff96cb66a3829e208c": {
       "sitting": "2025-Jun-Basic",
@@ -19063,11 +19272,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 16 · p. 116",
       "questionRef": "Harrison · ch. 16 · p. 116",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "17"
+      ]
     },
     "mcq-d633ec797eeffa4731d308c6": {
       "sitting": "2025-Jun-Basic",
@@ -19076,11 +19288,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 54 · p. 357",
       "questionRef": "Harrison · ch. 54 · p. 357",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "57"
+      ]
     },
     "mcq-d3d6c26e0d495cd5b61653e7": {
       "sitting": "2025-Jun-Basic",
@@ -19123,11 +19338,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 240 · p. 1830 · Table 240-1",
       "questionRef": "Harrison · ch. 240 · p. 1830 · Table 240-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-f32d9fb1734647649c885c9b": {
       "sitting": "2025-Jun-Basic",
@@ -19136,11 +19354,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 40 · p. 274 · Table 40-1",
       "questionRef": "Harrison · ch. 40 · p. 274 · Table 40-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "42"
+      ]
     },
     "mcq-2b3c688b819a97deb4fefcf6": {
       "sitting": "2025-Jun-Basic",
@@ -19149,11 +19370,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 372 · pp. 2862-2863",
       "questionRef": "Harrison · ch. 372 · pp. 2862-2863",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-d75a307e471d0d03bd330fc5": {
       "sitting": "2025-Jun-Basic",
@@ -19162,11 +19386,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 64 · p. 437",
       "questionRef": "Harrison · ch. 64 · p. 437",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-b2542a05496f3c5c65789a5f": {
       "sitting": "2025-Jun-Basic",
@@ -19207,11 +19434,15 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 50 · p. 324",
       "questionRef": "Harrison · ch. 50 · p. 324",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "53",
+        "355"
+      ]
     },
     "mcq-8ba8e74d5c20b2a454883a8e": {
       "sitting": "2025-Jun-Basic",
@@ -19220,11 +19451,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 138 · p. 1104",
       "questionRef": "Harrison · ch. 138 · p. 1104",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "143"
+      ]
     },
     "mcq-5a3f7ae1a23329873b4b243a": {
       "sitting": "2025-Jun-Basic",
@@ -19246,11 +19480,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 240 · p. 1830",
       "questionRef": "Harrison · ch. 240 · p. 1830",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-ec84dec372f58abc0a8594d6": {
       "sitting": "2025-Jun-Basic",
@@ -19259,11 +19496,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2632",
       "questionRef": "Harrison · ch. 344 · p. 2632",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-cb89f90016ad0e9c97dcff99": {
       "sitting": "2025-Jun-Basic",
@@ -19322,11 +19562,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 64 · pp. 444-445",
       "questionRef": "Harrison · ch. 64 · pp. 444-445",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "67"
+      ]
     },
     "mcq-4c63596ac17af5fe30a92887": {
       "sitting": "2025-Jun-Basic",
@@ -19335,11 +19578,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · chs. 53 + 52 · pp. 342, 337 · Figure 52-4",
       "questionRef": "Harrison · chs. 53 + 52 · pp. 342, 337 · Figure 52-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-474c586de9e8dcfbda4ad496": {
       "sitting": "2025-Jun-Basic",
@@ -19374,11 +19620,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 142 · pp. 1131-1132 · Table 42-1",
       "questionRef": "Harrison · ch. 142 · pp. 1131-1132 · Table 42-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "147"
+      ]
     },
     "mcq-dffd76e21eb073a03b58b671": {
       "sitting": "2025-Jun-Basic",
@@ -19387,11 +19636,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2303 · Table 310-2",
       "questionRef": "Harrison · ch. 310 · p. 2303 · Table 310-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-dacde8cbbb9ea6dd5829baf2": {
       "sitting": "2025-Jun-Basic",
@@ -19400,11 +19652,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 48 · p. 314 · Figure 48-2",
       "questionRef": "Harrison · ch. 48 · p. 314 · Figure 48-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "51"
+      ]
     },
     "mcq-a404384acf5a3f4a03d0ef23": {
       "sitting": "2025-Jun-Basic",
@@ -19413,11 +19668,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 65 · pp. 453-454",
       "questionRef": "Harrison · ch. 65 · pp. 453-454",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "69"
+      ]
     },
     "mcq-9a0eec1f9659eda83a93a932": {
       "sitting": "2025-Jun-Basic",
@@ -19426,11 +19684,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 300 · p. 2217",
       "questionRef": "Harrison · ch. 300 · p. 2217",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "311"
+      ]
     },
     "mcq-125cbe852f9fa44d57dadc49": {
       "sitting": "2025-Jun-Basic",
@@ -19439,11 +19700,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 305 · p. 2255",
       "questionRef": "Harrison · ch. 305 · p. 2255",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "316"
+      ]
     },
     "mcq-eed40e276ad22b382dff9e64": {
       "sitting": "2025-Jun-Basic",
@@ -19452,11 +19716,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2063",
       "questionRef": "Harrison · ch. 275 · p. 2063",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-1b30d64df3b512d3c86507d0": {
       "sitting": "2025-Jun-Basic",
@@ -19478,11 +19745,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 55 · p. 364",
       "questionRef": "Harrison · ch. 55 · p. 364",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-650b82d5eabb65bc0e75f6ac": {
       "sitting": "2025-Jun-Basic",
@@ -19491,11 +19761,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 275 · pp. 2060-2063",
       "questionRef": "Harrison · ch. 275 · pp. 2060-2063",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-39946414e0773be4fb99f910": {
       "sitting": "2025-Jun-Basic",
@@ -19554,11 +19827,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2063",
       "questionRef": "Harrison · ch. 275 · p. 2063",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-1fde009618dd32afd7dc7b73": {
       "sitting": "2025-Jun-Basic",
@@ -19567,11 +19843,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 372 · pp. 2863-2864",
       "questionRef": "Harrison · ch. 372 · pp. 2863-2864",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-db4e8050ad93439ad1ce865f": {
       "sitting": "2025-Jun-Basic",
@@ -19580,11 +19859,15 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 300 · p. 2219 · Figure 300-2",
       "questionRef": "Harrison · ch. 300 · p. 2219 · Figure 300-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "311",
+        "314"
+      ]
     },
     "mcq-c371717d44119358c9948299": {
       "sitting": "2025-Jun-Basic",
@@ -19593,11 +19876,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 311 · p. 2313",
       "questionRef": "Harrison · ch. 311 · p. 2313",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "322"
+      ]
     },
     "mcq-9e63da5fcde5c0cf271d6f73": {
       "sitting": "2025-Jun-Basic",
@@ -19606,11 +19892,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 137 · p. 1096 · Table 137-2",
       "questionRef": "Harrison · ch. 137 · p. 1096 · Table 137-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "142"
+      ]
     },
     "mcq-ac78425d31aff77f8821da4d": {
       "sitting": "2025-Jun-Basic",
@@ -19705,11 +19994,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 303 · p. 2240",
       "questionRef": "Harrison · ch. 303 · p. 2240",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "314"
+      ]
     },
     "mcq-1c457e2c35edb938216dfc20": {
       "sitting": "2025-Jun-Basic",
@@ -19718,11 +20010,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 75 · pp. 573-574",
       "questionRef": "Harrison · ch. 75 · pp. 573-574",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-c98a0830e2080f25da25a8b0": {
       "sitting": "2025-Jun-Basic",
@@ -19731,11 +20026,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 75 · p. 565",
       "questionRef": "Harrison · ch. 75 · p. 565",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-5f8104158e7aebcbaeb7fd62": {
       "sitting": "2025-Jun-Basic",
@@ -19744,11 +20042,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 74 · pp. 562-563",
       "questionRef": "Harrison · ch. 74 · pp. 562-563",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "79"
+      ]
     },
     "mcq-5e224d34c3d2b7e3865cd3c8": {
       "sitting": "2025-Jun-Basic",
@@ -19757,11 +20058,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 41 · p. 277 · Table 41-2",
       "questionRef": "Harrison · ch. 41 · p. 277 · Table 41-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "43"
+      ]
     },
     "mcq-777d91eb7840ca302219d066": {
       "sitting": "2025-Jun-Basic",
@@ -19807,11 +20111,14 @@
       "source": "2025/references.pdf",
       "reference": "Harrison · ch. 274 · p. 2050 · Table 274-3",
       "questionRef": "Harrison · ch. 274 · p. 2050 · Table 274-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "285"
+      ]
     },
     "mcq-92fb4b43790e0815a2591e91": {
       "sitting": "2024-Sep-Basic",
@@ -19857,11 +20164,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 294 · p. 2197",
       "questionRef": "Harrison · ch. 294 · p. 2197",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-73c9baa6d74aee065ba7d780": {
       "sitting": "2024-Sep-Basic",
@@ -19870,11 +20180,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 75 · p. 573",
       "questionRef": "Harrison · ch. 75 · p. 573",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-323e92a2126ab3d3f07e4a16": {
       "sitting": "2024-Sep-Basic",
@@ -19883,11 +20196,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 46 · p. 299",
       "questionRef": "Harrison · ch. 46 · p. 299",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "49"
+      ]
     },
     "mcq-793367a8fd9c2abcdc069ad6": {
       "sitting": "2024-Sep-Basic",
@@ -19896,11 +20212,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 128 · p. 1026",
       "questionRef": "Harrison · ch. 128 · p. 1026",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-99459c812e2b52319571977f": {
       "sitting": "2024-Sep-Basic",
@@ -19909,11 +20228,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 55 · p. 364",
       "questionRef": "Harrison · ch. 55 · p. 364",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-8432a911588b7f8c2a392455": {
       "sitting": "2024-Sep-Basic",
@@ -19922,11 +20244,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 128 · pp. 1033-1034 · Tables 128-8, 128-9",
       "questionRef": "Harrison · ch. 128 · pp. 1033-1034 · Tables 128-8, 128-9",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-9c45c2dfe9afcd77d15bccc5": {
       "sitting": "2024-Sep-Basic",
@@ -19935,11 +20260,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 305 · p. 2256",
       "questionRef": "Harrison · ch. 305 · p. 2256",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "316"
+      ]
     },
     "mcq-6655a23a9c4d6fc4c36f3cf9": {
       "sitting": "2024-Sep-Basic",
@@ -19972,11 +20300,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 284 · p. 2132",
       "questionRef": "Harrison · ch. 284 · p. 2132",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "295"
+      ]
     },
     "mcq-198ab646e7008a77fe305c2e": {
       "sitting": "2024-Sep-Basic",
@@ -19985,11 +20316,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 46 · p. 300 · Table 46-2",
       "questionRef": "Harrison · ch. 46 · p. 300 · Table 46-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "49"
+      ]
     },
     "mcq-78e0bbcea65b6268cdc5f630": {
       "sitting": "2024-Sep-Basic",
@@ -19998,11 +20332,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2304",
       "questionRef": "Harrison · ch. 310 · p. 2304",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-1ade57bc957d104c8ae1d092": {
       "sitting": "2024-Sep-Basic",
@@ -20011,11 +20348,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 275, 305 · pp. 2065, 2255",
       "questionRef": "Harrison · ch. 275, 305 · pp. 2065, 2255",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-6106e05466de68c93c2de399": {
       "sitting": "2024-Sep-Basic",
@@ -20024,11 +20364,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 306 · p. 2262 · Image 8",
       "questionRef": "Harrison · ch. 306 · p. 2262 · Image 8",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "317"
+      ]
     },
     "mcq-54855672e06bbe4e0da24eee": {
       "sitting": "2024-Sep-Basic",
@@ -20050,11 +20393,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 321 · p. 2382",
       "questionRef": "Harrison · ch. 321 · p. 2382",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "332"
+      ]
     },
     "mcq-e4f6a2e7ba1bf02a38cca6c6": {
       "sitting": "2024-Sep-Basic",
@@ -20063,11 +20409,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 122, 129 · pp. 975, 1039",
       "questionRef": "Harrison · ch. 122, 129 · pp. 975, 1039",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "127"
+      ]
     },
     "mcq-5e0d865396bef443de4396cf": {
       "sitting": "2024-Sep-Basic",
@@ -20076,11 +20425,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 65 · p. 456",
       "questionRef": "Harrison · ch. 65 · p. 456",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "69"
+      ]
     },
     "mcq-f7153b9addb77b1c5fd37ae0": {
       "sitting": "2024-Sep-Basic",
@@ -20089,11 +20441,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2631",
       "questionRef": "Harrison · ch. 344 · p. 2631",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-4b717572a8eb2c78eaf31d00": {
       "sitting": "2024-Sep-Basic",
@@ -20102,11 +20457,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 75 · pp. 566-567",
       "questionRef": "Harrison · ch. 75 · pp. 566-567",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-ba7b8c206bebd10cd84cf627": {
       "sitting": "2024-Sep-Basic",
@@ -20128,11 +20486,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 41 · p. 277",
       "questionRef": "Harrison · ch. 41 · p. 277",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "43"
+      ]
     },
     "mcq-7e961f062547277f53c29f2e": {
       "sitting": "2024-Sep-Basic",
@@ -20154,11 +20515,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2629",
       "questionRef": "Harrison · ch. 344 · p. 2629",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-b1a0508fd1512ba91b4e12d4": {
       "sitting": "2024-Sep-Basic",
@@ -20167,11 +20531,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 66 · p. 463",
       "questionRef": "Harrison · ch. 66 · p. 463",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "70"
+      ]
     },
     "mcq-49f4f88ebfc9a6a8c45bfc43": {
       "sitting": "2024-Sep-Basic",
@@ -20180,11 +20547,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 63 · p. 437",
       "questionRef": "Harrison · ch. 63 · p. 437",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-8fc278ae8ded616197869d2e": {
       "sitting": "2024-Sep-Basic",
@@ -20193,11 +20563,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2300",
       "questionRef": "Harrison · ch. 310 · p. 2300",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-842d3e1ee5c32df82a7895ae": {
       "sitting": "2024-Sep-Basic",
@@ -20263,11 +20636,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 48 · p. 311",
       "questionRef": "Harrison · ch. 48 · p. 311",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "51"
+      ]
     },
     "mcq-ad5e40222d6e98cf8f064436": {
       "sitting": "2024-Sep-Basic",
@@ -20276,11 +20652,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 52 · p. 337",
       "questionRef": "Harrison · ch. 52 · p. 337",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "55"
+      ]
     },
     "mcq-64093ba091c33962019fbf0d": {
       "sitting": "2024-Sep-Basic",
@@ -20289,11 +20668,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2305",
       "questionRef": "Harrison · ch. 310 · p. 2305",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-6532276e55096c3ac357c40b": {
       "sitting": "2024-Sep-Basic",
@@ -20302,11 +20684,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2628",
       "questionRef": "Harrison · ch. 344 · p. 2628",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-29cea06ed47e0ce87e53113e": {
       "sitting": "2024-Sep-Basic",
@@ -20315,11 +20700,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 372 · p. 2863",
       "questionRef": "Harrison · ch. 372 · p. 2863",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-c10d7a955fd917f1b3791c4b": {
       "sitting": "2024-Sep-Basic",
@@ -20328,11 +20716,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 311 · p. 2317",
       "questionRef": "Harrison · ch. 311 · p. 2317",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "322"
+      ]
     },
     "mcq-a38c34c51c5e040a331dd488": {
       "sitting": "2024-Sep-Basic",
@@ -20341,11 +20732,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 39 · p. 271 · Figure 39-1",
       "questionRef": "Harrison · ch. 39 · p. 271 · Figure 39-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "41"
+      ]
     },
     "mcq-94ca023ca886f4441d3756ee": {
       "sitting": "2024-Sep-Basic",
@@ -20354,11 +20748,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 55 · p. 360",
       "questionRef": "Harrison · ch. 55 · p. 360",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-7884b93c164e119c34fa0ca5": {
       "sitting": "2024-Sep-Basic",
@@ -20367,11 +20764,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 274 · p. 2048",
       "questionRef": "Harrison · ch. 274 · p. 2048",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "285"
+      ]
     },
     "mcq-97172bb8c8b5a1c13361eeb3": {
       "sitting": "2024-Sep-Basic",
@@ -20380,11 +20780,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2626",
       "questionRef": "Harrison · ch. 344 · p. 2626",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-df3b761306806f04766f9120": {
       "sitting": "2024-Sep-Basic",
@@ -20393,11 +20796,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 74 · p. 558 · Table 74-3",
       "questionRef": "Harrison · ch. 74 · p. 558 · Table 74-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "79"
+      ]
     },
     "mcq-ca9751d3f6b173e4c9ea6fad": {
       "sitting": "2024-Sep-Basic",
@@ -20406,11 +20812,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 53 · pp. 350-351",
       "questionRef": "Harrison · ch. 53 · pp. 350-351",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-2cf219f745c2137c537e9179": {
       "sitting": "2024-Sep-Basic",
@@ -20419,11 +20828,16 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 54 + 240 · pp. 357 + 1831",
       "questionRef": "Harrison · ch. 54 + 240 · pp. 357 + 1831",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "57",
+        "56",
+        "247"
+      ]
     },
     "mcq-4ad821566fb38aba47438d71": {
       "sitting": "2024-Sep-Basic",
@@ -20432,11 +20846,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 53 · p. 355",
       "questionRef": "Harrison · ch. 53 · p. 355",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-45eff043a55077b0ea1711e5": {
       "sitting": "2024-Sep-Basic",
@@ -20445,11 +20862,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 137 · pp. 1094-1095",
       "questionRef": "Harrison · ch. 137 · pp. 1094-1095",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "142"
+      ]
     },
     "mcq-2fe2599fffb8850de97c2d42": {
       "sitting": "2024-Sep-Basic",
@@ -20458,11 +20878,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 28 · pp. 186-188",
       "questionRef": "Harrison · ch. 28 · pp. 186-188",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "30"
+      ]
     },
     "mcq-0a94c635538a0903727ed35c": {
       "sitting": "2024-Sep-Basic",
@@ -20471,11 +20894,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 300 · p. 2217",
       "questionRef": "Harrison · ch. 300 · p. 2217",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "315"
+      ]
     },
     "mcq-86e71dd2f3bd67c3beac3b96": {
       "sitting": "2024-Sep-Basic",
@@ -20484,11 +20910,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 20 · pp. 147-148",
       "questionRef": "Harrison · ch. 20 · pp. 147-148",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "22"
+      ]
     },
     "mcq-590fd27e073f24bf2d056d2b": {
       "sitting": "2024-Sep-Basic",
@@ -20497,11 +20926,14 @@
       "source": "2024-09/references.pdf",
       "reference": "Harrison · ch. 64 · pp. 444-445 · Tables 64-1, 64-2",
       "questionRef": "Harrison · ch. 64 · pp. 444-445 · Tables 64-1, 64-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "67"
+      ]
     },
     "mcq-b369cd97128201e3adc35ff2": {
       "sitting": "2024-May-Basic",
@@ -20510,11 +20942,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 75 · p. 568",
       "questionRef": "Harrison · ch. 75 · p. 568",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-785a4230600c05c8a0444ab0": {
       "sitting": "2024-May-Basic",
@@ -20523,11 +20958,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 63 · p. 439 · Figure 63-18",
       "questionRef": "Harrison · ch. 63 · p. 439 · Figure 63-18",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "66"
+      ]
     },
     "mcq-7efe9820383252fed75a57f3": {
       "sitting": "2024-May-Basic",
@@ -20604,11 +21042,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2055 · Graph 275-3",
       "questionRef": "Harrison · ch. 275 · p. 2055 · Graph 275-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-615da4372f3d7cd89c632fe0": {
       "sitting": "2024-May-Basic",
@@ -20617,11 +21058,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 294 · p. 2197 · Figure 294-1",
       "questionRef": "Harrison · ch. 294 · p. 2197 · Figure 294-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-d7c7ad0bb2f24dee0567b3f7": {
       "sitting": "2024-May-Basic",
@@ -20630,11 +21074,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 74 · pp. 564-565",
       "questionRef": "Harrison · ch. 74 · pp. 564-565",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "79"
+      ]
     },
     "mcq-9a09fc2b9a67a17116383026": {
       "sitting": "2024-May-Basic",
@@ -20643,11 +21090,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 46 · pp. 303, 305 · Table 46-4",
       "questionRef": "Harrison · ch. 46 · pp. 303, 305 · Table 46-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "49"
+      ]
     },
     "mcq-ec6a8c1e79c5bc694523e012": {
       "sitting": "2024-May-Basic",
@@ -20656,11 +21106,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 66 · p. 461",
       "questionRef": "Harrison · ch. 66 · p. 461",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "70"
+      ]
     },
     "mcq-07260844643f477f7ea9f8b6": {
       "sitting": "2024-May-Basic",
@@ -20682,11 +21135,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 370 · p. 2851",
       "questionRef": "Harrison · ch. 370 · p. 2851",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "382"
+      ]
     },
     "mcq-0cb5ebbfdf9b6fcfbc2a7d24": {
       "sitting": "2024-May-Basic",
@@ -20708,11 +21164,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 75 · p. 574",
       "questionRef": "Harrison · ch. 75 · p. 574",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-84fa6dc3c314a805e10625d0": {
       "sitting": "2024-May-Basic",
@@ -20734,11 +21193,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 65 · p. 456 · Table 65-4",
       "questionRef": "Harrison · ch. 65 · p. 456 · Table 65-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "69"
+      ]
     },
     "mcq-3d120d60b44ebbce0e55c23d": {
       "sitting": "2024-May-Basic",
@@ -20747,11 +21209,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 39 · p. 270",
       "questionRef": "Harrison · ch. 39 · p. 270",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "41"
+      ]
     },
     "mcq-dec5b2d9a1569388157fbb78": {
       "sitting": "2024-May-Basic",
@@ -20773,11 +21238,15 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 66 · p. 463",
       "questionRef": "Harrison · ch. 66 · p. 463",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "70",
+        "79"
+      ]
     },
     "mcq-30a2e6835201b355520bb643": {
       "sitting": "2024-May-Basic",
@@ -20786,11 +21255,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 294 · p. 2197 · Figure 294-1",
       "questionRef": "Harrison · ch. 294 · p. 2197 · Figure 294-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-959b2f7d4e884127feb5dee5": {
       "sitting": "2024-May-Basic",
@@ -20799,11 +21271,15 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2064",
       "questionRef": "Harrison · ch. 275 · p. 2064",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286",
+        "437"
+      ]
     },
     "mcq-d79d36476fe3e232ef569c3b": {
       "sitting": "2024-May-Basic",
@@ -20812,11 +21288,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 20 · p. 145",
       "questionRef": "Harrison · ch. 20 · p. 145",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "22"
+      ]
     },
     "mcq-795a696d9c7f471710b9b997": {
       "sitting": "2024-May-Basic",
@@ -20825,11 +21304,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2065",
       "questionRef": "Harrison · ch. 275 · p. 2065",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-00b9b9822a9b7b24da0bd91d": {
       "sitting": "2024-May-Basic",
@@ -20851,11 +21333,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 344 · p. 2627",
       "questionRef": "Harrison · ch. 344 · p. 2627",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "355"
+      ]
     },
     "mcq-58a04b283657962e9f907d32": {
       "sitting": "2024-May-Basic",
@@ -20864,11 +21349,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 53 · pp. 342-343 · Figure 53-5",
       "questionRef": "Harrison · ch. 53 · pp. 342-343 · Figure 53-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-5a7769df58e6752daab8f368": {
       "sitting": "2024-May-Basic",
@@ -20877,11 +21365,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 128 · p. 1030",
       "questionRef": "Harrison · ch. 128 · p. 1030",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-15ddfa8d760efc194c98842e": {
       "sitting": "2024-May-Basic",
@@ -20890,11 +21381,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2300",
       "questionRef": "Harrison · ch. 310 · p. 2300",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-952ebd403345094b6fb69606": {
       "sitting": "2024-May-Basic",
@@ -20903,11 +21397,15 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 372 · pp. 2864-2865",
       "questionRef": "Harrison · ch. 372 · pp. 2864-2865",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384",
+        "321"
+      ]
     },
     "mcq-0ba172a800956db1ad8340e2": {
       "sitting": "2024-May-Basic",
@@ -20916,11 +21414,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 55 · p. 361",
       "questionRef": "Harrison · ch. 55 · p. 361",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-02c78be8cd00ab0dea389f6c": {
       "sitting": "2024-May-Basic",
@@ -20929,11 +21430,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 240 · p. 1830",
       "questionRef": "Harrison · ch. 240 · p. 1830",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-c03b21422191034ebf49396f": {
       "sitting": "2024-May-Basic",
@@ -20942,11 +21446,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 372 · p. 2865",
       "questionRef": "Harrison · ch. 372 · p. 2865",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "384"
+      ]
     },
     "mcq-b1a4b7a2d538b16a7f2e9b81": {
       "sitting": "2024-May-Basic",
@@ -20955,11 +21462,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 138 · p. 1105",
       "questionRef": "Harrison · ch. 138 · p. 1105",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "143"
+      ]
     },
     "mcq-9f42d74bd26f15ffdb55fe39": {
       "sitting": "2024-May-Basic",
@@ -20968,11 +21478,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 131 · p. 1049 · Table 131-1",
       "questionRef": "Harrison · ch. 131 · p. 1049 · Table 131-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "136"
+      ]
     },
     "mcq-80eed129e94991d5ae264cf6": {
       "sitting": "2024-May-Basic",
@@ -20981,11 +21494,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 128 · p. 1026 · Table 128-3",
       "questionRef": "Harrison · ch. 128 · p. 1026 · Table 128-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-50bd99fe129b98545fb2a618": {
       "sitting": "2024-May-Basic",
@@ -20994,11 +21510,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 303 · p. 2236 · Table 303-2",
       "questionRef": "Harrison · ch. 303 · p. 2236 · Table 303-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "314"
+      ]
     },
     "mcq-542fe25caa15084e7a906818": {
       "sitting": "2024-May-Basic",
@@ -21007,11 +21526,15 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 54 + 240 · pp. 358 + 1830",
       "questionRef": "Harrison · ch. 54 + 240 · pp. 358 + 1830",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "57",
+        "247"
+      ]
     },
     "mcq-719f2a5a1968c48e7786228a": {
       "sitting": "2024-May-Basic",
@@ -21020,11 +21543,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 308 · pp. 2282-2283 · Figure 308-3",
       "questionRef": "Harrison · ch. 308 · pp. 2282-2283 · Figure 308-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "319"
+      ]
     },
     "mcq-b89830e04e2015a654aedb5b": {
       "sitting": "2024-May-Basic",
@@ -21033,11 +21559,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 304 · p. 2247 · Table 304-2",
       "questionRef": "Harrison · ch. 304 · p. 2247 · Table 304-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "315"
+      ]
     },
     "mcq-947bf4251bbb21fa3b518225": {
       "sitting": "2024-May-Basic",
@@ -21046,11 +21575,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 137 · p. 1096 · Table 137-2",
       "questionRef": "Harrison · ch. 137 · p. 1096 · Table 137-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "142"
+      ]
     },
     "mcq-0ef5e6301b0ed69bac58a18d": {
       "sitting": "2024-May-Basic",
@@ -21059,11 +21591,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 300 · p. 2219",
       "questionRef": "Harrison · ch. 300 · p. 2219",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "311"
+      ]
     },
     "mcq-dd3266a0bf3da1788c4b0063": {
       "sitting": "2024-May-Basic",
@@ -21072,11 +21607,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 45 · p. 294 · Table 45-2",
       "questionRef": "Harrison · ch. 45 · p. 294 · Table 45-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "48"
+      ]
     },
     "mcq-96b733515a3824047182db49": {
       "sitting": "2024-May-Basic",
@@ -21098,11 +21636,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 138 · p. 1103 · Table 138-2",
       "questionRef": "Harrison · ch. 138 · p. 1103 · Table 138-2",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "143"
+      ]
     },
     "mcq-8b637e17425ea3d9ccdc51d9": {
       "sitting": "2024-May-Basic",
@@ -21111,11 +21652,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 311 · p. 2313",
       "questionRef": "Harrison · ch. 311 · p. 2313",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "322"
+      ]
     },
     "mcq-c97d4d9e4b8d84832ba06d5f": {
       "sitting": "2024-May-Basic",
@@ -21124,11 +21668,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 294 · p. 2198",
       "questionRef": "Harrison · ch. 294 · p. 2198",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "305"
+      ]
     },
     "mcq-7f4e6fbffc0b9d2c1534e39f": {
       "sitting": "2024-May-Basic",
@@ -21137,11 +21684,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 275 · p. 2062",
       "questionRef": "Harrison · ch. 275 · p. 2062",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "286"
+      ]
     },
     "mcq-7593edb2a1e3694c0322514e": {
       "sitting": "2024-May-Basic",
@@ -21150,11 +21700,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 17 · p. 118 · Table 17-1",
       "questionRef": "Harrison · ch. 17 · p. 118 · Table 17-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "18"
+      ]
     },
     "mcq-966284c984d29dce05cbf04e": {
       "sitting": "2024-May-Basic",
@@ -21163,11 +21716,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 64 · p. 444",
       "questionRef": "Harrison · ch. 64 · p. 444",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "67"
+      ]
     },
     "mcq-99a09e2d50e660d6aa264a73": {
       "sitting": "2024-May-Basic",
@@ -21176,11 +21732,14 @@
       "source": "2024-05/references.pdf",
       "reference": "Harrison · ch. 310 · p. 2299",
       "questionRef": "Harrison · ch. 310 · p. 2299",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-ff19c1f7f610de55dfb31dfc": {
       "sitting": "2023-Jun-Basic",
@@ -21189,11 +21748,15 @@
       "source": "2023/references.pdf",
       "reference": "הריסון 357, 341",
       "questionRef": "הריסון 357, 341",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56",
+        "57"
+      ]
     },
     "mcq-fd87e9c1bd94354816599257": {
       "sitting": "2023-Jun-Basic",
@@ -21238,11 +21801,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 188",
       "questionRef": "הריסון עמוד 188",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "30"
+      ]
     },
     "mcq-8af38ea7cc6ef7cd16c20dde": {
       "sitting": "2023-Jun-Basic",
@@ -21337,11 +21903,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 113-114",
       "questionRef": "הריסון עמודים 113-114",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "17"
+      ]
     },
     "mcq-ad02c00722b5838e95603651": {
       "sitting": "2023-Jun-Basic",
@@ -21350,11 +21919,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 456, טבלה 65-4",
       "questionRef": "הריסון עמוד 456, טבלה 65-4",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "69"
+      ]
     },
     "mcq-6109da3d3d42107aafeb13c6": {
       "sitting": "2023-Jun-Basic",
@@ -21438,11 +22010,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 559 טבלה 74-5",
       "questionRef": "הריסון עמוד 559 טבלה 74-5",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "79"
+      ]
     },
     "mcq-4bed59ae3cf1737ee204e0c1": {
       "sitting": "2023-Jun-Basic",
@@ -21451,11 +22026,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון 147-151",
       "questionRef": "הריסון 147-151",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "22"
+      ]
     },
     "mcq-b87950cb6b2124547e0a8d7f": {
       "sitting": "2023-Jun-Basic",
@@ -21692,11 +22270,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 2297",
       "questionRef": "הריסון עמוד 2297",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-16698237bb30901d28c0e493": {
       "sitting": "2023-Jun-Basic",
@@ -21705,11 +22286,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 272-273",
       "questionRef": "הריסון עמודים 272-273",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "42"
+      ]
     },
     "mcq-fa33b286f3d03d33e2242529": {
       "sitting": "2023-Jun-Basic",
@@ -21903,11 +22487,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 2308",
       "questionRef": "הריסון עמוד 2308",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-d4b7c6cbda3fa63a7b531e1f": {
       "sitting": "2023-Jun-Basic",
@@ -21998,11 +22585,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 271",
       "questionRef": "הריסון עמוד 271",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "41"
+      ]
     },
     "mcq-3e4e1b390481aacf895fd038": {
       "sitting": "2023-Jun-Basic",
@@ -22024,11 +22614,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 317 טבלה 49-1",
       "questionRef": "הריסון עמוד 317 טבלה 49-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "52"
+      ]
     },
     "mcq-061a9c2d5ed0ac98d4dcc4e2": {
       "sitting": "2023-Jun-Basic",
@@ -22037,11 +22630,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 311-312, תרשים 48-1",
       "questionRef": "הריסון עמודים 311-312, תרשים 48-1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "51"
+      ]
     },
     "mcq-05574ff483fe1ec5a11fada4": {
       "sitting": "2023-Jun-Basic",
@@ -22087,11 +22683,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 462-3",
       "questionRef": "הריסון עמודים 462-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "70"
+      ]
     },
     "mcq-dda6ac411f9ab187b0ed6d34": {
       "sitting": "2023-Jun-Basic",
@@ -22152,11 +22751,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 566-567",
       "questionRef": "הריסון עמודים 566-567",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "80"
+      ]
     },
     "mcq-5e98e5b4f20aeaa91b485dcd": {
       "sitting": "2023-Jun-Basic",
@@ -22250,11 +22852,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון 1826-1827",
       "questionRef": "הריסון 1826-1827",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "247"
+      ]
     },
     "mcq-869dc3c1df55e49dcae5adad": {
       "sitting": "2023-Jun-Basic",
@@ -22263,11 +22868,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 101 טבלה 14.1",
       "questionRef": "הריסון עמוד 101 טבלה 14.1",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "15"
+      ]
     },
     "mcq-7552a6dd542e23f1abd1283c": {
       "sitting": "2023-Jun-Basic",
@@ -22276,11 +22884,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 365",
       "questionRef": "הריסון עמוד 365",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "58"
+      ]
     },
     "mcq-eb71eace5252ecf44288451b": {
       "sitting": "2023-Jun-Basic",
@@ -22302,11 +22913,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 346",
       "questionRef": "הריסון עמוד 346",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "56"
+      ]
     },
     "mcq-2a44e79a3f2ef60a79e535cf": {
       "sitting": "2023-Jun-Basic",
@@ -22315,11 +22929,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמוד 1026 טבלה 128-3",
       "questionRef": "הריסון עמוד 1026 טבלה 128-3",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "133"
+      ]
     },
     "mcq-edb56cc276c9ff8b92f5efb3": {
       "sitting": "2023-Jun-Basic",
@@ -22328,11 +22945,14 @@
       "source": "2023/references.pdf",
       "reference": "הריסון עמודים 2296 + 2304",
       "questionRef": "הריסון עמודים 2296 + 2304",
-      "status": "unresolved",
-      "reason": "The bibliography gives no Hazzard 8e page for this question.",
+      "status": "harrison-22e",
+      "reason": "Harrison 22e Summary linked by official question ID.",
       "pages": [],
       "tables": [],
-      "chapters": []
+      "chapters": [],
+      "harrisonChapters": [
+        "321"
+      ]
     },
     "mcq-0662767261beedf403801302": {
       "sitting": "2023-Jun-Basic",
@@ -23328,9 +23948,9 @@
       "before": 39,
       "past": 14,
       "resolved": 4,
-      "fallback": 7,
+      "fallback": 6,
       "practice": 82,
-      "chapterLinked": 3
+      "chapterLinked": 4
     },
     "23": {
       "ids": [
@@ -24006,6 +24626,7 @@
     "60": {
       "ids": [
         "mcq-87f221efa3f09f65bf3d1d7a",
+        "mcq-d9dad11b70ff02c71e9f53e4",
         "mcq-a783600c347387919b4a077a",
         "mcq-c0cc138e1a6ccfd5eaa9fa9d",
         "mcq-663fcbfa80f7875e874f04c2",
@@ -24028,11 +24649,11 @@
         "mcq-6655a23a9c4d6fc4c36f3cf9"
       ],
       "before": 5,
-      "past": 21,
+      "past": 22,
       "resolved": 15,
       "fallback": 1,
       "practice": 31,
-      "chapterLinked": 5
+      "chapterLinked": 6
     },
     "61": {
       "ids": [
@@ -24164,9 +24785,9 @@
       "before": 21,
       "past": 20,
       "resolved": 11,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 19,
-      "chapterLinked": 8
+      "chapterLinked": 9
     },
     "66": {
       "ids": [
@@ -24362,9 +24983,9 @@
       "before": 19,
       "past": 23,
       "resolved": 15,
-      "fallback": 4,
+      "fallback": 3,
       "practice": 71,
-      "chapterLinked": 4
+      "chapterLinked": 5
     },
     "77": {
       "ids": [
@@ -24568,6 +25189,7 @@
     "88": {
       "ids": [
         "mcq-765f7737231c2578f2a85a38",
+        "mcq-6592a4a2447a4a4222a125e5",
         "mcq-ad6d7a87fc32ca548731a09f",
         "mcq-6ae30a391bf09c01f274cc21",
         "mcq-3f018bbcbb31f1f29b15dfb4",
@@ -24575,11 +25197,11 @@
         "mcq-1d48795cfd7c82a0d2603459"
       ],
       "before": 12,
-      "past": 6,
+      "past": 7,
       "resolved": 4,
       "fallback": 2,
       "practice": 55,
-      "chapterLinked": 0
+      "chapterLinked": 1
     },
     "89": {
       "ids": [

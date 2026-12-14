@@ -13478,7 +13478,7 @@
     "id": "ch52-study-recall-14",
     "chapter": "52",
     "front": "How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?",
-    "back": "At most 3 injections in 6 months; relief ≤2 months (EULAR: ≤3–4/year; NICE: 2–10 weeks), a consensus limit lacking research evidence. (p. 789)",
+    "back": "At most 3 injections in 6 months with relief up to 2 months in Hazzard (p. 789). EULAR describes 3–4 per joint per year as common practice without research evidence. NICE estimates 2–10 weeks of relief.",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-14"
@@ -25672,14 +25672,14 @@
     "id": "ch23-study-4",
     "chapter": "23",
     "front": "In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?",
-    "back": "Scheduled clonazepam (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (p. 319)",
+    "back": "Scheduled clonazepam adds to the risk of falls even when cognition is intact. Physical dependence can occur without a substance use disorder (p. 318). Taper gradually with smaller reductions at lower doses (NICE NG215, 2022).",
     "questionIds": [],
     "recallKeys": [
       "23s:4"
     ],
     "fromRecall": true,
-    "anchor": "p319",
-    "page": 319
+    "anchor": "p318",
+    "page": 318
   },
   {
     "id": "ch23-study-5",
@@ -25932,7 +25932,7 @@
     "id": "ch36-study-9",
     "chapter": "36",
     "front": "Why is an endometrial thickness result insufficient in recurrent bleeding?",
-    "back": "Thin lining cannot exclude pathology when bleeding recurs, so obtain tissue sampling; reserve ultrasound alone (4 mm or less) for one low-risk episode. (p. 539)",
+    "back": "Recurrent bleeding needs reassessment even with a thin lining. Hazzard favors biopsy regardless of thickness (p. 539). After negative investigations, consider repeat imaging, hysteroscopy and biopsy (Irish guideline, 2023).",
     "questionIds": [],
     "recallKeys": [
       "36s:9"
@@ -27545,7 +27545,7 @@
     "id": "ch37-study-15",
     "chapter": "37",
     "front": "What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?",
-    "back": "Symptoms and signs plus ≥2 low morning testosterone levels (p. 552); the work-up and contraindication list (luteinizing and follicle-stimulating hormones; breast or prostate cancer, prostate nodule, prostate-specific antigen >4.0 ng/mL, hematocrit >48%, severe sleep apnea or urinary symptoms, uncontrolled heart failure, recent infarction or stroke, thrombophilia) follows current practice (Endocrine Society, 2018).",
+    "back": "Symptoms plus low morning testosterone on at least two occasions (p. 552). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. A baseline hematocrit of 48–50% needs assessment. Do not start at 54% or higher (Maccabi and EAU, 2026).",
     "questionIds": [],
     "recallKeys": [
       "37s:15"

@@ -153,6 +153,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   if(window.HazzardEarlyFetch)return;
   const urls=['manifest.json'];
   if(!isHome)urls.push('data/mcq/id-aliases.json');
+  if(id==='drugs')urls.push('data/drug-lookup.json');
   if(isHome||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.has('stats')||query.get('review')==='1'||id==='bank'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
@@ -312,7 +313,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v761" integrity="sha256-J1BXIbRionxDPM1I3RzXBcnPIdeyT/lYFxC/vmI2qhc="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v762" integrity="sha256-TX+sr9dhMlIJidDmKFR8Uc6l8C48oSwmEkm/idAbjAQ="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -885,7 +886,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v761</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v762</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
