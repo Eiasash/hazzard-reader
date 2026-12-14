@@ -12,7 +12,7 @@ Hip fractures present a major global burden, rising from 1.7 million cases each 
 
 Incidence rises exponentially with age in both sexes, averaging 82 years at presentation. Most patients are women, yet 25% to 30% of fractures occur in men.
 
-Two dominant causes drive nearly all fractures: **osteoporosis** with weak bone quality and falling. Medical, psychosocial, and environmental factors all contribute to fall propensity.
+Two prominent risk factors underlie hip fracture: **osteoporosis** with weak bone quality and propensity to fall. Medical, psychosocial, and environmental factors all contribute to fall propensity.
 
 ![Figure 53-1: Age-specific hip fracture incidence per 1,000 person-years rises steeply in women and men (p. 794)](hazzard8e_ch53_figure-53-1_p794.webp)
 
@@ -22,7 +22,7 @@ First-year mortality is high and twice as deadly in men as in women. About 18% o
 
 Deaths peak in the first few months among patients in poorest health, approaching 10% at 1 month. Compared with similarly impaired peers, hip fracture adds nine extra deaths per 100 women over 4 years. This excess risk persists even among the healthiest women.
 
-Excess deaths span multiple organ systems rather than surgical injury alone. Heart disease, cerebrovascular disease, and chronic obstructive pulmonary disease (COPD) deaths climb in both sexes. Men also face markedly higher deaths from septicemia and pneumonia during the first 2 years.
+Excess deaths span multiple organ systems rather than surgical injury alone. Heart disease, cerebrovascular disease, and chronic obstructive pulmonary disease (COPD) deaths climb in both sexes. In one study, men also faced markedly higher deaths from septicemia and pneumonia during the first 2 years.
 
 **Mortality and functional outcomes after hip fracture**
 
@@ -55,7 +55,7 @@ First-year mortality (women) | 18% | p. 793
 First-year mortality (men) | 36% | p. 793
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793–794</a> · <a href="?chapter=53#book-figure-53-1">Figure 53-1</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793–794</a> · <a href="?chapter=53#book-figure-53-1">Figure 53-1</a> · overall 1-year mortality: <a href="?chapter=51#p760">Ch. 51, p. 760</a> · 1-month mortality: <a href="https://pubmed.ncbi.nlm.nih.gov/16299013/">Roche et al., <em>BMJ</em> 2005</a> · predictors: <a href="https://pubmed.ncbi.nlm.nih.gov/24895018/">Smith et al., <em>Age Ageing</em> 2014</a>; deprivation: <a href="https://pubmed.ncbi.nlm.nih.gov/27098537/">Thorne et al., <em>Osteoporos Int</em> 2016</a> · function and reoperation at 1 year: <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-aef3c629ece2ab30b9a741de">Asked 1x · 2020</a></p>
 
 ## Fracture patterns and surgical repair
@@ -69,7 +69,7 @@ A hip fracture typically follows a fall onto the affected hip. Suspect fracture 
 - External rotation
 - Inability to bear weight
 
-However, a small percentage of fractures are nondisplaced, letting patients walk with pain. Walking never excludes a hip fracture. Unrecognized nondisplaced fractures can propagate into displaced ones.
+However, a small percentage of fractures are nondisplaced, letting patients walk with pain. Walking does not exclude a hip fracture. Unrecognized nondisplaced fractures can propagate into displaced ones.
 
 Suspect an occult fracture when gentle leg rolling provokes pain after trauma. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI detects bone marrow edema more sensitively than computed tomography (CT). Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement.
 
@@ -93,17 +93,17 @@ Hemiarthroplasty replaces only the femoral head, whereas **total hip arthroplast
 
 **Hip fracture repair choices and clinical pearls**
 
-| Fracture pattern | Preferred surgical repair | Key clinical rule or exam trap |
+| Fracture pattern | Recommended surgical repair | Key clinical rule or exam trap |
 |---|---|---|
-| Nondisplaced neck (Garden I–II) or age ≤60 yr | Multiple cancellous screws or sliding hip screw | Sliding screw favored if basicervical or vertical |
-| Displaced neck (Garden III–IV), age ≥65 yr | Arthroplasty (THA if fit/intact; hemi if impaired) | THA improves mid-term function with higher dislocation risk |
+| Nondisplaced neck (Garden I–II) or age ≤60 yr | Multiple cancellous screws or sliding hip screw | Sliding hip screw needed if basicervical or vertical |
+| Displaced neck (Garden III–IV), age >60 yr | Arthroplasty (THA if fit/intact; hemi if impaired) | THA may give a small functional gain, with more dislocation |
 | Stable intertrochanteric | Sliding hip screw or cephalomedullary nail | Sliding screw matches nail function at lower cost |
-| Unstable intertrochanteric or reverse-oblique | Intramedullary (cephalomedullary) nail | Improves postoperative mobility over extramedullary plates |
-| Subtrochanteric (within 5 cm below lesser trochanter) | Intramedullary nail | High failure (up to 35%), includes atypical bisphosphonate fractures |
+| Unstable intertrochanteric or reverse-oblique | Intramedullary (cephalomedullary) nail | Better postoperative walking than a sliding hip screw in some trials |
+| Subtrochanteric (within 5 cm below lesser trochanter) | Intramedullary nail | Fewer complications than an extramedullary device in one trial |
 
-> Current practice (not the book): In HEALTH (1,495 patients), THA gave clinically unimportant 24-month functional gain over hemiarthroplasty. Reoperations were similar (7.9% vs 8.3%), with more instability (4.7% vs 2.4%).
+> Current practice (not the book): In HEALTH (1,495 patients), THA gave clinically unimportant 24-month functional gain over hemiarthroplasty. Reoperations were similar (7.9% vs 8.3%), with more instability (4.7% vs 2.4%) — HEALTH Investigators, N Engl J Med, 2019.
 
-> Current practice (not the book): Guidelines recommend **cemented femoral stems** and consider unipolar or bipolar hemiarthroplasty equally beneficial. They favor cephalomedullary nails for unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures.
+> Current practice (not the book): Guidelines recommend **cemented femoral stems** and consider unipolar or bipolar hemiarthroplasty equally beneficial. They favor cephalomedullary nails for unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures — American Academy of Orthopaedic Surgeons (AAOS) hip fracture guideline, 2021.
 
 **Occult fracture evaluation and surgical repair flow**
 
@@ -116,14 +116,14 @@ no: Intertrochanteric (plentiful redundant blood supply) or subtrochanteric (wit
 After surgical repair (arthroplasty or internal fixation), allow immediate weight bearing as tolerated (p. 794)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794–795</a> · <a href="?chapter=53#book-figure-53-2">Figure 53-2</a> · <a href="https://doi.org/10.1056/NEJMoa1906190">HEALTH Investigators, <em>N Engl J Med</em> 2019</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (repair choice, Figure 3; nondisplaced share, Figure 1) · AAOS hip fracture guideline 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d59bcda0cc381a35cc3134db,mcq-78b3359272a717f584c23b2c,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-75d3bab7b0cbdfbc7293b06a">Asked 5x · 2024, 2023, 2021, 2020</a></p>
 
 ## Physiology, delirium and nutrition
 
 ### Homeostenosis and physiologic reserve
 
-Aging reduces organ resilience to physiological stress, a state called homeostenosis. Older patients often enter surgery with lower lung volumes and impaired mucociliary clearance.
+Aging reduces organ resilience to physiological stress, a state called homeostenosis. Older patients may have lower lung volumes and impaired mucociliary clearance.
 
 This respiratory decline raises postoperative atelectasis and pneumonia risk. Reduced reserve also leaves patients vulnerable to iatrogenic complications and slows recovery.
 
@@ -137,7 +137,7 @@ Beyond dementia, delirium risk rises with multiple clinical and hospital factors
 - **Medications:** Polypharmacy, psychoactive drugs, narcotic analgesics
 - **Acute stressors:** Infection, physical restraints, sleep deprivation, undertreated pain
 
-Multicomponent, nonpharmacologic interdisciplinary care prevents delirium cost-effectively. Proactive geriatric consultation cuts overall delirium by one-third and halved severe delirium in one randomized trial.
+Multicomponent, nonpharmacologic interdisciplinary care can prevent delirium and is cost-effective. Proactive geriatric consultation cuts overall delirium by one-third and halved severe delirium in one randomized trial.
 
 **Bedside delirium prevention actions after hip fracture**
 
@@ -153,7 +153,7 @@ Pain and medications blunt appetite during hospitalization and rehabilitation, w
 
 Contralateral bone loss accelerates sharply after a hip fracture. Older women lose nearly 3% of total hip bone mineral density (BMD) in year 1. Loss at the contralateral femoral neck exceeds 4.5%, versus 0.5% in matched peers.
 
-Older men experience similar accelerated BMD loss, so both sexes warrant secondary fracture prevention. Check for prevalent vitamin D deficiency, which drives muscle weakness and recurrent falls.
+Older men also show accelerated contralateral hip BMD loss, so both sexes warrant secondary fracture prevention. Check for prevalent vitamin D deficiency, which contributes to bone loss, muscle weakness, and fall and fracture risk.
 
 ![Figure 53-3: Observed vs. expected 12-month loss in total hip (A) and femoral neck (B) bone mineral density after hip fracture (p. 796)](hazzard8e_ch53_figure-53-3_p796.webp)
 
@@ -163,7 +163,7 @@ Older men experience similar accelerated BMD loss, so both sexes warrant seconda
 
 ### Surgical candidacy and operative timing
 
-Most hip fracture patients undergo surgery to restore anatomic alignment and preserve walking. A patient who walked with a walker before injury still warrants surgery. Reserve nonsurgical care for these five clinical situations:
+Most hip fracture patients undergo surgery to restore anatomic alignment and preserve walking. A patient who walked with a walker before injury still warrants surgery. Nonsurgical care may be considered in five clinical situations:
 
 - Unable to walk before the fall
 - Advanced dementia with contractures
@@ -173,11 +173,11 @@ Most hip fracture patients undergo surgery to restore anatomic alignment and pre
 
 Geriatricians weigh baseline function, cognition, comorbidities, and patient goals to guide shared decisions. When surgery is inappropriate, they lead palliative care.
 
-Prompt surgery limits the inflammatory, hypercoagulable, and catabolic state caused by pain, bleeding, and immobility. Nonoperative bed rest carries 3.8 times the 30-day mortality of early mobilization, reaching 73% absolute risk. Even when surgery is impossible, early mobilization lowers death rates compared with bed rest.
+Among patients too ill for surgery, bed rest carried 3.8 times the odds of death at 30 days compared with early mobilization (73% died with bed rest). Even when surgery is impossible, early mobilization lowers death rates compared with bed rest.
 
-Guidelines advise surgical repair within **48 hours** of fracture. Cohorts adjusted for American Society of Anesthesiologists (ASA) score, age, and sex studied early repair. Surgery within 24 hours was linked to lower mortality and pneumonia.
+Aim to operate within **48 hours** when feasible. Surgery within 24 hours of admission is linked to lower mortality in observational studies. Medical instability can both delay surgery and raise mortality, so timing alone is unproven.
 
-> Current practice (not the book): Hip Fracture Accelerated Surgical Treatment and Care Track (HIP ATTACK) tested 6-hour surgery. Versus 24 hours, 90-day mortality and complications were unchanged. Guidelines advise repair within **24 to 48 hours** without routine preoperative traction.
+> Current practice (not the book): Hip Fracture Accelerated Surgical Treatment and Care Track (HIP ATTACK) tested 6-hour surgery. Versus 24 hours, 90-day mortality and complications were unchanged. Guidelines link repair within **24 to 48 hours** of admission with better outcomes and advise against routine preoperative traction — HIP ATTACK, Lancet, 2020; AAOS hip fracture guideline, 2021.
 
 ### Orthogeriatric comanagement and preoperative preparation
 
@@ -189,15 +189,15 @@ Orthogeriatric care follows three main hospital models. Programs coordinate acut
 - Geriatric ward with orthopedic consultation
 - Integrated orthogeriatric unit
 
-Across 18 studies, orthogeriatric collaboration cut **in-hospital mortality**, lowered long-term mortality, and shortened hospital stay. Interdisciplinary ward care also improves mobility, activities of daily living (ADLs), and quality of life. However, one trial improved 4-month mobility without lowering delirium.
+Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. In some trials, interdisciplinary care also improved mobility, activities of daily living (ADLs), and quality of life. However, one geriatric-ward trial improved 4-month mobility without lowering in-hospital delirium.
 
-> Current practice (not the book): Comprehensive geriatric assessment (CGA) reduces discharge to higher care levels. It likely lowers mortality and hospital stay. Guidelines strongly recommend interdisciplinary care programs.
+> Current practice (not the book): Comprehensive geriatric assessment (CGA) reduces discharge to higher care levels. It likely lowers mortality and hospital stay. Guidelines strongly recommend interdisciplinary care programs — Eamer, Cochrane, 2018; AAOS hip fracture guideline, 2021.
 
 ### Anesthesia, regional nerve block, and anticoagulants
 
-No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and often avoids an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
+No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and may avoid an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
 
-> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. On atrial-fibrillation apixaban, **general anesthesia** permits immediate surgery without waiting 72 hours for neuraxial safety.
+> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. On atrial-fibrillation apixaban, **general anesthesia** permits immediate surgery without waiting 72 hours for neuraxial safety — AAOS hip fracture guideline, 2021; American Society of Regional Anesthesia and Pain Medicine (ASRA), 2018.
 
 **Trials comparing spinal versus general anesthesia in hip fracture**
 
@@ -206,10 +206,9 @@ No mortality difference exists between general and spinal anesthesia. A preopera
 | REGAIN trial (1,600 patients) | Spinal vs. general anesthesia | 60-day death or unable to walk 3 m: 18.5% vs. 18.0% |
 | REGAIN secondary endpoints | Delirium and 1-year survival | Delirium 20.5% vs. 19.7%, 1-year survival hazard ratio (HR) 1.08 |
 | RAGA trial (950 patients) | Unsedated regional vs. general | 7-day delirium 6.2% vs. 5.1% |
-| Apixaban (atrial fibrillation) | Hold before neuraxial block (no bridging) | **≥72 hours** (applies to 5 mg and 2.5 mg twice daily) |
-| Apixaban (prophylaxis or assay) | Low-dose hold or emergency check | ≥36 hours, residual <30 ng/mL, or anti–factor Xa (anti-Xa) ≤0.1 IU/mL |
+| Apixaban (atrial fibrillation) | Hold before neuraxial block | **72 hours** (ASRA 2018) |
 
-<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (timing) · <a href="https://pubmed.ncbi.nlm.nih.gov/12582802/">Jain et al., <em>Int Orthop</em> 2003</a> (bed rest) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA 2018 · AAOS hip fracture guideline 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-5b0c5d8693a2a6b69ff477c9,mcq-863c990591ff2eedbfe5e922,mcq-85ecd5f34b95bd4208559b25">Asked 4x · 2025, 2022, 2021, 2020</a></p>
 
 ## Postoperative care and secondary prevention
@@ -234,21 +233,19 @@ Vigilant surveillance catches lethal complications early after surgery. Subtle d
 
 | Postoperative target | Preventive or monitoring action |
 |---|---|
-| Lethal pulmonary events | Deep breathing exercises, early mobility, and perioperative prophylactic antibiotics |
+| Lethal pulmonary events | Deep breathing exercises (with or without incentive spirometer) and early mobility |
 | Deep venous thrombosis (DVT) | Pharmacologic and physical prophylaxis alongside early mobilization |
 | Geriatric ward safety | Reduce polypharmacy, protect skin integrity, and maximize sensory input |
 
-> Current practice (not the book): In asymptomatic patients, transfuse at **8 g/dL** (80 g/L) or lower. Guidelines also strongly recommend tranexamic acid to limit blood loss.
+> Current practice (not the book): In asymptomatic postoperative patients, use a transfusion threshold no higher than **8 g/dL** (80 g/L). Guidelines also strongly recommend tranexamic acid to limit blood loss and transfusion — AAOS hip fracture guideline, 2021.
 
 ### Falls evaluation and osteoporosis treatment
 
 Take a careful history of both the fracture fall and prior falls. Address modifiable hazards before discharge. Coordinate bone-health follow-up with the patient, family, and outpatient clinicians. Fracture liaison services such as Capture the Fracture help align multidisciplinary follow-up.
 
-Always **replete vitamin D** before starting a bisphosphonate or other antiresorptive agent. Check serum vitamin D during the acute admission if unmeasured recently.
+When antiresorptive therapy is planned, **replete vitamin D** before starting a bisphosphonate. Check serum vitamin D during the acute admission if unmeasured recently.
 
-Standard secondary prevention pairs calcium and vitamin D supplementation with dual-energy x-ray absorptiometry (DXA) testing. Prompt bisphosphonate initiation does not impair fracture healing.
-
-> Current practice (not the book): Give yearly intravenous zoledronic acid **5 mg** within 90 days postrepair. Pair this therapy with calcium and vitamin D. This reduced new clinical fractures by 35% and all-cause mortality by 28%.
+> Current practice (not the book): In HORIZON-RFT, yearly intravenous zoledronic acid **5 mg**, first given within 90 days of repair with calcium and vitamin D, reduced new clinical fractures by 35% and deaths by 28%, with no adverse effect on fracture healing — HORIZON-RFT, N Engl J Med, 2007.
 
 **Postoperative mobilization, surveillance, and prevention flow**
 
@@ -262,7 +259,7 @@ Check serum vitamin D in hospital: replete before starting a bisphosphonate (p. 
 Continue DVT prophylaxis for 21 to 31 days after hip fracture surgery (p. 801)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797–798</a>, <a href="?chapter=53#p802">802</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p797">Hazzard p. 797–798</a>, <a href="?chapter=53#p801">801–802</a> · AAOS hip fracture guideline 2021 · HORIZON-RFT, <em>N Engl J Med</em> 2007</p>
 
 ## Discharge planning and transitions of care
 
@@ -335,7 +332,7 @@ Hip fracture ranks among the top 10 global causes of disability. Many survivors 
 
 Psychological stress is substantial after hip fracture, and **depression slows rehabilitation**. Even transient depressive symptoms worsen overall recovery. Patients endorse depressive symptoms during hospitalization and for up to 6 months postfracture.
 
-Reassuringly, mild mood and cognitive symptoms often resolve within 2 months with brief intervention. Treating mild depression prevents lingering anxiety. Functional domains recover in a predictable sequence over year 1:
+Reassuringly, mild mood and cognitive symptoms often resolve within 2 months with brief intervention. Treating mild depression often helps avoid lingering anxiety or depression. Functional domains recover in a predictable sequence over year 1:
 
 - **Early (~4 months):** Depressive symptoms, upper-extremity activities, and cognition reach maximal recovery. Most global function plateaus by 6 months.
 - **Intermediate (~9 months):** Balance and gait reach their plateau.
@@ -355,7 +352,7 @@ When recovery lags behind this sequence, investigate reversible barriers promptl
 
 Standard rehabilitation requires both a functional loss and the ability to participate in therapy. Settings span acute inpatient, subacute, home, and outpatient programs. Match the setting to endurance, medical complexity, and social support.
 
-Some patients cannot meet standard therapy demands. Three clinical situations require alternative management:
+Some patients cannot meet standard therapy demands. Three clinical situations may require alternative approaches:
 
 - Severe dementia or unresolved delirium blocking participation
 - Prior bedbound status
@@ -366,16 +363,16 @@ Under Israeli Ministry of Health (MoH) policy, inpatient orthopedic rehabilitati
 Immobility complications persist despite daily therapy and require active prevention. Address thrombosis, skin integrity, constipation, and chronic diseases continuously:
 
 - **Venous thromboembolism (VTE) prophylaxis:** Continue prophylaxis for **21 to 31 days** after surgery, counted from the operation date. Document the agent, stop date, and bleeding risk at every transfer.
-- **Pressure ulcers:** Stage II or greater ulcers occur at about 5% per exam within 21 days. Cumulatively, 36.1% (roughly one-third) develop an ulcer by day 32, peaking during acute hospitalization.
-- **Constipation and comorbidities:** Start a proactive bowel regimen for narcotic constipation, and monitor nutrition and mood. Actively manage chronic illnesses present in over 75% of patients.
+- **Pressure ulcers:** Hazzard cites an incidence rate of about 5% for stage II or greater ulcers within 21 days of fracture. In one cohort examined on alternate days, 36.1% (roughly one-third) developed a new stage 2 or higher ulcer by day 32, at the highest rate during the acute hospital stay.
+- **Constipation and comorbidities:** Start a proactive bowel regimen for narcotic constipation, and monitor nutrition and mood. Over 75% had at least four chronic conditions before the fracture; keep managing them.
 
-> Current practice (not the book): Offer 1-month VTE prophylaxis after fragility hip fracture when thrombosis risk exceeds bleeding risk. Start **low-molecular-weight heparin (LMWH)** at 6 to 12 hours or fondaparinux at 6 hours postoperatively.
+> Current practice (not the book): Offer 1-month VTE prophylaxis after fragility hip fracture when thrombosis risk exceeds bleeding risk. Start **low-molecular-weight heparin (LMWH)** at 6 to 12 hours or, if bleeding risk is low, fondaparinux at 6 hours postoperatively — NICE NG89, 2018.
 
 ### Prognosis counseling and long-term follow-up
 
 Counsel families realistically that early lower-extremity gains are likely, yet limitations often persist. Up to 50% of previously independent adults rely on a cane or walker at 1 year. Hip fracture increases nursing-facility admission tenfold. Patients over 85 years face longer stays, poorer recovery, more long-term care, and more persistent pain.
 
-Reevaluate recovery at rehabilitation discharge and again after home physical therapy. Multidisciplinary fall-risk assessment with targeted interventions reduces falls cost-effectively. **Progressive-resistance training** best improves 1-year function and quality of life. Hip protectors offer little or no trial benefit and never replace fall prevention or bone-strengthening therapy.
+Reevaluate recovery at rehabilitation discharge and again after home physical therapy. Multidisciplinary fall-risk assessment with targeted interventions reduces falls cost-effectively. Exercise that includes **progressive-resistance training** appears most effective for function and quality of life after rehabilitation ends. Hip protectors offer little or no trial benefit and should not replace fall prevention or bone-strengthening therapy.
 
 ![Table 53-1: Focus of the geriatrician across four stages of hip fracture care (p. 802)](hazzard8e_ch53_table-53-1_p802.webp)
 
@@ -409,14 +406,14 @@ FIM outperforms the Barthel and Katz indices in responsiveness and shows high in
 **How to read FIM item scores (1–7)**
 
 - **No helper (6–7):** **7** = complete timely independence; **6** = modified independence (assistive device, extra time, or safety concern).
-- **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–8 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
+- **Helper needed (1–5):** **5** = supervision/setup only (or independent household walk 15 m / 4–6 stairs); **4** = ≥75% effort (minimal contact); **3** = 50%–74% (moderate); **2** = 25%–49% (maximal); **1** = <25% (total).
 - **Exam traps:** FIM records the **lowest performance across shifts** — mandatory night fall supervision caps an independent walker at **5**, needing assistance for **<46 m or <12 stairs** caps locomotion at **2** (independent household mobility scores **5**), and one nighttime spill requiring total staff cleanup drops bladder to **1** (one spill alone scores **5**).
 
 FIM records the lowest performance across shifts, creating important scoring traps. Mandatory nighttime supervision under fall-reduction policies artificially caps independent walkers at level 5.
 
-Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 5 locomotion means full-distance supervision or independent household mobility. Household mobility covers 15 m or 4 to 8 stairs. Always record concrete functional distances alongside FIM totals when comparing facilities.
+Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 5 locomotion means full-distance supervision or independent household mobility. Household mobility covers 15 m or 4 to 6 stairs. Always record concrete functional distances alongside FIM totals when comparing facilities.
 
-<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–802</a> · <a href="?chapter=53#book-figure-53-4">Figure 53-4</a> · <a href="?chapter=53#book-figure-53-5">Figure 53-5</a> · Cournan M, <em>Rehabil Nurs</em> 2011 (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA card</a>) · <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">Israeli MoH circular 4/2009</a> · <a href="?chapter=law#law-complex-nursing">MoH procedure 0.2.1 &amp; circular 4/2010</a> · Baumgarten, <em>J Am Geriatr Soc</em> 2009 · NICE NG89 2018 · FIM training manual (IRF-PAI) 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-6c76daed1c0fae0916954643,mcq-d77dd3b1ab1dbb492058f5df">Asked 4x · 2024, 2022, 2021</a></p>
 
 ## Book quirks
@@ -428,24 +425,22 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | [p. 797](?chapter=53#p797) (ASRA) · 2025 |
+| Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | [p. 797](?chapter=53#p797); hold: American Society of Regional Anesthesia and Pain Medicine 2018 · 2025 |
 | Venous thromboembolism prophylaxis | 21–31 d, counted from surgery date | [p. 801](?chapter=53#p801) · 2024 |
 | Domain recovery sequence | ~4 mo mood, upper-limb activities of daily living (ADL), cognition; ~9 mo gait/balance; ~1 yr lower-limb ADL, instrumental ADL (IADL), social | [p. 800](?chapter=53#p800) · 2024 |
 | Postfracture depression | May persist up to 6 mo; often resolves ≤2 mo | [p. 799](?chapter=53#p799), [p. 801](?chapter=53#p801) · 2024, 2022 |
-| Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797) (Bhandari) · 2022, 2020 |
-| FIM scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 · 2021 |
+| Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797); hours: Bhandari 2017 · 2022, 2020 |
+| Functional Independence Measure (FIM) scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 / FIM manual · 2021 |
 | Mobilization & catheter | Mobilize day 0 or by postoperative day 1; remove urinary catheter morning after | [p. 797](?chapter=53#p797) · 2020 |
-| 1-yr mortality by sex | ~18% women vs 36% men (peaks first few months) | [p. 793](?chapter=53#p793) · 2020 |
-| Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794) · 2020 |
+| 1-yr mortality by sex | ~18% women vs 36% men; 20%–25% overall; near 10% at 1 month | [p. 793](?chapter=53#p793) · 2020 |
+| Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794); nail: Bhandari 2017 · 2020 |
 | Epidemiology | Mean age 82 yr; 25%–30% men | [p. 793](?chapter=53#p793) |
 | Lifetime fracture risk | Age 85 yr: ~19% women, ~12% men; 90 yr: 30% women, 20% men | [p. 793](?chapter=53#p793) |
 | Excess & cause-specific death | 9 extra deaths/100 women (4 yr); ~4× cardiac, ~3× stroke and chronic obstructive pulmonary disease; men higher sepsis/pneumonia (2 yr, one study) | [p. 794](?chapter=53#p794) |
-| Occult fracture rule | Walking never excludes nondisplaced fracture (may progress); magnetic resonance imaging if radiographs negative (more sensitive than computed tomography) | [p. 794](?chapter=53#p794) |
 | Fracture site split | ~50% femoral neck (intracapsular), ~50% intertrochanteric (extracapsular) | [p. 794](?chapter=53#p794) |
 | Delirium & consult | Up to 60% post-repair; proactive consult cuts overall 1/3 (severe 1/2 in one study) | [p. 795](?chapter=53#p795) |
 | Body composition (women) | Muscle −3% to 6% by 2 mo; fat +3% to 4% over 1 yr | [p. 796](?chapter=53#p796) |
 | Contralateral bone loss (1 yr) | Women: nearly 3% total hip, >4.5% femoral neck (12.5× expected 0.5%); men also accelerated | [p. 796](?chapter=53#p796) |
-| Vitamin D & bisphosphonate | Check serum vitamin D on admission; replete before bisphosphonate | [p. 798](?chapter=53#p798) |
 | Multistory home rule | 4 options: independent stairs, 1-floor setup, caregiver, or 1-floor family stay | [p. 798](?chapter=53#p798) |
 | 1-yr ADL impairment | Previously unimpaired: 20% pants, 40% ≈ 3 m room (calculated), 66% toilet, 90% 5 stairs | [p. 799](?chapter=53#p799) |
 | 1-yr IADL assistance | Previously independent: 42% shopping, 53% transport, 62% housecleaning | [p. 799](?chapter=53#p799) |
@@ -453,7 +448,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Comorbidities & age >85 yr | >75% have ≥4 chronic illnesses; >85 yr: longer stay, worse lower-limb recovery, more pain/long-term care | [p. 801](?chapter=53#p801) |
 | Stage II+ pressure ulcers | ~5% within 21 d | [p. 801](?chapter=53#p801) |
 | FIM locomotion cutoffs | >2 (with helper) needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 4–6 stairs | Cournan 2011 / FIM manual |
-| Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | MoH 4/2009 |
+| Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | Israeli Ministry of Health circular 4/2009 |
 
 <p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-d59bcda0cc381a35cc3134db,mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-78b3359272a717f584c23b2c,mcq-6c76daed1c0fae0916954643,mcq-5b0c5d8693a2a6b69ff477c9,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-d77dd3b1ab1dbb492058f5df,mcq-863c990591ff2eedbfe5e922,mcq-75d3bab7b0cbdfbc7293b06a,mcq-aef3c629ece2ab30b9a741de,mcq-85ecd5f34b95bd4208559b25">Asked 14x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -578,13 +573,13 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-14"><summary>How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?</summary>
 
-<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (<a href="?chapter=53#p801">p. 801</a>)
+<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (<a href="?chapter=53#p801">p. 801</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-15"><summary>How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?</summary>
 
-<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (<a href="?chapter=53#p800">p. 800</a>)
+<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (<a href="?chapter=53#p800">p. 800</a>)
 
 </details>
 

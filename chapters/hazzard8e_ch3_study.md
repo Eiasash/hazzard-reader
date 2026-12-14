@@ -37,7 +37,7 @@ In adaptive immunity, thymic involution reduces naïve T-cell output with age. A
 
 **Hematopoietic stem cell (HSC) count and function diverge with age.** Stem-cell numbers can rise even as repopulating capacity falls. Differentiation also shifts toward myeloid rather than lymphoid progenitors.
 
-Proposed mechanisms include intrinsic deoxyribonucleic acid (DNA) damage and telomere shortening. Increased bone marrow fat also alters local cytokines. Mouse transplantation experiments demonstrate this functional decline most clearly.
+Proposed mechanisms include intrinsic deoxyribonucleic acid (DNA) damage and telomere shortening. Increased bone marrow fat may also alter local cytokines. Mouse transplantation experiments demonstrate this functional decline most clearly.
 
 ### Innate barriers and antigen presentation
 
@@ -84,12 +84,12 @@ Higher inflammatory markers associate with several adverse aging outcomes, thoug
 | Myeloid and plasmacytoid DCs | In vitro TLR-induced cytokines; plasmacytoid DC viral type I interferon | Resting basal cytokine release (blunting extra responses to new PAMPs or vaccines) |
 | NK cells | Per-cell cytotoxic killing efficiency | Fraction of cells with a cytotoxic phenotype |
 
-**Pathway — drivers and consequences of inflammaging (pp. 50–51)**
+**Pathway — drivers and associations of inflammaging (pp. 50–51)**
 
 ```flow
-Chronic PAMPs (herpesviruses, HIV), endogenous DAMPs, defective autophagy, SASP, and lower sex hormones (p. 50) -> Activate innate PRRs (TLRs, NLRP3 inflammasome) and increase reactive oxygen species (p. 50)
-Persistent baseline elevation of IL-6, TNF-alpha, CRP, and clotting factors (inflammaging) (p. 50) -> Blunted acute neutrophil chemotaxis, phagocytosis, NETs, and macrophage efferocytosis (p. 51)
-Impaired acute pathogen clearance and prolonged inflammation, associating with sarcopenia, CVD, and mortality (p. 50)
+Chronic PAMPs (herpesviruses, HIV), endogenous DAMPs, defective autophagy, SASP, and lower sex hormones (p. 50) -> Activate innate pattern recognition receptors (PRRs: TLRs, NLRP3 inflammasome) and increase reactive oxygen species (p. 50)
+Persistent baseline elevation of IL-6, TNF-alpha, CRP, and clotting factors (inflammaging) (p. 50) -> Coexists with blunted acute neutrophil chemotaxis, phagocytosis, NETs, and macrophage efferocytosis (p. 51)
+Impaired acute pathogen clearance and prolonged inflammation; inflammaging associates with lower muscle mass and strength, cardiovascular disease, and mortality (pp. 50–51)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
@@ -104,7 +104,7 @@ Recombination-activating genes 1 and 2 (RAG1 and RAG2) cleave DNA. Nonhomologous
 
 B cells recognize antigen directly, whereas T cells require peptide bound to MHC plus costimulation. In the thymic cortex, CD4+CD8+ thymocytes undergo positive selection for host MHC recognition. CD4+ cells recognize class II MHC, whereas CD8+ cells recognize class I.
 
-Negative selection in the thymic medulla deletes high-affinity self-reactive clones. Regulatory T cells (Tregs) and γδ T cells also develop in the medulla.
+Negative selection in the thymic medulla deletes high-affinity self-reactive clones. Regulatory T cells (Tregs) and γδ T cells also develop in the thymus.
 
 ### Thymic involution and memory expansion
 
@@ -116,8 +116,8 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 
 | Adaptive compartment | Age-related change | Functional impact |
 | --- | --- | --- |
-| CD8+ T cells | Loss of costimulatory CD28; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired proliferation despite normal blood counts; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
-| Helper, Treg, and tissue T cells | Variable shifts in follicular help, immune restraint, and tissue-resident memory | Blood counts fail to reflect local tissue immunity |
+| CD8+ T cells | Loss of costimulatory CD28; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired mitogen-induced proliferation; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
+| Helper, Treg, and tissue T cells | Likely subset-specific shifts in follicular help, immune restraint, and tissue-resident memory | Blood Treg numbers rise while inducible Treg development falls; net effect undetermined |
 | B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies; somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID) |
 
 **Timeline — T-cell development, thymic involution, and repertoire contraction (pp. 55–57)**
@@ -125,7 +125,7 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 ```flow
 Bone marrow progenitors enter thymic cortex and rearrange TCR beta then alpha chains (p. 55) -> Positive selection (host MHC) and negative selection (delete autoreactive clones) yield naive CD4+ and CD8+ T cells (p. 55)
 Thymic involution replaces epithelium with adipose tissue, cutting output to around 10% by young adulthood (p. 55) -> Scant TRECs in older adults: T-cell pool relies on peripheral division of preexisting cells (p. 55)
-Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and CD8+ T cells lose CD28 (p. 57)
+Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and CD8+ T cells lose CD28 (pp. 56–57)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=3#p52">Hazzard p. 52–59, Table 3-3</a></p>
@@ -210,6 +210,7 @@ Past-paper questions linked to this chapter appear in the Exam questions tab.
 | 24% | High-dose vs standard-dose influenza vaccine relative efficacy | — |
 | 97% (≥50 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
 | 90% (≥70 yr) | Recombinant zoster vaccine reduction in herpes zoster | — |
+| 64% → 18% | Live attenuated zoster vaccine protection, ages 60–69 vs over 80 | — |
 | ~20% | Experimental low-dose rapamycin increase in flu antibody titer | — |
 | ~10% | Thymic T-cell output by young adulthood vs infancy | — |
 
