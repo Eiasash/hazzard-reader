@@ -4374,7 +4374,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**In behavioral variant frontotemporal dementia, a selective serotonin reuptake inhibitor may help carbohydrate craving and compulsions.** Cholinesterase inhibitors have no theoretical basis here and can aggravate agitation.\n\n**A. טיפול ב-SSRI's.** Serotonin reuptake inhibitors may be beneficial for behavioral symptoms, including his carbohydrate craving and compulsive behavior.\n**B. טיפול במעכבי כולינאסטרז.** There is no theoretical basis for cholinesterase inhibitors in frontotemporal dementia, and they can aggravate agitation.\n**C. טיפול באנטי פסיכוטים אטיפיים.** Atypical antipsychotics are considered if delusions are problematic, which is not his main problem.\n**D. בגילו ובנוכחות MMSE תקין - מדובר בהפרעה פסיכיאטרית שאינה קשורה לגריאטריה.** Early social misconduct and hyperorality with functional decline suggest frontotemporal dementia even when a memory-weighted screen is near normal.\n\nTrap: A score of 29 tempts a purely psychiatric label, but disinhibition, hyperorality and functional decline at 66 point to frontotemporal dementia.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 991.",
+    "explanation": "**In behavioral variant frontotemporal dementia, a selective serotonin reuptake inhibitor may help carbohydrate craving and compulsions.** Cholinesterase inhibitors have no theoretical basis here and can aggravate agitation.\n\n**A. טיפול ב-SSRI's.** Serotonin reuptake inhibitors may be beneficial for behavioral symptoms, including his carbohydrate craving and compulsive behavior. Early disinhibition, hyperorality and executive deficits with functional decline fit three of the six symptoms for possible behavioral variant frontotemporal dementia.\n**B. טיפול במעכבי כולינאסטרז.** There is no theoretical basis for cholinesterase inhibitors in frontotemporal dementia, and they can aggravate agitation.\n**C. טיפול באנטי פסיכוטים אטיפיים.** Atypical antipsychotics are considered if delusions are problematic, which is not his main problem.\n**D. בגילו ובנוכחות MMSE תקין - מדובר בהפרעה פסיכיאטרית שאינה קשורה לגריאטריה.** Early social misconduct and hyperorality with functional decline suggest frontotemporal dementia even when a memory-weighted screen is near normal.\n\nTrap: A score of 29 tempts a purely psychiatric label, but disinhibition, hyperorality and functional decline at 66 point to frontotemporal dementia.\n\nReference · Hazzard 8e, ch. 63, pp. 982, 991.",
     "ref": "Hazzard 7e · p. 1040",
     "images": [],
     "topic": 6,
@@ -4392,7 +4392,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". טיפול ב-SSRI's.** Serotonin reuptake inhibitors may be beneficial for behavioral symptoms, including his carbohydrate craving and compulsive behavior."
+          "body": ". טיפול ב-SSRI's.** Serotonin reuptake inhibitors may be beneficial for behavioral symptoms, including his carbohydrate craving and compulsive behavior. Early disinhibition, hyperorality and executive deficits with functional decline fit three of the six symptoms for possible behavioral variant frontotemporal dementia."
         }
       ],
       [
@@ -6304,7 +6304,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A low cognitive screening score should prompt direct assessment of inhaler technique.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Deconditioning and mobility limitations are reasons to assess rehabilitation needs.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258.",
+    "explanation": "**A Mini-Mental State Examination score below 24 is associated with impaired ability to learn inhaler techniques and should prompt direct assessment.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Adults older than age 70, even with severe lung impairment and comorbidities, benefit from pulmonary rehabilitation. Mobility limitations are a reason to refer rather than exclude him, and no Timed Up and Go cut-point is established to predict falls.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637.",
     "ref": "Hazzard 7e · p. 1257",
     "images": [],
     "topic": 21,
@@ -6348,13 +6348,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Deconditioning and mobility limitations are reasons to assess rehabilitation needs."
+          "body": ". עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Adults older than age 70, even with severe lung impairment and comorbidities, benefit from pulmonary rehabilitation. Mobility limitations are a reason to refer rather than exclude him, and no Timed Up and Go cut-point is established to predict falls."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A low cognitive screening score should prompt direct assessment of inhaler technique.**\n"
+        "text": "**A Mini-Mental State Examination score below 24 is associated with impaired ability to learn inhaler techniques and should prompt direct assessment.**\n"
       },
       {
         "options": [
@@ -6377,7 +6377,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258."
+        "text": "\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637."
       }
     ]
   },
@@ -117655,7 +117655,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Tramadol is used when anti-inflammatory drugs are contraindicated and is tried before any nontramadol opioid, while more potent opioids follow failure of all other treatments.**\n\n**A. Oxycodone.** Oxycodone is a more potent opioid, considered after failure of all other treatments.\n**B. Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem.\n**C. Morphine.** Morphine is a more potent opioid, reserved for failure of all other treatments, unlike tramadol.\n**D. Hydrocodone.** Hydrocodone is also a potent opioid, reserved for failure of other treatments, unlike tramadol.\n\nTrap: Oxycodone is tempting as a common first opioid, but tramadol is tried first.\n\nReference · Hazzard 8e, ch. 52, p. 788.",
+    "explanation": "**Oral anti-inflammatory drugs are avoided below a glomerular filtration rate of 30 mL/min, so tramadol is tried before any nontramadol opioid, with potent opioids reserved until all other treatments fail.**\n\n**A. Oxycodone.** Oxycodone is a more potent opioid, considered after failure of all other treatments.\n**B. Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem. Patients with stage IV or V chronic kidney disease, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs.\n**C. Morphine.** Morphine is a more potent opioid, reserved for failure of all other treatments, unlike tramadol.\n**D. Hydrocodone.** Hydrocodone is also a potent opioid, reserved for failure of other treatments, unlike tramadol.\n\nTrap: Oxycodone is tempting as a common first opioid, but tramadol is tried first.\n\nReference · Hazzard 8e, ch. 52, p. 788.",
     "ref": "Hazzard 8e, ch. 52, p. 788",
     "images": [],
     "topic": 14,
@@ -117683,7 +117683,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem."
+          "body": ". Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem. Patients with stage IV or V chronic kidney disease, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs."
         }
       ],
       [
@@ -117703,7 +117703,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Tramadol is used when anti-inflammatory drugs are contraindicated and is tried before any nontramadol opioid, while more potent opioids follow failure of all other treatments.**\n"
+        "text": "**Oral anti-inflammatory drugs are avoided below a glomerular filtration rate of 30 mL/min, so tramadol is tried before any nontramadol opioid, with potent opioids reserved until all other treatments fail.**\n"
       },
       {
         "options": [
@@ -136943,7 +136943,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Tramadol, usually 50 to 100 mg every 6 hours as needed, needs dose adjustment in renal failure and may cause serotonin syndrome with selective serotonin reuptake inhibitors or other antidepressants.** Both precautions apply to him.\n\n**A. Tramadol at the usual dose of 50 to 100 mg every 6 hours.** His creatinine clearance of 24 mL/min is renal failure, which calls for tramadol dose adjustment rather than the usual 50 to 100 mg every 6 hours.\n**B. Tramadol after switching sertraline to nightly amitriptyline.** Tramadol may cause serotonin syndrome with any antidepressant, and tricyclics add anticholinergic sedation, confusion, falls and QT prolongation in older adults.\n**C. Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Tramadol needs a reduced dose in renal failure and may cause serotonin syndrome with sertraline, so both precautions apply.\n**D. Oxycodone instead, because strong opioids are first-line in fibromyalgia.** Except for tramadol, there are no data supporting the efficacy of analgesics, opioids included, for fibromyalgia.\n\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6.",
+    "explanation": "**Tramadol, usually 50 to 100 mg every 6 hours as needed, needs dose adjustment in renal failure and may cause serotonin syndrome with selective serotonin reuptake inhibitors or other antidepressants.** Both precautions apply to him.\n\n**A. Tramadol at the usual dose of 50 to 100 mg every 6 hours.** His creatinine clearance of 24 mL/min is renal failure, which calls for tramadol dose adjustment rather than the usual 50 to 100 mg every 6 hours.\n**B. Tramadol after switching sertraline to nightly amitriptyline.** Tramadol may cause serotonin syndrome with any antidepressant, and tricyclics add anticholinergic sedation, confusion, falls and QT prolongation in older adults.\n**C. Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Below a creatinine clearance of 30 mL/min, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline.\n**D. Oxycodone instead, because strong opioids are first-line in fibromyalgia.** Except for tramadol, there are no data supporting the efficacy of analgesics, opioids included, for fibromyalgia.\n\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6",
     "images": [],
     "topic": 8,
@@ -136979,7 +136979,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Tramadol needs a reduced dose in renal failure and may cause serotonin syndrome with sertraline, so both precautions apply."
+          "body": ". Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Below a creatinine clearance of 30 mL/min, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline."
         }
       ],
       [
@@ -137015,7 +137015,7 @@
         ]
       },
       {
-        "text": "\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6."
+        "text": "\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6."
       }
     ]
   },
@@ -206386,7 +206386,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Healthy aging widens the left atrium, which is an anatomic change, and turns the electrical axis to the left, while left ventricular mass stays about the same.**\n\n**A. עליה במסה של חדר שמאל.** Left ventricular mass stays the same or falls slightly in healthy aging, even though its muscle cells enlarge.\n**B. הרחבת העלייה השמאלית.** The left atrium widens with age even without heart disease, possibly because the older ventricle fills less easily.\n**C. הסטה שמאלה של ציר הלב.** The axis does turn to the left with age. This is an electrical change seen on the electrocardiogram, rather than a change in the shape of the heart.\n**D. הידקקות של הספטום האטריאלי.** The atrial septum becomes thicker and stiffer with age, probably from fat and fibrosis. A thin, very mobile septum suggests an atrial septal aneurysm or another defect.\n\nTrap: A heavier left ventricle is tempting because heart muscle cells enlarge with age, but cells are also lost and the total mass does not rise.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Left atrial enlargement is an anatomical change. A leftward shift of the electrical axis also occurs with aging, but it is an electrocardiographic finding.\n\nReference · Hazzard 8e, ch. 73, pp. 1116, 1118, 1120, 1121, Tables 73-1 and 73-2.",
+    "explanation": "**Healthy aging widens the left atrium, which is an anatomic change, and turns the electrical axis to the left, while left ventricular mass stays about the same.**\n\n**A. עליה במסה של חדר שמאל.** Left ventricular mass stays the same or falls slightly in healthy aging, even though its muscle cells enlarge.\n**B. הרחבת העלייה השמאלית.** The left atrium widens with age even without heart disease, possibly because the older ventricle fills less easily.\n**C. הסטה שמאלה של ציר הלב.** The cardiac electrical axis shifts to the left with healthy aging as part of age-related conduction changes.\n**D. הידקקות של הספטום האטריאלי.** The atrial septum becomes thicker and stiffer with age, probably from fat and fibrosis. A thin, very mobile septum suggests an atrial septal aneurysm or another defect.\n\nTrap: A heavier left ventricle is tempting because heart muscle cells enlarge with age, but cells are also lost and the total mass does not rise.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Left atrial enlargement is an anatomical change. A leftward shift of the electrical axis also occurs with aging, but it is an electrocardiographic finding.\n\nReference · Hazzard 8e, ch. 73, pp. 1116, 1118, 1120, 1121, Tables 73-1 and 73-2.",
     "ref": "Hazzard 8e · p. 1116-1120 · Table 73-1",
     "images": [],
     "topic": 81,
@@ -206428,7 +206428,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הסטה שמאלה של ציר הלב.** The axis does turn to the left with age. This is an electrical change seen on the electrocardiogram, rather than a change in the shape of the heart."
+          "body": ". הסטה שמאלה של ציר הלב.** The cardiac electrical axis shifts to the left with healthy aging as part of age-related conduction changes."
         }
       ],
       [
@@ -210493,7 +210493,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**An intra-articular glucocorticoid injection relieves a painful osteoarthritic knee for up to 2 months, whereas anti-inflammatory drugs are avoided with a filtration rate below 30.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Systemic anti-inflammatory drugs are avoided at her filtration rate of 28, whatever the route.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Most studies found debridement no better than placebo for knee osteoarthritis, so it is not recommended.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** The cane is held in the hand opposite the affected knee, rather than on the same side.\n\nTrap: A cane on the painful side is tempting as support, but it belongs in the opposite hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
+    "explanation": "**An intra-articular glucocorticoid injection relieves a painful osteoarthritic knee for up to 2 months, whereas anti-inflammatory drugs are avoided with a filtration rate below 30.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Systemic anti-inflammatory drugs are avoided at her filtration rate of 28, whatever the route.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Patients with chronic kidney disease stage IV or V, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Most studies found debridement no better than placebo for knee osteoarthritis, so it is not recommended.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** The cane is held in the hand opposite the affected knee, rather than on the same side.\n\nTrap: A cane on the painful side is tempting as support, but it belongs in the opposite hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
     "ref": "Hazzard 8e · p. 788-789",
     "images": [],
     "topic": 16,
@@ -210518,7 +210518,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity."
+          "body": ". זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Patients with chronic kidney disease stage IV or V, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs."
         }
       ],
       [
@@ -211879,7 +211879,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Fried frailty needs at least three of five criteria.** The criteria are unintentional weight loss, weakness, exhaustion, slowness and low activity.\n\n**A. בת 80, ירדה במשקל 2 ק\"ג בשנה האחרונה, הולכת במהירות איטית ומתלוננת על חולשה בניקיונות הבית.** Her weight loss, slow gait and weakness all belong to the characteristics that define the frailty phenotype.\n**B. בן 80, מתקשה בהליכה, אינו מסוגל להרים סל קניות, ללא ירידה במשקל, מתעייף לאחר ביצוע מעברים.** Walking difficulty, inability to lift a shopping basket and fatigue after transfers map to slowness, weakness and exhaustion, three criteria that define frailty.\n**C. בת 75, מסוגלת לאחוז ולהרים סל קניות, מתעייפת לאחר ניקיונות הבית, ירדה 1 ק\"ג בחודש האחרון.** Preserved lifting rules out weakness, and a 1-kg loss is far below the 4.5-kg yearly threshold, so only fatigue counts.\n**D. בן 90, נוהג ללכת למועדון כל יום, נזקק לעזרה בקניות, ללא ירידה במשקל.** Daily club outings show adequate activity, and needing help with shopping is disability, which is not a criterion.\n\nTrap: The 75-year-old woman who tires after housework and lost 1 kg tempts because fatigue and weight loss are both criteria, but 1 kg is far below 4.5 kg a year and her strength is preserved.\n\nKey note: The key accepts א, ב. An answer was added on appeal. The man’s walking difficulty, weakness and fatigue suggest three frailty features. The woman’s loss of 2 kg is below the annual weight threshold. Formal assessment still requires grip strength and walking speed.\n\nReference · Hazzard 8e, pp. 617, 619–621, Tables 42-2 and 42-3.",
+    "explanation": "**Fried frailty needs at least three of five criteria.** The criteria are unintentional weight loss, weakness, exhaustion, slowness and low activity.\n\n**A. בת 80, ירדה במשקל 2 ק\"ג בשנה האחרונה, הולכת במהירות איטית ומתלוננת על חולשה בניקיונות הבית.** Her weight loss, slow gait and weakness match three of the five criteria that define the frailty phenotype.\n**B. בן 80, מתקשה בהליכה, אינו מסוגל להרים סל קניות, ללא ירידה במשקל, מתעייף לאחר ביצוע מעברים.** Walking difficulty, inability to lift a shopping basket and fatigue after transfers map to slowness, weakness and exhaustion, three criteria that define frailty.\n**C. בת 75, מסוגלת לאחוז ולהרים סל קניות, מתעייפת לאחר ניקיונות הבית, ירדה 1 ק\"ג בחודש האחרון.** Preserved lifting rules out weakness, and a 1-kg loss is far below the 4.5-kg yearly threshold, so only fatigue counts.\n**D. בן 90, נוהג ללכת למועדון כל יום, נזקק לעזרה בקניות, ללא ירידה במשקל.** Daily club outings show adequate activity, and needing help with shopping is disability, which is not a criterion.\n\nTrap: The 75-year-old woman who tires after housework and lost 1 kg tempts because fatigue and weight loss are both criteria, but 1 kg is far below 4.5 kg a year and her strength is preserved.\n\nKey note: The key accepts א, ב. An answer was added on appeal. The man’s walking difficulty, weakness and fatigue suggest three frailty features. The woman’s loss of 2 kg is below the annual weight threshold. Formal assessment still requires grip strength and walking speed.\n\nReference · Hazzard 8e, pp. 617, 619–621, Tables 42-2 and 42-3.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -211908,7 +211908,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בת 80, ירדה במשקל 2 ק\"ג בשנה האחרונה, הולכת במהירות איטית ומתלוננת על חולשה בניקיונות הבית.** Her weight loss, slow gait and weakness all belong to the characteristics that define the frailty phenotype."
+          "body": ". בת 80, ירדה במשקל 2 ק\"ג בשנה האחרונה, הולכת במהירות איטית ומתלוננת על חולשה בניקיונות הבית.** Her weight loss, slow gait and weakness match three of the five criteria that define the frailty phenotype."
         }
       ],
       [
@@ -269186,7 +269186,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Low ferritin supports depleted iron stores when inflammation is absent, but it cannot by itself explain a sudden postoperative fall in hemoglobin.** Consider surgical blood loss and hemodilution.\n\n**A. רמת פריטין נמוכה מ-30 ng/mL.** A serum ferritin below 30 µg/L indicates depleted body iron stores.\n**B. רמת ברזל מתחת ל – 50 μg/dL.** Serum iron below the normal 50–150 µg/dL supports iron deficiency, but it varies through the day.\n**C. MCV מתחת ל- 75 fL.** A low mean corpuscular volume can indicate longstanding iron deficiency, whereas recent blood loss may leave red cell size unchanged.\n**D. רמת TIBC מעל 64 μg/dL.** Total iron-binding capacity rises in iron deficiency, but the upper end of the stated normal range is 64 µmol/L, about 360 µg/dL.\n\nTrap: A low ferritin can reveal preexisting iron deficiency, but the sudden postoperative decline could reflect recent bleeding.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Low ferritin supports depleted iron stores, but none of these tests establishes why hemoglobin fell abruptly after surgery. The iron-binding capacity threshold also carries the wrong units.\n\nReference · Harrison 22e, ch. 66, p. 449.",
+    "explanation": "**Low ferritin supports depleted iron stores when inflammation is absent, but it cannot by itself explain a sudden postoperative fall in hemoglobin.** Consider surgical blood loss and hemodilution.\n\n**A. רמת פריטין נמוכה מ-30 ng/mL.** A serum ferritin below 30 µg/L indicates depleted body iron stores.\n**B. רמת ברזל מתחת ל – 50 μg/dL.** Serum iron below the normal 50 to 150 µg/dL reflects reduced iron availability for hemoglobin synthesis and supports iron deficiency.\n**C. MCV מתחת ל- 75 fL.** A low mean corpuscular volume reflects impaired hemoglobin synthesis, and microcytic anemia is the classic blood finding of iron deficiency.\n**D. רמת TIBC מעל 64 μg/dL.** Total iron-binding capacity reflects the availability of iron for hemoglobin synthesis and rises above normal in iron deficiency.\n\nTrap: A low ferritin can reveal preexisting iron deficiency, but the sudden postoperative decline could reflect recent bleeding.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Low ferritin supports depleted iron stores, but none of these tests establishes why hemoglobin fell abruptly after surgery. The iron-binding capacity threshold also carries the wrong units.\n\nReference · Harrison 22e, ch. 66, p. 449.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
@@ -269200,21 +269200,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". רמת ברזל מתחת ל – 50 μg/dL.** Serum iron below the normal 50–150 µg/dL supports iron deficiency, but it varies through the day."
+          "body": ". רמת ברזל מתחת ל – 50 μg/dL.** Serum iron below the normal 50 to 150 µg/dL reflects reduced iron availability for hemoglobin synthesis and supports iron deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". MCV מתחת ל- 75 fL.** A low mean corpuscular volume can indicate longstanding iron deficiency, whereas recent blood loss may leave red cell size unchanged."
+          "body": ". MCV מתחת ל- 75 fL.** A low mean corpuscular volume reflects impaired hemoglobin synthesis, and microcytic anemia is the classic blood finding of iron deficiency."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". רמת TIBC מעל 64 μg/dL.** Total iron-binding capacity rises in iron deficiency, but the upper end of the stated normal range is 64 µmol/L, about 360 µg/dL."
+          "body": ". רמת TIBC מעל 64 μg/dL.** Total iron-binding capacity reflects the availability of iron for hemoglobin synthesis and rises above normal in iron deficiency."
         }
       ]
     ],
@@ -281908,7 +281908,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**After an appeal all four choices were credited. The original answer was abdominal ultrasound, which the first round of tests for fever of unknown origin in older adults leaves out in favor of later computed tomography.** Echocardiography is the one test absent from both first-round lists, the general one and the geriatric one; it is ordered when a clue points to endocarditis. The shared first round consists of blood counts, chemistry, inflammatory markers, autoantibodies, protein electrophoresis, blood and urine cultures, a chest radiograph and a tuberculosis test.\n\n**A. US בטן.** Abdominal ultrasound is left out of the first round in older adults, in whom computed tomography of the chest, abdomen and pelvis is the next step if the first tests give no direction. The general adult workup does include it.\n**B. PEP.** Protein electrophoresis was credited after the appeal. In practice it is an inexpensive blood test that belongs with the first round, for older adults as well.\n**C. ANA.** Antinuclear antibodies were also credited after the appeal. In practice they are sent early, because noninfectious inflammatory disease is a common cause.\n**D. אקו.** Echocardiography is absent from the first round in both the general and the geriatric workup. A finding that raises the suspicion of endocarditis is the reason to request it.\n\nTrap: The common error is to order an echocardiogram for every prolonged fever; the first step is a careful history, a repeated examination and the basic tests, and the clues they give guide further imaging.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Protein electrophoresis and antinuclear antibodies belong in the initial workup. Abdominal ultrasound is included in the general adult approach but omitted from the geriatric panel. Echocardiography usually follows a specific clue.\n\nReference · Harrison 22e, Ch. 22, pp. 149–150, 152; Hazzard 8e, Ch. 104, p. 1676.",
+    "explanation": "**After an appeal all four choices were credited. The original answer was abdominal ultrasound, which the first round of tests for fever of unknown origin in older adults leaves out in favor of later computed tomography.** Echocardiography is the one test absent from both first-round lists, the general one and the geriatric one; it is ordered when a clue points to endocarditis. The shared first round consists of blood counts, chemistry, inflammatory markers, autoantibodies, protein electrophoresis, blood and urine cultures, a chest radiograph and a tuberculosis test.\n\n**A. US בטן.** Abdominal ultrasound is left out of the first round in older adults, in whom computed tomography of the chest, abdomen and pelvis is the next step if the first tests give no direction. The general adult workup does include it.\n**B. PEP.** Serum protein electrophoresis is part of the basic initial evaluation for fever of unknown origin in older adults. It also belongs among the obligatory investigations required before prolonged fever is classified as fever of unknown origin.\n**C. ANA.** Antinuclear antibodies belong among the obligatory initial investigations in both general adult and older-adult workups. Noninfectious inflammatory diseases account for up to one-third of Western fever of unknown origin cases, though systemic lupus erythematosus is uncommon in older adults.\n**D. אקו.** Echocardiography is absent from the first round in both the general and the geriatric workup. A finding that raises the suspicion of endocarditis is the reason to request it.\n\nTrap: The common error is to order an echocardiogram for every prolonged fever; the first step is a careful history, a repeated examination and the basic tests, and the clues they give guide further imaging.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Protein electrophoresis and antinuclear antibodies belong in the initial workup. Abdominal ultrasound is included in the general adult approach but omitted from the geriatric panel. Echocardiography usually follows a specific clue.\n\nReference · Harrison 22e, Ch. 22, pp. 149–150, 152; Hazzard 8e, Ch. 104, p. 1676.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
@@ -281922,14 +281922,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PEP.** Protein electrophoresis was credited after the appeal. In practice it is an inexpensive blood test that belongs with the first round, for older adults as well."
+          "body": ". PEP.** Serum protein electrophoresis is part of the basic initial evaluation for fever of unknown origin in older adults. It also belongs among the obligatory investigations required before prolonged fever is classified as fever of unknown origin."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ANA.** Antinuclear antibodies were also credited after the appeal. In practice they are sent early, because noninfectious inflammatory disease is a common cause."
+          "body": ". ANA.** Antinuclear antibodies belong among the obligatory initial investigations in both general adult and older-adult workups. Noninfectious inflammatory diseases account for up to one-third of Western fever of unknown origin cases, though systemic lupus erythematosus is uncommon in older adults."
         }
       ],
       [
