@@ -182,12 +182,14 @@ window.HazzardPracticeDirectory = (() => {
       topics:params.has('topics')?params.get('topics').split(',').filter(Boolean):
         legacyTopic&&legacyTopic!=='all'?[legacyTopic]:prior.topics||defaults.topics||[],
       sitting:params.get('examSitting')??params.get('year')??prior.sitting??prior.year??'',
-      term:params.get('term')??prior.term??''
+      term:params.get('term')??prior.term??'',
+      unansweredOnly:params.get('unanswered')==='1'
     };
   }
-  function selected(rows,{kind='all',term='',sitting='',topics=[]},chapterMembers,showPool){
+  function selected(rows,{kind='all',term='',sitting='',topics=[],unansweredOnly=false},chapterMembers,showPool,answers){
     let pool=matches(rows,kind,term);
     if(sitting)pool=pool.filter(q=>q.kind!=='past'||(/^\d{4}$/.test(sitting)?q.t.startsWith(sitting+'-'):q.t.replace(/-Basic$/,'-Subspec')===sitting));
+    pool=HazzardMCQ.pick('menu',{rows:pool,unansweredOnly,answers});
     showPool?.(pool);
     if(topics.includes(NO_TOPICS))return [];
     if(!topics.length)return pool;
@@ -317,11 +319,15 @@ window.HazzardPracticeDirectory = (() => {
     const form=element('div','question-filters');
     const topicList=topics.length?topicPicker(topics,state,onChange,members):null;
     const exam=sittings?element('label','directory-sitting','Exam sitting'):null;
-    form.append(sourceToggle(rows,state,()=>{
+    const sources=sourceToggle(rows,state,()=>{
       if(exam)exam.hidden=state.kind==='practice';
       topicList?.refresh();
       onChange();
-    }));
+    });
+    const row=element('div','question-filter-row');
+    row.setAttribute('role','group');row.setAttribute('aria-label','Question filters');
+    row.append(sources,HazzardMCQ.unansweredToggle(state,onChange));
+    form.append(row);
     if(topicList)form.append(topicList.picker);
     const select=element('select','directory-control');
     if(sittings){
@@ -369,12 +375,13 @@ window.HazzardPracticeDirectory = (() => {
     if(chapter!=='bank')state.topics=['ch:'+chapter];
     return state;
   }
-  function writeFilters(url,{kind,topics,sitting,term}){
+  function writeFilters(url,{kind,topics,sitting,term,unansweredOnly}){
     for(const key of ['kind','topics','examSitting','term','topic','year','source'])url.searchParams.delete(key);
     url.searchParams.set('kind',kind);
     url.searchParams.set('topics',topics.join(','));
     url.searchParams.set('examSitting',sitting);
     url.searchParams.set('term',term);
+    if(unansweredOnly)url.searchParams.set('unanswered','1');else url.searchParams.delete('unanswered');
     return url;
   }
   function mount(host, rows, {chapter, topics, members, answers, saved, canTime, signal}) {
@@ -385,6 +392,7 @@ window.HazzardPracticeDirectory = (() => {
     const visit=history.state?.hazzardDirectory||history.state?.hazzardSnapshot?.mcq?.directory;
     const prior=visit||HazzardScreenResume.get(routeKey)||{};
     const selection=restoreFilters(chapter,visit?new URLSearchParams():params,prior);
+    if(visit)selection.unansweredOnly=!!visit.unansweredOnly;
     let interacted=false;
     const page=element('div','mcq-page practice-directory'),results=element('div','directory-results');
     const status=element('p','directory-count');status.setAttribute('role','status');
@@ -402,9 +410,11 @@ window.HazzardPracticeDirectory = (() => {
     page.append(filters.form,status,results,tools);host.replaceChildren(page);
     function remember(){
       if(signal.aborted||!interacted)return;
-      const state={...selection,scroll:host.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
-      HazzardScreenResume.set(routeKey,state);
-      if(history.state?.hazzardTrail?.id===entry)HazzardScreenResume.keep({hazzardDirectory:state});
+      const place={scroll:host.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
+      // Only Back should restore a filtered position. It names a different row in a fresh, full list.
+      const {unansweredOnly,...defaults}=selection;
+      HazzardScreenResume.set(routeKey,unansweredOnly?defaults:{...defaults,...place});
+      if(history.state?.hazzardTrail?.id===entry)HazzardScreenResume.keep({hazzardDirectory:{...selection,...place}});
     }
     // A row opens its question in list order; Start questions starts the filter's practice set (HazzardMCQ.pick 'set').
     function questionURL(q){
@@ -423,39 +433,49 @@ window.HazzardPracticeDirectory = (() => {
       url.hash='';return url.href;
     }
     let drawTurn=0,searchTimer;
-    async function draw(){
+    async function draw(refreshPlace){
       const ticket=++drawTurn;
       start.hidden=time.hidden=true;
       status.hidden=false;status.textContent='Searching…';
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       if(ticket!==drawTurn||signal.aborted)return;
-      shown=selected(rows,selection,members,filters.showPool);
+      shown=selected(rows,selection,members,filters.showPool,answers);
       count();
-      if(shown.length){
-        time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
-        time.hidden=chapter!=='bank'||!shown.some(canTime);
+      if(!shown.length){
+        start.removeAttribute('href');time.removeAttribute('href');
+        results.replaceChildren();return;
       }
-      const limit=ticket===1&&Number.isInteger(prior.limit)?Math.max(PAGE,prior.limit):PAGE;
+      time.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
+      time.hidden=chapter!=='bank'||!shown.some(canTime);
+      const limit=refreshPlace?.limit||(ticket===1&&Number.isInteger(prior.limit)?Math.max(PAGE,prior.limit):PAGE);
       await list(results,shown,{limit,current:()=>ticket===drawTurn&&!signal.aborted,prepare:async batch=>{
         if(batch.some(q=>q.q==null)){addStems(batch,await startStems());await fullStems(batch);}
       },renderRow:q=>row(q,{href:questionURL(q),answer:HazzardChanged.priorAnswer(q,answers.get(q.id)),saved:saved.questions[q.id]?.saved})});
+      if(refreshPlace&&ticket===drawTurn&&!signal.aborted)host.scrollTop=refreshPlace.scroll;
     }
     // The count line, Start questions and the row marks read the answers the set is built from (HazzardMCQ.pick); the view
     // calls refresh whenever it re-reads them (an answer saved in another window, a return to the page).
     let shown=null;
     function count(){
-      const open=HazzardMCQ.unanswered(shown,answers),number=n=>n.toLocaleString('en-US');
-      if(shown.length){
-        start.href=setURL(!open.length);
-        start.textContent=open.length?'Start questions':'All answered · Redo these';
-        start.hidden=false;
+      if(!shown.length){
+        status.textContent=!rows.length?'No questions available.':selection.unansweredOnly?
+          'No unanswered questions match these filters.':'No questions match these filters.';
+        return;
       }
-      status.textContent=!shown.length?rows.length?'No questions match these filters.':'No questions available.':
-        number(shown.length)+(shown.length===1?' question · ':' questions · ')+(open.length?number(open.length)+' not answered yet':'all answered');
+      const open=selection.unansweredOnly?shown:HazzardMCQ.unanswered(shown,answers),number=n=>n.toLocaleString('en-US');
+      start.href=setURL(!open.length);
+      start.textContent=open.length?'Start questions':'All answered · Redo these';
+      start.hidden=false;
+      const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
+      status.textContent=selection.unansweredOnly?countLabel:countLabel+' · '+(open.length?number(open.length)+' not answered yet':'all answered');
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;
+      if(selection.unansweredOnly){
+        draw({limit:Math.max(PAGE,results.querySelector('.directory-list')?.childElementCount||0),scroll:host.scrollTop});
+        return;
+      }
       count();
       const byId=new Map(shown.map(q=>[q.id,q]));
       for(const link of results.querySelectorAll('.directory-question[data-question-id]')){

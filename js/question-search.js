@@ -11,13 +11,19 @@ window.HazzardQuestionSearch = (() => {
     const input=screen.querySelector('input[type=search]'),scope=screen.querySelector('select'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
     for(const [id,label] of [['current','Current results'],['all','All questions'],['past','All past exams'],['practice','All practice questions']])scope.add(new Option(label,id));
     screen.querySelector('.question-search-help').textContent=allowAll?'Searches stems, options and explanations.':'Current paper only · stems and options. No explanations or answer keys.';
+    const filters={unansweredOnly:false};
+    const toggle=HazzardMCQ.unansweredToggle(filters,()=>{
+      restoring=false;groups={};results.scrollTop=0;remember();render();
+    });
+    toggle.hidden=true;
+    screen.querySelector('.question-search-heading').append(toggle);
     const indexed=new Map();
     let serial=0,restoring=false,timer,groups={};
-    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)HazzardScreenResume.keep({hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:results.scrollTop,groups}});}
-    async function render(scroll=0){
+    function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)HazzardScreenResume.keep({hazzardQuestionSearch:{query:input.value,scope:scope.value,unansweredOnly:filters.unansweredOnly,scroll:results.scrollTop,outer:screen.scrollTop,groups}});}
+    async function render(scroll=0,outer=0){
       clearTimeout(timer);
       const turn=++serial,query=HazzardSearchTerms.compile(input.value);let matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
-      scope.hidden=!allowAll||!query.text;
+      scope.hidden=!allowAll||!query.text;toggle.hidden=!query.text;
       if(!query.text)return;
       try{
         let sliceStart=performance.now();
@@ -38,14 +44,15 @@ window.HazzardQuestionSearch = (() => {
           const literal=ranked.some(row=>row.rank<3);
           matches=ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
         }
-        status.textContent=matches.length+' matching questions';
+        matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
+        status.textContent=matches.length+(matches.length===1?' matching question':' matching questions');
         await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
             openQuestion(q.id,()=>{const next={...history.state,hazzardQuestionSearch:null};HazzardRouter.commitUI(location.href,next,false);hide();},input.value.trim());
           }
         })});
-        requestAnimationFrame(()=>{if(turn===serial)results.scrollTop=scroll;});
+        requestAnimationFrame(()=>{if(turn===serial){results.scrollTop=scroll;screen.scrollTop=outer;}});
       }catch(error){if(turn===serial)status.textContent=error.message||'Question search unavailable. Try again.';}
     }
     function hide(){clearTimeout(timer);serial++;if(screen.hidden)return;const restore=screen.contains(document.activeElement);screen.hidden=true;host.hidden=false;if(restore)requestAnimationFrame(()=>{const t=document.getElementById('findToggle');if(t&&!t.closest('[hidden],[inert]'))t.focus({preventScroll:true});});}
@@ -53,16 +60,22 @@ window.HazzardQuestionSearch = (() => {
       const state=history.state?.hazzardQuestionSearch;
       if(!state){serial++;if(!screen.hidden)hide();return;}
       restoring=true;input.value=state.query||'';scope.value=state.scope||(state.all?state.kind||'all':'current');
+      filters.unansweredOnly=!!state.unansweredOnly;
+      toggle.setAttribute('aria-pressed',String(filters.unansweredOnly));
       groups=structuredClone(state.groups||{});
-      host.hidden=true;screen.hidden=false;const pending=render(state.scroll||0),turn=serial;pending.finally(()=>{if(turn===serial)restoring=false;});
+      host.hidden=true;screen.hidden=false;const pending=render(state.scroll||0,state.outer||0),turn=serial;pending.finally(()=>{if(turn===serial)restoring=false;});
     }
     function close(){if(history.state?.hazzardQuestionSearch)history.back();else hide();}
-    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;groups={};results.replaceChildren();scope.hidden=!allowAll||!input.value.trim();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});
+    input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;groups={};results.replaceChildren();scope.hidden=!allowAll||!input.value.trim();toggle.hidden=!input.value.trim();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});
     scope.addEventListener('change',()=>{restoring=false;groups={};results.scrollTop=0;remember();render();});
-    results.addEventListener('scroll',remember,{passive:true});
+    for(const area of [screen,results])area.addEventListener('scroll',remember,{passive:true});
     screen.addEventListener('keydown',event=>{if(event.key==='Escape'){event.preventDefault();close();}});
+    function refresh(event){
+      if(!screen.hidden&&filters.unansweredOnly&&(!event.key||event.key===HazzardMCQ.KEY))render(results.scrollTop,screen.scrollTop);
+    }
+    addEventListener('storage',refresh);
     addEventListener('popstate',restore);addEventListener('pageshow',restore);
-    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};HazzardRouter.commitUI(location.href,next,false);restore();input.focus({preventScroll:true});}};
+    return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('storage',refresh);removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};HazzardRouter.commitUI(location.href,next,false);restore();input.focus({preventScroll:true});}};
   }
   function land(host,query){
     const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);
