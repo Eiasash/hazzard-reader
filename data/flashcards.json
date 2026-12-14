@@ -12515,7 +12515,7 @@
     "id": "ch63-study-recall-15",
     "chapter": "63",
     "front": "How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?",
-    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; Hazzard states injury severity does not directly correlate with developing PCS (the May 2024 exam key also accepted severity correlation). (pp. 994–995)",
+    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; injury severity does not directly correlate with developing PCS. (pp. 994–995)",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-15"
@@ -23071,7 +23071,7 @@
     "id": "ch62-study-recall-3",
     "chapter": "62",
     "front": "What are the five ischemic stroke etiologic subtypes and their approximate shares?",
-    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); cardioembolic reaches 40% in oldest old, guiding prevention. (p. 954)",
+    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. (p. 954, p. 961)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-3"
@@ -23110,7 +23110,7 @@
     "id": "ch62-study-recall-6",
     "chapter": "62",
     "front": "What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?",
-    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (p. 966)",
+    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (p. 966; maximum dose: Harrison 22e, p. 3441)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-6"
@@ -23123,7 +23123,7 @@
     "id": "ch62-study-recall-7",
     "chapter": "62",
     "front": "How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?",
-    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970)",
+    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970; stopping the infusion: Harrison 22e, p. 3441)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-7"
@@ -23149,7 +23149,7 @@
     "id": "ch62-study-recall-9",
     "chapter": "62",
     "front": "How long should dual antiplatelet therapy (aspirin plus clopidogrel) continue after minor ischemic stroke or high-risk TIA?",
-    "back": "21 days (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%) without 90-day major hemorrhage excess (0.9% vs 0.4%). (p. 971)",
+    "back": "21 days (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%, CHANCE) without significantly more bleeding; POINT (3 months of dual therapy) had more major hemorrhage (0.9% vs 0.4%). (p. 971)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-9"
@@ -23162,7 +23162,7 @@
     "id": "ch62-study-recall-10",
     "chapter": "62",
     "front": "What degree of symptomatic carotid stenosis warrants early carotid endarterectomy, and within what ideal timeframe?",
-    "back": "70%–99% or 50%–69% stenosis within 2 weeks of small stroke/TIA (high vs 1.5%/yr ARR); withhold if <5-year life expectancy, defer severe strokes (reperfusion injury). (p. 972)",
+    "back": "70%–99% stenosis (high benefit), or selected 50%–69% stenosis (small benefit: 1.5%/yr absolute risk reduction), up to 2 weeks after a small stroke or TIA; for 50%–69%, withhold if life expectancy is under 5 years; defer after extensive strokes (reperfusion injury). (p. 972)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-10"
