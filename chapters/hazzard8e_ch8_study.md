@@ -38,7 +38,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 **How to read the simple tests of hearing loss**
 
 - **What it is for:** office screens for hearing loss in older adults, compared by how long they take and by likelihood ratios for mild (25–30 dB or more) and moderate (over 40 dB) loss.
-- **Reading the ratios:** a positive likelihood ratio above about 3 makes loss clearly more likely when the test fails; a negative ratio near 0 nearly excludes loss when the test is passed.
+- **Reading the ratios:** a higher positive likelihood ratio makes hearing loss more likely when the test fails; a lower negative ratio makes loss less likely when the test is passed.
 - **The tests:** AudioScope (1–2 min; 60 dB pretone, then 500, 1000, 2000 and 4000 Hz at 40 dB): positive 3.1–5.8, negative 0.05 for loss over 40 dB; single question "Do you think you have a hearing loss?" (under 1 min): positive 2.5–3.0, negative 0.26–0.40; whisper test (1 min; 3–6 words whispered 15–61 cm from the ear, fail if fewer than half repeated): positive 5.1, negative 0.03; Hearing Handicap Inventory for the Elderly (2 min): positive 3.1–3.5, negative 0.43–0.52.
 - **Exam trap:** the whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
 - **Memory hook:** "**Whisper wipes it out**": a passed whisper test all but excludes hearing loss.

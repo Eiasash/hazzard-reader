@@ -340,7 +340,7 @@ Acute interstitial nephritis (AIN) causes tubulointerstitial inflammation, tubul
 
 Older adults usually present nonspecifically with nausea, vomiting, malaise, or an isolated creatinine rise. Allergic features such as fever, rash, peripheral eosinophilia, or rare **bronchospasm** can also appear. Hematuria is uncommon and proteinuria is typically mild, except NSAID-induced AIN can cause nephrotic syndrome.
 
-Urine sediment shows white cells, red cells, and white-cell casts. Glucosuria, fractional excretion of sodium (FENa) above 1%, and RTA also occur, whereas eosinophiluria lacks accuracy. **Stopping the offending drug** is the single most important intervention, including reviewing unneeded long-term PPIs. Pursue biopsy when histology alters care, and consider corticosteroids within 14 days using the lowest effective dose.
+Urine sediment shows white cells, red cells, and white-cell casts. Glucosuria, fractional excretion of sodium (FENa) above 1%, and RTA also occur, whereas eosinophiluria lacks accuracy. **Stopping the offending drug** is the single most important intervention, including reviewing unneeded long-term PPIs. Pursue biopsy when histology alters care, and consider corticosteroids within 14 days after first symptoms using the lowest effective dose.
 
 ### Renovascular disease clues and diagnosis
 
@@ -439,7 +439,7 @@ High **cardiovascular mortality** partly explains why far more patients have CKD
 
 Rising parathyroid hormone (PTH) begins as early as GFR 40 mL/min. Disturbed ionized calcium and 1,25-dihydroxyvitamin D<sub>3</sub> drive secondary hyperparathyroidism and vascular calcification. Older and younger dialysis patients show **no difference** in hyperphosphatemia severity, renal osteodystrophy severity, or 1,25-dihydroxyvitamin D<sub>3</sub> correlation with age.
 
-However, older female dialysis patients have lower bone mineral content and bone width. Older patients suffer more **bone pain, pathologic fracture, and vascular or metastatic calcification**. Treat secondary hyperparathyroidism with low-phosphate diets and phosphate binders, adding calcimimetics or parathyroidectomy if refractory. Avoid bisphosphonates like alendronate below eGFR or creatinine clearance of 30 to 35 mL/min, even after falls.
+However, older female dialysis patients have lower bone mineral content and bone width. Older patients suffer more **bone pain, pathologic fracture, and vascular or metastatic calcification**. Treat secondary hyperparathyroidism with low-phosphate diets and phosphate binders, adding calcimimetics or parathyroidectomy if refractory. Avoid alendronate below an eGFR of 35 mL/min, even after falls.
 
 When a dialysis patient develops acute or chronic crystal arthritis, ask specifically about **vitamin C (ascorbic acid)** supplements. Ascorbic acid metabolizes to oxalate, which uremia and dialysis clear poorly. This triggers synovial calcium oxalate crystal deposition, whereas sevelamer and lanthanum do not supply oxalate.
 
@@ -514,7 +514,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 | Immunoglobulin A (IgA) nephropathy | ~30%–40% ESKD in 20 y; ESKD incidence almost 2× higher >50 y | [p. 1283](?chapter=83#p1283) |
 | Postinfectious glomerulonephritis | 10–14 days post-infection; >70% low complement; ~50% dialysis; ~20% complete recovery, ~50% persistent, ~30% ESKD | [p. 1283](?chapter=83#p1283) |
 | Nephrotic & diabetic kidney | Proteinuria >3 g/day; sodium <2 g/day; diabetic ~30% (eGFR <45 mL/min/1.73 m² often faster, BP <130/80 mm Hg, biopsy <5 y onset) | [p. 1285](?chapter=83#p1285), [p. 1286](?chapter=83#p1286) |
-| Acute interstitial nephritis | 80% of older patients partial/complete recovery in 6 mo (studies); fractional excretion of sodium (FENa) >1% may occur; steroids started ≤14 days | [p. 1287](?chapter=83#p1287) |
+| Acute interstitial nephritis | 80% of older patients achieve partial or complete recovery within 6 mo (studies). Fractional excretion of sodium (FENa) >1% may occur. Steroids improve outcomes if started ≤14 days after first symptoms | [[p. 1287](?chapter=83#p1287)] |
 | Renovascular clues & duplex | 2%–3% hypertension (up to 40% refractory); ~90% atherosclerosis; onset >50 y; pulmonary edema 23% (some series); proteinuria <1 g/day; duplex low-to-mid 90% | [p. 1287](?chapter=83#p1287), [p. 1288](?chapter=83#p1288) |
 | Renovascular repair & CORAL | Renin ratio ≥1.5; up to 50% progress (up to 5%/y); CORAL (Cardiovascular Outcomes in Renal Atherosclerotic Lesions) trial: no stent benefit; bilateral surgery helps 75%–89% (unless creatinine >4 mg/dL [354 µmol/L]); occlusion >9 cm (nearly half >20% drop if creatinine <3 mg/dL [265 µmol/L]) | [p. 1289](?chapter=83#p1289) |
 | Dialysis start, hemodialysis & trial | Early (glomerular filtration rate [GFR] 10–15 vs 7 mL/min/1.73 m²) no benefit; hemodialysis 3×/wk (~4 h), fistula ~3 mo; trial 4–6 wk (uremia clears 3–4 wk) | [p. 1291](?chapter=83#p1291), [p. 1292](?chapter=83#p1292), [p. 1293](?chapter=83#p1293) |
@@ -575,13 +575,13 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-2"><summary>What are the main triggers for nephrology referral in CKD, and at what eGFR should dialysis preferences be discussed?</summary>
 
-<strong>Refer for GFR <30</strong>, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. (<a href="?chapter=83#p1278">p. 1278</a>)
+<strong>Refer for GFR <30</strong>, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. [pp. <a href="?chapter=83#p1278">1278</a>, <a href="?chapter=83#p1280">1280</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="83s:recall-3"><summary>What are Hazzard's vs current KDIGO 2024 blood pressure targets in CKD, and why should an ACE inhibitor and an ARB not be combined?</summary>
 
-<strong>Hazzard targets 120–130/<90 mm Hg</strong> (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. (<a href="?chapter=83#p1279">p. 1279</a>)
+<strong>Hazzard targets 120–130/<90 mm Hg</strong> (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. [pp. <a href="?chapter=83#p1279">1279</a>, <a href="?chapter=83#p1286">1286</a>]
 
 </details>
 
@@ -613,7 +613,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-7"><summary>Which drugs most commonly cause AKI in older adults, how do NSAIDs affect risk after age 65, and what are the indications for urgent dialysis in AKI?</summary>
 
-<strong>NSAIDs, diuretics, ACEi, ARBs, antibiotics</strong>; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. (<a href="?chapter=83#p1280">p. 1280</a>)
+<strong>NSAIDs, diuretics, ACEi, ARBs, antibiotics</strong>; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. [pp. <a href="?chapter=83#p1282">1282</a>, <a href="?chapter=83#p1283">1283</a>, <a href="?chapter=83#p1280">1280</a>]
 
 </details>
 
@@ -633,7 +633,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-10"><summary>What proportion of older patients with acute interstitial nephritis recover partially or completely within 6 months, and what is the single most important management step?</summary>
 
-<strong>~80% recover partially/completely within 6 months</strong>; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury; consider steroids within 14 days. (<a href="?chapter=83#p1287">p. 1287</a>)
+<strong>~80% recover partially/completely within 6 months</strong>; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury. Consider steroids within 14 days after first symptoms. [<a href="?chapter=83#p1287">p. 1287</a>]
 
 </details>
 
@@ -645,7 +645,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-12"><summary>How can uremia present atypically in older adults, what did early vs late dialysis start trials show, and how long is a time-limited dialysis trial?</summary>
 
-<strong>Behavior/cognitive decline, failure to thrive, worsening HF</strong>; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. (<a href="?chapter=83#p1291">p. 1291</a>)
+<strong>Behavior/cognitive decline, failure to thrive, worsening HF</strong>; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. [pp. <a href="?chapter=83#p1291">1291</a>, <a href="?chapter=83#p1293">1293</a>]
 
 </details>
 
@@ -665,7 +665,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 
 <details class="study-self-check" data-check-key="83s:recall-14"><summary>How does bone disease differ between older and younger dialysis patients, and how should nutrition be monitored on dialysis?</summary>
 
-<strong>Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification</strong>; track weight, diet interviews, albumin (insufficient alone) with a dietitian. (<a href="?chapter=83#p1291">p. 1291</a>)
+<strong>Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification</strong>; track weight, diet interviews, albumin (insufficient alone) with a dietitian. [pp. <a href="?chapter=83#p1295">1295</a>, <a href="?chapter=83#p1291">1291</a>]
 
 </details>
 
@@ -718,11 +718,11 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
   - **GLP-1 receptor agonists:** Lower albuminuria, stabilize eGFR, reduce blood pressure and weight (preventing adaptive FSGS), and cut cardiovascular risk; the **2024 FLOW trial** showed **semaglutide** significantly reduced CKD progression in diabetes with CKD (echoing post hoc renal benefits in LEADER, AWARD-7, REWIND, and AMPLITUDE-O).
   - **Risk of stopping therapy:** A 2024 cohort study (mostly adults aged **≥70** with stage 3a CKD) found that stopping SGLT2 inhibitors or GLP-1 RAs for **≥180 days** was associated with higher mortality, heart-failure hospitalization, and cardiovascular events—continue unless a compelling reason requires stopping.
 - **Metabolic acidosis, chronic hyperkalemia, and pre-dialysis CKD-MBD:**
-  - **Metabolic acidosis:** Alkali therapy (bicarbonate or citrate) slows CKD progression; **KDIGO 2024** suggests considering alkali therapy targeting serum bicarbonate **18 mmol/L** (balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
+  - **Metabolic acidosis:** Alkali therapy (bicarbonate or citrate) slows CKD progression; **KDIGO** suggests considering treatment to prevent acidosis such as serum bicarbonate **<18 mmol/L** without exceeding the upper limit of normal (Ham's words this as a target; balance sodium bicarbonate's sodium load against BP, volume, prognosis, and pill burden).
   - **Chronic hyperkalemia:** Avoid chronic **sodium polystyrene sulfonate (SPS / Kayexalate)** due to **intestinal necrosis** risk. Prefer **patiromer** or **sodium zirconium cyclosilicate** (which allow continuing RAAS blockers and MRAs), alongside SGLT2 inhibitors and loop diuretics. **Low-potassium diets** are **not universally recommended**—reserve for frequent or severe hyperkalemia because potassium-rich foods may slow CKD and cardiovascular progression.
   - **CKD-MBD cutoffs:** Monitor calcium, phosphate, PTH, and vitamin D regularly below **eGFR 60 mL/min/1.73 m²**. Add phosphate binders only if serum phosphate stays persistently **>5.5 mg/dL** despite diet (calcium-based binders raise vascular/coronary calcification scores vs sevelamer without proven mortality benefit; weigh pill burden in older nondialysis patients). Reserve calcitriol/vitamin D analogs for persistent/progressive **PTH >2.3–3× upper limit of normal** (never after a single elevated PTH; hypercalcemia risk). **Avoid cinacalcet** in nondialysis CKD due to hypocalcemia and side effects.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 555–562</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 555–562; KDIGO 2024 CKD guideline, Practice Points 3.10.1–3.10.2</p>
 
 ### Glomerular and diabetic disease
 

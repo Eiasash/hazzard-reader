@@ -17,7 +17,7 @@ Shock results most commonly from impaired oxygen delivery in circulatory failure
   1. **Compensated shock (preshock):** Host compensation (↑HR/CO in early sepsis; ↑SVR/HR in early hemorrhage) maintains BP without overt organ failure; labs may already reveal mild lactate, creatinine, or troponin elevation.
   2. **Decompensated shock (true shock):** Compensatory mechanisms are overwhelmed, producing overt organ dysfunction (e.g., encephalopathy, oliguria, hypotension); **still reversible** with prompt restoration of oxygen delivery.
   3. **Irreversible shock:** Permanent organ injury progressing to multisystem organ dysfunction and death.
-- **Epidemiology and mortality across settings (p. 2311):** In an emergency department cohort (Denmark, n = 1553), etiologies were hypovolemic **30.8%**, septic **27.2%**, nonseptic distributive **23.4%**, cardiogenic **14%**, and obstructive **0.9%**. In general ICUs, **septic shock predominates (62%)**, followed by hypovolemic (**16%**), cardiogenic (**15%**), and obstructive (**2%**); in cardiac ICUs, cardiogenic shock accounts for **66%**. **Septic shock (56.2%)** and **cardiogenic shock (52.3%)** carry the highest 90-day mortality, whereas hypovolemic shock has a lower mortality rate.
+- **Epidemiology and mortality across settings (p. 2311):** In an emergency department cohort (Denmark, n = 1553), etiologies were hypovolemic **30.8%**, septic **27.2%**, nonseptic distributive **23.4%**, cardiogenic **14%**, and obstructive **0.9%**. In general ICUs, **septic shock predominates (62%)**, followed by hypovolemic (**16%**), cardiogenic (**15%**), and obstructive (**2%**); in cardiac ICUs, cardiogenic shock accounts for **66%**. In the Danish ED cohort, **septic shock (56.2%)** and **cardiogenic shock (52.3%)** carried the highest 90-day mortality, whereas hypovolemic shock had a lower mortality rate.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 314, pp. 2309–2311, 2313.</p>
 
@@ -101,7 +101,7 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
 | Cellular energy consumed by ATP-dependent ion pumps (Na⁺/K⁺ ATPase) | 20–80% of cellular energy | p. 2310 |
 | Arterial oxygen content (CaO₂) formula | (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003) mL/dL | p. 2310 |
 | Anaphylactic vascular extravasation | Up to 35% of circulating blood volume within 10 min | p. 2311 |
-| ICU vs. ED leading shock etiologies & 90-day mortality | General ICU: 62% septic; Cardiac ICU: 66% cardiogenic; 90-day mortality 56.2% septic, 52.3% cardiogenic | p. 2311 |
+| ICU vs. ED leading shock etiologies & 90-day mortality | Danish ED cohort 90-day mortality: septic 56.2%, cardiogenic 52.3%. Danish ED leading cause: hypovolemic 30.8%. General ICU: 62% septic. Cardiac ICU: 66% cardiogenic | [p. 2311] |
 | Typical hypotension, oliguria, and low-JVP thresholds | SBP <90 mmHg or MAP <65 mmHg; oliguria <0.5 mL/kg/h; hypovolemic JVP <8 cm | p. 2312 · 2025 |
 | Shock Index (HR / SBP) normal vs. critical bleeding cutoff | Normal 0.5–0.7; elevated >0.9 | p. 2313 |
 | qSOFA criteria & high-risk threshold | SBP <100 mmHg, RR >22/min, GCS <15 (≥2 points = high risk) | p. 2313 |

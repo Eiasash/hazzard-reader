@@ -443,7 +443,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 <details class="study-self-check" data-check-key="89s:recall-3"><summary>Which features may preclude breast-conserving surgery?</summary>
 
-<strong>≥2 multiquadrant tumors, >5 cm tumor-to-breast ratio, diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision</strong> risk local failure. (<a href="?chapter=89#p1400">p. 1400</a>)
+<strong>≥2 multiquadrant tumors, large tumor-to-breast ratio (mass >5 cm), diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision</strong> risk local failure. [<a href="?chapter=89#p1400">p. 1400</a>]
 
 </details>
 

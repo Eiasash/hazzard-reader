@@ -295,9 +295,9 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | 666 mg three times daily | Acamprosate; 333 mg if creatinine clearance 30–50 mL/min, avoid below 30 | — |
 | 250 mg/day (≥12 h abstinent) | Disulfiram (avoid in liver or heart disease and generally in older adults) | — |
 | 16–24 mg/day | Buprenorphine–naloxone (4:1) maintenance; start 4/1 mg, total 8/2 mg on day 1 | — |
-| 1 mg twice daily, 12 wk | Varenicline after 0.5 mg on days 1–7; start 1 week before the quit date | — |
+| 1 mg twice daily from day 8 (12 wk total) | Varenicline after 0.5 mg once daily on days 1–3 and 0.5 mg twice daily on days 4–7. Start 1 week before the quit date | — |
 
-<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; US varenicline product label (FDA); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Israeli context
@@ -318,7 +318,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 <details class="study-self-check" data-check-key="23s:2"><summary>Why do DSM-5 SUD criteria often underestimate substance problems in older adults?</summary>
 
-<strong>Lowered tolerance, masked role impairment, and subtle withdrawal</strong> obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. (<a href="?chapter=23#p318">p. 318</a>)
+<strong>Lowered tolerance, masked role impairment, and subtle withdrawal</strong> obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. [pp. <a href="?chapter=23#p318">318</a>, <a href="?chapter=23#p322">322</a>]
 
 </details>
 
@@ -413,7 +413,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Heavy weekly drinking** | Prior older-adult limit **≤7 drinks/week**; current guidance advises less alcohol overall without fixed targets | Defines heavy weekly drinking as **≥8 drinks/week** for women and **≥15 drinks/week** for men (adult thresholds; test questions still cite ≤7/week and ≤3/day for older adults) |
+| **Heavy weekly drinking** | Prior older-adult limit **≤3 drinks/day** and **≤7 drinks/week** [[p. 317](?chapter=23#p317)]. Replaced in Hazzard by **≤2 drinks/day** (men) or **≤1/day** (women) on drinking days [[p. 317](?chapter=23#p317)]. Current Dietary Guidelines advise less alcohol overall without fixed limits. | Defines heavy weekly drinking as **≥8 drinks/week** for women and **≥15 drinks/week** for men (adult thresholds). Test questions still cite ≤7/week and ≤3/day for older adults |
 | **Benzodiazepine use prevalence** | Estimated **13%** among older adults (up to one-third long term) | Approximately **9%** of adults aged **65–80** use benzodiazepines (higher than in younger adults) |
 
 - **Alcohol and binge drinking:** **10%–15%** of adults over age 65 report problematic drinking behaviors, and in survey data **12.8%** of older adults reported binge drinking (≥4 drinks on one occasion for women or ≥5 for men on ≥1 day) in the past 30 days.
@@ -421,7 +421,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 <figure><img src="hams8e_ch35_figure-35-1_192746c9.webp" alt="Figure 35.1"><figcaption>Continuum of substance use, misuse, and substance use disorder (Ham's 8e, Fig. 35.1, p. 372)</figcaption></figure>
 
-<p class="section-sources">Sources: Ham's 8e, pp. 371–372, 374, 376–377</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 371–372, 374, 376–377; <a href="?chapter=23#p317">Hazzard p. 317</a>; USDA/HHS Dietary Guidelines for Americans 2025–2030</p>
 
 ### Risk factors, age-related vulnerability, and clinical presentation
 

@@ -294,7 +294,7 @@ Table 43-3 (p. 638): what the four exercise programs that prevent falls consist 
 | Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls in subgroup regularly active outdoors; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
 | Psychoactive medications | Benzodiazepines, antidepressants, antipsychotics: 2–3× falls, 2× hip fracture | [p. 634](?chapter=43#p634) · 2025, 2024, 2020 |
 | Occupational therapy (OT) home safety | Intensive OT home visits: 21% fewer falls overall, 39% fewer in high-risk groups | [p. 640](?chapter=43#p640) · 2024, 2022 |
-| Alternate Step Test | 8 rapid steps onto 18-cm step: >10 s impaired (69% sensitivity, 56% specificity) | [p. 637](?chapter=43#p637) · 2024 |
+| Alternate Step Test | 18-cm step. 8 rapid alternating steps >10 s impaired. At ≥10 s, sensitivity 0.69 and specificity 0.56 for multiple fallers (Tiedemann). | [<a href="?chapter=43#p637">p. 637</a>] · 2024 |
 | Multiple medications (≥4 drugs) | Strong cohort evidence (★★★) for falls | [p. 635](?chapter=43#p635) · 2024 |
 | Community exercise | 23% fewer falls across 64 randomized controlled trials (RCTs); greater effect with high balance challenge and ≥3 hours/week (works at ≥75 years) | [p. 638](?chapter=43#p638) · 2023 |
 | Community fall incidence | 32%–40% at age ≥65 years (no stated time frame); 40%–50% beyond age 75 | [p. 633](?chapter=43#p633) |
@@ -305,7 +305,7 @@ Table 43-3 (p. 638): what the four exercise programs that prevent falls consist 
 | Extrinsic & away-from-home risk | Extrinsic factors: estimated 35%–45% of injurious falls; ~25%–50% of falls occur away from home | [p. 636](?chapter=43#p636) |
 | Stair falls | 2× increase in injury risk | [p. 637](?chapter=43#p637) |
 | Community annual screen | Ask all older adults about falls in past 12 months plus balance and mobility status | [p. 637](?chapter=43#p637) |
-| Sit to Stand Test | 5 rapid chair rises: >12 s impaired (66% sensitivity, 55% specificity) | [p. 637](?chapter=43#p637) |
+| Sit to Stand Test | 5 rapid chair rises. >12 s impaired. At ≥12 s, sensitivity 0.66 and specificity 0.55 for multiple fallers (Tiedemann). | [<a href="?chapter=43#p637">p. 637</a>] |
 | Short Physical Performance Battery (SPPB) | Standing balance, chair rise, gait: 0–4 points each (total 12; omitted from validation study) | [p. 637](?chapter=43#p637) |
 | Hospital inpatient assessment | National Institute for Health and Care Excellence (NICE) assesses all inpatients ≥65 years, or 50–64 with risk factors (e.g. recent stroke) | [p. 637](?chapter=43#p637) |
 | Care Home Falls Risk Screen (CaHFRiS) | Mini-Mental State Examination (MMSE) <17 plus impulsivity, poor balance, walking frame, prior-year fall, or antidepressant/hypnotic/anxiolytic: 6-month risk 0% (0 items) to 100% (≥6 items) | [p. 637](?chapter=43#p637) |
@@ -316,7 +316,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 
 ![Table 43-1: Risk factors for falls (p. 635)](hazzard8e_ch43_table43-1_p635.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>; Tiedemann et al. Age Ageing 2008.</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>; Tiedemann et al., Age Ageing, 2008 (sensitivity/specificity for ≥2 falls in 12 months at ≥10 s and ≥12 s).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context

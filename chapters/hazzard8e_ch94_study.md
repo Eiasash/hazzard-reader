@@ -256,7 +256,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 > **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Clinicians may choose <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or preexisting CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI) — Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025.
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025</p>
 
 ## Book quirks
 
@@ -272,7 +272,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 | Ferritin <100 ng/mL with transferrin saturation (TSAT) <40%, or 100–<300 with TSAT <25% | Kidney Disease: Improving Global Outcomes (KDIGO) 2026: start iron in nondialysis chronic kidney disease (CKD) | 2022 |
 | Hemoglobin (Hb) <13 g/dL (men); <12 g/dL (women) | World Health Organization (WHO) anemia cutoff, unchanged by healthy aging | — |
 | Ferritin <30 ng/mL | Iron deficiency (Israeli Medical Association, IMA, 2025); <100 with TSAT <20% in inflammation; in men and postmenopausal women, endoscopy up front to find the cause (Harrison 22e) | 2020 |
-| 30–80 mg/day | Elemental oral iron (IMA); hepcidin stays up for 24 h, so salts every other day | — |
+| 30–80 mg/day | Elemental oral iron (IMA). Hepcidin stays raised for up to 24 h, so give iron salts every other day [<a href="?chapter=94#p1480">p. 1480</a>] | — |
 | Hb <7 g/dL; <8 g/dL | Transfusion threshold in Hazzard (Association for the Advancement of Blood & Biotherapies, AABB): general; end-organ ischemia | — |
 | 34%–44% | Older-adult anemia classified as unexplained anemia of the elderly (UAE) | — |
 | Variant allele fraction (VAF) ≥2% | Clonal hematopoiesis of indeterminate potential (CHIP), WHO 2022 (≥4% X-linked genes in males); 10-fold relative risk of myeloid malignancy | — |
@@ -308,7 +308,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-1"><summary>What are the three hallmarks of the aged hematopoietic system and their respective clinical manifestations?</summary>
 
-<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). (<a href="?chapter=94#p1473">p. 1473</a>)
+<strong>HSC decline, CHIP, and myeloid skewing</strong> impair stress hematopoiesis (4 divisions), raise myeloid malignancy 10-fold, and cause immunodeficiency (~25% lymphopenia, raising mortality). [<a href="?chapter=94#p1473">pp. 1473–1476</a>]
 
 </details>
 
@@ -344,7 +344,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 <details class="study-self-check" data-check-key="94s:recall-7"><summary>How do Hazzard's transfusion thresholds compare with AABB 2023/2025 guidelines and adapted chronic hemolysis?</summary>
 
-<strong>Thresholds are <7 g/dL generally</strong> (<7.5 cardiac surgery, <8 ischemia/orthopedic/CVD, <10 acute MI); do not raise stable chronic hemolytic baselines (6–7 g/dL) needlessly. (<a href="?chapter=94#p1480">p. 1480</a>)
+<strong>Hazzard uses <7 g/dL generally and <8 g/dL for end-organ ischemia</strong> [<a href="?chapter=94#p1480">p. 1480</a>]. Per AABB guidelines (Carson et al., JAMA), clinicians may choose 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or preexisting CVD. In acute MI, AABB (Pagano et al., Ann Intern Med) conditionally suggests <10 g/dL. Do not transfuse an asymptomatic chronic hemolytic baseline of 6 g/dL up to 7 g/dL [<a href="?chapter=94#p1480">p. 1480</a>].
 
 </details>
 
@@ -494,11 +494,11 @@ Avoid intravenous iron <strong>during active infection</strong>, as exogenous ir
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **CKD iron-repletion thresholds** | Nondialysis CKD: ferritin **<100 ng/mL** with TSAT **<40%**, or ferritin **100 to <300 ng/mL** with TSAT **<25%** | Treat CKD patients with iron when **TSAT <30%** and **serum ferritin <500 ng/mL** before starting an ESA |
+| **CKD iron-repletion thresholds** | No nondialysis CKD cut-off in this Hazzard chapter; KDIGO <span class="study-source-link">(2026)</span> starts iron at ferritin **<100 ng/mL** with TSAT **<40%**, or ferritin **100 to <300 ng/mL** with TSAT **<25%**. | Treat CKD patients with iron when **TSAT <30%** and **serum ferritin <500 ng/mL** before starting an ESA |
 
 - **CKD targets and nephrology referral:** Typical Hb target in CKD is **≥10 g/dL**; refer to a nephrologist when CKD anemia has **Hb <10 g/dL**. Repleting iron (oral or often IV) before initiating an ESA ensures an adequate marrow response and often raises Hb without needing an ESA.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 417–418</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 417–418; KDIGO Anemia in CKD Guideline, 2026 (Recommendation 2.3)</p>
 
 ### Red-cell transfusion
 

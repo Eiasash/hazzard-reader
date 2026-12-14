@@ -39,7 +39,7 @@ Preventing both excessive depth and awareness protects frail organs. Avoiding ex
 
 ### Blood pressure targets and normothermia
 
-Keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. In chronic hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
+Keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. In older patients, particularly those with preexisting hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
 
 Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (<a href="?chapter=28#p392">p. 392</a>).
 
@@ -164,7 +164,7 @@ Document baseline cognition before surgery. Positive screening prompts patient d
 - Comorbidity or higher American Society of Anesthesiologists (ASA) physical status
 - Emergent surgery and **frailty**
 
-One elective cohort aged ≥70 years had 38%–54% prefrail and 35%–41% frail patients. In that cohort, the FRAIL scale and Animal Verbal Fluency predicted spine-surgery POD.
+One elective cohort aged ≥70 years had 38%–54% prefrail and 35%–41% frail patients. Separately, preoperative frailty and cognitive screening (FRAIL scale and Animal Verbal Fluency) identified older elective spine-surgery patients at high risk of POD.
 
 **Algorithm — perioperative neurocognitive risk and prevention pathway (p. 385, 388–392)**
 
@@ -202,28 +202,28 @@ Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neu
 
 ### Consensus guidelines and perioperative medication precautions
 
-No drug prevents POD across the **four major guidelines**. These panels are the American Geriatrics Society (AGS) 2015 and European Society of Anesthesiologists (ESA) 2017. They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
+No drug prevents POD across the **major guidelines**. These panels are the American Geriatrics Society (AGS), the American College of Surgeons (ACS), and the European Society of Anesthesiologists (ESA). They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
 
 **Guideline panel consensus on postoperative delirium prevention interventions**
 
 | Intervention | Panel consensus | Divergences or specifics |
 | --- | --- | --- |
-| Preoperative cognitive screening | Recommended by all four panels | Universal consensus |
-| Multicomponent nonpharmacologic care | Recommended by AGS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
-| Medication avoidance | AGS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
-| Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI); regional anesthesia: consider (AGS) vs unable to recommend (ASA, POQI); cerebral perfusion: recommended (ESA, ASA) |
+| Preoperative cognitive screening | Recommended by every panel | Universal consensus |
+| Multicomponent nonpharmacologic care | Recommended by AGS, ACS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
+| Medication avoidance | AGS, ACS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
+| Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI); regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI); cerebral perfusion: recommended (ESA, ASA) |
 
 **Geriatric perioperative medication thresholds, precautions, and avoided drugs**
 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
-| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (>4 mg), diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine; Beers 2023 avoids metoclopramide except gastroparesis |
+| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours; haloperidol 0.5–1 mg every 6 hours; metoclopramide 5 mg IV once; propofol or aprepitant | Avoid dexamethasone (especially >4 mg), diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
 | CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
 
 > Current practice (not the book): Table 28-4 omits a route for haloperidol. Intravenous haloperidol can prolong the corrected QT (QTc) and cause torsades de pointes, mostly in patients with other risk factors. Take a baseline ECG, correct electrolytes, give the lowest dose for the shortest time, and repeat the ECG during treatment; do not use it in Parkinson disease or dementia with Lewy bodies — Medicines and Healthcare products Regulatory Agency (MHRA), 2021.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard pp. 389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Meyer-Massetti et al. J Hosp Med 2010 (intravenous haloperidol)</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard pp. 389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Meyer-Massetti et al. J Hosp Med 2010 (intravenous haloperidol); AGS Beers Criteria, 2023; Table 28-3 panel years: AGS 2015, ACS 2012, ESA 2017, ASA Brain Health Initiative 2018, Sixth POQI 2020</p>
 
 ## Cardiac procedures common to older adults
 
@@ -315,7 +315,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | Within 20% | Target intraoperative blood pressure (BP) range relative to baseline | — |
-| MAP ≥65 mm Hg | Mean arterial pressure (MAP) floor; aim higher in chronic hypertension | — |
+| MAP ≥65 mm Hg | Mean arterial pressure (MAP) floor. Aim well above 65 mm Hg in older patients, particularly with preexisting hypertension | — |
 | SBP ≥100 mm Hg | Minimum intraoperative systolic blood pressure (SBP) | — |
 | ≥10 minutes | Hypotension below BP floors is associated with adverse cardiac events | — |
 | 50% dose cut | Recommended opioid reduction at age ≥80 years | — |
@@ -390,7 +390,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details class="study-self-check" data-check-key="28s:7"><summary>What general blood pressure targets does the book describe?</summary>
 
-<strong>Within 20% of baseline (MAP ≥65, SBP ≥100 mm Hg)</strong>; chronic hypertension often requires MAP targets well above 65 mm Hg. (<a href="?chapter=28#p388">p. 388</a>)
+<strong>Within 20% of baseline (MAP ≥65, SBP ≥100 mm Hg)</strong>. In older patients, particularly those with preexisting hypertension, keep MAP well above 65 mm Hg. (<a href="?chapter=28#p388">p. 388</a>)
 
 </details>
 
