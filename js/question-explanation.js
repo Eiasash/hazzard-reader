@@ -288,11 +288,10 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
     const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
     label.textContent='Sources'+(shownWorks.size?' ('+shownWorks.size+')':'');
-    // Wrapped lesson links on adjacent lines have overlapping touch padding.
+    // Even a single wrapped lesson link can cover the page number above it.
     // Keep page numbers inline and give each named destination its own row.
     for(const group of fold.querySelectorAll('.mcq-ref-links')){
       const links=group.querySelectorAll('a[href]');
-      if(links.length<2)continue;
       let previous=group.closest('p')||group;
       for(const link of links){
         if(/^(?:p+\.|עמ[׳'])?\s*\d+(?:\s*[-–]\s*\d+)?$/u.test(link.textContent.trim()))continue;
@@ -329,12 +328,113 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     link.href=href;linkRow(link.parentElement);
   }
   // A Sources row that is one link keeps a 44 px row (css/reader-navigation.css); a link inside a line of text stays inline.
-  // The source line itself (mcq-view sourceLine adds its page links later) is always a line of text.
+  // The reference paragraph itself is always a line of text.
   function linkRow(row){
     const links=row.querySelectorAll('a[href]');
     row.classList.toggle('answer-source-link-row',!row.matches('.mcq-source-row,.answer-reference,.mcq-ref-bar')&&links.length===1&&row.textContent.trim()===links[0].textContent.trim());
   }
 
+  const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
+  // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
+  // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
+  function sourceLine(content,targets){
+    const section=content.querySelector('.mcq-explanation'),citations=content.querySelector('.mcq-citations'),row=citations?.querySelector('.mcq-source-row');
+    const refPara=[...(section?.querySelectorAll('.mcq-mixed p')||[])].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
+    const line=section?.querySelector('.answer-reference')||refPara||row||content.querySelector('.mcq-source');
+    if(!line||!targets)return;
+    line.classList.add('mcq-ref-bar');
+    line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
+    if(refPara&&row)row.hidden=true;
+    const same=href=>new URL(href,location.href).href;
+    const shown=new Set([...(citations?.querySelectorAll('a[href]')||[])].filter(a=>!a.closest('[hidden]')).map(a=>a.href));
+    const whole=line.querySelector('a.mcq-ref-link');
+    if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
+    for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
+    const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
+    if(pages.length&&targets.supportOnly){
+      // Supporting book pages belong to a separate work. Register one line, so both the
+      // Sources count and the page links retain their identity beside the primary source.
+      const support=document.createElement('p');
+      support.dataset.answerCitation='';support.dir='ltr';support.lang='en';
+      support.append('Hazzard 8e, '+(pages.length>1?'pp. ':'p. '));
+      for(const {href,page} of pages){
+        if(shown.has(same(href)))continue;
+        if(support.childElementCount)support.append(', ');
+        const link=document.createElement('a');link.href=href;link.textContent=page;
+        link.className='mcq-ref-page';link.dataset.standaloneLink='';
+        support.append(link);shown.add(link.href);
+      }
+      section.append(support);
+    }else if(pages.length&&!whole){
+      const text=line.querySelector('.mcq-source-text')||line,walker=proseWalker(text),nodes=[];
+      while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a'))nodes.push(walker.currentNode);
+      for(const node of nodes){
+        const spots=[];
+        for(const list of node.data.matchAll(PAGE_LIST)){
+          const from=list.index+list[0].length-list[1].length;
+          for(const item of list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)){
+            let first=Number(item[1]),last=item[2]?Number(item[2]):first;
+            if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]); // 1232-3 is 1232 to 1233
+            const hit=pages.find(l=>!shown.has(same(l.href))&&first<=l.page&&l.page<=last);
+            if(hit){shown.add(same(hit.href));spots.push([from+item.index,item[0].length,hit.href]);}
+          }
+        }
+        for(const [at,length,href] of spots.reverse()){
+          const range=document.createRange(),link=document.createElement('a');
+          range.setStart(node,at);range.setEnd(node,at+length);
+          link.className='mcq-ref-page';link.href=href;link.setAttribute('data-standalone-link','');
+          range.surroundContents(link);
+        }
+      }
+    }
+    if(refPara&&targets.refLinkHref&&!/[?&]chapter=laws?(?:[&#]|$)/.test(targets.refLinkHref)&&!whole&&!line.querySelector('a.mcq-ref-page')){
+      const link=HazzardEvidence.linkifyReferenceParagraph(line,targets.refLinkHref);
+      if(link)shown.add(link.href);
+    }
+    // A page the line already prints (alone or inside a printed range) is not added again as a link of its own.
+    const printed=[...line.textContent.matchAll(PAGE_LIST)].flatMap(list=>[...list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(item=>{
+      let first=Number(item[1]),last=item[2]?Number(item[2]):first;
+      if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]);
+      return [first,last];
+    }));
+    const extra=document.createElement('span');
+    const he=section?.lang==='he';
+    extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir=he?'rtl':'ltr';extra.lang=he?'he':'en';
+    const add=(href,label,page)=>{
+      if(!href||shown.has(same(href)))return;
+      shown.add(same(href));
+      const link=document.createElement('a');
+      const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
+      if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
+      link.href=href;link.textContent=pageLabel?'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
+      if(pageLabel){link.dir='ltr';link.lang='en';}
+      link.setAttribute('data-standalone-link','');
+      extra.append(' · ',link);
+    };
+    add(targets.readHref,targets.readLabel,targets.readPage);
+    for(const l of targets.extraReadLinks||[])add(l.href,l.label,l.page);
+    if(extra.childNodes.length)line.append(extra);
+    keepObjectNumbers(line);
+  }
+  // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.
+  const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+(?:and|to)\s+|\s*[–—]\s*|\s*(?:ו|עד)[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
+  function keepObjectNumbers(line){
+    const walker=proseWalker(line),nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    for(const node of nodes){
+      const spots=[];
+      for(const list of node.data.matchAll(OBJECT_LIST)){
+        const from=list.index+list[0].length-list[1].length;
+        for(const n of list[1].matchAll(/\d{1,3}-\d{1,3}/g))spots.push([from+n.index,n[0].length]);
+      }
+      for(const [at,length] of spots.reverse()){
+        const range=document.createRange(),span=document.createElement('span');
+        range.setStart(node,at);range.setEnd(node,at+length);
+        span.style.whiteSpace='nowrap';
+        range.surroundContents(span);
+      }
+    }
+  }
   function sourceLinkLabel(label,he){
     const text=String(label||'Book passage');
     if(!he)return text.replace(/^Open (?:book passage · )?/,'').replace(/^[a-z]/,c=>c.toUpperCase());
@@ -453,7 +553,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
   }
   function explanationHTML(q,order=optionOrder(q)){
     const box=document.createElement('div');
-    const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c];
+    const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c],script=questionScript(q);
     // Each labelled line (Trap, Current practice) starts its own paragraph so the shared block renderer can set it apart.
     const guidanceBreak=new RegExp('(?<!\\n)\\n(?=[ \\t]*(?:> *)?(?:\\*\\*)?(?:'+HazzardChapterContent.BLOCK_LABEL+')\\s*[:：])','giu');
     // A review export can run a figure or table number into its title and join emphasis markers
@@ -474,15 +574,17 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
       const block=document.createElement('div'),correct=acceptedOptions.includes(order[label]);
       block.className='mcq-option-explanation '+(correct?'correct':'wrong');
       block.dataset.optionIndex=order[label];block.setAttribute('role','group');
-      block.setAttribute('aria-label','Option '+questionScript(q).letters[label]+', '+(correct?'correct option':'wrong option'));
+      block.setAttribute('aria-label','Option '+script.letters[label]+', '+(correct?'correct option':'wrong option'));
       block.innerHTML=rich(line.replace(/^([ \t]*(?:- )?(?:\*\*)?)[\u2713\u2714\u2705\u2717\u2718\u274c\u2715\u274e][\ufe0e\ufe0f]?\s*/u,'$1'));
-      block.dir=block.querySelector('[dir]')?.dir||'auto';
+      // Keep the marker and indent on the question's side. Only the choice
+      // text and the rationale can have a different reading direction.
+      block.dir=script.dir;
       box.append(block);
     }
     flush();
     // The same alphabet that labels the displayed choices also governs each
     // explanation heading, including the sixth and later options.
-    const choiceLabels=questionScript(q).letters.slice(0,order.length);
+    const choiceLabels=script.letters.slice(0,order.length);
     const choicePrefix=new RegExp('^['+choiceLabels+'][.)](?=\\s|$)','u');
     const finish=()=>{
       if(q.explanation?.includes('^'))superscripts(box);
@@ -523,7 +625,8 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           if(richName?.matches('p:only-child'))name.append(...richName.childNodes);
           else name.textContent=actual||original.slice(letter.length).trim();
           lead.replaceChildren(label,' ',name);
-          lead.className='mcq-option-lead';lead.dir='auto';block.dir=name.dir;
+          lead.className='mcq-option-lead';lead.dir='auto';
+          lead.parentElement.dir=script.dir;
           const reasoning=document.createElement('span');reasoning.className='mcq-option-rationale';
           while(lead.nextSibling)reasoning.append(lead.nextSibling);
           if(reasoning.textContent.trim()){
@@ -533,7 +636,6 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
           lead.prepend(icon);
           block.append(content);
         }else{
-          block.dir=answerDirection(content.textContent.trimStart().replace(choicePrefix,''));
           block.append(icon,content);
         }
       }
@@ -602,7 +704,7 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     answer.append(title);
     accepted.forEach((i,n)=>{
       if(n)answer.append(document.createTextNode(' · '));
-      const label=document.createElement('bdi');label.dir=answer.dir;label.textContent=(questionScript(q).letters[order.indexOf(i)]||String(order.indexOf(i)+1))+'. ';
+      const label=document.createElement('bdi');label.dir=answer.dir;label.textContent=(script.letters[order.indexOf(i)]||String(order.indexOf(i)+1))+'. ';
       const option=document.createElement('div');option.className='mcq-mixed';option.dir='auto';option.lang=questionScript({q:q.o[i]}).lang;option.style.display='inline-block';option.innerHTML=rich(q.o[i]);
       answer.append(label,option);
     });
@@ -622,5 +724,5 @@ window.HazzardCreateQuestionExplanation=({isProseRange, proseWalker, questionScr
     answerOverview(section,q,order,accepted);summaryPassage(section,summary);
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
   }
-  return {explanationText, summaryPassage, sourceLinkLabel, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
+  return {explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
 };

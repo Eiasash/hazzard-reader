@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v774",
+      "date": "2026-12-14",
+      "changes": [
+        "Answer explanations line up in Hebrew, including choices in English. Sources use printed book pages. Back to question now shares the reading bar so more of the page stays visible."
+      ]
+    },
+    {
       "version": "v773",
       "date": "2026-12-14",
       "changes": [
