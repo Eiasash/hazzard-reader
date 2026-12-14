@@ -138,7 +138,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 
 Two exam traps appear often in resistant-pathogen questions. First, chronic hemodialysis within 30 days qualifies for Hazzard’s HCAP criteria without recent hospitalization. Second, severe COPD with **FEV₁ below 35%** predicted signals *Pseudomonas aeruginosa* risk, not mild COPD alone.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
 ## Clinical presentation, microbiologic diagnosis, and severity stratification
@@ -197,7 +197,7 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 | CURB-65 | 1 pt each: Confusion, urea >44 mg/dL, blood urea nitrogen (BUN) >20 mg/dL or >7 mmol/L, respiratory rate ≥30/min, systolic blood pressure (SBP) <90 or diastolic blood pressure (DBP) ≤60 mm Hg, age ≥65 y | Mortality: 0–1 = 0.7%–2.1% (outpatient), 2 = 9.2% (consider hospital), 3 = 15% (admit), 4–5 = >40% (admit, consider ICU) |
 | Severity of Community-Acquired Pneumonia (SCAP) | Major: **arterial pH <7.30** (13 pts), SBP <90 mm Hg (11 pts). Minor: respiratory rate >30 (9), partial pressure of arterial oxygen (PaO₂) <54 or PaO₂/fraction of inspired oxygen (FiO₂) <250 (6), confusion, BUN >30, multilobar radiograph, age ≥80 (5 each) | Low 0–1 (<10 pts), intermediate 2 (10–19 pts), high 3–4 (>20 pts) for ventilation or inotropes |
 | SMART-COP (SBP, multilobar, albumin, respiratory rate, tachycardia, confusion, oxygenation, pH) | SBP <90 (2), PaO₂ <60 or oxygen saturation (SpO₂) ≤90% or PaO₂/FiO₂ <250 at age ≥50 (2), arterial pH <7.35 (2), multilobar, albumin <3.5 g/dL, respiratory rate ≥30 at ≥50 y, heart rate ≥125, confusion (1 each) | Low 0–2, moderate 3–4, high 5–6, very high ≥7 for vasopressors or respiratory support |
-| American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45 (BUN ≥20), PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C | Intensive care admission for 1 major or 3 minor criteria |
+| American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) ICU criteria | Major: mechanical ventilation or septic shock. Minor: SBP <90 needing fluids, ≥2 lobes, respiratory rate ≥30, confusion, urea ≥45, PaO₂/FiO₂ ≤250, WBC <4,000, platelets <100,000, temp <36 °C, metabolic acidosis, lactate >3 mmol/L (>27 mg/dL), hyponatremia, hyperglycemia in a nondiabetic, alcohol intake | Intensive care admission for 1 major or 3 minor criteria |
 
 **How to read pneumonia severity scores (PSI, CURB-65, SCAP, SMART-COP, ATS/IDSA)**
 
@@ -334,7 +334,7 @@ yes: Switch IV to oral and treat 5-7 days (extend if Legionella, MRSA, resistant
 no: Treatment failure (5× mortality): broaden therapy, re-image, and check comorbidities, pulmonary embolism, or TB (p. 1690)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1690</a> · <a href="?chapter=105#book-table-105-8">Table 105-8</a> · <a href="?chapter=105#book-table-105-9">Table 105-9</a> · <a href="?chapter=105#book-table-105-10">Table 105-10</a> · <a href="?chapter=105#book-table-105-11">Table 105-11</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · ATS CAP guideline, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec">Asked 3x · 2026, 2022</a></p>
 
 ## Prevention of pneumonia and aspiration
@@ -493,7 +493,7 @@ yes: Extend continuation to 7 months for 9 months total therapy (p. 1694)
 no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1695)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1692">Hazzard pp. 1692–1696</a> · <a href="?chapter=105#book-table-105-12">Table 105-12</a></p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1692">Hazzard pp. 1692–1696</a> · <a href="?chapter=105#book-table-105-12">Table 105-12</a> · Harrison 22e, p. 1395 (four-month and six-month BPaLM regimens, with their ages) · ATS/CDC/ERS/IDSA tuberculosis treatment guideline, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-cb2418301a941a2746f83dca">Asked 1x · 2025</a></p>
 
 ## Book quirks
@@ -512,7 +512,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 - Hazzard misprints "false negative" tuberculin skin test results from cutaneous anergy as "fast negative" (p1693).
 - Hazzard misprints the close-contact tuberculosis window-prophylaxis group as "children older than 5 years" instead of younger than 5 years (p1694).
 - Table 105-12 mislabels the 4-month continuation phase header as "6 MONTHS" (6 months is the total regimen duration) (p1695).
-- Table 105-12 prints overlapping weight bands (pyrazinamide 46–75 kg, ethambutol 50–55 kg), misprints nucleoside as "non-nucleoside" reverse transcriptase inhibitors with efavirenz, and labels intolerance rows as resistant-strain regimens (p1695).
+- The tuberculosis treatment table prints overlapping pyrazinamide weight bands (40–55 and 46–75 kg), misprints nucleoside as "non-nucleoside" reverse transcriptase inhibitors with efavirenz, and labels intolerance rows as resistant-strain regimens [p. 1695].
 - In the tuberculosis drug-intolerance substitutions on p1696, items b and d print "an agent" without naming the omitted drug (rifampin or all hepatotoxic agents) (p1696).
 
 ## Key numbers
@@ -625,7 +625,7 @@ Suspect with <strong>severe COPD (FEV₁ &lt;35% predicted), &gt;4 antibiotic co
 
 <details class="study-self-check" data-check-key="105s:recall-7"><summary>What Pneumonia Severity Index (PSI) and CURB-65 thresholds define criteria for hospital admission?</summary>
 
-Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> (short-stay unit safe at cutoff), because 30-day mortality rises from 0.7%–2.1% to ≥9.2%. (<a href="?chapter=105#p1687">p. 1687</a>)
+Admit at <strong>PSI class ≥III or CURB-65 ≥2</strong> [<a href="?chapter=105#p1687">p. 1687</a>].
 
 </details>
 

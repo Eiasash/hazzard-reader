@@ -246,7 +246,7 @@ no: Eugonadal man, testosterone does NOT improve libido, activity, or ED, treat 
 | < 100 ng/dL (≈ < 3.5 nmol/L, calculated) | Significant loss of sexual function on suppression | — |
 | Hazard ratio 1.43 | Fractures on testosterone in the TRAVERSE trial, which found no rise in major cardiovascular events (7.0% vs 7.3%) but more atrial fibrillation, acute kidney injury, and pulmonary embolism | — |
 
-<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial (Lincoff et al., 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (Snyder et al., 2024)</a></p>
 
 ## Israeli context
 

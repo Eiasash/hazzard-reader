@@ -113,7 +113,7 @@ yes: Request inpatient palliative care consultation on day 1 alongside active me
 no: Deliver primary palliative care and rescreen on subsequent days for surprise question, refractory symptoms, ICU stay >7 days, or goals and prognosis needs (p. 1082)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3.</p>
+<p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; May 2024 subspecialty exam Q84 (official key after appeal).</p>
 
 ## Community and outpatient palliative care
 
@@ -223,7 +223,7 @@ Several systemic barriers impede palliative delivery in nursing homes. Four fact
 
 Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness. In Israel, the health funds must provide it within the health basket, including a dedicated home palliative service available **24 hours a day**, for advanced incurable cancer and noncancer illness (Ministry of Health circular 30/2009). Services vary; larger hospice organizations can offer 24-hour physician staffing, ethics committees, and standardized symptom assessment.
 
-Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for 30 days or less, and 28% die within the first 7 days. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
+Treating palliative care and hospice as identical blocks upstream palliation and delays referral until death nears. Hazzard reports a **median hospice stay of 18 days**. Over half enroll for 30 days or less, and of these, 28% die within the first 7 days. Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
 
 ### Israeli Dying Patient Law (2005)
 
@@ -257,7 +257,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 | ~5% | Sickest older adults targeted by palliative and geriatric care | — |
 | 80%; 50% | Older adults with at least one; at least two chronic conditions | — |
 | ~15%; 45% | Community-dwelling older adults who are frail; prefrail | — |
-| 18 days | Median hospice stay in Hazzard (over half enrolled 30 days or less; 28% die within 7 days) | — |
+| 18 days | Median hospice stay in Hazzard. Over half enroll for 30 days or less, and of these, 28% die in the first 7 days | — |
 | ≤6 months | Dying patient under the Israeli Dying Patient Law (life expectancy despite treatment) | — |
 | ≤2 weeks | Final-stage patient under the same law (several vital systems failing) | — |
 | 5 years | Validity of advance directives and proxy appointment, renewable | — |
@@ -267,7 +267,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 ## Israeli context
 
-**חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**. סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. פרק ה' (סעיפים 30–44) מאפשר לכל בגיר כשיר להפקיד **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** (בכתב בפני שני עדים לאחר קבלת מידע רפואי), בתוקף של **5 שנים** (ניתנים להארכה לתקופות נוספות של עד 5 שנים) וניתנים לרישום במאגר המידע של משרד הבריאות. לפירוט מלא ראו [חוק החולה הנוטה למות (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
+**חוק החולה הנוטה למות, תשס"ו-2005.** החוק הישראלי מגדיר **חולה הנוטה למות** (סעיף 8(א)) כמטופל הסובל מבעיה רפואית חשוכת מרפא שתוחלת חייו, אף אם יינתן לו טיפול רפואי, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** (סעיף 8(ב)) כמי שכשלו בו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים**. סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו. החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי. ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
 
 **חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות. השירות הפליאטיבי מעוגן ב**סל השירותים** (התוספת השנייה לחוק ביטוח בריאות ממלכתי) באחריות **קופות החולים**, המחויבות להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז. בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, שירות אמבולטורי (אשפוז יום ומרפאות חוץ) וייעוץ פליאטיבי, עם **צוות ייעודי רב-מקצועי** הכולל לפחות **רופא, אחות, פסיכולוג ועובדת סוציאלית**. גם **מוסדות סיעודיים ושיקומיים** מחויבים להערכת כאב, מענה פיזי ופסיכולוגי, אספקת משככי כאבים כולל אופיואידים ושימוש בשירותי ייעוץ, ובמחלקות לסיעוד מורכב נדרשת הכשרת הצוות בטיפול פליאטיבי. אוכלוסיית היעד (סעיף 6) אינה מוגבלת לחולי סרטן (בכל שלב עם מצוקה גופנית או נפשית ניכרת), אלא כוללת גם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת, וחולים מחוסרי הכרה.
 
@@ -295,7 +295,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <details class="study-self-check" data-check-key="70s:4"><summary>When do physical or psychological symptoms (such as pain or delirium) trigger inpatient palliative care consultation?</summary>
 
-<strong>When symptoms are difficult to control</strong> despite primary management, since an opioid prescription or delirium diagnosis alone does not prove uncontrolled distress. (<a href="?chapter=70#p1082">p. 1082</a>)
+<strong>When physical or psychological symptoms are difficult to control</strong> on admission day 1 [<a href="?chapter=70#p1082">p. 1082</a>]. The same symptom trigger also applies on subsequent hospital days [<a href="?chapter=70#p1082">p. 1082</a>]. On the official subspecialty exam (Q84, after appeal), pain needing opioids and delirium were both accepted as examples.
 
 </details>
 
@@ -319,7 +319,7 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 <details class="study-self-check" data-check-key="70s:8"><summary>Which ICU duration appears in the later-days pathway?</summary>
 
-<strong>An ICU stay of ≥7 days</strong> triggers later-days consultation, because prolonged critical illness raises risk of poor outcomes and unclarified goals. (<a href="?chapter=70#p1082">p. 1082</a>)
+<strong>An ICU stay of &gt;7 days</strong> triggers later-days consultation, because prolonged critical illness raises risk of poor outcomes and unclarified goals. [<a href="?chapter=70#p1082">p. 1082</a>]
 
 </details>
 

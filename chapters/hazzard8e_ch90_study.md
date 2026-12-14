@@ -315,7 +315,7 @@ no: Painful weight-bearing bone scan lesion, obtain plain x-ray for impending pa
 | First-generation antiandrogens | Block the androgen receptor | Daily oral bicalutamide, flutamide, nilutamide |
 | Newer hormonal agents | Inhibit cytochrome P450 17A1 (CYP17) synthesis or potently block receptor | Daily oral abiraterone (CYP17), enzalutamide, apalutamide, darolutamide |
 
-An LHRH agonist causes an initial testosterone flare that can worsen bone pain, obstruction, or cord compression. Hazzard prevents this flare by starting an antiandrogen 7 to 10 days before the agonist. The antiandrogen is then continued for at least 30 days.
+An LHRH agonist causes an initial testosterone flare that can worsen bone pain, obstruction, or cord compression. In known metastatic disease, Hazzard prevents this flare with an antiandrogen given for at least 30 days in total, starting 7 to 10 days before the agonist.
 
 > Current practice (not the book): Antiandrogen flare cover is usually given for about four weeks. For impending cord compression or urinary obstruction, start ADT with an LHRH antagonist or orchiectomy, which cause no flare — EAU prostate cancer guideline, 2026.
 
@@ -364,13 +364,13 @@ Docetaxel was the first chemotherapy proven to prolong survival in CRPC and rema
 | --- | --- | --- |
 | Abiraterone (+ prednisone) | Irreversible CYP17 inhibitor; improves survival and delays skeletal-related events (SREs) | Mineralocorticoid excess: edema (31%), hypokalemia (17%), hypertension (10%); liver and cardiac monitoring |
 | Enzalutamide | Androgen-receptor antagonist given without prednisone; improves survival | Fatigue, headache, hot flashes; seizures in ~1% (use with caution in seizure disorder) |
-| Radium-223 | Bone-seeking alpha emitter for symptomatic bone metastases without known visceral metastases; +3.6 months median survival in one trial | Delays first SRE and improves pain; adding it to abiraterone plus prednisone gave more fractures without benefit |
+| Radium-223 | Bone-seeking alpha emitter for mCRPC. Indicated for symptomatic bone metastases without known visceral metastases (FDA label). EMA restricts use to after docetaxel and at least one androgen-receptor targeted agent. +3.6 months median survival in one trial | Delays first SRE and improves pain. Adding it to abiraterone plus prednisone gave more fractures without benefit |
 | Sipuleucel-T | Autologous cellular immunotherapy for asymptomatic or minimally symptomatic mCRPC; +4.1 months survival | Three leukapheresis infusions; prolongs survival without lowering PSA or changing progression-free survival |
 | Poly (ADP-ribose) polymerase (PARP) inhibitors | Olaparib for homologous recombination repair (HRR)-mutated mCRPC; rucaparib for BRCA-mutated disease | Anemia, nausea, decreased appetite, fatigue |
 
 > Current practice (not the book): Lutetium-177 vipivotide tetraxetan prolongs survival in PSMA-positive mCRPC. PARP-inhibitor combinations (olaparib with abiraterone, or talazoparib with enzalutamide) are also approved options — Harrison 22e, p. 703, 2025; EAU prostate cancer guideline, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a>; radium-223 indication: Xofigo EU summary of product characteristics.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard p. 1417–1418</a>; radium-223 indication: Xofigo FDA label and EAU prostate cancer guideline 2026 (EMA restriction).</p>
 
 ## Bone-targeting agents: zoledronic acid and denosumab
 
@@ -389,13 +389,13 @@ In the Cancer and Leukemia Group B (CALGB) 90202 trial, early zoledronic acid fa
 | --- | --- | --- |
 | Mechanism and dose | Intravenous bisphosphonate; 4 mg if creatinine clearance > 60 mL/min | Subcutaneous receptor activator of nuclear factor-kappa B (RANK) ligand antibody; 120 mg every 4 weeks |
 | Efficacy in mCRPC | Proven superior to other bisphosphonates; median 17.1 months to first SRE | Delayed first SRE longer (20.7 months); overall survival equal |
-| Renal rules | Reduce dose for clearance 30–60 mL/min (3.5, 3.3, 3.0 mg); avoid < 30 mL/min; check creatinine before each dose | Severe or fatal hypocalcemia if estimated glomerular filtration rate (eGFR) < 30 mL/min or on dialysis, especially with chronic kidney disease-mineral and bone disorder (CKD-MBD) |
+| Renal rules | Reduce dose for clearance 30–60 mL/min (3.5, 3.3, 3.0 mg); check creatinine before each dose. Not recommended in severe renal impairment. | Severe or fatal hypocalcemia. Risk rises with creatinine clearance < 30 mL/min or on dialysis (Xgeva label). Chronic kidney disease-mineral and bone disorder (CKD-MBD) markedly raises risk (Prolia label) |
 | Supportive measures | Hold for creatinine rise ≥ 0.5 mg/dL (44 µmol/L) or ≥ 1.0 mg/dL (88 µmol/L) if baseline abnormal; daily calcium 500 mg, vitamin D 400 IU | Correct hypocalcemia first; give calcium and vitamin D; monitor calcium closely in early weeks |
 | Osteonecrosis of the jaw | ~1% in head-to-head trial; dental exam before starting | ~2% in head-to-head trial; avoid invasive dental procedures |
 
 > Current practice (not the book): Neither agent is safe without renal safeguards. Reduce the zoledronic acid dose at creatinine clearance 60 mL/min or less and avoid it in severe renal impairment. Denosumab can cause severe, sometimes fatal hypocalcemia, most often below 30 mL/min or on dialysis, so monitor calcium closely; in prostate cancer, zoledronic acid is labelled after progression on hormonal therapy — zoledronic acid (4 mg) and Xgeva labels.
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a>; table doses, renal rules, trial medians and jaw rates: zoledronic acid (4 mg) and Xgeva labels and the head-to-head trial (Fizazi et al., <em>Lancet</em> 2011); Harrison 22e, p. 703.</p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard p. 1416–1419</a>; table doses, renal rules, trial medians and jaw rates: zoledronic acid (4 mg), Xgeva, and Prolia labels and the head-to-head trial (Fizazi et al., <em>Lancet</em> 2011); Harrison 22e, p. 703.</p>
 
 ## Pain control, palliative radiation and radioisotopes
 
@@ -427,7 +427,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | PSA < 10 ng/mL; < 3 cores | Very low risk (with T1c, grade group 1, ≤ 50% cancer per core) | — |
 | < 0.15 ng/mL/cc | PSA density cutoff for very low risk | — |
 | PSA > 20 ng/mL | High risk (or T3a, grade group 4–5) | — |
-| PSA every 3 mo, rectal exam every 6 mo | Hazzard's active surveillance schedule (current practice: PSA no more than 6-monthly, rectal exam every 1–2 years) | — |
+| PSA every 3 mo, rectal exam every 6 mo | Hazzard's active surveillance schedule. Current practice: PSA at least every 6 months, DRE at least yearly | — |
 | PSA ≥ 0.2 ng/mL | Biochemical recurrence after prostatectomy (rising on ≥ 2 tests) | — |
 | ≥ 2 ng/mL above nadir | Biochemical recurrence after external beam radiation therapy (EBRT) | — |
 | 4–6 mo / 2–3 yr | Androgen deprivation therapy (ADT) with EBRT: intermediate / high risk (current practice: unfavorable intermediate only; 18–36 mo for high risk) | — |
@@ -438,7 +438,7 @@ Systemic radioisotopes palliate widespread painful bone metastases refractory to
 | < 30 mL/min | Creatinine clearance below which zoledronic acid is avoided and denosumab risks severe hypocalcemia (drug labels) | — |
 | 1–10 fractions | Palliative radiation for bone pain; 80%–90% get durable relief | — |
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a></p>
+<p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -473,7 +473,7 @@ Weigh <strong>life expectancy, comorbidities, tumor risk, and patient preference
 
 <details class="study-self-check" data-check-key="90s:4"><summary>What surveillance schedule is described in the book?</summary>
 
-<strong>PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated</strong>; modern protocols space PSA 6+ months, DRE 1–2 years, plus MRI and periodic biopsy. (<a href="?chapter=90#p1414">p. 1414</a>)
+<strong>PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated</strong> [<a href="?chapter=90#p1414">p. 1414</a>]. Current practice (EAU): PSA at least every 6 months, DRE at least yearly, plus repeated biopsy.
 
 </details>
 

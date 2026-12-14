@@ -48,7 +48,7 @@ Survival meta-analysis estimates **11 years** (10.7 years) to prevent 1 breast c
 
 **Overdiagnosis** rises with age, affecting 12% to 29% when biennial screening stops at 74. It reaches 17% to 41% at age 80 and 32% to 48% at age 90. In one study of frail community-dwelling women, 17% experienced burdens from false positives, overdiagnosis, or refused work-ups. Biopsies can also distress cognitively impaired women.
 
-The American Cancer Society (ACS) advises annual screening at ages 45 to 54. From age 55, it advises biennial screening while life expectancy exceeds **10 years**. Hazzard's authors advise against screening below 10 years of life expectancy.
+The US Preventive Services Task Force (USPSTF), as cited in Hazzard, recommends mammography every 2 years at ages 50 to 74, with insufficient evidence at age 75 and older. The American Cancer Society (ACS) advises annual screening at ages 45 to 54, and biennial screening from age 55 while life expectancy exceeds **10 years**. Hazzard's authors advise against screening below 10 years of life expectancy.
 
 > Current practice (not the book): Israel’s Ministry of Health recommends biennial screening mammography for average-risk women aged 50–74.
 
@@ -106,7 +106,7 @@ Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pac
 
 ### Prostate cancer
 
-Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection. Treating indolent cancers causes incontinence or sexual dysfunction. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
+Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. The USPSTF and American Cancer Society advise individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years, and recommend against screening over age 70 [pp. 162, 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
 > Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
 
@@ -126,7 +126,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–74 |
 | Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
-| Prostate | >10 years | Routine screening advised against | Routine PSA screening advised against |
+| Prostate | >10 years. | Cites USPSTF/ACS: individualized decision at 55–69 if life expectancy >10–15 years, no screening over 70 [pp. 162, 164]. Authors advise against routine screening | Routine PSA screening advised against |
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a></p>
 
@@ -159,7 +159,7 @@ Stopping statins may be reasonable with frailty, multimorbidity, functional decl
 | Intensive glycemic control | **8–15 years** | Immediate serious hypoglycemia |
 | Depression | **6–8 weeks** (stimulants: days) | Worthwhile even with months to live |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p164">Hazzard pp. 164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a>; Yourman et al. 2021 (statin time to benefit, 2.5 years)</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p164">Hazzard pp. 164–165</a>, <a href="?chapter=11#book-table-11-2">Table 11-2</a>; <a href="?chapter=65#p1014">pp. 1014</a>, <a href="?chapter=74#p1141">1141</a>; Chen et al., JAMA Intern Med 2022 (time to benefit of intensive blood pressure lowering, age ≥60); Yourman et al. 2021 (statin time to benefit, 2.5 years); Ham's 8e ch. 22, p. 229 (psychostimulant onset)</p>
 
 ## Immunization
 
@@ -200,9 +200,9 @@ Hazzard describes tetanus and diphtheria (Td) or tetanus, diphtheria, and acellu
 
 ### Zoster vaccination
 
-Herpes zoster carries a **30%** lifetime risk. Over age 50, it causes ophthalmic zoster and postherpetic neuralgia (PHN) in 10% to 13% of cases. At age 70 or older, two-dose recombinant zoster vaccine (RZV) prevented 91% of zoster and 89% (88.8%) of PHN.
+Herpes zoster carries a **30%** lifetime risk and can cause complications such as ophthalmic zoster and postherpetic neuralgia (PHN). Over age 50, PHN occurs in 10% to 13% of herpes zoster cases (per ACIP). At age 70 or older, two-dose recombinant zoster vaccine (RZV) prevented 91% of zoster and 89% (88.8%) of PHN.
 
-At ages 50 to 69, RZV efficacy is about 97%. One-dose live zoster vaccine (ZVL) prevented only **38%** of zoster and 67% of PHN (0.1% versus 0.4% PHN). Severe (grade 3) injection-site reactions occurred in 9% with RZV versus 1% with ZVL.
+At ages 50 to 69, RZV efficacy is about 97%. At age 70 or older, one-dose live zoster vaccine (ZVL) prevented only **38%** of zoster and 67% of PHN (0.1% versus 0.4% PHN). Severe (grade 3) injection-site reactions occurred in 9% with RZV versus 1% with ZVL.
 
 With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%, while serious reactions were rare. Two RZV doses spaced **2 to 6 months** apart are recommended even after prior ZVL.
 
@@ -223,7 +223,7 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 | RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
 | Meningococcal | Not in book; risk-based in adults (asplenia, complement, HIV, exposure) | Not among the Ministry's routine vaccines for adults 65+ |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Ministry of Health, recommended vaccines for older adults, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; ACIP zoster guidelines (Dooling et al., MMWR 2018); meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Ministry of Health, recommended vaccines for older adults, 2024</p>
 
 ## Activity, nutrition and social health
 
@@ -333,10 +333,10 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | 40 decibels (dB) | Handheld audioscope tone level for office hearing screening | 2024 |
 | >10 years | Minimum life expectancy for colorectal/cancer screening benefit | 2024, 2022 |
 | ≥65 years | Continue diabetes screening; routine pneumococcal and tetanus-diphtheria-pertussis (Tdap) age cutoff | 2024, 2023 |
-| 6–12 months (minimum 8 weeks) | Book interval from 13-valent conjugate (PCV13) to 23-valent polysaccharide (PPSV23) pneumococcal vaccine at ≥65 or in chronic lung disease | 2023 |
+| 6–12 months | Book interval from 13-valent conjugate (PCV13) to 23-valent polysaccharide (PPSV23) pneumococcal vaccine at ≥65. Minimum interval is 8 weeks [p. 1690] | <span class="exam-chip">2023</span> |
 | 1 / 5 / 10 years | Colorectal screening: yearly stool blood test (guaiac or immunochemical), sigmoidoscopy every 5, colonoscopy every 10 | — |
-| Age 65 (3 negative / 10 years) | Stop cervical screening after 3 negative cytologies or 2 negative human papillomavirus co-tests within 10 years | — |
-| ≥30 pack-years, quit <15 years | Low-dose computed tomography lung screening criteria; benefit appears at 6 years | — |
+| Age 65 (3 negative / 10 years) | Stop cervical screening after 3 consecutive negative cytologies or 2 consecutive negative human papillomavirus co-tests within 10 years, latest within 5 years | — |
+| Ages 55–74 (to 80 per USPSTF), ≥30 pack-years, current smoker or quit within 15 years | Annual low-dose computed tomography lung screening criteria. Mortality benefit appears after 6 years | — |
 | 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
 | 2.5 years (<3 months after infarction) | Time to benefit for statins (primary prevention vs after myocardial infarction) | — |
 | 8–15 years | Time to benefit for intensive glycemic control | — |
@@ -348,7 +348,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | Body mass index (BMI) <19 kg/m² | Associated with higher mortality at age >70 than BMI >35 | — |
 | >7 drinks/week | Exceeds moderate alcohol intake in older adults | — |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Israeli context
@@ -517,9 +517,9 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Breast cancer mammography** | Cites ACS starting at age **45** (annual 45–54, biennial/annual ≥55 while life expectancy ≥10 yr); authors advise against screening if life expectancy <10 yr | Cites **USPSTF** biennial mammography for ages **40–74** (grade B) and insufficient evidence over age **75** (noting AGS considers screening reasonable if life expectancy >10 yr) |
+| **Breast cancer mammography** | Cites USPSTF biennial mammography at ages 50–74 with insufficient evidence ≥75. Cites ACS annual screening at ages **45–54** and biennial ≥55 while life expectancy >10 yr. Authors advise against screening if life expectancy <10 yr. | Cites **USPSTF** biennial mammography for ages **40–74** (grade B). Insufficient evidence over age **75**. AGS considers screening reasonable if life expectancy >10 yr |
 | **Lung cancer low-dose CT** | Annual LDCT starting at age **55** (to 74–80) with **≥30 pack-years** (current smoker or quit ≤15 yr) | Cites **USPSTF** annual LDCT for ages **50–80** with **≥20 pack-years** (current smoker or quit ≤15 yr) |
-| **Prostate cancer PSA** | Advises against routine PSA screening | Cites USPSTF/ACP individualized discussion at ages **50–69**; USPSTF recommends **against** screening at age **≥70** even for higher-risk men (and discourages if life expectancy <10 yr) |
+| **Prostate cancer PSA** | Authors advise against routine PSA screening. Cites USPSTF/ACS: individualized decision at ages 55–69 if life expectancy >10–15 yr, no screening over 70 [pp. 162, 164]. | Cites USPSTF/ACP individualized discussion at ages **50–69**. USPSTF recommends **against** screening at age **≥70** even for higher-risk men. Screening is discouraged if life expectancy <10 yr |
 
 - **Colorectal cancer progression and additional modalities:** Adenomatous polyps typically evolve to cancer over **5–10 years**, so screening colonoscopy is not beneficial when expected survival is under **5 years**. Alongside annual FOBT/FIT, flexible sigmoidoscopy every 5 years, and colonoscopy every 10 years, USPSTF lists **FIT-DNA every 1–3 years** and **CT colonography every 5 years** for ages 50–74.
 - **Cervical cancer exceptions past age 65:** Continue screening beyond age 65 in women who were **never screened**, have an **unknown** screening history, or carry high risk (prior precancerous lesions, immunosuppression, HIV, or known HPV infection); women after **total hysterectomy** with cervix removal do not need cervical screening.

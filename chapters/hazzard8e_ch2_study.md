@@ -211,7 +211,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ### הסדרי מגורים, מוסדות, שירותי רווחה ומצב כלכלי ותעסוקתי
 
-<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות (כ־5.9% מבני 85 ומעלה), כשני שלישים בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
+<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
 
 בשנת 2025 היו כ־201,200 בני 65 ומעלה רשומים בשירותי הרווחה, ולכ־90% מהם נזקקות מוגדרת. בשנת 2015 היו כ־30% רשומים במחלקות לשירותים חברתיים, לפני העברת גמלת הסיעוד לביטוח הלאומי. בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה. <span id="ch2s-il-income" data-practice-ids="mcq-b43997ccbaf4ab24fb543218 mcq-53129c84f608ac807da5bc14" data-reader-metadata="exam"></span>שיעור מקבלי השלמת ההכנסה ירד מ־27.0% ב־2005 ל־19.7% ב־2018 ול־17.3% ב־2024.
 
@@ -227,7 +227,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | --- | --- | --- |
 | סיבות פטירה (65+) | שאתות ממאירות במקום הראשון | חלקן של מחלות לב וכלי דם ושל דמנציה עולה עם הגיל |
 | קושי רב בהליכה או במדרגות | 20.7% (65–74) ו־37.4% (75+) ב־2022–2024 | ב־2020–2022: 19% (65–74) ו־37% (75+, מעל 30%) |
-| זכאות לגמלת סיעוד | כ־392,000 מקבלים בסוף 2025 (362,119 זכאים בסוף 2023); 75.2% מבני 85+ | מעל 50% מבני 85+ מקבלים (79% נשים, 69% גברים) |
+| זכאות לגמלת סיעוד | בסוף 2025 היו כ־392,000 זכאים לגמלת סיעוד. בסוף 2023 היו 362,119 זכאים ו־75.2% מבני 85+ | מעל מחצית מבני 85+ זכאים (בסוף 2023: 79.4% נשים, 68.4% גברים) |
 | תאונות דרכים | בני 65+ הם ~12.8% מהאוכלוסייה | מהווים 21% מההרוגים ו־19% מהפצועים קשה |
 
 ### שימוש בשירותי בריאות: מיון, אשפוז כללי וקופות חולים
@@ -241,8 +241,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | מדד שירותי בריאות | 65–74 | 75–84 | 85+ / כלל בני 65+ |
 | --- | --- | --- | --- |
 | ביקורים במלר״ד ל־1,000 נפש (2022) | 419.0 | 712.3 | 1,046.8 (85+, פי ~2.5 מ־65–74) |
-| אשפוז כללי ל־1,000 נפש (2023; 2022) | 283 (282) | לא דווח | 588 (660) ב־85+; 369 (377) בכלל 65+ |
-| מחלקת אשפוז שכיחה ומשך שהייה | פנימית: 44.0% (2023) | פנימית: 41.2% (2022) | ממוצע שהייה: 4.7 ימים (4.9 ב־2022) |
+| אשפוז כללי ל־1,000 נפש (2023; 2022) | 283 (282) | 433 (449) | 588 (660) ב־85+; 369 (377) בכלל 65+ |
+| מחלקת אשפוז שכיחה ומשך שהייה | — | — | פנימית: 44.0% ב־2023. פנימית: 41.2% ב־2022. ממוצע שהייה: 4.7 ימים ב־2023. ממוצע שהייה: 4.9 ימים ב־2022 |
 
 בקופות החולים (נובמבר 2024) מבטחת **שירותי בריאות כללית** את השיעור הגבוה ביותר של בני 65 ומעלה. היא מחזיקה ברוב המבוטחים בגילים המבוגרים בישראל.
 
@@ -255,7 +255,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | קופת חולים מאוחדת | 9.9% | 10.5% מבני 65+ |
 | קופת חולים לאומית | 12.3% | 7.1% מבני 65+ |
 
-<p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 37, 133–135)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 4.5–4.7)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026 (גמלת סיעוד)</a></p>
+<p class="section-sources">Sources: <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל 2025 (פרק 2, לוחות 2.8, 2.16, 2.21–2.35, עמ׳ 133–135)</a>; <a href="https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/">ברוקדייל 2025 (לוחות 1.4, 4.5–4.7, 4.27; עמ׳ 49, 268)</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf">ברוקדייל 2024 (לוחות 2.21–2.35, עמ׳ 135–137)</a>; <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס 2026 (עמ׳ 1–5)</a>; <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf">מבקר המדינה 2026 (גמלת סיעוד)</a></p>
 
 ## Book quirks
 
@@ -273,8 +273,8 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | 27.0% → 19.7% → 17.3% | Income-supplement receipt (2005, 2018, 2024; men 67+, women 62+) | 2024, 2021 |
 | ~4 yr (84.8 vs 80.7 yr) | Female-over-male life expectancy gap at birth in Israel, 2022 (85.9 vs 81.4 yr in 2025) | 2023 |
 | >30% (37%) | Adults aged 75+ with severe difficulty walking or climbing stairs, 2020–2022 (37.4% in 2022–2024) | 2023 |
-| >50% (79% women, 69% men) | Adults aged 85+ receiving the National Insurance long-term care (LTC) benefit | 2022 |
-| 5.9% | Adults aged 85+ living in long-term care institutions | 2022 |
+| 75.2% (79.4% women, 68.4% men) | Adults aged 85+ eligible for the National Insurance long-term care (LTC) benefit (end of 2023; over half of 85+) | <span class="exam-chip">2022</span> |
+| 5.9% | Adults aged 85+ living in long-term care institutions. Among all 65+, 1.7% lived in long-term care institutions at the end of 2023 | <span class="exam-chip">2022</span> |
 | 21% deaths / 19% severe | 65+ share of traffic casualties vs ~12.8% population share | 2021 |
 | 30% (30.2%) | Older adults (65+) registered in municipal social services, 2015 | 2020 |
 | 26% (2015) → 34% (2035) | Share of 65+ cohort aged 80+ (internal aging) | 2020 |

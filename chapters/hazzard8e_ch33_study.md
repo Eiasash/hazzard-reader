@@ -50,7 +50,7 @@ Every older adult experiences visual changes even without ocular disease. Most o
 
 Standard high-contrast visual acuity declines only modestly with healthy aging. A clear drop in corrected high-contrast acuity is **pathologic**. That finding always requires evaluation for ocular disease.
 
-In 900 observers at age 82, median acuity fell sharply under low contrast or glare. Young observers lost only about one line under the same conditions. Older adults need higher contrast and **2 to 3 times more light** than younger adults.
+In a sample of 900 older observers, those at age 82 had a median acuity that fell sharply under low contrast or glare. Young observers lost only about one line under the same conditions. Older adults need higher contrast and **2 to 3 times more light** than younger adults.
 
 **Visual acuity at age 82 across lighting and contrast**
 
@@ -353,7 +353,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 |---|---|---|
 | ~Age 45 | Presbyopia onset in healthy aging; requires plus near lenses | 2020 |
 | **<6/15** | Better-eye visual acuity threshold likely to benefit from low-vision rehabilitation | — |
-| 6/9 vs 6/48 | Median age-82 acuity (n = 900): high-contrast (6/9) vs low-contrast with glare (6/48) | — |
+| 20/30 vs 20/160 | Median acuity at age 82 in a sample of 900 older observers: high-contrast (20/30) vs low-contrast with glare (20/160) | — |
 | 2–3x | Extra illumination older adults need versus younger adults | — |
 | ~6/12 | Acuity target required to read standard newsprint | — |
 | ≥70 words/min | Fluent-reader threshold in a Swedish low-vision rehabilitation study | — |
@@ -389,7 +389,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:3"><summary>How did lighting and contrast change measured acuity in the age-82 sample?</summary>
 
-<strong>Median acuity (n=900) fell from 6/9 (20/30) to 6/48 (20/160)</strong> under low contrast (~6/16.5 [20/55] bright, 6/36 [20/120] dim, 6/48 glare), showing optical degradation. (<a href="?chapter=33#p471">p. 471</a>)
+<strong>At age 82, in a sample of 900 older observers, median acuity fell from 20/30 to 20/160</strong> in low-contrast glare (20/55 low contrast with high luminance, 20/120 with low luminance), showing optical degradation. (<a href="?chapter=33#p471">p. 471</a>)
 
 </details>
 
@@ -419,7 +419,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:8"><summary>Which findings justify referral for low-vision rehabilitation?</summary>
 
-<strong>Better-eye acuity below 6/15 (20/50) (worse than 6/12 [20/40]), field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy</strong> threaten independence. (<a href="?chapter=33#p475">p. 475</a>)
+<strong>Better-eye acuity below 20/50, field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy</strong> threaten independence. (<a href="?chapter=33#p475">p. 475</a>)
 
 </details>
 
