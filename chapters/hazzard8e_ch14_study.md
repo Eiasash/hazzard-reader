@@ -452,7 +452,7 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 
 </details>
 
-<details class="study-self-check" data-check-key="14s:11"><summary>What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison 22e add?</summary>
+<details class="study-self-check" data-check-key="14s:11"><summary>What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison's textbook add?</summary>
 
 <strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 
