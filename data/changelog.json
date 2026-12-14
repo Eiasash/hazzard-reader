@@ -2,6 +2,34 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v759",
+      "date": "2026-12-14",
+      "changes": [
+        "Lane g5: chapters 2, 4, 5, 7, 10, 12, 13, 14, 16, 23, 31 and 38, 120 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v758",
+      "date": "2026-12-14",
+      "changes": [
+        "Reading r8: Summary and Revision fixes in 12 chapters"
+      ]
+    },
+    {
+      "version": "v757",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block 3: questions to the question standard"
+      ]
+    },
+    {
+      "version": "v756",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 27, 52, 73 and 77: 120 questions to the question standard"
+      ]
+    },
+    {
       "version": "v755",
       "date": "2026-12-14",
       "changes": [
