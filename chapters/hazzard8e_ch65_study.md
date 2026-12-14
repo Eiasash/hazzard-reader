@@ -87,7 +87,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 | Lag, ECT & SSRI ceilings | Most antidepressants take 6–8 wk; electroconvulsive therapy (ECT) >80% response, >60% remission (most studies), course 2–3/wk, 6–12 sessions; selective serotonin reuptake inhibitor (SSRI) maxima >60 yr: escitalopram 5–10 mg/d, sertraline 25–200 mg/d, citalopram ≤20 mg/d (corrected QT prolongation) | [p. 1014](?chapter=65#p1014), [Ch. 60, p. 929](?chapter=60#p929) · 2026–2020 |
 | Tapering | SSRIs, serotonin-norepinephrine reuptake inhibitors and mirtazapine 2–4 wk; tricyclics several mo; fluoxetine none (single 20 mg dose rescues withdrawal); nursing homes: almost half on an antidepressant | [p. 1015](?chapter=65#p1015), [p. 1016](?chapter=65#p1016) · 2024 |
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a></p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -212,7 +212,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-13"><summary>How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?</summary>
 
-<strong>Taper SSRIs/SNRIs/mirtazapine 2–4 weeks, tricyclics months (proportionally); fluoxetine's half-life avoids tapering</strong> (or alternate-day at 20 mg/day, gradual 40–60 mg/day; 20 mg rescues withdrawal). (<a href="?chapter=65#p1016">p. 1016</a>)
+<strong>Taper SSRIs, SNRIs and mirtazapine over 2–4 weeks; tricyclics need several months.</strong> Fluoxetine's long half-life means it needs no taper. If withdrawal symptoms persist despite a long taper, a single dose of fluoxetine 20 mg can help. [<a href="?chapter=65#p1016">p. 1016</a>]
 
 </details>
 
@@ -250,7 +250,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Prolonged grief duration cutoff** | **≥12 months** (DSM-5-TR prolonged grief disorder) | Notes DSM-5 persistent complex bereavement disorder (**≥12 months**) alongside **ICD-11 prolonged grief disorder (≥6 months)** |
+| **Prolonged grief duration cutoff** | **6 or 12 months** after the death (DSM-V complex bereavement disorder) [[p. 80](?chapter=4#p80)]. | Notes persistent complex bereavement disorder (**≥12 months**). Also ICD-11 prolonged grief disorder (**≥6 months**) |
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Pre-drug mania check (From Ham's 8e, p. 224)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">GDS-15 ≥5 (or suspected depression): screen mood history for prior mania
@@ -326,8 +326,8 @@ no: Unipolar depression therapy appropriate</code></pre>
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Maintenance duration after first episode** | **6–9 months** after first remission | Approximately **1 year** after first episode (extend or lifelong after 2–3 episodes; one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine) |
-| **Citalopram 20 mg/day age cutoff** | **>60 years** (≤20 mg/day) | **>65 years** (FDA guidance: max 40 mg/day ≤65 yr, max 20 mg/day >65 yr; notes directive does not formally extend to escitalopram and most real-world data show rare QTc prolongation) |
+| **Maintenance duration after first episode** | **No fixed period:** reassess benefit at every visit; a single episode needs little perpetual maintenance medication; continue indefinitely only after multiple past episodes or when depression returned in relation to stopping [[p. 1016](?chapter=65#p1016)]. | Approximately **1 year** after first episode. Extend or lifelong after a second or third episode; one 2-year maintenance trial showed **2.4× higher recurrence** on placebo vs paroxetine |
+| **Citalopram 20 mg/day age cutoff** | **>60 years** (≤20 mg/day) [[p. 929](?chapter=60#p929)] | **>65 years** (FDA guidance: max 40 mg/day ≤65 yr, max 20 mg/day >65 yr; notes directive does not formally extend to escitalopram and most real-world data show rare QTc prolongation) |
 
 - **SSRI adverse effects and monitoring (Box 22.6):**
   - **CYP450 and GI effects:** **Paroxetine and fluoxetine** strongly inhibit **CYP2D6**, whereas **escitalopram, citalopram, and sertraline** have minimal P450 impact. Late GI effects include **constipation (paroxetine)** and **delayed, persistent diarrhea (sertraline)**; initial activation (insomnia, jitteriness) usually responds to dose or timing adjustments.
@@ -336,7 +336,7 @@ no: Unipolar depression therapy appropriate</code></pre>
   - **QTc and bradycardia:** Monitor ECGs closely in heart failure, bradyarrhythmias (including patients on **acetylcholinesterase inhibitors**), or concurrent QT-prolonging drugs.
   - **Extrapyramidal symptoms:** SSRIs occasionally cause parkinsonism, dyskinesias, akathisia, or bruxism (~**3%** risk of EPS worsening, mainly tremor, in Parkinson's disease—though SSRIs/SNRIs remain generally well tolerated in PD; manage via dose reduction, discontinuation, or adding a β-blocker or benzodiazepine).
 
-<p class="section-sources">Sources: Ham's 8e, pp. 227–230</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 227–230; citalopram (Celexa) FDA label, 2023, section 2.3: maximum 20 mg once daily above age 60, as in Hazzard Ch 60 Table 60-9 (p. 929)</p>
 
 ### Approach to the patient, suicide risk, long-term care, and specialty referral
 

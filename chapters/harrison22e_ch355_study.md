@@ -19,7 +19,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 <p data-content-block="how-to-read"><strong>How to calculate the alcoholic hepatitis discriminant function (DF)</strong></p>
 
-- **Formula (pp. 2709–2710):** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − control PT in seconds)**. Restrict glucocorticoids to **DF >32 without infection**; stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
+- **Formula [pp. 2709–2710]:** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − upper limit of control PT, in seconds)**. Restrict glucocorticoids to **DF >32 without infection**; stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not confuse <strong>chronic HCV infection (~80%)</strong> with <strong>HCV progression to cirrhosis (~20–30% over 20–30 years)</strong>, or underestimate <strong>AMA sensitivity in PBC (~95%, not 20–40%)</strong>. Positive AMA with cholestasis establishes PBC (biopsy optional unless AMA-negative or overlap suspected), whereas <strong>MRCP</strong> is diagnostic for <strong>PSC</strong> (pp. 2710–2712).</p></div>
 
@@ -58,7 +58,7 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 
 * **What it is for:** classifies new ascites at the first diagnostic tap by its cause and checks for infection.
 * **The cut-offs:** serum-ascites albumin gradient (SAAG, serum minus ascitic albumin) over 1.1 g/dL means portal hypertension, under 1.1 g/dL a non-portal cause (cancer, infection such as tuberculosis); with SAAG over 1.1, ascitic protein under 2.5 g/dL points to cirrhosis and over 2.5 g/dL to cardiac ascites, and under 1.5 g/dL marks high risk of spontaneous bacterial peritonitis (SBP); neutrophils over 250/µL means SBP.
-* **What it means:** tap at first presentation and on every admission; SBP is treated at once; more than one organism suggests secondary peritonitis from a perforation.
+* **What it means:** tap at first presentation and on every admission; SBP is treated at once; more than two organisms suggest secondary peritonitis from a perforation.
 * **Exam trap:** the SAAG replaces the old transudate/exudate split; heart failure gives a high SAAG with high protein, cirrhosis a high SAAG with low protein.
 * **Memory hook:** "**1.1** for the **gradient**, **2.5** for the **protein**, **250** for the **pus** cells".
 

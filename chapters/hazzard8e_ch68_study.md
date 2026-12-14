@@ -248,7 +248,7 @@ Match the drug to pain severity, prior opioid exposure, and organ function. Star
 
 ![Table 68-6: Commonly prescribed oral opioid pain medications and starting doses (p. 1061)](hazzard8e_ch68_table68-6_p1061.webp)
 
-**Exam trap:** avoid transdermal fentanyl (and extended-release opioids) in opioid-naive adults, and avoid fixed acetaminophen combinations when already taking acetaminophen. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Fentanyl patches require 1 week of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
+**Exam trap:** avoid transdermal fentanyl (and extended-release opioids) in opioid-naive adults, and avoid fixed acetaminophen combinations when already taking acetaminophen. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Per the US fentanyl transdermal label, fentanyl patches require one week or longer of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
 
 > Current practice (not the book): Below creatinine clearance 30 mL/min, extend immediate-release tramadol to every 12 hours. Maximum is 200 mg/day. Avoid extended-release tramadol and monitor sodium for hyponatremia.
 
@@ -284,7 +284,7 @@ yes: Suspect opioid-induced hyperalgesia: taper opioid and add nonopioids (p. 10
 no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a> · fentanyl transdermal system (Mylan) FDA label, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-899b765d3570c519f87c4cd6,mcq-d4597da4db93e15793da0f6a,mcq-77c63ac1cd72982a0e62f19f,mcq-e37ba64de1c10f62779e63e7">Asked 4x · 2025, 2023, 2022, 2020</a></p>
 
 ## Nonopioid analgesics and coanalgesic adjuvants
@@ -322,7 +322,7 @@ All systemic NSAIDs carry serious organ and central nervous system risks. Celeco
 
 Adjuvants developed for depression or seizures often serve as frontline therapy for chronic neuropathic or musculoskeletal pain. Serotonin-norepinephrine reuptake inhibitors (**SNRIs**) like duloxetine and venlafaxine relieve pain with low anticholinergic burden. Selective serotonin reuptake inhibitors (SSRIs) are far less effective for pain.
 
-For persistent low back pain failing simple analgesics and physiotherapy, consider duloxetine. Start 30 mg once daily for 1 week before raising to 60 mg daily. Taper antidepressants over 4 weeks when stopping.
+For persistent low back pain failing simple analgesics and physiotherapy, consider duloxetine. Per the duloxetine (Cymbalta) FDA label, start 30 mg once daily for one week before raising to 60 mg once daily. Taper antidepressants over 4 weeks when stopping.
 
 **Exam trap:** even at 10 to 50 mg bedtime pain doses, amitriptyline causes potent anticholinergic toxicity. Avoid tricyclics in older adults and watch for these adverse effects:
 
@@ -364,15 +364,15 @@ Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobe
 
 | Adjuvant drug | Starting dose | Signature toxicity and monitoring |
 |---|---|---|
-| Duloxetine | 20–60 mg once daily (30 mg/day start) | Raises blood pressure, avoid if CrCl <30 mL/min |
+| Duloxetine | 20–60 mg once daily. Start 30 mg once daily for one week (Cymbalta FDA label). | Raises blood pressure. Avoid if CrCl <30 mL/min (AGS Beers Criteria) |
 | Venlafaxine | 37.5–75 mg once daily | Taper over 4 weeks, avoid after falls |
 | Amitriptyline or nortriptyline | 10–50 mg at bedtime | Anticholinergic delirium, avoid in older adults |
-| Gabapentin | 100 mg bedtime to 900 mg 3 times daily | Reduce if CrCl <60 mL/min, avoid opioids |
-| Pregabalin | 25 mg bedtime to 75 mg 3 times daily | Reduce if CrCl <60 mL/min, dizziness and falls |
+| Gabapentin | 100 mg bedtime up to 900 mg TID. | Contraindicated in renal impairment [[p. 1063](?chapter=68#p1063)]. Reduce dose if CrCl <60 mL/min (AGS Beers Criteria), avoid opioids |
+| Pregabalin | 25 mg bedtime up to 75 mg TID. | Contraindicated in renal impairment [[p. 1063](?chapter=68#p1063)]. Reduce dose if CrCl <60 mL/min (AGS Beers Criteria), dizziness and falls |
 | Carbamazepine | 200–400 mg twice daily (max 1,200 mg/day) | Check sodium, levels, CBC, liver/renal tests, HLA |
 | Oxcarbazepine | 150–300 mg twice daily (max 2,400 mg/day) | Check sodium, levels, CBC, liver/renal tests |
 | Clonazepam or diazepam | 0.5 mg bedtime or 2–2.5 mg twice daily | Falls and dependence, never mix with opioids |
-| Baclofen or tizanidine | 5–10 mg 3 times daily or 2–4 mg 4 times daily | Avoid baclofen if eGFR <60 mL/min, taper slowly |
+| Baclofen or tizanidine | Baclofen 5–10 mg up to TID (taper gradually). Tizanidine 2–4 mg up to QID. | Avoid baclofen if eGFR <60 mL/min (AGS Beers Criteria) |
 | Lidocaine or capsaicin | 1.8%–5% topical or 0.075% cream up to 4 times daily | Initial burning with capsaicin, minimal systemic toxicity |
 
 ```chart
@@ -385,7 +385,7 @@ Carbamazepine (max daily) | 1,200 | p. 1063
 Naproxen (avoid long-term) | 1,000 | p. 1063
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a></p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · AGS Beers Criteria 2023 (Table 6 renal cutoffs) · duloxetine (Cymbalta) FDA label, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1a35ec921b0a54fb337bf6ae,mcq-17e66840ae11bd49e4b668cf,mcq-372ee0c239b0866b869ae17a,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-d705e101701ec10430730317">Asked 7x · 2026, 2025, 2024, 2020</a></p>
 
 ## Interventional procedures and behavioral therapies
@@ -515,11 +515,11 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 בבית חולים גריאטרי, **אומדן כאב מבוצע על ידי אחות מוסמכת בלבד** בכלי מובנה ותקף המותאם למצבו של המטופל וליכולת התקשורת עמו, לרבות מטופלים שאינם מתקשרים מילולית. מנהלת הסיעוד אחראית להדרכת הצוות, לביצוע אומדן יומיומי ולהתערבות לפי הצורך, וכן למינוי נאמנת כאב מוסמכת לבקרה ולפיקוח במחלקות.
 
-חוזר מינהל הסיעוד 155/19 ממרץ 2020 מעדכן את חוזר 44 שאליו מפנה הנוהל הגריאטרי. האומדן מותאם לגיל, למצב הקוגניטיבי ולביטויים מילוליים ובלתי מילוליים. הוא מבוצע עד **12 שעות** מהקבלה לאשפוז ולפחות אחת ליממה, אחת למשמרת במטופל הסובל מכאב או בסיכון לכאב, ולפחות אחת לשבוע באשפוז ממושך.
+חוזר מינהל הסיעוד 155/19 מנובמבר 2019 מעדכן את חוזר 44 שאליו מפנה הנוהל הגריאטרי. האומדן מותאם לגיל, למצב הקוגניטיבי ולביטויים מילוליים ובלתי מילוליים. הוא מבוצע עד **12 שעות** מהקבלה לאשפוז ולפחות אחת ליממה, אחת למשמרת במטופל הסובל מכאב או בסיכון לכאב, ולפחות אחת לשבוע באשפוז ממושך.
 
 בכאב בינוני ומעלה מעריכים לפחות מיקום ועוצמה, ומבצעים אומדן חוזר לפי מצב המטופל, הטיפול וקריטריוני הנהלת הסיעוד. האומדן, הטיפול, יעילותו וההדרכה מתועדים ברשומה ובמכתב השחרור או ההעברה הסיעודי, לרבות הנחיות להפחתה הדרגתית של אופיואידים בעת הצורך.
 
-<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-15/he/files_circulars_ng_2_3_15.pdf">נוהל אגף הגריאטריה 2.3.15 (מהדורה 2, 11.2019)</a> · <a href="https://www.gov.il/BlobFolder/policy/nd155-2019/he/files_circulars_nd_ND155_2019.pdf">חוזר מינהל הסיעוד 155/19</a></p>
+<p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ng-2-3-15/he/files_circulars_ng_2_3_15.pdf">נוהל אגף הגריאטריה 2.3.15 (מהדורה 2, 11.2019)</a> · <a href="https://www.gov.il/BlobFolder/policy/nd155-2019/he/files_circulars_nd_ND155_2019.pdf">חוזר מינהל הסיעוד 155/19 (11.2019, יישום 03.2020)</a></p>
 
 ## Test yourself
 
@@ -619,13 +619,13 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <details class="study-self-check" data-check-key="68s:recall-11"><summary>What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?</summary>
 
-<strong>4,000 mg/day (2,000–3,000 mg/day hepatic/alcohol); avoid indomethacin and ketorolac</strong>, counting all sources and avoiding systemic/COX-2 NSAIDs if CrCl &lt;30 mL/min. (<a href="?chapter=68#p1062">p. 1062</a>)
+<strong>Acetaminophen maximum daily dose is 4,000 mg across all sources.</strong> Lower the daily maximum to <strong>2,000–3,000 mg</strong> in hepatic impairment or alcohol use, and <strong>avoid indomethacin and ketorolac</strong>. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl &lt;30 mL/min. [pp. <a href="?chapter=68#p1062">1062</a>, <a href="?chapter=68#p1063">1063</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="68s:recall-12"><summary>What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?</summary>
 
-<strong>Avoid duloxetine CrCl &lt;30, baclofen eGFR &lt;60; reduce gabapentinoids &lt;60 mL/min</strong>, monitoring BP, encephalopathy, and avoiding concurrent opioids. (<a href="?chapter=68#p1063">p. 1063</a>)
+<strong>Per AGS Beers Criteria, avoid duloxetine if CrCl &lt;30 and reduce gabapentinoids if CrCl &lt;60 mL/min. Avoid baclofen if eGFR &lt;60 mL/min due to encephalopathy.</strong> Monitor BP, avoid concurrent opioids, and note Hazzard lists renal impairment as a contraindication to gabapentinoids. [<a href="?chapter=68#p1063">p. 1063</a>]
 
 </details>
 
@@ -656,7 +656,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 ### Epidemiology, classification, and mechanisms of pain
 
-- **Psychiatric and dementia burden:** Older adults with persistent pain are **five times** more likely to have ongoing depression or anxiety. In people with dementia, persistent pain is associated with accelerated functional decline and increased neuropsychiatric symptoms (anxiety, aggression, and depression).
+- **Psychiatric and dementia burden:** People with persistent pain are **five times** more likely to have ongoing depression or anxiety. In people with dementia, persistent pain is associated with accelerated functional decline and increased neuropsychiatric symptoms (anxiety, aggression, and depression).
 - **Somatic vs visceral nociceptive pain:** **Somatic** pain (bone, joints, skin, muscle, connective tissue) is typically well localized and described as aching or throbbing. **Visceral** pain (liver, pancreas, GI tract) is usually poorly localized—except when tied to tumor burden—and described as cramping.
 - **Nociplastic pain (third mechanistic category):** Newer IASP terminology defines **nociplastic pain** as pain arising from altered nociception despite no clear evidence of tissue damage activating peripheral nociceptors or a somatosensory system lesion. It may be widespread, overlap with nociceptive or neuropathic features, and accompany fatigue, mood or cognitive changes, and sleep disturbance; examples include **fibromyalgia**, **complex regional pain syndrome**, and **irritable bowel syndrome**.
 
@@ -713,7 +713,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Opioid selection and safety rules (From Ham's 8e, pp. 323–325)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Check renal function before choosing an opioid: GFR &lt;50 mL/min?
-yes: Avoid morphine (active M3G/M6G metabolite accumulation); prefer hydromorphone or buprenorphine
+yes: Use morphine only with caution (avoid in renal insufficiency or failure; no agreed GFR cut-off); prefer hydromorphone or buprenorphine
 no: Avoid meperidine and codeine; initiate lowest-dose immediate-release opioid or low-dose buprenorphine patch/film
 With all opioids: start a daily stimulant or osmotic laxative (skip docusate) and coprescribe naloxone if &gt;50 MME/day or high overdose risk</code></pre>
 
