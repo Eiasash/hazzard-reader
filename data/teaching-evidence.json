@@ -7256,12 +7256,6 @@
       "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4856c7ff9699788b6989204c/option/3@3c50db1aa042da811f97a9a3613f6fd804eca7a5f5ec0b7ad9fa15498ad2bfb5": {
-      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
-      "locator": "p. 667",
-      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-ef2bb73ec06eb89fbd6291e8/option/0@4bfd3d1665961c119494d204e7aa3c6ef8bf865e2b21ccbe823da5ff27749ea8": {
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
       "locator": "p. 1202",
@@ -7285,6 +7279,54 @@
       "locator": "PDF p. 4",
       "sha256": "7d93cc37d4ca068a12a8fcdcef04fce4bce727661c51cffa821ad47a94de15d0",
       "source": "required-reading/3MedicalDirectorProviding.pdf"
+    },
+    "question/mcq-4856c7ff9699788b6989204c/option/3@53a75313b5028b0e9b73eef3e2696d1f19c9a27e0cfca04394ea987c7ecedda6": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-850edf61e2f74862653cbfb5/option/1@b80187fb26eaa3b753301a8ded2e507294f0cb8c84daa70a4e652357c82c4533": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-850edf61e2f74862653cbfb5/option/1@be5e44dc7940ed20825879e5c9e450e80fe8d3c0f8f3fa3b0ababb4a1aa67997": {
+      "firstSix": "Avoid High Antipsychotics non-selective peripheral alpha-1",
+      "locator": "section: TABLE 3",
+      "sha256": "710b3a8f03f6b7e5c7425b1911db0312e7ac2becd0c7f1bcce5ce4c68bb7d787",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-a68d5083701ee07b1ff1d1f7/option/3@040a6ff217b71d71743943d237197a7504d1ee2fd2cb1beb62a50a34871b458d": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-a9d27e290365a0eff11a0111/option/2@28bc12ab89ea058ca39f2cedd7fabd4fd7aedd378352d180a4326a25d5f426e2": {
+      "firstSix": "Risk reduction was apparent by 1",
+      "locator": "p. 567",
+      "sha256": "2f85b8a17930fa834ff643d585ab0256a0c175aa35060d06941ac36ad7222ef5",
+      "source": "Hazzard 8e"
+    },
+    "question/pq-6ed59a06dced98c4/option/1@19470cc3f69dde5405c7e925dd58272695125e91bd826a34999f637b8cce8ce5": {
+      "firstSix": "Whereas the AST ALT ratio is",
+      "locator": "p. 2635",
+      "sha256": "f386c4a179e594d37189f4c4fc495ce2126b164ed3e70179beb5d43c3da1d668",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6ed59a06dced98c4/option/2@a8057ef55c933640dec3b4fdfbf0a407af826ccb20f863ae1988a642ea8c7e2d": {
+      "firstSix": "The normal range for aminotransferases varies",
+      "locator": "p. 2635",
+      "sha256": "f189eb270361bb0cd5d0b78ea6f6493e41491b344742e0fc6e88ed383d1c39ee",
+      "source": "Harrison 22e"
+    },
+    "question/pq-c7c3a397c080ba97/opening@e1d7891a46e46ff14847a9d14c0e25269572fa03389ec2aa79fa0766e56610ab": {
+      "firstSix": "Some form of IRIS is seen",
+      "locator": "p. 1604",
+      "sha256": "23ff30bc1a88a781837fb76bfa040503b0df73c5e96644804a04179990f3ebcb",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -8805,8 +8847,8 @@
       "change": "c0b946658734f564e464602cca9a60d7f381675af80b2a554f77bc8de3cb3c8b"
     },
     "question/mcq-850edf61e2f74862653cbfb5": {
-      "issue": "explain-q3#20",
-      "change": "89ec99f48d27103fcd1d91bee54bc0da883b45fc3c11d8151cb65f75a50c9b3d"
+      "issue": "depth-d1#31",
+      "change": "ec706b6726ef5374a456eaf505e084ff0a89fa4ac9c48e8b5ba39fed55f46b93"
     },
     "question/mcq-88c4378e0c63d9e3a8f15e19": {
       "issue": "explain-q3#139",
@@ -10346,7 +10388,7 @@
     },
     "question/mcq-4856c7ff9699788b6989204c": {
       "issue": "depth-d1#7",
-      "change": "a9b6c87a6bba4c5b89372735f9d8372b4439de18533618d2593df4d28fefad67"
+      "change": "fbb39d5eac61e31926818123b6ec575a952082b3437b2aad7d5580174f1fabc0"
     },
     "question/mcq-ef2bb73ec06eb89fbd6291e8": {
       "issue": "depth-d1#10",
@@ -10359,6 +10401,22 @@
     "question/mcq-6ba05d11f3ef3af2f94b0786": {
       "issue": "depth-d1#17",
       "change": "ef65c5ed59f0810b802ec15a66fefe7871b80c7981d2016d00af822ff3928fe1"
+    },
+    "question/mcq-a68d5083701ee07b1ff1d1f7": {
+      "issue": "depth-d1#22",
+      "change": "a3c593732900a9ff37147c762452ba448ecbb718738b02bdf00c2a863eac6903"
+    },
+    "question/mcq-a9d27e290365a0eff11a0111": {
+      "issue": "depth-d1#24",
+      "change": "456eb35c2101cb858850a3cec673b6093f7dd9f89fcf01f7d5720d69a73bc7a3"
+    },
+    "question/pq-6ed59a06dced98c4": {
+      "issue": "depth-d1#51",
+      "change": "e8390222bcaa423e65390721c5eecb981c886110a1780508e88c1a66ad9cc40d"
+    },
+    "question/pq-c7c3a397c080ba97": {
+      "issue": "depth-d1#46",
+      "change": "e9a1a7ffa8f6234b676e7a201e409679b918bc445467d423f9a60366b975db79"
     }
   }
 }
