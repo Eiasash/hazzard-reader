@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -15,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BANK = "data/mcq/all.json"
 PENDING = "data/mcq/standard-pending.json"
+CONTENT_ALLOWLIST = "tools/content-allowlist.json"
 PAPER_ALLOWLIST = "tools/official-paper-v776.json"
 TRAP_EXEMPT = {
     "mcq-1b9947447ef263b529e44bd0",  # 2020, Q62
@@ -849,10 +851,10 @@ def paper_fields(before, after, approvals):
     return changed_fields(old, new)
 
 
-def compare(old, bank, observed, *, approvals=None):
+def compare(old, bank, observed, *, approvals=None, additions=None):
     """Official records have no pending exceptions. The base can authorize a paper restoration."""
     issues = []
-    if [q["id"] for q in old] != [q["id"] for q in bank]:
+    if [q["id"] for q in old] != [q["id"] for q in bank[:len(old)]]:
         issues.append("question IDs or order changed")
     previous = {q["id"]: q for q in old}
     revised = []
@@ -860,7 +862,17 @@ def compare(old, bank, observed, *, approvals=None):
     for q in bank:
         qid = q["id"]
         former = previous.get(qid)
-        if not former or (q["kind"] != "past" and q == former):
+        if not former:
+            # The only allowed insertion is a complete, approved practice
+            # record appended after all existing IDs. Its own checks still run.
+            data = json.dumps(q, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+            if (q["kind"] != "practice" or q.get("retired")
+                    or (additions or {}).get("practice/" + qid) != hashlib.sha256(data).hexdigest()):
+                issues.append(f"{qid}: unapproved new question")
+            elif not published(q):
+                revised.append(q)
+            continue
+        if q["kind"] != "past" and q == former:
             continue
         fields = changed_fields(former, q)
         if not fields:
@@ -899,7 +911,7 @@ def compare(old, bank, observed, *, approvals=None):
     return issues
 
 
-def get_base(root, base_root, base_ref):
+def get_base(root, base_root, base_ref, *, content=False):
     if not base_root and not base_ref:
         base_root = os.environ.get("READER_BASE_DIR")
     if base_root and base_ref:
@@ -911,6 +923,7 @@ def get_base(root, base_root, base_ref):
         load = lambda path: read_json(other / path)
         has_pending = (other / PENDING).is_file()
         has_paper = (other / PAPER_ALLOWLIST).is_file()
+        has_content = (other / CONTENT_ALLOWLIST).is_file()
     else:
         def git(*args, optional=False):
             result = subprocess.run(["git", "-C", str(root), *args], stdout=subprocess.PIPE,
@@ -927,8 +940,12 @@ def get_base(root, base_root, base_ref):
         load = lambda path: json.loads(git("show", rev + ":" + path).decode("utf-8"))
         has_pending = bool(git("ls-tree", "--name-only", rev, "--", PENDING))
         has_paper = bool(git("ls-tree", "--name-only", rev, "--", PAPER_ALLOWLIST))
-    return (load(BANK), load(PENDING) if has_pending else None, load(REFERENCES)["questions"],
-            load(PAPER_ALLOWLIST) if has_paper else {})
+        has_content = bool(git("ls-tree", "--name-only", rev, "--", CONTENT_ALLOWLIST))
+    original = (load(BANK), load(PENDING) if has_pending else None, load(REFERENCES)["questions"],
+                load(PAPER_ALLOWLIST) if has_paper else {})
+    if not content:
+        return original
+    return (*original, load(CONTENT_ALLOWLIST)["additions"] if has_content else {})
 
 
 def pending_map(raw):
@@ -948,13 +965,13 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     root = Path(root)
     bank = load_bank(root)
     refs = read_json(root / REFERENCES)["questions"]
-    old, previous, old_refs, approvals = get_base(root, base_root, base_ref)
+    old, previous, old_refs, approvals, additions = get_base(root, base_root, base_ref, content=True)
     validate_bank(old)
     observed = scan(bank, refs, previous=old)
     issues = []
     issues.extend(filing_errors(bank, read_json(root / "data/mcq/chapter-topics.json"),
                                 read_json(root / "data/mcq/topics.json")))
-    issues.extend(compare(old, bank, observed, approvals=approvals))
+    issues.extend(compare(old, bank, observed, approvals=approvals, additions=additions))
     # First deployment: derive the ceiling from the trusted base, never
     # from a candidate-provided pending file.
     if previous is None:

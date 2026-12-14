@@ -6,13 +6,6 @@ import hashlib
 import json
 import re
 
-if __package__:
-    from .generate_question_data import clean_question
-    from .build_exam_references import compute_exam_shares
-else:
-    from generate_question_data import clean_question
-    from build_exam_references import compute_exam_shares
-
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -140,6 +133,13 @@ def _reading_files(src, out, paths, catalog, collections, evidence):
 
 
 def generate(out, paths):
+    if __package__:
+        from .generate_question_data import clean_question
+        from .build_exam_references import compute_exam_shares
+    else:
+        from generate_question_data import clean_question
+        from build_exam_references import compute_exam_shares
+
     src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
     # The chapter search needs drug names, not the full book and exam passages.
     drugs = json.loads((src / "data/drug-index.json").read_bytes())["entries"]
@@ -281,6 +281,10 @@ def generate(out, paths):
     compact["changes"] = [[positions.get(qid, qid), date_id[date]] for qid, date in dates.items()]
     (out / home_file).write_text(json.dumps(compact,separators=(",",":")),encoding="utf-8",newline="\n")
     paths.add(home_file)
+    generate_flashcard_data(src, out, paths)
+
+
+def generate_flashcard_data(src, out, paths):
     cards = json.loads((src/'data/flashcards.json').read_bytes())
     # The due index drives every deck. Fetch text only for the visible card and the next one.
     parts = {}
