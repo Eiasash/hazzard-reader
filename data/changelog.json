@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v742",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 97, 83, 101, 53, 51, 104, 49, 82, 45, 27, 73 and 77"
+      ]
+    },
+    {
       "version": "v741",
       "date": "2026-12-14",
       "changes": [
