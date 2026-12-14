@@ -64,12 +64,12 @@ def steps(page, url):
         page.goto(url + route)
         settle(page, ms)
 
-    go('?home=1')
-    guide_link = '#desk a[href="guide.html"]'
+    go('?tab=settings')
+    guide_link = '#settingsAdvanced a[href="guide.html"]'
     page.locator(guide_link).scroll_into_view_if_needed()
     guide = box(page, guide_link)
     yield ('Reopen this guide',
-           'Tap How to use this site on Home. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
+           'Open Settings and tap How to use this site under Advanced. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
            120, [guide], [])
 
     go('?practice=1')
@@ -90,7 +90,7 @@ def steps(page, url):
         page.locator('[data-mcq="next"]:visible').last.click()
     complete=page.locator('.today-complete')
     complete.wait_for()
-    yield (None, 'After the questions, Home and Practice show the day’s result. You can start Today again and keep your saved answers.', 380,
+    yield (None, 'After the questions, Practice shows the day’s result. You can start Today again and keep your saved answers.', 380,
            [box(page,'.today-complete h2'), box(page,'[data-mcq=today-reset]')], [])
     go('?tab=flashcards&order=due&daily=1')
     page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
@@ -169,11 +169,11 @@ def steps(page, url):
     save = page.locator('[data-review-later]').first
     if save.get_attribute('aria-pressed') != 'true':
         save.click()
-    go('?tab=notebook')
-    saved = page.get_by_role('link', name='Saved questions', exact=True)
+    go('?practice=1')
+    saved = page.locator('#practiceSaved')
     saved.wait_for()
     yield ('Find saved questions',
-           'Tap Save on a question. Open Saved questions from Notebook. Tap the same Save button on the question to remove it.',
+           'Tap Save on a question. Open Saved questions in Practice. Tap the same Save button on the question to remove it.',
            330, [saved], [])
     go('?chapter=bank#saved')
     practice_saved = page.locator('[data-mcq=practice-saved]')
@@ -238,7 +238,7 @@ def steps(page, url):
         fold.locator('summary').click()
     target=box(page,'#weak-spots a.topic-performance-row') if topic.count() else box(page,'.weak-empty')
     yield ('Review Weak spots',
-           'Open Weak spots from Practice. Topics are ranked as in Progress, lowest first-try percentage first, once they have 10 answers. Tap a topic to review open misses and saved questions. A correct retry lowers the missed count. Your first-try percentage stays the same. Open the Summary at the end of the set.',
+           'In Practice, open Progress & weak spots. Tap a topic to redo its open misses, or practise a mix of the five topics likely to cost the most marks. Open All topics to see the full list. A correct retry clears the miss and keeps your first score.',
            580, [box(page,'#weak-spots .topic-pool'), target], [])
     # An empty profile has no misses, so the card opens by its own address (the same screen Concept cards opens).
     if fold.count():

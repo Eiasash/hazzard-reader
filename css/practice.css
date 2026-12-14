@@ -122,10 +122,17 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 #flashcardView #flashcardArticle .flashcard-actions {order:3}
 #flashcardView :is(#flashcardReveal,#flashcardArticle .flashcard-actions) {position:sticky;bottom:0;z-index:1;background:var(--surface)}
 /* The Practice destinations and their detail pages use the same cards. */
-.practice-card, #statsViewport #stats-weak.practice-card {
+.practice-card {
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
 }
-#statsViewport #stats-weak.practice-card {margin-block:var(--s2)}
+#statsViewport #weak-spots {margin-block-end:var(--s2)}
+#statsViewport #weak-spots h2 {margin:0 0 var(--s1)}
+#statsViewport #weak-spots :is([data-weak-drill],summary.all-topics) {min-height:var(--tap);align-items:center}
+#statsViewport [data-weak-drill]:not([hidden]) {display:inline-flex}
+#statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
+#statsViewport #weak-spots .topic-performance-row {gap:1px;padding:6px 0;min-height:44px}
+#statsViewport #weak-spots .weak-concepts summary {min-height:44px}
+:is(#desk,#statsViewport) .home-progress-card {padding:var(--s1)}
 #mcqViewport .test-config {display:grid;gap:var(--s1);margin-block-end:var(--s2)}
 #mcqViewport .test-config [data-pool-status]:empty {display:none}
 #mcqViewport .test-config .test-length {justify-content:space-between}

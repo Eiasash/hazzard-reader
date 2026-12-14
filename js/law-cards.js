@@ -305,6 +305,7 @@ window.HazzardLawCards = (() => {
   }
   function sourceIndex(chapters){
     const details=document.createElement('details'),heading=document.createElement('summary');
+    details.dataset.chapters=chapters.map(ch=>ch.number).join(' ');
     details.dataset.readerMetadata='source-index';details.className='law-source-index';heading.textContent='Harrison chapters (P005)';details.append(heading);
     details.addEventListener('toggle',()=>{
       if(!details.open||details.childElementCount>1)return;
