@@ -57,7 +57,7 @@ Under GEDA, case discussions about a new drug or device do not qualify as geriat
 
 A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations. Between 6% and 38% of ED adults older than 65 years have prevalent or incident delirium. Other settings run higher: incidence up to 82% in ICUs and up to 83% of patients at the end of life (Hazzard Ch 58, p. 880).
 
-Hypoactive delirium is more common than hyperactive delirium in older ED patients. Clinicians recognize hypoactive delirium far less often. Delirium is a transient symptom triggered by an acute stressor or physiological insult. ED delirium is associated with prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
+Hypoactive delirium is more common than hyperactive delirium in older ED patients. Clinicians recognize hypoactive delirium far less often. Delirium is triggered by an acute stressor or physiological insult, yet symptoms often persist for weeks to months (Hazzard Ch 58, p. 884). ED delirium is associated with prolonged hospital stays, cognitive and functional decline, and **post-hospital depression**.
 
 <a id="p209"></a>
 
@@ -87,7 +87,7 @@ Separate baseline vulnerability from acute triggers. Dementia, sensory loss, and
 
 <a id="p210"></a>
 
-A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS rules out delirium rapidly (98.0% sensitivity, negative likelihood ratio 0.04). The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. Positive screens proceed to bCAM to rule in delirium (95.8%–96.9% specificity, positive likelihood ratio 19.9–25.2; Han et al. 2013, not in Hazzard).
+A validated two-step ED protocol starts with the **Delirium Triage Screen (DTS)**. The DTS rules out delirium rapidly (98.0% sensitivity, negative likelihood ratio 0.04). The DTS is positive if RASS is not 0 or "LUNCH" backward has over 1 error. Positive screens proceed to bCAM to rule in delirium (95.8%–96.9% specificity, positive likelihood ratio 19.9–25.2).
 
 The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) takes about 2 minutes across four steps. If Step II has 0 or 1 error, bCAM is negative; Step III follows more than 1 error or a patient too agitated or sedated to test.
 
@@ -117,19 +117,21 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 - **Exam traps:** mild sleepiness clearing in **<10 seconds** scores 0 (not 4); patient name is **not** an AMT4 item; ≥2 AMT4 errors (2 pts) + <7 months backward (1 pt) = **3 points** (cognitive impairment band, not ≥4 delirium).
 - **Memory hook:** **4AT**: **4** or more means delirium is possible, and either "4-point" item (alertness, acute change) reaches it alone; **bCAM** follows the CAM order "**A**cute, **I**nattention, then **C**onsciousness or **T**hinking".
 
+A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment. Scores of 1 to 3 suggest possible cognitive impairment. A score of 0 makes delirium or severe cognitive impairment unlikely unless item [4] is incomplete.
+
 ### RASS, CAM, and transition barriers
 
 Confusion Assessment Method (CAM) diagnosis requires acute fluctuation and inattention plus disorganized thinking or altered consciousness. Without baseline history, CAM is incomplete. On Ultra-Brief CAM (UB-CAM), failing the Ultra-Brief 2-Item Screener (UB-2) triggers 3-Minute Diagnostic CAM (3D-CAM).
 
 The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable). Score −1 (drowsy) holds eye contact for 10 seconds or more; −2 (light sedation) holds under 10 seconds. Other levels are +1 restless, +2 agitated, +3 very agitated, −3 moderate sedation, and −4 deep sedation.
 
-In older ED patients, RASS ≠ 0 yields 82%–84% sensitivity and 85%–88% specificity. Thresholds >+1 or <−1 reach ~99% specificity, with 16%–22% sensitivity and positive likelihood ratio 19.6–57.0 (Han et al. 2015, not in Hazzard).
+In older ED patients, RASS ≠ 0 yields 82%–84% sensitivity and 85%–88% specificity. Thresholds >+1 or <−1 reach ~99% specificity, with 16%–22% sensitivity and positive likelihood ratio 19.6–57.0.
 
 <a id="p211"></a>
 
 Discharging untreated delirium invites return ED visits. Guidelines fail without implementation science, and inpatient teams often use different scales requiring clear handoffs. Interventions like diurnal lighting and reorientation (<a href="?chapter=15#book-table-15-1">Table 15-1</a>) remain untested in ED settings.
 
-> Current practice (not the book): Geriatric Emergency Department Guidelines 2.0 gives conditional delirium-screening recommendations. The 2025 American Psychiatric Association guideline favors nonpharmacologic prevention and advises against routine antipsychotics.
+> Current practice (not the book): Geriatric Emergency Department Guidelines 2.0 gives conditional delirium-screening recommendations — Lee et al., Acad Emerg Med, 2026. Prevent delirium with a tailored multicomponent package; if distress or risk persists despite de-escalation, consider short-term haloperidol (usually 1 week or less) at the lowest dose — NICE guideline CG103, 2023.
 
 ### What AMT4 measures and ED dementia screening
 
@@ -143,7 +145,7 @@ After excluding delirium, **31%** of ED patients older than 65 years show possib
 
 | Screen | Items & positive cutoff | Key clinical advantage or note |
 | --- | --- | --- |
-| **Caregiver-administered Alzheimer's Disease-8 (cAD8)** | 8 informant yes/no questions on multi-year cognitive change; **≥2** = high risk | Needs no cooperative patient; avoids education-related false negatives |
+| **Caregiver-administered Eight-Item Interview to Differentiate Aging and Dementia (cAD8)** | 8 informant yes/no questions on multi-year cognitive change; **≥2** = high risk | Needs no cooperative patient; avoids education-related false negatives |
 | **AMT4** | Age, date of birth, place, current year; **any error** (<4) = high risk | Fast orientation screen; can miss highly educated patients |
 | **Ottawa 3DY (O3DY)** | 4 items: day, date, "world" spelled backward, year; **any error** = positive | Brief bedside screen; can miss highly educated patients |
 
@@ -170,7 +172,7 @@ no: Screen for underlying cognitive impairment (AMT4, O3DY, or informant cAD8) a
 
 <div hidden data-study-aid="AMT4 orientation items" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM).</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM; persistence of delirium); Han et al. 2013 (DTS and bCAM accuracy); Han et al. 2015 (RASS accuracy).</p>
 
 ## Safeguarding and falls
 
@@ -319,6 +321,7 @@ Improving emergency care for older adults does not require building a dedicated 
 ## Book quirks
 
 - Hazzard omits the Emergency Nurses Association (ENA) from the list of Geriatric Emergency Department Guidelines endorsing societies (p. 207).
+- Hazzard calls delirium "a transient symptom" (p. 208), while its own Chapter 58 says symptoms generally persist for a month or more and as few as 20% resolve fully by 6 months (Ch 58, p. 884).
 - Table 15-3 misprints "systemic" acute delirium precipitants as "Systematic" (p. 210).
 - Figure 15-2's bCAM diagram conflates the Delirium Triage Screen with Step II, misprints Step III's "If 0" arrow as "No Delirium", duplicates months backward in Box IV, and reverses "float on water" and "one pound > two pounds" (p. 210).
 - Figure 15-2 prints "4 Assessment Test" for 4AT and omits the word "severe" from the score-0 interpretation (p. 211).
@@ -347,7 +350,7 @@ Improving emergency care for older adults does not require building a dedicated 
 | >1 error (Dec–Jul) | Brief Confusion Assessment Method (bCAM) Step II positive; 95.8%–96.9% specificity rules in | — |
 | −1 vs −2 (10 s) | RASS drowsy (eye contact ≥10 s) vs light sedation | — |
 | >+1 or <−1 | RASS ~99% specificity for delirium (≠0: 82%–84% sensitivity) | — |
-| ≥2 | Caregiver-administered Alzheimer's Disease-8 (cAD8) positive dementia screen | — |
+| ≥2 | Caregiver-administered Eight-Item Interview to Differentiate Aging and Dementia (cAD8) positive dementia screen | — |
 | 6 questions (6 mo) | Senior Aid Tool elder-abuse screen (+ AMT4); 94.1% sensitivity | — |
 | ≥2 (5 items, ≥5 drugs) | Triage Risk Screening Tool (TRST) risk cutoff; ISAR/TRST/Variables Indicative of Placement positive likelihood ratio only 0.98–1.40 | — |
 | CFS ≥5 | Clinical Frailty Scale frailty cutoff; CFS appears to predict 30-day mortality (area under the curve 0.81) | — |

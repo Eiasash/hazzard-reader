@@ -169,12 +169,12 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 | CML phase | Diagnostic criteria | Clinical notes |
 |---|---|---|
 | Chronic phase | <10% blasts | ~85% at presentation; often asymptomatic or splenomegaly |
-| Accelerated phase | 10%–19% blasts, ≥20% basophils, platelets <100,000/µL or >1,000,000/µL, clonal evolution, or progressive leukocytosis/splenomegaly | Thrombocytosis >1,000,000/µL counts only if unresponsive to therapy |
+| Accelerated phase | 10%–19% blasts, ≥20% basophils, platelets <100,000/µL or >1,000,000/µL, clonal evolution, or progressive leukocytosis/splenomegaly | Thrombocytopenia <100,000/µL counts only if unrelated to therapy; thrombocytosis >1,000,000/µL only if unresponsive to therapy |
 | Blast phase | ≥20% blasts or extramedullary blast proliferation | 85% myeloid, 15% lymphoid |
 
 **How to read CML disease phases**
 
-- **Blast-percentage cutoffs:** **Chronic phase** = **<10%** blasts (~85% at presentation; durable >10-year control on oral TKIs); **Accelerated phase** = **10%–19%** blasts (or ≥20% basophils, platelets <100,000/µL or >1,000,000/µL unresponsive to therapy, clonal evolution); **Blast phase** = **≥20%** blasts or extramedullary blast proliferation.
+- **Blast-percentage cutoffs:** **Chronic phase** = **<10%** blasts (~85% at presentation; durable >10-year control on oral TKIs); **Accelerated phase** = **10%–19%** blasts (or ≥20% basophils, platelets <100,000/µL unrelated to therapy or >1,000,000/µL unresponsive to therapy, clonal evolution); **Blast phase** = **≥20%** blasts or extramedullary blast proliferation.
 - **Lineage split:** blast phase is **85% myeloid** and **15% lymphoid**; always confirm *BCR::ABL1* `t(9;22)`.
 - **Memory hook:** blasts climb by tens: under **10** is **C**hronic (**C**alm), **10–19** is **A**ccelerated (**A**larm), **20** or more is **B**last (**B**lown).
 
@@ -193,7 +193,7 @@ Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than 
 
 <div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e pp. 839–840</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e p. 838 (accelerated-phase thrombocytopenia unrelated to therapy), pp. 839–840</p>
 
 ## Chronic lymphocytic leukemia
 
@@ -409,7 +409,7 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 - On p. 1485, Tables 95-1 and 95-2 omit the thousands multiplier (cells/µL instead of ×10⁹/L) for platelets and neutrophils, leave gaps at exactly 2% blasts and 10 g/dL hemoglobin, overlap platelets at 50–100 and ≥100, and print < 1.5–3.0 for Low risk.
 - On p. 1485, Table 95-3 misprints the nine-grade Clinical Frailty Scale as "9-item."
-- On p. 1489, Hazzard misprints the CML fusion gene BCR::ABL1 as ALB1, and Table 95-5 prints > 20% instead of ≥20% for accelerated-phase basophilia.
+- On p. 1489, Hazzard misprints the CML fusion gene BCR::ABL1 as ALB1, and Table 95-5 prints > 20% instead of ≥20% for accelerated-phase basophilia and omits "unrelated to therapy" after accelerated-phase thrombocytopenia <100,000/µL.
 - On p. 1493, Hazzard misprints human T-lymphotropic virus type I (HTLV-1) as "atrophic."
 - On p. 1494, Table 95-9 omits the q before 32 in Burkitt t(8;14)(q24;q32) and misprints MALT t(11;18) as AP12/MALT, BCL-10 (BCL10/IGH is t(1;14)).
 - On p. 1495–1496, Table 95-11 misprints IPI extranodal sites as ENS > 2 (actually >1), prints g/L instead of g/dL for hemoglobin in FLIPI and IPS, and omits the WBC unit in IPS.

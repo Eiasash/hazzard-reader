@@ -247,7 +247,7 @@ Long-term care (LTC) residents are disproportionately older women, adults of adv
 
 Antipsychotic prescribing varies sharply across nursing homes. Highest-prescribing facilities show **more than double** the rates and threefold higher dispensing odds regardless of indication. Both conventional and atypical antipsychotics raise mortality in dementia-related behavioral disorders. Reserve them strictly for clear risk of harm, and reassess often to taper toward nonpharmacologic care.
 
-A 9-month study across two academic LTC facilities in Ontario and Connecticut examined 815 ADEs. In that study 318 of the 815 events (39%) were preventable; extrapolating from it, more than 40% of all ADEs and **70%** of fatal or life-threatening ADEs may be preventable. Confusion, oversedation, delirium, and bleeding were the commonest preventable presentations.
+A 9-month study across two academic LTC facilities in Ontario and Connecticut examined 815 ADEs. In that study 318 of the 815 events (39%) were preventable. Extrapolating from it, **70%** of fatal or life-threatening ADEs may be preventable. Confusion, oversedation, delirium, and bleeding were the commonest preventable presentations.
 
 **Drug classes driving long-term care adverse events**
 
@@ -400,8 +400,8 @@ Individualized HbA1c targets reflect health status and life expectancy. The **20
 | >200 mg/day | Hydralazine dose with highest drug-induced lupus risk | 2022 |
 | ≥1 year (~2×) | PPI duration raising fracture risk; ~2× *Clostridioides difficile* risk | 2022 |
 | Weekly × 6 mo | Clozapine blood counts in the first 6 months (agranulocytosis in about 1%–2%) | 2021 |
-| <500 / 500–999 /µL | Severe / moderate neutropenia by absolute neutrophil count (ANC) (mild 1,000–1,499/µL; standard grading, not in Hazzard) | 2021 |
-| ~1/3 | Advanced dementia patients developing dysphagia (2020 exam stem, not in Hazzard); prefer careful hand feeding | 2020 |
+| <500 / 500–999 /µL | Severe / moderate neutropenia by absolute neutrophil count (ANC) (mild 1,000–1,499/µL) | 2021 |
+| ~1/3 | Advanced dementia patients developing dysphagia; prefer careful hand feeding | 2020 |
 | >0.125 mg/day | Digoxin dose limit to avoid per Beers Criteria | — |
 | ≥3 CNS-active drugs | Beers threshold of central nervous system (CNS)-active drugs to avoid (falls and fracture risk) | — |
 | ≤6 mg/day | Maximum doxepin dose allowed for insomnia (Beers) | — |

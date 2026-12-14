@@ -78,7 +78,7 @@ Static volumes require inert gas dilution or body plethysmography, which relates
 
 Accumulated airway damage thickens the bronchi, smooth-muscle tone rises, and diaphragmatic weakness with age limits inspiration. **FEV1** falls by an estimated 25 to 30 mL/year starting at ages 35–40. The decline can double to 60 mL/year after age 70. Because FVC falls less than FEV1, the FEV1/FVC ratio declines with normal aging.
 
-> Current practice (not the book): Interpret an individual FEV1/FVC ratio against its age-specific lower limit of normal. Consider symptoms and exposures rather than relying on a fixed cutoff before diagnosing airway disease — American Thoracic Society/European Respiratory Society approach, as taught in Hazzard Chapter 81, p. 1242.
+To separate aging from disease, the American Thoracic Society and European Respiratory Society (ATS/ERS) judge FEV1/FVC against an age-specific lower limit of normal (LLN), the fifth percentile of healthy never-smokers matched for age, height, sex, and ethnicity. The fixed 0.70 ratio often misidentifies COPD in older adults (<a href="?chapter=81#p1242">Chapter 81, p. 1242</a>).
 
 ### Static lung volumes: trapped air and constant total lung capacity
 
@@ -113,7 +113,7 @@ Consequently, mean arterial oxygen tension (PaO2) falls from **100 mm Hg** (13.3
 
 Unlike airway disorders such as COPD and asthma, interstitial lung disease (ILD) damages the lung parenchyma itself. **Idiopathic pulmonary fibrosis (IPF)** causes slow, progressive replacement of lung tissue by fibrous scar of unknown cause. It is the most common ILD, with an estimated prevalence of 50 to 200 per 100,000 people. Prevalence rises with age and IPF is more common after age 60, reflecting the aging lung's susceptibility to aberrant fibrosis.
 
-IPF presents with insidious, progressive exertional dyspnea, often causing substantial diagnostic delay. Patients can also have cough, fine bibasilar crackles and, in advanced disease, hypoxemia with possible cyanosis or fingernail clubbing. Before diagnosing IPF, exclude drug toxicity, occupational exposures, and inhaled antigens. A past exam case (December 2021) combined these findings with room-air saturation of 90% and a normal echocardiogram, pointing to IPF rather than heart failure.
+IPF presents with insidious, progressive exertional dyspnea, often causing substantial diagnostic delay. Patients can also have cough, fine bibasilar crackles and, in advanced disease, hypoxemia with possible cyanosis or fingernail clubbing. Before diagnosing IPF, exclude drug toxicity, occupational exposures, and inhaled antigens. Basal reticular changes with room-air saturation around 90% and a normal echocardiogram point to IPF rather than heart failure.
 
 Pulmonary function tests usually show a restrictive pattern with reduced TLC and DLCO. Both FEV1 and FVC fall together without lowering the FEV1/FVC ratio. **Chest computed tomography (CT)** is the essential diagnostic test. Diagnosis also requires pulmonologist referral and multidisciplinary ILD team review.
 
@@ -195,15 +195,15 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | --- | --- | --- |
 | > 60 years | Age after which idiopathic pulmonary fibrosis (IPF) is more common | 2026, 2025, 2021 |
 | 50% at 3–5 years | Estimated IPF survival from diagnosis (Harrison 22e; Hazzard: median survival of only a few years) | 2026 |
-| 90% SpO2 | Room-air oxygen saturation (SpO2) in the December 2021 exam case of IPF | 2021 |
-| 25–30 mL/year | Normal decline of forced expiratory volume in 1 second (FEV1) from age 35–40 (Sharma 2006, not Hazzard) | — |
-| Up to 60 mL/year | FEV1 decline can double to this after age 70 (Sharma 2006) | — |
+| 90% SpO2 | Room-air oxygen saturation (SpO2) around 90% with basal reticular changes and a normal echocardiogram points to IPF rather than heart failure | 2021 |
+| 25–30 mL/year | Normal decline of forced expiratory volume in 1 second (FEV1) from age 35–40 | — |
+| Up to 60 mL/year | FEV1 decline can double to this after age 70 | — |
 | 100 to 89 mm Hg | Mean normal arterial oxygen tension (PaO2), ages 18–24 vs ≥ 65 (Chapter 81) | — |
-| ~62% | Diarrhea with nintedanib vs 18% on placebo (drug label, not the book) | — |
+| ~62% | Diarrhea with nintedanib vs 18% on placebo | — |
 | ≥ 65 years (≥ 18 lung disease) | 20-valent pneumococcal conjugate vaccine (PCV20) age threshold (Israel, Ministry of Health 2025) | — |
 | ≥ 60 years (18–59 if COPD) | Respiratory syncytial virus (RSV) vaccination discussion age (Israel); 18–59 with chronic obstructive pulmonary disease (COPD) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context

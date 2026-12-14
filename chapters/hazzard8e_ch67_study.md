@@ -37,7 +37,7 @@ Specialist palliative care improves quality of life and care satisfaction. It al
 
 The [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/) studied newly diagnosed **metastatic non-small-cell lung cancer (NSCLC)**. Early concurrent palliative care cut depression (16% versus 38%) and aggressive end-of-life care (33% versus 54%). Median survival rose from 8.9 to 11.6 months alongside standard oncologic care. However, trial averages cannot guarantee survival gains in every cancer type.
 
-> Current practice (not the book): Refer patients with advanced solid tumors and hematologic malignancies early. Provide specialist interdisciplinary palliative care alongside active cancer treatment — American Society of Clinical Oncology (ASCO) guideline update, 2024.
+> Current practice (not the book): Start palliative care early in a life-limiting illness, alongside treatments meant to prolong life such as chemotherapy or radiotherapy — Israeli Ministry of Health Circular 30/2009.
 
 Early referral before a crisis matters because benefits take months to emerge. In advanced cancers with good performance status, quality-of-life gains often reached significance at **month 4**. In a combined lung and gastrointestinal cancer trial, the quality-of-life benefit was significant at week 24 but not at week 12. In ENABLE III, starting care at diagnosis instead of delaying 3 months raised 1-year survival (63% vs 48%).
 
@@ -77,7 +77,7 @@ Manage behavioral symptoms of dementia in five steps. The American Geriatrics So
 - Try nonpharmacologic measures first.
 - Reserve targeted drugs as a last resort for safety.
 
-> Current practice (not the book): Avoid antipsychotics unless documented nonpharmacologic care fails or serious harm threatens. Attempt periodic deprescribing if used — American Psychiatric Association guideline, 2016.
+> Current practice (not the book): Offer psychosocial and environmental measures first. Use an antipsychotic only for risk of harm or for agitation, hallucinations, or delusions causing severe distress, at the lowest dose for the shortest time, and reassess at least every 6 weeks — NICE guideline NG97, 2018.
 
 Unrecognized pain often drives agitation, so assess pain directly using self-report whenever communication permits. When self-report fails, score the [Pain Assessment in Advanced Dementia (PAINAD)](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf) scale (**0–10**) during care or movement. This observer-rated tool scores five behaviors: breathing, negative vocalization, facial expression, body language, and consolability. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
 
@@ -261,11 +261,11 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 | **Oxygen vs room air** | Non-hypoxemic refractory dyspnea | Nasal room air and oxygen relieve dyspnea equally; prefer less burdensome measures after a brief trial |
 | **Noninvasive ventilation (NIV)** | Selected COPD; advanced solid tumors with acute respiratory failure | Improves quality of life and survival in COPD; eased dyspnea and cut morphine use in cancer, though mask intolerance and anxiety increased dropout |
 
-Constipation is common: **36%** of older adults in one population-based symptom survey reported it, and opioids, anticholinergics, inactivity, and poor intake add to it near the end of life. Whenever prescribing an opioid, routinely start a preemptive stimulant or laxative and screen daily for constipation.
+Constipation is common: **36%** of older adults in one population-based symptom survey reported it, and it develops in **41% to 94%** of opioid users, the commonest gut effect of opioids. Anticholinergics, inactivity, and poor intake add to it near the end of life. Whenever prescribing an opioid, routinely start a preemptive stimulant or laxative and screen daily for constipation.
 
-Noisy respiratory secretions near death ("death rattle") can distress families but are unlikely to cause the patient discomfort. Reassure the family and consider nonpharmacologic measures such as repositioning. Trial an antimuscarinic (hyoscine [scopolamine], glycopyrronium, or atropine) only if secretions distress the patient. Review at least every 12 hours, watching for dry mouth, urinary retention, delirium, or sedation (National Institute for Health and Care Excellence guideline NG31, 2015; not in Hazzard).
+Noisy respiratory secretions near death ("death rattle") can distress families but are unlikely to cause the patient discomfort. Reassure the family, reposition the patient to drain secretions, and **do not suction**: suction is usually ineffective and causes discomfort. Trial an antimuscarinic (hyoscine [scopolamine], glycopyrronium, or atropine) only if secretions distress the patient. Review at least every 12 hours, watching for dry mouth, urinary retention, delirium, or sedation.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp1071, 1073–1075</a>; <a href="?chapter=81#p1256">Ch. 81, pp1256, 1264</a>; Abernethy 2010; NICE NG31 (2015)</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp1071, 1073–1075</a>; <a href="?chapter=81#p1256">Ch. 81, pp1256, 1264</a>; <a href="?chapter=87#p1377">Ch. 87, p1377</a>; Abernethy 2010; NICE NG31 (2015); Harrison 22e p. 91 (Table 13-9, death rattle)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
 
 ## Book quirks
@@ -276,10 +276,10 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 11.6 vs 8.9 mo | Median survival in metastatic non-small-cell lung cancer (NSCLC), early palliative vs usual care (Temel 2010; Hazzard prints 12) | 2026 |
+| 11.6 vs 8.9 mo | Median survival in metastatic non-small-cell lung cancer (NSCLC), early palliative vs usual care (Temel trial) | 2026 |
 | 0–10 (5 items) | Pain Assessment in Advanced Dementia (PAINAD) observational score when self-report fails | 2023 |
 | Oxygen saturation (SpO2) ≤88% | Resting cutoff for long-term oxygen in chronic obstructive pulmonary disease (COPD); ≤89% with cor pulmonale (Chapter 81) | 2022 |
-| 36% | Constipation in one population-based older-adult survey (Chapter 69); start a laxative with every opioid and ask daily | 2021 |
+| 41%–94% | Constipation in opioid users, their commonest gut effect (Chapter 87); start a laxative with every opioid and ask daily | 2021 |
 | >30 days | Hospice enrollment after which the highest-quality outcomes tend to occur | — |
 | 3–5x | Clinicians tend to overestimate survival by this factor; prognostic indices may improve estimates | — |
 | 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
@@ -287,7 +287,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 | 6–12 mo | High mortality window in end-stage frailty (4–5 criteria) with low albumin/cholesterol | — |
 | 17% / 7% | In-hospital cardiopulmonary resuscitation (CPR) over 65: survive to discharge / discharged home | — |
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, p. 1071</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; Temel 2010</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, p. 1071</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; Temel 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
