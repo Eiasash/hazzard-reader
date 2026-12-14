@@ -582,10 +582,9 @@
       "gist": "Alzheimer drug efficacy"
     },
     "mcq-6592a4a2447a4a4222a125e5": {
-      "chapter": null,
+      "chapter": "88",
       "method": "topic-8e",
-      "gist": "Depression across cancer and hip fracture",
-      "hold": "Question spans depression in cancer and hip fracture; no single clear chapter"
+      "gist": "Cancer pain and depression"
     },
     "mcq-04351e8011b5f96dae499b8d": {
       "chapter": "58",
@@ -767,12 +766,11 @@
       "gist": "Pressure injury cleansing"
     },
     "mcq-d9dad11b70ff02c71e9f53e4": {
-      "chapter": null,
-      "method": "title-8e",
-      "gist": "Clozapine neutropenia",
+      "chapter": "60",
+      "method": "topic-8e",
+      "gist": "Clozapine and agranulocytosis in dementia",
       "chapter7": "104",
-      "title7": "White Cell Disorders",
-      "hold": "7e White Cell Disorders includes nonmalignant neutropenia; 8e hematologic malignancy chapter is not a clear successor for this item"
+      "title7": "White Cell Disorders"
     },
     "mcq-a607490c61c3576b8a25b473": {
       "chapter": "39",
@@ -1068,10 +1066,9 @@
       "title7": "Nutrition and Obesity"
     },
     "mcq-e21515dd83a262fc0568e173": {
-      "chapter": null,
+      "chapter": "76",
       "method": "topic-8e",
-      "gist": "Vitamins and comorbid disease",
-      "hold": "Mixed Hazzard/GRS official reference; left untouched"
+      "gist": "Thiamine deficiency in heart failure"
     },
     "mcq-75f20a243f65f847ffef005f": {
       "chapter": "63",

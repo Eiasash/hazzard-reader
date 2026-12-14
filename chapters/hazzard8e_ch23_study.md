@@ -108,9 +108,9 @@ Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and s
 
 Regular benzodiazepine use can cause physical dependence without SUD.
 
-> Current practice (not the book): Physical dependence can develop within weeks, and the 2025 American Society of Addiction Medicine (ASAM) guideline advises against abrupt benzodiazepine cessation. Taper by 5%–10% every 2–4 weeks (≤25% every 2 weeks) with psychosocial support; most patients can taper as outpatients, with inpatient or medically managed care when risk cannot be managed safely outside — ASAM 2025.
+> Current practice (not the book): For regular benzodiazepine use, agree a slow taper with the patient. Reduce a proportion of the current dose at each step, making smaller cuts as the dose falls. Slow down if withdrawal symptoms become difficult to tolerate — National Institute for Health and Care Excellence (NICE) NG215, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">ASAM benzodiazepine tapering guideline 2025</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Nonstigmatizing communication, screening, and diagnosis
@@ -290,14 +290,14 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | MAST-G ≥5 (Short ≥2) | Michigan Alcohol Screening Test–Geriatric (MAST-G) positive (95% sensitivity, 78% specificity) | — |
 | CAGE ≥1 | Cut down, Annoyed, Guilty, Eye-opener: positive in older adults and women (86% sensitivity for lifetime disorder; poor for binge use) | — |
 | 50–100 mg/day | Oral thiamine in alcohol withdrawal | — |
-| 5%–10% every 2–4 wk | Benzodiazepine taper step (≤25% every 2 wk) | — |
+| ≥3 CNS-active drugs | Avoid combining three or more central nervous system (CNS) drugs from the Beers interaction list because of falls and fractures | — |
 | 50–100 mg/day orally; 380 mg monthly intramuscular | Naltrexone; needs ≥7–10 opioid-free days | — |
 | 666 mg three times daily | Acamprosate; 333 mg if creatinine clearance 30–50 mL/min, avoid below 30 | — |
 | 250 mg/day (≥12 h abstinent) | Disulfiram (avoid in liver or heart disease and generally in older adults) | — |
 | 16–24 mg/day | Buprenorphine–naloxone (4:1) maintenance; start 4/1 mg, total 8/2 mg on day 1 | — |
 | 1 mg twice daily, 12 wk | Varenicline after 0.5 mg on days 1–7; start 1 week before the quit date | — |
 
-<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://pubmed.ncbi.nlm.nih.gov/40526204/">ASAM 2025</a> (benzodiazepine taper); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
 ## Israeli context
@@ -330,7 +330,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 <details class="study-self-check" data-check-key="23s:4"><summary>In an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam, which drug is top priority to taper or stop?</summary>
 
-<strong>Scheduled clonazepam</strong> (long-acting benzodiazepine, ≥3 CNS-active drugs; Beers 2023); taper 5%–10% every 2–4 weeks (≤25% per 2 weeks) to avoid withdrawal; dependence ≠ SUD. (<a href="?chapter=23#p319">p. 319</a>)
+<strong>Scheduled clonazepam</strong> adds to the risk of falls even when cognition is intact. Physical dependence can occur without a substance use disorder (<a href="?chapter=23#p318">p. 318</a>). Taper gradually with smaller reductions at lower doses (NICE NG215, 2022).
 
 </details>
 
@@ -522,7 +522,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Benzodiazepine taper schedule** | 2025 ASAM note: taper **5%–10%** every 2–4 weeks (**≤25%** every 2 weeks) | Reduce by **25%–30%** initially if dose is supratherapeutic, then by **5%–10%** daily, weekly, or monthly guided by withdrawal symptoms (while substituting options such as an SSRI and psychotherapy) |
+| **Benzodiazepine taper schedule** | Regular use can cause physical dependence (p. 318). This chapter gives no fixed taper schedule. | Reduce by **25%–30%** initially if dose is supratherapeutic, then by **5%–10%** daily, weekly, or monthly guided by withdrawal symptoms (while substituting options such as an SSRI and psychotherapy) |
 
 - **Treatment goals and severity-matched AUD care:** Although abstinence is associated with better outcomes in AUD, reducing drink quantity or problematic drinking episodes is a reasonable goal for patients unwilling to stop completely. For **mild AUD**, brief motivational counseling plus a mutual help group can be effective; for **moderate-to-severe AUD**, initiate pharmacotherapy alongside CBT or mutual help.
 - **AUD pharmacotherapy nuances:** **Naltrexone** suits patients aiming either for complete abstinence or for reducing heavy drinking. **Acamprosate** modulates GABA and glutamate signaling to ease post-cessation insomnia, restlessness, and anxiety.

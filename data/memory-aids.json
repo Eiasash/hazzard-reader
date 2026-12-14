@@ -4102,7 +4102,7 @@
       },
       {
         "title": "Benzodiazepine deprescribing and physical dependence",
-        "mnemonic": "Beers bans benzos even when bright; Taper 5%–10% every 2–4 weeks, never cliff-drop.",
+        "mnemonic": "Alert patients can still fall. Taper benzodiazepines slowly, with smaller steps near the end.",
         "page": "318–321, 324",
         "groups": [
           {
@@ -4114,7 +4114,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p318–319, 324; AGS Beers Criteria 2023; ASAM 2025 (Brunner et al.)",
+        "source": "Hazzard 8e, p318–319, 324; AGS Beers Criteria 2023; NICE NG215, withdrawal management, 2022",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -6993,12 +6993,12 @@
           {
             "title": "",
             "items": [
-              "Postmenopausal bleeding always needs endometrial biopsy or transvaginal ultrasound; prefer biopsy when older or when bleeding recurs, as thin linings can hide aggressive cancers.",
+              "Hazzard favors biopsy in older women or recurrent bleeding even with a thin lining. Irish guidance advises sampling from 4 mm in postmenopausal bleeding.",
               "Papillary serous carcinoma is 10% of uterine cancers but 40% of uterine cancer deaths; screen every endometrial cancer for Lynch syndrome."
             ]
           }
         ],
-        "source": "Hazzard 8e, p527, 537–539 (differential diagnosis of vaginal bleeding table, p538); ACOG Clinical Practice Update on transvaginal ultrasonography in postmenopausal bleeding, 2026; FIGO endometrial cancer staging, 2023 (PMID 37337978); Harrison 22e, p714",
+        "source": "Hazzard 8e, p527, 537–539 (differential diagnosis of vaginal bleeding table, p538); Irish national guideline on postmenopausal bleeding, 2023, recommendations 13–15; FIGO endometrial cancer staging, 2023 (PMID 37337978); Harrison 22e, p714",
         "revisionGroup": "Cervix, uterus and ovary"
       },
       {
@@ -7193,11 +7193,11 @@
             "title": "",
             "items": [
               "Trap: sexual function needs surprisingly little testosterone; libido tracks the level more consistently than erections do. Castration-range androgen deprivation for prostate cancer does cut libido, activity and erections.",
-              "Before treating: free testosterone if sex hormone-binding globulin is altered (obesity, ageing), luteinizing and follicle-stimulating hormones, reversible causes (obesity, opioids), and contraindications such as untreated sleep apnea."
+              "Before treatment, check for active prostate or breast cancer, severe untreated sleep apnea, heart failure and high hematocrit. Assess a baseline of 48–50% carefully and defer at 54% or more."
             ]
           }
         ],
-        "source": "Hazzard 8e, p551–552; Endocrine Society Clinical Practice Guideline 2018",
+        "source": "Hazzard 8e, p551–552; Maccabi, low testosterone, 2026; EAU male hypogonadism, Table 3.4, 2026",
         "revisionGroup": "Testosterone, hypogonadism, and male sexual function"
       },
       {
@@ -7210,11 +7210,11 @@
             "items": [
               "In hypogonadal men (Testosterone Trials, meta-analysis) gains in libido, activity and erections are modest to moderate; the erection gain is smaller than with a PDE-5 inhibitor.",
               "Eugonadal men gain nothing; for a PDE-5 inhibitor nonresponder, add testosterone only in severe hypogonadism.",
-              "In the TRAVERSE trial (2023), testosterone did not raise major cardiovascular events but raised atrial fibrillation, acute kidney injury, pulmonary embolism and fractures."
+              "In TRAVERSE, testosterone and placebo had similar rates of major cardiovascular events. Atrial fibrillation, acute kidney injury, pulmonary embolism and clinical fractures were more frequent with testosterone."
             ]
           }
         ],
-        "source": "Hazzard 8e, p553; TRAVERSE Trial 2023; Pencina et al. 2024",
+        "source": "Hazzard 8e, p553; TRAVERSE Trial 2023; Pencina et al. 2024; Snyder et al. 2024",
         "revisionGroup": "Testosterone, hypogonadism, and male sexual function"
       }
     ],
@@ -10452,7 +10452,7 @@
           {
             "title": "",
             "items": [
-              "Topical nonsteroidal anti-inflammatory drugs (NSAIDs) lead for hand, knee, and foot osteoarthritis (OA), skipping deep hips; acetaminophen (three-gram daily limit) adds minimal benefit.",
+              "Topical nonsteroidal anti-inflammatory drugs (NSAIDs) lead for hand, knee, and foot osteoarthritis (OA), skipping deep hips; acetaminophen adds little benefit. Chapter 52 uses 3 g/day for OA. The general adult ceiling across products is 4 g/day, with lower limits for liver disease or alcohol use.",
               "Oral NSAIDs are first-line pills; gastroprotection cuts stomach bleeding only, leaving heart and kidney risk (avoid systemic NSAIDs if estimated glomerular filtration rate <30 mL/min/1.73 m²).",
               "Duloxetine helps moderately; tramadol risks mortality; joint steroids typically last up to 2 months (≤3 per 6 months), unlike unbacked glucosamine or hyaluronic acid."
             ]

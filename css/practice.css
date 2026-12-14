@@ -149,12 +149,11 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 .practice-result-actions {display:flex;flex-direction:column;align-items:stretch;gap:5px;margin-top:.7em}
 .practice-missed-heading,.saved-reading-heading {margin:1em 0 .2em;font:600 var(--type-control)/1.3 var(--ui);color:var(--ink)}
 .saved-reading small {font:inherit;font-weight:400}
-.weak-topic>.weak-summary {display:flex;align-items:center;min-block-size:var(--tap-min,44px);padding-inline-start:var(--s3);font:400 var(--type-label)/1.3 var(--ui)}
 .practice-missed-list {list-style:none;margin:0;padding:0}
 .practice-missed-list li {border-block-start:1px solid var(--rule)}
 .practice-missed-list button {display:grid;gap:.15em;inline-size:100%;min-block-size:44px;padding:.5em 4px;border:0;background:none;text-align:start;color:var(--accent)}
 .practice-missed-list button>span {font:600 var(--type-small)/1.35 var(--ui)}
-.practice-missed-list button>bdi {font:400 var(--type-control)/1.4 var(--ui)}
+.practice-missed-list button>bdi {color:var(--ink);font:400 var(--type-control)/1.4 var(--ui)}
 .practice-result-actions button {min-width:0;min-height:44px;padding:var(--row-pad-block) var(--row-pad-inline);white-space:normal;text-align:start}
 .practice-result-actions .primary {background:var(--action-fill,var(--accent));color:var(--on-accent)}
 .timed-paused {display:grid;justify-items:start;gap:.6em;margin:1.5em 0}

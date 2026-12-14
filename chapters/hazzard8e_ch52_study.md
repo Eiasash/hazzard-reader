@@ -196,7 +196,7 @@ Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better to
 
 > Current practice (not the book): 2026 ACR strongly recommends topical NSAIDs for knee and hand OA and conditionally prefers them over oral NSAIDs. Over-the-counter diclofenac gel limits use to two body areas and retains GI and cardiovascular warnings.
 
-**Acetaminophen** offers no or minimal benefit over placebo in some meta-analyses, yet serves for short courses when NSAIDs are contraindicated. Chapter 52 sets a 3 g/day ceiling with regular hepatotoxicity monitoring during prolonged use. General adult dosing permits 4,000 mg/24 hours (2,000–3,000 mg/day in liver disease), whereas NICE advises against routine use.
+**Acetaminophen** gives little or no relief over placebo in some analyses. For osteoarthritis, Chapter 52 gives **3 g/day** with liver monitoring during prolonged treatment. Its attribution to the FDA is incorrect. The general adult ceiling is **4 g in 24 hours** across all products (Table 68-6, p. 1061). Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use. NICE reserves paracetamol for occasional short-term use when other drugs are unsuitable or ineffective.
 
 **Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a short-acting drug like ibuprofen at the lowest dose, or switch to meloxicam or naproxen.
 
@@ -226,7 +226,7 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 
 **Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
 
-> Current practice (not the book): NICE notes 2–10 weeks of steroid relief. European Alliance of Associations for Rheumatology (EULAR) caps injections at 3–4/joint/year. The 2026 ACR update strongly advises hip ultrasound guidance and opposes hyaluronic acid.
+> Current practice (not the book): NICE notes 2–10 weeks of steroid relief. The European Alliance of Associations for Rheumatology (EULAR, 2021) describes avoiding more than 3–4 injections per joint per year as common practice without supporting trial evidence. The 2026 ACR update strongly advises hip ultrasound guidance and opposes hyaluronic acid.
 
 **Algorithm — comorbidity-guided pharmacologic escalation in osteoarthritis (pp. 787–789)**
 
@@ -238,7 +238,7 @@ no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for 1 
 Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison 22e p. 2955; OARSI (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1061">Ch 68 pp. 1061–1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison 22e p. 2955; OARSI (2019). <a href="https://www.nice.org.uk/guidance/ng226/chapter/Recommendations">NICE NG226 (2022)</a>; <a href="https://doi.org/10.1136/annrheumdis-2021-220266">EULAR on joint injections (2021)</a>; <a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen">FDA acetaminophen guidance (2026)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e">Asked 3x · 2024</a></p>
 
 ## Surgical interventions and prevention
@@ -286,7 +286,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | >5% weight loss | Realistic goal within 20 weeks for overweight knee/hip OA | — |
 | ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
 | 15°–20° | Elbow flexion for opposite-hand cane at greater trochanter height | — |
-| ≤3 g/day | Chapter 52 acetaminophen daily maximum; monitor liver if prolonged | — |
+| 3 g/day | Chapter 52 osteoarthritis ceiling. The general adult limit is 4 g/day across products, with lower limits for liver disease or alcohol use. | [p. 787](?chapter=52#p787), [Ch. 68 p. 1062](?chapter=68#p1062) |
 | ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs (Harrison 22e) | — |
 | 0.03% | Topical capsaicin concentration better tolerated than 0.08% (knee OA) | — |
 | ~30% | Greater pain relief from oral NSAIDs than high-dose acetaminophen (Harrison 22e) | — |
@@ -399,7 +399,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-14"><summary>How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?</summary>
 
-<strong>At most 3 injections in 6 months; relief ≤2 months</strong> (EULAR: ≤3–4/year; NICE: 2–10 weeks), a consensus limit lacking research evidence. (<a href="?chapter=52#p789">p. 789</a>)
+<strong>At most 3 injections in 6 months with relief up to 2 months</strong> in Hazzard (<a href="?chapter=52#p789">p. 789</a>). EULAR describes 3–4 per joint per year as common practice without research evidence. NICE estimates 2–10 weeks of relief.
 
 </details>
 
