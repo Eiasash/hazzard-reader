@@ -2,13 +2,13 @@
 
 # Upper Gastrointestinal Disorders
 
-Reflux disease, peptic ulcer and upper gastrointestinal bleeding are common in older people and often present without their textbook symptoms: severe esophagitis with little heartburn, an ulcer that first shows itself by bleeding, a bleed that first shows itself as syncope or delirium. The organizing idea of the chapter is the drug list: the same medicines that cause much of this disease (NSAIDs, aspirin, anticoagulants) and the one that treats it (the proton pump inhibitor) both need a reason to be continued.
+Reflux disease, peptic ulcer and upper gastrointestinal bleeding are common in older people and often present without their textbook symptoms: severe esophagitis with little heartburn, an ulcer that first shows itself by bleeding, a bleed that first shows itself as syncope or delirium. The organizing idea of the chapter is the drug list: the same medicines that cause much of this disease (nonsteroidal anti-inflammatory drugs [NSAIDs], aspirin, anticoagulants) and the one that treats it (the proton pump inhibitor) both need a reason to be continued.
 
 ## Reflux disease in older adults
 
 **Gastroesophageal reflux disease (GERD)** occurs when gastric contents reflux into the esophagus and cause symptoms or esophagitis. Nonerosive reflux disease (NERD) causes heartburn and acid regurgitation without esophagitis. Erosive disease involves chronic inflammation with esophagitis and ulceration. Severe cases can be complicated by stricture and bleeding.
 
-GERD occurs at an incidence of about 5 per 1000 person-years in Western populations. In one large nationwide cohort, prevalence stayed higher above age 70. Rates held steady near 15% of patients from 2006 to 2016 while rising at ages 30 to 39.
+GERD occurs at an incidence of about 5 per 1000 person-years in Western populations.
 
 **Estimated GERD prevalence across global geographic regions**
 
@@ -52,7 +52,7 @@ Delayed pill transit is especially dangerous alongside acid reflux, as reported 
 
 *Table 85-2. Drugs that may increase the risk of severe GERD.*
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1318</a> (Tables 85-1 and 85-2); progesterone: Harrison 22e p. 300.</p>
 
 ## How reflux presents in older people
 
@@ -119,7 +119,7 @@ The Los Angeles classification grades mucosal erosions by length and circumferen
 
 A patient eating normally despite mild heartburn can still harbor severe erosive disease. Baseline endoscopic grade determines treatment dose, course duration, and need for maintenance therapy.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318, 1321–1324</a> (Key Clinical Point 1, Figure 85-3).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1317–1318</a> (Key Clinical Point 1, Figure 85-3).</p>
 
 ## Treating reflux
 
@@ -139,7 +139,7 @@ Antacids and alginic acid relieve mild nonerosive symptoms but do not achieve PP
 
 Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95% confidence interval [CI] 0.46–1.10). Treatment therefore relies on acid suppression.
 
-> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure. The Israeli Ministry of Health (MoH) Pramin label generally limits adult use to five days outside diabetic gastroparesis and diagnostic procedures.
+> Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis. The US label's 12-week cap for reflux is more permissive.
 
 **PPIs heal erosive esophagitis more effectively than histamine-2 receptor antagonists (H2RAs).** Across 34 trials (1314 participants), PPIs beat placebo for empiric heartburn relief (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
@@ -199,7 +199,7 @@ Laparoscopic fundoplication has lowered surgical morbidity and mortality in olde
 
 > Current practice (not the book): For Barrett esophagus with high-grade dysplasia, guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries 3%–10% mortality; Barrett metaplasia progresses to cancer at 0.1%–0.3% per year.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315–1316, 1318–1324</a> (Key Clinical Points 1 and 4, Figures 85-4 to 85-9, Table 85-4); metoclopramide: European Medicines Agency referral, 2013.</p>
 
 ## Long-term PPI safety
 
@@ -214,7 +214,7 @@ PPIs are widely prescribed for prolonged periods. Figure 85-10 diagrams plausibl
 - **Enteric infections.** In a large population study, acid suppression tripled bacterial diarrhea risk (notably *Salmonella* and *Campylobacter*). Across 56 studies (356,683 patients), PPIs roughly doubled *Clostridioides difficile* risk above and below age 65.
 - **Community-acquired pneumonia.** Meta-analyses show long-term PPIs and H2RAs do not increase pneumonia hospitalization risk, despite earlier confounded observational reports.
 - **Coronavirus disease 2019 (COVID-19).** Meta-analyses report nonsignificantly higher infection rates (odds ratio 1.33) without proven causation. Severe outcomes (odds ratios 1.46–1.67) and secondary infections (odds ratio 2.91) were higher.
-- **Microbiota, frailty, and mortality.** In hospitalized older adults, PPIs strongly alter gut microbiota, which associates with mortality. Chronic use links to functional decline in frail elders. High-dose PPIs at hospital discharge correlate with higher 1-year mortality.
+- **Microbiota, frailty, and mortality.** In hospitalized older adults, PPIs were among the drugs most strongly associated with gut microbiota composition, and dysbiosis was associated with mortality. Chronic use links to functional decline in frail elders. High-dose PPIs at hospital discharge correlate with higher 1-year mortality.
 
 > Current practice (not the book): PPI side effects are generally minimal; observational links to kidney disease, dementia, cardiovascular disease, and fractures carry substantial confounding. Keep the lowest effective dose and deprescribe only for lack of indication.
 
@@ -228,7 +228,7 @@ Pantoprazole, rabeprazole, and lansoprazole lack formal contraindication with cl
 
 In one study of 946 PPI users, 35% had a documented upper GI disorder. Another 10% received empirical symptom therapy and 18% gastroprotection, while **up to 36%** lacked an appropriate indication. PPIs are frequently started in hospital, and up to 50% continue after discharge without a clear indication. Review every older long-term user periodically.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324, 1329–1331</a> (Key Clinical Point 4, Figure 85-10).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1316">Hazzard p. 1316, 1322–1324</a> (Key Clinical Point 4, Figure 85-10).</p>
 
 ## Peptic ulcer disease
 
@@ -246,13 +246,13 @@ The two main causes in older adults are ***H. pylori* infection and mucosa-damag
 
 Aging weakens mucus, bicarbonate, prostaglandins, cell proliferation, and mucosal blood flow. However, ulcer patients maintain normal or high acid and pepsin secretion. Atrophic gastritis and hypochlorhydria stem mainly from *H. pylori* rather than aging itself.
 
-Treating *H. pylori* heals over **95%** of ulcers and improves symptoms in over 85%. Yet one study found only 40%–56% of hospitalized older ulcer patients were tested. Only 50%–73% of positive patients received treatment.
+Treating *H. pylori* heals over **95%** of ulcers and improves symptoms in over 85%. Yet many older ulcer patients still go untested and untreated.
 
 ### NSAID-related ulcers
 
 NSAID ulcer risk rises linearly with age and peaks with disability, comorbidity, and polypharmacy. Among over 3000 older patients undergoing endoscopy, NSAID or aspirin users had more ulcers than nonusers. Gastric ulcers occurred in **20% vs 7.5%**, and duodenal ulcers in 21% vs 12%. Acute use carried higher odds than chronic use (gastric ulcer odds ratio 4.47 vs 2.80; duodenal 2.39 vs 1.68).
 
-NSAIDs and aspirin inhibit cyclooxygenase-1 (COX-1) mucosal defense. They also block thromboxane A2 platelet function, increasing bleeding risk. High-acid/base-ratio NSAIDs can also cause direct surface injury, and slow cytochrome P450 2C9 (CYP2C9) metabolism increases toxicity. No NSAID is completely safe, and neither enteric coating nor absent pain ensures mucosal protection.
+NSAIDs and aspirin inhibit cyclooxygenase-1 (COX-1) mucosal defense. They also block thromboxane A2 platelet function, increasing bleeding risk. High-acid/base-ratio NSAIDs can also cause direct surface injury, and slow cytochrome P450 2C9 (CYP2C9) metabolism may increase toxicity. No NSAID has an absolutely safe profile, and neither enteric coating nor absent pain ensures mucosal protection: enteric-coated or buffered preparations still cause ulcers, and over 80% of serious NSAID complications have no preceding dyspepsia (Harrison 22e, p. 2521).
 
 ### Presentation
 
@@ -264,11 +264,11 @@ Diagnosis is often delayed in older adults because comorbidities and drugs mask 
 
 Barium or gastrografin radiography is second-line for motility disorders, strictures, or fistulas. It is contraindicated in bleeding, severe vomiting, or suspected perforation.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1324–1327</a> (Key Clinical Point 2, Figures 85-11, 85-12, 85-15, and 85-16).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1324–1327</a> (Key Clinical Point 2, Figures 85-11, 85-12, 85-15, and 85-16); Harrison 22e, p. 2521.</p>
 
 ## H. pylori: testing and confirming cure
 
-With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only in the gastric body or fundus. This lowers rapid urease test sensitivity at **age 60 and older**. Therefore, biopsy both the antrum and gastric body. Add a second test if urease or histology is negative during bleeding, PPI therapy, or recent antibiotics.
+With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only in the gastric body or fundus. This lowers rapid urease test sensitivity at **age 60 and older**. Therefore, biopsy both the antrum and gastric body. In older adults, add a second test whenever a urease or histology result is negative.
 
 **Diagnostic tests for H. pylori: benefits and limitations**
 
@@ -285,7 +285,7 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 
 > Current practice (not the book): Test every treated patient for cure at least 4 weeks post-therapy via urea breath, stool antigen, or biopsy testing. Hold PPIs for 2 weeks and avoid bismuth and antibiotics for 4 weeks beforehand; never use serology.
 
-Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio suggests corpus atrophy, whereas gastrin-17 reflects antral mucosa.
+Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio may identify corpus atrophy, whereas gastrin-17 reflects antral mucosa.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5).</p>
 
@@ -314,7 +314,7 @@ Trial doses included clarithromycin 250 mg twice daily. Amoxicillin was given at
 
 Other regimens used tinidazole 500 mg twice daily or tetracycline 500 mg. Bismuth subcitrate was given at 240 mg twice daily for 10 days with standard PPIs.
 
-Poor adherence and antibiotic resistance drive treatment failure. Primary amoxicillin resistance is rare, whereas metronidazole resistance runs 20%–30% and clarithromycin resistance exceeds 50%–70% in several countries. Use clarithromycin only where local resistance is **below 15%**, and metronidazole below 40%. After first-line failure, refer to a specialist for susceptibility-guided retreatment.
+Poor adherence and antibiotic resistance drive treatment failure. Primary amoxicillin resistance is rare, whereas metronidazole resistance runs 20%–30% and clarithromycin resistance reaches nearly 50% to above 70% in some countries. Use clarithromycin only where local resistance is **below 15%**, and metronidazole below 40%. After first-line failure, refer to a specialist for susceptibility-guided retreatment.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1328">Hazzard p. 1328–1329</a> (Table 85-6).</p>
 
@@ -421,7 +421,7 @@ Endoscopy within 24 to 48 hours identifies a bleeding site in most patients, wit
 | 2c | Flat pigmented spot | 10% | 3% |
 | 3 | Clean ulcer base | 5% | 2% |
 
-**How to read the Forrest ulcer classification (Table 85-8)**
+**How to read the Forrest ulcer classification**
 
 - **High-risk stigmata (1a, 1b, 2a):** active spurting (1a) or oozing (1b) carries **55%** rebleeding and **11%** mortality; a nonbleeding visible vessel (2a) carries **43%** rebleeding and **11%** mortality — all require endoscopic hemostasis.
 - **Intermediate (2b):** adherent clot carries **22%** rebleeding and **7%** mortality.
@@ -482,11 +482,11 @@ no: Avoid routine 24-hour second-look endoscopy and plan ulcer prevention (p. 13
 
 For NOAC-related UGIB, the book withholds the anticoagulant and delays endoscopy. In severe bleeding, the book adds urgent endoscopy and targeted reversal. Give **idarucizumab** for dabigatran or andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban).
 
-> Current practice (not the book): Andexanet alfa was withdrawn in December 2025 due to excessive thromboembolic risks; use four-factor prothrombin complex concentrate (PCC) for urgent factor Xa inhibitor reversal.
+> Current practice (not the book): For urgent reversal of a factor Xa inhibitor in life-threatening bleeding, use four-factor prothrombin complex concentrate (PCC; 25–50 units/kg) — Harrison 22e, p. 954. Andexanet alfa's thromboembolic risks are now judged to outweigh its benefits (2025).
 
-> Current practice (not the book): Against routine PCC, idarucizumab, or andexanet alfa in GI bleeding on direct oral anticoagulants; reserve selective reversal for life-threatening bleeding within 24 hours of drug intake.
+> Current practice (not the book): Do not routinely give PCC, idarucizumab, or andexanet alfa for GI bleeding on direct oral anticoagulants. Reserve reversal for life-threatening bleeding within 24 hours of the last dose — American College of Gastroenterology–Canadian Association of Gastroenterology guideline, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1333">Hazzard p. 1333–1334</a> (Figure 85-20, Table 85-8); Harrison 22e, p. 954; andexanet alfa safety communication, December 2025.</p>
 
 ## Variceal bleeding
 
@@ -520,11 +520,11 @@ Early risk stratification guides medical, endoscopic, and surgical care. Functio
 | **Rockall score** | 5 items (age, shock, comorbidity, endoscopic diagnosis, bleeding stigmata); 0–11 | Complete 0–2 low, 3–7 intermediate, 8–11 high (clinical > 0 = intermediate or high) |
 | **Multidimensional Prognostic Index (MPI)** | 8 geriatric domains (activities of daily living, IADL, Short Portable Mental Status Questionnaire, Cumulative Illness Rating Scale, Mini Nutritional Assessment, Exton-Smith Scale, drug count, cohabitation); 0–1 | < 0.33 low, 0.34–0.66 moderate, > 0.66 high |
 
-**How to read upper GI bleeding prognostic scores (Table 85-9)**
+**How to read upper GI bleeding prognostic scores**
 
-- **Pre-endoscopy triage (GBS, 0–23):** **0** (or **0–1** per ACG 2021) identifies very-low-risk patients safe for ED discharge; **>0** flags higher risk needing inpatient care.
+- **Pre-endoscopy triage (GBS, 0–23):** **0** (or **0–1** per ACG 2021) identifies very-low-risk patients safe for emergency department discharge; **>0** flags higher risk needing inpatient care.
 - **Post-endoscopy risk (Rockall, 0–11):** complete score **0–2** low, **3–7** intermediate, **8–11** high (pre-endoscopy clinical Rockall >0 is intermediate/high).
-- **Geriatric prognosis (MPI, 0–1):** averages 8 CGA domains — **<0.33** low, **0.34–0.66** moderate, **>0.66** high risk for mortality, prolonged stay, and institutionalization.
+- **Geriatric prognosis (MPI, 0–1):** averages 8 comprehensive geriatric assessment domains — **<0.33** low, **0.34–0.66** moderate, **>0.66** high risk for mortality, prolonged stay, and institutionalization.
 
 The MPI averages eight domain scores (each 0, 0.5, or 1) to predict mortality, length of stay, and institutionalization. Meanwhile, the Forrest classification remains the primary endoscopic tool separating high- and low-risk ulcers. Post-discharge support needs still require assessment.
 
@@ -565,32 +565,30 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 76% → 24% | Heartburn drops young to very old in esophagitis | 2021 |
-| 4% → 30% | Vomiting rises with age (anemia 0%–21%, dysphagia 0%–12%) | 2021 |
-| ≥ 1 year | PPI duration associated with increased fracture risk (higher with multiple daily doses) | 2021 |
+| 76% → 24% | Heartburn in esophagitis, mean age 37 vs 88 | 2021 |
+| 4% → 30% | Vomiting rises with age (anemia 0% → 21%, dysphagia 0% → 12%) | 2021 |
+| ≥ 1 year | Long-term proton pump inhibitor (PPI) use linked to fractures (more with multiple daily doses) | 2021 |
 | ~2× | *Clostridioides difficile* infection risk with PPI use | 2021 |
-| > 3 cm | Hiatus hernia predicting need for long-term GERD maintenance | — |
+| > 3 cm | Hiatus hernia that is a key prognostic factor for long-term treatment | — |
 | 78% / 54% | Empiric PPI trial sensitivity/specificity; do endoscopy first in older adults | — |
-| ≤ 5 mm; ≥ 75% | Los Angeles: A ≤5 mm, B >5 mm, C <75%, D ≥75% | — |
-| 20 / 30 / 40 mg/d | Standard PPI: omeprazole/rabeprazole 20; lansoprazole 30; pantoprazole/esomeprazole 40 mg | — |
-| 4–8 wk / 8–12 wk | PPI course: NERD or ulcer 4–8 wk; LA A–D 8–12 wk | — |
+| ≤ 5 mm; ≥ 75% | Los Angeles: A ≤5 mm, B >5 mm, C <75%, D ≥75% of circumference | — |
+| 4–8 wk / 8–12 wk | PPI course: nonerosive reflux disease or ulcer 4–8 wk; Los Angeles A–D 8–12 wk | — |
 | 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
-| ≥ 60 yr | Rapid urease sensitivity drops; only 1/3 have typical ulcer pain | — |
-| ≥ 1 month | Minimum wait post-therapy before confirming *H. pylori* eradication | — |
-| ≥ 7 days | Hazzard triple therapy: PPI + clarithromycin 250–500 mg BID + amoxicillin 1 g BID | — |
-| < 15% / < 40% | Local resistance limits: clarithromycin < 15%, metronidazole < 40% | — |
-| NNT = 3 | PPI ulcer prevention with NSAID/aspirin (acute 51%→14%, chronic 37%→2.3%) | — |
-| > 50% | Upper GI bleeding in cirrhosis from nonvariceal sources | — |
-| > 12 mm Hg | Hepatic venous pressure gradient threshold for variceal bleeding | — |
-| ≤ 8 g/dL (80 g/L) | RBC transfusion threshold in UGIB (higher if unstable/comorbid) | — |
+| ≥ 60 yr | Rapid urease sensitivity falls; only one-third have typical ulcer pain | — |
+| ≥ 1 month | Wait after therapy before testing for *H. pylori* cure | — |
+| ≥ 7 days | Book triple therapy: PPI + clarithromycin 250–500 mg + amoxicillin 1 g, each twice daily | — |
+| < 15% / < 40% | Local resistance ceilings: clarithromycin / metronidazole | — |
+| 3 | Number needed to treat with a PPI to prevent nonsteroidal anti-inflammatory drug (NSAID) ulcers (acute 51% → 14%, chronic 37% → 2.3%) | — |
+| > 50% | Share of upper gastrointestinal bleeding (UGIB) in cirrhosis that is nonvariceal | — |
+| > 12 mm Hg | Hepatic venous pressure gradient at which varices can bleed | — |
+| ≤ 8 g/dL (80 g/L) | Book transfusion threshold in UGIB (higher if unstable or comorbid; current < 7) | — |
 | 24–48 h | Endoscopy window in acute UGIB (repeat only if rebleeding) | — |
-| 55% / 43% / 5% | Forrest rebleeding: 1a–1b active 55%, 2a vessel 43%, 3 clean 5% | — |
-| 80 mg + 8 mg/h × 72 h | IV PPI bolus + infusion after high-risk ulcer hemostasis | — |
-| 1–3 days (≤ 7 days) | Resume secondary-prevention aspirin after hemostasis; stop primary-prevention aspirin | — |
-| 0 | Glasgow-Blatchford score (0–23) low risk; > 0 needs evaluation | — |
-| ≤ 2 | Complete Rockall score (0–11) low risk (3–7 intermediate, 8–11 high) | — |
-| < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1): low < 0.33, high > 0.66 | — |
-| Every 3 years | Endoscopic surveillance for autoimmune atrophic gastritis (lifelong parenteral B12) | — |
+| 55% / 43% / 5% | Forrest rebleeding: 1a–1b active, 2a visible vessel, 3 clean base | — |
+| 80 mg + 8 mg/h × 72 h | IV PPI bolus and infusion after high-risk ulcer hemostasis | — |
+| 1–3 days (≤ 7 days) | Restart secondary-prevention aspirin after hemostasis | — |
+| 0 / ≤ 2 | Low risk: Glasgow-Blatchford 0 (range 0–23); complete Rockall ≤ 2 (range 0–11) | — |
+| < 0.33 / > 0.66 | Multidimensional Prognostic Index (0–1) low / high risk | — |
+| Every 3 years | Surveillance endoscopy in autoimmune atrophic gastritis | — |
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9c4a66523aee26652ec01e3,mcq-0cd4f4f46a752c02ded1a842,mcq-dd84ab2a8a962111bd9b32b2,mcq-df7467a91c55e65d07e6d730">Asked 4x · 2024, 2021</a></p>

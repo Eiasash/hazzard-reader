@@ -29,7 +29,7 @@ Choosing a model begins with a **local care gap** rather than a program name. Te
 | **Age-Friendly Systems and Communities** | World Health Organization (WHO) | Policy spanning housing, transport, outdoor spaces, social inclusion, communication, and health services |
 | **Age-Friendly Health Systems (AFHS)** | Institute for Healthcare Improvement (IHI) and John A. Hartford Foundation | Clinical 4Ms: What Matters, Medication, Mentation, and Mobility across care settings |
 
-The AFHS framework centers on four core clinical elements across settings. Harrison's 22nd edition expands these 4Ms to the **5Ms of geriatrics** by adding Multicomplexity.
+The AFHS framework centers on four core clinical elements across settings. The **5Ms of geriatrics** expand these 4Ms by adding Multicomplexity.
 
 ### Geriatrics models, quality improvement, and health-system incentives
 
@@ -41,11 +41,11 @@ Geriatrics models, quality improvement (QI) projects, and clinical research serv
 | --- | --- | --- | --- |
 | **Purpose** | Fix a local care gap | Replicate proven interventions (such as Acute Care for Elders [ACE] or Hospital Elder Life Program [HELP]) | Generate generalizable new knowledge |
 | **Method** | Iterative Plan-Do-Study-Act (PDSA) cycles | Long-term structured protocols with QI fidelity audits | Controlled study against usual care |
-| **Oversight** | Usually institutional review board (IRB) exemption | Clinical governance and outcome tracking | Full IRB review required |
+| **Oversight** | Institutional review board (IRB) exemption required | IRB exemption required to record and share outcomes | Full IRB review required |
 
-Payment structure strongly determines whether effective programs survive (<a href="?chapter=14#book-table-14-3">Table 14-3</a>). **Fee-for-service reimbursement** rewards clinic visits and hospital stays. It rarely funds team conferences, caregiver counseling, or preventive home visits. By contrast, episode-based, value-based, and capitated financing reward preventing emergency visits, readmissions, and institutional care.
+Payment structure strongly determines whether effective programs survive (<a href="?chapter=14#book-table-14-3">Table 14-3</a>). **Fee-for-service reimbursement** pays for each service used, so a model that saves money may not bring in enough to be sustainable. By contrast, episode-based, value-based, and capitated financing reward preventing emergency visits, readmissions, and institutional care.
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172; Harrison 22e, ch. 489.</p>
 
 ## Hospital-based models
 
@@ -79,7 +79,7 @@ When older patients are scattered across general wards, hospitals adapt ACE proc
 | ACE adaptation | Structure | Key outcomes and features |
 | --- | --- | --- |
 | **Mobile Acute Care of the Elderly (MACE)** | Mobile IDT rounds across medical-surgical wards | In 173 matched pairs (≥75 years), cut adverse events (9.5% vs. 17.0%), stay (−0.8 days), and raised Care Transition Measure (+7.4 points); 30-day readmissions and function unchanged |
-| **ACE Consult Service** | Geriatrician or supervised nurse practitioner (NP) evaluates ward patients | Addresses polypharmacy, delirium, behavioral and psychological symptoms of dementia (BPSD), frailty, neglect, malnutrition, falls, and depression; adherence must be tracked |
+| **ACE Consult Service** | Geriatrician or supervised nurse practitioner (NP) evaluates ward patients | Addresses polypharmacy, delirium, behavioral and psychological symptoms of dementia (BPSD), frailty, neglect, malnutrition, falls, and depression |
 | **ACE Tracker and e-Geriatrician** | Automated electronic health record (EHR) risk screen with remote teleconferencing | Flags activities of daily living (ADL) deficits, falls, pressure injuries, high-risk drugs, catheters, and readmission risk for remote hospitals |
 
 ### Hospital Elder Life Program
@@ -97,7 +97,7 @@ The **Hospital Elder Life Program (American Geriatrics Society [AGS] CoCare: HEL
 | **Hearing impairment** | Amplifying devices, cerumen removal, and communication techniques |
 | **Dehydration** | Oral volume repletion and feeding assistance |
 
-In a matched trial of 852 patients aged 70 years and older, delirium fell from **15.0% to 9.9%**. The matched odds ratio (OR) was 0.60 (34% relative risk reduction; 40% reduction in text).
+In a matched trial of 852 patients aged 70 years and older, delirium fell from **15.0% to 9.9%**. The matched odds ratio (OR) was 0.60 (40% lower odds; 34% fewer cases).
 
 Delirious days (105 versus 161) and episodes (62 versus 90) declined, while severity and recurrence stayed unchanged. Across 14 pooled studies, HELP reduced delirium (OR 0.47) and falls (OR 0.58), with shorter-stay trends.
 
@@ -118,7 +118,7 @@ Two unrelated models share the acronym STRIDE: an **inpatient supervised walking
 
 Because aides lead daily walks, **safety exclusions** define appropriate candidates. Excluded patients still warrant individualized rehabilitation assessment. Exclusions include:
 
-- Nursing home admission
+- Admission from a nursing home
 - Planned surgery
 - Bed-rest orders
 - Chest pain
@@ -126,7 +126,7 @@ Because aides lead daily walks, **safety exclusions** define appropriate candida
 - Inability to follow one-step commands
 - Inability to walk
 
-> Current practice (not the book): An 8-hospital trial (≥60 years) lowered skilled nursing discharge (8% versus 13%). Adjusted odds ratio was 0.6. Length of stay (rate ratio 1.0) and falls (odds ratio 0.8) stayed unchanged.
+> Current practice (not the book): An 8-hospital trial (≥60 years) lowered skilled nursing discharge (8% versus 13%). Adjusted odds ratio was 0.6. Length of stay (rate ratio 1.0) and falls (odds ratio 0.8) stayed unchanged. — Hastings et al., 2023.
 
 ### Perioperative geriatric care models
 
@@ -149,7 +149,7 @@ yes: Use AGS CoCare: Ortho for hip fracture co-management, Duke POSH for electiv
 no: Use an ACE unit (or MACE, ACE Consult, or ACE Tracker across general wards) for medical deconditioning, HELP for delirium prevention at age 70 or older, NICHE for unit nursing, or inpatient STRIDE for walking within 24 hours (p. 194, 197–200)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Hung et al. 2013; McDonald et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Landefeld et al. 1995; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
 ## Community-based models
 
@@ -176,7 +176,7 @@ In the predefined **high-risk subgroup**, GRACE cut ED visits, hospitalizations,
 
 ### Integrated Day-Center Geriatric Care
 
-Integrated day-center models serve frail community-dwelling adults aged **55 years and older**. Enrollees meet nursing-home care criteria yet can live safely at home. About 50% have dementia alongside multimorbidity and ADL deficits. The interdisciplinary day health center provides:
+Integrated day-center models, such as the Program of All-Inclusive Care for the Elderly (PACE), serve frail community-dwelling adults aged **55 years and older**. Enrollees meet nursing-home care criteria yet can live safely at home. About 50% have dementia alongside multimorbidity and ADL deficits. The interdisciplinary day health center provides:
 
 - Medical and nursing care
 - Rehabilitation therapy
@@ -187,7 +187,7 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 
 ### Community fall-prevention models: STEADI and outpatient STRIDE
 
-**Stopping Elderly Accidents, Death, and Injuries (STEADI)** is a three-step primary-care framework: screen, assess contributors, and intervene. A positive screen alone is not an intervention.
+**Stopping Elderly Accidents, Death, and Injuries (STEADI)**, designed by the Centers for Disease Control and Prevention (CDC), is a three-step primary-care framework: screen, assess contributors, and intervene. A positive screen alone is not an intervention.
 
 **CDC STEADI fall prevention steps and clinical actions**
 
@@ -208,7 +208,7 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 
 In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury did not fall (4.9 versus 5.3 per 100 person-years). The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
 
-<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Bhasin et al. 2020.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Counsell et al. 2007; Bhasin et al. 2020.</p>
 
 ## Home care and specialized outpatient models
 
@@ -234,7 +234,7 @@ By contrast, Guided Care embeds one specialized nurse inside primary care practi
 ```flow
 Assess mobility, primary care continuity, and home-support needs in community-dwelling older adults (p. 200–203)
 Patient keeps established office primary care physician (p. 200–203)?
-yes: Choose GRACE (NP and social worker home CGA with 12 protocols), CAPABLE (OT, RN, and handyman for daily goals), UCLA ADC (dementia co-management), or STEADI for fall prevention (p. 200–203)
+yes: Choose GRACE (NP and social worker home comprehensive geriatric assessment with 12 protocols), CAPABLE (OT, RN, and handyman for daily goals), UCLA ADC (dementia co-management), or STEADI for fall prevention (p. 200–203)
 no: Choose integrated day-center care (PACE) for nursing-home-eligible adults aged 55 or older, or HBPC and Independence at Home for frail homebound longitudinal care (p. 201–203)
 ```
 
@@ -249,19 +249,15 @@ no: Choose integrated day-center care (PACE) for nursing-home-eligible adults ag
 
 The interdisciplinary team provides periodic visits and on-call telephone support. It includes geriatricians, NPs, social workers, licensed practical nurses, and coordinators.
 
-**Independence at Home (IAH)** targets high-risk homebound adults. Eligibility requires three criteria:
+**Independence at Home (IAH)** is a similar program for the highest-risk adults with limited mobility. It makes the home team accountable for care across all settings and links payment to quality.
 
-- At least two chronic conditions
-- At least two basic ADL deficits
-- Nonelective hospitalization plus rehabilitation within 12 months
-
-Teams aim for a **first home visit within 24 to 72 hours** after discharge. They coordinate closely with NPs and home health services. A matched study found 17% lower 2-year total costs and unchanged mortality.
+Teams aim for a **first home visit within 24 to 72 hours** after discharge. They coordinate closely with NPs and home health services. In a case-control study of home-based primary care, total costs were 17% lower over a mean of 2 years, with no difference in mortality.
 
 ### Hospital at Home
 
 **Hospital at Home** provides episodic acute hospital-level care at home for selected acute illnesses. It delivers daily clinician visits, intravenous therapy, and monitoring instead of inpatient admission.
 
-> Current practice (not the book): Hospital at Home cuts acute costs 38%, sedentary time, and 30-day readmissions (7% versus 23%). Six-month residential care falls (RR 0.53), with unchanged mortality (20 trials, RR 0.88).
+> Current practice (not the book): In one small randomized trial (91 patients), Hospital at Home cut acute costs 38%, sedentary time, and 30-day readmissions (7% versus 23%). In a review of 20 trials, six-month residential care probably fell (RR 0.53), with probably little or no difference in mortality (RR 0.88). — Levine et al., 2020; Edgar et al. (Cochrane), 2024.
 
 ### Community Aging in Place: Advancing Better Living for Elders
 
@@ -279,7 +275,7 @@ CAPABLE improves ADLs and quality of life while reducing hospitalizations and fa
 
 ### UCLA Dementia Care Program and structured group exercise (Gerofit)
 
-Both programs below are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>). The chapter discusses them alongside home care.
+Both programs are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
 
 **UCLA Alzheimer's and Dementia Care (ADC) Program** pairs a dementia-specialist-supervised NP with primary and specialty clinicians. It serves patients with Alzheimer disease and related dementias (ADRD). Core elements span needs assessments, care plans, caregiver training, and support groups.
 
@@ -292,7 +288,7 @@ Teams provide at least **one phone contact every 4 months**. One-year outcomes s
 - Unstable cardiac disease
 - Moderate-to-severe cognitive impairment
 
-<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; De Jonge et al. 2014; Reuben et al. 2019; Morey et al. 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
 
 ## Implementation, sustainability, and dissemination
 
@@ -332,39 +328,39 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 
 ## Book quirks
 
-- Table 14-4 (p. 194–195) summarizes mortality reduction for Acute Care for Elders units, whereas the 13-trial meta-analysis cited in the chapter text (p. 194) found no mortality reduction.
-- Table 14-4 (p. 196) erroneously prints a significantly lower rate of first adjudicated serious fall injury for outpatient STRIDE, contradicting the chapter text (p. 202), which reports a nonsignificant primary outcome (hazard ratio 0.92, P = 0.25).
+- Table 14-4 (p. 194–195) lists reduced mortality for Acute Care for Elders units, whereas the chapter text (p. 194) reports no mortality effect (its most consistent outcomes are shorter stay and lower costs), and a 13-trial meta-analysis outside the book (Fox et al. 2012) found no mortality reduction.
+- Table 14-4 (p. 196) erroneously prints a significantly lower rate of first adjudicated serious fall injury for outpatient STRIDE, contradicting the chapter text (p. 202), which reports a nonsignificant primary outcome (hazard ratio 0.92, P = 0.25, in the trial report, Bhasin et al. 2020).
+- The chapter text (p. 198) says the Hospital Elder Life Program reduced the incidence of delirium by 40%, whereas in the trial report (Inouye et al. 1999) the odds fell 40% (matched odds ratio 0.60) and cases fell 34% (15.0% to 9.9%).
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 4Ms | Age-Friendly framework: What Matters, Medication, Mentation, Mobility | — |
-| 4 pillars | ACE model: environment, nursing, drug review, daily team rounds | — |
-| RR 0.51; 0.73 | ACE acute inpatient reductions: falls (0.51) and delirium (0.73) | — |
-| ≥70 years; ≥1 factor | HELP eligibility: age and delirium risk factor threshold | — |
-| 6 protocols | HELP core domains: cognition, sleep, mobility, vision, hearing, hydration | — |
-| 15.0% → 9.9% | HELP delirium incidence drop (OR 0.60; 34% relative risk reduction) | — |
-| ≤24 hours | Hospital STRIDE physical therapist gait evaluation after admission | — |
-| 8% vs. 13% | Hospital STRIDE skilled nursing discharge rate (adjusted OR 0.6) | — |
-| 7.8% vs. 18.3% | Duke POSH 30-day readmissions; median stay 4 vs. 6 days | — |
-| ≥70 years | Outpatient STRIDE fall-injury trial (negative primary outcome: HR 0.92) | — |
-| ≥65 years | GRACE low-income home care and Gerofit group exercise eligibility | — |
-| 12 protocols; ≤30 days | GRACE standardized care protocols; 85% team review within 30 days | — |
-| 7% vs. 23% | Hospital at Home 30-day readmissions in 1 small RCT (n = 91; 38% lower acute cost) | — |
-| ≤10 visits / 5 months | CAPABLE 3-member home team cap; 30% ADL disability reduction (RR 0.70) | — |
-| ≥1 call / 4 months | UCLA dementia care NP contact; benefit 58% patients, 63% caregivers | — |
-| 6 practices | Long-term program sustainability steps (include patient on advisory committee) | — |
-| 4 pillars | Project ECHO dissemination: technology, best practices, case learning, outcome tracking | — |
+| 7 | Key components of successful geriatric models (Table 14-1): safely at home, prevent disability, quality of life, patient goals, safety, family caregivers, psychosocial needs | — |
+| 4Ms | Age-Friendly Health Systems: What Matters, Medication, Mentation, Mobility | — |
+| 4 components | Acute Care for Elders (ACE): prepared environment, patient-centered nursing, medical care review, interdisciplinary rounds with transition planning | — |
+| ≥70 years + ≥1 risk factor | Hospital Elder Life Program (HELP) eligibility for delirium prevention | — |
+| 6 protocols | HELP: cognitive impairment, sleep deprivation, immobility, visual impairment, hearing impairment, dehydration | — |
+| 40% | HELP: 40% lower odds of incident delirium (15.0% → 9.9%, OR 0.60) in the Delirium Prevention Trial; severity and recurrence not lower | — |
+| Nearly 500 | Hospitals designated in Nurses Improving Care for Health System Elders (NICHE) | — |
+| Within 24 hours | Inpatient STRIDE supervised walking: gait and balance assessment after admission | — |
+| ≥65 years; 12 protocols | Geriatric Resources for Assessment and Care of Elders (GRACE): low-income patients who keep their own primary care physician | — |
+| 85% within 30 days; 5.3 | GRACE: team meeting after enrolment; mean protocols activated per patient | — |
+| ≥55 years; about 50% | Program of All-Inclusive Care for the Elderly (PACE): nursing-home eligible yet living at home; share with dementia | — |
+| 24–72 hours | Independence at Home: first home visit after hospital discharge | — |
+| 17% | Lower total costs over a mean of 2 years in a case-control study of home-based primary care | — |
+| ≥1 call every 4 months | University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care: minimum contact | — |
+| ≥65 years | Gerofit group exercise; must function independently in a group | — |
+| 3 / 6 / 4 | Steps to launch a model / practices to sustain it / Project ECHO dissemination components | — |
 
-<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a></p>
+<p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
 
 ## Israeli context
 
-Israel's universal National Health Insurance Law (1994) organizes geriatric hospital, rehabilitation, outpatient, and home care models through a defined division of responsibility between the four health maintenance organizations (*kupot cholim*) and the Ministry of Health (MoH):
-- **Community geriatric consultation and comprehensive geriatric assessment (CGA)**: Both medical geriatric consultation (*yi'utz refu'i geriatri*) and multidisciplinary CGA (*ha'arakha geriatrit kolelanit*) are included in the National Health Basket (*Sal HaBri'ut*) under HMO responsibility, accessed via referral from the family physician, with HMOs also offering virtual/telemedicine geriatric consultations (*MoH clinical guide on geriatric medical consultation, December 2023*).
-- **Home medical care, home hospitalization, and geriatric rehabilitation**: Under the Second Addendum to the National Health Insurance Law and MoH Medical Administration Circular 04/2009 (*Criteria for Providing Rehabilitative Care for Older Adults*), HMOs bear responsibility for functional geriatric rehabilitation across licensed geriatric rehabilitation wards (*machlakot geriatria shikumit*), community rehabilitation day hospitals (*ishpuz yom shikumi*), dedicated institutes, and physician-led multidisciplinary home continuing-care teams (*yechidot hemshekh tipul*) that deliver both home care (*tipul bayit*) and home hospitalization (*ishpuz bayit*).
-- **Inpatient geriatric ward taxonomy and HMO–MoH interface**: MoH Geriatrics Division Procedures (0.2.1, 0.4.4, and 3.4.2) and circulars (Medical Administration Circular 04/2010; Director-General Circular 08/2018) divide geriatric hospitalization into **HMO-covered active medical-geriatric wards**—subacute (*tat-akutit*), rehabilitation (*shikumit*), prolonged mechanical ventilation (*hanshama memushekhet*), and complex nursing (*si'ud murkav*, for permanently nursing-dependent patients with active high-acuity needs such as stage 3–4 pressure injuries, prolonged IV therapy, tracheostomy/BiPAP, chronic dialysis, or active oncologic/palliative care, staffed with 24-hour house physician presence and 24-hour geriatrician on-call coverage)—versus **MoH means-tested chronic nursing hospitalization** ("*kod*") under the Third Addendum for non-complex nursing (*si'udi*) and mentally frail (תשוש נפש) residents. Continuity between chronic nursing facilities and HMOs is maintained through designated HMO coordinating clinics (*mirpa'ot meta'amot*) with escalation to the district health bureau geriatrician (*geriatr ha-machoz*).
+Israel's universal National Health Insurance Law (1994) organizes geriatric hospital, rehabilitation, outpatient, and home care models through a defined division of responsibility between the four health maintenance organizations (HMOs; קופות החולים) and the Ministry of Health (MoH):
+- **Community geriatric consultation and comprehensive geriatric assessment (CGA)**: Both medical geriatric consultation (ייעוץ רפואי גריאטרי) and multidisciplinary CGA (הערכה גריאטרית כוללנית) are included in the National Health Basket (סל הבריאות) under HMO responsibility, accessed via referral from the family physician, with HMOs also offering virtual/telemedicine geriatric consultations (*MoH clinical guide on geriatric medical consultation, December 2023*).
+- **Home medical care, home hospitalization, and geriatric rehabilitation**: Under the Second Addendum to the National Health Insurance Law and MoH Medical Administration Circular 04/2009 (*Criteria for Providing Rehabilitative Care for Older Adults*), HMOs bear responsibility for functional geriatric rehabilitation across licensed geriatric rehabilitation wards (מחלקות גריאטריה שיקומית), community rehabilitation day hospitals (אשפוז יום שיקומי), dedicated institutes, and physician-led multidisciplinary home continuing-care teams (יחידות המשך טיפול) that deliver both home care (טיפול בית) and home hospitalization (אשפוז בית).
+- **Inpatient geriatric ward taxonomy and HMO–MoH interface**: MoH Geriatrics Division Procedures (0.2.1, 0.4.4, and 3.4.2) and circulars (Medical Administration Circular 04/2010; Director-General Circular 08/2018) divide geriatric hospitalization into **HMO-covered active medical-geriatric wards**—subacute (תת-אקוטית), rehabilitation (שיקומית), prolonged mechanical ventilation (הנשמה ממושכת), and complex nursing (סיעוד מורכב, for permanently nursing-dependent patients with active high-acuity needs such as stage 3–4 pressure injuries, prolonged intravenous therapy, tracheostomy/bilevel positive airway pressure (BiPAP), chronic dialysis, or active oncologic/palliative care, staffed with 24-hour house physician presence and 24-hour geriatrician on-call coverage)—versus **MoH means-tested chronic nursing hospitalization** ("קוד") under the Third Addendum for non-complex nursing (סיעודי) and mentally frail (תשוש נפש) residents. Continuity between chronic nursing facilities and HMOs is maintained through designated HMO coordinating clinics (מרפאות מתאמות) with escalation to the district health bureau geriatrician (גריאטר המחוז).
 
 ## Test yourself
 
@@ -452,7 +448,7 @@ Use <strong>MACE, ACE Consult Service, or ACE Tracker (with e-geriatrician)</str
 
 </details>
 
-<details class="study-self-check" data-check-key="14s:11"><summary>What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison 22e add?</summary>
+<details class="study-self-check" data-check-key="14s:11"><summary>What are the core 4Ms of Age-Friendly Health Systems, and what fifth M does Harrison's textbook add?</summary>
 
 <strong>What Matters, Medication, Mentation, Mobility, plus fifth M Multicomplexity</strong>; together they provide a structured framework for whole-person geriatric care across settings. (<a href="?chapter=14#p192">p. 192</a>)
 

@@ -2,7 +2,7 @@
 
 # Cognitive Changes in Normal and Pathologic Aging
 
-Normal aging slows processing speed and new learning while preserving **everyday functional independence**. Common medical illnesses, depression, medications, and delirium mimic or worsen dementia and improve when treated. Separating benign aging and reversible causes from mild cognitive impairment (MCI) or dementia takes careful assessment. Clinicians rely on onset tempo, early cognitive profile, and targeted biomarkers.
+Normal aging slows processing speed and new learning while preserving **everyday functional independence**. Common medical illnesses, depression, medications, and delirium mimic or worsen dementia and often improve when treated. Separating benign aging and reversible causes from mild cognitive impairment (MCI) or dementia takes careful assessment. Clinicians rely on onset tempo, early cognitive profile, and targeted biomarkers.
 
 ## Normal cognitive aging
 
@@ -22,9 +22,9 @@ Normal aging causes mild, circumscribed cognitive slowing that leaves everyday l
 
 ### Attention, executive function, and memory
 
-Declining fluid intelligence stems largely from slower information processing. Sustained attention stays stable once reaction time and sensory loss are controlled. However, formal inhibition tasks like the Stroop or Wisconsin Card Sorting Test slow modestly. Because **real-world executive functions** stay intact, always evaluate everyday functioning alongside test scores.
+Slower information processing may account for much of the decline in fluid intelligence. Sustained attention stays stable once reaction time and sensory loss are controlled. However, performance on formal inhibition tasks like the Stroop or Wisconsin Card Sorting Test may decline slightly. Because **real-world executive functions** stay intact, always evaluate everyday functioning alongside test scores.
 
-Remote, sensory, procedural, and **semantic memory** (vocabulary and general knowledge) stay largely intact until very late life. Older adults learn new declarative material more slowly and acquire less across repeated trials. Yet they retain a stable proportion after a 15- to 30-minute delay. By age 85, healthy adults learn roughly half the items learned at age 18 while staying independent.
+Remote, sensory, and procedural memory stay largely intact, and **semantic memory** (vocabulary and general knowledge) holds until very late life. Older adults learn new declarative material more slowly and acquire less across repeated trials. Yet they retain a stable proportion after a 15- to 30-minute delay. By age 85, the average person learns and recalls roughly half the list items they could at age 18 (Harrison 22e, p. 194), yet memory usually stays adequate for independent living.
 
 ### Language, visuospatial, and psychomotor skills
 
@@ -32,7 +32,7 @@ Comprehension, vocabulary (rising through middle age), and **basic syntax** stay
 
 Spontaneous "tip-of-the-tongue" word finding and semantic (category) fluency decline with age. By contrast, phonemic fluency (words starting with a given letter) stays stable. Simple copying stays intact, whereas complex three-dimensional copying, mental rotation, and object assembly worsen. These complex visuospatial deficits appear even when given unlimited time.
 
-Age-related dopamine loss and periventricular white matter changes slow reaction time and **psychomotor speed**. This slowing affects real-world tasks such as driving. Unlike dementia, age-related word-finding pauses improve markedly with cues. Impaired syntax or pronounced attentional failure is never normal aging.
+Age-related dopamine loss and periventricular white matter changes may contribute to slower reaction time and **psychomotor speed**. This slowing affects real-world tasks such as driving. Unlike dementia, age-related word-finding pauses improve markedly with cues. Impaired syntax or pronounced attentional failure is not typical of normal aging and warrants evaluation.
 
 <p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard p. 853–856</a>, <a href="?chapter=57#p867">p. 867</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2c222ff05e233d6a6fe09f61,mcq-de043ba5e122226b81f19afc">Asked 3x · 2026, 2024, 2020</a></p>
@@ -43,11 +43,9 @@ Many cognitive complaints blamed on aging reflect medical illnesses, mood disord
 
 > Current practice (not the book): Fourteen modifiable life-course risk factors account for roughly 45% of worldwide dementia. Midlife risks include hypertension, diabetes, depression, hearing loss, and high low-density lipoprotein cholesterol.
 
-![Figure 57-1: Prevalence of medical conditions linked to cognitive impairment at age 65 and older (p. 856)](hazzard8e_ch57_figure57-1.webp)
-
 ### Cardiovascular and metabolic disorders
 
-Severe **coronary artery disease (CAD)** impairs cognition even without stroke. Evidence for cognitive recovery with cardiac rehabilitation and exercise remains limited. Cognitive risk rises further when CAD coexists with:
+Longer and more severe **coronary artery disease (CAD)** is consistently associated with poorer cognition even without stroke. Evidence for cognitive recovery with cardiac rehabilitation and exercise remains limited. Cognitive risk rises further when CAD coexists with:
 
 - Heart failure or thyroid disruption
 - Anticholinergic drugs or inflammatory markers
@@ -59,7 +57,7 @@ After cardiac surgery, postoperative cognitive decline (POCD) affects 30% to 70%
 - Aortic manipulation and cerebral hyperthermia
 - Baseline neurologic disease
 
-Midlife essential hypertension is a major modifiable risk factor for **Alzheimer disease (AD)** and vascular dementia (VaD). Blood pressure often falls just before AD onset, so sudden aggressive lowering risks cerebral hypoperfusion. Titrate antihypertensives gradually, as evidence favoring specific drug classes remains mixed. Untreated hypertension slows these domains:
+Midlife essential hypertension is a major modifiable risk factor for **Alzheimer disease (AD)** and vascular dementia (VaD). Blood pressure often falls just before AD onset, and sudden aggressive lowering in long-standing hypertension may induce cerebral hypoperfusion. Titrate antihypertensives gradually, as evidence favoring specific drug classes remains mixed. Uncontrolled hypertension may impair these domains:
 
 - Processing speed and attention
 - Executive function and verbal fluency
@@ -71,7 +69,7 @@ Midlife essential hypertension is a major modifiable risk factor for **Alzheimer
 
 ### Renal, pulmonary, and sleep disorders
 
-**Chronic kidney disease (CKD)** impairs cognition in 10% to 40% of patients and often stabilizes after dialysis or transplantation. Early slowing progresses to moderate executive loss and end-stage visuospatial decline via:
+**Chronic kidney disease (CKD)** impairs cognition in 10% to 40% of patients and often stabilizes after dialysis or transplantation. Early slowing progresses to moderate executive loss and end-stage visuospatial decline; suggested contributors include:
 
 - Uremia and anemia
 - Depression and vascular injury
@@ -94,13 +92,13 @@ Chronic obstructive pulmonary disease (COPD) causes diffuse hypoxemic deficits t
 
 ### Nutrition, thyroid disease, and depression
 
-Low vitamin B12, low folate, and high homocysteine associate with cognitive decline, with homocysteine acting independently. Check and replete **vitamin B12** and folate when deficient. However, supplementation rarely restores cognition and deficits may persist.
+Low vitamin B12, low folate, and high homocysteine associate with cognitive decline, with homocysteine acting independently. Check and replete **vitamin B12** and folate when deficient. However, cognitive benefit from supplementation has not been widely shown, and deficits may persist.
 
 Vitamin D deficiency slows processing speed and visuospatial skills without clear supplementation benefit. In one AD trial, high-dose vitamin E (2,000 international units daily) slowed functional decline. Overall evidence for vitamin E in dementia prevention remains weak.
 
 > Current practice (not the book): The National Institute for Health and Care Excellence advises against offering vitamin E supplements to treat dementia.
 
-Both hypothyroidism and hyperthyroidism impair cognition, with hypothyroidism impairing free recall while sparing recognition. Thyroid replacement often improves cognition, though some patients never return to baseline. Check thyroid function routinely, as dementia risk appears stronger in women. Notably, thyroid-related dementia risk does not extend to adults aged **75 years and older**.
+Both hypothyroidism and hyperthyroidism may impair cognition, particularly in younger and middle-aged adults; in hypothyroidism, some evidence shows free recall worse than recognition. Thyroid replacement often improves cognition, though some patients do not return to baseline. Monitor thyroid function routinely, since abnormalities are common in dementia; some reports link thyroid disease to dementia more strongly in women. Notably, thyroid-related dementia risk does not appear to extend to adults aged **75 years and older**.
 
 Depression affects 11% to 30% of older adults. It can mimic dementia or signal prodromal AD, VaD, or Lewy body disease. Major depression combines prominent affective and vegetative distress with prior psychiatric history or stressors. By contrast, early dementia depression centers on apathy and poor concentration.
 
@@ -113,7 +111,7 @@ Drugs crossing the blood–brain barrier and polypharmacy interactions pose high
 - Antidepressants and antihistamines
 - Antiparkinsonian agents and stimulants
 
-Delirium presents abruptly with disorientation, inattention, reduced awareness, and **altered consciousness** as its primary indicator. Treat the medical trigger in a supportive environment before diagnosing dementia, since delirium may last weeks. Postoperative delirium can unmask early dementia. Never diagnose primary dementia during active delirium, and recall thyroid dementia risk spares adults aged 75 and older.
+Delirium presents abruptly with disorientation, inattention, reduced awareness, and **altered consciousness** as its primary indicator. Treat the medical trigger in a supportive environment before diagnosing dementia, since delirium may last weeks. Postoperative delirium can unmask early dementia. Never diagnose primary dementia during active delirium.
 
 **Delirium and reversible cognitive work-up flow**
 
@@ -130,20 +128,20 @@ Persistent functional decline after acute medical care: evaluate for dementia (p
 
 ## Alzheimer disease and mild cognitive impairment
 
-Alzheimer disease (AD) is the commonest neurodegenerative dementia, caused by β-amyloid plaques and neurofibrillary tangles. Pathology begins **20 years or more** before dementia, placing mild cognitive impairment (MCI) and dementia on one continuum.
+Alzheimer disease (AD) is the commonest neurodegenerative dementia, caused by β-amyloid plaques and neurofibrillary tangles. Pathology often begins **20 years or more** before dementia, placing mild cognitive impairment (MCI) and dementia on one continuum.
 
 ### Diagnostic criteria and MCI prognosis
 
 MCI due to AD follows National Institutes on Aging and the Alzheimer's Association (NIA/AA) criteria. Diagnosis requires all four elements, while **functional independence** stays preserved:
 
 - Cognitive concern reported by the patient, informant, or clinician
-- Test scores 1 to 1.5 standard deviations (SD) below age- and education-matched norms without a formal cutoff
+- Objective impairment in one or more domains, typically 1 to 1.5 standard deviations (SD) below age- and education-matched norms (no formal cutoff)
 - Preserved independence despite mild trouble with finances or unfamiliar navigation
-- Primary trauma, cerebrovascular disease, and metabolic causes excluded
+- No dementia, with trauma, cerebrovascular disease, and metabolic causes excluded as the primary cause
 
 AD dementia requires insidious onset and progressive decline across **at least two** cognitive domains. Decline must impair independent daily living, such as medications, finances, driving, or cooking. Explanatory delirium or psychiatric illness must be absent. "Probable AD" excludes other explanatory diseases, whereas "possible AD" reflects an atypical history or mixed pathology.
 
-Roughly 80% of MCI cases convert to AD within 5 to 8 years. Annual conversion runs 10% to 15% versus 1% to 2% in the general population. Conversely, 15% to 40% of patients revert to normal cognition. Reversion is commoner in younger, healthier, higher-educated, community-based, or biomarker-negative adults.
+Longitudinal research suggests 80% of MCI cases convert to AD within 5 to 8 years. Annual conversion runs 10% to 15% versus 1% to 2% in the general population. Conversely, as many as 15% to 40% may revert to normal cognition. Reversion is commoner in younger, healthier, higher-educated, community-based, or biomarker-negative adults.
 
 ![Figure 57-2: Conceptual model of mild cognitive impairment as prodromal dementia over time (p. 869)](hazzard8e_ch57_figure57-2.webp)
 
@@ -161,18 +159,18 @@ The hallmark first symptom is anterograde amnesia ("rapid forgetting") from fail
 
 Complex attention, working memory, and response inhibition decline early while simple span holds. Over half show **semantic processing** deficits at diagnosis, while basic syntax stays intact. Confrontation naming resists phonemic cues and category fluency drops.
 
-Complex copying declines early and signals faster progression, while mild gait slowing can precede dementia. Nonamnestic variants primarily target vision, language, or executive skills. Four red flags should redirect evaluation toward non-AD diagnoses:
+Complex copying declines early, and early constructional apraxia has been linked to faster progression, while mild gait slowing can precede dementia. Nonamnestic variants primarily target vision, language, or executive skills. Four red flags should redirect evaluation toward non-AD diagnoses:
 
 - Early nonfluent aphasia
 - Poor language comprehension
 - Early hallucinations
-- Cue-responsive naming deficits
+- Early moderate-to-severe apraxia
 
 ### Work-up and biomarkers
 
 Interview both patient and informant, as early AD spares self-care while disrupting driving, finances, and shopping. Screen reversible causes with a complete blood count, metabolic panel, and vitamin B12. Obtain brain computed tomography (CT) or magnetic resonance imaging (MRI). Add positron emission tomography (PET) for classification, or human immunodeficiency virus (HIV) and syphilis tests for atypical cases.
 
-The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) can miss MCI at high education. Confirm storage deficits using story recall and at least a **10-item** learning list with recognition. Core amyloid and tau markers include amyloid or tau PET and CSF β-amyloid or phosphorylated tau. Neurodegeneration markers add brain MRI, fluorodeoxyglucose PET (FDG-PET), or CSF total tau.
+The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) can miss MCI at high education. Confirm storage deficits using story recall and at least a **10-item** learning list with recognition. Core amyloid and tau markers include amyloid or tau PET and cerebrospinal fluid (CSF) β-amyloid or phosphorylated tau. Neurodegeneration markers add brain MRI, fluorodeoxyglucose PET (FDG-PET), or CSF total tau.
 
 > Current practice (not the book): Revised criteria define AD biologically with one abnormal Core 1 biomarker. Options include amyloid PET, approved CSF assays, or plasma phosphorylated tau 217 (≥90% accurate); Stage 3 parallels MCI.
 
@@ -186,7 +184,7 @@ Later agitation needs routine structure, sleep hygiene, and pain or infection ch
 
 Symptomatic drugs improve cognition and function temporarily across disease stages. **Donepezil**, galantamine, and rivastigmine treat early-to-moderate AD, while memantine treats moderate-to-severe AD. Donepezil and the rivastigmine patch extend through severe disease.
 
-**Cholinesterase inhibitors by Alzheimer disease severity stage**
+**Alzheimer disease drugs by severity stage**
 
 | Medication | Standard AD stage | Severe AD use |
 | --- | --- | --- |
@@ -195,7 +193,7 @@ Symptomatic drugs improve cognition and function temporarily across disease stag
 | Galantamine | Early to moderate | No |
 | Memantine | Moderate to severe | Yes (moderate to severe) |
 
-> Current practice (not the book): Lecanemab and donanemab modestly slow early amyloid-confirmed AD but risk amyloid-related imaging abnormalities. Israel's donanemab label limits use to *APOE* ε4 noncarriers or heterozygotes. Cholinesterase inhibitors and memantine lack benefit in MCI.
+> Current practice (not the book): Lecanemab and donanemab modestly slow early amyloid-confirmed AD but risk amyloid-related imaging abnormalities. The European donanemab label (European Medicines Agency, 2025) limits use to *APOE* ε4 noncarriers or heterozygotes. Cholinesterase inhibitors and memantine lack benefit in MCI.
 
 ```chart
 type: bar
@@ -213,7 +211,7 @@ General population annual conversion (up to) | 2% | p. 869
 
 Lewy body dementia (LBD) spans Parkinson disease dementia (PDD) and dementia with Lewy bodies (DLB). Both feature cortical α-synuclein aggregates, disrupted frontostriatal dopamine signaling, and frequent tau, vascular, or AD co-pathology. Under the **1-year rule**, dementia over 1 year after motor onset is PDD; earlier onset is DLB.
 
-**Comparing Parkinson disease dementia and Lewy body dementia**
+**Comparing Parkinson disease dementia and dementia with Lewy bodies**
 
 | Feature | Parkinson disease dementia (PDD) | Dementia with Lewy bodies (DLB) |
 | --- | --- | --- |
@@ -227,7 +225,7 @@ Lewy body dementia (LBD) spans Parkinson disease dementia (PDD) and dementia wit
 
 Parkinson disease (PD) diagnosis requires bradykinesia plus rigidity, rest tremor, or postural instability. At diagnosis, 10% to 30% show cognitive impairment. Parkinson disease mild cognitive impairment (PD-MCI) affects 30% to 40%. **Over 80%** of patients living 20 years develop PDD.
 
-PDD criteria require PD, impaired global cognition, lost activities of daily living (ADLs), and multidomain deficits. Early mild deficits reflect midbrain dopamine loss in frontostriatal loops, whereas dementia requires cortical pathology. PDD often spares recognition memory and vocabulary while impairing **procedural learning** and speech mechanics. It characteristically impairs:
+PDD criteria require PD, impaired global cognition, lost activities of daily living (ADLs), and multidomain deficits. Early mild deficits likely reflect midbrain dopamine loss in frontostriatal loops, whereas dementia requires cortical pathology. PDD often spares recognition memory and vocabulary while impairing **procedural learning** and speech mechanics. It characteristically impairs:
 
 - Visuospatial skills and verbal fluency
 - Planning and set-shifting
@@ -240,17 +238,17 @@ Probable DLB requires dementia plus at least two core features, or one core feat
 - Rapid eye movement (REM) sleep behavior disorder
 - Parkinsonism
 
-Visual hallucinations with an MMSE above 20 favor DLB over early AD. Poor copying, spared recall, and attentional fluctuations also distinguish DLB. One core feature with any of these indicative biomarkers establishes probable DLB:
+Visual hallucinations with an MMSE above 20 favor DLB over early AD. Poor copying, better delayed recall than AD, and attentional fluctuations also distinguish DLB. One core feature with any of these indicative biomarkers establishes probable DLB:
 
 - Reduced dopamine transporter uptake on single-photon emission computed tomography (SPECT) or PET
 - Low 123I-metaiodobenzylguanidine (MIBG) uptake
-- Polysomnography REM atonia
+- Polysomnography-confirmed REM sleep without atonia
 
 ![Figure 57-3: Cognitive diagnostic transitions over time in a multi-site Parkinson disease cohort (p. 871)](hazzard8e_ch57_figure57-3.webp)
 
 ### Pharmacotherapy and palliative care
 
-**Cholinesterase inhibitors** (donepezil and rivastigmine) treat cognitive decline in PD, though central nervous system (CNS) bioavailability limits benefit. The rivastigmine patch carries specific approval for mild-to-moderate PDD. Do not raise levodopa or add dopamine agonists for cognitive decline in stable PD. Dopaminergic agents worsen confusion and hallucinations.
+**Cholinesterase inhibitors** (donepezil and rivastigmine) treat cognitive decline in PD, though central nervous system (CNS) bioavailability limits benefit. The rivastigmine patch carries specific approval for mild-to-moderate PDD. Do not raise levodopa or add dopamine agonists for cognitive decline in stable PD. Dopaminergic and anticholinergic drugs may provoke hallucinations.
 
 Palliative care remains underused in advanced Lewy body dementias. Comprehensive care should integrate these five supports:
 
@@ -287,7 +285,7 @@ Contrary to clinical lore, VCI often worsens gradually from chronic small-vessel
 
 Trail-Making and Stroop scores in VaD typically match AD. California Verbal Learning Test and Wechsler Memory Scale–Revised (WMS-R) story recall stay stronger with fewer intrusions. Late hippocampal damage can add amnesia, delaying VaD diagnosis until memory loss prompts referral.
 
-Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifying deficits and mimicking VaD cognitively. Never exclude VaD simply because decline is gradual rather than stepwise. Always check vascular risk and early executive deficits. Management combines five core elements:
+Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifying deficits and reportedly resembling VaD cognitively. Never exclude VaD simply because decline is gradual rather than stepwise. Always check vascular risk and early executive deficits. Management combines five core elements:
 
 - Lifestyle care
 - Occupational therapy
@@ -299,9 +297,9 @@ Mixed AD and VaD pathology affects **20% to 40%** of dementia patients, amplifyi
 
 ## Frontotemporal lobar degeneration, SNAP, and LATE
 
-**Frontotemporal lobar degeneration (FTLD)** begins in the late 50s to early 60s, ranking second under age 65. Gradual behavioral or language decline spares memory early. Yet up to 75% of patients still meet AD criteria or mimic psychiatric illness.
+**Frontotemporal lobar degeneration (FTLD)** begins in the late 50s to early 60s, ranking second under age 65. Gradual behavioral or language decline spares memory early. Yet up to 75% of pathologically confirmed cases appear to meet clinical criteria for probable AD, and some subtypes are misdiagnosed early as psychiatric illness.
 
-Almost half of FTLD cases show tau inclusions. Others involve transactive response DNA-binding protein 43 (TDP-43) or fused in sarcoma (FUS, under 10%). Genetic causes involve mutations or expansions in:
+Almost half of FTLD cases show tau inclusions. Others involve transactive response DNA-binding protein 43 (TDP-43) or fused in sarcoma (FUS, under 10%). Roughly 30% to 40% of cases are linked to mutations (p. 873), involving:
 
 - Granulin (*GRN*)
 - Microtubule-associated protein tau (*MAPT*)
@@ -338,18 +336,18 @@ Three movement syndromes overlap with FTLD pathology. **Vertical supranuclear ga
 | Progressive supranuclear palsy (PSP) | Gaze palsy may be absent early | Early falls, psychomotor slowing, apathy, vertical gaze palsy |
 | Corticobasal syndrome (CBS) | Early 60s; usually tau (≤30% AD) | Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia |
 
-FTLD management centers on caregiver safety counseling and selective serotonin reuptake inhibitors (SSRIs). Patients also benefit from speech-language pathologist (SLP) involvement and physical therapy.
+FTLD management centers on caregiver education and safety counseling; selective serotonin reuptake inhibitors (SSRIs) may help unwanted behaviors. Patients also benefit from speech-language pathologist (SLP) involvement and physical therapy.
 
 **Suspected non-Alzheimer disease pathophysiology (SNAP)** denotes neurodegeneration without amyloid, increasing dementia risk. SNAP is rare under age 50 and rises after age 60.
 
-Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. LATE affects 5% to 50% of autopsies past age 80. Suspect SNAP or LATE in amyloid-negative amnestic dementia, and never exclude bvFTD from a normal MMSE.
+Limbic-predominant age-related TDP-43 encephalopathy (LATE) mimics amnestic AD. LATE affects 5% to 50% of autopsies past age 80, often co-occurs with AD, Lewy body, or vascular pathology, and may progress more slowly when isolated. Suspect SNAP or LATE in amyloid-negative amnestic dementia, and never exclude bvFTD from a normal MMSE.
 
 **FTLD, PPA, and movement syndrome flow**
 
 ```flow
 Insidious behavioral, language, or atypical motor decline around age 60: evaluate for frontotemporal lobar degeneration (FTLD) spectrum syndromes (p. 873)
 Is progressive behavioral/personality change the dominant early syndrome (rather than isolated primary progressive aphasia or an FTLD movement disorder) (pp. 873–874)?
-yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> frontotemporal imaging atrophy or pathogenic mutation defines probable bvFTD (p. 873)
+yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, and hyperorality define possible bvFTD -> functional decline with frontotemporal imaging atrophy defines probable bvFTD; pathology or a pathogenic mutation defines definite disease (p. 873)
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
@@ -372,11 +370,11 @@ Dementias from alcohol, prions, hydrocephalus, or chronic infection require prom
 
 ### Alcohol-related dementias
 
-Persistent alcohol dementia leaves executive, visuospatial, and sustained-attention deficits after abstinence, sparing language with proportionate amnesia. **Wernicke–Korsakoff syndrome** begins acutely with confusion, nystagmus, and ataxia demanding immediate thiamine. Its chronic phase causes disproportionate episodic amnesia, confabulation, spared semantic memory, and a remote-memory gradient. Uniquely impairing both recognition and remote memory, alcohol dementias may stabilize with abstinence, nutrition, and daily routine.
+Persistent alcohol dementia leaves executive, visuospatial, and sustained-attention deficits after abstinence, sparing language with proportionate amnesia. **Wernicke–Korsakoff syndrome** begins acutely with confusion, nystagmus, and ataxia demanding immediate thiamine. Its chronic phase causes disproportionate episodic amnesia, confabulation, spared semantic memory, and a remote-memory gradient. Wernicke–Korsakoff uniquely impairs both recognition and remote memory, whereas persistent alcohol dementia often spares recognition. Alcohol dementias may stabilize with abstinence, nutrition, and daily routine.
 
 ### Prion diseases
 
-Creutzfeldt–Jakob disease (CJD) is a fatal misfolded-prion encephalopathy, 85% sporadic and 10% to 15% familial. Usually diagnosed at ages 40 to 80, early concentration loss and psychiatric symptoms mimic depression. Disease progresses within months to **hyperreflexia**, incoordination, abnormal saccades, myoclonus, and incontinence.
+Creutzfeldt–Jakob disease (CJD) is a fatal misfolded-prion encephalopathy, about 85% sporadic and 10% to 15% genetic (Harrison 22e, p. 3526). Usually diagnosed at ages 40 to 80, early concentration loss and psychiatric symptoms mimic depression. Disease progresses within months to **hyperreflexia**, incoordination, abnormal saccades, myoclonus, and incontinence.
 
 Diagnosis uses electroencephalography (EEG), MRI hyperintensities, and CSF 14-3-3 protein. With no disease-modifying therapy, care centers on hospice, disability support, and caregiver bereavement.
 
@@ -386,20 +384,20 @@ Diagnosis uses electroencephalography (EEG), MRI hyperintensities, and CSF 14-3-
 
 Normal pressure hydrocephalus (NPH) causes roughly 6% of dementia cases through ventricular dilatation. The triad combines wide-based gait disturbance, urinary incontinence, and late executive-attentional decline sparing language. **Ventriculoperitoneal shunting** works best when all three triad features are present.
 
-Shunting improves gait most often and cognition least. Alongside physical therapy, one 5-year cohort saw gait gains drop from 83% to 39%. Memory gains in that cohort fell from 46% to under 10%.
+Shunting improves gait most often and cognition least. In one 5-year follow-up, gait improved in 83% of shunted patients at 6 months but in 39% of 5-year survivors. Memory improved in 46% at 6 months, while under 10% of survivors still showed cognitive-test gains at 5 years.
 
 > Current practice (not the book): In the PENS trial of CSF-drainage responders, shunting improved 3-month gait (+0.21 meters per second versus placebo). Cognition and bladder symptoms did not improve, and bleeding rose (14.3% versus 2.0%).
 
 ### HIV-associated neurocognitive disorder and neurosyphilis
 
-Both infections spare language and visuospatial skills early and often coexist, warranting joint consideration. Under antiretroviral therapy (ART), **HIV-associated neurocognitive disorder (HAND)** causes dementia in 2% to 3%. Milder slowing and attention deficits affect 50% to 60%, and biomarkers help separate HAND from early AD.
+Both infections spare language and visuospatial skills early and can coexist, warranting joint consideration. Under antiretroviral therapy (ART), **HIV-associated neurocognitive disorder (HAND)** causes dementia in 2% to 3%. Milder slowing and attention deficits affect 50% to 60%, and biomarkers help separate HAND from early AD.
 
-**Syphilitic dementia** emerges 5 to 25 years after infection. Target syphilis screening to unclear or atypical cases. Late neurosyphilis can present with:
+**Syphilitic dementia** generally emerges 5 to 25 years after infection. Target syphilis screening to unclear or atypical cases. Late neurosyphilis can present with:
 
 - Hallucinations, delusions, or personality change
 - Strokes, ataxia, or global decline
 
-Intravenous penicillin G (18 to 24 million units daily for 10 to 14 days) yields limited cognitive recovery. Rehabilitation helps, and neither shunting nor penicillin reliably restores cognition.
+Intravenous penicillin G (18 to 24 million units daily for 10 to 14 days; Harrison 22e, p. 1434) yields limited cognitive recovery. Rehabilitation helps, and neither shunting nor penicillin reliably restores cognition.
 
 ```chart
 type: bar
@@ -420,6 +418,8 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 - Table 57-3 prints "Corticobasal degeneration syndrome (CBS)" and lists early recent memory as "Variable, may be severe," whereas chapter prose describes memory as typically well preserved early (p. 865).
 - Chapter prose states cholinesterase inhibitors are labeled only for early-to-moderate Alzheimer disease, whereas donepezil and the rivastigmine patch include severe disease (p. 870).
 - Under the 1-year rule, the text writes "motor symptoms occurring after the onset of dementia (or within one year of motor symptom onset)" rather than dementia occurring within 1 year of motor onset (p. 870).
+- Chapter prose counts a pathogenic mutation toward probable behavioral variant frontotemporal dementia, whereas the 2011 international consensus criteria (Rascovsky) class histopathology or a pathogenic mutation as definite frontotemporal lobar degeneration (p. 873).
+- Chapter prose links roughly 30% to 40% of FTLD cases to genetic mutations, whereas Harrison 22e (p. 3486) puts autosomal dominant inheritance at 10% to 20% (p. 873).
 - The opening sentence under prion diseases states they result from prion protein gene mutations and polymorphisms, contradicting the next sentence that cases can also be sporadic or infectious (p. 876).
 
 ## Key numbers
@@ -427,12 +427,12 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Syphilitic dementia onset | Generally 5–25 years post-infection (advanced disease) | [p. 876](?chapter=57#p876) · 2025 |
-| PDD vs dementia with Lewy bodies (DLB) | 1-year rule: PDD >1 yr after motor onset; DLB before or ≤1 yr | [p. 870](?chapter=57#p870) · 2025 |
+| Parkinson disease dementia (PDD) vs dementia with Lewy bodies (DLB) | 1-year rule: PDD >1 yr after motor onset; DLB before or ≤1 yr | [p. 870](?chapter=57#p870) · 2025 |
 | Corticobasal syndrome (CBS) onset | Mean onset in early 60s | [p. 874](?chapter=57#p874) · 2025 |
-| Sporadic prion disease (CJD) | Generally 60s (range 40–80 yr); advances within months | [p. 876](?chapter=57#p876) · 2024, 2023 |
-| Behavioral variant (bvFTD) | Nearly 50%–60% of frontotemporal lobar degeneration (FTLD); ≥3 core features | [p. 873](?chapter=57#p873) · 2024 |
-| MCI diagnostic threshold | ≥1 domain impaired; typically 1–1.5 standard deviations (SD) below norms (no formal cutoff) | [p. 868](?chapter=57#p868), [p. 869](?chapter=57#p869) · 2020 |
-| NPH prevalence & shunt response | About 6% of dementia; one 5-yr study: 6 mo 83% gait, 46% memory → 5 yr survivors 39% gait, <10% cognition | [p. 876](?chapter=57#p876) · 2020 |
+| Sporadic prion disease (Creutzfeldt–Jakob disease, CJD) | Generally 60s (range 40–80 yr); advances within months | [p. 876](?chapter=57#p876) · 2024, 2023 |
+| Behavioral variant frontotemporal dementia (bvFTD) | Nearly 50%–60% of frontotemporal lobar degeneration (FTLD); ≥3 core features | [p. 873](?chapter=57#p873) · 2024 |
+| Mild cognitive impairment (MCI) threshold | ≥1 domain impaired; typically 1–1.5 standard deviations (SD) below norms (no formal cutoff) | [p. 868](?chapter=57#p868), [p. 869](?chapter=57#p869) · 2020 |
+| Normal pressure hydrocephalus (NPH) & shunt response | About 6% of dementia; one 5-yr study: 6 mo 83% gait, 46% memory → 5 yr survivors 39% gait, <10% cognition | [p. 876](?chapter=57#p876) · 2020 |
 | Normal aging delayed recall | 15–30 min delay (retained proportion generally stays stable) | [p. 855](?chapter=57#p855) |
 | Cardiac surgery postoperative decline | 30%–70% at discharge; 15%–25% at 12-mo follow-up | [p. 859](?chapter=57#p859) |
 | Chronic kidney disease (CKD) | 10%–40% cognitive impairment (varies with duration and severity) | [p. 860](?chapter=57#p860) |
@@ -445,9 +445,9 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 | AD memory list-learning test | ≥10-item list with recognition plus story recall | [p. 867](?chapter=57#p867) |
 | AD semantic language deficit | >50% at diagnosis (phonemic cues unlikely to help naming) | [p. 867](?chapter=57#p867) |
 | MCI progression & reversion | 80% convert in 5–8 yr (~10%–15%/yr vs 1%–2% general); up to 15%–40% may revert | [p. 869](?chapter=57#p869) |
-| AD symptomatic drug staging | Cholinesterase inhibitors early–moderate (donepezil & rivastigmine patch also severe); memantine moderate–severe | [p. 870](?chapter=57#p870) |
+| AD symptomatic drug staging | Cholinesterase inhibitors early–moderate (current labels: donepezil & rivastigmine patch also severe); memantine moderate–severe | [p. 870](?chapter=57#p870) |
 | Parkinson disease cognitive decline | 10%–30% at diagnosis; ~30%–40% PD mild cognitive impairment (PD-MCI); upwards of 80% PDD at ≥20 yr | [p. 870](?chapter=57#p870) |
-| Probable DLB & MMSE clue | Dementia + ≥2 core features (or 1 + ≥1 biomarker); visual hallucinations + MMSE >20 suggests DLB | [p. 871](?chapter=57#p871) |
+| Probable DLB & MMSE clue | Dementia + ≥2 core features (or 1 + ≥1 biomarker); visual hallucinations + Mini-Mental State Examination (MMSE) >20 suggests DLB | [p. 871](?chapter=57#p871) |
 | Vascular cognitive impairment (VCI) | ≥1 domain; vascular dementia (VaD) impairs daily activities; mixed AD+VaD in 20%–40% | [p. 872](?chapter=57#p872) |
 | FTLD rank, onset & AD overlap | 2nd under age 65 (onset late 50s–early 60s); up to 75% appear to meet probable AD criteria | [p. 873](?chapter=57#p873) |
 | Corticobasal syndrome (CBS) features | Asymmetric rigidity, tremor, incoordination, myoclonus, alien limb, and unilateral apraxia | [p. 874](?chapter=57#p874) · 2025 |
@@ -494,13 +494,13 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-2"><summary>Which aspect of attention holds up well with normal aging, and which may decline?</summary>
 
-<strong>Sustained and primary attention hold up; divided attention may decline</strong> once sensory and speed changes are controlled; marked impairment is abnormal. (<a href="?chapter=57#p854">p. 854</a>)
+<strong>Sustained attention (once speed and sensory changes are controlled) and primary span hold up; divided attention may decline</strong>; pronounced impairment is not typical of normal aging. (<a href="?chapter=57#p854">p. 854</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-3"><summary>Which memory systems remain preserved in normal aging, and how does new learning change?</summary>
 
-<strong>Remote, sensory, procedural, and semantic memory hold; new acquisition slows</strong> with lower total recall, though 15–30-minute retention stays stable. (<a href="?chapter=57#p854">p. 854</a>)
+<strong>Remote, sensory, procedural, and semantic memory hold; new acquisition slows</strong> with lower total recall, though 15–30-minute retention stays stable. (<a href="?chapter=57#p855">p. 855</a>)
 
 </details>
 
@@ -524,7 +524,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-8"><summary>What fraction of patients diagnosed with MCI progress to Alzheimer disease, over what time frame, and what fraction may revert to normal?</summary>
 
-<strong>80% progress in 5–8 years while 15%–40% revert to normal</strong>; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (<a href="?chapter=57#p869">p. 869</a>)
+<strong>80% progress in 5–8 years while up to 15%–40% may revert to normal</strong>; MCI converts at 10%–15% yearly versus 1%–2% in the general population. (<a href="?chapter=57#p869">p. 869</a>)
 
 </details>
 
@@ -554,7 +554,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-10"><summary>What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?</summary>
 
-<strong>Mixed (20%–40%) resembles vascular dementia; LATE (&gt;20%–50%, 80+) mimics Alzheimer</strong>; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (<a href="?chapter=57#p872">p. 872</a>)
+<strong>Mixed (20%–40%) resembles vascular dementia; LATE (5%–50% of autopsies, 80+) mimics Alzheimer</strong>; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (<a href="?chapter=57#p872">p. 872</a>)
 
 </details>
 

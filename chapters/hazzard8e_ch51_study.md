@@ -10,27 +10,29 @@ Osteoporosis stays silent until a low-trauma **fragility fracture** occurs. That
 
 Osteoporosis combines low bone mass with microarchitectural deterioration. This increases bone fragility and fracture incidence. Diagnose it by bone mineral density (BMD) testing or a **fragility fracture**. A fragility fracture occurs from a standing-height fall or less.
 
-Exclude fractures of the fingers, toes, face, and skull when diagnosing osteoporosis. Dual-energy x-ray absorptiometry (DXA) reports BMD as a **T-score**. This measures standard deviations (SD) from the young-adult female World Health Organization (WHO) reference mean.
+Dual-energy x-ray absorptiometry (DXA) reports BMD as a **T-score**. This measures standard deviations (SD) from the young-adult female World Health Organization (WHO) reference mean.
 
-Classify older adults by T-score rather than Z-score. A Z-score compares BMD with age- and sex-matched peers. Adding a fragility fracture to a T-score of −2.5 or lower defines severe osteoporosis.
+> Current practice (not the book): Fractures of the **fingers, toes, face, and skull** do not count as fragility fractures. — Osteoporosis Clinician's Guide (LeBoff et al.), 2022.
+
+The WHO categories use the T-score. A Z-score instead compares BMD with age- and sex-matched peers. Adding a fragility fracture to a T-score of −2.5 or lower defines severe osteoporosis.
 
 **WHO DXA bone density categories and T-score cutoffs**
 
 | WHO DXA category | T-score cutoff | Sites and clinical note |
 | --- | --- | --- |
-| Normal | −1.0 or higher | Measure lumbar spine (L2–L4), femoral neck, or total hip |
-| Osteopenia | Between −1.0 and −2.5 | Over 50% of hip fractures occur in this range |
+| Normal | −1.0 or higher | DXA of the hip, spine, or wrist |
+| Osteopenia | Below −1.0 but above −2.5 | Still at fracture risk; follow for further bone loss |
 | Osteoporosis | −2.5 or lower | Diagnostic even without a prior fracture |
-| Severe osteoporosis | −2.5 or lower plus fragility fracture | Signals very high refracture risk |
+| Severe osteoporosis | −2.5 or lower plus fragility fracture | Fracture from a standing-height fall or less |
 
 **How to read WHO DXA T-score categories (Table 51-1)**
 
-- **Cutoffs:** **≥−1.0** = normal; **between −1.0 and −2.5** = osteopenia; **≤−2.5** = osteoporosis (at lumbar spine L2–L4, femoral neck, or total hip); **≤−2.5 plus fragility fracture** = severe osteoporosis.
-- **Exam traps:** use **T-score** (not Z-score) in older adults, remember **>50% of hip fractures occur at T-scores better than −2.5** (non-osteoporotic BMD, mostly osteopenia), and exclude fingers, toes, face, and skull when defining fragility fractures.
+- **Cutoffs:** **≥−1.0** = normal; **below −1.0 but above −2.5** = osteopenia; **≤−2.5** = osteoporosis; **≤−2.5 plus fragility fracture** = severe osteoporosis.
+- **Exam traps:** the categories use the **T-score** (a low Z-score instead prompts a secondary-cause search, p. 768), **>50% of hip fractures occur at T-scores better than −2.5**, and a fragility fracture follows a fall from standing height or less (fingers, toes, face, and skull do not count).
 
 ### Fracture burden and primary types
 
-Each 1-SD drop below peak BMD raises overall fracture risk roughly 1.5-fold. It raises site-specific spine or hip risk more than twofold. Crucially, **more than 50%** of hip fractures occur with T-scores better than −2.5. Osteopenic patients still face high risk and need follow-up plus nonpharmacologic prevention.
+Each 1-SD drop below peak bone mass (1 unit of T-score) roughly doubles a woman's fracture risk. Crucially, **more than 50%** of hip fractures occur with T-scores better than −2.5. Osteopenic patients may still fracture and need follow-up plus nonpharmacologic prevention.
 
 Primary osteoporosis includes two forms, while secondary osteoporosis reflects underlying diseases or drugs. **Postmenopausal osteoporosis** affects women aged 51 to 75 with high-turnover estrogen-deficiency loss. Senile osteoporosis affects both sexes over age 60 with low-turnover loss and marrow fat accumulation.
 
@@ -67,7 +69,7 @@ Osteoblasts and osteocytes also release receptor activator of nuclear factor kap
 
 ### Hormonal regulation and menopause
 
-About **95%** of peak adult bone mass is gained by puberty's end. Heritability accounts for 50% to 80% of this peak. Vitamin D boosts calcium absorption and remodeling. Continuous parathyroid hormone (PTH) drives resorption, whereas intermittent PTH builds bone.
+About **95%** of peak adult bone mass is gained by puberty's end. Genetics, muscle-driven mechanical loading, and environment shape this peak. Vitamin D boosts calcium absorption and remodeling. Continuous parathyroid hormone (PTH) drives resorption, whereas intermittent PTH builds bone.
 
 Estrogen and androgens promote bone formation and restrain resorption. They raise OPG while suppressing interleukin-1, interleukin-6, and tumor necrosis factor-α. Calcitonin directly inhibits osteoclasts. In contrast, several hormones and cytokines alter resorption balance:
 
@@ -78,13 +80,13 @@ When estrogen drops at menopause, osteoblasts produce more RANKL and less OPG. T
 
 ### Aging bone, osteosarcopenia, and men
 
-Even with normal estrogen, BMD falls roughly 0.5% per year after age 30. Marrow precursors shift toward adipocytes, which occupy up to 90% of marrow space. Marrow fat releases fatty acids whose **lipotoxicity** impairs osteocytes and raises RANKL. Those fatty acids also kill 50% to 70% of osteoblasts.
+Even with normal estrogen, BMD falls roughly 0.5% per year after age 30. Marrow precursors shift toward adipocytes, which occupy up to 90% of marrow space. Marrow fat releases fatty acids whose **lipotoxicity** impairs osteocytes and raises RANKL. Separately, 50% to 70% of osteoblasts at remodeling sites go unaccounted for, which is believed to reflect apoptosis.
 
 Disrupted muscle-bone signaling creates osteosarcopenia, compounding fall and fracture risk. Reduced skin synthesis and renal 1α-hydroxylase lower active vitamin D. This causes negative calcium balance and secondary hyperparathyroidism.
 
 ![Figure 51-6: Muscle-bone cross-talk and the pathophysiology of osteosarcopenia (p. 767)](hazzard8e_ch51_figure51-6.webp)
 
-Serum 25-hydroxyvitamin D below 35 nmol/L (14 ng/mL) increases falls by 30%. Levels between 35 and 80 nmol/L still carry excess fall risk. Hazzard therefore targets **serum 25(OH)D above 80 nmol/L** (32 ng/mL).
+Serum 25-hydroxyvitamin D (25(OH)D) below 35 nmol/L (14 ng/mL) increases falls by 30%. Levels between 35 and 80 nmol/L still carry excess fall risk. Hazzard therefore targets **serum 25(OH)D above 80 nmol/L** (32 ng/mL).
 
 In men, total testosterone declines about 1.2% per year. Lower dehydroepiandrosterone (DHEA) and insulin-like growth factor-1 (IGF-1) also impair osteoblast survival. However, **serum estrogen predicts BMD better than testosterone** in men. Aromatase-derived estrogen primarily regulates male bone resorption.
 
@@ -99,19 +101,19 @@ In men, total testosterone declines about 1.2% per year. Lower dehydroepiandrost
 
 Osteoporosis remains asymptomatic until a fracture occurs. Incidental osteopenia on a plain radiograph warrants formal DXA testing. At least one-third of these patients already have T-scores worse than −2.5.
 
-Undertreatment remains common across care settings. In one study, three-quarters of women with distal radius fractures went untreated. Up to half of patients with hip fractures also received no therapy.
+Undertreatment remains common across care settings. In one study, three-quarters of women with distal radius fractures went untreated. As many as 50% of women with a hip fracture leave hospital untreated.
 
 A **wrist, vertebral, or hip fragility fracture** mandates drug therapy without waiting for DXA. Baseline DXA still helps monitor treatment response. The 1-year repeat-fracture risk is 20%. Marked postmenopausal kyphosis with risk factors also justifies direct therapy.
 
-Examine patients regularly for progressive kyphosis and occiput-to-wall gap. Check height regularly and image the spine if height loss reaches 4 cm or more.
+Examine patients routinely for height loss, progressive kyphosis, and occiput-to-wall distance to find silent vertebral fractures.
 
-> Current practice (not the book): Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal.
+> Current practice (not the book): Image the spine if height loss reaches **4 cm or more**. Treat after a **hip or vertebral** fracture regardless of BMD. For proximal humerus, pelvis, or distal forearm fractures, treat if osteopenic; individualize if BMD is normal. — UK National Osteoporosis Guideline Group (NOGG), 2022; Osteoporosis Clinician's Guide (LeBoff et al.), 2022.
 
 ### Secondary causes of osteoporosis
 
 Evaluate for reversible secondary causes when patients present with acute compression fractures or DXA osteoporosis. A **Z-score of −2.0 or lower** also requires a secondary work-up. Men carry secondary causes more often than women, chiefly hypogonadism and malabsorption.
 
-Luteinizing hormone-releasing hormone (LHRH) agonists accelerate male bone loss three- to fourfold. Female sex reflects primary risk rather than secondary disease. A brief 5-day steroid burst does not count as chronic exposure.
+Luteinizing hormone-releasing hormone (LHRH) agonists for prostate cancer speed male bone loss up to three- to fourfold. Female sex is a nonmodifiable risk factor (Table 51-4), not a secondary cause. Glucocorticoid risk applies to use for longer than 3 months.
 
 **Targeted diagnostic tests for secondary causes of osteoporosis**
 
@@ -126,9 +128,9 @@ Luteinizing hormone-releasing hormone (LHRH) agonists accelerate male bone loss 
 | Multiple myeloma | Complete blood count, serum and urine protein electrophoresis |
 | Bone metastases | Serum calcium and bone scan |
 | Malabsorption syndromes | History, antigliadin and antiendomysial antibodies |
-| Medications and alcohol | History (steroids, proton pump inhibitors, anticonvulsants, heparin, methotrexate, cyclosporine) |
+| Medications and alcohol | History (glucocorticoids, proton pump inhibitors, heparin, methotrexate, cyclosporine, alcohol); anticonvulsants: 25(OH)D and alkaline phosphatase |
 
-Diabetes mellitus (types 1 and 2) and mild vitamin D deficiency also cause secondary bone loss. Immobilization rapidly accelerates osteosarcopenia. Hospitalized older adults therefore need early mobilization and a full medication review.
+Diabetes mellitus (types 1 and 2) also causes secondary bone loss. Mild-to-moderate vitamin D deficiency may cause osteoporosis rather than osteomalacia. Immobilization rapidly accelerates osteosarcopenia. Hospitalized older adults therefore need early mobilization and a full medication review.
 
 ### Glucocorticoid-induced osteoporosis
 
@@ -138,7 +140,7 @@ Start bone protection when initiating chronic steroids alongside calcium, vitami
 
 Chronic steroids also suppress the hypothalamic-pituitary-adrenal axis. For fever of 38.6 °C or higher, Hazzard triples replacement doses for 3 days. Patients already taking prednisone above 10 mg/day need no dose increase.
 
-> Current practice (not the book): Assess risk at glucocorticoids **≥2.5 mg/day** over 3 months. For minor illness with adrenal suppression, raise prednisone <10 mg/day to 10 mg/day for 2–5 days. Give parenteral steroids if unstable.
+> Current practice (not the book): Assess risk at glucocorticoids **≥2.5 mg/day** over 3 months. For minor illness with adrenal suppression, raise prednisone <10 mg/day to 10 mg/day for 2–5 days. Give parenteral steroids if unstable. — ACR glucocorticoid-induced osteoporosis guideline, 2022; ESE/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024.
 
 ### Clinical risk factors and fracture calculators
 
@@ -162,9 +164,9 @@ Additional risk factors separate into modifiable and nonmodifiable groups. Addre
 | Early menopause, >2 drinks daily | Ancestry |
 | Sedatives, poor vision, recurrent falls | Dementia, chronic seizure drugs |
 
-The **Fracture Risk Assessment Tool (FRAX)** estimates 10-year fracture probability. Treatment thresholds are ≥20% for major fractures or ≥3% for hip fractures. However, standard FRAX omits falls. The Garvan calculator incorporates falls and reports both 5-year and 10-year probabilities.
+The **Fracture Risk Assessment Tool (FRAX)** estimates 10-year fracture probability. However, FRAX omits falls, so it may underestimate risk in frequent fallers. The Garvan calculator incorporates falls and reports both 5-year and 10-year probabilities.
 
-> Current practice (not the book): FRAXplus adjusts FRAX probabilities for **prior-year falls**, fracture recency, and higher steroid doses. It also incorporates trabecular bone score, lumbar spine BMD, and type 2 diabetes duration.
+> Current practice (not the book): With osteopenia, treat when the FRAX 10-year risk is **≥20% for major osteoporotic fracture or ≥3% for hip fracture**. FRAXplus adjusts FRAX probabilities for **prior-year falls**, fracture recency, and higher steroid doses. It also incorporates trabecular bone score, lumbar spine BMD, and type 2 diabetes duration. — Osteoporosis Clinician's Guide (LeBoff et al.), 2022; Israeli cohort study (Goldshtein et al.), 2017; FRAXplus website, 2026.
 
 ### Mobility screening and osteosarcopenia
 
@@ -178,12 +180,12 @@ Screen mobility and sarcopenia alongside BMD because most fractures follow falls
 | Screening test | Abnormal cutoff | Clinical implication |
 | --- | --- | --- |
 | SARC-F questionnaire | Score ≥4 | Predicts sarcopenia with ~95% specificity |
-| Gait speed | Below 0.8 m/s | High fall and frailty risk |
-| Timed Up and Go | Over 14 seconds | Impaired mobility; assess poor balance stands |
+| Gait speed | Below 0.8 m/s | Predicts falls |
+| Timed Up and Go (TUG) | Not completed in 14 seconds | Identifies potential fallers |
 
 **How to read osteosarcopenia screening cutoffs**
 
-- **Abnormal flags:** **SARC-F ≥4** (~95% specificity for sarcopenia), **gait speed <0.8 m/s** (high fall/frailty risk), or **TUG >14 s** (impaired mobility).
+- **Abnormal flags:** **SARC-F ≥4** (~95% specificity for sarcopenia), **gait speed <0.8 m/s**, or **TUG >14 s** (both flag fall risk).
 - **Next step:** abnormal screens prompt DXA bone density plus appendicular lean mass (ALM) assessment and combined bone–muscle exercise/nutrition care.
 
 ![Figure 51-7: Clinical algorithm for the combined assessment and management of osteoporosis and sarcopenia (p. 770)](hazzard8e_ch51_figure51-7.webp)
@@ -205,15 +207,15 @@ Several high-risk populations merit targeted BMD measurement. Order DXA screenin
 - Men with fragility fractures or bone-losing illness
 - Patients starting long-term glucocorticoid therapy
 
-DXA screening reduced hip fractures by 36% in trials. Screening also detected low BMD in half of tested women.
+In one study, BMD screening of postmenopausal women reduced hip fractures by 36%.
 
-> Current practice (not the book): Israel’s health basket covers DXA every **5 years** for women and men over 60. Specific medical indications allow earlier or more frequent testing.
+> Current practice (not the book): Israel’s health basket covers DXA every **5 years** for women and men over 60. Women over 50 are covered every 2 years after a fracture or on alendronate, risedronate, or raloxifene. — National Health Insurance Law, second schedule, 2026.
 
-Repeat DXA typically waits 2 years between scans. Detecting real change requires ~3% at the spine or ~6% at the hip to exceed measurement error.
+Repeat DXA typically waits 2 years between scans to give accurate information. Detecting real change requires ~3% at the spine or ~6% at the hip to exceed measurement error.
 
 Biochemical bone turnover markers are **not** for screening or diagnosis because values overlap across BMD levels. Instead, they monitor early treatment adherence. Values fall with antiresorptives and rise with PTH analogs.
 
-Serum markers vary less than urine markers. Recheck resorption markers from 6 weeks, or compare baseline with 3 to 4 months. Formation markers lag behind by several months.
+Serum markers vary less than urine markers. Osteoclast (resorption) markers can be rechecked as early as 6 weeks after starting therapy. Formation markers lag behind by several months.
 
 <div hidden data-study-aid="Secondary osteoporosis screen" data-reader-metadata="study-aid"></div>
 
@@ -227,7 +229,7 @@ no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men wi
 When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a></p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; diabetes: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
 
 ## Lifestyle, nutrition, and fracture prevention
@@ -240,21 +242,21 @@ Exercise trials have not directly tested fracture endpoints. Still, tailored phy
 
 ### Calcium, vitamin D, and diet
 
-All older adults need sufficient calcium and vitamin D to enhance drug response. Yet **calcium and vitamin D alone never replace pharmacotherapy** when drug therapy is indicated.
+All older adults need sufficient calcium and vitamin D to enhance drug response. Yet **calcium and vitamin D alone are not recommended** when drug therapy is indicated.
 
 Hazzard recommends 1,200 to 1,500 mg/day of elemental calcium for postmenopausal women and men over 65. Pair this with at least 800 international units (IU)/day of vitamin D. Achieving 25(OH)D ≥75 nmol/L (30 ng/mL) may require 2,000 IU/day or more of cholecalciferol.
 
-> Current practice (not the book): Target **1,200 mg/day** calcium (women ≥51, men ≥71) or 1,000 mg/day (men 50–70), diet first. Give daily vitamin D 800–1,000 IU without routine 25(OH)D screening in healthy adults ≥75.
+> Current practice (not the book): Target **1,200 mg/day** calcium (women ≥51, men ≥71) or 1,000 mg/day (men 50–70), diet first. Give daily vitamin D 800–1,000 IU without routine 25(OH)D screening in healthy adults ≥75. — Osteoporosis Clinician's Guide (LeBoff et al.), 2022; Endocrine Society vitamin D guideline, 2024.
 
-Calcium alone adds minimal BMD. However, higher total calcium intake correlated with lower cardiovascular mortality in postmenopausal meta-analyses. Daily calcium supplement doses below 700 mg are considered safe.
+Calcium alone adds only a small BMD gain. High-dose calcium raised cardiovascular concern in some reports, but one meta-analysis linked higher total calcium intake with lower cardiovascular mortality in postmenopausal women.
 
 **Calcium and vitamin D dosing targets in osteoporosis**
 
 | Nutrient or regimen | Target or dose | Clinical rule |
 | --- | --- | --- |
-| Elemental calcium (Hazzard) | 1,200–1,500 mg/day | Postmenopausal women and men >65; supplements <700 mg/day |
+| Elemental calcium (Hazzard) | 1,200–1,500 mg/day | Postmenopausal women and men >65 |
 | Vitamin D maintenance | ≥800 IU/day (up to ≥2,000 IU/day) | Target serum 25(OH)D ≥75 nmol/L (30 ng/mL) |
-| Frank vitamin D deficiency | 50,000 IU load, then 1,000–4,000 IU/day | Treat serum 25(OH)D ≤30 nmol/L (12 ng/mL) |
+| Frank vitamin D deficiency | 50,000 IU load, then 1,000–4,000 IU/day | Serum 25(OH)D ≤30 nmol/L (12 ng/mL) |
 | High-dose bolus vitamin D | Avoid 500,000 IU/yr or 60,000 IU/mo | Raises falls; 500,000 IU/yr raised fractures (RR 1.26) |
 
 Other dietary factors show smaller or mixed effects on bone health. Current observational evidence highlights three patterns:
@@ -269,7 +271,7 @@ Crucially, avoid **high-dose bolus vitamin D** regimens, such as 500,000 IU year
 
 Prefer daily cholecalciferol over bolus dosing. Give a 50,000 IU load for frank deficiency when 25(OH)D is ≤30 nmol/L (12 ng/mL). Give 1,000 to 4,000 IU/day otherwise.
 
-<p class="section-sources">Sources: <a href="?chapter=51#p772">Hazzard pp. 772–773</a></p>
+<p class="section-sources">Sources: <a href="?chapter=51#p772">Hazzard pp. 772–773</a>; yearly bolus trial: <a href="https://pubmed.ncbi.nlm.nih.gov/20460620/">Sanders et al., JAMA, 2010</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3bde7ff46a9992e97fc59c24,mcq-d445375f0e6d51ddd11cf38f">Asked 2x · 2023, 2020</a></p>
 
 ## Pharmacologic treatment, adverse effects, and drug holidays
@@ -283,87 +285,87 @@ Postmenopausal estrogen prevents bone loss when started within 10 years of menop
 
 Because safer alternatives exist, **estrogen is not recommended** for osteoporosis in older women. Avoid it especially 5 to 10 years past menopause.
 
-Among selective estrogen receptor modulators (SERMs), **raloxifene** (60 mg orally daily) is a key option. It cuts vertebral fractures by 30% to 55% over 3 years. It has no confirmed nonvertebral benefit and risks leg cramps and deep vein thrombosis.
+Among selective estrogen receptor modulators (SERMs), **raloxifene** (60 mg orally daily) is a key option. Over 3 years it cut vertebral fractures by about 30% after a prior vertebral fracture and 55% without one. It has no proven nonvertebral benefit. Uncommon adverse effects are leg cramps and deep vein thrombosis.
 
-Conjugated estrogens 0.45 mg with bazedoxifene 20 mg daily also cut vertebral fractures ~30%. Adverse effects include muscle spasms, dizziness, neck pain, and thrombosis.
+Conjugated estrogens 0.45 mg with bazedoxifene 20 mg daily also cut vertebral fractures ~30%. Uncommon adverse effects include muscle spasms, gastrointestinal complaints, dizziness, neck pain, and deep vein thrombosis.
 
 ### Bisphosphonates
 
 Bisphosphonates bind bone hydroxyapatite and inhibit osteoclast survival. Because they remain in bone, **antifracture protection persists after stopping**. Common class side effects include gastrointestinal irritation, while eye inflammation is uncommon. Rare long-term complications are osteonecrosis of the jaw (ONJ) and atypical femoral fracture (AFF).
 
-**Alendronate** (70 mg orally weekly) cuts hip and vertebral fractures ~50% over 3 years. Fracture-free patients need a T-score ≤−2.5, with 8-month time to benefit. At 12 months, vertebral fractures fell 51% (≤75 years) and 38% (>75 years). It is well tolerated in residential care and contraindicated below eGFR 35 mL/min.
+**Alendronate** (70 mg orally weekly) cuts hip and vertebral fractures ~50% over 3 years. Without a prior fracture, it cut clinical fractures only at femoral-neck T-scores ≤−2.5. Time to benefit at age ≥70 is 8 months. At 12 months, vertebral fractures fell 51% (≤75 years) and 38% (>75 years). It is well tolerated in residential care and contraindicated below an estimated glomerular filtration rate (eGFR) of 35 mL/min.
 
-Risedronate (35 mg weekly or 150 mg monthly) cuts vertebral fractures 41% to 49%. It cuts nonvertebral fractures 36%, cuts vertebral fractures 44% over age 80, and treats GIOP. Ibandronate is given at 150 mg monthly or 3 mg intravenously (IV) every 3 months. It cuts vertebral fractures ~50% without proven hip benefit.
+Risedronate (35 mg weekly or 150 mg monthly) cuts vertebral fractures 41% to 49%. It cuts nonvertebral fractures 36%, cuts vertebral fractures 44% over age 80, and treats GIOP. Ibandronate is given at 150 mg monthly or 3 mg intravenously (IV) every 3 months. It cuts vertebral fractures ~50% over 3 years, with no proven hip or nonvertebral reduction.
 
 **Zoledronic acid** (5 mg IV yearly) cuts vertebral fractures 70%, nonvertebral 25%, and hip fractures 41%. After hip fracture, it cuts mortality (9.6% versus 13%). It avoids oral gastrointestinal irritation, causing mainly transient post-infusion flu-like symptoms.
 
-> Current practice (not the book): Avoid bisphosphonates below eGFR 30–35 mL/min or in acute renal impairment for zoledronate. Avoid oral forms with hypocalcemia, delayed esophageal emptying, or inability to stay upright **30 minutes**.
+> Current practice (not the book): Alendronate is not recommended, and zoledronic acid is contraindicated, at creatinine clearance below 35 mL/min; zoledronic acid also in acute renal impairment. Avoid oral alendronate with hypocalcemia, delayed esophageal emptying, or inability to stay upright **30 minutes**. — Fosavance and Aclasta product information (European Medicines Agency), 2026; Reclast prescribing information, 2026.
 
 ### Denosumab
 
 **Denosumab** is given at 60 mg subcutaneously (SC) every 6 months. This monoclonal antibody to RANKL blocks osteoclast formation. Over 3 years, it cut vertebral fractures 68%, hip 40%, and nonvertebral 20%.
 
-Efficacy persists at age ≥75 with fewer falls than placebo. It is also approved for men and GIOP. Uncommon risks include hypocalcemia, cellulitis, or rash, plus rare jaw osteonecrosis or atypical femoral fracture.
+Efficacy persists at age ≥75 with fewer falls than placebo. It was also studied in men and in GIOP. Uncommon risks include hypocalcemia, cellulitis, or rash, plus rare jaw osteonecrosis or atypical femoral fracture.
 
-Unlike bisphosphonates, **denosumab is not incorporated into bone**. Stopping lets osteoclast precursors mature rapidly, dropping protection to baseline within 12 months. Missing even two injections can trigger multiple rebound lumbar vertebral fractures. Transition promptly to another antiresorptive before stopping denosumab.
+Unlike bisphosphonates, **denosumab is not incorporated into bone**. Its effect wanes once stopped: protection returns to pretreatment levels 12 months after stopping. Fracture risk then rises markedly, especially after a prior vertebral fracture. Stopping can trigger multiple rebound vertebral fractures. Transition promptly to another antiresorptive before stopping denosumab.
 
-> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring.
+> Current practice (not the book): Denosumab never gets a holiday and requires follow-on antiresorptive therapy if stopped. A boxed warning highlights **severe hypocalcemia** in advanced chronic kidney disease (eGFR <30 mL/min/1.73 m²), requiring close calcium monitoring. — UK National Osteoporosis Guideline Group (NOGG), 2022; Prolia product information (European Medicines Agency) and prescribing information, 2026.
 
 ### Bone-forming (anabolic) agents
 
-Anabolic agents build new bone and suit **very high fracture risk** or multiple fractures as initial therapy. Always follow an anabolic course with an antiresorptive to preserve bone gains.
+Anabolic agents build new bone and suit **very high fracture risk** or multiple fractures as initial therapy. After teriparatide, an antiresorptive is imperative to keep the BMD gains.
 
 **Teriparatide** (20 mcg SC daily) delivers intermittent PTH. Over 18 months, it cuts vertebral fractures 65% and nonvertebral 53%. Efficacy persists at age ≥75 (number needed to treat 11) and beats risedronate by 56% for vertebral fractures. Book use is limited to 2 years due to rat osteosarcoma.
 
-Prescribe teriparatide for T-scores below −3.5, fractures below −2.5, or bisphosphonate failure after 2 years. Never combine it with a bisphosphonate. Daily self-injection requires adequate cognition and independence, and common adverse effects include leg cramps, nausea, and dizziness. Avoid teriparatide in these conditions:
+Prescribe teriparatide for T-scores below −3.5, fractures below −2.5, or bisphosphonate failure after 2 years. Avoid combining it with a bisphosphonate, which appears to blunt the BMD response. Daily self-injection requires adequate cognition and independence, and common adverse effects include leg cramps, nausea, and dizziness. Use caution or avoid teriparatide in these conditions:
 
 - Paget disease, prior bone radiation, or hypercalcemia
 - Bone metastases or unexplained alkaline phosphatase elevation
 - Prostate cancer or lymphoma
 
-> Current practice (not the book): Israel’s Terrosa prescribing information permits teriparatide beyond 2 years, up to a **3-year lifetime maximum**. Only extend therapy if high fracture risk persists or returns.
+> Current practice (not the book): Israel’s Terrosa prescribing information permits teriparatide beyond 2 years, up to a **3-year lifetime maximum**. Only extend therapy if high fracture risk persists or returns. — Terrosa prescribing information, Ministry of Health, 2025.
 
-**Abaloparatide** (80 mcg SC daily) is a parathyroid hormone-related peptide (PTHrP) analog. Lifetime use is limited to 2 years. Over 18 months, it cuts vertebral fractures 86% and nonvertebral 43%. In women ≥80 years, it raised BMD without significant fracture reduction.
+**Abaloparatide** (80 mcg SC daily) is a parathyroid hormone-related peptide (PTHrP) analog. Use is limited to a maximum of 2 years. Over 18 months, it cuts vertebral fractures 86% and nonvertebral 43%. In women ≥80 years, it raised BMD without significant fracture reduction.
 
-Romosozumab (210 mg SC monthly for 12 doses) blocks sclerostin to increase formation and curb resorption simultaneously. Sequenced to denosumab or alendronate, it cut vertebral fractures by 75% and 48%. It also cut hip fractures by 38% versus alendronate and raised male BMD.
+Romosozumab (210 mg SC monthly for 12 doses) blocks sclerostin to increase formation and curb resorption simultaneously. Twelve months of romosozumab followed by denosumab cut vertebral fractures by 75%. Versus alendronate over 2 years, it cut vertebral fractures 48%, nonvertebral 19%, and hip 38%, and it raised BMD in men. It is limited to 12 monthly doses because its bone-forming effect wanes, and it carries a cardiovascular boxed warning.
 
-> Current practice (not the book): The 12-dose limit reflects waning bone-forming effect. A boxed warning covers **myocardial infarction, stroke, and cardiovascular death**. Do not start within 1 year of MI or stroke.
+> Current practice (not the book): The 12-dose limit reflects waning bone-forming effect. A boxed warning covers **myocardial infarction, stroke, and cardiovascular death**. Do not start within 1 year of MI or stroke; the European label bars it after any previous MI or stroke. — Evenity product information (European Medicines Agency), 2025; Evenity prescribing information, 2026.
 
 **Osteoporosis medications, fracture efficacy, and key cautions**
 
 | Agent and dose | Key fracture efficacy | Main caution or limit |
 | --- | --- | --- |
-| Raloxifene 60 mg oral daily | 30–55% vertebral | Deep vein thrombosis, leg cramps, no nonvertebral gain |
+| Raloxifene 60 mg oral daily | ~30% (prior vertebral fracture) to 55% vertebral | No proven nonvertebral benefit; uncommon leg cramps, deep vein thrombosis |
 | Alendronate 70 mg oral weekly | ~50% hip and vertebral | Esophageal irritation, avoid below eGFR 35 mL/min |
 | Risedronate 35 mg weekly or 150 mg monthly | 41–49% vertebral, 36% nonvertebral | Approved for glucocorticoid osteoporosis |
-| Ibandronate 150 mg monthly or 3 mg IV q3mo | ~50% vertebral | No proven nonvertebral or hip reduction |
+| Ibandronate 150 mg monthly or 3 mg IV q3mo | ~50% vertebral | No proven hip or nonvertebral reduction; gastrointestinal upset |
 | Zoledronic acid 5 mg IV yearly | 70% vertebral, 41% hip | Post-infusion flu-like reaction, avoid below eGFR 35 mL/min |
-| Denosumab 60 mg SC q6mo | 68% vertebral, 40% hip, 20% nonvertebral | Rebound vertebral fractures if stopped, hypocalcemia in advanced CKD |
-| Teriparatide 20 mcg SC daily | 65% vertebral, 53% nonvertebral | 2-year limit (3 years in Israel), rat osteosarcoma |
-| Abaloparatide 80 mcg SC daily | 86% vertebral, 43% nonvertebral | 2-year lifetime limit, follow with antiresorptive |
-| Romosozumab 210 mg SC monthly | 75% vertebral (followed by denosumab) | 12-dose limit, avoid within 1 year of MI or stroke |
+| Denosumab 60 mg SC q6mo | 68% vertebral, 40% hip, 20% nonvertebral | Rebound vertebral fractures if stopped: move to another antiresorptive first; hypocalcemia in advanced CKD |
+| Teriparatide 20 mcg SC daily | 65% vertebral, 53% nonvertebral | 2-year limit (3 years in Israel if risk stays high), rat osteosarcoma |
+| Abaloparatide 80 mcg SC daily | 86% vertebral, 43% nonvertebral | 2-year maximum |
+| Romosozumab 210 mg SC monthly | 75% vertebral (followed by denosumab) | 12-dose limit (effect wanes); avoid after MI or stroke |
 
 ### Osteonecrosis of the jaw and atypical femoral fractures
 
-Long-term antiresorptives carry two rare risks outweighed by prevented fractures. **Osteonecrosis of the jaw (ONJ)** is exposed necrotic maxillofacial bone unhealed after 8 weeks. Risk rises with extractions and cumulative dose, yet osteoporosis-dose incidence is only 0.001% to 0.06%. Dental care must therefore never delay urgent therapy.
+Long-term antiresorptives carry two rare risks outweighed by prevented fractures. **Osteonecrosis of the jaw (ONJ)** is exposed necrotic maxillofacial bone unhealed after 8 weeks. Risk rises with extractions and cumulative dose, yet osteoporosis-dose incidence is only 0.001% to 0.06%. A dental checkup should therefore not delay treatment, especially at very high fracture risk.
 
-**Atypical femoral fractures (AFFs)** are subtrochanteric or femoral-shaft insufficiency fractures. Diagnosis requires lateral-cortex involvement, transverse or oblique orientation, and cortical thickening. Bisphosphonate risk rises after 5 to 7 years and falls rapidly after stopping.
+**Atypical femoral fractures (AFFs)** are subtrochanteric or femoral-shaft insufficiency fractures. On radiographs they lie in the lateral cortex, run transverse or short oblique, and show cortical thickening. Risk rises with longer bisphosphonate use (over 5 years in Table 51-5) and falls rapidly after stopping.
 
-Prodromal thigh or groin pain warrants immediate bilateral femur radiographs. Obtain a bone scan or magnetic resonance imaging (MRI) if findings remain unclear.
+Thigh or groin pain on an antiresorptive may be an early sign and warrants x-rays of both femurs. Obtain a bone scan or magnetic resonance imaging (MRI) if findings remain unclear.
 
 ### Bisphosphonate drug holidays
 
-Extension trials after ≥6 years of bisphosphonates showed similar fracture rates to placebo. Fractures occurred in 9.3% to 11% on continued therapy versus 8.0% to 8.8% on placebo. Consider a monitored **drug holiday** after 3 to 5 years at low or moderate risk. Continue therapy beyond 5 years when fracture risk remains high.
+Extension trials after ≥6 years of bisphosphonates showed similar fracture rates to placebo. Fractures occurred in 9.3% to 11% on continued therapy versus 8.0% to 8.8% on placebo. Consider a monitored **drug holiday** after 3 to 5 years at low or moderate risk. High-risk patients may benefit from treatment beyond 5 years.
 
 **Osteoporosis therapy complications and bisphosphonate drug holidays**
 
 | Complication or decision | Key threshold or rate | Clinical action |
 | --- | --- | --- |
 | Osteonecrosis of the jaw (ONJ) | Exposed bone >8 weeks; 0.001–0.06% | Do not delay urgent therapy for dental care |
-| Atypical femoral fracture (AFF) | 3.2–50 per 100,000 person-yr (~100 long-term) | Image bilateral femurs for prodromal thigh/groin pain |
-| Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | Reassess at 5 yr oral or 3 yr IV; never holiday denosumab |
+| Atypical femoral fracture (AFF) | 3.2–50 per 100,000 person-yr (>100 with long-term use) | Image both femurs for thigh or groin pain |
+| Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | High risk may benefit beyond 5 years |
 
-> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. Continue up to 10 or 6 years if high risk persists. Holidays never apply to denosumab or anabolics.
+> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. Continue up to 10 or 6 years if high risk persists. Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive. — UK National Osteoporosis Guideline Group (NOGG), 2022.
 
 ```chart
 type: bar
@@ -381,20 +383,20 @@ Romosozumab then denosumab (24 mo) | 75% | p. 777
 ```flow
 Very high fracture risk (T-score < -3.5, fracture with T-score < -2.5, or 2-yr bisphosphonate failure) (p. 776)?
 yes: Give teriparatide ≤2 yr (or anabolic agent) -> follow immediately with antiresorptive therapy to preserve BMD gains (p. 776)
-no: Start antiresorptive therapy and follow agent-specific continuation rules: after 3–5 yr on oral/IV bisphosphonate, low/moderate-risk patients may take a drug holiday while high-risk patients continue; if on subcutaneous denosumab q6mo, never stop without follow-on antiresorptive therapy (12-mo rebound vertebral fracture risk) (pp. 776–777)
-On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with femur X-ray (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
+no: Start antiresorptive therapy and follow agent-specific continuation rules: after 3–5 yr on oral/IV bisphosphonate, low/moderate-risk patients may take a drug holiday while high-risk patients continue; if on subcutaneous denosumab every 6 months, never stop without follow-on antiresorptive therapy (rebound vertebral fractures within 12 months) (pp. 776–777)
+On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with X-rays of both femurs (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Osteoporosis in nursing homes
 
 Institutionalized older adults carry high fracture risk whether mobile or immobile, yet remain underdiagnosed. Assess residents on admission and address osteoporosis and sarcopenia together. All residents need at least **800 IU/day of vitamin D** and 1,200 mg/day of calcium. Check serum 25(OH)D first because frail residents often need higher doses.
 
-Risk factors or prior fractures strongly justify drug therapy in long-term care. Fracture reduction appears within 6 months of starting treatment. Weigh function, life expectancy, swallowing, renal function, and staff dosing capacity.
+Risk factors or prior fractures strongly justify drug therapy in long-term care. Fracture reduction appears within 6 months of starting treatment. Weigh function, quality of life, and life expectancy first.
 
-**Bisphosphonates** are first-line, and intravenous dosing enhances adherence. Subcutaneous denosumab offers comparable protection if dosed strictly on time with CKD monitoring. Reserve anabolic agents for severe osteoporosis with recurrent fractures despite antiresorptive therapy.
+**Bisphosphonates** are first-line, and intravenous dosing enhances adherence. Subcutaneous denosumab appears to offer equal protection and may aid adherence, if dosed strictly on time with a kidney function and calcium check. Reserve anabolic agents for severe osteoporosis with recurrent fractures despite antiresorptive therapy.
 
 **Nursing-home calcium and vitamin D supplementation rules**
 
@@ -404,51 +406,52 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | 25(OH)D ≤50 nmol/L | 2,000 IU/day vitamin D | Higher daily maintenance for frail residents |
 | 25(OH)D ≤30 nmol/L | 50,000 IU load, then 3,000–4,000 IU/day | Correct frank deficiency promptly |
 | First-line pharmacotherapy | Bisphosphonates (IV aids adherence) | Fracture reduction starts within 6 months |
-| Alternative antiresorptive | Denosumab 60 mg SC q6mo | Comparable protection; strict on-time dosing and CKD check |
+| Alternative antiresorptive | Denosumab 60 mg SC q6mo | Equal protection; strict on-time dosing; check CKD and calcium |
 | Anabolic agents | Teriparatide, abaloparatide, or romosozumab | Reserve for recurrent fractures despite antiresorptives |
 
-<p class="section-sources">Sources: <a href="?chapter=51#p778">Hazzard p. 778</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p778">Hazzard p. 778</a>; denosumab timing and calcium: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>.</p>
 
 ## Book quirks
 
-- Table 51-1 omits the minus sign in the upper bound for osteopenia (printing ≤ 1 instead of ≤ −1), and the prose says "less than −2.5" whereas the table and WHO criteria include −2.5 (pp. 759–760).
+- Table 51-1 omits the minus sign in the upper bound for osteopenia (printing ≤ 1 instead of ≤ −1) and counts a T-score of exactly −1.0 as osteopenia, whereas the WHO criteria count −1.0 as normal. The prose says "less than −2.5" whereas the table and WHO criteria include −2.5 (pp. 759–760).
 - Hazzard prints that trabecular bone makes up 80% of skeletal mass, whereas 80% is its share of bone surface area rather than mass (p. 760).
 - The prose mislabels sclerostin and Dickkopf-1 as connexins (gap-junction proteins), whereas Figure 51-3 correctly calls them inhibitors of osteoblastogenesis (p. 763).
 - Hazzard prints "Z scores below 2 SD" without the minus sign when defining low bone mass for age (≤ −2.0) that prompts secondary-cause evaluation (p. 768).
 - The SARC-F summary prints "≥ 3 falls = 2" alongside 1–3 falls = 1, overlapping at three falls instead of scoring 4 or more falls as 2 points (p. 771).
 - Table 51-5 prints abaloparatide's vertebral fracture reduction as approximately 57%, conflicting with the 86% figure in the chapter text (p. 774).
 - The text misprints the denosumab dose as 60 μg instead of the correct 60 mg listed in Table 51-5 (p. 776).
+- Hazzard attributes the 12-month romosozumab limit to cardiovascular events in one trial and a possible cancer risk, whereas the label sets it because the bone-forming effect wanes after 12 doses (p. 777).
 - One bisphosphonate paragraph reverses the atypical femoral fracture sequence as "fracture precedes pain in most cases," whereas p. 777 correctly states that prodromal thigh or groin pain precedes fracture (p. 776).
 
 ## Key numbers
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); 100 mg IM if oral fails | [Ch. 97, p. 1532](?chapter=97#p1532) · 2026 |
-| Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image thigh pain | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2026 |
-| Denosumab (60 mg SC q6mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo; rare ONJ | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
+| Glucocorticoid sick-day rule | Chronic (>1 mo): fever ≥38.6 °C triples dose 3 d (>10 mg/d prednisone exempt); hydrocortisone 100 mg intramuscular if oral fails | [Ch. 97, p. 1532](?chapter=97#p1532) · 2026 |
+| Atypical femoral fracture (AFF) | 3.2–50/100,000 person-yr (long-term may exceed 100); >5 yr use, falls post-stop; image both femurs for thigh pain | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2026 |
+| Denosumab (60 mg subcutaneous [SC] every 6 mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo with rebound vertebral fractures: switch to another antiresorptive; rare osteonecrosis of the jaw | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
 | Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss typically first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
-| Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma); T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2024 |
-| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal); vitamin D ≥800 IU/d (up to 2,000+ IU/d for ≥75 nmol/L) | [p. 772](?chapter=51#p772) · 2023, 2020 |
+| Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma), up to 3 in Israel if risk stays high; T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2024 |
+| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal); vitamin D ≥800 international units (IU)/d (up to 2,000+ IU/d for ≥75 nmol/L) | [p. 772](?chapter=51#p772) · 2023, 2020 |
 | Osteonecrosis of jaw (ONJ) | Unhealed at 8 wk; 0.001%–0.01% (IV), 0.02%–0.06% (oral); do not delay therapy | [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2022 |
 | Repeat fracture risk | 20% at 1 yr; 50% in 10 yr (half in 2 yr); equals 10 yr aging | [p. 768](?chapter=51#p768), [p. 770](?chapter=51#p770) · 2022 |
 | Bisphosphonate holiday | May consider at 3–5 yr (low/moderate risk; ≥6 yr equals placebo); high risk >5 yr | [p. 777](?chapter=51#p777) · 2021 |
-| WHO DXA T-scores | Normal >−1.0; osteopenia −1.0 to −2.5; osteoporosis ≤−2.5; severe + fracture | [p. 760](?chapter=51#p760) · 2020 |
-| Alendronate (70 mg oral/wk) | ~50% hip & vertebral (3 yr); 8-mo onset (≥70 yr); avoid eGFR <35 mL/min | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) · 2021, 2020 |
-| Fractures >−2.5 & age | >50% hip fractures; age 80 >2× risk vs 50; −1 SD ~1.5–2× | [p. 759](?chapter=51#p759), [p. 771](?chapter=51#p771) |
+| World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-scores | Normal ≥−1.0; osteopenia <−1.0 to >−2.5; osteoporosis ≤−2.5; severe + fracture | [p. 760](?chapter=51#p760) · 2020 |
+| Alendronate (70 mg oral/wk) | ~50% hip & vertebral (3 yr); 8-mo onset (≥70 yr); avoid estimated glomerular filtration rate (eGFR) <35 mL/min | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) · 2021, 2020 |
+| Fractures >−2.5 & age | >50% hip fractures; age 80 >2× risk vs 50; each −1 standard deviation ~2× (women) | [p. 759](?chapter=51#p759), [p. 771](?chapter=51#p771) |
 | Lifetime burden | Age 90: 1/3 women, 1/6 men hip; 12% vertebral; 20%–25% 1-yr mortality; ~50% of women incomplete recovery | [p. 760](?chapter=51#p760) |
-| Secondary & X-ray clue | Men, compression fracture, Z-score <−2.0; up to ≥1/3 X-ray osteopenia may be <−2.5; LHRH up to 3–4× | [p. 768](?chapter=51#p768) |
-| Risks & calculators | <57.6 kg, >2 drinks/d, menopause <45 yr, amenorrhea >1 yr; FRAX 10-yr (no falls); Garvan 5-/10-yr (+ falls) | [p. 769](?chapter=51#p769), [p. 770](?chapter=51#p770) |
-| Falls & sarcopenia | SARC-F ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; TUG >14 s; semi-tandem <10 s; one-leg <5 s; POMA <19 | [p. 771](?chapter=51#p771) |
+| Secondary & X-ray clue | Men, compression fracture, Z-score <−2.0; up to ≥1/3 X-ray osteopenia may be <−2.5; luteinizing hormone-releasing hormone (LHRH) agonist bone loss up to 3–4× | [p. 768](?chapter=51#p768) |
+| Risks & calculators | <57.6 kg, >2 drinks/d, menopause <45 yr, amenorrhea >1 yr; Fracture Risk Assessment Tool (FRAX) 10-yr (no falls); Garvan 5-/10-yr (+ falls) | [p. 769](?chapter=51#p769), [p. 770](?chapter=51#p770) |
+| Falls & sarcopenia | SARC-F (strength, assistance walking, rising, climbing stairs, falls) ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; Timed Up and Go >14 s; semi-tandem <10 s; one-leg <5 s; Performance-Oriented Mobility Assessment <19 | [p. 771](?chapter=51#p771) |
 | DXA & bone markers | Screen women >65 yr (−36% hip in one study); usually repeat 2 yr; resorption markers ≥6 wk | [p. 771](?chapter=51#p771), [p. 772](?chapter=51#p772) |
 | Vitamin D & boluses | <35 nmol/L: +30% falls (goal >80 nmol/L); ≤30 nmol/L: 50,000 IU load, others 1,000–4,000 IU/d; avoid 500,000 IU/yr, 60,000 IU/mo | [p. 767](?chapter=51#p767), [p. 773](?chapter=51#p773) |
 | Nursing-home care | Calcium 1,200 mg/d + vitamin D ≥800 IU/d; ≤50 nmol/L: 2,000 IU/d; ≤30 nmol/L: 50,000 IU load, 3,000–4,000 IU/d; 6-mo benefit | [p. 778](?chapter=51#p778) |
 | Risedronate (35 mg/wk; 150 mg/mo) | 41%–49% vertebral, 36% nonvertebral (3 yr); 44% vertebral in women >80 yr; GIOP-approved | [p. 774](?chapter=51#p774), [p. 775](?chapter=51#p775) |
-| Ibandronate (150 mg/mo; 3 mg IV q3mo) | ~50% vertebral (3 yr); no hip gain | [p. 774](?chapter=51#p774) |
+| Ibandronate (150 mg/mo; 3 mg intravenous [IV] every 3 mo) | ~50% vertebral (3 yr); no proven hip or nonvertebral reduction | [p. 774](?chapter=51#p774) |
 | Zoledronic acid (5 mg IV/yr) | 70% vertebral, 41% hip, 25% nonvertebral (3 yr); post-hip mortality 9.6% vs 13% | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) |
-| Raloxifene (60 mg/d) | 30%–55% vertebral (3 yr); no nonvertebral gain; uncommon DVT | [p. 775](?chapter=51#p775) |
-| Abaloparatide (80 mcg SC/d) | 86% vertebral (table ~57%), 43% nonvertebral (18 mo); max 2 yr; antiresorptive next | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) |
-| Romosozumab (210 mg SC/mo) | Max 12 mo (cardiovascular/cancer); then denosumab 75% vertebral; vs alendronate 48% vertebral, 38% hip, 19% nonvertebral | [p. 777](?chapter=51#p777) |
+| Raloxifene (60 mg/d) | ~30% (prior vertebral fracture) to 55% vertebral (3 yr); no proven nonvertebral benefit; uncommon leg cramps, deep vein thrombosis | [p. 775](?chapter=51#p775) |
+| Abaloparatide (80 mcg SC/d) | 86% vertebral (table ~57%), 43% nonvertebral (18 mo); max 2 yr | [p. 774](?chapter=51#p774), [p. 777](?chapter=51#p777) |
+| Romosozumab (210 mg SC/mo) | Max 12 mo (effect wanes; cardiovascular boxed warning); then denosumab 75% vertebral; vs alendronate 48% vertebral, 38% hip, 19% nonvertebral | [p. 777](?chapter=51#p777) |
 
 <p class="section-sources">Sources: <a href="?chapter=51#p759">Hazzard pp. 759–778</a> (<a href="?chapter=51#book-table-51-1">Tables 51-1</a>–<a href="?chapter=51#book-table-51-5">51-5</a>); <a href="?chapter=97#p1532">Ch. 97, p. 1532</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-f61f4503b91e103bbd6d96d0,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -549,7 +552,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-12"><summary>What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?</summary>
 
-<strong>T-score &lt;−3.5, fracture &lt;−2.5, 2-year bisphosphonate failure, very high risk;</strong> 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (<a href="?chapter=51#p776">p. 776</a>)
+<strong>T-score &lt;−3.5, fracture &lt;−2.5, 2-year bisphosphonate failure, very high risk;</strong> 2-year limit (3 max in Israel) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (<a href="?chapter=51#p776">p. 776</a>)
 
 </details>
 
