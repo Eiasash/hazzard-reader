@@ -107,7 +107,7 @@ Most arrhythmic deaths occur in the first hours of ischemia; timely reperfusion,
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Mortality risk at age >75 years vs younger | ~4-fold higher (in-hospital ~5%; 1-year ~15%) | p. 2113 |
+| Mortality risk at age >75 years vs younger | ~fourfold higher. All AMI: in-hospital ~5%. 1-year mortality ~15% | [p. 2113] |
 | Duration of cTnI / cTnT elevation post-STEMI | At least 7–10 days | p. 2116 · 2024 |
 | Procedure-related MI troponin cutoffs (<48 h) | >5× URL (type 4a, PCI); >10× URL (type 5, CABG) | p. 2118 |
 | ST-elevation cut-points (≥2 contiguous leads) | ≥1 mm general; V2–V3: ≥2 mm (men ≥40), ≥2.5 mm (men <40), ≥1.5 mm (women) | p. 2119 |

@@ -128,7 +128,7 @@ Postsurgical healing is slower in older adults, but long-term outcomes match you
 
 ## Salivary glands, hypofunction, and xerostomia
 
-Whole saliva comes from three major gland pairs: parotid, submandibular, and sublingual. Numerous minor labial, palatal, and buccal glands also contribute. Major glands lose roughly 30% of acinar tissue across adulthood. Still, baseline salivary output stays stable in healthy older adults because of functional reserve.
+Whole saliva comes from three major gland pairs: parotid, submandibular, and sublingual. Numerous minor labial, palatal, and buccal glands also contribute. Major glands lose roughly 30% of their parenchymal tissue across adulthood, mainly the acinar (fluid-producing) part. Still, baseline salivary output stays stable in healthy older adults because of functional reserve.
 
 **Salivary hypofunction** is objective flow loss, while xerostomia is subjective dry mouth. Neither condition is a normal consequence of aging. Reduced functional reserve instead makes older glands vulnerable to medications and systemic disease.
 
@@ -275,7 +275,7 @@ Start with reversible conservative measures. Options include analgesics, anti-in
 
 Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
 
-Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care, plus dental preparation before oncology or oncologic antiresorptive therapy.
+Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care; separately, dental preparation before oncology or oncologic antiresorptive therapy is covered at any age.
 
 **Dental coverage tiers and included services for age 72+**
 
@@ -284,9 +284,9 @@ Under Israel's National Health Insurance Law, residents aged **72 years and olde
 | No copayment (age 72+) | Annual periodic exam with counseling and treatment plan; pair of bitewing radiographs; scaling once every 6 months; first 4 denture adjustment visits |
 | Reduced copayment (age 72+) | Emergency care; panoramic or status radiographs (every 2 years); root planing (up to 4 quadrants every 2 years); annual fluoride; restorations, extractions, and root canals |
 | Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants); partial dentures every 4 years per jaw (up to 3 abutment crowns); mobile clinics for centers with 150 or more older adults |
-| Oncology dental preparation | Covered pre-treatment dental clearance before oncology therapy and oncologic antiresorptive therapy |
+| Oncology dental preparation (any age) | 50% covered for restorative and prosthetic care before chemotherapy or radiotherapy. 50% copayment for preventive, restorative, and prosthetic preparation before bisphosphonates or denosumab for myeloma or bone metastases |
 
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a></p>
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a> · Israel National Health Insurance Law (1994), Second Schedule, Part Two, s. 11</p>
 
 ## Nondental oral screening, referral, and dental premedication
 

@@ -157,7 +157,7 @@ More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href
 | **Delayed neuromuscular responses** | Delirium-promoting agents (anticholinergics, opiates, benzodiazepines) and extrapyramidal agents (antipsychotics) |
 | **Esophageal injury / inflammation** | LES-relaxing agents (calcium channel blockers, nitrates) and large poorly transiting pills |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow) and pp. 3626–3627 (myasthenia gravis).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-5ca3f594502cdce2347b4070">Asked 4x · 2026, 2025, 2023</a></p>
 
 ## Warning signs, history, and localizing the swallow failure

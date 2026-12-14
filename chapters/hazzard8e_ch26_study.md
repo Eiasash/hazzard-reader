@@ -122,7 +122,7 @@ no: Exhaust mediation or institutional ethics consultation first, pursuing court
 
 | Israeli instrument | Scope and signing | Activation and limits |
 | --- | --- | --- |
-| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activated via Administrator General (~3 business days; urgent hospital exception); agent not paid caregiver (unless relative) |
+| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activated via Administrator General (~3 business days; urgent hospital exception). Agent may not be a paid medical, social, nursing, or rehabilitation caregiver (no exception for relatives); a paid housing provider is also barred unless a relative |
 | Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
 | Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
 | Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | Advance directives (§35א) signed before a lawyer; excluded from Dying Patient Act (§57) |

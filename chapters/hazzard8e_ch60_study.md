@@ -112,7 +112,7 @@ Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antide
 
 *[sic — bupropion is not anticholinergic, sedating or hypotensive (Harrison's textbook, p. 3666); it can cause insomnia, agitation and dose-related seizures]*
 
-<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia); bupropion label (insomnia, agitation, seizures).</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia); bupropion label (insomnia, agitation, seizures); AGS Beers Criteria, 2023 (Table 6, duloxetine kidney cut-off; Table 5, CNS-active drugs).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Book quirks
@@ -203,7 +203,7 @@ Depression (up to 50%) causes <strong>agitation, irritability, and anxiety</stro
 
 <details class="study-self-check" data-check-key="60s:recall-7"><summary>What were the unmet-need rates in MIND at Home, and what caregiver strategies help with delusions/hallucinations and task overwhelm?</summary>
 
-<strong>99% of patients and 97% of caregivers</strong> had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. (<a href="?chapter=60#p924">p. 924</a>)
+<strong>99% of patients and 97% of caregivers</strong> had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. [<a href="?chapter=60#p924">p. 924</a>, <a href="?chapter=60#p926">926</a>]
 
 </details>
 

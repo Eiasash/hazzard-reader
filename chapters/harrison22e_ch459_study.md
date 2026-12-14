@@ -8,14 +8,14 @@
 
 MG has an incidence of **6.3–29 per million** and a prevalence of **100–361 per million**, affecting women more than men overall (~3:2) with bimodal age peaks: women in their 20s–30s and **men in their 50s–60s** (p. 3626). The core defect is an antibody-mediated reduction in postsynaptic **acetylcholine receptors (AChRs)** with flattened, simplified postsynaptic folds and a widened synaptic cleft (pp. 3624–3626). Because ACh release normally declines on repeated stimulation (**presynaptic rundown**), reduced receptor density causes successive nerve impulses to fail, producing progressive **myasthenic fatigue** (p. 3625).
 
-- **Anti-AChR antibodies (~85% of all MG):** IgG antibodies that reduce functional AChRs via three mechanisms: (1) cross-linking and accelerated endocytosis, (2) complement-mediated postsynaptic membrane destruction, and (3) direct active-site blockade (p. 3625).
+- **Anti-AChR antibodies (~85% of all MG<span class="study-source-link">, p. 3627</span>):** IgG antibodies that reduce functional AChRs via three mechanisms: (1) cross-linking and accelerated endocytosis, (2) complement-mediated postsynaptic membrane destruction, and (3) direct active-site blockade (p. 3625).
 - **Anti-MuSK antibodies (~10% of all MG; up to ~40% of AChR-negative generalized MG):** **IgG4** antibodies that disrupt MuSK–LRP4 binding and AChR clustering without activating complement—meaning **complement inhibitors do not work** in MuSK MG. Bulbar, neck, and ventilatory weakness are often prominent (pp. 3625–3627).
 - **Anti-LRP4 antibodies (1–3% of MG):** IgG1 antibodies that activate complement and disrupt agrin-induced MuSK signaling (p. 3625).
 - **Thymic pathology (~75% of AChR-positive MG):** ~65% have thymic hyperplasia (active germinal centers, not necessarily enlarged) and ~10% (10–15% across MG overall) have **thymoma**; thymic myoid cells expressing AChRs may trigger autoimmunity (pp. 3626, 3628).
 
 **Clinical pattern:** Weakness worsens with sustained use or late in the day and improves after rest or sleep (p. 3626). Ocular symptoms (**ptosis, diplopia**) frequently appear first; ~85% generalize to facial ("snarling" smile), masticatory (fatigue chewing tough foods like meat), palatal/tongue/laryngeal (nasal or "mushy" dysarthria, hoarseness, dysphagia, aspiration), neck extensor (head drop), and proximal (often asymmetric) limb muscles (p. 3626). If weakness stays purely ocular for **3 years**, generalization is unlikely. **Deep tendon reflexes are preserved, and sensory loss or pain is absent** (p. 3626). **Myasthenic crisis** is defined as ventilatory weakness requiring intubation or noninvasive ventilation to avoid intubation; all other worsening is an exacerbation (pp. 3626, 3632).
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 459, pp. 3624–3626, 3632; Fig. 459-1.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 459, pp. 3624–3627, 3632; Fig. 459-1.</p>
 
 ## Diagnostic confirmation and associated disorders
 
@@ -71,7 +71,7 @@ Nearly all patients can achieve good function with staged therapy; ~20% reach su
 
 In older patients receiving oncology immunotherapy, **immune checkpoint inhibitors (ICIs)** can trigger de novo or exacerbated MG within the first **1–4 cycles** (often cycles 1–2) (pp. 3627, 3633). Compared with idiopathic MG, ICI-MG is more often **seronegative** and frequently overlaps with **myositis and myocarditis**, carrying a **20–50% mortality rate** driven mainly by severe myocarditis (pp. 3627, 3633). ICI-associated myositis is actually more common than ICI-MG and can mimic ocular/bulbar MG without RNS decrement. Unlike idiopathic MG, mainstay treatment is discontinuing the ICI and giving **glucocorticoids including IV methylprednisolone**, adding PLEX or IVIg for severe weakness (pp. 3627, 3633).
 
-| Disorder | Localization & antibody / cause | Distinguishing clinical features | EDx & core management (pp. 3627–3629) |
+| Disorder | Localization & antibody / cause | Distinguishing clinical features | EDx & core management (pp. 3625, 3627–3629) |
 | :--- | :--- | :--- | :--- |
 | **MG** | Postsynaptic AChR (~85%), MuSK (~10%), LRP4 (1–3%) | Painless fatigable ocular/bulbar/proximal weakness; **preserved DTRs**; normal pupils/autonomics | Decrement (>10%) at 2–3 Hz RNS; pyridostigmine, thymectomy (AChR+), immunotherapy |
 | **Lambert-Eaton (LEMS)** | Presynaptic **P/Q-type Ca²⁺-channel Ab** (~85%; ~100% if paraneoplastic) | **Proximal lower-limb weakness** (ocular/bulbar minor); **depressed/absent DTRs**; **autonomic symptoms** (dry mouth, orthostasis, impotence); **SCLC** in older adults | Low CMAP; decrement at 2–3 Hz, **incremental response** at 20–50 Hz or post-exercise; screen (and re-screen) for SCLC; **3,4-DAP** + pyridostigmine (± IVIg/PLEX) |
@@ -80,7 +80,7 @@ In older patients receiving oncology immunotherapy, **immune checkpoint inhibito
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Presynaptic (LEMS / Botulism) vs Postsynaptic (MG)</strong></summary><div class="memory-hook-body"><ul><li><strong>MG = Postsynaptic:</strong> Eyes/bulbar first, reflexes preserved, dry mouth absent, decrement only.</li><li><strong>LEMS = Presynaptic Ca²⁺ channel:</strong> Legs first, reflexes absent (facilitate after exercise), <strong>dry mouth + orthostasis</strong>, SCLC in older adults, high-frequency <strong>increment</strong>, treat with <strong>3,4-DAP</strong>.</li><li><strong>Botulism = Presynaptic SNARE cleavage:</strong> Descending bulbar palsy + <strong>fixed dilated pupils & ileus</strong> + high-frequency increment.</li></ul></div></details>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 459, pp. 3627–3629, 3633; Table 459-2.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 459, pp. 3625, 3627–3629, 3633; Table 459-2.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c74de0a0c671ce548b7cd01d">Asked 1x · 2026</a></p>
 
 ## Key numbers

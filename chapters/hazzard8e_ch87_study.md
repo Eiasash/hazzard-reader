@@ -51,7 +51,7 @@ Female excess equalizes after age 80. In long-term care, 50% to 74% of residents
 | --- | --- | --- |
 | Adults aged 65 years and older | Ask routinely about bowel habits | Level 2 |
 | Eighth decade onward | Screen regularly for constipation | Level 2 |
-| Parkinson disease or diabetes | Assess regularly for outlet delay | Level 2 |
+| Parkinson disease or diabetes | Assess regularly for constipation | Level 2 |
 | Nursing-home residents | Objective review every 1–3 months | Level 2–3 |
 | Cognitive or speech impairment | Target for objective assessment | Level 3 |
 | Daily laxative users | Review need and evacuation ease | Level 3 |
@@ -159,7 +159,7 @@ Low intake of calories, fruit, vegetables, and fiber predisposes to constipation
 
 Dehydration slows transit. Common causes include blunted thirst, poor drink access, and voluntary fluid restriction for urinary incontinence.
 
-**Black coffee** stimulates rectosigmoid motility within 4 minutes in young healthy adults, unlike hot water. Its effect in frail older adults remains undocumented. Decaffeinated coffee also raised motility, though caffeinated coffee was roughly 23% stronger. Alcohol looked protective in Japanese men, whereas chocolate, white bread, and bananas seem stool-hardening.
+**Black coffee** stimulates rectosigmoid motility within 4 minutes in young healthy adults, unlike hot water. Its effect in frail older adults remains undocumented. Caffeinated coffee stimulated the colon 23% more than decaffeinated coffee (Rao et al.; not in Hazzard). Alcohol looked protective in Japanese men, whereas chocolate, white bread, and bananas seem stool-hardening.
 
 ### Neurologic disorders
 
@@ -194,7 +194,7 @@ Stroke rehabilitation patients | 60% | p. 1360
 Hemodialysis patients | 63% | p. 1361
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c35e64bb9f1ba0dc91fc878d,mcq-da57058ee45d9336a52750e4,mcq-e4acb3e9acd387f3ab55774a">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Complications and acute colonic emergencies
@@ -364,7 +364,7 @@ Nonpharmacologic care works both first-line and alongside laxatives. Stop chroni
 
 Written booklets improved stroke bowel function at 6 months. A community whole-grain campaign cut laxative sales by 49%.
 
-Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. Soluble fiber improved global symptoms across 6 randomized controlled trials (RCTs). Mixed fiber matched psyllium with less gas.
+Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. In a review of 6 RCTs (4 of soluble, 2 of insoluble fiber), soluble fiber improved global symptoms. Mixed fiber matched psyllium with less gas.
 
 > Current practice (not the book): Fiber supplementation carries a conditional recommendation. Psyllium is the only clearly effective supplement when taken with adequate fluid.
 
@@ -389,7 +389,7 @@ Electromyography (EMG) biofeedback beat laxatives 80% versus 22% at 6 and 12 mon
 | Biofeedback (EMG or manometric) | Pelvic floor dyssynergia | Retrain coordination (home equals office) |
 | Sphincter exercises | Soiling or weak sphincter | 5s squeeze/10s relax, half-holds, pull-ups |
 | Abdominal massage | Neurogenic or home care | 10 min right-to-left, knees supported |
-| Timed toileting | All older adults (Level 3) | Post-breakfast gastrocolic reflex plus footstool |
+| Timed toileting | All older adults | Post-breakfast gastrocolic reflex plus footstool |
 | Accessible seating | Frail and institutionalized adults | Real toilet or sani-chair, never bedpan |
 
 Osteopathic visceral manipulation may follow failed biofeedback, improving frequency and emptying in stroke survivors. For soiling, teach sphincter exercises: ≥5-second squeezes, half-holds, and quick pull-ups 5 times daily.
@@ -510,7 +510,7 @@ Hazzard's treatment algorithm clears impaction first, stops culprit drugs, and o
 ```flow
 Suspect fecal impaction or rectal outlet delay: perform DRE first and exclude clinical or radiologic colonic obstruction (if obstructed, give daily arachis oil retention enemas before any oral laxative, p. 1378) (pp. 1364, 1378)
 Without obstruction, does DRE show predominant rectal outlet delay without hard stool (rather than hard rectal or proximal colonic impaction) (pp. 1376–1379)?
-yes: Step from glycerin to bisacodyl suppositories 15–30 min after breakfast (pp. 1377, 1379)
+yes: Step from glycerin to bisacodyl suppositories after breakfast [p. 1377]
 no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (never soapsuds), or clear proximal colonic impaction with oral PEG 0.5–2 L/day when toilet access is easy -> maintain with senna plus an osmotic laxative (pp. 1376, 1378)
 ```
 
@@ -574,7 +574,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | PEG dosing & disimpaction | 0.5–2 sachets/d maintenance; 1 L (8 sachets)/d × 3 d = 89% disimpaction | [p. 1376](?chapter=87#p1376), [p. 1378](?chapter=87#p1378) |
 | Suppositories & enemas | Insert ~2.5 cm (5–45 min); tap water 500 mL; oil enema first in obstruction | [p. 1367](?chapter=87#p1367), [p. 1374](?chapter=87#p1374), [p. 1377](?chapter=87#p1377), [p. 1378](?chapter=87#p1378) |
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a> · ASGE 2020 (neostigmine dosing in the Test yourself card on Ogilvie syndrome).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a106c2e93b7ced5d12e16004,mcq-811bbe2e4f19b983c1f44c2d,mcq-c35e64bb9f1ba0dc91fc878d,mcq-98debcd301b2d91929e937da,mcq-6830feff40ac5bbc0903e834,mcq-4e388b7f6e0adb26bcb83894,mcq-da57058ee45d9336a52750e4,mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-a7ce378a3066d828eaecb394,mcq-9569f2b9b5070fcbd3eb7175">Asked 14x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -647,7 +647,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-6"><summary>Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?</summary>
 
-<strong>Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes</strong> (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). (<a href="?chapter=87#p1358">p. 1358</a>)
+<strong>Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes</strong> (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). [<a href="?chapter=87#p1358">pp. 1358</a>–<a href="?chapter=87#p1360">1360</a>]
 
 </details>
 
@@ -671,7 +671,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-10"><summary>How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?</summary>
 
-<strong>Diagnose at cecal ≥10 cm (mechanical ≥12, chronic >6.5); treat NPO/flatus/K+/Mg2+, neostigmine 2 mg IV (3–5 min, atropine), endoscopy, PEG</strong>; Mestinon is pyridostigmine. (<a href="?chapter=87#p1361">p. 1361</a>)
+<strong>Diagnose at cecal ≥10 cm</strong> [<a href="?chapter=87#p1362">p. 1362</a>]. Megacolon in mechanical obstruction is ≥12 cm [<a href="?chapter=84#p1310">p. 1310</a>]. Chronic dilatation is >6.5 cm [<a href="?chapter=87#p1365">p. 1365</a>]. Treat with NPO/flatus/K+/Mg2+, <strong>neostigmine 1–2 mg IV or SC</strong> [<a href="?chapter=84#p1311">p. 1311</a>], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.
 
 </details>
 
@@ -683,7 +683,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 <details class="study-self-check" data-check-key="87s:recall-12"><summary>What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?</summary>
 
-<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). (<a href="?chapter=87#p1365">p. 1365</a>)
+<strong>≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms</strong> (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). [<a href="?chapter=87#p1368">p. 1368</a>, <a href="?chapter=87#p1365">1365</a>]
 
 </details>
 
@@ -790,7 +790,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) in every constipated older adult | Chapter 20 cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs, though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose); Chapter 45 lists CBC, electrolytes, thyroid tests, and HbA1c |
+| **Routine baseline laboratory tests** | Orders targeted baseline labs (CBC, electrolytes, calcium, glucose, liver, thyroid) when indicated. | Cites ACG guidance that **insufficient evidence** supports routine labs without alarm signs, though most GI societies recommend a **CBC** to screen for iron-deficiency anemia (selectively adding TSH, calcium, glucose). Its gastroenterology chapter lists CBC, electrolytes, thyroid tests, and HbA1c |
 
 - **Alarm triggers and shared decision-making:** Ham's lists **weight loss ≥10 lb**, **hematochezia**, **positive fecal occult blood test**, **obstructive symptoms**, **acute-onset** or **severe treatment-unresponsive constipation**, **stool-caliber change**, **new-onset iron-deficiency anemia**, and **family history of colon cancer or IBD** as triggers to weigh colonoscopy via shared decision-making in multimorbid older adults.
 - **Selected imaging and testing notes:** Consider **abdominal ultrasound** if acute or chronic cholecystitis is suspected as a cause of altered bowel habits. When colonoscopy is indicated, mucosal biopsy can also detect **microscopic colitis**. Specialized transit and anorectal physiology tests have rarely been evaluated for cost-effectiveness and are reserved for patients failing lifestyle measures and laxatives.
@@ -807,7 +807,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 | **Fluid target** | **1.5–2 L/day** (8–10 glasses) alongside fiber | Cites consensus total fluid intake of **91 oz/day** from beverages and food (~2.7 L), and **30 mL/kg/day** when taking supplemental fiber to prevent impaction |
 
 - **Core lifestyle steps (LOE C):** Establish a regular bowel pattern using morning waking and the postprandial gastrocolic reflex, encourage appropriate exercise, maintain adequate fluid and gradual fiber intake, and **avoid excessive straining**.
-- **Constipation recipes and probiotics:** Mixing **1–2 tablespoons/day** of high-fiber bran cereal with **prune or pear juice** (natural cathartic effect) in oatmeal or a warm drink can help. Chronic constipation is linked to low colonic *Lactobacillus* and *Bifidobacterium*; prospective data suggest *Lactobacillus* probiotics may help nursing-home residents, though controlled trials are lacking and commercial products are not standardized.
+- **Constipation recipes and probiotics:** Mixing high-fiber bran cereal with **prune or pear juice** (natural cathartic effect), **1–2 tablespoons of the mixture daily**, in oatmeal or a warm drink can help. Chronic constipation is linked to low colonic *Lactobacillus* and *Bifidobacterium*; prospective data suggest *Lactobacillus* probiotics may help nursing-home residents, though controlled trials are lacking and commercial products are not standardized.
 - **Bowel retraining and biofeedback:** Multicomponent **scheduled toileting** can improve bowel frequency in cognitively impaired nursing-home residents. In **dyssynergic defecation**, biofeedback outperformed continuous PEG, standard laxatives, sham relaxation, and diazepam across 4 RCTs, though dedicated older-adult trials remain limited and cognition must be assessed.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 202–204</p>

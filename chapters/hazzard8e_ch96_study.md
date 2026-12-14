@@ -280,7 +280,7 @@ Across VTE trials, **DOACs** outperform warfarin in adults aged ≥75 years. The
 | Apixaban (FXa inhibitor) | 10 mg twice daily × 7 d, then 5 mg twice daily | No parenteral lead-in; no renal dose adjustment in VTE table |
 | Rivaroxaban (FXa inhibitor) | 15 mg twice daily × 21 d, then 20 mg daily (with food) | No parenteral lead-in; avoid if creatinine clearance (CrCl) `<30 mL/min` |
 | Dabigatran (thrombin inhibitor) | 150 mg twice daily after 5 d parenteral therapy | Avoid if CrCl `<30 mL/min` |
-| Edoxaban (FXa inhibitor) | 60 mg daily after 5 d parenteral therapy | Reduce to 30 mg daily if CrCl 15–50 mL/min; avoid if `<15 mL/min` |
+| Edoxaban (FXa inhibitor) | 60 mg daily after 5 d parenteral therapy | Reduce to 30 mg daily if CrCl 15–50 mL/min; avoid if `<15 mL/min`. The Savaysa label also reduces the dose to 30 mg once daily at body weight of 60 kg or less |
 
 > Current practice (not the book): After ≥6 months of VTE therapy, reduced-dose apixaban (2.5 mg twice daily) or rivaroxaban (10 mg daily) prevents recurrence — Eliquis and Xarelto prescribing information, 2026. Prefer DOACs or LMWH in cancer VTE — ASH (Lyman et al.), 2021; hold DOACs perioperatively without routine bridging — PAUSE (Douketis et al.), 2019.
 
@@ -320,7 +320,7 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 | Anticoagulant | Reversal agent | Key clinical note |
 | :--- | :--- | :--- |
 | UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
-| Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h (IV partial in 8–10 h); give 4F-PCC with IV vitamin K 5–10 mg for immediate reversal |
+| Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h. In vitamin K deficiency, 10 mg of parenteral vitamin K restores clotting-factor levels within 8–10 h, as in Harrison [p. 935]. Treatment with vitamin K is supplemented with 4F-PCC. Serious bleeding needs 5–10 mg of vitamin K by slow IV infusion, as in Harrison [p. 952] |
 | Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
 | Factor Xa inhibitors | 4F-PCC (the book lists andexanet alfa, since withdrawn) | See current practice update below |
 
@@ -347,7 +347,7 @@ Active peptic ulcer disease, **platelets `<50 × 10⁹/L`**, and age `>85 years`
 
 Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduated compression stockings. Use devices alone when bleeding risk is prohibitive. Combine mechanical and pharmacologic prophylaxis in high-risk orthopedic surgery.
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a>; Harrison 22e p. 947 (UFH half-life), pp. 935 and 952 (warfarin reversal).</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard p. 1515–1522</a>; Harrison 22e p. 947 (UFH half-life), pp. 935 and 952 (warfarin reversal); <a href="?chapter=77#p1202">Hazzard p. 1202</a> (ch. 77; HAS-BLED score of 3–9 is high risk); Pradaxa (dabigatran) and Savaysa (edoxaban) prescribing information, 2026; FDA Andexxa safety communication, December 2025 (30-day ANNEXA-I thrombosis 14.6% vs 6.9%); Lavon &amp; Tamir, Sci Rep, 2022, Table 1 (Padua recent trauma or surgery in the last month).</p>
 
 ## Book quirks
 
@@ -361,7 +361,7 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ~100 × 10⁹/L | Unexplained chronic thrombocytopenia raising antiphospholipid syndrome (APS) suspicion | 2026 |
+| 20–130 G/L | Otherwise unexplained lowest platelet count that scores 2 points toward antiphospholipid syndrome (APS) classification. | 2026 |
 | 3–10 days (day 5) | Anamnestic immune drug-induced thrombocytopenia onset after drug start | 2026 |
 | 5–14 days | Typical heparin-induced thrombocytopenia (HIT) onset after starting heparin | 2022 |
 | HR >100 /min (1.5 pts) | Wells pulmonary embolism (PE) score: heart rate >100/min (deep vein thrombosis [DVT] signs or PE most likely = 3) | 2021 |
@@ -380,10 +380,10 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 | 10 mg BID × 7 d → 5 mg BID | Apixaban acute VTE, twice daily (BID) (extended 2.5 mg BID after ≥6 mo) | — |
 | 15 mg BID × 21 d → 20 mg/d | Rivaroxaban acute VTE (avoid creatinine clearance [CrCl] <30 mL/min; extended 10 mg/d) | — |
 | 150 mg BID (after 5 d) | Dabigatran VTE after parenteral lead-in (avoid CrCl <30 mL/min) | — |
-| 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min) | — |
+| 60 mg/d (after 5 d) | Edoxaban VTE (30 mg/d if CrCl 15–50; avoid <15 mL/min). The Savaysa label also gives 30 mg once daily at 60 kg or less | — |
 | 3 mo / >3 mo | Transiently provoked VTE (3 mo); unprovoked (>3 mo if low–moderate bleed risk; ~20% 2-y recurrence) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset).</p>
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset), p. 2838 (Table 369-2, 2023 ACR/EULAR antiphospholipid syndrome classification criteria) and p. 2446 (warfarin over DOACs in APS); <a href="?chapter=77#p1202">Hazzard p. 1202</a> (ch. 77; HAS-BLED score of 3–9 is high risk); Pradaxa (dabigatran) and Savaysa (edoxaban) prescribing information, 2026; Righini et al., JAMA, 2026 (ADJUST-DVT); Lavon &amp; Tamir, Sci Rep, 2022, Table 1 (Padua).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-3906ed2ba944bc31f884ba0c,mcq-531c47b20663cad65778d880,mcq-b80e76fc9d76538fb9789ac7,mcq-367e30a2ed9b80657da3ed48,mcq-d45a5cf2195ae867feb692a3,mcq-15cb6cf6f024d61f71bb1c94">Asked 7x · 2026, 2025, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -422,19 +422,19 @@ Mechanical prophylaxis uses intermittent pneumatic compression (IPC) or graduate
 
 <details class="study-self-check" data-check-key="96s:recall-3"><summary>Why does thrombocytopenia accompany arterial or venous clotting in APS and HIT, and how is each confirmed and treated?</summary>
 
-<strong>Antibodies activate and consume platelets</strong>: HIT (4Ts, PF4 ELISA, SRA) needs non-heparin anticoagulation; APS (aPL ≥12 weeks apart) needs warfarin over DOACs. (<a href="?chapter=96#p1514">p. 1514</a>)
+<strong>Antibodies activate and consume platelets</strong>: HIT (4Ts, PF4 ELISA, SRA) needs non-heparin anticoagulation; APS (aPL ≥12 weeks apart) needs warfarin over DOACs. [<a href="?chapter=96#p1514">pp. 1514</a>, <a href="?chapter=96#p1516">1516</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="96s:recall-4"><summary>What exact cutoff equality distinguishes the two-level Wells DVT and Wells PE scores, and how does age-adjusted D-dimer work now?</summary>
 
-<strong>Wells DVT likely ≥2 versus PE &gt;4</strong>; in age ≥50, D-dimer cutoff is age × 10 µg/L, prospectively validated for both PE and DVT. (<a href="?chapter=96#p1517">p. 1517</a>)
+<strong>Wells DVT likely ≥2 versus PE &gt;4</strong>; in age ≥50, D-dimer cutoff is age × 10 µg/L, prospectively validated for both PE and DVT. [<a href="?chapter=96#p1517">pp. 1517</a>, <a href="?chapter=96#p1519">1519</a>]
 
 </details>
 
-<details class="study-self-check" data-check-key="96s:recall-5"><summary>Which DOACs need a parenteral lead-in for acute VTE, what are the key renal/weight limits, and why should warfarin loading doses be avoided?</summary>
+<details class="study-self-check" data-check-key="96s:recall-5"><summary>Which DOACs need a parenteral lead-in for acute VTE, and why should warfarin loading doses be avoided?</summary>
 
-<strong>Dabigatran (&gt;30 mL/min) and edoxaban (15–50 or ≤60 kg halved) need 5–10 d lead-in</strong>; apixaban/rivaroxaban do not. Start maintenance warfarin during ≥5 d overlap. (<a href="?chapter=96#p1520">p. 1520</a>)
+<strong>Dabigatran and edoxaban need an initial 5-day course of parenteral anticoagulant</strong>; apixaban/rivaroxaban do not. Start maintenance warfarin during ≥5 d overlap. (<a href="?chapter=96#p1520">p. 1520</a>)
 
 </details>
 

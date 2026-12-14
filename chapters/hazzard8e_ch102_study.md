@@ -112,7 +112,7 @@ Imaging stenosis matters clinically only when the classic postural history is pr
 - **Extension worsens:** Standing, walking, walking downhill or downstairs, prone lying, and back extension. Walking uphill slightly flexes and eases pain; extension bulges discs, infolds yellow ligaments, and thickens relaxed roots.
 - **Exclusion clue:** LSS should not hurt moving from lying to sitting or during heavy bending or lifting. Those movements indicate mechanical back pain.
 
-> Current practice (not the book): Anatomic stenosis means a central canal under 10 mm or lateral recess under 3 mm. Vascular claudication shows an ankle-brachial index (ABI) of 0.90 or lower.
+> Current practice (not the book): Anatomic stenosis means a central canal under 10 mm or lateral recess under 3 mm (Harrison [p. 120]). Vascular claudication shows an ankle-brachial index (ABI) of 0.90 or lower (ACC/AHA PAD guideline).
 
 Exertional calf and buttock pain may also stem from peripheral arterial disease (PAD), and both disorders can coexist. Bedside history and exercise testing distinguish neurogenic from vascular claudication.
 
@@ -138,7 +138,7 @@ Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pai
 
 Most studies show no link to back pain, though stiffness and spinal immobility can occur. Cervical dysphagia is rare, and no disease-modifying therapy is needed.
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a></p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a>; Harrison 22e, p. 120 (anatomic stenosis cutoffs); 2024 ACC/AHA PAD guideline (Gornik et al., 2024; ABI ≤0.90)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-9512d5398ddbd032e93d9aa1">Asked 6x · 2026, 2025, 2023, 2022, 2020</a></p>
 
 ## Clinical evaluation, red flags, and imaging
@@ -287,7 +287,7 @@ Sacral insufficiency fracture pain resolves within 4 to 6 weeks; analgesics shou
 
 ### Lumbar spinal stenosis: conservative care and surgery
 
-Begin stenosis management with PT targeting **abdominal stabilization** and posture correction to reduce lumbar lordosis. Pair physical therapy with stretching, strengthening, aerobic exercise, and cautious analgesics. Epidural steroid injections (ESIs) have been used over 50 years, yet stenosis trial results vary. In 400 older adults, epidural steroid plus lidocaine gave minimal or no 6-week gain over lidocaine alone.
+Begin stenosis management with PT targeting **abdominal stabilization** and posture correction to reduce lumbar lordosis. Pair physical therapy with stretching, strengthening, aerobic exercise, and cautious analgesics. Epidural steroid injections (ESIs) have been used over 50 years, yet stenosis trial results vary. In 400 older adults, epidural steroid plus lidocaine gave minimal or no short-term gain over lidocaine alone.
 
 Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care. In the Spine Patient Outcomes Research Trial (SPORT), surgery beat nonoperative care from 3 months to 2 years. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
 
@@ -434,11 +434,11 @@ Past-exam questions linked to this chapter (10):
 
 <details class="study-self-check" data-check-key="102s:recall-11"><summary>Name the 9 imaging red flags for back pain due to systemic disease.</summary><div><strong>Age >70, trauma (mild >50), fever/weight loss, immunosuppression, cancer, osteoporosis/glucocorticoids, progressive deficits, >6 wk, IV drug use</strong>, because these signal systemic disease. (<a href="?chapter=102#p1636">p. 1636</a>)</div></details>
 
-<details class="study-self-check" data-check-key="102s:recall-12"><summary>How frequent are lumbar MRI abnormalities in pain-free older adults, and when is CT myelography indicated?</summary><div><strong>Only 36% normal (>60: 36% HNP, 21% stenosis, 93% DDD; >65: 100% degeneration, 83% bulge);</strong> CT myelography for scoliosis or MRI intolerance (invasive, radiation). (<a href="?chapter=102#p1636">p. 1636</a>)</div></details>
+<details class="study-self-check" data-check-key="102s:recall-12"><summary>How frequent are lumbar MRI abnormalities in pain-free older adults, and when is CT myelography indicated?</summary><div><strong>All asymptomatic adults: only 36% have a normal lumbar MRI.</strong> Over age 60: 36% have HNP, 21% spinal stenosis, and 93% degenerative disc disease. Over age 65: 100% have disc degeneration and desiccation and 83% have a disc bulge. CT myelography is useful for scoliosis or MRI intolerance, though invasive with radiation [<a href="?chapter=102#p1636">p. 1636</a>].</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-13"><summary>Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?</summary><div><strong>Avoided for immobility, weakness, disuse osteoporosis; calcitonin 2–4 wk;</strong> ASBMR 2019 opposes routine augmentation (no vertebroplasty benefit; insufficient kyphoplasty data). (<a href="?chapter=102#p1638">p. 1638</a>)</div></details>
 
-<details class="study-self-check" data-check-key="102s:recall-14"><summary>What did the 400-patient epidural steroid trial and SPORT show in lumbar spinal stenosis, and what best predicts favorable surgical outcomes?</summary><div><strong>Minimal steroid benefit over lidocaine (6 wk); SPORT favored surgery</strong> (3 mo–2 yr; 52% 8-yr crossover); good health, low cardiovascular comorbidity predict success. (<a href="?chapter=102#p1639">p. 1639</a>)</div></details>
+<details class="study-self-check" data-check-key="102s:recall-14"><summary>What did the 400-patient epidural steroid trial and SPORT show in lumbar spinal stenosis, and what best predicts favorable surgical outcomes?</summary><div><strong>In the 400-older-adult trial, epidural steroid plus lidocaine showed minimal or no short-term benefit over lidocaine alone.</strong> SPORT favored surgery from 3 months to 2 years. By 8 years, 52% of nonoperative patients had undergone surgery. Good baseline health and low cardiovascular comorbidity predict surgical success [<a href="?chapter=102#p1639">p. 1639</a>].</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-15"><summary>What is the reported complication rate range for lumbar decompressive surgery, and name 3 complication types?</summary><div><strong>1.8%–18%</strong>, including wound infection, durotomy, and nerve root injury (also epidural hematoma, vascular injury, implant failure, nonunion, or adjacent-segment degeneration). (<a href="?chapter=102#p1639">p. 1639</a>)</div></details>
 
