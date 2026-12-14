@@ -8783,7 +8783,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning.\n**D. GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine. Gabapentin and pregabalin require reduced doses and monitoring. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073.",
+    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Dose reduction is required below a creatinine clearance of 60 mL/min, with close monitoring.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning.\n**D. GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is required below a creatinine clearance of 60 mL/min.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. At a creatinine clearance of 25 mL/min, avoid duloxetine. Gabapentin and pregabalin require reduced doses and monitoring. Topical capsaicin can cause local burning.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073.",
     "ref": "Hazzard 7e · p. 858-859",
     "images": [],
     "topic": 14,
@@ -8811,7 +8811,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary."
+          "body": ". PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Dose reduction is required below a creatinine clearance of 60 mL/min, with close monitoring."
         }
       ],
       [
@@ -8825,7 +8825,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important."
+          "body": ". GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is required below a creatinine clearance of 60 mL/min."
         }
       ]
     ],
@@ -42249,7 +42249,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability.\n\n**A. Medication changes, exercise and blood pressure control.** Processing speed is his impaired domain, and its treatment is changing medications such as his oxybutynin and zolpidem, exercise and control of his untreated blood pressure.\n**B. A trial of anti-Parkinson medication for his slowed gait.** A trial of anti-Parkinson medication is for impaired righting reflexes, as in Parkinson disease, whereas his righting reflexes are brisk.\n**C. Haptic enhancement and new footwear for foot sensation.** Haptic enhancement and footwear treat peripheral neuropathy, whereas his monofilament and vibration sense are intact.\n**D. Strength training with bracing for leg weakness.** Exercise, bracing and medication adjustment treat muscle weakness, whereas his strength and chair rises are normal.\n\nTrap: A trial of anti-Parkinson medication tempts because slow gait suggests parkinsonism, but it is for impaired righting reflexes, which are brisk in him; his slow Trail Making B and white matter disease point to processing speed.\n\nReference · Hazzard 8e, pp. 744, 754, Table 50-8.",
+    "explanation": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability. A decline of 0.10 m/s is a substantial meaningful change in gait speed.\n\n**A. Medication changes, exercise and blood pressure control.** Processing speed is his impaired domain, and its treatment is changing medications such as his oxybutynin and zolpidem, exercise and control of his untreated blood pressure.\n**B. A trial of anti-Parkinson medication for his slowed gait.** A trial of anti-Parkinson medication is for impaired righting reflexes, as in Parkinson disease, whereas his righting reflexes are brisk.\n**C. Haptic enhancement and new footwear for foot sensation.** Haptic enhancement and footwear treat peripheral neuropathy, whereas his monofilament and vibration sense are intact.\n**D. Strength training with bracing for leg weakness.** Exercise, bracing and medication adjustment treat muscle weakness, whereas his strength and chair rises are normal.\n\nTrap: A trial of anti-Parkinson medication tempts because slow gait suggests parkinsonism, but it is for impaired righting reflexes, which are brisk in him; his slow Trail Making B and white matter disease point to processing speed.\n\nReference · Hazzard 8e, pp. 744, 754, Table 50-8.",
     "ref": "Hazzard 8e, pp. 744, 754, Table 50-8",
     "images": [],
     "topic": 36,
@@ -42297,7 +42297,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability.\n"
+        "text": "**Slowed central processing speed, shown by attention, Digit Symbol Substitution and Trail Making B tests, points to medications and brain disorders such as white matter disease, and is treated with medication changes, exercise and blood pressure control.** A usual gait speed below 1.0 m/s indicates risk of future disability. A decline of 0.10 m/s is a substantial meaningful change in gait speed.\n"
       },
       {
         "options": [
@@ -56547,7 +56547,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension.\n\n**A. Tamsulosin.** Tamsulosin selectively blocks prostatic alpha-1A receptors and acts within 2 to 4 weeks, with less dizziness and hypotension than doxazosin or terazosin.\n**B. Doxazosin.** Doxazosin is nonselective and potentially inappropriate in older persons, and an alpha-blocker should not be used as primary treatment for hypertension.\n**C. Finasteride.** Finasteride is used for an enlarged prostate and takes 6 to 10 months to ease symptoms, whereas his bothersome symptoms call for faster relief.\n**D. Oxybutynin.** Antimuscarinics are offered for predominant storage symptoms, usually with an alpha-blocker, whereas his weak stream and hesitancy are voiding symptoms.\n\nTrap: Doxazosin tempts because one tablet might treat both his blood pressure and his prostate, but alpha-blockers should not be primary antihypertensives and nonselective agents cause more hypotension.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564–566.",
+    "explanation": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension. On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n\n**A. Tamsulosin.** Tamsulosin selectively blocks prostatic alpha-1A receptors and acts within 2 to 4 weeks, with less dizziness and hypotension than doxazosin or terazosin.\n**B. Doxazosin.** Doxazosin is nonselective and potentially inappropriate in older persons, and an alpha-blocker should not be used as primary treatment for hypertension.\n**C. Finasteride.** Finasteride is used for an enlarged prostate and takes 6 to 10 months to ease symptoms, whereas his bothersome symptoms call for faster relief.\n**D. Oxybutynin.** Antimuscarinics are offered for predominant storage symptoms, usually with an alpha-blocker, whereas his weak stream and hesitancy are voiding symptoms.\n\nTrap: Doxazosin tempts because one tablet might treat both his blood pressure and his prostate, but alpha-blockers should not be primary antihypertensives and nonselective agents cause more hypotension.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564–566.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 564–566",
     "images": [],
     "topic": 11,
@@ -56595,7 +56595,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension.\n"
+        "text": "**A score of 18 means moderate symptoms, and a selective alpha-1A blocker such as tamsulosin is preferred in older men because it causes less dizziness and hypotension than nonselective agents.** Alpha-blockers should not be the primary treatment for hypertension. On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n"
       },
       {
         "options": [
@@ -105460,7 +105460,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.**\n\n**A. Double the saw palmetto dose for another year.** Saw palmetto trials were short, used unstandardized preparations, and a randomized trial found no benefit over placebo, so a higher dose has no basis.\n**B. Offer tamsulosin in place of the plant remedy.** Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, act within 2 to 4 weeks and work better in more severe symptoms.\n**C. Add beta-sitosterol to the saw palmetto.** Pooled results for beta-sitosterol came from small, heterogeneous trials, so adding it does not supply the proven benefit of medical therapy.\n**D. Refer for prostate surgery without a drug trial.** Surgery is considered for a score above 8 when appropriate medical management has failed or the man wishes to avoid daily medications, and he has had neither.\n\nTrap: Doubling the saw palmetto dose tempts because the remedy seemed harmless, but its trials were short and unstandardized and a randomized trial found no benefit over placebo.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568.",
+    "explanation": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n\n**A. Double the saw palmetto dose for another year.** Saw palmetto trials were short, used unstandardized preparations, and a randomized trial found no benefit over placebo, so a higher dose has no basis.\n**B. Offer tamsulosin in place of the plant remedy.** Alpha-blockers are the mainstay of medical treatment for prostatic symptoms, act within 2 to 4 weeks and work better in more severe symptoms.\n**C. Add beta-sitosterol to the saw palmetto.** Pooled results for beta-sitosterol came from small, heterogeneous trials, so adding it does not supply the proven benefit of medical therapy.\n**D. Refer for prostate surgery without a drug trial.** Surgery is considered for a score above 8 when appropriate medical management has failed or the man wishes to avoid daily medications, and he has had neither.\n\nTrap: Doubling the saw palmetto dose tempts because the remedy seemed harmless, but its trials were short and unstandardized and a randomized trial found no benefit over placebo.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 566, 568.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 566, 568",
     "images": [],
     "topic": 50,
@@ -105509,7 +105509,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.**\n"
+        "text": "**A score of 21 means severe symptoms, and plant extracts lack rigorous long-term evidence, so an alpha-blocker, the mainstay of medical treatment, is offered.** On the 0 to 35 index, scores of 0 to 7 indicate mild symptoms, 8 to 19 moderate, and 20 to 35 severe.\n"
       },
       {
         "options": [
@@ -144869,7 +144869,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Empagliflozin and related drugs raise urine volume and sodium loss and can cause volume depletion, which may raise the risk of ketoacidosis, and significant ketonemia confirms ketoacidosis.**\n\n**A. Lactic acidosis from metformin, given the low glucose.** High serum ketones point to ketoacidosis, whereas lactic acidosis is not shown by ketones.\n**B. Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis.\n**C. Ketoacidosis with volume loss on his newer drug.** Volume loss on empagliflozin with high ketones and a wide anion gap fits ketoacidosis. Ketoacidosis can occur with a serum glucose that is only minimally raised or even normal, so his glucose does not exclude it.\n**D. Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked.\n\nTrap: Lactic acidosis from metformin is tempting because metformin is linked to it in acute illness, but the high ketones document ketoacidosis.\n\nReference · Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217.",
+    "explanation": "**Empagliflozin and related drugs raise urine volume and sodium loss and can cause volume depletion, which may raise the risk of ketoacidosis, and significant ketonemia confirms ketoacidosis.**\n\n**A. Lactic acidosis from metformin, given the low glucose.** High serum ketones point to ketoacidosis, whereas lactic acidosis is not shown by ketones.\n**B. Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis. Diabetic ketoacidosis is characterized by metabolic acidosis with serum bicarbonate below 15 to 18 mmol/L and an increased anion gap.\n**C. Ketoacidosis with volume loss on his newer drug.** Volume loss on empagliflozin with high ketones and a wide anion gap fits ketoacidosis. Ketoacidosis can occur with a serum glucose that is only minimally raised or even normal, so his glucose does not exclude it.\n**D. Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked. Hyperglycemic hyperosmolar state typically presents with glucose 600 to 1200 mg/dL, whereas euglycemic diabetic ketoacidosis presents at 100 to 250 mg/dL.\n\nTrap: Lactic acidosis from metformin is tempting because metformin is linked to it in acute illness, but the high ketones document ketoacidosis.\n\nReference · Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217.",
     "ref": "Hazzard 8e, ch. 99, pp. 1580, 1585; Harrison 22e, ch. 416, p. 3217",
     "images": [],
     "topic": 4,
@@ -144898,7 +144898,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis."
+          "body": ". Starvation ketosis, which resolves with feeding.** A bicarbonate of 12 with an anion gap of 24 is far beyond simple fasting ketosis. Diabetic ketoacidosis is characterized by metabolic acidosis with serum bicarbonate below 15 to 18 mmol/L and an increased anion gap."
         }
       ],
       [
@@ -144912,7 +144912,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked."
+          "body": ". Hyperosmolar state from dehydration on furosemide.** A glucose of 190 mg/dL is far from hyperosmolar levels, and his acidosis is marked. Hyperglycemic hyperosmolar state typically presents with glucose 600 to 1200 mg/dL, whereas euglycemic diabetic ketoacidosis presents at 100 to 250 mg/dL."
         }
       ]
     ],
@@ -189255,7 +189255,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Dementia risk remains modifiable later in life. Helping this patient stop smoking is an appropriate preventive step even after years of exposure.**\n\n**A. תרגול קוגניטיבי יומיומי הוכח כמונע התקדמות MCI לדמנציה.** Better performance on a practiced task does not establish that training prevents mild cognitive impairment from progressing to dementia.\n**B. הפסקת עישון גם בגיל מאוחר יכולה להוריד את הסיכון לדמנציה.** Giving up tobacco can still reduce risk after midlife, making her daily cigarette use a practical treatment target.\n**C. טיפול תרופתי להשגת שינה איכותית יכול להוריד את הסיכון להתפתחות דמנציה.** Her insomnia warrants assessment, but improving sleep with medication has no established preventive effect on dementia.\n**D. לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice emphasizes limiting high intake. It does not establish that only total abstinence can reduce risk.\n\nTrap: Memory practice seems closely matched to a cognitive complaint. A gain on a test and prevention of dementia are different outcomes.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6.",
+    "explanation": "**Dementia risk remains modifiable later in life. Helping this patient stop smoking is an appropriate preventive step even after years of exposure.**\n\n**A. תרגול קוגניטיבי יומיומי הוכח כמונע התקדמות MCI לדמנציה.** Better performance on a practiced task does not establish that training prevents mild cognitive impairment from progressing to dementia.\n**B. הפסקת עישון גם בגיל מאוחר יכולה להוריד את הסיכון לדמנציה.** Giving up tobacco can still reduce risk after midlife, making her daily cigarette use a practical treatment target.\n**C. טיפול תרופתי להשגת שינה איכותית יכול להוריד את הסיכון להתפתחות דמנציה.** Her insomnia warrants assessment, but improving sleep with medication has no established preventive effect on dementia.\n**D. לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice is to limit alcohol use, because drinking more than 21 units weekly increases the risk of dementia. It does not establish that only total abstinence can reduce risk.\n\nTrap: Memory practice seems closely matched to a cognitive complaint. A gain on a test and prevention of dementia are different outcomes.\n\nReference · Livingston et al., Lancet Commission 2020, PDF pp. 2, 6.",
     "ref": "Dementia prevention, intervention, and care: 2020 report",
     "images": [],
     "topic": 6,
@@ -189294,7 +189294,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice emphasizes limiting high intake. It does not establish that only total abstinence can reduce risk."
+          "body": ". לצורך \"ניטרול\" גורם הסיכון של שתית אלכוהול יש להפסיק לחלוטין את השתיה ולא רק להפחית כמויות.** Prevention advice is to limit alcohol use, because drinking more than 21 units weekly increases the risk of dementia. It does not establish that only total abstinence can reduce risk."
         }
       ]
     ],
@@ -231413,7 +231413,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**In new amiodarone thyrotoxicosis, destructive thyroiditis and hormone overproduction can be hard to tell apart, so patients may start on both corticosteroids and methimazole, while a beta blocker controls the adrenergic symptoms.**\n\n**A. Corticosteroids.** Corticosteroids treat destructive thyroiditis acutely. This form arises from a direct toxic effect of amiodarone and can occur in a gland with no known disease, as here.\n**B. Methimazol.** Methimazole blocks hormone overproduction and does not treat destructive thyroiditis. It is still given at presentation because the two mechanisms can be difficult to tell apart then.\n**C. Beta blocker.** A beta blocker controls tachycardia and other adrenergic symptoms only and does not treat the gland itself.\n**D. Total thyroidectomy.** Thyroidectomy is the fastest route to normal thyroid function, but increased operative risk in older people reserves it for select cases.\n\nTrap: Total thyroidectomy is tempting as the fastest cure, but operative risk reserves it for select cases and drug treatment comes first.\n\nKey note: The key accepts א, ב, ג. An answer was added on appeal. Corticosteroids treat destructive thyroiditis and methimazole treats excess synthesis. Both may be needed when the mechanism is unclear. A beta blocker controls adrenergic symptoms.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1550.",
+    "explanation": "**In new amiodarone thyrotoxicosis, destructive thyroiditis and hormone overproduction can be hard to tell apart, so patients may start on both corticosteroids and methimazole, while a beta blocker controls the adrenergic symptoms.**\n\n**A. Corticosteroids.** Corticosteroids treat destructive thyroiditis acutely. This form arises from a direct toxic effect of amiodarone and can occur in a gland with no known disease, as here.\n**B. Methimazol.** Methimazole treats increased thyroid hormone production from underlying nodular disease or Graves disease and is given initially alongside corticosteroids because distinguishing the cause at presentation is difficult.\n**C. Beta blocker.** Beta-blocking drugs manage tachycardia and other hyperadrenergic symptoms from thyrotoxicosis of any etiology.\n**D. Total thyroidectomy.** Thyroidectomy is the fastest route to normal thyroid function, but increased operative risk in older people reserves it for select cases.\n\nTrap: Total thyroidectomy is tempting as the fastest cure, but operative risk reserves it for select cases and drug treatment comes first.\n\nKey note: The key accepts א, ב, ג. An answer was added on appeal. Corticosteroids treat destructive thyroiditis and methimazole treats excess synthesis. Both may be needed when the mechanism is unclear. A beta blocker controls adrenergic symptoms.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1550.",
     "ref": "Hazzard 8e · p. 1547",
     "images": [],
     "topic": 23,
@@ -231450,14 +231450,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Methimazol.** Methimazole blocks hormone overproduction and does not treat destructive thyroiditis. It is still given at presentation because the two mechanisms can be difficult to tell apart then."
+          "body": ". Methimazol.** Methimazole treats increased thyroid hormone production from underlying nodular disease or Graves disease and is given initially alongside corticosteroids because distinguishing the cause at presentation is difficult."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Beta blocker.** A beta blocker controls tachycardia and other adrenergic symptoms only and does not treat the gland itself."
+          "body": ". Beta blocker.** Beta-blocking drugs manage tachycardia and other hyperadrenergic symptoms from thyrotoxicosis of any etiology."
         }
       ],
       [
@@ -231513,7 +231513,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.** Sertraline starts at 25 mg daily, and sodium is checked because hyponatremia may occur.\n\n**A. Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia.\n**B. Quentapine.** Quetiapine is an antipsychotic that causes sedation, orthostatic hypotension and weight gain and can prolong the QT interval, and he has no psychosis to treat.\n**C. Bopropion.** Bupropion has been effective in depressed older adults, but the first-line class for late-life depression is the selective serotonin reuptake inhibitors.\n**D. Amitriptyline.** Tricyclics carry a high risk of adverse events and anticholinergic activity that raises delirium risk, and amitriptyline is not one of the preferred tricyclics, nortriptyline and desipramine.\n\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9.",
+    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline are first-line therapy for late-life depression and are better tolerated than other classes, such as the tricyclics.** Sertraline starts at 25 mg daily, and sodium is checked because hyponatremia may occur.\n\n**A. Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia. On the depression scale, scores of 5 to 9 indicate mild depression, while scores of 10 or higher typically correlate with clinical major depression.\n**B. Quentapine.** Quetiapine is an antipsychotic that causes sedation, orthostatic hypotension and weight gain and can prolong the QT interval, and he has no psychosis to treat.\n**C. Bopropion.** Bupropion has been effective in depressed older adults, but the first-line class for late-life depression is the selective serotonin reuptake inhibitors.\n**D. Amitriptyline.** Tricyclics carry a high risk of adverse events and anticholinergic activity that raises delirium risk, and amitriptyline is not one of the preferred tricyclics, nortriptyline and desipramine.\n\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012.",
     "ref": "Hazzard 8e · p. 929",
     "images": [],
     "topic": 7,
@@ -231539,7 +231539,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia."
+          "body": ". Sertraline.** Major depression without psychosis calls for the first-line, well-tolerated class, and sertraline starts at 25 mg daily with sodium checked for hyponatremia. On the depression scale, scores of 5 to 9 indicate mild depression, while scores of 10 or higher typically correlate with clinical major depression."
         }
       ],
       [
@@ -231589,7 +231589,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9."
+        "text": "\nTrap: Amitriptyline tempts because a tricyclic improved depressive symptoms in a trial, but tricyclics carry a high risk of adverse events and anticholinergic delirium risk, and amitriptyline is not a preferred tricyclic.\n\nReference · Hazzard 8e, Ch. 60, pp. 922, 928–930, Tables 60-3, 60-8 and 60-9; Ch. 65, p. 1012."
       }
     ]
   },
@@ -240283,7 +240283,7 @@
       2
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria.\n\n**A. חישוב BMI.** Body mass index only sets the sex-specific cutoff against which grip strength is judged, so calculating it alone scores no criterion.\n**B. ביצוע שאלון תזונתי מפורט.** The weight criterion is unintentional loss of more than about 4.5 kg in the prior year, and her weight has stayed at 50 kg, so a nutrition questionnaire adds no criterion.\n**C. ביצוע מדידת HAND GRIP.** Grip strength in the lowest 20% for sex and body mass index defines the weakness criterion, and it is the measurement still missing among the options offered. Slowness is scored from a timed walk, with the slowest 20% for sex and height counting.\n**D. ביצוע MoCA.** The phenotype lacks a cognitive dimension, a recognized drawback of the model, so a cognitive screening test scores none of its five criteria.\n\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
+    "explanation": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria. Her exhaustion and slow walking give her 2 of the 5 criteria (prefrail), so low grip strength would reach at least 3 for frailty.\n\n**A. חישוב BMI.** Body mass index only sets the sex-specific cutoff against which grip strength is judged, so calculating it alone scores no criterion.\n**B. ביצוע שאלון תזונתי מפורט.** The weight criterion is unintentional loss of more than about 4.5 kg in the prior year, and her weight has stayed at 50 kg, so a nutrition questionnaire adds no criterion.\n**C. ביצוע מדידת HAND GRIP.** Grip strength in the lowest 20% for sex and body mass index defines the weakness criterion, and it is the measurement still missing among the options offered. Slowness is scored from a timed walk, with the slowest 20% for sex and height counting.\n**D. ביצוע MoCA.** The phenotype lacks a cognitive dimension, a recognized drawback of the model, so a cognitive screening test scores none of its five criteria.\n\nTrap: A cognitive or nutritional screen tempts because of her fatigue and falls, but the phenotype is purely physical, and with her weight stable the missing measurement is grip strength.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -240328,7 +240328,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria.\n"
+        "text": "**Her exhaustion and slow walking are reported and her weight is stable, so completing the Fried phenotype needs an objective measure of weakness: grip strength in the lowest 20% for sex and body mass index.** Low activity is scored from weekly energy expenditure, and falls and cognition are not criteria. Her exhaustion and slow walking give her 2 of the 5 criteria (prefrail), so low grip strength would reach at least 3 for frailty.\n"
       },
       {
         "options": [
@@ -282271,7 +282271,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**When a patient with severe obstructive sleep apnea stops continuous positive airway pressure (CPAP) after only one week, the first step is expert adjustment of the device, with education and support.** Adherence to CPAP averages only 50 to 80 percent and improves when a skilled team treats the side effects and gives support. Oral appliances, airway surgery and stimulation of the hypoglossal nerve are options for patients who still cannot use it.\n\n**A. התייעצות מומחה להתאמת ה- CPAP.** CPAP has the strongest evidence, so it is worth rescuing. Heated humidification helps nasal congestion, a different mask helps claustrophobia, and a lower or bilevel pressure helps difficulty exhaling.\n**B. טיפול תרופתי ב- ZOPICLONE (NOCTURNO).** Zopiclone does not open the airway, and sedative-hypnotics should be avoided in most patients with moderate to severe sleep apnea. In older adults these drugs are also linked to falls, cognitive slowing and fractures.\n**C. טיפול תרופתי ב- CLONAZEPAM (CLONEX).** Clonazepam treats rapid eye movement sleep behavior disorder, not airway obstruction. As a benzodiazepine it is a sedative to avoid in severe sleep apnea, and it increases falls and confusion at night.\n**D. יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery works less well than CPAP, and the usual palate operation has limited effect in severe disease. Referral applies when CPAP still cannot be tolerated after expert adjustment; an oral appliance is another option at that stage.\n\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Persistent intolerance can prompt a surgical consultation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659.",
+    "explanation": "**When a patient with severe obstructive sleep apnea stops continuous positive airway pressure (CPAP) after only one week, the first step is expert adjustment of the device, with education and support.** Adherence to CPAP averages only 50 to 80 percent and improves when a skilled team treats the side effects and gives support. Oral appliances, airway surgery and stimulation of the hypoglossal nerve are options for patients who still cannot use it.\n\n**A. התייעצות מומחה להתאמת ה- CPAP.** CPAP has the strongest evidence, so it is worth rescuing. Heated humidification helps nasal congestion, a different mask helps claustrophobia, and a lower or bilevel pressure helps difficulty exhaling.\n**B. טיפול תרופתי ב- ZOPICLONE (NOCTURNO).** Zopiclone does not open the airway, and sedative-hypnotics should be avoided in most patients with moderate to severe sleep apnea. In older adults these drugs are also linked to falls, cognitive slowing and fractures.\n**C. טיפול תרופתי ב- CLONAZEPAM (CLONEX).** Clonazepam treats rapid eye movement sleep behavior disorder, not airway obstruction. As a benzodiazepine it is a sedative to avoid in severe sleep apnea, and it increases falls and confusion at night.\n**D. יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery is reserved for patients who cannot tolerate CPAP, and hypoglossal nerve neurostimulation is another surgical option when CPAP fails. Oral appliances are also used for patients who do not tolerate CPAP.\n\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Upper airway surgery is less efficacious than CPAP. Standalone palate surgery often has limited efficacy in severe disease, so persistent intolerance may prompt multilevel surgical evaluation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659.",
     "optionRationales": [
       [
         {
@@ -282298,7 +282298,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery works less well than CPAP, and the usual palate operation has limited effect in severe disease. Referral applies when CPAP still cannot be tolerated after expert adjustment; an oral appliance is another option at that stage."
+          "body": ". יעוץ אף אוזן גרון בשאלה של ניתוח.** Upper airway surgery is reserved for patients who cannot tolerate CPAP, and hypoglossal nerve neurostimulation is another surgical option when CPAP fails. Oral appliances are also used for patients who do not tolerate CPAP."
         }
       ]
     ],
@@ -282327,7 +282327,7 @@
         ]
       },
       {
-        "text": "\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Persistent intolerance can prompt a surgical consultation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659."
+        "text": "\nTrap: A sleeping pill such as zopiclone looks like a way to help him sleep with the mask, but sedative-hypnotics leave the obstruction untreated and should be avoided in severe sleep apnea.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. After a week of CPAP intolerance, review mask fit, pressure and comfort with a sleep specialist. Upper airway surgery is less efficacious than CPAP. Standalone palate surgery often has limited efficacy in severe disease, so persistent intolerance may prompt multilevel surgical evaluation.\n\nReference · Harrison 22e, Ch. 308, pp. 2281–2282; Harrison 22e, Ch. 33, p. 218; Hazzard 8e, Ch. 44, pp. 649, 659."
       }
     ]
   },

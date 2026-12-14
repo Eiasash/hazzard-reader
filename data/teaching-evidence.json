@@ -7249,6 +7249,102 @@
       "locator": "PDF p. 4",
       "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
       "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
+    },
+    "question/mcq-3c902dfe8cf32cf96518b8b1/option/0@9b128f2ef474f524d19f2f5677e0a6e23b850faa0871f18d72de6b72ffc242b0": {
+      "firstSix": "Scores of 5 to 9 indicate",
+      "locator": "p. 1012",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5243aa556e0d2320e60b280e/opening@b45c1e9f7a850ea23188b549b3cdeb3ec3df5b52dc3ee86c0fc96076a56e9078": {
+      "firstSix": "Those individuals who meet at least",
+      "locator": "p. 619",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-538d9ecf8a93eba8c26e4dbf/opening@6266941fef88bcf7d9b33bb6e5a167587633df0c7b46d7de4ec973950d768871": {
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "locator": "p. 559",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-568a570a893c8db62fea050b/opening@9108f507b6cccb277c89bd9ac8b59b826c5202c1fbdbb57bc045c6ca66afa776": {
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "locator": "p. 744",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-614440aa6ac525d6d42ed6f2/option/1@60734cde774e4f99baa54c314e78c17fe5b729746c744344d265a20fc889c68b": {
+      "firstSix": "In patients with underlying thyroid nodular",
+      "locator": "p. 1547",
+      "sha256": "00ee52694efbe669c970a213d1243b07723ab9c270d8346285ea4e34478ae86e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-614440aa6ac525d6d42ed6f2/option/2@c1409e030c04d6d90926402695d72720041161384dd7cf767b91e8633211573f": {
+      "firstSix": "β-Blocking drugs are useful in the",
+      "locator": "p. 1550",
+      "sha256": "3a81fad1389508037fd57d88372fec46123ae841cb66cf3c944f121f9ce37904",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-732f99b5e51e155790d5574d/opening@6266941fef88bcf7d9b33bb6e5a167587633df0c7b46d7de4ec973950d768871": {
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "locator": "p. 559",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7efe9820383252fed75a57f3/key-note@6f692afca579fd79424edc4f0dc0910a6fe2889be8dfcecdd27f53a669761094": {
+      "firstSix": "Upper airway surgery for OSA is",
+      "locator": "p. 2281",
+      "sha256": "439ca906e6902dcab49ca9c27ba4fd2e7b02deb2bff7a757cbe6841c6ec28ce7",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-7efe9820383252fed75a57f3/key-note@d18c88b0e400f1f32b074046a9b11f478541c3d59f49894cf6c698b8167a13a2": {
+      "firstSix": "However results vary greatly and as",
+      "locator": "p. 2281",
+      "sha256": "e41c858e5dceb6d6a000c59b6350456e6ff9c47a7f452157ac8c4d553e11c6db",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-7efe9820383252fed75a57f3/option/3@ded750406e55da73705b07ce2e3b836fe1bca40c16b4f51cf84a7b9d32712e3e": {
+      "firstSix": "Oral appliances are most often used",
+      "locator": "p. 2281",
+      "sha256": "fd26e2bf7816d9ff5d6786fa1e1d7d65d15ad8163cff4fc882d1439ed181ba4d",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-7efe9820383252fed75a57f3/option/3@f0356586456dbe4cff1ef4685da895364b5fa6eba66daa54b33ab4d706efb9cc": {
+      "firstSix": "Upper airway surgery for OSA is",
+      "locator": "p. 2281",
+      "sha256": "439ca906e6902dcab49ca9c27ba4fd2e7b02deb2bff7a757cbe6841c6ec28ce7",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-cae00a287bb5d67f443b04bb/option/3@bf535bf13e399d705c052f746136244156ff0564ccb6bf74862190d4e13960db": {
+      "firstSix": "Limit alcohol use as alcohol misuse",
+      "locator": "PDF p. 2",
+      "sha256": "2be24d1265d20affb5a073b0a871caca9caae6289bc884d01236bb66065aa642",
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf"
+    },
+    "question/mcq-d705e101701ec10430730317/option/1@6e30c2e2081f532b3f88887b5ff9f91c1a811ff048e60ecf7d6bd95d6bd8a298": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "PDF p. 22",
+      "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-d705e101701ec10430730317/option/3@897620a2cd33c5d5c44450026357ecf20213dfdd688519cb0249cb0b2aacaa02": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "PDF p. 22",
+      "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-e25e4aabace92dfb737c4053/option/1@9be4ab74ec0c12839748760ac4a0cd8312a03a0ee0b82dd6a80d03fde4f22b58": {
+      "firstSix": "DKA is characterized by hyperglycemia serum",
+      "locator": "p. 3217",
+      "sha256": "ba6d3a2c22aef3908b58b2ac5711909c73e7927587baa8f572e27eb2e81efe50",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-e25e4aabace92dfb737c4053/option/3@8df5de894234abd2c4ba310423200f554d490702e562104a1fce7b2124bbca39": {
+      "firstSix": "mmol/L mg/dL 33.3-66.6 600-1200 5.5-13.9 100-250",
+      "locator": "p. 3217",
+      "sha256": "1fca94c05b91da9f77ca9a0a157c263c4412afbfafc8cf593a36c5665259a13e",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -7313,8 +7409,8 @@
       "change": "5d13e2dc58a8d62d01e56c92ac6220fb57490112b1e972a4c5042bbde5021cba"
     },
     "question/mcq-5243aa556e0d2320e60b280e": {
-      "issue": "explain-x4#9",
-      "change": "43d84ae8199601c9d2302d7bc80fd186f72b8998a167f8803dd560a4b7b660c6"
+      "issue": "depth-d8#2",
+      "change": "788e18f6189b53830c9966f72f9b00f0a130d74b71e807267f949179d18ecdb0"
     },
     "question/mcq-53129c84f608ac807da5bc14": {
       "issue": "explain-x3#34",
@@ -7901,8 +7997,8 @@
       "change": "55eedaad1dd2128701a40783c92c2738001b2728da148395c6eff9bbd687a6e7"
     },
     "question/mcq-538d9ecf8a93eba8c26e4dbf": {
-      "issue": "explain-q2#49",
-      "change": "d75390150d8c261a11edfedc509968b11a975522747b9259e45c2a5df1f210b9"
+      "issue": "depth-d8#24",
+      "change": "bcee1f1055effbd0c8fb76dfdf9dda9e93b277e46eaf393da838d924b66a1cdf"
     },
     "question/mcq-53f3f3dfba6cba7bd697a2fb": {
       "issue": "explain-q2#138",
@@ -8657,8 +8753,8 @@
       "change": "9e0bd3dff94212135a88ab295954b51688420b781fa078dcbbaf4efa4cbe5ed1"
     },
     "question/mcq-568a570a893c8db62fea050b": {
-      "issue": "explain-q3#34/explain-q3#33",
-      "change": "797508d54813aa49dba1822b96e8f562004689a5a7d08d43d5157bee5ab86791"
+      "issue": "depth-d8#27",
+      "change": "7bce7bc654ea55338eaf97b13aa9afc40252e1c73e213e7e9f9d55b7ec329e6b"
     },
     "question/mcq-587a66507712957a38af1bdc": {
       "issue": "explain-q4#53",
@@ -9957,8 +10053,8 @@
       "change": "4fdb025daf80079e739a677229e084ffb4ed9f156edfa2b863456c1ff82bde75"
     },
     "question/mcq-e25e4aabace92dfb737c4053": {
-      "issue": "explain-q5#15",
-      "change": "e7b3bcf3ca4775a292974c691a9fadafc57a916bc69d5996652dfbe9f583a2bd"
+      "issue": "depth-d8#44",
+      "change": "e8f17095f3508915df12c40583d83389c0ed02789598452ad5fe7ca8cd8335e4"
     },
     "question/mcq-e4b0d8550c98df03a4de5b37": {
       "issue": "explain-p1#59",
@@ -10303,6 +10399,30 @@
     "concept/urgent-temporary-medical-decision-maker": {
       "issue": "check-concepts#6",
       "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91"
+    },
+    "question/mcq-3c902dfe8cf32cf96518b8b1": {
+      "issue": "depth-d8#6",
+      "change": "25f917bb23467f6bc86dfb71afa6d4ba7b3a066d4aa67fdef226c3a1799b978f"
+    },
+    "question/mcq-614440aa6ac525d6d42ed6f2": {
+      "issue": "depth-d8#11",
+      "change": "28a64424f3c5ce4dc16149644f93da4bd1fc38dc1c7ff51947470721234e8a30"
+    },
+    "question/mcq-732f99b5e51e155790d5574d": {
+      "issue": "depth-d8#23",
+      "change": "6b2ddd4b98c4813874f2521515c471305d37d976d6b51c305d2162e877e76eb1"
+    },
+    "question/mcq-7efe9820383252fed75a57f3": {
+      "issue": "depth-d8#13",
+      "change": "0a5137a290790dcd08c04c031ad726557febaa9a97fa6b8e33317ed1cbabfd33"
+    },
+    "question/mcq-cae00a287bb5d67f443b04bb": {
+      "issue": "depth-d8#5",
+      "change": "5b4999b4f8b40a1cba3bdb5c8a9d14512b4da926be567cc07ae4368af05a3b63"
+    },
+    "question/mcq-d705e101701ec10430730317": {
+      "issue": "depth-d8#8",
+      "change": "c9e83dfc5b408e092efed980bd92e8051c6f1485ba751118095a77b7c19ba5ff"
     }
   }
 }
