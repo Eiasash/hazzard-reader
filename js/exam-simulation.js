@@ -343,18 +343,20 @@ window.HazzardSimulation = (() => {
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
         (rest.length?'<details class="sim-all-chapters"><summary>Show all ('+rows.length+')</summary>'+rest.map(render).join('')+'</details>':'')+'</section>';
     }
-    function scoreHeading(r,session){
-      const status=resultLabel(r,session);
-      return '<h1 class="practice-sr-title">Past exam result</h1><h2>'+esc(label(r.sitting))+'</h2><p class="mcq-score-value">'+status+'</p>'+
-        (blankSubmission(session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>');
+    const papersStep={label:'Back to Past exams',attrs:'data-sim="papers"'};
+    function scoreHTML(r,session,notes,steps){
+      return HazzardSetComplete.html({screen:'Past exam result',title:label(r.sitting),score:resultLabel(r,session),
+        notes:(blankSubmission(session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
     }
     function resultHTML(v){
       ensureRefs();
       const r=v.history[v.session.id],practice=practiceIds(v.session),unscored=v.session.ids.length-r.total;
       const allAccepted=unscored&&questions(v.session,all).filter(q=>!scored(q,r.sitting)).every(q=>q.o.every((_,i)=>scoreAccepted(q,r.sitting).includes(i)));
-      return '<section class="practice-result">'+scoreHeading(r,v.session)+(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
-        (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':'')+
-        '<div class="practice-result-actions"><button class="primary" data-sim="review">'+(blankSubmission(v.session)?'Review questions':'Review answers')+' ('+v.session.ids.length+')</button><button data-sim="practice-missed" '+(!practice.length?'disabled':'')+'>Practice missed, unanswered or flagged ('+practice.length+')</button><button data-exam-sitting="'+r.sitting+'">Sit again</button></div></section>'+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
+      return scoreHTML(r,v.session,(unscored?'<p>'+unscored+' '+(unscored===1?'question':'questions')+' not scored'+(allAccepted?' (all answers accepted after appeal)':'')+'.</p>':'')+'<p class="meta">Time used: '+elapsed(r.timeMs)+(r.automatic?' · Time expired; automatically submitted':'')+'</p>'+
+        (appealHTML(v.session)?'<p class="meta">The exam score follows the Basic-track appeal key. Review scheduling follows the question bank key.</p>':''),
+        [{label:(blankSubmission(v.session)?'Review questions':'Review answers')+' ('+v.session.ids.length+')',attrs:'data-sim="review"'},
+          practice.length?{label:'Practice missed, unanswered or flagged ('+practice.length+')',attrs:'data-sim="practice-missed"'}:null,
+          {label:'Sit again',attrs:'data-exam-sitting="'+r.sitting+'"'}])+chapterResults(v.session)+appealHTML(v.session)+historyHTML(v);
     }
     let listBehind=null;
     function render(){
@@ -407,7 +409,7 @@ window.HazzardSimulation = (() => {
           loadSitting(s.sitting,all).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
-        if(archived)html='<section class="practice-result">'+scoreHeading(archived)+'<p class="meta">'+esc(date(archived.at))+'</p></section>';
+        if(archived)html=scoreHTML(archived,null,'<p class="meta">'+esc(date(archived.at))+'</p>',[]);
         else if(!s||setup)html=setupHTML(v);
         else if(s.status==='submitting')html='<h1>Saving submission…</h1><p>Your submitted answers are locked. Retrying the answer and review saves.</p><button data-sim="retry">Retry save</button>';
         else if(s.status==='submitted'&&!reviewing)html=resultHTML(v);
@@ -540,6 +542,7 @@ window.HazzardSimulation = (() => {
         }
         else if(action==='resume'){setup=false;reviewing=false;const s=read().session;if(s?.status==='submitted')listBehind=s.id;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(read().session);if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
+        else if(action==='papers'){if(linkedResult)HazzardRouter.go(HazzardSetComplete.EXAMS);else HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
         else if(action==='review'){enterReview(0);}
         else if(action==='result'){
           const current=history.state?.hazzardTrail,origin=resultPlace?.entry;
