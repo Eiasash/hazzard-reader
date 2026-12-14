@@ -89035,19 +89035,19 @@
     "id": "mcq-50eca0edbdce850bb2db3648",
     "sourceIndex": 1111,
     "kind": "practice",
-    "q": "A 77-year-old woman with symptomatic heart failure, ankle edema and breathlessness on walking takes naproxen 500 mg twice daily for joint pain. What applies to the naproxen?",
+    "q": "A 77-year-old woman with heart failure has ankle edema and breathlessness on walking. She takes naproxen 500 mg twice daily for joint pain. What should be done with the naproxen?",
     "o": [
-      "Use it with caution and watch her weight",
-      "Stop it to limit fluid retention",
-      "Switch to celecoxib to protect the heart",
-      "Continue it with a stomach protector"
+      "Keep it and check her weight every day",
+      "Stop it and reassess her pain relief",
+      "Switch it to celecoxib twice daily",
+      "Keep it and add omeprazole daily"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Anti-inflammatory drugs and cyclooxygenase-2 inhibitors can promote fluid retention and worsen heart failure, so they are used with caution when heart failure is asymptomatic and avoided when it is symptomatic.**\n\n**A. Use it with caution and watch her weight.** Caution applies to asymptomatic heart failure, whereas her symptoms call for avoidance.\n**B. Stop it to limit fluid retention.** Stopping it removes a drug that promotes fluid retention in symptomatic heart failure.\n**C. Switch to celecoxib to protect the heart.** Cyclooxygenase-2 inhibitors fall under the same criterion, so celecoxib also worsens heart failure.\n**D. Continue it with a stomach protector.** A stomach protector lowers bleeding risk but does not prevent fluid retention.\n\nTrap: Celecoxib is tempting as a gentler choice, but it falls under the same heart failure criterion.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3.",
+    "explanation": "**Anti-inflammatory drugs and cyclooxygenase-2 inhibitors can promote fluid retention and worsen heart failure, so they are used with caution when heart failure is asymptomatic and avoided when it is symptomatic.**\n\n**A. Keep it and check her weight every day.** Cautious use with weight checks suits heart failure without symptoms, whereas her edema and breathlessness mean the drug should go.\n**B. Stop it and reassess her pain relief.** Stopping it removes a drug that promotes fluid retention while she already has edema and breathlessness.\n**C. Switch it to celecoxib twice daily.** Celecoxib also causes fluid retention and worsens heart failure, so the switch leaves her at the same risk.\n**D. Keep it and add omeprazole daily.** Omeprazole lowers the risk of stomach bleeding but does not prevent fluid retention.\n\nTrap: Celecoxib is tempting as a gentler choice, but it also causes fluid retention and worsens heart failure.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3",
     "images": [],
     "topic": 8,
@@ -89061,35 +89061,35 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Use it with caution and watch her weight.** Caution applies to asymptomatic heart failure, whereas her symptoms call for avoidance."
+          "body": ". Keep it and check her weight every day.** Cautious use with weight checks suits heart failure without symptoms, whereas her edema and breathlessness mean the drug should go."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop it to limit fluid retention.** Stopping it removes a drug that promotes fluid retention in symptomatic heart failure."
+          "body": ". Stop it and reassess her pain relief.** Stopping it removes a drug that promotes fluid retention while she already has edema and breathlessness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to celecoxib to protect the heart.** Cyclooxygenase-2 inhibitors fall under the same criterion, so celecoxib also worsens heart failure."
+          "body": ". Switch it to celecoxib twice daily.** Celecoxib also causes fluid retention and worsens heart failure, so the switch leaves her at the same risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue it with a stomach protector.** A stomach protector lowers bleeding risk but does not prevent fluid retention."
+          "body": ". Keep it and add omeprazole daily.** Omeprazole lowers the risk of stomach bleeding but does not prevent fluid retention."
         }
       ]
     ],
@@ -89118,7 +89118,7 @@
         ]
       },
       {
-        "text": "\nTrap: Celecoxib is tempting as a gentler choice, but it falls under the same heart failure criterion.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3."
+        "text": "\nTrap: Celecoxib is tempting as a gentler choice, but it also causes fluid retention and worsens heart failure.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 3."
       }
     ],
     "content_changed": true
@@ -89312,20 +89312,20 @@
     "id": "mcq-2b4b6a24ee075c661b8800bf",
     "sourceIndex": 1114,
     "kind": "practice",
-    "q": "An 82-year-old nursing-home resident with severe dementia, dysphagia and pressure ulcers has lost 15% of her weight. Care is now comfort-focused. She takes donepezil, memantine, mirtazapine and megestrol. What is the best approach to her medicines?",
+    "q": "An 82-year-old nursing-home resident with severe dementia no longer speaks, knows her family or helps with her own care. She has trouble swallowing and pressure ulcers, and she has lost 15% of her weight. Mirtazapine eased her tearfulness last year, and she also takes donepezil, memantine and megestrol. Care is now comfort-focused. What is the best plan for her medicines?",
     "o": [
-      "Continue the four until she can no longer swallow",
-      "Stop the drugs flagged by standard lists",
-      "Stop one drug every 3 months in order of start",
-      "Review each drug against her care goals"
+      "Keep both dementia drugs and stop the others",
+      "Keep megestrol and mirtazapine for her weight",
+      "Stop the four drugs to focus on her comfort",
+      "Keep mirtazapine and stop the others"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When a person with dementia can no longer engage or take part in self-care, stopping cholinesterase inhibitors and memantine is considered and the regimen is simplified toward comfort, while megestrol has minimal effect on weight and raises thrombotic risk.**\n\n**A. Continue the four until she can no longer swallow.** Continuing keeps drugs without current benefit, whereas simplifying toward comfort is advised.\n**B. Stop the drugs flagged by standard lists.** General lists flag megestrol but do not weigh the dementia drugs against her goals.\n**C. Stop one drug every 3 months in order of start.** The order drugs were started is not a basis for deprescribing, unlike benefit and goals.\n**D. Review each drug against her care goals.** Each drug is weighed against her comfort goals, so the dementia drugs and megestrol can be stopped.\n\nTrap: Standard lists are tempting as rule-based, but the dementia drugs need the same review.\n\nReference · Hazzard 8e, ch. 59, p. 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2.",
-    "ref": "Hazzard 8e, ch. 59, p. 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2",
+    "explanation": "**When a person with severe dementia can no longer engage or take part in self-care, dementia drugs can be stopped and treatment narrowed to what brings comfort. Each drug is kept only if it still helps her.**\n\n**A. Keep both dementia drugs and stop the others.** She can no longer engage or take part in her care, so the dementia drugs offer her little, and donepezil can reduce appetite and weight.\n**B. Keep megestrol and mirtazapine for her weight.** Megestrol has minimal effect on weight and raises the risk of blood clots, so it adds harm without comfort.\n**C. Stop the four drugs to focus on her comfort.** Mirtazapine relieved her distress, so stopping it could take away comfort, which is what her care now aims for.\n**D. Keep mirtazapine and stop the others.** Mirtazapine still serves her comfort by easing her tearfulness, whereas the dementia drugs and megestrol now bring more burden than benefit.\n\nTrap: Stopping the four drugs is tempting once care is for comfort, but a drug that relieves her distress is part of that care.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911, 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2",
     "images": [],
     "topic": 28,
     "law": false,
@@ -89336,43 +89336,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59; American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "ch. 59; Table 2",
+      "locator": "ch. 59, pp. 911, 916; Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Continue the four until she can no longer swallow.** Continuing keeps drugs without current benefit, whereas simplifying toward comfort is advised."
+          "body": ". Keep both dementia drugs and stop the others.** She can no longer engage or take part in her care, so the dementia drugs offer her little, and donepezil can reduce appetite and weight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop the drugs flagged by standard lists.** General lists flag megestrol but do not weigh the dementia drugs against her goals."
+          "body": ". Keep megestrol and mirtazapine for her weight.** Megestrol has minimal effect on weight and raises the risk of blood clots, so it adds harm without comfort."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop one drug every 3 months in order of start.** The order drugs were started is not a basis for deprescribing, unlike benefit and goals."
+          "body": ". Stop the four drugs to focus on her comfort.** Mirtazapine relieved her distress, so stopping it could take away comfort, which is what her care now aims for."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review each drug against her care goals.** Each drug is weighed against her comfort goals, so the dementia drugs and megestrol can be stopped."
+          "body": ". Keep mirtazapine and stop the others.** Mirtazapine still serves her comfort by easing her tearfulness, whereas the dementia drugs and megestrol now bring more burden than benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When a person with dementia can no longer engage or take part in self-care, stopping cholinesterase inhibitors and memantine is considered and the regimen is simplified toward comfort, while megestrol has minimal effect on weight and raises thrombotic risk.**\n"
+        "text": "**When a person with severe dementia can no longer engage or take part in self-care, dementia drugs can be stopped and treatment narrowed to what brings comfort. Each drug is kept only if it still helps her.**\n"
       },
       {
         "options": [
@@ -89395,7 +89395,7 @@
         ]
       },
       {
-        "text": "\nTrap: Standard lists are tempting as rule-based, but the dementia drugs need the same review.\n\nReference · Hazzard 8e, ch. 59, p. 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
+        "text": "\nTrap: Stopping the four drugs is tempting once care is for comfort, but a drug that relieves her distress is part of that care.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 916; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
       }
     ],
     "content_changed": true
@@ -89680,7 +89680,7 @@
     "id": "mcq-cdb91bcabd5930ffd3496d4e",
     "sourceIndex": 1118,
     "kind": "practice",
-    "q": "An 81-year-old man with Parkinson disease and hypertension has dizziness on standing, with a pressure of 142/80 lying and 112/70 standing. He takes carbidopa–levodopa, terazosin, zolpidem and oxybutynin. Which of his drugs carries an avoid recommendation as an antihypertensive because of orthostatic hypotension?",
+    "q": "An 81-year-old man with Parkinson disease and hypertension has been dizzy on standing for 3 weeks, and his pressure falls from 142/80 lying to 112/70 standing. He walks well on a dose of carbidopa–levodopa that has not changed for 2 years, and he has long taken zolpidem and oxybutynin. Terazosin was added last month to lower his blood pressure. Which drug is the most likely cause and should be stopped?",
     "o": [
       "His dopaminergic Parkinson drug",
       "His bedtime Z-drug hypnotic",
@@ -89692,8 +89692,8 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Nonselective peripheral alpha-1 blockers such as terazosin carry a high risk of orthostatic hypotension and are avoided as antihypertensives in older adults.**\n\n**A. His dopaminergic Parkinson drug.** Carbidopa–levodopa treats his Parkinson disease and is not an antihypertensive on the avoid list.\n**B. His bedtime Z-drug hypnotic.** Zolpidem is avoided for delirium and falls, rather than as an antihypertensive.\n**C. His bladder antimuscarinic.** Oxybutynin is avoided as an anticholinergic, rather than for blood pressure.\n**D. His peripheral alpha blocker.** Terazosin is a peripheral alpha-1 blocker avoided as an antihypertensive because of orthostatic hypotension.\n\nTrap: His bladder antimuscarinic is tempting as a risky drug in Parkinson disease, but its problem is anticholinergic.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2",
+    "explanation": "**Alpha-1 blockers such as terazosin relax blood vessels and carry a high risk of a pressure fall on standing. When one is given only for hypertension, it is stopped in favor of a safer drug.**\n\n**A. His dopaminergic Parkinson drug.** Levodopa can also lower standing pressure, but his dose has not changed for 2 years, his dizziness is 3 weeks old, and he needs it to walk.\n**B. His bedtime Z-drug hypnotic.** Zolpidem adds to falls through sedation and confusion, and he took it long before the measured fall in standing pressure appeared.\n**C. His bladder antimuscarinic.** Oxybutynin mainly risks confusion, dry mouth and constipation, and he took it long before the dizziness began.\n**D. His peripheral alpha blocker.** Terazosin was added just before the dizziness began, it relaxes blood vessels, and safer drugs can treat his hypertension.\n\nTrap: The dopaminergic Parkinson drug is tempting because it can lower standing pressure, but its dose has been steady for 2 years and the dizziness followed terazosin.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 45, p. 668, and ch. 61, p. 948.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 45, p. 668, and ch. 61, p. 948",
     "images": [],
     "topic": 8,
     "law": false,
@@ -89704,43 +89704,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 2",
+      "locator": "Table 2; Hazzard ch. 45, p. 668; ch. 61, p. 948",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His dopaminergic Parkinson drug.** Carbidopa–levodopa treats his Parkinson disease and is not an antihypertensive on the avoid list."
+          "body": ". His dopaminergic Parkinson drug.** Levodopa can also lower standing pressure, but his dose has not changed for 2 years, his dizziness is 3 weeks old, and he needs it to walk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His bedtime Z-drug hypnotic.** Zolpidem is avoided for delirium and falls, rather than as an antihypertensive."
+          "body": ". His bedtime Z-drug hypnotic.** Zolpidem adds to falls through sedation and confusion, and he took it long before the measured fall in standing pressure appeared."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His bladder antimuscarinic.** Oxybutynin is avoided as an anticholinergic, rather than for blood pressure."
+          "body": ". His bladder antimuscarinic.** Oxybutynin mainly risks confusion, dry mouth and constipation, and he took it long before the dizziness began."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His peripheral alpha blocker.** Terazosin is a peripheral alpha-1 blocker avoided as an antihypertensive because of orthostatic hypotension."
+          "body": ". His peripheral alpha blocker.** Terazosin was added just before the dizziness began, it relaxes blood vessels, and safer drugs can treat his hypertension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nonselective peripheral alpha-1 blockers such as terazosin carry a high risk of orthostatic hypotension and are avoided as antihypertensives in older adults.**\n"
+        "text": "**Alpha-1 blockers such as terazosin relax blood vessels and carry a high risk of a pressure fall on standing. When one is given only for hypertension, it is stopped in favor of a safer drug.**\n"
       },
       {
         "options": [
@@ -89763,7 +89763,7 @@
         ]
       },
       {
-        "text": "\nTrap: His bladder antimuscarinic is tempting as a risky drug in Parkinson disease, but its problem is anticholinergic.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
+        "text": "\nTrap: The dopaminergic Parkinson drug is tempting because it can lower standing pressure, but its dose has been steady for 2 years and the dizziness followed terazosin.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 45, p. 668, and ch. 61, p. 948."
       }
     ],
     "content_changed": true
@@ -107403,8 +107403,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Home care services can assist with tasks including medication administration, so someone else giving her doses prevents repeats when memory fails.**\n\n**A. Switch to a fixed-dose anticoagulant.** A different drug can still be taken twice by someone who forgets doses.\n**B. Arrange daily help giving her doses.** Supervised administration removes the cause, because she cannot repeat a dose someone else gives.\n**C. Stop digoxin and reassess rate control.** Stopping digoxin addresses one drug, whereas repeated dosing would continue with the rest.\n**D. Combine her medicines into once-daily doses.** Simpler schedules help, but she can still repeat a dose unsupervised, unlike supervised giving.\n\nTrap: Once-daily dosing is tempting as simplification, but she can still repeat a dose.\n\nReference · Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916; ch. 22.",
-    "ref": "Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916; ch. 22",
+    "explanation": "**Home care services can assist with tasks including medication administration, so someone else giving her doses prevents repeats when memory fails.**\n\n**A. Switch to a fixed-dose anticoagulant.** A different drug can still be taken twice by someone who forgets doses.\n**B. Arrange daily help giving her doses.** Supervised administration removes the cause, because she cannot repeat a dose someone else gives.\n**C. Stop digoxin and reassess rate control.** Stopping digoxin addresses one drug, whereas repeated dosing would continue with the rest.\n**D. Combine her medicines into once-daily doses.** Simpler schedules help, but she can still repeat a dose unsupervised, unlike supervised giving.\n\nTrap: Once-daily dosing is tempting as simplification, but she can still repeat a dose.\n\nReference · Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916.",
+    "ref": "Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916",
     "images": [],
     "topic": 8,
     "law": false,
@@ -107415,9 +107415,9 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59; Ch. 22",
-      "locator": "ch. 59; ch. 22",
+      "locator": "ch. 22, p. 313; ch. 59, p. 916",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
@@ -107474,7 +107474,7 @@
         ]
       },
       {
-        "text": "\nTrap: Once-daily dosing is tempting as simplification, but she can still repeat a dose.\n\nReference · Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916; ch. 22."
+        "text": "\nTrap: Once-daily dosing is tempting as simplification, but she can still repeat a dose.\n\nReference · Hazzard 8e, ch. 22, p. 313, and ch. 59, p. 916."
       }
     ],
     "content_changed": true
@@ -108311,20 +108311,20 @@
     "id": "mcq-ab31ff6965b36712559c3147",
     "sourceIndex": 1320,
     "kind": "practice",
-    "q": "An 83-year-old man taking 16 daily medicines asks to stop some because of pill fatigue; nonadherence contributed to a recent admission. What should anchor the first discussion?",
+    "q": "An 83-year-old man with advanced heart failure and an ejection fraction of 25% takes 16 medicines a day. He is tired of pills, and missed doses led to an admission with breathlessness last month. He also has hypothyroidism and high cholesterol, and has never had a heart attack or stroke. He wants to breathe easily and stay at home, and says living longer matters less to him. Which of these is the best one to stop first?",
     "o": [
-      "Meeting each disease's guideline targets",
-      "Getting below a set number of medicines",
-      "His goals of care and what matters most to him",
-      "Normalizing laboratory and blood pressure values"
+      "Furosemide",
+      "Bisoprolol",
+      "Atorvastatin",
+      "Levothyroxine"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Optimizing medicines starts by discussing goals of care and what matters most to the patient, which makes it easier to balance guideline recommendations against problematic polypharmacy.**\n\n**A. Meeting each disease's guideline targets.** Guidelines are balanced against his goals, rather than applied disease by disease.\n**B. Getting below a set number of medicines.** A pill count is not the basis for prioritizing, whereas his goals are.\n**C. His goals of care and what matters most to him.** Discussing his goals and what matters most comes first, so deprescribing serves them.\n**D. Normalizing laboratory and blood pressure values.** Laboratory and blood pressure targets are weighed against what matters to him.\n\nTrap: A set number is tempting as an answer to pill fatigue, but his goals come first.\n\nReference · Hazzard 8e, ch. 22, pp. 302, 313, Figure 22-3.",
-    "ref": "Hazzard 8e, ch. 22, pp. 302, 313, Figure 22-3",
+    "explanation": "**Stopping medicines starts from what matters most to the patient. He values easy breathing and time at home, so the first to go is a drug that only prevents distant events.**\n\n**A. Furosemide.** Furosemide relieves congestion and breathlessness, so stopping it would work against what he wants most.\n**B. Bisoprolol.** Bisoprolol improves outcomes in heart failure with a low ejection fraction, so stopping it could bring another admission.\n**C. Atorvastatin.** Without earlier heart attack or stroke, a statin takes at least 2.5 years to prevent events and does not ease his symptoms, so it serves his goals least.\n**D. Levothyroxine.** Levothyroxine treats his hypothyroidism, and stopping it would cause fatigue and weakness that he would feel.\n\nTrap: Furosemide is tempting because it disturbs the day with trips to the toilet, but it is the drug that keeps his breathing easy.\n\nReference · Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551.",
+    "ref": "Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551",
     "images": [],
     "topic": 8,
     "law": false,
@@ -108332,46 +108332,46 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70a-book-check",
+      "release": "v739",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "pp. 312–313",
+      "locator": "ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Meeting each disease's guideline targets.** Guidelines are balanced against his goals, rather than applied disease by disease."
+          "body": ". Furosemide.** Furosemide relieves congestion and breathlessness, so stopping it would work against what he wants most."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Getting below a set number of medicines.** A pill count is not the basis for prioritizing, whereas his goals are."
+          "body": ". Bisoprolol.** Bisoprolol improves outcomes in heart failure with a low ejection fraction, so stopping it could bring another admission."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His goals of care and what matters most to him.** Discussing his goals and what matters most comes first, so deprescribing serves them."
+          "body": ". Atorvastatin.** Without earlier heart attack or stroke, a statin takes at least 2.5 years to prevent events and does not ease his symptoms, so it serves his goals least."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Normalizing laboratory and blood pressure values.** Laboratory and blood pressure targets are weighed against what matters to him."
+          "body": ". Levothyroxine.** Levothyroxine treats his hypothyroidism, and stopping it would cause fatigue and weakness that he would feel."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Optimizing medicines starts by discussing goals of care and what matters most to the patient, which makes it easier to balance guideline recommendations against problematic polypharmacy.**\n"
+        "text": "**Stopping medicines starts from what matters most to the patient. He values easy breathing and time at home, so the first to go is a drug that only prevents distant events.**\n"
       },
       {
         "options": [
@@ -108394,7 +108394,7 @@
         ]
       },
       {
-        "text": "\nTrap: A set number is tempting as an answer to pill fatigue, but his goals come first.\n\nReference · Hazzard 8e, ch. 22, pp. 302, 313, Figure 22-3."
+        "text": "\nTrap: Furosemide is tempting because it disturbs the day with trips to the toilet, but it is the drug that keeps his breathing easy.\n\nReference · Hazzard 8e, ch. 22, pp. 307, 313; ch. 74, p. 1142; ch. 76, pp. 1179, 1182; ch. 98, p. 1551."
       }
     ],
     "content_changed": true
@@ -111281,20 +111281,20 @@
     "id": "mcq-34374b839a39759abc644aa4",
     "sourceIndex": 1352,
     "kind": "practice",
-    "q": "An 81-year-old nursing-home resident with vascular dementia has fallen four times in 2 weeks and resists care. She takes lorazepam 0.5 mg twice daily for agitation. Which statement about lorazepam applies?",
+    "q": "An 81-year-old nursing-home resident with vascular dementia resists bathing, so for 5 weeks staff have given her lorazepam 0.5 mg before her bath twice a week. She has fallen four times in the past 2 weeks, mostly on bath days. What should be done with the lorazepam?",
     "o": [
-      "It raises confusion, falls and fractures",
-      "Being short-acting, it carries lower fall risk",
-      "Agitation in dementia is a listed exception",
-      "Low twice-daily doses avoid dependence"
+      "Stop it and adapt how she is bathed",
+      "Taper it over the next three months",
+      "Replace it with low-dose risperidone",
+      "Give half the dose before each bath"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**All benzodiazepines increase the risk of cognitive impairment, delirium, falls, fractures and motor vehicle crashes in older adults, and they are avoided in dementia and in people with falls.**\n\n**A. It raises confusion, falls and fractures.** All benzodiazepines raise cognitive impairment, delirium, falls and fractures, fitting her four falls.\n**B. Being short-acting, it carries lower fall risk.** Shorter-acting benzodiazepines are not safer than long-acting ones, so lorazepam still raises falls.\n**C. Agitation in dementia is a listed exception.** Dementia agitation is not among the listed situations where they may be appropriate.\n**D. Low twice-daily doses avoid dependence.** Continued use can cause physical dependence, whatever the dose.\n\nTrap: Short-acting lorazepam is tempting as lower risk, but shorter-acting agents are not safer.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
+    "explanation": "**Benzodiazepines raise the risk of confusion, falls and fractures in dementia. Occasional doses can stop at once, whereas daily use for more than a month needs a gradual taper.**\n\n**A. Stop it and adapt how she is bathed.** Two doses a week are unlikely to cause dependence, so the drug can stop at once, and bathing in simple, calm steps deals with the trigger.\n**B. Taper it over the next three months.** A slow taper protects people who take the drug daily, whereas two doses a week carry little withdrawal risk and three more months would prolong her falls.\n**C. Replace it with low-dose risperidone.** Antipsychotics raise the risk of stroke and death in dementia, and resisting a bath is not a threat of serious harm.\n**D. Give half the dose before each bath.** Every benzodiazepine raises the risk of falls, and short-acting ones are no safer, so half doses keep the hazard on each bath day.\n\nTrap: A taper over three months is tempting because stopping a benzodiazepine can cause withdrawal, but that follows regular daily use rather than two doses a week.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Table 3; Hazzard 8e, ch. 60, pp. 926–927, 931, and ch. 68, p. 1065.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Table 3; Hazzard 8e, ch. 60, pp. 926–927, 931, and ch. 68, p. 1065",
     "images": [],
     "topic": 8,
     "law": false,
@@ -111305,43 +111305,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 3",
+      "locator": "Tables 2 and 3; Hazzard ch. 60, pp. 926–927, 931; ch. 68, p. 1065",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It raises confusion, falls and fractures.** All benzodiazepines raise cognitive impairment, delirium, falls and fractures, fitting her four falls."
+          "body": ". Stop it and adapt how she is bathed.** Two doses a week are unlikely to cause dependence, so the drug can stop at once, and bathing in simple, calm steps deals with the trigger."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Being short-acting, it carries lower fall risk.** Shorter-acting benzodiazepines are not safer than long-acting ones, so lorazepam still raises falls."
+          "body": ". Taper it over the next three months.** A slow taper protects people who take the drug daily, whereas two doses a week carry little withdrawal risk and three more months would prolong her falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Agitation in dementia is a listed exception.** Dementia agitation is not among the listed situations where they may be appropriate."
+          "body": ". Replace it with low-dose risperidone.** Antipsychotics raise the risk of stroke and death in dementia, and resisting a bath is not a threat of serious harm."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low twice-daily doses avoid dependence.** Continued use can cause physical dependence, whatever the dose."
+          "body": ". Give half the dose before each bath.** Every benzodiazepine raises the risk of falls, and short-acting ones are no safer, so half doses keep the hazard on each bath day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**All benzodiazepines increase the risk of cognitive impairment, delirium, falls, fractures and motor vehicle crashes in older adults, and they are avoided in dementia and in people with falls.**\n"
+        "text": "**Benzodiazepines raise the risk of confusion, falls and fractures in dementia. Occasional doses can stop at once, whereas daily use for more than a month needs a gradual taper.**\n"
       },
       {
         "options": [
@@ -111364,7 +111364,7 @@
         ]
       },
       {
-        "text": "\nTrap: Short-acting lorazepam is tempting as lower risk, but shorter-acting agents are not safer.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
+        "text": "\nTrap: A taper over three months is tempting because stopping a benzodiazepine can cause withdrawal, but that follows regular daily use rather than two doses a week.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Table 3; Hazzard 8e, ch. 60, pp. 926–927, 931, and ch. 68, p. 1065."
       }
     ],
     "content_changed": true
@@ -121644,11 +121644,11 @@
     "id": "mcq-a02648331e069b6697be74e6",
     "sourceIndex": 1464,
     "kind": "practice",
-    "q": "Three days after hip fracture repair, an 85-year-old woman with Alzheimer disease becomes acutely confused after newly added bedtime zolpidem 5 mg. What should be done?",
+    "q": "Three days after hip fracture repair, an 85-year-old woman with Alzheimer disease becomes acutely confused after newly added bedtime zolpidem 5 mg. She is drowsy and inattentive, but calm and cooperative with care. What should be done?",
     "o": [
-      "Replace zolpidem with eszopiclone",
-      "Replace zolpidem with lorazepam",
-      "Replace zolpidem with zaleplon",
+      "Keep it and add evening melatonin",
+      "Start scheduled low-dose haloperidol",
+      "Change it to bedtime trazodone",
       "Stop it and seek other causes"
     ],
     "c": 3,
@@ -121656,8 +121656,8 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Z-drugs and benzodiazepines are avoided in people with or at high risk of delirium and in dementia, so the new hypnotic is stopped and other contributors are sought.**\n\n**A. Replace zolpidem with eszopiclone.** Eszopiclone is another Z-drug, avoided in delirium and dementia, so it repeats the cause.\n**B. Replace zolpidem with lorazepam.** Benzodiazepines are also avoided in delirium, so lorazepam increases the risk.\n**C. Replace zolpidem with zaleplon.** Zaleplon is another Z-drug with the same delirium risk, so it repeats the cause.\n**D. Stop it and seek other causes.** Stopping the new hypnotic removes a likely cause, and infection, pain and retention are sought.\n\nTrap: Eszopiclone is tempting as a change of drug, but all Z-drugs are avoided in delirium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
+    "explanation": "**Z-drugs can bring on delirium, especially in dementia and after surgery, so the new hypnotic is stopped. Delirium usually has several contributors, so others are sought as well.**\n\n**A. Keep it and add evening melatonin.** Melatonin has given mixed results in delirium, and keeping zolpidem leaves the likely cause in place.\n**B. Start scheduled low-dose haloperidol.** Antipsychotics may prolong delirium and raise mortality in dementia, and she is calm, so there is no dangerous behavior to control.\n**C. Change it to bedtime trazodone.** Trazodone is also sedating and can lower standing pressure, which adds a risk of falls three days after hip repair.\n**D. Stop it and seek other causes.** Stopping zolpidem removes a likely cause, and treating one factor often fails, so infection, dehydration and electrolyte disturbance are checked too.\n\nTrap: Bedtime trazodone is tempting as a gentler sleep aid, but exchanging one sedating drug for another can prolong delirium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 44, p. 660, and ch. 58, pp. 881–882, 888–889.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 44, p. 660, and ch. 58, pp. 881–882, 888–889",
     "images": [],
     "topic": 8,
     "law": false,
@@ -121668,43 +121668,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 3",
+      "locator": "Tables 2 and 3; Hazzard ch. 44, p. 660; ch. 58, pp. 881-882, 888-889",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace zolpidem with eszopiclone.** Eszopiclone is another Z-drug, avoided in delirium and dementia, so it repeats the cause."
+          "body": ". Keep it and add evening melatonin.** Melatonin has given mixed results in delirium, and keeping zolpidem leaves the likely cause in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace zolpidem with lorazepam.** Benzodiazepines are also avoided in delirium, so lorazepam increases the risk."
+          "body": ". Start scheduled low-dose haloperidol.** Antipsychotics may prolong delirium and raise mortality in dementia, and she is calm, so there is no dangerous behavior to control."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Replace zolpidem with zaleplon.** Zaleplon is another Z-drug with the same delirium risk, so it repeats the cause."
+          "body": ". Change it to bedtime trazodone.** Trazodone is also sedating and can lower standing pressure, which adds a risk of falls three days after hip repair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop it and seek other causes.** Stopping the new hypnotic removes a likely cause, and infection, pain and retention are sought."
+          "body": ". Stop it and seek other causes.** Stopping zolpidem removes a likely cause, and treating one factor often fails, so infection, dehydration and electrolyte disturbance are checked too."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Z-drugs and benzodiazepines are avoided in people with or at high risk of delirium and in dementia, so the new hypnotic is stopped and other contributors are sought.**\n"
+        "text": "**Z-drugs can bring on delirium, especially in dementia and after surgery, so the new hypnotic is stopped. Delirium usually has several contributors, so others are sought as well.**\n"
       },
       {
         "options": [
@@ -121727,7 +121727,7 @@
         ]
       },
       {
-        "text": "\nTrap: Eszopiclone is tempting as a change of drug, but all Z-drugs are avoided in delirium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
+        "text": "\nTrap: Bedtime trazodone is tempting as a gentler sleep aid, but exchanging one sedating drug for another can prolong delirium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 44, p. 660, and ch. 58, pp. 881–882, 888–889."
       }
     ],
     "content_changed": true
@@ -121923,10 +121923,10 @@
     "id": "mcq-77c0e841e39929271adbadf5",
     "sourceIndex": 1467,
     "kind": "practice",
-    "q": "Six weeks after hip surgery, a 78-year-old man taking tramadol as needed is admitted with confusion and falls. His sodium is 124 mEq/L and creatinine 1.1. What is the right assessment of the tramadol?",
+    "q": "Six weeks after hip surgery, a 78-year-old man taking tramadol as needed is admitted with confusion and falls. His sodium is 124 mEq/L, and his creatinine is 1.1 mg/dL with a clearance of 55 mL/min. What is the right assessment of the tramadol?",
     "o": [
       "Reassess it as a cause of hyponatremia",
-      "Keep it, since its cautions start below 30",
+      "Keep it, since his clearance is above 30",
       "Change to extended-release tramadol",
       "Switch to carbamazepine for pain"
     ],
@@ -121935,7 +121935,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Tramadol may cause or worsen inappropriate antidiuretic hormone secretion or hyponatremia, so sodium is monitored closely when it is started or changed, separately from its kidney dose rule.**\n\n**A. Reassess it as a cause of hyponatremia.** His sodium of 124 fits a listed tramadol effect, so the drug is reassessed.\n**B. Keep it, since its cautions start below 30.** The kidney threshold governs dosing, whereas the sodium caution applies at any clearance.\n**C. Change to extended-release tramadol.** The formulation does not remove the hyponatremia risk, and extended release is avoided below 30.\n**D. Switch to carbamazepine for pain.** Carbamazepine is also listed as causing low sodium, so the switch keeps the risk.\n\nTrap: The cutoff of 30 is tempting as the only caution, but the sodium caution applies regardless.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
+    "explanation": "**Tramadol can cause inappropriate release of antidiuretic hormone, which lowers sodium. This can happen whatever the kidney function, so new confusion with a low sodium calls for rethinking the drug.**\n\n**A. Reassess it as a cause of hyponatremia.** Tramadol can lower sodium, and his sodium of 124 with confusion and falls fits that effect, so the drug is reassessed.\n**B. Keep it, since his clearance is above 30.** Kidney function decides the tramadol dose, whereas the drug can lower sodium at any clearance.\n**C. Change to extended-release tramadol.** Extended-release tramadol is the same drug, so the risk of hyponatremia stays.\n**D. Switch to carbamazepine for pain.** Carbamazepine can also cause hyponatremia, so the switch keeps the risk.\n\nTrap: A clearance above 30 is tempting as reassurance, but it guides the dose and does not protect him from a low sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6",
     "images": [],
     "topic": 8,
@@ -121949,41 +121949,41 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Tables 4 and 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reassess it as a cause of hyponatremia.** His sodium of 124 fits a listed tramadol effect, so the drug is reassessed."
+          "body": ". Reassess it as a cause of hyponatremia.** Tramadol can lower sodium, and his sodium of 124 with confusion and falls fits that effect, so the drug is reassessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep it, since its cautions start below 30.** The kidney threshold governs dosing, whereas the sodium caution applies at any clearance."
+          "body": ". Keep it, since his clearance is above 30.** Kidney function decides the tramadol dose, whereas the drug can lower sodium at any clearance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Change to extended-release tramadol.** The formulation does not remove the hyponatremia risk, and extended release is avoided below 30."
+          "body": ". Change to extended-release tramadol.** Extended-release tramadol is the same drug, so the risk of hyponatremia stays."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to carbamazepine for pain.** Carbamazepine is also listed as causing low sodium, so the switch keeps the risk."
+          "body": ". Switch to carbamazepine for pain.** Carbamazepine can also cause hyponatremia, so the switch keeps the risk."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tramadol may cause or worsen inappropriate antidiuretic hormone secretion or hyponatremia, so sodium is monitored closely when it is started or changed, separately from its kidney dose rule.**\n"
+        "text": "**Tramadol can cause inappropriate release of antidiuretic hormone, which lowers sodium. This can happen whatever the kidney function, so new confusion with a low sodium calls for rethinking the drug.**\n"
       },
       {
         "options": [
@@ -122006,7 +122006,7 @@
         ]
       },
       {
-        "text": "\nTrap: The cutoff of 30 is tempting as the only caution, but the sodium caution applies regardless.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6."
+        "text": "\nTrap: A clearance above 30 is tempting as reassurance, but it guides the dose and does not protect him from a low sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6."
       }
     ],
     "content_changed": true
@@ -124610,7 +124610,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Skeletal muscle relaxants for musculoskeletal complaints are poorly tolerated by older adults because of anticholinergic effects, sedation and fracture risk, and their effectiveness at tolerated doses is questionable.**\n\n**A. Stop duloxetine and keep cyclobenzaprine.** Stopping duloxetine leaves the sedating muscle relaxant in place, rather than the drug behind the fog.\n**B. Switch cyclobenzaprine to methocarbamol.** Methocarbamol is another listed muscle relaxant, so the switch keeps the risk.\n**C. Stop cyclobenzaprine and reassess pain.** Stopping cyclobenzaprine removes a poorly tolerated, sedating drug, because its benefit at tolerated doses is doubtful.\n**D. Switch cyclobenzaprine to orphenadrine.** Orphenadrine is a listed muscle relaxant and strongly anticholinergic, so it worsens the fog.\n\nTrap: Methocarbamol is tempting as a milder relaxant, but it is on the same list.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
+    "explanation": "**Skeletal muscle relaxants for musculoskeletal complaints are poorly tolerated by older adults because of anticholinergic effects, sedation and fracture risk, and their effectiveness at tolerated doses is questionable.**\n\n**A. Stop duloxetine and keep cyclobenzaprine.** Stopping duloxetine leaves the sedating, anticholinergic muscle relaxant in place, and that is the likelier cause of his fog.\n**B. Switch cyclobenzaprine to methocarbamol.** Methocarbamol is also a skeletal muscle relaxant poorly tolerated by older adults, so the switch keeps the sedation and fracture risk.\n**C. Stop cyclobenzaprine and reassess pain.** Stopping cyclobenzaprine removes a poorly tolerated, sedating drug, because its benefit at tolerated doses is doubtful.\n**D. Switch cyclobenzaprine to orphenadrine.** Orphenadrine is also a skeletal muscle relaxant poorly tolerated by older adults, and it is strongly anticholinergic, so it would worsen the fog.\n\nTrap: Methocarbamol is tempting as a milder relaxant, but it is also a skeletal muscle relaxant poorly tolerated by older adults.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
     "images": [],
     "topic": 8,
@@ -124624,21 +124624,21 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Tables 2 and 7",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop duloxetine and keep cyclobenzaprine.** Stopping duloxetine leaves the sedating muscle relaxant in place, rather than the drug behind the fog."
+          "body": ". Stop duloxetine and keep cyclobenzaprine.** Stopping duloxetine leaves the sedating, anticholinergic muscle relaxant in place, and that is the likelier cause of his fog."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch cyclobenzaprine to methocarbamol.** Methocarbamol is another listed muscle relaxant, so the switch keeps the risk."
+          "body": ". Switch cyclobenzaprine to methocarbamol.** Methocarbamol is also a skeletal muscle relaxant poorly tolerated by older adults, so the switch keeps the sedation and fracture risk."
         }
       ],
       [
@@ -124652,7 +124652,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch cyclobenzaprine to orphenadrine.** Orphenadrine is a listed muscle relaxant and strongly anticholinergic, so it worsens the fog."
+          "body": ". Switch cyclobenzaprine to orphenadrine.** Orphenadrine is also a skeletal muscle relaxant poorly tolerated by older adults, and it is strongly anticholinergic, so it would worsen the fog."
         }
       ]
     ],
@@ -124681,7 +124681,7 @@
         ]
       },
       {
-        "text": "\nTrap: Methocarbamol is tempting as a milder relaxant, but it is on the same list.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
+        "text": "\nTrap: Methocarbamol is tempting as a milder relaxant, but it is also a skeletal muscle relaxant poorly tolerated by older adults.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
       }
     ],
     "content_changed": true
@@ -125341,11 +125341,11 @@
     "id": "mcq-06a6caa25a2e0ad69c95299b",
     "sourceIndex": 1504,
     "kind": "practice",
-    "q": "A 78-year-old man with Alzheimer disease and recurrent falls takes immediate-release oxybutynin for urge incontinence. Which change best reduces his anticholinergic exposure?",
+    "q": "A 78-year-old man with moderate Alzheimer disease takes immediate-release oxybutynin for urgency incontinence and has fallen three times this year. His blood pressure has been 186/98 at repeated visits despite treatment. He cannot retain new instructions, and his wife is with him all day. Which change fits best?",
     "o": [
-      "Switch to solifenacin 5 mg daily",
-      "Switch to extended-release tolterodine",
-      "Switch to trospium before meals",
+      "Switch it to extended-release tolterodine",
+      "Switch it to mirabegron once a day",
+      "Stop it and teach him bladder training",
       "Stop it and start prompted voiding"
     ],
     "c": 3,
@@ -125353,8 +125353,8 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Anticholinergics are avoided in dementia and in people with falls, and every bladder antimuscarinic is listed as strongly anticholinergic, so switching within the class keeps the exposure.**\n\n**A. Switch to solifenacin 5 mg daily.** Solifenacin is on the same strongly anticholinergic list, so exposure continues rather than falls.\n**B. Switch to extended-release tolterodine.** Tolterodine in any release form stays on the same list, so it keeps the anticholinergic burden.\n**C. Switch to trospium before meals.** Trospium is also on the strongly anticholinergic list, so it keeps the burden rather than removing it.\n**D. Stop it and start prompted voiding.** Stopping the antimuscarinic and using prompted voiding removes the anticholinergic, which reduces fall and confusion risk.\n\nTrap: Trospium is tempting as less brain-penetrant, but it is on the same list.\n\nReference · Hazzard 8e, ch. 47, p. 702; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7.",
-    "ref": "Hazzard 8e, ch. 47, p. 702; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7",
+    "explanation": "**Bladder antimuscarinics can worsen confusion and falls in dementia. Prompted voiding suits a man who cannot learn new skills, because a caregiver gives the cues and no drug is needed.**\n\n**A. Switch it to extended-release tolterodine.** Tolterodine is also strongly anticholinergic in any release form, so his risk of confusion and falls would continue.\n**B. Switch it to mirabegron once a day.** Mirabegron is not anticholinergic, but it can raise blood pressure and is not used while hypertension is uncontrolled.\n**C. Stop it and teach him bladder training.** Bladder training needs adequate cognition and motivation, and he cannot retain new instructions.\n**D. Stop it and start prompted voiding.** Stopping the drug removes the anticholinergic effect, and his wife can ask, prompt and praise him every 2 hours during the day.\n\nTrap: Mirabegron is tempting because it is not anticholinergic, but his blood pressure of 186/98 is uncontrolled.\n\nReference · Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7.",
+    "ref": "Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7",
     "images": [],
     "topic": 8,
     "law": false,
@@ -125365,43 +125365,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
-      "locator": "Tables 3 and 7; ch. 47",
+      "locator": "Tables 3 and 7; Hazzard ch. 47, pp. 710-714",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to solifenacin 5 mg daily.** Solifenacin is on the same strongly anticholinergic list, so exposure continues rather than falls."
+          "body": ". Switch it to extended-release tolterodine.** Tolterodine is also strongly anticholinergic in any release form, so his risk of confusion and falls would continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to extended-release tolterodine.** Tolterodine in any release form stays on the same list, so it keeps the anticholinergic burden."
+          "body": ". Switch it to mirabegron once a day.** Mirabegron is not anticholinergic, but it can raise blood pressure and is not used while hypertension is uncontrolled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to trospium before meals.** Trospium is also on the strongly anticholinergic list, so it keeps the burden rather than removing it."
+          "body": ". Stop it and teach him bladder training.** Bladder training needs adequate cognition and motivation, and he cannot retain new instructions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop it and start prompted voiding.** Stopping the antimuscarinic and using prompted voiding removes the anticholinergic, which reduces fall and confusion risk."
+          "body": ". Stop it and start prompted voiding.** Stopping the drug removes the anticholinergic effect, and his wife can ask, prompt and praise him every 2 hours during the day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Anticholinergics are avoided in dementia and in people with falls, and every bladder antimuscarinic is listed as strongly anticholinergic, so switching within the class keeps the exposure.**\n"
+        "text": "**Bladder antimuscarinics can worsen confusion and falls in dementia. Prompted voiding suits a man who cannot learn new skills, because a caregiver gives the cues and no drug is needed.**\n"
       },
       {
         "options": [
@@ -125424,7 +125424,7 @@
         ]
       },
       {
-        "text": "\nTrap: Trospium is tempting as less brain-penetrant, but it is on the same list.\n\nReference · Hazzard 8e, ch. 47, p. 702; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7."
+        "text": "\nTrap: Mirabegron is tempting because it is not anticholinergic, but his blood pressure of 186/98 is uncontrolled.\n\nReference · Hazzard 8e, ch. 47, pp. 710–714; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7."
       }
     ],
     "content_changed": true
@@ -127281,20 +127281,20 @@
     "id": "mcq-e9eb3435fc763d1f678002cd",
     "sourceIndex": 1525,
     "kind": "practice",
-    "q": "An 82-year-old woman with mixed dementia has 2 weeks of worsening confusion after oral diphenhydramine 50 mg nightly was started 3 weeks ago. Her pulse is 78 and tests are unremarkable. Which first change fits?",
+    "q": "An 82-year-old woman with mixed dementia has taken donepezil 10 mg daily for 2 years. Three weeks ago she started oral diphenhydramine 50 mg every night for sleep, and over the past 2 weeks she has become steadily more confused. Her pulse is 78, and her examination, blood tests and urinalysis are unremarkable. Which change should come first?",
     "o": [
-      "Switch to doxylamine at night",
+      "Switch to doxylamine at bedtime",
       "Add memantine for cognition",
       "Reduce donepezil to 5 mg",
-      "Stop the new sleep aid"
+      "Stop her bedtime antihistamine"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**First-generation antihistamines are strongly anticholinergic and avoided, and anticholinergics are avoided in dementia, so confusion after the new drug points to it.**\n\n**A. Switch to doxylamine at night.** Doxylamine is another first-generation antihistamine, so the anticholinergic stays rather than going.\n**B. Add memantine for cognition.** Treating a drug effect with a new drug is a prescribing cascade.\n**C. Reduce donepezil to 5 mg.** Donepezil was not the recent change, so reducing it misses the cause.\n**D. Stop the new sleep aid.** Stopping diphenhydramine removes the likely cause of her new confusion.\n\nTrap: Reducing donepezil is tempting as a dementia-drug change, but the confusion followed diphenhydramine.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
+    "explanation": "**First-generation antihistamines are strongly anticholinergic and can cause confusion, a particular danger in dementia. New confusion soon after one is started points to the drug, so it is stopped first.**\n\n**A. Switch to doxylamine at bedtime.** Doxylamine is another first-generation antihistamine, so it carries the same anticholinergic risk of confusion.\n**B. Add memantine for cognition.** Memantine would treat a drug effect with another drug, which is a prescribing cascade and leaves the cause in place.\n**C. Reduce donepezil to 5 mg.** Her donepezil dose has not changed for 2 years and her pulse is 78, so it does not explain confusion that began 2 weeks ago.\n**D. Stop her bedtime antihistamine.** Her confusion began about a week after diphenhydramine was added, and no other cause has been found. The drug also works against her donepezil.\n\nTrap: Reducing donepezil is tempting because it acts on the brain, but its dose has been steady for 2 years and the confusion followed diphenhydramine.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 22, pp. 304–306.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 22, pp. 304–306",
     "images": [],
     "topic": 8,
     "law": false,
@@ -127304,44 +127304,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 3",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
+      "locator": "Tables 2 and 3; Hazzard ch. 22, pp. 304-306",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to doxylamine at night.** Doxylamine is another first-generation antihistamine, so the anticholinergic stays rather than going."
+          "body": ". Switch to doxylamine at bedtime.** Doxylamine is another first-generation antihistamine, so it carries the same anticholinergic risk of confusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add memantine for cognition.** Treating a drug effect with a new drug is a prescribing cascade."
+          "body": ". Add memantine for cognition.** Memantine would treat a drug effect with another drug, which is a prescribing cascade and leaves the cause in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduce donepezil to 5 mg.** Donepezil was not the recent change, so reducing it misses the cause."
+          "body": ". Reduce donepezil to 5 mg.** Her donepezil dose has not changed for 2 years and her pulse is 78, so it does not explain confusion that began 2 weeks ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop the new sleep aid.** Stopping diphenhydramine removes the likely cause of her new confusion."
+          "body": ". Stop her bedtime antihistamine.** Her confusion began about a week after diphenhydramine was added, and no other cause has been found. The drug also works against her donepezil."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**First-generation antihistamines are strongly anticholinergic and avoided, and anticholinergics are avoided in dementia, so confusion after the new drug points to it.**\n"
+        "text": "**First-generation antihistamines are strongly anticholinergic and can cause confusion, a particular danger in dementia. New confusion soon after one is started points to the drug, so it is stopped first.**\n"
       },
       {
         "options": [
@@ -127364,7 +127364,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reducing donepezil is tempting as a dementia-drug change, but the confusion followed diphenhydramine.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
+        "text": "\nTrap: Reducing donepezil is tempting because it acts on the brain, but its dose has been steady for 2 years and the confusion followed diphenhydramine.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 22, pp. 304–306."
       }
     ],
     "content_changed": true
@@ -127465,20 +127465,20 @@
     "id": "mcq-2deb2b89be8bf4225f4a13d5",
     "sourceIndex": 1527,
     "kind": "practice",
-    "q": "An 83-year-old man takes gabapentin 300 mg three times daily for neuropathy and has daytime sleepiness. His creatinine clearance is 24 mL/min. What applies to the gabapentin?",
+    "q": "An 83-year-old man takes gabapentin 300 mg three times daily for neuropathy and has daytime sleepiness. His creatinine clearance is 24 mL/min. What should be done with the gabapentin?",
     "o": [
       "Stop it, since clearance is below 30",
-      "Switch to pregabalin, which skips the kidney",
+      "Switch to pregabalin at its usual dose",
       "Lower the dose for its sedating effects",
-      "Change it if an opioid is added"
+      "Keep it until the sleepiness has worn off"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Gabapentin needs a dose reduction below a creatinine clearance of 60 mL/min because of central nervous system effects, with no avoidance threshold set for it.**\n\n**A. Stop it, since clearance is below 30.** Avoidance below 30 applies to drugs such as anti-inflammatory drugs, rather than gabapentin.\n**B. Switch to pregabalin, which skips the kidney.** Pregabalin has the same reduction rule below 60, so it is cleared by the kidney too.\n**C. Lower the dose for its sedating effects.** At 24 mL/min with sleepiness the dose is cut, because gabapentin accumulates.\n**D. Change it if an opioid is added.** The opioid pairing is a separate interaction criterion, rather than the kidney rule.\n\nTrap: Stopping below 30 is tempting from other drug rules, but gabapentin has only a reduction rule.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 5 and 6.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 5 and 6",
+    "explanation": "**Gabapentin is cleared by the kidney, so below a creatinine clearance of 60 mL/min the usual dose accumulates and causes sleepiness. The dose is lowered, and the drug can continue.**\n\n**A. Stop it, since clearance is below 30.** Gabapentin can still be used at a clearance of 24 if the dose is lowered, so he need not lose his neuropathy treatment.\n**B. Switch to pregabalin at its usual dose.** Pregabalin is also sedating and cleared by the kidney, so its usual dose would accumulate in the same way.\n**C. Lower the dose for its sedating effects.** At 24 mL/min gabapentin accumulates and makes him sleepy, so a smaller dose treats the cause and keeps the treatment.\n**D. Keep it until the sleepiness has worn off.** At a clearance of 24 the drug accumulates, so his sleepiness reflects too high a dose rather than an effect that will settle.\n\nTrap: Stopping it because clearance is below 30 is tempting, as that is right for anti-inflammatory drugs, but gabapentin only needs a lower dose.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 8,
     "law": false,
@@ -127489,43 +127489,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 5 and 6",
+      "locator": "Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop it, since clearance is below 30.** Avoidance below 30 applies to drugs such as anti-inflammatory drugs, rather than gabapentin."
+          "body": ". Stop it, since clearance is below 30.** Gabapentin can still be used at a clearance of 24 if the dose is lowered, so he need not lose his neuropathy treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to pregabalin, which skips the kidney.** Pregabalin has the same reduction rule below 60, so it is cleared by the kidney too."
+          "body": ". Switch to pregabalin at its usual dose.** Pregabalin is also sedating and cleared by the kidney, so its usual dose would accumulate in the same way."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower the dose for its sedating effects.** At 24 mL/min with sleepiness the dose is cut, because gabapentin accumulates."
+          "body": ". Lower the dose for its sedating effects.** At 24 mL/min gabapentin accumulates and makes him sleepy, so a smaller dose treats the cause and keeps the treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Change it if an opioid is added.** The opioid pairing is a separate interaction criterion, rather than the kidney rule."
+          "body": ". Keep it until the sleepiness has worn off.** At a clearance of 24 the drug accumulates, so his sleepiness reflects too high a dose rather than an effect that will settle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Gabapentin needs a dose reduction below a creatinine clearance of 60 mL/min because of central nervous system effects, with no avoidance threshold set for it.**\n"
+        "text": "**Gabapentin is cleared by the kidney, so below a creatinine clearance of 60 mL/min the usual dose accumulates and causes sleepiness. The dose is lowered, and the drug can continue.**\n"
       },
       {
         "options": [
@@ -127548,7 +127548,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping below 30 is tempting from other drug rules, but gabapentin has only a reduction rule.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 5 and 6."
+        "text": "\nTrap: Stopping it because clearance is below 30 is tempting, as that is right for anti-inflammatory drugs, but gabapentin only needs a lower dose.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6."
       }
     ],
     "content_changed": true
@@ -129223,20 +129223,20 @@
     "id": "mcq-4ea3356ba358de869a4a9a3c",
     "sourceIndex": 1546,
     "kind": "practice",
-    "q": "A 68-year-old woman started diphenhydramine 25 mg at night for sleep 10 days ago and is now confused, with a dry mouth. Which statement applies?",
+    "q": "A 68-year-old woman has been confused for 2 days. She started diphenhydramine 25 mg at night for sleep 10 days ago. She has a dry mouth and constipation but no fever, dysuria or urgency, and her neurological examination is normal. Urinalysis shows white cells and bacteria. What is the best plan for the diphenhydramine and her confusion?",
     "o": [
-      "Its anticholinergic risk is mainly for the very old",
-      "Its anticholinergic effects explain her symptoms",
-      "It is safe if her other drugs lack such effects",
-      "Sleep is an accepted reason to use it"
+      "Keep it and treat a urinary infection",
+      "Stop it and hold off on antibiotics",
+      "Halve it and arrange a brain scan",
+      "Stop it and start oral nitrofurantoin"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**First-generation antihistamines are highly anticholinergic and avoided, and the criteria advise caution in young-old as well as old-old adults, with acute severe allergic reactions the exception.**\n\n**A. Its anticholinergic risk is mainly for the very old.** Caution applies in young-old as well as old-old adults, so her age of 68 does not protect her.\n**B. Its anticholinergic effects explain her symptoms.** Its strong anticholinergic action explains her confusion and dry mouth after starting it.\n**C. It is safe if her other drugs lack such effects.** Diphenhydramine is itself highly anticholinergic, whatever her other drugs, so it is not safe alone.\n**D. Sleep is an accepted reason to use it.** The exception concerns acute severe allergic reactions, rather than sleep.\n\nTrap: Risk mainly in the very old is tempting at 68, but caution applies in young-old adults too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2",
+    "explanation": "**Diphenhydramine is strongly anticholinergic, so new confusion with a dry mouth and constipation points to the drug, even at 68. Bacteria in the urine without fever or urinary symptoms are not treated.**\n\n**A. Keep it and treat a urinary infection.** Keeping diphenhydramine leaves the likely cause in place, because its anticholinergic effects can cause confusion at 68 as well as in the very old.\n**B. Stop it and hold off on antibiotics.** Her symptoms fit the drug and nothing points to a urinary infection, so she stops it and is watched for recovery.\n**C. Halve it and arrange a brain scan.** Half the dose is still strongly anticholinergic, and a normal neurological examination with a clear drug cause makes a brain scan less urgent than stopping it.\n**D. Stop it and start oral nitrofurantoin.** White cells and bacteria without fever or urinary symptoms do not show an infection, so nitrofurantoin would add risk without benefit.\n\nTrap: Starting nitrofurantoin is tempting because confusion is often blamed on the urine, but she has no fever or urinary symptoms and the drug explains the picture.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 106, pp. 1699, 1703–1704.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 106, pp. 1699, 1703–1704",
     "images": [],
     "topic": 8,
     "law": false,
@@ -129246,44 +129246,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 2",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
+      "locator": "Table 2; Hazzard ch. 106, pp. 1699, 1703-1704",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Its anticholinergic risk is mainly for the very old.** Caution applies in young-old as well as old-old adults, so her age of 68 does not protect her."
+          "body": ". Keep it and treat a urinary infection.** Keeping diphenhydramine leaves the likely cause in place, because its anticholinergic effects can cause confusion at 68 as well as in the very old."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Its anticholinergic effects explain her symptoms.** Its strong anticholinergic action explains her confusion and dry mouth after starting it."
+          "body": ". Stop it and hold off on antibiotics.** Her symptoms fit the drug and nothing points to a urinary infection, so she stops it and is watched for recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It is safe if her other drugs lack such effects.** Diphenhydramine is itself highly anticholinergic, whatever her other drugs, so it is not safe alone."
+          "body": ". Halve it and arrange a brain scan.** Half the dose is still strongly anticholinergic, and a normal neurological examination with a clear drug cause makes a brain scan less urgent than stopping it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sleep is an accepted reason to use it.** The exception concerns acute severe allergic reactions, rather than sleep."
+          "body": ". Stop it and start oral nitrofurantoin.** White cells and bacteria without fever or urinary symptoms do not show an infection, so nitrofurantoin would add risk without benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**First-generation antihistamines are highly anticholinergic and avoided, and the criteria advise caution in young-old as well as old-old adults, with acute severe allergic reactions the exception.**\n"
+        "text": "**Diphenhydramine is strongly anticholinergic, so new confusion with a dry mouth and constipation points to the drug, even at 68. Bacteria in the urine without fever or urinary symptoms are not treated.**\n"
       },
       {
         "options": [
@@ -129306,7 +129306,7 @@
         ]
       },
       {
-        "text": "\nTrap: Risk mainly in the very old is tempting at 68, but caution applies in young-old adults too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
+        "text": "\nTrap: Starting nitrofurantoin is tempting because confusion is often blamed on the urine, but she has no fever or urinary symptoms and the drug explains the picture.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Hazzard 8e, ch. 106, pp. 1699, 1703–1704."
       }
     ],
     "content_changed": true
@@ -130888,20 +130888,20 @@
     "id": "mcq-b8bd57d8cb139c01fe578d58",
     "sourceIndex": 1564,
     "kind": "practice",
-    "q": "An 84-year-old woman with cognitive decline and a recent fall has taken tolterodine 2 mg twice daily for a year. Her family asks whether it carries the same cognitive risk as oxybutynin. Which answer fits?",
+    "q": "An 84-year-old woman with cognitive decline and a recent fall has taken tolterodine 2 mg twice daily for urgency for a year. Her family has read that oxybutynin harms memory and asks whether tolterodine is different. Which answer fits?",
     "o": [
-      "Caution covers every bladder antimuscarinic",
-      "Cognitive risk is confined to oxybutynin",
-      "Extended-release tolterodine is exempt from it",
-      "Switching to solifenacin removes the risk"
+      "It can harm memory too, so plan to stop it",
+      "It is gentler on memory, so she can stay on it",
+      "Its extended-release form is safer, so use that",
+      "Solifenacin is safer for memory, so use that"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Data on whether some bladder antimuscarinics have greater cognitive effects lack consistent quality, and oxybutynin has the best evidence for harm, so caution is warranted for all of them.**\n\n**A. Caution covers every bladder antimuscarinic.** Oxybutynin has the best evidence, but comparisons are inconsistent, so caution applies to tolterodine too.\n**B. Cognitive risk is confined to oxybutynin.** Comparative data lack consistent quality, so they do not show tolterodine is safe.\n**C. Extended-release tolterodine is exempt from it.** Tolterodine is listed without a formulation exemption, so extended release keeps the caution.\n**D. Switching to solifenacin removes the risk.** Solifenacin is on the same strongly anticholinergic list, so the risk remains.\n\nTrap: Risk confined to oxybutynin is tempting, but no bladder antimuscarinic has been shown safe.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7",
+    "explanation": "**Every bladder antimuscarinic blocks acetylcholine and can impair thinking. Harm is clearest for oxybutynin, but no other drug in the class is proven safer, so tolterodine is a poor choice after cognitive decline and a fall.**\n\n**A. It can harm memory too, so plan to stop it.** Tolterodine is strongly anticholinergic, so it can add to her cognitive decline and to her risk of another fall.\n**B. It is gentler on memory, so she can stay on it.** Harm is clearest for oxybutynin, but that does not show tolterodine is gentler, and she already has cognitive decline and a fall.\n**C. Its extended-release form is safer, so use that.** Extended release causes less dry mouth, but it delivers the same anticholinergic drug, so the risk to her memory remains.\n**D. Solifenacin is safer for memory, so use that.** Solifenacin is also strongly anticholinergic, and comparisons between these drugs are too inconsistent to show that it spares memory.\n\nTrap: Calling tolterodine gentler on memory is tempting because harm is clearest for oxybutynin, but weaker evidence of harm is not evidence of safety.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 47, pp. 712–713.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 47, pp. 712–713",
     "images": [],
     "topic": 8,
     "law": false,
@@ -130911,44 +130911,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 7",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 47",
+      "locator": "Tables 3 and 7; Hazzard ch. 47, pp. 712-713",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Caution covers every bladder antimuscarinic.** Oxybutynin has the best evidence, but comparisons are inconsistent, so caution applies to tolterodine too."
+          "body": ". It can harm memory too, so plan to stop it.** Tolterodine is strongly anticholinergic, so it can add to her cognitive decline and to her risk of another fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cognitive risk is confined to oxybutynin.** Comparative data lack consistent quality, so they do not show tolterodine is safe."
+          "body": ". It is gentler on memory, so she can stay on it.** Harm is clearest for oxybutynin, but that does not show tolterodine is gentler, and she already has cognitive decline and a fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Extended-release tolterodine is exempt from it.** Tolterodine is listed without a formulation exemption, so extended release keeps the caution."
+          "body": ". Its extended-release form is safer, so use that.** Extended release causes less dry mouth, but it delivers the same anticholinergic drug, so the risk to her memory remains."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switching to solifenacin removes the risk.** Solifenacin is on the same strongly anticholinergic list, so the risk remains."
+          "body": ". Solifenacin is safer for memory, so use that.** Solifenacin is also strongly anticholinergic, and comparisons between these drugs are too inconsistent to show that it spares memory."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Data on whether some bladder antimuscarinics have greater cognitive effects lack consistent quality, and oxybutynin has the best evidence for harm, so caution is warranted for all of them.**\n"
+        "text": "**Every bladder antimuscarinic blocks acetylcholine and can impair thinking. Harm is clearest for oxybutynin, but no other drug in the class is proven safer, so tolterodine is a poor choice after cognitive decline and a fall.**\n"
       },
       {
         "options": [
@@ -130971,7 +130971,7 @@
         ]
       },
       {
-        "text": "\nTrap: Risk confined to oxybutynin is tempting, but no bladder antimuscarinic has been shown safe.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7."
+        "text": "\nTrap: Calling tolterodine gentler on memory is tempting because harm is clearest for oxybutynin, but weaker evidence of harm is not evidence of safety.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 47, pp. 712–713."
       }
     ],
     "content_changed": true
@@ -131623,20 +131623,20 @@
     "id": "mcq-3f2f86686c8f635a29558150",
     "sourceIndex": 1572,
     "kind": "practice",
-    "q": "An 80-year-old woman is prescribed tramadol 50 mg twice daily for vertebral fracture pain after a fall 2 weeks ago. Which monitoring applies?",
+    "q": "An 80-year-old woman takes hydrochlorothiazide for hypertension. Six days ago she started tramadol 50 mg twice daily for a painful vertebral fracture. Her pain is better, but for two days she has been nauseated, weak and slow to answer. Her temperature is 36.7 °C, her breathing rate is 16, and she passes urine comfortably. What should be done first?",
     "o": [
-      "Potassium checks in the first week",
-      "Genital infection checks in the first month",
-      "Magnesium and heart tracing before each increase",
-      "Sodium when starting or changing the dose"
+      "Add metoclopramide and continue tramadol",
+      "Halve the tramadol and review in a week",
+      "Culture her urine and start an antibiotic",
+      "Check her sodium before giving more doses"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Tramadol may exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia, so sodium is monitored closely when it is started or the dose is changed.**\n\n**A. Potassium checks in the first week.** Potassium checks fit trimethoprim with renin-angiotensin blockers, rather than tramadol.\n**B. Genital infection checks in the first month.** Genital infection checks belong to other drugs, rather than tramadol's listed caution.\n**C. Magnesium and heart tracing before each increase.** Heart tracing checks are not tramadol's listed caution, whereas sodium monitoring is.\n**D. Sodium when starting or changing the dose.** Sodium is checked when tramadol is started or changed, because it can cause hyponatremia.\n\nTrap: Magnesium and heart tracing are tempting as routine checks, but tramadol's listed monitoring is sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4",
+    "explanation": "**Tramadol and thiazide diuretics can each lower sodium, so it is watched closely when tramadol is started. Nausea, weakness and slowed thinking in the first days call for a sodium level.**\n\n**A. Add metoclopramide and continue tramadol.** Metoclopramide would treat the nausea as a simple opioid effect and leave a low sodium unnoticed, and it can also cause slowness and stiffness.\n**B. Halve the tramadol and review in a week.** A lower dose may ease opioid side effects, but a week without a blood test is unsafe if her sodium is already falling.\n**C. Culture her urine and start an antibiotic.** She has no fever or urinary symptoms, so bacteria in her urine would not explain the change and an antibiotic would delay the diagnosis.\n**D. Check her sodium before giving more doses.** Her symptoms began within days of adding tramadol to a thiazide, and a sodium level shows whether hyponatremia explains them.\n\nTrap: Halving the tramadol is tempting because nausea and drowsiness are common opioid effects, but a low sodium feels the same and needs a blood test.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 39, pp. 586–587.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 39, pp. 586–587",
     "images": [],
     "topic": 8,
     "law": false,
@@ -131647,43 +131647,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 4",
+      "locator": "Tables 2 and 4; Hazzard ch. 39, pp. 586-587",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Potassium checks in the first week.** Potassium checks fit trimethoprim with renin-angiotensin blockers, rather than tramadol."
+          "body": ". Add metoclopramide and continue tramadol.** Metoclopramide would treat the nausea as a simple opioid effect and leave a low sodium unnoticed, and it can also cause slowness and stiffness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Genital infection checks in the first month.** Genital infection checks belong to other drugs, rather than tramadol's listed caution."
+          "body": ". Halve the tramadol and review in a week.** A lower dose may ease opioid side effects, but a week without a blood test is unsafe if her sodium is already falling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Magnesium and heart tracing before each increase.** Heart tracing checks are not tramadol's listed caution, whereas sodium monitoring is."
+          "body": ". Culture her urine and start an antibiotic.** She has no fever or urinary symptoms, so bacteria in her urine would not explain the change and an antibiotic would delay the diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sodium when starting or changing the dose.** Sodium is checked when tramadol is started or changed, because it can cause hyponatremia."
+          "body": ". Check her sodium before giving more doses.** Her symptoms began within days of adding tramadol to a thiazide, and a sodium level shows whether hyponatremia explains them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tramadol may exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia, so sodium is monitored closely when it is started or the dose is changed.**\n"
+        "text": "**Tramadol and thiazide diuretics can each lower sodium, so it is watched closely when tramadol is started. Nausea, weakness and slowed thinking in the first days call for a sodium level.**\n"
       },
       {
         "options": [
@@ -131706,7 +131706,7 @@
         ]
       },
       {
-        "text": "\nTrap: Magnesium and heart tracing are tempting as routine checks, but tramadol's listed monitoring is sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4."
+        "text": "\nTrap: Halving the tramadol is tempting because nausea and drowsiness are common opioid effects, but a low sodium feels the same and needs a blood test.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 39, pp. 586–587."
       }
     ],
     "content_changed": true
@@ -132083,20 +132083,20 @@
     "id": "mcq-62e034fe2973e3026646f2e3",
     "sourceIndex": 1577,
     "kind": "practice",
-    "q": "An 84-year-old woman with vascular dementia becomes more confused and falls a week after starting mirtazapine 15 mg nightly. Her sodium is 128 mEq/L. Which interpretation fits?",
+    "q": "An 84-year-old woman with vascular dementia and depression started mirtazapine 15 mg nightly a week ago. Since then she has become more confused and has fallen twice. Her sodium was 138 mmol/L before treatment and is now 128 mmol/L, and her fluid state is normal on examination. What should be done with the mirtazapine?",
     "o": [
-      "Mirtazapine can cause hyponatremia; check sodium",
-      "The hyponatremia warning covers SSRIs alone",
-      "The low sodium may be unrelated to her new drug",
-      "A higher mirtazapine dose will correct the sodium"
+      "Swap it for low-dose sertraline",
+      "Stop it and recheck her sodium",
+      "Keep it and restrict her fluids",
+      "Halve it and add sodium tablets"
     ],
-    "c": 0,
+    "c": 1,
     "accepted": [
-      0
+      1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Mirtazapine, like serotonin reuptake inhibitors and tricyclics, may cause or worsen hyponatremia, so sodium is monitored closely when it is started, and the timing fits.**\n\n**A. Mirtazapine can cause hyponatremia; check sodium.** Mirtazapine is listed among drugs that cause hyponatremia, so her sodium of 128 points to it.\n**B. The hyponatremia warning covers SSRIs alone.** Mirtazapine is named in the same caution, rather than the warning being limited to one class.\n**C. The low sodium may be unrelated to her new drug.** Low sodium a week after starting a listed drug points to it, rather than to chance.\n**D. A higher mirtazapine dose will correct the sodium.** Raising the dose of a likely cause worsens hyponatremia rather than correcting it.\n\nTrap: A warning limited to serotonin reuptake inhibitors is tempting, but mirtazapine is named too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4",
+    "explanation": "**Mirtazapine, like serotonin reuptake inhibitors and tricyclics, can cause hyponatremia soon after it is started. When sodium falls with new confusion and falls, the likely cause is removed and sodium is followed.**\n\n**A. Swap it for low-dose sertraline.** Sertraline also lowers sodium, so the swap would keep her at risk while she is already confused and falling.\n**B. Stop it and recheck her sodium.** Her sodium fell by 10 within a week of the new drug, so stopping it removes the likely cause, and the repeat test shows whether more treatment is needed.\n**C. Keep it and restrict her fluids.** Restricting fluids may raise sodium a little, but the drug that lowered it would still be acting.\n**D. Halve it and add sodium tablets.** A smaller dose can still lower sodium, and tablets do not remove the cause.\n\nTrap: Low-dose sertraline is tempting as a safer antidepressant, but it lowers sodium in the same way.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, pp. 586–587, and ch. 97, p. 1530.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, pp. 586–587, and ch. 97, p. 1530",
     "images": [],
     "topic": 8,
     "law": false,
@@ -132104,46 +132104,46 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70a-book-check",
+      "release": "v739",
+      "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria, J Am Geriatr Soc 2023;71(7):2052-2081",
-      "locator": "Beers 2023 Table 4",
+      "locator": "Table 4; Hazzard ch. 39, pp. 586-587; ch. 97, p. 1530",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-14T00:32:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mirtazapine can cause hyponatremia; check sodium.** Mirtazapine is listed among drugs that cause hyponatremia, so her sodium of 128 points to it."
+          "body": ". Swap it for low-dose sertraline.** Sertraline also lowers sodium, so the swap would keep her at risk while she is already confused and falling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The hyponatremia warning covers SSRIs alone.** Mirtazapine is named in the same caution, rather than the warning being limited to one class."
+          "body": ". Stop it and recheck her sodium.** Her sodium fell by 10 within a week of the new drug, so stopping it removes the likely cause, and the repeat test shows whether more treatment is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The low sodium may be unrelated to her new drug.** Low sodium a week after starting a listed drug points to it, rather than to chance."
+          "body": ". Keep it and restrict her fluids.** Restricting fluids may raise sodium a little, but the drug that lowered it would still be acting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A higher mirtazapine dose will correct the sodium.** Raising the dose of a likely cause worsens hyponatremia rather than correcting it."
+          "body": ". Halve it and add sodium tablets.** A smaller dose can still lower sodium, and tablets do not remove the cause."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Mirtazapine, like serotonin reuptake inhibitors and tricyclics, may cause or worsen hyponatremia, so sodium is monitored closely when it is started, and the timing fits.**\n"
+        "text": "**Mirtazapine, like serotonin reuptake inhibitors and tricyclics, can cause hyponatremia soon after it is started. When sodium falls with new confusion and falls, the likely cause is removed and sodium is followed.**\n"
       },
       {
         "options": [
@@ -132166,7 +132166,7 @@
         ]
       },
       {
-        "text": "\nTrap: A warning limited to serotonin reuptake inhibitors is tempting, but mirtazapine is named too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4."
+        "text": "\nTrap: Low-dose sertraline is tempting as a safer antidepressant, but it lowers sodium in the same way.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, pp. 586–587, and ch. 97, p. 1530."
       }
     ],
     "content_changed": true
@@ -133480,20 +133480,20 @@
     "id": "mcq-f55fcdf16887e85895bc2e10",
     "sourceIndex": 1592,
     "kind": "practice",
-    "q": "A 79-year-old woman with hypertension and mild dementia takes hydrochlorothiazide, lisinopril and naproxen 500 mg twice daily; her estimated filtration rate is 52 mL/min. Which reason supports reconsidering the naproxen?",
+    "q": "A 79-year-old woman with mild dementia takes hydrochlorothiazide and lisinopril for hypertension. In May her pressure was 132/76 and her estimated filtration rate 64 mL/min. In June she started naproxen 500 mg twice daily for knee pain. In September her pressure is 158/84 and her filtration rate 52 mL/min. What is the best next step?",
     "o": [
-      "They raise bleeding, pressure and kidney risk",
-      "Acid suppression prevents each of these three harms",
-      "Their risks level off after the first 3 months",
-      "Nonselective agents are safer than selective ones"
+      "Stop naproxen and recheck her pressure",
+      "Add amlodipine to her current drugs",
+      "Raise the lisinopril to its highest dose",
+      "Change naproxen to daily celecoxib"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Chronic use of nonselective anti-inflammatory drugs is avoided because they raise gastrointestinal bleeding and ulcer risk, can increase blood pressure and can induce kidney injury, with ulcers or bleeding in about 1% treated for 3 to 6 months.**\n\n**A. They raise bleeding, pressure and kidney risk.** Chronic naproxen raises bleeding, can raise blood pressure and can injure the kidney, worse with her diuretic and filtration of 52.\n**B. Acid suppression prevents each of these three harms.** Acid suppression reduces but does not remove the bleeding risk, and does nothing for pressure or kidneys.\n**C. Their risks level off after the first 3 months.** Ulcer and bleeding rates keep rising with longer use, rather than levelling off.\n**D. Nonselective agents are safer than selective ones.** No such advantage is stated, and selective agents also fall under kidney and heart failure criteria.\n\nTrap: Acid suppression is tempting as protection, but it only reduces gastrointestinal risk.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2",
+    "explanation": "**Nonsteroidal anti-inflammatory drugs can raise blood pressure and injure the kidney, as well as cause ulcers and bleeding. When pressure rises after one is started, it is stopped before blood pressure treatment is increased.**\n\n**A. Stop naproxen and recheck her pressure.** Her pressure rose and her filtration fell only after naproxen was started, so stopping it treats both and also lowers her bleeding risk.\n**B. Add amlodipine to her current drugs.** Amlodipine may lower the reading, but it treats a drug side effect with another drug and leaves the kidney and stomach exposed to naproxen.\n**C. Raise the lisinopril to its highest dose.** A higher lisinopril dose leaves naproxen raising her pressure and harming a kidney whose filtration has already fallen.\n**D. Change naproxen to daily celecoxib.** Celecoxib is gentler on the stomach, but it can also raise blood pressure and injure the kidney.\n\nTrap: Daily celecoxib is tempting as a safer anti-inflammatory, but its advantage is for the stomach rather than for blood pressure or the kidney.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6; Hazzard 8e, ch. 22, pp. 304, 306, and ch. 79, p. 1222.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6; Hazzard 8e, ch. 22, pp. 304, 306, and ch. 79, p. 1222",
     "images": [],
     "topic": 8,
     "law": false,
@@ -133504,43 +133504,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 2",
+      "locator": "Tables 2 and 6; Hazzard ch. 22, pp. 304, 306; ch. 79, p. 1222",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". They raise bleeding, pressure and kidney risk.** Chronic naproxen raises bleeding, can raise blood pressure and can injure the kidney, worse with her diuretic and filtration of 52."
+          "body": ". Stop naproxen and recheck her pressure.** Her pressure rose and her filtration fell only after naproxen was started, so stopping it treats both and also lowers her bleeding risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acid suppression prevents each of these three harms.** Acid suppression reduces but does not remove the bleeding risk, and does nothing for pressure or kidneys."
+          "body": ". Add amlodipine to her current drugs.** Amlodipine may lower the reading, but it treats a drug side effect with another drug and leaves the kidney and stomach exposed to naproxen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Their risks level off after the first 3 months.** Ulcer and bleeding rates keep rising with longer use, rather than levelling off."
+          "body": ". Raise the lisinopril to its highest dose.** A higher lisinopril dose leaves naproxen raising her pressure and harming a kidney whose filtration has already fallen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Nonselective agents are safer than selective ones.** No such advantage is stated, and selective agents also fall under kidney and heart failure criteria."
+          "body": ". Change naproxen to daily celecoxib.** Celecoxib is gentler on the stomach, but it can also raise blood pressure and injure the kidney."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chronic use of nonselective anti-inflammatory drugs is avoided because they raise gastrointestinal bleeding and ulcer risk, can increase blood pressure and can induce kidney injury, with ulcers or bleeding in about 1% treated for 3 to 6 months.**\n"
+        "text": "**Nonsteroidal anti-inflammatory drugs can raise blood pressure and injure the kidney, as well as cause ulcers and bleeding. When pressure rises after one is started, it is stopped before blood pressure treatment is increased.**\n"
       },
       {
         "options": [
@@ -133563,7 +133563,7 @@
         ]
       },
       {
-        "text": "\nTrap: Acid suppression is tempting as protection, but it only reduces gastrointestinal risk.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2."
+        "text": "\nTrap: Daily celecoxib is tempting as a safer anti-inflammatory, but its advantage is for the stomach rather than for blood pressure or the kidney.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 6; Hazzard 8e, ch. 22, pp. 304, 306, and ch. 79, p. 1222."
       }
     ],
     "content_changed": true
@@ -134506,7 +134506,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Levetiracetam needs a dose reduction when creatinine clearance is 80 mL/min or less because of central nervous system adverse effects.**\n\n**A. Use the usual dose until clearance is below 30.** The levetiracetam threshold is 80, rather than 30, so his 42 already needs a lower dose.\n**B. Use the usual dose, as it is not renally cleared.** Levetiracetam is listed among drugs needing renal dose reduction, so it is renally cleared.\n**C. Avoid it whenever clearance is below 60.** The recommendation is a dose reduction, rather than avoidance below 60.\n**D. Reduce the dose at clearance of 80 or less.** At 42 mL/min the dose is reduced, because accumulation causes nervous system effects.\n\nTrap: Waiting for a clearance of 30 is tempting as the usual cutoff, but levetiracetam is reduced at 80 or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "explanation": "**Levetiracetam needs a dose reduction when creatinine clearance is 80 mL/min or less because of central nervous system adverse effects.**\n\n**A. Use the usual dose until clearance is below 30.** The levetiracetam threshold is 80, rather than 30, so his 42 already needs a lower dose.\n**B. Use the usual dose, as it is not renally cleared.** Levetiracetam is cleared mainly by the kidney, so the usual dose would accumulate at his clearance of 42.\n**C. Avoid it whenever clearance is below 60.** Levetiracetam can be used at 42 mL/min in a smaller dose, so there is no reason to withhold it.\n**D. Reduce the dose at clearance of 80 or less.** At 42 mL/min the dose is reduced, because accumulation causes nervous system effects.\n\nTrap: Waiting for a clearance of 30 is tempting as the usual cutoff, but levetiracetam is reduced at 80 or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 8,
@@ -134520,7 +134520,7 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
@@ -134534,14 +134534,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Use the usual dose, as it is not renally cleared.** Levetiracetam is listed among drugs needing renal dose reduction, so it is renally cleared."
+          "body": ". Use the usual dose, as it is not renally cleared.** Levetiracetam is cleared mainly by the kidney, so the usual dose would accumulate at his clearance of 42."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Avoid it whenever clearance is below 60.** The recommendation is a dose reduction, rather than avoidance below 60."
+          "body": ". Avoid it whenever clearance is below 60.** Levetiracetam can be used at 42 mL/min in a smaller dose, so there is no reason to withhold it."
         }
       ],
       [
@@ -136705,18 +136705,18 @@
     "kind": "practice",
     "q": "A 77-year-old man with stage 4 chronic kidney disease and mild cognitive impairment has new fatigue and constipation after amitriptyline 25 mg at bedtime was added for insomnia. What should be done?",
     "o": [
-      "Plan to stop it as anticholinergic and sedating",
+      "Stop it and use behavioral sleep therapy",
       "Continue it, as low-dose tricyclics are placebo-like",
       "Halve it to 12.5 mg for his kidney function",
-      "Switch to clomipramine at bedtime instead"
+      "Switch it to hydroxyzine 25 mg at night"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and only doxepin at 6 mg a day or less has a placebo-like safety profile.**\n\n**A. Plan to stop it as anticholinergic and sedating.** Its anticholinergic and sedating effects explain his constipation and fatigue, so it is stopped.\n**B. Continue it, as low-dose tricyclics are placebo-like.** The placebo-like exception applies to doxepin at 6 mg a day or less, rather than amitriptyline.\n**C. Halve it to 12.5 mg for his kidney function.** Amitriptyline is not in the kidney-function table, and a lower dose keeps the anticholinergic effect.\n**D. Switch to clomipramine at bedtime instead.** Clomipramine is on the same strongly anticholinergic list, so it keeps the problem.\n\nTrap: Placebo-like low doses are tempting, but that exception is for doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
+    "explanation": "**Amitriptyline is strongly anticholinergic and sedating and lowers standing pressure. Among tricyclics, only doxepin at 6 mg a day or less has side effects close to those of placebo.**\n\n**A. Stop it and use behavioral sleep therapy.** His constipation and fatigue fit the drug's anticholinergic and sedating effects, and behavioral therapy is the first treatment for insomnia.\n**B. Continue it, as low-dose tricyclics are placebo-like.** The placebo-like safety belongs to doxepin at 6 mg a day or less, whereas amitriptyline 25 mg has already caused symptoms.\n**C. Halve it to 12.5 mg for his kidney function.** A smaller dose still sedates and blocks acetylcholine, and in mild cognitive impairment even that exposure is avoided, whatever his kidney function.\n**D. Switch it to hydroxyzine 25 mg at night.** Hydroxyzine is a first-generation antihistamine that is also strongly anticholinergic, so his constipation and the risk to his thinking would continue.\n\nTrap: Continuing a placebo-like low dose is tempting, but that safety belongs to doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7; Hazzard 8e, ch. 44, pp. 659, 661.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7; Hazzard 8e, ch. 44, pp. 659, 661",
     "images": [],
     "topic": 8,
     "law": false,
@@ -136726,44 +136726,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 7",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 44",
+      "locator": "Tables 2, 3 and 7; Hazzard ch. 44, pp. 659, 661",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Plan to stop it as anticholinergic and sedating.** Its anticholinergic and sedating effects explain his constipation and fatigue, so it is stopped."
+          "body": ". Stop it and use behavioral sleep therapy.** His constipation and fatigue fit the drug's anticholinergic and sedating effects, and behavioral therapy is the first treatment for insomnia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continue it, as low-dose tricyclics are placebo-like.** The placebo-like exception applies to doxepin at 6 mg a day or less, rather than amitriptyline."
+          "body": ". Continue it, as low-dose tricyclics are placebo-like.** The placebo-like safety belongs to doxepin at 6 mg a day or less, whereas amitriptyline 25 mg has already caused symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Halve it to 12.5 mg for his kidney function.** Amitriptyline is not in the kidney-function table, and a lower dose keeps the anticholinergic effect."
+          "body": ". Halve it to 12.5 mg for his kidney function.** A smaller dose still sedates and blocks acetylcholine, and in mild cognitive impairment even that exposure is avoided, whatever his kidney function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to clomipramine at bedtime instead.** Clomipramine is on the same strongly anticholinergic list, so it keeps the problem."
+          "body": ". Switch it to hydroxyzine 25 mg at night.** Hydroxyzine is a first-generation antihistamine that is also strongly anticholinergic, so his constipation and the risk to his thinking would continue."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and only doxepin at 6 mg a day or less has a placebo-like safety profile.**\n"
+        "text": "**Amitriptyline is strongly anticholinergic and sedating and lowers standing pressure. Among tricyclics, only doxepin at 6 mg a day or less has side effects close to those of placebo.**\n"
       },
       {
         "options": [
@@ -136786,7 +136786,7 @@
         ]
       },
       {
-        "text": "\nTrap: Placebo-like low doses are tempting, but that exception is for doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
+        "text": "\nTrap: Continuing a placebo-like low dose is tempting, but that safety belongs to doxepin at 6 mg or less.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7; Hazzard 8e, ch. 44, pp. 659, 661."
       }
     ],
     "content_changed": true
@@ -137163,20 +137163,20 @@
     "id": "mcq-a55f0eda8da762142a2f7708",
     "sourceIndex": 1632,
     "kind": "practice",
-    "q": "An 80-year-old woman takes lisinopril 10 mg daily for hypertension and has a creatinine clearance of 55 mL/min. Adding which drug creates a listed interaction to avoid?",
+    "q": "An 80-year-old woman with bipolar disorder has had two manic relapses this year on valproate. Her psychiatrist plans to restart lithium, which kept her well for years. She takes lisinopril 10 mg daily, only for hypertension, and her creatinine clearance is 55 mL/min. What is the best plan for the lisinopril before lithium is started?",
     "o": [
-      "Lithium for mood",
-      "Phenytoin for seizures",
-      "Theophylline for asthma",
-      "Warfarin for clots"
+      "Replace lisinopril with amlodipine",
+      "Replace lisinopril with valsartan",
+      "Replace lisinopril with hydrochlorothiazide",
+      "Keep lisinopril and halve the lithium dose"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Lithium with angiotensin-converting enzyme inhibitors increases the risk of lithium toxicity, so the pairing is avoided and lithium levels are monitored.**\n\n**A. Lithium for mood.** Lithium with her angiotensin-converting enzyme inhibitor raises lithium toward toxicity.\n**B. Phenytoin for seizures.** Phenytoin's listed interaction is with trimethoprim-sulfamethoxazole, rather than her blocker.\n**C. Theophylline for asthma.** Theophylline's listed interactions are with cimetidine and ciprofloxacin, rather than her blocker.\n**D. Warfarin for clots.** Warfarin's listed partners include amiodarone, ciprofloxacin and antidepressants, rather than her blocker.\n\nTrap: Warfarin is tempting as the classic interaction drug, but its listed partners differ.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5",
+    "explanation": "**Angiotensin-converting enzyme inhibitors, angiotensin receptor blockers and diuretics can all raise lithium toward toxic levels. When such a drug is used only for blood pressure, it is replaced before lithium starts.**\n\n**A. Replace lisinopril with amlodipine.** Amlodipine treats her hypertension without acting on the renin-angiotensin system, so it avoids the rise in lithium.\n**B. Replace lisinopril with valsartan.** Valsartan blocks the same hormone system as lisinopril, so it also raises the risk of lithium toxicity.\n**C. Replace lisinopril with hydrochlorothiazide.** Hydrochlorothiazide is a diuretic and can raise lithium levels, so it exchanges one risk for another.\n**D. Keep lisinopril and halve the lithium dose.** A smaller dose still leaves her lithium level open to the effect of lisinopril, and her hypertension can be treated another way.\n\nTrap: Valsartan is tempting because it replaces lisinopril in people with cough, but it raises lithium in the same way.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5; NICE guideline NG222, 2022, recommendation 1.4.28.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5; NICE guideline NG222, 2022, recommendation 1.4.28",
     "images": [],
     "topic": 8,
     "law": false,
@@ -137187,43 +137187,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 5",
+      "locator": "Table 5; NICE NG222 recommendation 1.4.28",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lithium for mood.** Lithium with her angiotensin-converting enzyme inhibitor raises lithium toward toxicity."
+          "body": ". Replace lisinopril with amlodipine.** Amlodipine treats her hypertension without acting on the renin-angiotensin system, so it avoids the rise in lithium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Phenytoin for seizures.** Phenytoin's listed interaction is with trimethoprim-sulfamethoxazole, rather than her blocker."
+          "body": ". Replace lisinopril with valsartan.** Valsartan blocks the same hormone system as lisinopril, so it also raises the risk of lithium toxicity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Theophylline for asthma.** Theophylline's listed interactions are with cimetidine and ciprofloxacin, rather than her blocker."
+          "body": ". Replace lisinopril with hydrochlorothiazide.** Hydrochlorothiazide is a diuretic and can raise lithium levels, so it exchanges one risk for another."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Warfarin for clots.** Warfarin's listed partners include amiodarone, ciprofloxacin and antidepressants, rather than her blocker."
+          "body": ". Keep lisinopril and halve the lithium dose.** A smaller dose still leaves her lithium level open to the effect of lisinopril, and her hypertension can be treated another way."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lithium with angiotensin-converting enzyme inhibitors increases the risk of lithium toxicity, so the pairing is avoided and lithium levels are monitored.**\n"
+        "text": "**Angiotensin-converting enzyme inhibitors, angiotensin receptor blockers and diuretics can all raise lithium toward toxic levels. When such a drug is used only for blood pressure, it is replaced before lithium starts.**\n"
       },
       {
         "options": [
@@ -137246,7 +137246,7 @@
         ]
       },
       {
-        "text": "\nTrap: Warfarin is tempting as the classic interaction drug, but its listed partners differ.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5."
+        "text": "\nTrap: Valsartan is tempting because it replaces lisinopril in people with cough, but it raises lithium in the same way.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 5; NICE guideline NG222, 2022, recommendation 1.4.28."
       }
     ],
     "content_changed": true
@@ -137349,18 +137349,18 @@
     "kind": "practice",
     "q": "A 75-year-old woman stable for years on escitalopram and buspirone develops dizziness, a fall, constipation, dry mouth and slowed thinking after nortriptyline was added. Her sodium is 128. Which plan fits?",
     "o": [
-      "Taper the new drug; recheck electrolytes",
-      "Stop escitalopram and keep the nortriptyline",
+      "Taper nortriptyline and recheck sodium",
+      "Taper escitalopram and recheck sodium",
       "Switch nortriptyline to amitriptyline",
-      "Add bethanechol and keep nortriptyline"
+      "Add a laxative and a saliva substitute"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Nortriptyline is strongly anticholinergic, sedating and causes orthostatic hypotension, and tricyclics and serotonin reuptake inhibitors may cause hyponatremia, so her sodium of 128 is rechecked as the new drug is tapered.**\n\n**A. Taper the new drug; recheck electrolytes.** Tapering the new tricyclic removes the culprit, and her sodium of 128 is rechecked.\n**B. Stop escitalopram and keep the nortriptyline.** Stopping escitalopram keeps the new anticholinergic drug behind her symptoms, rather than removing it.\n**C. Switch nortriptyline to amitriptyline.** Amitriptyline is on the same strongly anticholinergic list, so it keeps the problem.\n**D. Add bethanechol and keep nortriptyline.** Treating a drug effect with another drug is a prescribing cascade, rather than removing the cause.\n\nTrap: Stopping escitalopram is tempting because it lowers sodium, but the new symptoms followed nortriptyline.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4",
+    "explanation": "**Nortriptyline is strongly anticholinergic, sedating and causes orthostatic hypotension, and tricyclics and serotonin reuptake inhibitors may cause hyponatremia, so her sodium of 128 is rechecked as the new drug is tapered.**\n\n**A. Taper nortriptyline and recheck sodium.** Her symptoms began when nortriptyline was added, so tapering it removes the cause, and it may also have lowered her sodium.\n**B. Taper escitalopram and recheck sodium.** Escitalopram can lower sodium, but she was stable on it for years, and tapering it leaves the drug behind her dry mouth, constipation and slowed thinking.\n**C. Switch nortriptyline to amitriptyline.** Amitriptyline is even more strongly anticholinergic than nortriptyline, so her dry mouth, constipation and slowed thinking would worsen.\n**D. Add a laxative and a saliva substitute.** Treating drug effects with more drugs is a prescribing cascade, and it leaves the cause of her fall and slowed thinking in place.\n\nTrap: Tapering escitalopram is tempting because it can lower sodium, but the new symptoms followed nortriptyline.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 22, p. 304, and ch. 61, p. 947.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 22, p. 304, and ch. 61, p. 947",
     "images": [],
     "topic": 8,
     "law": false,
@@ -137370,38 +137370,38 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 4",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Chs. 22 and 61",
+      "locator": "Tables 2 and 4; Hazzard ch. 22, p. 304; ch. 61, p. 947",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Taper the new drug; recheck electrolytes.** Tapering the new tricyclic removes the culprit, and her sodium of 128 is rechecked."
+          "body": ". Taper nortriptyline and recheck sodium.** Her symptoms began when nortriptyline was added, so tapering it removes the cause, and it may also have lowered her sodium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop escitalopram and keep the nortriptyline.** Stopping escitalopram keeps the new anticholinergic drug behind her symptoms, rather than removing it."
+          "body": ". Taper escitalopram and recheck sodium.** Escitalopram can lower sodium, but she was stable on it for years, and tapering it leaves the drug behind her dry mouth, constipation and slowed thinking."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch nortriptyline to amitriptyline.** Amitriptyline is on the same strongly anticholinergic list, so it keeps the problem."
+          "body": ". Switch nortriptyline to amitriptyline.** Amitriptyline is even more strongly anticholinergic than nortriptyline, so her dry mouth, constipation and slowed thinking would worsen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Add bethanechol and keep nortriptyline.** Treating a drug effect with another drug is a prescribing cascade, rather than removing the cause."
+          "body": ". Add a laxative and a saliva substitute.** Treating drug effects with more drugs is a prescribing cascade, and it leaves the cause of her fall and slowed thinking in place."
         }
       ]
     ],
@@ -137430,7 +137430,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping escitalopram is tempting because it lowers sodium, but the new symptoms followed nortriptyline.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4."
+        "text": "\nTrap: Tapering escitalopram is tempting because it can lower sodium, but the new symptoms followed nortriptyline.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4; Hazzard 8e, ch. 22, p. 304, and ch. 61, p. 947."
       }
     ],
     "content_changed": true
@@ -140944,20 +140944,20 @@
     "id": "mcq-09aaade3391850ab9801e2ad",
     "sourceIndex": 1673,
     "kind": "practice",
-    "q": "A 77-year-old woman with 3 falls this year takes amitriptyline 50 mg nightly for neuropathic pain. Which profile explains the concern about it?",
+    "q": "A 77-year-old woman with three falls this year takes amitriptyline 50 mg nightly for burning pain that has stayed in one narrow band on her left chest since shingles last year. The skin there has healed. She is drowsy in the morning and dizzy on standing. What should be done with the amitriptyline?",
     "o": [
-      "Cholinergic stimulation, bradycardia and secretions",
-      "Anticholinergic effects, sedation and orthostasis",
-      "Dopamine blockade, rigidity and postural instability",
-      "Sympathetic stimulation, tremor and hypertension"
+      "Change it to duloxetine 30 mg daily",
+      "Taper it and use lidocaine patches",
+      "Halve it and add bedtime pregabalin",
+      "Taper it and start bedtime oxycodone"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, three separate routes to falls.**\n\n**A. Cholinergic stimulation, bradycardia and secretions.** Amitriptyline blocks, rather than stimulates, cholinergic receptors.\n**B. Anticholinergic effects, sedation and orthostasis.** Anticholinergic effects, sedation and orthostatic hypotension are three routes to her falls.\n**C. Dopamine blockade, rigidity and postural instability.** Dopamine blockade with rigidity belongs to antipsychotics and some antiemetics, rather than amitriptyline.\n**D. Sympathetic stimulation, tremor and hypertension.** Sympathetic stimulation is not amitriptyline's concern, whereas anticholinergic effects and sedation are.\n\nTrap: Dopamine blockade is tempting as a fall cause, but that profile belongs to antipsychotics.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
+    "explanation": "**Amitriptyline can cause falls by three routes: anticholinergic effects, sedation and a pressure fall on standing. Nerve pain confined to one area of healed skin can be treated locally instead.**\n\n**A. Change it to duloxetine 30 mg daily.** Duloxetine is less sedating than amitriptyline, but its class may also raise the risk of falls, and she has fallen three times.\n**B. Taper it and use lidocaine patches.** Her pain stays in one small area, so a patch can numb the nerves there while tapering removes the drug behind her drowsiness and dizziness.\n**C. Halve it and add bedtime pregabalin.** Half the dose keeps all three effects, and pregabalin adds dizziness and disorientation that can cause falls.\n**D. Taper it and start bedtime oxycodone.** Opioids also raise the risk of falls, so in someone who falls they are kept for severe acute pain rather than pain that has lasted a year.\n\nTrap: Duloxetine is tempting as a less sedating drug for nerve pain, but its class may also raise the risk of falls.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 68, pp. 1064–1065.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 68, pp. 1064–1065",
     "images": [],
     "topic": 8,
     "law": false,
@@ -140967,44 +140967,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 3",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 68",
+      "locator": "Tables 2 and 3; Hazzard ch. 68, pp. 1064-1065",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cholinergic stimulation, bradycardia and secretions.** Amitriptyline blocks, rather than stimulates, cholinergic receptors."
+          "body": ". Change it to duloxetine 30 mg daily.** Duloxetine is less sedating than amitriptyline, but its class may also raise the risk of falls, and she has fallen three times."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Anticholinergic effects, sedation and orthostasis.** Anticholinergic effects, sedation and orthostatic hypotension are three routes to her falls."
+          "body": ". Taper it and use lidocaine patches.** Her pain stays in one small area, so a patch can numb the nerves there while tapering removes the drug behind her drowsiness and dizziness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dopamine blockade, rigidity and postural instability.** Dopamine blockade with rigidity belongs to antipsychotics and some antiemetics, rather than amitriptyline."
+          "body": ". Halve it and add bedtime pregabalin.** Half the dose keeps all three effects, and pregabalin adds dizziness and disorientation that can cause falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sympathetic stimulation, tremor and hypertension.** Sympathetic stimulation is not amitriptyline's concern, whereas anticholinergic effects and sedation are."
+          "body": ". Taper it and start bedtime oxycodone.** Opioids also raise the risk of falls, so in someone who falls they are kept for severe acute pain rather than pain that has lasted a year."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, three separate routes to falls.**\n"
+        "text": "**Amitriptyline can cause falls by three routes: anticholinergic effects, sedation and a pressure fall on standing. Nerve pain confined to one area of healed skin can be treated locally instead.**\n"
       },
       {
         "options": [
@@ -141027,7 +141027,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dopamine blockade is tempting as a fall cause, but that profile belongs to antipsychotics.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
+        "text": "\nTrap: Duloxetine is tempting as a less sedating drug for nerve pain, but its class may also raise the risk of falls.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, ch. 68, pp. 1064–1065."
       }
     ],
     "content_changed": true
@@ -143987,20 +143987,20 @@
     "id": "mcq-b20c0d1afd5559f8f18fad34",
     "sourceIndex": 1706,
     "kind": "practice",
-    "q": "An 82-year-old man with 4 falls this year has taken lorazepam 1 mg every night for 2 years, since his wife died. Which statement applies?",
+    "q": "An 82-year-old man with four falls this year has taken lorazepam 1 mg every night for 2 years, since his wife died. It was stopped on admission after his latest fall. On day 3 he is sweating, tremulous, sleepless and newly confused. His urine, chest film and electrolytes are normal, and he does not drink alcohol. What should be done?",
     "o": [
-      "Its metabolism spares him the fall risk of long-acting agents",
-      "Continued use brings dependence, cognitive and fall risks",
-      "Two years of use has made him tolerant to unsteadiness",
-      "Switching to zolpidem removes the sedative fall risk"
+      "Keep lorazepam off and add haloperidol",
+      "Restart lorazepam and taper it slowly",
+      "Start sertraline for anxiety and grief",
+      "Offer fluids and repeat the tests daily"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Continued benzodiazepine use may lead to clinically significant physical dependence, and all benzodiazepines increase the risk of cognitive impairment, delirium, falls and fractures, shorter-acting ones included.**\n\n**A. Its metabolism spares him the fall risk of long-acting agents.** Shorter-acting agents are not safer for falls than long-acting ones, so its metabolism does not protect him.\n**B. Continued use brings dependence, cognitive and fall risks.** Two years of nightly use risks dependence, and every benzodiazepine raises cognitive and fall risks.\n**C. Two years of use has made him tolerant to unsteadiness.** The listed risks persist with continued use, rather than fading with tolerance.\n**D. Switching to zolpidem removes the sedative fall risk.** Z-drugs carry similar falls, fractures and delirium, so the switch does not remove the risk.\n\nTrap: Tolerance after 2 years is tempting as reassurance, but the risks persist.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3",
+    "explanation": "**Suddenly stopping a benzodiazepine after long nightly use can cause sweating, tremor, delirium and seizures. The drug is restarted to control withdrawal, then tapered gradually to remove its risk of falls.**\n\n**A. Keep lorazepam off and add haloperidol.** Haloperidol does not treat benzodiazepine withdrawal, and leaving lorazepam off keeps him at risk of seizures.\n**B. Restart lorazepam and taper it slowly.** Symptoms on day 3 after 2 years of nightly use point to withdrawal, so restarting treats them, and a gradual taper then removes the falls risk safely.\n**C. Start sertraline for anxiety and grief.** Sertraline may help long-term anxiety, but it does not treat acute withdrawal, which can progress to seizures.\n**D. Offer fluids and repeat the tests daily.** His tests are already normal and the timing explains his symptoms, so waiting on more tests leaves withdrawal untreated.\n\nTrap: Haloperidol is tempting for new confusion in hospital, but it leaves benzodiazepine withdrawal untreated.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065",
     "images": [],
     "topic": 8,
     "law": false,
@@ -144011,43 +144011,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Tables 2 and 3",
+      "locator": "Table 2; Hazzard ch. 58, p. 889; ch. 68, p. 1065",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Its metabolism spares him the fall risk of long-acting agents.** Shorter-acting agents are not safer for falls than long-acting ones, so its metabolism does not protect him."
+          "body": ". Keep lorazepam off and add haloperidol.** Haloperidol does not treat benzodiazepine withdrawal, and leaving lorazepam off keeps him at risk of seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Continued use brings dependence, cognitive and fall risks.** Two years of nightly use risks dependence, and every benzodiazepine raises cognitive and fall risks."
+          "body": ". Restart lorazepam and taper it slowly.** Symptoms on day 3 after 2 years of nightly use point to withdrawal, so restarting treats them, and a gradual taper then removes the falls risk safely."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Two years of use has made him tolerant to unsteadiness.** The listed risks persist with continued use, rather than fading with tolerance."
+          "body": ". Start sertraline for anxiety and grief.** Sertraline may help long-term anxiety, but it does not treat acute withdrawal, which can progress to seizures."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switching to zolpidem removes the sedative fall risk.** Z-drugs carry similar falls, fractures and delirium, so the switch does not remove the risk."
+          "body": ". Offer fluids and repeat the tests daily.** His tests are already normal and the timing explains his symptoms, so waiting on more tests leaves withdrawal untreated."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Continued benzodiazepine use may lead to clinically significant physical dependence, and all benzodiazepines increase the risk of cognitive impairment, delirium, falls and fractures, shorter-acting ones included.**\n"
+        "text": "**Suddenly stopping a benzodiazepine after long nightly use can cause sweating, tremor, delirium and seizures. The drug is restarted to control withdrawal, then tapered gradually to remove its risk of falls.**\n"
       },
       {
         "options": [
@@ -144070,7 +144070,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tolerance after 2 years is tempting as reassurance, but the risks persist.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3."
+        "text": "\nTrap: Haloperidol is tempting for new confusion in hospital, but it leaves benzodiazepine withdrawal untreated.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2; Joint Clinical Practice Guideline on Benzodiazepine Tapering, J Gen Intern Med 2025;40:2814–2859, Tables 3 and 4; Hazzard 8e, ch. 58, p. 889, and ch. 68, p. 1065."
       }
     ],
     "content_changed": true
@@ -144263,20 +144263,20 @@
     "id": "mcq-eb49755a326a415fcf02d861",
     "sourceIndex": 1709,
     "kind": "practice",
-    "q": "A 91-year-old man with Parkinson disease, falls and orthostatic hypotension takes amitriptyline 25 mg nightly for chronic back pain. Which change fits?",
+    "q": "A 91-year-old man with Parkinson disease, falls and orthostatic hypotension takes amitriptyline 25 mg nightly for chronic back pain. He also takes apixaban for atrial fibrillation. Which change fits?",
     "o": [
-      "Switch to nortriptyline at bedtime",
-      "Use scheduled acetaminophen instead",
-      "Switch to desipramine at night instead",
-      "Switch to paroxetine daily"
+      "Switch it to nortriptyline at bedtime",
+      "Replace it with regular acetaminophen",
+      "Keep it and add daily fludrocortisone",
+      "Replace it with daily oral meloxicam"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is strongly anticholinergic, sedating and causes orthostatic hypotension, and nortriptyline, desipramine and paroxetine are on the same list, whereas acetaminophen is tried first for pain.**\n\n**A. Switch to nortriptyline at bedtime.** Nortriptyline is on the same strongly anticholinergic list, so it keeps the problem.\n**B. Use scheduled acetaminophen instead.** Acetaminophen avoids anticholinergic, sedating and orthostatic effects that worsen his falls.\n**C. Switch to desipramine at night instead.** Desipramine is on the same strongly anticholinergic list as amitriptyline, so it keeps the fall risk.\n**D. Switch to paroxetine daily.** Paroxetine is also listed as strongly anticholinergic, so it keeps the burden.\n\nTrap: Desipramine is tempting as a less sedating tricyclic, but it is on the same list.\n\nReference · Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
-    "ref": "Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
+    "explanation": "**Amitriptyline is strongly anticholinergic and sedating and lowers standing pressure, all of which add to his falls. Acetaminophen is tried first for chronic pain because its harms are fewer.**\n\n**A. Switch it to nortriptyline at bedtime.** Nortriptyline has fewer anticholinergic effects than amitriptyline, but it is still strongly anticholinergic, sedating and able to lower his standing pressure.\n**B. Replace it with regular acetaminophen.** Acetaminophen can relieve mild to moderate pain without sedating him or lowering his standing pressure, and it is safer than an anti-inflammatory drug.\n**C. Keep it and add daily fludrocortisone.** Fludrocortisone would treat a drug effect with another drug, a prescribing cascade, and the sedating and anticholinergic effects would continue.\n**D. Replace it with daily oral meloxicam.** Meloxicam raises the risk of stomach bleeding, which is already high at 91 and higher still with apixaban.\n\nTrap: Nortriptyline is tempting as a milder tricyclic, but it still sedates and lowers standing pressure.\n\nReference · Hazzard 8e, ch. 22, pp. 304, 312; ch. 61, p. 947; and ch. 68, p. 1062; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7.",
+    "ref": "Hazzard 8e, ch. 22, pp. 304, 312; ch. 61, p. 947; and ch. 68, p. 1062; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7",
     "images": [],
     "topic": 8,
     "law": false,
@@ -144286,44 +144286,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "Tables 2 and 7; ch. 22",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Chs. 22, 61 and 68",
+      "locator": "Tables 2, 3 and 7; Hazzard ch. 22, pp. 304, 312; ch. 61, p. 947; ch. 68, p. 1062",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Switch to nortriptyline at bedtime.** Nortriptyline is on the same strongly anticholinergic list, so it keeps the problem."
+          "body": ". Switch it to nortriptyline at bedtime.** Nortriptyline has fewer anticholinergic effects than amitriptyline, but it is still strongly anticholinergic, sedating and able to lower his standing pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Use scheduled acetaminophen instead.** Acetaminophen avoids anticholinergic, sedating and orthostatic effects that worsen his falls."
+          "body": ". Replace it with regular acetaminophen.** Acetaminophen can relieve mild to moderate pain without sedating him or lowering his standing pressure, and it is safer than an anti-inflammatory drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch to desipramine at night instead.** Desipramine is on the same strongly anticholinergic list as amitriptyline, so it keeps the fall risk."
+          "body": ". Keep it and add daily fludrocortisone.** Fludrocortisone would treat a drug effect with another drug, a prescribing cascade, and the sedating and anticholinergic effects would continue."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Switch to paroxetine daily.** Paroxetine is also listed as strongly anticholinergic, so it keeps the burden."
+          "body": ". Replace it with daily oral meloxicam.** Meloxicam raises the risk of stomach bleeding, which is already high at 91 and higher still with apixaban."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Amitriptyline is strongly anticholinergic, sedating and causes orthostatic hypotension, and nortriptyline, desipramine and paroxetine are on the same list, whereas acetaminophen is tried first for pain.**\n"
+        "text": "**Amitriptyline is strongly anticholinergic and sedating and lowers standing pressure, all of which add to his falls. Acetaminophen is tried first for chronic pain because its harms are fewer.**\n"
       },
       {
         "options": [
@@ -144346,7 +144346,7 @@
         ]
       },
       {
-        "text": "\nTrap: Desipramine is tempting as a less sedating tricyclic, but it is on the same list.\n\nReference · Hazzard 8e, ch. 22, p. 312; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7."
+        "text": "\nTrap: Nortriptyline is tempting as a milder tricyclic, but it still sedates and lowers standing pressure.\n\nReference · Hazzard 8e, ch. 22, pp. 304, 312; ch. 61, p. 947; and ch. 68, p. 1062; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2, 3 and 7."
       }
     ],
     "content_changed": true
@@ -148143,20 +148143,20 @@
     "id": "mcq-9ec3e66246e3421d61f6cb2b",
     "sourceIndex": 1751,
     "kind": "practice",
-    "q": "An 80-year-old man with an old MI and stable angina walks 3 km daily without symptoms on aspirin, metoprolol, amlodipine and atorvastatin. At a medication review, what justifies deprescribing a drug?",
+    "q": "An 80-year-old man with an old heart attack and stable angina walks 3 km daily with ease on aspirin, metoprolol and atorvastatin. Amlodipine 10 mg was added for blood pressure 3 months ago. His ankles then swelled, and furosemide was started. He now feels faint on standing, and his pressure falls from 124/70 to 96/58. His neck veins, lungs and heart ultrasound are normal. Which change fits best?",
     "o": [
-      "Its harms outweigh benefits for his goals",
-      "Treatment has lasted more than 10 years",
-      "He takes four or more cardiovascular drugs",
-      "His ejection fraction is preserved"
+      "Stop amlodipine and keep furosemide",
+      "Keep his drugs and add elastic stockings",
+      "Stop metoprolol and watch for angina",
+      "Stop furosemide and reduce amlodipine"
     ],
-    "c": 0,
+    "c": 3,
     "accepted": [
-      0
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Deprescribing is identifying and stopping drugs when existing or potential harms outweigh benefits within the patient's goals, function, life expectancy, values and preferences.**\n\n**A. Its harms outweigh benefits for his goals.** A drug is stopped when its harms outweigh its benefits for his goals and function.\n**B. Treatment has lasted more than 10 years.** Duration alone is not the criterion, whereas net benefit is.\n**C. He takes four or more cardiovascular drugs.** A drug count does not measure each drug's net benefit, unlike his goals.\n**D. His ejection fraction is preserved.** Ejection fraction alone does not define deprescribing, whereas harm against benefit does.\n\nTrap: Four or more drugs is tempting as polypharmacy, but each drug's harm and benefit decide.\n\nReference · Hazzard 8e, ch. 22, p. 312.",
-    "ref": "Hazzard 8e, ch. 22, p. 312",
+    "explanation": "**A drug is stopped when its harm outweighs its benefit for that person. Furosemide was started for ankle swelling caused by amlodipine rather than by heart failure, and it now makes him faint.**\n\n**A. Stop amlodipine and keep furosemide.** Once amlodipine is gone the swelling has no cause left to treat, and furosemide would go on depleting his fluid.\n**B. Keep his drugs and add elastic stockings.** Stockings may ease the swelling, but the diuretic would go on depleting his fluid and lowering his standing pressure.\n**C. Stop metoprolol and watch for angina.** Metoprolol helps keep his angina quiet, and he was well on it until the two newer drugs were added.\n**D. Stop furosemide and reduce amlodipine.** With a normal heart examination he has no need for furosemide, which depletes fluid, and a smaller amlodipine dose eases both the swelling and the low pressure.\n\nTrap: To stop amlodipine and keep furosemide is tempting because amlodipine began the chain, but furosemide then has nothing to treat and still makes him faint.\n\nReference · Hazzard 8e, ch. 22, pp. 304–305, 312, 315, and ch. 45, p. 671.",
+    "ref": "Hazzard 8e, ch. 22, pp. 304–305, 312, 315, and ch. 45, p. 671",
     "images": [],
     "topic": 8,
     "law": false,
@@ -148164,46 +148164,46 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v675",
-      "route": "fix70a-book-check",
+      "release": "v739",
+      "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "p. 312",
+      "locator": "ch. 22, pp. 304-305, 312, 315; ch. 45, p. 671",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T22:40:00+02:00"
+      "changedAt": "2026-12-14T00:32:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Its harms outweigh benefits for his goals.** A drug is stopped when its harms outweigh its benefits for his goals and function."
+          "body": ". Stop amlodipine and keep furosemide.** Once amlodipine is gone the swelling has no cause left to treat, and furosemide would go on depleting his fluid."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Treatment has lasted more than 10 years.** Duration alone is not the criterion, whereas net benefit is."
+          "body": ". Keep his drugs and add elastic stockings.** Stockings may ease the swelling, but the diuretic would go on depleting his fluid and lowering his standing pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". He takes four or more cardiovascular drugs.** A drug count does not measure each drug's net benefit, unlike his goals."
+          "body": ". Stop metoprolol and watch for angina.** Metoprolol helps keep his angina quiet, and he was well on it until the two newer drugs were added."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His ejection fraction is preserved.** Ejection fraction alone does not define deprescribing, whereas harm against benefit does."
+          "body": ". Stop furosemide and reduce amlodipine.** With a normal heart examination he has no need for furosemide, which depletes fluid, and a smaller amlodipine dose eases both the swelling and the low pressure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Deprescribing is identifying and stopping drugs when existing or potential harms outweigh benefits within the patient's goals, function, life expectancy, values and preferences.**\n"
+        "text": "**A drug is stopped when its harm outweighs its benefit for that person. Furosemide was started for ankle swelling caused by amlodipine rather than by heart failure, and it now makes him faint.**\n"
       },
       {
         "options": [
@@ -148226,7 +148226,7 @@
         ]
       },
       {
-        "text": "\nTrap: Four or more drugs is tempting as polypharmacy, but each drug's harm and benefit decide.\n\nReference · Hazzard 8e, ch. 22, p. 312."
+        "text": "\nTrap: To stop amlodipine and keep furosemide is tempting because amlodipine began the chain, but furosemide then has nothing to treat and still makes him faint.\n\nReference · Hazzard 8e, ch. 22, pp. 304–305, 312, 315, and ch. 45, p. 671."
       }
     ],
     "content_changed": true
@@ -154127,10 +154127,10 @@
     "id": "mcq-8ce3f745f0cb27afc04066a0",
     "sourceIndex": 1816,
     "kind": "practice",
-    "q": "An 81-year-old man on losartan is on day 5 of trimethoprim-sulfamethoxazole for a urinary infection. He is more confused; potassium is 5.8 mmol/L and creatinine has risen from 1.3 to 1.9 mg/dL. Which plan fits?",
+    "q": "An 81-year-old man on long-term losartan, with a potassium of 4.6 mmol/L last month, is on day 5 of trimethoprim-sulfamethoxazole for a urinary infection. He is more confused; potassium is now 5.8 mmol/L, creatinine has risen from 1.3 to 1.9 mg/dL and his electrocardiogram is unchanged. Which plan fits?",
     "o": [
       "Add a potassium binder and finish the antibiotic",
-      "Stop metformin and amlodipine; finish the antibiotic",
+      "Hold losartan and finish the antibiotic",
       "Stop the antibiotic and reassess its need",
       "Give intravenous calcium and repeat tests"
     ],
@@ -154139,7 +154139,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Trimethoprim-sulfamethoxazole raises the risk of hyperkalemia with a renin-angiotensin blocker when creatinine clearance is reduced, and it can worsen kidney function, so his potassium of 5.8 calls for stopping it.**\n\n**A. Add a potassium binder and finish the antibiotic.** A binder lowers potassium but leaves the cause in place, rather than removing it.\n**B. Stop metformin and amlodipine; finish the antibiotic.** Metformin and amlodipine are not part of this interaction, so stopping them misses the cause.\n**C. Stop the antibiotic and reassess its need.** Stopping the antibiotic removes the drug raising his potassium of 5.8 and his creatinine.\n**D. Give intravenous calcium and repeat tests.** Intravenous calcium does not remove the cause, so the antibiotic keeps raising potassium.\n\nTrap: A potassium binder is tempting as treating the number, but the antibiotic is the cause.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
+    "explanation": "**Trimethoprim-sulfamethoxazole raises the risk of hyperkalemia with a renin-angiotensin blocker when creatinine clearance is reduced, and it can worsen kidney function, so his potassium of 5.8 calls for stopping it.**\n\n**A. Add a potassium binder and finish the antibiotic.** A binder lowers potassium but leaves the cause in place, rather than removing it.\n**B. Hold losartan and finish the antibiotic.** His potassium was 4.6 on losartan until the antibiotic was added, so finishing the course would keep raising potassium and creatinine.\n**C. Stop the antibiotic and reassess its need.** Stopping the antibiotic removes the drug raising his potassium of 5.8 and his creatinine.\n**D. Give intravenous calcium and repeat tests.** Intravenous calcium does not remove the cause, so the antibiotic keeps raising potassium.\n\nTrap: Holding losartan is tempting because it also raises potassium, but his level was normal on it until the antibiotic was added.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6",
     "images": [],
     "topic": 8,
@@ -154153,7 +154153,7 @@
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
       "locator": "Tables 4 and 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
@@ -154167,7 +154167,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Stop metformin and amlodipine; finish the antibiotic.** Metformin and amlodipine are not part of this interaction, so stopping them misses the cause."
+          "body": ". Hold losartan and finish the antibiotic.** His potassium was 4.6 on losartan until the antibiotic was added, so finishing the course would keep raising potassium and creatinine."
         }
       ],
       [
@@ -154210,7 +154210,7 @@
         ]
       },
       {
-        "text": "\nTrap: A potassium binder is tempting as treating the number, but the antibiotic is the cause.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6."
+        "text": "\nTrap: Holding losartan is tempting because it also raises potassium, but his level was normal on it until the antibiotic was added.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6."
       }
     ],
     "content_changed": true
@@ -160042,7 +160042,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and treating its side effects with more drugs would be a prescribing cascade.**\n\n**A. Taper it and use other pain measures.** Tapering the tricyclic removes the cause of her dry mouth, constipation and drowsiness.\n**B. Switch to imipramine at bedtime.** Imipramine is on the same strongly anticholinergic list, so it keeps the problem.\n**C. Add pilocarpine and a laxative and keep it.** Adding drugs to treat a drug effect is a prescribing cascade, rather than removing the cause.\n**D. Move the dose to the morning.** Timing does not remove the anticholinergic effects, so the drowsiness simply moves.\n\nTrap: Pilocarpine and a laxative are tempting as managing side effects, but that is a prescribing cascade.\n\nReference · Hazzard 8e, ch. 22, p. 304; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
+    "explanation": "**Amitriptyline is avoided because it is highly anticholinergic, sedating and causes orthostatic hypotension, and treating its side effects with more drugs would be a prescribing cascade.**\n\n**A. Taper it and use other pain measures.** Tapering the tricyclic removes the cause of her dry mouth, constipation and drowsiness.\n**B. Switch to imipramine at bedtime.** Imipramine is also strongly anticholinergic, so her dry mouth, constipation and drowsiness would continue.\n**C. Add pilocarpine and a laxative and keep it.** Adding drugs to treat a drug effect is a prescribing cascade, rather than removing the cause.\n**D. Move the dose to the morning.** Timing does not remove the anticholinergic effects, so the drowsiness simply moves.\n\nTrap: Pilocarpine and a laxative are tempting as managing side effects, but that is a prescribing cascade.\n\nReference · Hazzard 8e, ch. 22, p. 304; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7.",
     "ref": "Hazzard 8e, ch. 22, p. 304; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 7",
     "images": [],
     "topic": 8,
@@ -160054,9 +160054,9 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "Tables 2 and 7; ch. 22",
+      "locator": "Tables 2 and 7; Hazzard ch. 22, p. 304",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
@@ -160070,7 +160070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Switch to imipramine at bedtime.** Imipramine is on the same strongly anticholinergic list, so it keeps the problem."
+          "body": ". Switch to imipramine at bedtime.** Imipramine is also strongly anticholinergic, so her dry mouth, constipation and drowsiness would continue."
         }
       ],
       [
@@ -167042,20 +167042,20 @@
     "id": "mcq-5e5574bbfc8585a98abea808",
     "sourceIndex": 1958,
     "kind": "practice",
-    "q": "An 82-year-old woman with mild cognitive impairment, due to start chemotherapy, has taken oxybutynin 5 mg twice daily for urgency for 3 years. Which statement on cognitive risk across bladder antimuscarinics is supported?",
+    "q": "An 82-year-old woman with mild cognitive impairment will start chemotherapy for colon cancer in 3 weeks. She has taken oxybutynin 5 mg twice daily for urgency for 3 years and is pleased with it, but her family says that her memory has slipped over the past year. What is the best plan for the oxybutynin?",
     "o": [
-      "Trials show equal cognitive harm across agents",
-      "Evidence of harm is strongest for her drug",
-      "Trospium is exempt from the caution",
-      "Extended-release forms remove the risk"
+      "Keep it until chemotherapy is finished",
+      "Stop it before chemotherapy begins",
+      "Change it to trospium before treatment",
+      "Keep it and add donepezil for memory"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Oxybutynin has the best evidence for adverse cognitive effects, but data comparing bladder antimuscarinics lack consistent quality, so caution is warranted for all of them.**\n\n**A. Trials show equal cognitive harm across agents.** Comparative data lack consistent quality, so they do not show equal harm.\n**B. Evidence of harm is strongest for her drug.** Oxybutynin has the strongest evidence of cognitive harm, though caution covers all agents.\n**C. Trospium is exempt from the caution.** Trospium is on the same strongly anticholinergic list, rather than exempt.\n**D. Extended-release forms remove the risk.** No formulation exemption is given, so extended release keeps the caution rather than removing it.\n\nTrap: Extended-release forms are tempting as removing central effects, but no formulation is exempt.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7",
+    "explanation": "**Among bladder antimuscarinics, harm to thinking is clearest for oxybutynin. Her memory is already slipping, so the drug is stopped before treatment brings illness and added drugs that raise the risk of delirium.**\n\n**A. Keep it until chemotherapy is finished.** Three years of use do not make it harmless, because her memory has slipped, and corticosteroids and other nausea drugs given with chemotherapy add to the risk of delirium.\n**B. Stop it before chemotherapy begins.** Stopping it now removes a drug that can worsen her memory and lowers her risk of delirium during treatment.\n**C. Change it to trospium before treatment.** Trospium is also strongly anticholinergic, and comparisons between these drugs are too inconsistent to show that it spares memory.\n**D. Keep it and add donepezil for memory.** Donepezil raises acetylcholine while oxybutynin blocks it, so the two drugs work against each other, and donepezil can itself cause urgency.\n\nTrap: Changing to trospium is tempting as a gentler drug for the brain, but it is also strongly anticholinergic and has not been shown to spare memory.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 22, p. 306; ch. 47, p. 703; ch. 58, p. 882; and ch. 88, p. 1391.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 22, p. 306; ch. 47, p. 703; ch. 58, p. 882; and ch. 88, p. 1391",
     "images": [],
     "topic": 8,
     "law": false,
@@ -167065,44 +167065,44 @@
     "sourceChecked": {
       "release": "v739",
       "route": "fix78-harden",
-      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 7",
+      "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Chs. 22, 47, 58 and 88",
+      "locator": "Tables 3 and 7; Hazzard ch. 22, p. 306; ch. 47, p. 703; ch. 58, p. 882; ch. 88, p. 1391",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Trials show equal cognitive harm across agents.** Comparative data lack consistent quality, so they do not show equal harm."
+          "body": ". Keep it until chemotherapy is finished.** Three years of use do not make it harmless, because her memory has slipped, and corticosteroids and other nausea drugs given with chemotherapy add to the risk of delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Evidence of harm is strongest for her drug.** Oxybutynin has the strongest evidence of cognitive harm, though caution covers all agents."
+          "body": ". Stop it before chemotherapy begins.** Stopping it now removes a drug that can worsen her memory and lowers her risk of delirium during treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Trospium is exempt from the caution.** Trospium is on the same strongly anticholinergic list, rather than exempt."
+          "body": ". Change it to trospium before treatment.** Trospium is also strongly anticholinergic, and comparisons between these drugs are too inconsistent to show that it spares memory."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extended-release forms remove the risk.** No formulation exemption is given, so extended release keeps the caution rather than removing it."
+          "body": ". Keep it and add donepezil for memory.** Donepezil raises acetylcholine while oxybutynin blocks it, so the two drugs work against each other, and donepezil can itself cause urgency."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Oxybutynin has the best evidence for adverse cognitive effects, but data comparing bladder antimuscarinics lack consistent quality, so caution is warranted for all of them.**\n"
+        "text": "**Among bladder antimuscarinics, harm to thinking is clearest for oxybutynin. Her memory is already slipping, so the drug is stopped before treatment brings illness and added drugs that raise the risk of delirium.**\n"
       },
       {
         "options": [
@@ -167125,7 +167125,7 @@
         ]
       },
       {
-        "text": "\nTrap: Extended-release forms are tempting as removing central effects, but no formulation is exempt.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 7."
+        "text": "\nTrap: Changing to trospium is tempting as a gentler drug for the brain, but it is also strongly anticholinergic and has not been shown to spare memory.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 3 and 7; Hazzard 8e, ch. 22, p. 306; ch. 47, p. 703; ch. 58, p. 882; and ch. 88, p. 1391."
       }
     ],
     "content_changed": true
@@ -175077,20 +175077,20 @@
     "id": "mcq-850a163125d9980e51471dab",
     "sourceIndex": 2045,
     "kind": "practice",
-    "q": "An 81-year-old woman taking hydrochlorothiazide 25 mg and sertraline 50 mg has a sodium of 129 mmol/L on routine testing. What should the review do?",
+    "q": "An 81-year-old woman has taken sertraline 50 mg for 5 years after three episodes of depression, and her mood is good. Hydrochlorothiazide 25 mg was started for hypertension 4 weeks ago, when her sodium was 140 mmol/L. On routine testing it is now 129 mmol/L, and she feels well. What should be done?",
     "o": [
-      "Review the thiazide, as the antidepressant spares sodium",
-      "Review sertraline, as thiazide effects self-correct",
-      "Switch sertraline to duloxetine at night",
-      "Review both drugs and watch sodium closely"
+      "Stop sertraline and watch her mood",
+      "Switch sertraline to duloxetine",
+      "Keep both and add sodium tablets",
+      "Change the thiazide to amlodipine"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Diuretics and serotonin reuptake inhibitors, with serotonin-norepinephrine reuptake inhibitors, mirtazapine and tricyclics, may cause or worsen hyponatremia, so sodium is monitored closely.**\n\n**A. Review the thiazide, as the antidepressant spares sodium.** Serotonin reuptake inhibitors are also listed causes, so sertraline is not spared.\n**B. Review sertraline, as thiazide effects self-correct.** Diuretics are also listed causes, so the thiazide is reviewed too.\n**C. Switch sertraline to duloxetine at night.** Serotonin-norepinephrine reuptake inhibitors such as duloxetine are also listed causes.\n**D. Review both drugs and watch sodium closely.** Both drugs are listed causes of low sodium, so both are reviewed with close sodium checks.\n\nTrap: Reviewing the thiazide alone is tempting as the classic cause, but sertraline is listed too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4.",
-    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4",
+    "explanation": "**Thiazides and serotonin reuptake inhibitors can both lower sodium, and the timing shows which to change. Her sodium was normal through years of sertraline and fell within weeks of the thiazide.**\n\n**A. Stop sertraline and watch her mood.** Sertraline can also lower sodium, but hers was normal after 5 years on it, and stopping it after three episodes risks another depression.\n**B. Switch sertraline to duloxetine.** Duloxetine also lowers sodium, so the switch disturbs a treatment that works and leaves the thiazide in place.\n**C. Keep both and add sodium tablets.** Sodium tablets leave the thiazide in place, so the cause goes on acting.\n**D. Change the thiazide to amlodipine.** The thiazide is the new drug, and amlodipine treats her hypertension without lowering sodium.\n\nTrap: Stopping sertraline is tempting because it also lowers sodium, but her level was normal on it until the thiazide was added.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, p. 587, and ch. 65, p. 1016.",
+    "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, p. 587, and ch. 65, p. 1016",
     "images": [],
     "topic": 8,
     "law": false,
@@ -175101,43 +175101,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "American Geriatrics Society 2023 Updated AGS Beers Criteria",
-      "locator": "Table 4",
+      "locator": "Table 4; Hazzard ch. 39, p. 587; ch. 65, p. 1016",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Review the thiazide, as the antidepressant spares sodium.** Serotonin reuptake inhibitors are also listed causes, so sertraline is not spared."
+          "body": ". Stop sertraline and watch her mood.** Sertraline can also lower sodium, but hers was normal after 5 years on it, and stopping it after three episodes risks another depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Review sertraline, as thiazide effects self-correct.** Diuretics are also listed causes, so the thiazide is reviewed too."
+          "body": ". Switch sertraline to duloxetine.** Duloxetine also lowers sodium, so the switch disturbs a treatment that works and leaves the thiazide in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Switch sertraline to duloxetine at night.** Serotonin-norepinephrine reuptake inhibitors such as duloxetine are also listed causes."
+          "body": ". Keep both and add sodium tablets.** Sodium tablets leave the thiazide in place, so the cause goes on acting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review both drugs and watch sodium closely.** Both drugs are listed causes of low sodium, so both are reviewed with close sodium checks."
+          "body": ". Change the thiazide to amlodipine.** The thiazide is the new drug, and amlodipine treats her hypertension without lowering sodium."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diuretics and serotonin reuptake inhibitors, with serotonin-norepinephrine reuptake inhibitors, mirtazapine and tricyclics, may cause or worsen hyponatremia, so sodium is monitored closely.**\n"
+        "text": "**Thiazides and serotonin reuptake inhibitors can both lower sodium, and the timing shows which to change. Her sodium was normal through years of sertraline and fell within weeks of the thiazide.**\n"
       },
       {
         "options": [
@@ -175160,7 +175160,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reviewing the thiazide alone is tempting as the classic cause, but sertraline is listed too.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4."
+        "text": "\nTrap: Stopping sertraline is tempting because it also lowers sodium, but her level was normal on it until the thiazide was added.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4; Hazzard 8e, ch. 39, p. 587, and ch. 65, p. 1016."
       }
     ],
     "content_changed": true
@@ -175722,20 +175722,20 @@
     "id": "mcq-73d03d4f16d54697f3f76736",
     "sourceIndex": 2052,
     "kind": "practice",
-    "q": "A 73-year-old woman on warfarin for atrial fibrillation has started ginkgo biloba but mentions it only when asked. Which interaction is the concern?",
+    "q": "A 73-year-old woman takes warfarin for atrial fibrillation, and her clotting ratio is steady at 2.4. Asked about herbal products, she says she started ginkgo biloba a month ago because she worries about her memory. She feels well and has had no bruising. What should she be advised to do?",
     "o": [
-      "Faster warfarin metabolism with clotting",
-      "Serotonin syndrome from the herb",
-      "An increased risk of bleeding",
-      "Cholestatic liver injury from the herb"
+      "Continue both and recheck her clotting ratio",
+      "Lower the warfarin and continue the ginkgo",
+      "Stop the ginkgo and continue the warfarin",
+      "Change the warfarin to low-dose aspirin"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Herbal medicines may interact with prescribed drugs, and warfarin with ginkgo biloba extract leads to an increased risk of bleeding, while almost 75% of patients in one survey did not tell their physician about such products.**\n\n**A. Faster warfarin metabolism with clotting.** Faster metabolism is not the interaction described for ginkgo, whereas bleeding is.\n**B. Serotonin syndrome from the herb.** Serotonin syndrome is the example for St John's wort with serotonin reuptake inhibitors.\n**C. An increased risk of bleeding.** Ginkgo with warfarin increases bleeding risk, so herbal use is asked about routinely.\n**D. Cholestatic liver injury from the herb.** Liver injury is not the interaction described for ginkgo with warfarin, unlike bleeding.\n\nTrap: Serotonin syndrome is tempting as the best-known herbal interaction, but it belongs to St John's wort.\n\nReference · Hazzard 8e, ch. 22, p. 302.",
-    "ref": "Hazzard 8e, ch. 22, p. 302",
+    "explanation": "**Ginkgo biloba taken with warfarin increases the risk of bleeding. Warfarin protects her from stroke while the benefit of ginkgo for memory is uncertain, so ginkgo is the one to stop.**\n\n**A. Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure.\n**B. Lower the warfarin and continue the ginkgo.** Less warfarin would weaken her protection against stroke and leave the effect of ginkgo in place.\n**C. Stop the ginkgo and continue the warfarin.** Stopping ginkgo removes the added bleeding risk, and continuing warfarin keeps her protected against stroke.\n**D. Change the warfarin to low-dose aspirin.** Aspirin with ginkgo also raises the risk of bleeding, and she would lose the stroke protection of warfarin.\n\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335.",
+    "ref": "Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335",
     "images": [],
     "topic": 8,
     "law": false,
@@ -175746,43 +175746,43 @@
       "release": "v739",
       "route": "fix78-harden",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 22",
-      "locator": "ch. 22, p. 302",
+      "locator": "ch. 22, p. 302; ch. 24, pp. 334-335",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T00:04:05+00:00"
+      "changedAt": "2026-12-14T00:31:49+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Faster warfarin metabolism with clotting.** Faster metabolism is not the interaction described for ginkgo, whereas bleeding is."
+          "body": ". Continue both and recheck her clotting ratio.** A clotting ratio in range does not rule out added bleeding risk, because ginkgo may act on platelets, which this test does not measure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serotonin syndrome from the herb.** Serotonin syndrome is the example for St John's wort with serotonin reuptake inhibitors."
+          "body": ". Lower the warfarin and continue the ginkgo.** Less warfarin would weaken her protection against stroke and leave the effect of ginkgo in place."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". An increased risk of bleeding.** Ginkgo with warfarin increases bleeding risk, so herbal use is asked about routinely."
+          "body": ". Stop the ginkgo and continue the warfarin.** Stopping ginkgo removes the added bleeding risk, and continuing warfarin keeps her protected against stroke."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cholestatic liver injury from the herb.** Liver injury is not the interaction described for ginkgo with warfarin, unlike bleeding."
+          "body": ". Change the warfarin to low-dose aspirin.** Aspirin with ginkgo also raises the risk of bleeding, and she would lose the stroke protection of warfarin."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Herbal medicines may interact with prescribed drugs, and warfarin with ginkgo biloba extract leads to an increased risk of bleeding, while almost 75% of patients in one survey did not tell their physician about such products.**\n"
+        "text": "**Ginkgo biloba taken with warfarin increases the risk of bleeding. Warfarin protects her from stroke while the benefit of ginkgo for memory is uncertain, so ginkgo is the one to stop.**\n"
       },
       {
         "options": [
@@ -175805,7 +175805,7 @@
         ]
       },
       {
-        "text": "\nTrap: Serotonin syndrome is tempting as the best-known herbal interaction, but it belongs to St John's wort.\n\nReference · Hazzard 8e, ch. 22, p. 302."
+        "text": "\nTrap: Continuing both with another clotting ratio is tempting because hers is in range, but the test can miss the bleeding risk that ginkgo adds.\n\nReference · Hazzard 8e, ch. 22, p. 302, and ch. 24, pp. 334–335."
       }
     ],
     "content_changed": true
