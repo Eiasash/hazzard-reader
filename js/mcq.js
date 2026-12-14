@@ -407,9 +407,17 @@ window.HazzardMCQ = (() => {
       return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
         '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+(shown?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?'✓':wrong?'✕':'')+'</span>':'')+
         '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
-        '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+rich(q.o[i])+'</span></button>'+
+        '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span></button>'+
         '<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+out+'" aria-label="'+(out?'Restore':'Cross out')+' option '+letter+'"'+(locked?' hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';
     }).join('')+'</div>';
+  }
+  // In a Hebrew paper the drug nearest the answer letter is read first.
+  // Isolate each Latin group, keeping both the DOM and copied text in paper order.
+  function optionHTML(q,i){
+    const text=q.o[i]||'';
+    const pair=/^([A-Z][A-Z-]+(?: (?:IM|IV|PO))?) (\([A-Z][A-Z-]+\))$/.exec(text);
+    if(!pair||q.kind!=='past'||questionScript(q).dir!=='rtl')return rich(text);
+    return '<p dir="rtl"><bdi dir="ltr">'+escape(pair[1])+'</bdi> <bdi dir="ltr" class="mcq-short-bracket">'+escape(pair[2])+'</bdi></p>';
   }
   function showCrossed(row,button,out){
     const letter=row.querySelector('.mcq-letter').textContent,note=row.querySelector('.mcq-option-note');
@@ -450,7 +458,7 @@ window.HazzardMCQ = (() => {
   }
   let questionExplanation;
   function questionExplanationAPI(){
-    return questionExplanation ||= HazzardCreateQuestionExplanation({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, questionImagesHTML});
+    return questionExplanation ||= HazzardCreateQuestionExplanation({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML});
   }
   const explanationText=(...args)=>questionExplanationAPI().explanationText(...args);
   const summaryPassage=(...args)=>questionExplanationAPI().summaryPassage(...args);

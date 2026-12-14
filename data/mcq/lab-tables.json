@@ -105,7 +105,7 @@
           "0.03-5.0"
         ]
       ],
-      "span": "מדד ויחידות המטופל ערכים תקינים WBC 10e3qµL 12,800 4.0-11.0 HgB gr/dl 9.5 17 - 13.2 MCV fL 80 80-96 PLT 10e3qµL 496,000 140-450 NEU % 82 40-75 LYM % 16 20-40 IRON µg/dL 32 40-150 TRANSFERRIN mg/dL 152 220-400 FERRITIN ng/dL 188 14-163 VIT B12 pg/mL >1000 175-961 FOLIC ACID ng/mL 3.6 2.6-17 BUN mg/dL 24 5-25 CREATININE mg/dL 0.5 0.7-1.3 ALBUMIN g/L 26 35-50 CRP mg/L 158 0.03-5.0"
+      "span": "מדד ויחידות המטופל ערכים תקינים WBC 10e3qµL 12,800 4.0-11.0 HgB gr/dl 9.5 13.2-17 MCV fL 80 80-96 PLT 10e3qµL 496,000 140-450 NEU % 82 40-75 LYM % 16 20-40 IRON µg/dL 32 40-150 TRANSFERRIN mg/dL 152 220-400 FERRITIN ng/dL 188 14-163 VIT B12 pg/mL >1000 175-961 FOLIC ACID ng/mL 3.6 2.6-17 BUN mg/dL 24 5-25 CREATININE mg/dL 0.5 0.7-1.3 ALBUMIN g/L 26 35-50 CRP mg/L 158 0.03-5.0"
     }
   },
   "mcq-bdd5fcf0889facd18a58bee9": {
@@ -154,7 +154,7 @@
           "20-40"
         ]
       ],
-      "span": "מדד ויחידות המטופל ערכים תקינים WBC 10e3qµL 31.2 4.0-11.0 HgB gr/dl 14.5 17 - 13.2 PLT 10e3qµL 231 140-450 NEU % 11 40-75 LYM % 85 20-40"
+      "span": "מדד ויחידות המטופל ערכים תקינים WBC 10e3qµL 31.2 4.0-11.0 HgB gr/dl 14.5 13.2-17 PLT 10e3qµL 231 140-450 NEU % 11 40-75 LYM % 85 20-40"
     }
   },
   "mcq-04182e576b08982e7e75a1af": {
@@ -221,7 +221,7 @@
           "21-26"
         ]
       ],
-      "span": "בדיקה ויחידות ערך לחולה ערכי נורמה BUN mg/dL 80 25 - 5 CREATININE mg/dL 1.7 0.6-1.1 NA mmol/L 145 135-146 K mmol/L 4.5 3.5-5.3 Cl mmol/L 88 95-110 PH 7.0 7.35-7.45 PCO2 mmHg 35 35-46 HCO3 mmol/L 14 21-26"
+      "span": "בדיקה ויחידות ערך לחולה ערכי נורמה BUN mg/dL 80 5-25 CREATININE mg/dL 1.7 0.6-1.1 NA mmol/L 145 135-146 K mmol/L 4.5 3.5-5.3 Cl mmol/L 88 95-110 PH 7.0 7.35-7.45 PCO2 mmHg 35 35-46 HCO3 mmol/L 14 21-26"
     }
   },
   "mcq-efb2165a67b659aa508edeff": {
@@ -319,7 +319,7 @@
           "3.5-5.3"
         ]
       ],
-      "span": "בדיקה ויחידות ערך לחולה ערכי נורמה WBC 10e3qµL 6700 4.0-11.0 HgB gr/dl 10.8 17 - 13.2 PLT 10e3qµL 496,000 140-450 CREATININE mg/dL 0.5 0.7-1.3 BUN mg/dL 24 5-25 Na mmol/L 124 135-146 K mmol/L 5.4 3.5-5.3"
+      "span": "בדיקה ויחידות ערך לחולה ערכי נורמה WBC 10e3qµL 6700 4.0-11.0 HgB gr/dl 10.8 13.2-17 PLT 10e3qµL 496,000 140-450 CREATININE mg/dL 0.5 0.7-1.3 BUN mg/dL 24 5-25 Na mmol/L 124 135-146 K mmol/L 5.4 3.5-5.3"
     }
   },
   "mcq-2f8468da786ef8f8b77c15fe": {
@@ -380,7 +380,7 @@
           "0.7-1.3"
         ]
       ],
-      "span": "מדד ויחידות החולה ערכים תקינים WBC 10e3qµL 18,700 4.0-11.0 HgB gr/dl 13.2 17 - 13.2 MCV Fl 78 80-96 PLT 10e3qµL 300,000 140-450 Na mmol/L 148 135-146 K mmol/L 3.2 3.5-5.3 CREATININE mg/dL 2 0.7-1.3"
+      "span": "מדד ויחידות החולה ערכים תקינים WBC 10e3qµL 18,700 4.0-11.0 HgB gr/dl 13.2 13.2-17 MCV Fl 78 80-96 PLT 10e3qµL 300,000 140-450 Na mmol/L 148 135-146 K mmol/L 3.2 3.5-5.3 CREATININE mg/dL 2 0.7-1.3"
     }
   },
   "mcq-81577a261d274597c2f04b65": {
@@ -878,7 +878,7 @@
           "HgB",
           "g/dL",
           "8.5",
-          "13.2-17 גבר"
+          "גבר 13.2-17"
         ],
         [
           "MCV",
@@ -935,7 +935,7 @@
           "5-25"
         ]
       ],
-      "span": "מדד ויחידות החולה ערכים תקינים WBC 10e3/µL 9.8 4.0-11.0 HgB g/dL 8.5 13.2-17 גבר MCV fL 88 80-96 Plt 10e3/µL 187 150-450 Iron ng/mL 52 40-150 Transferrin mg/dL 250 220-400 Ferritin ng/mL 145 14-163 Vitamin B12 pg/mL 526 175-961 Folic Acid ng/mL 15 2.6-17.1 CREATININE mg/dL 1.0 0.7-1.3 BUN mg/dL 26 5-25"
+      "span": "מדד ויחידות החולה ערכים תקינים WBC 10e3/µL 9.8 4.0-11.0 HgB g/dL 8.5 גבר 13.2-17 MCV fL 88 80-96 Plt 10e3/µL 187 150-450 Iron ng/mL 52 40-150 Transferrin mg/dL 250 220-400 Ferritin ng/mL 145 14-163 Vitamin B12 pg/mL 526 175-961 Folic Acid ng/mL 15 2.6-17.1 CREATININE mg/dL 1.0 0.7-1.3 BUN mg/dL 26 5-25"
     }
   },
   "mcq-34ff8f5428c6552af1c3341b": {
@@ -975,7 +975,7 @@
           "HgB",
           "g/dL",
           "10.2",
-          "11.7-15.5 אשה"
+          "אשה 11.7-15.5"
         ],
         [
           "Plt",
@@ -984,7 +984,7 @@
           "150-450"
         ]
       ],
-      "span": "מדד ויחידות החולה ערכים תקינים CREATININE mg/dL 0.9 0.7-1.3 BUN mg/dL 42 5-25 WBC 10e3/µL 12500 4.0-11.0 HgB g/dL 10.2 11.7-15.5 אשה Plt 10e3/µL 412 150-450"
+      "span": "מדד ויחידות החולה ערכים תקינים CREATININE mg/dL 0.9 0.7-1.3 BUN mg/dL 42 5-25 WBC 10e3/µL 12500 4.0-11.0 HgB g/dL 10.2 אשה 11.7-15.5 Plt 10e3/µL 412 150-450"
     }
   },
   "mcq-b64b2a93425c5569d9a155e6": {
@@ -1036,7 +1036,7 @@
           "HgB",
           "g/dL",
           "11.1",
-          "13.2-17 גבר"
+          "גבר 13.2-17"
         ],
         [
           "Plt",
@@ -1075,7 +1075,7 @@
           "2.6-17.1"
         ]
       ],
-      "span": "מדד ויחידות החולה ערכים תקינים Na mmol/L 138 135-146 K mmol/L 4.9 3.5-5.3 CREATININE mg/dL 2.1 0.7-1.3 BUN mg/dL 28 5-25 WBC 10e3/µL 8700 4.0-11.0 HgB g/dL 11.1 17 - 13.2 גבר Plt 10e3/µL 276000 150-450 Iron ng/mL 38 40-150 Transferrin mg/dL 126 220-400 Ferritin ng/mL 354 14-163 Vitamin B12 pg/mL 437 175-961 Folic Acid ng/mL 5.6 2.6-17.1"
+      "span": "מדד ויחידות החולה ערכים תקינים Na mmol/L 138 135-146 K mmol/L 4.9 3.5-5.3 CREATININE mg/dL 2.1 0.7-1.3 BUN mg/dL 28 5-25 WBC 10e3/µL 8700 4.0-11.0 HgB g/dL 11.1 גבר 13.2-17 Plt 10e3/µL 276000 150-450 Iron ng/mL 38 40-150 Transferrin mg/dL 126 220-400 Ferritin ng/mL 354 14-163 Vitamin B12 pg/mL 437 175-961 Folic Acid ng/mL 5.6 2.6-17.1"
     }
   },
   "mcq-76624b03e2c62f9093ab0142": {
@@ -1460,7 +1460,7 @@
           "< 0.5"
         ]
       ],
-      "span": "מדד ויחידות מידה ערך לחולה ערכי הנורמה Creatinine mg/dL 0.67-1.17 BUN mg/dL 6-24 Na mEq/L 135-145 K mM/L 4.1 3.5-5 WBC µL 9.5 4.5-11 CRP mg/dL 0.3 < 0.5"
+      "span": "מדד ויחידות מידה ערך לחולה ערכי הנורמה Creatinine mg/dL 3 0.67-1.17 BUN mg/dL 25 6-24 Na mEq/L 140 135-145 K mM/L 4.1 3.5-5 WBC µL 9.5 4.5-11 CRP mg/dL 0.3 < 0.5"
     }
   },
   "mcq-c35e64bb9f1ba0dc91fc878d": {
