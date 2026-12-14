@@ -970,7 +970,6 @@ async function renderNotebook(snap=null){
     initialFrag.append(buildGroupBox(g));
   }
   host.replaceChildren(initialFrag);
-  $('#notebookByChapterHeading').hidden=!groups.size;
   $('#notebookEmpty').hidden=!!groups.size||!!specialIds.length||!!problems.length;
 
   if(specialIds.length){
@@ -992,7 +991,6 @@ async function renderNotebook(snap=null){
   }
   const hasAnyItems=!!groups.size;
   $('#notebookOrder').hidden=!hasAnyItems;
-  $('#notebookByChapterHeading').hidden=!groups.size;
   $('#notebookEmpty').hidden=hasAnyItems||!!problems.length;
   $('#notebookSearchWrap').hidden=!hasAnyItems;
   const allQuestionIds=[...groups.values()].flatMap(g=>[...g.questions.keys()]);
@@ -1003,7 +1001,6 @@ async function renderNotebook(snap=null){
       if(ticket!==notebookRenderTicket)return;
       this.orderedGroups.sort(compareGroups);
       host.append(...this.orderedGroups.map(g=>renderedNodes.get(g.id).box));
-      $('#notebookByChapterHeading').textContent=notebookOrder==='latest'?'Newest saved item first':'Chapters in book order';
       for(const button of $$('#notebookOrder button'))button.setAttribute('aria-pressed',String(button.dataset.notebookOrder===notebookOrder));
       if($('#notebookSearch').value.trim())applyNotebookSearch();
     },

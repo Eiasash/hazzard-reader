@@ -26,7 +26,7 @@ window.HazzardMistakeCards = (() => {
 
   // Only the card's question links and practice set share this filter. Keep
   // the teaching, source passages and the open Sources fold in place.
-  function cardQuestions(footer, card) {
+  function cardQuestions(footer, card, bank) {
     const rows = card.questions || [];
     if (!rows.length) return;
     const links = footer.querySelector('.mistake-foot-questions');
@@ -44,8 +44,9 @@ window.HazzardMistakeCards = (() => {
       ).join('');
       links.hidden = !ids.length;
       if (ids.length) {
-        action.href = HazzardMCQ.sessionURL(ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title);
-        action.textContent = 'Practice ' + questionCountLabel(ids.length);
+        const ready = HazzardMCQ.pick('ready', {rows:ids.map(id=>bank.get(id)).filter(Boolean),allowDue:false}).map(q => q.id);
+        action.href = HazzardMCQ.sessionURL(ready.length?ready:ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title)+(ready.length?'':'&redoSet=1');
+        action.textContent = (ready.length?'Practice ':'Redo ') + questionCountLabel(ready.length||ids.length);
         empty.replaceWith(action);
       } else {
         action.replaceWith(empty);
@@ -117,14 +118,20 @@ window.HazzardMistakeCards = (() => {
   function savedPractice(){
     try{return readPractice();}catch{return {};}
   }
-  function weakSession(params,ids){
-    const topic=params.get('weakTopic');
-    const saved=readPractice()[topic];
-    const run=params.get('weakRun');
-    if(run||saved?.ids.length&&!saved.finished)return saved;
-    // A weak spot's questions are its misses, all answered: the set is drawn as Redo these, in a fresh order each start.
-    const drawn=HazzardMCQ.pick('set',{rows:ids.map(id=>({id})),redo:true}).ids;
-    const session={token:crypto.randomUUID(),ids:drawn,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
+  function weakSession(params,rows,answers){
+    const topic=params.get('weakTopic'),saved=readPractice()[topic];
+    if(params.has('weakRun'))return saved;
+    // A new visit may follow a grade in another topic, tab or review queue.
+    let ids=HazzardMCQ.pick('set',{rows,answers,retry:true}).ids;
+    if(!ids.length)return null;
+    if(saved&&!saved.finished){
+      // A new tap resumes the open work in its original order. Exclude
+      // answered slots and include any new misses in the displayed count.
+      const pending=new Set(ids);
+      const first=saved.ids.filter(id=>pending.has(id)&&!saved.answers[id]?.checked);
+      ids=[...new Set([...first,...ids])];
+    }
+    const session={token:crypto.randomUUID(),ids,answers:{},cleared:saved?.cleared||{},resume:0,finished:false};
     writePractice(topic,session);
     return session;
   }
@@ -135,31 +142,32 @@ window.HazzardMistakeCards = (() => {
     writePractice(topic,saved);
     return saved;
   }
-  // A topic's practice set: the set still open from an earlier visit, else its open misses and saves. Its Weak spots row
-  // and the Next weak spot of a finished set open it.
-  function topicPractice(topic,{kind,track},sessions=savedPractice()){
-    const key=topic.id+':'+kind+':'+track,open=sessions[key]?.ids.length&&!sessions[key].finished;
-    const ids=open?sessions[key].ids:topic.missed;
-    return ids.length?HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name):'';
+  // Saved questions have their own list. Only unresolved first misses belong here.
+  function topicPractice(topic,{kind,track}){
+    const key=topic.id+':'+kind+':'+track;
+    return topic.misses.length?HazzardMCQ.sessionURL(topic.misses)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name):'';
   }
   // After a topic (or the weak-topic mix, no topic): the next one down Weak spots with questions left, and the topic's Summary.
   async function afterTopic(id=''){
     await HazzardLoadScript('js/stats.js');
     const {rows,topics,choice}=await HazzardStats.weakSpots(),at=rows.findIndex(row=>row.id===id),topic=topics.find(row=>row.id===id);
-    const next=[...rows.slice(at+1),...rows.slice(0,Math.max(0,at))].find(row=>topicPractice(row,choice));
+    const next=[...rows.slice(at+1),...rows.slice(0,Math.max(0,at))].find(row=>row.id!==id);
     return {next:next?{label:'Next weak spot: '+next.name,href:topicPractice(next,choice)}:null,
       summary:topic?{href:HazzardStats.summaryURL(topic)}:null};
   }
 
-  // Weak spots: the rows Progress ranks under Weakest first (the shared pool, count and row); each opens the topic's
-  // first-try misses still open, drawn as Redo these (weakSession).
   async function renderList(host){
     host.innerHTML='<p role="status">Loading…</p>';
     try{
       const [data,first]=await Promise.all([load(),HazzardStats.weakSpots()]);
       if(!host.isConnected)return;
-      const sessions=savedPractice(),opened=new Set((HazzardScreenResume.get('weak-spots')||{}).opened||[]);
-      const results=document.createElement('div');
+      const S=HazzardStats,opened=new Set(HazzardScreenResume.get('weak-spots')?.opened||[]);
+      const results=document.createElement('div'),more=document.createElement('details'),mix=document.createElement('a');
+      more.className='stats-more';more.innerHTML='<summary class="all-topics">All topics</summary>';
+      mix.href='#';mix.dataset.weakDrill='';mix.className='quiet';mix.textContent='Practice a mix of these';
+      let current=first;
+      const order=S.topicOrder(draw);
+      more.append(order);
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
       function concepts(ids){
         const missed=new Set(ids),groups=new Map();
@@ -173,33 +181,32 @@ window.HazzardMistakeCards = (() => {
         return [...groups.values()].filter(group=>group.ids.size>=2)
           .sort((a,b)=>a.card.lang.localeCompare(b.card.lang)||b.ids.size-a.ids.size||a.card.title.localeCompare(b.card.title));
       }
-      function draw({rows,topics,choice}){
-        const scope=topic=>topic.id+':'+choice.kind+':'+choice.track;
-        const items=rows.map(topic=>{
-          const href=topicPractice(topic,choice,sessions)||HazzardMCQ.setURL(topic.ids,topic.name);
-          const cards=concepts(topic.misses);
-          return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,{saves:true})+
+      function draw(){
+        const {rows,topics,choice}=current;
+        const list=more.open?S.allTopics(topics):rows;
+        // One list serves both views. The disclosure follows the short list.
+        if(more.open)more.append(results);else mix.before(results);
+        mix.hidden=more.open||!S.mixRows(rows).length;
+        more.hidden=!topics.length;
+        const items=list.map(topic=>{
+          const href=topicPractice(topic,choice)||HazzardMCQ.setURL(topic.ids,topic.name);
+          const cards=topic.misses.length>1?concepts(topic.misses):[];
+          return '<div class="weak-topic">'+S.topicRow(topic,href)+
             (cards.length?'<details class="weak-concepts" data-weak-topic="'+escape(topic.id)+'"'+(opened.has(topic.id)?' open':'')+'><summary>Concept cards · '+cards.length+'</summary><ul class="directory-list">'+
               cards.map(({card,ids})=>'<li class="question-list-entry"><a class="directory-question" href="?chapter=bank&amp;concept='+encodeURIComponent(card.id)+'"><bdi dir="auto" lang="'+escape(card.lang)+'">'+escape(card.title)+'</bdi><small>'+ids.size+' missed</small></a></li>').join('')+'</ul></details>':'')+'</div>';
         });
-        const shown=new Set(rows.map(scope));
-        const continuing=Object.entries(sessions).filter(([key,session])=>session.ids.length&&!session.finished&&!shown.has(key)).map(([key,session])=>{
-          const [id,kind,track]=key.split(':'),topic=topics.find(topic=>topic.id===id);
-          return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(topicPractice(topic,{kind,track},sessions))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
-        }).filter(Boolean);
-        results.innerHTML=(items.length?items.join(''):
-          '<section class="practice-card weak-empty"><p>No topic has '+HazzardStats.MIN_FIRST_TRY+' answers in these questions yet.</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
-          (continuing.length?'<h2>Practice in progress</h2><ul class="directory-list">'+continuing.join('')+'</ul>':'');
+        results.innerHTML=items.join('')||'<p class="weak-empty">No open misses.</p>';
       }
-      host.replaceChildren(HazzardStats.poolControl(first.all,async()=>{
-        const next=await HazzardStats.weakSpots();if(host.isConnected)draw(next);
-      }),results);
+      host.replaceChildren(S.poolControl(first.all,async()=>{
+        const next=await S.weakSpots();if(host.isConnected){current=next;draw();}
+      }),mix,more,results);
+      more.ontoggle=()=>{remember();draw();};
       results.addEventListener('toggle',event=>{
         const fold=event.target.closest?.('[data-weak-topic]');if(!fold)return;
         if(fold.open)opened.add(fold.dataset.weakTopic);else opened.delete(fold.dataset.weakTopic);
         remember();
       },true);
-      draw(first);
+      draw();
     }catch{if(host.isConnected)host.innerHTML='<p role="alert">Weak spots unavailable.</p>';}
   }
 
@@ -220,7 +227,7 @@ window.HazzardMistakeCards = (() => {
     )).concat(links).map(link=>'<li>'+link+'</li>').join('');
   }
 
-  function renderCardInto(host, data, cardId) {
+  function renderCardInto(host, data, cardId, bank) {
     const card = data.byId.get(cardId);
     if (!card) {
       host.innerHTML = '<div class="weak-concepts-page">' +
@@ -264,7 +271,7 @@ window.HazzardMistakeCards = (() => {
           (passages?'<ul>'+passages+'</ul>':'')+questions+'</details>':'')+'</footer>'+
       '</article>' +
     '</div>';
-    cardQuestions(host.querySelector('.mistake-foot'), card);
+    cardQuestions(host.querySelector('.mistake-foot'), card, bank);
     const rule = host.querySelector('.mistake-rule');
     // Keep the existing table ID, title and saved destinations. Use a separate
     // invisible hit target so the table remains readable as a table.
@@ -282,13 +289,9 @@ window.HazzardMistakeCards = (() => {
 
   function renderCard(host, cardId) {
     if (!host) return Promise.resolve();
-    if (loaded) {
-      renderCardInto(host, loaded, cardId);
-      return Promise.resolve();
-    }
     host.innerHTML = '<p role="status">Loading concept card…</p>';
-    return load().then(data => {
-      if (host.isConnected) renderCardInto(host, data, cardId);
+    return Promise.all([load(), HazzardStudyHome.catalog()]).then(([data,rows]) => {
+      if (host.isConnected) renderCardInto(host, data, cardId, new Map(rows.map(q=>[q.id,q])));
     });
   }
 

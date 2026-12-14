@@ -273,7 +273,10 @@ window.HazzardSimulation = (() => {
       return '<section aria-label="Exam sittings">'+rows+'</section>'+historyHTML(v,olderBlanks,true);
     }
     function appealHTML(s){const byId=new Map(all.map(q=>[q.id,q]));return appealIds(s.sitting).map(id=>{const q=byId.get(id),note=appealNote(q,s.sitting);return note?'<p>Q'+q.examNumber+' · '+esc(note)+'</p>':'';}).join('');}
-    function practiceIds(s){const list=questions(s,all);return s.ids.filter((id,i)=>s.flags.includes(id)||(scored(list[i],s.sitting)&&!scoreAccepted(list[i],s.sitting).includes(s.answers[id])));}
+    function practiceIds(s){
+      const missed=questions(s,all).filter((q,i)=>s.flags.includes(s.ids[i])||(scored(q,s.sitting)&&!scoreAccepted(q,s.sitting).includes(s.answers[s.ids[i]])));
+      return HazzardMCQ.pick('ready',{rows:missed,allowDue:false}).map(q=>q.id);
+    }
     function summaryURL(q,target){
       const chapter=String(q.chapter||target.readChapter||'');
       const summary=HazzardEvidence.summaryTarget(q,{chapters:[target.readChapter,chapter,...(target.parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean),...(target.parsed?.pdfChapters||[])],readPage:target.readPage||0,
@@ -314,7 +317,7 @@ window.HazzardSimulation = (() => {
     }
     const papersStep={label:'Back to Past exams',attrs:'data-sim="papers"'};
     function scoreHTML(r,session,notes,steps){
-      return HazzardSetComplete.html({screen:'Past exam result',dailyScore:HazzardMCQ.dailyScore(),title:label(r.sitting),score:resultLabel(r,session),
+      return HazzardSetComplete.html({screen:'Past exam result',title:label(r.sitting),score:resultLabel(r,session),
         notes:(blankResult(r,session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
     }
     function resultHTML(v){
