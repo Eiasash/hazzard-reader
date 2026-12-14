@@ -281,7 +281,7 @@ yes: Secondary sarcopenia, target modifiable causes alongside resistance exercis
 no: Primary age-associated sarcopenia, review long-term habits and start resistance exercise (p. 736)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a></p>
+<p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734–736</a>; <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=50#p743">Ch. 50 p. 743–744</a>; <a href="?chapter=51#p771">Ch. 51 p. 771</a>; EWGSOP2 (Cruz-Jentoft et al., Age Ageing, 2019)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-59f85952926fe582c920abfa,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2">Asked 3x · 2024, 2023</a></p>
 
 ## Differential diagnosis: malnutrition, cachexia, and frailty
@@ -419,10 +419,10 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Revised European Working Group on Sarcopenia in Older People (EWGSOP2) low grip / gait cutoffs | Grip <27 kg (men), <16 kg (women); gait speed ≤0.8 m/s (gait grades severity) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) · 2023, 2021 |
 | Asian Working Group for Sarcopenia (AWGS) cutoffs | Grip <28 kg (men), <18 kg (women); gait speed <1.0 m/s | [p. 735](?chapter=49#p735) |
 | Sarcopenia Definition and Outcomes Consortium (SDOC) cutoffs | Grip <35.5 kg (men), <20 kg (women); gait ≤0.8 m/s* (*2014 Foundation of the National Institutes of Health [FNIH] proxy; excludes dual-energy X-ray absorptiometry [DXA] mass) | [p. 732](?chapter=49#p732), [p. 735](?chapter=49#p735) |
-| Gait speed (4–6 m track) | Desired >1.2 m/s; <1.0 m/s disability risk; <0.6 m/s slow; <0.4 m/s very slow; even 0.1 m/s loss predicts worse outcomes | [p. 735](?chapter=49#p735), [Ch. 50, p. 744](?chapter=50#p744) |
+| Gait speed (4–6 m track). | Sarcopenia cutoffs: EWGSOP2 ≤0.8 m/s, AWGS <1.0 m/s, SDOC ≤0.8 m/s (2014 FNIH proxy) [<a href="?chapter=49#p735">p. 735</a>]. General mobility: desired >1.2 m/s, <1.0 m/s disability risk, <0.6 m/s slow, <0.4 m/s very slow [<a href="?chapter=50#p744">p. 744</a>]. Even 0.1 m/s loss predicts worse outcomes. | [<a href="?chapter=49#p735">p. 735</a>], [<a href="?chapter=50#p744">p. 744</a>] |
 | Timed Up and Go (TUG) | <10 s normal; <20 s community mobile; >30 s needs mobility assistance (falls work-up >12 s Ch. 8, >14 s Ch. 51) | [Ch. 8, p. 121](?chapter=8#p121), [Ch. 50, p. 744](?chapter=50#p744), [Ch. 51, p. 771](?chapter=51#p771) |
 | Fried physical frailty phenotype | 5 criteria; ≥3 frail, 1–2 prefrail, 0 robust (shares weight loss, grip, gait) | [p. 736](?chapter=49#p736), [Ch. 42, p. 621](?chapter=42#p621) |
-| Protein target, disease / stress | Up to 1.5 g/kg/day in disease (Ch. 30: ≥1.5 acute illness unless renal/hepatic limit; 1.2–1.4 injury; 1.4–1.8 severe stress/sepsis) | [p. 737](?chapter=49#p737), [Ch. 30, p. 415](?chapter=30#p415), [Ch. 30, p. 425](?chapter=30#p425) |
+| Protein target, disease / stress | Up to 1.5 g/kg/day in disease [<a href="?chapter=49#p737">p. 737</a>]. Acute illness: ≥1.5 g/kg/day unless renal or hepatic restriction [<a href="?chapter=30#p415">p. 415</a>]. Injury/illness 1.2–1.4 g/kg and severe stress/sepsis 1.4–1.8 g/kg [<a href="?chapter=30#p425">p. 425</a>]. | [<a href="?chapter=49#p737">p. 737</a>], [<a href="?chapter=30#p415">p. 415</a>], [<a href="?chapter=30#p425">p. 425</a>] |
 | Meaningful treatment response | Gait speed +0.10 m/s (+0.05 m/s small) or SPPB +1.0 point | [p. 738](?chapter=49#p738), [Ch. 50, p. 743](?chapter=50#p743), [Ch. 50, p. 744](?chapter=50#p744) |
 | Drugs, testosterone, vitamin D | No drug approved; testosterone <200–300 ng/dL (≈ 6.9–10.4 nmol/L, calculated) may raise mass without clear functional gain; vitamin D not shown to help sarcopenia, may help in severe deficiency | [p. 737](?chapter=49#p737), [p. 738](?chapter=49#p738) |
 | Community prevalence & incidence | Around 10%–15% with function (p. 729: ~10%) vs up to 40% mass-only; incidence may exceed 3%/year (no clear sex difference) | [p. 729](?chapter=49#p729), [p. 732](?chapter=49#p732) |
@@ -430,7 +430,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 | Mortality risk | 3–4× higher than peers of similar health (impact may be higher >80 years) | [p. 733](?chapter=49#p733) |
 | Muscle mass & strength aging | Mass ~8%/decade after 40 (mean 24% lost by 70 vs 30; rate almost doubles >70); strength ~3%–4%/year after 50 | [p. 729](?chapter=49#p729) |
 
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=8#p121">Ch. 8, p. 121</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a> (Table 30-9); <a href="?chapter=8#p121">Ch. 8, p. 121</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
@@ -461,7 +461,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-1"><summary>How rapidly do muscle mass, muscle strength, and motor units decline with aging?</summary>
 
-<strong>Mass falls 8%/decade after 40 (doubling after 70), strength 3%–4%/year after 50</strong>; motor units drop 40% by 70 (one-third in nonagenarians), driving weakness. (<a href="?chapter=49#p729">p. 729</a>)
+<strong>Mass falls about 8%/decade after 40. The rate nearly doubles after 70. Strength falls 3%–4%/year after 50</strong> [<a href="?chapter=49#p729">p. 729</a>]. Motor units drop about 40% by 70 [<a href="?chapter=49#p730">p. 730</a>]. Only one-third of young motor units remain in nonagenarians [<a href="?chapter=49#p730">p. 730</a>]. Motor-neuron loss drives muscle weakness [<a href="?chapter=49#p730">p. 730</a>].
 
 </details>
 
@@ -509,7 +509,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-9"><summary>What does SPPB add to gait speed, and what can replace a dynamometer when needed?</summary>
 
-<strong>SPPB adds three-stance balance and five chair rises (4-m walk); sit-to-stand (>15 s) proxies strength</strong>, capturing lower-limb power/endurance (TUG tests performance). (<a href="?chapter=49#p735">p. 735</a>)
+<strong>SPPB adds balance and sit-to-stand power/endurance to gait speed</strong> [<a href="?chapter=49#p735">p. 735</a>]. It combines a 4-m walk, 5 chair rises, and 3 standing balance tests [<a href="?chapter=50#p743">p. 743</a>]. <strong>Sit-to-stand proxies muscle strength when no dynamometer is available</strong> [<a href="?chapter=49#p736">p. 736</a>]. Five rises >15 s defines low strength (EWGSOP2, not in the book). TUG measures physical performance [<a href="?chapter=49#p736">p. 736</a>].
 
 </details>
 
