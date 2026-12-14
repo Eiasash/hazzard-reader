@@ -853,6 +853,11 @@ window.HazzardEvidence = (() => {
     if(!ranges.length&&!objects.length&&!explicitChapter)return null;
     return {ranges,pageSet,objects,explicitChapter,firstPage,firstChapter,pdfChapters:chapterPDF?chapters:[]};
   }
+  // A Harrison card opens as its own lesson, so its route names the card as well as the anchor.
+  function teachingURL(t){
+    const lesson=/^law-card-(ima-harrison-.+)$/.exec(t.anchor)?.[1];
+    return '?chapter='+encodeURIComponent(t.chapter)+(lesson?'&lawCard='+encodeURIComponent(lesson):'')+'&examBack=1#'+encodeURIComponent(t.anchor);
+  }
   function resolveReferenceTarget(q,ref,tocChapters=[],practiceFallback=null){
     const parsed=parseHazzardReference(q?.explanation||'',tocChapters)||practiceFallback?.support||null;
     const hasNonHazzardRefLine=!parsed&&/^(?:Reference|\u05d0\u05e1\u05de\u05db\u05ea\u05d0)\s*\u00b7\s*/mu.test(q?.explanation||'');
@@ -906,7 +911,7 @@ window.HazzardEvidence = (() => {
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
       for(const t of ref?.relatedTeaching||[]){
-        pushExtra('?chapter='+encodeURIComponent(t.chapter)+'&examBack=1#'+encodeURIComponent(t.anchor),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
+        pushExtra(teachingURL(t),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
       }
       for(const rp of ref?.pages||[]){
         if(!rp.available||parsed.pageSet.has(rp.page)||seenPage.has(rp.page))continue;
@@ -949,7 +954,7 @@ window.HazzardEvidence = (() => {
         readChapter=String(t.chapter);
         readPage=Number(t.page||0);
         readAnchor=t.anchor;
-        readHref='?chapter='+encodeURIComponent(readChapter)+'&examBack=1#'+encodeURIComponent(t.anchor);
+        readHref=teachingURL(t);
         readLabel='Teaching passage · '+t.label;
         hasRelatedTeaching=true;
       }else if(!hasNonHazzardRefLine&&findIn(ref?.pages,()=>true)){
@@ -976,9 +981,9 @@ window.HazzardEvidence = (() => {
         seenPage.add(sp.page);
         pushExtra(mkPageHref(sp),'Teaching passage · p. '+sp.page,'support',sp.page);
       }
-      for(const t of ref?.relatedTeaching||[]){
-        pushExtra('?chapter='+encodeURIComponent(t.chapter)+'&examBack=1#'+encodeURIComponent(t.anchor),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
-      }
+    }
+    for(const t of ref?.relatedTeaching||[]){
+      pushExtra(teachingURL(t),'Teaching passage · '+t.label,'teaching',Number(t.page||0));
     }
     for(const ch of parsed?.pdfChapters||[]){
       if(ch!==readChapter)pushExtra('?chapter='+ch+'&examBack=1&chapterTop=1','Read chapter '+ch,'chapter');

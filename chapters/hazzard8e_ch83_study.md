@@ -175,7 +175,7 @@ Unilateral ureteral obstruction rarely raises creatinine markedly without CKD or
 
 Older adults develop AKI chiefly from hypovolemia, sepsis, and drug toxicity. Common culprits are NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. **NSAID use doubles AKI risk after age 65**. NSAIDs block afferent arteriolar dilation while ACEIs and ARBs remove efferent arteriolar constriction.
 
-> Current practice (not the book): SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. Escitalopram, a selective serotonin reuptake inhibitor, is not a usual AKI culprit and does not impair renal hemodynamics. — KDIGO CKD guideline, 2024.
+> Current practice (not the book): <span id="ch83s-sglt2-aki" data-practice-ids="mcq-7e475d72d1c6b9b8c726614b" data-reader-metadata="exam"></span>SGLT2 inhibitors cause natriuresis **without raising AKI risk**; in trials they lowered it by 23%. Escitalopram, a selective serotonin reuptake inhibitor, is not a usual AKI culprit and does not impair renal hemodynamics. — KDIGO CKD guideline, 2024.
 
 ATN follows tubular uptake of toxins like intravenous contrast, chemotherapy, or aminoglycosides. Pigment injury from hemoglobin or myoglobin after trauma, hemolysis, or prolonged seizures also causes ATN. **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
