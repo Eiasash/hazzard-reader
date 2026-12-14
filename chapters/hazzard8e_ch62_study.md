@@ -10,7 +10,7 @@ Start with the distribution and timing of the deficit. Localize the lesion, dist
 
 ### Transient symptoms and early risk
 
-Stroke is a leading cause of death and adult disability. Most hospitalized stroke patients are aged 65 or older, and many are aged 85 or older. Global stroke incidence is projected to rise steeply as populations age.
+Stroke is a leading cause of death and the single most important cause of disability. Incidence and mortality rise with age. The burden therefore grows as populations age.
 
 Incidence predominates in men aged 60 to 79 years. Women are slightly more affected at age 80 or older. Aggressive reperfusion and secondary prevention improve outcomes even at age 85 or older.
 
@@ -31,10 +31,10 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 **How to read the ABCD² score (0–7)**
 
 - **Decision threshold:** **≥4 points** marks elevated 90-day stroke recurrence risk (~10% overall, peaking in the first 48 hours).
-- **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, BP >140/90, diabetes).
-- **Current-practice caveat:** NICE NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute DWI-MRI lesion defines infarction regardless of symptom resolution.
+- **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, blood pressure >140/90, diabetes).
+- **Current-practice caveat:** National Institute for Health and Care Excellence (NICE) guideline NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute diffusion-weighted imaging (DWI) MRI lesion defines infarction regardless of symptom resolution.
 
-> Current practice (not the book): Validated ABCD² assigns 1 point each for age ≥60 and pressure ≥140/90 mm Hg. National Institute for Health and Care Excellence (NICE) advises against ABCD² for referral urgency.
+> Current practice (not the book): Validated ABCD² assigns 1 point each for age ≥60 and pressure ≥140/90 mm Hg (Johnston et al., Lancet, 2007). NICE advises against ABCD² for referral urgency.
 
 ### Arterial and lacunar mechanisms
 
@@ -44,15 +44,15 @@ Ischemic stroke divides into five etiologic subtypes. Identifying the mechanism 
 
 | Ischemic subtype | Share | Key features |
 | --- | --- | --- |
-| **Large-artery atherosclerosis** | 25% | Requires >50% lumen stenosis; extracranial internal carotid artery (ICA) disease predominates in White patients, whereas intracranial disease is relatively more common in Asian, Black, and Hispanic populations |
+| **Large-artery atherosclerosis** | 25% | Requires >50% lumen stenosis; extracranial internal carotid artery (ICA) disease predominates in White patients, whereas intracranial disease is relatively more common in Asian and Black populations |
 | **Small-vessel lacunar** | 25% | Deep noncortical infarct ≤1.5–2 cm in one perforator territory |
-| **Cardioembolic** | 20% | Rises to 40% in the oldest old; deficits often peak rapidly in a large arterial territory |
+| **Cardioembolic** | 20% | Atrial fibrillation alone causes up to 40% of ischemic strokes in the oldest old; deficits often peak rapidly in a large arterial territory |
 | **Cryptogenic** | 25% | Requires vessel imaging and ≥24-hour rhythm monitoring before assignment |
 | **Other causes** | 5% | Dissection, vasculitis, thrombophilia, or venous sinus thrombosis |
 
 **How to read ischemic stroke etiologic subtypes**
 
-- **Three main mechanisms (~70%):** **large-artery atherosclerosis** (25%, >50% lumen stenosis), **small-vessel lacunar** (25%, deep noncortical ≤1.5–2 cm), and **cardioembolic** (20% overall, rising to **40% in the oldest old** with rapid peak deficits).
+- **Three main mechanisms (~70%):** **large-artery atherosclerosis** (25%, >50% lumen stenosis), **small-vessel lacunar** (25%, deep noncortical ≤1.5–2 cm), and **cardioembolic** (20% overall; atrial fibrillation alone causes up to **40% in the oldest old**; rapid peak deficits).
 - **Exclusion rule for cryptogenic (25%):** do not label a stroke cryptogenic until both **vessel imaging** and **≥24-hour rhythm monitoring** are completed.
 
 **Artery-to-artery embolism** occurs when thrombus forms on diseased endothelium and travels downstream. Common embolic sources include:
@@ -224,8 +224,8 @@ In unexplained recurrent arterial stroke, persistent thrombocytopenia should pro
 ```flow
 Acute focal neurologic deficit: establish last-known-well time and obtain urgent noncontrast head CT plus head and neck CTA (pp. 954, 964)
 Intracranial hemorrhage excluded on noncontrast head CT (p. 964)?
-yes: Assess disabling deficit for IV alteplase (within 4.5 h, or selected DWI-FLAIR or perfusion mismatch) and CTA large-vessel occlusion for thrombectomy (0 to 8 h, or up to 16 to 24 h with salvageable penumbra) (p. 967–969)
-no: Admit to ICU for acute ICH; stop antithrombotics, reverse anticoagulation, lower SBP toward 140 to 160 mm Hg, and evaluate neurosurgical indications (p. 976–977)
+yes: Assess disabling deficit for intravenous alteplase (within 4.5 h, or selected MRI-mismatch or perfusion-mismatch cases) and CTA large-vessel occlusion for thrombectomy (0 to 8 h, or up to 16 to 24 h with salvageable penumbra) (p. 967–969)
+no: Admit to the intensive care unit for acute ICH; stop antithrombotics, reverse anticoagulation, lower systolic pressure to about 140 mm Hg (140 to 160 mm Hg if above 220), and evaluate neurosurgical indications (p. 976–977)
 ```
 
 **Uncommon ischemic stroke causes and clinical features**
@@ -250,11 +250,11 @@ Earlier alteplase yields greater functional recovery. Hazzard's printed intraven
 | **WAKE-UP** | MRI diffusion-weighted imaging–fluid-attenuated inversion recovery (DWI–FLAIR) mismatch (>4.5 h; median National Institutes of Health Stroke Scale [NIHSS] 6) | **53.3%** vs 41.8% excellent outcome (*p* = 0.02) |
 | **EXTEND** | 4.5 to 9 hours perfusion mismatch | **35.4%** vs 29.5% excellent 90-day outcome (*p* = 0.04); 6.2% vs 0.9% symptomatic ICH |
 
-> Current practice (not the book): Within 4.5 hours, the American Heart Association/American Stroke Association (AHA/ASA) recommends tenecteplase 0.25 mg/kg (max 25 mg over 5 s). Alteplase 0.9 mg/kg (max 90 mg; 10% over 1 min) is the alternative.
+> Current practice (not the book): Tenecteplase 0.25 mg/kg as an intravenous bolus over 5 s (max 25 mg) is an alternative to alteplase 0.9 mg/kg (max 90 mg; 10% as a bolus, the rest over 1 h) and is being adopted by many centers — Harrison 22e, p. 3441, Table 438-1.
 
 Some thrombectomy-ineligible patients show salvageable tissue on automated perfusion imaging. They still benefit from IV thrombolysis within 9 hours of sleep midpoint or 4.5 to 9 hours after onset. After thrombolysis, keep blood pressure below **180/105 mm Hg** for at least 24 hours.
 
-Obtain follow-up CT or MRI and withhold antithrombotics until hemorrhage is excluded. Worsening headache, reduced alertness, or a new deficit demands urgent evaluation for symptomatic hemorrhage. If hemorrhage is confirmed, stop the infusion immediately. Give cryoprecipitate, prothrombin complex concentrate (PCC), or tranexamic acid with neurosurgical and neurocritical support.
+Obtain follow-up CT or MRI and withhold antithrombotics until hemorrhage is excluded. Worsening headache, reduced alertness, or a new deficit demands urgent evaluation for symptomatic hemorrhage. Stop any running infusion at once and reimage the brain (Harrison 22e, p. 3441). Give cryoprecipitate, prothrombin complex concentrate (PCC), or tranexamic acid with neurosurgical and neurocritical support.
 
 #### Supportive medical care
 
@@ -283,7 +283,7 @@ DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
 
 In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy treats cerebellar infarcts >2 to 3 cm causing deterioration, brainstem compression, or hydrocephalus.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; Harrison 22e, p. 3441</p>
 
 ## Preventing another stroke
 
@@ -293,7 +293,7 @@ For noncardioembolic stroke or TIA, **aspirin 50 to 325 mg daily** is standard, 
 
 Short dual antiplatelet therapy (DAPT) within 24 hours cuts early recurrence after minor stroke or high-risk TIA. In CHANCE (5,170 patients), **21 days** of aspirin plus clopidogrel lowered stroke recurrence (8.2% vs 11.7%). This yielded a 32% relative risk reduction without excess bleeding. In POINT (4,881 patients, 90 days), ischemic events fell (5% vs 6.5%), while major bleeding doubled (0.9% vs 0.4%).
 
-POINT therefore supports limiting dual therapy to 21 days. In THALES, 30 days of aspirin plus ticagrelor cut ischemic events but increased major and intracranial hemorrhage. In SPS3 (lacunar stroke), long-term aspirin 325 mg plus clopidogrel 75 mg raised bleeding and death without benefit. Anticoagulation also offers no clear benefit in lacunar stroke.
+In POINT, benefit was greatest in the first 30 days while bleeding built up after the first week; combining both trials, guidelines limit dual therapy to 21 days. In THALES, 30 days of aspirin plus ticagrelor cut ischemic events but increased major and intracranial hemorrhage. In SPS3 (lacunar stroke), long-term aspirin 325 mg plus clopidogrel 75 mg raised bleeding and death without benefit. Anticoagulation also offers no clear benefit in lacunar stroke.
 
 #### Anticoagulation and special indications
 
@@ -314,13 +314,13 @@ no: Noncardioembolic stroke or TIA, give aspirin 50 to 325 mg daily or clopidogr
 
 ### Vascular risk and stenosis
 
-Evaluate severe symptomatic carotid stenosis promptly for revascularization, ideally within **2 weeks** after small strokes. Withhold surgery if life expectancy is under 5 years. In NASCET (North American Symptomatic Carotid Endarterectomy Trial), CEA gave high benefit for 70% to 99% stenosis. Benefit was modest for 50% to 69% stenosis (1.5% per year absolute risk reduction).
+Evaluate severe symptomatic carotid stenosis promptly for revascularization, ideally within **2 weeks** after small strokes. For moderate (50% to 69%) stenosis, withhold surgery if life expectancy is under 5 years. In NASCET (North American Symptomatic Carotid Endarterectomy Trial), carotid endarterectomy (CEA) gave high benefit for 70% to 99% stenosis. Benefit was modest for 50% to 69% stenosis (1.5% per year absolute risk reduction).
 
 In EVA-3S and SPACE (>60% symptomatic stenosis), 30-day stroke and myocardial infarction favored CEA over carotid artery stenting (CAS). By contrast, SAPPHIRE showed equivalence in high surgical risk. The Carotid Revascularization Endarterectomy versus Stent Trial (CREST) showed similar 4-year composite outcomes.
 
 In CREST, CAS had more 30-day stroke, whereas CEA had more 30-day myocardial infarction. An age crossover around **70 years** (*p* = 0.02) favored CEA over age 70. Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. Routine revascularization is not established over intensive medical therapy and should be individualized.
 
-> Current practice (not the book): In asymptomatic severe carotid stenosis, adding carotid stenting to intensive medical therapy reduced 4-year stroke or death. Adding carotid endarterectomy did not reach statistical significance.
+> Current practice (not the book): In asymptomatic severe (≥70%) carotid stenosis, adding carotid stenting to intensive medical therapy reduced periprocedural stroke or death plus ipsilateral stroke over 4 years. Adding carotid endarterectomy did not reach statistical significance — CREST-2 (Brott et al., N Engl J Med), 2026.
 
 #### Intracranial stenosis and risk targets
 
@@ -337,7 +337,7 @@ Hypertension control is the single most important modifiable target for stroke p
 | **Blood pressure / fasting glucose** | Below **120/80 mm Hg** / below 100 mg/dL |
 | **Total cholesterol / BMI** | Below 200 mg/dL / body mass index (BMI) below 25 kg/m² |
 | **Smoking / physical activity** | Quit >12 months / ≥150 min/wk moderate or ≥75 min/wk vigorous |
-| **Healthy diet** | >1,080 mL/day fruits & vegetables, >2 fish/wk, >3 whole grains/day, ≤1,065 mL/wk sugary drinks, 1,500 mg/day sodium |
+| **Healthy diet** | >1,065 mL/day fruits & vegetables, >2 fish/wk, >3 whole grains/day, ≤1,065 mL/wk sugary drinks, 1,500 mg/day sodium |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard pp. 970–975</a></p>
 
@@ -517,7 +517,7 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 
 **How to read VasCog-2-WSO Step 1 severity criteria**
 
-- **vaMCI vs VaD split:** **vaMCI** = concern + **1–2 SD** deficit (3rd–16th percentile) in ≥1 of 6 domains with **IADLs preserved**; **VaD** = **≥2 SD** deficit (<3rd percentile) where cognitive deficits alone **impair at least IADLs**.
+- **vaMCI vs VaD split:** **vaMCI** = concern + **1–2 standard deviations (SD)** deficit (3rd–16th percentile) in ≥1 of 6 domains with **instrumental ADLs (IADLs) preserved**; **VaD** = **≥2 SD** deficit (<3rd percentile) where cognitive deficits alone **impair at least IADLs**.
 - **Next required step:** Step 1 grades severity only — you must still satisfy **Step 2** (clinical + neuroimaging) to confirm a predominantly vascular etiology.
 
 #### Step 2 predominantly vascular etiology: clinical and neuroimaging criteria
@@ -530,7 +530,7 @@ Strong social support predicts 65% higher Barthel scores in severe stroke. Conve
 | --- | --- |
 | **A.1 (Stroke-related)** | Abrupt cognitive decline linked to ≥1 stroke persisting **>3 months** (with stroke history or focal signs; covert lesions count) |
 | **A.2 (Subcortical / non-stroke)** | Gradual decline predominantly in **attention/processing speed** or **executive function**; memory shows retrieval rather than storage failure |
-| **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts; **≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities); **Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3); or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
+| **B (Neuroimaging; ≥1 of 4)** | Multiple or strategic/extensive infarcts; **≥2 non-brainstem lacunes** (1 if strategic or with extensive white matter hyperintensities [WMH]); **Fazekas 2–3** confluent white matter hyperintensities (periventricular 3 or deep 2–3); or **≥2 hemorrhages** (or 1 large, lobar, or strategic) |
 
 **How to read VasCog-2-WSO Step 2 etiology criteria**
 
@@ -553,7 +553,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 **Mixed or multifactorial VCID** meets criteria for both VCID and a concomitant disorder while naming the primary etiology. Concomitant disorders include AD, dementia with Lewy bodies, tumor, traumatic brain injury, or depression. Accepted VCID subtypes are ischemic, hemorrhagic, or mixed hemorrhagic-ischemic.
 
-**Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, MCI, or dementia to guide prevention.
+**Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, mild cognitive impairment, or dementia to guide prevention.
 
 <p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975">Asked 10x · 2026, 2025, 2024, 2023, 2022</a></p>
@@ -569,27 +569,21 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~100 × 10⁶/mL | Chronic thrombocytopenia flagging APS in recurrent stroke | 2026 |
-| ≥2 non-brainstem lacunes | VasCog-2-WSO vascular imaging threshold (1 if strategic or with extensive WMH) | 2026 |
+| ~100 × 10⁶/mL | Chronic thrombocytopenia flagging antiphospholipid syndrome in recurrent stroke | 2026 |
+| ≥2 non-brainstem lacunes | VasCog-2-WSO vascular imaging threshold (1 if strategic or with extensive white matter hyperintensities) | 2026 |
 | 8.4% vs 2.9% | Acute (<24 h) seizures: hemorrhagic vs ischemic stroke | 2024 |
 | ~50% (age >65) | New-onset epilepsy attributed to cerebrovascular disease | 2024 |
-| <3% | Proportion of all strokes affecting ACA territory | 2023 |
-| ≤72 h; days 4–14 | SAH rerupture peak; vasospasm window (hydrocephalus: acute d 1–2, delayed days–wk) | 2023 |
-| ABCD² ≥4 (6–7 high) | Predicts 90-day (~10%) stroke risk after TIA | 2022 |
-| ≥60 y; ≥140/90 mm Hg; ≥60 min | ABCD² high-risk cutoffs: age (1), BP (1), duration (2) | 2022 |
+| <3% | Proportion of all strokes affecting the anterior cerebral artery territory | 2023 |
+| ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |
+| ABCD² ≥4 (6–7 high) | Predicts 90-day (~10%) stroke risk after transient ischemic attack (TIA) | 2022 |
+| ≥60 y; ≥140/90 mm Hg; ≥60 min | ABCD² high-risk cutoffs: age (1), blood pressure (1), duration (2) | 2022 |
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
-| 12–14 h | Window during which acute ischemia may not appear on noncontrast CT | — |
-| 0.9 mg/kg (max 90 mg) | IV alteplase ≤4.5 h; keep BP <180/105 mm Hg ≥24 h | — |
-| 0–8 h (selected up to 16–24 h) | Mechanical thrombectomy window (benefits octogenarians too) | — |
-| ≤220 mm Hg SBP | Permissive hypertension 24–48 h without reperfusion | — |
-| 50–325 mg/day | Aspirin; add clopidogrel 21 days for minor stroke/high-risk TIA | — |
-| ≤2 wk (life exp. ≥5 y) | Carotid endarterectomy timing for symptomatic 70%–99% stenosis (if small stroke; defer extensive) | — |
-| 140 mm Hg SBP | Target BP in acute ICH (if presenting 150–220 mm Hg) | — |
-| >3 cm | Cerebellar ICH size threshold for surgical evacuation (with deterioration, brainstem compression, or hydrocephalus) | — |
-| 60 mg q4h | Oral nimodipine dose in aneurysmal subarachnoid hemorrhage | — |
-| Delayed post-SAH hydrocephalus | Warrants lumbar puncture (after CT excludes rebleed) or CSF drainage/shunt (ventricular drain if acute) | 2023 |
+| 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
+| 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
+| ≤2 wk | Carotid endarterectomy timing after a small stroke with symptomatic stenosis (defer after extensive stroke; for 50%–69%, withhold if life expectancy <5 y) | — |
+| Delayed post-SAH hydrocephalus | Warrants lumbar puncture (after CT excludes rebleed) or cerebrospinal fluid drainage/shunt (ventricular drain if acute) | 2023 |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -650,7 +644,7 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 <details class="study-self-check" data-check-key="62s:recall-3"><summary>What are the five ischemic stroke etiologic subtypes and their approximate shares?</summary>
 
-<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; cardioembolic reaches 40% in oldest old, guiding prevention. (<a href="?chapter=62#p954">p. 954</a>)
+<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. (<a href="?chapter=62#p954">p. 954</a>, <a href="?chapter=62#p961">p. 961</a>)
 
 </details>
 
@@ -668,13 +662,13 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <details class="study-self-check" data-check-key="62s:recall-6"><summary>What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?</summary>
 
-<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (<a href="?chapter=62#p966">p. 966</a>)
+<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (<a href="?chapter=62#p966">p. 966</a>; maximum dose: Harrison 22e, p. 3441)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-7"><summary>How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?</summary>
 
-<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp. 966–970</a>)
+<strong>Stop thrombolytic immediately</strong>, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (<a href="?chapter=62#p966">pp. 966–970</a>; stopping the infusion: Harrison 22e, p. 3441)
 
 </details>
 
@@ -686,13 +680,13 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <details class="study-self-check" data-check-key="62s:recall-9"><summary>How long should dual antiplatelet therapy (aspirin plus clopidogrel) continue after minor ischemic stroke or high-risk TIA?</summary>
 
-<strong>21 days</strong> (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%) without 90-day major hemorrhage excess (0.9% vs 0.4%). (<a href="?chapter=62#p971">p. 971</a>)
+<strong>21 days</strong> (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%, CHANCE) without significantly more bleeding; POINT (3 months of dual therapy) had more major hemorrhage (0.9% vs 0.4%). (<a href="?chapter=62#p971">p. 971</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="62s:recall-10"><summary>What degree of symptomatic carotid stenosis warrants early carotid endarterectomy, and within what ideal timeframe?</summary>
 
-<strong>70%–99% or 50%–69% stenosis within 2 weeks</strong> of small stroke/TIA (high vs 1.5%/yr ARR); withhold if <5-year life expectancy, defer severe strokes (reperfusion injury). (<a href="?chapter=62#p972">p. 972</a>)
+<strong>70%–99% stenosis (high benefit), or selected 50%–69% stenosis (small benefit: 1.5%/yr absolute risk reduction), up to 2 weeks</strong> after a small stroke or TIA; for 50%–69%, withhold if life expectancy is under 5 years; defer after extensive strokes (reperfusion injury). (<a href="?chapter=62#p972">p. 972</a>)
 
 </details>
 

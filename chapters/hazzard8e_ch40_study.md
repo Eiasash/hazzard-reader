@@ -29,12 +29,12 @@ Hazzard defines **eight interrelated hallmarks** or pillars of biological aging 
 | Altered metabolism | Changes in cellular biochemistry, signaling, energy homeostasis, growth regulation, and nutrient sensing |
 | Proteostasis | Impaired protein folding and failure to renew or degrade misfolded proteins |
 | Inflammation | Non-cell-autonomous chronic inflammation ("inflammaging") acting as both cause and consequence of disease |
-| Stress adaptation | Continuum where short-term stress can be beneficial, whereas prolonged stress overwhelms compensation |
+| Stress adaptation | Continuum where short-term stress can be beneficial, whereas prolonged stress can overwhelm compensation |
 | Epigenetics | Altered gene regulation via DNA methylation, histone modification, and chromatin remodeling without sequence change |
-| Cellular senescence | Irreversible cell-cycle arrest with a proinflammatory senescence-associated secretory phenotype (SASP) |
+| Cellular senescence | Cell-cycle arrest with a proinflammatory senescence-associated secretory phenotype (SASP), triggered by molecular damage and metabolic stress |
 | Stem cells and regeneration | Depletion of adult stem cells and declining capacity for cellular and tissue repair |
 
-> Current practice (not the book): The canonical framework expanded from 9 to **12 hallmarks of aging** in 2023. It added disabled macroautophagy, chronic inflammation, and dysbiosis.
+> Current practice (not the book): The canonical framework expanded from 9 to **12 hallmarks of aging** in 2023. It added disabled macroautophagy, chronic inflammation, and dysbiosis — López-Otín et al., *Cell*, 2023.
 
 Model-organism studies prove that biological aging is malleable across diverse species. Lifespan can be extended experimentally in:
 
@@ -43,7 +43,7 @@ Model-organism studies prove that biological aging is malleable across diverse s
 - Rodents
 - Non-human primates
 
-Restricting food intake in laboratory rodents without malnutrition was first reported in the 1930s. This dietary restriction extended rodent lifespan by **up to 40%**. Nutrient-sensing pathways such as mechanistic target of rapamycin (mTOR) signaling mediate this effect. Pharmacologic agents can also modulate these pathways.
+Restricting food intake in laboratory rodents without malnutrition was first reported in the 1930s. This dietary restriction extended rodent lifespan by **up to 40%**. Specific molecular signaling pathways mediate many of these effects and can be manipulated genetically or with drugs. Drugs targeting mechanistic target of rapamycin (mTOR) signaling extended lifespan and healthspan in worms, flies, and rodents.
 
 <p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–595</a></p>
 
@@ -66,7 +66,7 @@ These geriatric syndromes share three defining features across clinical care. Ea
 - Involvement of multiple, often distant organ systems that cross specialty boundaries.
 - Multifactorial etiology with temporal layering, where chronic predisposing factors accumulate until acute precipitants trigger overt decline.
 
-Four independent functional predisposing factors jointly predict urinary incontinence, falls, and functional dependence. This shared risk architecture explains why multicomponent interventions like exercise improve multiple outcomes simultaneously. The four predisposing factors are:
+Four independent functional predisposing factors jointly predict urinary incontinence, falls, and functional dependence. This shared risk architecture explains why an intervention such as exercise can benefit all three outcomes at once. The four predisposing factors are:
 
 - **Slow-timed chair stands**
 - Decreased arm strength
@@ -77,7 +77,7 @@ Four independent functional predisposing factors jointly predict urinary inconti
 
 Extending this model backward explains **upstream versus downstream targeting**. Aging hallmarks interact in a network. Targeting an upstream driver such as cellular senescence attenuates multiple downstream pathways, including chronic inflammation.
 
-Blocking one downstream inflammatory mediator yields narrower benefit. However, acute precipitants like infection or medication toxicity remain essential immediate bedside targets.
+Interventions aimed at a downstream pathway such as inflammation have at times shown less functional and clinical benefit. However, acute precipitants like infection or medication toxicity remain essential immediate bedside targets.
 
 <p class="section-sources">Sources: <a href="?chapter=40#p595">Hazzard pp. 595–597</a></p>
 
@@ -91,23 +91,25 @@ Preclinical studies establish proof-of-concept for pharmacologic geroscience. In
 
 The **National Institute on Aging (NIA)** runs the Interventions Testing Program (ITP) across three mouse sites. It uses genetically heterogeneous mice to test candidate drugs. Out of 26 drugs tested up to publication, 7 single agents extended lifespan. Combining rapamycin with metformin also produced synergistic gains.
 
-Important sex and replication nuances govern how clinicians interpret these results and <a href="?chapter=40#book-table-40-3">Table 40-3</a>. Missing table columns sometimes reflect unassessed endpoints rather than negative findings:
+Sex and replication details change how these results read, both in the program and in <a href="?chapter=40#book-table-40-3">Table 40-3</a>:
 
-- Male-only lifespan gain: nordihydroguaiaretic acid (NDGA), aspirin, acarbose, protandim, and 17-α-estradiol.
-- Aspirin caveat: failed to replicate at two doses in 2019 follow-up testing.
-- Both-sex lifespan gain: rapamycin (larger effect in females) and glycine (4%–6% gain).
-- Negative or healthspan-only findings: metformin alone (0.1% diet) did not extend lifespan in ITP mice. Regular exercise extends rodent healthspan without extending maximal lifespan.
+- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014).
+- Aspirin caveat: no benefit at either of two doses in a 2019 program cohort (Miller et al. 2019).
+- Both sexes: rapamycin (larger effect in females) and glycine (small 4%–6% gain) (Miller et al. 2014, 2019).
+- Metformin: alone (0.1% of the diet) it did not extend lifespan in the program; only the rapamycin-plus-metformin combination counted (Strong et al. 2016). Table 40-3 still lists metformin and exercise under healthspan plus lifespan.
 
 **Interventions extending healthspan, lifespan, or both**
 
-| Table 40-3 Category | Representative Interventions |
+| Category | Representative Interventions |
 |---|---|
-| Healthspan plus lifespan | Agents extending both endpoints (such as rapamycin) |
-| Healthspan alone | Resveratrol and sirtuin activators, ruxolitinib |
-| Lifespan alone | Acarbose, NDGA, protandim, methionine restriction, aspirin |
+| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets; exercise; rapamycin; 17-α-estradiol; angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs); metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
+| Healthspan alone | Flavonoids, resveratrol and sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin) |
+| Lifespan alone | Acarbose, NDGA (median lifespan only), protandim, methionine restriction, aspirin (median lifespan only), salicylic acid |
 | Emerging candidates | Anti-growth differentiation factor 8 (anti-GDF8), growth differentiation factor 11 (GDF11), anti-activin A, cluster of differentiation 38 (CD38) inhibitors, nicotinamide adenine dinucleotide (NAD) mimetics, humanins, protein aggregation inhibitors |
 
-> Current practice (not the book): Later NIA ITP cohorts found male-only gains with **canagliflozin** (+14% median, +9% 90th percentile). Astaxanthin (+12%) and meclizine (+8%) also extended lifespan, whereas fisetin did not.
+How to read: each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
+
+> Current practice (not the book): Later NIA ITP cohorts found male-only gains with **canagliflozin** (+14% median, +9% 90th percentile). Astaxanthin (+12%) and meclizine (+8%) also extended male lifespan, whereas fisetin did not — Miller et al., *JCI Insight*, 2020; Harrison et al., *GeroScience*, 2024.
 
 ### Senotherapeutics and early human studies
 
@@ -117,12 +119,12 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 | Trial or Agent | Cohort and Regimen | Findings and Clinical Caveats |
 |---|---|---|
-| Rapamycin analogues: target of rapamycin complex 1 (TORC1) inhibitors | Community-dwelling older adults; oral RTB101 (10 mg daily) | Phase 2a/2b improved flu vaccine responses and lowered lab-confirmed respiratory infections (19% vs. 28%, p = 0.02), but phase 3 (n = 1,024) missed its primary endpoint (26% vs. 25%, p = 0.65) |
-| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | 2-year randomized controlled trial (RCT) in 218 nonobese adults, aged 21–51 years, body mass index (BMI) 21.9–28.0 kg/m² | Prescribed 25% calorie restriction; achieved ~11.7%–11.9%, improving cardiometabolic markers and aging rates, though prolonged restriction risks bone loss, lean-mass loss, and malnutrition in older adults |
-| Senolytics: dasatinib plus quercetin (D+Q), fisetin | Open-label idiopathic pulmonary fibrosis (IPF) pilot (n = 14) and phase 2 osteoporosis RCT (n = 60) | Intermittent D+Q was feasible in IPF and small Alzheimer pilots (n = 5), and trials in frailty and coronavirus disease 2019 (COVID-19) followed, but the osteoporosis RCT missed its primary bone-resorption endpoint |
-| TAME (Targeting Aging with Metformin) | Planned ~3,000 nondiabetic adults aged 65–79 years over 6 years | Designed to delay a composite of chronic diseases and death and build a regulatory pathway; not yet launched pending funding |
+| Rapamycin analogue (an mTOR inhibitor) | Community-dwelling older adults | Improved influenza vaccine responses and general immune responses, and lowered the rate of reported infections |
+| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | Randomized controlled trial (RCT) of 25% calorie restriction for 2 years in nonobese adults | Safe and well tolerated; improved clinical measures of aging-related disease and biomarkers of aging |
+| Senolytics: dasatinib plus quercetin (D+Q), fisetin | Open-label pilot of intermittent D+Q in idiopathic pulmonary fibrosis (IPF), a fatal disease driven mostly by senescence | D+Q was well tolerated and safe; trials followed of D+Q in Alzheimer disease, fisetin in frailty, and a rapamycin analogue, fisetin, or metformin in older adults during coronavirus disease 2019 (COVID-19) |
+| TAME (Targeting Aging with Metformin) | Metformin trial in older adults | Designed to forge a regulatory pathway that accepts aging biology as a target for drug development |
 
-> Current practice (not the book): Phase 3 RTB101 (n = 1,024; 26% vs. 25%) missed its primary endpoint. Phase 2 D+Q in osteoporosis (n = 60) also failed. TAME remains unlaunched, and no anti-aging drug is approved.
+> Current practice (not the book): The oral mTOR inhibitor RTB101 10 mg daily cut laboratory-confirmed respiratory infections in phase 2b (19% vs. 28%, p = 0.02), but in phase 3 (n = 1,024) it did not reduce clinically symptomatic respiratory illness (26% vs. 25%, p = 0.65) — Mannick et al., *Lancet Healthy Longev*, 2021. CALERIE (218 nonobese adults aged 21–51 years) achieved 11.7% calorie restriction, not the prescribed 25% — Ravussin et al., *J Gerontol A*, 2015. Intermittent D+Q did not lower the bone-resorption marker in a phase 2 RCT of 60 postmenopausal women — Farr et al., *Nat Med*, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Pignolo et al. <em>Trends Mol Med</em> 2020</p>
 
@@ -139,11 +141,11 @@ Clinical trials use **two conceptual frameworks** to test aging interventions. B
 | Trial Framework | Clinical Target | Strengths and Weaknesses |
 |---|---|---|
 | Healthspan trials | Gradual decline, chronic diseases, and geriatric syndromes | High impact on multimorbidity and quality of life; hard to separate single-disease benefit from primary aging effects |
-| Resilience trials | Recovery after acute stressors (surgery, trauma, myocardial infarction, hospitalization, hip fracture, chemotherapy, vaccination) | Short-term endpoints (e.g. 30-day survival after myocardial infarction, surgical length of stay); high stressor heterogeneity and acute-illness risk |
+| Resilience trials | Recovery to baseline after acute stressors such as surgery, trauma, or myocardial infarction | Short-term, high-impact endpoints (e.g. 30-day survival after myocardial infarction, length of stay after elective surgery); weaknesses are stressor heterogeneity and greater possible harm with very serious stressors |
 
 ### Outcome measures and geriatric-centric populations
 
-Trial endpoints follow a structured hierarchy (<a href="?chapter=40#book-table-40-4">Table 40-4</a>). The **primary outcome** is time to onset of a new chronic disease across diverse disease families. Alternative primary endpoints are all-cause mortality or disability-free survival. Choosing unrelated disease families confirms a primary aging effect rather than a single-pathway effect.
+Trial endpoints follow a structured hierarchy (<a href="?chapter=40#book-table-40-4">Table 40-4</a>). The **primary outcome** is time to onset of a new chronic disease across diverse disease families. Alternative primary endpoints are all-cause mortality or disability-free survival. Choosing disease families that share no mechanism except aging helps show a primary aging effect rather than a single-pathway effect.
 
 Secondary outcomes capture major functional measures and multimorbidity burden. Tertiary outcomes assess aging biomarkers and target engagement. Key functional secondary endpoints include:
 
@@ -157,7 +159,7 @@ Secondary outcomes also quantify overall multimorbidity burden over time. Key mu
 - Chronic prescription count
 - End-of-life functional trajectory
 
-Geroscience trials must adopt **geriatric-centric enrollment**. Trials should avoid arbitrarily excluding very old, multimorbid, diverse, hospitalized, or skilled-nursing adults. Stratifying by baseline function, comorbidities, or biomarkers boosts statistical power and shortens follow-up.
+Geroscience trials must adopt **geriatric-centric enrollment**. Trials should avoid arbitrarily excluding very old, multimorbid, diverse, hospitalized, or skilled-nursing adults. Stratifying by baseline function, comorbidities, or biomarkers may increase statistical power and shorten the study.
 
 Enrollment must balance futility or harm in severely impaired patients against low event rates in ultra-healthy cohorts. Trials should also apply standardized core outcome sets across all care settings.
 
@@ -185,7 +187,7 @@ Targeted anti-cytokine biologics illustrate this clinical gap. Several approved 
 - Canakinumab: anti-interleukin-1 beta (IL-1β) monoclonal antibody
 - Tocilizumab: anti-interleukin-6 (IL-6) receptor antibody
 
-Still, inflammatory markers remain valuable geroscience biomarkers. Effective aging interventions lower systemic inflammation alongside clinical risk.
+Still, inflammatory markers remain valuable geroscience biomarkers. Many interventions that robustly extend lifespan and healthspan also broadly reduce sources of systemic chronic inflammation.
 
 ### Validation criteria for aging biomarkers
 
@@ -214,10 +216,10 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 
 | Biomarker Class | Examples and Mechanism | Clinical Utility and Limits |
 |---|---|---|
-| Multivariable blood panels | Combine insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 | Predict mortality beyond chronologic age, but remain prognostic tools rather than validated surrogates |
+| Multivariable blood panels | A five-biomarker index: insulin-like growth factor 1 (IGF-1), insulin-like growth factor-binding protein 3 (IGFBP-3), N-terminal pro-B-type natriuretic peptide (NT-proBNP), dehydroepiandrosterone sulfate (DHEAS), and IL-6 (Sanders et al. 2019) | Hazard ratio for death 1.30 per index point; it attenuated the age–mortality association by 25%. Still prognostic tools, not validated surrogates |
 | Physiologic composites | Homeostatic dysregulation, phenotypic age, and the **Klemera-Doubal method (KDM)** estimate biological age against a reference population | Post-hoc CALERIE analysis showed 2 years of calorie restriction slowed KDM physiologic-age advancement |
-| Telomere length | Progressive erosion caps human fibroblast replication at the Hayflick limit (~50 divisions) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
-| Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Predict disease and mortality; in a 2023 CALERIE analysis, calorie restriction slowed DunedinPACE without changing PhenoAge or GrimAge |
+| Telomere length | Progressive erosion limits a cell's replicative capacity in vitro (the Hayflick limit) | Wide inter-individual and temporal variability in peripheral white blood cell telomere length limits clinical use |
+| Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Detect age-related disease, predict mortality, and flag people physiologically older than their age; a few small studies suggest methylation can change with an intervention (CALERIE calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge — Waziry et al., *Nat Aging*, 2023) |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a></p>
 
@@ -257,25 +259,26 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 - Figure 40-2 caption mislabels age as the vertical axis, whereas the graph plots age groups (15–24 through 85+) on the horizontal axis and deaths per 100,000 per year on the vertical axis (p. 595).
 - Hazzard refers to phenylketonuria (PKU) as "not currently treatable," although lifelong dietary phenylalanine restriction and approved pharmacotherapies effectively prevent neurodevelopmental decline (pp. 596–597).
-- Table 40-3 places male-only asterisks on acarbose, protandim, and 17-α-estradiol, omitting that nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in primary Interventions Testing Program reports (p. 598).
+- The p. 598 list of Interventions Testing Program successes marks acarbose, protandim, and 17-α-estradiol with an asterisk as mainly effective in males, but leaves nordihydroguaiaretic acid (NDGA) and aspirin unmarked, although their first program reports found gains only in males (p. 598; Strong et al. 2008; Harrison et al. 2014).
 - Hazzard inadvertently prints "apoptotic pathways" instead of "anti-apoptotic pathways" when describing how senolytic agents induce apoptosis in senescent cells (p. 599).
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 8 / 12 | Hazzard aging pillars (8) vs. 2023 canonical hallmarks (12) | — |
-| 4 factors | Predisposing functional risks: slow chair stands, weak arms, sensory loss, anxiety/depression | — |
-| 6 criteria | Progressive steps required to validate a clinical aging biomarker | — |
-| 2 prerequisites | Biomarker mediation step: accepted clinical outcome plus proven effective intervention | — |
-| 2 models | Geroscience trial designs: healthspan (chronic decline) vs. resilience (acute stress) | — |
-| 25% (11.7%–11.9%) | CALERIE 2-year calorie restriction: prescribed target vs. actual human achieved | — |
-| 21.9–28.0 kg/m² | CALERIE observed baseline BMI range in adults aged 21–51 years (eligibility 22.0–27.9 kg/m²) | — |
-| 65–79 years; 6 yr | Planned TAME metformin trial: nondiabetic age range and follow-up | — |
-| 10 mg/day | RTB101 phase 3 trial dose; negative (26% vs. 25% illness) | — |
-| 0 drugs | Approved anti-aging drugs; counsel patients against unproven commercial regimens | — |
+| 8 / 12 | Aging pillars in Hazzard (8) vs. the 2023 canonical hallmarks (12) | — |
+| Up to 40% | Rodent lifespan gain from food restriction without malnutrition, first seen in the 1930s | — |
+| 7 of 26 | Drugs that significantly extended mouse lifespan in the Interventions Testing Program (plus rapamycin + metformin) | — |
+| 4 → 3 | Four shared predisposing factors predict three syndromes: urinary incontinence, falls, functional dependence | — |
+| 2 models | Geroscience trial designs: healthspan (slow decline) vs. resilience (acute stressor) | — |
+| 25% | CALERIE prescribed calorie restriction for 2 years in nonobese adults; 11.7% was achieved | — |
+| 30 days | Resilience-trial endpoint example: survival after myocardial infarction | — |
+| 6 criteria | Progressive steps to validate an aging biomarker (Table 40-5) | — |
+| 2 prerequisites | Step 6 (mediation) needs an accepted geroscience outcome and an intervention proven to change it | — |
+| 1.30 | Hazard ratio for death per point of a five-biomarker blood index | — |
+| 0 drugs | None is approved to treat aging; counsel patients against unproven commercial regimens | — |
 
-<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a></p>
+<p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a>; López-Otín et al., <em>Cell</em>, 2023; Ravussin et al., <em>J Gerontol A</em>, 2015</p>
 
 ## Test yourself
 
@@ -311,7 +314,7 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 <details class="study-self-check" data-check-key="40s:6"><summary>What did early human studies of a rapamycin analogue measure?</summary>
 
-<strong>Phase 2a trials measured influenza vaccine, antiviral, and infection outcomes</strong> (not lifespan) in older adults; phase 3 RTB101 missed its primary respiratory endpoint. (p. 599)
+<strong>Influenza vaccine response, general immune response, and reported infections</strong> (not lifespan) in community-dwelling older adults. (p. 599)
 
 </details>
 
@@ -323,7 +326,7 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 <details class="study-self-check" data-check-key="40s:8"><summary>What was the dietary intervention studied in CALERIE?</summary>
 
-<strong>2-year randomized 25% calorie restriction</strong> (~12% achieved) in nonobese adults aged 21–51, evaluating cardiometabolic and aging biomarkers rather than survival. (pp. 599, 602)
+<strong>2-year randomized 25% calorie restriction</strong> in nonobese adults; it was safe and improved clinical measures of aging-related disease and biomarkers of aging, rather than measuring survival. (pp. 599, 602)
 
 </details>
 
