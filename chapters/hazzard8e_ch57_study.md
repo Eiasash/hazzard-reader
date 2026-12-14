@@ -346,7 +346,7 @@ Three movement syndromes overlap with FTLD pathology. **Vertical supranuclear ga
 | --- | --- | --- |
 | FTD with motor neuron disease (FTD-MND) | Ages 35–75; 3–5 year survival | Weakness, dysphagia, pseudobulbar affect |
 | Progressive supranuclear palsy (PSP) | Gaze palsy may be absent early | Early falls, psychomotor slowing, apathy, vertical gaze palsy |
-| Corticobasal syndrome (CBS) | Early 60s; usually tau (≤30% AD) | Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia |
+| Corticobasal syndrome (CBS) | Early 60s; usually tau. Up to 30% AD (Harrison [p. 3488]). | Asymmetric rigidity, dystonia, myoclonus, alien limb, unilateral apraxia |
 
 FTLD management centers on caregiver education and safety counseling; selective serotonin reuptake inhibitors (SSRIs) may help unwanted behaviors. Patients also benefit from speech-language pathologist (SLP) involvement and physical therapy.
 
@@ -363,7 +363,7 @@ yes: Behavioral-variant FTD: disinhibition, apathy, lost empathy, compulsions, a
 no: Classify language or movement FTLD syndrome: isolated early language loss is PPA — labored agrammatic PNFA (tau), lost word meaning semantic dementia (TDP-43), or word-finding pauses + poor sentence repetition + intact single words logopenic PPA; early falls + vertical gaze palsy suggests PSP; asymmetric apraxia + alien limb suggests CBS (pp. 873–874)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a></p>
+<p class="section-sources">Sources: <a href="?chapter=57#p864">Hazzard p. 864–865</a>, <a href="?chapter=57#p873">p. 873–875</a>; <a href="?chapter=63#p982">Ch. 63 p. 982</a>, <a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a>; Harrison 22e, p. 3488 (corticobasal syndrome)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2123175e42ed252688cfa361,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-6e959b7192d8e122edb0cdea">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Alcohol-related, prion, hydrocephalus, and infectious dementias
@@ -398,7 +398,7 @@ Normal pressure hydrocephalus (NPH) causes roughly 6% of dementia cases through 
 
 Shunting improves gait most often and cognition least. In one 5-year follow-up, gait improved in 83% of shunted patients at 6 months but in 39% of 5-year survivors. Memory improved in 46% at 6 months, while under 10% of survivors still showed cognitive-test gains at 5 years.
 
-> Current practice (not the book): In the PENS trial of CSF-drainage responders, shunting improved 3-month gait (+0.21 meters per second versus placebo). Cognition and bladder symptoms did not improve, and bleeding rose (14.3% versus 2.0%).
+> Current practice (not the book): In the PENS trial of CSF-drainage responders, shunting improved 3-month gait (+0.21 meters per second versus placebo). Cognition and bladder symptoms did not improve, and subdural bleeding rose (12% versus 2%).
 
 ### HIV-associated neurocognitive disorder and neurosyphilis
 
@@ -420,7 +420,7 @@ Gait improvement at 5 years | 39% | p. 876
 Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865–866</a>, <a href="?chapter=57#p875">p. 875–877</a></p>
+<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865–866</a>, <a href="?chapter=57#p875">p. 875–877</a>; Harrison 22e, pp. 1434, 3526, 3531 (CSF RT-QuIC); Luciano et al. (PENS), <em>N Engl J Med</em>, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2a3ea14e94c9dbd28fcf1c08,mcq-fd46d1f8dfade18bbb3c4376,mcq-d916d6ad3dc4260447e9cfc6,mcq-4f1b671f9d13f1ba7f55b9b9">Asked 4x · 2025, 2024, 2023, 2020</a></p>
 
 ## Book quirks
@@ -566,13 +566,13 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-10"><summary>What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?</summary>
 
-<strong>Mixed (20%–40%) resembles vascular dementia; LATE (5%–50% of autopsies, 80+) mimics Alzheimer</strong>; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (<a href="?chapter=57#p872">p. 872</a>)
+<strong>Mixed AD/VaD (20%–40%)</strong> resembles vascular dementia [<a href="?chapter=57#p872">p. 872</a>]. <strong>LATE (5%–50% of autopsies aged 80 and older)</strong> mimics Alzheimer disease [<a href="?chapter=57#p875">p. 875</a>]. <strong>Syphilitic dementia (5–25 years after infection)</strong> causes psychosis, ataxia, and strokes, with limited cognitive response to penicillin [<a href="?chapter=57#p876">pp. 876–877</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="57s:recall-18"><summary>As prion disease progresses, which neurologic signs may appear, and what supports the diagnosis?</summary>
 
-<strong>Hyperreflexia, incoordination, abnormal saccades, and incontinence</strong> emerge; EEG, MRI hyperintensities, less-specific CSF 14-3-3, and CSF RT-QuIC (90%–95% sensitivity, 98%–99% specificity) support diagnosis. (<a href="?chapter=57#p876">p. 876</a>)
+<strong>Hyperreflexia, incoordination, abnormal saccades, and incontinence</strong> emerge; EEG, MRI hyperintensities, and CSF 14-3-3 protein support diagnosis [<a href="?chapter=57#p876">p. 876</a>]. In current practice (not Hazzard), second-generation CSF RT-QuIC shows 90%–95% sensitivity and 98%–99% specificity for sporadic CJD (Harrison [p. 3531]).
 
 </details>
 
@@ -584,7 +584,7 @@ Cognitive test gain at 5 years (under 10%) | 10% | p. 876
 
 <details class="study-self-check" data-check-key="57s:recall-15"><summary>In patients with HIV receiving combination antiretroviral therapy, how common is HIV-associated dementia versus milder cognitive deficits, and which domains are most affected?</summary>
 
-<strong>On cART, dementia is 2%–3% versus 50%–60% milder deficits</strong>, impairing processing/motor speed, attention, executive function, learning, prospective memory; early language/visuospatial stay intact. (<a href="?chapter=57#p866">p. 866</a>)
+<strong>On combination antiretroviral therapy, HIV-associated dementia is rare (2%–3%)</strong> [<a href="?chapter=57#p876">p. 876</a>]. Milder cognitive deficits are more common (50%–60%), impairing processing/motor speed, attention, executive function, learning, and prospective memory [<a href="?chapter=57#p876">p. 876</a>]. Early language and visuospatial functions remain generally intact [<a href="?chapter=57#p866">p. 866</a>].
 
 </details>
 
