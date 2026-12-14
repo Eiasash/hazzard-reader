@@ -31,7 +31,7 @@ Excess deaths span multiple organ systems rather than surgical injury alone. Hea
 | Heart disease deaths | 4× higher | Both sexes vs. nonfracture peers |
 | Cerebrovascular & COPD deaths | 3× higher | Both sexes vs. nonfracture peers |
 | 1-year community survivors | 11% bedridden, 16% long-term care | 80% require a walking aid |
-| Postoperative reoperation | 10% to 49% | Across fixation and replacement cohorts |
+| Postoperative reoperation | 10.0% to 48.8% | Internal fixation of displaced femoral-neck fractures (trial range). Arthroplasty lowers reoperation risk in age ≥65 yr (RR 0.23) |
 
 ### Predictors of poor survival
 
@@ -204,7 +204,7 @@ No mortality difference exists between general and spinal anesthesia. A preopera
 | Evidence or guideline | Comparison or rule | Outcome or cutoff |
 |---|---|---|
 | REGAIN trial (1,600 patients) | Spinal vs. general anesthesia | 60-day death or unable to walk 3 m: 18.5% vs. 18.0% |
-| REGAIN secondary endpoints | Delirium and 1-year survival | Delirium 20.5% vs. 19.7%, 1-year survival hazard ratio (HR) 1.08 |
+| REGAIN secondary endpoints | Delirium and long-term mortality | Delirium 20.5% vs. 19.7%. 365-day death HR 1.08, spinal vs. general (95% CI 0.81–1.44, no difference) |
 | RAGA trial (950 patients) | Unsedated regional vs. general | 7-day delirium 6.2% vs. 5.1% |
 | Apixaban (atrial fibrillation) | Hold before neuraxial block | **72 hours** (ASRA 2018) |
 
@@ -321,7 +321,7 @@ Hip fracture ranks among the top 10 global causes of disability. Many survivors 
 
 **One-year assistance rates for functional tasks after hip fracture**
 
-| Functional task at 1 year | Adults needing assistance |
+| Functional task at 1 year | Newly needing help (or equipment), among those independent before fracture |
 |---|---|
 | Walking across a 3 m room | 40% |
 | Using the toilet | 66% |
@@ -432,7 +432,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | Operative timing | Target ≤48 h (walker users remain candidates); ≤24 h linked to lower death (observational) | [p. 795](?chapter=53#p795), [p. 797](?chapter=53#p797); hours: Bhandari 2017 · 2022, 2020 |
 | Functional Independence Measure (FIM) scoring | 18 items (13 motor 13–91, 5 cognitive 5–35); 1–7/item (18–126); care burden | Cournan 2011 / FIM manual · 2021 |
 | Mobilization & catheter | Mobilize day 0 or by postoperative day 1; remove urinary catheter morning after | [p. 797](?chapter=53#p797) · 2020 |
-| 1-yr mortality by sex | ~18% women vs 36% men; 20%–25% overall; near 10% at 1 month | [p. 793](?chapter=53#p793) · 2020 |
+| First-year mortality by sex | ~18% women vs 36% men. Overall 20%–25%. Approaches 10% at 1 month | [[p. 793](?chapter=53#p793)], [[p. 760](?chapter=51#p760)], Bhandari · <span class="exam-chip">2020</span> |
 | Subtrochanteric zone | ≤5 cm below lesser trochanter; fix with intramedullary nail | [p. 794](?chapter=53#p794); nail: Bhandari 2017 · 2020 |
 | Epidemiology | Mean age 82 yr; 25%–30% men | [p. 793](?chapter=53#p793) |
 | Lifetime fracture risk | Age 85 yr: ~19% women, ~12% men; 90 yr: 30% women, 20% men | [p. 793](?chapter=53#p793) |
@@ -450,7 +450,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 | FIM locomotion cutoffs | >2 (with helper) needs ≈46 m (150 ft) or 12–14 stairs; level 5 household ≥15 m (50 ft) or 4–6 stairs | Cournan 2011 / FIM manual |
 | Inpatient orthopedic rehab | ≥14 d minimum (shortening needs functional rationale; non–weight bearing qualifies) | Israeli Ministry of Health circular 4/2009 |
 
-<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a></p>
+<p class="section-sources">Sources: <a href="?chapter=53#p793">Hazzard p. 793</a> · <a href="?chapter=53#p794">p. 794</a> · <a href="?chapter=53#p795">p. 795</a> · <a href="?chapter=53#p796">p. 796</a> · <a href="?chapter=53#p797">p. 797</a> · <a href="?chapter=53#p798">p. 798</a> · <a href="?chapter=53#p799">p. 799</a> · <a href="?chapter=53#p800">p. 800</a> · <a href="?chapter=53#p801">p. 801</a> · <a href="?chapter=51#p760">Ch. 51 p. 760</a> · Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-d59bcda0cc381a35cc3134db,mcq-72e468cf141dda15964157c9,mcq-a6c338a57828b765465f7cbf,mcq-78b3359272a717f584c23b2c,mcq-6c76daed1c0fae0916954643,mcq-5b0c5d8693a2a6b69ff477c9,mcq-03f2d251e63e4dd9a8c4925b,mcq-5b3939c33f45491551d8ea87,mcq-d77dd3b1ab1dbb492058f5df,mcq-863c990591ff2eedbfe5e922,mcq-75d3bab7b0cbdfbc7293b06a,mcq-aef3c629ece2ab30b9a741de,mcq-85ecd5f34b95bd4208559b25">Asked 14x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -525,7 +525,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-6"><summary>What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?</summary>
 
-<strong>Lose 3–6% muscle, gain 3–4% fat, lose >4.5% contralateral BMD</strong> (~3% total hip vs 0.5% expected), warranting secondary prevention in both sexes. (<a href="?chapter=53#p796">p. 796</a>)
+<strong>Lose 3–6% muscle and gain 3–4% fat.</strong> Contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [<a href="?chapter=53#p796">p. 796</a>]
 
 </details>
 
@@ -537,13 +537,13 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-8"><summary>What outcomes did orthogeriatric comanagement improve in the 18-study meta-analysis and the randomized ward trial?</summary>
 
-<strong>Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83)</strong>, shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. (<a href="?chapter=53#p796">p. 796</a>)
+<strong>Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83)</strong>, shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. [<a href="?chapter=53#p796">p. 796</a>] (RRs: Grigoryan)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-9"><summary>What is the evidence on surgical timing (6 h vs. 24–48 h) and spinal versus general anesthesia, including when a patient takes apixaban?</summary>
 
-<strong>Repair within 24–48 h; spinal equals general anesthesia</strong> (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. (<a href="?chapter=53#p795">p. 795</a>)
+<strong>Repair within 24–48 h; spinal equals general anesthesia</strong> (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. [<a href="?chapter=53#p797">p. 797</a>] (timing/hold: AAOS, HIP ATTACK, ASRA)
 
 </details>
 
@@ -573,13 +573,13 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 <details class="study-self-check" data-check-key="53s:recall-14"><summary>How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?</summary>
 
-<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (<a href="?chapter=53#p801">p. 801</a>)
+<strong>Continue DVT prophylaxis 21–31 days from surgery</strong>; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. [<a href="?chapter=53#p801">p. 801</a>] (cohort: Baumgarten)
 
 </details>
 
 <details class="study-self-check" data-check-key="53s:recall-15"><summary>How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?</summary>
 
-<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (<a href="?chapter=53#p800">p. 800</a>)
+<strong>18 items (13 motor, 5 cognitive), scored 1–7</strong>; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). [<a href="?chapter=50#p743">p. 743</a>] (Cournan / FIM manual)
 
 </details>
 

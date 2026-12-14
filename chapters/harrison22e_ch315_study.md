@@ -94,7 +94,7 @@ Note two key clinical-trial insights on fluid strategy (pp. 2322–2323): a rand
 | Global sepsis burden & septic shock mortality | ~48.9M cases/y; ~11M deaths/y (1 in 5 global); shock up to 40% | p. 2316 |
 | Community-onset (≤48 h) vs hospital-onset (>48 h) sepsis | ~88% vs ~12% | p. 2316 |
 | Sepsis risk within 90 d after any hospitalization | 3-fold increase | p. 2317 |
-| Sepsis-3 diagnostic thresholds | Acute SOFA ≥2; shock = vasopressor (MAP >65 mmHg) + lactate >2 mmol/L | p. 2320 · 2024 |
+| Sepsis-3 diagnostic thresholds | Infection + SOFA rise ≥2 from baseline; shock = vasopressor to keep MAP >65 mmHg + lactate >2 mmol/L despite fluid resuscitation | [p. 2320] · <span class="exam-chip">2024</span> |
 | qSOFA bedside cutoffs | RR ≥22/min, GCS <15, SBP ≤100 mmHg (≥2 = high risk) | p. 2320 · 2024 |
 | ICU suspected-sepsis mimics rate | 25% (mainly cardiovascular & respiratory) | p. 2320 |
 | Antibiotic timing & mortality penalty in septic shock | Within 1 h (7–8% mortality rise per 1-h delay); ≤3 h if uncertain without shock | p. 2320 |

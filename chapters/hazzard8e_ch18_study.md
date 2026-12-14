@@ -45,12 +45,12 @@ Matching medical acuity, rehabilitation potential, nursing needs, and overnight 
 | Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical patient |
 | --- | --- | --- |
 | Extended complex-care hospital | Multidisciplinary team; daily physician visits | Clinically complex problems needing extended care (e.g. prolonged mechanical ventilation) |
-| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician visits several days a week | Acute orthopedic or neurologic injury, able to take intense daily therapy |
+| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician visits at least 3 days a week. | Acute orthopedic or neurologic injury, needs intensive therapy at least 3 hours a day, 5 days a week |
 | Post-acute nursing ward | 24-hour nursing; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | Major ADL deficits after a hospital stay |
 | Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care | Chronic physical or mental impairment needing regular care not available in the community |
 | Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
 | Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training; minimal licensed nursing; no physician on staff | Wide spectrum of needs with little professional nursing on site |
-| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU); nursing or physician on call 24 hours a day, 7 days a week; no custodial care outside the IPU | Terminally ill patients, expected survival 6 months or less |
+| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU); nursing or physician on call 24 hours a day, 7 days a week; no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
 
 **How to read the post-acute and long-term care acuity continuum**
 
@@ -281,7 +281,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:2"><summary>How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?</summary>
 
-<strong>30%–50% have medication discrepancies, ~1/3 uncommunicated labs (≥10% actionable), and 19% adverse events</strong> within 3 weeks; >50% of avoidable events reflect poor communication. (<a href="?chapter=18#p250">p. 250</a>)
+<strong>30% to 50% have medication discrepancies.</strong> About one-third of patients leave with uncommunicated pending labs, at least 10% of these actionable. About one in five have an adverse event within 3 weeks. Forster et al. found 19%. More than half of avoidable events relate to poor communication. [<a href="?chapter=18#p250">p. 250</a>, <a href="?chapter=18#p252">252</a>]
 
 </details>
 
@@ -335,7 +335,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:11"><summary>How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?</summary>
 
-<strong>Reductions (~1/3) lasted 180 days (52 weeks in TCM)</strong> via durable self-management despite brief contact, but both require home-visit acceptance and geographic proximity. (<a href="?chapter=18#p258">p. 258</a>)
+<strong>The effect lasted up to 180 days</strong>, likely due to improved self-management, although contact lasts only a few weeks. Both cut rehospitalizations by about one-third. In the Naylor et al. heart-failure trial of TCM, readmissions were still fewer at 52 weeks. Both are limited to patients who agree to in-home supports and live within geographic reach of a home visit. [<a href="?chapter=18#p258">p. 258</a>]
 
 </details>
 

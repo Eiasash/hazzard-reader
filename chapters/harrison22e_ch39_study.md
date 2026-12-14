@@ -25,12 +25,12 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
 <p data-content-block="how-to-read"><strong>How to read the modified Medical Research Council dyspnea scale</strong></p>
 
 - **What it is for:** grades how much breathlessness limits daily activity; the modified Medical Research Council (mMRC) scale is used in chronic obstructive pulmonary disease (COPD) assessment.
-- **The grades:** 0 breathless only with strenuous exercise; 1 short of breath when hurrying on the level or walking up a slight hill; 2 walks slower than peers or must stop at own pace on the level; 3 stops after about 100 m or a few minutes on the level; 4 too breathless to leave the house or breathless with dressing.
+- **The grades:** 0 breathless only with strenuous exercise; 1 short of breath when hurrying on the level or walking up a slight hill [p. 2256]; 2 walks slower than peers or must stop at own pace on the level; 3 stops after about 100 m or a few minutes on the level; 4 too breathless to leave the house or breathless with dressing.
 - **What it means:** mMRC 2 or more marks a higher symptom burden in COPD; the original MRC scale numbers the same steps 1–5 (Hazzard Table 69-1), so mMRC = MRC minus 1.
 - **Exam trap:** the 0–4 and 1–5 versions describe the same steps: check which numbering a question uses before matching a grade.
-- **Memory hook:** MRC climbs from **sport** to **sofa**: 0 strenuous exercise, 1 hurrying or a slight hill, 2 slower than peers, 3 stops after about 100 m, 4 too breathless to leave the house.
+- **Memory hook:** mMRC climbs from **sport** to **sofa**: 0 strenuous exercise, 1 hurrying or a slight hill, 2 slower than peers, 3 stops after about 100 m, 4 too breathless to leave the house.
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 39, pp. 267–268; Fig. 39-1; Table 39-1.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 39, pp. 267–268; Fig. 39-1; Table 39-1; Ch. 303, Fig. 303-5, p. 2256.</p>
 
 ## Differential diagnosis of chronic dyspnea
 
@@ -68,9 +68,9 @@ Because up to **two-thirds** of patients require testing beyond history and exam
 
 | CPET finding at peak exercise (p. 271) | Favors respiratory etiology | Favors cardiovascular etiology |
 | :--- | :--- | :--- |
-| **Ventilation & gas exchange** | Achieves **predicted maximal ventilation**; **↑ dead space**; **hypoxemia**; **bronchospasm** | Normal ventilatory reserve without primary gas-exchange failure |
-| **Heart rate & hemodynamics** | Submaximal HR without early circulatory collapse | **HR >85% predicted maximum**; **excessively high BP or hypotension** during exercise |
-| **Metabolic & cardiac markers** | Later or normal anaerobic threshold | **Early anaerobic threshold**; **falling O₂ pulse** (O₂ consumption / HR, reflecting stroke volume); **ischemic ECG changes** |
+| **Ventilation & gas exchange** | Achieves **predicted maximal ventilation**; **↑ dead space**; **hypoxemia**; **bronchospasm** | — |
+| **Heart rate & hemodynamics** | — | **HR >85% predicted maximum**; **excessively high BP or hypotension** during exercise |
+| **Metabolic & cardiac markers** | — | **Early anaerobic threshold**; **falling oxygen pulse** (oxygen consumption / HR, reflecting stroke volume); **ischemic ECG changes** |
 
 *(CPET can also point toward a peripheral extraction deficit or metabolic/neuromuscular disease, p. 271.)*
 
@@ -84,7 +84,7 @@ Treatment begins by correcting all reversible underlying conditions—often requ
 
 - **Supplemental oxygen (p. 271):** Administer when resting **SpO₂ ≤88%** or when saturation falls to **≤88%** during activity or sleep. In **hypoxemic COPD**, supplemental O₂ **improves mortality**.
 - **Pulmonary rehabilitation and exercise (p. 271):** Structured pulmonary rehabilitation (including home/community **yoga and Tai Chi**) improves dyspnea, exercise capacity, and **hospitalization rates** in COPD; supervised exercise programs similarly improve outcomes in **post-COVID** conditions.
-- **Opioids and anxiolytics (p. 271):** Opioids can lessen air hunger (suppressing respiratory drive and cortical activity), **but** a recent randomized trial did **not** show benefit from two daily doses of low-dose extended-release morphine in COPD; weigh individual risk–benefit carefully for **respiratory depression**. **Anxiolytics** have **not** demonstrated consistent benefit for dyspnea.
+- **Opioids and anxiolytics [p. 271]:** Opioids can lessen air hunger (suppressing respiratory drive and cortical activity), **but** a recent randomized trial did **not** show benefit from two different doses of daily low-dose extended-release morphine in COPD; weigh individual risk–benefit carefully for **respiratory depression**. **Anxiolytics** have **not** demonstrated consistent benefit for dyspnea.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not prescribe routine anxiolytics or reflexive daily extended-release morphine for chronic COPD dyspnea—anxiolytics lack consistent efficacy, and a recent trial did not support regular low-dose extended-release morphine in COPD, so opioid use must be individualized for respiratory depression risk (p. 271).</p></div>
 
