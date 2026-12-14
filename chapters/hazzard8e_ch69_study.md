@@ -68,7 +68,7 @@ Final month before death | 57% | p. 1071
 | Dementia | Breathlessness (46%), constipation (40%), pain (39%) |
 | Acquired immunodeficiency syndrome (AIDS) | Fatigue (73%), pain (69%), dry mouth (54%) |
 
-Breathlessness leads the dementia column, ahead of constipation and pain. Ask specifically about dyspnea and functional limits, because cognitive impairment restricts spontaneous reporting. Home-dwelling adults with dementia report more pain, dyspnea, and mood distress than care-facility residents.
+Breathlessness leads the dementia column, ahead of constipation and pain. Ask specifically about dyspnea and functional limits, because cognitive impairment restricts spontaneous reporting. Growing evidence suggests home-dwelling adults with dementia have more bothersome pain, dyspnea, and mood symptoms than care-facility residents.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071–1072</a>; <a href="?chapter=70#p1082">Hazzard p. 1082</a>.</p>
 
@@ -85,7 +85,7 @@ Match the instrument to the clinical task. A brief inventory uncovers neglected 
 | Brief Symptom Inventory | 10 symptoms | Validated in 1000 community older adults; covers dyspnea, fatigue, dizziness, weakness, pain, stiffness, constipation, poor appetite, anxiety, and anhedonia |
 | Danish population tool | 36 symptoms | Mean 5.4 symptoms in 100,000 adults aged ≥20; each added comorbidity added 1 symptom |
 | Memorial Symptom Assessment Scale (MSAS) | 32 symptoms | Measures occurrence, severity, and distress; length limits clinic use |
-| Edmonton Symptom Assessment Scale | 9 symptoms | Uses a 0 to 10 rating scale; borrowed from oncology for geriatric and palliative care |
+| Edmonton Symptom Assessment Scale (ESAS) | 9 symptoms | Uses a 0 to 10 rating scale; borrowed from oncology for geriatric and palliative care |
 
 **How to read symptom assessment instruments**
 
@@ -96,9 +96,9 @@ Match the instrument to the clinical task. A brief inventory uncovers neglected 
 
 ## Evaluating fatigue
 
-**Fatigue is common and predicts functional decline and death.** Prevalence spans 5% to nearly 70%, varying with the measure and cutoff across populations and times of day. In 492 older primary care patients, "Do you feel tired most of the time?" flagged risk. A yes answer predicted a 1.5- to nearly 2-fold higher 10-year mortality risk.
+**Fatigue is common and is associated with functional decline and higher mortality.** Prevalence spans 5% to nearly 70%, varying with the measure and cutoff across populations and times of day. In 492 older primary care patients, "Do you feel tired most of the time?" flagged risk. A yes answer predicted a 1.5- to nearly 2-fold higher 10-year mortality risk.
 
-**Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures tiredness after a standardized 5-minute treadmill task, unlike objective muscle-force loss in myasthenia gravis. For symptom tracking, the nine-item Brief Fatigue Inventory scores severity and interference over 24 hours, mainly in cancer.
+**Fatigue is a symptom, whereas fatigability links tiredness to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. For symptom tracking, the nine-item Brief Fatigue Inventory scores severity and interference over 24 hours, mainly in cancer.
 
 ### Taking a focused history and targeting causes
 
@@ -132,25 +132,25 @@ Match the instrument to the clinical task. A brief inventory uncovers neglected 
 - Better sleep hygiene
 - Vitamin D3 in deficient patients
 
-Several supplements and hormones have failed to relieve fatigue. Protein supplementation has not helped. Neither thyroid hormone in subclinical hypothyroidism nor testosterone has shown benefit.
+Several supplements and hormones have failed to relieve fatigue. Protein supplementation has not helped. Neither thyroid hormone in subclinical hypothyroidism nor testosterone in men has shown benefit.
 
 ### Pharmacologic options and precautions
 
 **Avoid strongly anticholinergic antidepressants.** When depression contributes to fatigue, choose agents carefully for adverse-effect risk. The American Geriatrics Society (AGS) Beers Criteria warn against amitriptyline, nortriptyline, and paroxetine. Lifting energy at the cost of confusion or falls defeats the patient's goal.
 
-**Psychostimulants are restricted in cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
+**Psychostimulants should not be used in known cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
 
 Trial results for stimulants and cholinesterase inhibitors remain mixed. In a 9-day crossover trial of 43 advanced cancer patients, methylphenidate did not beat placebo. Donepezil also failed in opioid-induced fatigue.
 
 **Algorithm — evaluating and managing fatigue in older adults (p. 1073)**
 
 ```flow
-Focused history (onset, pattern, triggers, function, sleep, drugs) and depression/biopsychosocial screen (p. 1073) -> Targeted workup for MI, HF, anemia, infection, electrolytes, occult malignancy, or PMR (p. 1073) -> Start nonpharmacologic care (counseling, functional training, sleep hygiene, vitamin D3 if deficient) (p. 1073) -> Severe fatigue in advanced illness without CVD or arrhythmias (p. 1073)?
-yes: Consider palliative methylphenidate or modafinil cautiously, monitor BP and heart rate, avoid strongly anticholinergic antidepressants (p. 1073)
+Focused history (onset, pattern, triggers, function, sleep, drugs) and depression/biopsychosocial screen (p. 1073) -> Targeted workup for MI, heart failure, anemia, infection, electrolytes, occult malignancy, or polymyalgia rheumatica (p. 1073) -> Start nonpharmacologic care (counseling, functional training, sleep hygiene, vitamin D3 if deficient) (p. 1073) -> Severe fatigue in advanced illness without cardiovascular disease or arrhythmias (p. 1073)?
+yes: Consider palliative methylphenidate or modafinil cautiously, monitor blood pressure and heart rate, avoid strongly anticholinergic antidepressants (p. 1073)
 no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormone in subclinical hypothyroidism, prioritize patient goals (p. 1073)
 ```
 
-> Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life.
+> Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, wakefulness agents such as modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life — American Society of Clinical Oncology–Society for Integrative Oncology guideline (Bower et al., J Clin Oncol), 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a></p>
 
@@ -160,7 +160,7 @@ no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormo
 
 Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-life care. Anxiety, financial stress, and existential concerns heighten breathlessness. Together, they worsen QoL, daily function, and health care utilization.
 
-**Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In the National Hospice Survey, 24% of patients had dyspnea despite no known cardiopulmonary disease.
+**Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In one hospice survey, 24% of patients had dyspnea despite no known cardiopulmonary disease.
 
 **Physiologic mechanisms and clinical causes of breathlessness**
 
@@ -170,7 +170,7 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 | Weakness | Multiple sclerosis, amyotrophic lateral sclerosis |
 | Ventilation/perfusion mismatch | Pulmonary embolism, heart failure |
 
-**The patient's self-report is the measure.** Dyspnea correlates poorly with hypoxia, hypercarbia, or tachypnea. Oxygen saturation in COPD often mismatches perceived breathlessness, so oximetry and blood gases rarely guide palliation. Ask about anxiety and social distress alongside physical findings like anemia, effusion, or congestion.
+**The patient's self-report is the measure.** Dyspnea does not always correlate with hypoxia, hypercarbia, or tachypnea. Oxygen saturation in COPD often mismatches perceived breathlessness, so rate dyspnea by the patient's report and use oximetry to find the hypoxic patients who gain from oxygen. Ask about anxiety and social distress alongside physical findings like anemia, effusion, or congestion.
 
 ### Grading breathlessness by activity
 
@@ -183,16 +183,16 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 | Grade 1 | Strenuous exercise only |
 | Grade 2 | Hurrying on level ground or walking up a slight hill |
 | Grade 3 | Walking slower than peers, or stopping after 1.6 km or 15 minutes |
-| Grade 4 | Stopping after about 91 m (100 yd) or a few minutes on level ground |
+| Grade 4 | Stopping after about 91 m or a few minutes on level ground |
 | Grade 5 | Too breathless to leave the house or breathless when undressing |
 
 **How to read MRC (1–5) and mMRC (0–4) dyspnea grades (Table 69-1)**
 
-- **Grade ladder (1 → 5):** **1** = strenuous exercise only; **2** = hurrying/slight hill; **3** = slower than peers or stops after 1.6 km/15 min; **4** = stops after ~91 m (100 yd) or a few minutes on level ground; **5** = housebound or breathless undressing.
-- **Conversion & exam trap:** GOLD's **mMRC (0–4) = MRC minus 1**, with **mMRC ≥2** (= MRC ≥3) marking higher symptom burden; always ask which activities a sedentary patient avoids so you do not underestimate severity.
+- **Grade ladder (1 → 5):** **1** = strenuous exercise only; **2** = hurrying/slight hill; **3** = slower than peers or stops after 1.6 km/15 min; **4** = stops after ~91 m or a few minutes on level ground; **5** = housebound or breathless undressing.
+- **Conversion & exam trap:** the Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the **modified MRC (mMRC, 0–4) = MRC minus 1**, with **mMRC ≥2** (= MRC ≥3) marking higher symptom burden; always ask which activities a sedentary patient avoids so you do not underestimate severity.
 - **Memory hook:** MRC climbs from **sport** to **sofa**: 1 strenuous exercise, 2 hurrying or a slight hill, 3 slower than peers, 4 stops after about 100 m, 5 too breathless to leave the house; take away 1 for mMRC.
 
-> Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden.
+> Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden — GOLD 2027 Report, p. 43.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1074</a>; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 
@@ -206,19 +206,19 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 - Posture modification and pacing
 - Mindfulness, relaxation, guided imagery, and distraction
 
-A fan blowing air across the face, or an open window, relieves breathlessness without patient cooperation. Using these measures does not imply that breathlessness is purely psychological. Judge success by functional goals, such as talking comfortably during a family meal.
+A fan blowing air across the face, or an open window, can ease breathlessness without patient cooperation. Using these measures does not imply that breathlessness is purely psychological. Judge success by functional goals, such as talking comfortably during a family meal.
 
 ### Oxygen therapy
 
-**Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term continuous oxygen improves QoL and survival in COPD with resting saturation ≤88%. That threshold is ≤89% with pulmonary hypertension, right heart failure, or erythrocytosis. Moderate resting or exercise-only desaturation shows no mortality or symptom benefit.
+**Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term oxygen (at least 16 hours a day) improves QoL and survival in COPD with resting saturation ≤88%. That threshold is ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis. Moderate resting or exercise-only desaturation shows no clear benefit in mortality or QoL.
 
-Less than half of dyspneic patients with advanced cancer are hypoxic. Hypoxic cancer patients gain more relief from oxygen than room air. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. Supply oxygen in cancer at saturation ≤90%, and judge nonhypoxic COPD trials by symptom relief.
+Less than half of dyspneic patients with advanced cancer are hypoxic. In two studies, hypoxic cancer patients gained more benefit from oxygen. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. Judge any oxygen trial in cancer by the patient's relief.
 
 One trial confirmed that nonhypoxic patients gain no extra relief from oxygen. It enrolled 239 patients with arterial oxygen tension (PaO2) above 7.3 kPa (55 mm Hg). Giving oxygen at 2 L/min for 7 days matched room air.
 
 ### Noninvasive ventilation
 
-**Noninvasive ventilation (NIV) requires a time-limited trial in selected patients.** Bilevel positive airway pressure (BiPAP) improves QoL and survival in stable hypercapnic COPD. In 200 older adults with advanced solid tumors (mean age 71), NIV outperformed oxygen. It reduced dyspnea and morphine requirements, chiefly in hypercapnic patients.
+**Noninvasive ventilation (NIV) may help selected patients as a time-limited trial.** Bilevel positive airway pressure (BiPAP) can improve QoL and survival in a subset of patients with COPD, such as those with stable hypercapnia. In 200 mostly older adults with advanced solid tumors (mean age 71), NIV outperformed oxygen. It reduced dyspnea and morphine requirements, chiefly in hypercapnic patients.
 
 Ongoing benefit must outweigh mask distress during any NIV trial. In the tumor trial, 11% stopped NIV for mask intolerance and anxiety versus none on oxygen. In advanced COPD, continuous positive airway pressure (CPAP) treats obstructive sleep apnea overlap, not dyspnea (<a href="?chapter=81#book-table-81-14">Table 81-14</a>).
 
@@ -233,43 +233,43 @@ Ongoing benefit must outweigh mask distress during any NIV trial. In the tumor t
 
 **Treat the underlying cause first; reserve opioids for refractory dyspnea.** Use targeted therapy such as a β-agonist for COPD or a diuretic for heart failure. Refractory dyspnea persists at rest or minimal exertion despite optimal disease therapy.
 
-Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. No single opioid, such as morphine versus oxycodone, is proven superior. Start a weak opioid if opioid-naive, or titrate a strong opioid cautiously.
+Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
 
-> Current practice (not the book): In the BEAMS trial, extended-release morphine (8 or 16 mg/day) matched placebo for severe COPD breathlessness at 1 week. Consider opioids individually.
+> Current practice (not the book): In the BEAMS trial, extended-release morphine (8 or 16 mg/day) matched placebo for severe COPD breathlessness at 1 week. Consider opioids individually — BEAMS (Ekström et al., JAMA), 2022, cited in GOLD 2027 Report, p. 92.
 
-**Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both impaired in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
+**Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both of which accumulate in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
 
-Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines because of respiratory failure risk.
+Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines where possible, because the combination raises the risk of respiratory failure; if combined, monitor closely.
 
 **Algorithm — stepped management of breathlessness in older adults (p. 1074)**
 
 ```flow
-Measure dyspnea by self-report and MRC scale, start first-line nonpharmacologic care (fan, pursed-lip breathing, pacing, relaxation) (p. 1074) -> Treat underlying cause (bronchodilator for COPD, diuretic for HF) and give oxygen if hypoxic (room air equals O2 if nonhypoxic) (p. 1074) -> Refractory dyspnea at rest or minimal exertion despite optimal disease therapy (p. 1074)?
+Measure dyspnea by self-report and MRC scale, start first-line nonpharmacologic care (fan, pursed-lip breathing, pacing, relaxation) (p. 1074) -> Treat underlying cause (bronchodilator for COPD, diuretic for heart failure) and give oxygen if hypoxic (room air equals oxygen if nonhypoxic) (p. 1074) -> Refractory dyspnea at rest or minimal exertion despite optimal disease therapy (p. 1074)?
 yes: Consider cautious low-dose opioid with preventive laxatives (p. 1075), watch renal morphine neurotoxicity and sedation, or time-limited NIV trial if tolerated (p. 1074)
 no: Continue disease-directed and nonpharmacologic care and regularly reassess concordance with patient goals (p. 1075)
 ```
 
-> Current practice (not the book): Avoid benzodiazepines as first-line dyspnea therapy or without anxiety. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and never combining them with opioids.
+> Current practice (not the book): GOLD finds no evidence that benzodiazepines relieve dyspnea. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and avoiding their combination with opioids — GOLD 2027 Report, p. 93; AGS Beers Criteria, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1261">Hazzard p. 1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Nava et al. Lancet Oncol, 2013.</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256–1257</a>, <a href="?chapter=81#p1261">1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Abernethy et al., Lancet, 2010; Nava et al. Lancet Oncol, 2013.</p>
 
 ## Multimorbidity and the prescribing cascade
 
-**Multimorbidity magnifies the adverse effects of symptom drugs.** Most older adults live with two or more chronic conditions, and high symptom burden doubles mortality and lowers QoL. Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension. Opioids deepen confusion in cognitive impairment, so review all medications whenever a new symptom develops.
+**Multimorbidity magnifies the adverse effects of symptom drugs.** Most older adults live with two or more chronic conditions, and high symptom burden is associated with doubled mortality and lower QoL. Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension. Opioids may deepen confusion in cognitive impairment, so review all medications whenever a new symptom develops.
 
 **Anticipate the prescribing cascade.** One drug's side effect frequently triggers a second prescription. Hazzard illustrates this with adding a proton pump inhibitor or aspirin to an NSAID. However, nonselective NSAIDs like ibuprofen can blunt low-dose aspirin's cardioprotection.
 
-> Current practice (not the book): Never add aspirin to offset NSAID cardiovascular risk. Combining them raises bleeding, some NSAIDs blunt antiplatelet effects, and Beers Criteria oppose primary-prevention aspirin.
+> Current practice (not the book): Avoid adding aspirin to offset NSAID cardiovascular risk. Combining them raises bleeding, some NSAIDs blunt antiplatelet effects, and the Beers Criteria advise against aspirin for primary prevention — AGS Beers Criteria, 2023.
 
 **Constipation affects up to 70% to 100% of palliative care patients.** Review baseline bowel habits and ask about bloating or reduced stool frequency. With opioids, routinely start bowel stimulants or other laxatives from day one to prevent predictable constipation.
 
 Near the end of life, order diagnostics only if results will change care. Continue effective symptom relief throughout care. For example, keep giving diuretics to treat pulmonary edema.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>; <a href="?chapter=52#p788">Hazzard p. 788</a></p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074–1075</a>; <a href="?chapter=52#p788">Hazzard p. 788</a>; Harrison 22e, p. 82</p>
 
 ## Preference-sensitive decisions
 
-**Sparse geriatric evidence makes symptom treatment preference sensitive.** Most symptom drug trials cover cancer pain or dyspnea, leaving noncancer multimorbidity largely unstudied. Because true risks and benefits are uncertain, discuss options with patients and caregivers. Start cautiously and monitor both symptom relief and harm.
+**Sparse geriatric evidence makes symptom treatment preference sensitive.** Most symptom drug evidence covers pain and, to a much lesser degree, dyspnea in cancer, leaving noncancer multimorbidity largely unstudied. Because true risks and benefits are uncertain, discuss options with patients and caregivers. Start cautiously and monitor both symptom relief and harm.
 
 Before proposing a drug or device, ask patients to rank survival, function, cognition, and comfort. Some patients prioritize avoiding hospitalization or dying at home. Whether patients choose directly or prefer a clinician recommendation, clarify uncertainty and burdens. Revisit goals whenever health shifts.
 
@@ -293,31 +293,24 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 | --- | --- | --- |
 | Up to 70%–100% | Constipation prevalence in palliative care | 2021 |
 | Daily | Constipation inquiry frequency in palliative care | 2021 |
-| **≤88%** (≤89% cor pulmonale) | Resting SpO2 cutoff for long-term O2 in COPD | — |
-| ≥2 | Chronic conditions defining multimorbidity | — |
-| Grades 1–5 (mMRC 0–4) | Medical Research Council dyspnea scale range | — |
-| ≈ 1.6 km / ≈ 91 m (calculated) | MRC grade 3 / grade 4 stopping distance | — |
-| 0–10 (9 symptoms) | Edmonton Symptom Assessment Scale (ESAS) | — |
-| 9 items (past 24 h) | Brief Fatigue Inventory severity and interference | — |
-| 10 symptoms | Brief Symptom Inventory scope | — |
-| 32 symptoms | Memorial Symptom Assessment Scale (MSAS) scope | — |
-| Noninvasive ventilation (NIV) | May relieve dyspnea in selected patients despite preserved saturation; combine nonpharmacologic measures, reversible care, and opioids | 2021 |
+| **≤88%** (≤89% with cor pulmonale) | Resting oxygen saturation (SpO2) cutoff for long-term oxygen in chronic obstructive pulmonary disease | — |
+| Noninvasive ventilation (NIV) | May relieve dyspnea in selected advanced-cancer patients, even with preserved saturation | 2021 |
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1261">Hazzard pp. 1261–1264</a></p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; Harrison 22e, p. 82</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
 ## Israeli context
 
 **שירותים פליאטיביים והוספיס בית בסל הבריאות (חוזר מנכ״ל משרד הבריאות 30/2009).** השירות הפליאטיבי מעוגן ב**תוספת השנייה לחוק ביטוח בריאות ממלכתי** באחריות ארבע קופות החולים, ומיועד לא רק לאיזון כאב אלא גם להקלת **תסמינים מטרידים אחרים** (פיזיים, נפשיים ורוחניים) בחולים עם מחלה חשוכת מרפא מתקדמת (סעיפים 1, 4–5):
 - **בקהילה (סעיף 5):** כל קופת חולים מחויבת להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז.
-- **בבתי חולים ובמוסדות סיעודיים (סעיפים 4, 7–8):** בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, אמבולטורי וייעוץ על ידי **צוות ייעודי רב־מקצועי** (רופא, אחות, פסיכולוג ועובדת סוציאלית); מוסדות סיעודיים ושיקומיים מחויבים להערכת תסמינים וכאב, לאספקת אופיואידים ולשימוש בייעוץ פליאטיבי, ובמחלקות לסיעוד מורכב נדרשת הכשרה ייעודית לצוות.
-- **אוכלוסיית יעד שאינה מוגבלת לאונקולוגיה (סעיף 6):** לצד סרטן עם מצוקה גופנית/נפשית ניכרת בכל שלב, הזכאות כוללת במפורש **אי־ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת (לרבות דמנציה) וחולים מחוסרי הכרה**.
+- **בבתי חולים ובמוסדות סיעודיים (סעיפים 4, 7–8):** בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, אמבולטורי וייעוץ על ידי **צוות ייעודי רב־מקצועי** (רופא, אחות, פסיכולוג ועובדת סוציאלית); מוסדות סיעודיים ושיקומיים מחויבים להערכת כאב ולמענה לצרכים פיזיים ונפשיים, לאספקת אופיואידים ולשימוש בייעוץ פליאטיבי, ובמחלקות לסיעוד מורכב נדרשת הכשרה ייעודית לצוות.
+- **אוכלוסיית יעד שאינה מוגבלת לאונקולוגיה (סעיף 6):** לצד סרטן עם מצוקה גופנית/נפשית ניכרת בכל שלב, הזכאות כוללת במפורש **אי־ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת וחולים מחוסרי הכרה**.
 - **חובת הקלת סבל (חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23):** מחייבת הקלה מרבית על כאב וסבל גם כאשר הטיפול כרוך בסיכון סביר לחיי המטופל.
 
 **Israeli home-hospice utilization and nonpain symptom care (peer-reviewed cohorts).**
 - **10-year shift toward dementia and non-cancer home hospice (2014–2023):** Across **25,673** patients enrolled in Israel's largest home-hospice provider (Sabar Health), the proportion with cancer dropped from **88.6%** (2014) to **57.8%** (2023), while **dementia** admissions rose from **0%** to **19.6%**. Overall median length of stay increased from **20 to 35 days** (longest in dementia and neurodegenerative disease), and live discharge in dementia rose from **12.2% to 20%** ([J Palliat Med, 2026](https://pubmed.ncbi.nlm.nih.gov/42136049/)).
-- **Underuse of morphine for end-of-life dyspnea in the ED:** In a Jerusalem tertiary-center cohort of **250** adults (mean age **83.2 ± 11.5 years**) admitted via the ED with end-of-life dyspnea who died during the same admission (2023–2024), only **15.2%** received morphine in the ED (mean wait **5.8 hours**) versus **68%** during subsequent inpatient care. Lung cancer (`OR 3.41`) and DNR status (`OR 3.17`) predicted ED use, and ED morphine did **not** shorten survival (`p = 0.165`) ([J Pain Symptom Manage, 2026/2027](https://pubmed.ncbi.nlm.nih.gov/42785577/)).
-- **Gap in non-cancer palliative coding:** In a Clalit cohort of **2,261** deceased adults aged ≥55 with advanced COPD (`FEV1 < 50%`) receiving ≥2 opioid prescriptions in their last year of life, formally coded palliative-care encounters remained uncommon ([Int J Chron Obstruct Pulmon Dis, 2026](https://pubmed.ncbi.nlm.nih.gov/42699708/)).
+- **Underuse of morphine for end-of-life dyspnea in the emergency department (ED):** In a Jerusalem tertiary-center cohort of **250** adults (mean age **83.2 ± 11.5 years**) admitted via the ED with end-of-life dyspnea who died during the same admission (2023–2024), only **15.2%** received morphine in the ED (mean wait **5.8 hours**) versus **68%** during subsequent inpatient care. Lung cancer (odds ratio, `OR 3.41`) and do-not-resuscitate (DNR) status (`OR 3.17`) predicted ED use, and ED morphine did **not** shorten survival (`p = 0.165`) ([J Pain Symptom Manage, 2026/2027](https://pubmed.ncbi.nlm.nih.gov/42785577/)).
+- **Gap in non-cancer palliative coding:** In a Clalit cohort of **2,261** deceased adults aged ≥55 with advanced COPD (forced expiratory volume in 1 second, `FEV1 < 50%`) receiving ≥2 opioid prescriptions in their last year of life, formally coded palliative-care encounters remained uncommon ([Int J Chron Obstruct Pulmon Dis, 2026](https://pubmed.ncbi.nlm.nih.gov/42699708/)).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mk30-2009/he/files_circulars_mk_mk30_2009.pdf">חוזר מנכ״ל משרד הבריאות 30/2009 (12.07.2009), סעיפים 1, 4–8</a> · <a href="?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04">חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42136049/">J Palliat Med 2026 (PMID:42136049)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42785577/">J Pain Symptom Manage 2026 (PMID:42785577)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42699708/">Int J Chron Obstruct Pulmon Dis 2026 (PMID:42699708)</a></p>
 

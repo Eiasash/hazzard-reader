@@ -38,10 +38,12 @@ The original International Prognostic Scoring System (IPSS) stratified MDS into 
 | Platelets (×10⁹/L) | ≥100 | 50 to <100 (0.5), <50 (1) |
 | Absolute neutrophil count (×10⁹/L) | ≥0.8 | <0.8 (equivalent to <800/µL; 0.5) |
 
+![Table 95-1, p1485](hazzard8e_ch95_table95-1_p1485.webp)
+
 **How to read IPSS-R scoring variables in MDS**
 
 - **Heaviest weights:** **cytogenetics** spans 0–4 points and **bone marrow blasts** span 0–3 points (>2%–<5% = 1, 5%–10% = 2, >10% = 3).
-- **Cytopenia depth (0–1.5 pts):** Hb (<10 = 1, <8 = 1.5), platelets (<100 = 0.5, <50 = 1), and ANC (<0.8 × 10⁹/L = 0.5) sum with cytogenetics and blasts to assign the IPSS-R risk group below.
+- **Cytopenia depth (0–1.5 points):** hemoglobin (Hb; <10 = 1, <8 = 1.5), platelets (<100 = 0.5, <50 = 1), and ANC (<0.8 × 10⁹/L = 0.5) sum with cytogenetics and blasts to assign the IPSS-R risk group below.
 - **Memory hook:** "**C**hromosomes and **B**lasts **B**eat the blood counts": cytogenetics up to 4, blasts up to 3, hemoglobin, platelets and neutrophils only small steps.
 
 **IPSS-R risk groups, survival, and AML progression in MDS**
@@ -72,9 +74,7 @@ Very high (>6.0) | 0.8 | p. 1485
 
 Age predicts overall survival, most strongly in lower-risk disease, but does not predict AML progression. Ferritin, lactate dehydrogenase (LDH), and performance status refine survival estimates outside the core score. **Splenomegaly, B symptoms, age above 75 years, and LDH above 600** are not IPSS or IPSS-R variables. Higher comorbidity burden shortens survival regardless of age or disease risk.
 
-Functional measures add independent prognostic value beyond disease biology. Assistance with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. Instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation. The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival.
-
-![Table 95-1, p1485](hazzard8e_ch95_table95-1_p1485.webp)
+Functional measures add independent prognostic value beyond disease biology. In one prospective study of older adults treated nonintensively, assistance with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. In another, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation. The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival.
 
 > Current practice (not the book): The molecular International Prognostic Scoring System (IPSS-M) adds somatic gene mutations to clinical and cytogenetic variables. It is emerging as standard MDS risk assessment.
 
@@ -90,16 +90,16 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 | Ringed sideroblasts failing ESAs | Luspatercept-aamt | Subcutaneous Smad2/3 fusion protein; reduces transfusion needs |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
 | Isolated `del(5q)` | Oral lenalidomide | Standard of care; causes myelosuppression and thrombosis; adjust even for mild renal impairment |
-| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival (even >75 years); myelosuppression worsens initially; assess after ≥4 cycles (>6–12 months) |
+| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival (even >75 years); myelosuppression worsens initially; assess after ≥4 cycles; trials treated all patients >6 months and responders >12 months |
 | Selected fit adults (60–75 years) | Allogeneic hematopoietic stem cell transplantation (HSCT) | Sole curative therapy using reduced-intensity conditioning (RIC); minimal data above age 75 |
 
-**Azacitidine** is preferred among hypomethylating agents. Compared with supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
+**Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
 
 > Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (59% vs 31% transfusion independence vs epoetin alfa). Oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) are also used.
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012</p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard p. 1483–1486</a>; Greenberg et al. Blood 2012; Harrison 22e pp. 816–817</p>
 
 ## Acute myeloid leukemia and acute promyelocytic leukemia
 
@@ -121,7 +121,7 @@ Core-binding factor leukemias carry a favorable prognosis: `inv(16)`, `t(8;21)`,
 
 ### Survival benefit over supportive care, regimens, and geriatric assessment
 
-Untreated or unresponsive AML is rapidly fatal, with median survival below 2 months from infection and hemorrhage. Adults aged 60 years or older face higher toxicity, and age above 75 years predicts worse outcomes. Even so, **antileukemic therapy improves survival over best supportive care (BSC)** for many older adults. Reserve supportive care alone for pre-existing frailty, limited non-AML life expectancy, or hospice preference.
+Untreated or unresponsive AML may be rapidly fatal (median survival below 2 months), mostly from infection and hemorrhage. Adults aged 60 years or older face higher toxicity, and age above 75 years predicts worse outcomes. Even so, **antileukemic therapy improves survival over best supportive care (BSC)** for many older adults. Reserve supportive care alone for pre-existing frailty, limited non-AML life expectancy, or hospice preference.
 
 **AML induction regimens and maintenance by patient fitness**
 
@@ -169,12 +169,12 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 | CML phase | Diagnostic criteria | Clinical notes |
 |---|---|---|
 | Chronic phase | <10% blasts | ~85% at presentation; often asymptomatic or splenomegaly |
-| Accelerated phase | 10%–19% blasts, ≥20% basophils, platelets <100,000/µL or >1,000,000/µL, clonal evolution, or progressive leukocytosis/splenomegaly | Platelets <100,000/µL must be unrelated to therapy |
+| Accelerated phase | 10%–19% blasts, ≥20% basophils, platelets <100,000/µL or >1,000,000/µL, clonal evolution, or progressive leukocytosis/splenomegaly | Thrombocytopenia <100,000/µL counts only if unrelated to therapy; thrombocytosis >1,000,000/µL only if unresponsive to therapy |
 | Blast phase | ≥20% blasts or extramedullary blast proliferation | 85% myeloid, 15% lymphoid |
 
 **How to read CML disease phases**
 
-- **Blast-percentage cutoffs:** **Chronic phase** = **<10%** blasts (~85% at presentation; durable >10-year control on oral TKIs); **Accelerated phase** = **10%–19%** blasts (or ≥20% basophils, platelets <100k unrelated to therapy or >1,000k, clonal evolution); **Blast phase** = **≥20%** blasts or extramedullary blast proliferation.
+- **Blast-percentage cutoffs:** **Chronic phase** = **<10%** blasts (~85% at presentation; durable >10-year control on oral TKIs); **Accelerated phase** = **10%–19%** blasts (or ≥20% basophils, platelets <100,000/µL unrelated to therapy or >1,000,000/µL unresponsive to therapy, clonal evolution); **Blast phase** = **≥20%** blasts or extramedullary blast proliferation.
 - **Lineage split:** blast phase is **85% myeloid** and **15% lymphoid**; always confirm *BCR::ABL1* `t(9;22)`.
 - **Memory hook:** blasts climb by tens: under **10** is **C**hronic (**C**alm), **10–19** is **A**ccelerated (**A**larm), **20** or more is **B**last (**B**lown).
 
@@ -193,7 +193,7 @@ Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than 
 
 <div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard p. 1489–1490</a>; Harrison 22e p. 838 (accelerated-phase thrombocytopenia unrelated to therapy), pp. 839–840</p>
 
 ## Chronic lymphocytic leukemia
 
@@ -226,7 +226,7 @@ Cytogenetic and molecular markers further guide risk and initial regimen choice.
 
 Therapy for B-cell CLL is generally noncurative and reserved for symptomatic disease or progressive cytopenias. First-line options include oral **Bruton tyrosine kinase (BTK) inhibitors** (ibrutinib or acalabrutinib) or fixed-duration 1-year venetoclax plus obinutuzumab. In comorbid older adults (Cumulative Illness Rating Scale >6), obinutuzumab plus chlorambucil outperformed rituximab plus chlorambucil or chlorambucil alone. It improved median progression-free survival from 11.1 to 26.7 months and prolonged overall survival over chlorambucil alone.
 
-Ibrutinib increases **bleeding risk** even with normal platelets, so weigh concurrent antiplatelet or anticoagulant drugs carefully. Major hemorrhage rises from 3.1% with ibrutinib alone to 4.4% with antiplatelets and 6.1% with anticoagulants. Avoid concurrent warfarin because of elevated major and intracranial hemorrhage risk. BTK inhibitors also cause atrial fibrillation, heart failure, and hypertension.
+Ibrutinib increases **bleeding risk** even with normal platelets, so weigh concurrent antiplatelet or anticoagulant drugs carefully. Across trials in the ibrutinib (Imbruvica) label, major hemorrhage rose from 3.1% with ibrutinib alone to 4.4% with antiplatelets and 6.1% with anticoagulants. Concurrent warfarin is generally contraindicated. BTK inhibitors also cause atrial fibrillation, heart failure, and hypertension.
 
 Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia in CLL. Immune thrombocytopenia (ITP) and pure red-cell aplasia (PRCA) can also occur. For new anemia, obtain a reticulocyte count, direct Coombs testing (IgG and C3), indirect bilirubin, LDH, and haptoglobin. Treat autoimmune cytopenias with glucocorticoids, adding intravenous immunoglobulin (IVIG) for refractory PRCA or ITP.
 
@@ -236,7 +236,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard p. 1490–1492, 1497</a>; Harrison 22e pp. 853–855; ibrutinib (Imbruvica) US label</p>
 
 ## Non-Hodgkin and Hodgkin lymphomas
 
@@ -278,24 +278,24 @@ The **Lugano classification** integrates `¹⁸F-FDG PET-CT` (18F-fluorodeoxyglu
 
 **How to read lymphoma prognostic indices (IPI, FLIPI, IPS)**
 
-- **IPI (DLBCL, 5 items):** age **>60**, stage III/IV, PS >1, LDH >ULN, >1 extranodal site.
+- **IPI (DLBCL, 5 items):** age **>60**, stage III/IV, performance status (PS) >1, LDH >ULN, >1 extranodal site.
 - **FLIPI (Follicular, 5 items):** swaps PS and extranodal sites for **Hb <12 g/dL** and **>4 nodal sites** (keeps age >60, stage III/IV, LDH >ULN).
-- **IPS (Advanced HL, 7 items) & geriatric rule:** age **>45**, stage IV, Hb <10.5, albumin <4, WBC ≥15,000, ALC <600 or <8%, male sex; in older NHL patients, pair with **CGA** rather than performance status alone.
+- **IPS (Advanced HL, 7 items) & geriatric rule:** age **>45**, stage IV, Hb <10.5, albumin <4, WBC ≥15,000, absolute lymphocyte count <600/µL or <8%, male sex; in older NHL patients, pair with **comprehensive geriatric assessment** rather than performance status alone.
 - **Memory hook:** IPI is **APLES**: **A**ge, **P**erformance status, **L**DH, **E**xtranodal sites, **S**tage; FLIPI is **NoLASH**: **No**dal sites, **L**DH, **A**ge, **S**tage, **H**emoglobin.
 
-Because 60%–70% of older NHL patients have comorbidities, societies recommend **comprehensive geriatric assessment (CGA)** over performance status alone. In DLBCL over 69 years, CGA-fit patients (46%) achieved 84% survival versus 47% in nonfit patients (p < 0.0001). Frail patients gained no benefit from curative-intent therapy. The simplified Fondazione Italiana Linfomi (FIL) CGA scores age ≥80 years, Cumulative Illness Rating Scale–Geriatrics (CIRS-G), ADLs, and IADLs.
+Because 60%–70% of older NHL patients have comorbidities, societies recommend **comprehensive geriatric assessment (CGA)** over performance status alone. In one study of DLBCL patients over 69 years, CGA-fit patients (46%) achieved 84% survival versus 47% in nonfit patients (p < 0.0001). Frail patients gained no benefit from curative-intent therapy. The simplified Fondazione Italiana Linfomi (FIL) CGA scores age ≥80 years, Cumulative Illness Rating Scale–Geriatrics (CIRS-G), ADLs, and IADLs.
 
 <div hidden data-study-aid="Lymphoma biopsy and staging" data-reader-metadata="study-aid"></div>
 
 ### Diffuse large B-cell lymphoma
 
-**Diffuse large B-cell lymphoma** accounts for ~30% of NHL, with a median age of 65 years or older. Rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) cures 60%–70% of patients. Doxorubicin cardiomyopathy rises above 400 mg/m² lifetime dose, and vincristine neuropathy impairs function and increases falls.
+**Diffuse large B-cell lymphoma** accounts for ~30% of NHL, with a median age of 65 years or older. Rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) gives 60%–70% overall survival and the best chance of cure. Doxorubicin cardiomyopathy rises above 400 mg/m² lifetime dose, and vincristine neuropathy impairs function and increases falls.
 
-A 1-week corticosteroid plus vincristine prephase reduced early treatment mortality by 50%. Adults aged 80 years or older can receive reduced-dose R-mini-CHOP (~50% intensity) or non-anthracycline regimens. Chimeric antigen receptor T-cell (CAR-T) therapy causes cytokine release syndrome (CRS) and neurotoxicity, known as ICANS. Older adults experience higher grade ≥3 immune effector cell-associated neurotoxicity syndrome (44% vs 28%).
+A prephase of 1 week of corticosteroid plus a single vincristine dose suggested a 50% reduction in cycle 1–2 treatment-related mortality (RICOVER-60 study). Adults aged 80 years or older can receive reduced-dose R-mini-CHOP (~50% intensity) or non-anthracycline regimens. Chimeric antigen receptor T-cell (CAR-T) therapy causes cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS). In a post hoc analysis of the ZUMA-1 trial, adults 65 or older had more grade ≥3 neurologic toxicity (44% vs 28%).
 
 ### Follicular and Hodgkin lymphomas
 
-**Follicular lymphoma** accounts for ~30% of NHL, with average survival exceeding 15 years and marrow involvement up to 70%. Radiation alone can cure localized stage I–II disease. Monitor asymptomatic low-burden advanced disease expectantly until high-tumor-burden (GELF) criteria appear. Then treat with bendamustine–rituximab, R-CHOP, or rituximab–cyclophosphamide–vincristine–prednisone (R-CVP).
+**Follicular lymphoma** accounts for ~30% of NHL, with average survival exceeding 15 years and marrow involvement up to 70%. Radiation alone may suit localized stage I–II disease (5%–10% of patients), with roughly 50% remaining long-term disease free. Monitor asymptomatic low-burden advanced disease expectantly until high-tumor-burden criteria of the Groupe d'Étude des Lymphomes Folliculaires (GELF) appear. Then treat with bendamustine–rituximab, R-CHOP, or rituximab–cyclophosphamide–vincristine–prednisone (R-CVP).
 
 Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), reducing median survival below 2 years. Suspect transformation with rapid nodal growth, new B symptoms, hypercalcemia, or elevated LDH, Ki-67, or standardized uptake value (SUV). Transformed disease requires DLBCL-directed therapy.
 
@@ -319,7 +319,7 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e p. 865 (transformation rate)</p>
 
 ## Plasma cell disorders
 
@@ -333,17 +333,17 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 
 | Disorder | M-protein and marrow criteria | End-organ status and progression |
 |---|---|---|
-| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein <30 g/L and <10% clonal marrow plasma cells | No CRAB or amyloidosis; ~1%/year progression; monitor every 6–12 months |
+| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein <30 g/L and <10% clonal marrow plasma cells | No CRAB damage (hypercalcemia, renal insufficiency, anemia, bone lesions) or amyloidosis; ~1%/year progression; monitor every 6–12 months |
 | IgM MGUS | Serum IgM <30 g/L and <10% marrow lymphoplasmacytic cells | No Waldenström symptoms; 1.5%/year progression to Waldenström or amyloidosis |
 | Light-chain MGUS | Abnormal FLC ratio, no heavy chain, urine <500 mg/24 h, <10% marrow cells | No CRAB; 0.3%/year progression |
-| Smoldering multiple myeloma (SMM) | IgG/IgA ≥30 g/L or urine ≥500 mg/24 h, and/or 10%–<60% marrow cells | No CRAB or SLiM biomarkers; 50% progress in 5 years; monitor every 3–6 months |
+| Smoldering multiple myeloma (SMM) | IgG/IgA ≥30 g/L or urine ≥500 mg/24 h, and/or 10%–<60% marrow cells | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions); 50% progress in 5 years; monitor every 3–6 months |
 | Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
 
-**How to read IMWG plasma cell disorder boundaries**
+**How to read International Myeloma Working Group (IMWG) plasma cell disorder boundaries**
 
 - **MGUS (<10% marrow plasma cells, M-protein <30 g/L, no CRAB):** monitor every 6–12 months (~1%/yr progression for non-IgM, 1.5%/yr IgM, 0.3%/yr light-chain).
 - **Smoldering MM (M-protein ≥30 g/L or urine ≥500 mg/24 h, and/or 10%–<60% marrow cells, no CRAB/SLiM):** 50% progress in 5 years; monitor every 3–6 months.
-- **Multiple myeloma (treatment threshold):** **≥10%** clonal marrow plasma cells (or plasmacytoma) PLUS **attributable CRAB** damage (Ca >11, Cr >2 or CrCl <40, Hb <10, lytic lesions) **OR ≥1 SLiM biomarker**; anemia/CKD from another clear cause (iron deficiency, diabetic nephropathy) does not count as CRAB.
+- **Multiple myeloma (treatment threshold):** **≥10%** clonal marrow plasma cells (or plasmacytoma) PLUS **attributable CRAB** damage (calcium >11 mg/dL, creatinine >2 mg/dL or clearance <40 mL/min, hemoglobin <10 g/dL, lytic lesions) **OR ≥1 SLiM biomarker**; anemia/CKD from another clear cause (iron deficiency, diabetic nephropathy) does not count as CRAB.
 - **Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions; the protein and marrow cut-offs are "**30** and **10**".
 
 **CRAB end-organ criteria** define myeloma damage: hypercalcemia, renal insufficiency, anemia, and osteolytic bone lesions. SLiM biomarkers establish multiple myeloma even without CRAB damage. Anemia or renal disease explained by iron deficiency or stable diabetic nephropathy does not qualify as myeloma damage:
@@ -370,9 +370,9 @@ no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6
 
 ### Active multiple myeloma, solitary plasmacytoma, and AL amyloidosis
 
-Multiple myeloma is the second most common hematologic malignancy and is virtually always preceded by MGUS. Global MGUS prevalence is 1%–5%, rising with age, male sex, African ancestry, and family history. **Bone pain** occurs in 3 of 5 patients, and fatigue affects one-third. New leg weakness with back pain signals spinal cord compression requiring urgent surgical decompression plus radiation.
+Multiple myeloma is the second most common hematologic malignancy and is virtually always preceded by MGUS. Global MGUS prevalence is 1%–5%, rising with age, male sex, African ancestry, and family history. **Bone pain** occurs in 3 of 5 patients, and fatigue affects one-third. New leg weakness with back pain signals spinal cord compression, an emergency that may need surgical decompression followed by radiation.
 
-Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults younger than 75 years remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT).
+Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults, generally younger than 75 years, remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT).
 
 The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cytogenetics. High-risk cytogenetics include `t(4;14)`, `t(14;16)`, and `del(17p)`. The IMWG frailty score evaluates age above 80 years, ADLs, IADLs, and comorbidities.
 
@@ -395,7 +395,7 @@ Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to al
 
 **Solitary plasmacytomas** involve axial bone or the upper aerodigestive tract without CRAB damage and receive curative radiation (~40 Gy). With 0% marrow plasma cells, 3-year progression to multiple myeloma is 10%. With minimal (<10%) marrow involvement, 3-year progression rises to 60% for bone and 20% for soft-tissue lesions.
 
-Primary (**AL**) amyloidosis coexists with multiple myeloma in 10% of cases. It causes heart failure, nephrotic albuminuria, peripheral neuropathy, macroglossia, or periorbital purpura. Confirm amyloid deposits by fat-pad Congo red staining.
+Primary amyloid light-chain (**AL**) amyloidosis coexists with multiple myeloma in 10% of cases. It causes heart failure, nephrotic albuminuria, peripheral neuropathy, macroglossia, or periorbital purpura. Confirm amyloid deposits by fat-pad Congo red staining.
 
 Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not missed. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers.
 
@@ -403,38 +403,38 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1501">Hazzard p. 1501–1506</a>; Harrison 22e pp. 883, 888–892, 3285; denosumab (Xgeva) US label</p>
 
 ## Book quirks
 
 - On p. 1485, Tables 95-1 and 95-2 omit the thousands multiplier (cells/µL instead of ×10⁹/L) for platelets and neutrophils, leave gaps at exactly 2% blasts and 10 g/dL hemoglobin, overlap platelets at 50–100 and ≥100, and print < 1.5–3.0 for Low risk.
 - On p. 1485, Table 95-3 misprints the nine-grade Clinical Frailty Scale as "9-item."
-- On p. 1489, Hazzard misprints the CML fusion gene BCR::ABL1 as ALB1, and Table 95-5 prints > 20% instead of ≥20% for accelerated-phase basophilia.
+- On p. 1489, Hazzard misprints the CML fusion gene BCR::ABL1 as ALB1, and Table 95-5 prints > 20% instead of ≥20% for accelerated-phase basophilia and omits "unrelated to therapy" after accelerated-phase thrombocytopenia <100,000/µL.
 - On p. 1493, Hazzard misprints human T-lymphotropic virus type I (HTLV-1) as "atrophic."
 - On p. 1494, Table 95-9 omits the q before 32 in Burkitt t(8;14)(q24;q32) and misprints MALT t(11;18) as AP12/MALT, BCL-10 (BCL10/IGH is t(1;14)).
 - On p. 1495–1496, Table 95-11 misprints IPI extranodal sites as ENS > 2 (actually >1), prints g/L instead of g/dL for hemoglobin in FLIPI and IPS, and omits the WBC unit in IPS.
-- On p. 1497, Hazzard attributes warfarin avoidance with ibrutinib solely to CYP3A interactions rather than severe hemorrhage risk.
+- On p. 1497, Hazzard gives interactions with CYP3A inhibitors and inducers as the reason concurrent warfarin is generally contraindicated with ibrutinib; the ibrutinib (Imbruvica) label instead stresses bleeding, with major hemorrhage rising from 3.1% without to 6.1% with anticoagulant therapy.
 - On p. 1499, Table 95-13 prints WBC < 1 instead of ANC <1.0 × 10⁹/L and g/dL instead of mg/L for β2-microglobulin in the GELF criteria.
 - On p. 1500, Hazzard misprints "six cycles of ABVD" when describing sequential brentuximab vedotin plus AVD without bleomycin.
-- On p. 1502–1503, Table 95-14 omits < before 500 mg/24 h in light-chain MGUS, prints 10%–60% for smoldering myeloma, and prints > 60% / more than 60% instead of ≥60% for multiple myeloma.
+- On p. 1502–1503, Table 95-14 omits < before 500 mg/24 h in light-chain MGUS, prints 10%–60% for smoldering myeloma, prints > 60% / more than 60% instead of ≥60% for multiple myeloma, and accepts any marrow plasma-cell level for myeloma with CRAB, whereas the IMWG 2014 criteria it adapts require ≥10% or a biopsy-proven plasmacytoma (Harrison 22e p. 888).
 - On p. 1503, Hazzard misprints 18F-fluorodeoxyglucose (¹⁸F-FDG) as "15-fluorodeoxyglucose."
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 |---|---|---|
-| ~20% | Myeloma cases secreting light chains only (SPEP may miss) | 2025 |
-| <800/µL | Absolute neutrophil count cutoff in MDS IPSS-R | 2024 |
-| <30 g/L | MGUS serum M-protein ceiling (no CRAB damage) | 2023 |
+| ~20% | Myeloma cases secreting light chains only (serum protein electrophoresis may miss them) | 2025 |
+| <800/µL | Absolute neutrophil count cutoff in the Revised International Prognostic Scoring System (IPSS-R) for myelodysplastic syndromes (MDS) | 2024 |
+| <30 g/L | Monoclonal gammopathy of undetermined significance (MGUS) serum M-protein ceiling (no CRAB damage: high calcium, renal failure, anemia, bone lesions) | 2023 |
 | <10% | MGUS clonal marrow plasma cell ceiling | 2023 |
-| 90 mg | IV pamidronate dose for myeloma bone protection | 2021 |
-| ≥5 × 10⁹/L | Monoclonal B-lymphocytes on flow cytometry diagnosing CLL | 2020 |
+| 90 mg | Intravenous pamidronate dose for myeloma bone protection | 2021 |
+| ≥5 × 10⁹/L | Monoclonal B-lymphocytes on flow cytometry diagnosing chronic lymphocytic leukemia (CLL) | 2020 |
 | ≤2%, >2–<5%, 5–10%, >10% | IPSS-R marrow blast risk cutoffs in MDS | — |
-| <500 mU/mL | Serum erythropoietin cutoff supporting ESA therapy in MDS | — |
+| <500 mU/mL | Serum erythropoietin cutoff supporting erythropoiesis-stimulating agent (ESA) therapy in MDS | — |
 | >1 y | Minimum expected survival to start iron chelation in MDS | — |
-| <2 mo | Median survival of untreated AML | — |
-| 10,000/µL | APL WBC cutoff: ATRA + arsenic (≤) vs anthracycline (>) | — |
-| <10% | Blast ceiling defining chronic-phase CML | — |
+| <2 mo | Median survival of untreated acute myeloid leukemia (AML) | — |
+| 10,000/µL | Acute promyelocytic leukemia (APL) white-cell cutoff: all-trans retinoic acid (ATRA) + arsenic (≤) vs anthracycline (>) | — |
+| <10% | Blast ceiling defining chronic-phase chronic myelogenous leukemia (CML) | — |
 | <11 g/dL | Hemoglobin cutoff for CLL Rai Stage 3 | — |
 | <100,000/µL | Platelet cutoff for CLL Rai Stage 4 | — |
 | 2 cycles | Stop bleomycin after 2 cycles in older Hodgkin lymphoma | — |
@@ -444,14 +444,14 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 | 3–6 mo (50% in 5 y) | Smoldering myeloma monitoring and 5-y progression risk | — |
 | ≥10% + CRAB | Multiple myeloma: marrow plasma cells plus organ damage | — |
 | ≥60% | Myeloma-defining biomarker: clonal marrow plasma cells | — |
-| FLC ratio ≥100 | Myeloma-defining biomarker: involved/uninvolved free light-chain ratio | — |
-| >1 lesion ≥5 mm | Myeloma-defining biomarker: focal MRI bone lesions | — |
-| 4 mg | IV zoledronic acid dose for myeloma bone protection | — |
+| Ratio ≥100 | Myeloma-defining biomarker: involved/uninvolved free light-chain (FLC) ratio | — |
+| >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
+| 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
 | Acute blood loss | Postoperative normocytic anemia reflects hemodilution before iron deficiency develops | 2022 |
 | Inflammation anemia | Requires treating underlying infection rather than giving iron | 2020 |
 
-<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a></p>
+<p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a>; Harrison 22e pp. 888, 892</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-39946414e0773be4fb99f910,mcq-d7ef5d7a467c8ade6436f4f5,mcq-834756aabc08598d8f45a7f5,mcq-356253b1a4c51ce96b4853a6,mcq-bd9893fe8c4027b4668a863e,mcq-e3641c7ad953ca3a3d403746,mcq-7f65ec8a88d55d3dce770791,mcq-bdd5fcf0889facd18a58bee9,mcq-e8b485ecde3675dc9786a734">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
