@@ -27,7 +27,7 @@
   const basicCount = S.chapterMeasure('1', evidence, mixed, [], [], {kind: 'past', track: 'Basic'});
   check(standard.total === 10 && basicCount.ids.join() === id(100), 'rank subspecialty and basic separately');
   check(S.progressCounts(mixed).past.answered === 10 && S.progressCounts(mixed).practice.total === 1,
-        'Home and Progress share official and practice counts');
+        'Progress counts official and practice questions');
   const nine = S.firstTry(model.measure(bank.slice(1))), ten = S.firstTry(model.measure(bank));
   check(!nine.enough && nine.percent === null && ten.enough && ten.percent === 70,
         'show a first-try percentage from ten answers');
@@ -64,10 +64,11 @@
           'Today needs ' + size + ' reviews plus ten new when due ' + due);
     const overdue = M.pick('overdue', {items: all});
     const links = [...document.querySelectorAll('[data-today-overdue] a')];
-    check(links.length === (size === 15 ? 0 : 2) &&
-          links.every(a => a.closest('#desk,[data-pane=practice]') &&
+    const split = HazzardRelease.version === 'v781';
+    check(links.length === (size === 15 ? 0 : split ? 2 : 1) &&
+          links.every(a => a.closest(split ? '#desk,[data-pane=practice]' : '[data-pane=practice]') &&
             a.parentElement.dataset.todayOverdue === String(overdue.ids.length) &&
-            new URL(a.href).searchParams.get('overdue') === '1'), 'only Home and Practice offer Clear overdue');
+            new URL(a.href).searchParams.get('overdue') === '1'), 'only Practice offers Clear overdue after v781');
     check(overdue.ids.length === (due === today ? 0 : review.length) && progress.overdue === overdue.ids.length,
           'Clear overdue serves every overdue review once');
   }
