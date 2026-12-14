@@ -731,9 +731,9 @@
           {
             "title": "",
             "items": [
-              "Women outlived men every year across all 41 Human Mortality Database countries, from birth (even premature infants) to about 95% of supercentenarians.",
+              "Women outlived men in every year of all 41 Human Mortality Database countries, from birth (premature infants included) to the oldest old.",
               "Period life expectancy covers one calendar period (18 years in 1773 Sweden); cohort follows one birth year across life (39 women vs 36 men).",
-              "Gompertz mortality climbs log-linearly from 35, doubling about every 8 years after 50; male-to-female ratios often peak in the 20s and 30s."
+              "Trap: the male-to-female mortality ratio peaks in the 20s and 30s (accidents, homicides, suicides), yet in Japan the largest absolute mortality gap falls at ages 60 to 80: a ratio is not a death count."
             ]
           }
         ],
@@ -748,9 +748,9 @@
           {
             "title": "",
             "items": [
-              "In most high-income nations, the postwar gap narrowed from the 1980s via delayed female smoking deaths, leaving a likely 3-to-4-year floor.",
-              "Russia's gap nears 12 years (men 65, women 77), driven by smoking and alcohol and shifting in lockstep with 1985 and 2006 vodka restrictions.",
-              "Japan's gap stabilized around 7.5 years with very low female smoking; percentage gaps look larger when male life expectancy is lower."
+              "In most high-income countries the gap rose after World War II and has narrowed since the 1980s: women took up smoking later and quit more slowly, so their smoking deaths fell later.",
+              "Russia: the gap comes from short-lived men (65 years), not long-lived women (77); it shrank with the 1985 vodka limits, widened when they lapsed and began shrinking again after 2006.",
+              "Japan: very low female smoking keeps the gap from closing; a gap in years weighs more, as a percentage, when life expectancy is short."
             ]
           }
         ],
@@ -765,8 +765,8 @@
           {
             "title": "",
             "items": [
-              "Mortality slopes rise almost in parallel from 40; women average 8-year-later first heart attacks and lower age-adjusted rates in nearly every top cause of death.",
-              "Alzheimer disease reverses this, killing women more by percent and age-adjusted rate (top United Kingdom female cause), with prevalence diverging after 80.",
+              "Mortality rises almost in parallel in both sexes from age 40 (same slope, lower level in women), and women die at lower age-adjusted rates from nearly every top cause of death.",
+              "Alzheimer disease reverses this: it kills more women by share of deaths and by age-adjusted rate (longer life plus greater susceptibility); in the United Kingdom, dementias are now the leading cause of death in women.",
               "Female hormone therapy does not extend longevity and testosterone shows limited benefit in normal older men; historical eunuchs lived >13 or on average 20 years longer (modern relevance unclear)."
             ]
           }
@@ -782,7 +782,7 @@
           {
             "title": "",
             "items": [
-              "Women outlive men worldwide yet generally accumulate more years living with disability at young and middle ages; reporting and selection hypotheses fall short.",
+              "Women outlive men worldwide yet generally live more years with disability, particularly at young and middle ages; reporting and selection hypotheses fall short.",
               "Hormone-sensitive joints may drive 5 to 10 times more female athlete anterior cruciate ligament injuries and postmenopausal knee osteoarthritis; stronger immunity may risk osteo- and rheumatoid arthritis.",
               "Clinical studies now enroll roughly half women, but preclinical laboratory animal and cell studies remain heavily male-biased."
             ]
@@ -801,8 +801,8 @@
           {
             "title": "",
             "items": [
-              "Social determinants of health play a role in an estimated 80% of outcomes across five domains: care, economics, neighborhood, social context, and education.",
-              "They interact across five ecological levels (individual to policy) and four life-course factor groups: environmental, sociocultural, behavioral, and biological.",
+              "Social determinants of health (SDOH): economic stability, education, health care access and quality, neighborhood and built environment, and social and community context.",
+              "Each acts at every Social Ecological Model level, individual to public policy; the National Institute on Aging framework sorts causes into environmental, sociocultural, behavioral, and biological domains.",
               "Race is a social construct, not biology; systemic racism, overlapping identities (intersectionality), and unjust barriers drive disparities, while equity is an ongoing process."
             ]
           }
@@ -817,9 +817,9 @@
           {
             "title": "",
             "items": [
-              "Historical colonialism, segregation, redlining, and forced sterilization damaged wealth and neighborhoods, making patient mistrust an absence of earned trust.",
-              "Indigenous, rural, immigrant, and sexual and gender minority older adults face health and access barriers.",
-              "Incarceration may accelerate aging by 10 to 15 years, making age 50 a common prison cutoff for higher illness, disability, and reentry barriers."
+              "Colonialism, segregation, redlining, and forced sterilization harmed wealth, neighborhoods, and health; read patient \"mistrust\" as an absence of earned trust.",
+              "Trap: a group label is not the cause; systemic forces acting on Indigenous, rural, immigrant, and sexual and gender minority older adults are, so ask each person.",
+              "After release from prison, older adults meet barriers and discrimination in community services, and nursing homes are often unequipped for their reentry."
             ]
           }
         ],
@@ -849,7 +849,7 @@
           {
             "title": "",
             "items": [
-              "Open-ended life-story prompts across visits, matching patient language, screen identity, work, education, safety, substances, housing, supports, and neighborhood.",
+              "Social determinants of health (SDOH) screening: open-ended life-story prompts across visits, in the patient's language, cover identity, work, education, safety, substances, housing, supports, and neighborhood.",
               "Screening may improve diagnosis and adherence while avoiding unnecessary utilization when clinics integrate mental health services, community referrals, and follow-up.",
               "Avoid three errors: never assume identity from appearance or old records, withhold therapy over social barriers, or blame illness solely on identity."
             ]
@@ -865,7 +865,7 @@
           {
             "title": "",
             "items": [
-              "Community-based supports and services address nutrition, counseling, housing, and safety needs, though availability, quality, travel distances, and waitlists vary.",
+              "Community-based supports and services (CBSS) address nutrition, counseling, housing, and safety needs, though availability, quality, travel distances, and waitlists vary.",
               "Home-delivered meals, adult day services, caregiver supports, and home-modification programs improve nutrition and social contact, ease caregiver burden, and delay institutionalization.",
               "In Marshall's driving-safety visit, assuming \"married\" meant his wife alienated a queer veteran whose male partner could have safely driven him home."
             ]
@@ -919,13 +919,13 @@
           {
             "title": "",
             "items": [
-              "After transient ischemic attack with >70% Doppler stenosis, stop testing if carotid endarterectomy is declined or precluded by poor function or advanced dementia.",
+              "After transient ischemic attack with >70% Doppler stenosis, stop testing if carotid endarterectomy is declined; advanced dementia with poor function makes its benefit questionable.",
               "For 70%–99% stenosis versus intra-arterial angiography, contrast magnetic resonance angiography has 95% sensitivity (93% specificity); computed tomographic angiography has 95% specificity (77% sensitivity).",
-              "Doppler and noncontrast magnetic resonance angiography have 84% specificity, risking inappropriate surgery in up to 1 in 7 without intra-arterial angiography."
+              "Doppler and noncontrast magnetic resonance angiography have the lowest specificity (84%); magnetic resonance angiography alone may lead to inappropriate surgery in up to 1 in 7, so Hazzard expects intra-arterial angiography. Current practice confirms noninvasively and keeps digital subtraction angiography for discordant results."
             ]
           }
         ],
-        "source": "Hazzard 8e, p112–113",
+        "source": "Hazzard 8e, p112–113; European Society for Vascular Surgery carotid guideline, 2023",
         "tested": [],
         "revisionGroup": "Evaluation and diagnostic testing"
       },
@@ -967,14 +967,14 @@
       },
       {
         "title": "Israeli Dying Patient Act",
-        "mnemonic": "Capable refusers get gentle persuasion; incapacitated with significant suffering and a determined wish keep food and fluids if dying (≤6 mo), keep fluids in final stage (≤2 wk) unless responsible physician finds harm; skip cyclic, never stop continuous.",
+        "mnemonic": "Six months makes 'dying', two weeks makes 'final': never pull the plug, but you may skip the next cycle.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Directives require both lost capacity (presumed from age 17, valid 5 years) and incurable prognosis up to 6 months; capable current wishes override.",
-              "Persuade capable refusers toward food, fluids, oxygen, routine and palliative care (§15); for incapacitated patients with significant suffering and a determined wish (§5) not to prolong life, dying patients (≤6 months, §16) keep accompanying care, food, and fluids, while final-stage patients (≤2 weeks, §17) may forego accompanying care and food but keep fluids unless the responsible physician determines fluids cause suffering or harm.",
-              "Never stop ongoing continuous care if stopping could cause death; you may withhold the next cyclic session (like dialysis) per statutory wishes. Close persons need both devotion and ongoing contact."
+              "Directives and proxies switch on only when the patient is both dying and incapacitated; a capable patient's present wish beats any earlier form.",
+              "Food and fluids are protected accompanying care in a dying patient (§16); in the final stage only fluids stay, unless the responsible physician finds they cause suffering or harm (§17).",
+              "A running continuous treatment is never stopped if stopping could cause death; the next cyclic session (such as intermittent dialysis) may be withheld (§21)."
             ]
           }
         ],
@@ -1057,7 +1057,7 @@
             "items": [
               "Age-18 enduring powers cover nonterminal care only: general needs a trained lawyer; medical accepts any lawyer, physician, registered nurse, social worker, or psychologist.",
               "Activate when understanding fails, without overriding current objection in substantive personal/medical care (narrow psychiatric exception if signed before a psychiatrist); urgent hospital care charts proxy commitment, adding formal confirmation or delay explanation after 5 days.",
-              "For urgent (non-psychiatric) care with no active proxy or medical guardian after accommodations, specialist, social worker, and director (or HMO district physician) approve a temporary decision maker for up to 6 months, rechecking capacity before each treatment."
+              "For urgent (non-psychiatric) care with no active proxy or medical guardian after accommodations, specialist, social worker, and director (or health maintenance organization [HMO] district physician) approve a temporary decision maker for up to 6 months, rechecking capacity before each treatment."
             ]
           }
         ],
@@ -2200,15 +2200,15 @@
     "12s": [
       {
         "title": "Interprofessional teams and the Triple Aim",
-        "mnemonic": "Triple Aim (Experience, Health, Cost) on Two Team Pillars: warm enough for trust, brave enough to disagree.",
+        "mnemonic": "Work well and get along: a team needs function and relationships, but not so cosy that nobody disagrees.",
         "page": "171–172",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric interprofessional team (IPT) care is associated with better function, cognition, depression, and well-being, plus fewer hospital readmissions and outpatient visits; specialized IPTs for heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.",
-              "Workforce shortages and aging populations spurred Age-Friendly Health Systems (AFHS)—founded by The John A. Hartford Foundation and the Institute for Healthcare Improvement (IHI)—rooted in the IHI Triple Aim: better care experience, better population health, and lower per capita cost (distinguishing process measures, patient-reported outcomes, and utilization).",
-              "High-functioning teams unite specialty skills across two pillars—function/effectiveness (shared purpose, clear roles, routine meetings, clear communication, timely action) and relationships/engagement (civility, respect, psychological safety, cohesiveness)—balancing cohesion so low engagement does not erode trust while excessive cohesion does not suppress open disagreement."
+              "Age-Friendly Health Systems (AFHS), from The John A. Hartford Foundation and the Institute for Healthcare Improvement (IHI), rest on the IHI Triple Aim: better care experience, better population health, lower per capita cost.",
+              "Interprofessional team (IPT) care is associated with better function, cognition, mood, and well-being, and has been shown to reduce readmissions and outpatient visits.",
+              "High-functioning team = function (effectiveness: purpose, roles, communication) plus relationships (engagement: civility, respect, psychological safety); trap: excess cohesion may stop differing opinions being aired."
             ]
           }
         ],
@@ -2223,9 +2223,9 @@
           {
             "title": "",
             "items": [
-              "An Age-Friendly Health System (AFHS) delivers four evidence-based elements together as an interlocking set across every setting: What Matters (outcome goals and preferences, including but not limited to end-of-life care), Medication (only necessary age-friendly drugs not impairing goals, mentation, or mobility), Mentation (dementia, depression, delirium), and Mobility (safe daily movement).",
-              "Applying all 4Ms together shifts care from siloed diseases to function, wellness, and capabilities, cuts team cognitive load, prevents contradictory plans, and benefits older adults with multimorbidity or advanced illness most (Harrison 22e's 5Ms adds Multicomplexity and social determinants).",
-              "Checking four boxes does not prove clinical change—the 4Ms deliver greatest impact when teams share progress across all four elements at every handoff (for example, aligning discharge to reach the bathroom unassisted by stopping acute sedatives, checking walking paths, confirming caregiver support, and flagging delirium)."
+              "The 4Ms (What Matters, Medication, Mentation, Mobility) work as a set in every setting, shifting care from disease to function and cutting the team's cognitive load.",
+              "Greatest impact when the team communicates 4Ms progress at every handoff; older adults with multiple chronic conditions or advanced illness benefit most.",
+              "The 5Ms of geriatrics add Multicomplexity to mentation, medication, mobility, and matters most; social determinants of health come on top, not as an M."
             ]
           }
         ],
@@ -2234,15 +2234,15 @@
       },
       {
         "title": "What Matters, ACP, and culturally sensitive care",
-        "mnemonic": "Concrete Matters drop TBQ 5 points; Facilitated ACP honors wishes; 10-point cultural check guards voice.",
+        "mnemonic": "Ask, don't assume: specific priorities lighten the burden, a facilitator gets wishes honored, and ten cultural checks come first.",
         "page": "172–174",
         "groups": [
           {
             "title": "",
             "items": [
-              "Translate broad goals like 'independence' into concrete daily priorities and acceptable tradeoffs (meals, family visits, waking without grogginess); in a Yale trial, priorities-aligned care increased deprescribing, lowered tests, referrals, and procedures, and dropped Treatment Burden Questionnaire (TBQ) scores 5 points at 6 months.",
-              "Grounded in autonomy and informed consent, facilitated advance care planning (ACP) in a university hospital randomized controlled trial (RCT) made end-of-life wishes significantly more likely to be known and respected and raised discharge satisfaction, helping patients communicate wishes, prepare for death, avoid prolonged dying, strengthen relationships, and ease family burden.",
-              "A 10-point cultural checklist guides What Matters talks: learn preferred cultural identity and use title/surname unless invited, seek permission for a medical interpreter or trusted literate support, keep calm conservative posture, address mistrust and alternative therapies, check gently for refugee/violence/torture trauma while reassuring confidentiality, weigh acculturation and gender, and consider family and community decision-making without automatically excluding them in favor of individual autonomy."
+              "Yale priorities-aligned care: more deprescribing and fewer tests, referrals, and procedures; Treatment Burden Questionnaire (TBQ) score fell 5 points from baseline at 6 months.",
+              "Advance care planning (ACP) led by trained facilitators (randomized controlled trial, large university hospital): end-of-life wishes known and respected significantly more often, with higher patient and family satisfaction at discharge.",
+              "The cultural checklist has 10 points; trap: it recognizes family and community decision-making rather than automatically excluding it in favor of individual autonomy."
             ]
           }
         ],
@@ -2251,32 +2251,32 @@
       },
       {
         "title": "Medication overload, explicit tools, and deprescribing",
-        "mnemonic": "1 in 5 takes 10+ pills: STOPP/START cuts falls and death; Pharmacist D-PRESCRIBE stops nearly half.",
+        "mnemonic": "One in five swallows ten: stop what harms, start what is missing, and let the pharmacist help prescribe less.",
         "page": "174–175",
         "groups": [
           {
             "title": "",
             "items": [
-              "About 20% of older adults take ≥10 drugs, and polypharmacy raises delirium after emergency admission; deprescribing may matter more than starting drugs, while five adherence-barrier domains (patient, medication, prescriber, system-based, other) and cost-related nonadherence cause skipped doses—verify what is actually taken and simplify.",
-              "Computerized decision support (CDS) cuts potentially inappropriate prescriptions (PIP) and drug–drug interactions, while explicit lists prompt clinical review (never automatic stops): 2023 American Geriatrics Society (AGS) Beers Criteria (adults ≥65 outside hospice and end-of-life care: avoid initiating primary-prevention aspirin, all sulfonylureas as first- or second-line therapy, rivaroxaban for long-term nonvalvular atrial fibrillation/venous thromboembolism, and baclofen below estimated glomerular filtration rate (eGFR) 60 mL/min; opioids can exacerbate delirium) and Screening Tool of Older Persons' Prescriptions / Screening Tool to Alert to Right Treatment (STOPP/START; lowers falls and mortality; version 3 [2023] holds 190 criteria: 133 STOPP, 57 START).",
-              "Team-wide medication reviews ease four primary-care deprescribing barriers—time, low harm awareness, fear of withdrawal, and fear of criticism; in the pharmacist-led D-PRESCRIBE trial, brochures for patients and prescribers stopped target drugs in almost half (43% versus 12% usual care at 6 months)."
+              "About 20% of older adults take ≥10 drugs; polypharmacy is a risk factor for delirium after emergency admission; deprescribing may matter even more than starting drugs.",
+              "Screening Tool of Older Persons' Prescriptions / Screening Tool to Alert to Right Treatment (STOPP/START) improved prescribing and lowered falls and all-cause mortality; computerized decision support cuts potentially inappropriate prescriptions; lists prompt review, not automatic stops.",
+              "Deprescribing barriers (time, harm unawareness, fear of withdrawal or of patient criticism) ease when the whole team reviews drugs; in D-PRESCRIBE, pharmacist brochures to patients and prescribers led to discontinuation in almost half."
             ]
           }
         ],
-        "source": "Hazzard 8e, p174–175; AGS Beers Criteria 2023; STOPP/START v3 2023; D-PRESCRIBE 2018",
+        "source": "Hazzard 8e, p174–175",
         "revisionGroup": "Medication"
       },
       {
         "title": "Mentation: Three Ds and person-centered dementia care",
-        "mnemonic": "Three Ds by speed: Delirium darts (hours–days), Dementia creeps, Depression lingers; PCC does WITH, not FOR.",
+        "mnemonic": "Three Ds by speed: Delirium darts, Dementia creeps, Depression lingers; person-centered care does WITH, not FOR.",
         "page": "175–176",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mentation targets dementia, delirium, and depression across every care setting, using time course to direct urgent action while recognizing that more than one condition often coexists.",
-              "Dementia is progressive cognitive decline impairing activities of daily living (ADLs)—not normal aging; meta-analyses of randomized controlled trials (RCTs) show person-centered care (PCC) improves quality of life and reduces neuropsychiatric symptoms and agitation.",
-              "Six Alzheimer's Association fundamentals operationalize person-centered care: know the person (values, interests, abilities), accept their reality (view behavior as communication and validate feelings), support purposeful engagement and choice even in severe dementia, build relationships by doing WITH rather than doing FOR, foster community among residents, families, and staff, and evaluate care regularly."
+              "Delirium: hours to days, fluctuating attention and awareness, urgent search for a medical or drug cause; dementia: progressive decline in activities of daily living, not normal aging; the Ds can coexist.",
+              "Person-centered care (PCC) significantly improves quality of life and neuropsychiatric symptoms; a meta-analysis of randomized trials favored it for agitation.",
+              "Six Alzheimer's Association fundamentals: know the person, accept their reality (behavior is communication), meaningful engagement, caring relationships, supportive community, regular evaluation."
             ]
           }
         ],
@@ -2285,32 +2285,30 @@
       },
       {
         "title": "Mentation: delirium prevention (t-HELP) and depression",
-        "mnemonic": "Delirium fluctuates fast—call t-HELP (Move, Orient, Senses, Hydrate); Screen depression yearly (10%–30%).",
+        "mnemonic": "Family helps the hospital: Move, Orient, Senses, Hydrate; and screen mood every year.",
         "page": "176",
         "groups": [
           {
             "title": "",
             "items": [
-              "American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) defines delirium as acute fluctuating disturbance in attention and awareness over hours to days from baseline as a direct physiological consequence of medical illness (excluding dementia) or drug toxicity; in hospital it drives surgical complications, longer length of stay (LOS), functional/cognitive loss, and mortality, making family baseline input vital.",
-              "The Tailored, Family-Involved Hospital Elder Life Program (t-HELP) speeds detection, can reduce or prevent postoperative delirium, aids recovery, and shortens stays via mobilization, orientation, sensory adaptation, social interaction, and meal/hydration support; 2025 APA guidelines endorse multicomponent nonpharmacologic bundles such as Hospital Elder Life Program (HELP) (risk ratio 0.74, 95% confidence interval [CI] 0.61–0.89), baseline-anchored assessments, and transition medication reviews while advising against antipsychotics to prevent or hasten resolution of delirium and against benzodiazepines unless specifically indicated.",
-              "Depression affects an estimated 10%–30% of older adults across major depression, persistent depressive disorder (dysthymia, ≥2 years), minor depression, and post-grief presentations; screen annually or when symptomatic with Patient Health Questionnaire-2 (PHQ-2), Patient Health Questionnaire-9 (PHQ-9), or full/short Geriatric Depression Scale (GDS), linking positive screens to fuller evaluation and, if depression is present, a follow-up treatment plan."
+              "The Tailored, Family-Involved Hospital Elder Life Program (t-HELP) improves delirium detection and early treatment, can reduce or prevent postoperative delirium, and shortens stays; family input sets the baseline.",
+              "Depression: screen annually or when symptoms arise; a positive screen leads to referral for a follow-up treatment plan, and a grief event also needs follow-up."
             ]
           }
         ],
-        "source": "Hazzard 8e, p176; APA Delirium Practice Guideline 2025",
+        "source": "Hazzard 8e, p176",
         "revisionGroup": "Mentation"
       },
       {
         "title": "Mobility: safe movement, comorbidities, and falls",
-        "mnemonic": "Upright, not sedated: drop benzos, guard diabetic feet, check eyes/ears, tailor exercise to context.",
+        "mnemonic": "Upright, not sedated: drop the benzodiazepine, flag diabetes as a fall risk, check eyes and ears, and fit exercise to the person.",
         "page": "176",
         "groups": [
           {
             "title": "",
             "items": [
-              "Safe daily movement builds strength and balance, prevents falls, and anchors late-life quality of life; chronic illnesses erode physical, cognitive, and social function—specifically, diabetes mellitus raises fall risk and warrants fall education plus a physical therapy-guided mobility program.",
-              "Medications, vision loss, cognitive or mood impairment, and home hazards all limit mobility; avoid benzodiazepines (sedatives for anxiety or insomnia), which correlate with falls.",
-              "Multimodal prevention pairs vision and hearing exams, medication review, and balance, gait, and strength exercise; because motivation fades, Age-Friendly Health Systems (AFHS) build person-centered, context-dependent plans—group exercise classes for socially motivated adults or caregiver-supported home routines when transport or disability limits access."
+              "Diabetes mellitus raises fall risk (education plus a physical therapy-guided mobility program); benzodiazepines correlate with falls and should be avoided.",
+              "Prevention: vision and hearing exams, medication review, and balance, gait, and strength exercise; plans are person-centered because motivation fades (group classes for some, caregiver strategies for others)."
             ]
           }
         ],
@@ -2319,15 +2317,15 @@
       },
       {
         "title": "Value metrics, ADAPT hospital pathway, and clinic scaling",
-        "mnemonic": "Delirium triples stay (12 vs 4 d); ADAPT screens 3×/day (16→10.6 d); 12 clinics 2× screen, 4× fall action.",
+        "mnemonic": "Delirium triples the stay; Hartford's pathway screens three times a day and trims delirious stays by a third.",
         "page": "176–178",
         "groups": [
           {
             "title": "",
             "items": [
-              "Reliable Age-Friendly Health Systems (AFHS) implementation can reduce hospital length of stay (LOS) and readmissions and help prevent falls and medication overload, and structured primary-care preventive visits review all 4Ms plus advance care planning (ACP); distinguish observational between-group differences from intervention effects and pair process metrics with clinical outcomes.",
-              "Hartford Hospital's Actions to enhance Delirium Assessment Prevention and Treatment (ADAPT) paired admission plus three-times-daily rescreening, a registry, and active multidisciplinary mobilization, nutrition, sleep, and cognitive pathways: institutional data showed delirium tripled stay (12 versus 4 days), cut home discharge (30% versus 70%), and raised mortality (10% versus <1%), while ADAPT cut delirious stays from 16 to 10.6 days.",
-              "Across 12 primary care clinics trained via a Geriatric Mini-Fellowship (Providence St. Joseph Health, one of five original AFHS sites), fall-risk and cognitive screening doubled, fall interventions quadrupled, What Matters engagement deepened, fellow high-risk prescribing dropped 3%, and hospitalizations fell 2%–7%."
+              "Hartford Hospital's Actions to enhance Delirium Assessment Prevention and Treatment (ADAPT, 2012): screening, a registry, and mobilization, nutrition, sleep, and cognitive activities; delirious stays fell from 16 to 10.6 days.",
+              "Trap: 12 versus 4 days, 30% versus 70% discharged home, and 10% versus <1% mortality compare patients with and without delirium (observational), not before and after ADAPT.",
+              "Providence St. Joseph Health (one of five original Age-Friendly Health Systems sites): a Geriatric Mini-Fellowship in 12 clinics doubled fall-risk and cognitive screening, quadrupled fall-risk interventions, cut high-risk prescribing by 3% at fellow visits, and hospitalizations fell 2%–7%."
             ]
           }
         ],
@@ -2338,32 +2336,28 @@
     "13s": [
       {
         "title": "Global population aging projections",
-        "mnemonic": "Demographics = Double-Speed in Developing Lands: 65+ triples again, 80+ jumps ~9×, working hands shrink.",
+        "mnemonic": "Triple, then triple again: older people tripled in the past 50 years and will more than triple in the next 50, fastest where countries are poorest.",
         "page": "179–180",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older adults tripled over the past 50 years and are projected to more than triple again over the next 50 years (roughly 1 in 6 aged ≥65 by 2050). Global life expectancy rose from 58.8 years (1970) to 73.5 years (2019), outpacing United Nations forecasts; noncommunicable diseases caused 74% of deaths and 63% of disability-adjusted life years (DALYs) in 2019.",
-              "Developing nations age faster across larger populations while still managing infectious and maternal-child diseases. From 2000 to 2050, adults aged ≥65 grow from 171 to 327 million in developed countries (aged ≥80 tripling, 37 to 121 million) versus 249 to 1,175 million in developing countries (aged ≥80 rising nearly ninefold, 34 to 305 million).",
-              "Falling fertility leaves fewer working-age adults per older person; always state the numerator when comparing the potential support ratio (working-age in numerator, falling) against the old-age dependency ratio (older adults in numerator, rising). Neither captures employment, family support quality, older adults' ability to work, or public substitution for unpaid care."
+              "Less time, more people, two burdens: less developed countries age in a much shorter period and in larger populations, while still facing infectious and maternal-child disease."
             ]
           }
         ],
-        "source": "Hazzard 8e, p179–180; Harrison 22e, p3844, p3876",
+        "source": "Hazzard 8e, p179–180",
         "revisionGroup": "Global population aging and the decline of the disease model"
       },
       {
         "title": "Decline of the single-disease model",
-        "mnemonic": "Disease Model Misses Multimorbidity: One-organ cure leaves four chronic giants plus geriatric syndromes blocking recovery.",
+        "mnemonic": "Fix the organ, miss the person: the disease model assumes that treating the \"causative\" disease restores function.",
         "page": "179–180",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aging drives an exponential rise in chronic degenerative illnesses and multimorbidity, commonly overlapping cardiovascular disease, cancer, chronic obstructive pulmonary disease, and dementia. Traditional organ-based hospital care assumes treating one causative disease restores function.",
-              "In complex older adults, interacting illnesses create functional deficits, lost mobility, cognitive deterioration, delirium, malnutrition, falls, and incontinence, compounded by weak social and financial support. Even after surgical fracture repair, delirium, lost mobility, and missing meal help can block discharge home.",
-              "Both universal-coverage and private systems struggle with this complexity, and assessment and service organization remain variable and non-standardized across clinicians, nursing homes, and home care."
+              "The \"new\" older patient brings several chronic diseases plus geriatric syndromes (delirium, falls, incontinence) and thin social and financial support; universal-coverage and private systems are both challenged."
             ]
           }
         ],
@@ -2372,15 +2366,14 @@
       },
       {
         "title": "Emergence of geriatrics and care continuum",
-        "mnemonic": "Geriatrics = Mid-Century Rehab Revelation: Acute admits direct, Post-acute takes transfers, Community consults.",
+        "mnemonic": "Born in the institutions: mid-twentieth-century diagnostic review and rehabilitation of institutionalized older people uncovered diagnoses and impairments that could be resolved.",
         "page": "180–181",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric medicine emerged in the mid-twentieth century after clinicians found hidden diagnoses and functional impairments in institutionalized older adults resolvable by diagnostic review and rehabilitation. Its principles apply across all settings because presentations and treatment responses may differ in very old versus middle-aged adults, and social and physical context shapes recovery.",
-              "Uneven global adoption reflects specialty structure, funding incentives, clinical leadership, and perceived local need; in some developing nations, the specialty does not exist. Acute geriatric units may admit directly from emergency departments or the community, whereas post-acute units manage triaged transfers on subacute hospital wards or inside long-term care.",
-              "Outside hospitals, geriatricians serve as primary long-term care physicians or consultants to primary care clinicians. Most jurisdictions perceive a shortage, and specialists consulting across the entire care spectrum are probably relatively rare."
+              "Three bases: acute geriatric unit (may admit straight from the emergency department or community), post-acute unit (after acute triage), and outside hospital (primary long-term care physician or consultant to primary care).",
+              "Trap: a geriatrician who can consult across the whole care spectrum is probably relatively rare; most jurisdictions perceive a shortage."
             ]
           }
         ],
@@ -2389,15 +2382,13 @@
       },
       {
         "title": "Standardized assessment and interRAI",
-        "mnemonic": "interRAI = Inter-Setting Radar: Clinical continuity across settings plus case-mix-adjusted caseload comparisons for policy.",
+        "mnemonic": "interRAI = one assessment language across settings: continuity for the patient (clinical benefit), caseload comparison for the planner (policy benefit).",
         "page": "181, 189",
         "groups": [
           {
             "title": "",
             "items": [
-              "Compatible standardized instruments permit valid cross-service and cross-national comparisons. Two multination European interRAI studies in home care and long-term care shaped national policies by revealing differences in service use, clinical outcomes, medication use, and care quality.",
-              "Large databases holding millions of assessments enable benchmarking, provided analysts adjust for baseline case mix so facilities serving sicker residents do not appear less effective.",
-              "Adoption ranges from individual nursing homes to national suites, including New Zealand (national interRAI Home Care and Long-Term Care) and multiple compatible instruments in Belgium (bel-RAI) and Ontario, Canada. Shared suites give clinical care continuity and policy caseload comparisons, though bedside plans and ministry reports require distinct outputs."
+              "Examples: New Zealand adopted interRAI Home Care and Long-Term Care nationally; Belgium and Ontario, Canada use several compatible instruments."
             ]
           }
         ],
@@ -2406,15 +2397,14 @@
       },
       {
         "title": "International survey and training pathways",
-        "mnemonic": "63-Country Survey = Zero Low-Income, Nine-in-Ten Train, Six-in-Ten Test, Nurses Lead Allied Certification.",
+        "mnemonic": "63 countries, none low-income: nine in ten require certified training, six in ten an exam.",
         "page": "181–186",
         "groups": [
           {
             "title": "",
             "items": [
-              "An online survey of national leaders across 63 countries mapped training, practice, and support while excluding aging research programs. Respondents skewed toward wealthier World Bank groups (42/59 high-income, 17/55 upper-middle, 4/44 lower-middle, 0/28 low-income), giving approximate estimates for responding nations rather than global older adults; missing countries lacked an identified leader, not proven absence of geriatrics.",
-              "About 87% (55/63; nearly 90%) require certified training — commonly 1 to 4 years after internal medicine or family medicine residency, or 4 to 5 years combined after medical school — whereas only ~62% require a standardized exam; some emerging nations largely import trained specialists.",
-              "Pathways vary widely: Israel requires 2 years post-residency or combined internal medicine and geriatrics plus an exam (20 programs, 50/year), Germany 18 months plus exam, Australia 3 years without exam, and the United Kingdom combined training plus exam. Non-physician certification is commonest for nurses, followed by physical therapists, occupational therapists, and social workers."
+              "Israel (Table 13-1): 2 years after internal medicine or family medicine, or a combined internal medicine and geriatrics track, plus a standardized exam; 20 programs, 50 geriatricians trained a year.",
+              "Non-physician certification: nurses most often, then physical and occupational therapists and social workers."
             ]
           }
         ],
@@ -2423,32 +2413,30 @@
       },
       {
         "title": "Geriatric workforce density and distribution",
-        "mnemonic": "Density Denominator Trap: Check Age Band (65+ versus 75+), Clinical Role (Consult versus Primary), and Urban versus Rural Map.",
+        "mnemonic": "Check the denominator: Hazzard's table counts per 100,000 aged 65 or older; the Royal College of Physicians criterion and Israel's State Comptroller count those aged 75 or older.",
         "page": "180–181, 183–186",
         "groups": [
           {
             "title": "",
             "items": [
-              "Because specialist definitions vary, reported density spans over two orders of magnitude: fewer than 1 geriatrician per 100,000 aged ≥65 in 14 surveyed countries (e.g., India, Indonesia, Korea, South Africa, Brazil, Chile, Greece) versus more than 100 per 100,000 in only four countries — Argentina, Belgium, Israel, and Portugal (United Kingdom 11, France 32, Italy 60).",
-              "Hazzard cites a Royal College of Physicians criterion of 2 per 100,000 aged ≥75 for consultative care, which cannot be compared directly with the 65+ country table because both denominator age and clinical role differ. The underlying 2013 report cited 1 whole-time-equivalent consultant per 50,000 total population (~25 per 100,000 >75), and current British Geriatrics Society guidance targets 1 full-time-equivalent per 500 aged >85.",
-              "Israeli national reporting shows 1.05 geriatricians per 1,000 aged ≥75 in 2024 (versus 1.07 in 2020). Even where national ratios appear high, specialists cluster in large urban academic hospitals, leaving rural communities and smaller facilities underserved."
+              "Israel today: 1.05 geriatricians per 1,000 aged 75 or older in 2024 (1.07 in 2020), State Comptroller 2026; not directly comparable with Hazzard's top-band figure.",
+              "Trap: a high national ratio can hide rural gaps; geriatricians cluster in large hospitals, academic centres and cities."
             ]
           }
         ],
-        "source": "Hazzard 8e, p180–181, p183–186; Royal College of Physicians 2013; British Geriatrics Society 2026; Israel State Comptroller 2026",
+        "source": "Hazzard 8e, p180–181, p183–186; Israel State Comptroller 2026",
         "revisionGroup": "International survey: training, certification and workforce"
       },
       {
         "title": "Practice settings and hospital collaboration",
-        "mnemonic": "Hospital Hubs, Orthopedics Calls, General Clinics: Multi-Select Counts Country Presence, Not Patient Access.",
+        "mnemonic": "Hospital first, clinic second, and orthopedics (hip fracture) is the commonest ward partner.",
         "page": "186–188",
         "groups": [
           {
             "title": "",
             "items": [
-              "Multi-select survey shares show countries reporting each site rather than patient coverage or clinician hours: hospitals (~97%) and outpatient clinics (~87%) lead, followed by long-term care (~81%, often managed medically by general practitioners), home services (~68%, over half in text), post-acute/rehabilitation (~62%, more often in acute hospitals), and hospice/palliative care (~59%). In Israel (2023), adults aged ≥65 accounted for 38.8% of general hospital admissions.",
-              "Hospital geriatricians usually staff dedicated geriatrics wards and collaborate most with orthopedics (~63%), other services (~62%, including surgery, neurology, stroke, psychiatry, and comprehensive geriatric assessment screening aged ≥75), emergency (~38%), cancer (~35%), and trauma (~31%).",
-              "Outpatient clinics emphasize general geriatrics (~87%), dementia (~69%), falls/balance/mobility (~55%), and incontinence (~29%), plus frailty, polypharmacy, oncogeriatrics, and preoperative clinics (~28%). Impact requires returning actionable care plans to primary care across frailty, cognition, medications, and home support."
+              "Trap: the bars count countries reporting a site (several answers allowed), not patients or hours; in many countries general practitioners, not geriatricians, run medical care in long-term care.",
+              "Israel 2023: adults aged 65 or older made up 38.8% of general hospital admissions (Myers-JDC-Brookdale Statistical Yearbook 2025)."
             ]
           }
         ],
@@ -2457,15 +2445,14 @@
       },
       {
         "title": "Remuneration and eligibility gatekeeping",
-        "mnemonic": "Salaries Pay Almost All (98%), Fees Pay Half (53%), Paid-Care Eligibility Gatekeeping Under Half (45%).",
+        "mnemonic": "Salary almost everywhere, fees in half, gatekeeping in under half.",
         "page": "186, 188",
         "groups": [
           {
             "title": "",
             "items": [
-              "Remuneration models often coexist within one nation: almost all responding countries (~98%) report salaried geriatricians (governments, hospitals, institutions), while about half (~53%) also report fee-for-service payments from insurance or private payers.",
-              "Under half (~45%) sometimes require geriatrician assessment for paid service eligibility (long-term or home care), whereas 55% do not. Eligibility gatekeeping differs from continuing clinical care or rehabilitation, and funding an assessment does not guarantee timely downstream services.",
-              "In Israel, the Social Security System (National Insurance Institute) can pay geriatricians to assess functionally impaired adults aged ≥90 for home-service eligibility. By end-2025, ~392,000 Israelis received National Insurance long-term care benefits (~30% of pension-age adults versus ~12% Organisation for Economic Co-operation and Development average), across 6 levels with 95% cared for at home."
+              "Israel in the book: National Insurance (the Social Security System) can pay geriatricians to assess people aged 90 or older with functional impairment for home services; gatekeeping, not ongoing care.",
+              "Israel now: about 392,000 received the National Insurance long-term care benefit at end-2025 (about 30% of pension-age people; Organisation for Economic Co-operation and Development average about 12%); 95% of care-dependent older people are cared for at home (State Comptroller 2026)."
             ]
           }
         ],
@@ -2474,169 +2461,156 @@
       },
       {
         "title": "National policies and coordinated aging initiatives",
-        "mnemonic": "Mandate Hips (United Kingdom/Germany), Incentivize Deprescribing (Japan), Screen Communities (Taiwan/New Zealand).",
+        "mnemonic": "Hips by mandate, pills by incentive: the United Kingdom and Germany build geriatricians into hip fracture care; Japan pays for admission geriatric assessment and deprescribing.",
         "page": "186, 189",
         "groups": [
           {
             "title": "",
             "items": [
-              "Targeted hospital mandates and incentives address local bottlenecks rather than universal referral cutoffs: the United Kingdom requires specialist geriatricians for all hip fractures, Germany requires them for hip fractures aged ≥70, and Japan incentivizes hospital-admission comprehensive geriatric assessment and polypharmacy deprescribing.",
-              "Workforce deployment varies: Norway expects geriatricians in all large acute hospitals, Malta focuses on post-acute rehabilitation transfer eligibility, Turkey mandates underserved-area service, France trains general physicians for nursing homes, and Australia's Royal Commission pushes expanded long-term, indigenous, and correctional care.",
-              "Coordinated initiatives include New Zealand's national interRAI, Belgium's planned bel-RAI and day clinics, Taiwan's Integrated Care for Older People screening (updated World Health Organization threshold: 5 chair rises >14 seconds), Ireland's community Sláintecare shift, China's ward expansion, Singapore's four Regional Healthcare Systems, Nicaragua's Todos con Vos (aged ≥60), dementia and integrated-care laws in Peru and Costa Rica, and Mexico's National Institute of Geriatrics national action plan. Passing laws does not equal bedside access, and geriatrics stays small almost everywhere."
+              "Trap: a law or program is not bedside access; geriatrics remains a small field almost everywhere, more advanced in developed than developing countries."
             ]
           }
         ],
-        "source": "Hazzard 8e, p186, p189; World Health Organization Integrated Care for Older People Handbook 2024",
+        "source": "Hazzard 8e, p186, p189",
         "revisionGroup": "Payment, eligibility and national policy initiatives"
       }
     ],
     "14s": [
       {
         "title": "Framework for models and Age-Friendly 4Ms",
-        "mnemonic": "4Ms (Matters, Medication, Mentation, Mobility) + 5th M (Multicomplexity) — Match Local Gap, Method, and Payment.",
+        "mnemonic": "Problem first, model second: name the local gap, then pick a model with evidence, staff and a payer that rewards it.",
         "page": "191–194",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric care models share seven core elements: staying safely at home, preventing disability, preserving quality of life, respecting personal goals, safety, caregiver support, and psychosocial needs. Model selection starts with a local care gap and stakeholder buy-in, then matches evidence, staffing feasibility, caregiver input, and measurable outcomes.",
-              "World Health Organization Age-Friendly Systems and Communities address civic policy (housing, transport, spaces, inclusion, health), whereas Institute for Healthcare Improvement Age-Friendly Health Systems anchor clinical care on the 4Ms: What Matters, Medication, Mentation, and Mobility (Harrison's 22nd edition adds Multicomplexity).",
-              "Distinguish quality improvement (Plan-Do-Study-Act cycles for local gaps, usually institutional review board exempt), geriatric models (long-term protocol replication with fidelity audits), and research (controlled trials needing full institutional review board review). Fee-for-service pays by volume and underfunds prevention, whereas episode, value-based, and capitated payment reward preventing admissions and emergency visits."
+              "The 5Ms of geriatrics add one more to the 4Ms: Multicomplexity.",
+              "Quality improvement designs its own fix in Plan-Do-Study-Act cycles; a geriatrics model replicates a proven one (such as Acute Care for Elders or the Hospital Elder Life Program) over years. Both need institutional review board exemption; research needs full review.",
+              "Payment trap: under fee-for-service a model that saves money may not be endorsed; value-based and capitated payment reward avoided admissions and emergency visits."
             ]
           }
         ],
-        "source": "Hazzard 8e, p191–194; Harrison 22e, p3876, p3896",
+        "source": "Hazzard 8e, p191–194; Harrison 22e, p3876",
         "revisionGroup": "Framework for geriatric care models"
       },
       {
         "title": "Acute Care for Elders and ward adaptations",
-        "mnemonic": "ACE = Four-of-a-Kind (Environment, Nursing, Medical Review, Daily Rounds) — Cuts Falls, Delirium, Stay, Not Mortality.",
+        "mnemonic": "ACE (Acute Care for Elders) prepares the room, the nurses, the drug list and the discharge plan from day one.",
         "page": "194–198",
         "groups": [
           {
             "title": "",
             "items": [
-              "Acute Care for Elders (ACE) units prevent hospital-associated disability via four pillars: prepared physical environment, patient-centered nursing guidelines, daily medical review (deprescribing high-risk drugs, removing catheters and restraints), and daily interdisciplinary rounds planning discharge from day one; defining exclusions (intensive care need or unstable vital signs) beats narrow inclusions.",
-              "A 13-trial meta-analysis (6,839 adults) confirmed fewer falls (risk ratio 0.51), less delirium (0.73), less functional decline from 2-week baseline (0.87), shorter stay (−0.61 days), fewer nursing-home discharges (0.82), lower costs, and NO mortality reduction (contradicting a table misprint).",
-              "For scattered ward patients, Mobile Acute Care of the Elderly rounds across wards (173 matched pairs aged ≥75: adverse events 9.5% versus 17.0%, stay −0.8 days, transition score +7.4; readmissions and function unchanged), ACE Consult advises primary teams (track adherence), and ACE Tracker pairs electronic risk screens with remote e-geriatricians."
+              "No unit? Take ACE to the patient: a Mobile Acute Care of the Elderly (MACE) team, an ACE Consult Service, or the ACE Tracker with an e-geriatrician where no geriatrician is on site.",
+              "Exam angle: the most consistent ACE trial outcomes are shorter length of stay and lower costs (p. 194); reduced mortality is not one of them."
             ]
           }
         ],
-        "source": "Hazzard 8e, p194–198; Fox et al. 2012; Hung et al. 2013",
+        "source": "Hazzard 8e, p194–198",
         "revisionGroup": "Hospital-based models"
       },
       {
         "title": "Hospital Elder Life Program for delirium",
-        "mnemonic": "HELP = Six-Pack Prevention (Cognition, Sleep, Mobility, Vision, Hearing, Hydration) — Cuts Incidence, Not Severity.",
+        "mnemonic": "HELP (Hospital Elder Life Program) prevents rather than treats: fewer new delirium cases, but severity and recurrence are no lower.",
         "page": "195, 198–199",
         "groups": [
           {
             "title": "",
             "items": [
-              "The Hospital Elder Life Program (HELP) targets inpatients aged ≥70 with ≥1 delirium risk factor via geriatrician, nurse specialist, Elder Life specialist, and volunteers (or staff) delivering six protocols: cognitive orientation, nonpharmacologic sleep (warm drink, music, noise reduction, back massage), early mobility with minimal tethers, vision aids, hearing amplifiers and cerumen removal, and oral hydration/feeding help.",
-              "In the matched Delirium Prevention Trial (852 patients aged ≥70), delirium fell from 15.0% to 9.9% (matched odds ratio 0.60; 34% relative risk reduction; 40% lower odds in text), with fewer delirious days (105 versus 161) and episodes (62 versus 90), but unchanged severity and recurrence.",
-              "Across 14 pooled studies, HELP cut delirium (odds ratio 0.47) and falls (0.58 across 3 comparative studies) with shorter-stay trends; effectiveness across hospitals, nursing homes, and home care tracks protocol adherence."
+              "Trained volunteers (or staff) deliver the protocols; benefit tracks adherence, so the Elder Life specialist's yearly goal can be consistent use of all six protocols.",
+              "Replicated on surgical, telemetry, intensive care and emergency units, in nursing homes and in home care; cost-effective at moderate delirium risk."
             ]
           }
         ],
-        "source": "Hazzard 8e, p195, p198–199; Inouye et al. 1999; Hshieh et al. 2018",
+        "source": "Hazzard 8e, p195, p198–199, p204",
         "revisionGroup": "Hospital-based models"
       },
       {
         "title": "NICHE nursing and inpatient STRIDE walking",
-        "mnemonic": "NICHE = Geriatric Resource Nurse Across Six Harms; Hospital STRIDE = Supervised Walk Check Within 24 Hours.",
+        "mnemonic": "NICHE (Nurses Improving Care for Health System Elders) grows nurse experts; STRIDE gets the patient walking.",
         "page": "195, 199–200",
         "groups": [
           {
             "title": "",
             "items": [
-              "Nurses Improving Care for Health System Elders (NICHE) builds unit-wide geriatric competence across ~500 hospitals worldwide (plus long-term and home care) using bedside Geriatric Resource Nurses for six domains: pain, pressure injuries, adverse drug events, delirium, falls, and urinary incontinence.",
-              "Inpatient STRIDE (early supervised walking, distinct from outpatient fall-injury STRIDE) starts with physician referral and physical therapist gait and balance evaluation within 24 hours of admission, followed by daily therapy-aide supervised walks with safety protocols and family education.",
-              "Safety exclusions include admission from a nursing home, planned surgery, bed-rest orders, chest pain or angina, new neurologic deficits, or inability to follow one-step commands or walk. An 8-hospital trial (aged ≥60) cut skilled nursing discharge (8% versus 13%, adjusted odds ratio 0.6) with stay (rate ratio 1.0) and falls (odds ratio 0.8) unchanged."
+              "NICHE rests on the Geriatric Resource Nurse, the bedside geriatric resource for other nurses on a medical-surgical unit.",
+              "Two STRIDEs: inpatient STRIDE is supervised walking led by therapy assistants (participants were less often discharged to a skilled nursing facility); outpatient STRIDE is nurse-led fall-injury prevention."
             ]
           }
         ],
-        "source": "Hazzard 8e, p195, p199–200; Hastings et al. 2023",
+        "source": "Hazzard 8e, p195, p199",
         "revisionGroup": "Hospital-based models"
       },
       {
         "title": "Perioperative models: CoCare Ortho, GSV, and POSH",
-        "mnemonic": "CoCare Ortho Co-Manages Urgent Hips; Surgery Verification Sets Hospital Rules; POSH Preps Elective Seniors.",
+        "mnemonic": "Hip fracture: co-manage. Elective high-risk surgery: prepare beforehand. Whole hospital: verify standards.",
         "page": "195, 200",
         "groups": [
           {
             "title": "",
             "items": [
-              "Orthogeriatric hip-fracture co-management (American Geriatrics Society CoCare: Ortho) pairs geriatric clinicians daily with orthopedic surgeons, speeding surgery and reducing stay, complications, 30-day readmissions, costs, in-hospital mortality (risk ratio 0.60), and long-term mortality (0.83).",
-              "American College of Surgeons Geriatric Surgery Verification (GSV) sets hospital-wide surgical standards: goal-aligned preoperative communication, vulnerability screening, medication optimization, geriatric-friendly rooms, intensive care goal review, discharge planning, and transitions.",
-              "Duke Perioperative Optimization of Senior Health (POSH) prepares high-risk elective surgery patients for multimorbidity, polypharmacy, mobility, nutrition, and delirium with inpatient consults, cutting median stay (4 versus 6 days), 7-day (2.8% versus 9.9%) and 30-day (7.8% versus 18.3%) readmissions, and complications (0.9 versus 1.4), while raising home self-care discharge (62.3% versus 51.1%)."
+              "American Geriatrics Society CoCare: Ortho = geriatrician or trained clinician co-manages with orthopedics; Duke Perioperative Optimization of Senior Health (POSH) = interdisciplinary preoperative team; American College of Surgeons Geriatric Surgery Verification (GSV) = hospital-wide standards."
             ]
           }
         ],
-        "source": "Hazzard 8e, p195, p200; Grigoryan et al. 2014; McDonald et al. 2018",
+        "source": "Hazzard 8e, p195, p200",
         "revisionGroup": "Hospital-based models"
       },
       {
         "title": "Community care: GRACE model",
-        "mnemonic": "GRACE Stays a Guest With Your Primary Doctor — 12 Protocols, 30-Day Review, High-Risk Savings by Year 2.",
+        "mnemonic": "GRACE (Geriatric Resources for Assessment and Care of Elders) keeps your doctor: the nurse practitioner and social worker come home, the team advises, the primary care physician stays in charge.",
         "page": "196, 200–201",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric Resources for Assessment and Care of Elders (GRACE) serves low-income adults aged ≥65 who keep their established primary care physician; a nurse practitioner and social worker perform initial and annual in-home assessments reviewed within 30 days (85% achieved) by a geriatrician-led team activating 12 protocols (mean 5.3/patient) in a shared electronic record.",
-              "In a 2-year trial (951 adults), GRACE improved four quality-of-life domains and cut emergency visits (basic activities of daily living and mortality unchanged); in high-risk enrollees, it cut emergency visits, admissions, readmissions, and total costs by year 2 (savings take >1 year)."
+              "Trap: cost savings appeared in high-risk patients and only by the second year; enrollees also reported better quality of life."
             ]
           }
         ],
-        "source": "Hazzard 8e, p196, p200–201; Counsell et al. 2007",
+        "source": "Hazzard 8e, p196, p200–201",
         "revisionGroup": "Community-based models"
       },
       {
         "title": "Community fall prevention: STEADI and outpatient STRIDE",
-        "mnemonic": "STEADI = Screen, Assess, Intervene (Screen Alone Fails); Outpatient STRIDE Tripped on Its Primary Endpoint.",
+        "mnemonic": "STEADI (Stopping Elderly Accidents, Death, and Injuries) = Screen, Assess, Intervene; a screen alone prevents nothing.",
         "page": "196, 202",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stopping Elderly Accidents, Death, and Injuries (STEADI) structures primary-care fall prevention in three steps: screen risk, assess contributors (gait, balance, strength, orthostatic blood pressure, fall-risk drugs, vision, footwear, home hazards), and intervene directly (exercise, deprescribing, eye/foot care, home fixes); screening alone fails, whereas the full plan cuts falls and spending.",
-              "Outpatient Strategies to Reduce Injuries and Develop Confidence in Elders (STRIDE) is a nurse-led multifactorial fall-injury program partnering with primary care (distinct from inpatient walking STRIDE), targeting gait, postural hypotension, vitamin D deficiency, home hazards, sensory loss, and high-risk drugs.",
-              "In a cluster-randomized trial (5,451 adults aged ≥70), outpatient STRIDE did NOT significantly cut first adjudicated serious fall injuries (4.9 versus 5.3 per 100 person-years; hazard ratio 0.92, 95% confidence interval 0.80–1.06, P = 0.25), though self-reported fall injuries fell modestly (0.90); Hazzard's table misprints significance."
+              "Trap: outpatient STRIDE (Strategies to Reduce Injuries and Develop Confidence in Elders; nurses with primary care) did not significantly lower first serious fall injury in its trial; clinicians may still use its components."
             ]
           }
         ],
-        "source": "Hazzard 8e, p196, p202; Bhasin et al. 2020",
+        "source": "Hazzard 8e, p196, p202",
         "revisionGroup": "Community-based models"
       },
       {
         "title": "Home care, CAPABLE, dementia care, and Gerofit",
-        "mnemonic": "Home-Based Primary Care Keeps Longitudinal Visits; Hospital at Home Swaps Wards; CAPABLE Packs Nurse, Therapist, Handyman.",
+        "mnemonic": "Who holds primary care? CAPABLE keeps the office doctor; PACE (Program of All-Inclusive Care for the Elderly) and Home-Based Primary Care take it over; Hospital at Home replaces one admission.",
         "page": "193, 196, 202–203",
         "groups": [
           {
             "title": "",
             "items": [
-              "Home-Based Primary Care gives frail homebound adults longitudinal home visits and on-call support (improved quality of life without added cost). Hospital at Home swaps inpatient wards for acute home care: one small randomized trial (n = 91 selected patients) cut acute costs 38% and 30-day readmissions (7% versus 23%), whereas a 20-trial Cochrane review found lower 6-month residential care (risk ratio 0.53) and probable cost savings with little or no difference in 6-month mortality (0.88) or 3–12 month readmissions.",
-              "Community Aging in Place: Advancing Better Living for Elders (CAPABLE) pairs an occupational therapist, registered nurse, and handyman (≤10 visits over 5 months) around daily goals while keeping the office doctor; in 300 cognitively intact low-income adults, basic activities of daily living disability fell 30% (risk ratio 0.70, P = 0.01; instrumental activities nonsignificant).",
-              "University of California, Los Angeles Alzheimer's and Dementia Care co-manages dementia via a specialist-supervised nurse practitioner calling ≥every 4 months (58% patients, 63% caregivers, 75% dyads benefited; lower costs). Gerofit group exercise (aged ≥65) improves function and lowers mortality, excluding inability to transfer/do basic activities, oxygen dependence, unstable cardiac disease, and moderate-to-severe cognitive impairment."
+              "CAPABLE (Community Aging in Place, Advancing Better Living for Elders) = occupational therapist + registered nurse + handyman, working to the patient's own daily goals.",
+              "UCLA (University of California, Los Angeles) dementia care: a nurse practitioner supervised by a dementia specialist co-manages with primary care."
             ]
           }
         ],
-        "source": "Hazzard 8e, p193, p196, p202–203; Levine 2020; Edgar 2024; Szanton 2019; Reuben 2019; Morey 2018",
+        "source": "Hazzard 8e, p193, p196, p201–203",
         "revisionGroup": "Home care and specialized outpatient models"
       },
       {
         "title": "Launch, sustainability, and Project ECHO spread",
-        "mnemonic": "Launch With a Story & Business Plan; Sustain With Patient Advisory & Fidelity Audits; Spread by ECHO.",
+        "mnemonic": "Story, baseline numbers and a business plan to launch; an advisory committee with a patient to sustain; Project ECHO to spread.",
         "page": "203–205",
         "groups": [
           {
             "title": "",
             "items": [
-              "Launch in three steps: tie the model to a local gap using a patient story aligned to culture and payment, measure baseline performance against external benchmarks (e.g., Institute for Healthcare Improvement), and obtain executive approval of business and communication plans (philanthropy can cover startup).",
-              "Sustain via six practices: turn the planning team into a patient-inclusive advisory committee (oversight only, not daily human resources), audit measure reliability, communication, staff training, and model fidelity if gains lag before blaming the model, tie yearly staff goals to protocols (e.g., all six Hospital Elder Life Program (HELP) protocols), keep clinician/community outreach, track direct variable costs versus matched controls, and benchmark across sites.",
-              "Spread via mission alignment and early adopters with clear eligibility and outcomes; Project ECHO scales expertise through technology, shared best practices reducing disparities, case-based learning, and web-based outcome tracking."
+              "Trap: if outcomes lag, check model fidelity, measure reliability, communication and staff training before abandoning the model."
             ]
           }
         ],
@@ -3088,7 +3062,7 @@
           {
             "title": "",
             "items": [
-              "Seventy percent of people turning 65 will need some lifetime long-term care; unpaid caregivers, mostly female relatives, provide most home care.",
+              "Unpaid caregivers, mostly female relatives, provide most home care.",
               "Longitudinal models stay ongoing: home-based primary care, co-management, integrated medical-social care, palliative care, and hospice in the last 6 months of life.",
               "Episodic models stay short-term: preventive visits, geriatric assessment, community paramedicine, Hospital at Home (emergency department or ward), and home rehabilitation."
             ]
@@ -3136,7 +3110,7 @@
       },
       {
         "title": "Home care outcomes",
-        "mnemonic": "Stall Stalls Admissions, Gomes Gives Home Death, Huss Helps Under 77.",
+        "mnemonic": "House calls keep you out of hospital, palliative care keeps you home at the end, and early checks help before 77.",
         "page": "243–244",
         "groups": [
           {
@@ -3177,7 +3151,7 @@
           {
             "title": "",
             "items": [
-              "Frail walks continent with partial help; Mentally Frail walks needing 24-hour supervision; Nursing is bedbound, wheelchair-bound, or incontinent after acute delirium resolves.",
+              "Frail walks continent with partial help; Mentally Frail walks needing 24-hour supervision; Nursing is bedbound, wheelchair-bound, incontinent, or walks only with difficulty from disease, judged after acute delirium resolves.",
               "Bedbound, incontinent dementia belongs in Nursing, whereas psychiatric disability with basic daily independence uses the Mental Health Rehabilitation Basket rather than nursing wards.",
               "Complex Nursing needs permanent Nursing or Mentally Frail plus a qualifying high-burden condition (e.g., stage 3–4 pressure injury, dialysis, or weaned tracheostomy), excluding rehabilitation potential, weaning, or chronic ventilation."
             ]
@@ -3237,7 +3211,7 @@
             "items": [
               "Hospital geriatricians classify Nursing and Complex Nursing, District Geriatricians approve Ministry of Health Codes, and pulmonology or respiratory intensive care clears chronic ventilation.",
               "Health funds pay rehabilitation and chronic ventilation without copayment, Complex Nursing with copayment, and nursing-resident medications, specialists, hearing aids, and bilevel positive airway pressure.",
-              "Codes means-test four tiers starting at 37% of single old-age pension; by end-2025, about 392,000 received National Insurance long-term care benefits."
+              "A Ministry of Health Code (subsidized nursing placement) is income-tested: patient and spouse pay at least 37% of the single old-age pension, adult children only if that falls short; by end-2025, about 392,000 received National Insurance long-term care benefits."
             ]
           }
         ],
@@ -3289,209 +3263,185 @@
     ],
     "18s": [
       {
-        "title": "System fragmentation and postdischarge harms",
-        "mnemonic": "Fragmented Care = 8 Doctors Yearly, 1-in-5 Harmed in 3 Weeks, 1/3 Pending Labs, 30%–50% Drug Errors.",
-        "page": "249–250, 252–254",
+        "title": "Who bounces back after discharge",
+        "mnemonic": "Bounce-Back Five: Can't Do, Can't Think, Can't Afford, Been Before, Can't Keep Up.",
+        "page": "252–253",
         "groups": [
           {
             "title": "",
             "items": [
-              "Transitional care comprises interdisciplinary actions ensuring continuity whenever responsibility shifts between locations or intra-hospital levels (emergency department, intensive care unit, ward). With single-site specialists and shorter stays, chronic-disease adults average 8 physicians yearly, leaving patients and families linking disconnected clinics.",
-              "Postdischarge harms are frequent: 19% (~1 in 5) of medical patients suffer an adverse event within 3 weeks (66% adverse drug events; ~1/3 preventable, ~1/3 ameliorable), with >50% of avoidable events related to poor inter-provider communication. About one-third leave with uncommunicated pending labs (≥10% actionable), and 30%–50% have medication discrepancies.",
-              "Early 30-day rehospitalizations often occur before first follow-up (Hazzard notes nearly half could be avoided versus ~25% in reviews). Risk predictors include activities of daily living difficulty, cognitive impairment, depression, substance use, prior admission, socioeconomic disadvantage, and poor adherence."
+              "Can't Do: difficulty with activities of daily living. Can't Think: cognitive impairment, depression or substance use. Can't Afford: socioeconomic disadvantage. Been Before: previous hospitalization. Can't Keep Up: difficulty with treatment or medication adherence.",
+              "Many single-site doctors (hospitalist, emergency physician, post-acute clinician) leave the patient or family as the only link between teams."
             ]
           }
         ],
-        "source": "Hazzard 8e, p249–250, p252–254; Forster et al. 2003 (Harrison 22e)",
+        "source": "Hazzard 8e, p252–253",
         "revisionGroup": "System fragmentation, adverse outcomes, and rehospitalization risk"
       },
       {
         "title": "Post-acute and long-term care continuum",
-        "mnemonic": "Goldilocks Placement = Match Acuity, Therapy, and Night Care — Too Light Declines, Too Steep Adds Another Handoff.",
+        "mnemonic": "Goldilocks Placement: Too Light Declines, Too Heavy Steps Down.",
         "page": "251–252",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mismatched placement raises rehospitalization both ways: under-resourced settings risk clinical deterioration and lost family confidence, whereas overly intensive settings occupy scarce beds and force rapid step-down transfers adding another risky handoff.",
-              "Higher-acuity settings include extended complex-care hospitals (daily physician, ~27 days), intensive inpatient rehabilitation (≥3 hours/day therapy 5 days/week, physician ≥3 days/week, ~12 days), and post-acute nursing wards (24-hour nursing for major activities of daily living deficits, higher patient-to-nurse ratios, intermittent physician, ~14–25 days).",
-              "Longer-term and home settings include nursing homes (24-hour supportive nursing/aide care, ~26 months), home health (intermittent skilled visits ≤1/day, no 24-hour custodial care), assisted living (mainly resident assistants, minimal nursing, no on-site physician, ~28 months), and hospice (survival ≤6 months, 24/7 on-call clinician, ~72 days, no custodial care outside inpatient units). Verify staffing, pharmacy access, equipment, and night care before discharge."
+              "Too light: the patient deteriorates, or the family loses confidence and returns to hospital. Too heavy: the patient occupies a bed others need, then a quick step-down adds another risky handoff.",
+              "Physician presence falls down the ladder: daily in the complex-care hospital, several days a week in inpatient rehabilitation, intermittent in the post-acute nursing ward, none on staff in assisted living."
             ]
           }
         ],
-        "source": "Hazzard 8e, p251–252",
+        "source": "Hazzard 8e, Table 18-1, p251–252",
         "revisionGroup": "Post-acute and long-term care clinical continuum"
       },
       {
-        "title": "Drivers of care gaps and timing standards",
-        "mnemonic": "Three Gap Drivers = Acute-Only Training, Jargon Overload, Delayed Summaries — Send Primary-Care Summary Within 24 Hours.",
-        "page": "252–255",
+        "title": "Why transitions fail",
+        "mnemonic": "Three Gaps: Trained Only Acute, Told Too Much, Told Too Late.",
+        "page": "252, 254, 256",
         "groups": [
           {
             "title": "",
             "items": [
-              "Three systemic gaps drive failures: acute-only clinician training blind to post-acute pharmacy and staffing limits; patient/caregiver underpreparation from jargon overload during hurried discharges (families recognize gaps only after home failure, wrongly labeled noncompliance); and delayed, non-standardized inter-provider summaries.",
-              "Discharge summaries omit pending tests in 65%, medications in 2%–40%, and patient counseling in 90%–92%, arriving at first follow-up in only 12%–34%. In nursing facilities, initial hospital orders may govern care up to 30 days while nurses spend days clarifying conflicts.",
-              "Modern National Institute for Health and Care Excellence standards recommend one discharge coordinator across settings, primary-care summary delivery within 24 hours (versus the 30-day historical norm) plus a plain-language patient copy on discharge day, and follow-up within 24–72 hours for readmission-risk patients (≤24 hours if palliative)."
+              "Trained Only Acute: clinicians who know only hospital wards write orders a post-acute setting cannot carry out.",
+              "Told Too Much: patients are underprepared mainly because discharge teaching is overwhelming and rushed; missed follow-up may then be wrongly called noncompliance.",
+              "Told Too Late: the discharge summary may be the only document a nursing facility gets, yet summaries often omit code status, diet, warfarin instructions and pending tests."
             ]
           }
         ],
-        "source": "Hazzard 8e, p252–255; Kripalani et al. 2007; National Institute for Health and Care Excellence NG27",
+        "source": "Hazzard 8e, p252, p254, p256",
         "revisionGroup": "Drivers of care gaps and the patient-caregiver perspective"
       },
       {
-        "title": "Transitional pillars and caregiver empowerment",
-        "mnemonic": "Four Empowerment Tasks = Meds, Follow-Up, Red Flags, Who to Call — Coach by Observed Practice, Not Paper Binders.",
-        "page": "255–256",
+        "title": "Four pillars of a safe transition",
+        "mnemonic": "Four P's: Plan Together, Prepare Over Time, Pass It On, Pills Reconciled.",
+        "page": "255–257",
         "groups": [
           {
             "title": "",
             "items": [
-              "Multicomponent, tailored interventions integrated across sending and receiving teams are likely most effective. Engage caregivers early and separate willingness from practical capacity (crucial in delirium, dementia, or acute illness) rather than chasing shorter stay alone.",
-              "Four transitional pillars: early patient/caregiver shared planning, longitudinal empowerment before and after transfer, complete written and verbal team handoffs with clarification routes, and formal medication reconciliation.",
-              "Replace discharge-day paper binders and 1- to 5-minute satisfaction calls with observed task performance reinforced over early postdischarge contacts covering four essentials: medication management, scheduled follow-up with transport, worsening red flags, and whom and how to contact."
+              "Plan Together: involve patient and caregiver early so the plan fits their goals and is feasible; ask whether the caregiver can help, not only whether they will (delirium, dementia).",
+              "Prepare Over Time: teach medicines, follow-up, red flags and whom to call, watch the patient do it, and reinforce over several contacts; a discharge-day binder or a 1- to 5-minute satisfaction call is the less-optimal pattern.",
+              "Pass It On: one clinician who knows the patient signs a standard summary with team input, nurses also hand over verbally, and late order changes are phoned before transport because many facilities have no on-site pharmacy."
             ]
           }
         ],
-        "source": "Hazzard 8e, p255–256",
-        "revisionGroup": "High-quality transitional care and discharge communication"
-      },
-      {
-        "title": "Written summaries and verbal team handoffs",
-        "mnemonic": "One Familiar Signer, Standard Summary, Nurse Call — Phone Late Changes Before Transport.",
-        "page": "253, 256–257",
-        "groups": [
-          {
-            "title": "",
-            "items": [
-              "One familiar clinician should sign a standardized electronic medical record summary integrating interdisciplinary input (preventing conflicting drafts), paired with a nurse-to-nurse verbal handoff and direct clarification contact.",
-              "Because many receiving facilities lack on-site pharmacies and central supply, avoid last-minute order changes; phone unavoidable late medication or equipment changes before transport.",
-              "Five structured handoff domains prevent omissions: contacts, course, code status, and activated power of attorney; medications (dose, rationale, start/stop dates, last dose, signed controlled scripts, stopped drugs, drug/food/latex allergies); activities of daily living, sensory/mobility aids, wounds, and catheter lines; dementia behaviors, calming strategies, elimination, swallowing, and weight; plus appointments and pending or needed labs."
-            ]
-          }
-        ],
-        "source": "Hazzard 8e, p253, p256–257",
+        "source": "Hazzard 8e, Table 18-5, p255–257",
         "revisionGroup": "High-quality transitional care and discharge communication"
       },
       {
         "title": "High-quality medication reconciliation",
-        "mnemonic": "Medication Reconciliation = 3 Sources + 5 Steps (Current, Prescribed, Compare, Decide, Share) — Catch Nonoral & Over-the-Counter.",
+        "mnemonic": "3 Sources In, 5 Steps Through: List, List, Compare, Decide, Tell.",
         "page": "257",
         "groups": [
           {
             "title": "",
             "items": [
-              "Medication reconciliation is a formal collaborative process at every care interface (admission, unit transfer, discharge, clinic, emergency, long-term, home care) catching omissions, additions, duplications, and dose or frequency errors before adverse drug events occur.",
-              "Triangulate preadmission history from three sources: patient/caregiver interviews, past records, and community pharmacy/external prescribers. Capture exact times, nonoral agents (drops, patches, inhalers, suppositories, creams), over-the-counter drugs, herbals, vitamins, supplements, indication knowledge, weekly missed doses, pillbox use, and allergies or adverse reactions.",
-              "Run five steps in sequence: build current list, build prescribed list, compare both, make explicit decisions on every discrepancy, and share one unified list with patient, caregivers, and next team while documenting changes. World Health Organization guidance adds stop dates for temporary courses, hold rules, monitoring labs, and held chronic drugs needing review."
+              "Sources: patient and caregiver interview, past records, community pharmacy and other prescribers; ask about eye drops, patches, inhalers, creams, suppositories, over-the-counter drugs, herbals, supplements, missed doses per week and pillbox use.",
+              "Steps: list current medicines, list medicines to be prescribed, compare the two, decide on every discrepancy, tell patient, caregiver and next team."
             ]
           }
         ],
-        "source": "Hazzard 8e, p257; World Health Organization 2019 (Harrison 22e)",
+        "source": "Hazzard 8e, Tables 18-6 and 18-7, p257",
         "revisionGroup": "High-quality medication reconciliation"
       },
       {
         "title": "Hospital-to-community transitional care models",
-        "mnemonic": "Nurses Lead the Bridge: Home-Visit Models Cut Readmissions ~1/3 to 180 Days; Phone Model Reaches Remote; RED Tested Age 50.",
-        "page": "257–259, 261",
+        "mnemonic": "Home Visits Stay Near, Phone Reaches Far, RED Ran Young.",
+        "page": "258–259",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most proven models position nurses as clinical leaders. Coleman's Care Transitions Intervention (transition coach — nurse, social worker, or community health worker — with home visits; book misprints name/role) and Naylor's Transitional Care Model (advanced practice nurses with home visits) each cut rehospitalizations ~1/3, durable to 180 days (52 weeks in heart failure for Naylor), limited to consenting nearby patients.",
-              "Coordinated-Transitional Care (C-TraC) uses nurse case-manager hospital visits plus intensive phone calls and spaced retrieval to reach remote, visit-refusing, and cognitively impaired patients, preliminarily cutting 30-day rehospitalizations ~1/3 (randomized trial needed).",
-              "Project Re-Engineered Discharge (RED; nurse advocate, booklet, 2–4 day pharmacist call) cut combined 30-day utilization (incidence rate ratio 0.695, P = 0.009) and emergency visits without lowering standalone rehospitalizations in younger adults (mean age ~50). Project Better Outcomes for Older Adults through Safe Transitions (BOOST; 8P screen, teach-back, reconciliation, 72-hour call) cut 30-day readmissions 14.7% to 12.7% across 11 hospitals (P = 0.010)."
+              "Care Transitions Intervention (CTI, Coleman) and Transitional Care Model (TCM, Naylor) rely on home visits, so they reach only patients who accept visits and live nearby; the effect outlasts the few weeks of contact, likely through better self-management.",
+              "Trap: the two differ in who visits. CTI uses a transition coach (nurse, social worker or community health worker), TCM an advanced practice nurse.",
+              "Coordinated-Transitional Care (C-TraC) is the phone model run by a nurse case manager, reaching remote and cognitively impaired patients; Project Re-Engineered Discharge (RED) is hospital-based and was tested in younger adults, so its value in frail older people is unclear."
             ]
           }
         ],
-        "source": "Hazzard 8e, p257–259, p261; Coleman 2006; Naylor 2004; Kind 2012; Jack 2009; Hansen 2013",
+        "source": "Hazzard 8e, p258–259; Coleman 2006; Naylor 2004",
         "revisionGroup": "Evidence-based transitional care models"
       },
       {
         "title": "Nursing-home transfer reduction (INTERACT)",
-        "mnemonic": "INTERACT = 4 Facility Tools (SBAR, Early Warning, Transfer Review, Transfer Form) — Needs On-Site Clinicians to Cut Transfers.",
+        "mnemonic": "INTERACT: Say It, Spot It, Study It, Send It.",
         "page": "259",
         "groups": [
           {
             "title": "",
             "items": [
-              "Nursing-home residents face frequent, burdensome, potentially avoidable hospital transfers. Interventions to Reduce Acute Care Transfers (INTERACT) provides four free tools: Situation-Background-Assessment-Recommendation (SBAR) communication tool, early warning tool, hospital transfer review tool, and standardized transfer form.",
-              "Observational data suggest benefit in engaged facilities, and pairing INTERACT with full-time on-site nurse practitioners or advanced practice registered nurses (plus advance care planning, medication reconciliation, oral care, and telemedicine) cut all-cause hospitalizations 30% at one site.",
-              "In a cluster-randomized trial across 85 nursing homes (36,717 residents), INTERACT training alone did NOT significantly lower hospitalizations (P = 0.25), 30-day readmissions (P = 0.36), or emergency visits (P = 0.83), suggesting tools may require embedded on-site clinical capacity."
+              "Interventions to Reduce Acute Care Transfers (INTERACT) tools: Say It with a Situation-Background-Assessment-Recommendation (SBAR) note, Spot It with the early warning tool, Study It with the hospital transfer review tool, Send It with the standardized transfer form.",
+              "Data suggest fewer rehospitalizations only in engaged facilities that implement the tools fully."
             ]
           }
         ],
-        "source": "Hazzard 8e, p259; Kane et al. 2017; Rantz et al. 2017",
+        "source": "Hazzard 8e, p259",
         "revisionGroup": "Evidence-based transitional care models"
       },
       {
         "title": "Cognitive impairment and end-of-life transitions",
-        "mnemonic": "Dementia May Raise Readmissions ~40%: Keep Familiar Cues, Spaced Retrieval, Mild-Stage Voice, and Early Advance Plans.",
+        "mnemonic": "Dementia Transitions: Same Faces, Same Places, Spaced Retrieval, Say It Early.",
         "page": "259–261",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dementia may raise rehospitalization risk ~40% because impaired recall may prevent compensating for broken handoffs and unfamiliar settings may trigger agitation or depression. Keep consistent teams, familiar cues, and spaced-retrieval teaching (as in Coordinated-Transitional Care), and do not let mild cognitive impairment or a dementia diagnosis block teaching or omit orders (classic 87-year-old readmitted in 5 days with aspiration pneumonia after omitted thickened-liquid orders).",
-              "Involve mild-to-moderate dementia patients in placement decisions (improves acceptance) and counsel informal caregivers proactively on placement guilt, frustration, and bereavement.",
-              "Over 80% of older adults have ≥1 transition in the last 6 months of life (~1/3 have ≥4), with more last-3-month transitions in dementia. Burdensome transfers (last 3 days of life, multiple hospitalizations within 90 days, lost nursing-home continuity) correlate with feeding tubes, intensive care stays, and stage IV pressure ulcers; early longitudinal plans and dementia-specific advance directives may reduce them."
+              "Same Faces, Same Places: consistent caregivers and surroundings; a move such as nursing home to hospital can bring agitation or depression.",
+              "Trap: a dementia diagnosis is no reason to skip teaching or shared decisions; people with mild to moderate impairment who help decide on placement accept it better. One case: global cognitive score 23/30, diet order omitted, readmitted with aspiration pneumonia.",
+              "Say It Early: early advance care planning and dementia-specific advance directives may prevent burdensome end-of-life transfers; prepare caregivers for guilt and a sense of bereavement at placement."
             ]
           }
         ],
-        "source": "Hazzard 8e, p259–261; Gozalo et al. 2011",
+        "source": "Hazzard 8e, p259–261",
         "revisionGroup": "Cognitive impairment and end-of-life transitions"
       }
     ],
     "19s": [
       {
         "title": "Value equation and fee-for-service incentives",
-        "mnemonic": "Value = Outcomes ÷ Cost (Upper-Left Gold, Lower-Right Waste) — Fee-for-Service Feeds Volume Without Outcome Risk.",
+        "mnemonic": "Value = Outcomes ÷ Cost: high value sits upper-left (better outcome, lower cost), waste lower-right; fee-for-service pays for volume, not outcomes.",
         "page": "263–264",
         "groups": [
           {
             "title": "",
             "items": [
-              "In Porter's model, health care value equals patient health outcomes achieved (numerator) divided by cost (denominator), centered on the patient rather than providers or payers; cost-cutting ignoring outcomes may harm patients, while chasing quality ignoring cost may be unsustainable.",
-              "Fee-for-service pays per service with no financial risk for poor outcomes, incentivizing excess testing, interventions, and complications in multimorbid older adults.",
-              "Value depends on unit of analysis and patient goals (early discharge can shift costs onto families or trigger readmission; survival, comfort, cognition, continence, and staying home are not interchangeable). Plotting cost against benefit places high-value care upper-left and low-value care lower-right — cheap harmful care stays low value, whereas costly transformative care can be high value."
+              "Trap: cost alone does not decide value. A costly treatment with a large benefit can be high value; a cheap service that adds little or harms is low value.",
+              "Trap: cutting cost without watching outcomes may harm patients; chasing quality metrics alone may be unsustainable or miss what patients want."
             ]
           }
         ],
-        "source": "Hazzard 8e, p263–264; Harrison 22e, p3878",
+        "source": "Hazzard 8e, p263–264",
         "revisionGroup": "Defining value-based care and low-value care"
       },
       {
         "title": "Low-value care and Choosing Wisely in geriatrics",
-        "mnemonic": "Choosing Wisely = Skip Dementia Tubes, First-Line Antipsychotics/Benzos, Asymptomatic Antibiotics, Restraints, and Tight HbA1c.",
+        "mnemonic": "Choosing Wisely in geriatrics, four to remember: no feeding Tubes, no first-choice Benzodiazepines, no antibiotics for Bugs without urinary symptoms, no restraint Belts.",
         "page": "264",
         "groups": [
           {
             "title": "",
             "items": [
-              "Low-value care offers little or no benefit, risks harm, and wastes resources; Choosing Wisely unites >90 societies as a starting step alongside broader system reforms.",
-              "First five American Geriatrics Society items to avoid: percutaneous feeding tubes in advanced dementia (2014 position favors oral assisted feeding: equal survival, aspiration, and comfort while avoiding tube-associated agitation, restraints, and pressure ulcers); first-line antipsychotics for dementia behaviors; non-metformin drugs for hemoglobin A1c (HbA1c) <7.5% (58 mmol/mol) in most older adults; first-line benzodiazepines or sedative-hypnotics for insomnia, agitation, or delirium; and antibiotics for asymptomatic bacteriuria.",
-              "Remaining five items: avoid unmonitored cholinesterase inhibitors, routine cancer screening ignoring life expectancy, appetite stimulants or high-calorie supplements for anorexia/cachexia, adding drugs without regimen review, and physical restraints in hospitalized delirium. Under 2026 American Diabetes Association standards, target HbA1c <7.0%–7.5% (53–58 mmol/mol) if healthy, <8.0% (64 mmol/mol) if complex/intermediate, and avoid HbA1c targets in poor health."
+              "Tubes: no percutaneous feeding tube in advanced dementia; offer oral assisted feeding. Benzodiazepines or other sedative-hypnotics: not first choice for insomnia, agitation or delirium. Bugs: no antibiotics for bacteriuria without specific urinary tract symptoms. Belts: no physical restraints for behavioral symptoms of hospitalized delirium.",
+              "Also avoid: drugs other than metformin to reach hemoglobin A1c below 7.5%; cholinesterase inhibitors without periodic review of benefit and gastrointestinal effects; cancer screening without weighing life expectancy; appetite stimulants or high-calorie supplements for anorexia; any new drug without a drug regimen review."
             ]
           }
         ],
-        "source": "Hazzard 8e, p264; American Geriatrics Society 2014; American Diabetes Association Standards of Care 2026",
+        "source": "Hazzard 8e, p264",
         "revisionGroup": "Defining value-based care and low-value care"
       },
       {
         "title": "Financial risk sharing and quality safeguards",
-        "mnemonic": "Risk Ladder (Fee-for-Service → Upside → Two-Sided → Bundle → Capitation): Loss Aversion Bites 1.5–2.5×; Quality Stops Stinting.",
+        "mnemonic": "Risk ladder, low to high: fee-for-service → upside → two-sided → episode bundle → full capitation; the more risk, the more quality must be measured.",
         "page": "264–265",
         "groups": [
           {
             "title": "",
             "items": [
-              "Value-based models share four core elements: financial risk sharing, quality measurement, care coordination, and population health management. Risk climbs from fee-for-service (none) to upside/one-sided (bonuses or shared savings without repayment) to downside/two-sided (adding loss penalties).",
-              "Under prospect theory, loss aversion (~1.5–2.5 ratio) makes penalties motivate behavior more strongly than equal bonuses, though risking resentment. Higher tiers include episode bundles (lump sum covering ~90 days postdischarge, absorbing complications/readmissions) and full risk-adjusted capitation (highest risk and reward); medication reconciliation pays off in both, whereas long-term prevention fits capitation.",
-              "Quality measurement serves two roles: confirming real patient benefit relative to cost, and setting baseline thresholds so risk-bearing or capitated groups do not stint on needed services."
+              "Upside (one-sided) risk: bonuses or shared savings, nothing to repay; least uncertainty, smaller gains. Downside risk adds refunding losses and may give a stronger incentive; both together = two-sided.",
+              "Trap: why measure quality under risk sharing? Without quality thresholds a capitated provider gains by stinting, i.e. withholding needed care to keep the payment."
             ]
           }
         ],
-        "source": "Hazzard 8e, p264–265; Harrison 22e, p44, p3916",
+        "source": "Hazzard 8e, p264–265",
         "revisionGroup": "Core elements of value-based care models"
       },
       {
@@ -3502,9 +3452,8 @@
           {
             "title": "",
             "items": [
-              "Care coordination deliberately organizes clinical and community care via broad approaches (teamwork, care/medication management, health information technology, medical homes) and specific activities (accountability, transitions, proactive plans, follow-up, self-management, community links); sending a summary alone is not coordination.",
-              "Navigators or community health workers may help postdischarge patients reach follow-up and lower readmission risk; shared electronic health records can prevent duplicate testing and false-positive cascades; regular medication reconciliation supports adherence, and meal or transport links may improve outcomes.",
-              "Population health funds upstream supports (nutrition, smoking cessation, grab bars and exercise for falls, friendly visitors for loneliness/depression, drug reviews, remote glucose monitors). Because a small minority drives most spending, risk stratification targets outreach to modifiable risks before crises."
+              "Coordination works on both sides of value: navigators or community health workers may help discharged patients reach follow-up (fewer preventable readmissions); shared records can prevent duplicate tests whose incidental findings start cascades.",
+              "Because a small share of older adults accounts for most costs, risk models (hospitalization, readmission, injurious falls) aim outreach at the highest-risk patients."
             ]
           }
         ],
@@ -3519,9 +3468,8 @@
           {
             "title": "",
             "items": [
-              "Evaluate any value-based contract by three questions: who is accountable, what period and services are covered, and how benchmark variances settle. Full-capitation and frail-elder models receive risk-adjusted per-person budgets freeing teams from visit billing to fund coordinators, fitness, meals, transport, vision/hearing care, home modifications, day services, and respite.",
-              "Frail-elder teams deliver annual evaluations, advance care planning, transition management, quality-gap closure, and accurate documentation. General capitation may cut admissions and postacute use and improve screenings/patient-reported outcomes, yet shows worse end-of-life ratings, higher complex-patient disenrollment, and ambiguous savings; frail-elder models show possible admission drops and higher hospice use with limited long-term evidence.",
-              "Comfort-focused hospice scales daily support by setting and symptom intensity (pain/symptom control, analgesics, medical/nursing/social care, equipment, aides, homemaker help, spiritual/grief counseling) and is often associated with lower end-of-life spending, complementing non-hospice palliative care."
+              "Trap: capitation evidence is mixed. Plans may cut admissions, readmissions and postacute use, but enrollees at the end of life report worse care, complex patients disenroll more often and savings are ambiguous.",
+              "Frail-elder (nursing-home-level) capitation may lower costly use and raise hospice use; more long-term evidence is needed. Hospice is paid per day and is often associated with lower end-of-life spending."
             ]
           }
         ],
@@ -3530,15 +3478,15 @@
       },
       {
         "title": "Medical homes, accountable networks, bundles, and bonuses",
-        "mnemonic": "PCMH = One Clinic (5 Attributes); ACO = Wide Network (Prospective versus Retrospective); Bundle = 90 Days; Pay-for-Performance = Bonus/Penalty.",
+        "mnemonic": "Home = one clinic, Organization = a network: a patient-centered medical home reshapes one primary care practice; an accountable care organization links doctors and hospitals around one population.",
         "page": "268–269, 271–272",
         "groups": [
           {
             "title": "",
             "items": [
-              "A patient-centered medical home (PCMH) organizes one clinic around five attributes — comprehensive interprofessional care, patient-centeredness, coordinated transitions, accessible extended hours/channels, and quality/safety registries — using fee-for-service plus monthly care fees and upside bonuses (linked to modest cancer screening gains, fewer unnecessary emergency visits, ambiguous savings).",
-              "An accountable care organization (ACO) unites wider networks of physicians and hospitals under fee-for-service plus one-sided (commonest) or two-sided shared savings tied to quality thresholds, using prospective (prior-year, aids planning) or retrospective (year-end) attribution; ACOs are associated with modest savings, minimal quality change, and large drops in postacute use, with physician-led networks tending to outperform hospital-based ones.",
-              "Bundled payments expand diagnosis-related group payment to ~90 days postdischarge, cutting joint-replacement spending without harming quality by reducing institutional postacute care (mixed elsewhere; voluntary bundles attract high performers). Institutional pay-for-performance adds two-sided bonuses/penalties atop fee-for-service without coordination infrastructure, linked to lower hospital readmissions while risking safety-net penalties, ambiguous evidence of higher mortality, and limited evidence of outpatient or nursing-facility benefit."
+              "Patient-centered medical home (PCMH): monthly per-patient fee plus quality bonus on top of fee-for-service; linked to modest gains in cancer screening, fewer unnecessary emergency visits, savings ambiguous.",
+              "Accountable care organization (ACO): patients attributed before the year (prospective, from prior-year care) or at year-end (retrospective, where most care was received); most choose one-sided risk; associated with modest savings and a large drop in postacute care; physician-based ACOs tend to outperform hospital-based ones.",
+              "Bundles: significant savings in joint replacement without loss of quality; mixed elsewhere. Hospital penalty programs: linked to fewer readmissions, but concern that they penalize safety-net hospitals and those with complex patients."
             ]
           }
         ],
@@ -3547,36 +3495,34 @@
       },
       {
         "title": "Donabedian quality framework and outcomes",
-        "mnemonic": "Donabedian = Structure (Setup, Periodic), Process (Practice, Real-Time), Outcomes (Gold Standard, Risk-Adjusted).",
+        "mnemonic": "Donabedian S-P-O: Structure = what the provider has, Process = what the provider does, Outcome = what happens to the patient.",
         "page": "272–273",
         "groups": [
           {
             "title": "",
             "items": [
-              "Donabedian defines quality as the best balance of health benefits and risks across three technical domains: structure (certification, accreditation, electronic health records, computerized order entry, level 1 trauma 24-hour surgery/volume standards; periodic review), process (post-infarction beta-blockers, influenza vaccines, colorectal screening, diabetic foot exams; real-time review), and outcomes (often considered the 'gold standard', risk-adjusted).",
-              "Structure and process metrics depend on evidence linking them to outcomes, yet neither guarantees a good outcome. Every measure specifies what is measured, denominator/exclusions, time frame, and data source (patient reports, charts, or claims).",
-              "Outcomes split into patient-centered outcomes — clinician events (myocardial infarction, stroke, death) and patient-reported outcomes (pain, function, urinary incontinence) — versus indirect proxies: clinical parameters (blood pressure, hemoglobin A1c, lipids) and utilization proxies (admissions, 30-day readmissions, emergency visits) that cannot reveal symptoms or separate rescue admissions from failed follow-up."
+              "Structure (board certification, accreditation, electronic records): easy to measure, suits periodic review. Process (beta-blocker after myocardial infarction, influenza vaccine, colorectal screening, yearly diabetic foot exam): can close care gaps in real time. Each is valid only if evidence links it to outcomes.",
+              "Exam trap: blood pressure is an indirect (proxy) outcome, since patients cannot feel it; urinary incontinence is a patient-reported outcome. Outcomes are the gold standard but must be risk-adjusted."
             ]
           }
         ],
-        "source": "Hazzard 8e, p272–273; Harrison 22e, p43–44",
+        "source": "Hazzard 8e, p272–273",
         "revisionGroup": "Quality measurement and implementation in geriatric care"
       },
       {
         "title": "Geriatric quality gaps and CFIR implementation",
-        "mnemonic": "Geriatric Gaps = Syndromes, Short Horizons, Multimorbidity; CFIR = 5 Context Domains (No Universal Cookbook).",
+        "mnemonic": "Why older adults are hard to measure, the three Ms: syndromes Missing from measure sets, targets Mistimed for life expectancy, Multiple diseases at once.",
         "page": "273–274",
         "groups": [
           {
             "title": "",
             "items": [
-              "Geriatric quality measurement faces three obstacles: historically under-measured syndromes (dementia, falls, urinary incontinence, hearing impairment, end-of-life care); differing time horizons (tight glucose control needs 5–10 years to benefit, suiting age 50, whereas at age ≥75 emergency hypoglycemia visits double and immediate hypoglycemia risk may outweigh delayed gain); and multimorbidity, where stacking guidelines creates drug-disease/drug-drug interactions and impractical regimens.",
-              "Aligning care with the geriatric 5Ms — mentation, medication, mobility, multicomplexity, and what matters most — often yields higher value than rigid single-disease targets.",
-              "Quality improvement has no universal cookbook because change is context-sensitive; the Consolidated Framework for Implementation Research (CFIR) organizes five domains: intervention characteristics, outer setting, inner setting, individuals, and process. Improvement lifts aggregate performance via Plan-Do-Check-Act cycles and Chronic Care Model team changes and case managers."
+              "Missing: dementia, falls, urinary incontinence, hearing impairment and end-of-life care long had few or no measures. Mistimed: tight glucose control helps only after years and can cause hypoglycemia now. Multiple: stacking single-disease guidelines creates drug-disease and drug-drug interactions and impractical regimens.",
+              "No cookbook for improvement: success depends on local context. The Consolidated Framework for Implementation Research (CFIR) has five domains: intervention, outer setting, inner setting, individuals, process."
             ]
           }
         ],
-        "source": "Hazzard 8e, p273–274; Harrison 22e, p3876, p3882",
+        "source": "Hazzard 8e, p273–274",
         "revisionGroup": "Quality measurement and implementation in geriatric care"
       },
       {
@@ -3587,13 +3533,12 @@
           {
             "title": "",
             "items": [
-              "Overlapping value-based programs impose heavy reporting burdens crowding out bedside care, requiring metric harmonization and validated electronic clinical quality metrics. Rigid tight glucose or blood pressure targets in multimorbid or seriously ill older adults can trigger hypoglycemia, hypotension, near-syncope, and falls.",
-              "Quality thresholds stop stinting on needed care, whereas risk adjustment weights age, sex, and documented chronic conditions in benchmarks so providers do not cherry-pick healthier enrollees over complex patients.",
-              "Imperfect risk adjustment carries three hazards: diagnostic codes miss frailty, functional impairment, and postdischarge barriers (disproportionately penalizing complex-panel and safety-net providers); omitting socioeconomic status harms equity (provided adjusting investigates rather than masks remediable disparities); and tying pay or scores to coded severity invites upcoding."
+              "Trap: tight glucose or blood pressure targets as quality measures in multimorbid or seriously ill older adults are not evidence-based and may drive hypoglycemia, hypotension, near-syncope and falls.",
+              "Two problems, two fixes: quality thresholds stop stinting; risk adjustment (age, sex, chronic conditions) stops cherry-picking healthier patients. Imperfect adjustment still penalizes providers of complex patients, adding social risk such as socioeconomic status may help, and paying on coded severity invites upcoding."
             ]
           }
         ],
-        "source": "Hazzard 8e, p265, p269, p274–275; Harrison 22e, p45",
+        "source": "Hazzard 8e, p265, p269, p274–275",
         "revisionGroup": "Current challenges: measurement burden and risk adjustment"
       }
     ],
@@ -3607,7 +3552,7 @@
             "title": "",
             "items": [
               "Hospital care uses patient, long-term facilities use resident, and community programs use client or consumer to emphasize agency and autonomy.",
-              "While 76% of health care social workers see older adults, gerontologically trained care can cut yearly costs 10%, improve psychosocial outcomes, and reduce mortality.",
+              "Most health care social workers see older adults, yet not all have geriatric training; trained care can cut yearly costs 10%, improve psychosocial outcomes, and reduce mortality.",
               "Direct groups split into support groups for coping, self-help groups for habits like smoking or drinking, and psychotherapy groups for depression or abuse."
             ]
           }
@@ -3651,19 +3596,20 @@
       },
       {
         "title": "Institutional and hospice roles",
-        "mnemonic": "Nursing at move-in, Assisted optional, Hospital at discharge, Hospice past death.",
+        "mnemonic": "Nursing home at move-in, Hospital at discharge, Hospice past death.",
         "page": "279–281",
         "groups": [
           {
             "title": "",
             "items": [
-              "Nursing home social workers start at move-in and are often the only psychosocial staff, whereas assisted-living facilities are not required to employ one.",
-              "Hospital social workers span emergency to intensive care, easing shock during bad news and verifying caregiver capacity, finances, and home safety before discharge.",
-              "Eighty percent of hospice patients wish to die at home; hospice social work spans home, long-term care, inpatient, and post-death bereavement support."
+              "Nursing home social workers start at move-in and are often the only staff focused on psychosocial needs, so they are first to spot depression, withdrawal or grief.",
+              "Hospital social workers span emergency to intensive care, easing shock during bad news and verifying caregiver willingness and ability, finances and home safety before discharge.",
+              "Israel: if a specialist finds that an adult needs urgent treatment (not psychiatric admission) and cannot understand their medical affairs, and there is no proxy or medical guardian, the hospital social worker, with the institution director's approval, may certify a temporary decision maker: spouse, then child, parent, sibling; valid 6 months (Patient's Rights Act 1996, sections 14A–14B).",
+              "Hospice social work continues after death: bereavement counseling, support groups, children's grief camps and memorial services."
             ]
           }
         ],
-        "source": "Hazzard 8e, p279–281 (practice settings table, p279; hospice settings table, p281); Harrison 22e, pp86–87",
+        "source": "Hazzard 8e, p279–281 (practice settings table, p279; hospice settings table, p281); Patient's Rights Act 1996 (Israel), sections 14A–14C",
         "revisionGroup": "Where social workers practice"
       },
       {
@@ -3710,11 +3656,11 @@
             "items": [
               "Five mistreatment types (neglect or self-neglect, physical with high gun risk, psychological, financial, and sexual) can also occur in institutions.",
               "Detection may require multiple private interviews; take cognitively impaired adults' complaints especially seriously, yet adults with decision capacity accept help voluntarily.",
-              "Dementia affects approximately 7% over age 65; high cognitive reserve may mask deficits, making formal screening, daily-function checks, and early legal planning valuable."
+              "High cognitive reserve may keep some activities intact while others fail, so formal screening helps once impairment is suspected; plan legal and financial matters early, while the person can still express wishes."
             ]
           }
         ],
-        "source": "Hazzard 8e, p283–284 (elder abuse table, p283; mental health table, p284); Harrison 22e, p3895; Yon et al., 2017; USPSTF, 2025",
+        "source": "Hazzard 8e, p283–284 (elder abuse table, p283; mental health table, p284); Harrison 22e, p3895",
         "revisionGroup": "Abuse, cognition, mental health, and substance misuse"
       },
       {
@@ -3725,13 +3671,13 @@
           {
             "title": "",
             "items": [
-              "Depression affects 5% overall (up to 44% in some homebound or isolated groups), while anxiety is approximately 5% and substance use disorders approximately 4%.",
-              "Bipolar disorder (<1%) puts older men, especially if untreated, at high suicide risk; schizophrenia (~1%) is rarely diagnosed after age 40.",
+              "Anxiety may present as \"problems with nerves\", restlessness or poor concentration; depression in older adults shows more cognitive and affective complaints, and those treated before tend to respond better.",
+              "Suicide trap: older men with bipolar disorder, especially if untreated, are at especially high risk. Late-onset schizophrenia is believed to be more common in women, with milder positive symptoms.",
               "Alcohol with psychoactive drugs and concurrent opioids plus benzodiazepines raise falls and crashes; value-based teams pair medications, structured therapy, and social-determinants support."
             ]
           }
         ],
-        "source": "Hazzard 8e, p284–285 (mental health table, p284); USPSTF, 2018",
+        "source": "Hazzard 8e, p284–285 (mental health table, p284)",
         "revisionGroup": "Abuse, cognition, mental health, and substance misuse"
       }
     ],
@@ -3812,8 +3758,8 @@
           {
             "title": "",
             "items": [
-              "Most older adults value intimacy, yet few talk with clinicians unless asked; offer private, neutral sexual-health check-ins at any age.",
-              "Nearly half of older women experience urinary leakage, yet most stay silent—believing it is minor, inevitable, or untreatable.",
+              "Most older adults value intimacy, yet few discuss it with clinicians, and those who do usually raise it themselves; offer private, neutral sexual-health check-ins at any age.",
+              "Urinary leakage is common in older women, yet most stay silent—believing it is minor, inevitable, or untreatable.",
               "Screen routinely for incontinence, because even mild leakage can erode quality of life and deter exercise."
             ]
           }
@@ -3847,7 +3793,7 @@
             "title": "",
             "items": [
               "Virtual visits boost convenience, but older adults worry about no physical exam, lower quality, weak connection, and technology barriers.",
-              "About half of older adults lack a patient portal, especially men and those with lower education or income.",
+              "Many older adults have not set up a patient portal, more often men and those with less education or lower income.",
               "Ages sixty-five to eighty cite technology barriers and discomfort, so simplify portal setup while keeping telephone access open."
             ]
           }
@@ -4288,13 +4234,13 @@
           {
             "title": "",
             "items": [
-              "Integrative care safely blends conventional and complementary therapies around whole-person health, whereas substituting alternative care for standard medicine is deemphasized.",
-              "Four modality groups exist: dietary supplements, mind-body practices, manual therapies, and traditional medicine systems such as Ayurveda and Traditional Chinese Medicine.",
-              "Older adults commonly use complementary approaches (often for back, neck, or joint pain, colds, depression, and anxiety), yet use often goes undisclosed to clinicians."
+              "Integrative care adds complementary therapies to conventional care; \"alternative\", meaning instead of standard care, is deemphasized.",
+              "Four groups: dietary supplements, mind-body practices, manual therapies, and traditional medicine systems.",
+              "Use often goes undisclosed, often because clinicians do not ask, so ask directly."
             ]
           }
         ],
-        "source": "Hazzard 8e, p329–331 (integrative geriatrics framework and modality figures, p330); Harrison 22e, p3924–3925",
+        "source": "Hazzard 8e, p329–331 (integrative geriatrics framework and modality figures, p330)",
         "revisionGroup": "Whole-person framework and history"
       },
       {
@@ -4305,13 +4251,12 @@
           {
             "title": "",
             "items": [
-              "Older adults are among the highest consumers of herbal and dietary supplements, and total number of drugs taken is the single most important predictor of harm.",
-              "Supplements market without premarket safety or efficacy proof when avoiding disease claims, so screen interactions and deprescribe.",
-              "Ask directly about herbs and supplements during medication history, plus illness beliefs, stress, supports, health behaviors, and all complementary providers."
+              "The total number of drugs taken is the single most important predictor of harm; weigh each supplement against pill burden and interactions.",
+              "Ask about herbs and supplements in every medication history, plus illness beliefs, stress, supports, and all complementary providers."
             ]
           }
         ],
-        "source": "Hazzard 8e, p331–332 (integrative history table, p331); Harrison 22e, p3925–3929",
+        "source": "Hazzard 8e, p331–332 (integrative history table, p331)",
         "revisionGroup": "Whole-person framework and history"
       },
       {
@@ -4322,13 +4267,12 @@
           {
             "title": "",
             "items": [
-              "Vitamin D boosts bone density and cuts fractures in institutionalized older adults; mild depression lacks benefit, while strength, cancer, and cognition data remain mixed.",
-              "Serum magnesium does not necessarily reflect intracellular and bone stores, where most magnesium resides despite lower intake and gut absorption with age.",
-              "Magnesium appears beneficial for migraine prevention and has some evidence for insomnia, stress, and constipation, but lacks consistent hypertension or osteoporosis trial benefit."
+              "Vitamin D raises bone density and cuts fractures in institutionalized older adults, but does not help mild depression.",
+              "Magnesium: the serum level misses intracellular and bone stores; supplements appear to help prevent migraine."
             ]
           }
         ],
-        "source": "Hazzard 8e, p332; Endocrine Society vitamin D guideline, 2024; ACR osteoarthritis guideline, 2026",
+        "source": "Hazzard 8e, p332",
         "revisionGroup": "Nutritional and cardiovascular supplements"
       },
       {
@@ -4339,13 +4283,12 @@
           {
             "title": "",
             "items": [
-              "Major fish oil trials missed primary endpoints; meta-analyses show slight cardiovascular gains and lower triglycerides, while 4 grams daily increases atrial fibrillation risk.",
-              "Fish oil has mixed older-adult depression data, favoring 60% or more eicosapentaenoic acid over docosahexaenoic acid, and lacks Alzheimer or macular benefit.",
-              "Coenzyme Q10 eased statin muscle symptoms across 12 trials; 100 milligrams three times daily cut major cardiac events in moderate-to-severe reduced-ejection-fraction heart failure."
+              "Fish oil: the OMEMI and VITAL trials found no fewer events; meta-analyses show only slight cardiovascular gains.",
+              "Coenzyme Q10 eased statin muscle symptoms, and in the Q-SYMBIO trial cut death and hospitalization in heart failure with reduced ejection fraction."
             ]
           }
         ],
-        "source": "Hazzard 8e, p332, p334; EMA PRAC, 2023; VITAL overview, 2026; ACR osteoarthritis guideline, 2026; Harrison 22e, p3926, p3934",
+        "source": "Hazzard 8e, p332, p334",
         "revisionGroup": "Nutritional and cardiovascular supplements"
       },
       {
@@ -4356,9 +4299,8 @@
           {
             "title": "",
             "items": [
-              "Standardized Ginkgo biloba extract (240 milligrams daily for 22–24 weeks) may ease dementia behavioral symptoms, though overall cognitive evidence conflicts.",
-              "Use ginkgo cautiously with bleeding disorders, aspirin, nonsteroidal anti-inflammatory drugs, or anticoagulants because of antiplatelet activity, despite no trial bleeds.",
-              "Vitamin E does not halt mild cognitive impairment; some meta-analyses suggest high-dose mortality, reserving 800 international units daily for biopsy-proven nondiabetic nonalcoholic steatohepatitis."
+              "Ginkgo may ease behavioral symptoms of dementia, but cognitive evidence conflicts; caution with antithrombotics although trials showed no bleeds.",
+              "Vitamin E does not stop mild cognitive impairment progressing to dementia, and high doses may raise mortality; its guideline use is nonalcoholic steatohepatitis."
             ]
           }
         ],
@@ -4373,13 +4315,12 @@
           {
             "title": "",
             "items": [
-              "Guidelines advised against glucosamine and chondroitin for osteoarthritis except 800 milligrams daily chondroitin in hand disease, a single-trial exception later reversed.",
-              "S-adenosylmethionine is a methyl donor with encouraging adjunctive depression data (especially treatment-resistant depression) and sparse, promising osteoarthritis results.",
-              "Dose S-adenosylmethionine 200–1,600 milligrams daily divided on an empty stomach (30–60 minutes pre-meal), and screen for unrecognized bipolar disorder."
+              "Glucosamine is advised against for osteoarthritis; the one 2019 exception, chondroitin for hand osteoarthritis, was reversed in 2026, though European guidance still lists it.",
+              "S-adenosylmethionine may help treatment-resistant depression as an adjunct, but can trigger mania, so screen for bipolar disorder."
             ]
           }
         ],
-        "source": "Hazzard 8e, p335–336; ACR osteoarthritis guideline, 2026",
+        "source": "Hazzard 8e, p335–336; NICE NG226, 2022; EULAR hand osteoarthritis recommendations, 2018; ACR osteoarthritis guideline, 2026",
         "revisionGroup": "Memory, joint, mood, sleep, menopause, and urinary supplements"
       },
       {
@@ -4390,13 +4331,13 @@
           {
             "title": "",
             "items": [
-              "Immediate-release melatonin starts at 0.3 to 2 milligrams one hour before bedtime for sleep latency; behavioral insomnia therapy remains first-line.",
-              "Valerian acts on gamma-aminobutyric acid receptors, needs weeks, and cautions severe liver disease; black cohosh lacks safety beyond 6 months and cautions estrogen contraindications.",
-              "Saw palmetto (160 milligrams twice daily) likely spares prostate size and prostate-specific antigen; Cochrane trials showed no benefit, though hexanic Permixon improved urinary symptoms."
+              "Melatonin: a low immediate-release dose 1 hour before bed mimics the normal night peak.",
+              "Valerian needs several weeks; black cohosh needs caution wherever estrogen is contraindicated, such as after breast cancer.",
+              "Saw palmetto does not shrink the prostate; pooled trials found no benefit over placebo, apart from the hexanic extract Permixon."
             ]
           }
         ],
-        "source": "Hazzard 8e, p336–337; AASM insomnia guidelines, 2017 & 2026; EMA Circadin product information; Harrison 22e, p3926–3927",
+        "source": "Hazzard 8e, p336–337",
         "revisionGroup": "Memory, joint, mood, sleep, menopause, and urinary supplements"
       },
       {
@@ -4407,13 +4348,12 @@
           {
             "title": "",
             "items": [
-              "Yoga aids chronic low back pain, mobility, and mood; in one study, 27% reported mainly mild adverse events, with more orthostasis over age 70.",
-              "Avoid yoga inversions in hypertension or glaucoma and flexion or forward folding for fracture risk; refer medically complex older adults to yoga therapists.",
-              "Tai chi is a safe gateway exercise cutting falls 20%–45% across meta-analyses, reducing Parkinson falls, and aiding chronic heart failure and cognition."
+              "Yoga: no inversions in hypertension or glaucoma, no deep forward folds with fracture risk; send medically complex patients to a yoga therapist.",
+              "Tai chi is among the best exercise options for falls, including in Parkinson disease, and a safe gateway exercise for sedentary or deconditioned adults."
             ]
           }
         ],
-        "source": "Hazzard 8e, p337–339; ACR osteoarthritis guideline, 2026; Harrison 22e, p3928",
+        "source": "Hazzard 8e, p337–339",
         "revisionGroup": "Mind-body practices"
       },
       {
@@ -4424,13 +4364,12 @@
           {
             "title": "",
             "items": [
-              "Meditation pairs focused attention on an anchor with nonjudgmental open monitoring, modulating autonomic and hypothalamic-pituitary-adrenal stress responses with very few adverse events.",
-              "Mindfulness-based stress reduction is an eight-week program, whereas mindfulness-based cognitive therapy was developed specifically for recurrent major depression.",
-              "Mindfulness-based interventions were associated with ≥6-month post-intervention cancer-anxiety reductions in one meta-analysis, and meditation can lower hypertension blood pressure 7 over 4 millimeters of mercury, strikingly over 70."
+              "Focused attention anchors on the breath; open monitoring notices sensations and thoughts without judging them.",
+              "Mindfulness-based cognitive therapy was built for recurrent major depression; meditation is a safe adjunct, not a stand-alone treatment."
             ]
           }
         ],
-        "source": "Hazzard 8e, p339–340; Harrison 22e, p3927; WHO chronic low back pain guideline, 2023",
+        "source": "Hazzard 8e, p339–340",
         "revisionGroup": "Mind-body practices"
       },
       {
@@ -4441,13 +4380,13 @@
           {
             "title": "",
             "items": [
-              "Spinal manipulation modestly aids chronic low back pain and, combined with exercise, 12-week older-adult neck pain without extra 36-week disability gain; cervical dissection causality remains unestablished.",
-              "Acupuncture beat placebo across 39 chronic pain trials (musculoskeletal, headache, osteoarthritis), typically taking 12–15 sessions over 6–8 weeks, and may aid stroke rehabilitation.",
-              "About one-quarter of tested Ayurvedic supplements had high lead, almost half mercury; ephedra risks sudden cardiac death, Aristolochia chronic kidney disease and bladder cancer."
+              "Spinal manipulation gives modest short-term relief in chronic low back pain; warn about soreness; a link to cervical artery dissection is unproven.",
+              "Acupuncture works best for chronic musculoskeletal, headache, and osteoarthritis pain, and may aid stroke rehabilitation.",
+              "Ayurvedic products: heavy metals. Ephedra (ma huang): sudden cardiac death. Aristolochia: kidney disease and bladder cancer."
             ]
           }
         ],
-        "source": "Hazzard 8e, p340–342; WHO chronic low back pain guideline, 2023; ACR osteoarthritis guideline, 2026; Harrison 22e, p3926–3928",
+        "source": "Hazzard 8e, p340–342",
         "revisionGroup": "Manual therapies, traditional systems, and care integration"
       },
       {
@@ -4458,9 +4397,8 @@
           {
             "title": "",
             "items": [
-              "Center care on what matters most, living independently, using multimodal tai chi to address six of eight geriatric syndromes simultaneously.",
-              "Pair tai chi with physical therapy, home safety, vitamin D3, protein, Mediterranean diet, orthostasis checks, psychotherapy, and senior-center referral.",
-              "Address polypharmacy actively by deescalating sedating gabapentin, stopping nonessential vitamin E, and declining unnecessary omega-3 fatty acids."
+              "Start from her goal, living independently: tai chi addresses six of her eight geriatric syndromes.",
+              "Restraint is integrative too: taper sedating gabapentin, stop vitamin E, and do not add omega-3."
             ]
           }
         ],
