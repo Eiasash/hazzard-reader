@@ -110,6 +110,22 @@ window.HazzardMistakeCards = (() => {
     return (await HazzardStats.weakSpots()).rows;
   }
 
+  // A topic's practice set: the set still open from an earlier visit, else its open misses and saves. Its Weak spots row
+  // and the Next weak spot of a finished set open it.
+  function topicPractice(topic,{kind,track},sessions=savedPractice()){
+    const key=topic.id+':'+kind+':'+track,open=sessions[key]?.ids.length&&!sessions[key].finished;
+    const ids=open?sessions[key].ids:topic.missed;
+    return ids.length?HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name):'';
+  }
+  // After a topic (or the weak-topic mix, no topic): the next one down Weak spots with questions left, and the topic's Summary.
+  async function afterTopic(id=''){
+    await HazzardLoadScript('js/stats.js');
+    const {rows,topics,choice}=await HazzardStats.weakSpots(),at=rows.findIndex(row=>row.id===id),topic=topics.find(row=>row.id===id);
+    const next=[...rows.slice(at+1),...rows.slice(0,Math.max(0,at))].find(row=>topicPractice(row,choice));
+    return {next:next?{label:'Next weak spot: '+next.name,href:topicPractice(next,choice)}:null,
+      summary:topic?{href:HazzardStats.summaryURL(topic)}:null};
+  }
+
   // Weak spots: the rows Progress ranks under Weakest first (the shared pool, count and row); each opens the topic's
   // first-try misses still open, drawn as Redo these (weakSession).
   async function renderList(host){
@@ -119,7 +135,6 @@ window.HazzardMistakeCards = (() => {
       if(!host.isConnected)return;
       const sessions=savedPractice(),opened=new Set((HazzardScreenResume.get('weak-spots')||{}).opened||[]);
       const results=document.createElement('div');
-      const practice=(topic,key,ids)=>HazzardMCQ.sessionURL(ids)+'&retry=1&weakTopic='+encodeURIComponent(key)+'&weakTopics='+encodeURIComponent(topic.name);
       function remember(){HazzardScreenResume.set('weak-spots',{opened:[...opened]});}
       function concepts(ids){
         const missed=new Set(ids),groups=new Map();
@@ -136,11 +151,9 @@ window.HazzardMistakeCards = (() => {
       function draw({rows,topics,choice}){
         const scope=topic=>topic.id+':'+choice.kind+':'+choice.track;
         const items=rows.map(topic=>{
-          const key=scope(topic),pending=sessions[key]?.ids.length&&!sessions[key].finished?sessions[key].ids:null;
-          const ids=pending||topic.missed;
           const parts=[topic.misses.length?topic.misses.length+' missed':'',topic.saved.length?topic.saved.length+' saved':''].filter(Boolean);
           const note=parts.length?parts.join(' · '):'no misses left';
-          const href=ids.length?practice(topic,key,ids):HazzardMCQ.setURL(topic.ids,topic.name);
+          const href=topicPractice(topic,choice,sessions)||HazzardMCQ.setURL(topic.ids,topic.name);
           const cards=concepts(topic.misses);
           const summary=topic.saved.length&&HazzardStats.summaryURL(topic);
           return '<div class="weak-topic">'+HazzardStats.topicRow(topic,href,note)+
@@ -150,8 +163,8 @@ window.HazzardMistakeCards = (() => {
         });
         const shown=new Set(rows.map(scope));
         const continuing=Object.entries(sessions).filter(([key,session])=>session.ids.length&&!session.finished&&!shown.has(key)).map(([key,session])=>{
-          const topic=topics.find(topic=>topic.id===key.split(':')[0]);
-          return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(practice(topic,key,session.ids))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
+          const [id,kind,track]=key.split(':'),topic=topics.find(topic=>topic.id===id);
+          return topic?'<li class="question-list-entry"><a class="directory-question" href="'+escape(topicPractice(topic,{kind,track},sessions))+'"><bdi>'+escape(topic.name)+'</bdi><small>Resume</small></a></li>':'';
         }).filter(Boolean);
         results.innerHTML=(items.length?items.join(''):
           '<section class="practice-card weak-empty"><p>No topic has '+HazzardStats.MIN_FIRST_TRY+' answers in these questions yet.</p><a href="?chapter=bank&amp;browse=1">Browse questions</a></section>')+
@@ -266,5 +279,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, weakSpots, renderList, renderCard };
+  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, weakSpots, afterTopic, renderList, renderCard };
 })();

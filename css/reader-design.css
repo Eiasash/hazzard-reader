@@ -273,7 +273,7 @@ body #reader .reading-copy .reading-finished [aria-pressed=true],body #reader .r
 #library,[data-pane=whatsNew]{scrollbar-width:thin}
 #library::-webkit-scrollbar-button,[data-pane=whatsNew]::-webkit-scrollbar-button{display:none;height:0;width:0}
 
-body #flashcardView :is(#flashcardLearnNew,#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
+body #flashcardView :is(#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
 
 :root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
