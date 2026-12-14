@@ -186,7 +186,7 @@ Intensive SBP lowering reduced **major adverse cardiovascular events (MACE)** by
 | --- | --- | --- |
 | 1 per 500 (0.002) | 9.1 months (4.0–20.6) | 2.2 months |
 | 1 per 200 (0.005) | 19.1 months (10.9–34.2) | 7.6 months |
-| **1 per 100** (0.01) | **34.4 months** (22.7–59.8; ~3 years) | 20.4 months |
+| <span id="ch79s-time-to-benefit" data-practice-ids="mcq-7faf3ea2990c59570295210c" data-reader-metadata="exam"></span>**1 per 100** (0.01) | **34.4 months** (22.7–59.8; ~3 years) | 20.4 months |
 
 Targeting below 140 versus below 150/160 mm Hg showed no significant reduction (HR 0.92, P = 0.57). Targeting below 120 versus below 140 mm Hg lowered MACE by 18% (HR 0.82). This intensive arm had a longer **time to benefit (TTB)** of 18.0, 26.3, and 37.7 months. Sensitivity analyses excluding ACCORD BP (8.8, 17.7, 31.2 months) or kidney outcomes (10.6, 20.6, 35.3 months) were similar.
 
@@ -235,7 +235,7 @@ A **hypertensive emergency** requires acute target-organ damage. Typical acute o
 
 Without acute organ damage, rapid lowering to normal is unnecessary and may be harmful. An **intermediate SBP goal of 160 mm Hg** may be appropriate, with gradual titration instead. Current guidelines rename "hypertensive urgency" as severe hypertension (>180/120 mm Hg without acute injury). Avoid reflexive intravenous (IV) or short-acting oral drugs in severe hypertension.
 
-For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by 20% to 25% over several hours.
+<span id="ch79s-encephalopathy" data-practice-ids="mcq-9a99d84c53c51ab5655c9e9f" data-reader-metadata="exam"></span>For **hypertensive encephalopathy**, titrate IV labetalol or nicardipine carefully. Lower MAP by 20% to 25% over several hours.
 
 Reassess stable patients periodically for **step-down** therapy, especially after lifestyle success. The OPTIMISE trial (Optimising Treatment for Mild Systolic Hypertension in the Elderly) studied 569 adults aged 80 or older. Withdrawing one drug from ≥2 agents (SBP <150 mm Hg) was noninferior at 12 weeks (86.4% versus 87.7%). Medication reduction was sustained in 66.3% of the withdrawal group, with mean SBP 3.4 mm Hg higher.
 
