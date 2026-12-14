@@ -337,7 +337,7 @@ window.HazzardEvidence = (() => {
       const claim=text.match(/^(?:(.*?P005-2026\))[.;] )?(?:not cited|cited) in the 20\d\d[-–]\d{2,4} past papers(?: \(Hazzard 7e, linked by chapter\))?\.$/i);
       if(!claim)continue;
       const years=[...new Set([...exams.values()].map(e=>e.sitting.slice(0,4)))];
-      const status=years.length?'Linked exam questions \u00b7 '+exams.size+' ('+years.join(', ')+').':'No linked exam questions.';
+      const status=years.length?'Linked exam questions \u00b7 '+exams.size+' ('+years.join(', ')+').':'No past paper cites this chapter.';
       const label=document.createElement('p');label.dataset.readerMetadata='exam';
       label.textContent=(claim[1]?claim[1]+'. ':'')+status;
       paragraph.hidden=true;paragraph.after(label);

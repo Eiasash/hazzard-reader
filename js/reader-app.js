@@ -35,7 +35,7 @@ if(!location.search&&!location.hash){
   history.replaceState({...history.state,...saved},'',url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
 }
 function rememberScreen(){
-  const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#reader:not([hidden]) #readerScroll');
+  const host=document.querySelector('#mcqViewport:not([hidden])'),reading=document.querySelector('#readerScroll:has(#reader:not([hidden]))');
   const scroller=host||reading||document.scrollingElement;
   // Written only when the screen, its place or its scroll changed, so an update or reload in place leaves it byte-identical.
   const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
@@ -250,16 +250,15 @@ for(const entry of manifestChapters){
     if(!chapterCatalog.has(id))chapterCatalog.set(id,{...entry,number:id,title:entry.title.replace(/ — Study$/,'')});
   }
 }
+const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
 const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrder(String(a.number),String(b.number)));
 // The chapters with a Summary and Questions, in the order Next chapter follows.
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
 const summaryChapters=()=>orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===summaryId(c)));
 function nextChapterQuestions(chapter){
-  const list=summaryChapters(),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
+  const list=summaryChapters().filter(c=>rankedChapterId(String(c.number))),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
   return next?'?chapter='+summaryId(next)+'&view=questions':'';
 }
-// Common Hebrew topic names also used in these chapters’ study pages.
-const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
 let chapterRowsBuilt=false;
 function ensureChapterRows(){
   if(chapterRowsBuilt)return;
@@ -317,6 +316,8 @@ async function sortChapterRows(){
   $('#chapterSortStatus').hidden=true;
 }
 function chapterNumberOrder(x,y){
+  const syllabus=Number(excludedSyllabusChapters.has(x))-Number(excludedSyllabusChapters.has(y));
+  if(syllabus)return syllabus;
   const numeric=id=>/^\d+$/.test(id);
   if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:nonNumericRank(x)-nonNumericRank(y)||x.localeCompare(y,'en',{numeric:true});
   return Number(x)-Number(y);
@@ -2048,7 +2049,7 @@ function showLibrarySearch(active){
   if(ticket!==searchTicket)return;
    const match=libraryMatcher(query,true),rows=[],seen=new Set(),problems=[];
    const bookOrder=(a,b)=>Number(!/^\d+$/.test(a))-Number(!/^\d+$/.test(b))||String(a).localeCompare(String(b),'en',{numeric:true});
-   const relevance=row=>row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
+   const relevance=row=>row.titleMatch?-1:row.hit.exact?(row.heading?0:1):row.heading?2:row.number?3:4;
    const examRank=id=>examYieldRank.get(String(id))??9999;
    const compare=(a,b)=>relevance(a)-relevance(b)||Number(!!b.exam)-Number(!!a.exam)||examRank(a.chapter)-examRank(b.chapter)||
        bookOrder(a.chapter,b.chapter)||a.href.localeCompare(b.href);
@@ -4871,7 +4872,8 @@ function paintTodayProgress(daily){
   }
   for(const link of $$('[data-review-link]')){
     const count=link.querySelector('[data-practice-due]');
-    if(count.textContent!==label)count.textContent=label;
+    const text=left>0?label+' · Stop anytime':label;
+    if(count.textContent!==text)count.textContent=text;
     link.classList.toggle('nothing-due',done);
     // Under each Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
     const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
@@ -5880,7 +5882,13 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     modules.push(loadReadingModules(currentMode==='study'||pane==='notebook'||pane==='revision'||pane==='cram'),loadChapter());
   }
   if(questions)modules.push(scripts([...readerQuestionNames,...readerBookNames.filter(name=>name!=='reader-chapter'),'flashcard-reading','changed-questions',launchParams.get('simulation')==='1'?'exam-simulation':'mcq-view']));
-  if(medicines)modules.push(scripts(['search-terms','drug-index']));
+  if(medicines){
+    const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
+    if(!window.HazzardDrugs&&early&&!early.has(path)){
+      const request=fetch(path,{priority:'high'});request.catch(()=>{});early.set(path,request);
+    }
+    modules.push(scripts(['search-terms','drug-index']));
+  }
   if(pane==='notebook')modules.push(scripts(['question-data','search-terms','question-explanation','answer-highlight-view']),loadNotebook());
   if(stats||hub||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));
   if(books&&launchParams.has('cardSource'))modules.push(scripts(['flashcard-reading','flashcards']));

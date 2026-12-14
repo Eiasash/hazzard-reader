@@ -32,7 +32,7 @@ def group_for(path, chapters):
         # Stable partition even when images are added or removed.
         bucket = hashlib.sha256(p.name.encode()).digest()[0] // 64
         return f'questions-images-{bucket}', None
-    if path.startswith('data/mcq/') or p.stem in {'redo-history', 'flashcards'}:
+    if path.startswith(('data/mcq/', 'data/flashcard-text/')) or p.stem == 'redo-history':
         return 'questions-index', None
     if path.startswith('data/drug-details/'):
         return 'drugs', None

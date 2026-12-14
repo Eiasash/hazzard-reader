@@ -88,7 +88,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-mixed [dir="ltr"] bdi,.mcq-mixed [dir="ltr"] bdi.mcq-citation-run{display:inline}
 .mcq-mixed bdi.mcq-option-label{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .mcq-option-explanation .mcq-option-lead{display:block;white-space:normal;text-align:start;unicode-bidi:plaintext;overflow-wrap:anywhere}
-.mcq-mixed bdi.mcq-prefix-run{display:inline}
 
 /* Plain, scrollable phone statistics; no chart runtime. */
 #statsViewport{position:absolute;inset:0;z-index:8;overflow:auto;background:var(--page);font-family:var(--ui);overscroll-behavior:contain;padding:48px 0 32px}
@@ -102,6 +101,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 /* Inline Latin phrases share one bidi context across bold/italic text. */
 .mcq-mixed bdi.mcq-latin-run{display:inline;overflow-wrap:normal;word-break:normal}
+.mcq-stem bdi.mcq-prefix-run{white-space:nowrap}
 .mcq-source-locator{white-space:nowrap;unicode-bidi:isolate}
 .mcq-mixed :is(ul,ol){padding-left:0;padding-right:0;padding-inline-start:1.5em;margin-inline:0}
 
