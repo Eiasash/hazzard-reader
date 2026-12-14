@@ -166,6 +166,8 @@ _INSPECT = r"""([view, retiredLabels]) => {
   }
   check(document.documentElement.scrollWidth <= innerWidth + 1, 'LAYOUT horizontal overflow');
   const split = HazzardRelease.version === 'v781';
+  // Content-only releases may still carry the complete v782 Practice menu.
+  const separate = !!document.querySelector('[data-pane=practice] .practice-pools + .practice-grid #practiceSaved');
   if (view === 'Home') {
     check(all('#appTabs [data-tab]').map(e => e.dataset.tab).join() === 'home,chapters,practice,tools',
           'ROUTES main navigation order');
@@ -190,18 +192,36 @@ _INSPECT = r"""([view, retiredLabels]) => {
   }
   if (view === 'Progress' && !split) {
     check(all('#weak-spots').length === 1 && !all('#stats-weak').length, 'ROUTES one topic list in Progress');
+    if (!separate) {
+      const parts = all('#statsViewport :is(#weak-spots,#saved,#questions)');
+      check(parts.map(e => e.id).join() === 'weak-spots,saved,questions',
+            'ROUTES one ordered list of weak spots, saved and all questions');
+      const tests = all('#statsViewport a[href*="chapter=mock"]').filter(visible);
+      check(tests.length === 2 && tests.filter(a => new URL(a.href).searchParams.has('simulation')).length === 1 &&
+            tests.some(a => new URL(a.href).searchParams.has('n')), 'ROUTES one timed test and one full paper entry');
+    }
   }
   if (view === 'Practice') {
     const links = all('[data-pane=practice] a[href]').filter(visible);
     const routes = links.map(e => {const url = new URL(e.href);url.searchParams.sort();return url.href;});
     check(links.length === new Set(routes).size, 'ROUTES duplicate Practice destination');
-    const sources = links.filter(e => new URL(e.href).searchParams.has('browse'));
-    check(sameRow(sources) && sources.map(e => new URL(e.href).searchParams.get('kind')).join() === 'past,practice',
-          'ROUTES two side-by-side question sources');
-    check(links.filter(e => new URL(e.href).searchParams.has('stats')).length === (split ? 2 : 1),
-          'ROUTES Progress and Weak spots share one Practice entry after v781');
-    for (const route of ['?stats=1', ...(split ? ['?stats=1#weak-spots'] : []), '?chapter=bank#saved', '?chapter=mock&n=20']) {
-      check(links.filter(e => e.getAttribute('href') === route).length === 1, 'ROUTES one link to ' + route);
+    if (!separate) {
+      const questions = links.filter(a => {
+        const p = new URL(a.href).searchParams;
+        return p.has('stats') || p.has('browse') || p.get('chapter') === 'mock' ||
+               (p.get('chapter') === 'bank' && !p.has('review'));
+      });
+      check(questions.length === 1 && questions[0].getAttribute('href') === '?stats=1',
+            'ROUTES one entry for questions and progress');
+    } else {
+      const sources = links.filter(e => new URL(e.href).searchParams.has('browse'));
+      check(sameRow(sources) && sources.map(e => new URL(e.href).searchParams.get('kind')).join() === 'past,practice',
+            'ROUTES two side-by-side question sources');
+      check(links.filter(e => new URL(e.href).searchParams.has('stats')).length === (split ? 2 : 1),
+            'ROUTES Progress and Weak spots share one Practice entry after v781');
+      for (const route of ['?stats=1', ...(split ? ['?stats=1#weak-spots'] : []), '?chapter=bank#saved', '?chapter=mock&n=20']) {
+        check(links.filter(e => e.getAttribute('href') === route).length === 1, 'ROUTES one link to ' + route);
+      }
     }
   }
   if (view === 'Chapters') {
@@ -240,10 +260,18 @@ _INSPECT = r"""([view, retiredLabels]) => {
     }
   }
   if (view === 'Questions' || view === 'Directory') {
-    const buttons = all('#mcqViewport .source-toggles button');
+    const root = view === 'Directory' && !separate ? '#statsViewport #questions' : '#mcqViewport';
+    const buttons = all(root + ' .source-toggles button');
+    if (view === 'Directory' && !separate) {
+      check(buttons.every(visible) && location.hash === '#questions' && location.search.includes('stats=1'),
+            'ROUTES old bank link opens the full question list');
+      for (const selector of ['.directory-topic-line', '.directory-sitting select', '[data-filter-unanswered]', '[data-track]']) {
+        check(all(root+' '+selector).some(visible), 'ROUTES missing bank filter ' + selector);
+      }
+    }
     check(buttons.map(b => b.dataset.kind).join() === 'past,practice' && buttons.some(b => b.ariaPressed === 'true'),
           'ROUTES two question sources with one or both selected');
-    check(all('#mcqViewport .directory-start').filter(visible).length === 1, 'ROUTES one Start questions link');
+    check(all(root + ' .directory-start').filter(visible).length === 1, 'ROUTES one Start questions link');
   }
   if (['Today','Feedback','Exam'].includes(view)) {
     const buttons = all('#mcqViewport :is(.mcq-actions,.sim-actions) > button').filter(visible);
@@ -301,11 +329,16 @@ def _views(page, size):
     visit("Questions", "?chapter=43s&view=questions", ".directory-question")
     visit("Directory", "?chapter=bank&browse=1&kind=past", ".directory-question")
     # Toggle the last active source, then add a source and turn the old one off.
-    buttons = page.locator("#mcqViewport .source-toggles button")
+    directory = "#statsViewport #questions" if page.locator("#statsViewport #questions").count() else "#mcqViewport"
+    buttons = page.locator(directory + " .source-toggles button")
     for choice, wanted in (("past", ["past"]), ("practice", ["past", "practice"]), ("past", ["practice"])):
-        page.locator(f"#mcqViewport .source-toggles [data-kind={choice}]").click()
+        page.locator(f"{directory} .source-toggles [data-kind={choice}]").click()
         if buttons.evaluate_all("els => els.filter(e=>e.ariaPressed==='true').map(e=>e.dataset.kind)") != wanted:
             faults.append(f"ROUTES invalid question-source toggle after {choice} ({size})")
+    if directory != "#mcqViewport":
+        visit("Directory practice", "?chapter=bank&browse=1&kind=practice", "#questions .directory-question")
+        if not page.locator("#questions [data-kind=practice][aria-pressed=true]").count():
+            faults.append(f"ROUTES lost legacy practice source ({size})")
     visit("Today", "?chapter=bank&review=1&today=1", "#mcqViewport [data-option]")
     page.locator("#mcqViewport [data-option]").first.click()
     visit("Feedback", ready="#mcqViewport .mcq-explanation")
