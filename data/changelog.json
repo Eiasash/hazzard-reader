@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v775",
+      "date": "2026-12-14",
+      "changes": [
+        "Past exam questions now follow the printed papers more closely. Misplaced full stops, broken words, drug names and missing lab results have been corrected. Your answer history and scores stay the same."
+      ]
+    },
+    {
       "version": "v774",
       "date": "2026-12-14",
       "changes": [
