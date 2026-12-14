@@ -6304,7 +6304,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A Mini-Mental State Examination score below 24 is associated with impaired ability to learn inhaler techniques and should prompt direct assessment.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Adults older than age 70, even with severe lung impairment and comorbidities, benefit from pulmonary rehabilitation. Mobility limitations are a reason to refer rather than exclude him, and no Timed Up and Go cut-point is established to predict falls.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637.",
+    "explanation": "**A Mini-Mental State Examination score below 24 is associated with impaired ability to learn inhaler techniques and should prompt direct assessment.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning inhaler technique, and his score of 23 falls 1 point below that cut-off. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Adults older than age 70, even with severe lung impairment and comorbidities, benefit from pulmonary rehabilitation. Mobility limitations are a reason to refer rather than exclude him, and no Timed Up and Go cut-point is established to predict falls.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258; Ch. 43, p. 637.",
     "ref": "Hazzard 7e · p. 1257",
     "images": [],
     "topic": 21,
@@ -6334,7 +6334,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration."
+          "body": ". עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning inhaler technique, and his score of 23 falls 1 point below that cut-off. Ask for a demonstration."
         }
       ],
       [
@@ -57010,7 +57010,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Prostatic urethral lift relieves fewer men than transurethral resection of the prostate (TURP) but showed no ejaculatory or erectile dysfunction and can be done in an office without general anesthesia.** At 1 year, 73% of lift patients and 91% of TURP patients had at least a 30% fall in symptom score.\n\n**A. Bipolar transurethral resection.** Resection gives greater symptom and flow improvement, but TURP causes retrograde ejaculation in about 74% and needs regional or general anesthesia.\n**B. Prostatic urethral lift.** The lift widens the urethra with implants without removing tissue, and it was less likely than TURP to alter sexual function, with no ejaculatory dysfunction.\n**C. Holmium laser enucleation.** Laser enucleation matches TURP outcomes with fewer transfusions, but its side effects include impotence and retrograde ejaculation.\n**D. Open simple prostatectomy.** Open prostatectomy is kept for glands above 60 mL, needs regional or general anesthesia and can cause retrograde ejaculation.\n\nTrap: Bipolar transurethral resection tempts because it relieves symptoms more than the urethral lift does. It also often causes retrograde ejaculation, the outcome he most wants to avoid.\n\nReference · Hazzard 8e, Ch. 38, pp. 568–570.",
+    "explanation": "**Prostatic urethral lift relieves fewer men than transurethral resection of the prostate (TURP) but showed no ejaculatory or erectile dysfunction and can be done in an office without general anesthesia.** At 1 year, 73% of lift patients and 91% of TURP patients had at least a 30% fall in symptom score.\n\n**A. Bipolar transurethral resection.** Resection gives greater symptom and flow improvement, but TURP causes retrograde ejaculation in about 74% and needs regional or general anesthesia.\n**B. Prostatic urethral lift.** The lift widens the urethra with implants without removing tissue, and it was less likely than TURP to alter sexual function, with no ejaculatory dysfunction.\n**C. Holmium laser enucleation.** Laser enucleation matches TURP outcomes with fewer transfusions, but its side effects include impotence and retrograde ejaculation.\n**D. Open simple prostatectomy.** Open simple prostatectomy is kept for glands above 60 mL (his gland measures 40 mL), requires regional or general anesthesia and can cause retrograde ejaculation.\n\nTrap: Bipolar transurethral resection tempts because it relieves symptoms more than the urethral lift does. It also often causes retrograde ejaculation, the outcome he most wants to avoid.\n\nReference · Hazzard 8e, Ch. 38, pp. 568–570.",
     "ref": "Hazzard 8e, Ch. 38, pp. 568–570",
     "images": [],
     "topic": 11,
@@ -57052,7 +57052,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Open simple prostatectomy.** Open prostatectomy is kept for glands above 60 mL, needs regional or general anesthesia and can cause retrograde ejaculation."
+          "body": ". Open simple prostatectomy.** Open simple prostatectomy is kept for glands above 60 mL (his gland measures 40 mL), requires regional or general anesthesia and can cause retrograde ejaculation."
         }
       ]
     ],
@@ -58762,7 +58762,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Inflammatory bowel disease is a relative contraindication to external beam radiation, so confined intermediate-risk disease with a life expectancy above 10 years and no surgical contraindication suits radical prostatectomy.** Brachytherapy alone needs low-risk disease and a prostate below 60 g.\n\n**A. External beam radiation with 4 to 6 months of hormonal therapy.** Radiation with 4 to 6 months of androgen deprivation suits intermediate risk, but inflammatory bowel disease is a relative contraindication to external beam radiation.\n**B. Brachytherapy implants in the prostate as monotherapy.** Brachytherapy alone is indicated for low-risk disease with a prostate below 60 g, whereas his tumor is intermediate risk and his gland is larger than that.\n**C. Radical prostatectomy at a high-volume center.** Prostatectomy suits disease confined to the prostate with a life expectancy above 10 years and no contraindication to surgery, and outcomes are better at high-volume centers.\n**D. Androgen deprivation alone as the primary therapy.** Primary hormonal therapy offers no chance of cure and suits men with unfavorable prognostic factors or who decline local therapy, not a fit man with confined disease.\n\nTrap: External beam radiation with hormonal therapy tempts as the usual intermediate-risk regimen, but his ulcerative colitis is a relative contraindication to it.\n\nReference · Hazzard 8e, pp. 1412–1415.",
+    "explanation": "**Inflammatory bowel disease is a relative contraindication to external beam radiation, so confined intermediate-risk disease with a life expectancy above 10 years and no surgical contraindication suits radical prostatectomy.** Brachytherapy alone needs low-risk disease and a prostate below 60 g.\n\n**A. External beam radiation with 4 to 6 months of hormonal therapy.** Radiation with 4 to 6 months of androgen deprivation suits intermediate risk, but inflammatory bowel disease is a relative contraindication to external beam radiation.\n**B. Brachytherapy implants in the prostate as monotherapy.** Brachytherapy alone is indicated for low-risk disease with a prostate below 60 g, whereas his 75 g gland exceeds that limit and Gleason 3 plus 4 is intermediate risk.\n**C. Radical prostatectomy at a high-volume center.** Prostatectomy suits disease confined to the prostate with a life expectancy above 10 years and no contraindication to surgery, and outcomes are better at high-volume centers.\n**D. Androgen deprivation alone as the primary therapy.** Primary hormonal therapy offers no chance of cure and suits men with unfavorable prognostic factors or who decline local therapy, not a fit man with confined disease.\n\nTrap: External beam radiation with hormonal therapy tempts as the usual intermediate-risk regimen, but his ulcerative colitis is a relative contraindication to it.\n\nReference · Hazzard 8e, pp. 1412–1415.",
     "ref": "Hazzard 8e, pp. 1412–1415",
     "images": [],
     "topic": 26,
@@ -58790,7 +58790,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Brachytherapy implants in the prostate as monotherapy.** Brachytherapy alone is indicated for low-risk disease with a prostate below 60 g, whereas his tumor is intermediate risk and his gland is larger than that."
+          "body": ". Brachytherapy implants in the prostate as monotherapy.** Brachytherapy alone is indicated for low-risk disease with a prostate below 60 g, whereas his 75 g gland exceeds that limit and Gleason 3 plus 4 is intermediate risk."
         }
       ],
       [
@@ -81885,7 +81885,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Weight loss, weakness and slow gait, 3 of the Fried criteria, make her frail, and confirmed muscle loss calls for a comprehensive geriatric assessment to find underlying causes.**\n\n**A. Prefrail; limit assessment to dietary intake and weight.** Three criteria make her frail, whereas prefrailty is fewer.\n**B. Frail; undertake comprehensive geriatric assessment.** Three criteria define frailty, and comprehensive assessment searches for treatable causes.\n**C. Frail; determine placement before multidimensional assessment.** Assessment of causes comes before decisions about placement.\n**D. Sarcopenia instead of frailty; limit assessment to muscle function.** The three elements that define sarcopenia are embedded in the Fried frailty phenotype, so sarcopenia and frailty can coexist. Meeting three Fried criteria makes her frail as well.\n\nTrap: Prefrail is tempting because only some criteria were checked, but 3 make her frail.\n\nReference · Hazzard 8e, ch. 49, p. 736, and ch. 42, p. 619.",
+    "explanation": "**Weight loss, weakness and slow gait, 3 of the Fried criteria, make her frail, and confirmed muscle loss calls for a comprehensive geriatric assessment to find underlying causes.**\n\n**A. Prefrail; limit assessment to dietary intake and weight.** Three criteria make her frail, whereas prefrailty is fewer.\n**B. Frail; undertake comprehensive geriatric assessment.** Three Fried criteria (8 kg weight loss, weak grip of 14 kg and slow 0.6 m/s gait) define frailty rather than prefrailty. Comprehensive geriatric assessment searches for treatable causes.\n**C. Frail; determine placement before multidimensional assessment.** Assessment of causes comes before decisions about placement.\n**D. Sarcopenia instead of frailty; limit assessment to muscle function.** The three elements that define sarcopenia are embedded in the Fried frailty phenotype, so sarcopenia and frailty can coexist. Meeting three Fried criteria makes her frail as well.\n\nTrap: Prefrail is tempting because only some criteria were checked, but 3 make her frail.\n\nReference · Hazzard 8e, ch. 49, p. 736, and ch. 42, p. 619.",
     "ref": "Hazzard 8e, ch. 49, p. 736, and ch. 42, p. 619",
     "images": [],
     "topic": 3,
@@ -81916,7 +81916,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Frail; undertake comprehensive geriatric assessment.** Three criteria define frailty, and comprehensive assessment searches for treatable causes."
+          "body": ". Frail; undertake comprehensive geriatric assessment.** Three Fried criteria (8 kg weight loss, weak grip of 14 kg and slow 0.6 m/s gait) define frailty rather than prefrailty. Comprehensive geriatric assessment searches for treatable causes."
         }
       ],
       [
@@ -109892,7 +109892,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Gabapentin and pregabalin both need dose reduction below a creatinine clearance of 60 mL/min because of central nervous system adverse effects.**\n\n**A. Stop it, since clearance is below 60.** The rule below 60 is a dose reduction, rather than stopping.\n**B. Keep the dose until clearance is below 30.** The gabapentin threshold is 60, so waiting for 30 leaves her on too much.\n**C. Switch to pregabalin, which needs no change.** Pregabalin has the same reduction rule below 60, so switching does not help.\n**D. Lower the dose for nervous system effects.** At 34 mL/min the dose is reduced, because accumulation can add to her confusion.\n\nTrap: Pregabalin is tempting as an easy switch, but it has the same rule below 60.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "explanation": "**Gabapentin and pregabalin both need dose reduction below a creatinine clearance of 60 mL/min because of central nervous system adverse effects.**\n\n**A. Stop it, since clearance is below 60.** The rule below 60 is a dose reduction, rather than stopping.\n**B. Keep the dose until clearance is below 30.** The gabapentin threshold is 60, so waiting for 30 leaves her on too much.\n**C. Switch to pregabalin, which needs no change.** Pregabalin has the same reduction rule below 60, so switching does not help.\n**D. Lower the dose for nervous system effects.** At 34 mL/min, below the 60 mL/min cut-off, her 1800 mg daily dose is reduced because accumulation can add to her confusion.\n\nTrap: Pregabalin is tempting as an easy switch, but it has the same rule below 60.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 8,
@@ -109934,7 +109934,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower the dose for nervous system effects.** At 34 mL/min the dose is reduced, because accumulation can add to her confusion."
+          "body": ". Lower the dose for nervous system effects.** At 34 mL/min, below the 60 mL/min cut-off, her 1800 mg daily dose is reduced because accumulation can add to her confusion."
         }
       ]
     ],
@@ -117655,7 +117655,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oral anti-inflammatory drugs are avoided below a glomerular filtration rate of 30 mL/min, so tramadol is tried before any nontramadol opioid, with potent opioids reserved until all other treatments fail.**\n\n**A. Oxycodone.** Oxycodone is a more potent opioid, considered after failure of all other treatments.\n**B. Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem. Patients with stage IV or V chronic kidney disease, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs.\n**C. Morphine.** Morphine is a more potent opioid, reserved for failure of all other treatments, unlike tramadol.\n**D. Hydrocodone.** Hydrocodone is also a potent opioid, reserved for failure of other treatments, unlike tramadol.\n\nTrap: Oxycodone is tempting as a common first opioid, but tramadol is tried first.\n\nReference · Hazzard 8e, ch. 52, p. 788.",
+    "explanation": "**Oral anti-inflammatory drugs are avoided below a glomerular filtration rate of 30 mL/min, so tramadol is tried before any nontramadol opioid, with potent opioids reserved until all other treatments fail.**\n\n**A. Oxycodone.** Oxycodone is a more potent opioid, considered after failure of all other treatments.\n**B. Tramadol.** At her creatinine clearance of 25 mL/min, below the 30 mL/min threshold, oral anti-inflammatory drugs are contraindicated and tramadol is trialed before potent opioids. Constipation and respiratory depression are also less of a problem with tramadol.\n**C. Morphine.** Morphine is a more potent opioid, reserved for failure of all other treatments, unlike tramadol.\n**D. Hydrocodone.** Hydrocodone is also a potent opioid, reserved for failure of other treatments, unlike tramadol.\n\nTrap: Oxycodone is tempting as a common first opioid, but tramadol is tried first.\n\nReference · Hazzard 8e, ch. 52, p. 788.",
     "ref": "Hazzard 8e, ch. 52, p. 788",
     "images": [],
     "topic": 14,
@@ -117683,7 +117683,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Tramadol.** Tramadol is trialed before other opioids, and constipation and respiratory depression are less of a problem. Patients with stage IV or V chronic kidney disease, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs."
+          "body": ". Tramadol.** At her creatinine clearance of 25 mL/min, below the 30 mL/min threshold, oral anti-inflammatory drugs are contraindicated and tramadol is trialed before potent opioids. Constipation and respiratory depression are also less of a problem with tramadol."
         }
       ],
       [
@@ -136943,7 +136943,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Tramadol, usually 50 to 100 mg every 6 hours as needed, needs dose adjustment in renal failure and may cause serotonin syndrome with selective serotonin reuptake inhibitors or other antidepressants.** Both precautions apply to him.\n\n**A. Tramadol at the usual dose of 50 to 100 mg every 6 hours.** His creatinine clearance of 24 mL/min is renal failure, which calls for tramadol dose adjustment rather than the usual 50 to 100 mg every 6 hours.\n**B. Tramadol after switching sertraline to nightly amitriptyline.** Tramadol may cause serotonin syndrome with any antidepressant, and tricyclics add anticholinergic sedation, confusion, falls and QT prolongation in older adults.\n**C. Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Below a creatinine clearance of 30 mL/min, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline.\n**D. Oxycodone instead, because strong opioids are first-line in fibromyalgia.** Except for tramadol, there are no data supporting the efficacy of analgesics, opioids included, for fibromyalgia.\n\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "explanation": "**Tramadol, usually 50 to 100 mg every 6 hours as needed, needs dose adjustment in renal failure and may cause serotonin syndrome with selective serotonin reuptake inhibitors or other antidepressants.** Both precautions apply to him.\n\n**A. Tramadol at the usual dose of 50 to 100 mg every 6 hours.** His creatinine clearance of 24 mL/min is renal failure, which calls for tramadol dose adjustment rather than the usual 50 to 100 mg every 6 hours.\n**B. Tramadol after switching sertraline to nightly amitriptyline.** Tramadol may cause serotonin syndrome with any antidepressant, and tricyclics add anticholinergic sedation, confusion, falls and QT prolongation in older adults.\n**C. Tramadol at a renally reduced dose, with a serotonin syndrome warning.** At his creatinine clearance of 24 mL/min, below the 30 mL/min cut-off, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline.\n**D. Oxycodone instead, because strong opioids are first-line in fibromyalgia.** Except for tramadol, there are no data supporting the efficacy of analgesics, opioids included, for fibromyalgia.\n\nTrap: Switching sertraline to amitriptyline tempts as removing the interaction, but tramadol may cause serotonin syndrome with other antidepressants too, and tricyclics add anticholinergic harm.\n\nReference · Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "Hazzard 8e, pp. 1647, 1649, 1653, Table 103-6",
     "images": [],
     "topic": 8,
@@ -136979,7 +136979,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Tramadol at a renally reduced dose, with a serotonin syndrome warning.** Below a creatinine clearance of 30 mL/min, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline."
+          "body": ". Tramadol at a renally reduced dose, with a serotonin syndrome warning.** At his creatinine clearance of 24 mL/min, below the 30 mL/min cut-off, immediate-release tramadol requires a reduced dose and extended-release tramadol is avoided for central nervous system adverse effects. Tramadol also inhibits serotonin reuptake and may cause serotonin syndrome with sertraline."
         }
       ],
       [
@@ -176711,7 +176711,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hypotension marks severe illness in a complicated urinary infection, so parenteral treatment continues until susceptibilities are known, and ceftriaxone is preferred to a more toxic aminoglycoside.**\n\n**A. Ceftriaxone daily until susceptibilities are known.** His hypotension calls for continued parenteral treatment while cultures are pending, and ceftriaxone is less toxic than an aminoglycoside.\n**B. One ceftriaxone dose, then oral ciprofloxacin.** One parenteral dose before a fluoroquinolone is used in a stable patient where local resistance exceeds 10%, but he presented with hypotension.\n**C. Gentamicin daily until susceptibilities are known.** Gentamicin is more toxic than ceftriaxone, an avoidable risk after hypotension with a creatinine clearance of 48 mL/min.\n**D. One gentamicin dose, then oral trimethoprim–sulfamethoxazole.** Changing to a tablet before susceptibilities return is unsuitable in severe illness, and the gentamicin dose adds avoidable toxicity.\n\nTrap: One ceftriaxone dose followed by ciprofloxacin is tempting because he can swallow tablets, but his hypotension argues against an early oral switch.\n\nReference · Hazzard 8e, ch. 106, p. 1711.",
+    "explanation": "**Hypotension marks severe illness in a complicated urinary infection, so parenteral treatment continues until susceptibilities are known, and ceftriaxone is preferred to a more toxic aminoglycoside.**\n\n**A. Ceftriaxone daily until susceptibilities are known.** His presenting blood pressure of 86/50 mm Hg marks severe illness requiring continued parenteral treatment while cultures are pending, and ceftriaxone is less toxic than an aminoglycoside.\n**B. One ceftriaxone dose, then oral ciprofloxacin.** One parenteral dose before oral ciprofloxacin is used in a stable patient when local resistance exceeds 10% (his area is 18%), whereas his presenting blood pressure of 86/50 mm Hg marks severe illness.\n**C. Gentamicin daily until susceptibilities are known.** Gentamicin is more toxic than ceftriaxone, an avoidable risk after hypotension with a creatinine clearance of 48 mL/min.\n**D. One gentamicin dose, then oral trimethoprim–sulfamethoxazole.** Changing to a tablet before susceptibilities return is unsuitable in severe illness, and the gentamicin dose adds avoidable toxicity.\n\nTrap: One ceftriaxone dose followed by ciprofloxacin is tempting because he can swallow tablets, but his hypotension argues against an early oral switch.\n\nReference · Hazzard 8e, ch. 106, p. 1711.",
     "ref": "Hazzard 8e, ch. 106, p. 1711",
     "images": [],
     "topic": 27,
@@ -176733,14 +176733,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Ceftriaxone daily until susceptibilities are known.** His hypotension calls for continued parenteral treatment while cultures are pending, and ceftriaxone is less toxic than an aminoglycoside."
+          "body": ". Ceftriaxone daily until susceptibilities are known.** His presenting blood pressure of 86/50 mm Hg marks severe illness requiring continued parenteral treatment while cultures are pending, and ceftriaxone is less toxic than an aminoglycoside."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". One ceftriaxone dose, then oral ciprofloxacin.** One parenteral dose before a fluoroquinolone is used in a stable patient where local resistance exceeds 10%, but he presented with hypotension."
+          "body": ". One ceftriaxone dose, then oral ciprofloxacin.** One parenteral dose before oral ciprofloxacin is used in a stable patient when local resistance exceeds 10% (his area is 18%), whereas his presenting blood pressure of 86/50 mm Hg marks severe illness."
         }
       ],
       [
@@ -210493,7 +210493,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**An intra-articular glucocorticoid injection relieves a painful osteoarthritic knee for up to 2 months, whereas anti-inflammatory drugs are avoided with a filtration rate below 30.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Systemic anti-inflammatory drugs are avoided at her filtration rate of 28, whatever the route.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Patients with chronic kidney disease stage IV or V, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Most studies found debridement no better than placebo for knee osteoarthritis, so it is not recommended.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** The cane is held in the hand opposite the affected knee, rather than on the same side.\n\nTrap: A cane on the painful side is tempting as support, but it belongs in the opposite hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
+    "explanation": "**An intra-articular glucocorticoid injection relieves a painful osteoarthritic knee for up to 2 months, whereas anti-inflammatory drugs are avoided with a filtration rate below 30.**\n\n**A. לאור יעילות ה- NUROFEN, מומלץ לנסות מתן זריקת DICLOFENAC (VOLTAREN).** Systemic anti-inflammatory drugs are avoided at her filtration rate of 28, whatever the route.\n**B. זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Systemic anti-inflammatory drugs are avoided in stage IV or V chronic kidney disease at her glomerular filtration rate of 28 mL/min, below the 30 mL/min threshold.\n**C. ARTHROSCOPIC DEBRIDMENT AND JOINT LAVAGE היא הפעולה הפולשנית המועדפת אם הטיפול התרופתי נכשל.** Most studies found debridement no better than placebo for knee osteoarthritis, so it is not recommended.\n**D. הליכה עם מקל בצד הפגוע תקל את הכאבים ותשפר את היציבות.** The cane is held in the hand opposite the affected knee, rather than on the same side.\n\nTrap: A cane on the painful side is tempting as support, but it belongs in the opposite hand.\n\nReference · Hazzard 8e, ch. 52, pp. 787–789.",
     "ref": "Hazzard 8e · p. 788-789",
     "images": [],
     "topic": 16,
@@ -210518,7 +210518,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Patients with chronic kidney disease stage IV or V, an estimated glomerular filtration rate below 30 mL/min, should avoid nonsteroidal anti-inflammatory drugs."
+          "body": ". זריקת גלוקו-קורטיקואידים לברך יכולה לתת הקלה בכאב עד חודשיים.** A knee injection relieves pain for up to 2 months without systemic kidney toxicity. Systemic anti-inflammatory drugs are avoided in stage IV or V chronic kidney disease at her glomerular filtration rate of 28 mL/min, below the 30 mL/min threshold."
         }
       ],
       [
@@ -219773,7 +219773,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**At a body mass index of 19.2, a serum albumin completes her nutrition assessment: without liver, heart, kidney or gut protein loss, a persistently low level marks ongoing inflammation and risk of undernutrition, illness and death.**\n\n**A. בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks a patient at risk of undernutrition and of higher morbidity and mortality.\n**B. בדיקת דם לרמת פר-אלבומין.** With a half-life of 2 to 3 days, prealbumin tracks the adequacy of nutrition support; failure to rise by at least 20 mg/L in a week signals inadequate intake or inflammation.\n**C. למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, so a single arm measurement cannot complete the assessment.\n**D. לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is possibly the most important component of the nutrition screen. A weight loss of 5% or more within 3 months or 10% or more within 6 months marks a potentially serious nutritional problem.\n\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. Ask about recent weight loss first and check earlier recorded weights. A low albumin level can reflect inflammation and is an insensitive nutritional screen on its own.\n\nReference · Hazzard 8e, pp. 422–424.",
+    "explanation": "**At a body mass index of 19.2, a serum albumin completes her nutrition assessment: without liver, heart, kidney or gut protein loss, a persistently low level marks ongoing inflammation and risk of undernutrition, illness and death.**\n\n**A. בדיקת דם לרמת אלבומין.** A persistently low albumin, without liver, heart, kidney or gut protein loss, probably reflects ongoing inflammation and marks a patient at risk of undernutrition and of higher morbidity and mortality.\n**B. בדיקת דם לרמת פר-אלבומין.** With a half-life of 2 to 3 days, prealbumin tracks the adequacy of nutrition support; failure to rise by at least 20 mg/L in a week signals inadequate intake or inflammation.\n**C. למדוד היקף שרירי ידיים.** Muscle loss is one of the clinical characteristics of malnutrition, which needs at least two, so a single arm measurement cannot complete the assessment.\n**D. לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is possibly the most important component of the nutrition screen. At her weight of 54 kg, a 10% loss within 6 months equals 5.4 kg, and a 5% loss within 3 months also marks a potentially serious nutritional problem.\n\nTrap: Prealbumin tempts as a sharper nutritional marker than albumin, but its short half-life suits monitoring nutrition support rather than this first assessment.\n\nKey note: The key accepts א, ד. The original key already credited multiple answers. Ask about recent weight loss first and check earlier recorded weights. A low albumin level can reflect inflammation and is an insensitive nutritional screen on its own.\n\nReference · Hazzard 8e, pp. 422–424.",
     "ref": "Hazzard 8e · p. 424",
     "images": [],
     "topic": 9,
@@ -219824,7 +219824,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is possibly the most important component of the nutrition screen. A weight loss of 5% or more within 3 months or 10% or more within 6 months marks a potentially serious nutritional problem."
+          "body": ". לברר לגבי ירידה במשקל לאחרונה.** A careful weight history is possibly the most important component of the nutrition screen. At her weight of 54 kg, a 10% loss within 6 months equals 5.4 kg, and a 5% loss within 3 months also marks a potentially serious nutritional problem."
         }
       ]
     ],
@@ -230089,7 +230089,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Mild cognitive impairment combines a cognitive concern and test performance below that expected for age and education with preserved independence, even if tasks take longer.**\n\n**A. Vascular Dementia.** Vascular dementia would require cognitive decline that interferes with independence, and she still drives, shops and manages money.\n**B. Mild Cognitive Impairment.** Her concern, a score of 22 below the norm and preserved independence despite slower tasks meet the criteria for mild cognitive impairment.\n**C. Alzheimer’s Dementia.** Alzheimer dementia requires cognitive decline that interferes with independence, which her driving, shopping and finances exclude.\n**D. Subjective Cognitive Decline.** Subjective decline means a concern with test performance in the expected range, whereas her score of 22 is below it.\n\nTrap: Taking longer over medications and shopping looks like functional decline, but slower or less efficient performance is allowed in mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, p. 896, Table 59-2.",
+    "explanation": "**Mild cognitive impairment combines a cognitive concern and test performance below that expected for age and education with preserved independence, even if tasks take longer.**\n\n**A. Vascular Dementia.** Vascular dementia would require cognitive decline that interferes with independence, and she still drives, shops and manages money.\n**B. Mild Cognitive Impairment.** Her concern, a Mini-Mental State Examination score of 22 (5 points below her expected norm of 27), and preserved independence despite slower tasks meet the criteria for mild cognitive impairment.\n**C. Alzheimer’s Dementia.** Alzheimer dementia requires cognitive decline that interferes with independence, which her driving, shopping and finances exclude.\n**D. Subjective Cognitive Decline.** Subjective decline means a concern with test performance in the expected range, whereas her score of 22 is below it.\n\nTrap: Taking longer over medications and shopping looks like functional decline, but slower or less efficient performance is allowed in mild cognitive impairment.\n\nReference · Hazzard 8e, ch. 59, p. 896, Table 59-2.",
     "ref": "Hazzard 8e · p. 896 · Table 59-2",
     "images": [],
     "topic": 6,
@@ -230114,7 +230114,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Cognitive Impairment.** Her concern, a score of 22 below the norm and preserved independence despite slower tasks meet the criteria for mild cognitive impairment."
+          "body": ". Mild Cognitive Impairment.** Her concern, a Mini-Mental State Examination score of 22 (5 points below her expected norm of 27), and preserved independence despite slower tasks meet the criteria for mild cognitive impairment."
         }
       ],
       [
@@ -237394,7 +237394,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%.\n\n**A. שימוש במכשיר שמיעה.** Hearing aids are not among the single strategies shown in randomized trials to reduce falls, which are exercise, podiatry, occupational therapy, cataract extraction, single-lens glasses for multifocal wearers and cardiac pacing.\n**B. ניתוח קטרקט.** First-eye cataract surgery lowered the fall rate by 34% against controls, whereas second-eye surgery reduced falls by 32% without reaching statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D does not prevent falls in community dwellers, even when they are deficient, and may reduce falls only in residential aged care.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, although a trial of general vision assessment with treatment raised falls by about 50%.\n\nTrap: Vitamin D tempts as a standard prevention step, but for community dwellers it does not prevent falls even with deficiency, whereas first-eye cataract surgery does.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Expedited first-eye cataract surgery reduces falls. The benefit from changing glasses applies specifically to regular multifocal wearers who use single-lens distance glasses outdoors.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639.",
+    "explanation": "**Expedited cataract surgery in the first eye is a proven single strategy, cutting the fall rate by 34%.** Single-lens distance glasses for regular multifocal wearers who go outdoors also cut falls, by 40%.\n\n**A. שימוש במכשיר שמיעה.** Hearing aids are not among the single strategies shown in randomized trials to reduce falls, which are exercise, podiatry, occupational therapy, cataract extraction, single-lens glasses for multifocal wearers and cardiac pacing.\n**B. ניתוח קטרקט.** First-eye cataract surgery lowered the fall rate by 34% against controls, whereas second-eye surgery reduced falls by 32% without reaching statistical significance.\n**C. תוספת ויטמין D באנשים החיים בקהילה.** Vitamin D does not prevent falls in community dwellers, even when they are deficient, and may reduce falls only in residential aged care.\n**D. התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for community-dwelling regular multifocal wearers cut all falls by 40%, including outside and injurious falls.\n\nTrap: Vitamin D tempts as a standard prevention step, but for community dwellers it does not prevent falls even with deficiency, whereas first-eye cataract surgery does.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Expedited first-eye cataract surgery reduces falls. The benefit from changing glasses applies specifically to regular multifocal wearers who use single-lens distance glasses outdoors.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–639.",
     "ref": "Hazzard 8e · p. 638,641",
     "images": [],
     "topic": 4,
@@ -237443,7 +237443,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for regular multifocal wearers cut falls by 40%, although a trial of general vision assessment with treatment raised falls by about 50%."
+          "body": ". התאמת משקפיים על ידי אופטימטריסט מומחה.** Single-lens distance glasses with counseling for community-dwelling regular multifocal wearers cut all falls by 40%, including outside and injurious falls."
         }
       ]
     ],
