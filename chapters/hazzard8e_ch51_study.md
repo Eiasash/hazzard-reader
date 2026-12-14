@@ -76,7 +76,7 @@ Estrogen and androgens promote bone formation and restrain resorption. They rais
 - Stimulate resorption: glucocorticoids, thyroid hormone, prostaglandins, and inflammatory cytokines
 - Limit resorption: interferon-γ and interleukin-4
 
-When estrogen drops at menopause, osteoblasts produce more RANKL and less OPG. This triggers rapid trabecular bone loss in the spine. Bone loss averages **3% to 5% per year** during the first 5 postmenopausal years. It then slows to just over 0.5% annually.
+When estrogen drops at menopause, osteoblasts produce more RANKL and less OPG. This triggers rapid trabecular bone loss, mainly in the spine (about 3% per year for about 5 years after menopause). Bone loss averages **3% to 5% per year** during menopause. It then slows to more than 0.5% per year at many sites.
 
 ### Aging bone, osteosarcopenia, and men
 
@@ -209,9 +209,9 @@ Several high-risk populations merit targeted BMD measurement. Order DXA screenin
 
 In one study, BMD screening of postmenopausal women reduced hip fractures by 36%.
 
-> Current practice (not the book): Israel’s health basket covers DXA every **5 years** for women and men over 60. Women over 50 are covered every 2 years after a fracture or on alendronate, risedronate, or raloxifene. — National Health Insurance Law, second schedule, 2026.
+> Current practice (not the book): Israel’s health basket covers DXA every **5 years** for women and men over 60. Women and men over 50 are covered every 2 years with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or drug treatment (women: alendronate, risedronate, or raloxifene; men: alendronate). — National Health Insurance Law, second schedule, 2026.
 
-Repeat DXA typically waits 2 years between scans to give accurate information. Detecting real change requires ~3% at the spine or ~6% at the hip to exceed measurement error.
+Repeat DXA typically waits 2 years between scans to give accurate information. Not from the book: BMD changes of less than 3–6% at the hip and 2–4% at the spine may be due to precision error of the testing itself.
 
 Biochemical bone turnover markers are **not** for screening or diagnosis because values overlap across BMD levels. Instead, they monitor early treatment adherence. Values fall with antiresorptives and rise with PTH analogs.
 
@@ -229,7 +229,7 @@ no: Screen women >65 yr, at-risk postmenopausal women <65 yr, and at-risk men wi
 When osteoporosis, acute compression fracture, Z-score ≤ -2.0, or male osteoporosis is found, run targeted secondary-cause laboratory tests (p. 768)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; diabetes: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a></p>
+<p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a> (<a href="?chapter=51#book-table-51-3">Table 51-3</a>, <a href="?chapter=51#book-table-51-4">Table 51-4</a>, <a href="?chapter=51#book-figure-51-7">Figure 51-7</a>); <a href="?chapter=97#p1532">Hazzard Ch. 97 p. 1532</a>; diabetes: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; DXA precision error: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-4b4661426332a286351b76b3,mcq-3bde7ff46a9992e97fc59c24,mcq-f61f4503b91e103bbd6d96d0">Asked 4x · 2026, 2025, 2023, 2022</a></p>
 
 ## Lifestyle, nutrition, and fracture prevention
@@ -256,7 +256,7 @@ Calcium alone adds only a small BMD gain. High-dose calcium raised cardiovascula
 | --- | --- | --- |
 | Elemental calcium (Hazzard) | 1,200–1,500 mg/day | Postmenopausal women and men >65 |
 | Vitamin D maintenance | ≥800 IU/day (up to ≥2,000 IU/day) | Target serum 25(OH)D ≥75 nmol/L (30 ng/mL) |
-| Frank vitamin D deficiency | 50,000 IU load, then 1,000–4,000 IU/day | Serum 25(OH)D ≤30 nmol/L (12 ng/mL) |
+| Frank vitamin D deficiency | 50,000 IU load, then 3,000–4,000 IU/day in nursing homes [<a href="?chapter=51#p778">p. 778</a>]. | Serum vitamin D level ≤30 nmol/L. Everyone without frank deficiency: 1,000–4,000 IU/day [<a href="?chapter=51#p773">p. 773</a>] |
 | High-dose bolus vitamin D | Avoid 500,000 IU/yr or 60,000 IU/mo | Raises falls; 500,000 IU/yr raised fractures (RR 1.26) |
 
 Other dietary factors show smaller or mixed effects on bone health. Current observational evidence highlights three patterns:
@@ -365,7 +365,7 @@ Extension trials after ≥6 years of bisphosphonates showed similar fracture rat
 | Atypical femoral fracture (AFF) | 3.2–50 per 100,000 person-yr (>100 with long-term use) | Image both femurs for thigh or groin pain |
 | Bisphosphonate drug holiday | 3–5 years (low/moderate risk) | High risk may benefit beyond 5 years |
 
-> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. Continue up to 10 or 6 years if high risk persists. Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive. — UK National Osteoporosis Guideline Group (NOGG), 2022.
+> Current practice (not the book): Reassess after **5 years of oral** or 3 years of intravenous bisphosphonate. The clinician’s guide continues up to 10 years (oral) or 6 years (IV) if high fracture risk persists (T-score ≤−2.5 and/or recent fracture). Denosumab gets no holiday, and denosumab or an anabolic course is followed by an antiresorptive. — UK National Osteoporosis Guideline Group (NOGG), 2022.
 
 ```chart
 type: bar
@@ -387,7 +387,7 @@ no: Start antiresorptive therapy and follow agent-specific continuation rules: a
 On long-term bisphosphonate or denosumab: evaluate any thigh or groin pain with X-rays of both femurs (then MRI or bone scan if negative) for atypical femoral fracture (p. 776)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p773">Hazzard pp. 773–777</a> (<a href="?chapter=51#book-table-51-5">Table 51-5</a>); raloxifene and ibandronate limits: <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/evista">Evista</a> and <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/bonviva">Bonviva product information</a>, 2025 and 2024; denosumab rebound: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>; denosumab boxed warning in advanced kidney disease: Prolia prescribing information, FDA, 2026; imaging both femurs: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/">LeBoff et al., Osteoporos Int, 2022</a>; <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_21_34206325.pdf#page=2">Terrosa prescribing information, Ministry of Health</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50371b2acb85b22aca082547,mcq-b9e9379a1932f5609365e505,mcq-8d483913bdc5a9afe5b428bb,mcq-3bde7ff46a9992e97fc59c24,mcq-54dfe84830860d7279d79548,mcq-4f755479112a3e00ce0716a7,mcq-d445375f0e6d51ddd11cf38f">Asked 7x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Osteoporosis in nursing homes
@@ -510,7 +510,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-7"><summary>At what glucocorticoid exposure does bone loss typically occur, how is glucocorticoid-induced osteoporosis prevented, and what is the sick-day rule for chronic steroid users?</summary>
 
-<strong>Loss peaks in 6 months at ≥7.5 mg/day (&gt;3 months; assess ≥2.5);</strong> start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt &gt;10 mg/day). (<a href="?chapter=51#p769">p. 769</a>)
+<strong>Loss peaks in 6 months at ≥7.5 mg/day (&gt;3 months; assess ≥2.5);</strong> start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt &gt;10 mg/day). [<a href="?chapter=51#p769">pp. 769</a>, <a href="?chapter=97#p1532">1532</a>]
 
 </details>
 
@@ -532,7 +532,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-10"><summary>What is the renal contraindication for alendronate and zoledronic acid, what is alendronate's time to benefit at age 70 or older, and what mortality benefit did zoledronic acid show after hip fracture?</summary>
 
-<strong>Avoid below eGFR/CrCl 35 mL/min or AKI</strong> (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). (<a href="?chapter=51#p774">p. 774</a>)
+<strong>Avoid below eGFR/CrCl 35 mL/min or AKI</strong> (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). [<a href="?chapter=51#p774">pp. 774</a>, <a href="?chapter=51#p775">775</a>, <a href="?chapter=51#p776">776</a>]
 
 </details>
 
@@ -540,7 +540,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-11"><summary>Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 boxed warning add for advanced CKD?</summary>
 
-<strong>Not bone-bound, stopping triggers rebound resorption</strong> and vertebral fractures in 12 months; eGFR &lt;30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. (<a href="?chapter=51#p774">p. 774</a>)
+<strong>Not bone-bound, stopping triggers rebound resorption</strong> and vertebral fractures in 12 months; eGFR &lt;30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. [<a href="?chapter=51#p774">pp. 774</a>, <a href="?chapter=51#p776">776</a>]
 
 </details>
 
@@ -599,10 +599,10 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Height loss triggering spine imaging** | Image the spine at **≥4 cm** height loss | Self-reported height loss **>3 cm** flags occult fracture at baseline (+LR 3.2, −LR 0.4); image the spine during treatment for **≥2 cm (0.8 in)** loss |
+| **Height loss triggering spine imaging** | No cut-off in this chapter: height loss is listed only as a clue to vertebral fracture [p. 768]. A history of height loss of ≥4 inches is listed elsewhere in the book [<a href="?chapter=97#p1536">p. 1536</a>]. | Self-reported height loss **>3 cm** flags occult fracture at baseline (+LR 3.2, −LR 0.4). Image the spine during treatment for **≥2 cm (0.8 in)** loss |
 | **Low body weight exam flag** | Body weight **<57.6 kg** | Physical exam weight **<51 kg** |
 | **DXA screening in men and repeat interval** | Screen men with fragility fractures or bone-losing illness; typically repeat DXA at **2 years** | ISCD screens all men **>70 years** (and <70 with risk factors), whereas USPSTF found insufficient evidence in men; on-treatment repeat DXA varies (**1–3 years** Endocrine Society, **1 year** ISCD, none routinely per ACP) |
-| **Bone turnover marker (BTM) recheck** | Recheck resorption markers from **6 weeks** (or 3–4 months) | Draw **morning fasting** samples to reduce diurnal/food variability and repeat at **3–6 months** (**CTX/NTX** for antiresorptives; **P1NP** for anabolics) |
+| **Bone turnover marker (BTM) recheck** | Recheck resorption markers from **6 weeks**. | Draw **morning fasting** samples to reduce diurnal/food variability and repeat at **3–6 months**. Use **CTX/NTX** for antiresorptives and **P1NP** for anabolics |
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Silent vertebral fracture bedside clues (From Ham's 8e, pp. 572, 574–575)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Check self-reported height loss &gt;3 cm (+LR 3.2, -LR 0.4) or rib-pelvis gap &lt;2 finger-breadths (+LR 3.2, -LR 0.6)
@@ -675,7 +675,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Risedronate renal cutoff** | Notes avoiding bisphosphonates below eGFR 30–35 mL/min | Specifically distinguishes **CrCl <30 mL/min** for **risedronate** versus **CrCl <35 mL/min** for alendronate, ibandronate, and zoledronic acid |
+| **Risedronate renal cutoff** | Single cut-off: bisphosphonates contraindicated below eGFR 35 mL/min [p. 774]. | Specifically distinguishes **CrCl <30 mL/min** for **risedronate**. **CrCl <35 mL/min** applies to alendronate, ibandronate, and zoledronic acid |
 | **Anabolic lifetime duration** | Lists 2-year limits separately for teriparatide and abaloparatide | Specifies a **2-year combined lifetime cap** inclusive of both teriparatide and abaloparatide; notes post-marketing surveillance found **no** increased human osteosarcoma and the boxed warning was removed (still use caution after external beam radiation) |
 
 - **Bisphosphonate trial evidence and administration:**

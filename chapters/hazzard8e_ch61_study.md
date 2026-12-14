@@ -117,7 +117,7 @@ Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental
 
 ![Table 61-6: Pattern of development of response fluctuations, dyskinesias, and other complications (p. 945)](hazzard8e_ch61_table61-6_p945.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); Sinemet (carbidopa-levodopa) label, 2026; Ham's 8e, ch. 53.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p943">Hazzard pp. 943–947</a>, <a href="?chapter=61#p949">p. 949</a> (<a href="?chapter=61#book-table-61-5">Tables 61-5</a>, <a href="?chapter=61#book-table-61-6">61-6</a>, and <a href="?chapter=61#book-table-61-7">61-7</a>); Sinemet (carbidopa-levodopa) label, 2026; amantadine hydrochloride tablets label (DailyMed), 2025; Ham's 8e, ch. 53.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-7c399ddd1ed048f9ccb52dbf,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-16cdb9d2de9f736383dda397,mcq-991b3e62e78d2629cd03bad6,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-5fc8a91de7d78511b9bbba72">Asked 9x · 2026, 2025, 2024, 2022, 2021</a></p>
 
 ## Nonmotor features and complications
@@ -217,7 +217,7 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 | Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
 | Antiparkinsonian taper | Stepwise 3-day taper (avoids neuroleptic-malignant-like syndrome) | [p. 946](?chapter=61#p946) · 2026 |
 | Lewy dementias (1-year rule) | Dementia before or ≤1 yr of motor onset = dementia with Lewy bodies (DLB); >1 yr after = Parkinson disease dementia (PDD; ~50% by 10 yr) | [p. 939](?chapter=61#p939), [p. 942](?chapter=61#p942) · 2026 |
-| Early falls / atypical parkinsonism | Early falls or freezing point away from Parkinson disease (PD); falls in year 1 favor progressive supranuclear palsy (PSP); Movement Disorder Society (MDS) 2015 red flag: recurrent balance falls within 3 yr of onset; PSP, multiple system atrophy and corticobasal syndrome together ~5%–10% of PD prevalence | [p. 938](?chapter=61#p938), [p. 941](?chapter=61#p941); MDS 2015 · 2026, 2024 |
+| Early falls / atypical parkinsonism | Freezing of gait within 3 years of motor onset argues against Parkinson disease (PD). Tendency to fall in the first year of motor symptoms favors progressive supranuclear palsy (PSP). Recurrent balance falls within 3 years of onset are a red flag <span class="study-source-link">(MDS, 2015)</span>. PSP, multiple system atrophy, and corticobasal syndrome together have ~5%–10% of PD prevalence. | [<a href="?chapter=61#p938">pp. 938, 941</a>] · 2026. 2024 |
 | MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
 | Duodenal infusion / deep brain stimulation | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
 | Psychosis & clozapine | Start quetiapine 25 mg at bedtime (after dose cut); clozapine ~1%–2% agranulocytosis (weekly blood counts) | [p. 946](?chapter=61#p946) · 2021 |
@@ -228,7 +228,7 @@ Table 61-4 (p. 941): features for and against Parkinson disease and its atypical
 
 ![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>; Postuma et al., MDS clinical diagnostic criteria for PD, 2015.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 26x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -253,7 +253,7 @@ Table 61-4 (p. 941): features for and against Parkinson disease and its atypical
 
 <details class="study-self-check" data-check-key="61s:recall-2"><summary>How common is Parkinson disease after age 60, what is its sex ratio, and what proportion is sporadic?</summary>
 
-After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.2/100,000 person-years), with a 1.5:1 male ratio and >90% sporadic cases, reflecting age-related neurodegeneration. (<a href="?chapter=61#p935">p. 935</a>)
+After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.2/100,000 person-years), with a 1.5:1 male ratio and >90% sporadic cases, reflecting age-related neurodegeneration. [<a href="?chapter=61#p935">pp. 935–937</a>]
 
 </details>
 
@@ -289,7 +289,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-8"><summary>What is the &quot;1-year rule&quot; used to distinguish Parkinson disease dementia (PDD) from dementia with Lewy bodies (DLB), and what defines probable DLB?</summary>
 
-<strong>PDD: parkinsonism >1 yr pre-dementia; DLB: ≤1 yr</strong>; probable DLB needs dementia, ≥2 core (parkinsonism, fluctuations, RBD, hallucinations) or 1+biomarker, reflecting cortical Lewy pathology. (<a href="?chapter=61#p939">p. 939</a>)
+<strong>PDD: motor symptoms precede dementia by >1 year; DLB: motor and cognitive symptoms coincide within a year</strong> [<a href="?chapter=61#p939">p. 939</a>]. Both disorders share cortical Lewy body pathology [<a href="?chapter=61#p939">p. 939</a>]. Probable DLB requires progressive dementia plus at least two of four core features (parkinsonism, cognitive fluctuations, RBD, recurrent visual hallucinations) [<a href="?chapter=61#p942">p. 942</a>]. A positive biomarker can substitute for one of those four core features [<a href="?chapter=61#p942">p. 942</a>].
 
 </details>
 
@@ -313,7 +313,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 <details class="study-self-check" data-check-key="61s:recall-12"><summary>Why should antimuscarinics be avoided after age 70, and what is the geriatric safety caveat for antidyskinetic amantadine?</summary>
 
-<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong>; renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. (<a href="?chapter=61#p946">p. 946</a>)
+<strong>Avoid antimuscarinics >70 (cognition, hallucinations, gait freezing)</strong>; renally cleared amantadine (300–400 mg/day) causes confusion, hallucinations, livedo, and edema, requiring ≥65 and renal dose reduction. [<a href="?chapter=61#p944">pp. 944, 947</a>]
 
 </details>
 

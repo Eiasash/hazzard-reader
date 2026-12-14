@@ -64,7 +64,7 @@ Ischemic stroke divides into five etiologic subtypes. Identifying the mechanism 
 
 Ulcerated ICA plaque can embolize at 50% to 70% stenosis, though severe stenosis is more common. Hypoperfusion causes border-zone injury when collateral flow fails. The circle of Willis is incompetent in 70% of people.
 
-A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating artery, though embolism can occur. Up to 30% of lacunar strokes show stuttering early progression. Five classic lacunar syndromes lack aphasia, neglect, or cortical field cuts:
+A **lacune** results from lipohyalinosis or proximal atheroma of one penetrating artery, though embolism can occur. Up to 30% of lacunar strokes show stuttering early progression. [[p. 973](?chapter=62#p973)] Five classic lacunar syndromes lack aphasia, neglect, or cortical field cuts:
 
 - Pure motor hemiparesis
 - Pure sensory stroke, rarely followed by Dejerine-Roussy central pain
@@ -100,7 +100,7 @@ Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at lea
 - Heart rhythm monitoring
 - Selected echocardiography
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–966</a>, <a href="?chapter=62#p973">p. 973</a></p>
 
 ## Localizing a stroke
 
@@ -262,13 +262,13 @@ Obtain follow-up CT or MRI and withhold antithrombotics until hemorrhage is excl
 
 #### Supportive medical care
 
-Without reperfusion, allow permissive hypertension up to **220 mm Hg** systolic for 24 to 48 hours. Afterwards, gently lower systolic pressure toward 160 to 180 mm Hg over 24 to 72 hours.
+Without reperfusion, allow permissive hypertension up to **220 mm Hg** systolic for 24 to 48 hours. Then gently lower systolic pressure toward 160 to 180 mm Hg within 24 to 72 hours of stroke onset.
 
 The Stroke Hyperglycemia Insulin Network Effort (SHINE) trial studied 1,151 patients. Intensive IV insulin (80 to 130 mg/dL) showed no benefit over standard subcutaneous insulin (80 to 179 mg/dL). Patients with dysarthria, aphasia, cough, or aspiration need formal swallowing evaluation before oral intake.
 
 ### Thrombectomy and swelling
 
-A 5-trial meta-analysis (1,287 patients) evaluated mechanical thrombectomy within 0 to 8 hours for anterior large-vessel occlusion. Thrombectomy achieved 71% recanalization and **46%** versus 26.5% 90-day independence (number needed to treat 2.6). This benefit persisted in octogenarians.
+A 5-trial meta-analysis (1,287 patients) of mechanical thrombectomy achieved 71% recanalization. Thrombectomy achieved **46%** versus 26.5% 90-day functional independence. For anterior large-vessel occlusion within 8 hours, the number needed to treat for one patient to have reduced disability was 2.6, and benefit persisted in octogenarians.
 
 In extended windows, DAWN (6 to 24 hours, 207 patients) achieved 49% versus 13% independence. DEFUSE 3 (6 to 16 hours, 182 patients) achieved 41% versus 15% independence. Favorable collaterals never justify delay, and older age alone does not negate benefit.
 
@@ -484,15 +484,15 @@ Post-stroke depression affects **23% to 40%** of survivors and 39% to 52% of car
 
 | Depression screening tool | Positive cutoff |
 | --- | --- |
-| Geriatric Depression Scale-30 (GDS-30) | >11 |
-| Patient Health Questionnaire-9 (PHQ-9) | >10 |
+| Geriatric Depression Scale (GDS 30) | ≥11 (normal 0–10; 11–20 mild; 21–30 moderate to severe; handbook prints ">11") |
+| Patient Health Questionnaire-9 (PHQ-9) | ≥10 (standard major-depression cutoff). Stroke handbook prints ">10" (sensitivity 80%, specificity 73% at 6–8 weeks post-stroke) |
 | Hospital Anxiety and Depression Scale (HADS) | 8/9 or 10/11 |
 | Stroke Aphasic Depression Questionnaire (SAD-Q, aphasia) | >15 |
 | Aphasic Depression Rating Scale (ADRS, aphasia) | >9 |
 
 **How to read poststroke depression screening cutoffs**
 
-- **Verbal patients:** **GDS-30 >11**, **PHQ-9 >10**, or **HADS 8/9 (or 10/11)** signals probable post-stroke depression.
+- **Verbal patients:** positive **GDS**, **PHQ**, or **HADS** screens (cutoffs in table above) signal probable post-stroke depression.
 - **Aphasic patients:** use **SAD-Q >15** or **ADRS >9**; formal screening is mandatory because unassisted clinician detection has only 33%–48% accuracy.
 
 Strong social support predicts 65% higher Barthel scores in severe stroke. Conversely, poor family functioning explains 28% of rehospitalization variance. Under 50% return to work, leisure drops up to 80%, and driving concerns require formal on-road assessment.
@@ -573,13 +573,13 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~100 × 10⁶/mL | Chronic thrombocytopenia flagging antiphospholipid syndrome in recurrent stroke | 2026 |
+| ~100 × 10^6/mL | Exam case platelet value (not a cutoff; the books give none): persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome | <span class="exam-chip">2026</span> |
 | ≥2 non-brainstem lacunes | VasCog-2-WSO vascular imaging threshold (1 if strategic or with extensive white matter hyperintensities) | 2026 |
 | 8.4% vs 2.9% | Acute (<24 h) seizures: hemorrhagic vs ischemic stroke | 2024 |
-| ~50% (age >65) | New-onset epilepsy attributed to cerebrovascular disease | 2024 |
-| <3% | Proportion of all strokes affecting the anterior cerebral artery territory | 2023 |
+| ~50% (age >65) | New-onset epilepsy attributed to cerebrovascular disease (Harrison) | <span class="exam-chip">2024</span> |
+| <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
 | ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |
-| ABCD² ≥4 (6–7 high) | Predicts 90-day (~10%) stroke risk after transient ischemic attack (TIA) | 2022 |
+| ABCD² (6–7 high) | Moderate risk 4–5, high risk 6–7 (Johnston). Score ≥4 marks elevated recurrence risk after transient ischemic attack (TIA) [[p. 957](?chapter=62#p957)]. Overall 90-day stroke risk after any TIA or minor stroke is ~10% | <span class="exam-chip">2022</span> |
 | ≥60 y; ≥140/90 mm Hg; ≥60 min | ABCD² high-risk cutoffs: age (1), blood pressure (1), duration (2) | 2022 |
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
@@ -587,7 +587,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | ≤2 wk | Carotid endarterectomy timing after a small stroke with symptomatic stenosis (defer after extensive stroke; for 50%–69%, withhold if life expectancy <5 y) | — |
 | Delayed post-SAH hydrocephalus | Warrants lumbar puncture (after CT excludes rebleed) or cerebrospinal fluid drainage/shunt (ventricular drain if acute) | 2023 |
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Johnston et al., Lancet, 2007</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
@@ -666,7 +666,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <details class="study-self-check" data-check-key="62s:recall-6"><summary>What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?</summary>
 
-<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (<a href="?chapter=62#p966">p. 966</a>; maximum dose: Harrison 22e, p. 3441)
+<strong>Alteplase 0.9 mg/kg</strong> (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. [pp. <a href="?chapter=62#p966">966</a>, <a href="?chapter=62#p969">969</a>, <a href="?chapter=62#p970">970</a>] (maximum dose: Harrison)
 
 </details>
 
@@ -702,7 +702,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <details class="study-self-check" data-check-key="62s:recall-12"><summary>How do pontine and cerebellar hemorrhages present differently, and what BP target applies in acute ICH?</summary>
 
-<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). (<a href="?chapter=62#p975">p. 975</a>)
+<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). [pp. <a href="?chapter=62#p975">975</a>, <a href="?chapter=62#p977">977</a>]
 
 </details>
 
