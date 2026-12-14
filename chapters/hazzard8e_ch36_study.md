@@ -364,11 +364,11 @@ Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if 
 
 Office biopsy sensitivity exceeds 99% for some devices. Hazzard favors biopsy over ultrasound alone in older women or recurrent bleeding. Aggressive cancers can still be missed below 4 mm.
 
-> Current practice (not the book): Most postmenopausal bleeding warrants both ultrasound and endometrial sampling initially. Ultrasound alone requires one episode, a fully seen lining 4 mm or thinner, low cancer risk, and prompt follow-up — American College of Obstetricians and Gynecologists practice update, 2026.
+> Current practice (not the book): Start with transvaginal ultrasound. For postmenopausal bleeding, sample the endometrium at **4 mm or more**. A focal lesion or thickness over 4 mm warrants hysteroscopy. If bleeding recurs after a negative workup, reconsider hysteroscopy and biopsy even with a thin lining — Irish national guideline, 2023.
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
-<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 537–539</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 537–539</a>; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
 
 ## Adnexal masses and ovarian cancer
 
@@ -591,7 +591,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | <20 pg/mL | Serum estradiol ceiling on low-dose vaginal therapy (≈ 73 pmol/L, calculated) | — |
 | Age ≥65 | Stop cervical screening only if low-risk with 3 consecutive negative Pap or 2 negative cotests/10 yr (latest ≤5 yr) | — |
 | ≥25 years | Continue cervical screening after cervical intraepithelial neoplasia (CIN) 2+ (annual indefinitely if HIV) | — |
-| ≤4 mm | Endometrial stripe cutoff for ultrasound alone (one low-risk bleed) | — |
+| ≥4 mm | Sample the endometrium in postmenopausal bleeding (Irish guideline, 2023). Hazzard allows deferral at exactly 4 mm, but favors biopsy in older women or recurrent bleeding. | [p. 539](?chapter=36#p539) |
 | <4 cm³ | Average postmenopausal ovarian volume | — |
 | 3–6 months | Usual repeat transvaginal ultrasound and CA-125 for asymptomatic simple cyst <10 cm with normal CA-125 | — |
 | ≥10 cm | Ovarian cyst urgent referral threshold (or complex/high CA-125) | — |
@@ -666,7 +666,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:9"><summary>Why is an endometrial thickness result insufficient in recurrent bleeding?</summary>
 
-<strong>Thin lining cannot exclude pathology when bleeding recurs</strong>, so obtain tissue sampling; reserve ultrasound alone (4 mm or less) for one low-risk episode. (p. 539)
+<strong>Recurrent bleeding needs reassessment even with a thin lining.</strong> Hazzard favors biopsy regardless of thickness (p. 539). After negative investigations, consider repeat imaging, hysteroscopy and biopsy (Irish guideline, 2023).
 
 </details>
 

@@ -229,8 +229,8 @@ window.HazzardEvidence = (() => {
     }
   }
   const badgeSources=new WeakMap();
-  const askedLabel=count=>'Asked \u00d7'+count;
-  const askedDescription=count=>askedLabel(count)+' \u00b7 '+count+' exam question'+(count===1?'':'s');
+  const askedLabel=(count,related=false)=>related?'Related questions \u00b7 '+count:'Asked \u00d7'+count;
+  const askedDescription=(count,related=false)=>related?askedLabel(count,true):askedLabel(count)+' \u00b7 '+count+' exam question'+(count===1?'':'s');
   const badgeEntries=badge=>badgeSources.get(badge)?.entries;
   function askedBadge(entries,description,anchor,prefix='Asked',relations,pageInfo){
     const badge=document.createElement('span');badge.className='exam-evidence exam-links exam-count';
@@ -315,15 +315,42 @@ window.HazzardEvidence = (() => {
     });
   }
   const EXAM_LIST_TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
-  function refreshExamList(copy,chapter,data){
-    copy.querySelector('.chapter-exam-membership')?.remove();
-    const original=[...copy.querySelectorAll('p')].find(p=>/^(?:No past-exam questions are currently linked to this chapter|Past-exam questions linked to this chapter \(\d+\)|[A-Za-z]+ past-exam questions? (?:is|are) linked to this chapter\.?$)/i.test(p.textContent.trim()));
-    const ordered=[...new Set(studyIds(data,chapter))].map(id=>[id,data.questions[id]]).filter(([,entry])=>entry)
+  const examMembership=new WeakMap();
+  function chapterExams(node){
+    return examMembership.get(node.closest('[data-chapter-id]'));
+  }
+  // The chapter total belongs to the bibliography. A section may additionally
+  // link to related papers (e.g. yearbooks) without making them citations.
+  function registerExams(copy,chapter,data){
+    const ordered=[...new Set(data.study[chapter]?.ids||studyIds(data,chapter))]
+      .map(id=>[id,data.questions[id]]).filter(([,entry])=>entry)
       .sort((a,b)=>sittingDate(b[1].sitting)-sittingDate(a[1].sitting)||a[1].sitting.localeCompare(b[1].sitting)||a[1].number-b[1].number);
+    const exams=new Map(ordered);
+    examMembership.set(copy,exams);
+    return exams;
+  }
+  function chapterCitationNotes(copy,exams){
+    // Older front matter hard-coded counts or a negative citation claim.
+    // Leave the original unit in place for anchors, and preserve the syllabus note.
+    for(const paragraph of copy.querySelectorAll('.note > p')){
+      const text=paragraph.textContent.trim();
+      const claim=text.match(/^(?:(.*?P005-2026\))[.;] )?(?:not cited|cited) in the 20\d\d[-–]\d{2,4} past papers(?: \(Hazzard 7e, linked by chapter\))?\.$/i);
+      if(!claim)continue;
+      const years=[...new Set([...exams.values()].map(e=>e.sitting.slice(0,4)))];
+      const status=years.length?'Linked exam questions \u00b7 '+exams.size+' ('+years.join(', ')+').':'No linked exam questions.';
+      const label=document.createElement('p');label.dataset.readerMetadata='exam';
+      label.textContent=(claim[1]?claim[1]+'. ':'')+status;
+      paragraph.hidden=true;paragraph.after(label);
+    }
+  }
+  function refreshExamList(copy,exams){
+    copy.querySelector('.chapter-exam-membership')?.remove();
+    const original=[...copy.querySelectorAll('p')].find(p=>/^(?:No past[- ]exam questions are (?:currently linked|mapped) to (?:this chapter|chapter \d+)|Past-exam questions linked to this chapter \(\d+\)|[A-Za-z]+ past-exam questions? (?:is|are) linked to this chapter\.?$)/i.test(p.textContent.trim()));
+    const ordered=[...exams];
     const list=original?.nextElementSibling;
     const hasBareList=list?.tagName==='UL'&&!!list.querySelector('a[href*="q="]');
     if(!ordered.length){
-      if(original&&!/^No past-exam/i.test(original.textContent.trim())){
+      if(original&&!/^No past[- ]exam/i.test(original.textContent.trim())){
         original.hidden=true;
         if(hasBareList)list.hidden=true;
       }
@@ -366,10 +393,17 @@ window.HazzardEvidence = (() => {
   }
   async function decorate(copy, chapter) {
     copy._disposeEvidence?.();
+    if(chapter==='laws'||chapter==='articles'){
+      const key=chapter==='laws'?'law':chapter,data=await forChapter(key);
+      if(data.study?.[key])registerExams(copy,key,data);
+      return;
+    }
     const sourceChapter=chapter.replace(/s$/,''), study=sourceChapter!==chapter, compact=isRebuilt(sourceChapter);
     if(!/^\d+$/.test(sourceChapter))return;
     const data=await forChapter(sourceChapter);
-    if(study)refreshExamList(copy,sourceChapter,data);
+    const exams=registerExams(copy,sourceChapter,data);
+    chapterCitationNotes(copy,exams);
+    if(study)refreshExamList(copy,exams);
     if(study&&HazzardStudyPage.structured(copy)){
       bindExamReturnClick(copy);
       return;
@@ -952,6 +986,32 @@ window.HazzardEvidence = (() => {
     const refLinkHref=hasNonHazzardRefLine||practiceFallback?.support?'':readHref;
     return {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks};
   }
+  // The side panel compares every eligible printed page with the keyed teaching.
+  // Never promote a known misprint, or prose beside a scanned object, as support.
+  function companionPassages(q,ref,targets,toc){
+    if(!targets?.isBookPage&&!targets?.hasRelatedTeaching)return null;
+    const {readChapter,readPage,readAnchor,parsed}=targets;
+    if(!readChapter||/^book-(?:table|figure)-/i.test(readAnchor))return null;
+    const locations=new Map(),verified=[...(ref?.supportPages||[]),...(ref?.pages||[])];
+    const add=(page,chapter,anchor)=>{
+      if(locations.has(page))return;
+      const match=verified.find(p=>p.page===page);
+      if(match&&(match.citationOnly||match.available===false||match.imageFile&&!match.rangeText))return;
+      chapter=match?.readerChapter||match?.chapter||chapter;
+      if(!chapter)return;
+      locations.set(page,{page,chapter:String(chapter),anchor:match?.anchor||anchor||'p'+page,
+        cue:match?.rangeText||match?.passage||''});
+    };
+    add(readPage,readChapter,readAnchor);
+    for(const page of parsed?.pageSet||[]){
+      add(page,toc.find(c=>c.start<=page&&page<=c.end)?.chapter);
+    }
+    if(!parsed?.pageSet?.size)for(const p of verified)add(p.page,p.chapter,p.anchor);
+    if(!locations.size)return null;
+    const reason=q.optionRationales?.[q.c]?.map(part=>part.body).join(' ');
+    const query=[q.explanation?.split('\n\n')[0],reason||q.o?.[q.c]].filter(Boolean).join(' ')||q.q;
+    return {locations:[...locations.values()],query};
+  }
   // The Harrison chapters that have a Summary of their own (manifest "H<n>s").
   let harrisonSummaries=null;
   function summaryPages(){
@@ -963,7 +1023,9 @@ window.HazzardEvidence = (() => {
   // that names the question or cites one of its pages, in the first of the question's chapters that has one; with no
   // passage, a Harrison question's own Harrison chapter Summary; otherwise none (a Summary's top lands nowhere).
   // passages: studyPassages by chapter ({q,p} sets); harrison: summaryPages()'s set.
-  function summaryTarget(q,{chapters=[],pages=[],readPage=0,passages={},harrison=new Set()}={}){
+  function summaryTarget(q,{chapters=[],pages=[],readPage=0,passages={},harrison=new Set(),ref=q.officialReference}={}){
+    const mapped=ref?.harrisonChapters?.map(n=>'H'+n+'s').find(n=>harrison.has(n));
+    if(mapped)return '?chapter='+mapped+'&examBack=1';
     const id=window.HazzardMCQ?.currentId?.(q.id)||q.id;
     const cites=c=>{
       const sp=passages[c];if(!sp)return false;
@@ -979,5 +1041,5 @@ window.HazzardEvidence = (() => {
     const own=[q.harrisonChapter,...(q.harrisonChapters||[]),assigned].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
     return own?'?chapter='+own+'&examBack=1':'';
   }
-  return {readerIndex,summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
+  return {readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,syncCaseLabels,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,openPage,decorate,addPassages,backControl,studyIds,counts,citationLine,isRebuilt};
 })();

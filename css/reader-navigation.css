@@ -196,7 +196,6 @@ body #tableViewer table.phone-records tr>:is(td,th) {
   border:0;padding:2px 0;background:transparent;font-size:max(14px,1em);
 }
 body #tableViewer table.phone-records [data-field]::before {display:block;content:attr(data-field) ":";color:var(--muted);font:600 max(13px,var(--type-small))/1.35 var(--ui)}
-:is(#copy,#tableViewer) .key-number-cards .numbers-original-years {display:none!important}
 #tableViewer .reading-row-year {display:block;margin-block:3px;color:var(--muted)}
 #tableViewer table.phone-records tr>:first-child:not([data-field]) {font-weight:650;margin-block-end:3px}
 #tableViewer table.phone-records tr>.phone-record-group-title {

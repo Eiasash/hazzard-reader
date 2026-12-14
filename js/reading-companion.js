@@ -320,6 +320,11 @@ window.HazzardScreenResume = (() => {
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
     get(name,store){return read(store)[name];},
+    changed(event,name){
+      if(event.key!==key)return false;
+      try{return JSON.stringify(JSON.parse(event.oldValue)?.[name])!==JSON.stringify(JSON.parse(event.newValue)?.[name]);}
+      catch{return true;}
+    },
     set(name,value){try{write(key,name,value,80);}catch{}},
     update(store,name,limit,update){
       const value=update(read(store)[name]||{});

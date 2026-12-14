@@ -101,7 +101,7 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
     return out
 
 
-def _reading_files(src, out, paths, catalog, collections):
+def _reading_files(src, out, paths, catalog, collections, evidence):
     def write(name, data):
         path = out / name
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -112,14 +112,17 @@ def _reading_files(src, out, paths, catalog, collections):
     # Home statistics and the dictionary of all 108 chapters.
     definitions = json.loads((src / "data/abbreviations.json").read_bytes())["perChapter"]
     write("data/reader-index.json", {
-        "years": {q["id"]: q["t"][:4] for q in catalog if q["kind"] == "past"},
+        "years": {qid: ref["sitting"][:4] for qid, ref in evidence["questions"].items()},
         "perChapter": {ch: defs for ch, defs in definitions.items() if not ch.isdigit()},
     })
     # Give special directories the same small stem projection as numbered chapters.
     for chapter, group in [("law", "israeliLawEthics"), ("articles", "suppliedArticles")]:
         members = set(collections[group]["ids"])
         stems = {q["id"]: q["q"] for q in catalog if q["id"] in members or q.get("chapter") == chapter}
-        write(f"data/reader-references/{chapter}.json", {"directoryStems": stems})
+        official = {qid: {"sitting": ref["sitting"], "number": ref["number"]}
+                    for qid, ref in evidence["questions"].items() if qid in members}
+        write(f"data/reader-references/{chapter}.json", {"directoryStems": stems,
+              "study": {chapter: {"ids": list(official)}}, "questions": official})
 
     # Keep aliases in source order. Harrison citation and saved-quote routes
     # still read the complete collection, including its hidden lessons.
@@ -200,7 +203,7 @@ def generate(out, paths):
         (out / aid_part).write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
         paths.add(aid_part)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
-    _reading_files(src, out, paths, catalog, collections)
+    _reading_files(src, out, paths, catalog, collections, evidence)
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):
