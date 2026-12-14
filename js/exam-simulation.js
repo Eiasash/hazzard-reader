@@ -12,7 +12,7 @@ window.HazzardSimulation = (() => {
   const blankResult=(r,session)=>r.answered===0||r.answered===undefined&&blankSubmission(session);
   const resultLabel=(r,session)=>blankResult(r,session)?'Submitted blank · 0 answered':'Score '+r.correct+' of '+r.total;
   const currentSession=v=>v.session?.status==='submitted'&&!Object.hasOwn(v.history,v.session.id)?null:v.session;
-  function write(v){if(!valid(v))throw Error('Past exams could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
+  function write(v){if(!valid(v))throw Error('Exam results could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
   let bankPromise,checking=false,backgroundError='';
   function bank(){return bankPromise ||= HazzardStudyHome.catalog().then(rows=>rows.filter(q=>q.kind==='past')).catch(e=>{bankPromise=null;throw e;});}
   const sittingLoads=new Map(),readySittings=new Set();
@@ -22,13 +22,8 @@ window.HazzardSimulation = (() => {
         const ids=basicIds(sitting);
         const wanted=ids?questions({sitting,ids},all):all.filter(q=>q.t===sitting);
         if(window.HazzardHomeSummary){
-          const group=sitting.slice(0,sitting.lastIndexOf('-'));
-          let response;
-          try{response=await fetch('data/mcq/sittings/'+encodeURIComponent(group)+'.json');}catch(error){throw Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause:error}),{network:true});}
-          if(!response.ok)throw Object.assign(Error('Sitting unavailable. Reconnect and try again.'),{network:true});
-          let list;try{list=await response.json();}catch(error){throw Error('This sitting could not be read. Reload the reader and try again.',{cause:error});}
           await HazzardLoadScript('js/question-data.js');
-          const rows=new Map((await HazzardQuestionData.place(list)).map(q=>[q.id,q]));
+          const rows=await HazzardQuestionData.sittingRows(sitting);
           for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
         }else await HazzardQuestionData.hydrate(wanted);
         readySittings.add(sitting);
@@ -108,7 +103,7 @@ window.HazzardSimulation = (() => {
     const lifetime=new AbortController();
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
 
-    const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
+    const host=HazzardMCQ.createViewport(viewport,'Full past papers');host.hidden=true;
     const notes=HazzardMCQ.questionNotes(host,listen);
     const restoreSourceLink=HazzardMCQ.bindSourceReturn(host,listen);
     const gridHistory={},resultHistory={};
@@ -175,11 +170,14 @@ window.HazzardSimulation = (() => {
       const passagesReq=window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext().then(ctx=>ctx?.evidence?.studyPassages||{}).catch(()=>({})):Promise.resolve({});
       Promise.all([HazzardEvidence.references(),tocReq,passagesReq,HazzardEvidence.summaryPages()]).then(([data,chapters,passages,harrison])=>{examRefs=data;tocChapters=chapters;studyPassages=passages;harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
     }
-    function nextFlaggedIndex(s){
-      if(!s?.flags?.length)return -1;
-      const n=s.ids.length;
-      for(let offset=1;offset<=n;offset++){const idx=(s.position+offset)%n;if(s.flags.includes(s.ids[idx]))return idx;}
-      return -1;
+    // A shortcut must lead to another slot. Count the current one in the
+    // list and submission totals, but never offer it as its own next step.
+    function jumpButton(slots,position,action,label,match){
+      for(let offset=1;offset<slots.length;offset++){
+        const slot=slots[(position+offset)%slots.length];
+        if(match(slot))return '<button type="button" data-sim="'+action+'" data-sim-jump="'+slot.i+'">'+label+'</button>';
+      }
+      return '';
     }
     function scrollGridToCurrent(){
       requestAnimationFrame(()=>{
@@ -315,7 +313,7 @@ window.HazzardSimulation = (() => {
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
         (rest.length?'<details class="sim-all-chapters"><summary>Show all ('+rows.length+')</summary>'+rest.map(render).join('')+'</details>':'')+'</section>';
     }
-    const papersStep={label:'Back to Past exams',attrs:'data-sim="papers"'};
+    const papersStep={label:'Back to Full past papers',attrs:'data-sim="papers"'};
     function scoreHTML(r,session,notes,steps){
       return HazzardSetComplete.html({screen:'Past exam result',title:label(r.sitting),score:resultLabel(r,session),
         notes:(blankResult(r,session)?'':'<p>'+Math.round(r.correct/r.total*100)+'% of scored questions correct</p>')+notes,steps:[...steps,papersStep]});
@@ -375,9 +373,9 @@ window.HazzardSimulation = (() => {
         if(s?.status==='running'&&!setup)host.dataset.timedExam=location.href;
         else delete host.dataset.timedExam;
         const isTimed=host.hasAttribute('data-timed-exam');
-        if(controller.active)onHeader?.(archived||s?.status==='submitted'&&!setup&&!reviewing?'Exam result':s&&!setup?label(s.sitting):'Past exams',!!s&&!setup&&(s.status!=='submitted'||reviewing));
+        if(controller.active)onHeader?.(archived||s?.status==='submitted'&&!setup&&!reviewing?'Exam result':s&&!setup?label(s.sitting):'Full past papers',!!s&&!setup&&(s.status!=='submitted'||reviewing));
         if(s&&!setup&&!readySittings.has(s.sitting)){
-          host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Past exams</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
+          host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Full past papers</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
           loadSitting(s.sitting,all).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
@@ -394,7 +392,6 @@ window.HazzardSimulation = (() => {
             const status=done&&!scored(list[i],s.sitting)?'unscored':answer===undefined?'unanswered':!done?'answered':scoreAccepted(list[i],s.sitting).includes(answer)?'correct':'wrong';
             return {i,status,marked,answered:answer!==undefined};
           });
-          const wrongCount=done?slots.filter(slot=>slot.status==='wrong').length:0;
           // The paper's blank slots and the reader's lifetime history are
           // different filters. Neither changes what is scored or submitted.
           const menu=HazzardMCQ.pick('menu',{rows:slots,unansweredOnly:gridOpen&&gridHistory.unansweredOnly,
@@ -406,10 +403,11 @@ window.HazzardSimulation = (() => {
           const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(status==='unscored'?'not scored':status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
           const legend=(done?[['correct','Correct'],['wrong','Wrong'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
             .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Flagged</span>';
-          const nextWrong=wrongCount?'<button type="button" data-sim="next-wrong">Next wrong</button>':'';
-          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Past exams')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
+          const nextFlagged=jumpButton(slots,s.position,'next-flagged','Next flagged',slot=>slot.marked);
+          const nextWrong=done?jumpButton(slots,s.position,'next-wrong','Next wrong',slot=>slot.status==='wrong'):'';
+          html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Full past papers')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
             (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+
-             (done?'<button type="button" data-sim="result">Back to results</button>':'')+(flaggedCount?'<button type="button" data-sim="next-flagged">Next flagged</button>':'')+nextWrong+'<button type="button" class="question-counter" data-sim="grid" aria-expanded="'+gridOpen+'"'+(gridOpen?' aria-controls="sim-question-list"':'')+'>'+HazzardIcon('list')+'List</button>'+
+             (done?'<button type="button" data-sim="result">Back to results</button>':'')+nextFlagged+nextWrong+(gridOpen?'':'<button type="button" class="question-counter" data-sim="grid">'+HazzardIcon('list')+'List</button>')+
              (done?'':'<button type="button" data-sim="submit">Finish exam</button><button type="button" data-sim="flag" aria-label="'+(flaggedSet.has(id)?'Unmark question':'Mark question')+'" aria-pressed="'+flaggedSet.has(id)+'">⚑</button><button type="button" data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'" hidden>Exit exam</button>')+'</div></div><p data-sim-warning role="alert" hidden></p>'+
             (gridOpen?'<section id="sim-question-list" class="sim-navigator" aria-labelledby="sim-nav-heading"><div class="sim-nav-header"><h2 id="sim-nav-heading" class="sim-nav-heading">Questions</h2><button type="button" data-sim="grid-close">Close</button></div><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter questions">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div><p class="sim-nav-legend">'+legend+'</p>'+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">No questions match this filter.</p>')+'</section>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback?'<p class="meta">'+(isScored?'Scored question':'Not scored')+(q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>':'')+
@@ -514,7 +512,8 @@ window.HazzardSimulation = (() => {
       if(b.hasAttribute('data-result-slot')){
         enterReview(Number(b.dataset.resultSlot));render();host.scrollTop=0;return;
       }
-      if(!action&&b.dataset.choice===undefined&&b.dataset.slot===undefined&&b.dataset.image===undefined)return;
+      const targetSlot=b.dataset.slot??b.dataset.simJump;
+      if(!action&&b.dataset.choice===undefined&&targetSlot===undefined&&b.dataset.image===undefined)return;
       try{
         error='';if(['result','review','resume'].includes(action))HazzardScreenResume.keep({hazzardSimulationSearch:false});if(action==='load'){await load();return;}
         if(b.dataset.image!==undefined){openImage(b.querySelector('img'));return;}
@@ -558,18 +557,8 @@ window.HazzardSimulation = (() => {
           HazzardRouter.commitUI(location.href,{...history.state,hazzardExamReview:null},true);
           reviewing=false;
         }
-        else if(action==='next-wrong'){
-          const s=read().session,list=questions(s,all);
-          for(let step=1;step<=list.length;step++){
-            const i=(s.position+step)%list.length,answer=s.answers[s.ids[i]];
-            if(answer!==undefined&&scored(list[i],s.sitting)&&!scoreAccepted(list[i],s.sitting).includes(answer)){
-              edit(v=>{v.position=i;},true);gridOpen=false;break;
-            }
-          }
-        }
-         else if(action==='grid-close'||(action==='grid'&&gridOpen)){closeGrid();return;}
+         else if(action==='grid-close'){closeGrid();return;}
          else if(action==='grid')gridOpen=true;
-        else if(action==='next-flagged'){const idx=nextFlaggedIndex(read().session);if(idx>=0){edit(s=>{s.position=idx;},true);gridOpen=false;}}
         else if(action==='submit'){confirmAttempt=read().session?.id;exitAttempt=null;}
         else if(action==='exit'){const id=read().session?.id;exitAttempt=exitAttempt===id?null:id;confirmAttempt=null;}
         else if(action==='keep-exit'||action==='discard-exit'){
@@ -592,12 +581,12 @@ window.HazzardSimulation = (() => {
         else if(action==='cancel'){confirmAttempt=exitAttempt=null;}
         else if(action==='flag')edit(s=>{const id=s.ids[s.position];s.flags=s.flags.includes(id)?s.flags.filter(x=>x!==id):[...s.flags,id];});
         else if(b.dataset.choice!==undefined)edit(s=>{s.answers[s.ids[s.position]]=Number(b.dataset.choice);});
-        else if(b.dataset.slot!==undefined){edit(s=>{s.position=Number(b.dataset.slot);},true);gridOpen=false;}
+        else if(targetSlot!==undefined){edit(s=>{s.position=Number(targetSlot);},true);gridOpen=false;}
         else if(action==='next'||action==='prev'){edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);gridOpen=false;}
          render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
          if(action==='result')restoreResults();
          if(action==='grid'&&gridOpen){host.querySelector('[data-sim="grid-close"]')?.focus();scrollGridToCurrent();}
-         if(b.dataset.slot!==undefined){
+         if(targetSlot!==undefined){
            const stem=host.querySelector('.mcq-stem');
            if(stem){stem.tabIndex=-1;stem.focus({preventScroll:true});}
          }

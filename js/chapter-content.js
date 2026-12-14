@@ -183,13 +183,21 @@ function formatHebrewReferences(block){
       offset=after;
     }
     if(!first||!last||first[0].parentElement.closest('.he-locator'))continue;
+    // Keep the label inside a single citation. Lifting one end past its link
+    // would turn the unwrapped remainder into a second keyboard stop.
+    const link=first[0].parentElement.closest('a[href]');
+    const boundary=link&&block.contains(link)&&link.contains(last[0])?link:block;
     const range=document.createRange();range.setStart(...first);range.setEnd(...last);
     for(let edge of ['start','end']){
       let node=edge==='start'?first[0]:last[0];
       if(edge==='start'?first[1]!==0:last[1]!==node.length)continue;
-      while(node.parentNode!==block&&node===(edge==='start'?node.parentNode.firstChild:node.parentNode.lastChild))node=node.parentNode;
+      while(node.parentNode!==boundary&&node===(edge==='start'?node.parentNode.firstChild:node.parentNode.lastChild))node=node.parentNode;
       if(edge==='start')range.setStartBefore(node);else range.setEndAfter(node);
     }
+    // A range between two sources may cover only the tail of the first.
+    // Preserve both destinations instead of splitting either citation.
+    if(boundary===block&&[range.startContainer,range.endContainer].some(node=>
+      (node.nodeType===3?node.parentElement:node).closest('a[href]')))continue;
     if(!isProseRange(range))continue;
     const group=document.createElement('bdi');group.dir='rtl';group.lang='he';group.className='he-locator';
     group.append(range.extractContents());range.insertNode(group);

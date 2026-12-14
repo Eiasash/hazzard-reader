@@ -16,7 +16,17 @@ window.HazzardQuestionData = (() => {
     return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
   });}
   function readerRows(path){return Promise.all([json(path),assignments()]).then(([rows,chapters])=>placed(rows,chapters));}
-  async function place(rows){return placed(rows,await assignments());}
+  // A saved sitting needs only its own stems. Reuse the same dated file
+  // for both tracks and for opening the full paper later.
+  const sittings=new Map();
+  const sittingKey=name=>name.replace(/-(?:Subspec|Basic)$/,'');
+  function sittingRows(name){
+    const key=sittingKey(name);
+    if(!sittings.has(key))sittings.set(key,readerRows('data/mcq/sittings/'+encodeURIComponent(key)+'.json')
+      .then(rows=>new Map(rows.map(q=>[q.id,q])))
+      .catch(error=>{sittings.delete(key);throw error;}));
+    return sittings.get(key);
+  }
   function catalog(){
     return catalogPromise ||= readerRows('data/mcq/catalog.json').then(items=>{
       byId=new Map(items.map(q=>[q.id,q]));
@@ -71,5 +81,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadSearchText,place};
+  return {catalog,hydrate,ready,full,loadSearchText,sittingKey,sittingRows};
 })();

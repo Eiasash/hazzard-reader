@@ -87,7 +87,7 @@ body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrol
 }
 body #fastScroll:is(.reading-scroll-tools,.notebook-scroll-tools) :is(#fastScrollTop,#fastScrollBottom)::before {content:none}
 body #fastScroll.notebook-scroll-tools {right:max(4px,env(safe-area-inset-right,0px));width:44px}
-@media(max-width:1199px) {
+@media(width < 1200px) {
   body #fastScroll.reading-scroll-tools {
     top:auto;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap,0px) + 1px);
     width:auto;flex-direction:row;
