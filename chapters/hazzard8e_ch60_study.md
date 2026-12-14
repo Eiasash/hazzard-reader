@@ -2,26 +2,26 @@
 
 # Behavioral Symptoms of Dementia and Psychoactive Drug Therapy
 
-Neuropsychiatric symptoms (NPS/BPSD) affect nearly all dementia patients, stem from circuit injury plus modifiable medical/environmental triggers, and require **delirium exclusion and DICE non-drug care first** — reserving antipsychotics for severe psychosis or danger with strict 4-week reassessment.
+Neuropsychiatric symptoms (NPS), also called behavioral and psychological symptoms of dementia (BPSD), affect nearly all dementia patients, stem from circuit injury plus modifiable medical/environmental triggers, and require **delirium exclusion and DICE (Describe, Investigate, Create, Evaluate) non-drug care first** — reserving antipsychotics for severe, dangerous symptoms with strict 4-week reassessment.
 
 ## Burden, domains and brain mechanisms
 
-Up to **98%** of people with dementia develop NPS across the disease course; **mild behavioral impairment (MBI)** denotes new-onset, sustained (**>6 months**) late-life behavioral change before overt dementia. NPS cluster into **4 core domains** (12 NPI-Q categories): **mood/affective** (depression, anxiety, apathy), **psychotic** (delusions, hallucinations), **agitation/aggression**, and **hyperactivity/disinhibition/sleep-appetite**.
+Up to **98%** of people with dementia develop NPS across the disease course; **mild behavioral impairment (MBI)** denotes new-onset, sustained (**>6 months**) late-life behavioral change before overt dementia, not explained by another psychiatric disorder. NPS fall into **4 groups** (Table 60-1 lists 12 symptom domains, the 12 rated by the Neuropsychiatric Inventory-Questionnaire (NPI-Q)): **affective and motivational** (e.g., depression, apathy), **psychotic** (delusions, hallucinations), **disturbed basic drives** (sleep, eating), and **disinhibited or socially inappropriate behavior**.
 
-Circuit disruption (frontal-subcortical, limbic, cholinergic, monoaminergic) lowers stress tolerance so pain, constipation, urinary retention, sensory loss, overstimulation, or caregiver frustration precipitate acute agitation. NPS drive faster cognitive decline, caregiver burnout, hospitalization, and nursing-home placement.
+Circuit disruption (frontal-subcortical, limbic, cholinergic, monoaminergic) lowers stress tolerance so physical discomfort (pain, constipation), unmet needs, medical illness, over- or understimulation, or unrealistic caregiver expectations precipitate NPS. NPS are associated with higher mortality, faster progression to severe dementia, worse quality of life, and caregiver burden; difficult behaviors and psychosis are among the strongest drivers of nursing-home placement.
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#book-table-60-1">Table 60-1</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
 
 ## Assessment, delirium and psychiatric differentials
 
-Gather an informant history (exact trigger, time of day, context, safety risk), rate severity with **NPI-Q** (12 domains) or Cohen-Mansfield Agitation Inventory, examine for **pain, fecal impaction, urinary retention, infection, and sensory deficits**, and perform a thorough **medication review**. **Non-obvious anticholinergics** frequently precipitate confusion/agitation: **metoclopramide, digoxin, furosemide, ranitidine, dipyridamole, and theophylline** (alongside antihistamines, TCAs, oxybutynin, paroxetine). Do **not** treat asymptomatic bacteriuria without urinary or systemic signs.
+Gather an informant history (exact trigger, time of day, context, safety risk), rate severity with **NPI-Q** (12 domains) or Cohen-Mansfield Agitation Inventory, examine for **pain, fecal impaction, urinary retention, infection, and sensory deficits**, and perform a thorough **medication review**. **Non-obvious anticholinergics** carry an increased delirium risk: **metoclopramide, digoxin, furosemide, ranitidine, dipyridamole, and theophylline** (alongside antihistamines, tricyclic antidepressants (TCAs), oxybutynin, paroxetine). Do **not** treat asymptomatic bacteriuria without urinary or systemic signs.
 
-- **Delirium first:** Always exclude acute fluctuating inattention before labeling BPSD. Reserve PRN antipsychotics only for severe danger when non-drug measures fail (q6h PRN): **haloperidol 0.25–0.5 mg PO/IV**, **quetiapine 12.5–25 mg PO**, **olanzapine 2.5 mg PO** (1.25–2.5 mg IM), or **risperidone 0.25–0.5 mg PO only** (no IV form).
-- **Depression & anxiety:** occur in **≤50%** of dementia patients (higher in vascular/DLB); screen with Cornell Scale for Depression in Dementia.
-- **Psychosis:** **20%–30%** in AD (paranoid/theft delusions) vs **>50%** in **DLB/PDD** (well-formed visual hallucinations + fluctuations + falls → start **donepezil**, avoid dopamine blockers).
+- **Delirium first:** Exclude delirium (acute onset over hours to days, fluctuating inattention) with any acute change in cognition before labeling BPSD. Short-term, low-dose antipsychotics can be considered for significant agitation in delirium only when non-drug measures have failed and the agitation is dangerous (starting doses, every 6 hours as needed): **haloperidol 0.25–0.5 mg oral or intravenous**, **quetiapine 12.5–25 mg oral**, **olanzapine 2.5 mg oral** (1.25–2.5 mg intramuscular), or **risperidone 0.25–0.5 mg oral only** (no intravenous form).
+- **Depression & anxiety:** depression affects **up to 50%** over the course of dementia and often presents as agitation, irritability or anxiety; the Cornell Scale for Depression in Dementia or the Geriatric Depression Scale may help, and new anxiety is usually part of the dementia.
+- **Psychosis:** **20%–30%** in Alzheimer disease (AD; paranoid/theft delusions) vs **>50%** in **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)** (well-formed visual hallucinations + fluctuations + falls → try a cholinesterase inhibitor such as **donepezil**, avoid dopamine blockers).
 
-<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
+<p class="section-sources">Sources: <a href="?chapter=60#p920">Hazzard p. 920</a>, <a href="?chapter=60#p922">pp. 922–924</a>, <a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-9fd00abfaa6396324e34c1d1,mcq-57825e4b2e4819d0b41d9393">Asked 3x · 2025, 2024</a></p>
 
 ## Non-drug care, DICE and caregiver support
@@ -30,7 +30,7 @@ Nonpharmacologic care is **first-line** for almost all BPSD via **DICE**: **Desc
 
 <div hidden data-study-aid="DICE steps" data-reader-metadata="study-aid"></div>
 
-**Three early psychotropic exceptions** (start drugs alongside non-drug care): (1) **major depression**, (2) **psychosis causing harm or severe distress**, and (3) **aggression risking imminent harm** to self or others. Outside these exceptions, medications should never substitute for caregiver education or environmental fixes.
+**Three early psychotropic exceptions** (start drugs alongside non-drug care): (1) **clear-cut major depression**, (2) **psychosis causing harm or with significant potential for harm**, and (3) **aggression causing harm or risk of harm** to self or others. Outside these exceptions and emergencies where safety is compromised, psychotropics come only after non-drug efforts have been tried.
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
 
@@ -39,47 +39,50 @@ Nonpharmacologic care is **first-line** for almost all BPSD via **DICE**: **Desc
 
 ## Antipsychotics and prescribing rules
 
-Start low, go slow, target one measurable symptom, and document shared decision-making. **CATIE-AD** showed only **modest** symptom benefit with **no functional or quality-of-life gain**, high discontinuation for adverse effects, and accelerated cognitive decline. **All antipsychotics carry a boxed mortality warning** in dementia (CVA, infection, falls, QTc prolongation, sedation, EPS); **haloperidol carries higher mortality than atypicals**. Beers antipsychotic exceptions include **schizophrenia and bipolar disorder** (not routine dementia agitation).
+Start low, go slow, target one measurable symptom, and document shared decision-making. The Clinical Antipsychotic Trials of Intervention Effectiveness–Alzheimer's Disease (**CATIE-AD**) showed only **modest** symptom benefit with **no functional gain**, and over 36 weeks cognition worsened as much as in 1 year on placebo. **All antipsychotics carry a boxed mortality warning** in dementia (they also raise cerebrovascular and cardiovascular events, corrected QT interval (QTc) prolongation, weight gain and parkinsonism); mortality is highest soon after starting and dose-dependent, and **haloperidol carries higher mortality than atypicals** in retrospective cohorts. Beers antipsychotic exceptions include **schizophrenia and bipolar disorder** (not routine dementia agitation).
 
-**Stopping rule:** Reassess within **4 weeks** — if no meaningful benefit, **taper and stop**; if effective, attempt gradual taper within **4 months** (monitor **≥monthly during taper** and **≥4 months post-stop**).
+**Stopping rule:** Reassess within **4 weeks** — if no significant benefit, **taper and stop**; keep any antipsychotic time-limited, since symptoms may resolve (monitor **≥monthly during taper** and **≥4 months post-stop**).
+
+> Current practice (not the book): If the antipsychotic works, attempt a gradual taper within 4 months of starting it, unless earlier tapers led to relapse — American Psychiatric Association guideline on antipsychotics in dementia, 2016.
 
 | Antipsychotic | Typical geriatric daily dose | Key clinical note |
 |---|---|---|
-| Risperidone | 0.25–1 mg/d | Strongest agitation/psychosis trial data; EPS/CVA rise >1–2 mg |
-| Olanzapine | 2.5–10 mg/d | Sedating, anticholinergic, metabolic risk |
-| Aripiprazole | 5–10 mg/d | Less sedation/metabolic load; akathisia risk |
-| Quetiapine | 12.5–150 mg/d | Weak agitation data; **preferred with clozapine/pimavanserin in DLB/PD** |
-| Haloperidol | 0.5–5 mg/d | Reserve for acute delirium/danger; highest EPS and mortality |
+| Risperidone | 0.25–1 mg/d | Best evidence for psychosis and agitation; dose-dependent extrapyramidal symptoms (EPS), cerebrovascular events |
+| Olanzapine | 2.5–10 mg/d | Sedating, anticholinergic at higher doses, metabolic risk |
+| Aripiprazole | 5–10 mg/d | Sedation, nausea, weight gain; lower EPS risk |
+| Quetiapine | 12.5–150 mg/d | Sedation, orthostasis; with clozapine, **less likely to worsen parkinsonism** (DLB, Parkinson disease) |
+| Haloperidol | 0.5–5 mg/d | Not first-line outside emergencies; high EPS risk, seizures; higher mortality than atypicals |
 
-In **DLB or PD psychosis**, avoid haloperidol, risperidone, and olanzapine — use **quetiapine**, **pimavanserin 34 mg/d**, or **clozapine** (weekly CBC for 6 months for agranulocytosis).
+In **DLB or Parkinson disease psychosis**, avoid haloperidol, risperidone, and olanzapine — use **quetiapine**, **pimavanserin 34 mg/d**, or **clozapine 6.25–75 mg/d** (weekly blood counts for the first 6 months for agranulocytosis).
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p925">pp. 925–928</a>, <a href="?chapter=60#p932">p. 932</a>; <a href="?chapter=60#book-table-60-7">Table 60-7</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2da4c054f7061a52e843c385,mcq-eb1d5bba9a6717079d54d5d1,mcq-4ea0e38022bf9d5645f8e014,mcq-663fcbfa80f7875e874f04c2,mcq-87f221efa3f09f65bf3d1d7a,mcq-96e73d093ad671f5ad7ae40e">Asked 6x · 2026, 2024, 2022, 2021, 2020</a></p>
 
 ## Antidepressants and other psychoactive drugs
 
-**SSRIs** are first-line for dementia-related depression, anxiety, and non-urgent agitation (**sertraline 25–200 mg/d** preferred in ischemic heart disease; **escitalopram 5–10 mg/d** max >60 yr; **citalopram ≤20 mg/d** >60 yr due to **QTc prolongation** — CitAD used 30 mg/d with QTc and cognitive slowing). **Avoid paroxetine** (strongest anticholinergic SSRI) and TCAs/MAOIs. **Duloxetine** (avoid if CrCl <30 mL/min) helps comorbid neuropathic pain. **Mirtazapine** (7.5–45 mg/d) aids sleep/appetite but **failed for dementia depression/agitation** (HTA-SADD, SYMBAD). **Bupropion XL** (150–450 mg/d) has the **lowest hyponatremia/SIADH risk** and no sexual side effects, but **avoid in seizures or psychosis**.
+**Selective serotonin reuptake inhibitors (SSRIs)** are first-line for late-life depression, but in dementia trials show little or no gain over placebo for depression and growing evidence for agitation (**sertraline 25–200 mg/d**; **escitalopram 5–10 mg/d** max >60 yr; **citalopram ≤20 mg/d** >60 yr due to **QTc prolongation** — in the Citalopram for Agitation in Alzheimer's Disease (CitAD) trial it eased agitation but prolonged QT and worsened cognition). **Avoid paroxetine** (anticholinergic: delirium, urinary retention); TCAs and monoamine oxidase inhibitors (MAOIs) are limited by adverse effects. **Duloxetine** (avoid if creatinine clearance <30 mL/min) helps comorbid neuropathic pain. **Mirtazapine** (7.5 mg start, maximum 30–45 mg/d) did not beat placebo or sertraline for depression in dementia (Health Technology Assessment Study of the Use of Antidepressants for Depression in Dementia, HTA-SADD) failed for agitation in dementia with possibly higher mortality (Study of Mirtazapine for Agitated Behaviours in Dementia, SYMBAD), and in one small trial did not improve sleep in dementia but increased daytime sleepiness. SSRIs, serotonin-norepinephrine reuptake inhibitors and mirtazapine can all cause hyponatremia from the syndrome of inappropriate antidiuretic hormone secretion (SIADH). **Bupropion XL** (150–450 mg/d): **avoid it with seizures or psychosis**.
 
-- **Mood stabilizers:** **Valproate is ineffective** for dementia agitation and causes sedation/falls/thrombocytopenia; carbamazepine has severe drug interactions. **Lithium** has a narrow geriatric window — **thiazides, loop diuretics, ACEi/ARB/ARNI, and NSAIDs** precipitate **lithium toxicity**.
-- **Cognitive enhancers & apathy:** Donepezil/rivastigmine/galantamine (and memantine) offer modest NPS stabilization (especially DLB/PDD hallucinations); **methylphenidate** can improve refractory **apathy** in AD (monitor BP/weight/agitation).
-- **Benzodiazepines & sleep:** Used in **8.5%–20%** of older adults despite falls, fractures, delirium, and cognitive decline — **deprescribe first**. If truly unavoidable (short-term severe anxiety/catatonic withdrawal), prefer glucuronidated short/intermediate agents (**lorazepam, oxazepam, temazepam**). For insomnia, use **CBT-I and sleep hygiene first**; avoid Z-drugs and antihistamines; avoid **CNS polypharmacy (≥3 CNS-active drugs)**.
+- **Mood stabilizers:** **Valproate is ineffective** for dementia agitation and causes sedation, ataxia and thrombocytopenia; carbamazepine has severe drug interactions. **Lithium** has a narrow geriatric window — **thiazides, loop diuretics, angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, angiotensin receptor–neprilysin inhibitors, and nonsteroidal anti-inflammatory drugs** precipitate **lithium toxicity**.
+- **Cognitive enhancers & apathy:** Cholinesterase inhibitors (donepezil, galantamine) and memantine modestly reduce emergence of NPS (the combination more than either alone), so they suit chronic NPS but are not first-line for acute moderate-to-severe NPS; **methylphenidate** reduced **apathy** in AD in 6- and 12-week trials (modafinil did not; avoid stimulants with schizophrenia, bipolar disorder or impulse-control disorders).
+- **Benzodiazepines & sleep:** Used in **8.5%–20%** of patients with AD despite falls, fractures, delirium, and cognitive decline — **deprescribe first**. If truly unavoidable (emergency with severe agitation and risk of harm, or failure of other drugs), use sparingly and prefer short-acting glucuronidated agents (**lorazepam, oxazepam, temazepam**). For insomnia, use **cognitive behavioral therapy for insomnia (CBT-I) and sleep hygiene first** (melatonin up to 10 mg may have little or no effect on sleep in dementia); avoid Z-drugs and antihistamines; avoid **central nervous system (CNS) polypharmacy (≥3 CNS-active drugs)**.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; CitAD (2014).</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Book quirks
 
-- Delirium text prints "oral or intravenous" for risperidone, whereas the dosing table lists oral only and no IV risperidone exists.
+- Delirium text prints "oral or intravenous" for risperidone, whereas the dosing table lists oral only and no intravenous risperidone exists.
 - The antidepressant table mistakenly attributes anticholinergic effects, hypotension, high sedation, serotonin syndrome, and increased appetite to bupropion.
+- Table 60-9 (p. 929) omits hyponatremia for mirtazapine, which can cause it.
 
 ## Key numbers
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| 3 early drug exceptions | Major depression, or psychosis/aggression causing or risking harm; otherwise non-drug first | [p. 925](?chapter=60#p925) · 2026, 2023 |
-| Antipsychotic rules & doses | Taper/stop if no gain at 4 wk (assess ≥monthly on taper, ≥4 mo post-stop); mortality warning (haloperidol > atypicals); risperidone 0.25–1, olanzapine 2.5–10, aripiprazole 5–10, quetiapine 12.5–150, haloperidol 0.5–5 mg/d | [p. 927](?chapter=60#p927), [p. 928](?chapter=60#p928) · 2026–2021 |
-| Antidepressants (>60 y) | Citalopram ≤20 mg/d (QTc >20 mg); sertraline 25–200; escitalopram 5–10; paroxetine 10–40 (avoid); bupropion XL 150–450 (avoid seizures); mirtazapine 7.5–45 mg/d | [p. 929](?chapter=60#p929), [p. 930](?chapter=60#p930) · 2026–2022 |
-| Prevalence & delirium PRN | NPS up to 98% (MBI >6 mo); psychosis 20%–30% AD vs >50% DLB/PDD; delirium q6h PRN: haloperidol 0.25–0.5 mg PO/IV, quetiapine 12.5–25 mg PO, olanzapine 2.5 mg PO (1.25–2.5 mg IM), risperidone 0.25–0.5 mg PO | [p. 919](?chapter=60#p919), [p. 923](?chapter=60#p923) |
+| Prevalence & delirium PRN | Neuropsychiatric symptoms (NPS) up to 98% (mild behavioral impairment >6 mo); depression up to 50%; psychosis 20%–30% in Alzheimer disease (AD) vs >50% in Lewy body or Parkinson disease dementia; delirium agitation, every 6 h as needed (PRN): haloperidol 0.25–0.5 mg oral/intravenous, quetiapine 12.5–25 mg oral, olanzapine 2.5 mg oral (1.25–2.5 mg intramuscular), risperidone 0.25–0.5 mg oral | [p. 919](?chapter=60#p919), [p. 923](?chapter=60#p923) |
+| 3 early drug exceptions | Clear-cut major depression, or psychosis/aggression causing or risking harm; otherwise non-drug first | [p. 925](?chapter=60#p925) · 2026, 2023 |
+| Antipsychotic rules & doses | Taper/stop if no significant gain at 4 wk (assess ≥monthly on taper, ≥4 mo after stopping); boxed mortality warning (haloperidol > atypicals); risperidone 0.25–1, olanzapine 2.5–10, aripiprazole 5–10, quetiapine 12.5–150, haloperidol 0.5–5, clozapine 6.25–75, pimavanserin 34 mg/d | [p. 927](?chapter=60#p927), [p. 928](?chapter=60#p928) · 2026–2021 |
+| Antidepressants (start–max, >60 y) & benzodiazepines | Citalopram ≤20 mg/d (corrected QT prolongation >20 mg); sertraline 25–200; escitalopram 5–10; paroxetine 10–40 (avoid); bupropion XL 150–450 (avoid with seizures); mirtazapine 7.5 to 30–45 mg/d; benzodiazepines used in 8.5%–20% of AD | [p. 929](?chapter=60#p929), [p. 930](?chapter=60#p930), [p. 931](?chapter=60#p931) · 2026–2022 |
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p922">pp. 922–925</a>, <a href="?chapter=60#p927">pp. 927–932</a>, <a href="?chapter=60#book-table-60-3">Table 60-3</a>, <a href="?chapter=60#book-table-60-4">Table 60-4</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-2da4c054f7061a52e843c385,mcq-b6e0367710cf1836980a73db,mcq-9fd9a6436651576bca84dab2,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-eb1d5bba9a6717079d54d5d1,mcq-63bf3798074f1dec36283b45,mcq-9fd00abfaa6396324e34c1d1,mcq-482e5db0580ad7a0c6dcd21c,mcq-4ea0e38022bf9d5645f8e014,mcq-57825e4b2e4819d0b41d9393,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-663fcbfa80f7875e874f04c2,mcq-c0cc138e1a6ccfd5eaa9fa9d,mcq-87f221efa3f09f65bf3d1d7a,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc,mcq-96e73d093ad671f5ad7ae40e">Asked 24x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
