@@ -184,7 +184,7 @@ In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 
 
 > Current practice (not the book): At the 5-year PACIFIC update, median OS with durvalumab was 47.5 vs 29.1 months and 5-year OS 42.9% vs 33.4%. In unresectable *EGFR*-mutated stage III disease, consolidation osimertinib prolongs PFS (LAURA: 39.1 vs 5.6 months, HR 0.16) — PACIFIC (*J Clin Oncol*, 2022); LAURA (*NEJM*, 2024).
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); trials named in the current-practice lines.</p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE); Lung ART (<em>Lancet Oncol</em>, 2022); trials named in the current-practice lines.</p>
 
 ## Metastatic non–small-cell lung cancer: targeted therapy, immunotherapy, and chemotherapy
 
@@ -250,7 +250,7 @@ Age alone is not a contraindication to systemic therapy. Fit older adults benefi
 
 Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older adults (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2). Adding ramucirumab to docetaxel showed no OS benefit at age `≥70` years (HR 0.96 vs 0.74 in `<70`). Second-line nivolumab, pembrolizumab, or atezolizumab all outperform docetaxel when no first-line ICI was given.
 
-<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a></p>
+<p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a>; Harrison 22e, Chap. 83 (p. 628: driver frequencies and CROWN; p. 617, Table 83-1: RET frequency)</p>
 
 ## Small-cell lung cancer
 
@@ -378,7 +378,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:2"><summary>Why can LDCT screening offer less net benefit in a frail older adult, and what are the NLST false-positive denominators?</summary>
 
-<strong>Comorbidities limit benefit and risk overdiagnosis/biopsy harm</strong> (NLST: 25% 65–74, <1% ≥75); false positives: 23.3%/round, >96% of positives benign (1.8% invasive, 0.06% major complication). (<a href="?chapter=91#p1422">p. 1422</a>)
+<strong>Comorbidities limit benefit and LDCT screening risks overdiagnosis and biopsy or surgical harm.</strong> In NLST, only 25% of screened participants were aged 65–74 and &lt;1% were ≥75. Average false positives were 23.3% per screening round. Over 96% of positive screens were false positives. Over three rounds, 1.8% of NLST participants without lung cancer had an invasive procedure after a positive screen. Major complications after an invasive procedure occurred in 0.06% of all false-positive results. [<a href="?chapter=91#p1422">p. 1422</a>]
 
 </details>
 
@@ -408,7 +408,7 @@ The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) stu
 
 <details class="study-self-check" data-check-key="91s:7"><summary>Which resected NSCLC group most benefits from adjuvant chemotherapy, how do delayed recovery and renal impairment affect it, and what did Lung ART show about PORT?</summary>
 
-<strong>Stage II (>4 cm/N1) gains most from cisplatin</strong>; delayed chemo works, renal dysfunction limits it; Lung ART showed futile pN2 PORT toxicity (11% vs 5%). (<a href="?chapter=91#p1426">p. 1426</a>)
+<strong>Stage II NSCLC (&gt;4 cm or ipsilateral hilar nodes) benefits most from adjuvant cisplatin-based chemotherapy</strong> [<a href="?chapter=91#p1426">p. 1426</a>]. Renal dysfunction limits cisplatin tolerance [<a href="?chapter=91#p1426">p. 1426</a>]. Delayed adjuvant chemotherapy after surgical recovery remains efficacious [<a href="?chapter=91#p1426">p. 1426</a>]. In mediastinal N2 disease, Lung ART showed higher cardiopulmonary toxicity with no 3-year DFS or OS gain from PORT [<a href="?chapter=91#p1426">p. 1426</a>]. Late grade 3–4 cardiopulmonary toxicity occurred in 11% with PORT vs 5% without PORT (Lung ART, Lancet Oncology).
 
 </details>
 
