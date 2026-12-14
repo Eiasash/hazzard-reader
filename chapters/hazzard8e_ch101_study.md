@@ -316,6 +316,8 @@ Table 101-7 (p. 1620): the items of the 2019 lupus classification criteria, star
 
 _ANA, antinuclear antibody; dsDNA, double-stranded deoxyribonucleic acid; Sm, Smith (antigen). Data from Aringer M, Costenbader K, Daikh D, et al. 2019 European League Against Rheumatism/American College of Rheumatology Classification Criteria for Systemic Lupus Erythematosus. Arthritis Rheumatol. 2019;71(9):1400–1412._
 
+> Current practice (not the book): classification needs ANA ≥1:80 plus ≥10 weighted points with ≥1 clinical criterion; neuropsychiatric includes delirium; serositis does not include peritonitis — Aringer et al., 2019.
+
 <p class="section-sources">Sources: <a href="?chapter=101#p1619">Hazzard pp. 1619–1622</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-figure-101-4">Figure 101-4</a>; EULAR/ACR SLE criteria 2019; EULAR SLE recommendations 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5bd556826b1d81bb1416aceb">Asked 1x · 2023</a></p>
 

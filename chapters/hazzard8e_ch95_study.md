@@ -103,7 +103,7 @@ Table 95-3 (p. 1485): frailty measures that predict overall survival in myelodys
 
 ![Table 95-3: Frailty measures for myelodysplastic syndromes (p. 1485)](hazzard8e_ch95_table-95-3_p1485.webp)
 
-*[sic — the book's own Figure 8-2 (p. 124) gives nine grades; the clinician selects one.]*
+*[sic — Table 95-3 calls the Clinical Frailty Scale "9-item"; it is one scale with nine grades (Figure 8-2, p. 124)]*
 
 Table 95-4 (p. 1486): treatment options in myelodysplastic syndromes by risk group, goal of therapy and fitness, including when to observe; luspatercept has since moved to first line.
 
@@ -353,7 +353,7 @@ Table 95-11 (p. 1496): six lymphoma risk scores side by side, with the survival 
 
 ![Table 95-11: Various prognostic scores for lymphomas (p. 1496)](hazzard8e_ch95_table-95-11_p1496.webp)
 
-> **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison's textbook, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison's textbook, p. 869).
+*[sic — hemoglobin <12 g/dL (FLIPI) and <10.5 g/dL (IPS); IPI extranodal sites >1; IPS white cells ≥15,000/µL]*
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492–1501</a>; Harrison 22e p. 865 (transformation rate)</p>
 

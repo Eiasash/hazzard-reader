@@ -137,6 +137,22 @@ Pair drugs with behavioral care (in most studies, drugs cut urgency UI episodes 
 
 **Catheters & devices:** **Clean intermittent straight catheterization** (2–4+/day, keep <300–400 mL) lowers UTI risk vs chronic indwelling catheters (evidence mostly from younger paraplegic patients; hard to run in nursing homes). Reserve condom catheters for dependent men without retention (higher UTI risk than pads); penile clamps must be released **every 2 hours**; pessaries help prolapse-linked UI. Reserve **chronic indwelling catheters** (closed system, smallest bore; no routine irrigation, povidone-iodine meatal care, prophylaxis, or fixed arbitrary changes) for uncorrectable retention, urine-soaked wounds, terminal comfort, or patient preference.
 
+Table 47-12 (p. 712): doses, mechanism and adverse effects of every drug for urgency, stress and male bladder symptoms.
+
+![Table 47-12: Drugs commonly used to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
+
+![Table 47-12 (continued): Drugs commonly used to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
+
+> *[sic — Estring contains estradiol, not estradiol acetate]*
+
+> *[sic — mirabegron 25 mg max at eGFR 15–29; not recommended below 15, on dialysis or in Child-Pugh C]*
+
+> Solifenancin (Vesicare) *[sic — solifenacin]*
+
+Table 47-13 (p. 715): the few situations that justify a long-term indwelling catheter.
+
+![Table 47-13: Indications for chronic indwelling catheter use (p. 715)](hazzard8e_ch47_table47-13_p715.webp)
+
 Table 47-14 (p. 716): recommendations for chronic indwelling catheter care, by strength of recommendation.
 
 **Key principles of chronic indwelling catheter care**
@@ -161,23 +177,7 @@ Table 47-14 (p. 716): recommendations for chronic indwelling catheter care, by s
 
 > Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
 
-Table 47-12 (p. 712): doses, mechanism and adverse effects of every drug for urgency, stress and male bladder symptoms.
-
-![Table 47-12: Drugs commonly used to treat urinary incontinence (p. 712)](hazzard8e_ch47_table47-12_p712.webp)
-
-![Table 47-12 (continued): Drugs commonly used to treat urinary incontinence (p. 713)](hazzard8e_ch47_table47-12-continued_p713.webp)
-
-> *[sic — The p712 row labels Estring as estradiol acetate. Estring contains estradiol and releases approximately 7.5 micrograms daily for 90 days.]* [Estring prescribing information, Description](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=110b9865-5a07-4d45-b560-e89947f12600).
-
-> *[sic — the p712 mirabegron row prints "CrCl 15–20"; the prescribing information caps the dose at 25 mg for eGFR 15–29 mL/min/1.73 m², and use is not recommended below eGFR 15, on dialysis or with Child-Pugh C.]* [Myrbetriq prescribing information, Tables 2–3](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba9e9e15-e666-4c56-9271-2e24739cfa2d).
-
-> **Printed wording.** "Solifenancin (Vesicare)" (sic): the book spells the drug solifenacin elsewhere. Use the standard spelling when identifying the term.
-
-Table 47-13 (p. 715): the few situations that justify a long-term indwelling catheter.
-
-![Table 47-13: Indications for chronic indwelling catheter use (p. 715)](hazzard8e_ch47_table47-13_p715.webp)
-
-<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a></p>
+<p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · Betmiga (mirabegron) EU product information (European Medicines Agency)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>
 
 ## Fecal incontinence

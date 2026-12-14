@@ -393,7 +393,7 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 
 **Endocarditis antibiotic prophylaxis regimens by route and allergy**
 
-| Route / allergy status | Timing before procedure | Book regimen (Table 75-14) | Current practice (2026 AHA) |
+| Route / allergy status | Timing before procedure | Book regimen (Table 75-14) | Current practice (ESC 2023) |
 | :--- | :--- | :--- | :--- |
 | Oral, standard | 1 hour (current: 30–60 min) | Amoxicillin 2 g | Amoxicillin 2 g |
 | Oral, penicillin allergy | 1 hour (current: 30–60 min) | Clindamycin 600 mg or cephalexin 2 g | No clindamycin; cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg |
@@ -472,9 +472,9 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 | Not required | Physiologic tricuspid regurgitation with normal valvular apparatus |
 | Not required | Physiologic pulmonary valve regurgitation with normal valvular apparatus |
 
-> Current practice (not the book): a bicuspid aortic valve or mitral valve prolapse alone no longer calls for prophylaxis — AHA prevention of infective endocarditis wallet card, 2026.
+> Current practice (not the book): No native valve disease qualifies, including bicuspid valve and MVP with or without regurgitation; after valve repair, prophylaxis is given only when prosthetic material was used — ESC endocarditis guideline, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2017 FRAILTY-AVR cohort.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>; 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
 
 ## Book quirks
@@ -494,7 +494,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
-| Infective endocarditis (IE) prophylaxis, oral | **Book (Table 75-14):** amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior · **Current practice (American Heart Association):** no clindamycin — use cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30–60 min prior | [p. 1161](?chapter=75#p1161) · 2025 |
+| Infective endocarditis (IE) prophylaxis, oral | **Book (Table 75-14):** amoxicillin 2 g 1 h prior; penicillin allergy: clindamycin 600 mg or cephalexin 2 g 1 h prior · **Current practice (ESC 2023):** no clindamycin — use cephalexin 2 g (unless anaphylaxis, angioedema, or urticaria), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg 30–60 min prior | [p. 1161](?chapter=75#p1161) · 2025 |
 | Mechanical mitral anticoagulation | **Book (Table 75-15):** lifelong warfarin, international normalized ratio (INR) 2.5–3.5, plus aspirin 75–325 mg/day; direct oral anticoagulants (DOACs) unapproved · **Current practice:** vitamin K antagonist (VKA) target INR 3.0 without routine aspirin (add aspirin only for a separate indication); DOACs remain unapproved | [p. 1161](?chapter=75#p1161) · 2025 |
 | Symptomatic aortic stenosis (AS): aortic valve replacement (AVR) vs palliation | Consider AVR if survival ≥1 yr; palliate if <1 yr or severe dementia/frailty | [p. 1151](?chapter=75#p1151), [p. 1152](?chapter=75#p1152) · 2025 |
 | Asymptomatic AS echo schedule | Severe every 6–12 mo; moderate every 1–2 yr; mild every 3–5 yr | [p. 1151](?chapter=75#p1151) · 2024 |
@@ -650,9 +650,9 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 </details>
 
-<details class="study-self-check" data-check-key="75s:recall-15"><summary>Which oral dental endocarditis prophylaxis regimens does the book list for penicillin allergy, and how has AHA guidance changed?</summary>
+<details class="study-self-check" data-check-key="75s:recall-15"><summary>Which oral dental endocarditis prophylaxis regimens does the book list for penicillin allergy, and how has current practice changed?</summary>
 
-<strong>Clindamycin 600mg or cephalexin 2g (1h prior)</strong>; 2026 AHA drops clindamycin (toxicity) for azithromycin/clarithromycin 500mg, doxycycline 100mg, or non-anaphylactic/urticarial cephalexin 2g (30–60min). (<a href="?chapter=75#p1161">p. 1161</a>)
+<strong>Clindamycin 600mg or cephalexin 2g (1h prior)</strong>; ESC 2023 drops clindamycin (toxicity) for azithromycin/clarithromycin 500mg, doxycycline 100mg, or non-anaphylactic/urticarial cephalexin 2g (30–60min). (<a href="?chapter=75#p1161">p. 1161</a>)
 
 </details>
 

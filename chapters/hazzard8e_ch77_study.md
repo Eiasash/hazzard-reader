@@ -355,8 +355,6 @@ Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which dr
 
 > *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9 (p. 1205) reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL.]*
 
-> *Note (Table 77-8): bullet 3 prints "CHA2D2-VASc" [sic - CHA2DS2-VASc].*
-
 > *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15 (p. 1161) gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
 
 > Current practice (not the book): in Israel dabigatran is contraindicated at a creatinine clearance below 30 mL/min, so the reduced dose this table gives for 15 to 30 mL/min does not apply — Pradaxa prescribing information, Ministry of Health, 2022.

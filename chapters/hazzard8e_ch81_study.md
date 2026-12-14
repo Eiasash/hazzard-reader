@@ -275,6 +275,8 @@ Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructi
 
 ![Table 81-10: COPD pharmacology, roflumilast, theophylline, azithromycin and triple-inhaler therapy (p. 1252)](hazzard8e_ch81_table81-10_p1252.webp)
 
+*[sic — Asmanex Twisthaler (mometasone) is a dry powder inhaler]*
+
 <p class="section-sources">Sources: <a href="?chapter=81#p1247">Hazzard pp. 1247–1255</a>, <a href="?chapter=81#book-table-81-9">Tables 81-9</a>–<a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-9e6331f91eab9337062372ca">Asked 5x · 2024, 2023, 2020</a></p>
 
@@ -530,6 +532,7 @@ Sleep disturbances | 40% | p. 1263
 - In healthy aging, text states total lung capacity is decreased whereas Table 81-1 lists it as unchanged or decreased (pp. 1237–1238).
 - Text states that kyphosis, obesity, and weak respiratory muscles lower FVC and hence reduce the FEV₁/FVC ratio, contradicting p. 1236 because a lower FVC raises the ratio (p. 1243).
 - Table 81-5 merges GOLD grades 3 and 4 into <50% predicted, omitting the <30% very severe band cited elsewhere in the chapter (p. 1244).
+- Table 81-10 lists Asmanex Twisthaler (mometasone) as a pressurized metered-dose inhaler instead of a dry powder inhaler (p. 1251).
 - Prose prints blood eosinophil thresholds (≥300 and <100) as cells/mL rather than cells/µL as used in Table 81-7 (pp. 1253–1254).
 - Pneumococcal vaccination text prints "history of invasive pneumococcal vaccine" instead of invasive pneumococcal disease (p. 1256).
 - Long-term oxygen prose states >16 hours/day, PaO₂ ≤60 mm Hg for survival benefit, and <88% or <55 mm Hg for exertion, whereas Table 81-11 specifies ≥16 hours/day and ≤55 mm Hg or ≤88% (pp. 1256–1257).

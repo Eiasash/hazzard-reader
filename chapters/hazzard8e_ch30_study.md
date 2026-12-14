@@ -320,7 +320,7 @@ Table 30-12 (p. 431): complications of tube feeding and what to do for each, inc
 | Metabolic complications: refeeding syndrome | Monitor phosphate, magnesium, potassium |
 | Mechanical problems: insertion site irritation/infection | Local skin care |
 | Mechanical problems: tube plugging | Warm water or pancreatic enzyme flushes |
-| Mechanical problems: G-tube, J-tube extubation | See text |
+| Mechanical problems: G-tube, J-tube extubation | First 2–3 weeks after placement: replacement by the original specialist<br>Well-established tract: patient or caregiver gently replaces the tube; a delay of more than 6–12 hours risks closure of the tract<br>No feeding until the position is confirmed by x-ray ([p. 432](?chapter=30#p432)) |
 | Mechanical problems: nasopharyngitis, sinusitis, local pain, epistaxis | Use small-bore flexible tube and avoid prolonged nasal intubation (> 4–6 wks) |
 | Drug interaction considerations: tube feeds ↓ bioavailability (eg, ciprofloxacin, azithromycin) | Hold feedings 15 min before and after medications |
 | Drug interaction considerations: frequent medications interrupt nutrition | Alternate medication routes (IV, IM, rectally, transdermal) |
