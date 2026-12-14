@@ -395,6 +395,10 @@ Temazepam | 8.8 | p. 660
 Suvorexant | 12 | p. 660
 ```
 
+Table 44-5 (p. 660): starting dose, usual dose, half-life and cautions for each insomnia drug in older adults.
+
+![Table 44-5: Prescription medications commonly used for insomnia in older adults (p. 660)](hazzard8e_ch44_table44-5_p660.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bec9f7bc700b6732cb9a08cd,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 3x · 2022, 2020</a></p>
 

@@ -514,6 +514,14 @@ yes: Step from glycerin to bisacodyl suppositories 15–30 min after breakfast (
 no: Hard impaction: clear firm rectal impaction manually plus tap-water enemas (never soapsuds), or clear proximal colonic impaction with oral PEG 0.5–2 L/day when toilet access is easy -> maintain with senna plus an osmotic laxative (pp. 1376, 1378)
 ```
 
+Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every laxative, suppository and enema.
+
+![Table 87-9: Medications used in older people with constipation (p. 1373)](hazzard8e_ch87_table87-9_p1373.webp)
+
+![Table 87-9: Medications used in older people with constipation (continued) (p. 1374)](hazzard8e_ch87_table87-9_p1374.webp)
+
+*[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution (p. 1374).]*
+
 <p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
 

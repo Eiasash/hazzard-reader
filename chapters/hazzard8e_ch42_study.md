@@ -63,6 +63,12 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 - **No-equipment self-report screens:** **FRAIL ≥3/5** works by interview/phone; **VES-13 ≥3/10** screens community/oncology vulnerability.
 - **Performance & multidomain clinic screens:** **Edmonton (0–17)** includes clock draw and TUG; **Gill** flags 3-m walk >10 s or chair stand.
 
+Table 42-3 (p. 621): items and scoring of eight frailty tools, with the wording of the original seven-category Clinical Frailty Scale (version 2.0 has nine).
+
+![Table 42-3: Summary of frailty tools (p. 621)](hazzard8e_ch42_table42-3_p621.webp)
+
+![Table 42-3 (continued): Summary of frailty tools (p. 622)](hazzard8e_ch42_table42-3_p622.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620–623</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>; <a href="?chapter=8#p124">Ch. 8 p. 124</a>, <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4084863/">Morley et al. (2013)</a>; Searle et al., BMC Geriatrics, 2008 (30–40 deficits); Clinical Frailty Scale guidance, Dalhousie University, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769">Asked 3x · 2026, 2025, 2024</a></p>
 
@@ -73,6 +79,14 @@ Three complementary models explain frailty: **deficit accumulation**, the **Frie
 - **Inflammaging & hormones:** chronic low-grade inflammation (**interleukin-6 [IL-6], tumor necrosis factor-α [TNF-α]**, the senescence-associated secretory phenotype [**SASP**] of senescent cells, the **NLRP3** inflammasome and the stimulator of interferon genes [**STING**] pathway) pairs with **anabolic hormone decline** (**dehydroepiandrosterone sulfate [DHEAS], testosterone, estrogen, growth hormone/insulin-like growth factor 1 [GH/IGF-1], vitamin D**) while **catabolic hormones stay relatively preserved (cortisol, thyroid)**. Strength falls faster than muscle mass because muscle **quality** declines (fat infiltration, denervation).
 - **Resting metabolic rate (RMR):** accounts for **60%–70%** of daily energy expenditure; may rise initially with chronic disease/inflammation, then **declines in established frailty** as lean mass and energetic reserve fail.
 - **Epidemiology:** community prevalence ≥65 yr averages **11%** (**16%** at 80–84, **26%** at ≥85; higher in women); hospital **27%–80%**, nursing home **30%–70%**. Frailty is dynamic (**nearly 60%** of people >70 change state over 4.5 yr, mostly worsening).
+
+Figure 42-1 (p. 617): the onion model, with the clinical, physiologic and molecular features listed in each layer.
+
+![Figure 42-1: Frailty as three overlaying layers, from clinical signs to physiology to cell biology (p. 617)](hazzard8e_ch42_figure42-1.webp)
+
+Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic rate, slower walking and lower activity feed each other.
+
+![Figure 42-2: The cycle of frailty in the physical frailty model (p. 619)](hazzard8e_ch42_figure42-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617–620</a>, <a href="?chapter=42#p623">p. 623–627</a>, <a href="?chapter=42#p629">p. 629–630</a>; <a href="?chapter=42#book-table-42-1">Table 42-1</a>; <a href="?chapter=42#book-figure-42-1">Figure 42-1</a>, <a href="?chapter=42#book-figure-42-2">42-2</a>, <a href="?chapter=42#book-figure-42-3">42-3</a>, <a href="?chapter=42#book-figure-42-4">42-4</a>, <a href="?chapter=42#book-figure-42-5">42-5</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c248e85aeb9a0ac89190125f">Asked 1x · 2025</a></p>

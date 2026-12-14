@@ -48,6 +48,10 @@ Delirium is multifactorial and cumulative: baseline vulnerability collides with 
 
 > Current practice (not the book): The American Geriatrics Society (AGS) Beers Criteria expand meperidine to opioids generally in the delirium criterion and drop ranitidine, withdrawn from the market — AGS Beers Criteria, 2023.
 
+Table 58-1 (p. 882): which factors predispose to delirium and which precipitate it, from validated models.
+
+![Table 58-1: Predisposing and precipitating factors for delirium from validated predictive models (p. 882)](hazzard8e_ch58_table58-1.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard p. 881–885</a> · <a href="?chapter=58#book-figure-58-1">Figure 58-1</a> · <a href="?chapter=58#book-table-58-1">Table 58-1</a> · <a href="?chapter=58#book-table-58-2">Table 58-2</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 3 and 8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-af7e2902ab0c68c1979a7e51,mcq-2300745d4729a76c5c6eaf36,mcq-ac5dbf93b93126b7b23d4967,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 8x · 2026, 2023, 2022, 2021, 2020</a></p>
 
@@ -82,6 +86,20 @@ Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safe
 - **Delirium vs acute psychosis:** both can start acutely, but **altered level of consciousness** and **visual** hallucinations point to delirium, whereas **normal consciousness** and complex **auditory** hallucinations point to acute psychosis.
 - **Exam trap:** when uncertain between delirium and depression/psychosis, manage as **delirium first** — giving anticholinergic antidepressants worsens delirium.
 
+Table 58-3 (p. 884): delirium screening tests compared: what each one assesses, how long it takes and how it is scored.
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+
+Table 58-4 (p. 886): delirium, dementia, depression and acute psychosis compared on ten features, including memory, orientation, speech and delusions.
+
+![Table 58-4: Differential diagnosis of altered mental status (p. 886)](hazzard8e_ch58_table58-4_p886.webp)
+
+Figure 58-2 (p. 887): flowchart for suspected delirium, from baseline and screening to the search for causes, non-drug care and starting doses.
+
+![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
+
+> **Clinical distinction.** The flowchart ends *"Avoid benzodiazepines and other psychoactive drugs"* and gives starting doses only. The text on [p. 889](?chapter=58#p889) carries what the figure leaves out: benzodiazepines remain the treatment of choice for delirium from seizures and alcohol- or medication-related withdrawal, and the 24-hour maximum for each antipsychotic. The figure gives risperidone as 0.25 mg; the text gives 0.25–0.5 mg.
+
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p883">Hazzard p. 883–887</a> · <a href="?chapter=58#book-table-58-3">Table 58-3</a> · <a href="?chapter=58#book-table-58-4">Table 58-4</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=15#p211">Ch. 15 p. 211</a> · <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Table 3</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-64427e17545bbfb4d2df9118">Asked 12x · 2026, 2025, 2024, 2021, 2020</a></p>
 
@@ -90,6 +108,10 @@ Simultaneously confirm delirium, hunt life-threatening triggers, and ensure safe
 **Primary prevention** (up to 50% preventable): the interdisciplinary **Hospital Elder Life Program (HELP)** targets 7 risk factors—cognition, immobility, psychoactives, sleep, vision, hearing, dehydration—and this targeted protocol cut delirium **40%** in a controlled trial (proactive hip-fracture geriatric consultation also cut it **40%** in a randomized trial).
 
 **Nonpharmacologic care is first-line** for every delirious patient: reorientation, glasses/hearing aids, early mobility, family presence/sitters, quiet rooms, and daily removal of unneeded catheters/lines (keep cardiac monitoring after myocardial infarction when indicated). Avoid physical restraints (in Israel, Circular 15/2009 permits restraint only as last resort, forbids it in competent objecting adults, caps orders at **8 hours**, requires department-head approval >24 hours, and mandates 2-hourly nursing checks). The 3-part **nonpharmacologic sleep protocol** (warm milk/herbal tea, relaxation music, back massage) cut hospital sleeping-pill use from **54% to 31%**.
+
+Table 58-5 (p. 888): what to do for each of the seven delirium risk factors.
+
+![Table 58-5: Delirium risk factors and tested preventative interventions (p. 888)](hazzard8e_ch58_table58-5_p888.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=58#p886">Hazzard p. 886–889</a> · <a href="?chapter=58#book-table-58-5">Table 58-5</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Physical Restraint Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-44875ac01536e75940855557,mcq-194c7693fedb20234ecb92da,mcq-ac16b91fc581bb67ba82ac50">Asked 3x · 2023, 2020</a></p>
@@ -139,6 +161,18 @@ Reserve drugs **strictly as last resort** for severe agitation threatening safet
 | 5 hospital precipitants | 2–4× each: restraints, malnutrition, >3 medications added prior day, bladder catheter, iatrogenic event (2×); drugs ≥30% (anticholinergics 5–12×) | [p. 882](?chapter=58#p882) · 2023, 2021 |
 | Outcomes & workup yield | Dementia 2–5× risk (~2/3 of cases); intensive care unit (ICU) 4× in-hospital and 6× 6-month mortality, emergency department 7× 6-month; raises later dementia risk; lumbar puncture, brain imaging or electroencephalography (EEG) probably indicated in <5%–10% of cases | [p. 880](?chapter=58#p880), [p. 881](?chapter=58#p881), [p. 884](?chapter=58#p884), [p. 885](?chapter=58#p885) · 2026, 2022, 2020 |
 | Prevention & CAM | Up to 50% preventable; Hospital Elder Life Program (HELP) protocol and hip-fracture geriatric consultation each cut risk 40%; CAM 94%–100% sensitivity, 90%–95% specificity | [p. 880](?chapter=58#p880), [p. 886](?chapter=58#p886), [p. 887](?chapter=58#p887) · 2023 |
+
+Table 58-3 (p. 884): the delirium screening tests side by side, with their steps and scoring.
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+
+Table 58-4 (p. 886): delirium against dementia, depression and acute psychosis, feature by feature.
+
+![Table 58-4: Differential diagnosis of altered mental status (p. 886)](hazzard8e_ch58_table58-4_p886.webp)
+
+Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting doses; benzodiazepines stay first choice for seizures and for alcohol or drug withdrawal.
+
+![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

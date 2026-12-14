@@ -68,6 +68,10 @@ Cardiogenic syncope stems from arrhythmias, low cardiac output, or outflow obstr
 - Exertional or supine onset
 - Few prior episodes and family history of sudden cardiac death (SCD)
 
+Table 77-2 (p. 1194): heart-rate and blood-pressure cut-offs that separate the cardioinhibitory, vasodepressor and mixed vasovagal responses.
+
+![Table 77-2: Three types of vasovagal response (p. 1194)](hazzard8e_ch77_table77-2_p1194.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1195</a> · <a href="?chapter=77#book-table-77-1">Table 77-1</a> · <a href="?chapter=77#book-table-77-2">Table 77-2</a></p>
 
 ## Bradyarrhythmias and cardiac pacing
@@ -167,6 +171,26 @@ Predictors of post-TAVR pacing include:
 Discuss device preferences before implantation and encourage early advance directives. A patient or surrogate may request PPM deactivation through shared decision-making. Warn families that pacemaker-dependent patients can die immediately, while others need symptom care.
 
 Deactivation needs a written request plus a do-not-resuscitate (DNR) order; the Heart Rhythm Society 2010 consensus sets out the principles. See the Israeli context below for local guidance separating shock deactivation from stopping continuous pacing.
+
+Figure 77-1C (p. 1196): how type I sinoatrial exit block looks on an electrocardiogram, with P-P intervals that shorten before the missing P wave.
+
+![Figure 77-1C: Sinoatrial exit block type I, P-P interval shortening before the absent P wave (p. 1196)](hazzard8e_ch77_figure77-1c.webp)
+
+Figure 77-1D (p. 1196): how type II sinoatrial exit block looks on an electrocardiogram, with a pause exactly twice the previous P-P interval.
+
+![Figure 77-1D: Sinoatrial exit block type II, pause exactly twice the previous P-P interval (p. 1196)](hazzard8e_ch77_figure77-1d.webp)
+
+Figure 77-4B (p. 1198): Mobitz type I (Wenckebach) block on an electrocardiogram, with the PR interval lengthening before the dropped beat.
+
+![Figure 77-4B: Mobitz type I atrioventricular block, Wenckebach phenomenon (p. 1198)](hazzard8e_ch77_figure77-4b.webp)
+
+Figure 77-4C (p. 1198): Mobitz type II block on an electrocardiogram, with a constant PR interval before and after the dropped beat.
+
+![Figure 77-4C: Mobitz type II atrioventricular block with constant PR interval (p. 1198)](hazzard8e_ch77_figure77-4c.webp)
+
+Figure 77-4D (p. 1198): complete atrioventricular block on an electrocardiogram, with P waves and QRS complexes each regular but unrelated.
+
+![Figure 77-4D: Complete atrioventricular block with dissociated P waves and QRS complexes (p. 1198)](hazzard8e_ch77_figure77-4d.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a> · Harrison 22e, p. 1930 · <a href="https://doi.org/10.1093/eurheartj/ehab364">European Society of Cardiology (ESC) cardiac pacing guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-80487577b314a49f9eb9ccb2">Asked 1x · 2023</a></p>
@@ -324,6 +348,16 @@ For patients who cannot take long-term OAC but can tolerate short-term warfarin,
 In about 30% of embolic strokes no cause is apparent (cryptogenic stroke, or embolic stroke of undetermined source [ESUS]). Empiric rivaroxaban or dabigatran failed to beat aspirin and raised bleeding, so confirm AF by loop recorder first. Device-detected atrial high-rate episodes (AHREs) above 180 to 190 bpm require electrogram review. Consider OAC for confirmed AF **longer than 6 minutes** if CHA₂DS₂-VASc >2, or >24 hours if >1.
 
 > Current practice (not the book): In device-detected subclinical AF (ARTESiA), apixaban reduced stroke or systemic embolism versus aspirin but increased major bleeding; a DOAC may be considered at elevated stroke risk unless bleeding risk is high — ESC AF guideline, 2024.
+
+Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which drug to choose, and how kidney function changes it.
+
+![Table 77-8: Stroke prevention in patients with atrial fibrillation (AF) (p. 1203)](hazzard8e_ch77_table77-8_p1203.webp)
+
+> *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9 (p. 1205) reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL.]*
+
+> *[sic — Table 77-8 gives a target INR of 2–3 for all valvular AF, mechanical valves included; the book's own Table 75-15 (p. 1161) gives 2.5–3.5 for a mechanical mitral valve and for a mechanical aortic valve with atrial fibrillation.]*
+
+> Current practice (not the book): in Israel dabigatran is contraindicated at a creatinine clearance below 30 mL/min, so the reduced dose this table gives for 15 to 30 mL/min does not apply — Pradaxa prescribing information, Ministry of Health, 2022.
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · Harrison 22e, pp. 953 (PCC dose), 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline (INR for a mechanical mitral valve) · andexanet withdrawal: US Food and Drug Administration safety communication, 2025 · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Pradaxa prescribing information, Ministry of Health</a> · <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto">Xarelto product information, European Medicines Agency</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 7x · 2026, 2025, 2024, 2023, 2020</a></p>
