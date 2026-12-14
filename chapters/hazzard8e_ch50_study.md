@@ -78,7 +78,7 @@ Always check metric units and score direction across tools. Longer time is worse
 
 ### Core performance-based mobility tests
 
-Standardized timing, distance, instructions, and start protocols are essential when tracking change over time. The Short Physical Performance Battery (SPPB) also helps define and grade **sarcopenia**. These cutoffs follow European Working Group on Sarcopenia in Older People 2 (EWGSOP2) criteria.
+Standardized timing, distance, instructions, and start protocols are essential when tracking change over time. The Short Physical Performance Battery (SPPB) also helps define and grade **sarcopenia**. The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: gait ≤0.8 m/s, SPPB ≤8, TUG ≥20 s, and 400 m ≥6 min or non-completion.
 
 **Performance-based mobility tests, meaningful change, and cutoffs**
 
@@ -92,7 +92,7 @@ Standardized timing, distance, instructions, and start protocols are essential w
 
 **How to read performance-based mobility cutoffs**
 
-- **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.8 m/s** fall risk (World Falls/EWGSOP2), **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial).
+- **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial; see current-practice note below for fall-risk and sarcopenia cutoffs).
 - **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
 - **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
 - **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
@@ -373,7 +373,7 @@ Always pair pharmacotherapy with rehabilitation. In Parkinson disease, dopaminer
 
 Treat depression and foster group support to reduce avoidance. Balance, strength, Tai chi, or dance exercise may lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
 
-Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6). Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). Discharge requires community assessment within 2 business days and a tailored plan within 5 business days (section 10.3).
+Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6). Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). Discharge requires community assessment within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
 
 ### Care for the immobile person
 
@@ -381,7 +381,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 **Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization is feasible even in the intensive care unit (ICU) and is associated with less ICU delirium. A possible humanitarian exception is the actively dying patient, when mobilization would cause suffering without benefit.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a></p>
+<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a>; Israeli MoH Circular 4/2009 (sections 5.1.4, 7.6, 9.2, 10.3)</p>
 
 ## Book quirks
 
@@ -413,9 +413,9 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | FES >80 | Falls Efficacy Scale: higher = more fear; FES-International high concern 28–64 | — |
 | ABC 0–100 / mGES 10–100 | Activities-specific Balance Confidence and Modified Gait Efficacy Scale: higher = better | — |
 | 1%–5% / day | Muscle strength that can be lost on enforced bed rest | — |
-| 14 / 25 days; 2 / 5 days | Israel: minimum inpatient orthopedic / neurologic rehabilitation; community assessment within 2 working days of discharge, plan within 5 | — |
+| ≥14 days (ortho). ≥25 days (neuro). 2 / 5 working days | Israel: community assessment within 2 working days of discharge, plan and setting within 5 working days of the referral. Minimum inpatient orthopedic rehabilitation is ≥14 days. Minimum inpatient neurologic rehabilitation is ≥25 days | — |
 
-<p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a></p>
+<p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a>; Israeli MoH Circular 4/2009</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
 
 ## Israeli context
@@ -446,7 +446,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:3"><summary>How do you interpret an SPPB score below 10, and what change is meaningful?</summary>
 
-<strong>&lt;10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful</strong>; EWGSOP2 (ch. 49, not this chapter) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality). (<a href="?chapter=50#p743">p. 743</a>)
+<strong>&lt;10 flags disability risk</strong> [<a href="?chapter=50#p743">p. 743</a>]. <strong>0.5 (small) and 1.0 (substantial) point changes are meaningful</strong>. EWGSOP2 (consensus paper, not Hazzard) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality).
 
 </details>
 
@@ -482,7 +482,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 <details class="study-self-check" data-check-key="50s:9"><summary>How does a stride differ from a step?</summary>
 
-<strong>Steps span opposite feet (~0.5 m); strides span same-foot contacts</strong> (2× step length when symmetric), revealing gait asymmetry during walking. (<a href="?chapter=50#p747">p. 747</a>)
+<strong>Steps span opposite feet; strides span same-foot contacts</strong> (twice step length when symmetric), revealing gait asymmetry during walking [<a href="?chapter=50#p747">p. 747</a>]. A normal step is ~0.5 m [<a href="?chapter=50#p750">p. 750</a>].
 
 </details>
 

@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v781",
+      "date": "2026-12-14",
+      "changes": [
+        "Source-checked corrections to 115 past-exam explanations and the Study pages of 139 chapters"
+      ]
+    },
+    {
       "version": "v780",
       "date": "2026-12-14",
       "changes": [

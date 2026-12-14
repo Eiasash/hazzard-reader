@@ -113,7 +113,7 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 | Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
 | Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
 
-> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m².
+> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy, and FDA approval raised the BMI warning limit from ≤32 to ≤40. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m².
 
 > Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with diet and exercise. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
 
@@ -121,7 +121,7 @@ Large randomized trials have not shown fewer cardiovascular events with CPAP. Lo
 
 ![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a></p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; FDA PMA P130008/S090 (2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
@@ -148,7 +148,7 @@ Because no objective test exists, RLS is a **clinical diagnosis**. Patients may 
 
 Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption.
 
-> Current practice (not the book): Check fasting ferritin and transferrin saturation in clinically significant RLS. Give oral/IV iron if ferritin ≤75 µg/L or saturation <20% per AASM 2025. Use IV iron only at 75–100 µg/L (end-stage renal disease <200).
+> Current practice (not the book): Check fasting ferritin and transferrin saturation in clinically significant RLS. Give oral/IV iron if ferritin ≤75 µg/L or transferrin saturation <20%, and IV iron only at 75–100 µg/L (AASM). In end-stage renal disease, use IV iron sucrose if ferritin <200 µg/L and transferrin saturation <20% (AASM).
 
 ### Pharmacologic therapy
 
@@ -191,7 +191,7 @@ yes: Switch medication class (preferred) and switch SSRI/SNRI to bupropion (p. 6
 no: Continue lowest effective dose plus exercise and trigger avoidance (p. 653)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a></p>
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; <a href="?chapter=44#book-table-44-2">Table 44-2</a>; AASM 2025 RLS/PLMD guideline</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
 
 ## REM sleep behavior disorder and other parasomnias
@@ -551,7 +551,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-7"><summary>What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?</summary>
 
-<strong>Ferritin ≤75 µg/L (IV 75–100; transferrin saturation &lt;20%), α2δ ligands, no magnesium</strong>; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (<a href="?chapter=44#p652">p. 652</a>)
+<strong>Ferritin &lt;75 µg/L</strong> [<a href="?chapter=44#p652">p. 652</a>]. <strong>α2δ ligands first-line (avoiding dopaminergic augmentation), no magnesium</strong> [<a href="?chapter=44#p652">p. 652</a>]. Hazzard also notes IV iron evidence below 300 µg/L in moderate-to-severe RLS [<a href="?chapter=44#p652">p. 652</a>]. Per AASM, give oral/IV iron at ferritin ≤75 µg/L or transferrin saturation &lt;20%, and IV only at 75–100 µg/L; iron corrects brain deficiency.
 
 </details>
 
@@ -569,7 +569,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-10"><summary>What is the first-line pharmacologic and nonpharmacologic management of RBD in older adults, and which antidepressant is the exception among RBD precipitants?</summary>
 
-<strong>Bedroom safety, immediate-release melatonin (3–15 mg), and bupropion (safe antidepressant exception)</strong>; melatonin lowers injury risk while avoiding benzodiazepine falls in older adults. (<a href="?chapter=44#p655">p. 655</a>)
+<strong>Bedroom safety, melatonin first-line, and bupropion (safe antidepressant exception)</strong>; melatonin lowers injury risk while avoiding benzodiazepine falls in older adults [<a href="?chapter=44#p655">p. 655</a>]. Per AASM, immediate-release melatonin is dosed 3–15 mg.
 
 </details>
 
@@ -587,7 +587,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 <details class="study-self-check" data-check-key="44s:recall-13"><summary>What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?</summary>
 
-<strong>CBT-I; exit bed at ~20 min; set bed time to sleep +15 min</strong>, advancing 15 min at 80%–85% efficiency since sleep hygiene fails. (<a href="?chapter=44#p659">p. 659</a>)
+<strong>CBT-I is first-line</strong> since sleep hygiene fails [<a href="?chapter=44#p659">p. 659</a>]. <strong>Exit bed at ~20 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. <strong>Set time in bed to sleep +15 min</strong> [<a href="?chapter=44#p662">p. 662</a>]. Advance 15 min earlier at 80%–85% sleep efficiency [<a href="?chapter=44#p662">p. 662</a>].
 
 </details>
 

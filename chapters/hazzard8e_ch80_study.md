@@ -187,7 +187,7 @@ Although healthy lung function declines with age, targeted measures slow acceler
 
 > Current practice (not the book): In Israel, pulmonary rehabilitation is in the national health basket, funded by the health maintenance organization (HMO), with specialist or family-physician referral and ambulatory hospital-based options — Ministry of Health pulmonary rehabilitation page, 2026.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a></p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard p. 1229, 1232–1233</a>; Ministry of Health pneumococcal vaccine guide 330, May 2025 (PCV20); Ministry of Health RSV vaccine guide 380, August 2026 (RSV ≥60, 18–59 at increased risk including COPD)</p>
 
 ## Book quirks
 
@@ -211,13 +211,13 @@ Although healthy lung function declines with age, targeted measures slow acceler
 | ≥ 65 years (≥ 18 lung disease) | 20-valent pneumococcal conjugate vaccine (PCV20) age threshold (Israel, Ministry of Health 2025) | — |
 | ≥ 60 years (18–59 if COPD) | Respiratory syncytial virus (RSV) vaccination discussion age (Israel); 18–59 with chronic obstructive pulmonary disease (COPD) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>שיקום ריאות בקהילה.</strong> משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה, חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה ומושתלי ריאה. זכאים גם חולי ברונכיאקטזיות עם שתי התלקחויות בשנה או התלקחות אחת שהצריכה אשפוז, חולי COPD בדרגה בינונית או קשה לפני ניתוח בטן או חזה או אחריו, ומטופלים עם סיבוכים נשימתיים לאחר זיהום ריאתי, כמו קורונה, שהצריך הנשמה וטיפול נמרץ. הסדנאות כלולות בסל וממומנות על ידי הקופה, לעיתים עם השתתפות עצמית סמלית. אפשר לבקש הפניה מרופא המשפחה או מרופא מומחה. גם סדנה המתקיימת בבית חולים יכולה להיות אמבולטורית. <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/">משרד הבריאות, שיקום ריאות, 08.12.2026, ״זכאות לשיקום ריאות״ ו״קבלת השירות״</a>.</p>
+<p><strong>שיקום ריאות בקהילה.</strong> משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה (לרבות לפני או אחרי ניתוח בטן או חזה), חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה, מושתלי ריאה וחולי ברונכיאקטזיות עם שתי התלקחויות בשנה או התלקחות אחת שהצריכה אשפוז. זכאים גם מטופלים עם סיבוכים נשימתיים לאחר זיהום ריאתי, כמו קורונה, שהצריך הנשמה וטיפול נמרץ, או שלאחר אשפוז נמצאו אצלם ערך FVC60% וכושר דיפוזיה נמוך מ-50%. הסדנאות כלולות בסל וממומנות על ידי הקופה, לעיתים עם השתתפות עצמית סמלית. אפשר לבקש הפניה מרופא המשפחה או מרופא מומחה. גם סדנה המתקיימת בבית חולים יכולה להיות אמבולטורית. <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/">משרד הבריאות, שיקום ריאות, 08.12.2026, ״זכאות לשיקום ריאות״ ו״קבלת השירות״</a>.</p>
 <p><strong>מה קורה בשיקום.</strong> הצוות מעריך את תפקודי הריאה, מרחק ההליכה ואיכות החיים. בהתאם לתוצאות הוא מתאים אימון אירובי ואימון התנגדות בפיקוח ומשלב הדרכה על התלקחות, תזונה ותמיכה נפשית. תוכנית טיפוסית כוללת שניים עד שלושה מפגשים בשבוע במשך שמונה עד שנים עשר שבועות. בהערכה החוזרת מתאימים את העומס להתקדמות ולתסמינים. <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/">משרד הבריאות, ״תוכנית הטיפול המקיפה בשיקום ריאות״ ו״קבלת השירות״</a>.</p>
 <p><strong>בירור של מחלה אינטרסטיציאלית.</strong> במכון לרפואת ריאות באיכילוב פועלת מרפאה ייעודית לאבחון ולטיפול במחלות ריאה אינטרסטיציאליות, המחלות הצלקתיות של הריאה, ולצדה מרכז מצוינות לפיברוזיס ריאתי. מרפאת הריאות מקבלת הפניות מהקהילה ומבית החולים. היחידה הפיזיולוגית מבצעת בדיקות תפקודי ריאה כחלק מבירור קוצר נשימה ושיעול. <a href="https://www.tasmc.org.il/unit-index-page/internalmed/pulmonary/">איכילוב, ״תחומי המומחיות והשירותים במכון״ ו״תחומי פעילות ויחידות רפואיות״</a>.</p>
 </div>
@@ -338,7 +338,7 @@ Past-exam questions linked to this chapter (8):
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Rate of age-related lung function decline** | FEV₁ falls **25–30 mL/year** from ages 35–40 (accelerating up to **60 mL/year** after age 70) | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
+| **Rate of age-related lung function decline** | FEV₁ falls about **30 mL/year** [[p. 1237](?chapter=81#p1237)]. Sharma &amp; Goodwin cite **25–30 mL/year** from ages 35–40, doubling to **60 mL/year** after age 70. | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
 
 - **Blunted hypercapnic response and symptom burden:** Aging alters airway reactivity and reduces sensitivity to hypercapnia, impairing exercise tolerance and delaying recognition of obstructive exacerbations. Roughly **1 in 4** older adults report daytime- and sleep-related rhinitis and dyspnea, and **>30%** report cough overall.
 
@@ -369,7 +369,7 @@ Past-exam questions linked to this chapter (8):
 - **Common causes of rhinitis in older adults (Ham's Box 55.1):** Allergic, vasomotor, gustatory, nonallergic with eosinophilia, sleep apnea–treatment related, atrophic, systemic diseases (e.g., hypothyroidism), and medication-related (nasal decongestant cessation, aspirin especially with nasal polyps, erectile dysfunction drugs, antidepressants, antihypertensives).
 - **Rhinosinusitis and allergic rhinitis management:** Suspected viral rhinosinusitis (clear discharge) is managed with analgesics and **saline irrigation** (safe and effective vs placebo); reserve antibiotics for symptoms lasting **>7 days** or worsening. Topical intranasal decongestants should be used cautiously and only briefly in older adults (especially with hypertension or BPH). For CRS, use saline irrigation and topical nasal steroids (more effective than saline, but risk epistaxis). First-line allergic rhinitis therapy combines environmental control, intranasal glucocorticoids, and judicious **second-generation oral antihistamines** (watch anticholinergic effects; intranasal antihistamines may be combined with intranasal steroids); do **not** use oral leukotriene receptor antagonists as primary therapy.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 599–601, 603–604</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 599–601, 603–604; <a href="?chapter=81#p1237">Hazzard Ch. 81, p. 1237</a>; Sharma &amp; Goodwin, Clin Interv Aging 2006</p>
 
 ### Cellular aging: senescence, immune defense, cilia and extracellular matrix
 
