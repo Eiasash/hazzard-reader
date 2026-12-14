@@ -474,12 +474,6 @@
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
     },
-    "question/mcq-7444d692ff82667f2d542ca2/option/0@2a74be1b69d8d38e69f18c1dddab4281f584911957ef2633066d2dd4298826ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "In particular the phenotype of frailty",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
     "question/mcq-765f7737231c2578f2a85a38/option/0@3baf2b09f302f6dba8b6e6faf811ff662cb492248092e91484edc50b3d27d5d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1391",
@@ -7249,6 +7243,114 @@
       "locator": "PDF p. 4",
       "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
       "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
+    },
+    "question/mcq-1c14df9a7f211b844a328592/option/0@a10d78e1e33a8beefeccdf6a8deb469e5464285009c9fe5dd2eb8e36afac898e": {
+      "firstSix": "Recent research criteria for bvFTD require",
+      "locator": "p. 982",
+      "sha256": "37b5d8c0432a119870985d5b0ea48b2db5d9c3b8082df976cb7ade55611527e9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5db7d0094ef0c576935f2fe8/opening@62a5a30fea1e85270e1d7e5c3d8d66e880ccea4207515e7ef8275ba05b0ea040": {
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "locator": "p. 788",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5db7d0094ef0c576935f2fe8/option/1@1ade57b89ff8dba103f343493dfcf7771fc90bca4629d64ab072365181568da0": {
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "locator": "p. 788",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7444d692ff82667f2d542ca2/option/0@6d75e350e78108d6ecde071ea34ded4a4cd899447777cdf740fa46aab36a7081": {
+      "firstSix": "Those individuals who meet at least",
+      "locator": "p. 619",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e5d1b21c5417d83da1eb47e/option/2@7d242de81f10fa747a6296e2e1bcdee991867571ac49564aa45fb21428492fbd": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-7e5d1b21c5417d83da1eb47e/option/2@c29d904fe94a13379722ae326aabe14b74b21db11ca7cb74ecea1114dc9db0a9": {
+      "firstSix": "Max dose 1800 mg daily 150",
+      "locator": "p. 1653",
+      "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/1@4abaa3c6af670718b69b68deda363eb2afe4b3815840cfbabc398f2716a4dd8b": {
+      "firstSix": "A thorough history and physical examination",
+      "locator": "p. 1676",
+      "sha256": "0c69f816e7bb236693138498d5b14359d39ab23f829f2a2c376d51fc704d5f45",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/1@f8260f32f4f87d28896df057840600dbe428239f91305bb7da2bccb5acb96fe6": {
+      "firstSix": "Diagnosis that remains uncertain after a",
+      "locator": "p. 149",
+      "sha256": "6086aea4844c4041099185ad4f4b43e70dda8a9467056e8af5f104775fd69044",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/2@604a40ec969f816b4c39e3dd19eaaf6cd5bf1aeb525dcdc18d1d3383dfec9438": {
+      "firstSix": "Up to one-third of Western patients",
+      "locator": "p. 150",
+      "sha256": "481f0617d3d4501ce2cdebd5fd19802ba0108fca401fb0da0a84cdbd9717355d",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96/option/2@c0871ef7de54060b01890f445856811a7dbedd5565d498bbfe95425f75720d99": {
+      "firstSix": "Diagnosis that remains uncertain after a",
+      "locator": "p. 149",
+      "sha256": "6086aea4844c4041099185ad4f4b43e70dda8a9467056e8af5f104775fd69044",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-9e6331f91eab9337062372ca/opening@f7e30fcc77c7c3e0edfa75297e144d32ff86272b1d8b4f9e670c6476735c5bc0": {
+      "firstSix": "Cognitive Impairment A Mini-Mental Status Examination",
+      "locator": "p. 1255",
+      "sha256": "2a70fbfe06b098726481b4e54a31a5827103df326f9ab5cfb6130e480620535f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9e6331f91eab9337062372ca/option/3@8fcfeeeb303cf8f9c923ec70b50944c5276423563a54a8d2be55e3148ba19995": {
+      "firstSix": "However a systematic review involving 25",
+      "locator": "p. 637",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9e6331f91eab9337062372ca/option/3@a7dd17002fd65ebadf03fd608d9d3f5c29a17095defcc117ee54ebec57aa8186": {
+      "firstSix": "Persons older than age 70 even",
+      "locator": "p. 1258",
+      "sha256": "1e5cfab0a033052203fd495f53470d841b451ef276509ae089c4e1ebcca94d7a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df7cdf261f46a089b090d1a5/option/1@417e6859a357dc961b0ee5276079e540d47d034157e1626a043b3596eb1fae17": {
+      "firstSix": "Patients with chronic kidney disease CKD",
+      "locator": "p. 788",
+      "sha256": "326545c7b301cacd0da348f399cc78cda16b7c9f0135e0c79093a82e4469659f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-16df878cdfb1631a3395a00d/option/2@5dab2ea2a9641c71eb8e8fcc7cf5f9a1e335d833a1e0852b162828b3a4b44c86": {
+      "firstSix": "Prolongation of PR QRS QT left",
+      "locator": "p. 1121",
+      "sha256": "8656f6f0f1a3a0645dcdbbb473053bdd61722c0a376de9e4a3f620ebdb1177ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-fd83624f98f072b4ab4ae5a9/option/1@90f2fd36b6f6261478c9b10196f4b40a759dc36f303893e57f47bb93cb21c3e9": {
+      "firstSix": "The normal serum iron ranges from",
+      "locator": "p. 449",
+      "sha256": "7db70848b17d82018b9a7e1c1657cc0daea3ab7dcf2c6e189d5652404eb88f8a",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-fd83624f98f072b4ab4ae5a9/option/2@5971f0f788ab9468f80d880826c4d5c4c7923f4a580b6b3d33d6c2d6bfb49062": {
+      "firstSix": "The classic finding of iron deficiency",
+      "locator": "p. 449",
+      "sha256": "b097d36610a337b3c38b35e91d53118d7eb60c6d8e970c12c91b9c0ac3f5b5a8",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-fd83624f98f072b4ab4ae5a9/option/3@8c23dcda4736d3c6471fa8040559416b5fb8702d66948b8516650f55b6147a76": {
+      "firstSix": "The laboratory measurements that reflect the",
+      "locator": "p. 449",
+      "sha256": "a3bf41e21df414ca388b325b9a2368c43ab56ff4433e6e3b205098cf4c138101",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -7361,8 +7463,8 @@
       "change": "a92cf291777e07a895776386f11fba2eda3f6437ea62e51f938fc87be02f8735"
     },
     "question/mcq-7444d692ff82667f2d542ca2": {
-      "issue": "explain-x3#23",
-      "change": "039e2328c09d6436f57c4f9b242634ac1e1c66809a73d34b5343ea1a2d46a70e"
+      "issue": "depth-d4#2",
+      "change": "b6926cf2e05192ffecb2fbd6fe2313a5486aa5e47f788ff1b8e894b399f82c00"
     },
     "question/mcq-765f7737231c2578f2a85a38": {
       "issue": "explain-x3#26",
@@ -10303,6 +10405,38 @@
     "concept/urgent-temporary-medical-decision-maker": {
       "issue": "check-concepts#6",
       "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91"
+    },
+    "question/mcq-1c14df9a7f211b844a328592": {
+      "issue": "depth-d4#7",
+      "change": "78befed52e46beda1412580454f7641d0d9876d314719b6f357358c3776bad7e"
+    },
+    "question/mcq-5db7d0094ef0c576935f2fe8": {
+      "issue": "depth-d4#29",
+      "change": "d3051d4d153fac4d13d72f3628a137295da7d1371c9cad6b4465a4fb54b31eb5"
+    },
+    "question/mcq-7e5d1b21c5417d83da1eb47e": {
+      "issue": "depth-d4#18",
+      "change": "b7a373eab7bbdb9d029775e4d3c086aafbccc44ba28b637a1355306a8b87b779"
+    },
+    "question/mcq-86e71dd2f3bd67c3beac3b96": {
+      "issue": "depth-d4#13",
+      "change": "f3c18fc7c7f4e4472c06594c8a43d5ea8773f2843b1ff328f09629939970f089"
+    },
+    "question/mcq-9e6331f91eab9337062372ca": {
+      "issue": "depth-d4#10",
+      "change": "6969dda0bf9672dd475e47a61b43414a183e5ed0208c04edee3ba1eb7737fcc2"
+    },
+    "question/mcq-df7cdf261f46a089b090d1a5": {
+      "issue": "depth-d4#4",
+      "change": "dfd03b53f26ec54368a0e1a4ce57f82fca0cca52fec53546680e216b537c8e34"
+    },
+    "question/mcq-16df878cdfb1631a3395a00d": {
+      "issue": "depth-d4#9",
+      "change": "730ff9b6beff84dd051b85ca34d2815df3353c2049ae2f98c9f4201cf3ba053c"
+    },
+    "question/mcq-fd83624f98f072b4ab4ae5a9": {
+      "issue": "depth-d4#16",
+      "change": "82b78ecb8d7793fd5d2c204d9e312a474aa084be4965b5a442ff943e5cf16bd0"
     }
   }
 }
