@@ -902,7 +902,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**At steady state, filtration varies roughly with the reciprocal of serum creatinine. Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.**\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. The proportional loss is large but begins at a lower clearance.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
+    "explanation": "**Estimated creatinine clearance equals 140 minus age times weight in kilograms divided by 72 times serum creatinine, multiplied by 0.85 in women.** Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss. With 140 minus 80 equals 60 for her age factor and 65 kg times 0.85, clearance at 1.5 falls to 0.8 divided by 1.5 equals 0.53 of baseline.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from a lower baseline than 0.8.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase. Dividing 3 by 5.5 equals 0.55, so clearance falls from an already low starting level.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 73,
@@ -920,21 +920,21 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss."
+          "body": ". בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss. With 140 minus 80 equals 60 for her age factor and 65 kg times 0.85, clearance at 1.5 falls to 0.8 divided by 1.5 equals 0.53 of baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. The proportional loss is large but begins at a lower clearance."
+          "body": ". בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. Dividing 1.5 by 3 equals 0.50, so half of remaining clearance is lost from a lower baseline than 0.8."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase."
+          "body": ". בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase. Dividing 3 by 5.5 equals 0.55, so clearance falls from an already low starting level."
         }
       ],
       [
@@ -947,7 +947,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**At steady state, filtration varies roughly with the reciprocal of serum creatinine. Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.**\n"
+        "text": "**Estimated creatinine clearance equals 140 minus age times weight in kilograms divided by 72 times serum creatinine, multiplied by 0.85 in women.** Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.\n"
       },
       {
         "options": [
@@ -1445,7 +1445,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Functional ability and the help needed to use it are related but distinct. The Barthel Index records ability in daily tasks, while the Functional Independence Measure estimates care burden.**\n\n**A. מדד ה -BARTHEL מבוסס על מדד ה- FIM.** The development sequence is reversed. The Functional Independence Measure was created to address limitations of the Barthel Index.\n**B. מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** These aims are interchanged. The amount and type of assistance are central to Functional Independence Measure scoring.\n**C. מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index covers ten daily activities. The Functional Independence Measure uses seven assistance levels across motor and cognitive tasks.\n**D. מדד ה- BARHEL הוא מדד בעל אמינות גבוהה יותר לעומת FIM.** Comparisons with the Barthel and Katz scales favored the Functional Independence Measure for reliability and responsiveness.\n\nTrap: Both scales cover transfers and personal care, so their scores sound interchangeable. Ask whether the emphasis is on the task or the assistance required.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, PDF pp. 2–4, Table 1.",
+    "explanation": "**Functional ability and the help needed to use it are related but distinct. The Barthel Index records ability in daily tasks, while the Functional Independence Measure estimates care burden.**\n\n**A. מדד ה -BARTHEL מבוסס על מדד ה- FIM.** The development sequence is reversed. The Functional Independence Measure was created to address limitations of the Barthel Index.\n**B. מדד FIM נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה BARTHEL נועד למדוד \"נטל טיפול\".** These aims are interchanged. The amount and type of assistance are central to Functional Independence Measure scoring.\n**C. מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index has 10 items scored from 0 for dependence to 100 for total independence. The Functional Independence Measure uses an 18-item, 7-level scale from 1 for dependence to 7 for independence.\n**D. מדד ה- BARHEL הוא מדד בעל אמינות גבוהה יותר לעומת FIM.** Comparisons with the Barthel and Katz scales favored the Functional Independence Measure for reliability and responsiveness.\n\nTrap: Both scales cover transfers and personal care, so their scores sound interchangeable. Ask whether the emphasis is on the task or the assistance required.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, PDF pp. 2–4, Table 1.",
     "ref": "Use of the Functional Independence Measure",
     "images": [],
     "topic": 36,
@@ -1476,7 +1476,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index covers ten daily activities. The Functional Independence Measure uses seven assistance levels across motor and cognitive tasks."
+          "body": ". מדד BARTHEL נועד למדוד את מה שהמטופל \"יכול לעשות\", ומדד ה FIM נועד למדוד \"נטל טיפול\".** The Barthel Index has 10 items scored from 0 for dependence to 100 for total independence. The Functional Independence Measure uses an 18-item, 7-level scale from 1 for dependence to 7 for independence."
         }
       ],
       [
@@ -16291,7 +16291,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An anti-inflammatory drug taken with an anticoagulant raises bleeding risk, and this is a risk that can be removed. In a woman with a past infarction, acetaminophen is the safer replacement.**\n\n**A. Keep ibuprofen and add omeprazole.** Omeprazole protects the stomach and duodenum. Ibuprofen would still raise her risk of bleeding elsewhere and of another infarction.\n**B. Replace ibuprofen with acetaminophen.** Acetaminophen can be tried for knee pain without the bleeding risk of an anti-inflammatory drug. Her clotting ratio and blood pressure are already in range, so ibuprofen is the risk to remove.\n**C. Replace ibuprofen with celecoxib.** Celecoxib is gentler on the stomach. However, it may raise the risk of infarction and stroke, which matters after her infarction four years ago.\n**D. Keep ibuprofen and swap warfarin for apixaban.** Apixaban causes less major bleeding than warfarin, but ibuprofen would still add bleeding risk to it. Her warfarin control is good, so the problem is the ibuprofen.\n\nTrap: Celecoxib is tempting because it spares the stomach, but it may provoke another infarction in a woman with coronary disease.\n\nReference · Hazzard 8e, ch. 77, p. 1202, ch. 96, p. 1522, Table 96-9, and ch. 52, pp. 787–788.",
+    "explanation": "**An anti-inflammatory drug taken with an anticoagulant raises bleeding risk, and this is a risk that can be removed. In a woman with a past infarction, acetaminophen is the safer replacement.**\n\n**A. Keep ibuprofen and add omeprazole.** Omeprazole protects the stomach and duodenum. Ibuprofen would still raise her risk of bleeding elsewhere and of another infarction.\n**B. Replace ibuprofen with acetaminophen.** Acetaminophen can be tried for knee pain without the bleeding risk of an anti-inflammatory drug. Her clotting ratio of 2.4 sits inside the 2.0 to 3.0 therapeutic window and her blood pressure is 128/74 mm Hg, so ibuprofen is the risk to remove.\n**C. Replace ibuprofen with celecoxib.** Celecoxib is gentler on the stomach. However, it may raise the risk of infarction and stroke, which matters after her infarction four years ago.\n**D. Keep ibuprofen and swap warfarin for apixaban.** Apixaban causes less major bleeding than warfarin, but ibuprofen would still add bleeding risk to it. Her warfarin control is good, so the problem is the ibuprofen.\n\nTrap: Celecoxib is tempting because it spares the stomach, but it may provoke another infarction in a woman with coronary disease.\n\nReference · Hazzard 8e, ch. 77, p. 1202, ch. 96, pp. 1520, 1522, Table 96-9, and ch. 52, pp. 787–788.",
     "ref": "Hazzard 8e, ch. 77, p. 1202, ch. 96, p. 1522, Table 96-9, and ch. 52, pp. 787–788",
     "images": [],
     "topic": 8,
@@ -16319,7 +16319,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Replace ibuprofen with acetaminophen.** Acetaminophen can be tried for knee pain without the bleeding risk of an anti-inflammatory drug. Her clotting ratio and blood pressure are already in range, so ibuprofen is the risk to remove."
+          "body": ". Replace ibuprofen with acetaminophen.** Acetaminophen can be tried for knee pain without the bleeding risk of an anti-inflammatory drug. Her clotting ratio of 2.4 sits inside the 2.0 to 3.0 therapeutic window and her blood pressure is 128/74 mm Hg, so ibuprofen is the risk to remove."
         }
       ],
       [
@@ -16362,7 +16362,7 @@
         ]
       },
       {
-        "text": "\nTrap: Celecoxib is tempting because it spares the stomach, but it may provoke another infarction in a woman with coronary disease.\n\nReference · Hazzard 8e, ch. 77, p. 1202, ch. 96, p. 1522, Table 96-9, and ch. 52, pp. 787–788."
+        "text": "\nTrap: Celecoxib is tempting because it spares the stomach, but it may provoke another infarction in a woman with coronary disease.\n\nReference · Hazzard 8e, ch. 77, p. 1202, ch. 96, pp. 1520, 1522, Table 96-9, and ch. 52, pp. 787–788."
       }
     ],
     "content_changed": true
@@ -23001,7 +23001,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The need for a medical decision often prompts the first capacity assessment, and a thoughtful interview by the treating clinician, with a written note of what she cannot do, is usually sufficient.** Competence, by contrast, is a judge's ruling.\n\n**A. A probate judge ruling on her legal competence.** A court rules on legal competence and guardianship, whereas capacity for one treatment decision is judged by the clinician at the bedside.\n**B. A psychiatrist consulted for any cognitive impairment.** All clinicians are expected to manage common capacity judgments, so mild dementia does not require a specialist before she can decide.\n**C. The treating clinician through a careful interview.** The treating clinician interviews her about the condition, the alternatives including no treatment and their outcomes, and records her understanding, appreciation, reasoning and choice.\n**D. A hospital ethics committee reviewing the case.** Decisional capacity is a clinical judgment made in an interview with her, whereas a committee review is not needed to make that judgment.\n\nTrap: A psychiatrist consulted for any cognitive impairment tempts because dementia seems to call for a specialist, but every clinician should be able to judge capacity, and a careful interview usually suffices.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–152, 154.",
+    "explanation": "**The need for a medical decision often prompts the first capacity assessment, and a thoughtful interview by the treating clinician, with a written note of what she cannot do, is usually sufficient.** Competence, by contrast, is a judge's ruling.\n\n**A. A probate judge ruling on her legal competence.** A court rules on legal competence and guardianship, whereas capacity for one treatment decision is judged by the clinician at the bedside.\n**B. A psychiatrist consulted for any cognitive impairment.** All clinicians are expected to manage common capacity judgments, so mild dementia does not require a specialist before she can decide. Cognitive scores such as her 22 only trigger further evaluation, because no single cutoff score determines capacity.\n**C. The treating clinician through a careful interview.** The treating clinician interviews her about the condition, the alternatives including no treatment and their outcomes, and records her understanding, appreciation, reasoning and choice.\n**D. A hospital ethics committee reviewing the case.** Decisional capacity is a clinical judgment made in an interview with her, whereas a committee review is not needed to make that judgment.\n\nTrap: A psychiatrist consulted for any cognitive impairment tempts because dementia seems to call for a specialist, but every clinician should be able to judge capacity, and a careful interview usually suffices.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–154.",
     "ref": "Hazzard 8e, Ch. 10, pp. 151–152, 154",
     "images": [],
     "topic": 29,
@@ -23029,7 +23029,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A psychiatrist consulted for any cognitive impairment.** All clinicians are expected to manage common capacity judgments, so mild dementia does not require a specialist before she can decide."
+          "body": ". A psychiatrist consulted for any cognitive impairment.** All clinicians are expected to manage common capacity judgments, so mild dementia does not require a specialist before she can decide. Cognitive scores such as her 22 only trigger further evaluation, because no single cutoff score determines capacity."
         }
       ],
       [
@@ -23072,7 +23072,7 @@
         ]
       },
       {
-        "text": "\nTrap: A psychiatrist consulted for any cognitive impairment tempts because dementia seems to call for a specialist, but every clinician should be able to judge capacity, and a careful interview usually suffices.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–152, 154."
+        "text": "\nTrap: A psychiatrist consulted for any cognitive impairment tempts because dementia seems to call for a specialist, but every clinician should be able to judge capacity, and a careful interview usually suffices.\n\nReference · Hazzard 8e, Ch. 10, pp. 151–154."
       }
     ],
     "content_changed": true
@@ -64967,7 +64967,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Judge a preventive test by the years a patient is likely to have left at her present age and health, not by life expectancy at birth, which averages in everyone who died younger.** Women keep their survival advantage at every age: of women aged 80, about half live at least 9 more years and a quarter more than 13.\n\n**A. About 6 years, as life expectancy at birth suggests.** Life expectancy at birth is the average age at death of the whole population, including those who died young, so subtracting her age from it underestimates what a woman who has already reached 80 has left.\n**B. About 13 years, as for the fitter women of her age.** She walks 4 km a day, is independent and has one mild condition, so she is likely to outlive the average woman of 80, and an estimate near 13 years exceeds the 10 years the test needs.\n**C. About 9 years, as for the average woman of her age.** Half of women aged 80 live at least 9 more years, but that midpoint includes women with heart failure, dementia and dependence, and her function and few illnesses place her well above it.\n**D. About 7 years, as her mother's age at death suggests.** Genes explain only about 15% to 20% of the variation in lifespan, and her mother's generation lived through a very different health environment, so one parent's age at death is a poor guide.\n\nTrap: About 9 years for the average woman of her age tempts because it is the right kind of estimate, counted from her present age, but it ignores her excellent function and would turn a worthwhile test into a close call.\n\nReference · Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026.",
+    "explanation": "**Judge a preventive test by the years a patient is likely to have left at her present age and health, not by life expectancy at birth, which averages in everyone who died younger.** Women keep their survival advantage at every age: of women aged 80, about half live at least 9 more years and a quarter more than 13.\n\n**A. About 6 years, as life expectancy at birth suggests.** Subtracting 80 from 86 gives 6 years, but life expectancy at birth averages in everyone who died younger and underestimates what an 80-year-old woman has left.\n**B. About 13 years, as for the fitter women of her age.** She walks 4 km a day, is independent and has one mild condition, so she is likely to outlive the average woman of 80, and an estimate near 13 years exceeds the 10 years the test needs.\n**C. About 9 years, as for the average woman of her age.** Half of women aged 80 live at least 9 more years, but that midpoint includes women with heart failure, dementia and dependence, and her function and few illnesses place her well above it.\n**D. About 7 years, as her mother's age at death suggests.** Subtracting 80 from 87 gives 7 years, yet genes explain only about 15% to 20% of lifespan variation and her mother's generation lived in a different health environment.\n\nTrap: About 9 years for the average woman of her age tempts because it is the right kind of estimate, counted from her present age, but it ignores her excellent function and would turn a worthwhile test into a close call.\n\nReference · Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026.",
     "ref": "Hazzard 8e, Ch. 1, p. 17; Hazzard 8e, Ch. 5, pp. 83–84; Hazzard 8e, Ch. 11, pp. 159, 163, Figure 11-2; Israel Central Bureau of Statistics, press release 344/2026",
     "images": [],
     "topic": 1,
@@ -64980,7 +64980,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". About 6 years, as life expectancy at birth suggests.** Life expectancy at birth is the average age at death of the whole population, including those who died young, so subtracting her age from it underestimates what a woman who has already reached 80 has left."
+          "body": ". About 6 years, as life expectancy at birth suggests.** Subtracting 80 from 86 gives 6 years, but life expectancy at birth averages in everyone who died younger and underestimates what an 80-year-old woman has left."
         }
       ],
       [
@@ -65001,7 +65001,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". About 7 years, as her mother's age at death suggests.** Genes explain only about 15% to 20% of the variation in lifespan, and her mother's generation lived through a very different health environment, so one parent's age at death is a poor guide."
+          "body": ". About 7 years, as her mother's age at death suggests.** Subtracting 80 from 87 gives 7 years, yet genes explain only about 15% to 20% of lifespan variation and her mother's generation lived in a different health environment."
         }
       ]
     ],
@@ -79073,7 +79073,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**With cognitive impairment, the ability of the patient and caregiver to carry out the regimen is assessed before treatment is intensified; glyburide, with its long half-life and higher hypoglycemia risk, is not recommended in older people.** Missed doses can explain a high HbA1c.\n\n**A. Increase glyburide before checking how doses are taken.** Raising a drug she may be skipping, or doubling, risks severe lows.\n**B. Add prandial insulin to reach a near-normal A1C.** Mealtime insulin is the most demanding regimen for a forgetful patient, and a near-normal goal does not fit.\n**C. Arrange medication support and replace glyburide.** Supervised dosing addresses the missed tablets, and a lower-risk drug replaces glyburide.\n**D. Stop metformin because clearance is below 60 mL/min.** Metformin is contraindicated below an eGFR of 30, with monitoring above it.\n\nTrap: Increasing glyburide before checking how doses are taken tempts because the HbA1c is 9.2%, but missed doses may explain it, and glyburide is not recommended in older people.\n\nReference · Hazzard 8e, pp. 1568–1569, 1576, 1579.",
+    "explanation": "**With cognitive impairment, the ability of the patient and caregiver to carry out the regimen is assessed before treatment is intensified; glyburide, with its long half-life and higher hypoglycemia risk, is not recommended in older people.** Missed doses can explain a high HbA1c.\n\n**A. Increase glyburide before checking how doses are taken.** Raising a drug she may be skipping, or doubling, risks severe lows.\n**B. Add prandial insulin to reach a near-normal A1C.** Older adults with mild cognitive impairment or early dementia target a hemoglobin A1C below 8%, and those with moderate to severe dementia target below 8.5%, rather than pushing her 9.2% to near normal. Mealtime insulin is the most demanding regimen for a forgetful patient, and a near-normal goal does not fit.\n**C. Arrange medication support and replace glyburide.** Supervised dosing addresses the missed tablets, and a lower-risk drug replaces glyburide.\n**D. Stop metformin because clearance is below 60 mL/min.** Metformin is contraindicated only below an estimated glomerular filtration rate of 30 mL/min/1.73 m², so at 48 mL/min she stays 18 mL/min above that cutoff and needs monitoring.\n\nTrap: Increasing glyburide before checking how doses are taken tempts because the HbA1c is 9.2%, but missed doses may explain it, and glyburide is not recommended in older people.\n\nReference · Hazzard 8e, pp. 1568–1569, 1571, 1576, 1579, Table 99-6.",
     "ref": "Hazzard 8e, pp. 1568–1569, 1576, 1579",
     "images": [],
     "topic": 22,
@@ -79101,7 +79101,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add prandial insulin to reach a near-normal A1C.** Mealtime insulin is the most demanding regimen for a forgetful patient, and a near-normal goal does not fit."
+          "body": ". Add prandial insulin to reach a near-normal A1C.** Older adults with mild cognitive impairment or early dementia target a hemoglobin A1C below 8%, and those with moderate to severe dementia target below 8.5%, rather than pushing her 9.2% to near normal. Mealtime insulin is the most demanding regimen for a forgetful patient, and a near-normal goal does not fit."
         }
       ],
       [
@@ -79115,7 +79115,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop metformin because clearance is below 60 mL/min.** Metformin is contraindicated below an eGFR of 30, with monitoring above it."
+          "body": ". Stop metformin because clearance is below 60 mL/min.** Metformin is contraindicated only below an estimated glomerular filtration rate of 30 mL/min/1.73 m², so at 48 mL/min she stays 18 mL/min above that cutoff and needs monitoring."
         }
       ]
     ],
@@ -79144,7 +79144,7 @@
         ]
       },
       {
-        "text": "\nTrap: Increasing glyburide before checking how doses are taken tempts because the HbA1c is 9.2%, but missed doses may explain it, and glyburide is not recommended in older people.\n\nReference · Hazzard 8e, pp. 1568–1569, 1576, 1579."
+        "text": "\nTrap: Increasing glyburide before checking how doses are taken tempts because the HbA1c is 9.2%, but missed doses may explain it, and glyburide is not recommended in older people.\n\nReference · Hazzard 8e, pp. 1568–1569, 1571, 1576, 1579, Table 99-6."
       }
     ],
     "content_changed": true
@@ -104722,7 +104722,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**All alpha-blockers can cause dizziness and hypotension, less with selective agents, and slow titration from the minimal dose with nighttime dosing mitigates first-dose hypotension.** The tamsulosin range is 0.4 to 0.8 mg once daily.\n\n**A. 0.8 mg each morning from the first day.** Starting at the 0.8 mg top of the range maximizes first-dose hypotension in a man already orthostatic, whereas slow titration from the minimal dose reduces it.\n**B. 0.4 mg each morning with breakfast.** The 0.4 mg dose is right, but nighttime rather than morning dosing helps mitigate first-dose hypotension in a man who is already orthostatic.\n**C. 0.8 mg at bedtime from the first day.** Bedtime dosing helps, but beginning at 0.8 mg skips slow titration from the minimal 0.4 mg dose that protects against first-dose hypotension.\n**D. 0.4 mg at bedtime, titrated if needed.** The minimal 0.4 mg dose at night, titrated slowly, mitigates first-dose hypotension, which matters because alpha-blockers lower pressure most in men with hypertension.\n\nTrap: Taking 0.4 mg each morning with breakfast tempts as the usual schedule, but nighttime dosing helps mitigate first-dose hypotension in a man whose systolic pressure already falls by 26 mm Hg on standing.\n\nReference · Hazzard 8e, Ch. 38, pp. 565–566, Table 38-7.",
+    "explanation": "**All alpha-blockers can cause dizziness and hypotension, less with selective agents, and slow titration from the minimal dose with nighttime dosing mitigates first-dose hypotension.** The tamsulosin range is 0.4 to 0.8 mg once daily.\n\n**A. 0.8 mg each morning from the first day.** Starting at the 0.8 mg top of the range maximizes first-dose hypotension in a man already orthostatic, whereas slow titration from the minimal dose reduces it.\n**B. 0.4 mg each morning with breakfast.** The 0.4 mg dose is right, but nighttime rather than morning dosing helps mitigate first-dose hypotension in a man who is already orthostatic.\n**C. 0.8 mg at bedtime from the first day.** Bedtime dosing helps, but beginning at 0.8 mg skips slow titration from the minimal 0.4 mg dose that protects against first-dose hypotension.\n**D. 0.4 mg at bedtime, titrated if needed.** Starting at 0.4 mg at bedtime mitigates first-dose hypotension in a man whose standing pressure falls by 138 minus 112 equals 26 mm Hg systolic and 80 minus 68 equals 12 mm Hg diastolic. His International Prostate Symptom Score of 17 lies in the 8 to 19 moderate range, whereas 20 to 35 is severe.\n\nTrap: Taking 0.4 mg each morning with breakfast tempts as the usual schedule, but nighttime dosing helps mitigate first-dose hypotension in a man whose systolic pressure already falls by 26 mm Hg on standing.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 565–566, Table 38-7.",
     "ref": "Hazzard 8e, Ch. 38, pp. 565–566, Table 38-7",
     "images": [],
     "topic": 50,
@@ -104764,7 +104764,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 0.4 mg at bedtime, titrated if needed.** The minimal 0.4 mg dose at night, titrated slowly, mitigates first-dose hypotension, which matters because alpha-blockers lower pressure most in men with hypertension."
+          "body": ". 0.4 mg at bedtime, titrated if needed.** Starting at 0.4 mg at bedtime mitigates first-dose hypotension in a man whose standing pressure falls by 138 minus 112 equals 26 mm Hg systolic and 80 minus 68 equals 12 mm Hg diastolic. His International Prostate Symptom Score of 17 lies in the 8 to 19 moderate range, whereas 20 to 35 is severe."
         }
       ]
     ],
@@ -104793,7 +104793,7 @@
         ]
       },
       {
-        "text": "\nTrap: Taking 0.4 mg each morning with breakfast tempts as the usual schedule, but nighttime dosing helps mitigate first-dose hypotension in a man whose systolic pressure already falls by 26 mm Hg on standing.\n\nReference · Hazzard 8e, Ch. 38, pp. 565–566, Table 38-7."
+        "text": "\nTrap: Taking 0.4 mg each morning with breakfast tempts as the usual schedule, but nighttime dosing helps mitigate first-dose hypotension in a man whose systolic pressure already falls by 26 mm Hg on standing.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 565–566, Table 38-7."
       }
     ],
     "content_changed": true
@@ -212068,7 +212068,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Mirtazapine and bupropion carry less risk of hyponatremia than sertraline or venlafaxine.** Check serum sodium in older adults taking selective serotonin reuptake inhibitors or serotonin and norepinephrine reuptake inhibitors.\n\n**A. Sertraline.** Sertraline lists hyponatremia and the syndrome of inappropriate antidiuretic hormone secretion among its adverse effects, like every selective serotonin reuptake inhibitor, so its risk is not the lowest.\n**B. Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia. Mirtazapine is still listed among drugs that may cause the syndrome of inappropriate antidiuretic hormone secretion or hyponatremia in older adults, so sodium should be checked when starting it.\n**C. Venlafaxine.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor, lists hyponatremia alongside dose-dependent hypertension, so it shares the sodium risk of the serotonergic drugs.\n**D. Bupropion.** Bupropion inhibits norepinephrine and dopamine reuptake, and its listed adverse effects do not include hyponatremia.\n\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern. Neither is risk free, and the listed adverse effects do not establish which has the lowest risk.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2, PDF p. 17.",
+    "explanation": "**Mirtazapine and bupropion carry less risk of hyponatremia than sertraline or venlafaxine.** Check serum sodium in older adults taking selective serotonin reuptake inhibitors or serotonin and norepinephrine reuptake inhibitors.\n\n**A. Sertraline.** Sertraline lists hyponatremia and the syndrome of inappropriate antidiuretic hormone secretion among its adverse effects, like every selective serotonin reuptake inhibitor, so its risk is not the lowest.\n**B. Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia.\n**C. Venlafaxine.** Venlafaxine, a serotonin norepinephrine reuptake inhibitor, lists hyponatremia alongside dose-dependent hypertension, so it shares the sodium risk of the serotonergic drugs.\n**D. Bupropion.** Bupropion inhibits norepinephrine and dopamine reuptake, and its listed adverse effects do not include hyponatremia.\n\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern, though mirtazapine may still exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia and sodium should be monitored closely.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4, PDF p. 17.",
     "ref": "Hazzard 8e · p. 929 · Table 60-9",
     "images": [],
     "topic": 8,
@@ -212108,7 +212108,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia. Mirtazapine is still listed among drugs that may cause the syndrome of inappropriate antidiuretic hormone secretion or hyponatremia in older adults, so sodium should be checked when starting it."
+          "body": ". Mirtazapine.** Its listed adverse effects are weight gain, increased appetite, sedation, raised lipids and QT prolongation, without hyponatremia."
         }
       ],
       [
@@ -212151,7 +212151,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern. Neither is risk free, and the listed adverse effects do not establish which has the lowest risk.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 2, PDF p. 17."
+        "text": "\nTrap: Sertraline tempts as the usual first-line antidepressant in late life, but it lists hyponatremia and inappropriate antidiuretic hormone secretion like every selective serotonin reuptake inhibitor.\n\nKey note: The key accepts ב, ד. An answer was added on appeal. Mirtazapine and bupropion are both lower-risk alternatives when low sodium is a concern, though mirtazapine may still exacerbate or cause inappropriate antidiuretic hormone secretion or hyponatremia and sodium should be monitored closely.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9; AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 4, PDF p. 17."
       }
     ]
   },
@@ -233189,7 +233189,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Confusion, a respiratory rate of 32, a diastolic pressure of 50 mm Hg and age 80 score 4 points, which carries mortality above 40% and calls for admission with consideration of intensive care.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, and a blood urea nitrogen of 18 mg/dL is below its cutoff of 20 mg/dL.\n\n**A. ציון 2 – שחרור עם טיפול תוך ורידי.** His score is 4, not 2, and even a score of 2 directs hospital treatment, with a short stay unit as the only listed alternative to a ward.\n**B. ציון 3 - אשפוז במחלקה פנימית.** A score of 3 would need the blood pressure item to be absent, but a diastolic pressure of 60 mm Hg or less scores even when the systolic is above 90, so 95/50 adds the fourth point.\n**C. ציון 4 – אשפוז ביחידה מוגברת.** Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised.\n**D. ציון 5 - אשפוז ביחידה מוגברת.** The fifth point would need a blood urea nitrogen above 20 mg/dL; his 18 mg/dL is below that cutoff, and creatinine and sodium are not items of the scale.\n\nTrap: A score of 3 tempts because the systolic pressure of 95 mm Hg is above 90, but a diastolic pressure of 60 or less also scores, so 95/50 counts and the total is 4.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
+    "explanation": "**Confusion, a respiratory rate of 32, a diastolic pressure of 50 mm Hg and age 80 score 4 points, which carries mortality above 40% and calls for admission with consideration of intensive care.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, and a blood urea nitrogen of 18 mg/dL is below its cutoff of 20 mg/dL.\n\n**A. ציון 2 – שחרור עם טיפול תוך ורידי.** His score is 4, not 2, and even a score of 2 directs hospital treatment, with a short stay unit as the only listed alternative to a ward.\n**B. ציון 3 - אשפוז במחלקה פנימית.** A score of 3 would need the blood pressure item to be absent, but a diastolic pressure of 60 mm Hg or less scores even when the systolic is above 90, so 95/50 adds the fourth point.\n**C. ציון 4 – אשפוז ביחידה מוגברת.** A respiratory rate of 30 breaths per minute or more scores a point, along with confusion, blood urea nitrogen above 20 mg/dL, low blood pressure and older age. Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised.\n**D. ציון 5 - אשפוז ביחידה מוגברת.** The fifth point would need a blood urea nitrogen above 20 mg/dL; his 18 mg/dL is below that cutoff, and creatinine and sodium are not items of the scale.\n\nTrap: A score of 3 tempts because the systolic pressure of 95 mm Hg is above 90, but a diastolic pressure of 60 or less also scores, so 95/50 counts and the total is 4.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686",
     "images": [],
     "topic": 27,
@@ -233221,7 +233221,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ציון 4 – אשפוז ביחידה מוגברת.** Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised."
+          "body": ". ציון 4 – אשפוז ביחידה מוגברת.** A respiratory rate of 30 breaths per minute or more scores a point, along with confusion, blood urea nitrogen above 20 mg/dL, low blood pressure and older age. Four items are present, and a score of 4 to 5 predicts mortality above 40%, for which admission with consideration of intensive care is advised."
         }
       ],
       [
@@ -258519,7 +258519,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Pain with sensory loss and touch-evoked pain in diabetes is neuropathic, from disease of the somatosensory system, so it is treated with a coanalgesic such as gabapentin, started at the lowest dose.**\n\n**A. Celecoxib 100 mg twice daily.** Celecoxib treats inflammatory joint pain, but her joints are not tender and her soles are numb, so the pain arises in the nerves.\n**B. Gabapentin 100 mg at bedtime.** Numb soles and pain from a bedsheet point to diabetic neuropathy. Gabapentin reduces neuronal excitability, and 100 mg at bedtime is the lowest starting dose.\n**C. Diclofenac 1% gel four times daily.** Diclofenac gel suits joints affected by osteoarthritis or inflammation. Hers move freely without tenderness, and her numb soles point to nerve disease.\n**D. Amitriptyline 25 mg at bedtime.** Amitriptyline is strongly anticholinergic and would worsen her dry mouth and constipation. It can also cause confusion at her age.\n\nTrap: Amitriptyline is tempting because it also relieves neuropathic pain, but its anticholinergic effects would aggravate her dry mouth and constipation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056, 1062–1065, Tables 68-7 and 68-8.",
+    "explanation": "**Pain with sensory loss and touch-evoked pain in diabetes is neuropathic, from disease of the somatosensory system, so it is treated with a coanalgesic such as gabapentin, started at the lowest dose.**\n\n**A. Celecoxib 100 mg twice daily.** Celecoxib treats inflammatory joint pain, but her joints are not tender and her soles are numb, so the pain arises in the nerves.\n**B. Gabapentin 100 mg at bedtime.** Numb soles and pain from a bedsheet point to diabetic neuropathy. At a creatinine clearance of 74 mL/min she needs no reduction below 60 mL/min, and 100 mg at bedtime is the lowest starting dose.\n**C. Diclofenac 1% gel four times daily.** Diclofenac gel suits joints affected by osteoarthritis or inflammation. Hers move freely without tenderness, and her numb soles point to nerve disease.\n**D. Amitriptyline 25 mg at bedtime.** Amitriptyline is strongly anticholinergic and would worsen her dry mouth and constipation. It can also cause confusion at her age.\n\nTrap: Amitriptyline is tempting because it also relieves neuropathic pain, but its anticholinergic effects would aggravate her dry mouth and constipation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056, 1062–1065, Tables 68-7 and 68-8; AGS Beers Criteria 2023, Table 6.",
     "ref": "Hazzard 8e, ch. 68, pp. 1056, 1062–1065, Tables 68-7 and 68-8",
     "images": [],
     "topic": 14,
@@ -258549,7 +258549,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Gabapentin 100 mg at bedtime.** Numb soles and pain from a bedsheet point to diabetic neuropathy. Gabapentin reduces neuronal excitability, and 100 mg at bedtime is the lowest starting dose."
+          "body": ". Gabapentin 100 mg at bedtime.** Numb soles and pain from a bedsheet point to diabetic neuropathy. At a creatinine clearance of 74 mL/min she needs no reduction below 60 mL/min, and 100 mg at bedtime is the lowest starting dose."
         }
       ],
       [
@@ -258592,7 +258592,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amitriptyline is tempting because it also relieves neuropathic pain, but its anticholinergic effects would aggravate her dry mouth and constipation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056, 1062–1065, Tables 68-7 and 68-8."
+        "text": "\nTrap: Amitriptyline is tempting because it also relieves neuropathic pain, but its anticholinergic effects would aggravate her dry mouth and constipation.\n\nReference · Hazzard 8e, ch. 68, pp. 1056, 1062–1065, Tables 68-7 and 68-8; AGS Beers Criteria 2023, Table 6."
       }
     ],
     "content_changed": true
@@ -275386,14 +275386,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Joint fluid in nongonococcal bacterial arthritis is purulent, with a very high neutrophil count and, in most cases, a positive culture.** Counts average 100,000 per microliter with more than 90% neutrophils. Glucose and lactate dehydrogenase are not specific for infection, so they are not needed for the diagnosis.\n\n**A. רמות גלוקוז גבוהות.** Synovial glucose typically falls in bacterial arthritis. Its level is not specific for infection, so a glucose result neither makes nor excludes the diagnosis.\n**B. תרבית חיובית במרבית המקרים.** Culture is positive in more than 90% of cases. Placing fluid in blood culture bottles increases the yield.\n**C. ספירת תאים לבנים 10-20,000/μL.** The usual count is 25,000 to 250,000 per microliter. Counts of 10,000 to 30,000 are more common in mycobacterial and fungal arthritis, so a count in this range still calls for culture.\n**D. רמות LDH נמוכות.** Lactate dehydrogenase and total protein in the joint fluid are typically raised. Like glucose, they are not specific for infection.\n\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. A positive synovial culture is typical. Neutrophil counts are usually high, although a lower cell count cannot exclude infection. Glucose and lactate dehydrogenase are less specific.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057.",
+    "explanation": "**Joint fluid in nongonococcal bacterial arthritis is purulent, with a very high neutrophil count and, in most cases, a positive culture.** Counts average 100,000 per microliter with more than 90% neutrophils. Glucose and lactate dehydrogenase are not specific for infection, so they are not needed for the diagnosis.\n\n**A. רמות גלוקוז גבוהות.** Synovial glucose is not specific for infection, and measuring it is not necessary to diagnose bacterial arthritis.\n**B. תרבית חיובית במרבית המקרים.** Culture is positive in more than 90% of cases. Placing fluid in blood culture bottles increases the yield.\n**C. ספירת תאים לבנים 10-20,000/μL.** Cell counts of 10,000 to 20,000 leukocytes per microliter occur in infectious arthritis such as disseminated gonococcal disease, so a count in this range does not exclude joint infection.\n**D. רמות LDH נמוכות.** Synovial lactate dehydrogenase is not specific for infection, and its measurement is not needed for diagnosing septic arthritis.\n\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cultures of synovial fluid are positive in more than 90% of nongonococcal bacterial arthritis cases. Acute bacterial arthritis typically shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Total protein and lactate dehydrogenase are typically elevated and glucose is depressed, though those findings are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רמות גלוקוז גבוהות.** Synovial glucose typically falls in bacterial arthritis. Its level is not specific for infection, so a glucose result neither makes nor excludes the diagnosis."
+          "body": ". רמות גלוקוז גבוהות.** Synovial glucose is not specific for infection, and measuring it is not necessary to diagnose bacterial arthritis."
         }
       ],
       [
@@ -275407,14 +275407,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ספירת תאים לבנים 10-20,000/μL.** The usual count is 25,000 to 250,000 per microliter. Counts of 10,000 to 30,000 are more common in mycobacterial and fungal arthritis, so a count in this range still calls for culture."
+          "body": ". ספירת תאים לבנים 10-20,000/μL.** Cell counts of 10,000 to 20,000 leukocytes per microliter occur in infectious arthritis such as disseminated gonococcal disease, so a count in this range does not exclude joint infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". רמות LDH נמוכות.** Lactate dehydrogenase and total protein in the joint fluid are typically raised. Like glucose, they are not specific for infection."
+          "body": ". רמות LDH נמוכות.** Synovial lactate dehydrogenase is not specific for infection, and its measurement is not needed for diagnosing septic arthritis."
         }
       ]
     ],
@@ -275443,7 +275443,7 @@
         ]
       },
       {
-        "text": "\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. A positive synovial culture is typical. Neutrophil counts are usually high, although a lower cell count cannot exclude infection. Glucose and lactate dehydrogenase are less specific.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057."
+        "text": "\nTrap: Relying on glucose or lactate dehydrogenase to decide on infection is the tempting error, because neither is specific, whereas Gram stain, culture and cell count guide treatment.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Cultures of synovial fluid are positive in more than 90% of nongonococcal bacterial arthritis cases. Acute bacterial arthritis typically shows 25,000 to 250,000 leukocytes per microliter with more than 90% neutrophils. Total protein and lactate dehydrogenase are typically elevated and glucose is depressed, though those findings are nonspecific and unnecessary for diagnosis.\n\nReference · Harrison 22e, Ch. 135, pp. 1055–1057."
       }
     ]
   },
@@ -286219,7 +286219,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Pleural fluid beside a pneumonia with pH below 7.20 or glucose below 60 mg/dL is probably infected and usually has to be drained.** This man has both, after 3 days of antibiotics without improvement. Lack of response by day 3 also calls for a full reassessment, which is why each of the four steps can be defended.\n\n**A. שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Failure by about day 3 raises the question of a resistant organism or a hospital-acquired infection. Broader antibiotics are reasonable, together with drainage.\n**B. ניקור חוזר להוצאת כל הנוזל.** Removing all the fluid treats the infected collection directly. If thoracentesis cannot empty it, a chest tube is considered.\n**C. מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable if he is overloaded, but it does not clear an infected effusion.\n**D. ביצוע CT אנגיו.** Pulmonary embolism can also look like pneumonia that does not respond and can cause an exudate. Computed tomography also shows whether the fluid is loculated.\n\nTrap: Leaving this fluid undrained is the error: with a low pH and a low glucose it likely needs drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029.",
+    "explanation": "**Pleural fluid beside a pneumonia with pH below 7.20 or glucose below 60 mg/dL is probably infected and usually has to be drained.** This man has both, after 3 days of antibiotics without improvement. Lack of response by day 3 also calls for a full reassessment, which is why each of the four steps can be defended.\n\n**A. שידרוג הטיפול האנטיביוטי ל- Piperacillin/Tazobactam.** Failure by about day 3 raises the question of a resistant organism or a hospital-acquired infection. Broader antibiotics are reasonable, together with drainage.\n**B. ניקור חוזר להוצאת כל הנוזל.** Removing all the fluid treats the infected collection directly. If thoracentesis cannot empty it, a chest tube is considered.\n**C. מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable when fluid overload from heart failure contributes to persistent pulmonary infiltrates.\n**D. ביצוע CT אנגיו.** Pulmonary embolism can also look like pneumonia that does not respond and can cause an exudate. Computed tomography also shows whether the fluid is loculated.\n\nTrap: Leaving this fluid undrained is the error: with a low pH and a low glucose it likely needs drainage.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Pleural pH 7.1 and glucose 40 mg/dL favor a complicated parapneumonic effusion. Drainage is the priority. Broader antibiotics, diuresis and CT angiography each need a separate indication.\n\nReference · Harrison 22e, Ch. 305, pp. 2268–2270; Harrison 22e, Ch. 131, p. 1029.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
@@ -286240,7 +286240,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable if he is overloaded, but it does not clear an infected effusion."
+          "body": ". מתן IV FUSID.** He has heart failure, and pulmonary edema can imitate pneumonia that does not resolve. Furosemide is reasonable when fluid overload from heart failure contributes to persistent pulmonary infiltrates."
         }
       ],
       [
@@ -302139,7 +302139,7 @@
       2
     ],
     "t": "Harrison 22e",
-    "explanation": "**A cerebellar hemorrhage with drowsiness, brainstem compression and hydrocephalus needs urgent surgical evacuation.** Evacuation before severe brainstem compression develops can be lifesaving. Occipital headache, repeated vomiting, gait ataxia and gaze paresis toward the side of the bleed are the typical picture.\n\n**A. External ventricular drain, leaving the hematoma in place.** A ventricular drain can relieve hydrocephalus from a compressed fourth ventricle. It leaves the clot pressing on the brainstem, so drainage alone is not recommended here.\n**B. Intravenous dexamethasone and a repeat CT in 6 hours.** Glucocorticoids are not recommended for intracerebral hemorrhage. Six hours of waiting allows further brainstem compression.\n**C. Urgent suboccipital surgical evacuation of the hematoma.** He is already drowsy, the fourth ventricle and brainstem are compressed and the ventricles are enlarged. Removing the clot treats both the compression and the hydrocephalus, and recovery can be full if the deep cerebellar nuclei are spared.\n**D. Intensive care observation, deferring surgery unless he becomes comatose.** Observation suits an alert patient with a small hematoma and no brainstem signs. Coma is a late result of brainstem compression, and surgery should come before it.\n\nTrap: An external ventricular drain is tempting because it is quick and treats the hydrocephalus, but the hematoma continues to compress the brainstem.\n\nReference · Harrison 22e, Ch. 439, pp. 3454, 3456.",
+    "explanation": "**A cerebellar hemorrhage with drowsiness, brainstem compression and hydrocephalus needs urgent surgical evacuation.** Evacuation before severe brainstem compression develops can be lifesaving. Occipital headache, repeated vomiting, gait ataxia and gaze paresis toward the side of the bleed are the typical picture.\n\n**A. External ventricular drain, leaving the hematoma in place.** A ventricular drain can relieve hydrocephalus from a compressed fourth ventricle. It leaves the clot pressing on the brainstem, so drainage alone is not recommended here.\n**B. Intravenous dexamethasone and a repeat CT in 6 hours.** Glucocorticoids are not recommended for intracerebral hemorrhage. Six hours of waiting allows further brainstem compression.\n**C. Urgent suboccipital surgical evacuation of the hematoma.** He is already drowsy, the fourth ventricle and brainstem are compressed and the ventricles are enlarged. Removing the clot treats both the compression and the hydrocephalus, and recovery can be full if the deep cerebellar nuclei are spared.\n**D. Intensive care observation, deferring surgery unless he becomes comatose.** Observation suits an alert patient with a small clot, whereas hematomas above 1 cm require close monitoring and his 3.5 cm clot already causes drowsiness, brainstem compression and hydrocephalus. Coma is a late result of brainstem compression, and surgery should come before it.\n\nTrap: An external ventricular drain is tempting because it is quick and treats the hydrocephalus, but the hematoma continues to compress the brainstem.\n\nReference · Harrison 22e, Ch. 439, pp. 3454, 3456.",
     "ref": "Harrison 22e, Ch. 439, pp. 3454, 3456",
     "images": [],
     "topic": 20,
@@ -302181,7 +302181,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intensive care observation, deferring surgery unless he becomes comatose.** Observation suits an alert patient with a small hematoma and no brainstem signs. Coma is a late result of brainstem compression, and surgery should come before it."
+          "body": ". Intensive care observation, deferring surgery unless he becomes comatose.** Observation suits an alert patient with a small clot, whereas hematomas above 1 cm require close monitoring and his 3.5 cm clot already causes drowsiness, brainstem compression and hydrocephalus. Coma is a late result of brainstem compression, and surgery should come before it."
         }
       ]
     ],
@@ -314461,7 +314461,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
     "ref": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
-    "explanation": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280 mOsm/kg, so the osmolar gap is about 40 mOsm/kg.\n\n**A. Administer fomepizole.** Fomepizole competes with ethylene glycol for alcohol dehydrogenase and so limits formation of toxic metabolites. It is the antidote of choice, but alone it is not enough with a pH of 7.20 and kidney failure.\n**B. Administer intravenous bicarbonate.** Bicarbonate only buffers acid that has already formed. It neither stops metabolism of the glycol nor removes it, so it cannot replace the antidote and dialysis.\n**C. Await ethylene glycol level before initiating therapy.** Treatment should not wait for the drug level when both the anion gap and the osmolar gap are raised. Delay allows more glycolate and oxalate to form and injure the kidney.\n**D. Initiate emergent hemodialysis.** Dialysis is indicated by an arterial pH below 7.3, an osmolar gap above 20 mOsm/kg or kidney failure, and he has all three. It should be combined with fomepizole, not used in its place.\n**E. A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL.\n\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371; Singh R et al., Ethylene glycol poisoning, Case Rep Crit Care 2016:9157393.",
+    "explanation": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280 mOsm/kg, so the osmolar gap is about 40 mOsm/kg.\n\n**A. Administer fomepizole.** Fomepizole competes with ethylene glycol for alcohol dehydrogenase and so limits formation of toxic metabolites. It is the antidote of choice, but alone it is not enough with a pH of 7.20 and kidney failure.\n**B. Administer intravenous bicarbonate.** Bicarbonate only buffers acid that has already formed. It neither stops metabolism of the glycol nor removes it, so it cannot replace the antidote and dialysis.\n**C. Await ethylene glycol level before initiating therapy.** Treatment should not wait for the drug level when both the anion gap and the osmolar gap are raised. Delay allows more glycolate and oxalate to form and injure the kidney.\n**D. Initiate emergent hemodialysis.** Dialysis is indicated by an arterial pH below 7.3, an osmolar gap above 20 mOsm/kg or kidney failure, and he has all three. It should be combined with fomepizole, not used in its place.\n**E. A and D.** Calculated osmolality sums 2 times 130 equals 260, 28 divided by 2.8 equals 10, and 180 divided by 18 equals 10 from the patient values. Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL.\n\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371; Singh R et al., Ethylene glycol poisoning, Case Rep Crit Care 2016:9157393.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -314506,7 +314506,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL."
+          "body": ". A and D.** Calculated osmolality sums 2 times 130 equals 260, 28 divided by 2.8 equals 10, and 180 divided by 18 equals 10 from the patient values. Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL."
         }
       ]
     ],
@@ -448977,7 +448977,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
     "ref": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
-    "explanation": "**Smoking cessation slows lung function decline and improves survival in chronic obstructive pulmonary disease.** Combine counseling with suitable medication such as varenicline or nicotine replacement when appropriate.\n\n**A. Add a long-acting beta agonist.** Adding a second bronchodilator can improve persistent symptoms. His symptoms are stable and he has had no exacerbations for two years.\n**B. Add an inhaled corticosteroid.** Inhaled corticosteroids can reduce exacerbations in selected patients. He has no recent exacerbations and these drugs can increase pneumonia risk.\n**C. Prescribe continuous home oxygen.** A resting saturation of 93% does not meet the usual criteria for long-term oxygen in severe resting hypoxemia.\n**D. Refer for pulmonary rehabilitation.** Rehabilitation can improve exercise tolerance and quality of life, but it does not remove the continuing tobacco exposure driving disease progression.\n**E. Counsel on tobacco cessation.** Quitting reduces ongoing lung injury and improves survival. Counseling together with pharmacotherapy increases the likelihood of successful cessation.\n\nTrap: Pulmonary rehabilitation can help exercise tolerance, but the continuing loss of lung function is most directly addressed by stopping tobacco use.\n\nReference · Harrison 22e, Ch. 303, pp. 2255–2256, 2258. GOLD 2027, smoking cessation interventions.",
+    "explanation": "**Smoking cessation slows lung function decline and improves survival in chronic obstructive pulmonary disease.** Combine counseling with suitable medication such as varenicline or nicotine replacement when appropriate.\n\n**A. Add a long-acting beta agonist.** Adding a second bronchodilator can improve persistent symptoms. His symptoms are stable and he has had no exacerbations for two years.\n**B. Add an inhaled corticosteroid.** Inhaled corticosteroids can reduce exacerbations in selected patients. He has no recent exacerbations and these drugs can increase pneumonia risk.\n**C. Prescribe continuous home oxygen.** Long-term continuous oxygen is indicated for resting oxygen saturation of at most 88%, or at most 89% with pulmonary hypertension, right heart failure or erythrocytosis. A resting saturation of 93% does not meet the usual criteria for long-term oxygen in severe resting hypoxemia.\n**D. Refer for pulmonary rehabilitation.** Rehabilitation can improve exercise tolerance and quality of life, but it does not remove the continuing tobacco exposure driving disease progression.\n**E. Counsel on tobacco cessation.** Quitting reduces ongoing lung injury and improves survival. Counseling together with pharmacotherapy increases the likelihood of successful cessation.\n\nTrap: Pulmonary rehabilitation can help exercise tolerance, but the continuing loss of lung function is most directly addressed by stopping tobacco use.\n\nReference · Harrison 22e, Ch. 303, pp. 2255–2256, 2258. GOLD 2027, smoking cessation interventions.",
     "images": [],
     "topic": 21,
     "law": false,
@@ -449008,7 +449008,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prescribe continuous home oxygen.** A resting saturation of 93% does not meet the usual criteria for long-term oxygen in severe resting hypoxemia."
+          "body": ". Prescribe continuous home oxygen.** Long-term continuous oxygen is indicated for resting oxygen saturation of at most 88%, or at most 89% with pulmonary hypertension, right heart failure or erythrocytosis. A resting saturation of 93% does not meet the usual criteria for long-term oxygen in severe resting hypoxemia."
         }
       ],
       [
