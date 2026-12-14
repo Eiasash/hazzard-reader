@@ -48,7 +48,7 @@ no: Involve the legal surrogate decision-maker using substituted judgment first,
 
 Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
 
-A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year. For urgent hospital care, clinicians may temporarily rely on the document and proxy commitment. Formal confirmation usually takes 3 to 5 business days.
+A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year. For urgent hospital care, clinicians may temporarily rely on the document and proxy commitment. Confirmation usually arrives within 3 business days; after 5 days, attach it or document the delay.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a></p>
 
@@ -74,7 +74,7 @@ Distress may not fully return to baseline after a difficult episode. Instead, re
 | **Clinicians** | Emotional suffering leads to burnout, job resignation, or leaving the profession |
 | **Organizations** | High turnover hampers recruitment while lower care quality and satisfaction threaten reputation and accreditation |
 
-Clinicians and organizations can respond to moral distress with practical steps. Effective strategies include:
+Clinicians and organizations can respond to moral distress with practical steps. Helpful strategies include:
 
 - Applying structured ethics frameworks such as CASES.
 - Holding team debriefings on each member's distress.
@@ -150,11 +150,11 @@ Competence under the Act begins at **age 17 years**. For an incapacitated dying 
 - Valid advance directives (5-year validity).
 - A medical proxy (up to 5 years).
 - An institutional or national committee.
-- The responsible physician considering a close person's explicit affidavit or close-person guardian.
+- The responsible physician considering a close person's explicit statement, or else a close-person guardian's position.
 
-Under section 21, clinicians cannot stop **continuous** life-sustaining treatment if stopping could cause death. Examples include mechanical ventilation and continuous pacing. However, clinicians may withhold or not renew cyclic treatments, such as dialysis. They may also disable an implantable cardioverter-defibrillator (ICD) per the patient's wishes.
+Under section 21, clinicians cannot stop **continuous** life-sustaining treatment if stopping could cause death. Examples include mechanical ventilation and continuous pacing. However, clinicians may withhold or not renew cyclic treatments, such as dialysis. Per the Israel Medical Association (2020), they may also disable future implantable cardioverter-defibrillator (ICD) shocks per the patient's wishes while pacing continues.
 
-Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. In the final stage, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
+Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
 <div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
 
@@ -193,9 +193,9 @@ yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) 
 no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
 ```
 
-> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework uses titrated sedatives, not opioids. It uses midazolam, lorazepam, or propofol, sets no life-expectancy cutoff, and separates hydration decisions from sedation.
+> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework titrates sedatives in steps. It uses midazolam (or lorazepam), then levomepromazine (or chlorpromazine), then propofol, sets no life-expectancy cutoff, and decides hydration separately from sedation. — Surges, Brunsch et al., Palliative Medicine, 2024.
 
-The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions indicate palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
+The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions suggest palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
 
 ### Comfort feeding and aid in dying
 
@@ -203,7 +203,7 @@ In nursing homes, SED by AD is difficult to implement. The Society for Post-Acut
 
 A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases.
 
-> Current practice (not the book): Israel’s Dying Patient Law prohibits active euthanasia (section 19) and assisted suicide (section 20), even by request. Voluntary euthanasia is legal in Canada, Spain, Colombia, Western Australia, and New Zealand.
+> Current practice (not the book): Israel’s Dying Patient Law prohibits active euthanasia (section 19) and assisted suicide (section 20), even by request. — Dying Patient Act, 2005, sections 19–20.
 
 <div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 
@@ -257,7 +257,7 @@ Age alone is an unjust triage criterion. Hazzard argues that **chronological age
 - Predicted life expectancy penalizes disadvantaged groups.
 - "Life-years saved" and "fair innings" rely on contested value judgments.
 
-Crisis scores also differ in how they weight age. The Modified Sequential Organ Failure Assessment (MSOFA) omits age, while the 4C mortality score weights age heavily. In rare physiological ties, non-age tools like the Clinical Frailty Scale are gaining acceptance. Clinicians must still hold unpressured advance care planning talks without urging older adults to refuse care.
+Crisis scores also differ in how they weight age. The Modified Sequential Organ Failure Assessment (MSOFA) omits age, while the 4C (Coronavirus Clinical Characterisation Consortium) mortality score weights age heavily. In rare physiological ties, non-age tools like the Clinical Frailty Scale are gaining acceptance. Clinicians must still hold unpressured advance care planning talks without urging older adults to refuse care.
 
 ### Israeli crisis triage guidelines
 
@@ -286,11 +286,9 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | 4 elements | Capacity criteria: understanding, appreciation, reasoning, expression | 2024 |
 | 6 steps | SPIKES protocol for breaking bad news | 2024 |
 | ≤ 2 weeks | Final-stage dying patient with multi-organ failure | 2023, 2022 |
-| 3 criteria | COVID-19 triage: function, comorbidities, biological age | 2020 |
 | ≥ 17 years | Minimum competence age under Dying Patient Act | — |
 | 5 years | Maximum validity of advance directives and medical proxy | — |
 | ≥ 16 years | Mandatory unsafe-driver reporting age in Israel | — |
-| 5 Ls | Firearm safety: Loaded, Locked, Little children, Low, Learned | — |
 | 54% / 87% | 1-year dialysis: 54% survival (≥80y); 87% nursing-home death/decline | — |
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a></p>
