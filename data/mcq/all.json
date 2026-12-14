@@ -311162,7 +311162,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
     "ref": "Harrison 22e review question · Harrison ch. 18, Low Back Pain",
-    "explanation": "**Acute sciatica from a herniated disk is managed by staying active and controlling pain, not by bed rest.** Most patients improve within 3 months with conservative care, and over two-thirds of herniated disks retract within 2 years.\n\n**A. Bed rest.** Early return to activity, including exercise within 2 weeks of onset, is widely recommended, and exercise reduces pain and improves function in radicular pain. Resting in bed works against this.\n**B. Epidural glucocorticoid injection.** His pain runs down the posterior thigh and is reproduced by straight-leg raising, so it is radicular. Epidural steroid injection is a recognized option for that pain and may modestly reduce the need for surgery.\n**C. Naproxen.** Nonsteroidal anti-inflammatory drugs are among the main drug options for low back pain, and simple analgesics are part of conservative care for a herniated disk.\n**D. Resuming normal activities.** He has no weakness, numbness or reflex loss, so nothing calls for rest or surgery. Going back to normal activity early is the standard advice.\n\nTrap: Epidural glucocorticoid injection tempts as the measure to reject because it is invasive, but it is an accepted option for radicular pain, whereas confinement to bed is contrary to current advice.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 126–128.",
+    "explanation": "**Acute sciatica from a herniated disk is managed by staying active and controlling pain, not by bed rest.** Most patients improve within 3 months with conservative care, and over two-thirds of herniated disks retract within 2 years.\n\n**A. Bed rest.** Early return to activity, including exercise within 2 weeks of onset, is widely recommended, and exercise reduces pain and improves function in radicular pain. Resting in bed works against this.\n**B. Epidural glucocorticoid injection.** His pain runs down the posterior thigh and is reproduced by straight-leg raising, so it is radicular. Epidural steroid injection is a recognized option for that pain and may modestly reduce the need for surgery.\n**C. Naproxen.** Nonsteroidal anti-inflammatory drugs are among the main drug options for low back pain, and simple analgesics are part of conservative care for a herniated disk.\n**D. Resuming normal activities.** He has no weakness, numbness or reflex loss, so nothing calls for rest or surgery. Going back to normal activity early is the standard advice.\n\nTrap: Epidural glucocorticoid injection tempts as the measure to reject because it is invasive, but it is an accepted option for radicular pain, whereas confinement to bed is contrary to current advice.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 126–128; Hazzard 8e, Ch. 102, pp. 1638, 1640.",
     "images": [],
     "topic": 55,
     "law": false,
@@ -311229,16 +311229,16 @@
         ]
       },
       {
-        "text": "\nTrap: Epidural glucocorticoid injection tempts as the measure to reject because it is invasive, but it is an accepted option for radicular pain, whereas confinement to bed is contrary to current advice.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 126–128."
+        "text": "\nTrap: Epidural glucocorticoid injection tempts as the measure to reject because it is invasive, but it is an accepted option for radicular pain, whereas confinement to bed is contrary to current advice.\n\nReference · Harrison 22e, Ch. 18, pp. 120, 126–128; Hazzard 8e, Ch. 102, pp. 1638, 1640."
       }
     ],
     "sourceChecked": {
-      "release": "v678",
-      "route": "fix70d-book-check",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18",
-      "locator": "pp. 126–128",
+      "release": "v782",
+      "route": "r2-hr",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 18; Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 102",
+      "locator": "Harrison Ch. 18, pp. 120, 126–128; Hazzard Ch. 102, pp. 1638, 1640",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-12T21:45:00+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "content_changed": true,
     "studyChapter": "102"
@@ -316595,7 +316595,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 14, Pain: Pathophysiology and Management",
     "ref": "Harrison 22e review question · Harrison ch. 14, Pain: Pathophysiology and Management",
-    "explanation": "**Burning pain, swelling, allodynia and stiffness of a limb after an injury, with no other cause found, indicate complex regional pain syndrome.** Because no nerve injury was identified, this would be type I, formerly called reflex sympathetic dystrophy.\n\n**A. Acute gonococcal arthritis.** Gonococcal infection causes an acute illness with fever, rash, tenosynovitis and migratory joint pain, or a single septic joint. It does not cause 3 months of burning pain and allodynia after a fall.\n**B. Carpal tunnel syndrome.** Compression of the median nerve gives numbness and tingling, mainly in the thumb, index, middle and half of the ring finger. It does not explain a swollen forearm, a stiff shoulder or allodynia over the back of the hand.\n**C. Complex regional pain syndrome.** The pain is typically burning, begins after a delay and comes with swelling and changes in the distal joints. Soft tissue trauma without a fracture is a recognized trigger.\n**D. Gout.** Gout flares usually settle within 1 to 2 weeks and most often affect the base of the big toe. The disease is rare in women before menopause.\n**E. Systemic lupus erythematosus.** Lupus arthritis is a polyarthritis of the wrists, small hand joints and knees. Pain confined to one injured arm, with a negative rheumatologic evaluation, makes it unlikely.\n\nTrap: Carpal tunnel syndrome tempts because trauma can cause it and the pain may spread up the arm, but it does not produce a swollen limb, loss of shoulder movement and allodynia outside the median nerve area.\n\nReference · Harrison 22e, Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958; Ch. 457, p. 3613.",
+    "explanation": "**Burning pain, swelling, allodynia and stiffness of a limb after an injury, with no other cause found, indicate complex regional pain syndrome.** Because no nerve injury was identified, this would be type I, formerly called reflex sympathetic dystrophy.\n\n**A. Acute gonococcal arthritis.** Gonococcal infection causes an acute illness with fever, rash, tenosynovitis and migratory joint pain, or a single septic joint. It does not cause 3 months of burning pain and allodynia after a fall.\n**B. Carpal tunnel syndrome.** Compression of the median nerve gives numbness and tingling, mainly in the thumb, index, middle and half of the ring finger. It does not explain a swollen forearm, a stiff shoulder or allodynia over the back of the hand.\n**C. Complex regional pain syndrome.** The pain is typically burning, begins after a delay and comes with swelling and changes in the distal joints. Soft tissue trauma without a fracture is a recognized trigger.\n**D. Gout.** Gout flares usually settle within 1 to 2 weeks and most often affect the base of the big toe. The disease is rare in women before menopause.\n**E. Systemic lupus erythematosus.** Lupus arthritis is a polyarthritis of the wrists, small hand joints and knees. Pain confined to one injured arm, with a negative rheumatologic evaluation, makes it unlikely.\n\nTrap: Carpal tunnel syndrome tempts because trauma can cause it and the pain may spread up the arm, but it does not produce a swollen limb, loss of shoulder movement and allodynia outside the median nerve area.\n\nReference · Harrison 22e, Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958.",
     "images": [],
     "topic": 14,
     "law": false,
@@ -316673,17 +316673,17 @@
         ]
       },
       {
-        "text": "\nTrap: Carpal tunnel syndrome tempts because trauma can cause it and the pain may spread up the arm, but it does not produce a swollen limb, loss of shoulder movement and allodynia outside the median nerve area.\n\nReference · Harrison 22e, Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958; Ch. 457, p. 3613."
+        "text": "\nTrap: Carpal tunnel syndrome tempts because trauma can cause it and the pain may spread up the arm, but it does not produce a swollen limb, loss of shoulder movement and allodynia outside the median nerve area.\n\nReference · Harrison 22e, Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v767",
-      "route": "fix78-harden",
+      "release": "v782",
+      "route": "r2-hr",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958; Ch. 457, p. 3613",
+      "locator": "Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T11:22:23+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "studyChapter": "68"
   },
@@ -318735,7 +318735,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 60, Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 60, Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
-    "explanation": "**The classic smallpox vaccine is a live, replicating vaccinia virus, which can spread over eczematous skin and cause eczema vaccinatum, so eczema is a contraindication when there is no real exposure.** The skin barrier in eczema is defective.\n\n**A. Age over 50 years.** Age above 50 neither weakens the skin barrier nor allows vaccinia to spread. The danger of a replicating live vaccine comes from damaged skin or impaired immunity, not from years alone.\n**B. Chronic obstructive pulmonary disease.** Chronic obstructive pulmonary disease affects the airways. It does not open the skin to a virus that is introduced by needle puncture and multiplies locally.\n**C. Early-stage Lung cancer.** Early-stage lung cancer by itself does not suppress immunity. Concern would begin with immunosuppressive treatment, because immunocompromised hosts are the ones at risk of progressive vaccinia.\n**D. Eczema.** Eczema vaccinatum is one of the severe infections that vaccinia can cause, with a higher mortality. An impaired epidermal barrier is the characteristic defect of atopic skin.\n**E. Peripheral vascular disease.** Peripheral vascular disease narrows the arteries and leaves the skin barrier and cellular immunity intact, so vaccinia has no added opportunity to spread.\n\nTrap: Early-stage lung cancer tempts because cancer suggests weak immunity, but a localized tumor without immunosuppressive treatment does not carry the risk that diseased skin does.\n\nReference · Harrison 22e, Ch. 201, p. 1521; Ch. 60, p. 382.",
+    "explanation": "**The classic smallpox vaccine is a live, replicating vaccinia virus, which can spread over eczematous skin and cause eczema vaccinatum, so eczema is a contraindication when there is no real exposure.** The skin barrier in eczema is defective.\n\n**A. Age over 50 years.** Age above 50 neither weakens the skin barrier nor allows vaccinia to spread. The danger of a replicating live vaccine comes from damaged skin or impaired immunity, not from years alone.\n**B. Chronic obstructive pulmonary disease.** Chronic obstructive pulmonary disease affects the airways. It does not open the skin to a virus that is introduced by needle puncture and multiplies locally.\n**C. Early-stage Lung cancer.** Early-stage lung cancer by itself does not suppress immunity. Concern would begin with immunosuppressive treatment, because immunocompromised hosts are the ones at risk of progressive vaccinia.\n**D. Eczema.** Eczema vaccinatum is one of the severe infections that vaccinia can cause, with a higher mortality. An impaired epidermal barrier is the characteristic defect of atopic skin.\n**E. Peripheral vascular disease.** Peripheral vascular disease narrows the arteries and leaves the skin barrier and cellular immunity intact, so vaccinia has no added opportunity to spread.\n\nTrap: Early-stage lung cancer tempts because cancer suggests weak immunity, but a localized tumor without immunosuppressive treatment does not carry the risk that diseased skin does.\n\nReference · Harrison 22e, Ch. 201, p. 1521; Ch. 60, p. 382; Centers for Disease Control and Prevention, smallpox vaccine safety guidance.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -318813,7 +318813,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early-stage lung cancer tempts because cancer suggests weak immunity, but a localized tumor without immunosuppressive treatment does not carry the risk that diseased skin does.\n\nReference · Harrison 22e, Ch. 201, p. 1521; Ch. 60, p. 382."
+        "text": "\nTrap: Early-stage lung cancer tempts because cancer suggests weak immunity, but a localized tumor without immunosuppressive treatment does not carry the risk that diseased skin does.\n\nReference · Harrison 22e, Ch. 201, p. 1521; Ch. 60, p. 382; Centers for Disease Control and Prevention, smallpox vaccine safety guidance."
       }
     ],
     "studyChapter": "104"
@@ -322108,15 +322108,15 @@
       "Positron emission tomography-CT imaging",
       "Serum angiotensin-converting enzyme levels"
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 22, Fever of Unknown Origin",
     "ref": "Harrison 22e review question · Harrison ch. 22, Fever of Unknown Origin",
-    "explanation": "**In fever of unknown origin the next test follows the best clue, and tissue gives the diagnosis: here, biopsy of the enlarged abdominal nodes for pathology and culture.** High calcium with large nodes suggests granulomatous disease or lymphoma.\n\n**A. Empiric treatment with corticosteroids.** Glucocorticoids shrink enlarged nodes whatever the cause and can hide lymphoma or let infection spread, so they are avoided until both have been ruled out.\n**B. Empiric treatment for *Mycobacterium tuberculosis*.** A trial of antituberculous drugs may start only after material for mycobacterial culture and molecular testing has been taken from the affected site, because treatment can spoil the chance of growing the organism. He is stable enough for that.\n**C. Needle biopsy of enlarged lymph nodes.** Enlarged nodes are the abnormality that can be sampled. Histology and culture can separate tuberculosis, fungal infection, sarcoidosis and lymphoma, each of which can raise calcium through activated vitamin D.\n**D. Positron emission tomography-CT imaging.** Positron emission tomography is used when guided tests have failed or no clue exists. It cannot tell infection, sterile inflammation and malignancy apart, so he would still need tissue.\n**E. Serum angiotensin-converting enzyme levels.** Serum angiotensin-converting enzyme has low sensitivity and is not a useful diagnostic test for sarcoidosis, so a result either way would not settle the cause.\n\nTrap: Positron emission tomography tempts because it finds a cause in about half of these fevers, but he already has an abnormal site to sample, and a scan would only light it up.\n\nReference · Harrison 22e, Ch. 22, pp. 152-155; Ch. 379, p. 2928; Ch. 422, pp. 3275, 3281.",
+    "explanation": "**When obligatory tests are unrevealing and imaging shows only borderline lymph nodes, positron emission tomography-CT imaging is the next step to localize active disease and guide biopsy.** His elevated sedimentation rate increases the chance of informative uptake, and high calcium suggests granulomatous disease or lymphoma.\n\n**A. Empiric treatment with corticosteroids.** Glucocorticoids shrink enlarged nodes whatever the cause and can hide lymphoma or let infection spread, so they are avoided until both have been ruled out.\n**B. Empiric treatment for *Mycobacterium tuberculosis*.** A trial of antituberculous drugs may start only after material for mycobacterial culture and molecular testing has been taken from the affected site, because treatment can spoil the chance of growing the organism. He is stable enough for that.\n**C. Needle biopsy of enlarged lymph nodes.** His abdominal and retroperitoneal nodes are only borderline at 1.2 cm, so random biopsy is premature. Positron emission tomography-CT should first localize hypermetabolic tissue to guide pathology and culture.\n**D. Positron emission tomography-CT imaging.** After negative obligatory investigations and nonspecific borderline nodes, positron emission tomography-CT is recommended while inflammatory markers are elevated to pinpoint active foci for biopsy. Hypercalcemia from extrarenal calcitriol points toward granulomatous disease or lymphoma.\n**E. Serum angiotensin-converting enzyme levels.** Serum angiotensin-converting enzyme has low sensitivity and is not a useful diagnostic test for sarcoidosis, so a result either way would not settle the cause.\n\nTrap: Needle biopsy of enlarged lymph nodes tempts because tissue ultimately diagnoses lymphoma, tuberculosis or sarcoidosis, but 1.2 cm nodes are only borderline, so positron emission tomography-CT comes first to target the most active site.\n\nReference · Harrison 22e, Ch. 22, pp. 152-155; Ch. 379, p. 2928; Ch. 422, pp. 3275, 3281.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -322130,12 +322130,12 @@
     "harrisonChapter": 22,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v765",
-      "route": "redo1p-h1",
+      "release": "v782",
+      "route": "r2-hr",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 22, Ch. 379 and Ch. 422",
       "locator": "pp. 152-155; p. 2928; pp. 3275, 3281",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T11:14:50+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "optionRationales": [
       [
@@ -322156,14 +322156,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Needle biopsy of enlarged lymph nodes.** Enlarged nodes are the abnormality that can be sampled. Histology and culture can separate tuberculosis, fungal infection, sarcoidosis and lymphoma, each of which can raise calcium through activated vitamin D."
+          "body": ". Needle biopsy of enlarged lymph nodes.** His abdominal and retroperitoneal nodes are only borderline at 1.2 cm, so random biopsy is premature. Positron emission tomography-CT should first localize hypermetabolic tissue to guide pathology and culture."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Positron emission tomography-CT imaging.** Positron emission tomography is used when guided tests have failed or no clue exists. It cannot tell infection, sterile inflammation and malignancy apart, so he would still need tissue."
+          "body": ". Positron emission tomography-CT imaging.** After negative obligatory investigations and nonspecific borderline nodes, positron emission tomography-CT is recommended while inflammatory markers are elevated to pinpoint active foci for biopsy. Hypercalcemia from extrarenal calcitriol points toward granulomatous disease or lymphoma."
         }
       ],
       [
@@ -322176,7 +322176,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In fever of unknown origin the next test follows the best clue, and tissue gives the diagnosis: here, biopsy of the enlarged abdominal nodes for pathology and culture.** High calcium with large nodes suggests granulomatous disease or lymphoma.\n"
+        "text": "**When obligatory tests are unrevealing and imaging shows only borderline lymph nodes, positron emission tomography-CT imaging is the next step to localize active disease and guide biopsy.** His elevated sedimentation rate increases the chance of informative uptake, and high calcium suggests granulomatous disease or lymphoma.\n"
       },
       {
         "options": [
@@ -322203,7 +322203,7 @@
         ]
       },
       {
-        "text": "\nTrap: Positron emission tomography tempts because it finds a cause in about half of these fevers, but he already has an abnormal site to sample, and a scan would only light it up.\n\nReference · Harrison 22e, Ch. 22, pp. 152-155; Ch. 379, p. 2928; Ch. 422, pp. 3275, 3281."
+        "text": "\nTrap: Needle biopsy of enlarged lymph nodes tempts because tissue ultimately diagnoses lymphoma, tuberculosis or sarcoidosis, but 1.2 cm nodes are only borderline, so positron emission tomography-CT comes first to target the most active site.\n\nReference · Harrison 22e, Ch. 22, pp. 152-155; Ch. 379, p. 2928; Ch. 422, pp. 3275, 3281."
       }
     ],
     "studyChapter": "104"
@@ -332929,7 +332929,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 256, Paroxysmal Supraventricular Tachycardias",
     "ref": "Harrison 22e review question · Harrison ch. 256, Paroxysmal Supraventricular Tachycardias",
-    "explanation": "**A very fast, irregular, wide-complex rhythm in a young person suggests preexcited atrial fibrillation, in which drugs that block the atrioventricular node can speed conduction down the accessory pathway.** She is pulseless, so electrical shock and resuscitation come first.\n\n**A. Adenosine as a rapid intravenous bolus.** Intravenous adenosine blocks the atrioventricular node but not the accessory pathway, so the ventricular rate can become even faster.\n**B. Amiodarone by intravenous infusion.** Intravenous amiodarone can increase conduction over the accessory pathway in preexcited atrial fibrillation. It must not delay defibrillation in a shockable arrest.\n**C. Intravenous diltiazem for rate control.** Diltiazem slows the node without slowing the pathway, which favors conduction over the pathway and dangerously accelerates the ventricles.\n**D. Intravenous metoprolol for rate control.** Beta blockers such as metoprolol carry the same danger, because slowing the node leaves the accessory pathway free to conduct.\n**E. Defibrillation during resuscitation.** She has no pulse and a very rapid ventricular rhythm. Defibrillation treats a shockable arrest, while drugs that slow conduction through the atrioventricular node can accelerate conduction through the accessory pathway.\n\nTrap: Amiodarone can be useful in refractory ventricular arrhythmias, but it can worsen preexcited atrial fibrillation and does not replace immediate defibrillation.\n\nReference · Harrison 22e, Ch. 256, pp. 1941–1942, Figure 256-5; Ch. 284, p. 2101; Ch. 317, p. 2336.",
+    "explanation": "**A very fast, irregular, wide-complex rhythm in a young person suggests preexcited atrial fibrillation, in which drugs that block the atrioventricular node can speed conduction down the accessory pathway.** She is pulseless, so electrical shock and resuscitation come first.\n\n**A. Adenosine as a rapid intravenous bolus.** Intravenous adenosine blocks the atrioventricular node but not the accessory pathway, so the ventricular rate can become even faster.\n**B. Amiodarone by intravenous infusion.** Intravenous amiodarone can increase conduction over the accessory pathway in preexcited atrial fibrillation. It must not delay defibrillation in a shockable arrest.\n**C. Intravenous diltiazem for rate control.** Diltiazem slows the node without slowing the pathway, which favors conduction over the pathway and dangerously accelerates the ventricles.\n**D. Intravenous metoprolol for rate control.** Beta blockers such as metoprolol carry the same danger, because slowing the node leaves the accessory pathway free to conduct.\n**E. Defibrillation during resuscitation.** She has no pulse and a very rapid ventricular rhythm. Defibrillation treats a shockable arrest, while drugs that slow conduction through the atrioventricular node can accelerate conduction through the accessory pathway.\n\nTrap: Amiodarone can be useful in refractory ventricular arrhythmias, but it can worsen preexcited atrial fibrillation and does not replace immediate defibrillation.\n\nReference · Harrison 22e, Ch. 256, pp. 1941–1942, Figure 256-5; Ch. 317, p. 2336.",
     "images": [
       "data/mcq/images/2cf22086462a9973552e.jpg"
     ],
@@ -333018,7 +333018,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amiodarone can be useful in refractory ventricular arrhythmias, but it can worsen preexcited atrial fibrillation and does not replace immediate defibrillation.\n\nReference · Harrison 22e, Ch. 256, pp. 1941–1942, Figure 256-5; Ch. 284, p. 2101; Ch. 317, p. 2336."
+        "text": "\nTrap: Amiodarone can be useful in refractory ventricular arrhythmias, but it can worsen preexcited atrial fibrillation and does not replace immediate defibrillation.\n\nReference · Harrison 22e, Ch. 256, pp. 1941–1942, Figure 256-5; Ch. 317, p. 2336."
       }
     ],
     "studyChapter": "77"
@@ -343159,7 +343159,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 23, Syncope",
     "ref": "Harrison 22e review question · Harrison ch. 23, Syncope",
-    "explanation": "**Syncope without warning, on exertion, with palpitations and a structural heart problem is presumed to be arrhythmic and calls for evaluation in hospital.** An electrophysiology study can then define the arrhythmia and his risk of sudden death.\n\n**A. Begin empiric calcium channel blocker therapy.** Treating before the rhythm is known is unsafe. Calcium channel blockers can lower blood pressure and depress contraction, and they would not protect him from a dangerous ventricular arrhythmia.\n**B. Implantable loop recorder placement.** An implanted recorder is for rare episodes when the risk of sudden death is low. Exertional syncope with mitral valve prolapse puts him outside that group.\n**C. Perform emergent carotid sinus massage.** Carotid massage is considered for suspected carotid sinus syncope or unexplained recurrent syncope after age 40. He is 38, has had one episode and is already in sinus rhythm.\n**D. Refer for inpatient electrophysiology study.** Mitral valve prolapse can be accompanied by ventricular arrhythmias and, rarely, sudden death. Admission allows monitoring and cardiac imaging alongside the study.\n**E. Reassure and discharge with cardiology follow-up.** A normal tracing between episodes does not exclude an arrhythmia, and sending him home ignores several high-risk features.\n\nTrap: Implantable loop recorder placement tempts because the tracing is now normal, but it only waits for the next event, which could be fatal in a high-risk patient.\n\nReference · Harrison 22e, Ch. 23, p. 161; Ch. 259, pp. 1956, 1958; Ch. 260, p. 1960; Ch. 276, p. 2058; Ch. 252, p. 1927; Ch. 250, p. 1915.",
+    "explanation": "**Syncope without warning, on exertion, with palpitations and a structural heart problem is presumed to be arrhythmic and calls for evaluation in hospital.** In-hospital electrocardiographic monitoring is indicated for exertional syncope when a life-threatening arrhythmia is likely, whereas invasive electrophysiologic studies are reserved for structural heart disease with electrocardiographic abnormalities after noninvasive tests fail.\n\n**A. Begin empiric calcium channel blocker therapy.** Treating before the rhythm is known is unsafe. Calcium channel blockers can lower blood pressure and depress contraction, and they would not protect him from a dangerous ventricular arrhythmia.\n**B. Implantable loop recorder placement.** An implanted recorder is for rare episodes when the risk of sudden death is low. Exertional syncope with mitral valve prolapse puts him outside that group.\n**C. Perform emergent carotid sinus massage.** Carotid massage is considered for suspected carotid sinus syncope or unexplained recurrent syncope after age 40. He is 38, has had one episode and is already in sinus rhythm.\n**D. Refer for inpatient electrophysiology study.** Mitral valve prolapse can be accompanied by ventricular arrhythmias and, rarely, sudden death. Hospital admission provides continuous monitoring, while invasive electrophysiologic testing is normally reserved for structural heart disease with electrocardiographic abnormalities after noninvasive investigations fail, making this option the best available choice for inpatient evaluation.\n**E. Reassure and discharge with cardiology follow-up.** A normal tracing between episodes does not exclude an arrhythmia, and sending him home ignores several high-risk features.\n\nTrap: Implantable loop recorder placement tempts because the tracing is now normal, but it only waits for the next event, which could be fatal in a high-risk patient.\n\nReference · Harrison 22e, Ch. 23, p. 161; Ch. 259, pp. 1956, 1958; Ch. 260, p. 1960; Ch. 276, p. 2058; Ch. 252, p. 1927; Ch. 250, p. 1915.",
     "images": [],
     "topic": 41,
     "law": false,
@@ -343197,7 +343197,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Refer for inpatient electrophysiology study.** Mitral valve prolapse can be accompanied by ventricular arrhythmias and, rarely, sudden death. Admission allows monitoring and cardiac imaging alongside the study."
+          "body": ". Refer for inpatient electrophysiology study.** Mitral valve prolapse can be accompanied by ventricular arrhythmias and, rarely, sudden death. Hospital admission provides continuous monitoring, while invasive electrophysiologic testing is normally reserved for structural heart disease with electrocardiographic abnormalities after noninvasive investigations fail, making this option the best available choice for inpatient evaluation."
         }
       ],
       [
@@ -343210,7 +343210,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Syncope without warning, on exertion, with palpitations and a structural heart problem is presumed to be arrhythmic and calls for evaluation in hospital.** An electrophysiology study can then define the arrhythmia and his risk of sudden death.\n"
+        "text": "**Syncope without warning, on exertion, with palpitations and a structural heart problem is presumed to be arrhythmic and calls for evaluation in hospital.** In-hospital electrocardiographic monitoring is indicated for exertional syncope when a life-threatening arrhythmia is likely, whereas invasive electrophysiologic studies are reserved for structural heart disease with electrocardiographic abnormalities after noninvasive tests fail.\n"
       },
       {
         "options": [
@@ -350586,7 +350586,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
     "ref": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
-    "explanation": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the posterior wall of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n\n**A. Coronary sinus.** The coronary sinus opens into the right atrium, and the donor right atrium is transplanted intact, so it travels with the graft.\n**B. Left atrium.** The recipient keeps the posterior wall of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor.\n**C. Left ventricle.** The ventricles are the pump being replaced, so the donor left ventricle is taken whole and connected through the aorta.\n**D. Right atrium.** Joining the superior and inferior venae cavae, instead of the atria, keeps the donor right atrium whole. This supports early right heart output and may prevent atrial arrhythmias.\n**E. Right ventricle.** The donor right ventricle is moved whole and connected through the pulmonary artery. The graft's right heart output matters most in the early days after surgery.\n\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924; Masarone and colleagues, J Clin Med 2023;12:5217.",
+    "explanation": "**In the usual bicaval heart transplant, the recipient retains the roof of the left atrium including the draining pulmonary veins, and the donor left atrium is sutured to that retained tissue.**\n\n**A. Coronary sinus.** The coronary sinus opens into the right atrium, and the donor right atrium is transplanted intact, so it travels with the graft.\n**B. Left atrium.** The recipient keeps the posterior roof of the left atrium with the pulmonary veins draining into it, and the donor left atrial cuff is sutured to the retained atrial tissue.\n**C. Left ventricle.** The ventricles are the pump being replaced, so the donor left ventricle is taken whole and connected through the aorta.\n**D. Right atrium.** Joining the superior and inferior venae cavae, instead of the atria, keeps the donor right atrium whole. This supports early right heart output and may prevent atrial arrhythmias.\n**E. Right ventricle.** The donor right ventricle is moved whole and connected through the pulmonary artery. The graft's right heart output matters most in the early days after surgery.\n\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924; Masarone and colleagues, J Clin Med 2023;12:5217.",
     "images": [],
     "topic": 18,
     "law": false,
@@ -350610,7 +350610,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left atrium.** The recipient keeps the posterior wall of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor."
+          "body": ". Left atrium.** The recipient keeps the posterior roof of the left atrium with the pulmonary veins draining into it, and the donor left atrial cuff is sutured to the retained atrial tissue."
         }
       ],
       [
@@ -350637,7 +350637,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the posterior wall of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n"
+        "text": "**In the usual bicaval heart transplant, the recipient retains the roof of the left atrium including the draining pulmonary veins, and the donor left atrium is sutured to that retained tissue.**\n"
       },
       {
         "options": [
@@ -356771,7 +356771,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 423, Osteoporosis",
     "ref": "Harrison 22e review question · Harrison ch. 423, Osteoporosis",
-    "explanation": "**Former tobacco use does not count as current smoking in a fracture risk assessment. Record the past exposure separately and account for low weight and early loss of ovarian function.**\n\n**A. Parental hip fracture present.** Her mother had osteoporosis but no hip fracture. The specific family-history input requires a parental hip fracture.\n**B. Early menopause absent.** Bilateral oophorectomy at 37 caused premature loss of ovarian function, which contributes to fracture risk.\n**C. Current smoking absent.** She quit ten years ago. The current-use field is negative even though prior tobacco exposure remains relevant to her overall health.\n**D. Prior adult fracture present.** The personal history concerns fractures in the patient. She has had none, and her mother's osteoporosis does not supply that history.\n**E. Low body weight absent.** At 52 kg and 168 cm, her body mass index is about 18.4 kg/m². Low weight contributes to fracture risk.\n\nTrap: Parental hip fracture is a specific risk factor. A parent's osteoporosis diagnosis alone does not establish a previous hip fracture.\n\nReference · Harrison 22e, Ch. 423, pp. 3292, 3296, Table 423-1. Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking.",
+    "explanation": "**Former tobacco use does not count as current smoking in a fracture risk assessment. Record the past exposure separately and account for low weight and early loss of ovarian function.**\n\n**A. Parental hip fracture present.** Her mother had osteoporosis but no hip fracture. The specific family-history input requires a parental hip fracture.\n**B. Early menopause absent.** Bilateral oophorectomy at 37 caused premature loss of ovarian function, which contributes to fracture risk.\n**C. Current smoking absent.** She quit ten years ago. The current-use field is negative even though prior tobacco exposure remains relevant to her overall health.\n**D. Prior adult fracture present.** The personal history concerns fractures in the patient. She has had none, and her mother's osteoporosis does not supply that history.\n**E. Low body weight absent.** At 52 kg and 168 cm, her body mass index is about 18.4 kg/m². Low weight contributes to fracture risk.\n\nTrap: Parental hip fracture is a specific risk factor. A parent's osteoporosis diagnosis alone does not establish a previous hip fracture.\n\nReference · Harrison 22e, Ch. 423, pp. 3292 (Table 423-1, risk factors), 3297–3298, Figure 423-7 (Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking).",
     "images": [],
     "topic": 15,
     "law": false,
@@ -356849,17 +356849,17 @@
         ]
       },
       {
-        "text": "\nTrap: Parental hip fracture is a specific risk factor. A parent's osteoporosis diagnosis alone does not establish a previous hip fracture.\n\nReference · Harrison 22e, Ch. 423, pp. 3292, 3296, Table 423-1. Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking."
+        "text": "\nTrap: Parental hip fracture is a specific risk factor. A parent's osteoporosis diagnosis alone does not establish a previous hip fracture.\n\nReference · Harrison 22e, Ch. 423, pp. 3292 (Table 423-1, risk factors), 3297–3298, Figure 423-7 (Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking)."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v773",
-      "route": "az-audit",
+      "release": "v782",
+      "route": "r2-hr",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
-      "locator": "Harrison 22e, Ch. 423, pp. 3292, 3296, Table 423-1. Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking.",
-      "changedAt": "2026-12-14T14:56:55+02:00",
-      "outcome": "VERIFIED"
+      "locator": "Ch. 423, pp. 3292 (Table 423-1, risk factors), 3297–3298, Figure 423-7 (Fracture Risk Assessment Tool, calculation inputs 5–7, current smoking)",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "studyChapter": "51"
   },
@@ -365136,7 +365136,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 413, Pathobiology of Obesity",
     "ref": "Harrison 22e review question · Harrison ch. 413, Pathobiology of Obesity",
-    "explanation": "**Obesity from childhood with short stature, small hands and feet, intellectual disability and low testosterone is Prader-Willi syndrome.** It is the most common syndromic cause of obesity, at about 1 in 25,000, and comes from loss of the paternal copy of a region on chromosome 15.\n\n**A. Bardet-Biedl syndrome.** It also combines obesity, developmental delay and hypogonadism. Its markers are extra or fused digits, retinal degeneration with early blindness and kidney abnormalities, and none of these is described.\n**B. Cohen syndrome.** This rare recessive disorder brings an unusual face, a small head, low muscle tone and retinal disease. Hypogonadism and small hands and feet are not its typical picture.\n**C. Cushing syndrome.** Cortisol excess is suggested by easy bruising, livid stretch marks, muscle weakness and fat centered on the trunk. It does not explain intellectual disability or small hands and feet since childhood.\n**D. Insulinoma.** Patients gain weight because they eat often to prevent low blood sugar. It causes no short stature, intellectual disability or hypogonadism.\n**E. Prader-Willi syndrome.** Infants are floppy and feed poorly, and later they develop constant hunger and obesity. Low testosterone comes from the hypothalamus, which makes too little gonadotropin-releasing hormone.\n\nTrap: Bardet-Biedl syndrome tempts because obesity, intellectual disability and hypogonadism fit it too. The hands help, since extra or fused digits point to Bardet-Biedl, whereas his are just small.\n\nReference · Harrison 22e, Ch. 391, p. 2993; Ch. 403, p. 3113; Ch. 413, pp. 3184–3185, Table 413-1.",
+    "explanation": "**Obesity from childhood with short stature, small hands and feet, intellectual disability and low testosterone is Prader-Willi syndrome.** It is the most common syndromic cause of obesity, at about 1 in 25,000, and comes from loss of the paternal copy of a region on chromosome 15.\n\n**A. Bardet-Biedl syndrome.** It also combines obesity, developmental delay and hypogonadism. Its markers are extra or fused digits, retinal degeneration with early blindness and kidney abnormalities, and none of these is described.\n**B. Cohen syndrome.** This rare recessive disorder presents with facial dysmorphism, microcephaly, hypotonia, developmental delay and retinopathy. By contrast, short stature and hypogonadotropic hypogonadism are characteristic features of Prader-Willi syndrome.\n**C. Cushing syndrome.** Cortisol excess is suggested by easy bruising, livid stretch marks, muscle weakness and fat centered on the trunk. It does not explain intellectual disability or small hands and feet since childhood.\n**D. Insulinoma.** Patients gain weight because they eat often to prevent low blood sugar. It causes no short stature, intellectual disability or hypogonadism.\n**E. Prader-Willi syndrome.** Infants are floppy and feed poorly, and later they develop constant hunger and obesity. Low testosterone comes from the hypothalamus, which makes too little gonadotropin-releasing hormone.\n\nTrap: Bardet-Biedl syndrome tempts because obesity, intellectual disability and hypogonadism fit it too. The hands help, since extra or fused digits point to Bardet-Biedl, whereas his are just small.\n\nReference · Harrison 22e, Ch. 391, p. 2993; Ch. 403, p. 3113; Ch. 413, pp. 3184–3185, Table 413-1.",
     "images": [],
     "topic": 9,
     "law": false,
@@ -365160,7 +365160,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cohen syndrome.** This rare recessive disorder brings an unusual face, a small head, low muscle tone and retinal disease. Hypogonadism and small hands and feet are not its typical picture."
+          "body": ". Cohen syndrome.** This rare recessive disorder presents with facial dysmorphism, microcephaly, hypotonia, developmental delay and retinopathy. By contrast, short stature and hypogonadotropic hypogonadism are characteristic features of Prader-Willi syndrome."
         }
       ],
       [
@@ -378117,7 +378117,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 334, Diseases of the Esophagus",
     "ref": "Harrison 22e review question · Harrison ch. 334, Diseases of the Esophagus",
-    "explanation": "**A weak lower esophageal sphincter with absent peristalsis is the pattern called scleroderma esophagus, whose typical histology is infiltration and fibrosis of the muscularis propria.** About half of people with this pattern have no rheumatologic disease.\n\n**A. Dysphagia is severe and typically requires esophageal dilation for relief.** Dysphagia is usually mild in this condition. It eases with eating upright and using liquids to help solids pass, so dilation is not typically needed.\n**B. Histopathology will likely show infiltration and fibrosis of the muscularis propria.** Infiltration and destruction of the muscularis propria, with collagen deposition and fibrosis, is the described histology of this manometric pattern, which was first recognized in connective tissue disease.\n**C. It protects against gastroesophageal reflux due to decreased LES tone.** The effect is the opposite. A weak sphincter is a poor barrier, and without peristalsis refluxed acid is cleared slowly, so severe reflux is likely.\n**D. These findings are pathognomonic for systemic sclerosis and rarely occur without a connective tissue disorder.** The pattern was once thought specific for scleroderma, but an estimated half of patients have no identifiable rheumatologic disease. In them the cause is unknown and reflux disease is often the only association, as in this woman.\n**E. Both A and B are true.** The statement about severe dysphagia is false, so this combination cannot be correct. Only the histology statement stands.\n\nTrap: The findings being pathognomonic for systemic sclerosis tempts because of the name scleroderma esophagus, but about half of people with this manometry have no connective tissue disorder.\n\nReference · Harrison 22e, Ch. 334, p. 2514.",
+    "explanation": "**A weak lower esophageal sphincter with absent peristalsis is the pattern called scleroderma esophagus, whose infiltration and fibrosis of the muscularis propria is described when it occurs with a connective tissue disorder.** About half of people with this pattern have no rheumatologic disease.\n\n**A. Dysphagia is severe and typically requires esophageal dilation for relief.** Dysphagia is usually mild in this condition. It eases with eating upright and using liquids to help solids pass, so dilation is not typically needed.\n**B. Histopathology will likely show infiltration and fibrosis of the muscularis propria.** Infiltration and destruction of the muscularis propria with collagen deposition and fibrosis is described when this pattern accompanies a connective tissue disorder. In patients without rheumatologic disease the pathogenesis is unknown, so this option is only the best remaining choice.\n**C. It protects against gastroesophageal reflux due to decreased LES tone.** The effect is the opposite. A weak sphincter is a poor barrier, and without peristalsis refluxed acid is cleared slowly, so severe reflux is likely.\n**D. These findings are pathognomonic for systemic sclerosis and rarely occur without a connective tissue disorder.** The pattern was once thought specific for scleroderma, but an estimated half of patients have no identifiable rheumatologic disease. In them the cause is unknown and reflux disease is often the only association, as in this woman.\n**E. Both A and B are true.** The statement about severe dysphagia is false, so this combination cannot be correct. Only the histology statement stands.\n\nTrap: The findings being pathognomonic for systemic sclerosis tempts because of the name scleroderma esophagus, but about half of people with this manometry have no connective tissue disorder.\n\nReference · Harrison 22e, Ch. 334, p. 2514.",
     "images": [],
     "topic": 61,
     "law": false,
@@ -378141,7 +378141,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Histopathology will likely show infiltration and fibrosis of the muscularis propria.** Infiltration and destruction of the muscularis propria, with collagen deposition and fibrosis, is the described histology of this manometric pattern, which was first recognized in connective tissue disease."
+          "body": ". Histopathology will likely show infiltration and fibrosis of the muscularis propria.** Infiltration and destruction of the muscularis propria with collagen deposition and fibrosis is described when this pattern accompanies a connective tissue disorder. In patients without rheumatologic disease the pathogenesis is unknown, so this option is only the best remaining choice."
         }
       ],
       [
@@ -378168,7 +378168,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A weak lower esophageal sphincter with absent peristalsis is the pattern called scleroderma esophagus, whose typical histology is infiltration and fibrosis of the muscularis propria.** About half of people with this pattern have no rheumatologic disease.\n"
+        "text": "**A weak lower esophageal sphincter with absent peristalsis is the pattern called scleroderma esophagus, whose infiltration and fibrosis of the muscularis propria is described when it occurs with a connective tissue disorder.** About half of people with this pattern have no rheumatologic disease.\n"
       },
       {
         "options": [
@@ -388504,7 +388504,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 111, Acute Lymphoid Leukemia",
     "ref": "Harrison 22e review question · Harrison ch. 111, Acute Lymphoid Leukemia",
-    "explanation": "**Acute lymphoblastic leukemia often hides in the central nervous system, so lumbar puncture is an essential part of the diagnostic work-up.** Finding disease there early changes treatment.\n\n**A. The Philadelphia chromosome-positive subtype becomes less frequent with age.** The trend runs the other way: the Philadelphia chromosome-positive form rises with age, reaching about half of older B-lineage patients. It is the Philadelphia chromosome-like form that levels off, at 25-30% in young adults.\n**B. Patients with Down syndrome are at increased risk of developing acute myelogenous leukemia but not the lymphoblastic type.** Down syndrome raises the risk of leukemia about 20-fold, and this covers both the lymphoblastic and the myeloid type.\n**C. Lumbar puncture is an essential diagnostic measure.** Cerebrospinal fluid is examined in every patient once platelets are adequate, and methotrexate is given at the first puncture to kill any blasts carried in by the needle.\n**D. Most adult cases are of T-cell origin.** More than 70% of adult cases come from B cells, most often the common type that carries the antigen CD10. About 25% are of T-cell lineage.\n**E. There are no infectious agents associated with the disease.** Two viruses are linked to lymphoid neoplasms: Epstein-Barr virus with African Burkitt lymphoma, and human T-cell leukemia virus with adult T-cell leukemia.\n\nTrap: A Philadelphia chromosome-positive subtype that becomes less frequent with age tempts because acute lymphoblastic leukemia itself peaks in early childhood, but this subtype rises with age to about half of older B-lineage patients.\n\nReference · Harrison 22e, Ch. 111, pp. 844-846.",
+    "explanation": "**Acute lymphoblastic leukemia often hides in the central nervous system, so lumbar puncture is an essential part of the diagnostic work-up.** Finding disease there early changes treatment.\n\n**A. The Philadelphia chromosome-positive subtype becomes less frequent with age.** The trend runs the other way: the Philadelphia chromosome-positive form rises with age, reaching about half of older B-lineage patients. It is the Philadelphia chromosome-like form that levels off, at 25-30% in young adults.\n**B. Patients with Down syndrome are at increased risk of developing acute myelogenous leukemia but not the lymphoblastic type.** Down syndrome raises the risk of leukemia about 20-fold, and this covers both the lymphoblastic and the myeloid type.\n**C. Lumbar puncture is an essential diagnostic measure.** Cerebrospinal fluid is examined in every patient once platelets are adequate, and methotrexate is given at the first puncture to kill any blasts carried in by the needle.\n**D. Most adult cases are of T-cell origin.** More than 70% of adult cases come from B cells, most often the common type that carries the antigen CD10. About 25% are of T-cell lineage.\n**E. There are no infectious agents associated with the disease.** No direct evidence implicates viruses as a major cause of human acute leukemia, so this choice is rejected only on a broad reading. Viruses are involved in two lymphoid neoplasias: Epstein-Barr virus in endemic African Burkitt lymphoma and human T-cell leukemia virus I in adult T-cell leukemia/lymphoma.\n\nTrap: A Philadelphia chromosome-positive subtype that becomes less frequent with age tempts because acute lymphoblastic leukemia itself peaks in early childhood, but this subtype rises with age to about half of older B-lineage patients.\n\nReference · Harrison 22e, Ch. 111, pp. 844-846.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -388558,7 +388558,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". There are no infectious agents associated with the disease.** Two viruses are linked to lymphoid neoplasms: Epstein-Barr virus with African Burkitt lymphoma, and human T-cell leukemia virus with adult T-cell leukemia."
+          "body": ". There are no infectious agents associated with the disease.** No direct evidence implicates viruses as a major cause of human acute leukemia, so this choice is rejected only on a broad reading. Viruses are involved in two lymphoid neoplasias: Epstein-Barr virus in endemic African Burkitt lymphoma and human T-cell leukemia virus I in adult T-cell leukemia/lymphoma."
         }
       ]
     ],
@@ -397035,7 +397035,7 @@
       "Follow-up for his cancer and related toxicities should continue indefinitely.",
       "Intrathecal methotrexate may contribute to neurocognitive dysfunction in survivors of acute lymphoblastic leukemia treatment.",
       "Suicidal ideation and suicide have an increased prevalence in cancer patients and survivors.",
-      "Testicles and ovaries in prepubertal patients are less sensitive to radiation damage."
+      "Testicles and ovaries in prepubertal patients are sensitive to radiation damage in a dose-related fashion."
     ],
     "c": 0,
     "accepted": [
@@ -397045,7 +397045,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 100, Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
     "ref": "Harrison 22e review question · Harrison ch. 100, Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
-    "explanation": "**The false statement is that age at treatment does not matter: the younger the patient, the better fertility tolerates chemotherapy, and prepubertal children tolerate it best.** He still needs fertility counseling, because the intensive treatment given before a transplant can cause lasting infertility.\n\n**A. Age at time of treatment is not related to fertility outcomes in childhood survivors of cancer.** Age at treatment is an important determinant of fertility, together with the drug, dose and duration; alkylating agents carry the highest risk.\n**B. Follow-up for his cancer and related toxicities should continue indefinitely.** The risk of a second cancer after radiation keeps rising, to more than 25% after 25 years, so surveillance is lifelong.\n**C. Intrathecal methotrexate may contribute to neurocognitive dysfunction in survivors of acute lymphoblastic leukemia treatment.** Methotrexate can cause chronic encephalopathy with cognitive decline, and younger age and cranial irradiation make cognitive outcome worse.\n**D. Suicidal ideation and suicide have an increased prevalence in cancer patients and survivors.** The absolute risk of suicide is low, but it is higher than in people of the same age without cancer, so ask about mood directly.\n**E. Testicles and ovaries in prepubertal patients are less sensitive to radiation damage.** Damage to the gonads depends on dose and age, and they tolerate treatment best before puberty; they are still not immune, so dose matters in children too.\n\nTrap: Lower sensitivity of prepubertal testicles and ovaries tempts as the false statement because children seem more fragile, but before puberty the gonads tolerate cancer treatment better than later in life.\n\nReference · Harrison 22e, Ch. 100, pp. 755, 756, 757; Harrison 22e, Ch. 95, p. 726.",
+    "explanation": "**The false statement is that age at treatment does not matter: age is an important determinant of fertility after alkylating-agent chemotherapy, with prepubertal patients having the highest tolerance.** He still needs fertility counseling, because the intensive treatment given before a transplant can cause lasting infertility.\n\n**A. Age at time of treatment is not related to fertility outcomes in childhood survivors of cancer.** Age at treatment is an important determinant of fertility, together with the drug, dose and duration; alkylating agents carry the highest risk.\n**B. Follow-up for his cancer and related toxicities should continue indefinitely.** The risk of a second cancer after radiation keeps rising, to more than 25% after 25 years, so surveillance is lifelong.\n**C. Intrathecal methotrexate may contribute to neurocognitive dysfunction in survivors of acute lymphoblastic leukemia treatment.** Methotrexate can cause chronic encephalopathy with cognitive decline, and younger age and cranial irradiation make cognitive outcome worse.\n**D. Suicidal ideation and suicide have an increased prevalence in cancer patients and survivors.** The absolute risk of suicide is low, but it is higher than in people of the same age without cancer, so ask about mood directly.\n**E. Testicles and ovaries in prepubertal patients are sensitive to radiation damage in a dose-related fashion.** Prepubertal gonads remain vulnerable to dose-dependent radiation injury, with complete azoospermia occurring at 600-700 cGy. The higher fertility tolerance seen before puberty applies to alkylating-agent chemotherapy rather than radiation.\n\nTrap: Sensitivity of prepubertal testicles and ovaries to radiation tempts as the false statement because prepubertal patients have the highest fertility tolerance to alkylating-agent chemotherapy, whereas radiation still causes dose-related gonadal damage before puberty.\n\nReference · Harrison 22e, Ch. 100, pp. 755, 756, 757; Harrison 22e, Ch. 95, p. 726.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -397090,13 +397090,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Testicles and ovaries in prepubertal patients are less sensitive to radiation damage.** Damage to the gonads depends on dose and age, and they tolerate treatment best before puberty; they are still not immune, so dose matters in children too."
+          "body": ". Testicles and ovaries in prepubertal patients are sensitive to radiation damage in a dose-related fashion.** Prepubertal gonads remain vulnerable to dose-dependent radiation injury, with complete azoospermia occurring at 600-700 cGy. The higher fertility tolerance seen before puberty applies to alkylating-agent chemotherapy rather than radiation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The false statement is that age at treatment does not matter: the younger the patient, the better fertility tolerates chemotherapy, and prepubertal children tolerate it best.** He still needs fertility counseling, because the intensive treatment given before a transplant can cause lasting infertility.\n"
+        "text": "**The false statement is that age at treatment does not matter: age is an important determinant of fertility after alkylating-agent chemotherapy, with prepubertal patients having the highest tolerance.** He still needs fertility counseling, because the intensive treatment given before a transplant can cause lasting infertility.\n"
       },
       {
         "options": [
@@ -397123,10 +397123,19 @@
         ]
       },
       {
-        "text": "\nTrap: Lower sensitivity of prepubertal testicles and ovaries tempts as the false statement because children seem more fragile, but before puberty the gonads tolerate cancer treatment better than later in life.\n\nReference · Harrison 22e, Ch. 100, pp. 755, 756, 757; Harrison 22e, Ch. 95, p. 726."
+        "text": "\nTrap: Sensitivity of prepubertal testicles and ovaries to radiation tempts as the false statement because prepubertal patients have the highest fertility tolerance to alkylating-agent chemotherapy, whereas radiation still causes dose-related gonadal damage before puberty.\n\nReference · Harrison 22e, Ch. 100, pp. 755, 756, 757; Harrison 22e, Ch. 95, p. 726."
       }
     ],
-    "studyChapter": "88"
+    "studyChapter": "88",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v782",
+      "route": "r2-hr",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 100 and Ch. 95",
+      "locator": "Ch. 100, pp. 755, 756, 757; Ch. 95, p. 726",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T23:34:15+00:00"
+    }
   },
   {
     "id": "pq-ba6436ccfa92ecee",
@@ -404602,7 +404611,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 151, Pneumococcal Infections",
     "ref": "Harrison 22e review question · Harrison ch. 151, Pneumococcal Infections",
-    "explanation": "**Offer one dose of the 20-valent pneumococcal conjugate vaccine now. Chronic lung disease qualifies this patient before age 65, and the previous polysaccharide dose was more than a year ago.**\n\n**A. Repeat the 23-valent vaccine today.** Another polysaccharide dose would leave him without conjugate protection despite the availability of the preferred product.\n**B. Give the 20-valent vaccine at age 65.** Chronic lung disease is an indication before age 65, so waiting two more years would delay protection.\n**C. Repeat the 23-valent vaccine at age 65.** The older age-based booster approach overlooks the indication for a conjugate dose in adults with chronic lung disease.\n**D. Give the 20-valent vaccine today.** The interval after a prior polysaccharide dose is at least one year. Seven years have passed, and his chronic lung disease qualifies him now.\n**E. Give both vaccine products today.** The 20-valent conjugate dose completes this schedule. A simultaneous polysaccharide dose would add an unnecessary injection.\n\nTrap: Waiting until age 65 confuses the age threshold for routine vaccination in Israel with earlier eligibility based on chronic lung disease.\n\nReference · Harrison 22e, Ch. 151, p. 1195, pneumococcal conjugate vaccines · Israel Ministry of Health, adult pneumococcal immunization guidance, 2024, sections 6.3 and 6.4.",
+    "explanation": "**Offer one dose of the 20-valent pneumococcal conjugate vaccine now. Chronic lung disease qualifies this patient before age 65, and the previous polysaccharide dose was more than a year ago.**\n\n**A. Repeat the 23-valent vaccine today.** Another polysaccharide dose would leave him without conjugate protection despite the availability of the preferred product.\n**B. Give the 20-valent vaccine at age 65.** Chronic lung disease is an indication before age 65, so waiting two more years would delay protection.\n**C. Repeat the 23-valent vaccine at age 65.** The older age-based booster approach overlooks the indication for a conjugate dose in adults with chronic lung disease.\n**D. Give the 20-valent vaccine today.** The interval after a prior polysaccharide dose is at least one year. Seven years have passed, and his chronic lung disease qualifies him now.\n**E. Give both vaccine products today.** The 20-valent conjugate dose completes this schedule. A simultaneous polysaccharide dose would add an unnecessary injection.\n\nTrap: Waiting until age 65 confuses the age threshold for routine vaccination in Israel with earlier eligibility based on chronic lung disease.\n\nReference · Harrison 22e, Ch. 151, pp. 1190 (Table 151-1), 1195; Israel Ministry of Health, Epidemiology Division, Pneumococcal vaccines immunization guide, May 2025, sections 1.2, 7.3.3, 7.3.4 and Table 3.",
     "images": [],
     "topic": 44,
     "law": false,
@@ -404616,12 +404625,12 @@
     "harrisonChapter": 151,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v773",
-      "route": "az-audit",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 151, 129",
-      "locator": "Ch. 151, p. 1195, pneumococcal conjugate vaccines",
+      "release": "v782",
+      "route": "r2-hr",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 151",
+      "locator": "Ch. 151, pp. 1190 (Table 151-1), 1195; MoH May 2025, sections 1.2, 7.3.3, 7.3.4, Table 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T12:40:06+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "optionRationales": [
       [
@@ -404689,7 +404698,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting until age 65 confuses the age threshold for routine vaccination in Israel with earlier eligibility based on chronic lung disease.\n\nReference · Harrison 22e, Ch. 151, p. 1195, pneumococcal conjugate vaccines · Israel Ministry of Health, adult pneumococcal immunization guidance, 2024, sections 6.3 and 6.4."
+        "text": "\nTrap: Waiting until age 65 confuses the age threshold for routine vaccination in Israel with earlier eligibility based on chronic lung disease.\n\nReference · Harrison 22e, Ch. 151, pp. 1190 (Table 151-1), 1195; Israel Ministry of Health, Epidemiology Division, Pneumococcal vaccines immunization guide, May 2025, sections 1.2, 7.3.3, 7.3.4 and Table 3."
       }
     ],
     "studyChapter": "11"
@@ -407120,7 +407129,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 193, Infections Due to Mycoplasmas",
     "ref": "Harrison 22e review question · Harrison ch. 193, Infections Due to Mycoplasmas",
-    "explanation": "**Urethritis with negative tests for gonorrhea and chlamydia is often due to Ureaplasma, which fits dysuria and a scant white discharge without any genital lesion.** Mycoplasma genitalium is the other common suspect in this setting.\n\n**A. *C. trachomatis* serovar L1.** Serovar L1 causes lymphogranuloma venereum, an invasive infection marked by enlarged inguinal nodes. He has no such nodes, and his chlamydia test is negative.\n**B. Herpes simplex virus-1.** Herpes simplex virus can cause urethritis with a clear mucoid discharge, but symptomatic genital infection usually shows vesicles or painful ulcers and tender groin nodes, all absent here.\n**C. Herpes simplex virus-2.** Herpes simplex virus-2 is a common cause of recurrent genital vesicles and ulcers. Two weeks of white discharge with a normal examination is not its usual picture.\n**D. *Treponema pallidum*.** Treponema pallidum begins as a painless papule that erodes into an indurated chancre with groin node enlargement, and it is not among the usual causes of urethral discharge.\n**E. *Ureaplasma*.** Ureaplasmas may be responsible for many episodes of urethritis in which chlamydia is not found, and the risk of carrying them rises with the number of sexual partners.\n\nTrap: Serovar L1 tempts because chlamydia is a leading cause of urethritis, but the negative chlamydia test and the absence of swollen groin nodes rule it out.\n\nReference · Harrison 22e, Ch. 193, pp. 1466, 1467; Ch. 141, pp. 1098, 1108; Ch. 187, p. 1430; Ch. 194, p. 1468; Ch. 197, p. 1498.",
+    "explanation": "**In urethritis with negative gonorrhea and chlamydia tests, Mycoplasma genitalium is the better-established cause, and Ureaplasma is chosen here only because Mycoplasma genitalium is not listed.** Neither testing nor presumptive treatment for ureaplasmas is recommended in urethritis.\n\n**A. *C. trachomatis* serovar L1.** Serovar L1 causes lymphogranuloma venereum, an invasive infection marked by enlarged inguinal nodes. He has no such nodes, and his chlamydia test is negative.\n**B. Herpes simplex virus-1.** Herpes simplex virus can cause urethritis with a clear mucoid discharge, but symptomatic genital infection usually shows vesicles or painful ulcers and tender groin nodes, all absent here.\n**C. Herpes simplex virus-2.** Herpes simplex virus-2 is a common cause of recurrent genital vesicles and ulcers. Two weeks of white discharge with a normal examination is not its usual picture.\n**D. *Treponema pallidum*.** Treponema pallidum begins as a painless papule that erodes into an indurated chancre with groin node enlargement, and it is not among the usual causes of urethral discharge.\n**E. *Ureaplasma*.** Fewer studies than in the past implicate ureaplasmas, and only *Ureaplasma urealyticum* is associated with nongonococcal urethritis, whereas *Mycoplasma genitalium* is consistently implicated. Neither testing nor presumptive treatment for ureaplasmas is recommended.\n\nTrap: Serovar L1 tempts because chlamydia is a leading cause of urethritis, but the negative chlamydia test and the absence of swollen groin nodes rule it out.\n\nReference · Harrison 22e, Ch. 193, pp. 1466, 1467; Ch. 141, pp. 1098, 1108; Ch. 187, p. 1430; Ch. 194, p. 1468; Ch. 197, p. 1498.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -407165,13 +407174,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". *Ureaplasma*.** Ureaplasmas may be responsible for many episodes of urethritis in which chlamydia is not found, and the risk of carrying them rises with the number of sexual partners."
+          "body": ". *Ureaplasma*.** Fewer studies than in the past implicate ureaplasmas, and only *Ureaplasma urealyticum* is associated with nongonococcal urethritis, whereas *Mycoplasma genitalium* is consistently implicated. Neither testing nor presumptive treatment for ureaplasmas is recommended."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Urethritis with negative tests for gonorrhea and chlamydia is often due to Ureaplasma, which fits dysuria and a scant white discharge without any genital lesion.** Mycoplasma genitalium is the other common suspect in this setting.\n"
+        "text": "**In urethritis with negative gonorrhea and chlamydia tests, Mycoplasma genitalium is the better-established cause, and Ureaplasma is chosen here only because Mycoplasma genitalium is not listed.** Neither testing nor presumptive treatment for ureaplasmas is recommended in urethritis.\n"
       },
       {
         "options": [
@@ -411950,7 +411959,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 170, Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species",
     "ref": "Harrison 22e review question · Harrison ch. 170, Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species",
-    "explanation": "**Stenotrophomonas maltophilia appears after carbapenem treatment because it resists nearly all beta-lactams, and trimethoprim-sulfamethoxazole is the backbone of its treatment.** A second drug, levofloxacin or minocycline, is now usually added for moderate or severe infection until she improves.\n\n**A. Aztreonam.** Aztreonam alone is unreliable, because the enzymes of this organism give broad beta-lactam resistance. It has a place only together with ceftazidime-avibactam against highly resistant strains.\n**B. Ceftriaxone.** Both of its beta-lactamases, L1 and L2, break down cephalosporins such as ceftriaxone. Advanced cephalosporins are in fact among the drugs that let this organism overgrow.\n**C. Piperacillin-tazobactam.** Its L1 metallo-beta-lactamase destroys carbapenems, which is why it emerges on meropenem, and its L2 enzyme destroys cephalosporins and penicillins. Efflux pumps add to the resistance, so this combination is a choice for Pseudomonas aeruginosa and not for this organism.\n**D. Trimethoprim-sulfamethoxazole.** It is among the few drugs to which the organism is usually sensitive. It blocks two steps of folate synthesis, so beta-lactamases do not affect it.\n**E. Nothing; Stenotrophomonas is likely a contaminant.** Colonization of the airway is common and often left alone, but new fever, more sputum and a rising oxygen need on day 7 of ventilation point to true pneumonia.\n\nTrap: Piperacillin-tazobactam tempts because it covers most hospital gram-negative rods, but this organism makes two beta-lactamases and stays resistant.\n\nReference · Harrison 22e, Ch. 170, pp. 1309, 1314 (Table 170-2); Ch. 149, pp. 1175, 1177; Infectious Diseases Society of America, guidance on antimicrobial-resistant gram-negative infections, 2026.",
+    "explanation": "**Stenotrophomonas maltophilia appears after carbapenem treatment because it resists nearly all beta-lactams, and trimethoprim-sulfamethoxazole is the backbone of its treatment.** Initial combination therapy with trimethoprim-sulfamethoxazole plus a second active drug is recommended in all cases pending susceptibility testing, although current guidance prefers cefiderocol monotherapy, leaving trimethoprim-sulfamethoxazole as the key only because cefiderocol is not listed.\n\n**A. Aztreonam.** Aztreonam alone is unreliable, because the enzymes of this organism give broad beta-lactam resistance. It has a place only together with ceftazidime-avibactam against highly resistant strains.\n**B. Ceftriaxone.** Both of its beta-lactamases, L1 and L2, break down cephalosporins such as ceftriaxone. Advanced cephalosporins are in fact among the drugs that let this organism overgrow.\n**C. Piperacillin-tazobactam.** Its L1 metallo-beta-lactamase destroys carbapenems, which is why it emerges on meropenem, and its L2 enzyme destroys cephalosporins and penicillins. Efflux pumps add to the resistance, so this combination is a choice for Pseudomonas aeruginosa and not for this organism.\n**D. Trimethoprim-sulfamethoxazole.** Initial therapy combines trimethoprim-sulfamethoxazole with ticarcillin-clavulanate, levofloxacin or high-dose minocycline pending susceptibility testing, because beta-lactamases do not affect folate synthesis blockade. Updated guidance prefers cefiderocol monotherapy for invasive infection, with trimethoprim-sulfamethoxazole as an alternative in combination therapy.\n**E. Nothing; Stenotrophomonas is likely a contaminant.** Colonization of the airway is common and often left alone, but new fever, more sputum and a rising oxygen need on day 7 of ventilation point to true pneumonia.\n\nTrap: Piperacillin-tazobactam tempts because it covers most hospital gram-negative rods, but this organism makes two beta-lactamases and stays resistant.\n\nReference · Harrison 22e, Ch. 170, pp. 1309, 1314 (Table 170-2); Ch. 149, pp. 1175, 1177; Infectious Diseases Society of America, guidance on antimicrobial-resistant gram-negative infections, 2026, sections 6.1 and 6.5 (PDF pp. 32, 35).",
     "images": [],
     "topic": 27,
     "law": false,
@@ -411964,12 +411973,12 @@
     "harrisonChapter": 170,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v765",
-      "route": "redo1p-h1",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 170 and Ch. 149",
-      "locator": "pp. 1309, 1314; p. 1177",
+      "release": "v782",
+      "route": "r2-hr",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 170 and Ch. 149; IDSA 2026 AMR guidance",
+      "locator": "Harrison Ch. 170, pp. 1309, 1314; Ch. 149, pp. 1175, 1177; IDSA 2026, sections 6.1 and 6.5 (PDF pp. 32, 35)",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:42:07+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "optionRationales": [
       [
@@ -411997,7 +412006,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Trimethoprim-sulfamethoxazole.** It is among the few drugs to which the organism is usually sensitive. It blocks two steps of folate synthesis, so beta-lactamases do not affect it."
+          "body": ". Trimethoprim-sulfamethoxazole.** Initial therapy combines trimethoprim-sulfamethoxazole with ticarcillin-clavulanate, levofloxacin or high-dose minocycline pending susceptibility testing, because beta-lactamases do not affect folate synthesis blockade. Updated guidance prefers cefiderocol monotherapy for invasive infection, with trimethoprim-sulfamethoxazole as an alternative in combination therapy."
         }
       ],
       [
@@ -412010,7 +412019,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Stenotrophomonas maltophilia appears after carbapenem treatment because it resists nearly all beta-lactams, and trimethoprim-sulfamethoxazole is the backbone of its treatment.** A second drug, levofloxacin or minocycline, is now usually added for moderate or severe infection until she improves.\n"
+        "text": "**Stenotrophomonas maltophilia appears after carbapenem treatment because it resists nearly all beta-lactams, and trimethoprim-sulfamethoxazole is the backbone of its treatment.** Initial combination therapy with trimethoprim-sulfamethoxazole plus a second active drug is recommended in all cases pending susceptibility testing, although current guidance prefers cefiderocol monotherapy, leaving trimethoprim-sulfamethoxazole as the key only because cefiderocol is not listed.\n"
       },
       {
         "options": [
@@ -412037,7 +412046,7 @@
         ]
       },
       {
-        "text": "\nTrap: Piperacillin-tazobactam tempts because it covers most hospital gram-negative rods, but this organism makes two beta-lactamases and stays resistant.\n\nReference · Harrison 22e, Ch. 170, pp. 1309, 1314 (Table 170-2); Ch. 149, pp. 1175, 1177; Infectious Diseases Society of America, guidance on antimicrobial-resistant gram-negative infections, 2026."
+        "text": "\nTrap: Piperacillin-tazobactam tempts because it covers most hospital gram-negative rods, but this organism makes two beta-lactamases and stays resistant.\n\nReference · Harrison 22e, Ch. 170, pp. 1309, 1314 (Table 170-2); Ch. 149, pp. 1175, 1177; Infectious Diseases Society of America, guidance on antimicrobial-resistant gram-negative infections, 2026, sections 6.1 and 6.5 (PDF pp. 32, 35)."
       }
     ],
     "studyChapter": "104"
@@ -414835,7 +414844,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 144, Chronic and Recurrent Meningitis",
     "ref": "Harrison 22e review question · Harrison ch. 144, Chronic and Recurrent Meningitis",
-    "explanation": "**Repeated short attacks of aseptic meningitis with normal spinal fluid in between suggest Mollaret meningitis, most often caused by herpes simplex virus type 2, so genital ulcers during an attack give the cause.**\n\n**A. A palpable breast nodule.** A breast nodule suggests cancer spread to the meninges. That is a persistent, progressive meningitis and would not clear completely between attacks.\n**B. Enlarged cervical nodes.** Enlarged nodes point to lymphoma, sarcoid, tuberculosis, human immunodeficiency virus, secondary syphilis or Whipple disease. These are causes to look for mainly in persistent meningitis, not in attacks that end within days.\n**C. Active genital ulcers.** Recurrent meningitis from herpes simplex virus type 2 often comes together with a genital flare. Finding the ulcers links each 2-5 day attack to one virus.\n**D. An enlarged spleen.** An enlarged liver and spleen suggest lymphoma, sarcoid, tuberculosis or brucellosis. None of these is the usual cause of separate, fully resolving attacks.\n**E. Clinical signs of uveitis.** Uveitis suggests Vogt-Koyanagi-Harada syndrome, sarcoidosis or central nervous system lymphoma. The first can recur, but it also brings retinal detachment and patches of hair loss and is far less likely than herpes.\n\nTrap: Uveitis tempts because some inflammatory eye diseases do cause recurrent meningitis, but most cases of recurrent aseptic meningitis are due to herpes simplex virus, and genital ulcers point straight to it.\n\nReference · Harrison 22e, Ch. 144, pp. 1131, 1132, 1133; Ch. 143, p. 1125.",
+    "explanation": "**Repeated short attacks of aseptic meningitis with normal spinal fluid in between suggest Mollaret meningitis, most often caused by herpes simplex virus type 2, so genital ulcers during an attack give the cause.**\n\n**A. A palpable breast nodule.** A breast nodule suggests cancer spread to the meninges. That is a persistent, progressive meningitis and would not clear completely between attacks.\n**B. Enlarged cervical nodes.** Enlarged nodes point to lymphoma, sarcoid, tuberculosis, human immunodeficiency virus, secondary syphilis or Whipple disease. These are causes to look for mainly in persistent meningitis, not in attacks that end within days.\n**C. Active genital ulcers.** Recurrent meningitis from herpes simplex virus type 2 often comes together with a genital flare. Finding the ulcers links each 2-5 day attack to one virus.\n**D. An enlarged spleen.** An enlarged liver and spleen suggest lymphoma, sarcoid, tuberculosis or brucellosis. None of these is the usual cause of separate, fully resolving attacks.\n**E. Clinical signs of uveitis.** Uveitis suggests Vogt-Koyanagi-Harada syndrome, sarcoidosis or central nervous system lymphoma. The first can recur, but it also brings retinal detachment and patches of hair loss and is far less likely than herpes.\n\nTrap: Uveitis tempts because inflammatory eye conditions can accompany recurrent meningitis, and genital ulcers also occur in Behçet syndrome, whereas specifically herpetic genital lesions and cerebrospinal fluid polymerase chain reaction for herpes simplex virus type 2 point to Mollaret meningitis.\n\nReference · Harrison 22e, Ch. 144, pp. 1131, 1132, 1133; Ch. 143, p. 1125.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -414913,7 +414922,7 @@
         ]
       },
       {
-        "text": "\nTrap: Uveitis tempts because some inflammatory eye diseases do cause recurrent meningitis, but most cases of recurrent aseptic meningitis are due to herpes simplex virus, and genital ulcers point straight to it.\n\nReference · Harrison 22e, Ch. 144, pp. 1131, 1132, 1133; Ch. 143, p. 1125."
+        "text": "\nTrap: Uveitis tempts because inflammatory eye conditions can accompany recurrent meningitis, and genital ulcers also occur in Behçet syndrome, whereas specifically herpetic genital lesions and cerebrospinal fluid polymerase chain reaction for herpes simplex virus type 2 point to Mollaret meningitis.\n\nReference · Harrison 22e, Ch. 144, pp. 1131, 1132, 1133; Ch. 143, p. 1125."
       }
     ],
     "content_changed": true,
@@ -418148,7 +418157,7 @@
       "Hepatitis B virus",
       "Human immunodeficiency virus (HIV)",
       "Human papillomavirus (HPV)",
-      "Rabies virus"
+      "Herpes simplex virus (HSV)"
     ],
     "c": 0,
     "accepted": [
@@ -418158,7 +418167,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 195, Principles of Medical Virology",
     "ref": "Harrison 22e review question · Harrison ch. 195, Principles of Medical Virology",
-    "explanation": "**Hepatitis A is an acute infection that the body clears completely; it leaves no carrier state and never becomes chronic, unlike the other viruses listed.** Recovery is expected within 1-2 months.\n\n**A. Hepatitis A virus.** No carrier state has been found after hepatitis A. Even when jaundice drags on or liver tests stay abnormal for up to a year, the illness ends on its own without chronic liver disease.\n**B. Hepatitis B virus.** Hepatitis B virus can keep infecting liver cells without killing them, which is the model of chronic viral infection.\n**C. Human immunodeficiency virus (HIV).** Human immunodeficiency virus hides in resting CD4 T cells as a latent reservoir that neither the immune system nor drug treatment removes.\n**D. Human papillomavirus (HPV).** Human papillomavirus can persist for years, and persistent infection with cancer-causing types is the main risk factor for cervical cancer.\n**E. Rabies virus.** Rabies virus can stay silent near the bite, usually for 20-90 days and rarely for more than a year, before it travels up the nerves.\n\nTrap: Rabies tempts because it is known as a rapidly fatal illness, but before symptoms start it can lie quiet near the wound for months.\n\nReference · Harrison 22e, Ch. 195, p. 1481; Ch. 350, pp. 2651, 2656, 2659; Ch. 208, p. 1572; Ch. 203, p. 1526; Ch. 214, p. 1651.",
+    "explanation": "**Hepatitis A is an acute infection that the body clears completely; it leaves no carrier state and never becomes chronic, unlike the other viruses listed.** Recovery is expected within 1-2 months.\n\n**A. Hepatitis A virus.** No carrier state has been found after hepatitis A. Even when jaundice drags on or liver tests stay abnormal for up to a year, the illness ends on its own without chronic liver disease.\n**B. Hepatitis B virus.** Hepatitis B virus can keep infecting liver cells without killing them, which is the model of chronic viral infection.\n**C. Human immunodeficiency virus (HIV).** Human immunodeficiency virus hides in resting CD4 T cells as a latent reservoir that neither the immune system nor drug treatment removes.\n**D. Human papillomavirus (HPV).** Human papillomavirus can persist for years, and persistent infection with cancer-causing types is the main risk factor for cervical cancer.\n**E. Herpes simplex virus (HSV).** After primary infection at a mucosal surface, herpes simplex virus enters sensory axons and establishes a latent infection in the neuron cell body that can reactivate later.\n\nTrap: Human papillomavirus tempts because most infections become undetectable within months, yet the virus can remain latent and reactivate years later, and persistent high-risk infection causes cervical cancer.\n\nReference · Harrison 22e, Ch. 195, pp. 1481, 1482; Ch. 350, pp. 2651, 2656, 2659; Ch. 208, p. 1572; Ch. 203, p. 1526.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -418172,12 +418181,12 @@
     "harrisonChapter": 195,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v765",
-      "route": "redo1p-h1",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 195 and Ch. 350",
-      "locator": "p. 1481; pp. 2651, 2656, 2659",
+      "release": "v782",
+      "route": "r2-hr",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 195, Ch. 203, Ch. 208 and Ch. 350",
+      "locator": "Ch. 195, pp. 1481, 1482; Ch. 350, pp. 2651, 2656, 2659; Ch. 208, p. 1572; Ch. 203, p. 1526",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:42:07+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "optionRationales": [
       [
@@ -418212,7 +418221,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Rabies virus.** Rabies virus can stay silent near the bite, usually for 20-90 days and rarely for more than a year, before it travels up the nerves."
+          "body": ". Herpes simplex virus (HSV).** After primary infection at a mucosal surface, herpes simplex virus enters sensory axons and establishes a latent infection in the neuron cell body that can reactivate later."
         }
       ]
     ],
@@ -418245,7 +418254,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rabies tempts because it is known as a rapidly fatal illness, but before symptoms start it can lie quiet near the wound for months.\n\nReference · Harrison 22e, Ch. 195, p. 1481; Ch. 350, pp. 2651, 2656, 2659; Ch. 208, p. 1572; Ch. 203, p. 1526; Ch. 214, p. 1651."
+        "text": "\nTrap: Human papillomavirus tempts because most infections become undetectable within months, yet the virus can remain latent and reactivate years later, and persistent high-risk infection causes cervical cancer.\n\nReference · Harrison 22e, Ch. 195, pp. 1481, 1482; Ch. 350, pp. 2651, 2656, 2659; Ch. 208, p. 1572; Ch. 203, p. 1526."
       }
     ],
     "studyChapter": "104"
@@ -426645,7 +426654,7 @@
     "q": "A 32-year-old woman with a history of opioid use disorder for which she injects fentanyl is brought to the hospital because of fever, muscle spasms, and pain over 1 day. She sometimes injects directly into the subcutaneous tissue and often does not clean the skin first. On examination, she is febrile to 38.6°C and is having muscle spasms throughout her body including the face. On her leg, there is a wound surrounded by erythema and warmth that is quite tender. Muscle spasms preclude her from opening her jaw. She also has severe back pain. All of the following statements regarding this patient are true EXCEPT:",
     "o": [
       "After recovery, patients do not need to be vaccinated for the disease.",
-      "Antitoxin should be provided IM with a portion injected around the wound.",
+      "Antitoxin should be provided early as a single intramuscular dose.",
       "Culture of the wound may reveal *Clostridium tetani*.",
       "Debridement of the wound is necessary.",
       "Metronidazole every 6 hours is the preferred therapy."
@@ -426658,7 +426667,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 157, Tetanus",
     "ref": "Harrison 22e review question · Harrison ch. 157, Tetanus",
-    "explanation": "**Surviving tetanus does not protect against a second attack, so every patient needs a full primary course of tetanus immunization.** Lockjaw, generalized spasms and an infected injection wound make the diagnosis here on clinical grounds.\n\n**A. After recovery, patients do not need to be vaccinated for the disease.** False, so this is the exception. Tetanus toxin is so poorly immunogenic that natural infection leaves an inadequate immune response, and a full primary vaccine course must follow.\n**B. Antitoxin should be provided IM with a portion injected around the wound.** True. Antitoxin given early by intramuscular injection neutralizes toxin that is still circulating, and human immunoglobulin is preferred because anaphylactoid reactions are less likely.\n**C. Culture of the wound may reveal *Clostridium tetani*.** True. The organism may grow from the wound, but a positive culture does not prove tetanus, which remains a clinical diagnosis.\n**D. Debridement of the wound is necessary.** True. Necrotic tissue is an anaerobic focus that goes on making toxin, and leaving it can cause recurrent or prolonged tetanus; it is removed several hours after antitoxin is given.\n**E. Metronidazole every 6 hours is the preferred therapy.** True. Metronidazole every 6 hours for 7 days is the preferred antibiotic, and penicillin is second choice because it may in theory worsen spasms.\n\nTrap: Metronidazole tempts as the false statement because penicillin is the familiar drug for clostridia, but penicillin binds the gamma-aminobutyric acid receptor and may aggravate the spasms.\n\nReference · Harrison 22e, Ch. 157, pp. 1231, 1232.",
+    "explanation": "**Surviving tetanus does not protect against a second attack, so every patient needs a full primary course of tetanus immunization.** Lockjaw, generalized spasms and an infected injection wound make the diagnosis here on clinical grounds.\n\n**A. After recovery, patients do not need to be vaccinated for the disease.** False, so this is the exception. Tetanus toxin is so poorly immunogenic that natural infection leaves an inadequate immune response, and a full primary vaccine course must follow.\n**B. Antitoxin should be provided early as a single intramuscular dose.** True. Human tetanus immunoglobulin is preferred because anaphylactoid reactions are less likely, and it is given early as a single intramuscular dose.\n**C. Culture of the wound may reveal *Clostridium tetani*.** True. The organism may grow from the wound, but a positive culture does not prove tetanus, which remains a clinical diagnosis.\n**D. Debridement of the wound is necessary.** True. Necrotic tissue is an anaerobic focus that goes on making toxin, and leaving it can cause recurrent or prolonged tetanus; it is removed several hours after antitoxin is given.\n**E. Metronidazole every 6 hours is the preferred therapy.** True. Metronidazole every 6 hours for 7 days is the preferred antibiotic, and penicillin is second choice because it may in theory worsen spasms.\n\nTrap: Metronidazole tempts as the false statement because penicillin is the familiar drug for clostridia, but penicillin binds the gamma-aminobutyric acid receptor and may aggravate the spasms.\n\nReference · Harrison 22e, Ch. 157, pp. 1231, 1232.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -426672,12 +426681,12 @@
     "harrisonChapter": 157,
     "content_changed": true,
     "sourceChecked": {
-      "release": "v765",
-      "route": "redo1p-h1",
+      "release": "v782",
+      "route": "r2-hr",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 157",
       "locator": "pp. 1231, 1232",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:42:07+00:00"
+      "changedAt": "2026-12-14T23:34:15+00:00"
     },
     "optionRationales": [
       [
@@ -426691,7 +426700,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Antitoxin should be provided IM with a portion injected around the wound.** True. Antitoxin given early by intramuscular injection neutralizes toxin that is still circulating, and human immunoglobulin is preferred because anaphylactoid reactions are less likely."
+          "body": ". Antitoxin should be provided early as a single intramuscular dose.** True. Human tetanus immunoglobulin is preferred because anaphylactoid reactions are less likely, and it is given early as a single intramuscular dose."
         }
       ],
       [
@@ -463334,7 +463343,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 79, Infections in Patients with Cancer",
     "ref": "Harrison 22e review question · Harrison ch. 79, Infections in Patients with Cancer",
-    "explanation": "**Fever with a neutrophil count below 500/μL is an emergency: give a broad beta-lactam active against Pseudomonas aeruginosa within the hour.** Vancomycin is added when sepsis or a resistant gram-positive infection is suspected.\n\n**A. Aztreonam and vancomycin.** Aztreonam is not among the well-studied backbone drugs for neutropenic fever, which are ceftazidime, cefepime, imipenem, meropenem and piperacillin-tazobactam.\n**B. Cefepime, tobramycin, vancomycin, and caspofungin.** Adding an aminoglycoside and an echinocandin is for patients who are unstable, with low blood pressure or failing organs. His blood pressure is 125/75 and his mind is clear.\n**C. Ciprofloxacin and metronidazole.** Neither drug is one of the tested backbone drugs. The pair leaves out the broad beta-lactam on which treatment of neutropenic fever rests.\n**D. Meropenem and caspofungin.** Meropenem alone would be a good choice, but an antifungal is usually considered only after about 5 days of fever despite antibiotics. This is his first day.\n**E. Piperacillin/tazobactam and vancomycin.** Piperacillin-tazobactam is a tested backbone drug and covers Pseudomonas aeruginosa. Vancomycin is not routine, but it is reasonable here with a fast pulse and breathing rate, a central catheter and a recent hospital stay.\n\nTrap: Cefepime with tobramycin, vancomycin and caspofungin tempts because he has a transplant and looks ill, but such wide cover is kept for low blood pressure or organ failure, and he has neither.\n\nReference · Harrison 22e, Ch. 79, p. 580.",
+    "explanation": "**Fever with a neutrophil count below 500/μL is an emergency: give a broad beta-lactam active against Pseudomonas aeruginosa within the hour.** Vancomycin is added when sepsis or a resistant gram-positive infection is suspected.\n\n**A. Aztreonam and vancomycin.** Aztreonam is not among the well-studied backbone drugs for neutropenic fever, which are ceftazidime, cefepime, imipenem, meropenem and piperacillin-tazobactam.\n**B. Cefepime, tobramycin, vancomycin, and caspofungin.** Adding an aminoglycoside and an echinocandin is for patients who are unstable, with low blood pressure or failing organs. His blood pressure is 125/75 and his mind is clear.\n**C. Ciprofloxacin and metronidazole.** Neither drug is one of the tested backbone drugs. The pair leaves out the broad beta-lactam on which treatment of neutropenic fever rests.\n**D. Meropenem and caspofungin.** Meropenem alone would be a good choice, but an antifungal is usually considered only after about 5 days of fever despite antibiotics. This is his first day.\n**E. Piperacillin/tazobactam and vancomycin.** Piperacillin-tazobactam is a tested backbone drug and covers Pseudomonas aeruginosa. Vancomycin is not routine with a clean catheter exit site, but fever with tachycardia and tachypnea raises concern for sepsis, where empirical gram-positive coverage is indicated and makes this the best listed regimen.\n\nTrap: Cefepime with tobramycin, vancomycin and caspofungin tempts because he has a transplant and looks ill, but such wide cover is kept for low blood pressure or organ failure, and he has neither.\n\nReference · Harrison 22e, Ch. 79, p. 580.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -463388,7 +463397,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Piperacillin/tazobactam and vancomycin.** Piperacillin-tazobactam is a tested backbone drug and covers Pseudomonas aeruginosa. Vancomycin is not routine, but it is reasonable here with a fast pulse and breathing rate, a central catheter and a recent hospital stay."
+          "body": ". Piperacillin/tazobactam and vancomycin.** Piperacillin-tazobactam is a tested backbone drug and covers Pseudomonas aeruginosa. Vancomycin is not routine with a clean catheter exit site, but fever with tachycardia and tachypnea raises concern for sepsis, where empirical gram-positive coverage is indicated and makes this the best listed regimen."
         }
       ]
     ],
