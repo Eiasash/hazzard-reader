@@ -785,6 +785,666 @@
       "locator": "p. 1441",
       "firstSix": "The primary conclusion of this pooled",
       "sha256": "474634c8af9667adf86d95ddb510d647d7b55e2d26307fef3e4cb122344e4fac"
+    },
+    "question/mcq-04af6922b6ce15ee08b5dde4/option/3@9b78f9b5a7f54f1417ee44973cdfe4f24dc26a0d811c75566b2558316614d6cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2839",
+      "firstSix": "In established RA the most frequently",
+      "sha256": "236e41f0bbc7baf1282ad2c6f67e15f3bc2693f6d1d14a1d4e5befb9c56b1d43"
+    },
+    "question/mcq-05574ff483fe1ec5a11fada4/opening@c430aa54a0ab645cd707f33980051d9c6a8f8a2e6a908a1ce8f55f939a076b50": {
+      "source": "Harrison 22e",
+      "locator": "p. 295",
+      "firstSix": "Severe cough with swallowing may also",
+      "sha256": "2ebb0b6dcc13ec72455df3fec8c4aa985f9887ab7cdff40d3f87a0dcfc5f026f"
+    },
+    "question/mcq-05574ff483fe1ec5a11fada4/option/1@2ebb0b6dcc13ec72455df3fec8c4aa985f9887ab7cdff40d3f87a0dcfc5f026f": {
+      "source": "Harrison 22e",
+      "locator": "p. 295",
+      "firstSix": "Severe cough with swallowing may also",
+      "sha256": "2ebb0b6dcc13ec72455df3fec8c4aa985f9887ab7cdff40d3f87a0dcfc5f026f"
+    },
+    "question/mcq-05574ff483fe1ec5a11fada4/option/1@4faa05ea11239af1eee2cb5cfb978bdfe5c4b1e41da4398e6de7cba80df33243": {
+      "source": "Harrison 22e",
+      "locator": "p. 295",
+      "firstSix": "Nasal regurgitation and tracheobronchial aspiration manifest",
+      "sha256": "0f1e524f41ee763d7b887f7d6da3f427f9217d9a9cc8285bb157a27ed14f2c81"
+    },
+    "question/mcq-24bf6927af24d24c65599ed0/option/1@9f27dccdc3e06697605b82b8b0a47e090d1b78494c3f70e45b97a7fdb23c41f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2587",
+      "firstSix": "Prompt diagnostic investigation is necessary to",
+      "sha256": "e9307a2406754af26f87710f790cdff5299cdb9fdf1b4fe47793406c2a5b1f9d"
+    },
+    "question/mcq-25fade3bda9f47fba53505e6/opening@02080699c8f6506aa1167a4d18ea843c9c722e12e1c9d38295de86e3ca4164af": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "When both the peripheral and the",
+      "sha256": "2e0880d8843de757b6face7324ac8e2f697b1855f3c9d3099795a2fd127c0a32"
+    },
+    "question/mcq-25fade3bda9f47fba53505e6/opening@1c37f1c353564db9e50815b81b875b6c59e9b8b67f13ccaab2795d3e71a96ee9": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "If CLABSI is diagnosed the preferred",
+      "sha256": "54ac2f43d2a2a1d20ef43d916d8f21d88e926052cf298623bd0b14e3012a0032"
+    },
+    "question/mcq-25fade3bda9f47fba53505e6/trap@76f39c13474f53ff2de36b01a8f69a98b78b6eea1c910d2b345f516fd1c85dae": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "Gram-positive coverage with a glycopeptide antibiotic",
+      "sha256": "931f65e8fdaa80d67aecbd43b369c4f627b2a7cc0281a3fbb810c7cd31132418"
+    },
+    "question/mcq-25fade3bda9f47fba53505e6/trap@c9684ab66cc20844e71603cea5491117c39e4b47a8de8f8baa51d3306f7acf85": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "The Infectious Diseases Society of America",
+      "sha256": "6095c158453a97404334ec310832f4a6538641082227787630173365c8c08943"
+    },
+    "question/mcq-30a2e6835201b355520bb643/option/1@d871484f3da27a861143b98ec09798706ddd7cb9c3477faf79522872de993e0c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "of exudative pleural effusions are bacterial",
+      "sha256": "61eb35d61353e929c34d11dfb8878ff9830846668cabb69a3da758c3a93b41fa"
+    },
+    "question/mcq-356253b1a4c51ce96b4853a6/opening@1e96fc700bef0c10e8a35b4bb9d22b2a5dd9925411a54fe73b8e8adbaa484067": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836"
+    },
+    "question/mcq-356253b1a4c51ce96b4853a6/option/0@13921694a56feec46d8f7c4150de434334ff6cfdc8ab2ed6128bbf0e9cbec806": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836"
+    },
+    "question/mcq-356253b1a4c51ce96b4853a6/option/3@209e2678328adaed7fdc191a3d1fe0f3550f4872cb3f2a871ee2c1df4c1bebec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836"
+    },
+    "question/mcq-356253b1a4c51ce96b4853a6/trap@5d8f723f901502c539113e558a8548e6308be1045faf8bed16fd8dd615dcc21b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1494",
+      "firstSix": "TABLE 95-9 LYMPHOMAS WITH KNOWN TRANSLOCATIONS",
+      "sha256": "06d01b6638e052187e38dc7eeb0274404d5b1548dad77560719523d1b1ca9836"
+    },
+    "question/mcq-36b2081a17bce603a66607e3/option/0@e5ab32aa2c36e15a88e5e23563fdbcb61f7ccf79b8aa1eb10c96a04f4de2ff46": {
+      "source": "Harrison 22e",
+      "locator": "p. 2531",
+      "firstSix": "With H pylori present independent of",
+      "sha256": "4ecb89fc3a821787ddbd08c239aee1271c3da356d44c519c65ee90f01c3ef4ac"
+    },
+    "question/mcq-3d120d60b44ebbce0e55c23d/option/2@2ad5a37ad192e9d8b9e76f1fc86dae188f8cb4793182841e1d029dfc5ac46f34": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "A diagnostic bronchoscopy can be a",
+      "sha256": "3febe27774ab4de9ab26f009f11b1663fee381434aa5a9272ba9afb4cb891755"
+    },
+    "question/mcq-3d120d60b44ebbce0e55c23d/option/2@ec9348f1993d460bbeaf2f3e181ee22b014c62c1f1660f571f2645f368f553b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 276",
+      "firstSix": "Flexible bronchoscopy during active bleeding is",
+      "sha256": "cb9b68ba7384cc3a4ac55016dcdba3137480b25ef0a9fee17d3c6ab1844d05f5"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d/key-note@48ed10be69a453e2af9f87545a2e3b51a064352e225cc1ced70b7538c3243168": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "The decision to initiate urate-lowering drug",
+      "sha256": "af5740d3d6d75565b48ef733d96e4420869d1522e8e454894f45d37f77de186f"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d/key-note@e76b9720fcc61824d5e35dc4b48a608f7bb53651d80fb921794bac77be17f760": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Urate-lowering drugs are generally not initiated",
+      "sha256": "bb2d247c9d41e2d23342d6aa584cac117c53b7e4e8dec1bcc93fb199d5660e85"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d/option/1@0ce0e657a940b5d9f6af5f2d3914143b2e778cdc717cf1254a1558a0edc95dc7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Urate-lowering drugs are generally not initiated",
+      "sha256": "bb2d247c9d41e2d23342d6aa584cac117c53b7e4e8dec1bcc93fb199d5660e85"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d/option/1@ea0168636e1f2320373fecc260ca5b4144c6ff35570b616a8055bfcc9ecb4355": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "However urate-lowering therapy can be started",
+      "sha256": "3c9f26c1b5312e535816d3c67127e7968b46f87917d1f3e48f0b6dff3df5cce7"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d/option/3@22dc108ebefaa93ea5cd57845572d4ab7dc96dae67feeb94092e21369e1ce923": {
+      "source": "Harrison 22e",
+      "locator": "p. 2960",
+      "firstSix": "Urate-lowering drugs are generally not initiated",
+      "sha256": "bb2d247c9d41e2d23342d6aa584cac117c53b7e4e8dec1bcc93fb199d5660e85"
+    },
+    "question/mcq-3fc00342c2b33b3faf8524fe/option/0@9721228e482e27cbec8fa9bd36f48a1256538dba05f8e455904e525eeebed1b7": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 46",
+      "firstSix": "רופא נקרא לבדוק את החולה בשל",
+      "sha256": "a53670d69a097b087c7f9e87ddb9455616f41f3d51ff1790b76f82c66903dd64"
+    },
+    "question/mcq-46adf59b2d4bb0b09587a2b3/option/2@a301c438497dd443a0f38b62d60e82c4818174f4837e8eb2d0281cd1029e11e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 114",
+      "firstSix": "TABLE 17-2 Headache Symptoms That Suggest",
+      "sha256": "084d61b32cfe0e21ee2dba422eec725e703f1f09029948207c107ddbd4806e64"
+    },
+    "question/mcq-474c586de9e8dcfbda4ad496/option/0@ef9d95862f3f9f0e29ca8463bef5061e3b063ba6678591c183b7dd93cb870e6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1539",
+      "firstSix": "Bone mineral density by DXA T-score",
+      "sha256": "6017b9e1c33046d3554f3e946360d58b69541555a27b3d7c2c45aad7807a8078"
+    },
+    "question/mcq-4b717572a8eb2c78eaf31d00/key-note@c8f505187298506e179e9e6c243d63ffca0b4293501896f62abfefea228988a3": {
+      "source": "Harrison 22e",
+      "locator": "p. 587",
+      "firstSix": "The origin is not malignancy in",
+      "sha256": "06ed789e47aa464870bc95fff51bc44691cc4ba7480aad4eadb4f044eb0fe1ba"
+    },
+    "question/mcq-4bed59ae3cf1737ee204e0c1/opening@823ddb53c5e7bce7efca2f306ab1f8778de526eab566d5ca58eab21caab173b6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "Constitutional symptoms are common and may",
+      "sha256": "ca7c4dc3fd5e5756fc4749e350ec517606b04138ad62c255f2d8de2215c25704"
+    },
+    "question/mcq-4bed59ae3cf1737ee204e0c1/opening@de2018b508859de1a9c850f858ee8b8f4c05717c26d1691a18414c51e4bbe47f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1603",
+      "firstSix": "The most prevalent symptoms include headache",
+      "sha256": "a00dbf7c044f5caff7c04459fd633c4f4d095dfa0db52a8d710fd91b5cba26ec"
+    },
+    "question/mcq-4c63596ac17af5fe30a92887/trap@6a58633d69cfb996288d292cc54531f75862d498fcf1339aed8e36f46e8d9312": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "A urine osmolality 100 mOsm/kg is",
+      "sha256": "3c1d2a6eb389373bf21f523f924fa2bd82c1357e10531ddbf9e4b45f836bd117"
+    },
+    "question/mcq-57a3bb2bb945291877cd1880/opening@afd0f397f36c3c7fe3eb38e70fd83e8e100a3aa25d4dbceaa94f66b58bda926f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2331",
+      "firstSix": "The initial dose of furosemide should",
+      "sha256": "9f97a251228309fc599e678699cf130c75305f44bc079c8431ed633cc3213379"
+    },
+    "question/mcq-5c4353506d173329433ddcfd/option/1@c837b26c2c569d43caadb19f79efae5a81f49f9062072ac12e0d7eaba9c0aa13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Fourth although the incidence of pheochromocytoma",
+      "sha256": "40d2af50bc45a904cfe9d17271c8aa66c918b4260ccfe3849408eeaf4665c926"
+    },
+    "question/mcq-5c4353506d173329433ddcfd/option/2@4229d8d7d4e2e01a88b2476841e7069ef837e0d00965683196ca6b3066d77e5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "Third the prevalence of sleep apnea",
+      "sha256": "cd6c9937e8888e61302a4f868b8084a5870bf36c6c0c31d6184d56d285e481ff"
+    },
+    "question/mcq-5c4353506d173329433ddcfd/option/3@01c2a67406d3c87234e4e69421b87a7297c3758423fd67249df536376ea143a2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3050",
+      "firstSix": "Glucocorticoid excess is diagnosed by employing",
+      "sha256": "94500abf006afad6063266f0f7f3c31553b294ab47935ae16a9531c60a8c439d"
+    },
+    "question/mcq-5c4353506d173329433ddcfd/option/3@d86f328209a15e5f8e0d6d77ae58ea0e688418457841a283cee662afd702db60": {
+      "source": "Harrison 22e",
+      "locator": "p. 2140",
+      "firstSix": "More than 75 of patients with",
+      "sha256": "d86f328209a15e5f8e0d6d77ae58ea0e688418457841a283cee662afd702db60"
+    },
+    "question/mcq-5c4353506d173329433ddcfd/trap@c60e68649a646e3ccea1c344004e8cce8a8c137008a909c360912384ef915d4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1222",
+      "firstSix": "A diagnostic evaluation for secondary and",
+      "sha256": "13e2b09d7a23c1df8a61188e459a3b33dbea7c3b9d922d9af091b01b9d6ac492"
+    },
+    "question/mcq-5ff4df56a8c2b8966849ba4b/option/2@18ac7063edb5815074bfb3aadb5fc409b1cecc89de8923b2a14563895f4e69c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1122",
+      "firstSix": "Due to the emergence of penicillin",
+      "sha256": "8408f31f25598cb763cacb46c1caafe51cb4ba5d92c577f813086486481d4568"
+    },
+    "question/mcq-65910adada8721d69854960e/option/1@04d57bd3adcdc38f0fc2979ab1909da94f08bdb35848806bc702058d45c72cf5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Many nephrologists initi ate dialysis for",
+      "sha256": "842893e467ddc618263379d10b844d8e6a20b9dfb0652b78f66d226523ec0143"
+    },
+    "question/mcq-65910adada8721d69854960e/option/1@8f53860155ce6e1a19394fed2f734e8d772fa90535839cad68d5f52b596cdbb2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "In randomized controlled trials earlier versus",
+      "sha256": "8388b70d3ad41561eb3b918e09aadf90426412fb55143fccf2cb84ae68559f13"
+    },
+    "question/mcq-65910adada8721d69854960e/trap@f7471debd4595678afd39d97db2d51cef406d13f5ced2d8f8eb75de1dcd78f94": {
+      "source": "Harrison 22e",
+      "locator": "p. 2384",
+      "firstSix": "Dialysis is indicated when medical management",
+      "sha256": "43e244241c351aeb4a9fcfb37693b6ec09eac38efbed11c81668621c45b42fa7"
+    },
+    "question/mcq-6a914458cacf7c8f2fe7390b/option/3@7d9a4a5f06dabd8d993d5f3f6992d69136d3d857664cec64413d3966778f5c8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Initial doses of 1 mg/kg eg",
+      "sha256": "078e10ec056c21c1200105e1137590d7f13b99b1ba4a6a9f3bd5a1aa86fb9733"
+    },
+    "question/mcq-6a914458cacf7c8f2fe7390b/option/3@80fa16d04ddc22bfaa3f68bc8f874081c58c4cbb4dc60ea3361806d273773bfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1601",
+      "firstSix": "The minimum effective dose from a",
+      "sha256": "afac24954cba96031eec5bfac0d5c43e18211c661d455c9f8678e1b93f54d12f"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/key-note@0169ceac26dfada08300bb99aaf1d6ce4810f8ff65103fcf33d62262b9c82d73": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/opening@1936958d1ab128483c18f85de9966fbd52365427649e4646738846a156977ba1": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Neurogenic claudication which has a sensitivity",
+      "sha256": "9a3d34fc8c90567e69a779f8ac97cfc489c3a2add5f05842c11cd67598820732"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/opening@5d1c5c126bf01309e8f22059a252fa8561272ff87317b153421f44064a0f30af": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/opening@a497a07e3a5756c6c4290344d1266e2d78005a2f5d9876c3ba1024c7f5321f4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Persons with a herniated disk typically",
+      "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/option/1@f9d08d221400a768e74c21d7132aef8306aa46b5872ba59bc967d2f8843fd4eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Persons with a herniated disk typically",
+      "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/option/2@59848d4ad665f076ca5c20b63114b63d126ba19a1fd51f0197cf5af147d7ddf3": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Symptoms of neurogenic claudication include back",
+      "sha256": "9d40635015a7e27be3d4040a6387a2c61a58a3fcecd8d5e9b78fd43efbd55f27"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/option/2@905a23e3fd91e8b79f58de59dc72d0d7b205aa5444d34b78744f9e89b3ce19c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 120",
+      "firstSix": "Neurogenic claudication which has a sensitivity",
+      "sha256": "9a3d34fc8c90567e69a779f8ac97cfc489c3a2add5f05842c11cd67598820732"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e/trap@205b2e08dc97f4b3c6c96a74795121503b506d255b5bab0d6c38e3e7f41310ab": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "question/mcq-80487577b314a49f9eb9ccb2/option/3@a48093dfad72745c6e8855a8b6410741302ca9d19792b9ec95e242795c8b281a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1195",
+      "firstSix": "Patients with SND may present with",
+      "sha256": "ea04cab3e795eb091055e59afeafb9ac3312dda93bbd1b5be7eb2dd45571e598"
+    },
+    "question/mcq-8089be13ac1cd692bafd6352/opening@6680510e651112fc7860999dec6c37effcaa45d7fb52270998ec111adc61c567": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Endovascular therapy is more fre quently",
+      "sha256": "e894b02ec9b0e16c286933f69f04c46140fda3c8762ea90913275e3540b49ec4"
+    },
+    "question/mcq-8089be13ac1cd692bafd6352/opening@e6538dea3d244ce9e1cc52d2cf89d0d332c70a07446635cd3bfcb145f8158506": {
+      "source": "Harrison 22e",
+      "locator": "p. 586",
+      "firstSix": "Early stenting may be necessary in",
+      "sha256": "4b7b3bad159f732ddb0544c6a4c945167ee44e4f2e5d577ac9a0d1faf758d606"
+    },
+    "question/mcq-84fa6dc3c314a805e10625d0/option/2@bf7c3671936652b80680292aa2371681ad018bba5bd9254f726446496348a0d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2061",
+      "firstSix": "A prominent RV pulsation in the",
+      "sha256": "0e6f4796e5bcd105bca650c713dd18e8ced5998dfe91cf58277f684aecb914ce"
+    },
+    "question/mcq-869bbb108abf4eef1f067b9f/key-note@6a25b0fd9af5c4c9830429bc7ed61678ba6f9f504cee93f3a2ea0422af0c3d54": {
+      "source": "Harrison 22e",
+      "locator": "p. 1042",
+      "firstSix": "Cefazolin is generally considered an alternative",
+      "sha256": "e8496806f56c49f34efada3b57815b8f49ca02a5b90a4088c80b038486c625a1"
+    },
+    "question/mcq-891ca11c27d0cfbbf3df0573/option/1@ab4d353272706b3daeff722c18d6f648ea7bd649b8da0649845e11275783b716": {
+      "source": "Harrison 22e",
+      "locator": "p. 105",
+      "firstSix": "Note that a subsequent larger study",
+      "sha256": "c858e7063d950c65be84e38ab3bd2177f87984c7aa14108b699d4f1998006cc2"
+    },
+    "question/mcq-891ca11c27d0cfbbf3df0573/trap@12f645277b9eeb3af7dbbc42ea334aee70ba26e955f3b56e82291c4103fcf918": {
+      "source": "Harrison 22e",
+      "locator": "p. 105",
+      "firstSix": "Note that a subsequent larger study",
+      "sha256": "c858e7063d950c65be84e38ab3bd2177f87984c7aa14108b699d4f1998006cc2"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/2@824a1d659243e8a00b46d5cd7891e62d628bd6fe2afa603aefe37b1ae13806e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607/option/2@d959b08f24dffda56da838a5d8bb2e4fa9a521c29958f66633259c18e889c3ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 3267",
+      "firstSix": "Electrocardiographic abnormalities may include pro longed",
+      "sha256": "eea3c4ef54387ee30f004188c46c036a894e4f2892c773ab5f831f176bb99af0"
+    },
+    "question/mcq-8d25a66a3df7ec66e248a685/option/3@261be5b59caf2e66d4d165b7a57b3a777fc827aacb9b57e9acf1295e1580b630": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Certain solutes particularly urea do not",
+      "sha256": "6ba6b6fc7777a882505d2f390f614efa93e1e3beeb5f319b03b8cfa35392b5c0"
+    },
+    "question/mcq-8d25a66a3df7ec66e248a685/option/3@d5fd8ab249860f8c2f87df9d44b9186dcddd86a3b23e1df2f6913433e4cc9f74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "Hyperosmolar coma which occurs primarily in",
+      "sha256": "57feb48579bff3d72f25d95a2a5a86894a1c579a942aa44536dab8f07b6c4967"
+    },
+    "question/mcq-8d25a66a3df7ec66e248a685/trap@853e385cf71c363390ef1c929d9da9edd87c6aab4e4ff85a4269568c7af0f679": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1585",
+      "firstSix": "Hyperosmolar coma which occurs primarily in",
+      "sha256": "57feb48579bff3d72f25d95a2a5a86894a1c579a942aa44536dab8f07b6c4967"
+    },
+    "question/mcq-8d25a66a3df7ec66e248a685/trap@db30c3cfe5ca8256f705892d90dbefc7b6f17de45ca547a9ca7d10ea35961580": {
+      "source": "Harrison 22e",
+      "locator": "p. 344",
+      "firstSix": "Certain solutes particularly urea do not",
+      "sha256": "6ba6b6fc7777a882505d2f390f614efa93e1e3beeb5f319b03b8cfa35392b5c0"
+    },
+    "question/mcq-99f116fb26b48e73ef681993/option/0@5b37da00cea3869811c44973f2b478f579310fc51f2c39c4c70557686a0d20db": {
+      "source": "Harrison 22e",
+      "locator": "p. 2122",
+      "firstSix": "With advances in management the mortality",
+      "sha256": "b6466587a907bb55a14e0c77e8390b64c55b7b263f1da031d1bfaa6f234bec86"
+    },
+    "question/mcq-9a09fc2b9a67a17116383026/option/2@a32555f312a6a9a7fd98e3ba57052dd25aedba26642e7bd508fe151f56bdf524": {
+      "source": "Harrison 22e",
+      "locator": "p. 310",
+      "firstSix": "When this strategy is unrevealing simple",
+      "sha256": "5f5454c972026cc48cae9e7c5c189fdf5d912ac86925faf2746858a3344d4ff9"
+    },
+    "question/mcq-9f42d74bd26f15ffdb55fe39/option/3@a2b6ab41b31deed04c91e2f122749a60a9413afce56c8fa4bb71e0c311e6bf08": {
+      "source": "Harrison 22e",
+      "locator": "p. 1064",
+      "firstSix": "The need for addition of an",
+      "sha256": "d625a4b3142043d9f1d39166636cc9dbd85f5c30a5f5e04c46c0ffb54bb29551"
+    },
+    "question/mcq-9f445759f0fb24592f780558/opening@3c7ba433ad0851d2739b358b6b0dc5d6bd394ffd3ee9140f3ff934f415d7c19e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "38a824e3c499122d296e2331521402e58f520e340ce29540a6d11047a0a98c67"
+    },
+    "question/mcq-9f445759f0fb24592f780558/opening@69096c020409416e6b1264b1e8b264fa5f6d32a182f218265fb89483aa14a590": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "pital ee EE m fe fff",
+      "sha256": "cddcb7a1f0d7fb102bb0e868a076253e94ca7ec0bf896684b418c77cd2d13835"
+    },
+    "question/mcq-9f445759f0fb24592f780558/option/0@645124f8483d9c1de49a96b0400ed288486e6e9acaff6134a56fa11365c11535": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "E ELECTRICAL ALTERNANS SYNDROMES Electrical alternans",
+      "sha256": "a567a3df8a60ea7d3b0297880b0d0a87116321f9c10d7a63d2088f8ed3417816"
+    },
+    "question/mcq-9f445759f0fb24592f780558/option/1@f6391f5221af1a1b98d877d30e336f8181e86410f7929bb832bb332b940d8d40": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "pital ee EE m fe fff",
+      "sha256": "cddcb7a1f0d7fb102bb0e868a076253e94ca7ec0bf896684b418c77cd2d13835"
+    },
+    "question/mcq-9f445759f0fb24592f780558/option/2@6546b1ff0f94e8ca0122b52a260b66ec020ba25c2568a247504f1059de5c2447": {
+      "source": "Harrison 22e",
+      "locator": "p. 2037",
+      "firstSix": "E LABORATORY EXAMINATION ECG In most",
+      "sha256": "d41a9f0dc4129c53e9a7e87d156fb38548eef7ae421f89b35627015f41328d77"
+    },
+    "question/mcq-9f445759f0fb24592f780558/option/3@e925955301be5bf5d44665e9f95abe2adbdeaf332595efab323f36fa876eb025": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "38a824e3c499122d296e2331521402e58f520e340ce29540a6d11047a0a98c67"
+    },
+    "question/mcq-9f445759f0fb24592f780558/trap@570ac4b9011a0e1b743e1a4741ee71939fc0cda7b5cdac3a089c69d931a949d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Total electrical alternans P-QRS-T with sinus",
+      "sha256": "38a824e3c499122d296e2331521402e58f520e340ce29540a6d11047a0a98c67"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b/key-note@044d4275405856330c62952403bfbd3900ed464f3616241b91ade5b2a239cc8c": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Insulin",
+      "firstSix": "If HHS is present with no",
+      "sha256": "fcd2223aa4e5faede2f09b17d7b9e48aa0292187baae06e99cb3dca5782ba3c9"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b/key-note@5368ee2b589ab771cc2d6a2bdcca996c25baf529b5963849c4946b65d528c0ad": {
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html",
+      "locator": "section: Fluid Therapy",
+      "firstSix": "Older adults with DKA or HHS",
+      "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b/key-note@729e4cba01e94840942021aa4d75af92742c53ec890e87349c594ce69cda7314": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "A reasonable regimen for HHS begins",
+      "sha256": "a2290f3342b39775b4b8f03bbd7b13aa5d84fb60e38046d7a1266ef75b934d2f"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b/option/2@ee9f5cd6cc6bb1216b8262987b2afc0177ec688d02f7280f088b032d20999a6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3219",
+      "firstSix": "Fluid replacement should initially stabilize the",
+      "sha256": "5edb25b49c5449d65ea0526acc0ff7b22050ceec3a7b3f817079dfe3beb823b8"
+    },
+    "question/mcq-c4febd7011941016300c7113/key-note@7bf3dcd9458873c84e1201ff131a71176854a3e4aa40bb8ae07d57e9a8b06375": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "The occurrence of CI-AK1 is negligible",
+      "sha256": "bb875352390c5aa5062ea2117ac34783cab7f6efe5d068253063b1679262d7ef"
+    },
+    "question/mcq-c4febd7011941016300c7113/option/3@f240f86c91fa1e8666e6634e21146822a13d537252cf00d8aedf541ac4af8be2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "Contrast Agents Iodinated contrast agents used",
+      "sha256": "d4234e6ca12b1991631f48dbd9fd32befafece2ed2bd19f3fe26b882bce1219b"
+    },
+    "question/mcq-c4febd7011941016300c7113/trap@d823c2f722313e99f85cd51a223103fe9fd52cf1f90e3293861e6fd013713780": {
+      "source": "Harrison 22e",
+      "locator": "p. 2379",
+      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
+      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
+    },
+    "question/mcq-c97d4d9e4b8d84832ba06d5f/trap@f6d7af9be97d6113ee10a1ce137976b2e1f6328727f9af1412812556729a43eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Factors indicating the likely need for",
+      "sha256": "571ac74a1bfd247070e1b1207caa3e0a6403c53973c1d014e98501d6f8aaf674"
+    },
+    "question/mcq-de3ff0b489d44ce2c80f99b8/option/0@a20b74419cf87074d3aadb070864eccfd337bb08d991a19b3618a30b41e4f14c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1396",
+      "firstSix": "The recent Tuberculosis Trials Consortium Study",
+      "sha256": "b11ba5e731acc5a7c7f9ed50541b8edf08029390be9730949fb7369f021a1a70"
+    },
+    "question/mcq-e247c689f7a545bc6908eec6/key-note@40f7c8e725dca20f940cc03cc64c4b9b2b6e831f48cae99cf3093072d716ced8": {
+      "source": "Harrison 22e",
+      "locator": "p. 437",
+      "firstSix": "Platelet clumping visible on the smear",
+      "sha256": "1e0650197a8b48f6ce5e58dc2d1a162984b34225ba4f0faeefd1ac6c8354c328"
+    },
+    "question/mcq-e247c689f7a545bc6908eec6/key-note@d04fc545272bf28cad262bab46ea9b971b6f20feea40ac71e2adccd917da2663": {
+      "source": "Harrison 22e",
+      "locator": "p. 437",
+      "firstSix": "Clumping may be caused by the",
+      "sha256": "d04fc545272bf28cad262bab46ea9b971b6f20feea40ac71e2adccd917da2663"
+    },
+    "question/mcq-eb71eace5252ecf44288451b/key-note@3d2773cca84843ecf55fc50375740271117ae348692bacff323370e0e695059c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "A fourth heart sound is often",
+      "sha256": "89110b779b5e72a6fcdf0917a2f0d3225700da8a239d9e2f3014987d82655df7"
+    },
+    "question/mcq-eb71eace5252ecf44288451b/option/3@8a29b12df432ddab425d8db236124e4606fe30a317c81fca7a97c8b23cade38b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "A fourth heart sound is often",
+      "sha256": "89110b779b5e72a6fcdf0917a2f0d3225700da8a239d9e2f3014987d82655df7"
+    },
+    "question/mcq-eb71eace5252ecf44288451b/option/3@8ec8600fcb0437dfc15828c50683f28249d4142dbacf95a657ebf6d1dbb9b2f7": {
+      "source": "Harrison 22e",
+      "locator": "p. 284",
+      "firstSix": "It often is signaled by chest",
+      "sha256": "6c5b34917b2d97d6e8e32d8e19a2c9210742ffe1afe210ef29095d20aa282f85"
+    },
+    "question/mcq-eb71eace5252ecf44288451b/trap@eed413bff6b80a118573f8a4f5c9ff9a4334346fabd0784555f11fdaca015947": {
+      "source": "Harrison 22e",
+      "locator": "p. 2053",
+      "firstSix": "In patients with acute severe MR",
+      "sha256": "045a3249fd2a7263de874f8b8067d1dc03d68fde79557da4db1a73f4710a10a9"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@769565db7bbdd87912203da7ebd289332bb651ff990cad0acc6f3b555ff41489": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "Aminoglycosides and amphotericin B both cause",
+      "sha256": "7ed3c1310800403d70ab2012d38c7b65b7460076a910f17023669ce812e2ab34"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@7a12b01e7af98cf6e25387afbbfe704a43a1c82375ba4fc37235575436bea6fc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "Vancomycin may be associated with AKI",
+      "sha256": "66ee7e84dad97ac0d2a1567b5a51e6c4c6d6cba4e95a30d85e097920519d01f4"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3/trap@02c3894cb3fcc2d79ff89c56b15931187a25e7be260bb1b1e583fa67c0ab2c68": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "As with other forms of AKI",
+      "sha256": "1787b798227a8a5a6b3f0dde5f66a1f138a7ce4fe495f712f9eed7ef1f843aec"
+    },
+    "question/mcq-f32d9fb1734647649c885c9b/key-note@3f556bad2d297ce317f07ebdd09312e4de3fefb619f49128556b50e4eb7cb523": {
+      "source": "Harrison 22e",
+      "locator": "p. 2254",
+      "firstSix": "Clubbing of the digits is not",
+      "sha256": "679596662146d3738b39373a8bc98edff438010463200536bf06326e5552ae84"
+    },
+    "question/mcq-f32d9fb1734647649c885c9b/key-note@74ae00e0de65d9827572ad21e4421e66f9b18d6dffebe825ad252c54216763bd": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In the latter situation secondary polycythemia",
+      "sha256": "f82cec4e737371f456bbfab27bfc067aeebf78145ffc1ac57b1d84fedf359716"
+    },
+    "question/mcq-f32d9fb1734647649c885c9b/key-note@7e99c51139374b068e29fabffae0ffac599571e7b4b52cbba3d26f5a80437aba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2254",
+      "firstSix": "In COPD patients the development of",
+      "sha256": "5af36ab71909488ea21f2637144a3e4de09011b15d9b8e5ac754303650b6ea2e"
+    },
+    "question/mcq-f32d9fb1734647649c885c9b/option/0@9aef4f917536bd8dd49e7e902fb99a6551072daf97a86bd0a437c5e5c41c8dee": {
+      "source": "Harrison 22e",
+      "locator": "p. 278",
+      "firstSix": "In the latter situation secondary polycythemia",
+      "sha256": "f82cec4e737371f456bbfab27bfc067aeebf78145ffc1ac57b1d84fedf359716"
+    },
+    "question/mcq-f487d5826d3f57bd7350d653/opening@64c8426533e4bb3165b4d354fd911d049bc0e7a2721e8a1ab2d762e637773fce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "question/mcq-f487d5826d3f57bd7350d653/option/2@33cb1c44c6d5065eb695277e1b091c33bcf7d49e0f2f821d5a434e5a73d4af4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1672",
+      "firstSix": "antibiotics vancomycin prophylaxis reduces risk to",
+      "sha256": "8dcd86d1791fc83831138254fb038a31f856494989b0d838b33649b0709e4ba5"
+    },
+    "question/mcq-f487d5826d3f57bd7350d653/option/2@8ca86427247a9ca3913e842a27da5c8106b1b3fbc242c8f361fc3527ad0cb762": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1673",
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7"
+    },
+    "question/mcq-f7153b9addb77b1c5fd37ae0/trap@bf8cbdccb271e1672a448ba6dbda17f5ca499827091d740f9673cd942eb9ebde": {
+      "source": "Harrison 22e",
+      "locator": "p. 2715",
+      "firstSix": "Cardiac ascites can be identified by",
+      "sha256": "510eb996fe34ddb8f6eea931213be0f438f9a857299e93ee45ea2b05ef64e999"
+    },
+    "question/mcq-fa33b286f3d03d33e2242529/opening@edc95e418404fc741e995fa0f94835545f9de10b6c59d10573f6d9a64814241c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "Thus the choice of diagnostic test",
+      "sha256": "7ef8892dffa57daa78b3537ac7e22d780fc5dd417fbd738e15be71989f7b36e9"
+    },
+    "question/mcq-fa33b286f3d03d33e2242529/option/3@93a6c3c1e8a68bb4d9f650a1064d00141628ea4880a8008ae40a0a1dd5debe85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "While these modalities significantly add to",
+      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
+    },
+    "question/mcq-fdc8c662ef0d9ba8cca8ec07/option/2@e4dbc617d9f56e09ac3f518f6124b35152a446f33dc35063be70473a724ceb81": {
+      "source": "Harrison 22e",
+      "locator": "p. 1124",
+      "firstSix": "Rarely PMNs may predominate in the",
+      "sha256": "3ab395f766253c48cd34cf08b913ac1065c2509c411ea7fde955b9ef67ee4af2"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/key-note@0a987bd55f44deaf00acffc16cf08aaadad8c7230b98c94166e77ce193a71883": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/key-note@1248eb26879f256248d0d234ca9cb9f39a0558772be10ddfdd953b65c850d470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "A simple equation to estimate the",
+      "sha256": "54df789c57422997ab1d08bc7379b8021ba64e3f1157e0bd56ceaf7e2db32a91"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/key-note@2eabf0cc4456e2a0de09d9c737a73857d9caed086ba1fe8902a69fc9ff7ed254": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/0@23201dd632457991098efd83f18ca2e0800a6d8dd22646fefc0cec737123a0da": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/0@9c8d97f7b616663d520783076ec93ac9e6eeb3407f6d5b582f14c439b7c3fbaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/2@c4dfca111e1133e1442cd122e878ab238ebf6121dd0e774cc4f53a9c40afeb9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/2@cad4184866994c3464c91b5eb2adaed778f68519e5ad4413525353650de80f05": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@22ad708b4607a7008068c88c41aa27b80229f9737839e2205e6c6f18deb42bb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@d7709e49b84441483649cc3b694333f3a7832aba457d178d17c71841083fc9a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "When serum albumin concentrations are reduced",
+      "sha256": "d156e1a55286ab7ca6181cb9036c21fc4cb4ce4f2cbf66fb852a8c4cf10197c1"
     }
   },
   "corrections": {
@@ -991,6 +1651,194 @@
     "question/mcq-f9ddad4ce7003ed68fcf7bd8": {
       "issue": "explain-x4#21/explain-x4#22/explain-x4#23/explain-x4#24",
       "change": "bfe35c0e385db6f0b4f87dfe75679fb12cb5a554d54544336ddfac3c9c3d60f4"
+    },
+    "question/mcq-04af6922b6ce15ee08b5dde4": {
+      "issue": "explain-x5#51",
+      "change": "e1be04a73d0369277facc541e344972918f6dc9b1a7921fdc70066338579ff64"
+    },
+    "question/mcq-05574ff483fe1ec5a11fada4": {
+      "issue": "explain-x5#40",
+      "change": "7401c57bd13f15b9aa717e10d87a82ea60375fd02adfe1844e6b600d2f65e603"
+    },
+    "question/mcq-24bf6927af24d24c65599ed0": {
+      "issue": "explain-x5#50",
+      "change": "c21b6cebdc9a9b2d7aca25d51f6c696a18886177327fe84abc47b391d13a27d5"
+    },
+    "question/mcq-25fade3bda9f47fba53505e6": {
+      "issue": "explain-x5#20",
+      "change": "c4e691c555044cb7cd6b6c84e61e268510c473443b4f80f5856db6dad3b44911"
+    },
+    "question/mcq-30a2e6835201b355520bb643": {
+      "issue": "explain-x5#6",
+      "change": "9ec6896d0acd79b5f9805bda270e178e0e61d7577fe3e075e44773f0814df3fd"
+    },
+    "question/mcq-356253b1a4c51ce96b4853a6": {
+      "issue": "explain-x5#31/explain-x5#32",
+      "change": "f4dce6a5a6a52bafb527c787ced1997e026173bea827066b34fe4fda13a775ef"
+    },
+    "question/mcq-36b2081a17bce603a66607e3": {
+      "issue": "explain-x6#35",
+      "change": "1e10055453c664c43633fee80daef003093a3f10b1b2f448c08fbda8d378b782"
+    },
+    "question/mcq-3d120d60b44ebbce0e55c23d": {
+      "issue": "explain-x5#4/explain-x5#5",
+      "change": "ffbdb62e6a0ebdce47fc85bfecf371265de248de88a35067f5eb6bb138651445"
+    },
+    "question/mcq-3e1cf137417f803d9cf2d20d": {
+      "issue": "explain-x6#9/explain-x6#10",
+      "change": "5054216c9fd3630edefb2ebd59318684582459c45f9be398107d21a7db5046db"
+    },
+    "question/mcq-3fc00342c2b33b3faf8524fe": {
+      "issue": "explain-x5#52",
+      "change": "78d5895d0ce48470a66a4677c394b3e432d4fb4b67e6ff8d01b41f8b950c9248"
+    },
+    "question/mcq-46adf59b2d4bb0b09587a2b3": {
+      "issue": "explain-x6#5",
+      "change": "b3c0346b30d44e05a5a7b9b4f5d578e65c989f62dabb7538f89ae8943d1e184a"
+    },
+    "question/mcq-474c586de9e8dcfbda4ad496": {
+      "issue": "explain-x6#24",
+      "change": "2269d0cef1bb0d31fdfef30e058564ab5ade353b00541ca558e1e283e4cffba8"
+    },
+    "question/mcq-4b717572a8eb2c78eaf31d00": {
+      "issue": "explain-x6#34",
+      "change": "642d557225db0abdd0f42f16d5a0eae9e27190ee0e47f8dc6d8a69073e47ca37"
+    },
+    "question/mcq-4bed59ae3cf1737ee204e0c1": {
+      "issue": "explain-x5#21/explain-x5#22",
+      "change": "0d7221bc4bdfa9a241633d8477ec53f9efc6c255ca1f3f639e444e6403853d95"
+    },
+    "question/mcq-4c63596ac17af5fe30a92887": {
+      "issue": "explain-x6#23",
+      "change": "e5cda406aa291b715177033fdf746f5559fe46db5c0ebc5d8ca674b02a28242a"
+    },
+    "question/mcq-57a3bb2bb945291877cd1880": {
+      "issue": "explain-x5#54",
+      "change": "18664d9f92744bb591cfa561fa59227ba4d7cc346150ad95484e56256a777b45"
+    },
+    "question/mcq-5a3f7ae1a23329873b4b243a": {
+      "issue": "explain-x6#19",
+      "change": "adb22e8185cef9d182a05a0c54640a07dd1f9eb3d480ceed34c6f19196207d71"
+    },
+    "question/mcq-5c4353506d173329433ddcfd": {
+      "issue": "explain-x5#34/explain-x5#35/explain-x5#36/explain-x5#37/explain-x5#38",
+      "change": "1eb8c7d87d8c819add39abbf05acacaca295521197d873912484fc83f7ba5cca"
+    },
+    "question/mcq-5ff4df56a8c2b8966849ba4b": {
+      "issue": "explain-x6#14",
+      "change": "6ba21365bb5d8b217c907896ff32aa4f3216ec5e9d4a7d7bdff76fb019b47991"
+    },
+    "question/mcq-65910adada8721d69854960e": {
+      "issue": "explain-x5#33",
+      "change": "eb9c6e7b973ef08cde32b38f9eb7d03a773045e9e81f55fb1a0c7b3d6c594452"
+    },
+    "question/mcq-6a914458cacf7c8f2fe7390b": {
+      "issue": "explain-x6#2/explain-x6#3",
+      "change": "f1bb70ddaa0eb4bfb93224af019d9b23178dc1255448b13e046450a25236d999"
+    },
+    "question/mcq-7593edb2a1e3694c0322514e": {
+      "issue": "explain-x5#9/explain-x5#10/explain-x5#11/explain-x5#12",
+      "change": "f86a4b09a5714d87d849f4331286c8247fe8a8d85d63da9e1fb4a750693e2e74"
+    },
+    "question/mcq-80487577b314a49f9eb9ccb2": {
+      "issue": "explain-x5#25/explain-x5#26",
+      "change": "0db1a331f530df48e73f2f9855f18beab03d38f0a74902e3f1e23b2a1ecdaa82"
+    },
+    "question/mcq-8089be13ac1cd692bafd6352": {
+      "issue": "explain-x5#42",
+      "change": "187f41a8302802615e36481ecff2b921356fe9b39332c7678ddd18837aa842e3"
+    },
+    "question/mcq-84fa6dc3c314a805e10625d0": {
+      "issue": "explain-x5#3",
+      "change": "0f4ae5569361b48ac14bb38ddccd5b857ec8dedeea8e33d7ac96d58902419a50"
+    },
+    "question/mcq-869bbb108abf4eef1f067b9f": {
+      "issue": "explain-x6#7",
+      "change": "bbe2748709d2fe08f8124b81027eb6b3f2a7718a3cc07c3369cbd7ade5dc475d"
+    },
+    "question/mcq-891ca11c27d0cfbbf3df0573": {
+      "issue": "explain-x6#4",
+      "change": "a823096ed7debdc6de7734ffab2869b4dcda9cd23a55736a2f7c1ca6a6a9a90e"
+    },
+    "question/mcq-893fbf6412a4368d0ddb5607": {
+      "issue": "explain-x6#8",
+      "change": "3aa61500cf73b0283b8bebebf7f4fe00c4bc4d1b9e2b3db3d6ecc95381f45fb9"
+    },
+    "question/mcq-8d25a66a3df7ec66e248a685": {
+      "issue": "explain-x6#28/explain-x6#29",
+      "change": "56627644f4e6857e40622c6758886a7e919c2daea335b2c5b65fa19ec3ea11d5"
+    },
+    "question/mcq-99f116fb26b48e73ef681993": {
+      "issue": "explain-x6#32",
+      "change": "88eb59458b49e301fa25b6d7b372651e0598922452cb9e9cbf8b53c9af8e4ef2"
+    },
+    "question/mcq-9a09fc2b9a67a17116383026": {
+      "issue": "explain-x5#0",
+      "change": "28cee6381741752863b1fc0b1ea8ca3a9388a9041989aab786b11b16bafc00a3"
+    },
+    "question/mcq-9f42d74bd26f15ffdb55fe39": {
+      "issue": "explain-x5#7",
+      "change": "b029ea54ebcf07db450bcbea0e9e6d4d199512d9875f9729fd863498c6093a82"
+    },
+    "question/mcq-9f445759f0fb24592f780558": {
+      "issue": "explain-x6#20/explain-x6#21",
+      "change": "03dbadd0d26f1ba73947a5119c0a579b0b42e3d2df5faa5f3f277df0558a4f34"
+    },
+    "question/mcq-b578cae21497c87587477f29": {
+      "issue": "explain-x5#55/explain-x5#56",
+      "change": "106dff126d379dfb5afc036770224bf27680ca032f5ac15f5fc30ccd31f3e9c9"
+    },
+    "question/mcq-beb097c831ad72e5aa36d24b": {
+      "issue": "explain-x5#48/explain-x5#49",
+      "change": "66bc2705c4d68e62f8d76aa1ac9e83ea9f0f171467806b8cd79e0399eed3c1e2"
+    },
+    "question/mcq-c4febd7011941016300c7113": {
+      "issue": "explain-x5#27/explain-x5#28",
+      "change": "337b12e3509916b6238b92bbae0e36e5d41f7595a8ae9c271338d4863fc007c9"
+    },
+    "question/mcq-c97d4d9e4b8d84832ba06d5f": {
+      "issue": "explain-x5#8",
+      "change": "ab97cac18740d836a2f0106bf83fadfea24ad5e3608894160a79cd2d2f2a2097"
+    },
+    "question/mcq-de3ff0b489d44ce2c80f99b8": {
+      "issue": "explain-x5#53",
+      "change": "e02b5460915150bad5bf377aa54fa74e082d9ba304f2238e5b3a7e87d552edb0"
+    },
+    "question/mcq-e247c689f7a545bc6908eec6": {
+      "issue": "explain-x5#41",
+      "change": "dfc0856ce679c454be18f7012aaee091976273316b1c5c15d9df4fec30e54838"
+    },
+    "question/mcq-eb71eace5252ecf44288451b": {
+      "issue": "explain-x5#44",
+      "change": "6ccf7b9024604f9cb6fef444dfb2e85a0a91882803fe63107d853dae75584e72"
+    },
+    "question/mcq-edb56cc276c9ff8b92f5efb3": {
+      "issue": "explain-x5#45/explain-x5#46",
+      "change": "d25f3c7e872457dfa7dbd067b7d6a4ebbc3a671e9f05e83ae400028a2a7396ee"
+    },
+    "question/mcq-f32d9fb1734647649c885c9b": {
+      "issue": "explain-x6#16",
+      "change": "390c0298a20e005fb46f4ef7f86866253ab6f95ebc8770532299dcaf1d05559c"
+    },
+    "question/mcq-f487d5826d3f57bd7350d653": {
+      "issue": "explain-x5#23",
+      "change": "31886617b89926631077d9359548bbf080f02984b4d5f6f38badd95da7ddd7ff"
+    },
+    "question/mcq-f7153b9addb77b1c5fd37ae0": {
+      "issue": "explain-x6#33",
+      "change": "f17a7214c3e4c4483071ac8cb1460a8aa80d44116d05dae61dbc200a42bf8e5b"
+    },
+    "question/mcq-fa33b286f3d03d33e2242529": {
+      "issue": "explain-x5#29/explain-x5#30",
+      "change": "abe107b898ad62b2d50c92dd5c9055c05e5a6b60c5d64e4dcf36c7b858d59239"
+    },
+    "question/mcq-fdc8c662ef0d9ba8cca8ec07": {
+      "issue": "explain-x5#57",
+      "change": "b35516aa8192f4c99254df1b8dd26fccbc3d75aef506b8ff508a8c2ffc9e4ffd"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc": {
+      "issue": "explain-x5#13/explain-x5#14/explain-x5#15",
+      "change": "11bb18382d7156fe714727334e01f8883d77fea2e5268cb107e4b1d08c43700e"
     }
   }
 }
