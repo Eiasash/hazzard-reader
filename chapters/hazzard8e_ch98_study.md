@@ -253,12 +253,12 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 | Nondiagnostic cytology | Inadequate specimen | Repeat ultrasound-guided FNA |
 | Malignant or suspicious | Confirmed or suspected cancer | Proceed to surgery |
 | AUS or FLUS | Indeterminate cytology | Repeat FNA or molecular testing |
-| FN or suspicious for FN | Indeterminate follicular pattern | Radionuclide scan if low/borderline TSH, else surgery |
+| FN or suspicious for FN | Indeterminate follicular pattern | Radionuclide scan if low/borderline TSH (functioning = benign; nonfunctioning = repeat FNA and/or molecular testing, lobectomy/thyroidectomy if suspicious for malignancy) |
 
 **How to read thyroid nodule FNA size cutoffs and cytology (Table 98-8)**
 
 - **Ultrasound size cutoffs for FNA:** **≥1 cm** if high suspicion (solid hypoechoic, abnormal nodes); **≥1.5 cm** if moderate suspicion (isoechoic/hyperechoic solid); **≥2 cm** if low suspicion (mixed cystic-solid/spongiform); **no FNA** if purely cystic or <1 cm.
-- **Cytology pathways:** nondiagnostic → repeat ultrasound-guided FNA; AUS/FLUS → repeat FNA or molecular testing; FN → scan if low/borderline TSH, else surgery; malignant/suspicious → surgery.
+- **Cytology pathways:** nondiagnostic → repeat ultrasound-guided FNA; AUS/FLUS → repeat FNA or molecular testing; FN → scan if low/borderline TSH (functioning = benign; nonfunctioning = repeat FNA and/or molecular testing, surgery if suspicious for malignancy); malignant/suspicious → surgery.
 - **First-step trap:** always check **TSH first** — if TSH is low, do a radionuclide scan because hot nodules rarely harbor cancer and skip FNA; no further aspiration after **two benign aspirates**.
 - **Memory hook:** the darker and more solid the nodule, the smaller the size you needle: **D**ark at **1**, **B**right at **1.5**, **B**ubbly (spongiform) at **2**, pure cysts never.
 
