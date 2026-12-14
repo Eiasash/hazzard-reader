@@ -3,10 +3,10 @@ from pathlib import Path
 from collections import Counter
 import json
 import re
-from mcq_topics import membership
+from mcq_topics import chapter_topics, membership
 
 ROOT = Path(__file__).resolve().parents[1]
-FALLBACKS = {'99': 22, '104': 27, '105': 27, '108': 27}
+FALLBACKS = ('99', '104', '105', '108')
 # Practice items that test the supplied Lin (NEJM 2024) hearing-loss article but carry no suppliedArticle
 # field (listed in collections.json since v383; P005 rescue in js/mcq.js). A rebuild must keep them.
 SUPPLIED_PRACTICE = ['mcq-2d2136158de144580f0bb96e', 'mcq-55281d9a845c3589d652473b', 'mcq-a41137559e41d3ccae4315c6',
@@ -23,7 +23,9 @@ def build(root=ROOT):
                  and (set(membership(q)) & {30, 31, 32, 33, 34} or q['id'] in ids)}
     catalog['israeliLawEthics'] = {'enabled': True, 'ids': list(law_items),
                                 'sittings': dict(sorted(Counter(q['t'] for q in law_items.values()).items()))}
-    for chapter,topic in FALLBACKS.items():
+    mapping = chapter_topics(root)
+    for chapter in FALLBACKS:
+        topic = mapping[chapter]['topic']
         items = sorted((q for q in bank if topic in membership(q) and not q.get('retired')), key=lambda q:(q['kind']!='past',q['sourceIndex']))
         counts = Counter(q['kind'] for q in items)
         index[chapter].update(past=counts['past'],practice=counts['practice'],topicFallback=topic)
