@@ -10,15 +10,15 @@ A remote head injury and a new dementia invite one label, but this chapter keeps
 
 Traumatic brain injury (TBI) varies in frequency (single or multiple) and type (focal or diffuse). Mechanisms include penetrating trauma, blunt impact, or blast injury. Severity is graded by the **Glasgow Coma Scale (GCS)**, loss of consciousness (LOC) duration, and posttraumatic amnesia.
 
-Harrison 22e uses GCS scores to classify TBI as mild (13–15), moderate (9–12), or severe (3–8). Acute evaluation also records structural damage. Key findings include skull fracture, hemorrhage, contusion, or infarction.
+Harrison's textbook uses GCS scores to classify TBI as mild (13–15), moderate (9–12), or severe (3–8). Acute evaluation also records structural damage. Key findings include skull fracture, hemorrhage, contusion, or infarction.
 
 A useful history records age at injury, mechanism, acute imaging, and cumulative exposure. Ask specifically about contact sports, military service, and physical abuse. Repeated subconcussive blows matter even without diagnosed concussions.
 
-Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later. Outcome depends on injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison 22e adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
+Next, ask an informant what changed and when. Persistent deficits from severe trauma differ from a new progressive syndrome emerging years later. Outcome depends on injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
 
 ### All-cause dementia versus Alzheimer disease
 
-Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison 22e puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
+Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison's textbook puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
 
 Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, and amyloid angiopathy likewise show no association.
 
@@ -74,7 +74,7 @@ Whole-mount p-tau sections show irregular, patchy perivascular deposits concentr
 
 Older series are hard to compare because diagnosis requires p-tau immunohistochemistry beyond CERAD silver staining for AD. National Institute of Neurological Disorders and Stroke (NINDS) criteria allow re-examination of brain banks. Using these criteria, CTE appeared in **1% to 30%** of selected cases, sometimes alongside AD.
 
-Because brain-bank specimens are selected, they provide no population denominator. Harrison 22e notes that CTE prevalence was low in a large autopsy study of military service members.
+Because brain-bank specimens are selected, they provide no population denominator. Harrison's textbook notes that CTE prevalence was low in a large autopsy study of military service members.
 
 ### Symptoms and the age pattern
 
