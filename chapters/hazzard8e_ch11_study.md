@@ -167,7 +167,7 @@ Stopping statins may be reasonable with frailty, multimorbidity, functional decl
 
 Immunization offers a favorable near-term risk–benefit balance compared with cancer screening. Hazzard highlights **influenza**, pneumococcal, and zoster vaccination as routine age-based priorities for older adults.
 
-Unlike those age-based vaccines, **meningococcal vaccination** in adults depends on specific risks or exposures. Adult indications include:
+<span id="ch11s-meningococcal" data-practice-ids="mcq-b12477251a8488577c30c601" data-reader-metadata="exam"></span>Unlike those age-based vaccines, **meningococcal vaccination** in adults depends on specific risks or exposures. Adult indications include:
 
 - Asplenia, including before elective splenectomy
 - Complement deficiency or complement-inhibitor therapy
