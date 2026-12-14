@@ -2,11 +2,11 @@
 
 # Elder Mistreatment
 
-Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (p720). With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (pp719, 722–724); management starts with the victim's safety and turns on decision-making capacity (pp723–725). In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
+Elder mistreatment — physical, sexual or psychological abuse, neglect, abandonment and financial exploitation — is common and underrecognized: studies suggest as many as 10% of community-dwelling older adults are affected each year, yet as few as 1 in 24 cases reach the authorities (<a href="?chapter=48#p720">p. 720</a>). With no reliable forensic marker yet, a high index of suspicion, separate interviews and a system-by-system examination are the tools for finding it (<a href="?chapter=48#p719">pp. 719</a>, <a href="?chapter=48#p722">722–724</a>); management starts with the victim's safety and turns on decision-making capacity (<a href="?chapter=48#p723">pp. 723–725</a>). In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
 
 ## Definitions and forms of mistreatment
 
-**No single definition exists, though the 2014 Elder Justice Roadmap captures current understanding.** Proposed schemes classify mistreatment by abuse type, motive, perpetrator relationship, and setting.
+**No single definition exists, though the 2014 Elder Justice Roadmap likely captures current understanding best.** Proposed schemes classify mistreatment by abuse type, motive, perpetrator relationship, and setting.
 
 The Roadmap covers physical, sexual, or psychological abuse, neglect, abandonment, and financial exploitation. It applies in any setting involving a trust relationship or targeting age or disability. Multiple forms frequently coexist in the same household (<a href="?chapter=48#book-table-48-1">Table 48-1</a>).
 
@@ -49,7 +49,7 @@ Sexual abuse (range 0.3-0.6%) | 0.6% | p. 720
 
 > **Current data: worldwide prevalence.** A 2017 meta-analysis of 52 community studies in 28 countries found 15.7% past-year prevalence. The 95% confidence interval was 12.8% to 19.3%. Subtypes were psychological 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, and sexual 0.9%.
 
-As few as 1 in 24 cases reaches authorities. One study found 76 self-reported versus 3.24 documented cases per 1,000 residents yearly. Many victims endure abuse for years, and physicians file few reports. Victims often stay silent because of:
+As few as 1 in 24 cases reaches authorities. Many victims endure abuse for years, and physicians file few reports. Victims often stay silent because of:
 
 - Dementia or social isolation
 - Fear of reprisal or institutionalization
@@ -57,11 +57,11 @@ As few as 1 in 24 cases reaches authorities. One study found 76 self-reported ve
 
 ### Perpetrators and risk factors
 
-**Spouses and adult children are the most consistent perpetrators.** Sons and daughters are often implicated equally. One study found daughters more common because women serve more often as caregivers.
+**Spouses and adult children are the most consistent perpetrators.** Sons and daughters are often implicated equally. At least one study found daughters more common, but read this cautiously: women are far more often the designated caregivers, so more exposed to accusation when care falls short.
 
-Women represent two-thirds of victims. Lower socioeconomic status also increases mistreatment risk. Findings on race and ethnicity remain contradictory.
+Studies suggest women represent two-thirds of victims. Lower socioeconomic status also increases mistreatment risk. Findings on race and ethnicity remain contradictory.
 
-Victim disability relates inconsistently to mistreatment. Instead, **perpetrator financial and housing dependence** on the older adult is a consistent driver. Because cases vary widely, absent risk factors must never lower suspicion. Major risk factors include (<a href="?chapter=48#book-table-48-2">Table 48-2</a>):
+Victim disability relates inconsistently to mistreatment. Instead, **perpetrator financial and housing dependence** on the older adult is the more consistent finding. Because cases vary widely, absent risk factors should not lower suspicion. Possible risk factors include (<a href="?chapter=48#book-table-48-2">Table 48-2</a>):
 
 - Cognitive impairment with behavioral disturbance
 - Abuser substance misuse or mental illness
@@ -78,11 +78,11 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 
 | Theory | Core mechanism |
 |---|---|
-| Transgenerational violence | Most commonly cited; family violence is learned, and abused children grow up to abuse parents, spouses, or children |
+| Transgenerational violence | Most commonly cited; family violence is learned, and abused children may grow up to abuse their children, spouses, or parents |
 | Dependency and caregiver stress | Victim frailty or cognitive disability creates overwhelming impairments in activities of daily living (ADL) and care demands |
 | Abuser psychopathology | Personality disorders, undertreated schizophrenia, alcoholism, or other substance misuse in the perpetrator |
 
-Discerning which mechanism drives the mistreatment allows the team to match the response to the household. Caregiver burnout calls for respite and home support, whereas abuser psychopathology or learned violence requires protective separation and legal intervention.
+Discerning which mechanism drives the mistreatment allows the team to match the response to the household. For example, a victim with severe chronic obstructive pulmonary disease abused by a child-caregiver with schizophrenia needs an entirely different set of interventions from a spouse with progressive dementia whose lifelong domestic violence is now worsening (<a href="?chapter=48#p723">p. 723</a>).
 
 <p class="section-sources">Sources: <a href="?chapter=48#p721">Hazzard p. 721–722</a></p>
 
@@ -92,14 +92,14 @@ Discerning which mechanism drives the mistreatment allows the team to match the 
 
 **Identification is one of the hardest tasks in geriatric medicine.** Chronic diseases mimic abuse, and findings can be misattributed in either direction. Hurried evaluations in a chaotic emergency department (ED) obscure the truth. A suspected abuser's presence and unfamiliar reporting laws also deter clinicians.
 
-Dramatic injuries are obvious, whereas subtle cases mimic worsening chronic disease despite adequate care plans. When heart failure recurs after missed doses, ask who supplies the medicines. Always name responsible persons at discharge. Suspect mistreatment with repeated ED visits for:
+Dramatic injuries are obvious, whereas subtle cases mimic worsening chronic disease despite adequate care plans. When heart failure keeps decompensating despite a care plan, ask who supplies the medicines. Determine who the designated caregiver is. Keep mistreatment in the differential of:
 
-- Heart failure or chronic obstructive pulmonary disease
+- Repeated ED visits for heart failure or chronic obstructive pulmonary disease exacerbation
 - Fractures, depression, or malnutrition
 
 ### Injury patterns
 
-**Look where abusers strike rather than where falls land.** Assault injuries most often involve the head, face, neck, and upper extremities. In one study, 72% of physically abused older adults had bruises within 30 days. These bruises typically exceeded 5 cm on the face, lateral right arm, or posterior torso.
+**Look where abusers strike rather than where falls land.** Assault injuries most often involve the head, face, neck, and upper extremities. In one study, bruises in physically abused older adults were more often large (> 5 cm) and more often on the face, lateral right arm, or posterior torso.
 
 Legally adjudicated abuse victims differ sharply from older fallers. Laboratory tests also cannot confirm abuse because these markers remain unvalidated:
 
@@ -118,7 +118,7 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 
 ### Screening with the EASI
 
-**The Elder Abuse Suspicion Index (EASI) raises suspicion but cannot exclude mistreatment.** It was validated in 953 cognitively intact primary-care patients aged 65 or older. Participants had Mini-Mental State Examination (MMSE) scores of 24 or higher, yielding sensitivity 0.47 and specificity 0.75. Question 1 establishes dependence, and any "yes" on questions 2–6 prompts concern (<a href="?chapter=48#ch48-easi">Figure 48-1</a>).
+**The Elder Abuse Suspicion Index (EASI) raises suspicion but cannot exclude mistreatment.** It was validated in 953 cognitively intact older patients of family doctors, with sensitivity 0.47 and specificity 0.75. Question 1 establishes dependence, and any "yes" on questions 2–6 prompts concern (<a href="?chapter=48#ch48-easi">Figure 48-1</a>).
 
 **Elder Abuse Suspicion Index (EASI) screening questions**
 
@@ -133,8 +133,8 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 
 **How to read the EASI (Figure 48-1)**
 
-- **Scoring threshold:** Question 1 establishes ADL/IADL dependence; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
-- **Validation & exam trap:** validated only in cognitively intact older adults (**MMSE ≥24**; sensitivity 0.47, specificity 0.75) — a negative EASI raises/lowers suspicion but **cannot exclude** mistreatment.
+- **Scoring threshold:** Question 1 establishes dependence for bathing, dressing, shopping, banking, or meals; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
+- **Validation & exam trap:** validated only in cognitively intact older adults (sensitivity 0.47, specificity 0.75) — a negative EASI **cannot exclude** mistreatment.
 - **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
 
 > **Current practice (not the book):** Israel's Ministry of Health (MoH) advises watching for physical, behavioral, or social warning signs. Discuss concerns with the team, document findings, and assess reporting obligations.
@@ -143,7 +143,7 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 
 **Interview the patient and the alleged perpetrator separately and alone.** Ask calmly and candidly about unexplained injuries, since shame, embarrassment, or fear of retribution often keeps victims silent. A patient who falls quiet when a companion enters, or whose companion insists on answering, requires a private interview. Reception staff and home care nurses often spot early clues such as caustic interaction, poor hygiene, or missed appointments.
 
-Interviewing the suspected abuser is delicate and potentially dangerous. An empathetic, nonjudgmental approach encourages honest disclosure of caregiving stress. Graphic confrontation may cause the abuser to isolate the victim from care. Ask the caregiver separately who handles medications, what tasks the patient performs, and how injuries occurred.
+Interviewing the suspected abuser is delicate and potentially dangerous. Given an empathetic, nonjudgmental ear, abusers sometimes describe their stresses and actions at length. Graphic confrontation may cause the abuser to isolate the victim from care. Ask the caregiver separately about recent stresses, their understanding of the patient's care needs, and their explanation for injuries; avoid confrontation and enlist experienced professionals when possible.
 
 A structured assessment covers history, behavior, physical findings, and labs (<a href="?chapter=48#ch48-assessment">Table 48-3</a>). Always ask permission before touching the patient, and avoid forcing repeated retellings.
 
@@ -156,7 +156,7 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 | General and skin | Hygiene, inappropriate dress, dehydration, lesions in multiple healing stages, pressure injuries, implement-shaped bruises, wrist or ankle restraint marks, stocking-glove immersion burns |
 | Head and trauma | Traumatic alopecia (non-male-pattern distribution), scalp hematomas, occult fractures, pain, abnormal gait |
 | Genitourinary and neurologic | Rectal or vaginal bleeding, infestations, focal neurologic deficits, depression, anxiety |
-| Cognition and labs | Formal cognitive testing (such as MMSE) for delirium, dementia, and capacity; drug levels, toxicology, albumin, blood urea nitrogen, creatinine; social and financial review |
+| Cognition and labs | Formal cognitive testing (such as the Mini-Mental State Examination, MMSE) for delirium, dementia, and capacity; drug levels, toxicology, albumin, blood urea nitrogen, creatinine; social and financial review |
 
 **Algorithm — clinical evaluation of suspected elder mistreatment (p. 722–725)**
 
@@ -169,7 +169,7 @@ no: Rely on private history, collateral observations, multidisciplinary assessme
 
 ### In the emergency department
 
-**Preventing mistreatment in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Always photograph suspicious injuries carefully.
+**Preventing mistreatment in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries.
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
@@ -179,9 +179,9 @@ Suppose a dehydrated patient with dementia arrives with hypernatremia, renal imp
 
 ### Outcomes and the evidence
 
-**Mistreatment carries severe morbidity and mortality.** Mortality is threefold higher than in nonabused peers. A 13-year cohort followed 2,812 community-dwelling adults older than 65. The adjusted odds ratio for death was 3.1 (95% confidence interval 1.4 to 6.7).
+**Mistreatment carries severe morbidity and mortality.** Victims have a threefold risk of death compared with nonabused controls.
 
-Mistreatment increases ED visits, hospitalizations, dementia, depression, and nursing home placement. No randomized trials of reasonable quality evaluate interventions. Interdisciplinary case-review teams also lack evidence-based validation. Management must be tailored to:
+Mistreatment is associated with more ED visits, hospitalizations, dementia, depression, and nursing home placement. No randomized trials of reasonable quality evaluate interventions. Interdisciplinary case-review teams also lack evidence-based validation. Management must be tailored to:
 
 - Mistreatment type and mechanism
 - Comorbidities, caregiver burden, and available resources
@@ -200,20 +200,20 @@ Mistreatment increases ED visits, hospitalizations, dementia, depression, and nu
 
 ### Capacity decides the route
 
-**Decision-making capacity determines the legal and clinical path.** When frailty or cognitive impairment prevents self-protection, social services typically seek guardianship (<a href="?chapter=48#ch48-capacity">capacity guidance</a>). The clinician provides objective documentation of incapacity and helps ensure the alleged abuser is not appointed guardian.
+**Decision-making capacity determines the legal and clinical path.** A safety plan helps little when frailty or cognitive impairment limits self-protection; when the victim lacks capacity, the likely route is a guardian, sought with social services (<a href="?chapter=48#ch48-capacity">capacity guidance</a>). The clinician provides objective documentation of incapacity and helps ensure the alleged abuser is not appointed guardian.
 
-A victim with capacity who stays home should hear that family violence escalates. Review the safety plan and emphasize that you remain available even if services are refused. Assess financial capacity separately from living preferences, and verify ongoing safety before accepting shared living.
+A victim with capacity who stays home should hear that family violence tends to escalate. Review the safety plan and emphasize that you remain available even if services are refused.
 
 **Algorithm — safety-first and capacity-guided management of elder mistreatment (p. 723–725)**
 
 ```flow
 Assess immediate physical danger and make victim safety the first priority (p. 723)
 Acute threat of violence or immediate danger present (p. 723, p. 724)?
-yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care, and file mandatory report (p. 724)
-no: Create safety plan, file required protective report, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
+yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
+no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
 Does the victim retain decision-making capacity (p. 724, p. 725)?
 yes: Educate that family violence escalates, review three-phase safety plan, and remain an available resource even if services are refused (p. 725)
-no: Document objective incapacity for guardianship with protective services and help prevent appointing the alleged abuser as guardian (p. 724, p. 725)
+no: Document objective incapacity for the guardianship proceeding and help prevent appointing the alleged abuser as guardian (p. 724, p. 725)
 ```
 
 ### Community services and trauma-informed care
@@ -224,7 +224,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 ### Mandatory reporting and protection in Israel
 
-**Israeli law mandates reporting suspected mistreatment of helpless older adults.** MoH Circular 22/03 estimates 3%–8% of older Israelis (20,000–50,000) face mistreatment, mostly in family trust or care settings. Under Penal Law 368A and 368D, clinicians must report suspected neglect, assault, or abuse promptly. This applies when a responsible person (*achrai*) mistreats a helpless person (*hasar yesha*).
+**Israeli law mandates reporting suspected mistreatment of helpless older adults.** MoH Circular 22/03 (2003) estimates 3%–8% of older Israelis (20,000–50,000) face mistreatment, mostly in family trust or care settings. Under Penal Law 368A and 368D, clinicians must report suspected neglect, assault, or abuse promptly. This applies when a responsible person (*achrai*) mistreats a helpless person (*hasar yesha*).
 
 **Israeli Penal Law duties and definitions for elder mistreatment**
 
@@ -238,13 +238,13 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/9701077/">Lachs et al. JAMA, 1998</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>)</p>
 
 ## Mistreatment in long-term care
 
-**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse. Staff-on-resident abuse has declined under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is widespread.
+**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse. Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it (below).
 
-Over 50% of nursing aides report being hit by a resident in the past year. Assaults usually happen during direct care when dementia-related behavioral symptoms are present. Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
+Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent. Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
 
 > **Current data: resident-to-resident mistreatment.** A 1-month study followed 2,011 residents across 10 nursing homes. Overall, 20.2% experienced at least one mistreatment event (verbal 9.1%, physical 5.2%, sexual 0.6%).
 
@@ -269,13 +269,13 @@ Over 50% of nursing aides report being hit by a resident in the past year. Assau
 | 22% vs 3% | Left cheek or zygoma injury: abuse versus accidental fall | — |
 | 15% vs 0% | Neck injury frequency: abuse versus accidental fall | — |
 | 6% vs 0% | Ear injury frequency: abuse versus accidental fall | — |
-| 5 + 1 items | EASI screen over 12 months; "yes" on Q2–6 prompts concern | — |
-| MMSE ≥ 24 | Cognitive cutoff for EASI (sensitivity 0.47, specificity 0.75) | — |
+| 5 + 1 items | Elder Abuse Suspicion Index (EASI) over 12 months; "yes" on Q2–6 prompts concern | — |
+| 0.47 / 0.75 | EASI sensitivity / specificity, validated only in cognitively intact primary-care patients | — |
 | > 50% | Long-term care nursing aides hit by a resident yearly | — |
 | 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
 | Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
 
-<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>
 
 ## Israeli context

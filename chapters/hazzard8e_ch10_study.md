@@ -70,7 +70,7 @@ Not every incapacitated adult requires judicial action. Informal family care man
 
 Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
 
-> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (urgent hospital activation; 2026 payment-account authority), supported decision-making, and a 6-month temporary medical decision-maker when family agrees.
+> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (urgent hospital activation; 2026 payment-account authority), supported decision-making, and a 6-month temporary medical decision-maker when family agrees — Legal Capacity and Guardianship Law 1962 (Amendment 24, 2026); Patient's Rights Law 1996 (Amendment 16, 2024).
 
 ### Israeli alternatives to guardianship
 
@@ -86,19 +86,19 @@ Any guardianship order must minimize scope and duration. Courts must respect adv
 
 | Israeli mechanism | Eligibility & execution | Scope, activation & limits |
 | :--- | :--- | :--- |
-| Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and Administrator General info session within 45 days before filing | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
+| Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
 | Enduring POA (full vs medical-only) | Principal ≥18 with capacity; full POA signed before trained lawyer without proxy present; medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives); deposit with Administrator General is a precondition for entry into force (§32יז(א)); an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)); routine approval ~3 business days; inactive reminder every 3 years; 2024 Amendment 21 sets 60-day review for restricted property/fees; 2026 Amendment 24 affirms payment-account authority; barred under Dying Patient Act |
 | Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection); specialist → social worker → hospital director (or health plan district physician); valid 6 months with re-verification before care and discharge; 24-hour stay on court notice; expires immediately on guardianship filing or POA activation |
 
 ### Activation rules and supporter limits
 
-An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration with a specialist opinion, never sole proxy discretion. The patient resumes deciding if capacity returns.
+An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration, with a specialist opinion unless the POA sets another test, never sole proxy discretion. The patient resumes deciding if capacity returns.
 
 Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards. All joint proxies must commit in writing to seek confirmation. Clinicians must attach formal approval within 5 days or document any delay.
 
 A court-appointed **supporter** obtains medical information, explains options plainly, and accompanies the patient to care. Implementing already-made choices requires an explicit request and documented agency authorization. The supporter never decides or signs for surgery, directives, or general banking. Third parties cannot require the supporter's presence or approval.
 
-Supporters must hold monthly documented meetings to track ongoing support. They must also fulfill three key statutory duties:
+Supporters must hold documented meetings at least monthly (or as the court orders) to track ongoing support. They must also fulfill three key statutory duties:
 
 - Report cognitive decline that prevents supported decisions
 - Avoid any illegal acts
@@ -108,7 +108,7 @@ Supporters must hold monthly documented meetings to track ongoing support. They 
 
 ## Neurocognitive processes, assessment tools, and voluntarism
 
-Decisional incapacity is common and frequently overlooked. It affects **26%** of medical inpatients (95% confidence interval, 18%–35%). By contrast, only 2.8% of healthy older controls are affected (95% CI, 1.7%–3.9%). Clinicians recognize only 42% of cases (95% CI, 30%–53%).
+Decisional incapacity is common and frequently overlooked. In one systematic review, it affected **26%** of medical inpatients (95% confidence interval, 18%–35%). By contrast, only 2.8% of healthy older controls are affected (95% CI, 1.7%–3.9%). Clinicians recognize only 42% of cases (95% CI, 30%–53%).
 
 Clinicians evaluate decision making by testing cognitive dysfunction and directly observing the decision process. Three critical cortical functions support, but never substitute for, the four capacity elements. Immediate memory holds new facts over seconds, such as repeating three named words. Language comprehension predicts understanding, whereas expressive lesions cause paraphasic errors that misrepresent intent.
 
@@ -120,7 +120,7 @@ Clinicians evaluate decision making by testing cognitive dysfunction and directl
 
 ### Cognitive screens and structured capacity tools
 
-Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Hazzard recommends screens like the St Louis University Mental Status (SLUMS) examination or Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases.
+Brief cognitive screens trigger deeper evaluation, and item-level deficits help predict how impairment affects a choice. However, **no single cutoff score determines capacity**. Useful screens include the St Louis University Mental Status (SLUMS) examination and the Montreal Cognitive Assessment (MoCA). These tests cover cortical and frontal domains, reserving formal neuropsychological testing for complex or research cases.
 
 **Capacity assessment instruments, accuracy, and bedside interpretation**
 
@@ -138,7 +138,7 @@ Brief cognitive screens trigger deeper evaluation, and item-level deficits help 
 - **Structured bedside tools:** ACE (LR+ 8.5, LR− 0.21) is the best-supported brief tool; MacCAT-T and CCTI are thorough but longer for acutely ill older adults.
 - **Sliding-scale rule:** apply Drane's three-level scale — higher-risk choices require a stricter capacity threshold, and no single cognitive score determines capacity.
 
-> Current practice (not the book): Standard cognitive screens correlate poorly with consent capacity; use structured capacity tools (ACE, MacCAT-T, or CCTI) applied along Drane's three-level risk-adjusted sliding scale.
+> Current practice (not the book): The MMSE is useful only at extreme scores, and the ACE is the best available bedside instrument; Drane's sliding scale makes the standard stricter as the decision's risk rises — Sessums, JAMA, 2011; Drane, JAMA, 1984.
 
 ### Voluntarism and the interaction context
 
@@ -157,7 +157,7 @@ Clinicians themselves can exert subtle or blatant coercion. Narrative ethics hel
 - Provider competence
 - Communication quality
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a></p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Sessums et al., JAMA 2011 (incapacity rates, capacity tools); Grisso et al., Psychiatr Serv 1997; Drane, JAMA 1984.</p>
 
 ## Task-specific capacities: medical decisions, self-care, and finances
 
@@ -229,7 +229,7 @@ For a will, recalling what one is doing with the estate and expressing some dist
 | Durable health care proxy | Lower threshold | Identify trusted proxy and why; in Israel, medical-only POA is invalid under Dying Patient Act |
 | Instructional advance directives | Higher threshold | Requires conceptualizing abstract future scenarios, challenging even for intact adults |
 | Clinical research | Highest threshold | Requires greater capacity than standard care plus dual assent-consent and private voluntarism check |
-| Dying Patient Act vs acute care | Terminal ≤6 months only | Acute non-terminal ICU or surgical incapacity uses enduring/medical POA, not Dying Patient Act |
+| Dying Patient Act vs acute care | Terminal ≤6 months only | Acute non-terminal intensive care unit (ICU) or surgical incapacity uses enduring/medical POA, not Dying Patient Act |
 
 **How to read legal-document capacity thresholds**
 
@@ -278,21 +278,17 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| 3 business days | Routine Guardian General confirmation to activate enduring POA | 2026, 2024 |
+| 3 business days | Routine Administrator General confirmation to activate an enduring power of attorney (POA) | 2026, 2024 |
 | 4 elements | Capacity criteria: Understanding, Appreciation, Reasoning, Expression | 2024 |
 | ≤ 6 months | Dying Patient Act terminal prognosis; excludes non-terminal illness | 2022 |
-| MMSE < 20 | Increases incapacity odds (LR 6.3); never sole proof | — |
-| MMSE > 24 | Lowers incapacity odds (LR 0.14); never excludes frontal deficits | — |
-| ACE +LR 8.5 / -LR 0.21 | Best-supported brief bedside capacity assessment tool | — |
-| 3-level scale | Drane sliding scale matches capacity threshold to clinical risk | — |
 | ≥ 18 years | Minimum age for adult legal capacity and POA | — |
 | 5 days | Urgent hospital POA use limit to attach approval | — |
 | 1 year | Validity of an undeposited medical-only enduring POA (§32יז(ב)) — expires after 1 year unless it entered into force within that year (deposit is ordinarily required before activation, §32יז(א)) | — |
 | 6 months | Temporary medical decision-maker validity (24-hour court stay) | — |
-| 45 days / monthly | Supported decision-making pre-filing info and review interval | — |
+| 45 days / monthly | Supported decision-making: pre-filing info meeting held within 45 days of the request; supporter meets the person at least monthly | — |
 | 3 physicians / 2 witnesses | First-Schedule care: 3 physicians for emergency without consent (if feasible); 2 witnesses for consent if unable to sign | — |
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Legal Capacity and Guardianship Law 1962; Supported Decision-Making Regulations 2024; Patient's Rights Law 1996; Dying Patient Act 2005; Administrator General service page (enduring POA entry into force); Joint Ministry of Health & Administrator General Directive (07.08.2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -301,7 +297,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 לפי סעיף **2** לחוק הכשרות המשפטית והאפוטרופסות, כל אדם כשר לפעולות משפטיות אלא אם נשללה או הוגבלה כשרותו בחוק או בפסק דין. בחוק זכויות החולה (סעיף **14א(א)(2)**) מוגדר מטופל שאינו מסוגל להבין בענייניו הרפואיים כמי שאינו מסוגל להבין בענייניו הרפואיים, לקבל החלטות בקשר אליהם ולתת הסכמה מדעת גם בהינתן התאמות נגישות לפי חוק שוויון זכויות לאנשים עם מוגבלות, תשנ״ח–1998.
 
-**ייפוי כוח מתמשך** מאפשר לכל בגיר (**בן 18 ומעלה**) כשיר למנות מראש מיופה כוח אחד או יותר לענייניו האישיים (כולל בריאות), הרכושיים או הרפואיים כאשר לא יהיה עוד **"מסוגל להבין בדבר"** (סעיפים 32א–32ב). **ייפוי כוח מתמשך מלא** (אישי או רכושי) **חייב להיחתם בפני עורך דין שעבר הכשרה ייעודית** ואין לו עניין אישי, תוך מתן הסבר בלשון פשוטה **בלא נוכחות מיופה הכוח** והפניה לחוות דעת מומחה בספק (סעיפים 32יג(ד), 32יד). **ייפוי כוח רפואי בלבד** (טופס ד׳, סעיף 32טו) יכול להיחתם בפני **עורך דין** (גם ללא הכשרה מיוחדת) או בפני **רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/אחות מוסמכים**, וחל גם על בדיקה וטיפול פסיכיאטריים בקהילה ועל קבלת מידע לגבי אשפוז פסיכיאטרי אלא אם נקבע אחרת. מיופה הכוח חייב להיות בן **18 ומעלה**, ללא אפוטרופוס או ייפוי כוח מתמשך פעיל בעניינו, שאינו מספק לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי או מגורים בתשלום (אלא אם הוא קרוב) ואינו עורך המסמך, והוא רשאי לייצג **עד 3 ממנים לכל היותר** שאינם קרוביו (סעיף 32ג). **הפקדה אצל האפוטרופוס הכללי** היא תנאי מוקדם לכניסה לתוקף; ייפוי כוח רפואי שלא הופקד תקף **לשנה אחת** בלבד (ואם הופעל במהלכה, נשאר בתוקף) (סעיף 32יז).
+**ייפוי כוח מתמשך** מאפשר לכל בגיר (**בן 18 ומעלה**) כשיר למנות מראש מיופה כוח אחד או יותר לענייניו האישיים (כולל בריאות), הרכושיים או הרפואיים כאשר לא יהיה עוד **"מסוגל להבין בדבר"** (סעיפים 32א–32ב). **ייפוי כוח מתמשך מלא** (אישי או רכושי) **חייב להיחתם בפני עורך דין שעבר הכשרה ייעודית** ואין לו עניין אישי, תוך מתן הסבר בלשון פשוטה **בלא נוכחות מיופה הכוח** והפניה לחוות דעת מומחה בספק (סעיפים 32יג(ד), 32יד). **ייפוי כוח רפואי בלבד** (טופס ד׳, סעיף 32טו) יכול להיחתם בפני **עורך דין** (גם ללא הכשרה מיוחדת) או בפני **רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/אחות מוסמכים**, וחל גם על בדיקה וטיפול פסיכיאטריים בקהילה ועל קבלת מידע לגבי אשפוז פסיכיאטרי אלא אם נקבע אחרת. מיופה הכוח חייב להיות בן **18 ומעלה**, ללא אפוטרופוס או ייפוי כוח מתמשך פעיל בעניינו, שאינו נותן לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, אינו מספק לו מגורים בתשלום (אלא אם הוא קרוב) ואינו עורך המסמך, והוא רשאי לייצג **עד 3 ממנים לכל היותר** שאינם קרוביו (סעיף 32ג). **הפקדה אצל האפוטרופוס הכללי** היא תנאי מוקדם לכניסה לתוקף; ייפוי כוח רפואי שלא הופקד תקף **לשנה אחת** בלבד (ואם הופעל במהלכה, נשאר בתוקף) (סעיף 32יז).
 
 **כניסה לתוקף, שמירת כשרות ועדכוני 2024–2026.** ייפוי הכוח נכנס לתוקף כשהממנה חדל להבין בעניין הספציפי, לאחר שמיופה הכוח מיידע את הממנה והמיודעים (וכן קרוב או מנהל מעון אם גר שם) ומגיש הצהרה לאפוטרופוס הכללי; בהעדר מנגנון שנקבע מראש (לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח), נדרשת **חוות דעת מומחה** (סעיף 32יט). נדרשת אי־יכולת ממשית לאחר הנגשה (כגון דליריום חריף באלח־דם או באי־ספיקת כליות), ולא ליקוי שמיעה ללא מכשיר, גיל מבוגר, ליווי משפחתי או אבחנת ממאירות כשלעצמם. כניסה לתוקף **אינה שוללת כשלעצמה את הכשרות המשפטית** (סעיף 32כ), ואם הכשירות שבה המטופל מחליט בעצמו; כל עוד לא הופעל נשלחת **תזכורת אחת ל־3 שנים** (סעיף 32כא(ב)). ב**תיקון 21 (2024, סעיף 74א)** נקבע שבקשות לאישור פעולות רכושיות מוגבלות (סעיפים 32ו(ד), 47) ושכר אפוטרופוס מוגשות תחילה לאפוטרופוס הכללי (מענה בתוך **60 ימים**) ומועברות לבית המשפט בדחייה, התנגדות, סתירה להנחיות מקדימות או דירה/עסק של קטין. ב**תיקון 24 (תשפ״ו–2026, ס״ח 3486, עמ׳ 230, התקבל 14.01.2026 ופורסם 18.01.2026 ללא סעיף תחילה נדחה)** נוספו **סעיף 47א** (המסמיך אפוטרופוס לפתוח או לנהל חשבון תשלום ולהשתמש באמצעי תשלום, שיקים והרשאות חיוב כולל מקוונות, ואוסר על נותן שירותי תשלום לסרב או להתנות בתנאים בלתי סבירים רק בשל האפוטרופסות) ו**סעיף 32ו(ה1)**, המחיל את הוראות סעיף 47א גם על **מיופה כוח מתמשך**.
 
@@ -319,7 +315,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 בית המשפט לענייני משפחה רשאי למנות בצו **תומך בקבלת החלטות** לבגיר **המסוגל לקבל החלטות בעצמו עם תמיכה** — חלופה המשמרת עצמאות וכשרות משפטית מלאה (סעיף 67ב(ד); ראו גם [פרק 7](?chapter=7s) ו[שירות משרד המשפטים](https://www.gov.il/he/service/supported_decision_making)). התומך רשאי לקבל מידע מכל גוף (כולל מוסדות רפואיים), להסביר חלופות וסיכונים בשפה פשוטה, להציע פנייה לבעל מקצוע, ללוות לפגישות וטיפולים (בכפוף לסעיף **6א** לחוק זכויות החולה), ולסייע בביטוי רצון האדם (סעיף 67ב(א)–(ב); תקנה 10). **הקו האדום המוחלט (סעיף 67ב(ג)):** **התומך לעולם אינו מקבל החלטות במקום האדם** — אינו רשאי לחתום על הסכמה לניתוח, על הנחיות רפואיות מקדימות או לנהל חשבון בנק באופן כללי; מימוש פעולה קונקרטית להחלטה שהאדם כבר קיבל מותר רק בבקשה מפורשת ובייפוי כוח מתועד לפי חוק השליחות לאותו עניין (תקנות 10(ב)(7), 11–12). בהחמרה קוגניטיבית המונעת החלטה גם עם תמיכה חובה לדווח לבית המשפט (תקנה 10(ט)); התומך לא יסייע בפעולה בלתי חוקית ורשאי לסרב לסייע בפעולה המסכנת בפגיעה חמורה (תקנה 10(ז)); צד שלישי יאפשר ליווי אך לא יתנה פעולה בנוכחות התומך או באישורו (תקנה 16).
 
-שלושה סוגי תומכים (תקנות 1–7): **תומך קרוב** (קרוב או קרבה אישית מתמשכת; מינוי ראשון זמני ל־**3 חודשים** לפגישת הנחיה בתוך **60 ימים** לפני צו קבוע/קצוב, תקנות 23–24); **תומך מתנדב** (ללא שכר, **5 שעות** הכשרה + **6 מפגשים מעשיים** תוך **18 חודשים**, עד **5** נתמכים במקביל או עד **20** עם הכשרת 40 שעות); ו**תומך מקצועי** (**40 שעות** הכשרה + **8 מפגשים מעשיים** תוך **18 חודשים** + **3 שנות ניסיון** לפחות, עד **20** נתמכים במקביל). המינוי דורש הסכמת שני הצדדים (תקנה 4) ופגישת מידע באפוטרופוס הכללי בתוך **45 ימים** לפני הבקשה (תקנה 18); פגישות ותיעוד לפחות **פעם בחודש** (תקנה 10(ח),(י)); ופעולות בין הנתמך לתומך או קרוביו (הסכמים, **חשבון בנק משותף**, **מינוי למיופה כוח מתמשך**, שכר) טעונות **אישור מראש של בית המשפט** (תקנה 15, למעט חריגים צרים לבן זוג ותומך קרוב).
+שלושה סוגי תומכים (תקנות 1–7): **תומך קרוב** (קרוב או קרבה אישית מתמשכת; מינוי ראשון זמני ל־**3 חודשים** לפגישת הנחיה בתוך **60 ימים** לפני צו קבוע/קצוב, תקנות 23–24); **תומך מתנדב** (ללא שכר, **5 שעות** הכשרה + **6 מפגשים מעשיים** תוך **18 חודשים**, עד **5** נתמכים במקביל או עד **20** עם הכשרת 40 שעות); ו**תומך מקצועי** (**40 שעות** הכשרה + **8 מפגשים מעשיים** תוך **18 חודשים** + **3 שנות ניסיון** לפחות, עד **20** נתמכים במקביל). המינוי דורש הסכמת שני הצדדים (תקנה 4) ופגישת מידע מקדימה באפוטרופוס הכללי לפני הגשת הבקשה, שתתקיים בתוך **45 ימים** מיום הפנייה (תקנה 18); פגישות ותיעוד לפחות **פעם בחודש** (תקנה 10(ח),(י)); ופעולות בין הנתמך לתומך או קרוביו (הסכמים, **חשבון בנק משותף**, **מינוי למיופה כוח מתמשך**, שכר) טעונות **אישור מראש של בית המשפט** (תקנה 15, למעט חריגים צרים לבן זוג ותומך קרוב).
 
 מקורות: חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962 (כולל תיקון 21 תשפ״ד ותיקון 24, ס״ח 3486, 18.01.2026, עמ׳ 230, סעיפים 2, 32א–32כט, 33–35א, 47א, 67ב, 74א); תקנות קבלת החלטות נתמכת, תשפ״ד–2024 (ק״ת 11262, 18.04.2024); חוק זכויות החולה, תשנ״ו–1996 (סעיפים 13–16, תיקון 16 מיום 15.01.2024 והתוספת הראשונה); חוק החולה הנוטה למות, תשס״ו–2005; הנחיה משותפת משרד הבריאות והאפוטרופוס הכללי (07.08.2023); חוזרי משרד הבריאות 10/2006 ו־15.02.2024 · שאלות בחינה מקושרות: [2020 שאלה 61](?chapter=bank&q=mcq-25977eff884454c1df2ec0a8) · [2020 שאלה 66](?chapter=bank&q=mcq-46770db589a259ce0b35d4b0) · [דצמבר 2021 שאלה 22](?chapter=bank&q=mcq-30ca809d5327e7a3f40fa96f) · [יוני 2022 שאלה 5](?chapter=bank&q=mcq-34851c7f12c60ea021445215) · [יוני 2023 שאלה 87](?chapter=bank&q=mcq-b548e0a478043a7ca7d21e89) · [ספטמבר 2024 שאלה 38](?chapter=bank&q=mcq-e72e8a76b8db84bd613defc5) · [יוני 2026 שאלה 46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc) · [יוני 2026 שאלה 89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
 
