@@ -163,13 +163,13 @@ Match the service to the household's real constraint, such as work-hour respite 
 
 ### The driving case: address safety and preserve the relationship needed to make it possible
 
-In the chapter's case, a **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
+A **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
 
 Marshall stormed out and suffered minor injuries in a crash. The driving safety concern was valid, yet the unverified family assumption broke therapeutic trust.
 
 Only afterward did the team meet his male partner and learn Marshall always identified as queer. Severe military discrimination had left him isolated. About 5 years earlier, he lost contact with his children after coming out. Asking whom he trusted and arranging immediate transport could have kept him safe and honored his support network.
 
-<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a></p>
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29; Central Bureau of Statistics press release 344/2026</p>
 
 ## Exam traps
 
@@ -196,15 +196,15 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 | Age ≥50 years | Often-cited incarcerated older-adult cutoff; incarceration may accelerate aging by 10–15 years | — |
 | 14.8%; 19.9% | Israel 2023: poor families headed by someone aged 65+ after transfers and taxes; 65+ living alone (Myers-JDC-Brookdale Institute yearbook 2025) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a></p>
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29</p>
 
 ## Test yourself
 
-**1. Which domains belong to the chapter's social-determinants framework?**
+**1. Which domains belong to the social-determinants framework?**
 
 <details><summary>Answer</summary>Economic stability, education, health care, neighborhood and built environment, and the social or community context. (pp. 95–96)</details>
 
-**2. How does the chapter define a health disparity?**
+**2. What is a health disparity?**
 
 <details><summary>Answer</summary>A difference in health outcomes arising from unjust or inequitable conditions, particularly those affecting disadvantaged populations. (pp. 97–98)</details>
 
@@ -252,7 +252,7 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 <details><summary>Answer</summary>The service must exist, be accessible and fit the need. Establish a contact, document the plan and follow up on what happened. (pp. 103–104)</details>
 
-**14. When advising someone to stop driving, what communication and practical steps matter most in the chapter's case?**
+**14. When advising someone to stop driving, what communication and practical steps matter most?**
 
 <details><summary>Answer</summary>Ask whom the patient wants contacted rather than assuming a spouse or next-of-kin from chart labels, address immediate safe transport home, and arrange workable support and transportation alternatives. (pp. 104–105)</details>
 

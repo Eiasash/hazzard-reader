@@ -2,7 +2,7 @@
 
 # The Role of Social Workers
 
-Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, can improve psychosocial outcomes, reduce mortality, and cut the cost of care by 10% a year across hospitals, nursing homes, and patients' homes (p277). This chapter follows geriatric social work across the continuum from community living to end-of-life care—covering core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
+Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, can improve psychosocial outcomes, reduce mortality, and cut the cost of care by 10% a year across hospitals, nursing homes, and patients' homes (p277). Geriatric social work spans the continuum from community living to end-of-life care: core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
 
 ## Key roles for geriatric social workers
 
@@ -171,7 +171,7 @@ Hospice and palliative social workers practice across hospitals, nursing homes, 
 | Hospice setting | Staffing and access | Typical patient fit |
 | --- | --- | --- |
 | **Home** | Relies on independent function or caregiver support; assess fears like overnight symptom control | Preferred by most patients (**80%** endorse wishing to die at home) |
-| **Assisted living and nursing homes** | **24-hour** nursing access in skilled nursing facilities and some assisted living facilities, without continuous **1:1** bedside support; recipient pays room and board | Residents needing ongoing nursing-home-level support |
+| **Assisted living and nursing homes** | **24-hour** nursing access in skilled nursing facilities and some assisted living facilities, without continuous **1:1** bedside support | Residents needing ongoing nursing-home-level support |
 | **General inpatient care** | Inpatient intensive symptom control | Aggressive pain control, uncontrolled nausea or vomiting, or severe dyspnea unsafe outside inpatient care |
 | **Hospice home (residence)** | Similar entry criteria to general inpatient care | Patients very near the end of life |
 
@@ -238,7 +238,7 @@ Although older adults visit physicians frequently, they are **less likely to dis
 
 ### Elder abuse and neglect
 
-Elder mistreatment frequently comes to light in healthcare settings. Hazzard's elder mistreatment chapter reports that as many as 10% of community-dwelling older adults are mistreated each year (<a href="?chapter=48#p720">Chapter 48, p. 720</a>); newer meta-analytic estimates are in that chapter's Summary. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
+Elder mistreatment frequently comes to light in healthcare settings. Studies suggest that as many as 10% of community-dwelling older adults are mistreated each year (<a href="?chapter=48#p720">Chapter 48, p. 720</a>). A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
 
 **Elder abuse and neglect categories with warning signs**
 
@@ -328,7 +328,7 @@ Medication interactions pose major risks in older adults. Three pharmacologic ha
 
 Social workers identify concrete exposures and harms. They explore the pain, isolation, or grief driving use so the underlying symptom is not dismissed. They also coordinate treatment with the medical team. For older adults unaware that drinking or medication use is hazardous, they deliver **educational interventions**.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a></p>
+<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a>; <a href="?chapter=48#p720">Chapter 48, p. 720</a>, <a href="?chapter=48#p722">p. 722</a>; Yon et al., <em>Lancet Glob Health</em> 2017</p>
 
 ## Evolving team-based care models
 

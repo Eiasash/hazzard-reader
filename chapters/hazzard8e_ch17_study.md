@@ -20,11 +20,11 @@ Home-based medical care (HBMC) delivers longitudinal or episodic care by a physi
 
 Home health care spans unpaid family help, paid personal care, community agencies, and skilled clinical visits. **Unpaid informal caregivers**, most commonly female family members, deliver the vast majority of LTSS. Paid home health aides assist with activities of daily living (ADLs) such as bathing and dressing. Community agencies provide meals, social work, case management, and pastoral care.
 
-Home health care agencies (**HHAs**) employ nurses and physical, occupational, or speech therapists for intermittent skilled care. For example, teams deliver respiratory monitoring and mobility therapy after acute chronic obstructive pulmonary disease (COPD) exacerbations. In Hazzard Chapter 17, HHA always means the agency rather than a home health aide. Because visits leave most hours uncovered, success often depends on an informal caregiver reinforcing exercises or ADLs.
+Home health care agencies (**HHAs**) employ nurses and physical, occupational, or speech therapists for intermittent skilled care. For example, teams deliver respiratory monitoring and mobility therapy after acute chronic obstructive pulmonary disease (COPD) exacerbations. HHA means the agency, not a home health aide. Because visits leave most hours uncovered, success often depends on an informal caregiver reinforcing exercises or ADLs.
 
 ### Longitudinal and episodic home-based medical care models
 
-Home-based medical care encompasses ongoing longitudinal models and time-limited episodic interventions. The tables below summarize key clinical teams, care settings, and primary goals.
+Home-based medical care encompasses ongoing longitudinal models and time-limited episodic interventions.
 
 **Longitudinal home-based care models and patient needs**
 
@@ -111,7 +111,7 @@ Israeli long-term placement classifies older adults strictly by **permanent func
 
 Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required. Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires a pulmonology or respiratory intensive care unit (ICU) specialist, not a geriatrician. Inside nursing wards, the health fund still covers medications, labs, imaging, specialist visits, catheter supplies, and hearing aids.
 
-<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a></p>
+<p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a>; Ministry of Health, procedures 0.2.1 (2019) and 0.4.4 (2019), circulars 4/2010 and 26/2010</p>
 
 ## Caregivers, interdisciplinary teams, and care delivery
 
@@ -236,7 +236,7 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 | Stage ≤2 | Pressure injury managed in standard Nursing ward | 2023 |
 | MMSE 18/30 | Mini-Mental State Examination (MMSE) score alone never qualifies for Mentally Frail (*תשוש נפש*) | 2022 |
 | 24 hours/day | Continuous safety supervision required for Mentally Frail (*תשוש נפש*) | 2022, 2020 |
-| 30.2% (age ≥65) | Israelis registered with municipal social services in 2015; about 201,200 aged 65+ in 2025 (CBS, 2026) | 2020 |
+| 30.2% (age ≥65) | Israelis registered with municipal social services in 2015, when everyone receiving the long-term care benefit was registered automatically; this ended in 2019, and 16.3% were registered at the end of 2023 | 2020 |
 | 6 months | Home hospice gives end-of-life care in the last 6 months of life | — |
 | 1–7 days/week | Adult day care attendance schedule (several hours daily) | — |
 | 30 days | Transitional care window reducing readmissions, emergency department (ED) visits, mortality | — |
@@ -245,7 +245,7 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 | 4 tasks | Late-loss ADLs (bed mobility, toileting, transferring, eating) | — |
 | >16 or >18 years | Adult inclusion ages in earlier Hospital at Home reviews showing lower mortality (neutral in 2024 update) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a></p>
+<p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a>; Ministry of Health, procedure 0.2.1 (2019) and circular 4/2010; Brookdale, 2018 and 2025; Edgar et al. 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -257,7 +257,7 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 - About **392,000** people received the National Insurance long-term care benefit at the end of 2025, roughly **30%** of people of pension age. [State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-001-EN.pdf)
 - About **201,200** Israelis aged 65 or older were registered with social services in 2025. Among those with a defined need, **34.9%** needed help with personal care or daily activities. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=3)
 
-All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (ביטוח לאומי [BTL]) nursing benefits, and national older-adult service data (not from Hazzard 8e). Cross-references in this reader: [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing) · [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02) · [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) · [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
+All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (ביטוח לאומי [BTL]) nursing benefits, and national older-adult service data. Cross-references in this reader: [MoH procedure 0.2.1 & circular 4/2010](?chapter=law#law-complex-nursing) · [post-acute transfer — MoH circular 26/2010](?chapter=laws&lawCard=ima-2026-02#law-card-ima-2026-02) · [Israeli geriatric rehabilitation criteria — MoH circular 4/2009](?chapter=laws&lawCard=ima-2026-03#law-card-ima-2026-03) · [subsidized nursing admission & financing — MoH circulars 20/2009 & 8/2018](?chapter=laws&lawCard=circular-20-2009#law-card-circular-20-2009).
 
 ### סיווג תפקודי גריאטרי: תשוש, סיעודי, תשוש נפש ונכה נפש (נוהל 0.2.1; חוזר 26/2010)
 
@@ -307,7 +307,7 @@ All 16 official board-exam questions linked to this chapter test Israeli Ministr
 
 ### זכויות המבוטח בקופת החולים במוסד, גמלת סיעוד ונתוני אוכלוסייה ושירותים בישראל (נוהל 0.4.4; למ״ס 344/2026; מבקר המדינה 2026)
 
-**שמירת זכויות סל הבריאות במוסד סיעודי (נוהל 0.4.4, מהדורה 3, 01.08.2019; חוזר 8/2011):** אשפוז ממושך בבית חולים גריאטרי סיעודי או במחלקה לתשושי נפש **אינו מבטל את חברות הדייר בקופת החולים**, ורופאי המוסד ממלאים מול הקופה את תפקיד רופא המשפחה (§1). סעיף **4.2** מפרט את השירותים הנותרים **באחריות המימונית של קופת החולים**: **(4.2.1)** **תרופות** (כגון Duodart באצירת שתן), **(4.2.2)** **בדיקות מעבדה, רנטגן והדמיה**, **(4.2.3)** **ייעוץ מומחים ושירותי מרפאה** (כגון ייעוץ אורולוג), **(4.2.4)** אשפוז במחלקות מוגדרות (תת־אקוטית, שיקומית, הנשמה ממושכת וסיעודית מורכבת), ו־**(4.2.5)** **ציוד רפואי שהמטופל זכאי לו לפי סל הבריאות העדכני**, ובכלל זה **מכשור שמיעה** ו״CVPAP (מכשיר ביפאפ)״ *(כך בנוהל)*. ציוד מתכלה שבסל הוא באחריות הקופה ללא השתתפות עצמית אלא אם נקבעה במפורש בחוק או בתוכנית הגבייה (חוזר **8/2011**, §1; בשאלת הבחינה על צנתר שתן הקופה מממנת את התרופה, את שקיות השתן ואת הביקור אצל האורולוג, אף ששקיות שתן אינן נזכרות בשמן בשני המסמכים) — ולא על חשבון המוסד, משרד הבריאות או המשפחה. הקופה מכבדת מרשמים והפניות של רופאי המוסד ללא דרישת אישור מוקדם מקום שרופא ראשוני בקהילה פטור ממנו (§5.1), השירות הסוציאלי במוסד מחויב לפעול אקטיבית למיצוי זכויות המבוטח בקופה (§6), ובמחלוקת מול המרפאה המתאמת ניתן לפנות בכתב לאגף לגריאטריה או לגריאטר המחוז (§5.3).
+**שמירת זכויות סל הבריאות במוסד סיעודי (נוהל 0.4.4, מהדורה 3, 01.08.2019; חוזר 8/2011):** אשפוז ממושך בבית חולים גריאטרי סיעודי או במחלקה לתשושי נפש **אינו מבטל את חברות הדייר בקופת החולים**, ורופאי המוסד ממלאים מול הקופה את תפקיד רופא המשפחה (§1). סעיף **4.2** מפרט את השירותים הנותרים **באחריות המימונית של קופת החולים**: **(4.2.1)** **תרופות** (כגון Duodart באצירת שתן), **(4.2.2)** **בדיקות מעבדה, רנטגן והדמיה**, **(4.2.3)** **ייעוץ מומחים ושירותי מרפאה** (כגון ייעוץ אורולוג), **(4.2.4)** אשפוז במחלקות מוגדרות (תת־אקוטית, שיקומית, הנשמה ממושכת וסיעודית מורכבת), ו־**(4.2.5)** **ציוד רפואי שהמטופל זכאי לו לפי סל הבריאות העדכני**, ובכלל זה **מכשור שמיעה** ו״CVPAP (מכשיר ביפאפ)״ *(כך בנוהל)*. ציוד מתכלה שבסל הוא באחריות הקופה ללא השתתפות עצמית אלא אם נקבעה במפורש בחוק או בתוכנית הגבייה (חוזר **8/2011**, §1; בשאלת הבחינה על צנתר שתן הקופה מממנת את התרופה, את שקיות השתן ואת הביקור אצל האורולוג) — ולא על חשבון המוסד, משרד הבריאות או המשפחה. הקופה מכבדת מרשמים והפניות של רופאי המוסד ללא דרישת אישור מוקדם מקום שרופא ראשוני בקהילה פטור ממנו (§5.1), השירות הסוציאלי במוסד מחויב לפעול אקטיבית למיצוי זכויות המבוטח בקופה (§6), ובמחלוקת מול המרפאה המתאמת ניתן לפנות בכתב לאגף לגריאטריה או לגריאטר המחוז (§5.3).
 
 **גמלת סיעוד בקהילה (ביטוח לאומי) וביטוח סיעודי בקופות החולים:** תושב בגיל הפרישה המתגורר בביתו, בדיור מוגן או במחלקה לעצמאיים/תשושים ברישיון משרד הרווחה, הנזקק לעזרה בפעולות יומיום או להשגחה ועומד בתנאי המגורים וההכנסה, זכאי ל**גמלת סיעוד** בשירותים, בכסף או בשילוב מותר (אינה מממנת שהייה במחלקות סיעודיות או תשושי נפש). לפי **דוח מבקר המדינה (יוני 2026)**, בסוף **2025** קיבלו את הגמלה כ־**392,000** איש — כ־**30%** מבני גיל הפרישה (לעומת ממוצע OECD של כ־**12%**), עלייה של **118%** מכ־**180,000** בדצמבר **2018** (ערב הרפורמה). מאז 2018 קיימות **6 רמות זכאות** (רמה 1 מתחילה ב־**2.5 נקודות** בסולם **0–10.5**; רמות **1–3** מהוות כ־**59%** מהזכאים), ההוצאה השנתית הגיעה ל־**21.1 מיליארד ש״ח** ב־**2025** (מכ־7 מיליארד ש״ח לפני הרפורמה), וב־**2024** **97%** מהערכות התלות נערכו על סמך מסמכים רפואיים ולא בביקור בית (שיעור אישור גבוה בכ־16 נקודות אחוז). לשם השוואה היסטורית: בסוף **2023** היו **362,119** זכאים (**28.9%** מאוכלוסיית היעד — גברים 67+, נשים 62+; מגיע ל־75.2% בבני 85+, שנתון ברוקדייל 2025, עמ׳ 265), ובנתוני **2015** (״בני 65+ בישראל 2018״, בסיס שאלת הבחינה) היו **160,900** זכאים (**16.2%** בלבד, לא 42%). בנוסף, **הביטוח הסיעודי הקבוצתי בקופות החולים** מכסה כ־**5 מיליון** מבוטחים (תגמול של **5,000 ש״ח/חודש** בבית או **10,000 ש״ח/חודש** במוסד למשך **60 חודשים**; מבקר המדינה, יוני 2026).
 
@@ -403,7 +403,7 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 
 <details class="study-self-check" data-check-key="17s:9"><summary>What is the woodwork (moral hazard) effect in long-term services and supports (LTSS)?</summary>
 
-<strong>Broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care</strong> for informal care so costs exceed savings; no precise targeting tool exists. (<a href="?chapter=17#p245">p. 245</a>)
+<strong>In theory, broad LTSS draws impaired elders unlikely to enter institutions, substituting paid care</strong> for informal care so costs exceed savings; no precise targeting tool exists. (<a href="?chapter=17#p245">p. 245</a>)
 
 </details>
 

@@ -194,7 +194,7 @@ Across the 63 surveyed countries, geriatricians practice in multiple overlapping
 | Hospital | ~97% | Most common site |
 | Outpatient clinics | ~87% | Ambulatory consultation and follow-up |
 | Long-term care | ~81% | Medical care often led by GPs |
-| Home services | ~68% | Home visits or home care coordination ("over half" in text) |
+| Home services | ~68% | Home visits or home care coordination |
 | Post-acute and rehabilitation | ~62% | More often in acute hospitals than long-term care |
 | Hospice and palliative care | ~59% | End-of-life and symptom support |
 | Other settings | ~21% | Public health, regional variation, emergency room, mobile teams, life care communities |
@@ -305,11 +305,11 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 ## Israeli context
 
-In the chapter's 63-country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training—either **2 years** after IM or FM residency or a **combined IM and geriatrics** track—plus a **standardized certification examination**, reporting **20 certified programs**, **50** geriatricians trained per year, non-physician geriatric certification listed as not applicable, and **more than 100 geriatricians per 100,000 persons aged 65 or older** (placing Israel among four nations in the top band alongside Argentina, Belgium, and Portugal). In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
+In the 63-country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training—either **2 years** after IM or FM residency or a **combined IM and geriatrics** track—plus a **standardized certification examination**, reporting **20 certified programs**, **50** geriatricians trained per year, non-physician geriatric certification listed as not applicable, and **more than 100 geriatricians per 100,000 persons aged 65 or older** (placing Israel among four nations in the top band alongside Argentina, Belgium, and Portugal). In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
 
 People aged 65 or older accounted for **38.8%** of general hospital admissions in Israel in 2023. [Brookdale, 2025, p. 134](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)
 
-In the chapter's health-policy examples, geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation. Current national long-term care data underscore the scale of home-based support: by end-2025, approximately **392,000** people received the National Insurance long-term care benefit (**about 30%** of pension-age adults versus an **Organisation for Economic Co-operation and Development [OECD]** average of **about 12%**), structured across **6 levels** since the 2018 reform and costing **21.1 billion new Israeli shekels (NIS)** in 2025, with **95%** of care-dependent older adults cared for at home (versus **about 70%** across the OECD) and **97%** of 2024 dependence assessments completed from medical documents rather than home visits (State Comptroller special report on population aging, June 2026).
+Geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation. Current national long-term care data underscore the scale of home-based support: by end-2025, approximately **392,000** people received the National Insurance long-term care benefit (**about 30%** of pension-age adults versus an **Organisation for Economic Co-operation and Development [OECD]** average of **about 12%**), structured across **6 levels** since the 2018 reform and costing **21.1 billion new Israeli shekels (NIS)** in 2025, with **95%** of care-dependent older adults cared for at home (versus **about 70%** across the OECD) and **97%** of 2024 dependence assessments completed from medical documents rather than home visits (State Comptroller special report on population aging, June 2026).
 
 <a href="?chapter=13#p184">p184, p186</a> · <a href="?chapter=13#book-table-13-1">Table 13-1</a>
 
@@ -365,9 +365,9 @@ No past-exam questions are currently linked to this chapter.
 
 </details>
 
-<details class="study-self-check" data-check-key="13s:9"><summary>What denominator and service model underlie the Royal College workforce benchmark cited in the chapter?</summary>
+<details class="study-self-check" data-check-key="13s:9"><summary>What denominator and service model underlie the Royal College of Physicians workforce benchmark?</summary>
 
-<strong>2 per 100,000 aged ≥75, consultative model</strong> (not ≥65/mixed); RCP cited 1/50,000 (~1/4,000 >75), BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)
+<strong>2 per 100,000 aged ≥75, consultative model</strong> (not ≥65/mixed); BGS now advises 1 FTE/500 >85. (pp. 181, 183–186)
 
 </details>
 

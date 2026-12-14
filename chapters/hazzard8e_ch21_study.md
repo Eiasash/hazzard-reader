@@ -128,7 +128,7 @@ Low-value medications, tests, and procedures rarely improve outcomes and expose 
 
 When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a></p>
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>; Myers-JDC-Brookdale Institute yearbook 2025</p>
 
 ## Health care access and decision making
 
@@ -197,7 +197,7 @@ yes: Confirm trusted surrogates know the wishes and review plans regularly so th
 no: Address barriers such as discomfort or not knowing how, and facilitate medical durable power of attorney and advance directive completion (p. 294)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025</p>
 
 ## Social aspects of health and well-being
 
@@ -215,8 +215,8 @@ Ageism encompasses stereotypes, prejudice, and discrimination toward older adult
 
 **How to read the everyday ageism categories**
 
-- **Rows:** each row is one category, and the count in brackets is how many of the nine forms it holds (2 + 5 + 2). The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
-- **What went with poorer health:** in the poll, reporting three or more of the nine forms, from any category, went with worse physical and mental health, more chronic disease and more depressive symptoms.
+- **Rows:** each row is one category, and the count in parentheses is how many of the nine forms it holds (2 + 5 + 2). The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
+- **What went with poorer health:** in a survey of adults aged 50 to 80, reporting three or more of the nine forms, from any category, went with worse physical and mental health, more chronic disease and more depressive symptoms.
 
 Adults facing multiple forms of everyday ageism report worse physical and mental health. They also report higher chronic disease burden and more depressive symptoms. In contrast, those with positive views on aging report better health.
 
@@ -306,7 +306,7 @@ Home and neighborhood features also shape whether public health advice is realis
 
 In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a></p>
+<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025; CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
 
 ## Book quirks
 
@@ -326,7 +326,7 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 | 5.7% | Adults 65+ needing medications who forwent them due to cost in past year (Israel) | — |
 | 26.6% | Adults 65+ feeling lonely occasionally or often (32.2% women vs 19.9% men; Israel) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a></p>
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a>; Myers-JDC-Brookdale Institute yearbook 2025; State Comptroller, population-aging report (June 2026)</p>
 
 ## Israeli context
 
@@ -341,7 +341,7 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 - **Loneliness and neighborhood safety (aged 65+)**: **26.6%** felt lonely occasionally or often (**32.2%** women versus **19.9%** men; **23.1%** ages 65–74 versus **31.6%** ages 75+), **7.6%** felt they had no one to rely on in a crisis (**9.1%** of men), and **22.3%** did not feel safe walking alone after dark (2022–2024 CBS Social Survey average, Shnaton 2025, p187, p257); among about **201,200** welfare-registered adults aged 65+ in 2025, **14.9%** of those with a defined need had loneliness or lacked support (CBS 344/2026).
 
 <div lang="he" dir="rtl">
-<p><strong>מיניות בגיל השלישי — עמדת משרד הבריאות.</strong> בדומה למסר המרכזי בפרק שלפיו מטופלים מבוגרים אינם נוטים להעלות קשיים מיניים מיוזמתם, דף פורטל ״הגיל השלישי״ של משרד הבריאות (בשיתוף אשל-ג׳וינט) מדגיש כי מיניות, יחסי מין ואינטימיות הם חלק טבעי ובלתי נפרד מהחיים גם בגיל המבוגר, וקורא לשנות סטריאוטיפים ודעות קדומות בנושא. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/">משרד הבריאות, הגיל השלישי: ״מיניות בגיל השלישי״, 20 בנובמבר 2025</a>.</p>
+<p><strong>מיניות בגיל השלישי — עמדת משרד הבריאות.</strong> מטופלים מבוגרים אינם נוטים להעלות קשיים מיניים מיוזמתם, ודף פורטל ״הגיל השלישי״ של משרד הבריאות (בשיתוף אשל-ג׳וינט) מדגיש כי מיניות, יחסי מין ואינטימיות הם חלק טבעי ובלתי נפרד מהחיים גם בגיל המבוגר, וקורא לשנות סטריאוטיפים ודעות קדומות בנושא. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/">משרד הבריאות, הגיל השלישי: ״מיניות בגיל השלישי״, 20 בנובמבר 2025</a>.</p>
 <p><strong>סיווג הקשיים ופנייה לרופא המשפחה.</strong> הדף מסווג קשיים בתפקוד המיני בגיל המבוגר לשלוש קבוצות — קשיים פיזיים הקשורים לגיל, קשיים רגשיים, וקשיים הנובעים ממחלות רקע (כגון טרשת עורקים, יתר לחץ דם או דלקות מפרקים) או מתופעות לוואי של תרופות — ומציין כי לרוב הקשיים קיימים פתרונות בהתייעצות עם רופא או רופאת המשפחה (כגון חומרי סיכה על בסיס מים, טיפול הורמונלי בהנחיית גינקולוג או תרופות מרשם להפרעות זקפה לאחר הערכת הרקע הרפואי).</p>
 <p><strong>מין בטוח בגיל המבוגר.</strong> הדף מדגיש כי גם כאשר אין עוד סיכון להריון, יש להשתמש בקונדום למניעת הדבקה במחלות מועברות במגע מיני (הרפס גניטלי, הפטיטיס B, זיבה, עגבת וכלמידיה), מציין כי קוטלי זרע וחומרי סיכה אינם מונעים הדבקה, וממליץ לפנות לבדיקה (גינקולוג, אורולוג או רופא עור ומין) בכל תופעה חריגה, כאב או גרד באיברי המין.</p>
 </div>
