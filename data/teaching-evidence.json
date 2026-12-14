@@ -1,1 +1,2435 @@
-{"claims": {}, "corrections": {}}
+{
+  "claims": {
+    "question/mcq-032a2c18787b874cc9ffbb4a/opening@9b331efb20195272faf95fada63995cc7b6f021439eb8064c74dbbd7538d79f6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/opening@0b251fbe517d4315fd5febf709dc226a94d5353180c2a502869b89d820379791": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-0423ebcb53694bba705308c1/opening@d758f0b2e27e6fedc736e4db65a9cd6437b182acc29774774ca796252c9b51a1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-060e84167055750806ba94e0/trap@3fef203f145eaf33d9d005e8a378d3a26fc532170be0e5712b4f942ad7411bfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1536",
+      "firstSix": "Tertiary hyperparathyroidism is caused by parathyroid",
+      "sha256": "24780bfd23a6c494304f4e80ba0e41f6492a0db5a50f390f0c8ffc722419c3fa"
+    },
+    "question/mcq-069b0080652fe75918fce935/option/2@67933804cc84fafa74a6552260596974eb5296697e5a1bb7f20ca7bf19e35646": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בהעדר הנחיות או החלטות כמפורט בסעיף",
+      "sha256": "f8406347202df9a15c91361186a2150d795a57924c6a345c7ae78e83975c78e5"
+    },
+    "question/mcq-06ca38fae66a4965da4e01c2/option/1@1d7fbed6c2afd31986b85633852a69794c0ed7d49e9367faed96c81e1f95e701": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "Age was not predictive of survival",
+      "sha256": "55bb4a5447f717e2de5bd39bfb8bbe0156914e7a5e1c8cd53a5b6a04ecf0afc6"
+    },
+    "question/mcq-06ca38fae66a4965da4e01c2/option/1@edeb985015a2830de7f5d01fd14a2f1f8fe412f165f2abad90c297fedc2c66fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1447",
+      "firstSix": "Pooled analysis of eight North Central",
+      "sha256": "a6286f60381685adc17cfebf41ff014263b704e54b34e3675b5fc801f191d7d8"
+    },
+    "question/mcq-07f49430eef5b1b8db3963c9/opening@43fb56d36b91d55559328fffe4b5a0405f6528008f8f9abc92694eed6d593fb0": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "א32 בכל עניין והחלטה הנוגעים אליו",
+      "sha256": "e392e257c6b6d6e16cb052aebfa834de1c2b15b37bdc4268ecd67ae858c2094f"
+    },
+    "question/mcq-0884007ae8356510bd19935b/option/3@363105a6ce72eb9d66fc9833c2281d6b68abc8f44c74e9d71b1eaa159cf1194b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Adults treated with gemcitabine have a",
+      "sha256": "4796c5de25f928b0e70df65584b8ae130232d2df17a72ad44efbf68f2725cbdc"
+    },
+    "question/mcq-0884007ae8356510bd19935b/option/3@766a929a3637525a04d86d097dace1e42b9d03df5573c76110c5ed33ba82eede": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550"
+    },
+    "question/mcq-0b4352830f41f6f12b4d704c/option/1@6faa3165e93c5b627c79f4ac1d5e7f7c13105c6e054ee574658c298c2bc83573": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "חלה על המטפל או על המוסד",
+      "sha256": "7928bd7550ee8ffff2a81b563a25a182d2d0e2c8ef7a4a5f2381a083776b32fd"
+    },
+    "question/mcq-0bdd262fd2c715aef4c4020a/opening@b6ca795510ad80eb08dacee3d40339c1c65020b7721b656968dab82ed7c376c8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-0bdd262fd2c715aef4c4020a/opening@c2cebfd29108e84b2ac00c982afe4e639369320cc9dac4e88efa4eebfbf8831b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/opening@841e948603578c84fd6cad8971dd54ab9935df7740c7bcd1f14d035fc58663f9": {
+      "source": "required-reading/1GeriatricsDivisionBroad.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
+      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/opening@977664174744a8a6d390981dae39921af4ae26c2e2e12a0c0bb539a8f0ed0b6b": {
+      "source": "required-reading/1GeriatricsDivisionBroad.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "question/mcq-11e4b9245efb818043821053/option/1@faecae9030d14389529c3c0834c6375ca6a7c8adafdeb876964aadc8c00d33cc": {
+      "source": "Harrison 22e",
+      "locator": "p. 3420",
+      "firstSix": "Most patients with one or more",
+      "sha256": "7161d5b90a263d05d27121dcf145cf751210248d1df1129b461b3127176b1cc7"
+    },
+    "question/mcq-128dd7b51db5c96a286ad396/option/1@5defd191a4c5edba7c87f1f99f6f681e66670fa520eef50a7f4840ad26ac6ad9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1403",
+      "firstSix": "Each patient's total CARG-BC score can",
+      "sha256": "d82c64f6f2feab07b81e81cba77790941ce58358b6d0261a4d033c5e975ac8d5"
+    },
+    "question/mcq-13514005c83572b10ee7cebf/option/1@3e3d1cd8758d2f0b6b38b59325291fa79dc81840ab474d23b1524c8cbf32b921": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/option/2@bea61343c2fed2dc6d46e60b4fb2dbd33255b32fb6907614355679c19b622de9": {
+      "source": "required-reading/8LicensingandOperating.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702"
+    },
+    "question/mcq-15662ea47a3077f0548b2025/opening@1c815b76dea05b4b59261f53c6aced6a34f3d458cd0ca457583cac22f2ddbc88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Cure rates with MMS for highrisk",
+      "sha256": "fa63fb6ed983f3e3a6a2f5a5af16aeac3698a692be878a8b09c7138f7f05103f"
+    },
+    "question/mcq-15662ea47a3077f0548b2025/opening@be29600a5e5ea33a60f79205a477b236f7638fd289924c52c046194eeb3ede1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Rarely adjuvant RT may be indicated",
+      "sha256": "58e56fe19f231d1201baeab38bcab8940a4a7068da7df06a029e3b111de38c07"
+    },
+    "question/mcq-15662ea47a3077f0548b2025/opening@f2c5ba6ea24619d71f22422e5771df4863f7f7ff0909c4bab0e2dfeb046e4848": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9/opening@f6c81b5ab2ae7d890a2b16e8c2f9fc90bbb7a585a8b71f3431724dde03debef0": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-180ae8517c7788df09cb3019/option/3@c1f8a2af3c1266114deb3e4985f47920f47530c2ef8558d276525e9dfaa6f408": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1501",
+      "firstSix": "Monoclonal Gammopathy of Undetermined Significance Definition",
+      "sha256": "b79db4bcda1d5f4d4212241eb04ee38d31c33ba7de0970842d3f9a18f37db7d2"
+    },
+    "question/mcq-1904407ac923c5e35093bc75/trap@e9185c7984dddfab15c0a6c8f982233ca1128bd0575b9265a6db74120220d4d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Stage 4 Full-thickness loss of skin",
+      "sha256": "1125d983b7bba831991d1bfb2a85cd792b5f8ec99ed5e5acad9ae013a1b77cf9"
+    },
+    "question/mcq-1f3d575732789f07238370da/opening@e1f271d4d82e4c7b2722837237e20c35132ae04062785bf090f8805fdf48054a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-212c8a36867291ad136fc1b9/opening@a71e78d7b79feb371f5006486001e99287f003af71ee2223f63d4a362f4cd4e3": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/opening@2389b8d37da034483737459f526f67ce57dd43a1c1e01916ee7656270e333edf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-227512ff3c37044dac5476d5/opening@76e27ca4c58cf3d63aec0da478377cfea2dd15392b14a3a6b059453b12a41c4a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-23973a673bff6e4a4c7e8ff3/option/0@5ab3abe9ed12d3f42fedcc52eaa584705575c414082abaee8328bcce13d1a840": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
+      "continues": true
+    },
+    "question/mcq-23973a673bff6e4a4c7e8ff3/trap@646eb8bea33cc1a6e70f55a06aa8cacf93ad2f9bc887a2f81501b5fd710e826c": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
+      "continues": true
+    },
+    "question/mcq-240525f04ec8fe2e72e6f4ae/opening@be5d8f7038f587fcfea646f8892118deb3300e50234c228cdb33ac8a5e0708f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "Although MCC is capable of metastasizing",
+      "sha256": "8456956c738173766ccc0df19e7916cd7b828c7d76221c2d34365f229bebe62b"
+    },
+    "question/mcq-240525f04ec8fe2e72e6f4ae/option/2@0143ff78cffd777f186b47c892e6795a400d249968eba7e3ca8c5ebe0b24efd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "Although MCC is capable of metastasizing",
+      "sha256": "8456956c738173766ccc0df19e7916cd7b828c7d76221c2d34365f229bebe62b"
+    },
+    "question/mcq-279699f705a7b77a9d432713/opening@3371d4ba6b3e39d8062f0f98eae0936b25541cb6ff1b526deedff1ae0e6952d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+      "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+    },
+    "question/mcq-28e457d4f16219602ae4dfb1/opening@2d242d9a13a7757ff737ba737ed2df666af243c066cd1577ae11ff4c3a5f9664": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "א16 מוסמך להסכים במקומו לקבלת טיפול",
+      "sha256": "da2676e2f84f954666855a3d2da18fa2e39b85f1da1c44f95461d85741c5502b"
+    },
+    "question/mcq-28e457d4f16219602ae4dfb1/opening@7b86d5cab7ccb86f84134800fbe6ba9bddfbf255cce95f487c9d8a0d4bf2a871": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "של קופת החולים או מי שהוא",
+      "sha256": "ae9d0880e3ec2bd7d0c0c02201d511999f3a971769a7fc50ea34df25b4342517",
+      "continues": true
+    },
+    "question/mcq-28e457d4f16219602ae4dfb1/option/3@23357662272214a96269a653e9db1c23abd96854a8f3618c65306c6c8addfeed": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-291a7496d603552cc0659be7/option/3@10fef25a15b7dd2ee971a2e2225927c95e4895432e69e3be982d91118aea985d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Side effects from hormonal therapies include",
+      "sha256": "9bfe6eb83fb6fd66991b0dc01930379857c5c7c1a2b0792b86e504429ec8aa09"
+    },
+    "question/mcq-291a7496d603552cc0659be7/option/3@d80d75efeeffab5e7973c8e6d2b34ba655671bdb33f371d318f7cb3c3b64652e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "The well-known higher risk of thromboembolic",
+      "sha256": "e4ca855ed91805f4b06d943ee3de5fcdc746372a4308a5544cd4c8fa8b600666"
+    },
+    "question/mcq-291a7496d603552cc0659be7/trap@34018f980676ad8b86fb76c1640ff132dcdf7c592074a5eec291d8fbccc8970d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "The well-known higher risk of thromboembolic",
+      "sha256": "e4ca855ed91805f4b06d943ee3de5fcdc746372a4308a5544cd4c8fa8b600666"
+    },
+    "question/mcq-291a7496d603552cc0659be7/trap@f9cb6ae80dac15eea137bce2042fbf8bf21e1ff510dcb36f29020b43bc45981b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1390",
+      "firstSix": "Side effects of impotence breast tenderness",
+      "sha256": "433055481955b96fbcfdbd019d258fa0ba7959712e5e8c67cdc6eef924f9e22e"
+    },
+    "question/mcq-29f0937ec839e073e672b689/opening@8a7915dee7ad959ea6a2a3f3d66542eedf7e5f5b75cc6b0f6c8523c84938c65c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "Indications e Congestive Heart Failure Moderate",
+      "sha256": "0dc98bd4aa8326e0dae2444f585d83a45060ad939c2439b9ab239ba93a024ba6"
+    },
+    "question/mcq-29f0937ec839e073e672b689/opening@d789af4d56aa62f18138aff77b2e1e81457f0116a362c0c03bb724866775d4b6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "mana TABLE 133-6 Indications for Cardiac",
+      "sha256": "b4b91bbb48e8121d047cc11281dad85a73e4995d4ee0b0ef26120ee9456ea16e"
+    },
+    "question/mcq-29f0937ec839e073e672b689/option/0@fc657e8c71cdf5e28ad85baf40a54409fca1165a2c93f91630ae25787853fb7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1046",
+      "firstSix": "mana TABLE 133-6 Indications for Cardiac",
+      "sha256": "b4b91bbb48e8121d047cc11281dad85a73e4995d4ee0b0ef26120ee9456ea16e"
+    },
+    "question/mcq-2a4c7ca09dd04d146cd757bf/option/3@4638007af88c2bf57f38486df7b7015b68daca69362cf94c5258674375f80a6c": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/opening@8c1295ab2987a9b6440d4972500f7cbfbe1cc98d0d0e11eef13583f27932114b": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/opening@bc6f555105d0d998ff3b5126355de568849f03246fb3fab9c6cd7274e563e2c8": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/0@baa3c031fe7664e9be57e756881d0d65e41e7ad7ed965c551023b5feacdbda8e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "עם כניסתו לתוקף של ייפוי הכוח",
+      "sha256": "a4ae367f1a9931b5bb761a97eadc787a211473323b2f982206483bc955d7169f"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/0@f38ee29fc9cf525400c13f2668d417b9546456e33377684867d71a10fb5e34f4": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/1@f9f28f48c4b25e7cd56164fba5bf21bb3503b082bc47e78e4bef503f932557d0": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/1@fede22761866907efea64ddd8ef583adc82e8919f85e2d3e1ee25886a778486a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/2@d6d5ac1497a5da4ad1d2fa7c013d686744fbbfdba0ecd56c042d9e2e152e4cc6": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/option/3@6211655ed7cb5fff10e6aacf850fd2ada69f6add01ba16fffc209619542f5cfd": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c/trap@3cb71075c93e2f29de7fde3d6c928010a5619ee837b3aafd84ab59fab3789879": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-2c223c2f36036e7414b416d7/option/2@5627276e73d1e5744e12ecc0a643c5a8461483dd1ca2f6c7b904387fadd137f7": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מינהל ה רפואה משרד הבריאות רחוב",
+      "sha256": "4047af2f61efd504f7ab142124b6ad22e712679d8d9184f40b04c0559d8710db"
+    },
+    "question/mcq-2d0c6eea65796f2e5232dbac/opening@ecafec11c412b23ef3bae583a6288a6d8013d47bf6ca77e6a4b8265a7c194548": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05"
+    },
+    "question/mcq-2d0c6eea65796f2e5232dbac/option/0@64a6534dca0c1d330528cb635652ac9c12d977666211b2a7db8914156254c7dc": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 35",
+      "firstSix": "א32 בכתב על ביטול ייפוי כוח",
+      "sha256": "c79d1d684719b2f6eb177d02e91aaff924ed86fa74be59095123cccf119b9b05"
+    },
+    "question/mcq-2dd76207e83e7e217c487c55/option/0@33b41803ad981fb5b1aa7750629e19106e8d2ca3d844b4c4a7011ab783aefdfd": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "Preoperative therapy with a fluo ropyrimidine",
+      "sha256": "c5f3350086307a0dbf78b2bc54aaa159f5a2904265376ab3f786e69608d8bd02"
+    },
+    "question/mcq-2dd76207e83e7e217c487c55/option/0@b0d64785b3f00eaa162919a391d6ba28b389a92d3fef860516613c86641cf66e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
+      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
+    },
+    "question/mcq-3257955bfab5d377d4bceb50/option/3@c9392c87f3b6d28d6b4127de99e647e6c6498859fefee9b7486833dd60cec21f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1702",
+      "firstSix": "However a large prospective cohort study",
+      "sha256": "4d68cd2235265670dafcb56d08d9f93a4058df7627a644620ba29e99df3d6199"
+    },
+    "question/mcq-335b993e94e42f98c779df5a/opening@cd8d786a854abbbb7bb7bf8745d3ded44eba5c0f9a9d806462b865bd86e91423": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1"
+    },
+    "question/mcq-335b993e94e42f98c779df5a/option/1@033da1bcaf795cadd5313a7fec82d538e7dfcefa5f0ea42ea6323da562310526": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JJ J J J J J",
+      "sha256": "460d174fb8326ba4bfc88800337c28665933b30425c9b83e9e5ae43afb59a710"
+    },
+    "question/mcq-335b993e94e42f98c779df5a/option/1@483759309cbf1f610666d88483fdac49b454a3bff2ef77f44e8146f9b26232dd": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "JJ JJ 9.3.5 J Jתצהיר JJ",
+      "sha256": "06181c165348d4358d1e580c687e66f68c1e773c5e460d3ecc70110dc544e089"
+    },
+    "question/mcq-3398a54d81e08867dbc745b8/option/2@a40ef3aea9a57df0ebe55f00d4f61b849deff9c548a286e37132e48d1bae6829": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "במקרה של חשש לסיכון מידי ימליץ",
+      "sha256": "cc6a96a5fdf9a202eeae90c83973ff0aedb5dd548c8c24042a1853ab066078ff"
+    },
+    "question/mcq-394b09b012e422c737c9189f/opening@28c206783660add0ba5f5a71bdf0fafe09d3fab4f45b2c0b4a213413e63cead3": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520"
+    },
+    "question/mcq-394b09b012e422c737c9189f/option/1@19fab21b3c010c6101d227f13879b1c8b56784bde3eb7476910bdb66caf8bbe5": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 62",
+      "firstSix": "ולהסביר לו את כל אלה בשפה",
+      "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/opening@60efdab48cbed52e152e12cc5c7effe67b2b70b1103a610cea13cf92689046be": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84/trap@42a2d472da52a20d6873f1b1a2d454806e33a009ca44021ff234491cf7aec7b5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-396d8ddd14c8a2986874a6b8/option/2@94550d5a615b260557055f58b8a5214ab9510d6e0eae39e6a865feafc0072d42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
+      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
+    },
+    "question/mcq-396d8ddd14c8a2986874a6b8/option/2@acf97a057cf6c37c0b4078850113266e3f31f89dd9259ced56e55cbf4170e504": {
+      "source": "Harrison 22e",
+      "locator": "p. 658",
+      "firstSix": "The second circumstance involves patients with",
+      "sha256": "7916ddcaf016263f9a3981edb365591ba1c4ab87bab0410977330478f9cc27a6"
+    },
+    "question/mcq-396d8ddd14c8a2986874a6b8/trap@9652d82a124d192cd3a33974501e939b925cd0a590df6e8ec1f1443d81b8d967": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1442",
+      "firstSix": "Neoadjuvant/adjuvant therapy localized rectal cancer Chemoradiation",
+      "sha256": "7e593a39b0c6e57017468bc36a62f307b35aeb0df24d4525fffb803cc581b52f"
+    },
+    "question/mcq-39b7ea05209e7f427e2004bf/option/3@48b58cbae3a79ac6134ed33f5c0da2085d0638c7bb16952d5f8030c3d2e9f32a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Catheterization of the right side of",
+      "sha256": "bfe9c46ff7deef6e06b65e60f0a6d037773fec17a56430b40af6fa99f185aaea"
+    },
+    "question/mcq-39b7ea05209e7f427e2004bf/option/3@7a342a01942cf874e92a0700f477218371a9222068a4d5e67d6a1f96efc70c70": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Clinically significant RV infarction causes signs",
+      "sha256": "3e3ee2a59a414c0085a05f3587d4ac79d46cc64cfe8946589b96fdaf0d95791a"
+    },
+    "question/mcq-39f070cf34c2f6e0e9b2eff0/opening@e667e107b75dd3066043daa62594cc37f3db32df0ea7b9b46dacac5affaebb58": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-39f070cf34c2f6e0e9b2eff0/option/2@05243d8ef087fc7107acbe84a402efce0bb8d9bfea3797265e67cc4d8e95a0a1": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-39f070cf34c2f6e0e9b2eff0/trap@f7492d14076ca7fbaa8fee8ca1a748306e4588e0cd9798f8eebb5db0c736a88d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-3b15b5492eb80edf35e167b2/opening@ce338f1d51579a825894ef7338dca47936168c9a52cf8eeb21aeead522057c49": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-3b5b33f466553786f738f776/opening@6f9600c19d395a8795a5735aa4f98ce799557145bf25ddf9555cafeff2f59e1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1580",
+      "firstSix": "Side effects of GLP-1 agents include",
+      "sha256": "5ec61caa7386aa009e82b8d68386aa8f2590c85050dc92f4734839f33576c48e"
+    },
+    "question/mcq-3cfce787a6e095f6e2d93066/option/1@0e8ba717b596ec89c2db832d5ae857585e1b34b6bbfa7b15a12d0562f4f888dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-3cfce787a6e095f6e2d93066/option/1@c80f8eb1f3287b8d0fc3503565c68eefb0972390210279f2c47d7d4a67f49844": {
+      "source": "Hazzard 8e",
+      "locator": "p. 482",
+      "firstSix": "TABLE 33-7 WAYS TO MAKE AN",
+      "sha256": "c988501ef25b9432e6bb3ded58844a6f158d66a9a216b056c350c714e24788b6"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/2@4df676ef742a06092f3e95158ced9957da51e45d95751bd12e53f4f80df3db66": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "f0f3015c220c82f149a3e18f85482045d7d04de3c0d8e6f95666dda947886956",
+      "continues": true
+    },
+    "question/mcq-3f99c17a0288f5635d22445f/option/2@b7de2946e8359112b3d1fd1caff7cdd18a5deda0a93641c54b0696704488fb94": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הנוהגים מעת לעת במערכת הבריאות בישראל",
+      "sha256": "a0c2e5b080d8aca2adc2b29d73d0a9b008edee02cc285abea1215ba0a7753e19"
+    },
+    "question/mcq-4098cf08461f5604a264a7c6/opening@98283b75572b330c3958d75cf1566706a6e9def82ef182248877aad7376e9f6e": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "על פי חוק החולה הנוטה למות",
+      "sha256": "8d580a22776a99035774c0a758dee5bdc3e80f2ca2118ca9e44a8621f7370027"
+    },
+    "question/mcq-4098cf08461f5604a264a7c6/opening@db0181fd00303c6ccf56c605858d1760aea4b71c340e4be0412a260b40480dce": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "החלטה רפואית לעבור למתן מזון ונוזלים",
+      "sha256": "475de9c70d57f24ee7f8c1a0b284bd1907668c5f906d4a5612f2548d8b0f9257"
+    },
+    "question/mcq-4098cf08461f5604a264a7c6/option/0@7d2c9a0a8d9fa945b4b45ac178ebd4a8030f4aead6da30c4450d782e54e3c347": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+    },
+    "question/mcq-41a840b17c28ea089331fa78/option/2@a112dbc75db6f007b851a1e80e3f5f9c6d0eeaa90663b297d27c4aa463c868da": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "הובא לידיעתו של העובד הסוציאלי במוסד",
+      "sha256": "7652fd9da84f16ca74bfd97b1a86a089688586ad3f94f48504923a97ce19a8d0"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/3@0788c16226e8d36bad3941249186e4d64db43161f012abfd8c43436e01e76c92": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a/option/3@5f8f661684c6d98a6d758029a3966f208051238c67fa7ae6f4790227d0ce8e9a": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "א14 להינתן טיפול רפואי רשאי לקבוע",
+      "sha256": "7c9a5675bbbea03733bd954c9d0f705d859ad85739ccc5bd9bb5b7c17347f670"
+    },
+    "question/mcq-460e60d9dc77b2d5eab3ec24/option/3@95682ec8066af2831553377917ca85d3b9920c057d8ca3d2d5b5f92cd1b92feb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 724",
+      "firstSix": "TABLE 48-3 CLINICAL MANIFESTATIONS OF POTENTIAL",
+      "sha256": "822722378232166270be26cb03e3510e2a1df6d88bb9ee2cf19372f23d504a97"
+    },
+    "question/mcq-47cdedc63539ff9d8d2a3bc2/trap@995ca93a77fedfe736b548543f838c00f074028946d6f6948f4ba375bc23fb07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "Several investigators have studied mesangial cell",
+      "sha256": "3486edb5a7196448b04ffafd55a1cf9fad1f03bf3a373d898c80a99c1b0acf93"
+    },
+    "question/mcq-47d95bf6547bf0d42b1913fa/option/3@c730e45a763970f62fe8b109804ee56322834a6b201be9f65d3c69c213cb987e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 388",
+      "firstSix": "As RA has been linked to",
+      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc/option/0@66b67cbf6be75aed761111147b1a06601e31e3cbebd5c88b86cf48d2e496a386": {
+      "source": "Harrison 22e",
+      "locator": "p. 346",
+      "firstSix": "Phar macologic diuretics selectively impair Na-Cl",
+      "sha256": "9d0e5f52b34e7a3418366ed026a4f4eb6fbdcbbd6d8f24739d5ee8c7e623446f"
+    },
+    "question/mcq-4a31aec84848c723a049cc01/opening@6c5416553d8b27966030ab214e72cb3bc50e0e571c9f5acd7e0f4357f579b441": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בתקופת ההמתנה יש להקפיד על מניעת",
+      "sha256": "ed8e44d97d3c44e691e51c2b4659530b6602d16f71a129c9271b41d063595ff0"
+    },
+    "question/mcq-4a31aec84848c723a049cc01/option/2@32b52aebb76d61e8ed20146187a0e639f8c0c801d7af7c685df1c529c3ee7a91": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+      "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe"
+    },
+    "question/mcq-4a31aec84848c723a049cc01/option/2@38b77de1443423dab0dea2929f8a200ea887daef73b68f5c62dd816d5045c619": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f"
+    },
+    "question/mcq-4aab481a895706866b3e0388/option/3@26b4fa8613572ce7b4588607e19e5e1f3e9d0622c192daf288a22c65fd4f7236": {
+      "source": "Harrison 22e",
+      "locator": "p. 1043",
+      "firstSix": "Vancomycin 15 mg/kg IV q12h for",
+      "sha256": "3151c59eeb0da73d3e0b22b9c9416a2bd724ac753b015b646f5a31ad9e31191b"
+    },
+    "question/mcq-4be5e3d7aa22af8252cd7e38/current-practice@24aaa774c6f1e13be34276fc11c0d4a03889c5d5598ac89d155a053ca4f8141a": {
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "firstSix": "Andexxa will no longer be manufactured",
+      "sha256": "9a4b9f5c96974b7344b154ffcf1731cb52584a1b326ca982e646d883c0e8cba8"
+    },
+    "question/mcq-4be5e3d7aa22af8252cd7e38/current-practice@8845949fb52da508154f562fcb0b25daea2d3eb9cc0327c3446a603edcfd168b": {
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "firstSix": "Based on available data the serious",
+      "sha256": "781797dfe87178ba096378096739c00986d8b4849e491adae39014f05815dc0f"
+    },
+    "question/mcq-4be5e3d7aa22af8252cd7e38/option/3@5eaf3a2bd9141cf65171580ded9c98c78236923cd0047686e3fe415feece7608": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1522",
+      "firstSix": "Andexanet alfa a modified human factor",
+      "sha256": "9ce4f1e8b376ce236a69c3b61115259430721db025e5156dbb1c5c3ef4404fcd"
+    },
+    "question/mcq-4ff5e408908e7409ed5ee905/opening@2e27971cde3d8f35fcb5401dae79bff2e5d02b56590e7fba33659c9afc22937e": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "The combination of a high AG",
+      "sha256": "a440d5cfe4ccb522b57d6fa951ecea87dc432ae612a7a11c91928580d4c61b1d"
+    },
+    "question/mcq-52227da9b572ad05e4841086/opening@e12d910610d97249494f14cee3a4e6e8ef147f5f063badf70b10577edcfa549a": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-52227da9b572ad05e4841086/option/2@cccbfe5f16437c51e91b53a0f38fc7d5c713215d9f1e2e2dfee224b7724d5c8b": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@a5919503fbdadde3644970e57e8cb2be69c431e9e2d736eb35700a6b64524c10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
+      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/trap@bcef59719279cfb1f51e35f394517ef2522bd7d03f79cec64d4f99626be433e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1577",
+      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
+      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d"
+    },
+    "question/mcq-53d9297e0bb9b1b9ac69cfb1/opening@810b78ff28c5fee84ae6eaa41b16ba2def14a0e982c02f3621b3e50bf97cb61f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-53d9297e0bb9b1b9ac69cfb1/option/0@2cfa8c6d0603d6dfbbf0ef6db67e83f0cc7713a5d7140fd3d901ccf26d7291ec": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-53d9297e0bb9b1b9ac69cfb1/trap@1270d3d24be47b85e9fc34edee313d08477ec20bb00a5db5b8651b4da23e2b7a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-56e863b7db74859b149e6b11/opening@e24b97d7cc3eb922fcc9f3c33b7e0419794e68721a20b2244b5fc66f57588b1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "7a8bc449bf27ee5850d2205d27719a1b20d9aa8667ee5c85ce20321d8c632ef7"
+    },
+    "question/mcq-56e863b7db74859b149e6b11/option/2@34b9248df9aadc7b20da79e9af7270eda0e5b6af8c84cf36f2950b9665d03b20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1688",
+      "firstSix": "TABLE 105-8 TREATMENT OF COMMUNITY-ACQUIRED PNEUMONIA",
+      "sha256": "7a8bc449bf27ee5850d2205d27719a1b20d9aa8667ee5c85ce20321d8c632ef7"
+    },
+    "question/mcq-57f3e3ab49d029a8cd7fa2d6/option/1@ac9f2b12f5dc632a83db7628160093fd80f87f5d40b9a8569faf33040f46ec6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1547",
+      "firstSix": "It can be difficult to distinguish",
+      "sha256": "3cd2af58d2e314240fd5f80831e068cf43b37b812f643e837565f85765c02d30"
+    },
+    "question/mcq-58bf3aa2160aacc4c9828773/opening@7683c3b3678888ea9be243c6f01c395752be25a36eced80069906b199dffef54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Second-line hormonal therapy Castration-resistant prostate cancer",
+      "sha256": "d6b000a4b851183999989efeef76e9f59e0181f7bd9023683afa7bf41733762a"
+    },
+    "question/mcq-58bf3aa2160aacc4c9828773/option/2@28a5b309fc8bbad9329a602e6d4508a30a3833949f518169e26dd1b84335a24c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1417",
+      "firstSix": "Seizures were observed in approximately 1",
+      "sha256": "89488a4fbb55544c1173eaeb235de0093c32c5b1c3838e34ffeafc590bf75b37"
+    },
+    "question/mcq-5909d72ba09fd82ecc293248/option/1@765e0139828724a560ba2951dc77dc1f0fa2edb81e59ca43d0e9a5754ba73faa": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-592065279118ed6571a88b01/option/0@0ae682ae414407e83bef1d260df02b5696e0dac4a0b7c971e9378fa73fb7a03b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "In addition alternative etiologies for delirium",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360"
+    },
+    "question/mcq-592065279118ed6571a88b01/option/0@8f8f95e7d3df868db2422508be64008f062da1eb2aebe4e1751d7d3ab25d5d86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Presence of warning signs such as",
+      "sha256": "e0953b99b627d5b20ec3321a931c0d83092180313766a6ec2f8b548410f64edc"
+    },
+    "question/mcq-59bd21808d801f559981972a/option/0@2a719e9fa0efa9e1b6d1c62e2d948f3d4780ac0c034fa68af71e436ea925e777": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Therefore for most older men with",
+      "sha256": "ec092866074771ed2df6e6c22abee7e96282d3deb4ee80052b685ba364a3da56"
+    },
+    "question/mcq-59bd21808d801f559981972a/option/0@6e6bddfafcffb0943b2c735f565d3a6109f039c9fd09ae3ad9ab19870554d47e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "One of the double blinded RCT",
+      "sha256": "001ab1539a26c29238df56fe63cffd54876b7a5ce0c8ec830fb103aef468caa4"
+    },
+    "question/mcq-59bd21808d801f559981972a/trap@8cde06e53c0c0df09f1ed0c3c9dd89c99e240039da85560294acb05e5b26172c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1710",
+      "firstSix": "One of the double blinded RCT",
+      "sha256": "001ab1539a26c29238df56fe63cffd54876b7a5ce0c8ec830fb103aef468caa4"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/option/1@8aff4d9ae30de4d23b6b064ca13e3ca6d27285c5929b7d861b39327b2222761d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7/trap@844e82a6ab1ce83bea7d17a679f84883532b2c7fe159313e9819db7c6b2d9730": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-5c2d6f615d3a56c622cd1608/option/1@a7f681a49c904dc9ba8ee184fc9b4cdbc14436e19e2b4a5630bdb92cdbe0b6ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1534",
+      "firstSix": "Also treatment or management of potentially",
+      "sha256": "04a0bbb9541227b7c87e4ebdedaeb5f1a0f9e05a0e80295c3e779d5034da3d0f"
+    },
+    "question/mcq-5f6e9931b003fdb524b16043/opening@f559b209aa2fd6aff019a0f4104651f3ef21f92ede7c8cc3d7793441cfde27b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-61d765bd35176cb394ea1d4c/option/3@9d4486644d3a11969f9de134468b1c53dce567871e4b15f0fbdc62b5ac2dfd0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 375",
+      "firstSix": "A history of prior myocardial infarction",
+      "sha256": "257a8c9ccf28317c36353f1a15ed6bf42034647e38b119b1a4725f18b397b11e"
+    },
+    "question/mcq-667f0175b23376efb315e0f9/option/1@f970bd190bc9727b50bbe00e4c71a54b38936d8d85588952b12121b7cc745310": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "Another US study however could not",
+      "sha256": "b63e261e2a371782b529052d3666f2d9027626455582cc9486046c9f246ecf98"
+    },
+    "question/mcq-671aed99682676c96cff487a/key-note@6667681a96aa84a20a5c075f8ff1998a47f37bec29a07ffc29a2b9bfa3c63d31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1568",
+      "firstSix": "Therefore both the ADA and Endocrine",
+      "sha256": "155d4fb2bb41641f884799920ceed0dc393df1788a66e9a7a97885c95ece86a4"
+    },
+    "question/mcq-671aed99682676c96cff487a/key-note@987c3f935747cb89704d949ce4c355657ef7cfe743892ece33b94a95e6c36614": {
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 13.3 Screening for",
+      "sha256": "1b25807d7fbe72a3f77742e2b599bc6c6c1cd2db54bf9d3daa30f21714d5b63d"
+    },
+    "question/mcq-6b2752984a45fd5b6744c52e/opening@45a65ed0beeeea25071b166486911da45b7792037ea6b9a789073ca8c08a43a4": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-6c1c6cc334fb14a3e8dd85c5/opening@dc88690b9abf3ce777a0c72cc0d68bf0ac2200dc819f32d6b1576d5d2d21fdab": {
+      "source": "guidelines/PubMed-33271092-Andre-2020-IDEA-final-overall-survival-LancetOncol-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "For patients treated with CAPOX 5-year",
+      "sha256": "687247349a87705ce2b9c447e785970342d152f0e4efd9701842375486135439"
+    },
+    "question/mcq-721c99d34555030c0063dd8d/opening@14bfc4bbf8eee04d313423115a9dbfbb32e04c55c417ec9dbdf49357c4b1569c": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-721c99d34555030c0063dd8d/option/0@5e234bb97ad8b4d94905010616ce8a2036da0c4acfccb8d3223f9f9935f0c65b": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-73bf59f76330e3f61b1678fe/opening@e68319a7a7c4b30fceec599d3dfcf8fcb6202711c1f7b34a627ce1ffeee453b1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-76e5452e989261d17bc67011/option/1@85ba8a7a2d4847c642f6e7e6d070d1a0a5207416b17ec02927acd6d102945e1f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2933",
+      "firstSix": "Although the clinical response to glucocorticoids",
+      "sha256": "c774777d53cd5d5b149c82c9e0d375aaad70c883ea7a6f58a9f4931d86af9acd"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@1fa43fb652e4dd4f1807186b6d95310593dfa72073dbf2b7764422bcb2a7e88f": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 74",
+      "firstSix": "מצומצמת מן הסמכות הנתונה להם לפי",
+      "sha256": "4aa64291f8316908268405be225e2239be92fdd72e3c592fbe9be1bbcc89cae9"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@4e95fbbbe835c7d3118e4e30dd4ca69ed1263f924533545e0b44d18922558d86": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "א33 אלא אם כן ראה כי",
+      "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/option/2@03d168f27e0f94c93b14957f7b7c56096579cb5bd039d356b62af716fcffa7f2": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
+      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69"
+    },
+    "question/mcq-7aec9718360e589f97e6c458/option/0@2cf113a8e8b2c63da96026c89c149d9d19e186160ee229342d8442c80cf29ddc": {
+      "source": "Harrison 22e",
+      "locator": "p. 923",
+      "firstSix": "HIT can occur after exposure to",
+      "sha256": "3107436f8fd36c64f3eca86598b5e484c0e777ce9faaac9853ebb4cd5c5c9ad0"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/opening@6f0ff16684042f200f3b7e3edb8516c69541dde6dfa674a4ca999aca28fa2156": {
+      "source": "required-reading/1GeriatricsDivisionBroad.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-7db32c744ae34f41f296515f/option/1@0cd1d7624422ba0cc91246b41b8996fa6eecba96e6d00777b81e942c3bc8a900": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-810b537bd47675b83dbe1776/option/0@7d9ee7b3ed3b82cd57dfa7ff8f48d03ce150292c759c954c7f8fb47cb1bdd38f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2446",
+      "firstSix": "Angiotensin II receptor antagonists are less",
+      "sha256": "eb588fb76ac3efecbc21886b2cda119605f3441fecd65707d6d0b2134bdc0ca7"
+    },
+    "question/mcq-8522129fa92613c5c12b561c/opening@2d8c78ec2063fb7b3ae8cd40c8a2cdb75f55ab0f6d38e3e80bcb26d7f40dbb84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Despite the huge impact these seemingly",
+      "sha256": "266dc9feef4ed5a7b259f77331477d9b19609024c764063c66476c66e913d1cc"
+    },
+    "question/mcq-8522129fa92613c5c12b561c/option/2@e1cfb3290f30ff9bfa0cad4b8c857c582b57c770c29acbb1878b1113b3acb9e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "Reasons include not aligning therapy with",
+      "sha256": "55efd3c6bd3eff22449e3c73da4b4c80717e2a2e1117bc1c8351fe814e7ba524"
+    },
+    "question/mcq-8522129fa92613c5c12b561c/option/3@6d3e3b92d183fe60b3a2f04becc98f9dab236cf73302ff220f151f14460fa911": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "Reasons include not aligning therapy with",
+      "sha256": "55efd3c6bd3eff22449e3c73da4b4c80717e2a2e1117bc1c8351fe814e7ba524"
+    },
+    "question/mcq-8522129fa92613c5c12b561c/option/3@fb962c612736eb6b133376f77ca643afa488c984e5e2345e792021d2bfdb8801": {
+      "source": "Hazzard 8e",
+      "locator": "p. 450",
+      "firstSix": "Both chin-down posture and thickened liquids",
+      "sha256": "2e1706f170f25091b79b38e39a09b9a689c3634452146b5abb33e6bacc3eea97"
+    },
+    "question/mcq-8522129fa92613c5c12b561c/trap@8ac261b56af8e7e0c80c978b5d96667065aed9116c9be3f455bb6bf4a58b5c13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 449",
+      "firstSix": "Reasons include not aligning therapy with",
+      "sha256": "55efd3c6bd3eff22449e3c73da4b4c80717e2a2e1117bc1c8351fe814e7ba524"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e/option/1@acac8397a54eca415ad379d4eb8d529b07b50bc07a17edb85d7d3c2eae4b39ce": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-8ba98206be744a9ddeed0c83/option/1@456fab9606cf400fc8c2cf0113bf9f95b66000312323e53e8f1a21ae4c534303": {
+      "source": "Harrison 22e",
+      "locator": "p. 754",
+      "firstSix": "These agents also carry risks of",
+      "sha256": "0432736401634b6a5e39e7fdb8ce4ea9794dd004153d31944dad76c3e4198f51"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/opening@67ea5a95a123b0ccf501092584d328bc66a7067fe93ce210e50b671df5ac8e83": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/opening@f9d64de868fcb41bbe52fc4cf020dee296cccb7d4c01a954c02d06067eb2a695": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/option/2@1216b55e799059eb2e6a5f89bd2b8d3f4cd5fb07f81c886a55c583ccac98fa20": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/option/2@7f3cc9f522aad29660f26c9870cadf7a96f71130e66b9e33801f5b64a0901cac": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/trap@082ce9355c58f38d100bfe4e0a0e9d1c98b691b2d3e9bec0b1598934a0a50edc": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 18",
+      "firstSix": "העתקה המתייחסת אליו חבר בצוות המטפל",
+      "sha256": "b609202a44db0e7585391afd16874731ba2f841438bdec30ca1d2368b49e8f62"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38/trap@9801819724fbf6bce40ee03b8bbeac8f62681b90bc4ec692589a8cf98ba3751f": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15"
+    },
+    "question/mcq-8c8078a68b054f62ac6634c1/option/0@c58377f7b520fe4c3d3e09d619b47dbd604ac1ac6e4db21aab4e4132853eb926": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
+      "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
+    },
+    "question/mcq-8c8078a68b054f62ac6634c1/option/1@f444059f47a2a1cf021544c0c62fb742ef0315ce20aad4fa1df98887be45382d": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
+      "continues": true
+    },
+    "question/mcq-90710a884e37cee42d84cd43/option/0@6a9345d4aed91c6228356f573463e3793b8fdf8639c50fdf34ae59c50cd2a12a": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-90710a884e37cee42d84cd43/option/1@3a421303a0da227fa17f690639be8c5b8ea3e6f9a2c4c9722ca94c0b28d41275": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-90710a884e37cee42d84cd43/trap@5dc7b3a615e49ee76ad5a6b962d3f12f0f6073c6b7ffcf749f760958cf061523": {
+      "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm",
+      "locator": "section: חובת דיווח",
+      "firstSix": "א היה לאדם יסוד סביר לחשוב",
+      "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027"
+    },
+    "question/mcq-90affc0029710751b06319f5/trap@2f1bea6435e2f44e81e10d13cb978baf2758fffb9f00c022023cc99216437064": {
+      "source": "required-reading/10Redefiningtheobligation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בסמכות המרב ד להמליץ לרשות הרי",
+      "sha256": "7a42d6a67423b8571f2f83c0f0a963935981445c74433eeff4df92240999b9ed"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/option/1@30b803154d673f5f53b677ed54fd2e5790c86081d53ffaedef67481e18a445fc": {
+      "source": "required-reading/2MedicalDirectorCircular.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "זה J JJ J J4.7 J",
+      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677"
+    },
+    "question/mcq-93c05af150003f9fa72f29f6/opening@e46dd33531c0b87df20b2b8d21f568dd025c4c51c7a5c01864e89c442ed59454": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "39175d21fb9c95468f2b1192e15fb36c39bc612826eab02815894119eb2ce5e0"
+    },
+    "question/mcq-944856ded0c76511b507a98f/option/0@a48af8c65a6364bdf9d3e9929bc2ded6a36d8f10cc403a1596dfeba63f9cdb72": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1608",
+      "firstSix": "A patient with a score of",
+      "sha256": "d1721f24e96afb65d64fd5ea8218bcb4b915ab250f7c766214187a1f5b5d2784"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/opening@8c083a7cd34bf3430f16426dff0dfc953c31f44b4e1d6f3c14e7983b5625382e": {
+      "source": "required-reading/4Recommendations.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "המנדט של הועדה הארצית הוא לדון",
+      "sha256": "d72dec224ae7a7abbad3e3070da5a12503ed8113059ff524bee3606d17e51b32"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507/option/2@3fae0ee858972f5ae2421186a1899fb6d7c2d5bec2eedfd37a6473577b972448": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5"
+    },
+    "question/mcq-9a5521c0b305a823a1c95ef5/option/3@d5e8e3f15e8a7044aee3018d856cb4d7676d87e8bfd49966009f93cbeaae12e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "For those patients with end-stage dementia",
+      "sha256": "73e89a9db8e87090ae239dfd69618bf4865647946cf6013607e5f7439d972b22"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/option/0@ecde043bfc945b23c6e801d83df4495f3202133dbe503bf8adb24c578b69c6fc": {
+      "source": "required-reading/1GeriatricsDivisionBroad.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/opening@bfabb963bec8469d6f145231fbf7e3c30b6ab68f215b9fbb3f5b67cc0adef16e": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/option/0@686a5bf79b2c696e146d045ec7605fbc8e90fb5cf2e24aa0805c395546ca4d67": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45/trap@fa044ca29200855a0805ef7def00b4556f02aa09de1081b31bbb18c39d05e9e1": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/opening@6aef043af36e6d5c2acc1b9a02e802e7beb620e47e3f7a8006110b9460faeae7": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77/opening@a9688bbd536b76de43e003910fbcd867ac4daaef2b6eea883edea10b11d92aba": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-a4cd359ebdc75203c9ddd5a3/option/0@33cf21a451bfb6616926483cc6c9acce4134b65578f8279d4603de311dd6d617": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients who relapse quickly after local",
+      "sha256": "0fcc9cb04b3eb4771304d635a0bd04024d022480a6698d75b7c7d0881d76a87a"
+    },
+    "question/mcq-a4cd359ebdc75203c9ddd5a3/option/0@bfcf365209f5a0917363d1cd1c2cfea92f4cf56a62538520e1309d27b4c50671": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Patients whose PSA levels do not",
+      "sha256": "7c081036d939d0bf6c0f935c99771cc8a2deccf94fef8433da73f417323269b5"
+    },
+    "question/mcq-a5a2450feef427a3c541785b/option/3@02819adefb6a00af0a6f7b8a863b624e4ff5f87c8ae0b79f90d663c14f7ec2cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2164",
+      "firstSix": "A 2019 American Heart Associa tion",
+      "sha256": "0f39f58b6dedf4080b63b4f6061ea3f68d43e20e98fabb027283f9c3c1d12917"
+    },
+    "question/mcq-a5a45309a598db66bb4ace42/option/2@3d8e7ac3d22354617ab29ae243bd2f04baf5c6dc525fd07e1d75f90b5b68a613": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1443",
+      "firstSix": "Statistically significant differences in severe diarrhea",
+      "sha256": "9fb1633e6d6904a077f14227c715f9ba024ee8931c809589d0d64b6fb2d788c0"
+    },
+    "question/mcq-a5a45309a598db66bb4ace42/trap@f0d2fdae67ba3ea4a5f154432f10a858c0c0f255b324260508bd94d18c15877e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1441",
+      "firstSix": "For example oxaliplatininduced peripheral neuropathy may",
+      "sha256": "cf0b7d553175791556583ab18a87ff416a66eba4048e67aae12bc94593825372"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5/option/0@866fc3eea2bd3995d9dad7aea1a48eda745f279eff23390dbbb681502f54028c": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "א32 או מינוי על פיו בהתקיים",
+      "sha256": "01760556d43d4a947d1d70ca7bc853d266fbcb58baf7a0f5b7f55e5763d99234"
+    },
+    "question/mcq-ab195e729e368830ce84706e/opening@c58b25b5f6d24616166997e9b894ef33f275becfe1bc182a9da4ce218fcac741": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/1@db4df3345c18c94c97abacab78045c50adeb94c7bfa8196cadaf0c71c42281aa": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-ab195e729e368830ce84706e/option/2@29ddb3fcc3871c6648ae9447c0446fa0b0b60757e41252df0162e6c8c4729015": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
+      "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/3@24a33be7a6fdc4daef00129f91cc5c762c8e4f0de8f672920d5e9d8cdff5e1b3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
+      "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129/option/3@de9294881545d224f67c1b3b1ee6030319f8373cc21cf7b73cd8115f681bd3fd": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 21",
+      "firstSix": "הנחיות רפואיות מקדימות או ייפוי כוח",
+      "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@2b9d88d59e8207213816bb5c5abf7b17229b45213e7823fdca3b147f40b86659": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1561",
+      "firstSix": "On the other hand the A1C",
+      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@b4a15eddab68b29b8d0387f719c40f80ad742bcf647ce20811730bc6a65c55e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1560",
+      "firstSix": "aAny of these criteria should be",
+      "sha256": "40d637a542b2f10e76104a8928cfff21ba0b29ee041d00fd7a3135a67e0b8f18"
+    },
+    "question/mcq-b3ba89790b296567866f662d/option/2@91f691b7f25b0d8293383bce1309229f1999fefe3befe00ae842257047110bc6": {
+      "source": "Harrison 22e",
+      "locator": "p. 190",
+      "firstSix": "Midbrain and third nerve function are",
+      "sha256": "5e22704389b423ee03a5422aabd0c1b77938608453dddc7452ed094ee3f15428"
+    },
+    "question/mcq-b3ba89790b296567866f662d/option/2@f528cb08a0a97c1b95be72595d9a19df1aae427d7f11f05e8120b849d9b18428": {
+      "source": "Harrison 22e",
+      "locator": "p. 190",
+      "firstSix": "In this circumstance normal pupillary size",
+      "sha256": "3c7e334dd8c4c06e90b952e7e6ccb957afa78343f9c0c97d766286a002d5534b"
+    },
+    "question/mcq-b5b4c869758c63dd0712bd5a/opening@612469154baada273be0fefc173d9963dd6cf495afeaba353ecc539697396c80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1440",
+      "firstSix": "However stage II cancers with high-risk",
+      "sha256": "185a322d4a7a07dac46d899ada262f1d94a71da960fb5b67af18b109aa7db55f"
+    },
+    "question/mcq-b6a8f648b84ed3af302d7710/opening@9b331efb20195272faf95fada63995cc7b6f021439eb8064c74dbbd7538d79f6": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-b7b4437f160aeffe8eae6e91/option/3@23f78b7501b52cd92a723662edacfbafac80258b9bd8b86feb4ac25e7d71fe01": {
+      "source": "Harrison 22e",
+      "locator": "p. 1094",
+      "firstSix": "Evidence is insufficient to systematically recommend",
+      "sha256": "d8aa4566a1f1db96b03aa5834bff25d5165d2c0b2b70eeeb312430a32f31d442"
+    },
+    "question/mcq-ba5241d69195f70c81883436/opening@ab275bb070313f76d0aeceba016f9e0a682143725e5fd98de1cd66686954dd88": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-ba5241d69195f70c81883436/option/0@87382ea10c9c17746e5452267896a4c0dc4b83a67d1f6525c4a50284a8d7ab7b": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-ba5241d69195f70c81883436/trap@48a49593971ba09a96a4d0b8604704b228748c5d210238791bcfbd71d19d5712": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-bcfe0cc9b13568ab59e1724d/option/1@445f01c1c596022ce3a7921f6b3541951c2489f149de139d558d53b703dbf822": {
+      "source": "Harrison 22e",
+      "locator": "p. 2912",
+      "firstSix": "E POLYMYOSITIS Clinical Features PM is",
+      "sha256": "7ff2e21cf224ca127c16180d539cca3bdcfee540f56d10c8a36026e24823f85f"
+    },
+    "question/mcq-bcfe0cc9b13568ab59e1724d/option/3@688665fde3bb0898080cb5f828ed8fbdd5dc0bfe82c052ba17b72f9c8b188db4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2913",
+      "firstSix": "Laboratory Features CK levels are markedly",
+      "sha256": "deead44e58e22d07a0d748c383ca31a8b2cf479be740a6fa7b0c75fb876797f8"
+    },
+    "question/mcq-bcfe0cc9b13568ab59e1724d/option/3@e316945b641091a4c37673abc68d5ed9865b9be65cb1babc3b6b095b56e6e8f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2912",
+      "firstSix": "E IMMUNE-MEDIATED NECROTIZING MYOPATHY Clinical Features",
+      "sha256": "3a7cd99cfad36fae866ecbb25dea282346b2b58ca3f5a7a730719efc2306b63d"
+    },
+    "question/mcq-c9be0054fbc68b730b224631/option/0@608f87f7a7b3685c010f213cf3ce2624c5c938b0f1e61034175abdaaaf7cf4b8": {
+      "source": "guidelines/FDA-label-Forteo-teriparatide-openFDA.json",
+      "locator": "section: results[0].warnings_and_cautions",
+      "firstSix": "5.1 Osteosarcoma Avoid use in patients",
+      "sha256": "af5a6da8c682381dec196ace1409ab40c0d16ea602d7d4e1e2765e098bc9c491"
+    },
+    "question/mcq-c9e970696c102d427530bd07/option/2@08a4bd153930182a525023b9cb03d3916b7f71d17ff70370b832c558b6ee37fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "A minor transient or reversible risk",
+      "sha256": "d3ef7a17b9370bf68a10081bffce0ed1b8584e044cdf6a867bbf8fabc36cc86f"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99/option/2@f9c1b7866ccb392c07492af28548aea0934409fa313951d77dc5b12f86121f19": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "תוקף החלטות הוועדה הארצית מותנה ג",
+      "sha256": "f0f3015c220c82f149a3e18f85482045d7d04de3c0d8e6f95666dda947886956",
+      "continues": true
+    },
+    "question/mcq-cbd1c8cbffbb23b13cf5ab63/option/3@be4967acfb9387b292f60305e1f39b2e72a7a6a2360b224db2119b232a5110b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3337",
+      "firstSix": "Phlebotomy is also less expensive more",
+      "sha256": "6f40610bfd505970636f5ccb25f3a41e58fb87da5f7b6c825a7b2a37a6592284"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c/opening@a01b32946f7f06b69e31b765e4f742f88354003845df5eb549c83c6467b4ad54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "ED C in this site has",
+      "sha256": "bad17b0a55719d47edc05b3d5bd4ef66018de60a859fe3f7f5fe9fff6b7bfdd3"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c/option/1@588a7a53aa58ba205b4d5c805bb25250c305ac7398b1fef9cedcf39e4c1b8479": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "For example while a 5-mm well-demarcated",
+      "sha256": "c177096ac60c2842699ebb1236c73ecd52c926290750a2252ffe318166879433"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c/option/1@90615a8aed1becef980786ebe12a94ba040578b388f860b58723d2a291e39507": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "Radiation treatment has a 90 cure",
+      "sha256": "c03d8adba0400946fefae4237e79a1780bed9cdadd337dcfe9ab685b94ffd2cc"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c/option/3@0879153b73d72d43769f5c631003a900419bc7414b79edfcd6f139adbad2cb07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1460",
+      "firstSix": "TABLE 93-2 BASAL CELL CARCINOMA BCC",
+      "sha256": "0c7abdce87e254eabbf7fc942848eb2aecf78953523eae9744bcc16a89034758"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c/option/3@2c6620a357a9fe644a7bfca4e2f6c53add77616cbe271f39ae37de2c49f8fea3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1470",
+      "firstSix": "For example while a 5-mm well-demarcated",
+      "sha256": "c177096ac60c2842699ebb1236c73ecd52c926290750a2252ffe318166879433"
+    },
+    "question/mcq-d15800d9ccf0fc093aa8af18/option/3@979a6aa246ea0227d1f1361360796f916205789c9671ea1b44aabc2f52bd1b9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2749",
+      "firstSix": "Nutritional Therapy A low-fat solid diet",
+      "sha256": "eccaff2f61569c155ae38888b2d828cfe53e35af3b080e39371d043accb23058"
+    },
+    "question/mcq-d15800d9ccf0fc093aa8af18/trap@18f76f4fdeb28813530ab44c4eb80cfea5a0f258e1633e27c085e50f484419d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2748",
+      "firstSix": "Patients with gallstone pancreatitis are at",
+      "sha256": "324cd1ec893b1757f48e084a0bd279c8a1437d1f3a79ad4663b948574b039e78"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/opening@2c94701109e556cbd82b1c63f51c885c4ab111cf8e160619c58d0f50a027c6e9": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f/option/1@9c07f54da5a88457b7f30b7579a97d180371ecaf2713f40414b5c8707a8f0318": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "שהיא נעשית מתוך חסד וחמלה ובין",
+      "sha256": "c824c6e7bd32c7783e79451f23758fa5bcedb30efa98b64788c8399f7c5f7373"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/option/3@bc11e89fc3026d3cbb72ca691fef3068425225423e25f6dcf93811666cd53eaf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41/trap@210ecf4c221dc94bf17c5a96b7f26f8a515c283a4fa4752c2ee0e0466c54367e": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "ב חולה בשלב סופי16 על אף",
+      "sha256": "0b582ec0f6ef4bc6311fb41e14f4fcf654d91c09edac20b2e9e50e525a9630c2"
+    },
+    "question/mcq-d7bb1df00a06d845ca207b13/option/3@3fd69d3dbdb68c684da53c4fc76b3e250048b9ad48e684514cddc2c2bb9a63b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3064",
+      "firstSix": "after 6-12 months e 1 mg-DST",
+      "sha256": "baedf139374115d8c077a74a85ff3b66b5de89d6a04cf3a53d7b342d842d3ade"
+    },
+    "question/mcq-d9faad7972d51279b155b755/option/0@8e52a156f01b1150946c234b58251927319305ba461bd01b09182b90eca1c918": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Age did significantly impact the overall",
+      "sha256": "33781d6ba023b848c7e7029763ad2f7fb8188a4b5513f8bf8fe2c44ae3eb8b21"
+    },
+    "question/mcq-d9faad7972d51279b155b755/option/0@c5cbcafd756882318873812e618be0ab9a3ad5eef69441a3c71d50889081452d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "In one study 50 adults older",
+      "sha256": "af299d1841533093f904dce0eac0fefac123091c98bc5ad8152086bbd2844b50"
+    },
+    "question/mcq-d9faad7972d51279b155b755/option/3@47ff5dbc9f71290225af25b355e83f344acae92c63b78e47b40c19171b5271f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Although older adults tend to have",
+      "sha256": "c80739c5515241aa5d1157bd8f9a42b59149c9a2bda7d5876dcea8ce8e83a4fa"
+    },
+    "question/mcq-d9faad7972d51279b155b755/option/3@8c5696fe33bb892d30c4dcf2a56854ac40e9a706f41b79c418453b5c41ec1729": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Although survival at 30 days did",
+      "sha256": "f75bc2e2b2cdd6fd36e17ab30bb1a43a676c7c49d181b4f16949575d40cf7b58"
+    },
+    "question/mcq-d9faad7972d51279b155b755/trap@5caae0ffc0ee3c644861826cc4ff1da9d1d0f42aba0b14625a3d9313b25b8964": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1449",
+      "firstSix": "Although older adults tend to have",
+      "sha256": "c80739c5515241aa5d1157bd8f9a42b59149c9a2bda7d5876dcea8ce8e83a4fa"
+    },
+    "question/mcq-dc034cba2bb5ba38b87ef87c/opening@144d833630ed9611af66b89f10672b337ba04c14d6829ed714c693830ee6374e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "The duration of response to first-line",
+      "sha256": "f1e4379d57125e39f3f8430a50bd26467ffd287319f707fc5658f4187a0ab549"
+    },
+    "question/mcq-dc034cba2bb5ba38b87ef87c/opening@619a32256ccff43888fbe5e847d9c5640e2d9e3eec2621e79220ed8ddb056db7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Docetaxel is the first chemotherapeutic agent",
+      "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
+    },
+    "question/mcq-dc034cba2bb5ba38b87ef87c/option/3@90d5b2cbd303f2b47e3ec03c7600b423c58a212fb73230b75ab2bf561174a391": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1416",
+      "firstSix": "Patients with known metastatic disease however",
+      "sha256": "6c5ad8d775427a6e5cd0114a1c2ac3441cc8690e431f8f1e6c0eb3ed65f837fd"
+    },
+    "question/mcq-dc034cba2bb5ba38b87ef87c/trap@8187080f5da2bc9521dbf82d671a76a446fcb00a19a45a8b93dbb3530f3bea10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1418",
+      "firstSix": "Docetaxel is the first chemotherapeutic agent",
+      "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
+    },
+    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@8309da5b37353db0776593893f4ccabfd2c96ffce65da3ce53fbae069360c08f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Rivaroxaban 15 mg BID for 21",
+      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
+    },
+    "question/mcq-e0bdc251ee2d28c1c47b0686/option/2@8d813af33c54d2dcb6c3dcdc8a297ae1e9225c377fc6b089d6ddd2de9a56db30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Beta-3agonists could potentially lead to elevated",
+      "sha256": "53f4e940c62c51d7b323530a253b9ff7cee18418cc00ebe0d9037af70c161f91"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/option/0@9caec8b7bf61762ce87ed2cd954797e9688ed6b7212c6c5cd26b0da63f09f89f": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83/trap@6cfd9fbd8ae36982b6815ef0409e8936fd92a7859c9755b3282b86496ce81dc2": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "אחות מוסמכת 5 על אף הוראות",
+      "sha256": "b82035d9bec8411a19f34a52c917c4b89c60e2661f6bb8981b77b2135d80b259"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/option/1@8f2d529f8e8e90eff9f291ad00afbcee762bd2a82784ee5f413289d78d552ebe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
+      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245/trap@014244186475e5f3b062113d22b2aad0dfa08eedb5cede8995ccb548a1c60da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1626",
+      "firstSix": "Hypogammaglobulinemia and loss of autoantibodies may",
+      "sha256": "e1f94879f714aa22ac6694bc3432e6f9caa2bf9342b51c67e79b550b6951aeff"
+    },
+    "question/mcq-e25e4aabace92dfb737c4053/option/2@340a3e1c008c1fa4d9d3326f30b11358f309902d685392cd6f0fc219e74da64e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3217",
+      "firstSix": "Occasionally the serum glucose is only",
+      "sha256": "241ab2e880ce764c69327b742a50875b6587755c4a0e16ac26e9f31741eb5d51"
+    },
+    "question/mcq-e6d203726e35c79503309607/option/1@96e23eea9591d4424177087ce1615c84fea90f03c3b458630fbf02dfb2349dbd": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "13 על אף הוראות סעיף 15",
+      "sha256": "6707cec61bde4040484420369462c418d7f71e667193cb096fb6601a41f18ecd",
+      "continues": true
+    },
+    "question/mcq-e71dad15c77ed3c114e51064/option/3@0be2bb2162556b759bcd485fe5be7e33547a1b6dd87e3b027ccbf19fdc37431a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1389",
+      "firstSix": "Interview 3 questions about ADLs 4",
+      "sha256": "51af98ae102104474e9eced9a6df01ee6c999d5976a213274862bda2f3cec564"
+    },
+    "question/mcq-e71dad15c77ed3c114e51064/option/3@474ef3f506138456dbb5fd312c99262a4e1ed3aecd894a6a7d3c4b915035b769": {
+      "source": "Hazzard 8e",
+      "locator": "p. 905",
+      "firstSix": "A brief screening tool such as",
+      "sha256": "d2b84bdd72bc7747ecdfaa6f069077fa468fcef092f59d8a4f3b778dc2dca009"
+    },
+    "question/mcq-e8fbf59e92a0a0a40cd5bae1/option/0@5f57108ef204ebbd0a8cefc40c008242439579234658fccb221dd056960e7bb1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1378",
+      "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
+      "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@12857782e4e75f145e97e38870977ad5dcce57690282895055d6f60037b7ee58": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 275",
+      "firstSix": "החל ב-1 ביולי2004 הגיל עלה בהדרגה",
+      "sha256": "5aafb8372c0f02459e273b6a1d8058f3b59ecfffa534d2b24cfbaf6b22c22531"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@abaa70c897089486e0e481ef8f5103aa087ef6ac283504d27df952e5e8b37d69": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 275",
+      "firstSix": "אפשר לקבל את הגמלה בשירותים ו/או",
+      "sha256": "65e94b70ccb1f12b4407853eb2c7995b5a37a8e026e2c587fae7aaf44b87ebbe"
+    },
+    "question/mcq-ed4d4d852ff7e9ad76b212f7/option/1@b0076ad8bcab3c6f6249df53e75f4c476c3ac4104b75745f3e8c331747f7bb84": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "The Infectious Diseases Society of America",
+      "sha256": "6095c158453a97404334ec310832f4a6538641082227787630173365c8c08943"
+    },
+    "question/mcq-eed14a6767675daed0e068b8/option/1@c7c52c51b821da00e8023f49c29d69f95118a845caf6a4742654964f8aac6b46": {
+      "source": "Harrison 22e",
+      "locator": "p. 373",
+      "firstSix": "If the urine is alkaline with",
+      "sha256": "6fc43801842cadf8eb20118d0fdda6177c2098069c00412bffad2329b05f329f"
+    },
+    "question/mcq-eed14a6767675daed0e068b8/option/1@db179e5e56908745de196995d1e561e3312d0ec3848b3d19dfe47782e60ae3fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 347",
+      "firstSix": "Of note patients with hypovolemia and",
+      "sha256": "11e98d0e9665f5f32b51b8307cb37cd3a721e60d4f67911f2a5f5d00c8e68760"
+    },
+    "question/mcq-ef72d8a2731f53286bfe7338/option/1@22621cfe161eebcfa03654db7939e165be8045dd1e7704e53b0591f64ce93a42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "if clinical presentation consistent with UTI",
+      "sha256": "7fb213a1b89a6a6e2c9e62e61be2a6fd35b092d0cdd2369942b672c55385c187"
+    },
+    "question/mcq-ef72d8a2731f53286bfe7338/option/1@65e64e39886cde59158d4596582f0a12d0eb3646a59bbe6bbca92610b8530af7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "If clinical presentation not consistent with",
+      "sha256": "56e8b27d079ce4523ed394d4fb9c401e4b882b6783f2902216577a47a6a944c3"
+    },
+    "question/mcq-efb709ce7d9951952073fc93/option/2@f311e4e5e3c0bfebf98ff0d5662858714dac8e566c27d4bd4207eed16be52e80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "There are no adverse consequences to",
+      "sha256": "1baf8b0212a49b41a7eac0ce12c255c06541e59db11e3305a87fb508c0e1b38c"
+    },
+    "question/mcq-efd26b0a07b940df55af85b1/option/2@c3fb596399b84e96e53f9ad488fb3908164aaf52864ecad340c8997628f9a884": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "Treatment of subclinical hypothyroidism did not",
+      "sha256": "a8ab3acdacdf8e5de394c4aa532be20bf7f2d50fc26f728f56912f5804f63a24"
+    },
+    "question/mcq-f3b482fd71e3f06a9c3e7b2c/option/1@a6010f05e1cbbecc9c57d256f90062dbca49992481fd1ce524e4e7d750304a99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "This may be due to side",
+      "sha256": "67a9d235e42fd61a869406b10e7b5182e08f2c08f7ec35936cd9930d26e007db"
+    },
+    "question/mcq-f3b482fd71e3f06a9c3e7b2c/option/1@fc8af5c0087d10390322718b1628b83ce8b08691bf2d6daa4f6fd0c0ce810699": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1391",
+      "firstSix": "While some irAEs can be mild",
+      "sha256": "57cfee9e858fa48ac327a5bfd16cd80f0ab8e258f0a45037069b09e334003b18"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235/option/3@04ad43219052ff16c777080e7c6f0138d2f325cf62226ebc2698b37b79ddf7c1": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "כי אינו8 מטופל שנקבע לגביו לפי",
+      "sha256": "fcd4252f348051e4133121ef8db32c9f61b4e0a6b5a75761afacf66e0c7d960b"
+    },
+    "question/mcq-f8083e85ca5f33b0106da4bc/option/2@95be7b56b301de7f15f06441d1aa24e7ed4176c81bf44b8e0e2b686677998b98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "In addition alternative etiologies for delirium",
+      "sha256": "37393383a6aae057c2fb31b538e26da5abc03260776d01481ede15bb547e9360"
+    },
+    "question/mcq-f8083e85ca5f33b0106da4bc/option/3@4222809266343f9f5f5f6a318c2e96175bbd7e8c9cc789422b4c2b26458c4fe4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "The AMDA UTI consensus statement also",
+      "sha256": "5a07bc793f0c48ac3ca9d4811d94eb58cf62f0d6dcd388e450da99094f981fd6"
+    },
+    "question/mcq-f8083e85ca5f33b0106da4bc/option/3@b8545472390933595a548eadf7da6c2f6dfe1d2bf871ce38b7a6e6692151c6a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1712",
+      "firstSix": "If symptoms persist and no other",
+      "sha256": "d9b9742d2502eeb41ccdf118c1b0f6ccdcf404c576a8565b0b92f119ae7d3936"
+    },
+    "question/mcq-f856d60d69318d56b9d040e2/option/1@0577ee7b23309743d539e2877b5e8263933df4f6fc4d09b7e34a44cec7c8475a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1415",
+      "firstSix": "Prostate brachytherapy as monotherapy is indicated",
+      "sha256": "fd02c72e58831705a3cb3707b6bb67e246b22fcb7520d26146a5009ca705debb"
+    },
+    "question/mcq-fa57eb28f86460745947672c/opening@79abb1e888ee2c3f4896730183d04a936cb856b157ca633a8ef5dd3dbb89ed95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1552",
+      "firstSix": "In patients aged 65 or older",
+      "sha256": "b78891fefbc285f40c2a809b66e89ec504fd19d7629a84585517553c09831331"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/opening@04bc183a8f3a6f3c4b5071bd924feef335886dc374f0162e4266ba748dfe1801": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8/opening@96493467b74ef77ebe0e7ddcd1cca39e69d385473270dde9e8e20857a46a42ec": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אפוטרופוס אפוטרופוס לגוף בעל כשרות מי",
+      "sha256": "c991fb017d40cabe32956b43829eae359ba9d1037b81a06b83b4dd9cf8ec4a75"
+    },
+    "question/mcq-fe3ed1ff87e9893db1784b95/trap@f5e24d295459c7fb04e1a07f881eae6a87ed5007bc69ad0a9a9c4f304353da37": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1294",
+      "firstSix": "Because they absorb oral iron poorly",
+      "sha256": "e09974ba1547b0987c8b5c91ba4a730dc7773c1c96ebe751fca528f5d95a4239"
+    },
+    "question/pq-4ca2088ad0fb7349/option/4@324f1fc8e3f0fef296daf1d2823ec81f147d0b4e8f68ad6c5a212ce3ed212017": {
+      "source": "Harrison 22e",
+      "locator": "p. 3271",
+      "firstSix": "TREATMENT Vitamin D Deficiency Based on",
+      "sha256": "31bea70a316d1b1569dc4df047f40bdb82b7cdb41b595e4c8880d71a37b12329"
+    },
+    "question/pq-af664675806f4bfc/trap@6dfa8e3551e2615b79a5518179cf11822ac79bfd278ad7472d1443d2a74f00c1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2584",
+      "firstSix": "TABLE 339-6 The Staging and Treatment",
+      "sha256": "6c993e53c7ec97fdff77c61eec3d9cb742de8f0c2ae2602cf02f4030ab045545"
+    },
+    "question/pq-be7347a2cee7a5f6/option/1@46707e74f3f7e4eb7a81b749aed7fd1dacddb3278462a9ff54beef8b50b41545": {
+      "source": "Harrison 22e",
+      "locator": "p. 668",
+      "firstSix": "External-beam radiation therapy is not recommended",
+      "sha256": "8baf3ee7d81331d5efeddcc00d6cc6789c03a744418cf2b9015dceab82745c05"
+    },
+    "question/pq-d5c6af8b216d9376/opening@1f89cd6b37dbd7f06d407e06804f98aaebe7b772e6bb71a5879abde41879c5dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "Because most cases of acute LBP",
+      "sha256": "dce2c34e3aebfd6b0516bd2b7d11c37d2efc4fd41d696691b1c378f3200a3be3"
+    },
+    "question/pq-e4e74e53ea7131df/opening@b1f7107f0fda3825dd75a4b8921ebe0ab20546741f9a5642ea7bd29958531a55": {
+      "source": "Harrison 22e",
+      "locator": "p. 3459",
+      "firstSix": "Lysis of the red blood cells",
+      "sha256": "2da7d019979987010b257fc2cf3725369c659bcd93f5eed713d3c87570191d03"
+    }
+  },
+  "corrections": {
+    "question/mcq-00317118b566ed4ee84efb08": {
+      "issue": "explain-p1#39",
+      "change": "31070c0e177ce7d08f749faa16288ea01056e78b42e8367d1227930ea484f40b"
+    },
+    "question/mcq-032a2c18787b874cc9ffbb4a": {
+      "issue": "explain-q5#91",
+      "change": "6ef5de99c2b2ca52055888c30499a9ed4546794f0db1e941c13d9a7ee33a4f5f"
+    },
+    "question/mcq-0423ebcb53694bba705308c1": {
+      "issue": "explain-q5#92",
+      "change": "77ea6d74a32b190fec2327f239ae63d07c726aca13a76d59a3cae790cb79a789"
+    },
+    "question/mcq-0474eab0e99f726628457c27": {
+      "issue": "explain-q5#46",
+      "change": "6474027efc4a2904d23700661f9dab641819921ea626dee05824f768a5ab6710"
+    },
+    "question/mcq-05cff8fb74ea0d99a8f60776": {
+      "issue": "explain-q5#75",
+      "change": "23eee3fbf175e3d1990cd1761a9cf8c1d1d43f1c4509ebbd2effc12d513c62b0"
+    },
+    "question/mcq-060e84167055750806ba94e0": {
+      "issue": "explain-q5#47",
+      "change": "ea355f778bf4724065f2e190578ad0148fa96f2cf3a7bd6c1444712feb25f711"
+    },
+    "question/mcq-069b0080652fe75918fce935": {
+      "issue": "explain-q6#31",
+      "change": "f5d261214899c1bf96a9788162d1c2e2602d58e1342a65bb6d4aa25deddbe8f9"
+    },
+    "question/mcq-06ca38fae66a4965da4e01c2": {
+      "issue": "explain-q5#27",
+      "change": "68e0e4c15f1a03c8977c82080f64d52d4f966485c0c28c60af16d998c9446b66"
+    },
+    "question/mcq-07f49430eef5b1b8db3963c9": {
+      "issue": "explain-q6#32",
+      "change": "c78e795c94c4ea0e67180a30010e7cf978d30887300f98818dc6a0779e89749c"
+    },
+    "question/mcq-0884007ae8356510bd19935b": {
+      "issue": "explain-q5#28",
+      "change": "fbd9253ec0b9c46ba3ea053b1623999c99d05066954d1b62ca58dcefe0da53b4"
+    },
+    "question/mcq-0a187a5d060ccb81c0045d39": {
+      "issue": "explain-p1#53",
+      "change": "99d2d83eec94e4702e2ba4cf7925d2f0754ee0f5883a388601579436e48d5e62"
+    },
+    "question/mcq-0b4352830f41f6f12b4d704c": {
+      "issue": "explain-q6#33",
+      "change": "347b6d307e5fff06cdc7a65c87aa3f3a65d3a1c441e2fbc76b0fb369157688e1"
+    },
+    "question/mcq-0bdd262fd2c715aef4c4020a": {
+      "issue": "explain-q6#34",
+      "change": "c975f3da359019c4b97f1e617b01129c2ef934a5ee74fa0d9eb4950ffc6fc715"
+    },
+    "question/mcq-0c439d579cf3c7509a125eb2": {
+      "issue": "explain-q5#36",
+      "change": "89063eff16e99b94bf707884191f1cb3a18cbf1c1e23308430e531d489074ccc"
+    },
+    "question/mcq-0c646de8065c56f9848bc9c9": {
+      "issue": "explain-p1#20",
+      "change": "0e489911cd1f31494417cb3183323fc64d7ccf75e600f011ac410cbfeb2c0c69"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e": {
+      "issue": "explain-q6#1",
+      "change": "116e2ff4e30022cfa559322d9378aca61313521210ff9bb6892783f88fc45d55"
+    },
+    "question/mcq-0ee1b103f817cb1b72fd6e9e": {
+      "issue": "explain-p1#48",
+      "change": "7050c741a173d505b348381c3466d9e0801184168f353172ca92d394e8d7e7cd"
+    },
+    "question/mcq-114d84d5185ca57f4f24a638": {
+      "issue": "explain-p1#57",
+      "change": "59b3bd5497cdcb33145c2b0fce45184892c99368a6e7c5277ffbc1d7bad59b4a"
+    },
+    "question/mcq-11e4b9245efb818043821053": {
+      "issue": "explain-q6#36",
+      "change": "5b18335fa9fc34b8a4344ad47be68cc0f470d194c186a8a74a2b2c23aeffe0f6"
+    },
+    "question/mcq-128dd7b51db5c96a286ad396": {
+      "issue": "explain-q5#22",
+      "change": "10735fb103bcffc2671e091d7f639eff109e8047a731a680f6cf2f9a42084a9e"
+    },
+    "question/mcq-13514005c83572b10ee7cebf": {
+      "issue": "explain-q6#37",
+      "change": "cd144b641032305b3be5c295b3327c2b41d5d699a4f756c3747b5a6813d1ab65"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad": {
+      "issue": "explain-q6#38",
+      "change": "ec9681b8f78bbb3780a2496cb358e47f9018608c7db830dd36767e22ebd0705f"
+    },
+    "question/mcq-15662ea47a3077f0548b2025": {
+      "issue": "explain-q5#37",
+      "change": "ea1a5a58ed0d1f7280d79c5c3740ce2409096dc3a5d80b7f143bed786b44fe0c"
+    },
+    "question/mcq-170a1e86faa4358c1c38b1b9": {
+      "issue": "explain-q6#29",
+      "change": "333001fc07f0169e7d670ef7d0b3a750b9acf0eadc6aa3c1ea4bbdc267964225"
+    },
+    "question/mcq-180ae8517c7788df09cb3019": {
+      "issue": "explain-p1#6",
+      "change": "ba93c8cbc8007ea6b12fe712184d6e4a228769778a3a6b37d4d08fe4d57e11e4"
+    },
+    "question/mcq-1904407ac923c5e35093bc75": {
+      "issue": "explain-p1#16",
+      "change": "ed5be2cb8b0e03bb8a531f6e30a9df7adab2257f2abe3495c03b80cf050e5ce8"
+    },
+    "question/mcq-19bcc26548b5f8512045b40e": {
+      "issue": "explain-p1#15",
+      "change": "9e4e733dd7bde9a28c50104daf97457c4de19462fce621bf245faa5e211e9399"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73": {
+      "issue": "explain-p1#42",
+      "change": "6e303e7ddf6fa29ba6198746bc0f9b73da2944785c8de2223d505e5e09391c90"
+    },
+    "question/mcq-1c6a8632e81d4eaae66344e3": {
+      "issue": "explain-p1#58",
+      "change": "c8df13ea73cdb7ba045b19967ad87180aab1c7b8cea7e0b914d2abd8e47b2497"
+    },
+    "question/mcq-1c7615a51af3b606ffd87d5f": {
+      "issue": "explain-q5#55",
+      "change": "8ea9b195f9ea02fe7414e9238dd8363e6225d61a50c4a61e56b6de56bb04528e"
+    },
+    "question/mcq-1d9d2757aa767e1e3c5e13dd": {
+      "issue": "explain-p1#19",
+      "change": "13c2394c551ed853e16ae78c7e8ba50b93ba76465371ebd769727fb116092947"
+    },
+    "question/mcq-1f3d575732789f07238370da": {
+      "issue": "explain-q6#39",
+      "change": "4339234d7d9c7a68df9e682ea93db0e6ed00f35337a6ce6322e363101d243f8b"
+    },
+    "question/mcq-1f92adb433d6d5cfc18e09d5": {
+      "issue": "explain-q6#101",
+      "change": "1ae8205feb332cb50fb4b20149706762049c28654e7e0969ec096ae798876f45"
+    },
+    "question/mcq-21255ba4f39019f88b3f3298": {
+      "issue": "explain-p1#13",
+      "change": "6a8dbf6e3797862ffcc695e767cf8522362ab5e338eeba7940452b1d53ea3557"
+    },
+    "question/mcq-212c8a36867291ad136fc1b9": {
+      "issue": "explain-q6#40",
+      "change": "fba9a295da01f9d701527daad7f1ea324d3144e80ad09c119ed887458414ecb8"
+    },
+    "question/mcq-227512ff3c37044dac5476d5": {
+      "issue": "explain-q6#41",
+      "change": "5b8f2d77b2125d24ef1b6994a47b3dd909d2f724bd830d46634f7869909d7df6"
+    },
+    "question/mcq-23973a673bff6e4a4c7e8ff3": {
+      "issue": "explain-q6#2",
+      "change": "6f7407e44efeb5c9de0341c5b9c08609c5e04b5c467690691ed258963c99e93c"
+    },
+    "question/mcq-240525f04ec8fe2e72e6f4ae": {
+      "issue": "explain-q5#38",
+      "change": "df1f8cf6084bc7ca95118df2353873c13cc0cda9b75eddaf57a917c307692f17"
+    },
+    "question/mcq-279699f705a7b77a9d432713": {
+      "issue": "explain-q5#29",
+      "change": "3f233b63cb35f4dfb83e421c8c7b683036b29b322348b2287caf7bf5c18335ef"
+    },
+    "question/mcq-28e457d4f16219602ae4dfb1": {
+      "issue": "explain-q6#3",
+      "change": "17836ec1452ff6f7db97df044bd30591edf1c0fd056dfc2221ba8abfd0fe8370"
+    },
+    "question/mcq-291a7496d603552cc0659be7": {
+      "issue": "explain-q5#0",
+      "change": "3992449588d74eec12fb429a021fcc3c142174195df50b6d6ff3eca0adea39e6"
+    },
+    "question/mcq-29e39f7543975951b910a29a": {
+      "issue": "explain-p1#33",
+      "change": "59a283066c8a79d78880a260cf737b061d8269e9e677c80c2c8b09ab6717de51"
+    },
+    "question/mcq-29f0937ec839e073e672b689": {
+      "issue": "explain-q6#44",
+      "change": "c7bea0ac962488fefcdde4514708335546e4bc5b71b91ce3cdc54bbb9e7100f0"
+    },
+    "question/mcq-2a4c33efd5c2e9a7d2ead2f2": {
+      "issue": "explain-q5#48",
+      "change": "fe2c87020a02890fae451233a0e017c8b0d2d8e02dce8b25900e9c4e2703de6c"
+    },
+    "question/mcq-2a4c7ca09dd04d146cd757bf": {
+      "issue": "explain-q6#45",
+      "change": "5dcd44d710f9747e9ce7d79f9b561980ebc23581a104f5b775bc4f291fa2b976"
+    },
+    "question/mcq-2add56eb54fd861e25cbd62c": {
+      "issue": "explain-q6#4",
+      "change": "06b8ac338a797f206c9b7e17147dfd3f8a58b5205cdb1c7bc676d745001de071"
+    },
+    "question/mcq-2c223c2f36036e7414b416d7": {
+      "issue": "explain-q6#98",
+      "change": "2b7c435963318b8f271217b35214ba81d1a265341b0c04865af3974e8611d36d"
+    },
+    "question/mcq-2d0c6eea65796f2e5232dbac": {
+      "issue": "explain-q6#46",
+      "change": "858bbb32147b3d3285c0d71e313c6c75de1ef18ed97a42877c31290ffd14d272"
+    },
+    "question/mcq-2dd76207e83e7e217c487c55": {
+      "issue": "explain-q5#10",
+      "change": "b1f61cd19627841a26c273035525bb3d664c2c5f1574c641038822eacfbd0270"
+    },
+    "question/mcq-2df793c4dcf453c5e8255cc3": {
+      "issue": "explain-q5#56",
+      "change": "18d512086ba9802256771d82683d3d4d51beeb4a8aa1496159bf172c3ee68fef"
+    },
+    "question/mcq-3257955bfab5d377d4bceb50": {
+      "issue": "explain-q5#79",
+      "change": "fbb3c60e6e585e5c88911fd09389619ac43972e6e0ed7d21932d0e7dc65e38a0"
+    },
+    "question/mcq-32ed31ac0c3e6e1a02ebb459": {
+      "issue": "explain-p1#32",
+      "change": "f13690c317912b64e544e627fe96a38b61c116e2fcc2cbfd9be68ad98cc8d54f"
+    },
+    "question/mcq-335b993e94e42f98c779df5a": {
+      "issue": "explain-q6#28",
+      "change": "f5a0c93e0514a82b197d7c4c9e9cd46e64ad05ec2968461dace9b0ca33d7d079"
+    },
+    "question/mcq-3398a54d81e08867dbc745b8": {
+      "issue": "explain-q6#48",
+      "change": "125a7c930b76765afe6c6c03c102eb5107568b6436c6ecd6324825c9f5fd3808"
+    },
+    "question/mcq-394b09b012e422c737c9189f": {
+      "issue": "explain-q6#49",
+      "change": "8837ca6a7d8ddd89cfe10c15d997de0e3f872a4d0002876b6f35e9f0d432a964"
+    },
+    "question/mcq-396c97aad9c833c90dca5a84": {
+      "issue": "explain-q6#50",
+      "change": "4a7114e6078306548c4c5acc035345f21803d399350b84d0de64562b1fc80af6"
+    },
+    "question/mcq-396d8ddd14c8a2986874a6b8": {
+      "issue": "explain-q5#30",
+      "change": "e57f2897c1ff0bc028d7862773b6605288a11dd637e7d5131c7ad390091cf683"
+    },
+    "question/mcq-39b7ea05209e7f427e2004bf": {
+      "issue": "explain-q6#51",
+      "change": "27c4fede72f709b09c0513b63e2cdf428710295560d02f829ee97ef4bb05f85a"
+    },
+    "question/mcq-39f070cf34c2f6e0e9b2eff0": {
+      "issue": "explain-q6#52",
+      "change": "b9c3f3d62f3eb1af9ee221b9cce04bec61796f2b4f54d812c9746333b8b6776d"
+    },
+    "question/mcq-3b15b5492eb80edf35e167b2": {
+      "issue": "explain-q6#53",
+      "change": "d65b9e8bd950605b58540e3b6869f3c42fd3f49c0dd5afb7cd368c3a14d9b14f"
+    },
+    "question/mcq-3b5b33f466553786f738f776": {
+      "issue": "explain-q5#65",
+      "change": "8cb015f03745d1c49c7770bd36cb20726730d668fdac87dc5714f700dd75a23d"
+    },
+    "question/mcq-3cfce787a6e095f6e2d93066": {
+      "issue": "explain-p1#1",
+      "change": "abb35b58d96d558b4cd2ff408330f07f3fae2306a83f18e61272428b846c2133"
+    },
+    "question/mcq-3f99c17a0288f5635d22445f": {
+      "issue": "explain-q6#5",
+      "change": "131ee87a7c3b2f4b8dca4169dd4d107c6da261789c929028da1cd537574d94c9"
+    },
+    "question/mcq-4098cf08461f5604a264a7c6": {
+      "issue": "explain-q6#6",
+      "change": "85448543fe94dc5b96e0a5240f8d4100b6ddb7ff4fdf18ac9c6367ad4c388710"
+    },
+    "question/mcq-41a840b17c28ea089331fa78": {
+      "issue": "explain-p1#18",
+      "change": "911cf22734978527b1ecc2e37dbac15e8327bafce01c551dbf6d267c76cd70d5"
+    },
+    "question/mcq-43761011f77f560c94410e12": {
+      "issue": "explain-p1#38",
+      "change": "a6d7d507e11768bb30f651687e5429c4d5346c66c0009800a23ac56b753d0747"
+    },
+    "question/mcq-45fb2d23f4ada7929592ed6a": {
+      "issue": "explain-q6#0",
+      "change": "8dcca307390ac005ef8cba5b7e7e1b46b74acb66adc71d3ce031823b8b47afc7"
+    },
+    "question/mcq-460e60d9dc77b2d5eab3ec24": {
+      "issue": "explain-q6#55",
+      "change": "efdb83a6944fbdadb0257d6505a3826d69adbe1e4d4f61e8f6998f3a2c1c353c"
+    },
+    "question/mcq-47b95e29816066a5b20b173d": {
+      "issue": "explain-q5#90",
+      "change": "7f329d41bd51b9cf879ce48e4f4b60ad00934783a72ef5f442bcd25fba9373de"
+    },
+    "question/mcq-47cdedc63539ff9d8d2a3bc2": {
+      "issue": "explain-p1#21",
+      "change": "9ffe10b497a3af9f526b3cea5e039542fe13cc269b00a18b902d6e01a979829d"
+    },
+    "question/mcq-47d95bf6547bf0d42b1913fa": {
+      "issue": "explain-p1#12",
+      "change": "3ecaf04c39a3a8bd0f421fd8287041584bafd623c2c0a241f4520b1d7198a22e"
+    },
+    "question/mcq-48c74acc47295a8240b1d8bc": {
+      "issue": "explain-p1#8",
+      "change": "52cabdc8753980b788cfecd05895f4189a4da4c07ad1cf3a3a84bca5ceff4a60"
+    },
+    "question/mcq-4a14e28149ca8d71a07b8c1a": {
+      "issue": "explain-q5#57",
+      "change": "0d2f87b1adb88a0451fc239c1c1bf677f0230b7d5904880869793d169585b644"
+    },
+    "question/mcq-4a31aec84848c723a049cc01": {
+      "issue": "explain-q6#7",
+      "change": "79d9db3d7273645bc42f466f0a1b0eb2746bc09b1c9fe6764a9978b62495bc18"
+    },
+    "question/mcq-4aab481a895706866b3e0388": {
+      "issue": "explain-q6#57",
+      "change": "20f4eb23c7fbfcc835148f6a459f6709d1fcfcd2f1101eac8bd16feefd1afc67"
+    },
+    "question/mcq-4ab14df0d6eff3e415673014": {
+      "issue": "explain-p1#35",
+      "change": "192ce5da516ee152d31660a7609bb43ef1f22d2c0512ff29327b48f2b6ca07d3"
+    },
+    "question/mcq-4b1276eba5678945977c3e19": {
+      "issue": "explain-p1#17",
+      "change": "036197ac5b2d3660e80c89b440959e11eff5c8e2872f1a071400d6671405ffd4"
+    },
+    "question/mcq-4be5e3d7aa22af8252cd7e38": {
+      "issue": "explain-q5#2",
+      "change": "18fe0b12fc2e026ce0a5f53c7ab66258f6877f6ff2ed0e49c246a599fef0e656"
+    },
+    "question/mcq-4cdacb95b5a45f9148a306e0": {
+      "issue": "explain-p1#4",
+      "change": "cc00ea62d7212a919abc61643047c6a56eb9dae97ac8ae44777124646189b35f"
+    },
+    "question/mcq-4ff5e408908e7409ed5ee905": {
+      "issue": "explain-q6#58",
+      "change": "0d14d644fc2d3d73e6bf0707ac3baa5e2de9358a14ec6da01fcd3d70cd56ace0"
+    },
+    "question/mcq-51504a14f442b436bb2ec3fa": {
+      "issue": "explain-p1#43",
+      "change": "6cbed66861887b5d42640360078d5d32a05e93349a1fcf304424e78f700a1e66"
+    },
+    "question/mcq-51664017e7f6736a8ab9c5a5": {
+      "issue": "explain-p1#60",
+      "change": "ea706aac00a79b4e87662aed34e0b0eba407f8204714f341895ebfac5620de69"
+    },
+    "question/mcq-52227da9b572ad05e4841086": {
+      "issue": "explain-q6#8",
+      "change": "1158e0bdd6ecbf5159ecdbe4d5e94fc9cc2748c7392b8cecece72bcb9c3c81b7"
+    },
+    "question/mcq-52800532ecec81ea317c0bbf": {
+      "issue": "explain-q6#103",
+      "change": "bed45bc1df4264319a59c855791744085b3d3395d63490d1b63ff7a8957f8c5a"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
+      "issue": "explain-q5#66",
+      "change": "1ff50f710bb64af503c4caeb36d169d710f82d5d886dcec4abca69efd88b730e"
+    },
+    "question/mcq-53d8e9c74afab391f607cfe9": {
+      "issue": "explain-q5#49",
+      "change": "54211c18458dc2d886bebd4577520f133539cdeab920863d73a73f3f38858b8f"
+    },
+    "question/mcq-53d9297e0bb9b1b9ac69cfb1": {
+      "issue": "explain-q6#9",
+      "change": "c6dd98617b81f6917a22139317d407547b42ea20c11e213a64d43892f1e49ae1"
+    },
+    "question/mcq-56e863b7db74859b149e6b11": {
+      "issue": "explain-q5#77",
+      "change": "b24e29cddcd97580643c89a8483e8e1ca0d1e8b1590e28bee7581af53eda06f7"
+    },
+    "question/mcq-57f3e3ab49d029a8cd7fa2d6": {
+      "issue": "explain-q5#58",
+      "change": "2321e6ce1370d192cca5882ec52bbc149f738b41601b818f28a102e97f6839ed"
+    },
+    "question/mcq-58bf3aa2160aacc4c9828773": {
+      "issue": "explain-q5#23",
+      "change": "929765ba91671d21848be79c36f29340526a7f4caa56b96e4c59aac3ea01a939"
+    },
+    "question/mcq-5909d72ba09fd82ecc293248": {
+      "issue": "explain-q6#10",
+      "change": "3a4c8807617d55e6a9bbf30a6305d80bf4997a0f98d08c2adc568050ccb3af5d"
+    },
+    "question/mcq-592065279118ed6571a88b01": {
+      "issue": "explain-q5#80",
+      "change": "3b431279b20e5bd68dc59d793b86e5735183fd097da480a77bc2e0d6696bab21"
+    },
+    "question/mcq-59bd21808d801f559981972a": {
+      "issue": "explain-q5#4",
+      "change": "9cebfaffa9a5ac2e0bca563e12b739e28766e0fce9c5f644f3c0414d7a221c89"
+    },
+    "question/mcq-5b3d02f7a411a9e6864e2e44": {
+      "issue": "explain-q6#104",
+      "change": "bd6e978a1794615cae5a1d9269ea8dbd090683e767f1d9453bdbaa46313c10bf"
+    },
+    "question/mcq-5b9ad15be7ab5cb56af55aa7": {
+      "issue": "explain-q6#59",
+      "change": "d5337c191c8fd5c92c5c52125c91708dbda6b78dba6ab9dacb16099c87616a98"
+    },
+    "question/mcq-5c2d6f615d3a56c622cd1608": {
+      "issue": "explain-q5#50",
+      "change": "2af8cd8f231e73c32c4e41e36bb2420cb2a3ac4df5be2670e5d6ee0cfb857510"
+    },
+    "question/mcq-5e33c7b5c13de2899a3e7d37": {
+      "issue": "explain-p1#44",
+      "change": "ed3e707b031394f6abecf699c92471141a08089f74c6e69500e625b1c193e871"
+    },
+    "question/mcq-5effd18cca3db6887a6503c9": {
+      "issue": "explain-p1#24",
+      "change": "4b092064521eb0bd405fd234e2cc72a2d6f161bf99ee02072ddc2994efbbf9a1"
+    },
+    "question/mcq-5f6e9931b003fdb524b16043": {
+      "issue": "explain-q5#39",
+      "change": "2b0f89bdd3b378c852706992b24a04effeb65ec28160a91859a1e080c43fd887"
+    },
+    "question/mcq-61d765bd35176cb394ea1d4c": {
+      "issue": "explain-p1#11",
+      "change": "2a4ba656215d1229acb70b4cb19a9a088206507b607e55bc81c5cfc6a54a0108"
+    },
+    "question/mcq-624840d7c5e8c6979151de93": {
+      "issue": "explain-q5#40",
+      "change": "da5c8788d4175a5326e27ffbade206f4710f97bc11ada3e472f6a8a2dd6f62bf"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4": {
+      "issue": "explain-q5#67",
+      "change": "ef966d6643c011b482cdfc23c8b88c4fd7fd57b1e5f2527756e3cf10e48482d9"
+    },
+    "question/mcq-667f0175b23376efb315e0f9": {
+      "issue": "explain-q5#31",
+      "change": "ba07f27ce51efee24b0960c268965eb1d8a2ee23b0f86f49299c4d09e334c234"
+    },
+    "question/mcq-671aed99682676c96cff487a": {
+      "issue": "explain-q5#14",
+      "change": "bce13bda7f9f7dac0ea018bb990513250e97dc9472533781ee4a3cde228fe1cb"
+    },
+    "question/mcq-68fbd246fe9af04028418e22": {
+      "issue": "explain-q5#68",
+      "change": "7ad7bdbcd0085e6f1f3eb1fc9cd09bbc99a3ca4652c3a171b88442ea51692666"
+    },
+    "question/mcq-6b2752984a45fd5b6744c52e": {
+      "issue": "explain-q6#60",
+      "change": "ef9e98861a303060ac011e001a0efe3bb019f7d86d08ffa9fa4cdab1cb3992f5"
+    },
+    "question/mcq-6c1c6cc334fb14a3e8dd85c5": {
+      "issue": "explain-q5#11",
+      "change": "bcd6a9c27574305623eb8368e87b966359746d5ad60276c87c2365e4834a1162"
+    },
+    "question/mcq-6ce030c1e8e4610eb789c910": {
+      "issue": "explain-q5#69",
+      "change": "06eddb3b0315c6abbc34785cda48b5968ef6a901694e51f06ff08b8250641a23"
+    },
+    "question/mcq-6f0ef15169c3f50675990dcc": {
+      "issue": "explain-q5#72",
+      "change": "6624f5951fb5482f2cd08b2766029e19ed44b39ea98368617f5a761a50abcaa9"
+    },
+    "question/mcq-721c99d34555030c0063dd8d": {
+      "issue": "explain-q6#62",
+      "change": "9bca584e7bdf8e43e6a34a53239705cb92787a932225abfa47d1c517acccf091"
+    },
+    "question/mcq-73bf59f76330e3f61b1678fe": {
+      "issue": "explain-q6#63",
+      "change": "338573ba7ac5d6071b81c940d992018008bc33cbcb04920e46d9655755a8970a"
+    },
+    "question/mcq-755516e250bdebb7ab0dc8a0": {
+      "issue": "explain-q5#81",
+      "change": "2af6da51f22bcad6dab2d656fe94c89243b15dc696460a2e64df13f0c4a5d436"
+    },
+    "question/mcq-76e5452e989261d17bc67011": {
+      "issue": "explain-q6#64",
+      "change": "9df96868dd8053b9ebc491cc0698e6649840521588e7343d69d5a6a9bb2bff48"
+    },
+    "question/mcq-77ab4a1b1336f63d7d5d7285": {
+      "issue": "explain-q6#11",
+      "change": "cfb3d7f4a661ad95efe59a517a062f20349a01c2ed0061e3d51c24a95dad0fd5"
+    },
+    "question/mcq-78b9dd3c11a02a439fd6c18e": {
+      "issue": "explain-q6#106",
+      "change": "62a7efaa2d30cdca659250d42efb8030a8c0629c8c45ccc014f48f6ae71a6add"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5": {
+      "issue": "explain-q5#3",
+      "change": "e18cca5bec337518e4287d6ad4e09cdfed7c1e634d063f3561e6a973330aaac5"
+    },
+    "question/mcq-7ab2b927b0771df59d27a303": {
+      "issue": "explain-q6#107",
+      "change": "661cda2d665b3ff477b4260a5e088718df672f209fc48f21fb7297b5b6644370"
+    },
+    "question/mcq-7aec9718360e589f97e6c458": {
+      "issue": "explain-q6#65",
+      "change": "d31713e3adb21c23ba87eb63cd6abba644dcfb0ee7e5238f0ed76d936ed25325"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566": {
+      "issue": "explain-q6#12",
+      "change": "4766ea9f3df5cde0c3464965f648a81b57cf0f8b96de34c9ba93a84a65f62ca9"
+    },
+    "question/mcq-7db32c744ae34f41f296515f": {
+      "issue": "explain-q6#13",
+      "change": "3f5bf282cf429125f782b91cb2022b5d32544605aa93d6ec7a254388162ed6f8"
+    },
+    "question/mcq-810b537bd47675b83dbe1776": {
+      "issue": "explain-q6#14",
+      "change": "9d74576224d00a06722c117652b7578e4576aa770ec61c0f3d40b0e33e0c613e"
+    },
+    "question/mcq-816a79a1791517b190352ff2": {
+      "issue": "explain-p1#51",
+      "change": "dceb16e46ea5847f37f3440db0c8f1373367c99b365ef8179f78ebb82d8ab96e"
+    },
+    "question/mcq-8522129fa92613c5c12b561c": {
+      "issue": "explain-q6#15",
+      "change": "eece6101c3eb60726a19f2288534106113a52630b7796ecc0cb573d791520468"
+    },
+    "question/mcq-8a606f8f8be548ad4507e14e": {
+      "issue": "explain-q6#16",
+      "change": "cec50775c4ec6614155c9fa8bee171a53100c8f3eebbf0ce349cbf7da21de32e"
+    },
+    "question/mcq-8a8da145eb1b7323c151d81f": {
+      "issue": "explain-p1#54",
+      "change": "80febe854f8cc1280cf9af6b5d7468d00795326a5d40916f7cb2b1ab53a92587"
+    },
+    "question/mcq-8ba98206be744a9ddeed0c83": {
+      "issue": "explain-p1#3",
+      "change": "aef6d586239abc5b94d9bd4a79feb8d5b44a2cd0b59e22ddeb12588b7470afc9"
+    },
+    "question/mcq-8bbb8e7af6f08db988ce1e38": {
+      "issue": "explain-q6#17",
+      "change": "6541189bfbf1d8bd87b4b6f55ac53066498dfdaf10dbb663f11b37c527c94f67"
+    },
+    "question/mcq-8c0fb8ad00ebe291dfb5c64c": {
+      "issue": "explain-q5#51",
+      "change": "de2dbacf3a4819b9882e89728693327b25cd1122ab2dbeb2e277c20d1d43d2a9"
+    },
+    "question/mcq-8c8078a68b054f62ac6634c1": {
+      "issue": "explain-q6#18",
+      "change": "d2b78b99b46a20469cb327de0951bae8a0f4c7d34f8e4ddac20b0e625baeceaf"
+    },
+    "question/mcq-8d614ab4fa13b1d541dd33b8": {
+      "issue": "explain-p1#31",
+      "change": "a7ff6d41a13b374d5bad269bae80815c969f5932ff4dc3f2b7a4362bf99dcae1"
+    },
+    "question/mcq-90710a884e37cee42d84cd43": {
+      "issue": "explain-q6#19",
+      "change": "0bc0ad6ee83dd9b47a509423ea85995dfc6a512b5f7133d2e8a9819db1a5747c"
+    },
+    "question/mcq-90affc0029710751b06319f5": {
+      "issue": "explain-q6#71",
+      "change": "3d6f60cbda781999c3876fffb5eba3820705e6fcc6a97d30b95da727a698eb0a"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5": {
+      "issue": "explain-q6#72",
+      "change": "438f6e09c9ff94242290ca51ce02ba3ab8d0b66b7e8cd955d34e35aa8b09a172"
+    },
+    "question/mcq-9362dd733db7c14016870170": {
+      "issue": "explain-p1#50",
+      "change": "6438c9ca1b88dd75e100ed123c1b951fbef40cbdab2a64d141674c416a19f95e"
+    },
+    "question/mcq-93c05af150003f9fa72f29f6": {
+      "issue": "explain-q6#20",
+      "change": "049291c6d8a5cf3f0460277e2962c1755b660ef3cdde0145fe04623827b39e67"
+    },
+    "question/mcq-944856ded0c76511b507a98f": {
+      "issue": "explain-q5#16",
+      "change": "35fe23556176c4e20f9e8e720dc26e7bc5a24ad08a36c6878c293891b4e1e76d"
+    },
+    "question/mcq-947ad90823b9ad3a52a1b672": {
+      "issue": "explain-q5#73",
+      "change": "05cb8cc44cb1e81dd00db05a5a82d52b57eea11fc8c2ce30e4adaeff6302fbf9"
+    },
+    "question/mcq-96abb64790d26ee96534dede": {
+      "issue": "explain-p1#40",
+      "change": "9d0752012c3406e839c23c791642bd880721c445d96ccb466c4e02250d7ac406"
+    },
+    "question/mcq-96b896624f8bd5d0a8b42a01": {
+      "issue": "explain-q5#76",
+      "change": "3125e9048bac7a85de31db1ccf1c6c6e3a65abf19f480acff04f8b5383fed17d"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96": {
+      "issue": "explain-q6#73",
+      "change": "4fc8e67cb404f0da36b1b8ffe663798508bfb7e35adac057af1b5d03263f55a9"
+    },
+    "question/mcq-984f0179b0c73b772c9fc507": {
+      "issue": "explain-q6#74",
+      "change": "dc1622699cea446e816e093b933c2015e398bdf442bd79671fb474ed91e4b5d3"
+    },
+    "question/mcq-98fa37c7cae78dc45438c565": {
+      "issue": "explain-p1#7",
+      "change": "1e0b3e4a11c8d9bfc3c00e73df35f642860ea3707dd0b80a8a9d13086a2eb7ad"
+    },
+    "question/mcq-9a5521c0b305a823a1c95ef5": {
+      "issue": "explain-p1#2",
+      "change": "a8c017db67dad4dd103bca0e3adbe9d54b5b633c3cbfc0146634bc7c93fcb780"
+    },
+    "question/mcq-9c9604cbc9064e79ada26fe7": {
+      "issue": "explain-p1#56",
+      "change": "cf46470392f36ad3bc729dd3c2dd0edc1c3defdc7ed56e0524829cb044a938a3"
+    },
+    "question/mcq-9cd54afbacf0449e5722fbae": {
+      "issue": "explain-q6#108",
+      "change": "0a7a6f584f964f89ba155212120cdc8fa4e852f12715cede5a1b52c5bd619271"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409": {
+      "issue": "explain-q6#75",
+      "change": "cf52b23526872accf2a950d812da31ff6d548a3c6bc577ce2173d67b43597686"
+    },
+    "question/mcq-a0d3ff23f69690ed51088758": {
+      "issue": "explain-p1#14",
+      "change": "5cbe2249a8fe64e1add270260dba749bc66db6c10d47aee35316a62f456ed333"
+    },
+    "question/mcq-a15ae14bc110c0be99260e45": {
+      "issue": "explain-q6#21",
+      "change": "974c35c32181c6843757d5b2f8e54413ecd1b15b14e8596890bb63fd052b1cb0"
+    },
+    "question/mcq-a365d0ba98cfed40e81b4f77": {
+      "issue": "explain-q6#22",
+      "change": "26649364d0842102231913c1026178b2ae636306d7b0e9ceb405944cff066bb4"
+    },
+    "question/mcq-a4cd359ebdc75203c9ddd5a3": {
+      "issue": "explain-q5#7",
+      "change": "de12339e4f800d07950b4217c345611de1a250e4b111861ec14c255b1f2185ab"
+    },
+    "question/mcq-a5a2450feef427a3c541785b": {
+      "issue": "explain-q6#77",
+      "change": "9970a86ba2e8a7beade77bc4914a76579f465776d1c0e36c4a359331a7f1d0f3"
+    },
+    "question/mcq-a5a45309a598db66bb4ace42": {
+      "issue": "explain-q5#33",
+      "change": "e134fd318ef9314d8ce5d75be72fa785d65b0078f6ee6ee4bfb0cd67175d8acf"
+    },
+    "question/mcq-a704076fdccd2728f9149140": {
+      "issue": "explain-p1#55",
+      "change": "58dcc2a902735fa242a80495386252d8bd3f3024fdeedc8205089f0702438134"
+    },
+    "question/mcq-a9f4a5960e8cc4a690a6a1a5": {
+      "issue": "explain-q6#78",
+      "change": "d4e10af59617cfb17cd2d8dd3564278c793e389a15a4a1228bc1ac0004e19b27"
+    },
+    "question/mcq-ab195e729e368830ce84706e": {
+      "issue": "explain-q6#23",
+      "change": "a28e65418dcf1778b48617e734b27129c992181165cfc39f3e4fcd9f41cd6856"
+    },
+    "question/mcq-ab9aefc361d477749238c07c": {
+      "issue": "explain-q5#82",
+      "change": "6bbfbbd0abbd9c683a8f668f3969b8b508c816f7d1f438c075b3848e044133bb"
+    },
+    "question/mcq-ac637cbe5f26dc8819470129": {
+      "issue": "explain-q6#79",
+      "change": "a25db88721ddf4ccac7579422d304ceb6d7a9b35ac1b169b2fba4756e387cf03"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2": {
+      "issue": "explain-q5#70",
+      "change": "2138dd2db44b055dc04d3840c3f62522a6f4d61f8e8880b2987230683524c20d"
+    },
+    "question/mcq-b3ba89790b296567866f662d": {
+      "issue": "explain-q6#24",
+      "change": "6e39a9b7f6946926a06cfd4540c265e43570bb19750990e5beee9237e74f4aeb"
+    },
+    "question/mcq-b5b4c869758c63dd0712bd5a": {
+      "issue": "explain-q5#34",
+      "change": "14f594148a1a968aea0cac9ed897ba1300274d3b89bd605d2249848065739507"
+    },
+    "question/mcq-b6a8f648b84ed3af302d7710": {
+      "issue": "explain-q6#82",
+      "change": "d6ff21f7e490a9a298fd8dbc6c8db33491267c3a838dbaadda911ab62480322f"
+    },
+    "question/mcq-b7b4437f160aeffe8eae6e91": {
+      "issue": "explain-q5#83",
+      "change": "d7f3da435140b0624b94ceec8fedf5ecfa38453ceb55aae740237ffeec9abf9e"
+    },
+    "question/mcq-b975360f46b8bec87f69614e": {
+      "issue": "explain-p1#36",
+      "change": "1ddd14fa919f02acfa8c7e24bb26cd915a05be19bf8cc7f1f732b151e3f95049"
+    },
+    "question/mcq-ba5241d69195f70c81883436": {
+      "issue": "explain-q6#25",
+      "change": "61af24dc91be5d836c5202dcc0c531242388bc5eb11311a1021e29ac6c2cb752"
+    },
+    "question/mcq-bbdb0a24e246e62ee91f3db8": {
+      "issue": "explain-p1#45",
+      "change": "d48a51863554707f35a2cb87a494a19043649986b928a706b72dcff5bdaf758e"
+    },
+    "question/mcq-bcfe0cc9b13568ab59e1724d": {
+      "issue": "explain-q6#26",
+      "change": "cfdef8c2b733f57397b8a51183779c7d651e30fd868bf2c11af8d373166aa03e"
+    },
+    "question/mcq-c078e9b2e153591a5999cdd7": {
+      "issue": "explain-p1#52",
+      "change": "3b1edd6ccf4b6df18738c268083959c7c286dcab42657d45fa43958547477ac4"
+    },
+    "question/mcq-c3651b79a2bff9be9d6167d3": {
+      "issue": "explain-p1#37",
+      "change": "a6a0645f61fe04bdfcb15eb57f201929e376d356f47454ad05b1f8b69f8480cb"
+    },
+    "question/mcq-c49291f4ec6d557db5a215f2": {
+      "issue": "explain-p1#10",
+      "change": "1c4cafc514545d4c3ca7a5109feecec2d45b47c31982c0551cfa1f458864c010"
+    },
+    "question/mcq-c4c4d93a9f3bef6915e4b40c": {
+      "issue": "explain-p1#46",
+      "change": "692b664ad9540bc8a1c5c1e09e8aa6f153ea642ff5bf504c0bed10c435c35e58"
+    },
+    "question/mcq-c726a11761cf151c7d6514dd": {
+      "issue": "explain-p1#61",
+      "change": "11477b4367cfcbe4d7258b2916be9b4048c26f020d5abd24680917dcd8f734d3"
+    },
+    "question/mcq-c90912c13aec4aa0e70bf2b9": {
+      "issue": "explain-q5#9",
+      "change": "38f6c6f120998a6675c62f5105b006b6e106be5674fe5d4b2dd0454de2512cf7"
+    },
+    "question/mcq-c9be0054fbc68b730b224631": {
+      "issue": "explain-q5#6",
+      "change": "d45a0761e6d8a64a11e8522a0da7dd9fe43e4b8e8793f310478a1c0e29ebf609"
+    },
+    "question/mcq-c9e970696c102d427530bd07": {
+      "issue": "explain-q6#84",
+      "change": "08f647bb7c7beb2c5e77f7b6eb0a128daba72d0acd3e20c928d100440f4e8441"
+    },
+    "question/mcq-cb0d50d3969668c66ebdbf99": {
+      "issue": "explain-q6#100",
+      "change": "30bcfaf7774521a62be32e31205306cb9624f9dec20c5f3fc49cb1e7bf4a69c9"
+    },
+    "question/mcq-cbd1c8cbffbb23b13cf5ab63": {
+      "issue": "explain-q6#85",
+      "change": "70c396b6c5542686ce4963d004c689bf54bb5c4a9291776faf43bdeefe9db7a8"
+    },
+    "question/mcq-ccae4e6626990979f5fc463e": {
+      "issue": "explain-p1#22",
+      "change": "10698b1b181aa61c85c14963d565ea2eab56a165d0047881579a78638f9beae9"
+    },
+    "question/mcq-cd36680dee400bac42e68a8c": {
+      "issue": "explain-q5#13",
+      "change": "decd49370a6c383616b29d4ccfa153ce7c8a2f85a1fffe0f28382a370c697581"
+    },
+    "question/mcq-ce705429ab436fbc8829206e": {
+      "issue": "explain-q5#53",
+      "change": "5f74d8dd024d06f8d6ab1a3e7c880ebaaa83dba13e702a2c7ac7c91e0c9ecb2c"
+    },
+    "question/mcq-d026c5a3dc40a3e325084b05": {
+      "issue": "explain-q5#85",
+      "change": "a5cc236bf82f81aeaebf10443b1687a5b7fd0dd04e751f4d63656f08a17c0491"
+    },
+    "question/mcq-d15800d9ccf0fc093aa8af18": {
+      "issue": "explain-q6#86",
+      "change": "0556f6a3fd77b41152887fb6811acf18b98488b701ddf04ab6e989df0468eb8d"
+    },
+    "question/mcq-d27a1dbc4d4b6212a728f63f": {
+      "issue": "explain-p1#0",
+      "change": "a3e19abb61260869c0af1cf4522168929250f90ab7150013c4c4b770e29e6b03"
+    },
+    "question/mcq-d309c52a91731eafe64b8b66": {
+      "issue": "explain-q6#109",
+      "change": "69ee27f6a44290c9afb9250baef6705087bc8c4e700c2e250dd9d21c79c4271e"
+    },
+    "question/mcq-d40e69350d3137035f026c24": {
+      "issue": "explain-p1#49",
+      "change": "3f483cb01098dce9ec07eaa22fb71d8af55501b9d0bf486a785177eaaba744ca"
+    },
+    "question/mcq-d4fd47aa770b9e610bf17b41": {
+      "issue": "explain-q6#88",
+      "change": "f069ec7520a6893acd125d2df55f53b4c218b3c5be43d7126db7345055fa03be"
+    },
+    "question/mcq-d7bb1df00a06d845ca207b13": {
+      "issue": "explain-q6#90",
+      "change": "a1433345b175b308b118de1e21da059f587f03dda80b1362020e6d96739bde52"
+    },
+    "question/mcq-d804f7d3b3fc1ae114e226d3": {
+      "issue": "explain-q5#19",
+      "change": "5a59596cf96afdcc28944a778025d7c0cca69863f6628359eca2ac94827b1d13"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32": {
+      "issue": "explain-q5#71",
+      "change": "50aa6d695f8bcc1e17c3748d6f3c7a03551a1437bdff66a0180be67dff4433ff"
+    },
+    "question/mcq-d9918949f3e9ed39a2c71970": {
+      "issue": "explain-p1#30",
+      "change": "1aac0d509658339773977d9f63a1971ab2fda7f962c03c412c64bb39d52bd3fe"
+    },
+    "question/mcq-d9faad7972d51279b155b755": {
+      "issue": "explain-q5#12",
+      "change": "52e0f5e61e6c358b0c153fe0afc1db367e4a6079493a1b0a77c383bccd91f80c"
+    },
+    "question/mcq-dc034cba2bb5ba38b87ef87c": {
+      "issue": "explain-q5#8",
+      "change": "3b765b1d8e1879e6295359858b03b71ee310c4ce2e6133f93ea5fe5dd3455092"
+    },
+    "question/mcq-dc21fd0361b3bfb04bc331ba": {
+      "issue": "explain-q6#110",
+      "change": "1144aa0949f6c4384a63e6ea1a15542874a7a9030784f4c25267402738737058"
+    },
+    "question/mcq-dda4ca9c5b00d7a7d07cb6da": {
+      "issue": "explain-q5#20",
+      "change": "016348ee05dfc0530bcfcf8b86c8d8bd4b95211896765c6e4706f1498e957e6c"
+    },
+    "question/mcq-df8cad7b04fb2c606cfc60df": {
+      "issue": "explain-q5#45",
+      "change": "67158b3baad57ae82a91da672d83e46589d11e493af3ab8e9ddefd8e6bddb7ae"
+    },
+    "question/mcq-e0bdc251ee2d28c1c47b0686": {
+      "issue": "explain-p1#9",
+      "change": "40d6fcaf8ae1b97d50246c40575a5048f17f2703e6f6972751dca10372e5bdca"
+    },
+    "question/mcq-e0ce5bb1476d0756e84c5f83": {
+      "issue": "explain-p1#23",
+      "change": "18130cee9602dbdecd9dfa7acba0b3158a5551c1fb2b275c15f24c81101d02a1"
+    },
+    "question/mcq-e0d4a0676133ca433fd6a245": {
+      "issue": "explain-q5#74",
+      "change": "4fdb025daf80079e739a677229e084ffb4ed9f156edfa2b863456c1ff82bde75"
+    },
+    "question/mcq-e25e4aabace92dfb737c4053": {
+      "issue": "explain-q5#15",
+      "change": "e7b3bcf3ca4775a292974c691a9fadafc57a916bc69d5996652dfbe9f583a2bd"
+    },
+    "question/mcq-e4b0d8550c98df03a4de5b37": {
+      "issue": "explain-p1#59",
+      "change": "3f744b487d2c7b0b4eae837f6d24e2b94bdcf78eee5323ab31a72204a5173bf0"
+    },
+    "question/mcq-e6d203726e35c79503309607": {
+      "issue": "explain-q6#91",
+      "change": "53f2edd58c8096de7f22a9dc9b492772f2d3364e310b444050f65059b717930b"
+    },
+    "question/mcq-e71dad15c77ed3c114e51064": {
+      "issue": "explain-q5#1",
+      "change": "ba9d98c329a7a71e4d17b6cc76be08c0ab9ae9085c0bf4b2714485a52ec79a74"
+    },
+    "question/mcq-e8fbf59e92a0a0a40cd5bae1": {
+      "issue": "explain-q5#5",
+      "change": "7350882bc017ddd7c6e1309a4e93f22538fb13fbae1ca0ab5fc89c9d33cbc035"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc": {
+      "issue": "explain-q6#92",
+      "change": "d9d245f5756f9339efb8cba393e11346f0dd2667cc0e4c9845de4ada2c4c42cc"
+    },
+    "question/mcq-eab434c2b9b9875a4505ce21": {
+      "issue": "explain-q6#93",
+      "change": "9dd10ddf00871d22aed83d2710f9664c0bb92378c41723be8a0b3edebfd79336"
+    },
+    "question/mcq-ed4d4d852ff7e9ad76b212f7": {
+      "issue": "explain-q6#27",
+      "change": "8899cbc46ee81c5b94e18360bd50cceee50d140217eb56e6b5bbc4b82dad0ac2"
+    },
+    "question/mcq-eed14a6767675daed0e068b8": {
+      "issue": "explain-q6#111",
+      "change": "25af1240851cd154a51997b516108645e6ef581a33f7d1134a1e92c049df583b"
+    },
+    "question/mcq-ef72d8a2731f53286bfe7338": {
+      "issue": "explain-q5#18",
+      "change": "87baa669f0ce293970cf25fd87ed458a0a0ec39e9a198c282b2bde066d295877"
+    },
+    "question/mcq-efb709ce7d9951952073fc93": {
+      "issue": "explain-q5#62",
+      "change": "388dc359d63f4776c7caf386fcca4d3f5f4d793be7a181586a1eed9f13881236"
+    },
+    "question/mcq-efd26b0a07b940df55af85b1": {
+      "issue": "explain-q5#63",
+      "change": "0538d8c84ad3bf52bb87a881e3adbe254ace4c7a80b54b2e87328cbbaa619b91"
+    },
+    "question/mcq-f3b482fd71e3f06a9c3e7b2c": {
+      "issue": "explain-q5#21",
+      "change": "e248c1904d2e10bb41da89c96c2c00072e3a3ec6cfa652efdaea513fb20efbaa"
+    },
+    "question/mcq-f40497dce170d4c065ef636a": {
+      "issue": "explain-q5#87",
+      "change": "76cf08bb35d1cb39b9f02f37801a9eeef8e077876d08d1f1d1e887e911be6984"
+    },
+    "question/mcq-f5d03443d11d3e2c2259a235": {
+      "issue": "explain-q6#96",
+      "change": "53e9c20cc2c0f877754da90108a79f325cfa72738d9d2b1eddb380c4cf3dc4f9"
+    },
+    "question/mcq-f8083e85ca5f33b0106da4bc": {
+      "issue": "explain-q5#88",
+      "change": "ff15c58a3006ac0e42c7349a00ee4841f239f2885dff1fbc8f57c7b3ef04649f"
+    },
+    "question/mcq-f856d60d69318d56b9d040e2": {
+      "issue": "explain-q5#26",
+      "change": "51dc3c946a8dd1079678fbcf699db646b1f2dbc29dba56bc07b52a2334af3e43"
+    },
+    "question/mcq-fa57eb28f86460745947672c": {
+      "issue": "explain-q5#64",
+      "change": "3b2be346ce9666692ed97c3d052a44f57d706db347a6ab9371f0bf14b039d341"
+    },
+    "question/mcq-fc2252a620410d032fdb8cd8": {
+      "issue": "explain-q6#97",
+      "change": "bc6f806006f8a68c2bd2c5cd0711ab6efbd8f32f425e60dbf98943fee51a22cb"
+    },
+    "question/mcq-fe3ed1ff87e9893db1784b95": {
+      "issue": "explain-q5#44",
+      "change": "b8665a80458a35bcf2ebedc8cb56c0277d46f8bd6513b5661f43422a5c303454"
+    },
+    "question/pq-4ca2088ad0fb7349": {
+      "issue": "explain-p1#27",
+      "change": "12341ec523363df759c18f22c3fc6d443a5f76d7ecf6e607ac08f4face1f6668"
+    },
+    "question/pq-a2d19619fe3efb91": {
+      "issue": "explain-p1#28",
+      "change": "42f314e9bbf556e17c7dc2dfb4c9697b23c4431e4395d16dfcaafef49f9fadbf"
+    },
+    "question/pq-af664675806f4bfc": {
+      "issue": "explain-p1#25",
+      "change": "963fdfc6428e4a723c52d7965641569971ef8043311c963d350e516dd67a18f0"
+    },
+    "question/pq-be7347a2cee7a5f6": {
+      "issue": "explain-p1#29",
+      "change": "d3ae5b0383d6d6596ea1b4dd170a14262ea979a840b6bf7c9e827202c7cd8254"
+    },
+    "question/pq-d5c6af8b216d9376": {
+      "issue": "explain-p1#26",
+      "change": "84a0d7520eb7d15e788057bfedacb03826295c054a7abd60d75a532f3ac5d989"
+    },
+    "question/pq-e4e74e53ea7131df": {
+      "issue": "explain-p1#5",
+      "change": "2579a03efd71b7f86cf8f3eeebb5fd15793ec716b8df3d594da313c32ab240ed"
+    }
+  }
+}
