@@ -18,12 +18,11 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
 // screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
 // so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
-const LAST_SCREEN_KEY='hazzard-last-screen-v1';
 const SCREEN_STATE=['practiceSet','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt'];
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
-  try{launchScreen=JSON.parse(localStorage.getItem(LAST_SCREEN_KEY)||'null');}catch{launchScreen=null;}
+  try{launchScreen=JSON.parse(HazzardScreenResume.lastScreen()||'null');}catch{launchScreen=null;}
   if(!(launchScreen&&typeof launchScreen.url==='string'&&/^\?[^#]*[a-z]/i.test(launchScreen.url)&&!/[?&]panel=/.test(launchScreen.url)))launchScreen=null;
   if(launchScreen){const next=new URL(launchScreen.url,url);url.search=next.search;url.hash=next.hash;}
   else if(initialLast&&manifestData.chapters.some(c=>String(c.number)===initialLast)){
@@ -41,9 +40,7 @@ function rememberScreen(){
   const url=location.search+location.hash,scroll=Math.round(scroller?.scrollTop||0);
   const kept=SCREEN_STATE.filter(k=>history.state?.[k]!=null);
   const record=kept.length?{url,scroll,state:Object.fromEntries(kept.map(k=>[k,history.state[k]]))}:{url,scroll};
-  const value=JSON.stringify(record);
-  if(localStorage.getItem(LAST_SCREEN_KEY)===value)return;
-  try{localStorage.setItem(LAST_SCREEN_KEY,value);}catch{}
+  HazzardScreenResume.rememberScreen(record);
 }
 addEventListener('pagehide',rememberScreen);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberScreen();});

@@ -300,7 +300,7 @@ window.HazzardRouter=(()=>{
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
-  const key='hazzard-screen-resume-v1';
+  const key='hazzard-screen-resume-v1',last='hazzard-last-screen-v1';
   function read(store=key){try{return JSON.parse(localStorage.getItem(store))||{};}catch{return {};}}
   function write(store,name,value,limit){
     const state=read(store);
@@ -328,6 +328,12 @@ window.HazzardScreenResume = (() => {
     keep(fields={},url){history.replaceState({...history.state,...fields},'',url);},
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
+    lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
+    rememberScreen(record){
+      const raw=JSON.stringify(record);
+      try{if(localStorage.getItem(last)!==raw)localStorage.setItem(last,raw);}catch{}
+      HazzardStorage.saveLaunch(raw);
+    },
     get(name,store){return read(store)[name];},
     changed(event,name){
       if(event.key!==key)return false;
