@@ -1,13 +1,4649 @@
 {
-  "45": 46,
-  "49": 47,
-  "53": 48,
-  "60": 49,
-  "38": 50,
-  "3": 51,
-  "75": 52,
-  "95": 53,
-  "101": 54,
-  "102": 55,
-  "86": 57
+  "1": {
+    "topic": 0,
+    "allowed": [
+      0,
+      90
+    ]
+  },
+  "2": {
+    "topic": 1,
+    "allowed": [
+      1,
+      0
+    ]
+  },
+  "3": {
+    "topic": 51,
+    "allowed": [
+      51,
+      27,
+      44
+    ]
+  },
+  "4": {
+    "topic": 35,
+    "allowed": [
+      35,
+      75
+    ]
+  },
+  "5": {
+    "topic": 1,
+    "allowed": [
+      1,
+      89
+    ]
+  },
+  "6": {
+    "topic": 1,
+    "allowed": [
+      1,
+      35
+    ]
+  },
+  "7": {
+    "topic": 34,
+    "allowed": [
+      34,
+      29,
+      2,
+      28,
+      32,
+      33
+    ]
+  },
+  "8": {
+    "topic": 2,
+    "allowed": [
+      2,
+      3,
+      11,
+      6,
+      8,
+      9,
+      18,
+      44
+    ]
+  },
+  "9": {
+    "topic": 78,
+    "allowed": [
+      78,
+      2,
+      37,
+      75,
+      4
+    ]
+  },
+  "10": {
+    "topic": 29,
+    "allowed": [
+      29,
+      32,
+      33,
+      34
+    ]
+  },
+  "11": {
+    "topic": 44,
+    "allowed": [
+      44,
+      9,
+      8
+    ]
+  },
+  "12": {
+    "topic": 45,
+    "allowed": [
+      45,
+      8,
+      6,
+      7,
+      5,
+      4
+    ]
+  },
+  "13": {
+    "topic": 1,
+    "allowed": [
+      1,
+      2,
+      35
+    ]
+  },
+  "14": {
+    "topic": 45,
+    "allowed": [
+      45,
+      35,
+      2,
+      4,
+      5
+    ]
+  },
+  "15": {
+    "topic": 39,
+    "allowed": [
+      39,
+      4,
+      5,
+      2,
+      75
+    ]
+  },
+  "16": {
+    "topic": 35,
+    "allowed": [
+      35
+    ]
+  },
+  "17": {
+    "topic": 35,
+    "allowed": [
+      35,
+      3
+    ]
+  },
+  "18": {
+    "topic": 45,
+    "allowed": [
+      45,
+      8,
+      35
+    ]
+  },
+  "19": {
+    "topic": 45,
+    "allowed": [
+      45,
+      44
+    ]
+  },
+  "20": {
+    "topic": 45,
+    "allowed": [
+      45,
+      28,
+      30
+    ]
+  },
+  "21": {
+    "topic": 33,
+    "allowed": [
+      33,
+      14,
+      6,
+      8,
+      11
+    ]
+  },
+  "22": {
+    "topic": 8,
+    "allowed": [
+      8,
+      5,
+      22,
+      41,
+      18,
+      4,
+      28,
+      37,
+      40
+    ]
+  },
+  "23": {
+    "topic": 14,
+    "allowed": [
+      14,
+      8,
+      28,
+      67
+    ]
+  },
+  "24": {
+    "topic": 8,
+    "allowed": [
+      8,
+      16,
+      13,
+      4,
+      14
+    ]
+  },
+  "25": {
+    "topic": 2,
+    "allowed": [
+      2,
+      3,
+      45
+    ]
+  },
+  "26": {
+    "topic": 32,
+    "allowed": [
+      32,
+      31,
+      29,
+      33,
+      34
+    ]
+  },
+  "27": {
+    "topic": 38,
+    "allowed": [
+      38,
+      3,
+      22,
+      24,
+      42
+    ]
+  },
+  "28": {
+    "topic": 38,
+    "allowed": [
+      38,
+      28,
+      29,
+      8
+    ]
+  },
+  "29": {
+    "topic": 38,
+    "allowed": [
+      38,
+      5
+    ]
+  },
+  "30": {
+    "topic": 9,
+    "allowed": [
+      9,
+      25,
+      8,
+      7,
+      37,
+      28,
+      15,
+      42,
+      26,
+      11
+    ]
+  },
+  "31": {
+    "topic": 42,
+    "allowed": [
+      42,
+      20,
+      8,
+      28
+    ]
+  },
+  "32": {
+    "topic": 74,
+    "allowed": [
+      74,
+      27,
+      8,
+      14,
+      28,
+      9,
+      42
+    ]
+  },
+  "33": {
+    "topic": 37,
+    "allowed": [
+      37,
+      22,
+      28,
+      4,
+      36
+    ]
+  },
+  "34": {
+    "topic": 37,
+    "allowed": [
+      37,
+      4
+    ]
+  },
+  "35": {
+    "topic": 89,
+    "allowed": [
+      89,
+      11,
+      28,
+      8,
+      74
+    ]
+  },
+  "36": {
+    "topic": 89,
+    "allowed": [
+      89,
+      11,
+      26,
+      27,
+      14,
+      44
+    ]
+  },
+  "37": {
+    "topic": 43,
+    "allowed": [
+      43,
+      22,
+      17,
+      8,
+      89
+    ]
+  },
+  "38": {
+    "topic": 50,
+    "allowed": [
+      50,
+      11,
+      8,
+      28,
+      26
+    ]
+  },
+  "39": {
+    "topic": 76,
+    "allowed": [
+      76,
+      69,
+      8,
+      4,
+      28,
+      39,
+      22,
+      9,
+      5,
+      41,
+      23,
+      18,
+      27,
+      42
+    ]
+  },
+  "40": {
+    "topic": 0,
+    "allowed": [
+      0,
+      90
+    ]
+  },
+  "41": {
+    "topic": 2,
+    "allowed": [
+      2,
+      8
+    ]
+  },
+  "42": {
+    "topic": 3,
+    "allowed": [
+      3
+    ]
+  },
+  "43": {
+    "topic": 4,
+    "allowed": [
+      4,
+      2,
+      36,
+      8
+    ]
+  },
+  "44": {
+    "topic": 13,
+    "allowed": [
+      13,
+      8,
+      4,
+      6,
+      40,
+      19,
+      21
+    ]
+  },
+  "45": {
+    "topic": 46,
+    "allowed": [
+      46,
+      4,
+      8,
+      38,
+      19,
+      36
+    ]
+  },
+  "46": {
+    "topic": 10,
+    "allowed": [
+      10,
+      28,
+      9
+    ]
+  },
+  "47": {
+    "topic": 11,
+    "allowed": [
+      11,
+      8,
+      28,
+      50,
+      4,
+      5,
+      12
+    ]
+  },
+  "48": {
+    "topic": 30,
+    "allowed": [
+      30,
+      29,
+      33
+    ]
+  },
+  "49": {
+    "topic": 47,
+    "allowed": [
+      47,
+      3,
+      9,
+      36,
+      15,
+      2
+    ]
+  },
+  "50": {
+    "topic": 4,
+    "allowed": [
+      4,
+      36
+    ]
+  },
+  "51": {
+    "topic": 15,
+    "allowed": [
+      15,
+      26,
+      53
+    ]
+  },
+  "52": {
+    "topic": 16,
+    "allowed": [
+      16,
+      14,
+      27,
+      54,
+      4,
+      38,
+      55,
+      8,
+      77
+    ]
+  },
+  "53": {
+    "topic": 48,
+    "allowed": [
+      48,
+      38,
+      36,
+      4,
+      35,
+      3,
+      14,
+      25
+    ]
+  },
+  "54": {
+    "topic": 36,
+    "allowed": [
+      36,
+      44
+    ]
+  },
+  "55": {
+    "topic": 36,
+    "allowed": [
+      36,
+      40,
+      38,
+      14,
+      18,
+      45,
+      20,
+      4,
+      42
+    ]
+  },
+  "56": {
+    "topic": 75,
+    "allowed": [
+      75,
+      6
+    ]
+  },
+  "57": {
+    "topic": 75,
+    "allowed": [
+      75,
+      6,
+      40
+    ]
+  },
+  "58": {
+    "topic": 5,
+    "allowed": [
+      5,
+      8,
+      39,
+      28,
+      38,
+      40,
+      14,
+      6
+    ]
+  },
+  "59": {
+    "topic": 6,
+    "allowed": [
+      6,
+      8,
+      28,
+      22,
+      40,
+      35,
+      41,
+      5
+    ]
+  },
+  "60": {
+    "topic": 49,
+    "allowed": [
+      49,
+      6,
+      8,
+      7,
+      4,
+      5,
+      41
+    ]
+  },
+  "61": {
+    "topic": 40,
+    "allowed": [
+      40,
+      6,
+      4,
+      38,
+      36,
+      13
+    ]
+  },
+  "62": {
+    "topic": 20,
+    "allowed": [
+      20,
+      7,
+      8
+    ]
+  },
+  "63": {
+    "topic": 6,
+    "allowed": [
+      6,
+      39,
+      40,
+      42,
+      82,
+      56
+    ]
+  },
+  "64": {
+    "topic": 82,
+    "allowed": [
+      82,
+      6,
+      4
+    ]
+  },
+  "65": {
+    "topic": 7,
+    "allowed": [
+      7,
+      35,
+      4,
+      28,
+      8,
+      6
+    ]
+  },
+  "66": {
+    "topic": 7,
+    "allowed": [
+      7,
+      28,
+      13,
+      4,
+      8,
+      6
+    ]
+  },
+  "67": {
+    "topic": 28,
+    "allowed": [
+      28,
+      29,
+      38,
+      36,
+      33,
+      14,
+      26,
+      42
+    ]
+  },
+  "68": {
+    "topic": 14,
+    "allowed": [
+      14,
+      8,
+      28,
+      54,
+      4,
+      38,
+      5,
+      36,
+      15
+    ]
+  },
+  "69": {
+    "topic": 28,
+    "allowed": [
+      28,
+      36,
+      12,
+      14
+    ]
+  },
+  "70": {
+    "topic": 28,
+    "allowed": [
+      28,
+      29,
+      35
+    ]
+  },
+  "71": {
+    "topic": 28,
+    "allowed": [
+      28,
+      29,
+      45
+    ]
+  },
+  "72": {
+    "topic": 29,
+    "allowed": [
+      29,
+      28,
+      34
+    ]
+  },
+  "73": {
+    "topic": 81,
+    "allowed": [
+      81,
+      17
+    ]
+  },
+  "74": {
+    "topic": 17,
+    "allowed": [
+      17,
+      39,
+      38,
+      19,
+      44,
+      8
+    ]
+  },
+  "75": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17,
+      28,
+      38,
+      27
+    ]
+  },
+  "76": {
+    "topic": 18,
+    "allowed": [
+      18,
+      8,
+      28,
+      29,
+      41,
+      19
+    ]
+  },
+  "77": {
+    "topic": 41,
+    "allowed": [
+      41,
+      38,
+      8,
+      17,
+      18,
+      20,
+      28,
+      4,
+      84
+    ]
+  },
+  "78": {
+    "topic": 17,
+    "allowed": [
+      17,
+      38,
+      14,
+      20,
+      44
+    ]
+  },
+  "79": {
+    "topic": 19,
+    "allowed": [
+      19,
+      4,
+      38,
+      28,
+      8
+    ]
+  },
+  "80": {
+    "topic": 72,
+    "allowed": [
+      72,
+      21,
+      86,
+      28
+    ]
+  },
+  "81": {
+    "topic": 21,
+    "allowed": [
+      21,
+      5,
+      13,
+      18,
+      4,
+      15
+    ]
+  },
+  "82": {
+    "topic": 73,
+    "allowed": [
+      73,
+      69,
+      24,
+      8,
+      19
+    ]
+  },
+  "83": {
+    "topic": 24,
+    "allowed": [
+      24,
+      93,
+      19,
+      8,
+      39,
+      50,
+      25,
+      83,
+      87,
+      74,
+      28
+    ]
+  },
+  "84": {
+    "topic": 57,
+    "allowed": [
+      57,
+      27,
+      26,
+      11
+    ]
+  },
+  "85": {
+    "topic": 57,
+    "allowed": [
+      57,
+      42,
+      8
+    ]
+  },
+  "86": {
+    "topic": 57,
+    "allowed": [
+      57,
+      8
+    ]
+  },
+  "87": {
+    "topic": 12,
+    "allowed": [
+      12,
+      11,
+      8,
+      39,
+      38,
+      4
+    ]
+  },
+  "88": {
+    "topic": 26,
+    "allowed": [
+      26,
+      2,
+      28,
+      7
+    ]
+  },
+  "89": {
+    "topic": 26,
+    "allowed": [
+      26,
+      2,
+      28,
+      44
+    ]
+  },
+  "90": {
+    "topic": 26,
+    "allowed": [
+      26,
+      4
+    ]
+  },
+  "91": {
+    "topic": 26,
+    "allowed": [
+      26,
+      8,
+      28
+    ]
+  },
+  "92": {
+    "topic": 26,
+    "allowed": [
+      26,
+      38,
+      28,
+      57
+    ]
+  },
+  "93": {
+    "topic": 26,
+    "allowed": [
+      26,
+      28,
+      2,
+      74
+    ]
+  },
+  "94": {
+    "topic": 25,
+    "allowed": [
+      25,
+      38,
+      3,
+      28
+    ]
+  },
+  "95": {
+    "topic": 53,
+    "allowed": [
+      53,
+      25,
+      26,
+      8
+    ]
+  },
+  "96": {
+    "topic": 80,
+    "allowed": [
+      80,
+      8,
+      26,
+      39,
+      20,
+      17,
+      85
+    ]
+  },
+  "97": {
+    "topic": 71,
+    "allowed": [
+      71,
+      43,
+      15,
+      26,
+      8,
+      23,
+      69,
+      76
+    ]
+  },
+  "98": {
+    "topic": 23,
+    "allowed": [
+      23,
+      39,
+      18,
+      8
+    ]
+  },
+  "99": {
+    "topic": 22,
+    "allowed": [
+      22,
+      8,
+      36,
+      38,
+      37,
+      24,
+      4,
+      29,
+      28
+    ]
+  },
+  "100": {
+    "topic": 54,
+    "allowed": [
+      54,
+      8,
+      24,
+      4,
+      47,
+      56
+    ]
+  },
+  "101": {
+    "topic": 54,
+    "allowed": [
+      54,
+      8,
+      44,
+      77
+    ]
+  },
+  "102": {
+    "topic": 55,
+    "allowed": [
+      55,
+      14,
+      15,
+      16
+    ]
+  },
+  "103": {
+    "topic": 14,
+    "allowed": [
+      14,
+      8,
+      7,
+      13
+    ]
+  },
+  "104": {
+    "topic": 27,
+    "allowed": [
+      27,
+      39,
+      44
+    ]
+  },
+  "105": {
+    "topic": 27,
+    "allowed": [
+      27,
+      21,
+      42
+    ]
+  },
+  "106": {
+    "topic": 27,
+    "allowed": [
+      27,
+      8,
+      5,
+      11
+    ]
+  },
+  "107": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      5,
+      14
+    ]
+  },
+  "108": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44
+    ]
+  },
+  "law": {
+    "topic": 29,
+    "allowed": [
+      29,
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      14,
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      39,
+      42,
+      45
+    ]
+  },
+  "articles": {
+    "topic": 44,
+    "allowed": [
+      44,
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      46,
+      48,
+      49,
+      52,
+      54,
+      56,
+      57,
+      63,
+      64,
+      69,
+      75
+    ]
+  },
+  "unassigned": {
+    "topic": 88,
+    "allowed": [
+      88,
+      74,
+      75,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch1": {
+    "topic": 88,
+    "allowed": [
+      88,
+      44,
+      45
+    ]
+  },
+  "ima-harrison-22e-ch2": {
+    "topic": 44,
+    "allowed": [
+      44,
+      45,
+      26
+    ]
+  },
+  "ima-harrison-22e-ch3": {
+    "topic": 44,
+    "allowed": [
+      44,
+      45,
+      26
+    ]
+  },
+  "ima-harrison-22e-ch4": {
+    "topic": 88,
+    "allowed": [
+      88,
+      44,
+      45
+    ]
+  },
+  "ima-harrison-22e-ch6": {
+    "topic": 44,
+    "allowed": [
+      44,
+      45,
+      26
+    ]
+  },
+  "ima-harrison-22e-ch7": {
+    "topic": 45,
+    "allowed": [
+      45
+    ]
+  },
+  "ima-harrison-22e-ch10": {
+    "topic": 88,
+    "allowed": [
+      88,
+      44,
+      45
+    ]
+  },
+  "ima-harrison-22e-ch11": {
+    "topic": 1,
+    "allowed": [
+      1
+    ]
+  },
+  "ima-harrison-22e-ch12": {
+    "topic": 29,
+    "allowed": [
+      29,
+      34
+    ]
+  },
+  "ima-harrison-22e-ch13": {
+    "topic": 28,
+    "allowed": [
+      28
+    ]
+  },
+  "ima-harrison-22e-ch14": {
+    "topic": 14,
+    "allowed": [
+      14
+    ]
+  },
+  "ima-harrison-22e-ch15": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch16": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch17": {
+    "topic": 70,
+    "allowed": [
+      70,
+      54,
+      64
+    ]
+  },
+  "ima-harrison-22e-ch18": {
+    "topic": 55,
+    "allowed": [
+      55
+    ]
+  },
+  "ima-harrison-22e-ch20": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch21": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch22": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch23": {
+    "topic": 46,
+    "allowed": [
+      46,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch24": {
+    "topic": 46,
+    "allowed": [
+      46,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch25": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch26": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch27": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch28": {
+    "topic": 4,
+    "allowed": [
+      4,
+      46
+    ]
+  },
+  "ima-harrison-22e-ch29": {
+    "topic": 5,
+    "allowed": [
+      5
+    ]
+  },
+  "ima-harrison-22e-ch30": {
+    "topic": 70,
+    "allowed": [
+      70,
+      54,
+      64
+    ]
+  },
+  "ima-harrison-22e-ch31": {
+    "topic": 6,
+    "allowed": [
+      6,
+      20,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch32": {
+    "topic": 78,
+    "allowed": [
+      78,
+      75,
+      6,
+      20
+    ]
+  },
+  "ima-harrison-22e-ch34": {
+    "topic": 37,
+    "allowed": [
+      37
+    ]
+  },
+  "ima-harrison-22e-ch35": {
+    "topic": 92,
+    "allowed": [
+      92
+    ]
+  },
+  "ima-harrison-22e-ch36": {
+    "topic": 37,
+    "allowed": [
+      37
+    ]
+  },
+  "ima-harrison-22e-ch37": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch38": {
+    "topic": 65,
+    "allowed": [
+      65
+    ]
+  },
+  "ima-harrison-22e-ch39": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch40": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch41": {
+    "topic": 63,
+    "allowed": [
+      63,
+      21
+    ]
+  },
+  "ima-harrison-22e-ch42": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch43": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch44": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch45": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch47": {
+    "topic": 42,
+    "allowed": [
+      42
+    ]
+  },
+  "ima-harrison-22e-ch48": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch49": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      12
+    ]
+  },
+  "ima-harrison-22e-ch50": {
+    "topic": 9,
+    "allowed": [
+      9
+    ]
+  },
+  "ima-harrison-22e-ch51": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch52": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch53": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch55": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch56": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch57": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch58": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch59": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch60": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch61": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch62": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch63": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch64": {
+    "topic": 74,
+    "allowed": [
+      74,
+      26,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch65": {
+    "topic": 85,
+    "allowed": [
+      85,
+      25,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch66": {
+    "topic": 85,
+    "allowed": [
+      85,
+      25,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch67": {
+    "topic": 85,
+    "allowed": [
+      85,
+      25,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch69": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch70": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch73": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch75": {
+    "topic": 44,
+    "allowed": [
+      44,
+      45,
+      26
+    ]
+  },
+  "ima-harrison-22e-ch76": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch77": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch78": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch79": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch80": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch81": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch82": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch83": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch84": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch85": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch86": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch87": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch88": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch89": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch90": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch91": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch92": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch93": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch94": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch95": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch96": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch97": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch98": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch99": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch100": {
+    "topic": 26,
+    "allowed": [
+      26,
+      44,
+      68,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch102": {
+    "topic": 25,
+    "allowed": [
+      25
+    ]
+  },
+  "ima-harrison-22e-ch103": {
+    "topic": 25,
+    "allowed": [
+      25
+    ]
+  },
+  "ima-harrison-22e-ch104": {
+    "topic": 25,
+    "allowed": [
+      25
+    ]
+  },
+  "ima-harrison-22e-ch105": {
+    "topic": 25,
+    "allowed": [
+      25
+    ]
+  },
+  "ima-harrison-22e-ch107": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch108": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch109": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch110": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch111": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch112": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch113": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch114": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch115": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch116": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch117": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch118": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch119": {
+    "topic": 53,
+    "allowed": [
+      53,
+      85,
+      27
+    ]
+  },
+  "ima-harrison-22e-ch120": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch121": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch122": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch123": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch124": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch125": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch126": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch127": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch128": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch129": {
+    "topic": 44,
+    "allowed": [
+      44,
+      45,
+      26
+    ]
+  },
+  "ima-harrison-22e-ch130": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch131": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch132": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch133": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch134": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch135": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch136": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch137": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch138": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch139": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch140": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch141": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch142": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch143": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch144": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch145": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch146": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch147": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch148": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch149": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch150": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch151": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch152": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch153": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch154": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch155": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch156": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch157": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch158": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch159": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch160": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch161": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch162": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch163": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch164": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch165": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch166": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch167": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch168": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch169": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch170": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch171": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch172": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch173": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch174": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch175": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch176": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch177": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch178": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch179": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch180": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch181": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch182": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch183": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch184": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch185": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch186": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch187": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch188": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch189": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch190": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch191": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch192": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch193": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch194": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch195": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch196": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch197": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch198": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch199": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch200": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch201": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch202": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch203": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch204": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch205": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch206": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch207": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch208": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch209": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch210": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch211": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch212": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch213": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch214": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch215": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch216": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch217": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch218": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch219": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch220": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch221": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch222": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch223": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch224": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch225": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch226": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch227": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch228": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch229": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch230": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch231": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch232": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch233": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch234": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch235": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch236": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch237": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch238": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch239": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch240": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch241": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch242": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch243": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch244": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch245": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch246": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch247": {
+    "topic": 84,
+    "allowed": [
+      84,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch248": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch249": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch250": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch251": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch252": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch253": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch254": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch255": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch256": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch257": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch258": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch259": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch260": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch261": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch262": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch263": {
+    "topic": 41,
+    "allowed": [
+      41,
+      17,
+      38
+    ]
+  },
+  "ima-harrison-22e-ch264": {
+    "topic": 18,
+    "allowed": [
+      18,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch265": {
+    "topic": 18,
+    "allowed": [
+      18,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch267": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch268": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch269": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch270": {
+    "topic": 18,
+    "allowed": [
+      18,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch271": {
+    "topic": 18,
+    "allowed": [
+      18,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch272": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch273": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch274": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch275": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch276": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch277": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch278": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch279": {
+    "topic": 52,
+    "allowed": [
+      52,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch280": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch281": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch282": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch284": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch285": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch286": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch287": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch288": {
+    "topic": 19,
+    "allowed": [
+      19
+    ]
+  },
+  "ima-harrison-22e-ch289": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch290": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch291": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch292": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch293": {
+    "topic": 17,
+    "allowed": [
+      17,
+      41,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch294": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch295": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch296": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch297": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch298": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch299": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch300": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch301": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch302": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch303": {
+    "topic": 21,
+    "allowed": [
+      21
+    ]
+  },
+  "ima-harrison-22e-ch304": {
+    "topic": 86,
+    "allowed": [
+      86,
+      63
+    ]
+  },
+  "ima-harrison-22e-ch305": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch306": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch307": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch308": {
+    "topic": 13,
+    "allowed": [
+      13
+    ]
+  },
+  "ima-harrison-22e-ch309": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch311": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch312": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch313": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch314": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch315": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch316": {
+    "topic": 18,
+    "allowed": [
+      18,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch317": {
+    "topic": 63,
+    "allowed": [
+      63,
+      39,
+      70,
+      41
+    ]
+  },
+  "ima-harrison-22e-ch318": {
+    "topic": 64,
+    "allowed": [
+      64,
+      70
+    ]
+  },
+  "ima-harrison-22e-ch319": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch320": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch321": {
+    "topic": 83,
+    "allowed": [
+      83
+    ]
+  },
+  "ima-harrison-22e-ch322": {
+    "topic": 24,
+    "allowed": [
+      24,
+      87,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch323": {
+    "topic": 24,
+    "allowed": [
+      24,
+      87,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch324": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch325": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch326": {
+    "topic": 87,
+    "allowed": [
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch327": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch328": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch329": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch330": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch331": {
+    "topic": 93,
+    "allowed": [
+      93,
+      69,
+      87,
+      24
+    ]
+  },
+  "ima-harrison-22e-ch332": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch333": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch334": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch335": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch336": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch337": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch338": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch339": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch340": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch341": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch342": {
+    "topic": 61,
+    "allowed": [
+      61,
+      57,
+      17
+    ]
+  },
+  "ima-harrison-22e-ch343": {
+    "topic": 9,
+    "allowed": [
+      9
+    ]
+  },
+  "ima-harrison-22e-ch344": {
+    "topic": 9,
+    "allowed": [
+      9
+    ]
+  },
+  "ima-harrison-22e-ch345": {
+    "topic": 9,
+    "allowed": [
+      9
+    ]
+  },
+  "ima-harrison-22e-ch347": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch348": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch349": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch350": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch351": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch352": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch353": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch354": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch355": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch356": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch357": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch358": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch359": {
+    "topic": 62,
+    "allowed": [
+      62,
+      57
+    ]
+  },
+  "ima-harrison-22e-ch360": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch361": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch362": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch363": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch364": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch365": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch366": {
+    "topic": 51,
+    "allowed": [
+      51
+    ]
+  },
+  "ima-harrison-22e-ch367": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch368": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch369": {
+    "topic": 58,
+    "allowed": [
+      58,
+      80
+    ]
+  },
+  "ima-harrison-22e-ch370": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch371": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch372": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch373": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch374": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch375": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch376": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch377": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch378": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch379": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch380": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch381": {
+    "topic": 54,
+    "allowed": [
+      54,
+      51,
+      16,
+      63,
+      77
+    ]
+  },
+  "ima-harrison-22e-ch382": {
+    "topic": 77,
+    "allowed": [
+      77,
+      54,
+      16,
+      8
+    ]
+  },
+  "ima-harrison-22e-ch383": {
+    "topic": 16,
+    "allowed": [
+      16
+    ]
+  },
+  "ima-harrison-22e-ch384": {
+    "topic": 77,
+    "allowed": [
+      77
+    ]
+  },
+  "ima-harrison-22e-ch385": {
+    "topic": 14,
+    "allowed": [
+      14
+    ]
+  },
+  "ima-harrison-22e-ch386": {
+    "topic": 77,
+    "allowed": [
+      77,
+      54,
+      16,
+      8
+    ]
+  },
+  "ima-harrison-22e-ch387": {
+    "topic": 77,
+    "allowed": [
+      77
+    ]
+  },
+  "ima-harrison-22e-ch390": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch391": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch392": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch393": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch394": {
+    "topic": 23,
+    "allowed": [
+      23
+    ]
+  },
+  "ima-harrison-22e-ch395": {
+    "topic": 23,
+    "allowed": [
+      23
+    ]
+  },
+  "ima-harrison-22e-ch396": {
+    "topic": 23,
+    "allowed": [
+      23
+    ]
+  },
+  "ima-harrison-22e-ch397": {
+    "topic": 23,
+    "allowed": [
+      23
+    ]
+  },
+  "ima-harrison-22e-ch398": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch399": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch400": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch401": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch402": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch403": {
+    "topic": 43,
+    "allowed": [
+      43,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch404": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch405": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch406": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch407": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch408": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch409": {
+    "topic": 89,
+    "allowed": [
+      89
+    ]
+  },
+  "ima-harrison-22e-ch410": {
+    "topic": 68,
+    "allowed": [
+      68
+    ]
+  },
+  "ima-harrison-22e-ch411": {
+    "topic": 43,
+    "allowed": [
+      43,
+      50
+    ]
+  },
+  "ima-harrison-22e-ch412": {
+    "topic": 89,
+    "allowed": [
+      89
+    ]
+  },
+  "ima-harrison-22e-ch413": {
+    "topic": 9,
+    "allowed": [
+      9
+    ]
+  },
+  "ima-harrison-22e-ch415": {
+    "topic": 22,
+    "allowed": [
+      22
+    ]
+  },
+  "ima-harrison-22e-ch416": {
+    "topic": 22,
+    "allowed": [
+      22
+    ]
+  },
+  "ima-harrison-22e-ch417": {
+    "topic": 22,
+    "allowed": [
+      22
+    ]
+  },
+  "ima-harrison-22e-ch418": {
+    "topic": 22,
+    "allowed": [
+      22
+    ]
+  },
+  "ima-harrison-22e-ch419": {
+    "topic": 17,
+    "allowed": [
+      17,
+      22
+    ]
+  },
+  "ima-harrison-22e-ch421": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch423": {
+    "topic": 15,
+    "allowed": [
+      15
+    ]
+  },
+  "ima-harrison-22e-ch424": {
+    "topic": 59,
+    "allowed": [
+      59,
+      71,
+      15
+    ]
+  },
+  "ima-harrison-22e-ch425": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch426": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch427": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch428": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch429": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch430": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch431": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch432": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch433": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch434": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch435": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch436": {
+    "topic": 79,
+    "allowed": [
+      79
+    ]
+  },
+  "ima-harrison-22e-ch437": {
+    "topic": 20,
+    "allowed": [
+      20
+    ]
+  },
+  "ima-harrison-22e-ch438": {
+    "topic": 20,
+    "allowed": [
+      20
+    ]
+  },
+  "ima-harrison-22e-ch439": {
+    "topic": 20,
+    "allowed": [
+      20
+    ]
+  },
+  "ima-harrison-22e-ch440": {
+    "topic": 20,
+    "allowed": [
+      20
+    ]
+  },
+  "ima-harrison-22e-ch441": {
+    "topic": 70,
+    "allowed": [
+      70,
+      54,
+      64
+    ]
+  },
+  "ima-harrison-22e-ch442": {
+    "topic": 6,
+    "allowed": [
+      6,
+      20,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch443": {
+    "topic": 6,
+    "allowed": [
+      6,
+      20,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch444": {
+    "topic": 6,
+    "allowed": [
+      6,
+      20,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch445": {
+    "topic": 6,
+    "allowed": [
+      6,
+      20,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch446": {
+    "topic": 40,
+    "allowed": [
+      40,
+      64
+    ]
+  },
+  "ima-harrison-22e-ch447": {
+    "topic": 40,
+    "allowed": [
+      40,
+      64
+    ]
+  },
+  "ima-harrison-22e-ch448": {
+    "topic": 56,
+    "allowed": [
+      56
+    ]
+  },
+  "ima-harrison-22e-ch449": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch450": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch451": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch452": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch453": {
+    "topic": 64,
+    "allowed": [
+      64,
+      55
+    ]
+  },
+  "ima-harrison-22e-ch455": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch456": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch457": {
+    "topic": 56,
+    "allowed": [
+      56
+    ]
+  },
+  "ima-harrison-22e-ch458": {
+    "topic": 56,
+    "allowed": [
+      56
+    ]
+  },
+  "ima-harrison-22e-ch459": {
+    "topic": 56,
+    "allowed": [
+      56
+    ]
+  },
+  "ima-harrison-22e-ch460": {
+    "topic": 56,
+    "allowed": [
+      56
+    ]
+  },
+  "ima-harrison-22e-ch461": {
+    "topic": 64,
+    "allowed": [
+      64,
+      78,
+      56,
+      75
+    ]
+  },
+  "ima-harrison-22e-ch462": {
+    "topic": 66,
+    "allowed": [
+      66,
+      7
+    ]
+  },
+  "ima-harrison-22e-ch463": {
+    "topic": 66,
+    "allowed": [
+      66,
+      7
+    ]
+  },
+  "ima-harrison-22e-ch464": {
+    "topic": 67,
+    "allowed": [
+      67
+    ]
+  },
+  "ima-harrison-22e-ch465": {
+    "topic": 67,
+    "allowed": [
+      67
+    ]
+  },
+  "ima-harrison-22e-ch466": {
+    "topic": 67,
+    "allowed": [
+      67
+    ]
+  },
+  "ima-harrison-22e-ch467": {
+    "topic": 67,
+    "allowed": [
+      67
+    ]
+  },
+  "ima-harrison-22e-ch468": {
+    "topic": 67,
+    "allowed": [
+      67
+    ]
+  },
+  "ima-harrison-22e-ch470": {
+    "topic": 91,
+    "allowed": [
+      91
+    ]
+  },
+  "ima-harrison-22e-ch474": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch475": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch477": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch478": {
+    "topic": 60,
+    "allowed": [
+      60,
+      69
+    ]
+  },
+  "ima-harrison-22e-ch482": {
+    "topic": 90,
+    "allowed": [
+      90
+    ]
+  },
+  "ima-harrison-22e-ch484": {
+    "topic": 27,
+    "allowed": [
+      27,
+      44,
+      52
+    ]
+  },
+  "ima-harrison-22e-ch489": {
+    "topic": 2,
+    "allowed": [
+      2
+    ]
+  },
+  "ima-harrison-22e-ch493": {
+    "topic": 88,
+    "allowed": [
+      88,
+      44,
+      45
+    ]
+  },
+  "ima-harrison-22e-ch496": {
+    "topic": 88,
+    "allowed": [
+      88,
+      44,
+      45
+    ]
+  }
 }

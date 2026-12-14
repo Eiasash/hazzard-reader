@@ -452,6 +452,28 @@ def body_attribution(prose, reference):
     return None
 
 
+def multiple_credit(q, note, he):
+    # Match paper order exactly. The reader remaps this one list on a shuffle.
+    alphabet = LETTERS[1 if HEBREW.search(q["q"]) else 0]
+    labels = ", ".join(alphabet[i] for i in sorted(q["accepted"]))
+    prefix = ("המפתח מקבל " if he else "The key accepts ") + labels + ". "
+    if not note.startswith(prefix):
+        return False
+    outcome, _, evidence = note[len(prefix):].partition(". ")
+    if len(q["accepted"]) == len(q["o"]):
+        valid = outcome in {"Question cancelled", "Question cancelled on appeal", "השאלה בוטלה", "השאלה בוטלה בערעור"}
+    else:
+        valid = outcome in {
+            "An answer was added on appeal", "Two answers were added on appeal",
+            "The original key already credited multiple answers",
+            "The published key gives credit for multiple answers",
+            "נוספה תשובה בערעור", "נוספו שתי תשובות בערעור",
+            "כבר במפתח המקורי התקבלו כמה תשובות", "במפתח שפורסם התקבלו כמה תשובות",
+        }
+    # A score or a bare citation cannot substitute for a clinical explanation.
+    return valid and teaches(evidence) and not NOTE_SCORING.match(evidence)
+
+
 def explanation_rules(q, reference=None, *, revision=True):
     """Run every teaching test for every live item, official papers included."""
     bad = set()
@@ -554,19 +576,13 @@ def explanation_rules(q, reference=None, *, revision=True):
     if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
                         for line in lines):
         bad.add("key-note")
-    multiple = q["kind"] == "past" and len(q["accepted"]) > 1
-    if revision and multiple and len(notes) != 1:
+    multiple = len(q["accepted"]) > 1
+    if multiple and len(notes) != 1:
         bad.add("key-note")
     for i in notes:
         note = lines[i].partition(":")[2].strip()
-        # A cancelled item or an additional credit can agree with the reading.
-        # Require the scoring decision and a separate teaching point.
-        if multiple:
-            credit, _, lesson = note.partition(". ")
-            valid = NOTE_SCORING.search(credit) and teaches(lesson)
-        else:
-            valid = states_conflict(note)
-        if not note or not lines[i].startswith(KEY_NOTE[he]) or (revision and not valid):
+        valid = multiple_credit(q, note, he) if multiple else (not revision or states_conflict(note))
+        if not note or not lines[i].startswith(KEY_NOTE[he]) or not valid:
             bad.add("key-note")
         if q["kind"] == "practice" and not he and (
                 "Hazzard" not in note or not re.search(r"Hazzard[^;]*?(?:pp?\.|pages?)\s*\d", ref, re.I)):
@@ -649,6 +665,16 @@ def aggregate_rules(batch, *, chapter):
     n = len(batch)
     if n >= 8 and sum(map(precise, batch)) < n // 3:
         bad.add("numeric-detail")
+    # A tied maximum has the same rank as the longest choice on the papers.
+    # Count ties here, retaining the individual ban on a uniquely longest key.
+    if not chapter:
+        practice = [q for q in batch if q.get("sourceType") == "Hazzard practice"]
+        count = len(practice)
+        longest = sum(len(q["o"][q["c"]].strip()) == max(len(o.strip()) for o in q["o"])
+                      for q in practice)
+        # Observed sitting range, 11/50 to 20/50. Round to whole questions.
+        if not (22 * count + 50) // 100 <= longest <= (40 * count + 50) // 100:
+            bad.add(f"key-length rank ({longest} of {count} longest)")
     for width in {len(q["o"]) for q in batch}:
         keys = Counter(q["c"] for q in batch if len(q["o"]) == width)
         count = sum(keys.values())
@@ -760,6 +786,49 @@ def revision_errors(previous, q):
     return problems
 
 
+def reference_chapters(q):
+    """Source identifiers in the teaching reference, preserving book boundaries."""
+    line = q["explanation"].strip().splitlines()[-1]
+    text = REFERENCE.fullmatch(line)
+    if not text:
+        return set()
+    citation = text[2]
+    if q.get("sourceType") in {"Law", "Procedure", "Circular", "Yearbook"}:
+        return {"law"}
+    if re.match(r"(?:חוק |חוזר |משרד הבריאות|פקודת |הנחיה משותפת|מכון מאיירס|מאיירס|המוסד לביטוח|Brookdale)", citation):
+        return {"law"}
+    parts = re.split(r"\b(Harrison|Hazzard)\b", citation, flags=re.I)
+    result = {"law"} if re.search(r";\s*(?:חוק |משרד הבריאות|פקודת )", citation) else set()
+    for book, section in zip(parts[1::2], parts[2::2]):
+        prefix = "ima-harrison-22e-ch" if book.lower() == "harrison" else ""
+        for match in re.finditer(r"\bch(?:apter)?s?\.?\s*(\d{1,3}(?:(?:,\s*|\s+and\s+|,\s*and\s+|[–-])\d{1,3})*)\b", section, re.I):
+            result.update(prefix + n for n in re.findall(r"\d+", match[1]))
+    return result
+
+
+def filing_errors(bank, chapters, topics):
+    """The teaching citation and assignment data are independent of the stem."""
+    for q in bank:
+        if q.get("retired"):
+            continue
+        key = str(q.get("chapter") or "unassigned")
+        rule = chapters.get(key, {})
+        allowed = rule.get("allowed", [])
+        assigned = [q.get("topic"), *q.get("topics", [])]
+        if rule.get("topic") not in allowed or any(
+                type(t) is not int or t not in allowed or not 0 <= t < len(topics) for t in assigned):
+            yield f"{q['id']}: topic {assigned} outside chapter {key}"
+        cited = reference_chapters(q)
+        if cited and key not in cited:
+            yield f"{q['id']}: chapter {key} outside reference {sorted(cited)}"
+        # A page-only Harrison citation still identifies the book.
+        line = q["explanation"].strip().splitlines()[-1]
+        if (q.get("source") == "harrison-rq" or q.get("sourceType") == "Harrison"
+                or re.match(r"Reference · Harrison\b", line, re.I) and not cited):
+            if not re.fullmatch(r"ima-harrison-22e-ch[1-9]\d*", key):
+                yield f"{q['id']}: Harrison question filed under {key}"
+
+
 def paper_fields(before, after, approvals):
     """Compare the complete approved projection, including missing vs present fields."""
     row = approvals.get(before["id"])
@@ -767,12 +836,12 @@ def paper_fields(before, after, approvals):
         return set()
     old, new = row["stored"], row["paper"]
     fields = old.keys() | new.keys()
-    if fields <= {"topic", "topics", "chapter", "chapterTitle"}:
-        if not row.get("basis") or old.keys() != new.keys():
-            return set()
-    elif (not fields <= {"q", "labTable", "optionTable", "keySource"}
-          or not row["paperFile"].lower().endswith(".pdf")
-          or type(row["page"]) is not int or row["page"] < 1):
+    labels = fields & {"topic", "topics", "chapter", "chapterTitle"}
+    if labels and (not row.get("basis") or not labels <= old.keys() & new.keys()):
+        return set()
+    if fields - labels and (not fields - labels <= {"q", "labTable", "optionTable", "keySource"}
+                            or not row["paperFile"].lower().endswith(".pdf")
+                            or type(row["page"]) is not int or row["page"] < 1):
         return set()
     for record, expected in ((before, old), (after, new)):
         if changed_fields({k: record[k] for k in fields if k in record}, expected):
@@ -813,8 +882,13 @@ def compare(old, bank, observed, *, approvals=None):
             issues.extend(f"{qid}: {msg}" for msg in revision_errors(former, q))
             if not published(q):
                 revised.append(q)
-        if q["kind"] == "practice" and fields & {"chapter", "topic"}:
-            issues.append(f"{qid}: practice chapter or topic changed")
+        if q["kind"] == "practice" and fields & {"chapter", "studyChapter"}:
+            # A filing correction must agree with the independently checked
+            # reference. A cross-study link may only keep the former chapter.
+            if (q["chapter"] not in reference_chapters(q)
+                    or q.get("studyChapter", former["chapter"]) != former["chapter"]
+                    or former.get("studyChapter") is not None):
+                issues.append(f"{qid}: unsupported practice chapter change")
     for rule, ids in observed.items():
         for qid in set(edited).intersection(ids):
             if rule.split(".", 1)[0] in edited[qid]:
@@ -878,6 +952,8 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     validate_bank(old)
     observed = scan(bank, refs, previous=old)
     issues = []
+    issues.extend(filing_errors(bank, read_json(root / "data/mcq/chapter-topics.json"),
+                                read_json(root / "data/mcq/topics.json")))
     issues.extend(compare(old, bank, observed, approvals=approvals))
     # First deployment: derive the ceiling from the trusted base, never
     # from a candidate-provided pending file.
