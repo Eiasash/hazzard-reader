@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v760",
+      "date": "2026-12-14",
+      "changes": [
+        "Every question set now ends with a clear next step: Next weak spot, Back to Today, the chapter summary or the next chapter, and Review mistakes when you missed some"
+      ]
+    },
+    {
       "version": "v759",
       "date": "2026-12-14",
       "changes": [
