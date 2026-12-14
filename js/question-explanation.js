@@ -31,6 +31,31 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
   function explanationText(q,order=optionOrder(q)){
     return explanationLines(q,order).map(item=>item.line).join('\n');
   }
+  // Keep the displayed order of Hebrew option letters in an English sentence.
+  // The rich text renderer may already have isolated the final letter with its period.
+  function isolateAnswerLabels(p,text){
+    const list=text.match(/(?:^\s*Key note:\s*The key accepts |Accepted answers: |^Options shuffled\. Official paper order: answer )[א-י](?:,\s*[א-י])+(?=\.|$)/u);
+    if(!list)return;
+    // Keep the result sentence in one flex item so the letters wrap with their punctuation.
+    if(p.matches('.mcq-result')&&!p.firstElementChild){
+      const line=document.createElement('span');line.dir='ltr';
+      line.append(...p.childNodes);p.append(line);
+    }
+    const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT),letters=[];
+    let left=list.index+list[0].length;
+    while(left>0&&walker.nextNode()){
+      const node=walker.currentNode;
+      if(!node.parentElement.closest('bdi.mcq-option-label')){
+        for(const m of node.data.slice(0,left).matchAll(/[א-י]/gu))letters.push([node,m.index]);
+      }
+      left-=node.length;
+    }
+    for(const [node,at] of letters.reverse()){
+      const label=document.createElement('bdi'),range=document.createRange();
+      label.dir='ltr';label.className='mcq-option-label';
+      range.setStart(node,at);range.setEnd(node,at+1);range.surroundContents(label);
+    }
+  }
   // Collect source information while retaining the authored text nodes for saved marks.
   // chapterBook: the book of a review question ("Harrison 22e"), whose "(Chaps. 21 and 191)" names that book's chapters.
   function explanationSources(body,chapterBook=''){
@@ -62,7 +87,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
       if(p.closest('.mcq-ref-bar')||p.querySelector('p,li'))continue;
       const raw=p.textContent;
       if(/^(?:Reference|Sources?|אסמכתא|מקורות?)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-original-reference');continue;}
-      if(/^(?:Key note|הערת מפתח|הערה למפתח)\s*[:·]/iu.test(raw.trim())){p.classList.add('answer-key-note');}
+      if(/^(?:Key note|הערת מפתח|הערה למפתח)\s*[:·]/iu.test(raw.trim())){
+        p.classList.add('answer-key-note');
+        isolateAnswerLabels(p,raw);
+      }
       // Match a parenthesis across emphasis, bidirectional spans and links without changing its text offsets.
       const spans=[...raw.matchAll(aside)]
         .filter(m=>sequence.test(m[1].trim())||HazzardChapterContent.isCitationAside(m[0])||chapterAside?.test(m[1]));
@@ -746,6 +774,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
   }
   function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false}={}){
     if(!section)return;
+    const question=section.closest('.mcq-question');
+    for(const line of question?.querySelectorAll(':scope > .mcq-result,:scope > .mcq-official-order')||[]){
+      isolateAnswerLabels(line,line.textContent);
+    }
     answerOverview(section,q,order,accepted);summaryPassage(section,summary);
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
   }

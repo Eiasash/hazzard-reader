@@ -1,5 +1,5 @@
 """Build All chapters search data with the reader's own renderer.
-Run before generate_asset_list.py. Requires Playwright and Chrome.
+Called by generate_asset_list.py. Requires Playwright and Chrome.
 """
 import json
 from pathlib import Path
@@ -102,7 +102,7 @@ def generate():
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True, channel="chrome")
         try:
-            page = browser.new_page()
+            page = browser.new_page(offline=True, service_workers="block")
             page.add_script_tag(path=str(ROOT / "js/marked.min.js"))
             page.add_script_tag(path=str(ROOT / "js/reader-markdown.js"))
             page.add_script_tag(path=str(ROOT / "js/chapter-content.js"))
@@ -111,6 +111,13 @@ def generate():
             page.add_script_tag(path=str(ROOT / "js/flashcard-store.js"))
             page.add_script_tag(path=str(ROOT / "js/flashcard-reading.js"))
             page.add_script_tag(path=str(ROOT / "js/flashcards.js"))
+            # Only the trusted renderer runs. Chapter markup is inert, including event handlers.
+            page.evaluate("""() => {
+              const policy = document.createElement('meta');
+              policy.httpEquiv = 'Content-Security-Policy';
+              policy.content = "default-src 'none'; base-uri 'none'; form-action 'none'";
+              document.head.append(policy);
+            }""")
             rows = page.evaluate(javascript, [entries, law_cards, law_layout])
         finally:
             browser.close()
