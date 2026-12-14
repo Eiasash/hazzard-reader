@@ -111,6 +111,7 @@ window.HazzardSimulation = (() => {
     const host=document.createElement('section');host.id='mcqViewport';host.hidden=true;host.setAttribute('aria-label','Past exams');viewport.append(host);
     const notes=HazzardMCQ.questionNotes(host,listen);
     const restoreSourceLink=HazzardMCQ.bindSourceReturn(host,listen);
+    const gridHistory={},resultHistory={};
      let all=[],loaded=false,busy=false,error='',setup=!history.state?.hazzardSimulationSearch,reviewing=!!history.state?.hazzardSimulationSearch,gridOpen=false,gridFilter='all',confirmAttempt=null,exitAttempt=null,selectedSitting=history.state?.hazzardSittingSetup||'',examRefs=null,studyPassages={},harrisonSummaries=new Set(),loadingRefs=false,tocChapters=[];
     function setupDuration(){
       const minutes=HazzardScreenResume.get('past-exam-setup:'+selectedSitting);
@@ -391,9 +392,14 @@ window.HazzardSimulation = (() => {
             return {i,status,marked,answered:answer!==undefined};
           });
           const wrongCount=done?slots.filter(slot=>slot.status==='wrong').length:0;
-          const filters=[['all','All',s.ids.length],['flagged','Flagged',flaggedCount],['unanswered','Unanswered',unansweredCount]];
-          if(done)filters.push(['wrong','Wrong',wrongCount]);
-          const visibleSlots=slots.filter(slot=>gridFilter==='flagged'?slot.marked:gridFilter==='unanswered'?!slot.answered:gridFilter==='wrong'?slot.status==='wrong':true);
+          // The paper's blank slots and the reader's lifetime history are
+          // different filters. Neither changes what is scored or submitted.
+          const menu=HazzardMCQ.pick('menu',{rows:slots,unansweredOnly:gridOpen&&gridHistory.unansweredOnly,
+            questionOf:slot=>list[slot.i]});
+          const filters=[['all','All',menu.length],['flagged','Flagged',menu.filter(slot=>slot.marked).length],
+            ['unanswered','Blank in paper',menu.filter(slot=>!slot.answered).length]];
+          if(done)filters.push(['wrong','Wrong',menu.filter(slot=>slot.status==='wrong').length]);
+          const visibleSlots=menu.filter(slot=>gridFilter==='flagged'?slot.marked:gridFilter==='unanswered'?!slot.answered:gridFilter==='wrong'?slot.status==='wrong':true);
           const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+(status==='unscored'?'not scored':status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
           const legend=(done?[['correct','Correct'],['wrong','Wrong'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
             .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Flagged</span>';
@@ -412,6 +418,29 @@ window.HazzardSimulation = (() => {
             (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' flagged.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
+        const grid=host.querySelector('.sim-nav-filters');
+        if(grid)grid.append(HazzardMCQ.unansweredToggle(gridHistory,()=>{
+          const top=host.scrollTop;render();host.scrollTop=top;
+          host.querySelector('.sim-nav-filters [data-filter-unanswered]')?.focus({preventScroll:true});
+        }));
+        else gridHistory.unansweredOnly=false;
+        const result=host.querySelector('.sim-result-breakdown');
+        if(result){
+          if(resultHistory.paper!==s.id){resultHistory.paper=s.id;resultHistory.unansweredOnly=false;}
+          const rows=[...result.querySelectorAll('[data-result-id]')];
+          const groups=[...result.querySelectorAll('.sim-result-chapter')];
+          const more=result.querySelector('.sim-all-chapters');
+          const controls=HazzardMCQ.questionMenu(rows,row=>row.dataset.resultId,shown=>{
+            const selected=new Set(shown);
+            for(const row of rows)row.hidden=!selected.has(row);
+            for(const group of groups)group.hidden=!group.querySelector('[data-result-id]:not([hidden])');
+            if(more){
+              more.hidden=!more.querySelector('.sim-result-chapter:not([hidden])');
+              more.querySelector('summary').textContent='Show all ('+groups.filter(g=>!g.hidden).length+')';
+            }
+          },resultHistory);
+          result.querySelector('h2').after(controls);
+        }
         if(resultSurface)HazzardScreenResume.restoreSurface(host,resultSurface);
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
         for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};

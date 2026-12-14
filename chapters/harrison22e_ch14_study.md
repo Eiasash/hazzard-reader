@@ -65,7 +65,7 @@ Chronic pain can persist as a disease unto itself via central sensitization even
 | :--- | :--- | :--- | :--- |
 | **SNRIs:** **Duloxetine**, **Venlafaxine** | Duloxetine **30–60 mg/d** (avg 40); Venlafaxine **75–400 mg/d** (avg 150) | Retains most TCA analgesic efficacy (blocks 5-HT & NE reuptake) | **First-line in older adults** & high mental-activity patients: **low sedation**, **no anticholinergic, orthostatic, or arrhythmia risk** |
 | **TCAs:** **Nortriptyline**, **Desipramine**, Amitriptyline | Nortriptyline **40–150 mg/d**; Desipramine **50–300 mg/d**; Amitriptyline **25–300 mg/d** | Effective at **lower doses & faster onset** than for depression (even if nondepressed); potentiate opioids (Table 14-2: PHN, diabetic neuropathy, fibromyalgia, headaches, RA) | **Problematic in elderly:** orthostasis, drowsiness, **cardiac conduction delay/arrhythmia**, memory loss, constipation, urinary retention (amitriptyline worst; **SSRIs** like fluoxetine are poorly effective for pain) |
-| **α₂δ Anticonvulsants:** **Gabapentin**, **Pregabalin** | Gabapentin **600–1200 mg q8h**; Pregabalin **150–600 mg bid** | Broad neuropathic pain efficacy; commonly first-line | High doses often cause **sedation/dizziness**; pregabalin also causes **dry mouth, edema** |
+| **α₂δ Anticonvulsants:** **Gabapentin**, **Pregabalin** | Pregabalin **150–600 mg/day in 2–3 divided doses** (per FDA label). Gabapentin **600–1200 mg q8h** | Broad neuropathic pain efficacy; commonly first-line | High doses often cause **sedation/dizziness**; pregabalin also causes **dry mouth, edema** |
 | **Na⁺-channel anticonvulsants:** **Carbamazepine**, **Oxcarbazepine** | Carbamazepine **200–300 mg q6h**; Oxcarbazepine **300 mg bid** | Especially effective for **lancinating/electric-shock pain** (**trigeminal neuralgia**) | GI irritation, hepatotoxicity, rare **aplastic anemia** |
 | **Topical / systemic antiarrhythmics:** **5% lidocaine patch** | Topical patch (local) | **Immediate relief** for **postherpetic neuralgia** with prominent **allodynia** | Virtually no systemic side effects (vs IV lidocaine: transient hours-only relief; oral **mexiletine**: poor GI tolerance) |
 | **Opioids & mixed agents:** **Tramadol**, **Tapentadol**, pure μ-opioids | Tramadol **50–100 mg q4–6h**; pure opioids individualized | **2nd- or 3rd-line** for neuropathic pain; accepted for **cancer pain** | Sedation, tolerance, dependence, **opioid-induced hyperalgesia**; **never start ER opioids first-line** in opioid-naive patients |
@@ -78,7 +78,7 @@ Chronic pain can persist as a disease unto itself via central sensitization even
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Neuropathic pain first-line picks by patient profile</strong></summary><div class="memory-hook-body"><ul><li><strong>Older adult / needs daytime alertness (e.g., diabetic neuropathy):</strong> <strong>SNRIs (duloxetine, venlafaxine)</strong>—skip TCAs (pp. 97, 100–101).</li><li><strong>Localized allodynia (postherpetic neuralgia):</strong> <strong>5% lidocaine patch</strong> (immediate, zero systemic toxicity, pp. 96, 100).</li><li><strong>Brief electric-shock / lancinating (trigeminal neuralgia):</strong> <strong>Carbamazepine</strong> / oxcarbazepine (p. 100).</li><li><strong>Broad neuropathic pain (if sedation tolerated):</strong> <strong>Gabapentin / pregabalin</strong>; keep <strong>opioids 2nd/3rd-line</strong> (pp. 100–101).</li></ul></div></details>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 14, pp. 97, 99–101; Tables 14-1–14-4.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 14, pp. 97, 99–101; Tables 14-1–14-4; FDA Lyrica (pregabalin) prescribing information (2025).</p>
 
 ## Key numbers
 
@@ -87,7 +87,7 @@ Chronic pain can persist as a disease unto itself via central sensitization even
 | Substance P size | 11-amino-acid peptide | p. 94 |
 | Topical lidocaine patch strength (PHN allodynia) | 5% lidocaine patch | p. 96 |
 | Meperidine normeperidine seizure threshold | Typically >1 g/d (lower in renal failure; naloxone-resistant) | p. 98 |
-| Methadone initiation ceiling & escalation interval | Do not initiate >40 mg/d; escalate ≤ every 3 days | p. 97 (Table 14-1) |
+| Methadone initiation ceiling & escalation interval | Do not initiate >40 mg/d; escalate no more often than every 3 days | [p. 97] (Table 14-1) |
 | PCA standard demand boluses & lockout | 1 mg morphine, 0.2 mg hydromorphone, or 10 μg fentanyl; 10-min lockout | p. 98 |
 | Intrathecal vs IV equianalgesic morphine dose | 0.1–0.3 mg intrathecal vs 5–10 mg IV | p. 98 |
 | Transdermal fentanyl & buprenorphine patch intervals | Fentanyl 25–100 μg/h (72-h); buprenorphine 5–20 μg/h (7-day) | p. 97 (Table 14-1) |

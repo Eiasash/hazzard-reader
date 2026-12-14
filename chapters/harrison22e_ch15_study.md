@@ -2,7 +2,7 @@
 
 # Chest Discomfort
 
-**In older adults and women, myocardial ischemia frequently presents without classic substernal chest pain—appearing instead as isolated dyspnea, fatigue, diaphoresis, faintness, or nausea ("anginal equivalents")—while age alone pushes patients aged ≥65–76 years out of low-risk emergency decision-aid tiers** (pp. 106, 108). Mastering the four-tier triage ladder, classic syndrome differentiation, AMI likelihood ratios, high-sensitivity troponin classification, and noninvasive imaging selection directly covers the high-yield exam core.
+**In older adults and women, myocardial ischemia frequently presents without classic substernal chest pain—appearing instead as isolated dyspnea, fatigue, diaphoresis, faintness, or nausea ("anginal equivalents")—while age ≥76 years alone scores 16 points on EDACS, already not low risk (≥16)** [p. 108]. Mastering the four-tier triage ladder, classic syndrome differentiation, AMI likelihood ratios, high-sensitivity troponin classification, and noninvasive imaging selection directly covers the high-yield exam core.
 
 ## Triage framework, epidemiology, and the 4-tier diagnostic ladder
 

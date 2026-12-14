@@ -179,7 +179,7 @@ Leukocytosis, younger adults | 60% | p. 1671
 | Prosthetic valve or cardiac device | Vancomycin + gentamicin | Rifampin may be added once the pathogen is identified and bacteremia is reduced |
 | Prophylaxis indications | Same indications across ages | Age alone never changes endocarditis prophylaxis |
 
-> Current practice (not the book): Add cefepime for culture-pending prosthetic-valve endocarditis when the valve has been in place <1 year. Reserve dental prophylaxis for the highest-risk cardiac conditions, do not use clindamycin, and omit routine gastrointestinal or genitourinary prophylaxis; it may be considered only in the highest-risk patients — Harrison 22e, p. 1045, 2025; European Society of Cardiology (ESC) endocarditis guideline, 2023.
+> Current practice (not the book): Add cefepime for culture-pending prosthetic-valve endocarditis when the valve has been in place ≤1 year. Reserve dental prophylaxis for the highest-risk cardiac conditions, do not use clindamycin, and omit routine gastrointestinal or genitourinary prophylaxis; it may be considered only in the highest-risk patients — Harrison 22e, p. 1045, 2025; European Society of Cardiology (ESC) endocarditis guideline, 2023.
 
 ### Prosthetic device and prosthetic joint infections
 
@@ -225,8 +225,8 @@ Recently hospitalized patients with severe pneumonia and prior CDI without diarr
 | Bacterial meningitis | Ampicillin + ceftriaxone + vancomycin + early dexamethasone | Aztreonam + vancomycin + TMP-SMX if severe allergy |
 | Intraabdominal infection | Ampicillin-sulbactam + gentamicin, piperacillin-tazobactam, or carbapenem | Surgery needed for ischemia or abscess |
 | Outpatient bacterial diarrhea | Oral rehydration primary (fluoroquinolone if treated) | Never treat Shiga toxin |
-| Outpatient cellulitis / ulcer | Amoxicillin-clavulanate or cephalexin (+ TMP-SMX/minocycline if pus). Deep ulcer: + linezolid or fluoroquinolone | About 50% *S. aureus* is MRSA |
-| Inpatient cellulitis / foot | Ampicillin-sulbactam (+ clindamycin for group A *Streptococcus* or vancomycin for MRSA). Septic foot: + piperacillin-tazobactam | No ulcer inflammation = no antibiotics |
+| Outpatient cellulitis / ulcer | Amoxicillin-clavulanate or cephalexin (+ TMP-SMX/minocycline if pus). Deep ulcer: amoxicillin-clavulanate + TMP-SMX, or fluoroquinolone + linezolid | About half of *S. aureus* is MRSA |
+| Inpatient cellulitis / foot | Cellulitis: ampicillin-sulbactam (+ clindamycin for group A *Streptococcus* or vancomycin for MRSA). Infected diabetic foot: ampicillin-sulbactam or ertapenem + vancomycin; septic foot: vancomycin + piperacillin-tazobactam or a carbapenem | No ulcer inflammation = no antibiotics |
 | IV catheter / surgical wound | Catheter: vancomycin (+ cefepime if immunocompromised). Severe wound: vancomycin + piperacillin-tazobactam or carbapenem | Reopen wound and drain thrombophlebitis |
 
 Special adjustments guide empiric coverage across major syndromes. Cover *Pseudomonas aeruginosa* during inpatient CAP in structural lung disease or severe COPD. Severe chronic obstructive pulmonary disease (COPD) means forced expiratory volume in 1 second (FEV₁) <30% predicted. Add ampicillin for *Listeria* in meningitis after age 50.
@@ -337,7 +337,7 @@ Standard active TB regimens do not change with age. However, adverse reactions i
 
 Fever of unknown origin (FUO) means fever >38.3 °C lasting **at least 3 weeks**. It remains undiagnosed after 1 week of evaluation, and this 3-week rule never shortens with age.
 
-> Current practice (not the book): Modern criteria require fever >38.3 °C on at least two occasions over ≥3 weeks, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
+> Current practice (not the book): Modern criteria require fever ≥38.3 °C on at least two occasions over ≥3 weeks, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
 
 Pooled cohorts identify a cause in 87% of older adults, leaving 13% undiagnosed. Autoimmune disease rises sharply after age 60, causing **nearly 1 in 4** FUOs. Systemic lupus erythematosus (SLE), common in young adults, is essentially absent in older cohorts.
 
@@ -477,7 +477,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 <details class="study-self-check" data-check-key="104s:recall-2"><summary>In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?</summary>
 
-<strong>Up to one-third</strong> lack fever (blunted pyrogenesis); LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline. (<a href="?chapter=104#p1669">p. 1669</a>)
+<strong>Up to a third</strong> lack fever (blunted pyrogenesis) [<a href="?chapter=104#p1669">p. 1669</a>]. Revised McGeer/IDSA LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline.
 
 </details>
 
@@ -489,7 +489,7 @@ Avoid <strong>skin surface swabs and routine indwelling-catheter urine cultures<
 
 <details class="study-self-check" data-check-key="104s:recall-4"><summary>Why does "start low, go slow" NOT apply to initial antibiotics in serious infection, what dosing frequency cuts adherence, and how does facility-level antibiotic use affect untreated LTC residents?</summary>
 
-<strong>Give full initial doses</strong>; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. (<a href="?chapter=104#p1667">p. 1667</a>)
+<strong>Give full initial doses</strong>; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. [pp. <a href="?chapter=104#p1667">1667</a>, <a href="?chapter=104#p1670">1670</a>]
 
 </details>
 
@@ -561,7 +561,7 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 <details class="study-self-check" data-check-key="104s:recall-13"><summary>In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?</summary>
 
-<strong>Nearly 1 in 4 (>60); GCA and PAN</strong> replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. (<a href="?chapter=104#p1668">p. 1668</a>)
+<strong>Nearly 1 in 4 (>60); GCA and PAN</strong> replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. [pp. <a href="?chapter=104#p1675">1675</a>, <a href="?chapter=104#p1668">1668</a>]
 
 </details>
 
@@ -663,7 +663,7 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **First-line CDI drug and severe creatinine cutoff** | Lists oral vancomycin 125 mg QID × 10 d or fidaxomicin; severe CDI defined at **Cr ≥1.5 mg/dL** | Explicitly prefers **fidaxomicin** 200 mg BID × 10 d (vancomycin if cost is an issue); defines severe CDI at **Cr >1.5 mg/dL**; lists **bezlotoxumab 10 mg/kg IV × 1** for recurrences |
+| **First-line CDI drug** | Lists oral vancomycin first-line (notes fidaxomicin is equivalent for cure with lower relapse, limited by cost) and gives no creatinine cutoff [[p. 1672](?chapter=104#p1672)]. | Explicitly prefers **fidaxomicin** 200 mg BID × 10 d (vancomycin if cost is an issue); defines severe CDI at **Cr >1.5 mg/dL**; lists **bezlotoxumab 10 mg/kg IV × 1** for recurrences |
 
 - **Diarrhea criteria, LTC spread, and lab clues:** Clinically significant diarrhea is **>3 watery, loose, or unformed stools/day for ≥48 hours**, and nearly **20%** of nursing-home deaths are associated with dehydration. **More than one-third** of nursing-home residents acquire *C. difficile* within **2 weeks** of antibiotic therapy (spores spread via hands and devices such as feeding tubes and thermometers). Peripheral **WBC >30,000/mm³** suggests (though is not specific for) CDI.
 - **Two-step CDI testing algorithm:** Test only new-onset loose stools conforming to the container (not laxative-induced). Begin with **NAAT** (a negative NAAT excludes CDI, whereas a positive NAAT cannot distinguish active disease from asymptomatic carriage), followed by a **toxin A/B antigen test**—a positive toxin supports active CDI, while a negative toxin suggests carriage, though antigen sensitivity is only **70%–80%** (monitor clinically if diarrhea persists). Endoscopy is not a substitute (pseudomembranes are frequently absent and right-sided disease may be missed).
