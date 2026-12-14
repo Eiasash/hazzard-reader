@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v780",
+      "date": "2026-12-14",
+      "changes": [
+        "Source checks now allow a worked calculation to use the numbers in the question and its answer choices."
+      ]
+    },
+    {
+      "version": "v779",
+      "date": "2026-12-14",
+      "changes": [
+        "Choose Not answered yet to show only questions you have never answered. You can use it in chapter questions, Practice, Saved, search and test setup."
+      ]
+    },
+    {
       "version": "v778",
       "date": "2026-12-14",
       "changes": [
