@@ -1,1 +1,2089 @@
-{"claims": {}, "corrections": {}}
+{
+  "claims": {
+    "flashcard/ch101-study-recall-7@4ec7213caea170db7cb42f2e0702b75b5b80bbecc8dd1a5f1d9579598fa9c074": {
+      "firstSix": "If positive treatment for LTBI is",
+      "locator": "p. 2851",
+      "sha256": "3485490a64a90470c3dc784e7193477cb6edf974ada3ff5984c26666b4d87d99",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch101-study-recall-7@a095b37ea88fb35edbe2f4ea827c1c61f042b395524040aa5772eed27dcc61fc": {
+      "firstSix": "As tuberculosis is usually caused by",
+      "locator": "p. 1617",
+      "sha256": "16fe4bf4b4ee642b7a12d0f75a8c0781ebbe7a8b273cbcaf59df068bf032f28c",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch101-study-recall-8@75597302e2bfff74be6457f2f1c30805d86d2abf06457f4c0b1dedeba5e876a0": {
+      "firstSix": "Medicare beneficiaries older than age 75",
+      "locator": "p. 1618",
+      "sha256": "fd60d504328bf430b9415a5afa30e05a0eeb638c51f8eea44d4b3edc644e3ab0",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch104-study-recall-2@64e1de93f8c12db3662f63157e59ccbbabd85491a5aaf93ea90f379ed57af052": {
+      "firstSix": "The definition of fever was changed",
+      "locator": "section: Constitutional Criteria for Infection",
+      "sha256": "29d7fa478982ae25954eeb9f2aad1ca70c14259c1d39caa1c9b32b6c5b0b8726",
+      "source": "guidelines/PMC3538836-Stone-2012-revised-McGeer-LTCF-infection-surveillance-definitions-fulltext.xml"
+    },
+    "flashcard/ch104-study-recall-2@bd4c8e6efea4d88776fa3e6e9fe2bfbee40b3f78190f64d407d0630951ac4baf": {
+      "firstSix": "The predominant indicator of infection fever",
+      "locator": "p. 1669",
+      "sha256": "98823f28a93f06df7461212f778177932660a7e9a6771b52d2f81c5f3743a527",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch17-study-11@b3b493d9613d7035576ec861f46cc0084a518bb6211b040970f83ec2309e62cc": {
+      "firstSix": "TABLE 17-2 EVIDENCE FOR EFFECTIVENESS OF",
+      "locator": "p. 244",
+      "sha256": "ea644fbb4dd38993680804da49d387c03317c1fe64c469597291bb77c0780762",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch17-study-11@d4445533a74755053d5e5c307e66ec88109df89124ba38d7684b0fbdac257e18": {
+      "firstSix": "CAPABLE described earlier has demonstrated improvements",
+      "locator": "p. 243",
+      "sha256": "20a72f252fa3bb9772563b365845396237a07748e22c41596afa3f4ea9c14b63",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch17-study-16@7a1eb38534473e778a3a620ab974599239c0a8490f22cfd21f41a1a9c95e5186": {
+      "firstSix": "In general these terms refer to",
+      "locator": "p. 237",
+      "sha256": "abca6b8e1d85d1e6e37f19b886f2db42cf50d6a0fcaa98eeab9d2b048a71e43b",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch17-study-16@f0aa9af19afa0644d581e4f1794efffc016da621090049338910cba169fea0b0": {
+      "firstSix": "95 of care-dependent older people are",
+      "locator": "section: Long-term care benefit (State Comptroller, special report on population aging, June 2026)",
+      "sha256": "481e0b7398f23cc7147841d74cd715b7148dea8baefe7e136f32197a7efc7e37",
+      "source": "law/israel-data-latest.md"
+    },
+    "flashcard/ch35-study-10@20c8b8c5b24e9077343d568d079190d46f9e7cf02bae0c69240648b4287239d1": {
+      "firstSix": "TABLE 35-11 OVERVIEW OF VAGINAL LUBRICANTS",
+      "locator": "p. 522",
+      "sha256": "e9e7d4e394823db28668cd32265f7f84d28a242542e5b0231fa4749d0020de27",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch35-study-10@5c1059a23394f4e2299a99b5fc0efc332c68c4ccba55a515b39ef48288896304": {
+      "firstSix": "2.1 2.2 2.1 Treatment of Moderate",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "a63573dcf6015a56fae48e60d19a02bb0d92696f962dc14feb351108ef218998",
+      "source": "guidelines/FDA-label-Osphena-ospemifene-Duchesnay-2026-openFDA.json"
+    },
+    "flashcard/ch35-study-10@dd3cc646c6f91e563aa40fa07cf55d1590b5db314d4fa6dd1a5ca8b1452f80c5": {
+      "firstSix": "VAGINAL DHEA 6.5 mg 0.5 DHEA",
+      "locator": "p. 536",
+      "sha256": "b7b6d20616335c421429380842a8f4164e6ce14f2bbc7dd9e14f2e30e190f6e5",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-10@1177cdd8c4231de13399090964b2b8f77f81773f4895be47ef242e3288e3ba7e": {
+      "firstSix": "Dosing of immediate-release melatonin to address",
+      "locator": "section: Secondary RBD due to a medical condition",
+      "sha256": "0559c941f3bfbdb68d99adcbe0fae9f9616e7cdc6164f26bea1ce60ffda16a62",
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html"
+    },
+    "flashcard/ch44-study-recall-10@e100e145ea6ed8add1ce13bb50c36da207d21cac6a177fe2af9a89059333d3ae": {
+      "firstSix": "Avoiding benzodiazepines is generally preferable in",
+      "locator": "p. 655",
+      "sha256": "884054a0ffa6ffa975b1f365201dcc85dfdf41a2add4de4a9fcc999c7a6964f9",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-13@7ae37535256e0d88005128c986f9131856c417d9912b5fec0362b57cb849c687": {
+      "firstSix": "time plus 15 min",
+      "locator": "p. 662",
+      "sha256": "b30b403032ad7829e144ad1e0a7950a39a819e8eae1d726d376096f520b735c9",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-13@881a2c87ccd36b6810b4efcdb72742fd2f1fb9dd5c5bb8eede47942c4bf3c5eb": {
+      "firstSix": "When sleep efficiency has reached 80",
+      "locator": "p. 662",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-13@d484aa0c49eda0306ba4682b3e8085459b457379534be0b80071da6b12a21bb5": {
+      "firstSix": "If unable to fall asleep within",
+      "locator": "p. 662",
+      "sha256": "b10d720d19cad89d00393101ef408406c3eb928fe6bb3d557118d168e3769df4",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-13@eab2f5ebcfd0d0cc47f18a59e81651dc9f2bbe3fffd9cb066aa46081eba9ee0f": {
+      "firstSix": "Cognitive behavioral therapy for insomnia CBT-I",
+      "locator": "p. 659",
+      "sha256": "4f8bfad9bb360e970f8cf19255fe0d0e686a7ab34f67bde7756d303fe833c8dc",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-7@4a4d1bdc77e3ef7cde72d90437b66c0f9a6e308b3fc1e540cdb29b657c782129": {
+      "conversions": [
+        {
+          "from": "300 mcg/L",
+          "to": "300 μg/L"
+        }
+      ],
+      "firstSix": "Newer evidence even suggests using IV",
+      "locator": "p. 652",
+      "sha256": "812ba6952f65b807dca6b98944cd7e5922563c5cf79e26c0b069b158d836cb4c",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-7@9c6c41c838f16431555b1b56a411f3df7fc99f42e91687df99890b622f7be372": {
+      "conversions": [
+        {
+          "from": "75 mcg/L",
+          "to": "75 μg/L"
+        }
+      ],
+      "firstSix": "Patients should receive iron supplementation if",
+      "locator": "p. 652",
+      "sha256": "5e5c764b4e638b7d8c7e0599556026beddf19b78b7aa31a9afbdd6fbc607bd4e",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-7@ad06110a9d1b8ceb3c44ae25cae46555d024af8942114b1b802d97ab3025fd88": {
+      "firstSix": "Recent guidelines on RLS therapy have",
+      "locator": "p. 652",
+      "sha256": "ec899b9ba269404589a8f96ef62562d4edad61e37584a1072ece925f96698b96",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch44-study-recall-7@ad9a070ee3dec02671932ecb185fbed12da105c594cea246a2e37803516ef79b": {
+      "conversions": [
+        {
+          "from": "75 ng/mL",
+          "to": "75 μg/L"
+        },
+        {
+          "from": "100 ng/mL",
+          "to": "100 μg/L"
+        }
+      ],
+      "firstSix": "Consensus guidelines which have not been",
+      "locator": "section: Good Practice Statement:",
+      "sha256": "a020c8f1f478c16782f3b83695f7936c8e093ca37080461165496022bf1121ec",
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html"
+    },
+    "flashcard/ch50-study-3@081899aff0666b8b77ef3d0a6cb0a1e45d550d0271b311aafb81f63e8f44267d": {
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml"
+    },
+    "flashcard/ch50-study-3@83b72c83b13181337da0123758675a5e6a7148355ed8fb5ac43ba54b7b5a4507": {
+      "firstSix": "Substantial meaningful change is 1.0 point",
+      "locator": "p. 743",
+      "sha256": "cce0ee2eb9f394da3ec4c4b282b60a9edb89a078dab1414c09ab2fe4c77a3499",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch50-study-3@e29873f45d7f2e7dc8e019882df21ef135a683ac745fdb035bf366b3cce44b64": {
+      "firstSix": "Best initial estimates of small meaningful",
+      "locator": "section: CONCLUSION",
+      "sha256": "31a7b9d9ff54edbc4eb021d55fecd35eb4199682333a24e6a75efd99801b0627",
+      "source": "guidelines/PubMed-16696738-Perera-2006-meaningful-change-gait-speed-SPPB-abstract.txt"
+    },
+    "flashcard/ch50-study-9@6bb5fbd59a306ea069702e04d013f76f182181f27032547959423e777e2bada5": {
+      "firstSix": "Stride length is therefore twice the",
+      "locator": "p. 747",
+      "sha256": "83fe4285341c402df3469521a8a7036148abb892fcc505916f708f42a4f4a1b5",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch50-study-9@9fd350675368f20d9c60fb2e417b7cd09a9fd7b922ffc90e58d538394348ff2a": {
+      "firstSix": "With approximately two steps per second",
+      "locator": "p. 750",
+      "sha256": "1308d050ba2902c500942901c9d1ff0bb78bcd313267bf48319f432c1674959d",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch53-study-recall-14@7d26b7fa5703a7cdb08407f3c36ca7d428ea5470eb437c97a52f554dfd08b899": {
+      "firstSix": "In 658 study participants the APU",
+      "locator": "section: RESULTS",
+      "sha256": "19874100fc298b48fce44cc5212e57213f4fc5386d35bfb4073f2a00183cffa8",
+      "source": "guidelines/PubMed-19484841-Baumgarten-2009-JAGS-pressure-ulcers-hip-fracture-continuum-abstract.txt"
+    },
+    "flashcard/ch53-study-recall-15@60a511e085c3269e078d5a14af7a99156523f2308c069f2f4a17d03a2b88034a": {
+      "firstSix": "In 1996 Version 5 of the",
+      "locator": "PDF p. 2",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "flashcard/ch53-study-recall-6@3b664572396fdd87408d3ecc2c596360ebfa360ef0d49122bc3f4e02b0f7fe09": {
+      "firstSix": "Older women lose nearly 3 of",
+      "locator": "p. 796",
+      "sha256": "1cd34df6e370ba295ed93e8a748be99f105b17c265ce9924a876808f09a1efc5",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch53-study-recall-6@653df94e365eca97f636081bc453daff7123b894787e0c9eb038a5a025e0c631": {
+      "firstSix": "This is 12.5 times more than",
+      "locator": "p. 796",
+      "sha256": "e58a7914277cdd96bed53ee0800d38e0cede025eaf5a702610b37d1f1fdf29c6",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch53-study-recall-6@730458a2feb44e2163375aa4e7e1d02f6be1c1fef177e6bffa08541e9fe373ad": {
+      "firstSix": "The average woman who fractures a",
+      "locator": "p. 796",
+      "sha256": "f805746e4aa524ab85ae8916b611c3435c5d09d46260dff7b869abf973513707",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch53-study-recall-8@df696d98b6477254e090aed3e8287e294bb1693279a4bfa152e25fad03f48290": {
+      "firstSix": "The overall meta-analysis found that orthogeriatric",
+      "locator": "section: DATA SYNTHESIS",
+      "sha256": "702b30a1ba82f2e4f8cb5d800a1e4a3cbc8c08fa4abd461257fe70d307e2b8c8",
+      "source": "guidelines/PubMed-23912859-Grigoryan-2014-JOrthopTrauma-orthogeriatric-care-models-meta-analysis-abstract.txt"
+    },
+    "flashcard/ch53-study-recall-9@5a44fa285e0379de1405fc00945f249058a0bef579a664dba4a7ca5fd0694dbd": {
+      "firstSix": "SURGICAL TIMING Hip fracture surgery within",
+      "locator": "PDF p. 6",
+      "sha256": "182e13a37a784c8c2178ca801eeef3dc1dabc665f367974338e956bbb28f45cf",
+      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
+    },
+    "flashcard/ch62-study-recall-6@9e0a2d14be929190fc029f9a7215f87aa31ae4bf473ef74652e43929d3db6124": {
+      "firstSix": "TABLE 438-1 Administration of Intravenous Recombinant",
+      "locator": "p. 3441",
+      "sha256": "3ac7d68621813bf4bed6c51801d261591ac98217f13006f0559a7dca0cf5f483",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch65-study-recall-13@8440c1534609f85aae4eee3b7d973ba3b31ce759e8f67a62506a54dd7be1b4c2": {
+      "firstSix": "The time frames are not exact",
+      "locator": "p. 1016",
+      "sha256": "f640df34ac4ee39744810172bfe781f098c650971d741f9c394768336f832edf",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch65-study-recall-13@c11d6a0a7346514c4675d54c1e2f3aecac051e90ae5cdac078d6a7d6078a5175": {
+      "firstSix": "Fluoxetine which has a long half-life",
+      "locator": "p. 1016",
+      "sha256": "1444e3809daf53a4c4ac71aeebe70c32fac3a10816ec83d6aad1d4d4d3db578d",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch65-study-recall-13@d6d00b09b5dbb9c6aaccb952a1641a21e711f1bdc47d1a05c8dbff6c1678f95f": {
+      "firstSix": "If withdrawal symptoms happen even with",
+      "locator": "p. 1016",
+      "sha256": "561777fd4f2450aacb82bf77ec36893808a38ea13c042456adadc8dc93e69e11",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch68-study-recall-11@263f32f069972251568231fa289ac8664686e09f4819bb5b97e3744ca557980f": {
+      "firstSix": "The maximum total daily dose of",
+      "locator": "p. 1062",
+      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch68-study-recall-11@4271edd098f39ded77d7da353e64ea9a4f6570b399a44bf93c6d38318d8e5a52": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "flashcard/ch68-study-recall-11@fba1f130d5d48650097fa5ae0bea97c254bbd973cdea27271368ccc4c1e984f9": {
+      "firstSix": "In patients with hepatic impairment or",
+      "locator": "p. 1062",
+      "sha256": "ae889179f93a3935c625e670a4592def0177786205ffeffbeb8f9a2a9a35f837",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch68-study-recall-12@3a83ef6bb61bd8f6298c6e29bd26ae6168db355bc264bf7c1c684a71405fbf13": {
+      "firstSix": "Contraindicated in those with renal impairment",
+      "locator": "p. 1063",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch68-study-recall-12@491de27f590eb29b980f789d973424e1f3a04a1ade1fcba34504b65774c97b8d": {
+      "firstSix": "Moderate Strong Spironolactone 30 Hyperkalemia Avoid",
+      "locator": "section: TABLE 6",
+      "sha256": "9eb234ad0861a007bcaf65426128344e13246abdc35ece723aa9faa295850f2a",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "flashcard/ch68-study-recall-12@dcf6e080cbae7aba53101f2203ff96bb4b79dc75c3a30023edb14bd8ede6d35f": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "flashcard/ch74-study-recall-4@08451831a1a13af82f1bcbc04cd40d08a37dea51d5ee6fda88192057f25177be": {
+      "firstSix": "The guideline states that a moderate-intensity",
+      "locator": "p. 1141",
+      "sha256": "48c982dec3dd09250c09f9265455b470bf0bc90e1e561c0f8c823805b8dc9cdd",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch74-study-recall-4@500de8cb593f2dd633ee0e7a65c6355fbefe12e22fc9f817b00efd8452a3eca7": {
+      "firstSix": "A secondary analysis of IMPROVE-IT set",
+      "locator": "p. 1142",
+      "sha256": "b8f21f1c44af23b9dd6c6e0eb5bdd3e6896c21b03979c9518ecca19ea2927fc1",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch74-study-recall-4@a22445887edf0254ed53c1af29dc3ab4d24ca6c9ce3747f319b318df111dc65f": {
+      "firstSix": "A recent meta-analysis of randomized clinical",
+      "locator": "p. 1142",
+      "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch77-study-recall-13@07f0c6f74bfb69034f874f8c40adfdd56f593f78a045ce2c2540166d900dbdc8": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch77-study-recall-13@1a93df7678e1efea41bd684fd86c6089a54d1e9d8b1e1b3a0d2b88d9cd980302": {
+      "firstSix": "For patients 75 years or older",
+      "locator": "p. 1202",
+      "sha256": "e32201d38984b314cca46b290f5f8672f56e60efa00447dd3c80fbbfed6014f0",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch77-study-recall-13@d72e708c607b260f18ecf97cbc9d10bf9cfc244129180ab21772409626bbdfae": {
+      "firstSix": "Andexxa will no longer be manufactured",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "9a4b9f5c96974b7344b154ffcf1731cb52584a1b326ca982e646d883c0e8cba8",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "flashcard/ch77-study-recall-15@355891a50d8e6bea6fb33fcdd0725354b6c15fe1e1c0aa7610b56f6b9bbc7bff": {
+      "firstSix": "Prevention of Sudden Cardiac Death Indications",
+      "locator": "p. 1206",
+      "sha256": "c929098af30e30ef00ac69f203a5c9e90c049eb0db70a34189165884db70f798",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch77-study-recall-15@9ef3304c69a4f05fd895be1ee6368bb918292fa5854f280ffafae2c72df8f53b": {
+      "firstSix": "Patient with ischemic heart disease IHD",
+      "locator": "PDF p. 1",
+      "sha256": "1d21ad07ee21a9820f2bbbad700d1811b179d509b30b8a9c2a3fe4bb5ee84fea",
+      "source": "guidelines/ACC-2018-VASCD-Guideline-Tool-ICD-indications-ischemic-heart-disease.pdf"
+    },
+    "flashcard/ch77-study-recall-9@1b036fb1af73248a77604df9b0bfc64faedecac29cce9281b864caa5a59b7eb8": {
+      "firstSix": "CCB are related to higher mortality",
+      "locator": "p. 1201",
+      "sha256": "023a2596025a2177b79065138585d390dcff7cffe0f7c57867c42d1b33a570a0",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch77-study-recall-9@8ef2b56f8e7e1ae4f1c2231c45bd4086826274ff3eb0765f97c4d69253a652fd": {
+      "firstSix": "Class III AAD can be used",
+      "locator": "p. 1201",
+      "sha256": "ff98fc812ef52bd5381a1cd37715f77b89e2893dd8e52f2ed0e9b4892bbc7d18",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch83-study-recall-10@8e8290f088e85772485beff9753e79acab043b09dd774b2a48dff09a6ae66895": {
+      "firstSix": "In studies 80 of older patients",
+      "locator": "p. 1287",
+      "sha256": "0281aa4dc865e8914567ea6ae8d8edee13d6c53cfa5743b3fc62d4bb7107db31",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch83-study-recall-10@910fc55a07a51801744e3450b2b27f0d2082899a135e880c0b8456df37d658c7": {
+      "firstSix": "Drugs Corticosteroid therapy has been shown",
+      "locator": "p. 1287",
+      "sha256": "83490a339571cc2d75d00cc7b5fb64803a8a066d8fe2e6a144004f86300b40eb",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch89-study-recall-3@ed5fc87818be94c1f450f8889690639243d440887c10ed16000b63ba7166ecc1": {
+      "firstSix": "Criteria that preclude breast-conserving surgery include",
+      "locator": "p. 1400",
+      "sha256": "b205a748e57c8d391f602b3ef5a4b7cd479aafd0ab034106601d7c9c8072eb47",
+      "source": "Hazzard 8e"
+    },
+    "flashcard/ch95-study-recall-14@1476b563e3da428683e1634d5fd5b87e95eaf0c5d4a31433ef59f6ff4f0c9e4a": {
+      "firstSix": "An increased risk of hypocalcemia has",
+      "locator": "section: warnings_and_cautions",
+      "sha256": "a11f282d619189ffadf9d2d51f649dba77e749d79c7a0233d0bf81b903c83ebb",
+      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json"
+    },
+    "flashcard/ch95-study-recall-14@1fa46e6628e61ab1a52a2beb8d292bbbfbf6d67cb5df071b299cd5c3b04b5516": {
+      "firstSix": "In 20 of myelomas only light",
+      "locator": "p. 883",
+      "sha256": "7da7ecc0616fc6e8fa6134b5a9eff51e4c57834e86ced60cd37f40b6d54ddfbc",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch95-study-recall-14@fa457d1865323238722c54e02a0e9c8bfcef86072e41d7eaffe09e1f54aed2d1": {
+      "firstSix": "2.2 Multiple Myeloma and Bone Metastasis",
+      "locator": "section: dosage_and_administration",
+      "sha256": "9781e1631b2d7c0971f1e7e6421e75c7b30f69d30cd32342bf05bd7e215afd03",
+      "source": "guidelines/FDA-label-Xgeva-denosumab-Amgen-openFDA.json"
+    },
+    "study/101s/diagram/5828b903e832de01d066@5828b903e832de01d066680f78e467b72c41f47a0b040c46e4362bb5276ff7a0": {
+      "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
+      "locator": "p. 1616",
+      "sha256": "7a40968c874b4d28e26ffb09bd0224ccc55cd8b5169172bf4eaee419e9737c47",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/2dff78eb99494ac1143a@1cdfb2852af4ded897f8432d9183ae5c00de9acf625e009661b34d7a4b004aa8": {
+      "firstSix": "Methotrexate recommended over alterative DMARDs With",
+      "locator": "p. 1616",
+      "sha256": "f61315289f462b0e9305fc42364a43a8e59e4d359fab531bd2a8f47af478acf4",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/2dff78eb99494ac1143a@bf5bcefc408881150cb28817d0439ac10a302cc3f4dfa6101606e75d7e9bcf4a": {
+      "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
+      "locator": "p. 1616",
+      "sha256": "7a40968c874b4d28e26ffb09bd0224ccc55cd8b5169172bf4eaee419e9737c47",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/2dff78eb99494ac1143a@cc4cfa7a60731fb44a4e0725a7a36b9311d60d115074663fae109fc1d909b869": {
+      "firstSix": "Continuation of rituximab for patients at",
+      "locator": "p. 1616",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/89d7e48e8de3d5e640ba@2461f594c3db2d3e410c95ef1535237cbf101bb2ae816b3266541ba4e9f59a95": {
+      "firstSix": "Assessment prophylaxis and treatment of osteoporosis",
+      "locator": "p. 1618",
+      "sha256": "f4b2f8c313b26164ea70c62fac6fc3c1ec02289d779227f398d55a3531b3f4aa",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/89d7e48e8de3d5e640ba@43f7c31376f4f58dd5a7a7305e025d7f61c59211d9ae9fbe8266670c372e67c8": {
+      "firstSix": "g prednisone 7.5 mg orally daily",
+      "locator": "PDF p. 7",
+      "sha256": "f0a989f908921d14758da8e1865baf59ab3e6a1dbe77e109bfab0b31ce67a35b",
+      "source": "hams/Hams8e-ch40-Arthritis-and-Related-Disorders.pdf"
+    },
+    "study/101s/row/89d7e48e8de3d5e640ba@b0a7e271431bbce4d84c4b5c808e84f3d9fcc1dd893faa47651f719808a05666": {
+      "firstSix": "The objective is to update recommendations",
+      "locator": "section: OBJECTIVE",
+      "sha256": "25089e12024541ef4bd6da40c40d919e04db5534f725b33a93176fcc3aa1b1e8",
+      "source": "guidelines/PubMed-37884467-ACR-2022-glucocorticoid-induced-osteoporosis-guideline-abstract.txt"
+    },
+    "study/104s/row/437cfa541950615d1fcc@50a7806bbb87363d3ba5e57126022081de1975ebd02f4f2ba60f64074d84f7b9": {
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "locator": "p. 1673",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/row/437cfa541950615d1fcc@8e07d3f69881024b3186e74bde02267d574a2eaee7cf6771bb1b3c17512bcb30": {
+      "firstSix": "vancomycin 3rd gen ceph and clinda",
+      "locator": "p. 1673",
+      "sha256": "26674fb5b8ad787fe670e28f22a6437a08eb7e8bd4e52bcfcbfda466bb4ef8d7",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/row/84c105b05e877d26e1af@8e3f9fa5497a3a144a2483817d5d9d3d9601fb3a0025a99568334b9a4c3fcc04": {
+      "firstSix": "About half of all S aureus",
+      "locator": "p. 1672",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/row/84c105b05e877d26e1af@ba88691a0254064c483e7ed61be981437d31d88c25e5ff52a2b0ee94bc800f95": {
+      "firstSix": "About half of all S aureus",
+      "locator": "p. 1672",
+      "sha256": "905b2d3b8bac47250802404d9e7d09a67cc2d81788d5e7eaa3cd73370411396e",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/row/925681720d7a0a5a9b2c@ea5a45784a39b331e886737e18d876b0ea4262309ca734ce92b52081167e74a9": {
+      "firstSix": "Common bacterial causes of IE in",
+      "locator": "PDF p. 16",
+      "sha256": "ffe50fad9647fd1e16c3d23a3447230c8528d3e90db9a2deff8a108dfa920aaf",
+      "source": "hams/Hams8e-ch49-Infectious-Diseases.pdf"
+    },
+    "study/104s/row/925681720d7a0a5a9b2c@eaaf58c308a77d0f199bf489d4bd094b858746351e6d13096ebb366123fe5849": {
+      "firstSix": "DO NOT USE ANTIBIOTICS IF SHIGA",
+      "locator": "p. 1672",
+      "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
+      "firstSix": "FUO was originally defined by Petersdorf",
+      "locator": "p. 149",
+      "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
+      "source": "Harrison 22e"
+    },
+    "study/104s/sentence/b381e21f35ddd4cc0274@b381e21f35ddd4cc027458683e5070ca120317f1324480b19cf2b2eecb08b390": {
+      "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
+      "locator": "p. 1045",
+      "sha256": "3d177b8b5c94a9d24103e9b8e52ab32a236fe69fe97dbb1e0847c6937ab0e46a",
+      "source": "Harrison 22e"
+    },
+    "study/107s/diagram/18aa327d25e9b2b6da90@18aa327d25e9b2b6da90da0efb544b8f2d265f825eac2d77dbf570ad093b0d6f": {
+      "firstSix": "If there is any concern for",
+      "locator": "p. 1720",
+      "sha256": "1c694a16c4530016ffb4aa369c1f149172f619a5345553c11b0b348ec42beff2",
+      "source": "Hazzard 8e"
+    },
+    "study/107s/sentence/66c0db7dccd411be5580@66c0db7dccd411be5580373dbe554adb37ec1b1c2ef471ed86a2e2c9de8ddd79": {
+      "firstSix": "Current information from randomized controlled trials",
+      "locator": "p. 1730",
+      "sha256": "88ed6328b2c97cf57590c2137e6ac569f4e865ca6ae735f6fc668c98026bcecc",
+      "source": "Hazzard 8e"
+    },
+    "study/107s/sentence/8e9470284a41af450f6a@8e9470284a41af450f6a99319f21612136bc67400f0e44b5da57ff4fc1eefe03": {
+      "firstSix": "RZV VE was demonstrated prospectively in",
+      "locator": "p. 1730",
+      "sha256": "c017921fce4cab1ec6b1f56c0c7e24e02ad643e807294ce4b8e8df0609e7f92d",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@112a416bbcea5a98929252045b3ea7ef3a61697c1b4b139f2dc09031ed2e9484": {
+      "firstSix": "The authors do not recommend screening",
+      "locator": "p. 161",
+      "sha256": "8e85d4def01c5b8fc6ee2e0bc9415e89aaa5e85ae28b549539922457a1c93906",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@14ed5d8c869ade11a3bdb04f2c96f2d15162d03902270998fbef256ca06b3683": {
+      "firstSix": "51 The American Geriatrics Society suggests",
+      "locator": "PDF p. 9",
+      "sha256": "1ed359ba8953c242fb01760ec818e579ac88716c9ba33e15c346401061b03e8e",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@2c2cb093a81e553b19440a4abff5cc6aa2161fea4c24a1958e0f9b076a850914": {
+      "firstSix": "The American Cancer Society recommends annual",
+      "locator": "p. 161",
+      "sha256": "d3ef9f07eb5be1688f0eb9bb7155c90a79b373e55b6aae76e8064d441097b9ac",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@5e06ca5e835876777458a06ded4bcec3b55aa7578af330765928ac0017a3728b": {
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "locator": "p. 161",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@c76e867765ea0e0aa1cc284ec720eecdf9c8ad44363a5b1325b25a679c5c68d3": {
+      "firstSix": "In women older than age 75",
+      "locator": "PDF p. 9",
+      "sha256": "e45e80cbd0e3ca0bb199be3a02fe435c0ff6f05dac7abe4b0a394b1b43a30d71",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/25fc299ecf518c1424b0@d7fd1fd7ec38029e8d186e96540d638bf54f27de83d127f813ad5a4573acb672": {
+      "firstSix": "The USPSTF recommends biennial screening mammography",
+      "locator": "PDF p. 9",
+      "sha256": "1d41c2fc011812209d69e17dd876730098b3c7ec8e6569a4fed3f07bc013ae8c",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/67d7f1dfd69282bcc3ee@51b9b1c68cd30775ed24de134c01a50f1fb365f6f4cc28c14df5360eed2a9b6b": {
+      "firstSix": "The authors do not recommend routine",
+      "locator": "p. 164",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/67d7f1dfd69282bcc3ee@571bca568b213658fe9c797d9765be23c4459c510c1fc363d5c88cc859b3a3fb": {
+      "firstSix": "For men aged 70 years or",
+      "locator": "PDF p. 9",
+      "sha256": "0d5f6cc484d3796e4db25a30cde9d6703df12e4f319cda83603e55a30f7d2c83",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/67d7f1dfd69282bcc3ee@6ce665335bd0157edb7415239e1ebdeeb72dd846eacc892bb0a89bd75c20380a": {
+      "firstSix": "The USPSTF and American College of",
+      "locator": "PDF p. 9",
+      "sha256": "020875ee5539beda92ee5f82deb4c7ef7533453996a138a4821e9e2044bd28eb",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/67d7f1dfd69282bcc3ee@71fa9c414808a2ce31726afc1afa2d5fcf60a351260b7d3f7541bad56be21b8b": {
+      "firstSix": "Prostate cancer screening is discouraged in",
+      "locator": "PDF p. 9",
+      "sha256": "f359ad65aadfcb8f9bc7357f290c768f7754ef624b004f6e57e56ac3618b59c0",
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf"
+    },
+    "study/11s/row/67d7f1dfd69282bcc3ee@9a7b2e1bd0620a4d03c0463bd72a8cfadcfae0fb322f967c83a8721051082783": {
+      "firstSix": "The USPSTF and American Cancer Society",
+      "locator": "p. 164",
+      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/9b36cb3fcfccedd7bd56@ba8bc99f1b0458f98719168529d0be1867534e462ed25ac43adeb49f2623c1a7": {
+      "firstSix": "According to the Advisory Committee for",
+      "locator": "p. 1690",
+      "sha256": "005ea62fe7cccd5395194ce742625fefe68e88c33c6267aa4eff60334a2e5d62",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/9b36cb3fcfccedd7bd56@e880a0586263b7037f2a836337f24f6bec6ee3ee0f30e5851cc1a94db0593aa8": {
+      "firstSix": "The US Advisory Council on Immunization",
+      "locator": "p. 165",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/b4d5781cb179dfac57ad@0e7787c9da947ad3b4424c72af0750af4b72a2ca5f96246767ffbf5f7a67d4ba": {
+      "firstSix": "The mortality benefit is small and",
+      "locator": "p. 164",
+      "sha256": "935607c5fc60ce6881403d76c892ca893592b4056d39aef433f971c849618e2b",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/b4d5781cb179dfac57ad@8ac46a72d0e39d4cc3f02669ef5baaa2805e144e6201f361ef08c8f324a9d1d7": {
+      "firstSix": "The authors do not recommend routine",
+      "locator": "p. 164",
+      "sha256": "1ae9aa638c524269139cf8f4ab4157aa422158a7cdca7415e41731209f864465",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/b4d5781cb179dfac57ad@c23f04c42d48b55d7e21d85ee1b56328c6d93d0d133e54b7b457aba95459b7cd": {
+      "firstSix": "The USPSTF and American Cancer Society",
+      "locator": "p. 164",
+      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/c81f770f2048f24dfb5a@b44f2db7d94ff31b9c9906b3617cd7767c7b0f8c821dade1e673160848c2d439": {
+      "firstSix": "Recommendations The American Cancer Society and",
+      "locator": "p. 164",
+      "sha256": "397217b0216ce8f4cb3c032e24c97651cd755b6429b9c5519349ed38ec44c427",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/c81f770f2048f24dfb5a@f9dda9a9edb23246b129fc6df1824489b6d4ab75b1190d685f9f2fa57b2cb2f0": {
+      "firstSix": "Lung Cancer Screening Time-to-benefit for lung",
+      "locator": "p. 163",
+      "sha256": "dd826f066c19748d2f21acd70cfc8f4e1cea8363bd78263919f76db4a46d4ad6",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/f84d7ac0382dff94a58d@f84d7ac0382dff94a58dc288767c99403150bdfda8293a5a5e38ec6c7e90ad07": {
+      "firstSix": "Guidelines recommend that Pap smears be",
+      "locator": "p. 163",
+      "sha256": "fd13663d019925de2613a30f927f075dca72e67b563aac74aa0127fc0a2a6664",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/05c6b119cdbe626441b6@05c6b119cdbe626441b61e27b3831741245ba7df5880fc19c054c6ba761656c9": {
+      "firstSix": "Postherpetic neuralgia commonly defined as persistent",
+      "locator": "section: Introduction",
+      "sha256": "0a94dc3c3a4c009a45949cf2572f7c2165db262d7d3f1892c954f06d681a264b",
+      "source": "guidelines/PMC5812314-Dooling-2018-ACIP-recombinant-zoster-vaccine-MMWR-fulltext.xml"
+    },
+    "study/11s/sentence/18345a0356a04519fca1@18345a0356a04519fca17ae8d8a1f54099b8cb4a2faa23bd5482a939031aeb8d": {
+      "firstSix": "In contrast the harms from testing",
+      "locator": "p. 164",
+      "sha256": "27563291e1e4dca611d52b2942b4a691e1f32eeacccc7b6033019c04c136f0de",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/38fcac01655771bfc5ef@38fcac01655771bfc5efbae55ad1e37d8d187aa8db78aefbda84c17c863bfe35": {
+      "firstSix": "Recommendations The US Preventive Services Task",
+      "locator": "p. 161",
+      "sha256": "40791c252c5c61c3060dab9fcb9bc951709dd1908506122202f0aa1d3e61d5a4",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/3e6a21e3caff0d85436c@3e6a21e3caff0d85436c930fffdde7340268d2c7e016ae39699b432f193cbc67": {
+      "firstSix": "The American Cancer Society recommends annual",
+      "locator": "p. 161",
+      "sha256": "d3ef9f07eb5be1688f0eb9bb7155c90a79b373e55b6aae76e8064d441097b9ac",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/e65a0e9c333bc9145233@e65a0e9c333bc91452332c1cfac88d5da22849d625d24f919297c8d4c86b4ec2": {
+      "firstSix": "The USPSTF and American Cancer Society",
+      "locator": "p. 164",
+      "sha256": "a737ac09df11ae8d2da34ef7f7e70b20e17c73dca9efec38cfea45f3f0657e32",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/ea3457c7fe47894db552@ea3457c7fe47894db5529beca1896955902e2f66b5d781335fcd264a1741559d": {
+      "firstSix": "Zoster Vaccination Reactivation of herpes zoster",
+      "locator": "p. 165",
+      "sha256": "62c5d3c4053c6388723fbef7131addf1949f47003b78440ca53556ba5ef99eaa",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/sentence/ed2a255a4e5202df8e44@ed2a255a4e5202df8e444f1f4acdcd4ba5bdbe959277fb2ba88ded73ae81fded": {
+      "firstSix": "In comparison the one-dose live zoster",
+      "locator": "p. 165",
+      "sha256": "4e5eeaaf4ca36f4b1cc5e947093d7e016c13b79b23b6d9735478cc12499765c6",
+      "source": "Hazzard 8e"
+    },
+    "study/14s/sentence/18fe75ee67cc380f9b19@18fe75ee67cc380f9b190ac9abf3ab69815c1531522ea8f2108c1a02d538d837": {
+      "firstSix": "For patients with an RCRI score",
+      "locator": "PDF p. 7",
+      "sha256": "e06e8f33b9d44b8c2ca42f108e3cbfb9f8e2564fff16ca074246035b6bffbefd",
+      "source": "hams/Hams8e-ch09-Hospital-Care.pdf"
+    },
+    "study/17s/row/7330aced1eb7be0af854@115411340ffb9fb7fade540195c209ebc57b9b2150185ca7decc4c8df72cce7f": {
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "locator": "PDF p. 2",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "study/17s/row/7330aced1eb7be0af854@da30b524a68add271017376de66b3264f92ba5a41d22cc724861c9a99e7e3d56": {
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "locator": "PDF p. 2",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "study/20s/row/b26f936a565ac44658b7@b26f936a565ac44658b7b68c67edb3cc95cdc3806aa5c6de58a7e4d1714918c0": {
+      "firstSix": "Welfare 2025 about 201 200 aged",
+      "locator": "section: Population (CBS press release 344/2026, 01.11.2026, data end-2025)",
+      "sha256": "19064fc5e26b35bb6ab61534428420425f30b3104ef87f397026c471b3cf8116",
+      "source": "law/israel-data-latest.md"
+    },
+    "study/23s/row/42daefbd96478e36b20c@1a0f6cfc44ba8ea92d41687ea62339bf648b03e656666af6a82c0c19cbb719e8": {
+      "firstSix": "This recommendation is now replaced by",
+      "locator": "p. 317",
+      "sha256": "d93d2cb1e409dbe638d4743277ef9bac4e3845d559127b3b0154d85a478a3588",
+      "source": "Hazzard 8e"
+    },
+    "study/23s/row/42daefbd96478e36b20c@50ad748072a7afec54de424f318a06b1361998dffd0aba65d9bb1042bd549c8e": {
+      "firstSix": "Heavy weekly drinking is defined as",
+      "locator": "PDF p. 2",
+      "sha256": "2cf086814d1b362ae3e1872bfc92b1a24d9cca165940149256a6dec2bc8e8e2b",
+      "source": "hams/Hams8e-ch35-Substance-Use-in-Older-Adults.pdf"
+    },
+    "study/23s/row/42daefbd96478e36b20c@a1fbed4e3c390c47437ca99c62049313d1b66ae0777d5d908000fa8f34dcaaee": {
+      "firstSix": "Sodium Consume less alcohol for better",
+      "locator": "PDF p. 6",
+      "sha256": "c040c8ca97c942edd91f76cdc3a5092fd91eb17dbe884098fe57b7ad4b7d968f",
+      "source": "guidelines/USDA-HHS-Dietary-Guidelines-for-Americans-2025-2030.pdf"
+    },
+    "study/23s/row/42daefbd96478e36b20c@b6df2b7c4ac1f8e649383a8ed6ff75bd639ffb4d243f71e86ff1e2ddd9ac5be5": {
+      "firstSix": "The National Institute on Alcohol Abuse",
+      "locator": "p. 317",
+      "sha256": "40b89e44e31f152fbfccc9ee92c9a11cdc35bc6cf91d40ad9d7bcdebc0a81ffe",
+      "source": "Hazzard 8e"
+    },
+    "study/23s/row/42daefbd96478e36b20c@df0e5dae5a4d225f69ee78d45fc39fa2f798161f1096ae9a177743dc13793327": {
+      "firstSix": "The National Institute on Alcohol Abuse",
+      "locator": "p. 317",
+      "sha256": "40b89e44e31f152fbfccc9ee92c9a11cdc35bc6cf91d40ad9d7bcdebc0a81ffe",
+      "source": "Hazzard 8e"
+    },
+    "study/23s/row/b1437d154805a4d375eb@06ac4ff93d7ac393b635792983089355bbbd5496f748039dfff715eed20651ed": {
+      "firstSix": "The recommended dose of varenicline tablet",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "0cb1c291a5b7efc99f4dea2d7b912481bc05bcc23e7037195e51eedddca3061d",
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json"
+    },
+    "study/23s/row/b1437d154805a4d375eb@62da1cb199a05d5a8f69dbfbe14e782545fad8d3feeaf9f57f1bacab6cee5cec": {
+      "firstSix": "2 DOSAGE AND ADMINISTRATION Begin varenicline",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "ff57e8a08c367aac933e6bdd1fa13fd530f2805a37808822bbf2a27daf24c334",
+      "source": "guidelines/FDA-label-varenicline-tartrate-2026-openFDA.json"
+    },
+    "study/26s/row/d56b74925fec9366d031@f16a70c722458ddef95de015aa23be0233bccdd959873bd2e737782d4ce24fb4": {
+      "firstSix": "משך זמן הטיפול בבקשות לכניסה לתוקף",
+      "locator": "section: מה קורה לאחר ההודעה על  כניסה לתוקף",
+      "sha256": "3318575e871d511841a4260a929fd5f298a1e005471390b3393a724603494d20",
+      "source": "guidelines/Israel-MoJ-Administrator-General-enduring-POA-entry-into-force-service-page.htm"
+    },
+    "study/26s/row/d56b74925fec9366d031@fbe5b3e50e656bb983cd30acebb16423f23b3b29ceea6d08bf575392e97b7ab2": {
+      "firstSix": "חוק הכשרות המשפטית והאפוטרופסות תשכ ב",
+      "locator": "PDF p. 11",
+      "sha256": "74f102a480cbd618a1e8c7ea43daba9053e6d2b624e9f938ef8b16a421c8c3e1",
+      "source": "law-sources-2026/guardianlaw0725.pdf"
+    },
+    "study/2s/row/12abe428fd51029c3a62@3b76ab95159052e2ef151fef10fdea864ed0e9e213037fb457050948ca372198": {
+      "firstSix": "166 בני65 בישר אל 2025 לוח2.25",
+      "locator": "PDF p. 168",
+      "sha256": "d605581ed7e2fcc1f20c6ed7f5e6694d6284a3b22844400d75ebc5b5cb784ee9",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/12abe428fd51029c3a62@43193808f1ac3f923ef1d70eb63d5d84efeeb1ee2202f00dc3523d53a747a474": {
+      "firstSix": "השהייה הממוצעת של בני65 בכלל המחלקות",
+      "locator": "PDF p. 138",
+      "sha256": "3d6f4ea38af68064d35f2f9f224dcb194b8c8e6ad78290c0c89f516a1045639f",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "study/2s/row/12abe428fd51029c3a62@51415e538482b444f72462f654e5a55baaaf1216f063cd0279897064cd9d41d0": {
+      "firstSix": "168 בני65 בישר אל 2024 לוח2.25",
+      "locator": "PDF p. 170",
+      "sha256": "5085901b9f1762090c65ed7f338b0b38c9d4df85701cb9a1c19277754dec219a",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "study/2s/row/12abe428fd51029c3a62@6e75e9d5ecce891a92c97d8aa208749f68e11b15382f09602d7f50742bb0c583": {
+      "firstSix": "השהייה הממוצעת של בני65 בכלל המחלקות",
+      "locator": "PDF p. 136",
+      "sha256": "72e9c88b28afe2945afdc131e2b892a95283eb8d0c830be310e54bbf15220eae",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/3a1308fa9f9ce3db5bdd@19c3de91f8c7c1ebf9784535c284b7aa2a3673bc81fd3cbdbc8e31ce74a68fd9": {
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "locator": "PDF p. 288",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/3a1308fa9f9ce3db5bdd@1e5bcef48c296cc4795dd6b9b7df1e26098e7b6e9a759f243833f1096dd8c5da": {
+      "firstSix": "נכון לסוף שנת2025 בישראל חיים כ",
+      "locator": "PDF p. 2",
+      "sha256": "f6a07fb140b9d8ff65bbcd21342525a9fa9e8c52933f24c167a6d30a4ff675d1",
+      "source": "law-sources-2026/mevaker102.pdf"
+    },
+    "study/2s/row/479ee51d42378b6db9e0@479ee51d42378b6db9e072da4f7bd7afdf91e91a0f204e935fece54a1b3f8e3f": {
+      "firstSix": "מאפיינים בריאותיים של בני65 163 לוח2.22",
+      "locator": "PDF p. 165",
+      "sha256": "4884f4745a86d46f8577339275fe1832985ddfa8fc781f5a1d571533714b13f1",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/5c702ee2630ab2ca7873@9c3431dd24b205a6bec678b0c22e6489c1724d091e8505ebba32a3c58934ad42": {
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "locator": "PDF p. 288",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/cb864ca2841959736778@041d4f61c3569208858270a66d939648d9f8b599787ae782c556f3dc7ba1e89b": {
+      "firstSix": "בסוף שנת2023 שהו1.7 מבני65 במוסד לטיפול",
+      "locator": "PDF p. 270",
+      "sha256": "c1d212fa27c515fdd6666546819c3bb89dd2e4cdd31ac6dde37f55afd37d821d",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/row/cb864ca2841959736778@8878e1e40314318628d50faf2cc23f9dbe55cd66eca27a3e03f5e03123798653": {
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "locator": "PDF p. 270",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/2s/sentence/14653c6863232f288c4a@14653c6863232f288c4ae11dbd7516ca8978bc8185d74ca124ac8bf406cc6f63": {
+      "firstSix": "כ 4 כ 54 אלף מבני65",
+      "locator": "PDF p. 1",
+      "sha256": "ee127997ad9ce3eeec8f68b78ff58138e22c9a0e3c194d0551b14806c3264dee",
+      "source": "law-sources-2026/cbs344.pdf"
+    },
+    "study/32s/row/f3f492a6438132c45359@93851bc8b2391356c4690be7992e86ab9e3f38fff211ea71f82f146c923ccdff": {
+      "firstSix": "ז טיפולי שיניים מונעים משמרים ומשקמים",
+      "locator": "section: חלק שני: שרותים בהשתתפות כספית עצמית של המבוטח",
+      "sha256": "ceb49017f9e726f7c3b6a5401d12807184d3118d3b7f3754d4bf517d659ce94d",
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm"
+    },
+    "study/32s/row/f3f492a6438132c45359@9d62963e29846b0eba51687ef3afa761a7fee1a34001bdf4b9e034f587a11f27": {
+      "firstSix": "תיקון ק ת תשנ ט ק",
+      "locator": "section: חלק שני: שרותים בהשתתפות כספית עצמית של המבוטח",
+      "sha256": "df9dbaf71fb7b131b68267cd7390be89a35c149ae23a4112a0e914df93758918",
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm"
+    },
+    "study/32s/sentence/2e3fa73d936a41e1fae7@2e3fa73d936a41e1fae7218a3c7126adbc3cbdaa6c777481ac25e1b13a0a4060": {
+      "firstSix": "Major salivary glands lose approximately 30",
+      "locator": "p. 457",
+      "sha256": "29aa9dfd1484cf363801603c4a56bdcd225be163bb1e8657561d1d6bb073f1ba",
+      "source": "Hazzard 8e"
+    },
+    "study/32s/sentence/d4a9a27b5da345b88449@d4a9a27b5da345b8844945aa2f30cab7289f98c4b650fae501191b89138d3662": {
+      "firstSix": "תיקון ק ת תשנ ט ק",
+      "locator": "section: חלק שני: שרותים בהשתתפות כספית עצמית של המבוטח",
+      "sha256": "df9dbaf71fb7b131b68267cd7390be89a35c149ae23a4112a0e914df93758918",
+      "source": "guidelines/Israel-National-Health-Insurance-Law-1994-consolidated-wikisource-2026-12-07.htm"
+    },
+    "study/35s/row/faba5c346c7a0aded12e@faba5c346c7a0aded12e43532483af3dd0deb3829ac9de009fb78ce5109742d1": {
+      "firstSix": "בשנת2025 עמדה תוחלת החיים בלידה על",
+      "locator": "PDF p. 2",
+      "sha256": "e578dc6a0e83256f1f58d987824f396c7a4f785fab52ad9bd26c7056cf85c4bc",
+      "source": "law-sources-2026/cbs344.pdf"
+    },
+    "study/35s/sentence/d75978bec2be47505cc2@d75978bec2be47505cc2f348a29353671a890f0b7e259152fdbb20ca71c4c2b1": {
+      "firstSix": "1 INDICATIONS AND USAGE ADDYI is",
+      "locator": "section: results[0].indications_and_usage",
+      "sha256": "a38fa9fea26434e8062ee1d8b4d0e69f5f08d347a1d06f83bf9a31fb281218ff",
+      "source": "guidelines/FDA-label-Addyi-flibanserin-Sprout-2025-openFDA.json"
+    },
+    "study/38s/sentence/e8bdf142bc3fe10aba2f@e8bdf142bc3fe10aba2f4c1286bc56d65fb9deb01d6065ce44f80fc753a1b0b1": {
+      "firstSix": "Sexual dysfunction with finasteride was 8",
+      "locator": "p. 567",
+      "sha256": "9775cb274bdb59bd5e4e568d193056c756c83319f9b38cc4bb6186b8a44d50ee",
+      "source": "Hazzard 8e"
+    },
+    "study/41s/sentence/afe46761ff16c9f75a71@afe46761ff16c9f75a7136a732ad1799888b2ef6f97a99c46a5b5317884e5bc9": {
+      "firstSix": "Chronic obstructive pulmonary disease COPD and",
+      "locator": "p. 608",
+      "sha256": "8cbcf06bfd06bd556cf8d171937ccc2928c5aeaf794ba77984e595bc94028b97",
+      "source": "Hazzard 8e"
+    },
+    "study/44s/sentence/25fbb70c6f5a7dee2f50@02310cb7d290a224d42e654c8e96bba59645bb4335a497d4df52f0874a90a287": {
+      "conversions": [
+        {
+          "from": "200 ng/mL",
+          "to": "200 μg/L"
+        }
+      ],
+      "firstSix": "In adults with RLS and ESRD",
+      "locator": "section: Special adult populations with RLS:",
+      "sha256": "91a3c07ecb19692b92465f656995935d4e97ec5991c42d062335c29f1f749fd1",
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html"
+    },
+    "study/44s/sentence/37b9cb739b8618241a6b@37b9cb739b8618241a6b6f611bdadb581b9aa341ab8d0d354ef9cc9e10af989c": {
+      "firstSix": "Approval to expand the indications for",
+      "locator": "section: results[0].ao_statement",
+      "sha256": "77f5864377f03ab42b645afeb24d1b941d0174a5dc4717f8f708a42d6cd2a8e7",
+      "source": "guidelines/FDA-PMA-P130008-S090-Inspire-hypoglossal-stimulation-2023-openFDA.json"
+    },
+    "study/44s/sentence/e087ba8b9908e115eadc@f3cee5e155bd3fa50c5abea7114e81c64c69fe41dcd379b6977d46b68b21ac17": {
+      "conversions": [
+        {
+          "from": "75 ng/mL",
+          "to": "75 μg/L"
+        },
+        {
+          "from": "100 ng/mL",
+          "to": "100 μg/L"
+        }
+      ],
+      "firstSix": "Consensus guidelines which have not been",
+      "locator": "section: Good Practice Statement:",
+      "sha256": "a020c8f1f478c16782f3b83695f7936c8e093ca37080461165496022bf1121ec",
+      "source": "guidelines/PMC11701286-AASM-2025-RLS-PLMD-treatment-guideline-Winkelman-fulltext.html"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@2a064296bf9b86fca83c2a653cb3e0e21443c9b009108530defdab7ccb2e3453": {
+      "firstSix": "Remove the indwelling catheter clamping the",
+      "locator": "p. 711",
+      "sha256": "bbf82a238c1cf8790ff2c604245e59254f5518f06638b018c02c66cd0f58f59d",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@3071ae44848542af7d60bc2b3128b524e36e67c88fb82e0cd4701c8d3713df81": {
+      "firstSix": "If the patient continues to have",
+      "locator": "p. 711",
+      "sha256": "2872ccf8ea54479ea1aa05d47b9d6e77ed8134704f6e88c7e0d75f782863de0c",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@3a8181f75554a7ead971d99ec18cf532efd5658cbd1d7e521fc1b77dd0bc2892": {
+      "firstSix": "Every 2 h during the day",
+      "locator": "p. 711",
+      "sha256": "25df2ae63a74b08528e98e40f56e877395853df41b86efce9cff4da4274ea791",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@59861a6d09f350a3b1f29a48b0bf85368ed7dffea6adab286f8724474685c364": {
+      "firstSix": "Every 4 h at night 4",
+      "locator": "p. 711",
+      "sha256": "adb243417b896d706d33de80eb0e4902d693a5580180f56f9c5bc3f274d48370",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@bf1eca69b25f82ce38bbb38e2d97f53f4210eb28708b60b0b1d207596bef5a79": {
+      "firstSix": "A patient who continues to have",
+      "locator": "p. 711",
+      "sha256": "b005abb8227010deebf682add1bbeca306be8c91a0abd1c5ccf7ec711a831f83",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@c0fb1d8363f2c18314e43e2bbff9dd0376c3fe39dc507210a9e482b25a59b98f": {
+      "firstSix": "catheterization recording volume obtained every 6",
+      "locator": "p. 711",
+      "sha256": "1cb4c906cb9998ee83165c5d05d2f0babcfd67656028c9cc84e9e124b4e9cd0e",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@e96533268f8cc3078978f145e9ad834039817140339a6c8e8c4b40a56ee75b49": {
+      "firstSix": "If the postvoid residual is 300",
+      "locator": "p. 711",
+      "sha256": "461c8418007c3e55648f9580c258095d944d327e14e6ff0a136c4e522c510354",
+      "source": "Hazzard 8e"
+    },
+    "study/47s/row/6790318ab94ffb8ed28d@f91f25c0c8a9c1c440eb6ed6e1d5b7b6e2f1f3aaa29f53a727b8c85b24ccfbf0": {
+      "firstSix": "If the patient is having difficulty",
+      "locator": "p. 711",
+      "sha256": "6098b7f1db9d360835936c94a5543d47130075db0af513b5d9bbb42f378ede1d",
+      "source": "Hazzard 8e"
+    },
+    "study/50s/row/e598a2c566ef79277a36@1e48b6e0151e74a4cd45d581c240290009b92f177f35e057a89dd529b8d20959": {
+      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
+      "locator": "PDF p. 7",
+      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/row/e598a2c566ef79277a36@4db726eb1d6477e6ee73811ac74117a519c90d02f94cb209f4b58e46b74ec0b3": {
+      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
+      "locator": "PDF p. 7",
+      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/row/e598a2c566ef79277a36@753ef6ace30619fca5cc72db179cab6431369e5c79373ed60d8987c91a87724a": {
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "locator": "PDF p. 8",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/row/e598a2c566ef79277a36@d12da4c52533321b4e6c949a11cafb99fddd7f1afeb13bc20c2d1a301f9bec95": {
+      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
+      "locator": "PDF p. 7",
+      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/row/e598a2c566ef79277a36@d551a7346777fea20ed70257e3f6b59319f407b283f8b7e035ce7ad52059ea90": {
+      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
+      "locator": "PDF p. 7",
+      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/sentence/887b3bc29db4d6eda832@887b3bc29db4d6eda832ac283ca7b57ada3a3132c854e95522119bbfbe3e0bf4": {
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "locator": "p. 744",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
+      "source": "Hazzard 8e"
+    },
+    "study/50s/sentence/9693bdf6bd7fdb5ce389@9693bdf6bd7fdb5ce389473f49475a4d3a756659968118e7e958eb29b4adab44": {
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "locator": "PDF p. 8",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "study/50s/sentence/be0717c6d2c9fda27ce7@be0717c6d2c9fda27ce70750a36474b3424ce385f429b1da9ca231279a6b2bdb": {
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6",
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml"
+    },
+    "study/53s/row/4d51b4050cb4d8167f94@22058b414c73ecc4c610f6abb13e88b9ba09d01ecd37b73f95d66f41fa8a9433": {
+      "firstSix": "Approximately 50 of women do not",
+      "locator": "p. 760",
+      "sha256": "defbae7f385a6845f954edaac9388725600eefa661cc82cfbdff318e490198a5",
+      "source": "Hazzard 8e"
+    },
+    "study/53s/row/4d51b4050cb4d8167f94@486dd915d4aa4ddbce7102c7710518389424832b0af34b76298246dc4a9477aa": {
+      "firstSix": "n engl j med 377 21",
+      "locator": "PDF p. 2",
+      "sha256": "ce71e1115e54a3482b8783f152ee092686be94a152a361ae29d7b493648bf9d8",
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
+    },
+    "study/53s/row/4d51b4050cb4d8167f94@904a1d3abbe314d9c318669aba8e0554116c794184c98802e3bf221e68468fa3": {
+      "firstSix": "Key Clinical Points Among those who",
+      "locator": "p. 793",
+      "sha256": "549d5953c2b1a95ff3e8f34e82f3a3961c9642caf698c2ff3e4648f3213bf542",
+      "source": "Hazzard 8e"
+    },
+    "study/53s/row/c0f2398b7832a67f4cfd@46a4015272ddf48e9c8fe463dff800d96ad6d17c2b35230516dd3ad1b8aecee7": {
+      "firstSix": "Delirium occurred in 130 of 633",
+      "locator": "section: RESULTS",
+      "sha256": "b5d37f96c35a621d215e71b4d1ac26caa90f47a148f2d365a89f97bd88c626e0",
+      "source": "guidelines/PubMed-34623788-Neuman-2021-NEJM-REGAIN-spinal-vs-general-hip-fracture-abstract.txt"
+    },
+    "study/53s/row/c0f2398b7832a67f4cfd@8b0211a8998972004610b22b74c6cc5bee5a383fe2bde9d7916c08cb9706b1c1": {
+      "firstSix": "Survival did not differ by treatment",
+      "locator": "section: RESULTS",
+      "sha256": "730bc2e20697e36483374c8a5c7892e17ce606f305af15b3038ddf29805de28d",
+      "source": "guidelines/PubMed-37831596-Vail-2024-Anesthesiology-REGAIN-1-year-outcomes-abstract.txt"
+    },
+    "study/53s/row/de088b48cdbf260aa339@9dd5c116194546180e7939ce540d0bafcd4f839c2931bc116c6c4608601be234": {
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "locator": "PDF p. 7",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
+    },
+    "study/53s/row/de088b48cdbf260aa339@ae18129b1eccaaaa9676a99e100572c1569e674f79edb315913cbd051104c55f": {
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "locator": "PDF p. 7",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
+    },
+    "study/59s/row/0bad596afb90f8fe030b@4226ccb233cbfe36e5143e2f8510c18d089973fe33c684433e87a51fc6d7deb0": {
+      "firstSix": "Amnestic MCI is much more likely",
+      "locator": "PDF p. 2",
+      "sha256": "898937f7cac79df30bc5015479b02a559e04ac42a31c4897f943aa61f18639a1",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/0bad596afb90f8fe030b@de88c53ccc63515a8a4eb713f92e197a3c3ff4a753430e78224f51baffcb89d7": {
+      "firstSix": "Approximately 12 to 15 of persons",
+      "locator": "p. 907",
+      "sha256": "19bf06ad97c723070ca8c3f964dbdc9d02f6e61357bd7b294ad7f952d3e684c3",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/row/0bad596afb90f8fe030b@ebecc943ae7726dc7087e3b28e53ac2f36a3c099e72e2dbd6b27c1ac46e1c2e7": {
+      "firstSix": "Amnestic MCI is most likely to",
+      "locator": "PDF p. 8",
+      "sha256": "1175f8f11b36cdc9f2cffcb8ee243bbb1340fbf66824bb7e9dc5c896438f40a2",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/51ef9622c8f29c9f5612@3e463587e6d70e0a2a49f34d0b4e3667b3e778c79c300eeeabd2b106c72991fd": {
+      "firstSix": "Persons diagnosed with dementia often have",
+      "locator": "PDF p. 3",
+      "sha256": "6f28a123eda3c0d42a059141f61a358efeeca8c762cf36e710651dfba6dba006",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/51ef9622c8f29c9f5612@47dc8b54f2f1bb3a4a2c59b5f694b13166f3ba20f98c077fc79cdbf60a3b1e9e": {
+      "firstSix": "The median survival period from the",
+      "locator": "p. 901",
+      "sha256": "14f1f1eacf20ceb3d5b1a01e09838b24b7c497fb96872f3da7c6a12fbd41f141",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/row/51ef9622c8f29c9f5612@601ebf8e1c695456b03bbe656eb1d945cc54a552bdaed169de1f880a24ada1d9": {
+      "firstSix": "Prevalence Approximately 4 of adults over",
+      "locator": "PDF p. 3",
+      "sha256": "21510a782942b79576c08892a7eb18e78bb08f3b50874895c782b821a1e7d6a9",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/51ef9622c8f29c9f5612@f1d5093c3ef27528bd73dba5a418956878ebee6a3c75fa35f0aa8072f251c77d": {
+      "firstSix": "These approaches have produced age-adjusted dementia",
+      "locator": "p. 897",
+      "sha256": "0dab1ad392ba35e8604b862082515daa9dddd4731eeedffffe421c82250c66b5",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/row/6d383f4567c91254e019@cbfe97197c124e722d7d721775c9403e2150af797ca7982b0b14016a17c2a86f": {
+      "firstSix": "side effects without additional clinical benefit",
+      "locator": "PDF p. 13",
+      "sha256": "2b00d29b9328fc21c0082156a67c1fb88f2de27fb59db95087369443470f93c0",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/6d383f4567c91254e019@cc4fc2a82c59d9d1ad9e5e3c8bc5b9ed0ccc845b6559940d1c132b94044b8ee6": {
+      "firstSix": "If the clinician thinks there is",
+      "locator": "p. 912",
+      "sha256": "01766aabbf1d01c45bf4cc55792e0279ddaf94c073a37b204e7e55bab0f9898e",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/row/8d1deacc08e3193a8e5a@0467a6922d604b5f8101025a537af3aca8bd37089a520771927f08ed738bceac": {
+      "firstSix": "In addition there is no high-quality",
+      "locator": "PDF p. 5",
+      "sha256": "7a6edfcc0504ff54aa301cd21dcdf029a5c084b00259366dc8d883c66b19eb13",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/row/8d1deacc08e3193a8e5a@bff320908dcdfed953d21d36e0467799bd4988918d488a63089c515633498f61": {
+      "firstSix": "Hearing loss may mimic cognitive dysfunction",
+      "locator": "p. 905",
+      "sha256": "489c5eb386cb71a5551d7bd198a249e54b08e97854b3eaaac93c1d525409ced3",
+      "source": "Hazzard 8e"
+    },
+    "study/59s/sentence/652b3b2c13318a9b11ad@652b3b2c13318a9b11add92fe9682a5f8e9aeef4709b43d6a0ab8842802afcfd": {
+      "firstSix": "Subsequent analyses of APOE ε4 carriers",
+      "locator": "PDF p. 1",
+      "sha256": "f54149c9b714cbd0076c1a42449ec6c5bae4db8f7bf35008d569352044c28e91",
+      "source": "exam-cited/Dementia - Vascular risk factors and AD progression JAGS 2020.pdf"
+    },
+    "study/62s/row/16f3c59c4b03f12fa6a2@63ce74e3c3975031642d8f60d539f2df40bfcf9ff22d8fcfe1acefb63c27f170": {
+      "firstSix": "טרומבוציטופניה בשנה האחרונה סביבmL 6 100",
+      "locator": "PDF p. 36",
+      "sha256": "abb493dd2fdddd0e1f1e6a196fedb60cf628e7142ea83f954f723286ef203a3a",
+      "source": "basic/2026/questions.pdf"
+    },
+    "study/62s/row/23945df6b7ab4b11a53a@23945df6b7ab4b11a53a68ab1a5334705cdc53864aef7acaa5f369aaaab35d6b": {
+      "firstSix": "Aphasic Depression Rating Scale ADRS Summary",
+      "locator": "PDF p. 15",
+      "sha256": "55792da37559509aab7cc17bf4abc3660a1b60946c642284569de506e9c6a421",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "study/62s/row/65239039d1439bd310b6@bf021d53b8d6221d24008974f6d0e967a2d232be301dd5bebced9944c1e8445b": {
+      "firstSix": "Infarctions involving the ACA territory account",
+      "locator": "PDF p. 6",
+      "sha256": "fbf14d24f15f2e14f58b4b94b868b4ccc7680063063e318654064dec74e80d79",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf"
+    },
+    "study/62s/row/83b0d2bcbccd9e1828d0@b0cb05e17a73c257b6fad156442269a49bb3716986e6495e6cbf06504a0eaa23": {
+      "firstSix": "Its major importance lies in the",
+      "locator": "p. 957",
+      "sha256": "d783c294f0a03af5c43a2eb56da681d3c9b1ffcc089dead4845420ecc8f1938f",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/row/83b0d2bcbccd9e1828d0@b56b5bd339728eff4978f65cceddcf93802f404eb1e4bb3b8818b804d3680e83": {
+      "firstSix": "This score ABCD 2 validated well",
+      "locator": "section: FINDINGS",
+      "sha256": "3b6b8f52e8d0b40c58441fff8107f6ad833fea81bba5eb82ed73da6350c7f3aa",
+      "source": "guidelines/PubMed-17258668-Johnston-2007-Lancet-ABCD2-score-abstract.txt"
+    },
+    "study/62s/row/83b0d2bcbccd9e1828d0@ee27a60750103cbe952c9548ace153941dcd978db8a91354301f7cbcb9dd302c": {
+      "firstSix": "History of Diabetes 1 point The",
+      "locator": "p. 957",
+      "sha256": "94108ae719a417bc3b3390208427371e87f5ce333b32e93e97360346bfa0643b",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/row/9b21369a987ea8769109@0ed575382f52e38f58d2d367084336096218b91cd95cecf509c2bb11d0c95ae5": {
+      "firstSix": "Using the MHP reinterview as the",
+      "locator": "section: RESULTS",
+      "sha256": "21658cf2780b8e9ed0c95358f877cb6a18f8a848646ed7353656b57c42ccb3ea",
+      "source": "guidelines/PubMed-11556941-Kroenke-2001-PHQ-9-validity-abstract.txt"
+    },
+    "study/62s/row/9b21369a987ea8769109@3c62c68655d4c3d508564fa357bfd9c899466c54f5857e4bd6a3e2f8de5c4ef3": {
+      "firstSix": "2-6 mins No PHQ-9 9 Multiple",
+      "locator": "PDF p. 15",
+      "sha256": "61c20db00bd19418079a4a6daf6105fdd61174e8ce2d24eacb90d118b36fba9c",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "study/62s/row/b37439697f1a14306cde@5bd67d162d1c1030b42532b72cdbb357df6323f1aa4e2114bf558c497b855529": {
+      "firstSix": "Cerebrovascular disease may account for 50",
+      "locator": "p. 3414",
+      "sha256": "557fd9deb05eb7ba11ef342fe97c01e982581c6cdeeb85bb668398e0d62df94d",
+      "source": "Harrison 22e"
+    },
+    "study/62s/sentence/07ef56ea672e0e1cdbcf@07ef56ea672e0e1cdbcf9331ff0d6204f3c7e74ad020047fcb9b17f6db1fd434": {
+      "firstSix": "A meta-analysis combining data from 1287",
+      "locator": "p. 968",
+      "sha256": "820f6e955450ef24dd424aa255376b4f6fcf08d3bafd8dadc11c170b3c3b3868",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/sentence/3e05a09e43a407500f07@3e05a09e43a407500f07a36a31a18df878b2a71ed61eac7533716e0bb19ed73d": {
+      "firstSix": "Mitchell Kakkadasam 2011 Mitchell et al",
+      "locator": "PDF p. 14",
+      "sha256": "ae4229fd3e12acd910c499a7e788aec5bdbf155a7520e05cf040abaf424d8d63",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "study/62s/sentence/7ee163655d4bf2dd3594@7ee163655d4bf2dd35941c874047ca18d13eca93baacfccf2091b0533bf6c9f6": {
+      "firstSix": "Finally the number needed to treat",
+      "locator": "p. 968",
+      "sha256": "e315735abf06f20628c247c5464bb885a3716ecddc22dd68b17b1a63ed34f0e1",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/sentence/af4d6a184b544b045113@af4d6a184b544b045113fab2b169c8eb61c1789bf9fe33c15a23dd0afb461bfc": {
+      "firstSix": "Patients who underwent MT had a",
+      "locator": "p. 968",
+      "sha256": "26bd5cdae6a295812194db41c17b4f071ab4da2967d3d54f859e67711e54c215",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/sentence/b8bcb13fcceca228e497@b8bcb13fcceca228e4976f231d0c5da6a1c9724494748e879b721940765ac9e2": {
+      "firstSix": "For patients who do not receive",
+      "locator": "p. 970",
+      "sha256": "f8fe93adc4da252d91b578c2f5aaf49698e1e8dd91c4e3da411a3ece45ce7998",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/97b5a38e3baf1791667e@63cd721c2d342c1aeaf10348056df051606e94930cb1f17ed61d1cd2c90da907": {
+      "firstSix": "A diagnosis of PCBD requires that",
+      "locator": "PDF p. 4",
+      "sha256": "1876c746abcae58cd4a90d6d0e274e5746603698e1c21a885b1e9719db0c0db8",
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
+    },
+    "study/65s/row/97b5a38e3baf1791667e@cd5d9f909dbb3d6ecf1121e6639e39e7ece745b6c805a14bcc0e9f2738103e83": {
+      "firstSix": "A working group for the International",
+      "locator": "PDF p. 4",
+      "sha256": "86f12673dec11222a05cba4aa1b754b6a840e7291daa831f85ce1383a6656438",
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
+    },
+    "study/65s/row/97b5a38e3baf1791667e@e9995ea0c18d5b97bae34f954c53f89fa63b1306011459740b5c0448a3ef6856": {
+      "firstSix": "DSM-V has defined this complex bereavement",
+      "locator": "p. 80",
+      "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/b23e237cdd87f5e62386@3ff33852dba3a610b2179c172a1c1a7867cfaf3b70d5effc45ff3c719b8482a9": {
+      "firstSix": "Although susceptibility to side effects is",
+      "locator": "PDF p. 13",
+      "sha256": "c7e45bf4657a0991de990ebb6682f85a03fbfdada5b55e76a61b2c31de141a8e",
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
+    },
+    "study/65s/row/b23e237cdd87f5e62386@52c3b9c8296287a2f7a6a5cce6413b2dc240a8a0e7d698adb459e2c2f1b3aeab": {
+      "firstSix": "If someone has had a single",
+      "locator": "p. 1016",
+      "sha256": "c893f61228e1ab2829048c9d2dda8846f7afabb7ff2eb3339f978fa40ccc7a33",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/b23e237cdd87f5e62386@7887a5618cf4332013ef88b7dfa22af27c5c7d05e20ef708a0a643dbe81fe5dd": {
+      "firstSix": "After a second or third episode",
+      "locator": "PDF p. 13",
+      "sha256": "688019487bff81cf6eb44186ca0305d0cfd579f216c7c7afe809441904e08bd9",
+      "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf"
+    },
+    "study/68s/diagram/029e4ed6748e98dcc209@029e4ed6748e98dcc2093e69de5d22eadf4d66a1bcd125b5b91ccc645dc28833": {
+      "firstSix": "Should only be prescribed with the",
+      "locator": "PDF p. 6",
+      "sha256": "6d9d2037c3e7b002fd48126fa3a24cddc0ec949f2b954bf4fa665908abfcdd80",
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf"
+    },
+    "study/68s/row/20781ce64572fcf0a298@05be6eb417ee27ac879cdaf3b6297503433042b14351158326b05b724b9404aa": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/68s/row/20781ce64572fcf0a298@3be748dbc37140060bd44d439a2bc148bdd7e824c7f193e9335e37311930ca4c": {
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "locator": "p. 1063",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/20781ce64572fcf0a298@c312855df19a502194b9047aa5ac1c9be212ac3945a4d046415cc3cf68588d05": {
+      "firstSix": "Contraindicated in those with renal impairment",
+      "locator": "p. 1063",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/5eb85e4d9335eb262cee@35c8a22c3a700efaf348b30c70ab6db9bbe4919a13afdacbf117c5fd4501581c": {
+      "firstSix": "Blood Pressure Increases Monitor blood pressure",
+      "locator": "PDF p. 1",
+      "sha256": "e076791cb52c36c3de9040993d4240e7e0ec955fa028dc669486b6fa15dad2ba",
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
+    },
+    "study/68s/row/5eb85e4d9335eb262cee@58e9d019ebc44288b8bd2db0bcaa090e6d5205854f4e717a9b000ee0ed5fb0d3": {
+      "firstSix": "Begin treatment at 30 mg once",
+      "locator": "PDF p. 4",
+      "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
+    },
+    "study/68s/row/5eb85e4d9335eb262cee@db2a579b8fa230e2d8b6121086084729b0f8a69d01c728db50d09555c126b6a6": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/68s/row/5eb85e4d9335eb262cee@ed6358cff7f03b0254f5f0273477de3659f0125fb052cec827f71a58987aa1ef": {
+      "firstSix": "Duloxetine Cymbalta 37.5 75 mg QD",
+      "locator": "p. 1063",
+      "sha256": "0ecb852e33c9e9f7dacf175cb60741e71e5fc6a61e63b985e909358f3c38b4f5",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/b8de55997cde1efbcb82@223d60642a1e5e4d481c96b4fc88f7603b9dbf416ac528df85a730d812532733": {
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "locator": "p. 1063",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/b8de55997cde1efbcb82@3d366a4f91b31fe6d9fc4730d0b2e2727968613e3daae0ce859148f09b87d4f3": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/68s/row/b8de55997cde1efbcb82@c312855df19a502194b9047aa5ac1c9be212ac3945a4d046415cc3cf68588d05": {
+      "firstSix": "Contraindicated in those with renal impairment",
+      "locator": "p. 1063",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/ce3b6e3848f6ee002cc0@2a49328f04617743e7eee59b3ebe099ef7bf5788049bf9a7c7411a599d6b3a52": {
+      "firstSix": "Avoid baclofen in older adults with",
+      "locator": "section: TABLE 6",
+      "sha256": "88db422e8188a23f1f8c72dbd2ca4853a50788bd7e9a7864ef47d3b9c0bf6b61",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "study/68s/row/ce3b6e3848f6ee002cc0@3767c0f642d883878a9797401dfa8ae87417a4735933feb3d2240be863701760": {
+      "firstSix": "Baclofen Lioresal 5 10 mg up",
+      "locator": "p. 1064",
+      "sha256": "92ead2edf4a1fe0ab1d7561a89e6d8e7955763a9823c806d7ed0c0dc33dc9f35",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/row/ce3b6e3848f6ee002cc0@42b5a237491b922c200a7888c572d2b179c4817ebfb4dc7bbe4394fb80c0faaf": {
+      "firstSix": "Tizanidine Zanaflex 2 4 mg up",
+      "locator": "p. 1064",
+      "sha256": "5658c2d2bdaf1a8e8ed9b60d6532e5f9de94bc58aef6097e902238eca701da39",
+      "source": "Hazzard 8e"
+    },
+    "study/68s/sentence/61814f1d1fd5875e142d@61814f1d1fd5875e142d282ff9797507545bbeefe71b0d8a371b6379894d7498": {
+      "firstSix": "ה חשון תש פ 03 נובמבר2019",
+      "locator": "PDF p. 1",
+      "sha256": "103c29712d42588e404a79d16a8665de3f6fec84009324e76f08ce7ddf675db6",
+      "source": "guidelines/MOH-nursing-circular-155-2019-pain-assessment.pdf"
+    },
+    "study/68s/sentence/65991474d03b23f3bd81@65991474d03b23f3bd81cc1978825b652e537c7d65388b6f164fa67731871ec3": {
+      "firstSix": "Begin treatment at 30 mg once",
+      "locator": "PDF p. 4",
+      "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
+    },
+    "study/68s/sentence/a29b253166d6fb02f8b9@a29b253166d6fb02f8b90d13a45a70e74b439d07ebc0f4039c13812c72850a76": {
+      "firstSix": "1 Patients considered opioid-tolerant are those",
+      "locator": "section: results[0].indications_and_usage",
+      "sha256": "abbf889eb2eb190292e6e1828dfa521be8b3339863142c4999a5608b4a601b09",
+      "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json"
+    },
+    "study/68s/sentence/d229d17cddbf01e8be8f@d229d17cddbf01e8be8f06c60e2167a0235f6f927e2d7b8b3faa356ab1207144": {
+      "firstSix": "Individuals with persistent pain are five",
+      "locator": "PDF p. 1",
+      "sha256": "893547a6283b3bd8a7c18b5a450b76cceb85f6515933497f3bcefc36afe88fc1",
+      "source": "hams/Hams8e-ch32-Persistent-Pain.pdf"
+    },
+    "study/71s/row/0cb44d3d73cde7d16d67@0cb44d3d73cde7d16d670e26ae18a83a6066b1725cd1dfc1586f35841f145d45": {
+      "firstSix": "א32 הכללי ההפקדה תהיה במסירת עותק",
+      "locator": "PDF p. 30",
+      "sha256": "b3238cf125451e52c48427f438a399245cc5879adb6caa4c955caba6b83e8ab5",
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
+    },
+    "study/71s/row/211c7712a7073fee63e8@0577e39416b0a1b0741d5d25c6836ccdba067b66284001b5995ff0bee7668d7d": {
+      "firstSix": "06-04-2025 נוסח עדכני נכון ליום 1996-חוק",
+      "locator": "PDF p. 1",
+      "sha256": "866df872da5e2779f4c7f0cec4454868bd4d7f766ecb74d102da25ceb764525e",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "study/71s/row/211c7712a7073fee63e8@1deaa93d24f3f050f58985b22a7421d8fcac37fd7757569fd98df51539a93ce6": {
+      "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
+      "locator": "PDF p. 8",
+      "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "study/71s/row/211c7712a7073fee63e8@a7635a14524c1a9359e51c9266823d350fc32b2dcc0797d218ca5f36224a7d5e": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "study/71s/row/effc535dc119f5118abd@effc535dc119f5118abd10b7de94772ab45e3c35b1c2d566363e401ae933e6b8": {
+      "firstSix": "של קופת החולים או מי שהוא",
+      "locator": "PDF p. 10",
+      "sha256": "dfbf685074915a9ba8dc080acbcdb1a5ab99e044748a1f2a34e8f38421cb8bdc",
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
+    },
+    "study/74s/row/4c474a0b8cd53fb533c9@4c474a0b8cd53fb533c97b799fe578585d89428bf08244d58b611c3353c862a4": {
+      "firstSix": "A recent meta-analysis of randomized clinical",
+      "locator": "p. 1142",
+      "sha256": "d20b694e6daba025ef8525a2491f61385cb43770e88bed93b3440d2933f54243",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/2f940ea1a16c133049c5@0d052731f5111308afc5c26466838cfd2a5b8b8376768b56cbac85b13224c0f5": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/2f940ea1a16c133049c5@b9792b4d9ae6ac9d4616148a533c0022a42eae54b0e3096a5ba7d0442cf2330a": {
+      "firstSix": "The estimated maintenance dose of warfarin",
+      "locator": "PDF p. 4",
+      "sha256": "b03ea373c02dab918d9a0b84ee6f5901060bf29cf98bcf3c69f0f861b6cfc939",
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf"
+    },
+    "study/77s/row/2f940ea1a16c133049c5@f133b73177954a5aec1d63d64b6758651446e9d24a1ff55b7a078ac55328d264": {
+      "firstSix": "Warfarin for valvular AF regardless of",
+      "locator": "p. 1203",
+      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/39a38123928eb0dad3b4@115d0132221231361b3b475dd912176626ed6cb3af6622fb2bd47d78757adc7b": {
+      "firstSix": "2.1 In patients with at least",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6",
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json"
+    },
+    "study/77s/row/39a38123928eb0dad3b4@238469e08e89fa592abcbe26736b310f5ccd1f541c10d4aa99e0e68e6a46b7a4": {
+      "firstSix": "Apixaban reduced the rate of stroke",
+      "locator": "p. 1205",
+      "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/39a38123928eb0dad3b4@3875e7fb5b0ead3ffac5d147ac2404605363b2e0c3ec72ff35bb242eea09cd02": {
+      "firstSix": "Warfarin or apixaban only for nonvalvular",
+      "locator": "p. 1203",
+      "sha256": "76dde90f41ef83fd8e6c20852b2e0e1b60a6a0b2389acf68230ee1c0ba231344",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/39a38123928eb0dad3b4@d66a4b4efb6a46c7f57bf1ba8fe004bd0d8dd3999e9e5b710f74470cb6a92efb": {
+      "firstSix": "Body weight 60 kg",
+      "locator": "p. 1205",
+      "sha256": "5d326c349b36598a689fe47e1ed64a7bbde08bcc38a10075ba89e22ed976add9",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/636179afab2da3d3d3ac@4e4226a289250e583f494f43e6b0ec0e485d9bed06f9ea9c1f7cb55dd8b9b201": {
+      "firstSix": "Warfarin for valvular AF regardless of",
+      "locator": "p. 1203",
+      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/636179afab2da3d3d3ac@a962320552cc7a9ad5ec1a0955c33d8cca3e4534082e18cbbebbba590966d2f3": {
+      "firstSix": "Switch to DOAC if unable to",
+      "locator": "p. 1203",
+      "sha256": "121480ef11d80696af873fea446d05dd599ad13f85ad58423d3742775944be9f",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/636179afab2da3d3d3ac@ea72b3fd12734ee1d2d7f13ecae1024121e67b1e8a3186a652880ef0c75b13e8": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/b2d864e3738371e5fafa@4822ae03fc53dcb99f891c3905fa21e187cabe93852f91d7753e591be0c7b24d": {
+      "firstSix": "Anticoagulant therapy reduces stroke risk and",
+      "locator": "p. 1202",
+      "sha256": "fccb3e680170a16f8e2eee19027deb6ca89fcd7cbf836dfbbe981a412b91b897",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/b2d864e3738371e5fafa@5b37f1bde42035843566109bd3bd165b555d87bea68334ea5b451e48b6aef716": {
+      "firstSix": "Anticoagulants warfarin or one of the",
+      "locator": "PDF p. 3",
+      "sha256": "bd065ce668f50542517aff118f191daaa02e90b186d4f21057b5f4310a4f4266",
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf"
+    },
+    "study/77s/row/b2d864e3738371e5fafa@fe6afcf38eca4f29dc606b8f4ecec9c2be85da1aaf87b64290a2028f26f1499f": {
+      "firstSix": "In non valvular AF warfarin reduces",
+      "locator": "p. 1950",
+      "sha256": "dde787d2804edf38dc4a6944dd32488e14164172ea75da2a3462ad690c572797",
+      "source": "Harrison 22e"
+    },
+    "study/77s/row/bb2d13de4995dd7b693d@01b303b31aecdf7d2a4941266b47a0654d631e367a239478a2885e7887252245": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/bb2d13de4995dd7b693d@99fb513fa69aab21db6f4c06a925b2144f578afc0970b274b6157120efb8b7f2": {
+      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
+      "locator": "p. 1203",
+      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/sentence/0cf17afefec5393b7b07@0cf17afefec5393b7b071e0a1338f7e8cfc324b463d8c1690dd278579f042b6c": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/sentence/707bbb64dafa88ec242e@466e54a29ca2d94f4b10764be2564d7fe8a1fdd326de882b7dcb5110d31974d0": {
+      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
+      "locator": "p. 1203",
+      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/sentence/c6c249c640fb5e873b0e@dc6620a64ff4ed3510f2bb3cb2490cc6c08cbefb14bf64156ae973c102ffd3b7": {
+      "firstSix": "TABLE 77-8 STROKE PREVENTION IN PATIENTS",
+      "locator": "p. 1203",
+      "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
+      "source": "Hazzard 8e"
+    },
+    "study/80s/row/68c300cff8cb48df8d6b@0c71e5bc5ff7683b136b3d7e2961da57e12e3dadf75fc73104dc22f36cb0e89f": {
+      "firstSix": "The estimated rate of decline in",
+      "locator": "section: Lung function",
+      "sha256": "f40a9cc4a693ea5f21a8bdf7fa312767213e6d6bb6fe0cc40222add2dd8595a4",
+      "source": "guidelines/PMC2695176-Sharma-2006-ClinIntervAging-aging-respiratory-physiology-fulltext.xml"
+    },
+    "study/80s/row/68c300cff8cb48df8d6b@83336aae4dda01afb6299e7ebaf3db96112e8911c8ec2d8f9fb7a1b79ebda4ac": {
+      "firstSix": "Collectively these respiratory impairments lead to",
+      "locator": "p. 1237",
+      "sha256": "7eaa740faf7f3394049aeadcf7060b403ba77da0e083379cd184d3e4c593bbd9",
+      "source": "Hazzard 8e"
+    },
+    "study/80s/row/68c300cff8cb48df8d6b@9e4579c49dbaafb984f29af063de5312818729dc9d69a4044a61a3f8c385341c": {
+      "firstSix": "At the alveolar level lung function",
+      "locator": "PDF p. 1",
+      "sha256": "274119e2c8c01e63389594456fa19980c5d043f6799ad70784282fa1fccfebe7",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/80s/sentence/364a05d20d9bcffa39e3@364a05d20d9bcffa39e3c5370531fe9d28fada4ee8cbd02f2e23b84c6141435d": {
+      "firstSix": "מחלה ברונכיאקטטית הרחבה של דרכי האוויר",
+      "locator": "section: זכאות לשיקום ריאות",
+      "sha256": "9145e4a05c2f14bf8a60eb2b8dcaea204d944f6ee13c7820052dcb1c5a0c434d",
+      "source": "guidelines/MoH-2026-pulmonary-rehabilitation-rights-page-Hebrew.html"
+    },
+    "study/80s/sentence/9bcc3ef793f434c8d107@9bcc3ef793f434c8d107d3965b9a9bf9b93c77d75d4631b4fa40103bee6213db": {
+      "firstSix": "עם סיבוכים נשימתיים שנוצרו לאחר זיהומים",
+      "locator": "section: זכאות לשיקום ריאות",
+      "sha256": "f070928da1752c7852ffd66fadd6662eb0712636a7065e9ec9baf53585cf7750",
+      "source": "guidelines/MoH-2026-pulmonary-rehabilitation-rights-page-Hebrew.html"
+    },
+    "study/83s/row/207f9b035b0fa315ca32@b7e6bc3b91ceae0965b7a26dacd62139086d3890db83154f3e6a666d9631612b": {
+      "firstSix": "Drugs Corticosteroid therapy has been shown",
+      "locator": "p. 1287",
+      "sha256": "83490a339571cc2d75d00cc7b5fb64803a8a066d8fe2e6a144004f86300b40eb",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/row/207f9b035b0fa315ca32@c4ae22df3076d58ae0facea1b50f9a609a26030c8b296dc1832530914fbbc4fd": {
+      "firstSix": "In studies 80 of older patients",
+      "locator": "p. 1287",
+      "sha256": "0281aa4dc865e8914567ea6ae8d8edee13d6c53cfa5743b3fc62d4bb7107db31",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/row/207f9b035b0fa315ca32@fdfa243e7612a61efe80a6298a6050a2379e87bfd8d30d9884dce8f9ba67ca6d": {
+      "firstSix": "Glucosuria high fractional excretion of sodium",
+      "locator": "p. 1287",
+      "sha256": "c63d47311827c1c86bc8e07538606e516c121255dca7a9610c5f6ae0d4080934",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/sentence/29127a76f6cf93ea4c28@29127a76f6cf93ea4c2818a7a0e0cff646fb319b4cb94a76cc5b783635f4c06a": {
+      "firstSix": "Drugs Corticosteroid therapy has been shown",
+      "locator": "p. 1287",
+      "sha256": "83490a339571cc2d75d00cc7b5fb64803a8a066d8fe2e6a144004f86300b40eb",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/sentence/58d7be58ca917b43d064@58d7be58ca917b43d0648ef02944d5ea12078b621b79628f201e0bd5b1dcd877": {
+      "firstSix": "activity 70 mg weekly orally Men",
+      "locator": "p. 774",
+      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/sentence/d672cce112010bc27ad0@d672cce112010bc27ad033a96365e56e2d5dd73b2487a61716107916d8a2a461": {
+      "firstSix": "3.10 Metabolic acidosis Practice Point 3.10.1",
+      "locator": "PDF p. 45",
+      "sha256": "377e2f6554be5666bf193b9ac2ab20cd2338bae94b96e0d67ab83dcd1c66e4d6",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "study/86s/sentence/9a7d560e44d81b7cdd89@9a7d560e44d81b7cdd898eee05902799bce0f9c7f03bc5b0fd2a49f78058e018": {
+      "firstSix": "Intravenous fluids when given within the",
+      "locator": "p. 1349",
+      "sha256": "3e709c14204508b5a051ba62572ca944a35d9036c09a6343b79261b10ad16c10",
+      "source": "Hazzard 8e"
+    },
+    "study/8s/sentence/7962bb05760bb4c5a4da@7962bb05760bb4c5a4dadee5e0da150798d49fbcbb19fcb17424acdfe3181d9c": {
+      "firstSix": "TABLE 8-1 SIMPLE TESTS OF HEARING",
+      "locator": "p. 119",
+      "sha256": "01ab7ebc916a0cd8c85f4879467f4df0b170b31efa4e691f65ccadc8c8827e7a",
+      "source": "Hazzard 8e"
+    },
+    "study/92s/row/97b4c39fe74bd2c20751@22f2448c4340ba3dea7d7c21791da5d3fa251aa3504924124f155050f3725cdf": {
+      "firstSix": "The US Preventive Services Task Force",
+      "locator": "p. 1439",
+      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
+      "source": "Hazzard 8e"
+    },
+    "study/92s/row/97b4c39fe74bd2c20751@97356b9860d531ec60d4fcd31e355abde0be4261d9ca7061413e757f21315dce": {
+      "firstSix": "It may be reasonable to discontinue",
+      "locator": "p. 1440",
+      "sha256": "3ca76354ffb19e119ad08a189895a7f46ea956c1951cf7c950cce0ba49faf807",
+      "source": "Hazzard 8e"
+    },
+    "study/92s/sentence/25e8b7191eb2ac7006c6@25e8b7191eb2ac7006c628fbb18ad0b4d521672a174f961461d94fa7aec03103": {
+      "firstSix": "The US Preventive Services Task Force",
+      "locator": "p. 1439",
+      "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
+      "source": "Hazzard 8e"
+    },
+    "study/95s/row/5b5fc06b97e58137ef02@1b2a6041446b952a57f0536890d916b8bff128b8b70d2d697b9ad3aedf78b0e7": {
+      "firstSix": "We randomly assigned previously untreated patients",
+      "locator": "section: METHODS",
+      "sha256": "9406e8325027f58e6a6c8268f239dcbeb778f3602e069510707597a33eb9e67c",
+      "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt"
+    },
+    "study/95s/row/5b5fc06b97e58137ef02@a89fa70b1934a8ee60982b8201a34365ca4bb734427508a1c5c77c0ceecd0159": {
+      "firstSix": "At a median follow-up of 20.5",
+      "locator": "section: RESULTS",
+      "sha256": "eb694deacad0fd03f576ff3228a91bc96e0c1ff65a3fa1fe981634af380d9475",
+      "source": "guidelines/PubMed-32786187-DiNardo-2020-VIALE-A-venetoclax-azacitidine-AML-abstract.txt"
+    },
+    "study/98s/row/bece2d8f901d52c374ee@bece2d8f901d52c374ee76eeb156d12a88b6d423467cceb8725ddc96e2eb4c84": {
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "locator": "p. 1555",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "source": "Hazzard 8e"
+    },
+    "study/98s/sentence/171a04e91d2efad12517@171a04e91d2efad1251718e90149835c9f3b59e8fc14ea33034859754657c075": {
+      "firstSix": "Nodules 1 cm Suspicious for malignancy",
+      "locator": "p. 1555",
+      "sha256": "977e1aa1e9e5a28c5b955a9e39d737eab3c7b5f236d547a6bce2f301f068f54b",
+      "source": "Hazzard 8e"
+    },
+    "study/H14s/row/7da8d5b9d0c0db6b63e9@7da8d5b9d0c0db6b63e91214e270c1f61a1a99bed9dc02182aa102390ffeb61a": {
+      "firstSix": "TABLE 14-1 Drugs for Relief of",
+      "locator": "p. 97",
+      "sha256": "19b5f5265f9f5d37c8fa880b45416e74a20cc7563f0c2f930f5d8b9a1151fbaa",
+      "source": "Harrison 22e"
+    },
+    "study/H14s/row/90151430ecf5f74a19e9@3db606ab44220f378a3b7c85a1cd68bb88fa56c6a8aece1f417baf6dd2a2f8e7": {
+      "firstSix": "Recommended Dosage for Adults and Pediatric",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "8729f61ea6d58083df7fc65f9ba2fc63bfcdaf5fa1107812edd4e019bd49f49d",
+      "source": "guidelines/FDA-label-Lyrica-pregabalin-Viatris-2025-openFDA.json"
+    },
+    "study/H14s/row/90151430ecf5f74a19e9@cf7d0c2c5b9b383aa5a4afaaf77eb8e7efec693c065972d57911b7cb66f6db7e": {
+      "firstSix": "600-1200 q8h Dizziness Gl irritation useful",
+      "locator": "p. 97",
+      "sha256": "2a731ee5aae27dac76859082fdb4619f1899875820904b1c950df850fd70f842",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/row/ab0d8e58df9ea09ecc3c@28462be451ecaf021d9e6289a1acd8cbd523015732991d762d5e95c5ac0ad4fe": {
+      "firstSix": "A temporal artery biopsy followed by",
+      "locator": "p. 115",
+      "sha256": "b77135a3793d6b38d9c8f8618c5844ae90da867701b03fd1e7d774c9d1734c15",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/row/ab0d8e58df9ea09ecc3c@505d0b26ef7d6dc23f20c58175596bffe5923f8a9f7e7b166664c2a154227b56": {
+      "firstSix": "Head pain may be unilateral or",
+      "locator": "p. 115",
+      "sha256": "711cdb10623ef541551ecde7b360b94e72b2aaeec0b9cdd33d338fd78cfc6c80",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/row/ab0d8e58df9ea09ecc3c@58523a03c92424574554720ef3a99800f6c3cc203ddea77e5a3e19e89b9642ae": {
+      "firstSix": "The average age of onset is",
+      "locator": "p. 114",
+      "sha256": "76b653dae6dcf8d287576810e9587da837ccfb1a5d97340a04a6fe7f681a0f04",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/row/ab0d8e58df9ea09ecc3c@8a3980e5ebdb259bf2321d1b6131e2ddbd6697f2e06feef4a3bc41959e39b5c9": {
+      "firstSix": "About half of patients with untreated",
+      "locator": "p. 114",
+      "sha256": "af7499dbcaab2e50d8e44993bb0e11ac6ec7b926205d0a4ccacf33e21fff94de",
+      "source": "Harrison 22e"
+    },
+    "study/H17s/row/ab0d8e58df9ea09ecc3c@da3efa9a30dd401251df6eac347bc276ba4d67c5e47af980a366be8d6fa0b1b4": {
+      "firstSix": "It is a common disorder of",
+      "locator": "p. 114",
+      "sha256": "c84eedc021152414f97182e19d56ed6d722933fb4d42aec6a3a75d8eddf38b85",
+      "source": "Harrison 22e"
+    },
+    "study/H286s/row/236f4453acbd9793267d@04338facd0964cc85a82026d60b4c9c92c1a843bfc5ed4b10d9e52af497502e9": {
+      "firstSix": "The in-hospital mortality rate after admission",
+      "locator": "p. 2113",
+      "sha256": "ff8b7ece180188f026d71f9a9bbf9f70449cc71157eee2bb5fc0765937680f7e",
+      "source": "Harrison 22e"
+    },
+    "study/H286s/row/236f4453acbd9793267d@3dd121c9c61bae1cb5adb9049260a740d72f3184b3a505a772494ccb99e615f7": {
+      "firstSix": "The 1-year mortality rate after AMI",
+      "locator": "p. 2113",
+      "sha256": "b0fb8da3bd32ee64496261ddf2f7bdd37cdad1b6b7727a6db0971c93dc9d05da",
+      "source": "Harrison 22e"
+    },
+    "study/H286s/row/236f4453acbd9793267d@9400264174a659b412cee264a455372f74e6910a9e883aa7c7b8edecdbd9f7b1": {
+      "firstSix": "Mortality is approximately fourfold higher in",
+      "locator": "p. 2113",
+      "sha256": "1955bbe6f6e81ae7c7361390dc1be91b17be0443c0c0be56764e1ea2b4a526c3",
+      "source": "Harrison 22e"
+    },
+    "study/H30s/sentence/586fa1bb2acb35127cb9@586fa1bb2acb35127cb9c924e85a19d707ae1956ff4edb281312f05121e4452f": {
+      "firstSix": "Apnea is confirmed if no respiratory",
+      "locator": "p. 192",
+      "sha256": "77e47ef98d886e63d29378c6fcf80e547cf46297d8e756134e44eb5dad2e3cf2",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/row/2a7e70a71f4cccd9c186@2a7e70a71f4cccd9c186aecce783e67fea49788052f565656828fb161119c5a7": {
+      "firstSix": "To operationalize updated Sepsis-3 definitions consensus",
+      "locator": "p. 2320",
+      "sha256": "f7649703fe79e86cbce37762e79e439bcadcefba74d87346d8900253c44f1572",
+      "source": "Harrison 22e"
+    },
+    "study/H355s/sentence/1c7a7af666ebbe7e8716@1c7a7af666ebbe7e8716b3ddb19b05a352688660785b3c5a4d3b12f008502cd8": {
+      "continues": true,
+      "firstSix": "The DF is calculated as the",
+      "locator": "p. 2709",
+      "sha256": "799ebd60b6370b36681db30d07b4fa86b27cd769aaacf3ae053cf83df3131af1",
+      "source": "Harrison 22e"
+    },
+    "study/H355s/sentence/3a3a4e96507a4e0c76db@3a3a4e96507a4e0c76dbddbdce3795f15f177aeb2c65ed8ef48176239efc3a24": {
+      "firstSix": "If more than two organisms are",
+      "locator": "p. 2716",
+      "sha256": "369c29d5b4157974284a745ad0be9eb39ee865614a24b06fb5957928a1e373b4",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/102b9d7083f72626c034@102b9d7083f72626c0345dd4a86b95eded5a2568f089ce4a91d47dd3e08d7c1c": {
+      "firstSix": "Muscle strength is traditionally graded using",
+      "locator": "p. 3381",
+      "sha256": "65f0ed471f108db08ab56ef821a0e90f8fdb147cfbf5f5a04de67689374b74d2",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/4a852f3867f75e8be863@4a852f3867f75e8be863e6ed9478dab0ae96336b592d4391ab3d9d74032ed5c5": {
+      "firstSix": "For example the ESR that rises",
+      "locator": "p. 2941",
+      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/7af7803b9c15272fb4e2@7af7803b9c15272fb4e2fb6fc217df236c7fb3c2d8940f81d222cf72bb509870": {
+      "firstSix": "Conversely not all active inflammatory or",
+      "locator": "p. 2945",
+      "sha256": "2b36854be32c12490b2de98e1349a0a6634716645f1e86e0cee0a92ba19299a7",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/836e5e4d8e9005dc9acb@836e5e4d8e9005dc9acb3991554697e47e88ca07a68594358ff466bbac99d07f": {
+      "firstSix": "Muscle strength is traditionally graded using",
+      "locator": "p. 3381",
+      "sha256": "65f0ed471f108db08ab56ef821a0e90f8fdb147cfbf5f5a04de67689374b74d2",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/bf085d1daf20f784f531@bf085d1daf20f784f531e5d65134a23d33d48a71d525bb6eae7795b6ce8ab800": {
+      "firstSix": "For example the ESR that rises",
+      "locator": "p. 2941",
+      "sha256": "9fbbbf8f60a31e3e44d928e162cb612c9b32bed7d691e6836b3c395057b5d4e0",
+      "source": "Harrison 22e"
+    },
+    "study/H40s/row/440b2070a6d209a79768@59dc00e41fcafd0acab0062a25b7dfb47d5c8da18551fd56a807f78b59d8d256": {
+      "firstSix": "Quantification of the frequency and level",
+      "locator": "p. 273",
+      "sha256": "3cd6199f4d0ae4305498db3ae639c4fe1f435225c1e4c54d7df33f55a7a18585",
+      "source": "Harrison 22e"
+    },
+    "study/H40s/row/440b2070a6d209a79768@f51d9369a12b7e15fd49a29b76af9fd494f5c66607418def4dba0b809df7b9b3": {
+      "firstSix": "Antacids histamine type 2 H receptor",
+      "locator": "p. 273",
+      "sha256": "649126ae5a4149fc6672163cd4369b6e8c2e2eb35b4fd59e238467f600e62e6f",
+      "source": "Harrison 22e"
+    },
+    "study/H437s/sentence/aa8d6d97c0f1772bf4d1@aa8d6d97c0f1772bf4d1ff5fd9b9070aa9c32a4c164fd3170ef685067e6bc41c": {
+      "firstSix": "An adequate history from an observer",
+      "locator": "p. 3428",
+      "sha256": "ec5c675fb2865c930a96d814169ba754a9f3eeb4f4d3de691fcee83f3ab4fcf4",
+      "source": "Harrison 22e"
+    },
+    "study/H43s/row/34c28e79d6de7c53f1fb@9ecda68942af43043251e0b1c33627898d9780134cc68c414709575056bc35a3": {
+      "firstSix": "TABLE 43-2 Drugs Associated with Edema",
+      "locator": "p. 282",
+      "sha256": "b7799fb951392574a517dc13b58f5b8f3ca540ef7bd3655e9002c11f3398cc6b",
+      "source": "Harrison 22e"
+    },
+    "study/H43s/sentence/e56d5417cefcf32a220f@a9060b74ab32f8980a91911b50ae616b1e378219bef50dde2ed997aa451f42b2": {
+      "firstSix": "TABLE 43-2 Drugs Associated with Edema",
+      "locator": "p. 282",
+      "sha256": "b7799fb951392574a517dc13b58f5b8f3ca540ef7bd3655e9002c11f3398cc6b",
+      "source": "Harrison 22e"
+    },
+    "study/H70s/sentence/34ad88a41fd928e7a901@34ad88a41fd928e7a901283109598918d5accaa5af5c34e7dc036496d60f4e64": {
+      "firstSix": "The Advisory Committee on Immunization Practices",
+      "locator": "p. 482",
+      "sha256": "930477cc471b9909360f02681a7d188b7b51420f691585ead5f1a8a453ea2876",
+      "source": "Harrison 22e"
+    },
+    "study/H70s/sentence/4d851cfc524966a2bb23@4d851cfc524966a2bb23981161f1bad490163181c406bf0f0d0d075718d22b60": {
+      "firstSix": "In one retrospective analysis of younger",
+      "locator": "p. 477",
+      "sha256": "8ccbe7f9619ad30bd1c530c92044d7b7ba0e2816f86eab8b42c60378d34f62bc",
+      "source": "Harrison 22e"
+    },
+    "study/H70s/sentence/dd6d362a8cc95f3cdec8@dd6d362a8cc95f3cdec8f7a0e372d8591ea5a000d5d6d440086077ccbc2fe3c0": {
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "locator": "p. 482",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc",
+      "source": "Harrison 22e"
+    },
+    "study/H70s/sentence/ed41c2fdd9bbe8d7a486@ed41c2fdd9bbe8d7a486f04b4fba1d646d1d58425f7a6d554af9234a0ae5e1d8": {
+      "firstSix": "Routine chemoprophylaxis with oral penicillin can",
+      "locator": "p. 482",
+      "sha256": "25ae25b4fa7adb1fdab22c2ea8452b0a6ba93ac0a6657f98693f338f318f79e7",
+      "source": "Harrison 22e"
+    },
+    "study/H70s/sentence/f7bde8950757149482b2@f7bde8950757149482b2f67d59c065a2afef23ea3ae20b1e4b4a144f52880b2b": {
+      "firstSix": "Pneumococcal vaccine should be administered to",
+      "locator": "p. 482",
+      "sha256": "3702e414d0176c6d4206327849520353d3b58d13a8adaaa732d5ac6cf5490afc",
+      "source": "Harrison 22e"
+    }
+  },
+  "corrections": {
+    "flashcard/ch101-study-recall-7": {
+      "change": "b601b26148e204e4d81f97d07322d924b7e8b3d380b708844f1e2934429b8c03",
+      "issue": "numbers-n2#134"
+    },
+    "flashcard/ch101-study-recall-8": {
+      "change": "eb71d6ffef361fccdbc5efce1555db702d138574ac2770730333affd0535cbb7",
+      "issue": "numbers-n2#66"
+    },
+    "flashcard/ch104-study-recall-13": {
+      "change": "7e0ddd5c678e1056fdb17e4ca2989762a3be7ecd671df194240099349bc11c0a",
+      "issue": "numbers-n2#69"
+    },
+    "flashcard/ch104-study-recall-2": {
+      "change": "6a845e79a8eae77cc6ea58dc228e50f91534bb4bbada1e0571488c86c8565545",
+      "issue": "numbers-n2#140"
+    },
+    "flashcard/ch104-study-recall-4": {
+      "change": "9702a68c420082d1e0ca047178fb2aeeafcfc60ba2629413243725660007d82b",
+      "issue": "numbers-n2#68"
+    },
+    "flashcard/ch17-study-11": {
+      "change": "b5cbdafcedf95795bf44fae9d0c800bc5194cf07fe266ed6eedda39e4ab4045a",
+      "issue": "numbers-n2#20"
+    },
+    "flashcard/ch17-study-16": {
+      "change": "c427c19f53fa86599a3990e54078bd47145b02e5f2692314b0aa7ea0a5755212",
+      "issue": "numbers-n2#89"
+    },
+    "flashcard/ch23-study-2": {
+      "change": "0cc04273fdeef45b6b0743e525470d22e404b61f3105551169f1aed1a46c632d",
+      "issue": "numbers-n2#21"
+    },
+    "flashcard/ch35-study-10": {
+      "change": "55fcc8e307ffa5a76fac798112e64ae5c2621bc03bebbb332adfddb5a5fbdc80",
+      "issue": "numbers-n2#24"
+    },
+    "flashcard/ch44-study-recall-10": {
+      "change": "cd3ae0fb179b2667e6a9fafb3ba17f4e7109d546d4832d4475f25b76f4da1921",
+      "issue": "numbers-n2#27"
+    },
+    "flashcard/ch44-study-recall-13": {
+      "change": "264484ef5ff894907960480ce42fab919c2377c0196d5665e97c140bfb10886d",
+      "issue": "numbers-n2#28"
+    },
+    "flashcard/ch44-study-recall-7": {
+      "change": "7f95746afd998ca26d0e5eab5387288f113c986a3a79987d826f6ce5efab9a0f",
+      "issue": "numbers-n2#26"
+    },
+    "flashcard/ch50-study-3": {
+      "change": "b0a9ffa6ae5a227a0e2f8361b9f5d77143d7bc42fd632d9b440d1ef85cc15b3c",
+      "issue": "numbers-n2#32"
+    },
+    "flashcard/ch50-study-9": {
+      "change": "5e46a601688dd9ebf704324d381a09df1a97b89799f1b4f6fd3331c298e931ad",
+      "issue": "numbers-n2#33"
+    },
+    "flashcard/ch53-study-recall-14": {
+      "change": "f7056f78ce07ca8fedfdb6b347a60ed9c4f64540cef2ea14f8f243cef4ffce3f",
+      "issue": "numbers-n2#105"
+    },
+    "flashcard/ch53-study-recall-15": {
+      "change": "e30144523c5de8ce82c2c8f4e2fa75fb42f1eec8f4cf9b90951244a8b7590ec3",
+      "issue": "numbers-n2#37"
+    },
+    "flashcard/ch53-study-recall-6": {
+      "change": "05a9d369f414cc1c25077cf81b76a4af58b7604bbe383682b14cdcd7c30ba158",
+      "issue": "numbers-n2#2"
+    },
+    "flashcard/ch53-study-recall-8": {
+      "change": "9e6961c62b45b8649a36b576a56eac8556ae5732fc9bfa87f18bcff09b6fcafe",
+      "issue": "numbers-n2#105"
+    },
+    "flashcard/ch53-study-recall-9": {
+      "change": "327783d57c3b3b18a9bc66a3f9be45f433aa1b2459a70e52ed99f276e899693d",
+      "issue": "numbers-n2#36"
+    },
+    "flashcard/ch59-study-recall-1": {
+      "change": "b05f8925239789667f06bd72893845d8aded3fca1fd4cbda8be97e79171820f4",
+      "issue": "numbers-n2#39"
+    },
+    "flashcard/ch59-study-recall-7": {
+      "change": "6a9663436b670759d41496ff51979e069c95568fed0271c47daad8c048f5f51c",
+      "issue": "numbers-n2#40"
+    },
+    "flashcard/ch62-study-recall-12": {
+      "change": "410032ee223dcad795eaabdc0b9c6652e8000c4a2a0798af78494c0a1d091513",
+      "issue": "numbers-n2#48"
+    },
+    "flashcard/ch62-study-recall-6": {
+      "change": "8051df6d08cf82d9091c684f2bcd756f672f661d227213eaea3b853dbcdefe05",
+      "issue": "numbers-n2#47"
+    },
+    "flashcard/ch65-study-recall-13": {
+      "change": "9202b8dfa725c90d6644cc9c8b143ec1e049c6950c39e763a7511ee812ab7080",
+      "issue": "numbers-n2#50"
+    },
+    "flashcard/ch68-study-recall-11": {
+      "change": "ed22519888babae0686c7670e39a9579fa09f73de534d4169a4430402d41c09e",
+      "issue": "numbers-n2#53"
+    },
+    "flashcard/ch68-study-recall-12": {
+      "change": "5f0ce2034d87b3018674258863161522a4f7c135d9830f976151acb65fa9a64c",
+      "issue": "numbers-n2#53"
+    },
+    "flashcard/ch71-study-12": {
+      "change": "90042f3a63009ae1433c2a4cda6a42e08692d75d9d5e557db547c21222edcafa",
+      "issue": "numbers-n2#54"
+    },
+    "flashcard/ch74-study-recall-4": {
+      "change": "724f13cf500fbada354d6513e4385a2892436db3501bdb01f92889b5dbfa79a7",
+      "issue": "numbers-n2#120"
+    },
+    "flashcard/ch77-study-recall-13": {
+      "change": "3efb9daba71cd736cd6331df7b5437b40f46e7e76355e6ddd7816eeba675cceb",
+      "issue": "numbers-n2#123"
+    },
+    "flashcard/ch77-study-recall-15": {
+      "change": "7c16b8d005e404f1a87bb759e60e068e61de13f3c87b1be9d015c6824286abfd",
+      "issue": "numbers-n2#124"
+    },
+    "flashcard/ch77-study-recall-9": {
+      "change": "e757154b9a2630744d1a81d32c1de94eb58766289928fd8acbccc0075cbbd7a1",
+      "issue": "numbers-n2#122"
+    },
+    "flashcard/ch83-study-recall-10": {
+      "change": "649367099ca4ac2e17fc19424f0e552a075ede1aba19236caf71bb3e3e12f950",
+      "issue": "numbers-n2#127"
+    },
+    "flashcard/ch83-study-recall-12": {
+      "change": "79048d0346d10a102c63e4e9bcb09f4582b5ae1219eaf07d6ea3db892fb25188",
+      "issue": "numbers-n2#62"
+    },
+    "flashcard/ch83-study-recall-14": {
+      "change": "c7f91f7c6785aee2d054c1688ae7ac1bdae744307ca739dfcd93965a32e59849",
+      "issue": "numbers-n2#62"
+    },
+    "flashcard/ch83-study-recall-2": {
+      "change": "136a1b8f389831303264f3d1af15a73dd6fffa4ada86282619db271c13e2e51f",
+      "issue": "numbers-n2#59"
+    },
+    "flashcard/ch83-study-recall-3": {
+      "change": "1759d72c4d01576e9a8933ee14631b241142b757de516c1deef81d823231ecb7",
+      "issue": "numbers-n2#60"
+    },
+    "flashcard/ch83-study-recall-7": {
+      "change": "ec3f598df4903006be82d1a37aa112dedf67f164d61e08b77132d95ee1e4965f",
+      "issue": "numbers-n2#61"
+    },
+    "flashcard/ch89-study-recall-3": {
+      "change": "3bdec8a86ca2eb5bf7ad4644398a928013d14d92cd6b845272f2c84ea23909e1",
+      "issue": "numbers-n2#130"
+    },
+    "flashcard/ch95-study-recall-14": {
+      "change": "d3b38ba32262b2be036e17a0f73833ee9450e761d653f42ee9678ad00ad1e677",
+      "issue": "numbers-n2#64"
+    },
+    "study/101s": {
+      "change": "d4d4ad1aae6649731d3f4907443ff502b510ecada29e6bc834260a7107faed3d",
+      "issue": "numbers-n2#5/6/67"
+    },
+    "study/104s": {
+      "change": "f27ba0fb3c6f87a81f7c318d68c3234fff6821f52390e0a974d565f47a6390c0",
+      "issue": "numbers-n2#70/136/137/138/139"
+    },
+    "study/107s": {
+      "change": "af25f9fdde23a09bbc7a484edc1866c73a654fb8fac4422d58373bd9e95462ae",
+      "issue": "numbers-n2#71/72"
+    },
+    "study/11s": {
+      "change": "84a1ffe02ab170fb679c499849b3821f6e81b17c969effb631b74728b950746c",
+      "issue": "numbers-n2#14/15/16/17/18/19/81/82/83/84/85"
+    },
+    "study/14s": {
+      "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
+      "issue": "numbers-n2#86"
+    },
+    "study/17s": {
+      "change": "c613c2b6b70b8331deaa2625dcf3a1d20410c234f8a977a111847682f977b668",
+      "issue": "numbers-n2#88"
+    },
+    "study/20s": {
+      "change": "631119be675bb3ee044d9ff3d728c0708aa6334089fd541d294d0270260e329f",
+      "issue": "numbers-n2#90"
+    },
+    "study/23s": {
+      "change": "314306fe49de76561d67e35b0925b9b55e51feb1dc88a5edf54d07292168fead",
+      "issue": "numbers-n2#22/91"
+    },
+    "study/26s": {
+      "change": "316b7d48290617576914042e657933fe29785fc96cafdf3930f8906d7de8ace0",
+      "issue": "numbers-n2#1"
+    },
+    "study/2s": {
+      "change": "762010c8fc5aabe497d4a9ef394ecbdad660f503982598b380c32863b55cc31f",
+      "issue": "numbers-n2#0/11/12/13/77"
+    },
+    "study/32s": {
+      "change": "33849db4e3783c0451f10f600d3416aa4cb4052e486189e0bf39022a851b95e1",
+      "issue": "numbers-n2#92/93"
+    },
+    "study/35s": {
+      "change": "8ce0f7c462117eeabe35f96e15dac496144890f2098ad183ac7257b9b7a0eff3",
+      "issue": "numbers-n2#23/94"
+    },
+    "study/38s": {
+      "change": "e7d22d9cb9f8ca9783aee6a7eb334a4272c71c1da582cbf938c8eceff1b66698",
+      "issue": "numbers-n2#95"
+    },
+    "study/41s": {
+      "change": "33e718ec5605f46406655f1fdb2b4e8ec1287ebe62c638474129960f2f1d6c3d",
+      "issue": "numbers-n2#96"
+    },
+    "study/44s": {
+      "change": "0968da741cd8941e9b1ed4c30cb885eeb66f916005189feb3fed2aa163ae3609",
+      "issue": "numbers-n2#25/97"
+    },
+    "study/47s": {
+      "change": "4ca2959556cac8102b296fc98bb73ec88e3598c5493fbe621410e50d065f44c0",
+      "issue": "numbers-n2#29/99/100/101"
+    },
+    "study/50s": {
+      "change": "3a463474c59d4692c3cad1814b26bde083bb885ed21e57ab165d08aa1e2d2db6",
+      "issue": "numbers-n2#30/31/102"
+    },
+    "study/53s": {
+      "change": "544c42c6442e0b7beb1a5166b1757bdf79dd88400cc138a007c014ffc3b52f10",
+      "issue": "numbers-n2#34/35/103/104"
+    },
+    "study/59s": {
+      "change": "9a09df15e259acefd5282a6d4ccab46999b3a5fafe3af5057c12ae93c78bc3d0",
+      "issue": "numbers-n2#38/41/42/106/107"
+    },
+    "study/62s": {
+      "change": "fc6c47b5fdf4bfb71d1de754679f554a6aa525dda177689f626baf12e3748b7f",
+      "issue": "numbers-n2#3/43/44/45/46/108/111/112"
+    },
+    "study/65s": {
+      "change": "ec66d2b2d9a7cd32f5d187fa5c213ebc2695269ebcf35ff896df5f81eb327e44",
+      "issue": "numbers-n2#4/49/51/52"
+    },
+    "study/68s": {
+      "change": "82dfe5d3d161fd98be4cff3b22c2765ee9acb80ab5e4e8b7da40b64e799cbc25",
+      "issue": "numbers-n2#53/113/114/116/117/118"
+    },
+    "study/71s": {
+      "change": "af25e17d3e6daa19d934be86e379c54cfdb3c4073868d532f8da2b34591d0a04",
+      "issue": "numbers-n2#119"
+    },
+    "study/74s": {
+      "change": "51d6d6b6d13052e560e20093d632bba257d613081e8b4f0bc1a845755f0a6f9a",
+      "issue": "numbers-n2#120"
+    },
+    "study/77s": {
+      "change": "dd957b28995d41016e29c3463279fa18fbd152184426f87b162a1b4a8c9ba441",
+      "issue": "numbers-n2#55/56/121/123"
+    },
+    "study/80s": {
+      "change": "2456b64e676702847ad3743532d2fb13d11d0bb420a7e15d81666445362b8e0a",
+      "issue": "numbers-n2#57/125/126"
+    },
+    "study/83s": {
+      "change": "0f703f6567f0cded2c139b56558b7ae30ddd2c2b59e93b72189c4c82a52b484a",
+      "issue": "numbers-n2#58/127/128"
+    },
+    "study/86s": {
+      "change": "be49100fe3e64a63af70bd3d3a62aadb7919654ded4f3946b89f714c86edfe33",
+      "issue": "numbers-n2#129"
+    },
+    "study/8s": {
+      "change": "4012acd9817846f2522dd4766a75714447580512cbdfd934c10f4bd5d79707be",
+      "issue": "numbers-n2#78"
+    },
+    "study/92s": {
+      "change": "562c4f79459bcd00d896834f387b4e946aff4c7c732027d4a7ad504b02b070ee",
+      "issue": "numbers-n2#63"
+    },
+    "study/95s": {
+      "change": "0a8a5f7efaa8c4b21d303c71e69b0f0c2081a83bb45815217f892544f6d5ba98",
+      "issue": "numbers-n2#131"
+    },
+    "study/98s": {
+      "change": "98d99fe46002e96ee79e0613aa23430f3fe0912da78b1135958a44b10d01739e",
+      "issue": "numbers-n2#132"
+    },
+    "study/H14s": {
+      "change": "7d052edb03a3b748ebec30e2e68c41a3f4393176b061ca68f69b8dca42c96a4a",
+      "issue": "numbers-n2#10/75"
+    },
+    "study/H17s": {
+      "change": "4c87e4ecdbb1745724ca0c9c728d7817a1b11db3fca5be8aa0eac104a3a7d545",
+      "issue": "numbers-n2#154"
+    },
+    "study/H286s": {
+      "change": "92b004c5d451f7d19db86c41127984f5c4125becdba36de91f9273f1552b8bf5",
+      "issue": "numbers-n2#8"
+    },
+    "study/H30s": {
+      "change": "c963e755da342d89e578b7a924ee2086c53112694414080fca2eb81d042b0c8d",
+      "issue": "numbers-n2#74"
+    },
+    "study/H315s": {
+      "change": "820baf2c0897eb7534faf9b428225fb2c0c5e1c1fe07c9266680eb2c95b93d41",
+      "issue": "numbers-n2#153"
+    },
+    "study/H355s": {
+      "change": "f3c0e5df3533f7405b1a29c7501ff7dec92793b1c4ed9987c16894d2e422f40a",
+      "issue": "numbers-n2#9/148"
+    },
+    "study/H382s": {
+      "change": "dca1f8a7e4b939163b97da6f4999437aea56c32e0bb9610e1a36c1f1647bd5cd",
+      "issue": "numbers-n2#141/142"
+    },
+    "study/H40s": {
+      "change": "35c5cbfd3819ce68f9ecea3ac1ab751e32f13dee709ddb3439108dd265f663bf",
+      "issue": "numbers-n2#157"
+    },
+    "study/H437s": {
+      "change": "4cc9ea321d388b0052698b6414272e084f6c27230a1c9f359726c3db860106fa",
+      "issue": "numbers-n2#73"
+    },
+    "study/H43s": {
+      "change": "7929a6381a0a7b278a25ca0dce17073916f2811eb87f8079ebc900a49f7d9913",
+      "issue": "numbers-n2#155"
+    },
+    "study/H70s": {
+      "change": "8e50cd05cf94123739f1bb659c6fae690285f036e34a1be4f265caffe4356fd2",
+      "issue": "numbers-n2#149/151"
+    }
+  }
+}

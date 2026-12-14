@@ -298,7 +298,7 @@ High HAS-BLED scores or falls prompt fixing modifiable risks rather than withhol
 
 ### Valve status and pre-treatment checks
 
-Check valve anatomy first before choosing an anticoagulant. **Valvular AF** means strictly moderate-to-severe mitral stenosis (MS) or a mechanical heart valve. Give warfarin, a vitamin K antagonist (VKA), regardless of CHA₂DS₂-VASc or reduced glomerular filtration rate (GFR). Target an INR of 2.0 to 3.0, or 3.0 for a mechanical mitral valve.
+Check valve anatomy first before choosing an anticoagulant. **Valvular AF** means strictly moderate-to-severe mitral stenosis (MS) or a mechanical heart valve. Give warfarin, a vitamin K antagonist (VKA), regardless of CHA₂DS₂-VASc (Table 77-8 lists target INR 2–3 for valvular AF) or reduced glomerular filtration rate (GFR) [[p. 1203](?chapter=77#p1203)]. For a mechanical mitral valve or a mechanical aortic valve with atrial fibrillation, Hazzard Table 75-15 targets INR 2.5–3.5 [[p. 1161](?chapter=75#p1161)].
 
 Severe native aortic stenosis and bioprosthetic valves are nonvalvular AF and take direct oral anticoagulants (DOACs). Recheck kidney function at least yearly on a DOAC, or every 6 months in renal insufficiency. Before starting OAC, assess baseline frailty, organ function, and drug risks:
 
@@ -329,7 +329,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 
 | Anticoagulant | Standard and reduced AF dosing | Renal and clinical notes |
 | --- | --- | --- |
-| Warfarin | Target INR 2.0–3.0; 3.0 for a mechanical mitral valve | Required for valvular AF, switch to DOAC if INR unstable |
+| Warfarin | Target INR 2–3 for mitral stenosis [[p. 1203](?chapter=77#p1203)]. Target INR 2.5–3.5 for a mechanical mitral valve or a mechanical aortic valve with AF [[p. 1161](?chapter=75#p1161)]. | Required for valvular AF; switch to DOAC if INR unstable [[p. 1203](?chapter=77#p1203)] |
 | Apixaban | 5 mg twice daily, 2.5 mg if ≥2: ≥80 years, ≤60 kg, creatinine ≥1.5 mg/dL (133 µmol/L) | Usable in dialysis per ACC, preferred by Beers in NVAF |
 | Rivaroxaban | 20 mg daily, 15 mg if CrCl 15–49 mL/min | Avoid Child-Pugh B/C, Beers avoids long-term use |
 | Edoxaban | 60 mg daily, 30 mg if CrCl 15–50, ≤60 kg, or strong P-glycoprotein inhibitor | None in end-stage CKD or dialysis; less effective at CrCl >95 mL/min |
@@ -359,7 +359,7 @@ Table 77-8 (p. 1203): who needs anticoagulation in atrial fibrillation, which dr
 
 > Current practice (not the book): in Israel dabigatran is contraindicated at a creatinine clearance below 30 mL/min, so the reduced dose this table gives for 15 to 30 mL/min does not apply — Pradaxa prescribing information, Ministry of Health, 2022.
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · Harrison 22e, pp. 953 (PCC dose), 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline (INR for a mechanical mitral valve) · andexanet withdrawal: US Food and Drug Administration safety communication, 2025 · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Pradaxa prescribing information, Ministry of Health</a> · <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto">Xarelto product information, European Medicines Agency</a></p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1194">Hazzard p. 1194</a>, <a href="?chapter=77#p1202">1202–1205</a> · <a href="?chapter=77#book-table-77-7">Table 77-7</a> · <a href="?chapter=77#book-table-77-8">Table 77-8</a> · <a href="?chapter=77#book-table-77-9">Table 77-9</a> · <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a> · Harrison 22e, pp. 954 (PCC dose), 1950 · AGS Beers Criteria 2023 · ESC AF guideline 2024 (FRAIL-AF) · 2020 ACC/AHA valve guideline (INR 3.0 for mechanical mitral valve and mechanical aortic valve with AF) · andexanet withdrawal: US Food and Drug Administration safety communication, 2025 · <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3">Pradaxa prescribing information, Ministry of Health</a> · <a href="https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto">Xarelto product information, European Medicines Agency</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-85190c8c8b3e355b84d145cd">Asked 7x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Atrial flutter, supraventricular tachyarrhythmias, and ventricular arrhythmias
@@ -412,7 +412,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 - Hazzard misspells left bundle branch area pacing as "brunch" area pacing (p. 1199).
 - Table 77-7A prints "primary MI" instead of prior myocardial infarction and "Age ≥ 65" for the 1-point age tier in CHA₂DS₂-VASc (p. 1202).
 - Hazzard misspells the RE-SPECT ESUS trial as "RE-SPECT EUS" (p. 1203).
-- Table 77-8 misprints CHA₂DS₂-VASc as "CHA2D2-VASc" and lists a single target INR of 2 to 3 for all valvular atrial fibrillation, whereas the 2020 ACC/AHA valve guideline targets INR 3.0 for a mechanical mitral valve (p. 1203).
+- Table 77-8 misprints CHA₂DS₂-VASc as "CHA2D2-VASc" and lists a single target INR of 2–3 for all valvular atrial fibrillation, whereas mechanical mitral valves and mechanical aortic valves with atrial fibrillation require a higher target [p. 1203] [p. 1161].
 - Table 77-8 lists serum creatinine ≥1.5 mg/dL as a standalone apixaban reduction trigger, whereas Table 77-9 requires at least two of age ≥80, weight <60 kg, or creatinine ≥1.5 mg/dL; product labeling uses weight ≤60 kg (pp. 1203–1205).
 - Table 77-9 prints "RTC" instead of RCT and misspells edoxaban as "Endoxaban" (pp. 1204–1205).
 - Table 77-9 misprints RE-LY dabigatran 150 mg thromboembolism as 1.115% instead of 1.11% and ARISTOTLE warfarin major bleeding as 2.09% instead of 3.09% (pp. 1204–1205).
@@ -424,8 +424,8 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | CHA₂DS₂-VASc stroke risk (0–9) | 0: 0%, 1: 1.3%, 2: 2.2%, 3: 3.2%, **4: 4.0%/yr**, 5: 6.7%, 6: 9.8%, 7: 9.6%, 8: 6.7%, 9: 15.2% | [p. 1202](?chapter=77#p1202) · 2024 |
 | CHA₂DS₂-VASc cut-off | **≥2 men, ≥3 women** (max 9); 2 pts: age ≥75 or stroke/transient ischemic attack (TIA)/embolism; 1 pt: heart failure (HF), hypertension, age ≥65, diabetes, female, vascular | [p. 1202](?chapter=77#p1202), [p. 1203](?chapter=77#p1203) · 2025, 2020 |
 | HAS-BLED score | 0–2 low, **3–9** high; 1 pt each: **hypertension**, liver/kidney disease, stroke, bleed, labile international normalized ratio (INR), >65 yr, antiplatelets/anti-inflammatories, alcohol | [p. 1202](?chapter=77#p1202) · 2025 |
-| Apixaban (nonvalvular atrial fibrillation [AF]) | **5 mg** twice daily; **2.5 mg** if ≥2: age ≥80 yr, weight <60 kg, creatinine ≥1.5 mg/dL (133 µmol/L); usable at creatinine clearance (CrCl) <15 mL/min; −21% stroke, −31% major bleed | [p. 1203](?chapter=77#p1203), [p. 1205](?chapter=77#p1205) · 2025, 2023, 2020 |
-| Warfarin INR (valvular AF) | Target **INR 2–3** regardless of CHA₂DS₂-VASc (moderate-to-severe mitral stenosis or mechanical valve) | [p. 1203](?chapter=77#p1203) · 2024, 2023 |
+| Apixaban (nonvalvular atrial fibrillation [AF]) | **5 mg** twice daily (21% lower stroke, 31% lower major bleed) [[p. 1205](?chapter=77#p1205)]. Reduce to **2.5 mg** twice daily if ≥2: age ≥80 yr, weight ≤60 kg, or creatinine ≥1.5 mg/dL (Eliquis FDA label). Hazzard prints weight <60 kg [[p. 1205](?chapter=77#p1205)]. Usable at creatinine clearance (CrCl) <15 mL/min [[p. 1203](?chapter=77#p1203)] | [[p. 1203](?chapter=77#p1203)], [[p. 1205](?chapter=77#p1205)] · <span class="exam-chip">2025</span>, <span class="exam-chip">2023</span>, <span class="exam-chip">2020</span> |
+| Warfarin INR (valvular AF) | Target **INR 2–3** regardless of CHA₂DS₂-VASc for moderate-to-severe mitral stenosis (Table 77-8 prints 2–3 for all valvular AF) [[p. 1203](?chapter=77#p1203)]. Target **INR 2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)] | [[p. 1203](?chapter=77#p1203)], [[p. 1161](?chapter=75#p1161)] · <span class="exam-chip">2024</span>, <span class="exam-chip">2023</span> |
 | Primary ischemic defibrillator (ICD) | On guideline therapy: **>40 days** post-myocardial infarction (MI) or **>90 days** post-revascularization; left ventricular ejection fraction (LVEF) **≤35%** in New York Heart Association (NYHA) II–III or **<30%** in NYHA I | [p. 1206](?chapter=77#p1206) · 2023 |
 | Syncope & orthostasis | Syncope rises >70 yr; orthostatic hypotension (OH) affects 30% (>75 yr) and up to 50% in frail nursing homes | [p. 1193](?chapter=77#p1193) |
 | OH blood pressure cut-offs | Sustained drop ≥20 mm Hg systolic or ≥10 mm Hg diastolic: classic ≤3 min, delayed >3 min (initial OH: transient blood pressure [BP] decrease ≤15 s); postprandial 30–90 min | [p. 1193](?chapter=77#p1193), [p. 1194](?chapter=77#p1194) |
@@ -440,7 +440,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | AF cardioversion & ablation | Acute drug conversion 30%–75% vs cardioversion 75%–90%; CABANA 5-yr primary neutral (HF benefit <65 yr, not >75 yr) | [p. 1201](?chapter=77#p1201) |
 | AF stroke & renal checks | 5-fold stroke risk (<two-thirds octogenarians treated, almost 40% in direct oral anticoagulant [DOAC] trials ≥75 yr); check renal function at least yearly (every 6 mo or more frequently if impaired) | [p. 1202](?chapter=77#p1202) |
 
-<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a></p>
+<p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard pp. 1193–1207</a> · <a href="?chapter=77#book-table-77-1">Tables 77-1</a>–<a href="?chapter=77#book-table-77-10">77-10</a> · <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a> · apixaban (Eliquis) FDA label, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-102e4ab82b9fd8d644e4dbbb,mcq-9cf3a3d46c26e13809d224e1,mcq-0cd20cd280f46d0acf25449c,mcq-ef2bb73ec06eb89fbd6291e8,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-93e0cbe108de9a8412f0af06,mcq-52e0e246a50af6e23d65cdc9,mcq-80487577b314a49f9eb9ccb2,mcq-eea29e0984ea5088b834d159,mcq-85190c8c8b3e355b84d145cd">Asked 12x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Israeli context
@@ -527,7 +527,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-9"><summary>In AF, which rate-control drugs are avoided when LVEF is reduced, and which antiarrhythmic drugs are usable for rhythm control in coronary disease versus reduced EF or heart failure?</summary>
 
-<strong>Avoid diltiazem, verapamil (LVEF ≤40%); CAD uses Class III; HFrEF only amiodarone or dofetilide</strong>, avoiding Class Ic and dronedarone mortality risk. (<a href="?chapter=77#p1201">p. 1201</a>)
+<strong>Avoid diltiazem and verapamil if LVEF &lt;40%.</strong> CAD uses Class III; HFrEF allows only amiodarone or dofetilide, avoiding Class Ic and dronedarone mortality risk. [<a href="?chapter=77#p1201">p. 1201</a>]
 
 </details>
 
@@ -551,7 +551,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-13"><summary>Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?</summary>
 
-<strong>Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn</strong> (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (<a href="?chapter=77#p1202">p. 1202</a>)
+<strong>Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding.</strong> Andexxa sales ended in December 2025 for safety. Use 4-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. <a href="?chapter=77#p1202">1202</a>, <a href="?chapter=77#p1205">1205</a>]
 
 </details>
 
@@ -563,7 +563,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-15"><summary>What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including post-event waiting periods?</summary>
 
-<strong>On GDMT, &gt;40 days post-MI or &gt;90 days post-revascularization:</strong> LVEF ≤35% (NYHA II–III) or ≤30% (NYHA I), survival &gt;1 year, allowing myocardial recovery. (<a href="?chapter=77#p1206">p. 1206</a>)
+<strong>On GDMT, &gt;40 days post-MI or &gt;90 days post-revascularization:</strong> LVEF ≤35% (NYHA II–III) or &lt;30% (NYHA I), allowing myocardial recovery. Per AHA/ACC/HRS guideline, meaningful survival &gt;1 year is also expected. [<a href="?chapter=77#p1206">p. 1206</a>]
 
 </details>
 
@@ -624,8 +624,8 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **CHA₂DS₂-VASc annual stroke rates** | Score 0: **0%**, 1: **1.3%**, 4: **4.0%**, 5: **6.7%**, 6: **9.8%**, 7: **9.6%**, 8: **6.7%**, 9: **15.2%** | Score 0: **0.2%**, 1: **0.6%**, 4: **4.8%**, 5: **7.2%**, 6: **9.7%**, 7: **11.2%**, 8: **10.8%**, 9: **12.2%** (scores 2 and 3 match: 2.2% and 3.2%) |
-| **Warfarin target INR (>65 years)** | Target INR **2.0–3.0** (2.5–3.5 for mechanical mitral valves) | States older adults typically require **2–5 mg/day** and lists **2.0–2.5** as the recommended target INR for patients over 65 |
-| **Warfarin efficacy vs placebo** | Reduces annual stroke risk by **64%** vs placebo and **37%** vs antiplatelets | Cites RCTs showing warfarin lowers stroke and systemic embolism by **67%**, ischemic stroke by **65%**, and all-cause mortality by **26%** vs placebo/control |
+| **Warfarin target INR in older adults** | Target INR **2–3** [[p. 1203](?chapter=77#p1203)]. Target **2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)]. | States older adults typically require **2–5 mg daily** and lists **2–2.5** as the recommended target INR for patients over 65 |
+| **Warfarin efficacy vs placebo** | States anticoagulant therapy reduces AF stroke risk and mortality without percentages [[p. 1202](?chapter=77#p1202)]. Harrison reports **64%** lower annual stroke risk vs placebo and **37%** vs antiplatelet therapy [p. 1950]. | Cites RCTs showing warfarin lowers stroke and systemic embolism by **67%**, ischemic stroke by **65%**, and all-cause mortality by **26%** vs placebo/control |
 
 **CHA₂DS₂-VASc annual stroke risk: Hazzard vs Ham's (Box 42.7)**
 
@@ -648,6 +648,6 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 - **Bleeding tools, falls, and deprescribing:** **HAS-BLED** and **HEMORR₂HAGES** have modest predictive power and share variables with stroke scores; factors more independently tied to bleeding include **prior bleeding**, **anemia**, and concomitant **NSAIDs** or bleeding-prone medications. Hemorrhage risk is frequently overstated relative to ischemic stroke in frail or fall-prone elders—yet in one study of older adults with **frequent falls**, anticoagulated patients had similar bleeding rates overall but **higher mortality if bleeding occurred (NNH = 7)**. Reassess risks and benefits regularly and consider **deprescribing** in severe frailty, limited life expectancy, or elevated bleeding risk.
 - **DOACs vs stable warfarin and LAA occlusion:** DOACs lower mortality from major bleeding compared with warfarin, though there is no demonstrated clinical benefit to routinely switching older adults who are **stable with therapeutic INRs** on long-term warfarin. **Left atrial appendage occlusion** (e.g., Watchman; **LOE B**) is an option when both stroke and bleeding risks are high.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 185–187, 447–448</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 185–187, 447–448; <a href="?chapter=77#p1202">Hazzard pp. 1202–1203</a>; <a href="?chapter=75#p1161">Ch. 75, p. 1161 (Table 75-15)</a>; Harrison 22e, p. 1950</p>
 
 </div>
