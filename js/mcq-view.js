@@ -6,7 +6,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
     json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
@@ -166,15 +166,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       persistTodaySession();
       dispatchEvent(new Event('hazzard-today-reset'));
     }
-     let arrivalShown=false,sourceFocusRestored=false;
-     listen(host,'click',event=>{
-        const link=event.target.closest('.answer-sources a[href],.mcq-explanation a[href]');
-       if(!link||link.origin!==location.origin||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
-       const question=link.closest('[data-bank-id]');
-        if(question)HazzardScreenResume.keep({answerSource:{
-          id:question.dataset.bankId,href:link.href,top:link.getBoundingClientRect().top-host.getBoundingClientRect().top
-        }});
-     },{capture:true});
+    let arrivalShown=false;
+    const restoreSourceLink=bindSourceReturn(host,listen);
     const freshCollection=bankMode&&(params.has('openFilters')||params.has('startPractice'))&&!params.has('practiceResume')&&!location.hash&&!history.state?.mcqView&&!history.state?.hazzardTabReturn;
     const arrivalId=bankMode&&params.get('answerHighlight');
     const directoryPick=!mockMode&&!reviewMode&&params.get('from')==='questions'&&params.has('q');
@@ -455,24 +448,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!need.length){paint();return;}
       HazzardQuestionData.hydrate(need).then(paint).catch(()=>{if(host.isConnected)host.innerHTML='<p class="meta" role="alert">Saved topics could not be loaded.</p>';});
     }
-     function restoreSourceLink(content,q){
-       const source=history.state?.answerSource;
-       if(source?.id!==q.id)return;
-       // The original reference is retained for saved quote offsets. Its hidden
-       // links have a zero rectangle, so restoring to one jumps up a screen.
-       const link=[...content.querySelectorAll('.answer-sources a[href],.mcq-explanation a[href]')]
-         .find(a=>a.href===source.href&&!a.closest('.answer-source-original,.reading-source-former,[hidden]'));
-       if(!link)return;
-       for(let fold=link.closest('details');fold;fold=fold.parentElement?.closest('details'))fold.open=true;
-       if(!sourceFocusRestored){
-         sourceFocusRestored=true;
-         requestAnimationFrame(()=>requestAnimationFrame(()=>{
-           if(!link.isConnected||host.hidden||!link.getClientRects().length||history.state?.answerSource?.href!==source.href)return;
-           if(Number.isFinite(source.top))host.scrollTop+=link.getBoundingClientRect().top-host.getBoundingClientRect().top-source.top;
-           link.focus({preventScroll:true});
-         }));
-       }
-     }
     function syncCompanionMetadata(q){
       const targets=(q&&!timedRun())?resolveReadingTargets(q):null;
       host.bookPassage=targets?HazzardEvidence.companionPassages(q,evidence.questions[q.id],targets,bookChapters):null;
