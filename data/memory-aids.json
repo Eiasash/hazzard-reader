@@ -372,8 +372,8 @@
             "title": "",
             "items": [
               "Disablement links pathology, impairment, functional limitation, and disability, yet recovery is common; the World Health Organization model separates capacity from real-world performance.",
-              "Activities of daily living measure self-care, instrumental tasks measure community independence, and some define dismobility as gait below 0.6 meters per second.",
-              "Higher female disability prevalence reflects lower mortality; last-year disability follows five trajectories, and structured exercise cut major mobility disability about 20% in at-risk elders."
+              "Activities of daily living measure self-care, instrumental activities measure community independence, and a functional limitation often comes first.",
+              "Women's higher disability prevalence reflects lower mortality once disabled more than higher incidence; last-year disability follows five trajectories, and structured exercise shows disability is partly preventable."
             ]
           }
         ],
@@ -388,7 +388,7 @@
             "title": "",
             "items": [
               "Brief screens may hit ceilings in highly educated elders; mild cognitive impairment prevalence rises from 6.7% (60–64) to 25% (80–84), and European dementia incidence reaches 70 per 1,000 person-years at 90+.",
-              "Interleukin-6 robustly predicts weakness, slow walking, and mortality (though fish oil and losartan failed in ENRGISE); peripheral leukocyte telomere studies remain inconsistent.",
+              "Interleukin-6 robustly predicts weakness, slow walking, and mortality (though in a trial fish oil and losartan changed neither interleukin-6 nor walking speed); peripheral leukocyte telomere studies remain inconsistent.",
               "Epigenetic methylation clocks, growth differentiation factor 15, gait speed, and brain atrophy on imaging track aging; body-composition aging biomarkers remain controversial."
             ]
           }
@@ -420,8 +420,7 @@
             "title": "",
             "items": [
               "At end-2025, about 1,316,700 Israelis were aged 65 or older (13.3 percent of residents), and roughly 46 percent of them were 75 or older.",
-              "In 2025, about 24 percent lived alone (about 32 percent of women versus 14 percent of men), and about 4 percent lived in institutions.",
-              "Labor force participation at 65 and older reached 21.8 percent in 2025; pension-age income supplement receipt fell from 27 to 18 percent (2005–2022)."
+              "In 2025, about 24 percent lived alone (about 32 percent of women versus 14 percent of men), and about 4 percent lived in institutions."
             ]
           }
         ],
@@ -457,14 +456,14 @@
       {
         "title": "Israel elder health trends",
         "mnemonic": "Israel's elders: Two decades past 65, half healthy, heavy on wards.",
-        "source": "Israel CBS 2026 and Brookdale yearbooks 2024–2025",
+        "source": "Israel CBS 2026, State Comptroller 2026 and Brookdale yearbooks 2024–2025",
         "groups": [
           {
             "title": "",
             "items": [
-              "In 2025, remaining life expectancy at age 65 was 23.0 years for women (11.0 healthy) and 20.2 for men (11.7 healthy).",
-              "In 2020–2022, walking or stair trouble doubled from 18.6% (65–74) to 36.8% (75+); about 392,000 received National Insurance long-term care benefits by end-2025.",
-              "Emergency visits jumped about 2.5-fold at 85+ versus 65–74 (2022); elders comprised 38.8% of admissions (44.0% internal medicine, 2023), with cancer leading mortality."
+              "Half healthy: of the 20 to 23 years left at 65, only about 11 are healthy, and women have fewer healthy years than men despite living longer (11.0 vs 11.7, 2025).",
+              "Walking or stair difficulty roughly doubles from ages 65–74 to 75+; long-term care benefit recipients more than doubled after the 2018 reform, to about 392,000 at end-2025.",
+              "Heavy on wards: about 13% of the population but almost 40% of general admissions, most often to internal medicine; trap: in Israel cancer, not heart disease, leads causes of death at 65+."
             ]
           }
         ],
@@ -634,7 +633,7 @@
           {
             "title": "",
             "items": [
-              "No fixed old-age cutoff: perceived female onset rises with respondent age, women set it 2–4 years later, and ageism assumes age-based disability.",
+              "No fixed old-age cutoff: the age at which a woman counts as old rises with the respondent's age, women set it later than men, and ageism assumes age-based disability.",
               "Four constraints govern resilience: rising-then-falling biology, social age grades, genetic limits, and a finite lifespan typically under eighty to ninety years.",
               "Chronic stress can raise cortisol toward inflammaging, nocturnal melatonin falls, and late-life depression is often linked to higher relapse and suicide risk than in younger adults, so check cognition."
             ]
@@ -667,7 +666,7 @@
             "title": "",
             "items": [
               "Daily hassles harm well-being more than major events; unrelenting dementia caregiving disrupts immunity, vaccine response, wound healing, and cortisol, raising cardiovascular disease and mortality.",
-              "Core personality traits stay relatively stable, hot emotions soften with age, and life satisfaction hits its U-shaped low (peak depressed mood) at ages forty to fifty.",
+              "Core personality traits stay relatively stable, hot emotions soften with age, and life satisfaction hits a U-shaped midlife low as depressed mood peaks.",
               "In disabled older women, mood tracks disability over age; socioemotional selectivity and selection, optimization, and compensation preserve purpose, though positivity may risk financial scams."
             ]
           }
@@ -682,8 +681,8 @@
           {
             "title": "",
             "items": [
-              "Livable communities support aging in place, though skilled nursing may suit twenty-four-hour care needs; after rehabilitation, warm handoffs update drugs, supports, and follow-up.",
-              "Long-term care spans home aides, meals giving one-third daily nutrition, and residences; unlike agency communities, Villages are run and funded by members.",
+              "Livable communities support aging in place; after rehabilitation, warm handoffs update drugs, supports, and follow-up.",
+              "Long-term care spans home aides, home-delivered meals, and residences; unlike agency communities, Villages are run and funded by members.",
               "Aging agencies can screen isolated elders; lifelong learning aids psychosocial, physical, and cognitive health, volunteering links to better mood and survival, and ~15-hour weekly school volunteering improved trial cognition."
             ]
           }
@@ -698,7 +697,7 @@
           {
             "title": "",
             "items": [
-              "Retirement is not uniformly harmful: about two-thirds show minimal change, one-quarter dip then recover; choice, good health, and adequate income drive adjustment.",
+              "Retirement is not uniformly harmful: most retirees show little change in well-being and some dip then recover; choice, good health, and adequate income drive adjustment.",
               "Widowhood strain eases with minimal dying discomfort and family support; greater independence (flexing gender roles) and volunteering aid adjustment despite fewer confidants.",
               "Spouses care first: restricted wives, discordant marriages, and dementia caregivers face worse depression; extended-family norms may cushion poverty-strained custodial grandparents."
             ]
@@ -1107,9 +1106,8 @@
           {
             "title": "",
             "items": [
-              "Functional status and frailty sit at the center of seven domains (medical, cognitive, affective, social, economic, environmental, spiritual) plus advance care planning.",
-              "In hospital, patients may overestimate function from baseline so staff observation is more accurate; nursing homes stress nutrition and self-care, homes reveal safety.",
-              "Ask directly about three underreported problems: falls (not seen as treatable), urinary incontinence (embarrassing), and hearing loss (assumed normal aging)."
+              "Hub: function and frailty. Seven spokes: medical, cognitive, affective, social, economic, environmental, spiritual.",
+              "Three silent symptoms: falls (thought untreatable), incontinence (embarrassing), hearing loss (blamed on age)."
             ]
           }
         ],
@@ -1125,13 +1123,14 @@
           {
             "title": "",
             "items": [
-              "Stand 6 meters from a Snellen chart wearing eyeglasses; failing any letter on the 20/40 line fails the vision screen.",
-              "AudioScope 3 delivers a 60 decibel pretone then 40 decibel tones; missing 1,000 or 2,000 hertz in both ears, or both in one ear, fails.",
-              "Hearing loss affects about one-third aged 65 or older; failing to repeat half of three to six whispered items, or reporting difficulty, refers."
+              "Specs on: the Snellen chart is read in the patient's own glasses.",
+              "Half on a whisper: fewer than half repeated fails; a pass nearly excludes loss (negative likelihood ratio 0.03).",
+              "Middle tones: the AudioScope fails on 1,000 or 2,000 hertz in both ears, or both in one ear.",
+              "Exam 2024: diabetes screening continues after 65; the first hearing screen is an office test, not audiometry."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 8, Table 8-1, p118–119; USPSTF 2021 (hearing) and 2022 (vision)",
+        "source": "Hazzard 8e, Chapter 8, Table 8-1, p118–119; Chapter 11, p161; Chapter 99, p1561",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -1149,9 +1148,8 @@
           {
             "title": "",
             "items": [
-              "In clinic, weight loss over 4% in the past year triggers evaluation; weigh at every visit and ask about calcium and vitamin D.",
-              "In hospital, report daily diet percentage eaten; albumin (half-life about 18 days) and prealbumin (about 2 days) fall with inflammation.",
-              "In nursing homes, weight loss or gain of 5% or more in 30 days, or 10% or more in 180 days, triggers malnutrition review."
+              "Weigh every visit; measure height once.",
+              "Meals, not blood: in hospital, use nurses' daily percentage eaten; albumin (half-life 18 days) is slow and falls with inflammation, prealbumin (2 days) may track response; neither diagnoses malnutrition."
             ]
           }
         ],
@@ -1160,16 +1158,15 @@
         "revisionGroup": "Sensory and nutrition screens"
       },
       {
-        "title": "Incontinence screening and 3IQ",
+        "title": "Incontinence screening: two and three questions",
         "mnemonic": "Two Questions Spot a Leak; Three Questions Type the Streak.",
         "page": "120",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ask about urine wetting last year and 6+ separate days; both yes identified incontinence in 79% of women, 76% of men (research setting).",
-              "Three Incontinence Questions (3IQ) covers three months in women, checking all triggers then the most frequent to separate stress, urge, other, or mixed.",
-              "Incontinence affects an estimated 11%–34% of older men, 17%–55% of older women; the questionnaire separates stress (86%/60%) and urge (75%/77%)."
+              "Spot: two yeses (any leak this year; leaks on several separate days).",
+              "Type: the Three Incontinence Questions (3IQ; women, past 3 months) name the commonest trigger: activity is stress, not reaching the toilet is urge, both equally is mixed."
             ]
           }
         ],
@@ -1185,13 +1182,12 @@
           {
             "title": "",
             "items": [
-              "Over one-third of community-dwelling adults over 65 fall yearly; two or more falls best predicts injury, prompting multifactorial and fracture-risk evaluation.",
-              "Timed Up and Go (TUG) walks 3 meters and back (over 12 seconds flags evaluation); walking 10 meters over 13 seconds signals recurrent falls.",
-              "Test hands-free chair rise, 10-second stances (side-by-side, semitandem, full tandem), nudge, 360-degree turn, and Short Physical Performance Battery (0–12)."
+              "Ask yearly: injurious fall, two or more falls, fear of falling; \"twice fallen\" best predicts injury.",
+              "Watch: hands-free rise from an armless chair, three 10-second stances, a nudge, a 360-degree turn."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 8, Table 8-3, p120–121; CDC STEADI TUG sheet, 2017; World Falls Guidelines, 2022",
+        "source": "Hazzard 8e, Chapter 8, Table 8-3, p120–121; World Falls Guidelines, 2022",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -1208,9 +1204,9 @@
           {
             "title": "",
             "items": [
-              "Thirty-second chair stand: arms crossed, chair behind; under 10 rises for men or 9 for women aged 80 to 84 flags fall risk.",
-              "Four-stage balance holds feet together, semitandem, tandem, and one-leg for 10 seconds each; Timed Up and Go (TUG) covers 3 meters and back.",
-              "Time 4-meter gait (8 meters total; under 0.8 meters/second is slow); 0.1 meters/second faster links to 12% lower mortality (hazard ratio 0.88)."
+              "Cross arms and count (asked 2023, photo): the 30-second chair stand counts full rises with arms crossed; one rise then a 3-meter walk is the Timed Up and Go.",
+              "Hold all four: feet together, semitandem, tandem, one leg, 10 seconds each.",
+              "Faster pace: each 0.1 meters/second gained links to 12% lower mortality (observational)."
             ]
           }
         ],
@@ -1232,9 +1228,8 @@
           {
             "title": "",
             "items": [
-              "Bring all prescription and nonprescription medicines to every visit to reconcile drugs, check interactions, and balance guidelines with frailty and care goals.",
-              "A prescribing cascade treats a drug side effect with another drug; every new symptom warrants medication review and a trial off the suspect.",
-              "Beers Criteria (2023) avoids dementia anticholinergics like oxybutynin; Screening Tool of Older Persons' Prescriptions and Alert to Right Treatment pairs harms and omissions."
+              "A new symptom may be a side effect: trial off the suspect before adding a drug.",
+              "Screening Tool of Older Persons' Prescriptions (STOPP) flags harmful drugs; Screening Tool to Alert to Right Treatment (START) flags missing ones."
             ]
           }
         ],
@@ -1250,9 +1245,9 @@
           {
             "title": "",
             "items": [
-              "Screens are not diagnostic; in 5 minutes or less use Mini-Cog (2 to 4 minutes), Memory Impairment Screen, or General Practitioner Assessment of Cognition.",
-              "Longer: Mini-Mental State Examination (7–10 minutes), Montreal Cognitive Assessment (10–15, mild cognitive impairment), and Rowland Universal Dementia Assessment Scale (10, culturally diverse).",
-              "Hospitalized patients: screen delirium using Confusion Assessment Method (four features) or Ultra-Brief 2-Item Screen (weekday, months or days backward); reassess weeks later."
+              "Shift odds: normal lowers, abnormal raises dementia probability; abnormal needs full testing.",
+              "Quick clock: Mini-Cog is 3 words plus a clock. Mild check: the Montreal Cognitive Assessment targets mild cognitive impairment; the Brief Alzheimer Screen misses it.",
+              "Hospital chaos: screen on admission and periodically (Confusion Assessment Method); recheck cognition weeks after delirium."
             ]
           }
         ],
@@ -1261,16 +1256,15 @@
         "revisionGroup": "Cognition and mood"
       },
       {
-        "title": "PHQ and Cornell scales",
+        "title": "Depression screens: PHQ and Cornell",
         "mnemonic": "Two-Week Blues: Screen with Two, Score with Nine, Use Cornell When Memory Fails.",
         "page": "123",
         "groups": [
           {
             "title": "",
             "items": [
-              "Patient Health Questionnaire-2 (PHQ-2) asks about depressed mood and anhedonia over 2 weeks; a positive result can prompt the nine-item survey.",
-              "Patient Health Questionnaire-9 (PHQ-9) tracks severity; 10 or more (text prints >10) gives 88% sensitivity and 88% specificity for major depression.",
-              "In dementia, the 19-item Cornell Scale (clinician-rated from patient and informant interviews) uses 6 or more for 93% sensitivity and 97% specificity."
+              "Two: the Patient Health Questionnaire-2 (mood, interest, 2 weeks) screens; nine: the PHQ-9 grades severity.",
+              "Cornell in dementia: draws on the patient and a caregiver or nurse."
             ]
           }
         ],
@@ -1279,16 +1273,15 @@
         "revisionGroup": "Cognition and mood"
       },
       {
-        "title": "ADL IADL and AADL",
+        "title": "Basic, instrumental and advanced daily activities",
         "mnemonic": "Body, House, World: Three Functional Tiers, Warned Early by Perceived Strain.",
         "page": "118, 123",
         "groups": [
           {
             "title": "",
             "items": [
-              "Basic activities of daily living (BADLs) include seven self-care tasks: bathing, dressing, toileting, continence, grooming, feeding, and transferring.",
-              "Instrumental activities of daily living (IADLs) include nine household tasks: shopping, transit, phone, meals, housework, home repair, laundry, medications, and finances.",
-              "Advanced activities of daily living (AADLs) span social and work roles; self-perceived difficulty warns early, and combining report with observation can refine prognosis."
+              "Body: basic activities of daily living (self-care). House: instrumental activities (running a household). World: advanced activities (work, hobbies, social roles).",
+              "World slips first; feeling tasks get harder precedes dependence."
             ]
           }
         ],
@@ -1304,9 +1297,9 @@
           {
             "title": "",
             "items": [
-              "Frailty reflects multisystem dysregulation; muscle-strengthening interventions and a Mediterranean diet help prevent it, and identifying frailty prompts advance care planning.",
-              "Clinical Frailty Scale baseline: 1–3 fit or managing well, 4 slowed yet independent, 5 high-order instrumental help, 6 all outside, house, bathing help.",
-              "Levels 7–8 mean total care (stable vs end of life); level 9 means under 6 months without severe frailty; dementia generally maps 5–7."
+              "Climb by help needed: 4 slowed, no daily help; 5 help with finances, transport, heavy housework; 6 all outside activities, housework, bathing; 7 total personal care, stable; 8 total care, nearing death.",
+              "Nine means time left: under 6 months without severe frailty.",
+              "Exam 2026: lives alone, rollator, help with bathing, housework and outings is 6, not 4; age and living alone do not set the score."
             ]
           }
         ],
@@ -1328,9 +1321,8 @@
           {
             "title": "",
             "items": [
-              "Physical frailty phenotype scores five criteria (shrinking, weakness, exhaustion, slowness, low activity): three or more is frail, one to two prefrail, zero robust.",
-              "Shrinking: unintentional loss >4.5 kilograms or 5% in 1 year, or body mass index <19 kg/m²; slowness: 4.6 meters in 7+ (shorter) or 6+ seconds (taller; signs misprinted).",
-              "Vulnerable Elders Survey 13: 3+ of 10 flags vulnerability (4.2 times 2-year risk); max points: age 3, health 1, physical 2, function 4."
+              "Fried's five: shrinking, weakness (grip), exhaustion, slowness (timed walk), low activity.",
+              "Vulnerable Elders Survey trap: any health-related difficulty with shopping, money, crossing a room, light housework or bathing scores 4, and age 85 or more scores 3; either alone flags vulnerability."
             ]
           }
         ],
@@ -1346,9 +1338,8 @@
           {
             "title": "",
             "items": [
-              "Ask who helps (paid or voluntary) and watch for mistreatment; financial hardship or food insecurity may present as nonadherence, weight loss, or apparent self-neglect.",
-              "Check home safety, service access, and driving; one trial paired occupational therapists, nurses, and home modifications to reduce disability in low-income older adults.",
-              "Frequent religious attendance is linked to lower healthcare use and mortality; rather than formal questionnaires, simply ask whether religion or spirituality is important."
+              "Support: who helps, paid or voluntary; watch for mistreatment. Expenses: may show as nonadherence, weight loss or self-neglect.",
+              "Environment: home safety, services, driving. Spirit: simply ask if it matters."
             ]
           }
         ],
@@ -1364,9 +1355,8 @@
           {
             "title": "",
             "items": [
-              "Goals of care are measurable patient wishes; advance directives name a proxy for serious illness; start early, especially before surgery, on overall goals.",
-              "Previsit forms screen domains except cognition; staff spend 10–20 minutes screening, and structured electronic records improve falls, dementia, and incontinence care.",
-              "Telehealth use rose over 20% in one year, yet about 38% are unready; avoid telehealth when physical exam or gait observation is needed."
+              "Goals: patient-set, measurable aims. Directives: wishes for serious illness and a named proxy; raise them early and before surgery.",
+              "Telehealth suits follow-up; examination and gait need a visit."
             ]
           }
         ],
@@ -1382,9 +1372,9 @@
           {
             "title": "",
             "items": [
-              "Comprehensive geriatric assessment (CGA) covers four dimensions (physical, functional, psychological, socioenvironmental) and three steps (target, assess, implement), mostly excluding too-healthy or severely impaired patients.",
-              "The core team is physician, nurse, and social worker; intensity spans inpatient units (most restrictive, costly) through comanagement to community outreach (least restrictive, inexpensive).",
-              "Care follows six elements: gather data, discuss as a team, build a prioritized plan with the patient, implement, monitor, and revise if lagging."
+              "Four domains: physical, functional, psychological, socioenvironmental. Three steps: target, assess, implement.",
+              "Target the middle: not too healthy, not too sick (terminal illness, severe dementia, total dependence). Core trio: physician, nurse, social worker.",
+              "Six: gather, discuss, plan, implement, monitor, revise."
             ]
           }
         ],
@@ -1400,13 +1390,14 @@
           {
             "title": "",
             "items": [
-              "Inpatient units lift home living (relative risk 1.06) and cut nursing home entry (0.80) without survival gain; hip comanagement cuts higher care (0.71).",
-              "Preventive home visits with clinical exams cut decline and mortality in low-risk 73–78 year olds; outpatient programs show inconsistent results without survival gain.",
-              "Adapted for transcatheter aortic valve replacement and oncology: assessment at 65+ predicts chemotherapy toxicity and cut severe toxicity (51% vs 71%) in one trial (ages ≥70, advanced cancer)."
+              "Wards keep home: more living at home, fewer nursing-home admissions, little or no mortality effect.",
+              "Young-old visits save: home visits cut mortality at 73–78 and, with an examination, decline; outpatient CGA gives no survival gain.",
+              "Hip teams spare care: hip-fracture comanagement cuts discharge to a higher level of care.",
+              "Exam 2022: new cancer staged after a fall and lost independence: CGA next, not chemotherapy by protocol."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 8, p118, 130–131; p1388, 1393; Ellis 2017 and Eamer 2018 Cochrane reviews; ASCO geriatric oncology guideline 2023; GAP70+ (Lancet 2021)",
+        "source": "Hazzard 8e, Chapter 8, p118, 130–131; p1388, 1393; Ellis 2017 and Eamer 2018 Cochrane reviews",
         "tested": [
           {
             "sitting": "2022-Jun",
@@ -1761,19 +1752,19 @@
       },
       {
         "title": "Capacity tools and voluntarism",
-        "mnemonic": "Memory, Language, Frontal frame capacity — Screens flag, Risk scales the bar, Ask Why.",
+        "mnemonic": "Memory, Language, Frontal frame capacity — Screens flag but never decide; Ask Why.",
         "page": "151, 153–154",
         "groups": [
           {
             "title": "",
             "items": [
-              "In medical inpatients, incapacity averages 26 percent (42 percent recognized); immediate memory, language, and executive function support all four elements.",
-              "Use Montreal Cognitive Assessment or St Louis University Mental Status over Mini-Mental State Examination (under 20, likelihood ratio 6.3); no cutoff decides alone.",
-              "Aid to Capacity Evaluation (positive likelihood ratio 8.5) structures testing; riskier choices demand stricter thresholds; ask why to spot coercion, distress, or poor communication."
+              "Immediate memory, language, and frontal executive function underpin the four elements; frontal lobe problems can interfere with all four.",
+              "Screens that test cortical and frontal function, such as the St Louis University Mental Status examination or Montreal Cognitive Assessment, trigger deeper evaluation; no single cutoff score determines capacity.",
+              "Ask why to spot coercion or undue influence; pain, emotional distress, power relationships, and poor communication can change a choice."
             ]
           }
         ],
-        "source": "Hazzard 8e, pp151, 153–154; Harrison 22e, pp3380, 3877, 3880; Sessums et al., JAMA 2011; Drane, JAMA 1984",
+        "source": "Hazzard 8e, pp151, 153–154",
         "tested": [],
         "revisionGroup": "How to assess"
       },
@@ -1785,7 +1776,7 @@
           {
             "title": "",
             "items": [
-              "Guardianship splits into person or finance (trend toward limited guardianship); power of attorney or informal care may avoid court, which picks family 75 to 85 percent.",
+              "Guardianship splits into person or finance (trend toward limited guardianship); power of attorney or informal care may avoid court.",
               "Medical choices rarely need formal test scores, just interview documentation; self-care action follows frontal deficits, unsafe daily function, and often refusal of workable help.",
               "Will making and health-proxy naming are felt to outlast financial capacity, whereas hypothetical living wills can challenge even intact adults."
             ]
@@ -1898,7 +1889,7 @@
             "items": [
               "האדם שומר כשרות מלאה: התומך מביא מידע ברשותו, מסביר חלופות ומלווה, אך לעולם אינו מחליט או חותם על ניתוח, הנחיות מקדימות או ניהול בנק.",
               "ביצוע החלטה שכבר התקבלה מותר רק בייפוי כוח מפורש; צד שלישי אינו מתנה פעולה באישור התומך, ובהחמרה המונעת החלטה חובה לדווח לבית המשפט.",
-              "קרוב (ראשון לרוב זמני 3 חודשים), מתנדב (5 שעות עד 5, 40 עד 20) ומקצועי (40 שעות, 3 שנות ניסיון, עד 20); תיעוד חודשי."
+              "תומך קרוב (מינוי ראשון לרוב זמני ל־3 חודשים); מתנדב (הכשרה של 5 שעות — עד 5 נתמכים, או עד 20 עם הכשרה של 40 שעות); מקצועי (40 שעות הכשרה ו־3 שנות ניסיון — עד 20 נתמכים); פגישה ותיעוד לפחות פעם בחודש."
             ]
           }
         ],
@@ -2874,14 +2865,14 @@
         "revisionGroup": "Goals of nursing home care and resident subgroups"
       },
       {
-        "title": "Interdisciplinary care and SOAP",
+        "title": "Interdisciplinary care and SOAP (subjective, objective, assessment, plan) notes",
         "mnemonic": "Hands-On Beats Phone; SOAP Scrubs 'Stable'",
         "page": "224–230",
         "groups": [
           {
             "title": "",
             "items": [
-              "Assess medically within 72 hours (up to 1 week per table), follow monthly for 90 days, and plan care within 2 weeks then quarterly.",
+              "Assess medically within 72 hours (up to 1 week), follow monthly for 90 days, and plan care within 2 weeks then quarterly.",
               "Onsite acute evaluation by a physician, nurse practitioner, or physician assistant beats phone calls; infection, dehydration, and adverse drug effects top the differential.",
               "Send the clinical face sheet on transfer, write subjective, objective, assessment, and plan (SOAP) notes, and engage direct-care staff in continuous quality improvement."
             ]
@@ -2904,7 +2895,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, p228, p231–232 (screening, health maintenance, and preventive practices table); Chapter 47, p715–716; Patel et al., 2022 CAUTI update (PMC11287483); Harrison 22e, pp1090–1092, 3882; Dooling et al., 2018 / 2024 RZV guidance; Israel MoH Pneumococcal Guide (May 2025); Sterling et al., 2020 (PMC7041302)",
+        "source": "Hazzard 8e, p228, p231–232 (screening, health maintenance, and preventive practices table); Chapter 47, p715–716; European Association of Urology urological infections guideline 2026; Harrison 22e, pp1090–1092, 3882; Dooling et al., 2018 / 2024 RZV guidance; Israel MoH Pneumococcal Guide (May 2025); Sterling et al., 2020 (PMC7041302)",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -2922,9 +2913,9 @@
           {
             "title": "",
             "items": [
-              "About 1 in 3 new residents suffer adverse events in the first 1–2 months; about 1 in 5 post-hospital admissions readmit within 30 days, risking delirium and deconditioning.",
+              "Adverse events cluster in the first 1–2 months after admission and early readmissions are common; each hospital transfer risks delirium and deconditioning.",
               "Interventions to Reduce Acute Care Transfers (INTERACT) covers 10 conditions via six strategies: early detection, onsite care, advance planning, documentation, communication, and workflow integration.",
-              "Respiratory alert: temp >38.1 °C (100.5 °F), apical HR >100 or <50/min, RR >28 or <10/min, systolic BP <90 or >200 mm Hg, SpO2 <90%, glucose <70 or >300 mg/dL, or unable to eat/drink."
+              "Respiratory alert: temp >38.1 °C, apical HR >100 or <50/min, RR >28 or <10/min, systolic BP <90 or >200 mm Hg, SpO2 <90%, glucose <70 or >300 mg/dL, or unable to eat/drink."
             ]
           }
         ],
@@ -2949,7 +2940,7 @@
         "revisionGroup": "Ethical issues and outbreak preparedness"
       },
       {
-        "title": "MoH functional status authority",
+        "title": "Ministry of Health functional status authority",
         "mnemonic": "Acute Decline? Don't Sign — Only the District Signs the Code",
         "source": "Israel Ministry of Health (MoH), Geriatrics Division Procedure 0.2.1 (Definitions, Ed. 5, 01.11.2019); Medical Administration Circular 26/2010 (Functional Status Determination in General Hospitals, 20.10.2010)",
         "groups": [
@@ -3055,7 +3046,7 @@
         "revisionGroup": "Israeli context"
       },
       {
-        "title": "Israeli LTC financing Code",
+        "title": "Israeli long-term care financing Code",
         "mnemonic": "Welfare for Frail, Code for Nursing, Health Funds for Rehabilitation",
         "source": "CBS 344/2026 (01.11.2026, end-2025 data); State Comptroller Population Aging Report (June 2026); Myers-JDC-Brookdale Yearbook 2025 (2022–2023 bed data); Israel Ministry of Health (MoH) Circulars 20/2009 (17.06.2009), 8/2018 (21.03.2018, effective 08.04.2018), Procedure 0.4.4 (Ed. 3, 01.08.2019), and HMO Supervision Circular 2/2026 (23.09.2026, effective 01.04.2026, §3 updating 04/2022)",
         "groups": [
@@ -4137,26 +4128,26 @@
           {
             "title": "",
             "items": [
-              "Unhealthy use spans hazardous, harmful, and substance use disorders (SUDs); 1 standard drink = 14 g (~18 mL) ethanol (355 mL beer, 148 mL wine, 44 mL spirits); binge = ≥5 drinks (men) or ≥4 (women) on one occasion.",
-              "Alcohol limits moved from ≤3/day and ≤7/week (healthy ≥65 not taking medications) to ≤2/day (men) and ≤1/day (women) on drinking days, while 2025–2030 guidance advises less alcohol overall; advise total abstinence when driving, taking interacting drugs, having contraindicating illness, recovering from alcohol use disorder (AUD), or unable to control intake.",
-              "Alcohol and tobacco lead use, cannabis potency and alcohol-cannabis co-use are climbing (any cannabis use could be considered at-risk in older adults), SUDs have higher prevalence in justice-involved, homeless, or human immunodeficiency virus (HIV)-positive elders, and prescription misuse (opioids first; ~13% benzodiazepine use, up to one-third long-term) is mostly physician-sourced and unintentional (overprescription, dosing errors, misdiagnosis, mixing over-the-counter [OTC] products)."
+              "Limits shrank: healthy older adults on no medications, ≤3 drinks a day and ≤7 a week; then ≤2 (men) and ≤1 (women) for all adults; Israel's Ministry of Health now advises older adults to avoid alcohol.",
+              "Zero if driving, on interacting drugs, with a contraindicating illness, in recovery, or unable to control intake.",
+              "Prescription misuse in older adults: more often from their own physicians than in younger adults, and mostly unintentional (overprescription, dosing errors, mix-ups)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p317–319; Dietary Guidelines 2025–2030",
+        "source": "Hazzard 8e, p317–319; Israel Ministry of Health, 2026",
         "revisionGroup": "Spectrum of unhealthy substance use and epidemiology"
       },
       {
         "title": "Risk factors, pharmacokinetics, and drug interactions",
-        "mnemonic": "Sick Quitters skew drinker data; Less water concentrates ethanol, More fat traps diazepam/THC.",
+        "mnemonic": "Sick Quitters skew drinker data; Less water concentrates ethanol, More fat traps diazepam.",
         "page": "319–321",
         "groups": [
           {
             "title": "",
             "items": [
-              "Unhealthy drinking peaks at 65–74 versus ≥75 and links to male sex (rising fast in older women) and single, divorced, separated, or affluent status; men lead tobacco/cannabis, women lead benzodiazepine misuse, pain drives opioid misuse, and loss, involuntary retirement, caregiving, insomnia, mood, prior substance use disorder (SUD), and loneliness raise risk (fewer comorbidities in drinkers reflect 'sick quitter' bias).",
-              "Aging lowers total body water (concentrating alcohol), raises body fat (prolonging lipophilic diazepam and Δ9-tetrahydrocannabinol [Δ9-THC]), lowers hepatic/renal clearance, thins white matter with higher blood-brain barrier (BBB) permeability, and alters monoamine/glutamate signaling—lowering tolerance and increasing risk of confusion/delirium, falls, fractures, crashes, hospitalizations, or nursing home admission.",
-              "Low doses may worsen gout/insomnia (alcohol), chronic obstructive pulmonary disease (COPD; tobacco), and memory (benzodiazepines, cannabis), while multiple prescribers, borrowing, and stockpiling amplify interactions: alcohol + niacin (flushing/itching), alcohol + nitrates (hypotension), opioids + sedatives (respiratory depression), alcohol + benzodiazepines (injury/cognitive harm), and smoking shifts altering cytochrome P450 (CYP450) drugs like warfarin (watch antihypertensives, antithrombotics, nonsteroidal anti-inflammatory drugs [NSAIDs], central nervous system [CNS] depressants, serotonin reuptake inhibitors)."
+              "Sick quitters: ill people stop drinking, so drinkers look healthier in observational studies.",
+              "Less water: more blood alcohol per drink. More fat: diazepam sedates longer. Net: lower tolerance and less awareness of impairment.",
+              "Pairs to remember: alcohol + niacin (flushing), alcohol + nitrates (hypotension), opioids + sedatives (oversedation), alcohol + benzodiazepines (injury, cognitive harm)."
             ]
           }
         ],
@@ -4171,13 +4162,13 @@
           {
             "title": "",
             "items": [
-              "Under 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines—including scheduled clonazepam—even with intact cognition (delirium, cognitive decline, falls, fractures, crashes).",
-              "Exceptions: seizures, rapid eye movement (REM) sleep behavior disorder, benzodiazepine/ethanol withdrawal, severe generalized anxiety, and periprocedural anesthesia; in an alert older adult on venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam (≥3 central nervous system [central nervous system (CNS)]-active drugs), scheduled clonazepam is top deprescribing priority (quetiapine has an adjunctive major-depression exception).",
-              "Physical dependence can develop within weeks of regular benzodiazepine use and differs from substance use disorder (SUD); 2025 American Society of Addiction Medicine (ASAM) guidance advises against abrupt stop in physically dependent patients—typically taper 5%–10% every 2–4 weeks (generally ≤25% per 2 weeks) with psychosocial support, reserving inpatient care for high severe-withdrawal risk."
+              "Exam 2026: alert 90-year-old on venlafaxine, mirtazapine, quetiapine and scheduled clonazepam: clonazepam goes first; intact cognition does not excuse a benzodiazepine (American Geriatrics Society Beers 2023).",
+              "Beers exceptions: seizures, rapid eye movement sleep behavior disorder, benzodiazepine or alcohol withdrawal, severe generalized anxiety, periprocedural anesthesia; quetiapine is allowed as an adjunct in major depression.",
+              "Dependence is not addiction: regular use can cause physical dependence without a substance use disorder, so taper, never stop abruptly."
             ]
           }
         ],
-        "source": "Hazzard 8e, p318–321, 324; Ch 11 p169; AGS Beers Criteria 2023; ASAM 2025 (Brunner et al.)",
+        "source": "Hazzard 8e, p318–319, 324; AGS Beers Criteria 2023; ASAM 2025 (Brunner et al.)",
         "tested": [
           {
             "sitting": "2026-Jun",
@@ -4189,15 +4180,15 @@
       },
       {
         "title": "Nonstigmatizing language and geriatric screening tools",
-        "mnemonic": "Drop 'addict/dirty', drop cutoffs: AUDIT ≥5, AUDIT-C ≥3, MAST-G ≥5 (Short ≥2), CAGE ≥1, CARET checks comorbidities.",
+        "mnemonic": "No \"addict\", no \"dirty\"; for older drinkers the bar drops: AUDIT five, MAST five, a single CAGE \"yes\".",
         "page": "321–323",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pre-World War II cohorts often view substance use as moral failure (versus Baby Boomers, 1946–1964); avoid 'abuse', 'addict', 'junkie', or 'clean/dirty', frame substance use disorder (SUD) as a chronic relapsing brain disease with genetic roots like diabetes or heart disease, and counter screening barriers (time, stigma, aging misattribution).",
-              "Geriatric alcohol cutoffs: Alcohol Use Disorders Identification Test (AUDIT, World Health Organization [WHO], 0–40) ≥5 (not adult ≥8) and AUDIT-Consumption (AUDIT-C, 0–12) ≥3; Michigan Alcohol Screening Test–Geriatric Version (MAST-G, 24 items) ≥5 (95% sensitivity, 78% specificity; Short MAST-G [SMAST-G] ≥2); Comorbidity Alcohol Risk Evaluation Tool (CARET; 91% sensitivity, 68% specificity; quantity + comorbidities + drugs + driving); CAGE (Cut down, Annoyed, Guilty, Eye-opener) ≥1 in older adults/women (86% sensitivity, 78% specificity for lifetime disorder; poor for bingeing/recency; CAGE Adapted to Include Drugs [CAGE-AID] unvalidated in elders).",
-              "Multi-substance screens—National Institute on Drug Abuse (NIDA) Quick Screen V1.0, Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS), and WHO Alcohol, Smoking, and Substance Involvement Screening Test (ASSIST)—lack older-adult validation; positive screens trigger full evaluation (context, comorbidities, medication reconciliation, self-treated pain/insomnia/mood, supports, cognitive and fall-risk exams)."
+              "Talk about it like diabetes: a chronic, relapsing brain disease; avoid \"abuse\", \"addict\", \"junkie\", \"clean/dirty\".",
+              "CAGE trap: misses binge drinking and cannot tell past from current use; CAGE-AID (adapted to include drugs) is untested in older adults.",
+              "A positive screen is not a diagnosis: next comes a full assessment, including cognition and fall risk."
             ]
           }
         ],
@@ -4212,9 +4203,8 @@
           {
             "title": "",
             "items": [
-              "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5; unchanged in DSM-5-TR) diagnoses substance use disorder (SUD) at ≥2 of 11 criteria in 12 months—mild (2–3), moderate (4–5), severe (≥6)—across impaired control, social impairment, risky use, and pharmacologic adaptation (tolerance, withdrawal).",
-              "Older adults meeting 1 criterion ('diagnostic orphans') are subthreshold yet still warrant intervention because DSM-5 underdiagnoses late-life SUD.",
-              "Caveats: aging lowers tolerance, retirement may mask workplace clues (late-life roles often involve caregiving), dementia or aging misattribution may hide links, withdrawal can be subtle/protracted, and prescribed benzodiazepines/opioids can cause physical dependence without SUD."
+              "Orphaned at one: one criterion is subthreshold (\"diagnostic orphan\") yet still worth a brief intervention.",
+              "Why the criteria miss older adults: tolerance falls rather than rises, retirement hides role failure, problems get blamed on aging, withdrawal is subtle and protracted."
             ]
           }
         ],
@@ -4222,33 +4212,33 @@
         "revisionGroup": "Nonstigmatizing communication, screening, and diagnosis"
       },
       {
-        "title": "SBIRT psychosocial interventions and acute withdrawal",
-        "mnemonic": "SBIRT matches severity; Slow-paced notes for CBT; Alcohol withdrawal gets benzos + thiamine, avoid antipsychotics.",
+        "title": "Screening, Brief Intervention, and Referral to Treatment (SBIRT), psychosocial care and acute withdrawal",
+        "mnemonic": "SBIRT matches severity; Slow-paced notes for cognitive-behavioral therapy (CBT); Alcohol withdrawal gets benzos + thiamine, avoid antipsychotics.",
         "page": "323–324",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screening, Brief Intervention, and Referral to Treatment (SBIRT) matches intensity to severity: brief advice/interventions (15 minutes to four 1-hour sessions) fit nondependent unhealthy alcohol and prescription use, linking habits nonjudgmentally to disease and independence.",
-              "Motivational interviewing (MI) explores ambivalence (harder if viewed as 'one last pleasure'); adapt cognitive-behavioral therapy (CBT) with notes, slower pace, and summaries, use problem-solving therapy (PST) for one concrete goal, and warm-handoff suspected substance use disorder (SUD) to age-tailored specialty care plus 12-step groups (Alcoholics Anonymous [AA], Narcotics Anonymous [NA]).",
-              "Acute alcohol or benzodiazepine withdrawal in older adults requires inpatient or monitored specialty care; alcohol withdrawal starts 5–10 hours post-stop, peaks days 2–3 (~2% seizures, ~1% delirium tremens), and needs benzodiazepines plus oral thiamine (50–100 mg/day)—avoid antipsychotics (lower seizure threshold)."
+              "Screening, Brief Intervention, and Referral to Treatment (SBIRT): brief interventions (15 minutes to four 1-hour sessions) suit use without a disorder; a suspected disorder means referral.",
+              "Cognitive-behavioral therapy (CBT) for older adults: notes, slower pace, summaries; motivational interviewing is harder when drinking is \"one last pleasure\".",
+              "Older adult in alcohol or benzodiazepine withdrawal: inpatient or closely monitored care. Alcohol withdrawal: starts in 5–10 hours, peaks on days 2–3; benzodiazepines plus thiamine, no antipsychotics (seizures)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p323–324; Harrison 22e",
+        "source": "Hazzard 8e, p323–324; Harrison 22e, pp. 3679–3680",
         "revisionGroup": "Psychosocial interventions, withdrawal care, and pharmacotherapy"
       },
       {
         "title": "Pharmacotherapy for alcohol use disorder (AUD)",
-        "mnemonic": "Naltrexone Now (off opioids, healthy liver), Acamprosate After abstinence (watch CrCl), Disulfiram Don't.",
+        "mnemonic": "Naltrexone Now (off opioids, healthy liver), Acamprosate After abstinence (watch the kidneys), Disulfiram Don't.",
         "page": "324–325",
         "groups": [
           {
             "title": "",
             "items": [
-              "Alcohol use disorder (AUD) drugs are underused (no long-term older-adult randomized controlled trials [RCTs]): naltrexone (50–100 mg orally daily [standard 50 mg] or 380 mg intramuscular [IM] monthly) is the only AUD drug with short-term older-adult RCTs, starts orally while drinking, and is safe with human immunodeficiency virus (HIV) therapy, but requires ≥7–10 opioid-free days (up to 14 after methadone/buprenorphine) and avoids acute hepatitis, liver failure, or enzymes >3× upper limit of normal (ULN).",
-              "Acamprosate (666 mg three times daily) eases protracted withdrawal after initial abstinence, is safe in liver disease and with opioids, and pairs with naltrexone, but three-times-daily dosing hurts adherence; halve to 333 mg three times daily at creatinine clearance (CrCl) 30–50 mL/min (>30–50 per label) and avoid <30 mL/min (≤30 per label).",
-              "Disulfiram (250 mg daily, range 125–500 mg) blocks aldehyde dehydrogenase, triggering flushing, tachycardia, nausea, and blood pressure shifts with alcohol (needs ≥12 hours abstinence and consent; reacts up to 14 days post-stop); avoid in liver/cardiovascular disease and generally avoid in older adults."
+              "Naltrexone Now: the only AUD drug tested (short term) in older adults; can start while still drinking; needs 7–10 opioid-free days; not with prescribed opioids, acute hepatitis or liver failure.",
+              "Acamprosate After: for protracted withdrawal after initial abstinence; dose by kidney function; fine in liver disease and with opioids; three times daily hurts adherence.",
+              "Disulfiram Don't: the alcohol reaction (flushing, tachycardia, blood pressure swings) endangers older hearts and livers."
             ]
           }
         ],
@@ -4256,33 +4246,32 @@
         "revisionGroup": "Psychosocial interventions, withdrawal care, and pharmacotherapy"
       },
       {
-        "title": "Opioid use disorder (MOUD), naloxone, and tobacco",
-        "mnemonic": "Buprenorphine's Ceiling beats full agonist; Naloxone reverses opioid overdose — prescribe take-home kit at ≥50 MME/day; Varenicline + NRT leads tobacco.",
+        "title": "Medications for opioid use disorder, naloxone, and tobacco",
+        "mnemonic": "Buprenorphine's Ceiling beats a full agonist; Naloxone kit at 50 a day; Varenicline plus nicotine replacement leads tobacco.",
         "page": "324–326",
         "groups": [
           {
             "title": "",
             "items": [
-              "Medications for opioid use disorder (MOUD) cut opioid use and mortality first-line: buprenorphine–naloxone (4:1 sublingual in objective withdrawal, start 4/1 mg, total 8/2 mg day 1, typical maintenance 16–24 mg/day; OUD only, avoid severe liver disease) may be safer initially via partial-agonist respiratory ceiling (risk persists with sedatives), lower corrected QT interval (QTc) risk, and no renal adjustment, versus methadone (full agonist via supervised addiction programs, may have slight retention edge, higher overdose/QTc/cytochrome P450 [CYP450]/bone-loss risk) and monthly 380 mg intramuscular naltrexone (≥7–10 opioid-free days, up to 14 from long-acting; suits AUD + OUD; overdose risk if stopped).",
-              "Low-dose naloxone can reverse acute opioid overdose regardless of daily dose (watch renarcotization; nalmefene lasts longer; Israeli Nyxoid never replaces emergency services). Prescribe take-home intranasal naloxone kits with overdose education for elevated risk: ≥50 morphine milligram equivalents (MME)/day, concurrent benzodiazepines, chronic obstructive pulmonary disease (COPD), obstructive sleep apnea (OSA), other substance disorders, or mental illness.",
-              "Offer smokers without contraindications counseling plus ≥1 of 7 approved drugs—five nicotine replacement therapies (NRTs: patch, gum, lozenge, spray, inhaler), sustained-release (SR) bupropion, or varenicline (0.5 mg daily days 1–3, twice daily days 4–7, 1 mg twice daily × 12 weeks; start 1–2 weeks pre-quit)—in adult studies (none tested explicitly in older adults), varenicline leads single agents, varenicline + NRT is strongest, dual (short- + long-acting) NRT beats single, and e-cigarettes lack evidence."
+              "Medications for opioid use disorder beat counseling alone and cut mortality; buprenorphine's ceiling makes it likely safer to start than methadone (less respiratory depression, safer with arrhythmias, no renal adjustment).",
+              "Naloxone kit and training at 50 morphine milligram equivalents (MME) a day or with a benzodiazepine; family and caregivers can be trained too.",
+              "Tobacco (adult data): varenicline is the best single drug, varenicline plus nicotine replacement therapy (NRT) the best combination, two NRTs beat one."
             ]
           }
         ],
-        "source": "Hazzard 8e, p324–326; Israel Ministry of Health Substitution Centers & Nyxoid label",
+        "source": "Hazzard 8e, p324–326",
         "revisionGroup": "Psychosocial interventions, withdrawal care, and pharmacotherapy"
       },
       {
         "title": "Follow-up and long-term recovery outcomes",
-        "mnemonic": "Older adults thrive in age-tailored care: treat relapse like CHF or diabetes flare, re-engage without judgment.",
+        "mnemonic": "Older adults thrive in age-tailored care: treat relapse like a heart-failure or diabetes flare, re-engage without judgment.",
         "page": "321, 324, 326",
         "groups": [
           {
             "title": "",
             "items": [
-              "Some studies suggest older adults achieve outcomes equal to or better than younger adults in specialized substance use disorder (SUD) care, especially in age-tailored programs; keep regular check-ins and seamless communication after brief interventions, medications, or referrals.",
-              "Stay supportive for patients not yet ready to change while reinforcing progress in those reducing or stopping use, keeping goals anchored on health, function, independence, and quality of life.",
-              "Return to use is common—akin to exacerbations of congestive heart failure (CHF) or diabetes—so respond nonjudgmentally by adjusting treatment and re-engaging the patient in care."
+              "Some studies suggest older adults do better than younger ones in specialized, age-tailored treatment.",
+              "Return to use is common, like a heart-failure flare: adjust treatment and re-engage, without judgment."
             ]
           }
         ],
@@ -5917,9 +5906,8 @@
           {
             "title": "",
             "items": [
-              "Healthy presbyphagia and benign globus differ from dysphagia, which affects near fifteen percent in community elders and upward of forty percent in institutions.",
-              "Dysphagia independently risks malnutrition and pneumonia, reported in 55 to 86 percent of older pneumonia inpatients and raising pneumonia readmission at 70 or older.",
-              "Silent aspiration enters below true vocal folds without coughing or throat clearing, occurring in up to one-third of dysphagic poststroke patients."
+              "Presbyphagia is a healthy older swallow and globus a lump sensation; calling either dysphagia invites overtreatment.",
+              "Silent aspiration passes below the true vocal folds with no cough or throat clearing, so a quiet meal does not rule it out."
             ]
           }
         ],
@@ -5941,9 +5929,9 @@
           {
             "title": "",
             "items": [
-              "About thirty muscle pairs take two seconds or less: volitional horizontal mouth loading hands off to gravity-aided vertical pharyngeal propulsion.",
-              "Three airway sphincters close—aryepiglottic folds, false vocal folds, and true vocal folds as the last defense—while the hyolaryngeal complex lifts.",
-              "A patterned cranial-spinal network opens the upper esophageal sphincter before bolus arrival via relaxation, compliance, traction, and bolus pulsion."
+              "Mouth phase is horizontal and volitional; the pharyngeal phase is vertical and gravity helps.",
+              "Three closures guard the airway: aryepiglottic folds, false vocal folds, then true vocal folds as the last line of defense.",
+              "The upper esophageal sphincter opens before the bolus arrives: relaxation, compliant tissue, hyolaryngeal traction, bolus push."
             ]
           }
         ],
@@ -5958,9 +5946,9 @@
           {
             "title": "",
             "items": [
-              "Past sixty-five versus under forty-five, airway closure, hyolaryngeal lift, and upper esophageal sphincter opening lag, so boluses may pool beside an open airway.",
-              "Maximal isometric tongue pressure drops while swallowing pressure stays young but slower; thin liquids like water are likely to outrun slowed physiology.",
-              "Periventricular white-matter hyperintensities are linked to slower timing, and stressors—central nervous system drugs, nasogastric tubes, tracheostomy, or frailty—can exhaust functional reserve into dysphagia."
+              "The older swallow is slower, not unsafe: pharyngeal events start later, so the bolus can pool beside an open airway.",
+              "Reserve is the gap between maximal tongue pressure (falls) and swallow pressure (stays young); central nervous system drugs, nasogastric tubes, tracheostomy or frailty use it up.",
+              "Trap: thin water and tea outrun the slowed swallow."
             ]
           }
         ],
@@ -5975,9 +5963,9 @@
           {
             "title": "",
             "items": [
-              "Tongue pressure tracks handgrip strength in sarcopenia and frailty; older adults also swallow more during inspiration, risking airway entry when breathing resumes.",
-              "Fifty to seventy-five percent of recent acute stroke patients develop eating and swallowing problems; dementia impairs self-feeding, and delirium makes feeding hazardous.",
-              "Dry mouth, reflux, feeding tubes, intubation, neck surgery, and radiation also trigger dysphagia; vertebral osteophytes alone rarely cause it."
+              "Tongue pressure tracks handgrip strength: sarcopenia and frailty predict dysphagia.",
+              "Older adults swallow more often during inspiration, so material can enter the airway when breathing resumes.",
+              "Traps: vertebral osteophytes alone rarely cause dysphagia; feeding a delirious patient may be disastrous."
             ]
           }
         ],
@@ -6009,9 +5997,8 @@
           {
             "title": "",
             "items": [
-              "Myasthenia gravis brings fatigable chewing, ptosis, diplopia, and nasal dysphagia worse late in the day, sparing reflexes and sensation.",
-              "About eighty-five percent generalize; acetylcholine receptor antibodies mark eighty-five percent generalized and fifty percent ocular, while muscle-specific kinase marks forty percent receptor-negative generalized.",
-              "Repetitive nerve stimulation shows a decrement over ten percent at three hertz, and ten to fifteen percent have thymoma on chest imaging."
+              "Fatigable chewing, ptosis and diplopia that worsen late in the day and improve with rest; reflexes and sensation are spared.",
+              "Order acetylcholine receptor antibodies first; if negative, muscle-specific kinase, then LRP4 (lipoprotein receptor-related protein 4); image the chest for thymoma."
             ]
           }
         ],
@@ -6038,9 +6025,9 @@
           {
             "title": "",
             "items": [
-              "Over two thousand drugs cause dry mouth: anticholinergics directly, while diuretics and calcium channel blockers act via other non-anticholinergic mechanisms.",
-              "Dihydropyridine calcium channel blockers and nitrates slow peristalsis and relax the lower esophageal sphincter, while large pills with incomplete transit can cause esophageal injury.",
-              "Delirium-promoting drugs (anticholinergics, opiates, benzodiazepines) and extrapyramidal antipsychotics delay tongue and bulbar neuromuscular responses."
+              "Dry: anticholinergics; diuretics and calcium channel blockers dry the mouth by other mechanisms.",
+              "Slow: dihydropyridines and nitrates reduce peristalsis and relax the lower esophageal sphincter.",
+              "Sedated: delirium-promoting drugs and antipsychotics delay bulbar responses; Pill-burned: large pills that stall in the esophagus."
             ]
           }
         ],
@@ -6062,9 +6049,9 @@
           {
             "title": "",
             "items": [
-              "Watch four warning groups: lowered alertness, altered meal approach (wash-downs, long meals), impaired oropharyngeal function (wet voice, pocketing), and swallow complaints.",
-              "Oral trouble hinders chewing and starting; pharyngeal trouble causes immediate or delayed choking; esophageal trouble sticks behind the sternum seconds later.",
-              "Solid-only dysphagia signals mechanical narrowing (intermittent ring versus progressive stricture or cancer); solids and liquids suggest dysmotility, and depression or parkinsonism can mimic."
+              "Mouth can't start the swallow; throat chokes at once or after a delay; chest sticks behind the sternum seconds later.",
+              "Solids only means mechanical (intermittent ring; progressive stricture or cancer); solids and liquids mean a motility disorder.",
+              "Mimics: in frail patients, depression or early parkinsonism can show only weight loss and slow eating."
             ]
           }
         ],
@@ -6079,9 +6066,8 @@
           {
             "title": "",
             "items": [
-              "Bedside screening lacks sufficient evidence in general inpatients 65 or older without stroke or Parkinson disease, risking false negatives and missing pathophysiology.",
-              "Patients rarely volunteer dysphagia, so probe with trigger words—swallowing, chewing, moving food to the throat, coughing, or choking.",
-              "Core teams unite speech-language pathologist, dietitian, social worker, and clinician, pairing validated symptom questionnaires with the ninety-milliliter water swallow test."
+              "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing, choking.",
+              "Trap: evidence does not support routine bedside screening of general inpatients aged 65 or older without stroke or Parkinson disease; it misses silent aspiration and shows no pathophysiology."
             ]
           }
         ],
@@ -6089,20 +6075,19 @@
         "revisionGroup": "Assessment"
       },
       {
-        "title": "VFSS and FEES evaluation",
+        "title": "Videofluoroscopy and endoscopic evaluation",
         "mnemonic": "Bedside suspects, Barium films motion, Scope feeds real food.",
         "page": "448–449",
         "groups": [
           {
             "title": "",
             "items": [
-              "A speech-language pathologist runs a four-part bedside exam—history, voice, sensorimotor, trial swallows—that only raises suspicion and cannot rule out silent aspiration.",
-              "Modified barium swallow (videofluoroscopy) is most used: it replays dynamic flow and tests postures, but limits minutes for radiation and uses barium, not food.",
-              "Fiberoptic endoscopic evaluation of swallowing (FEES) is second, offering portable, repeatable real-food exams and biofeedback, though pharyngeal constriction briefly whites out the view."
+              "The bedside exam only raises suspicion; no cough does not exclude silent aspiration.",
+              "Videofluoroscopy (modified barium swallow) is most used and tests postures and textures; fiberoptic endoscopic evaluation of swallowing (FEES) is portable and uses real food but whites out mid-swallow."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 31-7, pp448–449; Harrison 22e, p296; 2026 AHA/ASA Adult Stroke Rehabilitation Guideline; Canadian Stroke Best Practice Recommendations 2019",
+        "source": "Hazzard 8e, Table 31-7, pp448–449; Harrison 22e, p296",
         "revisionGroup": "Assessment"
       },
       {
@@ -6113,9 +6098,8 @@
           {
             "title": "",
             "items": [
-              "Sit upright, turn the head toward the hemiparetic side to close it off, and tuck the chin forty-five degrees for uncoupled swallows.",
-              "Eat slowly with teaspoon bites, zero distractions, no mixing solids with liquids, and cutout cups or straws to avoid backward head tilt.",
-              "Progressive resistance exercises aim to build reserve rather than deplete it: eight-week tongue strengthening, five-week expiratory training, and six-week supine head-lifts."
+              "Turn toward the weak side, tuck the chin for uncoupled swallows, and avoid tipping the head back (use a cut-out cup or straw).",
+              "Exercise builds reserve rather than draining it: tongue strengthening, expiratory muscle training and head-lift programmes."
             ]
           }
         ],
@@ -6123,16 +6107,15 @@
         "revisionGroup": "Management"
       },
       {
-        "title": "Thickened liquids and IDDSI",
+        "title": "Thickened liquids and free water",
         "mnemonic": "Thick stops spills fast, yet Thirst climbs; Free water flows between meals.",
         "page": "450",
         "groups": [
           {
             "title": "",
             "items": [
-              "Thin liquids aspirate easiest; in dementia or Parkinson disease, thickened liquids beat chin-down immediately, yet three-month pneumonia showed no difference and dehydration rose (six versus two percent).",
-              "International Dysphagia Diet Standardisation Initiative levels 0 to 7 (drinks 0–4, foods 3–7) replace nectar and honey thickness labels.",
-              "Free-water protocols allow thin water between meals after intensive oral care, tested only in small, cognitively intact, ambulatory rehabilitation inpatient groups."
+              "Honey-thick stops aspiration best on screen, yet 3-month pneumonia did not differ from chin-down, and thickened liquids brought more dehydration.",
+              "Free water between meals after oral care was tested only in small, ambulatory, cognitively intact rehabilitation groups."
             ]
           }
         ],
@@ -6147,9 +6130,9 @@
           {
             "title": "",
             "items": [
-              "Minimize dysphagia-risk drugs, check which tablets crush safely, and take pills upright with ample fluid to prevent pill esophagitis.",
-              "Clean teeth and mouth several times daily because aspirated saliva spreads infection, though nursing-home oral-care trials did not significantly lower pneumonia incidence.",
-              "Avoid antipsychotics, sedatives, and unneeded proton pump inhibitors linked to pneumonia; angiotensin-converting enzyme inhibitors may protect by boosting cough."
+              "Take pills upright with plenty of water; check which tablets may be crushed.",
+              "Clean the mouth several times daily, although a nursing-home brushing-plus-chlorhexidine trial did not lower pneumonia.",
+              "Trap: antipsychotics, sedatives and unneeded proton pump inhibitors raise risk; angiotensin-converting enzyme inhibitors may protect by boosting cough."
             ]
           }
         ],
@@ -6176,9 +6159,8 @@
           {
             "title": "",
             "items": [
-              "Base feeding decisions on dignity, autonomy, and quality of life—not swallow tests alone—putting the competent patient's wishes ahead of family views.",
-              "Nasogastric tubes can cause agitation and sinusitis, gastrostomies risk cellulitis and bacteremia, and both increase diarrhea and pressure ulcers without stopping salivary aspiration.",
-              "No evidence shows feeding tubes prolong survival in dementia with dysphagia or that early placement improves poststroke functional recovery; guidelines urge serious reconsideration in dementia and prefer careful hand feeding."
+              "Swallow tests alone do not decide: weigh autonomy, dignity and quality of life; the competent patient's wishes come before the family's.",
+              "No evidence that tubes prolong survival in dementia or that early placement helps poststroke recovery; tubes still carry diarrhea and pressure-ulcer risk."
             ]
           }
         ],
@@ -6205,13 +6187,12 @@
           {
             "title": "",
             "items": [
-              "American Geriatrics Society guidance recommends against percutaneous feeding tubes in advanced dementia, offering careful oral hand feeding since food is preferred.",
-              "Careful hand feeding matches tube feeding for survival, aspiration pneumonia, function, and comfort without increasing agitation, physical or chemical restraints, or pressure ulcers.",
-              "Observational reviews show no survival or quality-of-life gain from tubes, while gastrostomy worsens pressure ulcers; comfort, not calorie quotas, guides hand feeding."
+              "American Geriatrics Society: offer careful hand feeding, not percutaneous tubes, in advanced dementia; tubes are associated with agitation, restraints and new pressure ulcers.",
+              "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated."
             ]
           }
         ],
-        "source": "American Geriatrics Society (AGS) Choosing Wisely items 1 (2013) & 8 (2014); AGS Feeding Tubes in Advanced Dementia Position Statement (J Am Geriatr Soc 2014;62:1590–1593); Mitchell, N Engl J Med 2015; Davies 2021 Cochrane; ESPEN 2022.",
+        "source": "American Geriatrics Society (AGS) Choosing Wisely items 1 (2013) & 8 (2014); AGS Feeding Tubes in Advanced Dementia Position Statement (J Am Geriatr Soc 2014;62:1590–1593); Mitchell, N Engl J Med 2015; Davies 2021 Cochrane; ESPEN 2022. Israel Ministry of Health national panel on PEG in dying patients with dementia (decisions a–i).",
         "tested": [
           {
             "sitting": "2020",
@@ -6468,32 +6449,34 @@
     "33s": [
       {
         "title": "Low-vision epidemiology and functional impact",
-        "mnemonic": "One in four after 85, Third for ADL help, 2×–3× harder daily tasks—most retain useful sight.",
+        "mnemonic": "Arthritis, Heart, then Eyes: vision is third in line for daily-living help.",
         "page": "469–470",
         "groups": [
           {
             "title": "",
             "items": [
-              "Visual impairment climbs steeply after age 75 and affects 1 in 4 older adults after age 85, yet most visually impaired older adults retain useful vision.",
-              "Vision loss ranks third among chronic causes of needing help with activities of daily living (ADLs)—behind arthritis and heart disease—and ~60% of noninstitutionalized visually impaired adults have another impairment (hearing, falls, cardiopulmonary stamina, cognition); versus sighted peers, difficulty is 2× for walking, >2× for bed/chair transfers, and 3× for going outside or preparing meals.",
-              "Vision impairment is associated with fewer completed preventive screenings, longer hospital stays, and higher readmissions and post-discharge costs; the 2024 Lancet Commission lists uncorrected vision loss as a potentially modifiable late-life dementia risk (2% attributable fraction, relative risk 1.47), while cataract extraction associates with lower incident dementia (hazard ratio 0.71) in longitudinal cohort data."
+              "Activities of daily living (ADLs): vision loss ranks third for needing help, behind arthritis and heart disease.",
+              "Versus sighted peers: twice the difficulty walking, three times the trouble getting outside or making a meal.",
+              "About 60% of community-dwelling visually impaired adults carry another impairment: hearing, falls, stamina or cognition.",
+              "Most keep useful vision, so rehabilitation pays."
             ]
           }
         ],
-        "source": "Hazzard 8e, p469–470; Lancet Commission on Dementia 2024",
+        "source": "Hazzard 8e, p469–470",
         "revisionGroup": "Epidemiology and functional impact"
       },
       {
         "title": "Normal visual aging versus pathologic acuity loss",
-        "mnemonic": "Sharp high-contrast chart holds; Glare/dim drop 6/9 to 6/48; Presbyopia needs Plus around 45.",
+        "mnemonic": "Aging dims, glares and fades, but does not blur the bright chart: a drop on the high-contrast chart is disease.",
         "page": "470–472",
         "groups": [
           {
             "title": "",
             "items": [
-              "Reduced media transmission, light scatter, and miosis cause universal visual aging mostly uncorrectable by glasses, yet healthy aging causes only a modest decrease in high-contrast acuity—a clear drop in corrected high-contrast acuity is pathologic and requires eye evaluation.",
-              "In a sample of 900 older observers, median acuity at age 82 fell from 6/9 (20/30) at high contrast to ~6/16.5 (20/55) at low contrast/high light, 6/36 (20/120) at low contrast/dim light, and 6/48 (20/160) at low contrast with glare (young observers lost ~1 line), so older adults need higher contrast and 2–3× more light.",
-              "Seven normal changes: presbyopia from ~age 45 (plus/convex near lenses), low-contrast loss, glare sensitivity (sun lenses/visors), slowed dark adaptation (remove sunglasses indoors and wait before walking), color loss (lens yellowing blurs darks, pill pastels, blue–green–violet), narrowed attentional field (driving/mobility risk), and reading speed up to one-third slower despite intact accuracy."
+              "Exam 2020: slower focusing, dark-color confusion and slow dark adaptation are normal; a clear drop in corrected high-contrast acuity is pathologic.",
+              "Most aging changes (clouded media, light scatter, small pupil) are not fixed by spectacles.",
+              "Pill pastels and navy, black or brown blur first: ask how she tells her tablets apart.",
+              "Bright to dim: sunglasses on outside, off inside, and wait before walking."
             ]
           }
         ],
@@ -6509,49 +6492,51 @@
       },
       {
         "title": "Multifocal spectacles and falls prevention",
-        "mnemonic": "Bifocal blurs the bottom step (OR 2.29); Single-vision distance saves outdoor walkers 40%.",
+        "mnemonic": "The Bifocal Bottom Blurs the step.",
         "page": "472",
         "groups": [
           {
             "title": "",
             "items": [
-              "Bifocal and varifocal lenses place near-vision addition power in the lower visual field; as required add power rises with age, the lower segment blurs steps, curbs, stairs, and pets, especially outdoors.",
-              "Multifocal wearers are twice as likely to fall as single-focus wearers (adjusted odds ratio [OR] 2.29), and chin-tucking to peer over the segment worsens postural instability; consider separate single-vision near and distance glasses for fall-prone adults.",
-              "In the randomized Visual Intervention Strategy Incorporating Bifocal & Long-distance Eyewear (VISIBLE) trial (n = 606), single-vision distance glasses cut falls 40% (incidence rate ratio [IRR] 0.60) in regular outdoor walkers, but raised outdoor falls in frail indoor wearers—so restrict outdoor single-vision substitution to active walkers."
+              "Chin-tucking to look over the reading segment worsens postural sway.",
+              "Fall-prone? Ask the eye specialist about separate near and distance glasses.",
+              "Trial trap: distance-only glasses helped only regular outdoor walkers and raised outdoor falls in people who rarely go out."
             ]
           }
         ],
-        "source": "Hazzard 8e, p472; Lord et al. 2002; Haran et al. BMJ 2010",
+        "source": "Hazzard 8e, p472; Lord et al. 2002; Haran et al. 2010",
         "revisionGroup": "Normal age-related visual changes and spectacles"
       },
       {
         "title": "Leading ocular causes of low vision",
-        "mnemonic": "AMD waves center, Diabetes fluctuates/veils, Cataract scatters glare, Glaucoma startles like jack-in-the-box.",
+        "mnemonic": "Macula Waves, Diabetes Fluctuates, Cataract Glares, Glaucoma pops up like a Jack-in-the-box.",
         "page": "473–474",
         "groups": [
           {
             "title": "",
             "items": [
-              "Age-related macular degeneration (AMD) may cause wavy metamorphopsia and central scotomas, impairing reading, depth, contrast, color, and face recognition (bilateral central scotomas usually form an eccentric preferred retinal locus [PRL]); Age-Related Eye Disease Study 2 (AREDS2) replaces beta-carotene with lutein/zeaxanthin for intermediate or advanced dry AMD, faricimab and aflibercept 8 mg extend wet AMD dosing to 12–16 weeks, and complement inhibitors modestly slow geographic atrophy lesion growth without acuity gain.",
-              "Diabetic retinopathy causes macular-edema foveal blur, scattered hemorrhage/laser scotomas, retinal-detachment field cuts, fluctuating vision, and sudden hemorrhage described as smoky vision, a dropped veil, or black/red strings.",
-              "Cataract causes lens-opacity glare, scatter, contrast/color loss, and myopic shift—operate for lifestyle limits (phacoemulsification preserves the posterior capsule for an intraocular lens [IOL] implant); glaucoma is a progressive optic neuropathy (roughly one-third open-angle cases have normal intraocular pressure) stealing peripheral fields with collisions and 'jack-in-the-box' startle."
+              "Age-related macular degeneration (AMD): bilateral central scotomas usually create a preferred retinal locus (PRL), sometimes without her knowing a scotoma exists.",
+              "Diabetic retinopathy: sudden 'smoky vision, dropped veil, black or red strings' means hemorrhage.",
+              "Cataract: operate when it interferes with her lifestyle; an intraocular lens implant restores normal acuity in most.",
+              "Glaucoma takes the periphery: collisions, and a startle when people pop into view."
             ]
           }
         ],
-        "source": "Hazzard 8e, p473–474; AREDS2 2022; TENAYA/LUCERNE 2022; PULSAR 2024; OAKS/DERBY & GATHER2 2023",
+        "source": "Hazzard 8e, p473–474",
         "revisionGroup": "Prevalent age-related causes of visual impairment"
       },
       {
         "title": "Stroke and traumatic brain injury visual deficits",
-        "mnemonic": "20%–40% of strokes hit sight: Postchiasmatic = Homonymous (do perimetry) plus Neglect, Misreach, Agnosia.",
+        "mnemonic": "After the chiasm, both eyes lose the same side: homonymous.",
         "page": "473–474",
         "groups": [
           {
             "title": "",
             "items": [
-              "Between 20% and 40% of strokes cause visual disorders; unilateral prechiasmatic injury affects one ipsilesional field, whereas postchiasmatic injury causes binocular homonymous defects (most commonly hemianopsia, then quadranopsia and paracentral scotomas).",
-              "Perimetry is essential because patients often remain unaware of missing fields despite collisions or reading loss; systematic oculomotor gaze-shifting and visual-perceptual training improve functional scanning.",
-              "Higher-order cortical deficits after stroke or traumatic brain injury (TBI) include visual neglect (one-sided shaving/dressing), visuospatial misjudgment (misreaching, erratic reading saccades), and visual agnosia (mistaken object identity)—undetected deficits may cause false-negative impressions on visual cognitive or motor tests."
+              "Patients often do not know a field is missing: only perimetry finds it.",
+              "Hemianopsia is the commonest field loss, then quadranopsia, then paracentral scotoma.",
+              "Neglect shows as a half-shaved face or a half-dressed body.",
+              "Traumatic brain injury (TBI) trap: an undetected visual deficit makes cognitive and motor tests look falsely poor."
             ]
           }
         ],
@@ -6560,32 +6545,34 @@
       },
       {
         "title": "Geriatrician screening, dual referral, and functional exam",
-        "mnemonic": "Two charts (Log + Pelli-Robson), Two referrals (Eye + Rehab) below 6/15 (6/12 AAO), Face-Name-Wall.",
+        "mnemonic": "Two charts, two referrals: logarithmic acuity plus Pelli-Robson contrast; eye specialist plus vision rehabilitation professional.",
         "page": "474–478",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screen with a logarithmic acuity chart and Pelli-Robson contrast chart, set goals using Low-Vision Visual Functioning Questionnaire-20 (VFQ-20; 20 items rated 1–4, 5 = nonvisual nonperformance), and make dual referrals to eye care and certified vision rehabilitation for better-eye acuity below 6/15 (20/50; best-corrected <6/12 [20/40] per 2022 American Academy of Ophthalmology [AAO]) or for disabling field, contrast, glare, adaptation, traumatic brain injury (TBI), or cataract-with-maculopathy deficits.",
-              "Clinic habits: pre-visit phone goal history (insulin syringes, glucometers, ostomy bags), face and speak directly, announce entry/exit, offer arm for sighted guide (step behind in narrow halls), leave a touchable wall/furniture, and give concrete spatial cues instead of pointing.",
-              "Up to 50% of nursing home residents have low vision, yet in individual studies an estimated 25% of eligible residents were referred and only 11% across 19 nursing homes had an eye exam in 2 years; daily-environment functional exams span 8 domains (acuities, fields, color/contrast, ocular motor, perceptual, lighting, cues, activities of daily living [ADLs] and instrumental activities of daily living [IADLs]; newsprint needs ~6/12 or better), while Israel's blind certificate requires total blindness, corrected better-eye acuity ≤3/60, or field ≤20° (biennial Ministry of Health eye exams)."
+              "Refer even with good acuity if field loss, low contrast, glare, slow adaptation or TBI limit function; cataract candidates with macular disease may benefit from preoperative training.",
+              "Clinic: face her, say your name, announce leaving, never leave her standing without a wall to touch, and say 'the red chair against the white wall to your right' instead of pointing.",
+              "Nursing homes: in one study only 25% of eligible residents were referred, and referral ignored whether residents complained.",
+              "Israel: blind certificate = total blindness, better-eye acuity 3/60 or worse, or a field of 20° or less (Welfare Ministry directive 6.3)."
             ]
           }
         ],
-        "source": "Hazzard 8e, p474–478; AAO Vision Rehabilitation PPP 2022; Israel MoH & Welfare Dir 6.3",
+        "source": "Hazzard 8e, p474–478; Kol-Zchut, blind certificate (Welfare Ministry directive 6.3)",
         "revisionGroup": "Geriatrician's role, referral criteria, and assessments"
       },
       {
         "title": "Low-vision devices, safety, and reading rehabilitation",
-        "mnemonic": "Stand needs bifocals, Scope needs a seat, Reverse-scope widens the street; PRL below speeds reading.",
+        "mnemonic": "Stand magnifier needs Bifocals; a telescope needs a Seat; a reverse telescope widens the Street.",
         "page": "478–482",
         "groups": [
           {
             "title": "",
             "items": [
-              "Rehabilitation uses adult learning (andragogy) and home loan trials because guided therapy beats devices alone; never walk viewing through monoculars/binoculars (spectacle television binoculars are seated-only), use spectacle mounts for severe tremor, optimize ergonomics (high-back chair, lumbar/cervical support, footstool, reading stand, task lamp), and include caregiver relief in cognitive decline.",
-              "Six aid groups: relative distance (high-plus spectacles free hands; stand magnifiers need bifocals; handheld), relative size (large print), angular telescopes (Galilean/Keplerian, permitted bioptics), closed-circuit television (CCTV: highest zoom, widest field, contrast/color), field-expanders (reverse telescopes, horizontal minifiers, base-out prisms, hemianopic mirrors), and nonoptical/universal tools (filters, pinhole glasses, stencils, voice-over, spoken global positioning system [GPS] with screen refraction).",
-              "Three-step training covers unaided skills (fixation, scanning, tracking, preferred retinal locus [PRL]), device-assisted skills (focal distance, eye-head coordination, eccentric viewing), and daily tasks; in a Swedish study, 71% could read newspapers post-rehabilitation (48% at 3 years) while fluent readers (≥70 words/minute) rose from 41% to 48%, and in another study of macular loss a PRL below the scotoma gave faster reading while word accuracy and comprehension can remain near normal despite slow rates."
+              "Guided therapy beats a prescription alone; lend the device for a home trial first.",
+              "Never walk while looking through monoculars or binoculars; severe tremor favors spectacle-mounted aids.",
+              "Closed-circuit television (CCTV) gives the most magnification and the widest field.",
+              "Reading is the main goal: a PRL below the scotoma reads faster; macular atrophy size limits speed, not comprehension."
             ]
           }
         ],
@@ -6594,15 +6581,16 @@
       },
       {
         "title": "Accessible lighting, contrast, safety, and room orientation",
-        "mnemonic": "Flex-lamp close (1/distance²), Yellow on Navy, Doors all open or closed, Trail walls from the doorway.",
+        "mnemonic": "Light falls with distance squared: bring the lamp, not the ceiling.",
         "page": "482–484",
         "groups": [
           {
             "title": "",
             "items": [
-              "Match adjustments to deficit (magnify central loss; minify/step back peripheral loss); by the inverse-square law (1/distance²), close flex-arm lamps beat ceiling lights for 2–3× illumination without glare, step-edge triangular shadows cue depth while curb wall shadows trip, reader preference guides bulb type (shaded fluorescent, multiple incandescent, filtered halogen given blue-light caution, full-spectrum neodymium oxide), avoid abrupt bright-to-dim transitions, and use 'night-hunter' lights for severe field loss.",
-              "Maximize contrast (light objects on dark trays and vice versa, yellow on navy blue, stair-edge tape, remove busy patterns), prevent collisions (doors fully open or closed, chairs tucked, furniture flush to walls, outward circular scanning), and add nonvisual cues (colored can bands, nubby dial dots, stove flame-tamer plates, olfactory cooking cues, speech output, and a long white cane for drop-offs).",
-              "Orient unfamiliar rooms unhurriedly using three family-taught methods: starting/ending point from doorway (hand-trail furniture, name walls), compass or clock-face coordinates, and multisensory landmarks (dining aromas, vending hum and glow)."
+              "Central loss: enlarge or move closer; peripheral loss with good acuity: minify or step back.",
+              "Doors fully open or fully closed: a half-open door hits a narrow field.",
+              "Bulb type: let her preference decide; objective reading did not differ in one study.",
+              "Orientation: start at the door, name walls by features ('bed wall'), and never rush."
             ]
           }
         ],
@@ -6611,15 +6599,16 @@
       },
       {
         "title": "Psychosocial adaptation, family support, and palliative care",
-        "mnemonic": "Family predicts 2-year device use; Knock-Name-Natural tone, Fixed bedside spot, Clocked plate, Elbow pace.",
+        "mnemonic": "Family keeps the magnifier in use.",
         "page": "479, 484–487",
         "groups": [
           {
             "title": "",
             "items": [
-              "Adaptation timing contrasts loss theory (grieving sighted identity first) with stereotype/confidence theory (rehabilitation itself should reduce stigma-driven depression); trying to 'pass' as sighted may cause missed greetings, falls, and burns, whereas support groups and short-term counseling aid coping and assertiveness training lowers depression.",
-              "In one study, supportive family or caregivers were the strongest predictor of continued device use 1–2 years post-prescription; educating relatives explains seemingly contradictory behaviors (spotting a floor coin yet hitting a half-open door from peripheral field loss).",
-              "Palliative vision care protects hobbies, pain diversions, and devotional audio: keep spectacles, magnifiers, phone, call bell, and bedside table in fixed reachable spots (never move items without notifying and guiding the hand), knock and identify yourself, speak naturally (using 'look', 'see', 'blind'), narrate touch, orient rooms by compass from bed and meals by clock face, and use Human Guide walking one step ahead while the patient holds your elbow."
+              "Loss theory: grieve first, then rehabilitate; confidence theory: rehabilitation itself lifts depression.",
+              "Picks up a coin yet walks into a half-open door: peripheral field loss, not pretending.",
+              "Palliative bedside: spectacles, magnifier, phone and call bell in one fixed spot; never move them without telling her.",
+              "Human Guide: she holds your elbow; you walk one step ahead at her pace."
             ]
           }
         ],
@@ -6749,32 +6738,32 @@
     "35s": [
       {
         "title": "Biopsychosocial model and communication barriers",
-        "mnemonic": "IBM = Interactive, Bidirectional, Mutual: clinicians Ask first, even without a partner.",
+        "mnemonic": "IBM: Interactive, Both ways, Mutual: the doctor asks first, partnered or not.",
         "page": "503–506",
         "groups": [
           {
             "title": "",
             "items": [
-              "The interactive biopsychosocial model (IBM) links sexuality and health bidirectionally across biological, psychological, and social domains with a partner: illness and drugs can impair sex, while intimacy may promote health (older women cite better circulation, endorphins, arthritic pain relief, and security), and aging may bring closer partner knowledge and less inhibition.",
-              "Because women outlive men (Israel: life expectancy at birth 85.9 versus 81.4 years; at ≥65, 31% widowed—~70% at ≥85—versus 9% of men), older women more often age unpartnered or as caregivers; inactive heterosexual couples most commonly cite the male partner's health.",
-              "Older women—even unpartnered—value sex and expect clinicians to initiate discussion, yet barriers include discomfort with male/younger doctors, fear of painful exams or orientation bias, and perceived assumptions that elders are asexual."
+              "Interactive biopsychosocial model (IBM): illness and drugs can impair sex, while intimacy, and even aging, may help health; always ask about the partner's health too.",
+              "Trap: an inactive heterosexual couple most often blames the man's health, not hers.",
+              "Older women expect the physician to raise sex; they fear seeming asexual to the doctor, a painful exam, or orientation bias."
             ]
           }
         ],
-        "source": "Hazzard 8e, p503–506; Israel Central Bureau of Statistics 2026",
+        "source": "Hazzard 8e, p503–506",
         "revisionGroup": "Biopsychosocial framework, communication barriers, and care settings"
       },
       {
         "title": "Sexuality in dementia, long-term care, and palliation",
-        "mnemonic": "Consent fluctuates in dementia—write wishes early; Palliation times pain meds and permits hormones.",
+        "mnemonic": "Consent waxes and wanes: write intimacy wishes into the advance directive early.",
         "page": "505–507",
         "groups": [
           {
             "title": "",
             "items": [
-              "In community-dwelling cognitive impairment, men are more often partnered than women (83% versus 57%), ~half of partnered adults—40% aged 80–91—stay active, and 14% of women and 17% of men have obligatory/unaroused sex; since consent fluctuates, document intimacy wishes early in advance directives.",
-              "Long-term care residents are less active (partner scarcity, lost privacy, dysfunction, negative staff attitudes); lesbian, gay, bisexual, and transgender (LGBT) residents face stigma and dementia raises exploitation risk, so rights-oriented facilities offer private rooms and staff training.",
-              "In palliative care, serious illness does not end intimacy wishes: when comfort leads goals, clinicians may offer sex hormones even after estrogen-sensitive cancer and time breakthrough analgesia pre-sex for nonhormonal dyspareunia."
+              "Cognitive impairment: men are more often partnered than women, many partnered adults stay sexually active, and some have obligatory sex.",
+              "Long-term care: rights-based homes give private rooms and train staff; cognitive impairment raises exploitation risk.",
+              "Palliation trap: sex hormones may be offered even after an estrogen-sensitive cancer; time breakthrough analgesia before sex."
             ]
           }
         ],
@@ -6782,33 +6771,33 @@
         "revisionGroup": "Biopsychosocial framework, communication barriers, and care settings"
       },
       {
-        "title": "Partnership, sexually active life, and STIs",
-        "mnemonic": "Viruses win, Oils wreck latex, Spermicides skip menopause—Female condoms need no full erection.",
+        "title": "Partnership, sexually active life, and sexually transmitted infections (STIs)",
+        "mnemonic": "No pregnancy is not no infection: Water or Silicone with latex, Oil weakens it; the Female condom needs no full erection.",
         "page": "507–509",
         "groups": [
           {
             "title": "",
             "items": [
-              "Partnership drives activity (by age 85, ~40% of women are partnered, <20% active overall); active partnered frequency matches younger adults, masturbation persists regardless of partner, good health is associated with 3–6 extra sexually active years, and ~50% of active older women report one bothersome problem (nearly one-third report two).",
-              "Bacterial sexually transmitted infections (STIs) are rare overall (<1%) though rates of some may be higher in residential communities: Chlamydia trachomatis (doxycycline 100 mg twice daily × 7 days), Neisseria gonorrhoeae (ceftriaxone 500 mg intramuscularly once; 1 g if ≥150 kg), and syphilis (benzathine penicillin G 2.4 million units intramuscularly once early; 3 weekly doses late latent with normal cerebrospinal fluid).",
-              "Viral STIs predominate: herpes simplex virus 2 (HSV-2, higher in older women than men; acyclovir/valacyclovir/famciclovir), high-risk human papillomavirus (HR-HPV, cervical cancer mortality), and heterosexual human immunodeficiency virus (HIV) across atrophic mucosa; advise single-use male condoms, nitrile female condoms (no full erection needed), or dental dams with water/silicone lubricants—skip oil lubricants (degrade latex) and postmenopausal spermicides (shorter shelf-life; associated with urinary tract infection [UTI] in younger women)."
+              "Check the denominator: partnered women stay active, but overall rates fall because partners die first (Israel: about 70% of women aged ≥85 are widowed).",
+              "Viral sexually transmitted infections (herpes simplex virus 2, human papillomavirus, human immunodeficiency virus [HIV]) outnumber bacterial ones; atrophic mucosa tears, easing HIV entry.",
+              "Skip spermicide condoms after menopause (shorter shelf-life; linked to urinary tract infection in younger women); barriers are single-use."
             ]
           }
         ],
-        "source": "Hazzard 8e, p507–509; CDC STI Treatment Guidelines 2021",
+        "source": "Hazzard 8e, p507–509; Israel Central Bureau of Statistics 2026",
         "revisionGroup": "Sexual partnership, activity, problems, STIs, and violence"
       },
       {
         "title": "Intimate partner violence and elder sexual abuse",
-        "mnemonic": "Silence hides 1-in-4 lifetime IPV: screen privately, check devices/care, report helpless abuse (§368d).",
+        "mnemonic": "Ask alone, ask every year: threats, forced sex, and who controls her cane, pills and toilet.",
         "page": "509–510",
         "groups": [
           {
             "title": "",
             "items": [
-              "Lifetime intimate partner violence (IPV) affects 20%–26% of older women (severe abuse/forced sex in nearly 40% in one study); unpartnered status, dementia, and institutionalization heighten abuse risk.",
-              "Trauma predisposes to vaginismus, dyspareunia, anorgasmia, lost pleasure, and disturbing fantasies, where psychotherapy combined with medical care and/or physical therapy can be effective.",
-              "Screen privately at new/annual visits and disclose reporting limits (Israel Penal Law §368d mandates reporting helpless-elder or facility abuse/sexual offenses to a social worker or police); ask about threats, forced sex, and device/care interference, and suspect abuse with injury, vague recurrent visits, acute mental changes, or an interfering companion."
+              "Intimate partner violence (IPV): risk rises with no partner, cognitive impairment, or institutional living; trauma predisposes to vaginismus, dyspareunia and anorgasmia.",
+              "Red flags in acute care: unexplained injury, vague recurrent visits, acute confusion, or a companion who interferes.",
+              "Israel: a physician must report suspected abuse of a helpless person by a carer to a social worker or the police (Penal Law §368d); state this limit before she discloses."
             ]
           }
         ],
@@ -6817,36 +6806,38 @@
       },
       {
         "title": "Sexual response cycles and systemic disease links",
-        "mnemonic": "Basson Bends the line (desire follows arousal); Counsel post-MI within 1 week; Side-lie for stiff hips.",
-        "page": "511–512, 514–515",
+        "mnemonic": "Basson Bends the line: desire may follow arousal; aging men 'feminize': slower, needing more touch.",
+        "page": "511–515",
         "groups": [
           {
             "title": "",
             "items": [
-              "Masters and Johnson's linear model (Kaplan added desire) shows variable female patterns needing direct clitoral stimulation; aging causes 'feminization of the male sexual response cycle' (longer foreplay, slower erections/recovery), whereas Basson's cyclical model lets desire follow arousal and adds partner availability, capacity, and consent.",
-              "Centrally, dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and testosterone facilitate response while serotonin (5-hydroxytryptamine, 5-HT) and prolactin inhibit it; peripherally, nitric oxide (NO), vasoactive intestinal peptide (VIP), prostaglandin E, and cholinergic fibers drive vasocongestion (serotonin inhibits), with hypothalamic-pituitary-ovarian (HPO) gonadotropin-releasing hormone (GnRH) pulsatility distinct from the hypothalamic-pituitary-adrenal (HPA) stress axis.",
-              "Microvascular disease (diabetes, smoking, hypercholesterolemia) blunts clitoral sensation; no antihypertensive class consistently harms female function, and sex can resume within 1 week after uncomplicated acute myocardial infarction (AMI; clinician counseling is the top predictor); suggest side-lying for hip/spine arthritis, screen for stool/urinary leakage or constipation after a hiatus, and offer dilators during/after pelvic radiation."
+              "Serotonin brakes desire, orgasm and genital congestion; dopamine, oxytocin and nitric oxide accelerate.",
+              "Post-infarction trap: her physician's counseling is the single strongest predictor that she resumes sex.",
+              "No antihypertensive class is consistently linked to female dysfunction: treat the blood pressure.",
+              "Hip or spine disease: side-lying or non-penetrative sex; after a sexual hiatus, screen for stool or urine leakage."
             ]
           }
         ],
-        "source": "Hazzard 8e, p511–512, 514–515; Masters & Johnson 1966; Kaplan 1979; Basson 2000",
+        "source": "Hazzard 8e, p511–515; Masters & Johnson 1966; Basson 2000",
         "revisionGroup": "Female sexual response models, menopause, and systemic physiology"
       },
       {
         "title": "Menopause, skin collagen loss, and GSM evaluation",
-        "mnemonic": "First 5 years shed a third of collagen; GSM dries, thins, alkalinizes—always examine persistent bleeding.",
+        "mnemonic": "The skin clock starts at the last period, not at birth.",
         "page": "513",
         "groups": [
           {
             "title": "",
             "items": [
-              "Median natural menopause is ~51 years (>1/3 of life postmenopausal), and ~1 in 5 report surgical menopause; bilateral oophorectomy abruptly removes ovarian androgens, whereas natural menopause causes relative androgen excess (serum androgens do not predict function; oral estrogen raises sex hormone-binding globulin [sex hormone-binding globulin (SHBG)], lowering free testosterone).",
-              "Estrogen loss sheds nearly one-third of dermal collagen in the first 5 years and ~2.1% yearly over 15 years—driven by postmenopausal years, not chronological age, and reversible with estrogen.",
-              "Genitourinary syndrome of menopause (GSM, 2014) depletes glycogen and lactobacilli, raises vaginal pH (vaginitis), and causes atrophy, dryness, dyspareunia, postcoital bleeding, urgency, recurrent urinary tract infections (UTIs), and incontinence; ongoing sex helps elasticity, and persistent irritation or bleeding always requires exam to exclude dermatitis, lichen sclerosus, infection, or cancer."
+              "Exam 2021: skin collagen loss tracks years since menopause, not chronological age, and estrogen restores it.",
+              "Genitourinary syndrome of menopause (GSM, 2014): less glycogen, fewer lactobacilli, higher pH, vaginitis.",
+              "Trap: persistent symptoms or postcoital bleeding need an exam, because lichen sclerosus, infection or cancer can mimic GSM.",
+              "Serum androgen levels do not predict sexual function."
             ]
           }
         ],
-        "source": "Hazzard 8e, p513; Brincat et al. 1987; Kamp et al. 2022",
+        "source": "Hazzard 8e, p513; Kamp et al. 2022",
         "tested": [
           {
             "sitting": "2021-Dec",
@@ -6858,15 +6849,16 @@
       },
       {
         "title": "PLISSIT counseling, DSM-5 criteria, and culprit drugs",
-        "mnemonic": "PLISSIT opens permission; Six months plus Personal distress (never partner-only) makes DSM-5.",
+        "mnemonic": "PLISSIT: Permission, Limited Information, Specific Suggestions, Intensive Therapy.",
         "page": "516–521",
         "groups": [
           {
             "title": "",
             "items": [
-              "Signal inclusivity visibly (nondiscrimination notice or rainbow flag), include a sexual-concerns intake item, and use PLISSIT—Permission, Limited Information, Specific Suggestions, Intensive Therapy (Extended PLISSIT [Ex-PLISSIT] embeds permission throughout)—plus Therapeutic Moment (Empathy, Validation, Healing, Expectations, Hope).",
-              "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) diagnoses need ≥~6 months of symptoms plus personal distress (never partner distress or low frequency alone), excluding medical, drug, relationship, intimate partner violence (IPV), or psychiatric causes: interest/arousal disorder (≥3 of 6 symptoms; ~75%–100% of encounters for excitement/pleasure or sensation items), orgasmic disorder (~75%–100% of occasions), and genito-pelvic pain/penetration disorder (≥1 of 4; omits generalized/situational specifier).",
-              "Treat incontinence, atrophy, sleep, or depression first; culprit classes include selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants (TCAs), monoamine oxidase inhibitors (MAOIs), opioids, antipsychotics, benzodiazepines, antiepileptics, aromatase inhibitors, tamoxifen, gonadotropin-releasing hormone (GnRH) agonists, histamine type 2 (H2) blockers, and steroids."
+              "Extended PLISSIT (Ex-PLISSIT) gives permission again at every step.",
+              "Diagnostic and Statistical Manual, 5th edition (DSM-5) trap: her own distress counts; a partner's dissatisfaction or low frequency alone does not.",
+              "DSM-5 merged dyspareunia with vaginismus (genito-pelvic pain/penetration disorder, the one without a generalized/situational specifier) and desire with arousal (interest/arousal disorder).",
+              "Treat incontinence, atrophy, poor sleep and depression first; this can offset drug side effects."
             ]
           }
         ],
@@ -6875,36 +6867,38 @@
       },
       {
         "title": "Clinical evaluation, nonhormonal care, and lubricants",
-        "mnemonic": "Moisturize 2–3× weekly, Lubricate for sex (Water for yeast, Silicone lasts, Oil wrecks latex); skip lasers.",
-        "page": "515, 521–523",
+        "mnemonic": "Water for yeast, Silicone lasts (but ruins silicone toys), Oil weakens latex.",
+        "page": "521–523",
         "groups": [
           {
             "title": "",
             "items": [
-              "Gauge distress informally or with Patient-Reported Outcomes Measurement Information System (PROMIS) sexual measures (Derogatis scale is unvalidated in older women); interview alone first, perform a consensual exam with cotton-swab test, hand mirror, and graded dilators (stenosis, atrophy, vaginismus).",
-              "Pair medical care with pelvic physical therapy (vaginismus, pelvic/low-back dyspareunia) and cognitive-behavioral therapy (CBT), mindfulness, sensate focus, or sex therapy; a clitoral vacuum pump may help microvascular loss, whereas vaginal lasers for vulvovaginal atrophy (VVA) lack controlled proof and carry burn/scarring warnings.",
-              "Use moisturizers 2–3× weekly plus lubricants during sex: water-based (yeast-prone safe, latex/silicone safe, dries faster), silicone-based (long-lasting, latex safe, avoid in yeast-prone women or silicone toys), oil-based (non-condom only, degrades latex); for acquired situational orgasmic disorder, prioritize masturbation/vibrator skills training (respecting limited experience ≥75), clitoral education, and sleep/arousal screening."
+              "Interview her alone first; the partner only with her permission.",
+              "The Derogatis distress scale is not validated in older women; use Patient-Reported Outcomes Measurement Information System (PROMIS) measures.",
+              "Orgasmic disorder: masturbation instruction ('sexual skills training'), mindful that women aged ≥75 often report little experience.",
+              "Vaginal lasers: not approved for vulvovaginal atrophy and offered only inside a randomized trial; a 2018 warning reported injuries."
             ]
           }
         ],
-        "source": "Hazzard 8e, p515, 521–523; ACOG Practice Bulletin 213; IMS White Paper 2018",
+        "source": "Hazzard 8e, p521–523; North American Menopause Society 2020; NICE NG23 2024",
         "revisionGroup": "Clinical evaluation and tailored management"
       },
       {
         "title": "Local hormones, GSM alternatives, and desire drugs",
-        "mnemonic": "Local estrogen beats desire pills: Prasterone 6.5 bedtime, Ospemifene 60 warns clots/uterus, skip Flibanserin ≥65.",
+        "mnemonic": "Desire drugs are for younger women: Flibanserin under 65, Bremelanotide before menopause.",
         "page": "513, 523",
         "groups": [
           {
             "title": "",
             "items": [
-              "For moderate-to-severe genitourinary syndrome of menopause (GSM) unresponsive to nonhormonal care, give low-dose vaginal estradiol (4 or 10 µg daily × 2 weeks then twice weekly; or 7.5 µg/day ring every 90 days) or 0.5 g conjugated equine estrogen (CEE) cream without routine progestogen (evaluate bleeding); after breast cancer, start nonhormonal and co-decide with oncology.",
-              "Oral ospemifene (60 mg daily with food) has a boxed warning (endometrial cancer, stroke, deep vein thrombosis [deep vein thrombosis (DVT)]) and avoids breast cancer, clots, undiagnosed bleeding, estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin; vaginal prasterone (dehydroepiandrosterone [dehydroepiandrosterone (DHEA)] 6.5 mg bedtime) lacks a boxed warning but avoids undiagnosed bleeding and is unstudied post-breast cancer.",
-              "Neither flibanserin (100 mg bedtime; avoid ≥65, liver impairment, moderate/strong cytochrome P450 3A4 [CYP3A4] inhibitors; boxed alcohol syncope warning; stop at 8 weeks) nor bremelanotide (1.75 mg subcutaneously ≥45 min pre-sex, ≤8/month; premenopausal only; avoid uncontrolled hypertension/cardiovascular disease; ~40% nausea) is approved postmenopausally in Hazzard; systemic DHEA and phosphodiesterase (PDE) inhibitors lack proven efficacy, off-label transdermal testosterone modestly aids postmenopausal hypoactive sexual desire disorder (HSDD, ~1 event/month, rare virilization), selective serotonin reuptake inhibitor (SSRI) dysfunction may respond in some women to dose reduction, switching, or adding bupropion (limited data), and tricyclic antidepressants (TCAs) or anticonvulsants used for vulvovestibulitis require caution for exaggerated central nervous system (CNS) effects."
+              "Low-dose vaginal estrogen needs no routine progestogen, but any postmenopausal bleeding needs evaluation (endometrial trials go only to 1 year).",
+              "Breast cancer history: nonhormonal first; avoid ospemifene; prasterone is unstudied.",
+              "Three approved options for postmenopausal sexual dysfunction: conjugated equine estrogen, ospemifene, intravaginal prasterone; no hormone is approved for interest/arousal disorder.",
+              "Testosterone: off-label; its only evidence-based female use is postmenopausal hypoactive sexual desire disorder; rare irreversible voice deepening and facial hair."
             ]
           }
         ],
-        "source": "Hazzard 8e, p513, 523; Ch 36 p536; NAMS 2020/2022; ACOG 2021; 2019 Global Consensus",
+        "source": "Hazzard 8e, p513, 523; Ch 36 p536; North American Menopause Society 2020; Davis et al. 2019 Global Consensus; FDA labels",
         "revisionGroup": "Clinical evaluation and tailored management"
       }
     ],
@@ -7313,9 +7307,8 @@
           {
             "title": "",
             "items": [
-              "Benign prostate hyperplasia favors the periurethral transition zone, unlike peripheral prostate cancer; genetically distinct, neither increases risk for the other.",
               "Dihydrotestosterone, made from testosterone by five-alpha-reductase, drives growth; without that enzyme, even high serum testosterone will not cause benign prostate hyperplasia.",
-              "Potentially modifiable risks include obesity, inactivity, high meat or fat intake, and antidepressants; vasectomy is no risk factor, and smoking data are inconclusive."
+              "Vasectomy is no risk factor; obesity, inactivity, a meat- and fat-rich diet, and antidepressants are modifiable ones."
             ]
           }
         ],
@@ -7331,7 +7324,7 @@
           {
             "title": "",
             "items": [
-              "The International Prostate Symptom Score (IPSS) sums seven items (0 to 35): 0 to 7 mild, 8 to 19 moderate, 20 to 35 severe.",
+              "The seven symptoms each score 0 to 5; the extra bother question is scored separately and not added to the total.",
               "A five-point IPSS shift means an 80 percent chance of true change; quality-of-life bother, not severity score alone, primarily guides treatment.",
               "Skip 'irritative versus obstructive' labels; hematuria, dysuria, or pelvic pain suggest stones, infection, or cancer, and review bladder-weakening drugs."
             ]
@@ -7350,7 +7343,7 @@
             "title": "",
             "items": [
               "Almost eighty percent of older men have nocturia; three causes drive it: nocturnal polyuria, sleep disturbance, and lower urinary tract dysfunction.",
-              "Nocturnal polyuria means one-third or more of daily urine passed asleep, often from supine edema mobilization or obstructive sleep apnea.",
+              "Nocturnal polyuria often comes from edema fluid mobilized on lying down or from obstructive sleep apnea.",
               "Keep a three-day bladder diary, counting the first morning void as nighttime, and treat polyuria or sleep problems before prostate drugs."
             ]
           }
@@ -7368,7 +7361,7 @@
             "title": "",
             "items": [
               "Routine workup needs only urinalysis; skip creatinine, digital rectal exam misjudges volume, and consider vitamin B12 for high residual or retention.",
-              "Skip initial postvoiding residual in uncomplicated mild-moderate cases; peak flow above 12 milliliters per second (void 150 milliliters or more) excludes obstruction.",
+              "Skip initial postvoiding residual in uncomplicated mild-moderate cases; a normal peak flow excludes obstruction, but a low one cannot tell obstruction from a weak detrusor.",
               "Reserve urodynamics for failed therapy or frail surgical candidates; pressure-flow diagnoses bladder outlet obstruction, whereas cystoscopy checks hematuria, pain, or failed therapy."
             ]
           }
@@ -7396,7 +7389,7 @@
           {
             "title": "",
             "items": [
-              "Under ten percent need upfront surgery; refer promptly for hematuria, stones, recurrent urinary tract infections, or urinary retention above 250 to 300 milliliters.",
+              "Under ten percent need upfront surgery; refer promptly for hematuria, stones, recurrent urinary tract infections, or urinary retention.",
               "Watchful waiting is active: avoid cold tablets with alpha-agonists or antihistamines; one self-management program trimmed medication or surgery need by 30 to 50 percent.",
               "Avoid antimuscarinics and alpha-blockers with falls or orthostasis, watch heart failure on doxazosin, and match relief speed to life expectancy."
             ]
@@ -7430,13 +7423,13 @@
           {
             "title": "",
             "items": [
-              "Alpha-blockers act in two to four weeks with equal symptom efficacy across agents, yet do not shrink glands or prevent retention and are not very effective for nocturia.",
+              "All alpha-blockers relieve symptoms equally, yet none shrinks the gland or prevents retention, and they do little for nocturia. Started during acute retention, one improves the chance of voiding once the catheter is removed.",
               "Prefer selective agents (tamsulosin, silodosin, alfuzosin within an hour of a meal) over terazosin or doxazosin to limit hypotension; avoid as first-line antihypertensives.",
               "Tamsulosin risks retrograde ejaculation and cataract floppy iris even months after stopping; any alpha-blocker plus phosphodiesterase type five inhibitors risks dangerous hypotension."
             ]
           }
         ],
-        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–566; Flomax and Uroxatral labels, 2024; EAU male LUTS guideline, 2026",
+        "source": "Hazzard 8e, Tables 38-6 and 38-7, p564–566; Flomax and Uroxatral labels, 2024; EAU male LUTS guideline, 2026; Fisher et al., Cochrane review, 2014",
         "tested": [],
         "revisionGroup": "Assessment and management points"
       },
@@ -7448,9 +7441,9 @@
           {
             "title": "",
             "items": [
-              "Finasteride and dutasteride block dihydrotestosterone, shrinking enlarged prostates up to thirty percent over six months, though symptom improvement may take six to ten months.",
+              "Finasteride and dutasteride block dihydrotestosterone; their slow onset will not help men who want rapid relief or have a short life expectancy.",
               "Unlike alpha-blockers, they modify disease, cutting acute urinary retention and surgery especially in large glands, and require lifelong use.",
-              "They cut prostate-specific antigen 40 to 60 percent in year one, add 8 percent sexual dysfunction above placebo with finasteride, and carry a high-grade cancer warning."
+              "On these drugs a prostate-specific antigen that stays stable or rises prompts biopsy, but only where screening still fits; counsel on sexual effects and the high-grade cancer warning."
             ]
           }
         ],
@@ -7470,7 +7463,7 @@
         "revisionGroup": "Assessment and management points"
       },
       {
-        "title": "PDE5 and combination therapy",
+        "title": "Tadalafil and combination therapy",
         "mnemonic": "Solo tadalafil, pair the reductase — bladder relaxants and herbs barely budge.",
         "page": "564–568",
         "groups": [
@@ -7494,7 +7487,7 @@
         "revisionGroup": "Assessment and management points"
       },
       {
-        "title": "TURP indications and risks",
+        "title": "Transurethral resection: indications and risks",
         "mnemonic": "Bipolar brings saline to skip the syndrome; backward flow is common.",
         "page": "568–569",
         "groups": [
@@ -7525,9 +7518,9 @@
           {
             "title": "",
             "items": [
-              "Holmium or thulium laser enucleation removes transition-zone adenoma intact for bladder morcellation, preserving pathology tissue and treating any size, especially over eighty milliliters.",
-              "GreenLight photovaporization uses a 532-nanometer hemoglobin laser, suiting bleeding-risk patients with shorter stays, but vaporizes all tissue leaving no pathology specimen.",
-              "Open simple prostatectomy (traditionally for glands over 60 milliliters) now accounts for under five percent of benign surgeries; laparoscopic or robotic options exist."
+              "Laser enucleation suits any gland size, especially over 80 milliliters, and leaves tissue for pathology.",
+              "GreenLight photovaporization suits men at bleeding risk and shortens the stay, but vaporizes everything, leaving no pathology specimen.",
+              "Open simple prostatectomy, traditionally for glands over 60 milliliters, is now under five percent of benign prostate surgery."
             ]
           }
         ],
@@ -7544,8 +7537,8 @@
             "title": "",
             "items": [
               "Prostatic urethral lift uses office suture implants that preserve ejaculation and erection, though symptom and flow gains trail transurethral resection.",
-              "Transurethral incision suits small glands under 30 milliliters under local anesthesia with less bleeding; microwave thermotherapy and stents are no longer recommended.",
-              "Reserve urethral stents for surgery-unfit men with recurrent retention; lifestyle prevention (exercise, weight loss, diet) rests on observational data without intervention trials."
+              "Transurethral incision suits glands under 30 milliliters, under local anesthesia; microwave thermotherapy and stents are no longer recommended.",
+              "Stents only for surgery-unfit men with recurrent retention; lifestyle prevention has no intervention trials behind it."
             ]
           }
         ],
@@ -11339,9 +11332,8 @@
           {
             "title": "",
             "items": [
-              "Normal cognitive decline impairs memory mainly after age 60; mild cognitive impairment (MCI) generally preserves independence yet converts 10% to 15% yearly.",
-              "Worldwide dementia topped an estimated 20 million in 2000 and is projected past 100 million by 2040, averaging 5 million new cases yearly.",
-              "Aged impaired rats show lower hippocampal long-term potentiation (LTP) and easier long-term depression (LTD); human resilience preserves cognition despite autopsy lesions."
+              "Trap: mild cognitive impairment (MCI) keeps daily independence; lost daily function means dementia.",
+              "Aged impaired rats show lower hippocampal long-term potentiation (LTP) and easier long-term depression (LTD); resilient brains keep cognition despite the same autopsy lesions."
             ]
           }
         ],
@@ -11356,9 +11348,9 @@
           {
             "title": "",
             "items": [
-              "On magnetic resonance imaging (MRI), gray matter falls linearly and white matter nonlinearly, while atrophy alone never proves dementia.",
-              "Cross-sectional aging shows lower within-network connectivity, higher between-network connectivity, and bilateral activation, though longitudinal evidence stays inconclusive.",
-              "Aging cerebral vessels narrow and perfusion drops; blood-brain barrier transport may decline, while apolipoprotein E4 (APOE4) raises atherosclerosis and Alzheimer disease risk."
+              "On magnetic resonance imaging (MRI), gray matter falls linearly and white matter nonlinearly; healthy-aging atrophy does not indicate disease.",
+              "Older brains show lower within-network and higher between-network connectivity plus bilateral activation, but the data are almost all cross-sectional.",
+              "Apolipoprotein E4 (APOE4) raises both atherosclerosis and Alzheimer disease risk; reduced perfusion may impair cognition without overt stroke."
             ]
           }
         ],
@@ -11373,9 +11365,9 @@
           {
             "title": "",
             "items": [
-              "Most unbiased studies indicate aging causes no substantial loss of total memory-area neurons yet involves hippocampal synapse and spine loss; reduced energy and oxidative stress may render synapses vulnerable to glutamate excitotoxicity.",
-              "Cytoskeletal polymers measure 6 nanometers for actin, 25 for tubulin microtubules, and 10 to 15 for intermediate filaments like glial fibrillary acidic protein (GFAP).",
-              "Dendritic microtubule-associated protein 2 (MAP-2) contrasts with axonal tau, whose hyperphosphorylation forms neurofibrillary tangles (NFTs); microtubule-associated protein tau (MAPT) variants link to tauopathies."
+              "Most unbiased counts show no substantial neuron loss in memory areas; hippocampal synapse loss tracks learning impairment.",
+              "Filaments thin to thick: actin 6 nanometers, intermediate filaments 10 to 15, microtubules 25.",
+              "Microtubule-associated protein 2 (MAP-2) stays in dendrites, tau in axons; hyperphosphorylated tau detaches to form neurofibrillary tangles (NFTs)."
             ]
           }
         ],
@@ -11390,9 +11382,9 @@
           {
             "title": "",
             "items": [
-              "Amyloid beta-peptide (Aβ) 40 favors vessels and Aβ42 parenchyma; soluble oligomers harm neurons, and intracellular Aβ appears more pathogenic than extracellular plaques.",
-              "Synaptic loss and neurofibrillary tangles appear to outpredict plaques; hippocampal and entorhinal neuronal/synaptic loss appears to be the only feature distinguishing normal aging from mild cognitive impairment and early Alzheimer disease.",
-              "Yolk-sac microglia senesce with fragmentation, iron buildup, and cytokines; microglial gene variants (TREM2, CD33, TLR2, LRRK2, CSF1R) link to sporadic neurodegeneration."
+              "Amyloid β-peptide (Aβ) 40 favors vessels, Aβ42 parenchyma; intracellular Aβ appears more pathogenic than plaques.",
+              "Trap: plaques track cognition poorly; synaptic loss and NFTs appear better predictors, and entorhinal-hippocampal neuronal and synaptic loss appears the only feature separating normal aging from MCI and early Alzheimer disease.",
+              "Microglia come from the yolk sac, not the neural tube; senescent microglia hold iron and secrete cytokines; risk variants include TREM2 and CD33 (Alzheimer disease), TLR2 and LRRK2 (Parkinson disease)."
             ]
           }
         ],
@@ -11407,9 +11399,9 @@
           {
             "title": "",
             "items": [
-              "Alzheimer disease severely cuts pyruvate dehydrogenase, cytochrome c oxidase, and alpha-ketoglutarate dehydrogenase; Parkinson disease markedly cuts complex I and alpha-ketoglutarate dehydrogenase.",
-              "Normal aging may modestly cut cerebral glucose use while raising metabolic encephalopathy vulnerability; synaptic mitochondria become fewer, larger, and accumulate neuronal mitochondrial DNA damage.",
-              "Calcium channels segregate (L-type soma, N-type dendrites, T-type terminals); aged rodent cornu ammonis area 1 (CA1) L-type currents prolong potassium after-hyperpolarization, slowing firing."
+              "Alzheimer disease cuts cytochrome c oxidase and α-ketoglutarate dehydrogenase (and pyruvate dehydrogenase); Parkinson disease cuts complex I and α-ketoglutarate dehydrogenase.",
+              "Normal aging changes brain energy metabolism only modestly, yet older adults are much more vulnerable to metabolic encephalopathy.",
+              "Calcium channels by site: L-type soma, N-type dendrites, T-type terminals; aged cornu ammonis area 1 (CA1) L-type currents lengthen after-hyperpolarization and slow firing."
             ]
           }
         ],
@@ -11424,13 +11416,13 @@
           {
             "title": "",
             "items": [
-              "Cholinergic deficits may occur with aging, whereas Alzheimer disease severely impairs muscarinic coupling to guanosine-triphosphate-binding proteins, and amyloid beta-peptide, Fe²⁺, and lipid peroxidation can impair coupling to Gq11.",
-              "Striatal dopamine, transporters, and D2 binding sites fall with age, likely slowing motor control and raising extrapyramidal sensitivity to dopamine-receptor blockers.",
-              "Norepinephrine appears to rise in some regions while serotonin may drop in cortex, striatum, and hippocampus; gamma-aminobutyric acid (GABA) interneurons are typically spared in neurodegenerative disorders including Alzheimer disease."
+              "Alzheimer disease cholinergic deficits are far more severe and qualitatively different from aging, with poor muscarinic coupling to guanosine triphosphate (GTP)-binding proteins.",
+              "Striatal dopamine, transporters and D2 sites fall with age, likely explaining older adults' extrapyramidal sensitivity to dopamine blockers.",
+              "Norepinephrine may rise while serotonin may fall; gamma-aminobutyric acid (GABA) interneurons are typically spared in Alzheimer disease."
             ]
           }
         ],
-        "source": "Hazzard 8e, p842; Harrison 22e, p3479",
+        "source": "Hazzard 8e, p842",
         "revisionGroup": "Cellular mechanisms"
       },
       {
@@ -11441,9 +11433,10 @@
           {
             "title": "",
             "items": [
-              "Disrupted diurnal rhythms raise glucocorticoids, which can sensitize the hippocampus to ischemic and excitotoxic injury; clinical findings show no convincing estrogen cognitive benefit.",
-              "Brain and systemic inflammation appear to drive a choroid plexus type I interferon signature; blocking it restores young activity and improves aged mouse memory.",
-              "Mature nerve growth factor stays flat while tyrosine-kinase receptor A falls, p75 neurotrophin receptor and precursor rise, linking to rodent Alzheimer-like decline."
+              "Glucocorticoids rise with age and can sensitize the hippocampus to ischemic and excitotoxic injury.",
+              "Trap: estrogen looks protective in observational and animal data, but clinical findings show no convincing benefit.",
+              "Aged choroid plexus shows a type I interferon signature; blocking it improved memory in aged mice.",
+              "Nerve growth factor (NGF) stays flat while tyrosine-kinase receptor A (TrkA) falls and the p75 neurotrophin receptor and pro-NGF rise."
             ]
           }
         ],
@@ -11451,16 +11444,16 @@
         "revisionGroup": "Cellular mechanisms"
       },
       {
-        "title": "Autophagy and ER acetylation",
+        "title": "Autophagy and endoplasmic reticulum acetylation",
         "mnemonic": "Autophagy cleans to stretch life; Acetylation excess ages, enzyme blockade rescues.",
         "page": "844–845",
         "groups": [
           {
             "title": "",
             "items": [
-              "Over 40 proteins drive selective autophagy—fusing double-membrane autophagosomes with lysosomes—and stimulating it extends experimental lifespan 20% to 80% in model organisms and mammals.",
-              "Endoplasmic reticulum transporter AT-1 feeds acetyltransferases (ATases); excess AT-1 causes mouse progeria, while ATase inhibition rescues progeria and delays Alzheimer progression in mice.",
-              "Because organelle receptors target autophagy by compartment (endoplasmic reticulum, cytosol, mitochondria), a single therapy cannot fit all neurodegenerative diseases."
+              "Stimulating autophagy extends lifespan 20% to 80% in model organisms; blocking it accelerates aging.",
+              "Excess endoplasmic reticulum acetylation (AT-1 transporter overexpression) causes mouse progeria; acetyltransferase (ATase) inhibition rescues it and delays Alzheimer disease in mice.",
+              "Trap: autophagy is compartment-specific, so no single autophagy drug fits all neurodegenerative diseases."
             ]
           }
         ],
@@ -11475,9 +11468,9 @@
           {
             "title": "",
             "items": [
-              "Normal brain aging alters only about 3% to 5% of brain genes, raising inflammation and stress while lowering plasticity, neurogenesis, and fatty acid metabolism.",
-              "Lower insulin-like growth factor 1 receptor, higher Klotho, apolipoprotein E2, and cholesteryl ester transfer protein variants favor longevity; truncated Delta40p53 drives mouse progeria.",
-              "Ames and Snell dwarf mice gain 40% to 60% lifespan; growth hormone–deficient or receptor-knockout (25% to 55%) and brain insulin receptor substrate 2–disrupted mice live longer."
+              "Brain aging alters only about 3% to 5% of brain-expressed genes: inflammation and stress up, plasticity and neurogenesis down.",
+              "Longevity: lower insulin-like growth factor 1 receptor (IGF-1R) signaling, more klotho, apolipoprotein E2 and cholesteryl ester transfer protein (CETP) variants; Delta40p53 overexpression causes mouse progeria.",
+              "Ames and Snell dwarf mice gain 40% to 60% lifespan; growth hormone–deficient or receptor-knockout mice gain 25% to 55%."
             ]
           }
         ],
@@ -11492,9 +11485,9 @@
           {
             "title": "",
             "items": [
-              "Segmental progerias are distinct diseases, not normal aging: autosomal-dominant Hutchinson-Gilford disrupts nuclear lamin, while recessive Werner, Cockayne, Bloom, and Rothmund-Thomson disrupt DNA repair.",
-              "Early-onset familial Alzheimer disease involves amyloid precursor protein (APP), presenilin 1 (PSEN1), or presenilin 2 (PSEN2) mutations; brain epigenetic aging findings remain inconsistent.",
-              "Rodent glymphatic clearance uses astrocyte aquaporin 4 channels to drain cerebrospinal fluid, amyloid beta-peptide, and tau oligomers, though human significance remains unknown."
+              "Progerias are diseases, not true accelerated aging; only Hutchinson-Gilford (LMNA, nuclear lamin) is autosomal dominant, while Werner, Bloom, Rothmund-Thomson and Cockayne are recessive.",
+              "Familial early-onset Alzheimer disease: amyloid precursor protein (APP), presenilin 1 (PSEN1) or presenilin 2 (PSEN2) mutations.",
+              "Glymphatic drainage runs through astrocyte aquaporin 4 channels and clears part of Aβ and tau, but is characterized almost only in rodents."
             ]
           }
         ],
@@ -11510,12 +11503,12 @@
             "title": "",
             "items": [
               "Five protective pillars: exercise, outdoor intellectual engagement, modest-calorie produce-rich diet (not high-protein), vascular risk control, and low stress.",
-              "Calorie restriction can extend rodent and nonhuman primate lifespan up to 40% (human maximum lifespan undetermined); clinical studies fail to show convincing evidence that folic acid supplementation prevents dementia or vascular disease.",
-              "Physical training appears to induce stronger hippocampal-frontal gains and appears better for spatial and speed memory; cognitive training appears better for problem solving and multitasking."
+              "Calorie restriction extends rodent and primate lifespan up to 40%; folic acid supplementation shows no convincing dementia or vascular benefit.",
+              "Physical training appears stronger for hippocampal-frontal effects, spatial and speed memory; cognitive training for problem solving and multitasking."
             ]
           }
         ],
-        "source": "Hazzard 8e, p848–849; Erickson et al., PNAS 2011; Harrison 22e, pp3874, 3880; Lancet Commission 2024",
+        "source": "Hazzard 8e, p848–849",
         "tested": [
           {
             "sitting": "2020",
@@ -11533,13 +11526,13 @@
           {
             "title": "",
             "items": [
-              "Trajectories beat snapshots: visit-to-visit blood pressure swings at ages 70 to 75 appear to outpredict stable moderate hypertension, while routine individual markers predict poorly.",
-              "Hazzard ranks cerebrospinal fluid (CSF) and amyloid positron emission tomography high over blood; CSF amyloid-beta 42/40 averages around 85% to 90% sensitivity and specificity.",
-              "Cerebrospinal fluid phosphorylated tau appears specific for Alzheimer disease while total tau reflects general damage; ultrasensitive plasma phosphorylated tau 217 aids symptomatic specialized evaluation."
+              "Trajectories may beat snapshots: visit-to-visit blood pressure swings at ages 70 to 75 appear to outpredict stable moderate hypertension.",
+              "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia; the Aβ42/Aβ40 ratio resolves it.",
+              "CSF phosphorylated tau is quite specific for Alzheimer disease; total tau only grades neurodegeneration; blood markers have low predicting power."
             ]
           }
         ],
-        "source": "Hazzard 8e, p849–850; Harrison 22e, p3477",
+        "source": "Hazzard 8e, p849–850",
         "revisionGroup": "Genes, prevention and measurement"
       }
     ],
@@ -13941,9 +13934,9 @@
           {
             "title": "",
             "items": [
-              "Erikson's eighth stage (65 and older) balances integrity versus despair with wisdom as its virtue; depression and anxiety are never normal aging.",
-              "Normal grief often preserves self-worth; pervasive hopelessness, guilt, anhedonia, or suicidal ideation suggest major depression, while complex grief affects up to 7% overall.",
-              "Subjective loneliness differs from living alone, rises in the late 80s versus ages 60 to 80, and predicts depression, anxiety, cognitive decline, and dementia."
+              "Erikson's eighth stage (65 and older) balances integrity versus despair with wisdom as its virtue; depression and anxiety are not normal aging.",
+              "Normal grief often preserves self-worth; pervasive hopelessness, guilt, anhedonia, or suicidal ideation suggest major depression; complex grief affects up to 7% of geriatric patients.",
+              "Subjective loneliness differs from living alone, rises in the late 80s, and predicts depression, anxiety, cognitive decline, and dementia."
             ]
           }
         ],
@@ -13959,9 +13952,8 @@
           {
             "title": "",
             "items": [
-              "Delirium's hallmark is fluctuating attention and alertness; undetected medical conditions may contribute to up to 34% of older-adult behavioral hospital admissions.",
-              "Brief and multi-domain screens detect deficits without etiology; diagnosing dementia's gold standard is a specialist neuropsychological battery (may require at least 3–5 hours).",
-              "Brain computed tomography or magnetic resonance imaging helps exclude structural or vascular mimics; fluorodeoxyglucose positron emission tomography helps distinguish Alzheimer from frontotemporal dementia."
+              "Delirium's hallmark is fluctuating attention and alertness; sustained-attention tasks such as the Montreal Cognitive Assessment (MoCA) help detect it.",
+              "Brief and multi-domain screens detect deficits but not etiology; the gold standard for diagnosing dementia is a specialist neuropsychological battery (at least 3 to 5 hours)."
             ]
           }
         ],
@@ -13978,7 +13970,7 @@
             "title": "",
             "items": [
               "Schizophrenia needs ≥2 symptoms persisting ≥6 months; late-onset cases (ages 40–60, vast majority women) generally have milder positive symptoms and lower dose needs.",
-              "Delusional disorder causes isolated delusions (0.2% estimated lifetime prevalence), averaging onset ages 40–49 in men and 60–69 in women, treated with antipsychotics.",
+              "Delusional disorder starts later in women (60–69) than in men (40–49); antipsychotics are the only expert-recommended treatment.",
               "About 41% with Alzheimer disease develop psychosis (often misidentification or theft delusions); Lewy body disease features visual hallucinations and severe reactions even to quetiapine."
             ]
           }
@@ -13996,18 +13988,17 @@
             "title": "",
             "items": [
               "Antipsychotics raise stroke and mortality in dementia; one outpatient trial (>40 years) showed 36% 1-year metabolic syndrome and over half stopping by 6 months.",
-              "Try nonpharmacological care first (currently brexpiprazole only for scheduled Alzheimer agitation); document consent, start at 25%–50% of younger dose, climb slowly, and attempt tapering.",
-              "Structured schizophrenia programs—Cognitive Behavioral Social Skills Training, Helping Older People Experience Success, and Functional Adaptation and Skills Training—improve functioning."
+              "Try nonpharmacological care first; document informed or proxy consent, climb slowly, and test the need by incremental dose reduction."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1021–1022, 1027–1029; AGS Beers Criteria, 2023; APA 2016; FDA labels (Rexulti, Nuplazid), 2026",
+        "source": "Hazzard 8e, Chapter 66, pp. 1027–1029",
         "tested": [],
         "revisionGroup": "Assessment & psychosis"
       },
       {
         "title": "Late-life suicide assessment",
-        "mnemonic": "Asking won't Plant it; Plan it, don't Contract it",
+        "mnemonic": "Asking won't Plant it; Remove the means, see them Weekly",
         "page": "1029–1031",
         "groups": [
           {
@@ -14015,11 +14006,11 @@
             "items": [
               "Older adults have the highest completed suicide rate; asking directly does not increase thoughts—probe intent, lethal plans, and preparatory steps.",
               "Prior attempts top future-attempt risk (though most completions lack them); mood disorders, substance use, pain, illness, male sex, and inpatient admission/discharge weeks add risk.",
-              "High acute risk needs emergent evaluation, lethal-means removal, ≤1-week prescriptions, ≥weekly visits, and a collaborative Safety Plan instead of a no-suicide contract."
+              "High acute risk needs emergent evaluation and family-assisted lethal-means removal; collaborative primary-care depression care has the strongest prevention evidence."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1029–1031; Harrison 22e, p. 3665; Heisel & Flett, 2006; Stanley & Brown, JAMA Psychiatry 2018",
+        "source": "Hazzard 8e, Chapter 66, pp. 1029–1031",
         "tested": [],
         "revisionGroup": "Mood & suicide"
       },
@@ -14050,12 +14041,12 @@
             "title": "",
             "items": [
               "Start with psychotherapy (fear of falling needs exercise and fall precautions) and deprescribe aggravating drugs like oxybutynin before adding anxiolytics.",
-              "Selective serotonin or serotonin-norepinephrine reuptake inhibitors lead pharmacotherapy starting at half younger dose; cap older-adult citalopram at 20 milligrams daily and monitor sodium.",
-              "Buspirone needs 2 to 4 weeks for full effect; avoid tricyclic antidepressants (cardiotoxic, anticholinergic), benzodiazepines (falls, delirium, dependence), and gabapentinoid-opioid combinations."
+              "Selective serotonin or serotonin-norepinephrine reuptake inhibitors lead pharmacotherapy (2020 exam: citalopram, not donepezil, oxazepam or quetiapine, for anxiety in mild dementia); monitor sodium.",
+              "Buspirone is no rescue drug; avoid tricyclic antidepressants (cardiotoxic, anticholinergic) and benzodiazepines (falls, cognition, dependence)."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1033–1034; Ch. 59 p. 912 & Ch. 60 pp. 929–931; AGS Beers Criteria, 2023; FDA labels, 2023–2025; Lenze et al., JAMA 2009",
+        "source": "Hazzard 8e, Chapter 66, pp. 1033–1034; Ch. 60, p. 929; AGS Beers Criteria, 2023",
         "tested": [
           {
             "sitting": "2020",
@@ -14073,13 +14064,13 @@
           {
             "title": "",
             "items": [
-              "Chronic insomnia (≥3 nights weekly for ≥3 months) needs cognitive behavioral therapy first; avoid nonbenzodiazepine hypnotics like zolpidem (delirium, falls) and antihistamines.",
-              "Sleep apnea (non-obese elders may show nocturia, confusion, or falls) needs polysomnography and continuous positive airway pressure; circadian advance uses evening bright light.",
-              "Restless legs (history-diagnosed) favors gabapentinoids and iron; rapid eye movement behavior disorder links to synucleinopathies, using video polysomnography, bedroom safety, and melatonin or clonazepam."
+              "Chronic insomnia needs cognitive behavioral therapy first; Z-drugs carry fall and cognitive risks, and antihistamines lack evidence.",
+              "Sleep apnea may present with nocturia, confusion, or falls without obesity; confirm by polysomnography and treat with continuous positive airway pressure.",
+              "Trap: dopamine agonists are the textbook choice for restless legs, but current practice starts with gabapentinoids and iron; rapid eye movement sleep behavior disorder heralds synucleinopathies and needs video polysomnography."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1034–1036; Ch. 44, p. 651; Harrison 22e, pp. 215–218, 2277; AGS Beers 2023; AASM 2023 & 2025; FDA Rozerem label, 2026",
+        "source": "Hazzard 8e, Chapter 66, pp. 1034–1036; AASM guideline, 2025",
         "tested": [],
         "revisionGroup": "Anxiety & sleep"
       },
@@ -14093,11 +14084,11 @@
             "items": [
               "Screen alcohol misuse with 10-item geriatric questionnaires; check mean corpuscular volume, liver enzymes, and carbohydrate-deficient transferrin, and prefer naltrexone over disulfiram.",
               "Alcohol or benzodiazepine withdrawal needs vitamins (thiamine), electrolytes, volume support, and glucuronidated lorazepam, oxazepam, or temazepam (usable even in severe liver dysfunction, unlike chlordiazepoxide).",
-              "Avoid chronic benzodiazepines and long-term opioids (favor acetaminophen); cannabis harms cognition without treating dementia or mood, while varenicline and nicotine replacement aid smoking cessation."
+              "Avoid chronic benzodiazepines and long-term opioids (acetaminophen first); cannabis harms cognition without treating dementia or mood; offer nicotine replacement and behavioral support."
             ]
           }
         ],
-        "source": "Hazzard 8e, Chapter 66, pp. 1036–1038; Ch. 23, p. 317; Harrison 22e, pp. 3678–3680; AGS Beers 2023; EAGLES 2016; FDA varenicline label, 2026",
+        "source": "Hazzard 8e, Chapter 66, pp. 1036–1038; Ch. 23, p. 317",
         "tested": [],
         "revisionGroup": "Substances, personality & adaptation"
       },
@@ -14128,7 +14119,7 @@
             "title": "",
             "items": [
               "The aging paradox shows self-rated successful aging and well-being rising even as physical health declines, broadening Rowe and Kahn's disease-free model.",
-              "Resilience, optimism, and engagement outpredict physical health; activity drives dentate gyrus neuroplasticity (probably in humans), while wisdom blends insight, empathy, and emotional regulation.",
+              "Resilience, optimism, and social engagement outpredict physical health for self-rated successful aging.",
               "Even older schizophrenia patients often show better adherence and fewer relapses (not merely survivor bias); healthy habits and treatment help at any age."
             ]
           }
@@ -14145,7 +14136,6 @@
           {
             "title": "",
             "items": [
-              "בני 65 ומעלה מהווים 13.3% מאוכלוסיית ישראל, ו־26.6% מהם חשים בדידות לעיתים קרובות או לפעמים.",
               "כ־32% מהנשים בנות 65 ומעלה בישראל גרות לבד, לעומת כ־14% מהגברים בגילים אלה.",
               "מגורים לבד אינם זהים לבדידות סובייקטיבית, ולכן יש לסקור יזום לבדידות, לדיכאון ולתמיכה משפחתית."
             ]
