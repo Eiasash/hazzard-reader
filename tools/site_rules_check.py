@@ -169,13 +169,13 @@ _INSPECT = r"""([view, retiredLabels]) => {
   if (view === 'Home') {
     check(all('#appTabs [data-tab]').map(e => e.dataset.tab).join() === 'home,chapters,practice,tools',
           'ROUTES main navigation order');
-    check(all('#desk [data-review-link]').length === (split ? 1 : 0) &&
+    check(all('#desk [data-review-link]').length === 1 &&
           all('[data-pane=practice] [data-review-link]').length === 1 &&
           all('[data-review-link]').every(e => e.getAttribute('href') === '?chapter=bank&review=1&today=1'),
-          'ROUTES one Today destination in Practice after v781');
+          'ROUTES Home and Practice must open the same Today set');
     if (!split) {
       check(!all('#desk [data-practice-due],#desk [data-today-overdue],#desk #homeAnsweredToday,#desk #homeRead,#desk #homeStudied').length,
-            'ROUTES daily work belongs in Practice and detailed totals in Progress');
+            'ROUTES keep daily counts in Practice and detailed totals in Progress');
     }
   }
   if (view === 'Home' || (view === 'Progress' && !split)) {
