@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v750",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 45, 49, 51, 82 and 104: 122 questions to the question standard"
+      ]
+    },
+    {
       "version": "v749",
       "date": "2026-12-14",
       "changes": [
