@@ -78,7 +78,7 @@ function notebookHeading(root,index,start){
   }
   return null;
 }
-const changedQuoteLabel='Text changed since you highlighted';
+const changedQuoteLabel='Saved text from an earlier version';
 function notebookPlacements(root,units,items){
   const index=bookTextIndex(root),anchored=new Map([...root.querySelectorAll('[data-mark-key]')].map(n=>[n.dataset.markKey,n]));
   const ranges=new Map();
@@ -96,7 +96,11 @@ function notebookPlacements(root,units,items){
     let start=-1,end=-1;
     if(parts.length){const range=document.createRange();range.setStartBefore(parts[0]);range.setEndAfter(parts.at(-1));({start,end}=bookOffsets(index,range));}
     if(start<0){const resolved=resolveRangeInIndex(item,index,root.dataset.chapterId);if(resolved){({start,end}=resolved);}}
-    if(start<0){unplaced.push(item);continue;}
+    if(start<0){
+      const hit=HazzardHighlighter.nearestSavedPassage(item,index);
+      unplaced.push({...item,nearby:hit?.near!=null});
+      continue;
+    }
     const contextHint=!item.prefix&&!item.suffix?shortMarkContext(parts,index,start,end,item.text):'';
     const displayLines=notebookLineBreaks(parts,item.text);
     // Stored quotes have no separator at block boundaries. Keep their offsets and
@@ -290,6 +294,16 @@ function notebookPreview(text,limit,fromEnd=false){
    };
    return link;
  }
+ function originalPlace(li,group,item,href,label,place){
+   const link=notebookQuoteLink(href,()=>{
+     rememberNotebookRow(li,group,item.id,place==='answer'?'answer':undefined);
+     router.go(href);
+   });
+   link.className='nb-original-place';
+   link.dataset.originalPlace=place;
+   link.textContent=label;
+   li.append(link);
+ }
  function notebookHighlightRow(ch,item,heading=''){
    const li=document.createElement('li');
    li.className='nb-item nb-highlight';li.dataset.notebookMark=item.id;if(markColours.includes(item.colour))li.style.setProperty('--quote-colour','var(--hl-'+item.colour+')');
@@ -307,6 +321,10 @@ function notebookPreview(text,limit,fromEnd=false){
    li.append(go);
    if(!item.unplaced)return li;
    toggleNotebookQuote(go,text,item.text);
+   const source=notebookSource(ch,item);
+   const mode=focus?'&focus=revision':source==='Summary'?'&focus=full':'';
+   const place='?chapter='+encodeURIComponent(ch)+mode+(item.nearby?'#saved-context-'+encodeURIComponent(item.id):'');
+   originalPlace(li,ch,item,place,item.nearby?'Open related passage':'Open '+source.toLowerCase(),item.nearby?'section':'chapter');
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const labelDetail=snippet+(ctx&&snippet.length<6?' ('+ctx.slice(0,32)+')':'');
    const action=notebookElement('button','nb-quiet-remove','Remove highlight');action.type='button';
@@ -407,6 +425,7 @@ function notebookAnswerRow(item,chapter){
   li.append(go);
   if(!unplaced)return li;
   toggleNotebookQuote(go,text,item.text);
+  originalPlace(li,chapter,item,href,'Open answer','answer');
   const snippet=String(shown||'').replace(/\s+/g,' ').trim().slice(0,40);
   const remove=notebookElement('button','nb-quiet-remove','Remove highlight');remove.type='button';
   remove.setAttribute('aria-label','Remove highlight'+(snippet?': '+snippet:''));

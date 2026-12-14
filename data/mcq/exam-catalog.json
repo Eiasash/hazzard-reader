@@ -655,10 +655,7 @@
       "fromBasic": false,
       "duplicates": [],
       "explanation": "התשובה הנכונה היא שבמקרה של ספק לגבי חיסון קודם, מותר ומומלץ לתת חיסון חוזר לפנאומוקוק. על פי הנחיות משרד הבריאות הישראלי וה-CDC, כאשר תיעוד ההתחסנות אינו ברור, עדיפות המניעה עולה על החשש ממינון כפול. אצל קשישים, דעיכת המערכת החיסונית (immunosenescence) מגדילה את הסיכון לפנאומוניה קשה ולאלח דם, במיוחד עם רקע של אי ספיקת לב, COPD וסוכרת — ולכן ההגנה נחוצה. אפשרות 0 שגויה — PCV13 בלבד אינו מספק; ההסבר ההיסטורי מתאר גם PPSV23 בסדר מתאים. אפשרות 2 שגויה — גיל מתקדם אינו שולל את הצורך בחיסון; ההפך הוא הנכון. אפשרות 3 שגויה — האינדיקציה לחיסון אינה מותנית בהיסטוריה של דלקת ריאות בעבר. (Hazzard's Geriatric Medicine, )",
-      "explanationReviewNote": "the official key is B; the original source text is being checked.",
-      "readerMapping": {
-        "bankChapter": "104"
-      }
+      "explanationReviewNote": "the official key is B; the original source text is being checked."
     },
     "46": {
       "id": "mcq-775eea0fe2be25460871ab1d",
@@ -769,9 +766,7 @@
         ]
       },
       "readerMapping": {
-        "passages": {},
-        "bankChapter": "94",
-        "bankChapterTitle": "Aging of the Hematopoietic System and Anemia"
+        "passages": {}
       }
     },
     "51": {
@@ -1048,10 +1043,7 @@
       "paperPage": null,
       "fromBasic": false,
       "duplicates": [],
-      "explanation": "## הסבר קליני\n\n**התשובה הנכונה היא Multisystem Atrophy (MSA)**\n\nהמטופל מציג את השילוב הקלאסי של MSA:\n\n**פרקינסוניזם**: הליכת shuffling, כיפוף גב קדימה, חוסר יציבות ונפילות. חשוב לציין שלא נצפה רעד במנוחה (rest tremor), המאפיין את פרקינסון קלאסי, אלא **רעד אקציה** - תואם יותר ל-MSA.\n\n**אי-ספיקה אוטונומית בולטת**: \n- **היפוטנזיה אורתוסטטית חמורה** (ירידה של 52 mmHg!) - ממצא קרדינלי ב-MSA\n- תסמינים אורינריים: דחיפות, ניקטוריה - משקפים הפרעה אוטונומית\n\n**קוגניציה שמורה**: MMSE 29/30 אינו שולל לבדו DLB; מכלול הממצאים בשאלה הוא שתומך ב־MSA.\n\n**פסילת אבחנות אחרות**:\n- **מחלת פרקינסון**: לא מסבירה את האי-ספיקה האוטונומית החמורה בשלב מוקדם, ומגיבה בדרך כלל ל-Levodopa\n- **Lewy Body**: שמירה על קוגניציה, היעדר הזיות\n- **PSP**: תנועות עיניים תקינות (ב-PSP יש הגבלת מבט אנכי)\n\nלפי Hazzard's Geriatric Medicine , MSA מאופיינת בתגובה גרועה ל-Levodopa ושילוב של תסמינים אוטונומיים, פרקינסוניים וצרבלריים.",
-      "readerMapping": {
-        "bankChapter": "63"
-      }
+      "explanation": "## הסבר קליני\n\n**התשובה הנכונה היא Multisystem Atrophy (MSA)**\n\nהמטופל מציג את השילוב הקלאסי של MSA:\n\n**פרקינסוניזם**: הליכת shuffling, כיפוף גב קדימה, חוסר יציבות ונפילות. חשוב לציין שלא נצפה רעד במנוחה (rest tremor), המאפיין את פרקינסון קלאסי, אלא **רעד אקציה** - תואם יותר ל-MSA.\n\n**אי-ספיקה אוטונומית בולטת**: \n- **היפוטנזיה אורתוסטטית חמורה** (ירידה של 52 mmHg!) - ממצא קרדינלי ב-MSA\n- תסמינים אורינריים: דחיפות, ניקטוריה - משקפים הפרעה אוטונומית\n\n**קוגניציה שמורה**: MMSE 29/30 אינו שולל לבדו DLB; מכלול הממצאים בשאלה הוא שתומך ב־MSA.\n\n**פסילת אבחנות אחרות**:\n- **מחלת פרקינסון**: לא מסבירה את האי-ספיקה האוטונומית החמורה בשלב מוקדם, ומגיבה בדרך כלל ל-Levodopa\n- **Lewy Body**: שמירה על קוגניציה, היעדר הזיות\n- **PSP**: תנועות עיניים תקינות (ב-PSP יש הגבלת מבט אנכי)\n\nלפי Hazzard's Geriatric Medicine , MSA מאופיינת בתגובה גרועה ל-Levodopa ושילוב של תסמינים אוטונומיים, פרקינסוניים וצרבלריים."
     },
     "2395": {
       "id": "mcq-13e618f70748ac4d528540ae",
@@ -3663,10 +3655,7 @@
       "duplicates": [],
       "q": "בת 85, ברקע דיכאון, פרפור עליות התקפי, היפרליפידמיה. אושפזה במחלקת פנימית גריאטרית בתמונה קלינית של דלקת ריאות. תרופות: ECITRALOPAM 30 mg X1; AMIODARONE 200 mg X1; RIVAROXABAN 15 mg X1. הותחל טיפול ב- LEVOFLOXACIN (TAVANIC). יומיים לאחר האשפוז היא נמצאת מחוסרת הכרה במיטתה. הממצא במוניטור מופיע בתמונה 3. מספר תרופות אותן החולה מקבלת יכולות לגרום לתופעה זו. איזו תרופה לא גורמת לתופעה?",
       "explanation": "ריווארוקסבן (Rivaroxaban) הוא מעכב ישיר של פקטור Xa, ומנגנון פעולתו הוא אנטי-קואגולנטי בלבד — הוא אינו משפיע כלל על מוליכות חשמלית בלב, על מרווח ה-QT, ואינו קשור בשום מנגנון להארכת רפולריזציה חדרית. לפיכך, הוא **אינו תורם** להתפתחות Torsades de Pointes ואחראי לתשובה הנכונה.\n\n---\n\n**מדוע שאר התרופות כן תורמות:**\n\n**אמיודארון (A):** זהו נוגד הפרעות קצב מסוג III הידוע ביותר כמאריך מרווח QT. מנגנונו כולל חסימת ערוצי אשלגן (IKr), מה שמביא להארכה משמעותית של פוטנציאל הפעולה ויצירת אחרפוטנציאלים מוקדמים (EADs) — הבסיס הפתופיזיולוגי של Torsades. אמיודארון הוא גם מעכב חזק של CYP3A4 ו-CYP2C9, מה שמגביר רמות של תרופות נוספות. חשוב לציין כי למרות הארכת QT, Torsades עם אמיודארון פחות שכיח יחסית בהשוואה לנוגדי הפרעות קצב אחרים מסיבות מורכבות — אך הוא ודאי תורם במצב זה.\n\n**אסציטלופרם (B):** ה-SSRI מסוג זה הוא מבין ה-SSRIs בעל הפוטנציאל **הגבוה ביותר** להארכת QT, בשל חסימה ישירה של ערוץ IKr (hERG). ה-FDA הנפיק אזהרה ספציפית על כך, במיוחד במינונים גבוהים ובקשישים. בשילוב עם תרופות נוספות המאריכות QT, הסיכון הוא סינרגיסטי.\n\n**לבופלוקסצין (C):** פלואורוקינולונים, ובמיוחד לבופלוקסצין, הם גורם קלאסי ומוכר להארכת QT והשראת Torsades. גם כאן המנגנון כולל חסימת ערוץ IKr. בגיל מבוגר, עם ירידה בקצב הסינוס, היפוקלמיה, ובשילוב תרופות נוספות כבמקרה זה — הסיכון מוגבר באופן משמעותי.\n\n---\n\n**פנינה קלינית / טיפ לבחינה:**\n\nבמטופל גריאטרי עם Torsades de Pointes, יש לבצע סקר שיטתי של **כל** התרופות המאריכות QT באמצעות כלים כגון CredibleMeds/AzCERT. השילוב הקלאסי המסוכן הוא: אמיודארון + אנטיביוטיקה מהמשפחה הפלואורוקינולונית + SSRI — שלושה חוסמי IKr בו-זמנית. ריווארוקסבן ושאר NOACs **לעולם** אינם מאריכים QT ואין לבלבל בין תפקידם האנטי-קואגולנטי לבין השפעה אלקטרופיזיולוגית.",
-      "explanationReviewNote": "the official key is D; the original source text is being checked.",
-      "readerMapping": {
-        "bankChapter": "45"
-      }
+      "explanationReviewNote": "the official key is D; the original source text is being checked."
     },
     "174": {
       "id": "mcq-08e57c41fba38974834cfcc7",
@@ -4468,7 +4457,6 @@
         ]
       },
       "readerMapping": {
-        "bankChapter": null,
         "relatedTeaching": [
           {
             "chapter": "46s",
@@ -5099,10 +5087,7 @@
       "fromBasic": false,
       "duplicates": [
         2502
-      ],
-      "readerMapping": {
-        "bankChapter": null
-      }
+      ]
     },
     "3181": {
       "id": "mcq-b46cd8ffb128f21dac24b95e",
@@ -5240,7 +5225,6 @@
       ],
       "readerMapping": {
         "passages": {},
-        "bankChapter": null,
         "harrisonChapters": [
           "384"
         ]
@@ -6304,7 +6288,6 @@
       ],
       "readerMapping": {
         "passages": {},
-        "bankChapter": null,
         "relatedTeaching": [
           {
             "chapter": "32s",
@@ -9641,8 +9624,7 @@
         ],
         "passages": {
           "143": "Cranial nerve VII: facial The facial nerve supplies the facial musculature, lacrimal and sal"
-        },
-        "bankChapter": "9"
+        }
       }
     },
     "6": {
@@ -9845,7 +9827,6 @@
         49
       ],
       "readerMapping": {
-        "bankChapter": "58",
         "printedPages": [
           889
         ],
@@ -14172,8 +14153,7 @@
       ],
       "explanation": "## תשובה נכונה: א ✅\n\n### למה א' נכונה?\nעצב **V (Trigeminal)** הוא הענף **האפרנטי** של רפלקס הקרנית (Corneal Reflex) - הוא מעביר את תחושת המגע מהקרנית. בפגיעה חד-צדדית בענף האפרנטי שלV, גירוי הקרנית הפגועה לא יפעיל מצמוץ בשתי העיניים; גירוי הקרנית הבריאה יכול להפעיל מצמוץ דו-צדדי אם המסלולים האחרים תקינים. (Harrison22e p191(PDF234),p3380(PDF3423)).\n\n---\n\n### למה האחרות שגויות?\n\n| | עצב | שיוך נכון |\n|---|---|---|\n| **ב'** | IX (Glossopharyngeal) | אטרופיה ופסיקולציות בלשון שייכות לעצב **XII (Hypoglossal)** - מוטורי ללשון |\n|",
       "readerMapping": {
-        "passages": {},
-        "bankChapter": "9"
+        "passages": {}
       }
     },
     "3464": {
@@ -15203,8 +15183,6 @@
       ],
       "explanation": "## Bullous Pemphigoid – למה ב' נכונה?\n\n**פנינים קליניות:**\n\n✅ **BP היא המחלה הבולוסית השכיחה ביותר בקשישים**\n\n**הממצאים הקלאסיים שמתאימים:**\n- פריחה **אורטיקרית/אדמומית** בשלב הפרודרומלי\n- שלפוחיות **מתוחות ומוצקות** (tight bullae) – על בסיס אדום\n- **גרד עז מאוד**\n- **ללא מעורבות ריריות** (או מינימלית) – סימן מבדיל מרכזי!\n\n---\n\n## למה האחרות שגויות?\n\n| | סיבת הפסילה |\n|---|---|\n| **א.",
       "readerMapping": {
-        "bankChapter": null,
-        "bankChapterTitle": "Harrison · ch. 59 (printed reference)",
         "relatedTeaching": [
           {
             "chapter": "32s",
@@ -16107,7 +16085,6 @@
         "supportPages": [
           1610
         ],
-        "bankChapter": "101",
         "chapters": []
       },
       "referenceNote": "Harrison 21e chapter 370, Approach to Articular and Musculoskeletal Disorders (chapter 382 in the 22nd edition). The exam bibliography supplies no printed page. Hazzard 8e p. 1610 provides separate teaching on the effect of age on ESR and RF."
@@ -16126,11 +16103,7 @@
         2960
       ],
       "explanation": "",
-      "explanationReviewNote": "the official key is A, D; the source text is being checked.",
-      "readerMapping": {
-        "bankChapter": "ima-harrison-21e-ch370",
-        "bankChapterTitle": "Harrison 21e ch. 370 - Approach to Articular and Musculoskeletal Disorders"
-      }
+      "explanationReviewNote": "the official key is A, D; the source text is being checked."
     },
     "3523": {
       "id": "mcq-084128e675755a60218e946b",
@@ -18142,8 +18115,7 @@
       ],
       "explanation": "סולם הכוח של MRC (Medical Research Council) הוא הכלי הסטנדרטי לדירוג כוח שרירי:\n\n**יד ימין – 3/5:** תנועה כנגד כוח הכבידה אך *לא* כנגד תנגודת = בדיוק ציון 3/5 לפי ההגדרה.\n\n**רגל ימין – 0/5:** לא הופקה תנועה; 0/5 מתאים בהנחה שגם אין התכווצות נראית או מורגשת. תיאור אי־תנועה לבדו אינו מבחין בין 0 ל-1. (Harrison 22e p.2942).\n\n**מדוע האחרות שגויות:**\n- ציון 1/5 מוגדר כהתכווצות גלויה/מורגשת ללא תנועה – יש לבדוק זאת כדי להבחין בין 0 ל-1.\n- ציון 2/5 = תנועה כשמבטלים כבידה (מישור אופקי).\n- ציון 4/5 = תנועה כנגד תנגודת חלקית.\n- ציון 5/5 = כוח תקין מלא.\n\nמקור: סולם MRC, מוזכר ב-Harrison's ובהנחיות שבץ מוחי.",
       "readerMapping": {
-        "passages": {},
-        "bankChapter": "9"
+        "passages": {}
       }
     },
     "4609": {
@@ -18233,7 +18205,6 @@
         "Antipsychotics"
       ],
       "readerMapping": {
-        "bankChapter": "57",
         "printedPages": [
           870
         ],
@@ -19391,11 +19362,7 @@
         "CIPROFLOXACIN (CIPRO)",
         "BUPROPION (WELLBUTRIN)",
         "PREGABALIN (LYRICA)"
-      ],
-      "readerMapping": {
-        "bankChapter": "ima-harrison-21e-ch425",
-        "bankChapterTitle": "Harrison 21e ch. 425 - Seizures and Epilepsy"
-      }
+      ]
     },
     "4447": {
       "id": "mcq-4c5e3d0b0dc72c3a12baa7a7",
@@ -19995,7 +19962,6 @@
       "explanation": "Adhesive capsulitis (\"כתף קפואה\") מתאפיינת בהגבלה גלובלית של טווח התנועה גם אקטיבית וגם פסיבית — זהו המפתח האבחנתי המבדיל אותה מקרע ב-rotator cuff או מ-subacromial bursitis, שבהם התנועה הפסיבית נשמרת יחסית והאקטיבית מוגבלת בעיקר בשל כאב או חולשה. להדמיה אין ממצא אבחנתי אופייני לפי המקור, אף שהקופסית מעובה ועשויה להראות דלקת ופיברוזיס (Harrison22 p2974). — האבחנה קלינית, ומתאימה למהלך של כאב לילי המפריע לשינה לאורך חודשים. גורמי הסיכון הקלאסיים הם סוכרת, מחלת בלוטת התריס, וקיבוע/חוסר תנועה ממושך — כולל בתקופת ההחלמה לאחר ניתוח לב לפני כשנה, כמתואר כאן. Calcific tendinitis הייתה מדגימה הסתיידות בצילום/US ולכן נשללת. לפי הריסון פרק 387.",
       "readerMapping": {
         "passages": {},
-        "bankChapter": "27",
         "relatedTeaching": [
           {
             "chapter": "27",
@@ -27775,7 +27741,6 @@
         ],
         "supportPages": [],
         "passages": {},
-        "bankChapter": "83",
         "relatedTeaching": [
           {
             "chapter": "83",

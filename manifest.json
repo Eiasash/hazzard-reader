@@ -1214,7 +1214,8 @@
       "file": "hazzard8e_ch34_hearing_loss_assessment_and_management.md",
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
-      "markUnits": "data/mark-units/34.json"
+      "markUnits": "data/mark-units/34.json",
+      "offSyllabus": true
     },
     {
       "number": "34s",
@@ -1252,7 +1253,8 @@
       "kind": "chapter",
       "description": "Fast build from the marked book; not lane-reviewed.",
       "markUnits": "data/mark-units/62.json",
-      "hamsNotes": true
+      "hamsNotes": true,
+      "offSyllabus": true
     },
     {
       "number": "62s",
@@ -1911,7 +1913,8 @@
       "title": "Demography and Epidemiology",
       "file": "hazzard8e_ch2_demography_and_epidemiology.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/2.json"
+      "markUnits": "data/mark-units/2.json",
+      "offSyllabus": true
     },
     {
       "number": "2s",
@@ -1927,7 +1930,8 @@
       "title": "Immunology and Inflammation",
       "file": "hazzard8e_ch3_immunology_and_inflammation.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/3.json"
+      "markUnits": "data/mark-units/3.json",
+      "offSyllabus": true
     },
     {
       "number": "3s",
@@ -1942,7 +1946,8 @@
       "title": "Psychosocial Aspects of Aging",
       "file": "hazzard8e_ch4_psychosocial_aspects_of_aging.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/4.json"
+      "markUnits": "data/mark-units/4.json",
+      "offSyllabus": true
     },
     {
       "number": "4s",
@@ -1957,7 +1962,8 @@
       "title": "Sex Differences in Health and Longevity",
       "file": "hazzard8e_ch5_sex_differences_in_health_and_longevity.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/5.json"
+      "markUnits": "data/mark-units/5.json",
+      "offSyllabus": true
     },
     {
       "number": "5s",
@@ -1972,7 +1978,8 @@
       "title": "Social Determinants of Health, Health Disparities, and Health Equity",
       "file": "hazzard8e_ch6_social_determinants_of_health_health_disparities_and_health_equity.md",
       "kind": "chapter",
-      "markUnits": "data/mark-units/6.json"
+      "markUnits": "data/mark-units/6.json",
+      "offSyllabus": true
     },
     {
       "number": "6s",

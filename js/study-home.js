@@ -47,11 +47,12 @@ window.HazzardStudyHome = (() => {
       if(!response.ok)throw Error('Home data unavailable');
       const data=await response.json();
       const catalog=data.questions.map(([id,past,accepted,flags])=>({id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2)}));
-      if(data.statsRows)for(const [i,[topic,topics,t,chapter,sourceIndex,c,law,source,mockEligible,sourceChecked]] of data.statsRows.entries()){
+      if(data.statsRows)for(const [i,[topic,topics,t,chapter,sourceIndex,c,law,source,mockEligible,sourceChecked,studyChapter]] of data.statsRows.entries()){
         const item=catalog[i];
         Object.assign(item,{topic,t,chapter,sourceIndex,c,law});
         if(topics)item.topics=topics;
         if(source)item.source=source;
+        if(studyChapter!=null)item.studyChapter=studyChapter;
         if(mockEligible!=null)item.mockEligible=mockEligible;
         if(sourceChecked)item.sourceChecked=sourceChecked;
       }

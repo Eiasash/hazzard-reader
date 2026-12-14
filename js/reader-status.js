@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v775', RELEASED = '14.12.2026';
+  const VERSION = 'v776', RELEASED = '14.12.2026';
   window.HazzardRelease = Object.freeze({version:VERSION});
   function isSlowNet() {
     const conn = navigator.connection;
@@ -71,7 +71,10 @@
   function start() {
     const updateButton = document.createElement('button');
     updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
-    document.body.append(updateButton);
+    const updateProgress = document.createElement('div');
+    updateProgress.id = 'readerUpdateProgress'; updateProgress.hidden = true;
+    updateProgress.setAttribute('role','status');
+    document.body.append(updateButton, updateProgress);
     const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
@@ -104,7 +107,17 @@
     const trace=async(phase,details)=>{
       try{await HazzardHealth.trace?.(phase,{version:VERSION,...details});}catch{}
     };
-    const waiting = () => registration?.waiting || (switched() && sw.controller);
+    // Progress from an installing worker and a stale tab's controller are
+    // never permission to activate. Check the actual waiting worker's reply.
+    const checked = new WeakSet(), watched = new WeakSet();
+    function waiting(){
+      const worker=registration?.waiting;
+      return worker?.state==='installed' && checked.has(worker) &&
+        workerIsNewer(versions.get(worker)) ? worker : null;
+    }
+    const reloadOnly=()=>sw?.controller?.state==='activated' && workerIsNewer(versions.get(sw.controller));
+    const installing=()=>registration?.active && (registration.installing ||
+      (registration.waiting && !checked.has(registration.waiting)));
     let refreshWorker;
     // A repeated hidden attribute write can invalidate :has() across the entire reader
     // on every download progress message, even when the control stays hidden.
@@ -119,22 +132,35 @@
         const message=complete||otherCopyReady?'Offline · everything saved on this phone':'Offline · Some content may be unavailable';
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
-      const incoming=versions.get(waiting());
+      const next=waiting(), incoming=versions.get(next);
+      const reload=!next && reloadOnly();
+      const pending=installing() && !next && !reload && !applying;
       const progressText=progress===null?'Preparing offline copy':
         (complete||otherCopyReady||rebuilding&&metrics?.readyToRead?'Updating offline copy':'Stay online to finish downloading')+' ('+progress+'%)';
       let state, text;
-      if (applying) { state = 'waiting'; text = applyPhase === 'downloading' ? (progress ? 'Update downloading · ' + progress + '%' : 'Update downloading…') : 'Saving before update…'; }
-      else if (waiting()) { state = 'waiting'; text = saveError ? 'Save failed - tap to retry' : updateError ? (navigator.onLine ? 'Update downloading - tap again in a moment' : 'Update incomplete - reconnect to update') : switched()&&!registration?.waiting&&!otherCopyReady?'Reader updated · tap to reload': 'New version'+(incoming?' '+incoming:'')+' ready · tap to update'; }
+      if (applying) {
+        state='waiting';
+        text=applyPhase==='saving'?'Saving before update…':applyPhase==='downloading'?progressText:'Opening the new version…';
+      } else if (next || reload) {
+        state='waiting';
+        text=saveError?'Save failed · tap to retry':reload?'Reader updated · tap to reload':
+          updateError?'Update interrupted · tap to retry':'New version '+incoming+' ready · tap to update';
+      } else if (pending) {
+        state='downloading';
+        text=progress!==null && workerIsNewer(progressVersion)?'Downloading '+progressVersion+' · '+progress+'%':'Preparing the new version…';
+      }
       else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':offlineUnsupported?'Offline copy unavailable in this browser':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
       if (complete) fallbackNotice = false;
-      else if (fallbackNotice && !prepareError && !waiting() && !applying && navigator.onLine) text = FALLBACK_NOTICE;
-      const readiness = waiting() || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
+      else if (fallbackNotice && !prepareError && !pending && !next && !reload && !applying && navigator.onLine) text = FALLBACK_NOTICE;
+      const readiness = pending || next || reload || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       if (detail.dataset.readiness !== readiness) detail.dataset.readiness = readiness;
       if (detail.dataset.status !== state) detail.dataset.status = state;
+      setFlag(updateProgress, 'hidden', !pending);
+      if(pending && updateProgress.textContent!==text)updateProgress.textContent=text;
       setFlag(updateButton, 'hidden', state !== 'waiting');
       if (updateButton.textContent !== text) updateButton.textContent = text;
       setFlag(updateButton, 'disabled', applying);
@@ -145,7 +171,7 @@
       if(download&&again&&status){
         let message=text,action='';
         if(!sw||offlineUnsupported)message='This browser cannot keep an offline copy.';
-        else if(waiting()||applying||!navigator.onLine){/* Use the current reader status. */}
+        else if(next||reload||pending||applying||!navigator.onLine){/* Use the current reader status. */}
         else if(preparing||registration?.installing)message=progressText;
         else if(starting)message='Checking the offline copy…';
         else if(prepareError){message=(complete?'Existing copy available offline. ':'')+prepareError;action='Retry';}
@@ -185,7 +211,7 @@
       const message={type:'HAZZARD_OFFLINE_STATUS'};
       sw?.controller?.postMessage(message);
       const next=registration?.waiting;
-      if(next&&!versions.has(next))next.postMessage(message);
+      if(next?.state==='installed'&&!checked.has(next))next.postMessage(message);
       render();
     }
     function confirmedOffline(worker) {
@@ -243,7 +269,7 @@
       });
     }
     function downloadAgain(){
-      if(starting||preparing||!navigator.onLine||!sw?.controller||waiting()||registration?.installing)return;
+      if(starting||preparing||!navigator.onLine||!sw?.controller||reloadOnly()||registration?.waiting||registration?.installing)return;
       metrics={readyToRead:complete};
       retryRebuild=false;rebuilding=true;preparing=true;complete=false;progress=0;progressVersion=VERSION;prepareError='';
       render();
@@ -296,11 +322,11 @@
         const reg=prior||await sw.register('sw.js',{updateViaCache:'none'});
         if(prior)prior.update().catch(()=>{});
         if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
-        if(reg!==registration){
-          registration=reg;
-          reg.addEventListener('updatefound',()=>watch(reg.installing));
-        }
+        registration=reg;
+        reg.onupdatefound=()=>watch(reg.installing);
         watch(reg.installing);
+        watch(reg.waiting);
+        requestStatus();
         const readyReg=await sw.ready.catch(()=>null);
         const worker=sw.controller||readyReg?.active;
         await handoffFirstVisit?.(worker,slowNet);
@@ -342,17 +368,21 @@
       retry();
     }
     function watch(worker) {
-      if (!worker) return;
-      progress = null;
-      worker.addEventListener('statechange', () => { if(worker.state==='redundant')progress=null;render(); requestStatus(); });
+      if (!worker || watched.has(worker)) return;
+      watched.add(worker);
+      if(worker.state==='installing')progress=null;
+      worker.addEventListener('statechange', () => {
+        if(worker.state==='redundant')progress=null;
+        requestStatus();
+      });
       render();
     }
     async function applyUpdate(event, reloadWorker) {
-      if (!reloadWorker && !waiting()) return;
+      const worker=waiting();
+      if (applying || (reloadWorker ? worker!==reloadWorker : !worker&&!reloadOnly())) return;
       event?.preventDefault(); event?.stopImmediatePropagation();
-      if (applying) return;
       if (event) window.HazzardStorage?.requestPersistence();
-      trace(reloadWorker?'refresh':'update tap',{nextVersion:versions.get(waiting())});
+      trace(reloadWorker||!worker?'refresh':'update tap',{nextVersion:versions.get(worker||sw.controller)});
       applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
       // Freeze interactions only during the requested save/activation, so a new
       // answer cannot race the snapshot we are about to await.
@@ -372,9 +402,10 @@
       }
       let fellBack = false;
       try {
-        const worker = reloadWorker || registration?.waiting;
-        let activated = true;
-        if (worker) {
+        // Saving can outlive a worker. Never send the tap to its replacement.
+        let activated = worker ? sw.controller===worker : reloadOnly();
+        if (worker && !activated && (waiting()===worker || worker.state==='activating')) {
+          applyPhase='opening';render();
           activated = await new Promise((resolve, reject) => {
             const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
             if (reloadWorker && !channel) { resolve(false); return; }
@@ -382,14 +413,18 @@
             const done = (fn, arg) => {
               if (settled) return;
               settled = true;
-              clearTimeout(timeout);
+              worker.removeEventListener('statechange', changed);
               sw.removeEventListener('controllerchange', changed);
               channel?.port1.close();
               fn(arg);
             };
-            let timeout = setTimeout(() => done(reject, Error('Update did not activate. Tap to try again.')), 15000);
-            function changed() { done(resolve, true); }
+            function changed() {
+              if(sw.controller===worker)done(resolve,true);
+              else if(worker.state==='redundant')done(resolve,false);
+            }
+            worker.addEventListener('statechange', changed);
             sw.addEventListener('controllerchange', changed);
+            if(worker.state==='activating')return;
             const message = {type:'HAZZARD_APPLY_UPDATE', online:navigator.onLine};
             if (reloadWorker) Object.assign(message,{via:'refresh',reloadStartedAt:performance.timeOrigin});
             if (channel) {
@@ -401,8 +436,6 @@
                   applyPhase = 'downloading';
                   if (Number.isFinite(data.progress)) progress = data.progress;
                   if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);
-                  clearTimeout(timeout);
-                  timeout = setTimeout(() => done(reject, Error('Update download timed out. Tap again in a moment.')), 30000);
                   render();
                 } else if (data.phase === 'fallback') {
                   console.warn('Activating waiting update online after repair issue:', data.error || 'Offline copy incomplete');
@@ -412,9 +445,9 @@
                   done(reject, Error(navigator.onLine ? 'The update is not fully downloaded. Tap Update again in a moment.' : 'The update is not fully downloaded. Reconnect, then tap Update again.'));
                 }
               };
-              worker.postMessage(message, [channel.port2]);
+              try { worker.postMessage(message, [channel.port2]); } catch(e) { done(reject,e); }
             } else {
-              worker.postMessage(message);
+              try { worker.postMessage(message); } catch(e) { done(reject,e); }
             }
           });
         }
@@ -429,7 +462,7 @@
       } catch (error) {
         HazzardHealth.error('update activation',error);
         console.error('Update activation failed:', error);
-        applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, 'Update did not activate. Tap to try again.');
+        applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, 'Could not install the update.');
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
       }
@@ -453,6 +486,10 @@
         if(data?.type==='HAZZARD_RELEASE_CHANGED'){checkReplacement();return;}
         if(data?.type!=='HAZZARD_OFFLINE_STATUS')return;
         if(/^v\d+$/.test(data.version))versions.set(source,data.version);
+        if(!Number.isFinite(data.progress) && source.state==='installed'){
+          if(!registration)registration=await sw.getRegistration();
+          if(source===registration?.waiting)checked.add(source);
+        }
         if(Number.isFinite(data.progress)){
           const reg=registration||await sw.getRegistration();
           const current=data.version===VERSION;
@@ -472,6 +509,10 @@
           if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(null,source);
         }
       });
+      if(!navigator.onLine)sw.getRegistration().then(reg=>{
+        if(!reg||registration)return;
+        registration=reg;watch(reg.waiting);requestStatus();
+      }).catch(()=>{});
       if(reloadWaiting)reloadWaiting.then(worker=>{
         if(worker?.state!=='installed')return;
         refreshWorker=worker;

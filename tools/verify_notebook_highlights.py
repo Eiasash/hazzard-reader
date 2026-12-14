@@ -18,7 +18,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 # The displayed preview may shorten a word or suppress page credits. For a
 # changed passage, exercise the actual button and check the full original quote.
 ROWS = r"""(rows, saved) => {
-  const seen=new Set(), errors=[], changed=[], links={};
+  const seen=new Set(), errors=[], changed=[], links={}, archived={};
   for(const row of rows){
     const id=row.dataset.notebookMark||row.dataset.answerHighlight;
     const link=row.querySelector('a.nb-quote');
@@ -34,16 +34,30 @@ ROWS = r"""(rows, saved) => {
     }else{
       const heading=row.closest('ul').previousElementSibling;
       const button=row.querySelector('button.nb-quote');
-      if(heading?.textContent!=='Text changed since you highlighted'||!button||!row.querySelector('.nb-quiet-remove')){
+      const place=row.querySelector('a.nb-original-place[data-original-place]');
+      if(heading?.textContent!=='Saved text from an earlier version'||!button||!row.querySelector('.nb-quiet-remove')||
+          !place?.innerText.trim()||!place.getClientRects().length||!button.getClientRects().length){
+        errors.push(id);continue;
+      }
+      const url=new URL(place.href);
+      if(url.origin!==location.origin || (row.dataset.notebookMark ?
+          url.searchParams.get('chapter')!==row.closest('[data-notebook-view]')?.dataset.notebookView :
+          url.searchParams.get('q')!==saved[id].questionId)){
+        errors.push(id);continue;
+      }
+      archived[id]=url.href;
+      if(!button.hasAttribute('aria-expanded')){
         errors.push(id);continue;
       }
       if(button.getAttribute('aria-expanded')!=='true')button.click();
-      if(button.querySelector('.nb-quote-text').textContent!==saved[id].text)errors.push(id);
+      const original=button.querySelector('.nb-quote-text');
+      if(original.textContent!==saved[id].text || !original.getClientRects().length ||
+          button.getAttribute('aria-expanded')!=='true')errors.push(id);
       button.click();
       changed.push(id);
     }
   }
-  return {errors:[...errors,...Object.keys(saved).filter(id=>!seen.has(id))],changed,links};
+  return {errors:[...errors,...Object.keys(saved).filter(id=>!seen.has(id))],changed,links,archived};
 }"""
 
 
@@ -101,6 +115,17 @@ def check(notebook, root, output):
     marks = json.loads(storage.get("hazzard-answer-highlights-v1", '{"items":{}}'))["items"]
     active = {key: mark for key, mark in marks.items() if not mark["removed"]}
     report = {"chapters": {}, "answers": {}, "failures": []}
+    # Missing attachment is acceptable only when the original is actually
+    # readable in the notebook with a working route to its former location.
+    def follow(rows, chapter=None, question=None):
+        for url in set(rows):
+            page.evaluate("url=>HazzardRouter.go(url)", url)
+            page.evaluate("()=>HazzardRouter.settled()")
+            if chapter:
+                page.locator(f'#copy[data-chapter-id="{chapter}"] h1').first.wait_for(state="attached")
+            else:
+                page.locator(f'[data-bank-id="{question}"] .mcq-explanation').first.wait_for(state="visible")
+
     handler = partial(QuietHandler, directory=str(root))
     with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
         server.daemon_threads = True
@@ -135,10 +160,13 @@ def check(notebook, root, output):
                 changed = set(notebook_rows["changed"])
                 failures = (set(coverage["errors"]) | set(notebook_rows["errors"]) |
                             (changed ^ set(coverage["missing"])))
+                archived = notebook_rows["archived"]
+                failures.update(set(archived) ^ set(coverage["missing"]))
+                follow(archived.values(), chapter=chapter)
                 report["chapters"][chapter] = {
                     "total": len(records), "exact": len(coverage["exact"]),
                     "relocated": len(coverage["relocated"]), "textChanged": len(changed),
-                    "attached": len(records)-len(coverage["missing"])
+                    "attached": len(coverage["exact"])+len(coverage["relocated"]), "originals": len(archived)
                 }
                 report["failures"].extend(f"{chapter}/{key}" for key in sorted(failures))
             if active:
@@ -159,7 +187,8 @@ def check(notebook, root, output):
                 report["failures"].extend(f"notebook/{key}" for key in sorted(errors))
                 for question in sorted({m["questionId"] for m in active.values()}):
                     ids = [key for key, m in active.items() if m["questionId"] == question]
-                    # Unplaced rows have a saved-text toggle, no explanation link to wait for.
+                    archived = {key: notebook_rows["archived"][key] for key in ids if key in notebook_rows["archived"]}
+                    follow(archived.values(), question=question)
                     links = [key for key in ids if key in notebook_rows["links"]]
                     missing = []
                     if links:
@@ -170,17 +199,25 @@ def check(notebook, root, output):
                           const spans=[...document.querySelectorAll('.mcq-explanation [data-answer-highlight="'+CSS.escape(id)+'"]')];
                           return !spans.some(e=>!e.closest('[data-prior-excerpt]')&&e.textContent.trim());
                         })""", links)
+                    lost = set(ids) - (set(links) - set(missing)) - set(archived)
                     report["answers"][question] = {
                         "active": len(ids), "attached": len(links)-len(missing),
-                        "placedInNotebook": len(links), "textChanged": len(changed.intersection(ids))
+                        "placedInNotebook": len(links) + len(archived), "originals": len(archived),
+                        "textChanged": len(changed.intersection(ids))
                     }
-                    report["failures"].extend(f"{question}/{key}" for key in missing)
+                    report["failures"].extend(f"{question}/{key}" for key in sorted(lost))
             unchanged = page.evaluate("""source=>Object.keys(source).filter(k=>
                 (k.startsWith('stage-a-highlights-v1:')||k==='hazzard-answer-highlights-v1')&&localStorage.getItem(k)!==source[k])""", storage)
             report["changedHighlightStores"] = unchanged
         finally:
             browser.close()
             server.shutdown()
+    for name, field in (("chapters", "total"), ("answers", "active")):
+        total, attached, originals = (sum(row[key] for row in report[name].values())
+                                      for key in (field, "attached", "originals"))
+        if attached + originals != total:
+            report["failures"].append(f"{name} coverage")
+        print(f"{name} marks {total}, attached {attached}, originals in Notebook {originals}")
     output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     return bool(report["failures"] or report["changedHighlightStores"])
 

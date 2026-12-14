@@ -763,8 +763,7 @@
       "tables": [],
       "chapters": [
         "104"
-      ],
-      "bankChapter": "104"
+      ]
     },
     "mcq-775eea0fe2be25460871ab1d": {
       "sitting": "2020",
@@ -1012,8 +1011,7 @@
       "tables": [],
       "chapters": [
         "63"
-      ],
-      "bankChapter": "63"
+      ]
     },
     "mcq-b7bab775e701c6dacdbdbbcc": {
       "sitting": "2020",
@@ -2997,7 +2995,6 @@
       "chapters": [
         "45"
       ],
-      "bankChapter": "45",
       "chapter7": "51",
       "title7": "Syncope"
     },
@@ -3043,8 +3040,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "94",
-      "bankChapterTitle": "Aging of the Hematopoietic System and Anemia",
       "harrisonChapters": [
         "102"
       ]
@@ -3864,7 +3859,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null,
       "relatedTeaching": [
         {
           "chapter": "46s",
@@ -4323,8 +4317,7 @@
       "tables": [],
       "chapters": [
         "57"
-      ],
-      "bankChapter": null
+      ]
     },
     "mcq-b46cd8ffb128f21dac24b95e": {
       "sitting": "2022-Jun",
@@ -5150,7 +5143,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null,
       "harrisonChapters": [
         "384"
       ]
@@ -5217,7 +5209,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null,
       "relatedTeaching": [
         {
           "chapter": "32s",
@@ -8169,8 +8160,7 @@
       "tables": [],
       "chapters": [
         "9"
-      ],
-      "bankChapter": "9"
+      ]
     },
     "mcq-2816a676311ac49e2dafcfb5": {
       "sitting": "2024-May",
@@ -8305,7 +8295,6 @@
       "chapters": [
         "58"
       ],
-      "bankChapter": "58",
       "referenceNote": "The official list cites Chapter 58 p889. The pharmacology in the explanation also draws on Chapter 60 p928 and Chapter 61 pp946–947.",
       "supportPages": [
         {
@@ -11720,10 +11709,9 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "9",
       "harrisonChapters": [
-        "30",
-        "433"
+        "433",
+        "30"
       ]
     },
     "mcq-e72e8a76b8db84bd613defc5": {
@@ -12530,8 +12518,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": null,
-      "bankChapterTitle": "Harrison · ch. 59 (printed reference)",
       "relatedTeaching": [
         {
           "chapter": "32s",
@@ -13216,7 +13202,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "101",
       "referenceNote": "Harrison 21e chapter 370, Approach to Articular and Musculoskeletal Disorders (chapter 382 in the 22nd edition). The exam bibliography supplies no printed page. Hazzard 8e p. 1610 provides separate teaching on the effect of age on ESR and RF.",
       "supportPages": [
         {
@@ -13244,8 +13229,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "ima-harrison-21e-ch370",
-      "bankChapterTitle": "Harrison 21e ch. 370 - Approach to Articular and Musculoskeletal Disorders",
       "harrisonChapters": [
         "382"
       ]
@@ -13945,7 +13928,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "27",
       "relatedTeaching": [
         {
           "chapter": "27",
@@ -17843,10 +17825,9 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "9",
       "harrisonChapters": [
-        "382",
-        "433"
+        "433",
+        "382"
       ]
     },
     "mcq-8b2cfa55422f88f802142d29": {
@@ -17928,7 +17909,6 @@
       "chapters": [
         "57"
       ],
-      "bankChapter": "57",
       "referenceNote": "IMA cites Chapter 57 p. 870. Chapter 61 discusses cholinesterase inhibitors on pp. 947-948.",
       "supportPages": [
         {
@@ -18936,8 +18916,6 @@
       "pages": [],
       "tables": [],
       "chapters": [],
-      "bankChapter": "ima-harrison-21e-ch425",
-      "bankChapterTitle": "Harrison 21e ch. 425 - Seizures and Epilepsy",
       "harrisonChapters": [
         "436"
       ]
@@ -19621,8 +19599,8 @@
       "tables": [],
       "chapters": [],
       "harrisonChapters": [
-        "355",
-        "53"
+        "53",
+        "355"
       ]
     },
     "mcq-ee6477061bffbce186548a21": {
@@ -22975,7 +22953,6 @@
       "chapters": [
         "83"
       ],
-      "bankChapter": "83",
       "relatedTeaching": [
         {
           "chapter": "83",
@@ -24843,7 +24820,7 @@
       "past": 1,
       "resolved": 0,
       "fallback": 0,
-      "practice": 32,
+      "practice": 3,
       "chapterLinked": 1
     },
     "4": {
@@ -24861,7 +24838,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 6,
+      "practice": 4,
       "chapterLinked": 0
     },
     "6": {
@@ -24870,64 +24847,43 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 1,
+      "practice": 0,
       "chapterLinked": 0
     },
     "7": {
-      "ids": [
-        "mcq-ece2bd90f12d03c630b999f9",
-        "mcq-9356163afe4cd0cf36ad01a6",
-        "mcq-25977eff884454c1df2ec0a8",
-        "mcq-5ad0bdc999886ea23dd577f8",
-        "mcq-46770db589a259ce0b35d4b0",
-        "mcq-1491a19270cfe5e385a4c663",
-        "mcq-30ca809d5327e7a3f40fa96f",
-        "mcq-4f69e7c2f0d4c3517a8f1e6b",
-        "mcq-09467962fb342d44fd6b55fc",
-        "mcq-34851c7f12c60ea021445215",
-        "mcq-558754bdd0a7904a5c8cdd50",
-        "mcq-2420c29631c2ef60e0dcfac5",
-        "mcq-e72e8a76b8db84bd613defc5",
-        "mcq-7fbd59a824fc038d8fdb2a37",
-        "mcq-8ceb825522dee040d6bc0a79",
-        "mcq-a5af01dd00d786e51c85ce5b",
-        "mcq-347194b95c71c6d4fcbb34f4"
-      ],
+      "ids": [],
       "before": 0,
-      "past": 17,
+      "past": 0,
       "resolved": 0,
-      "fallback": 17,
-      "practice": 7,
+      "fallback": 0,
+      "practice": 6,
       "chapterLinked": 0
     },
     "8": {
       "ids": [
-        "mcq-d197b64bdd5cccc4cb77d9b4",
         "mcq-04264ad2870fe33fb2ff62e0",
         "mcq-e8ffe5e4732e7d63293662ad",
         "mcq-9f480bcc831187d54db7aa64"
       ],
       "before": 5,
-      "past": 4,
+      "past": 3,
       "resolved": 2,
       "fallback": 1,
-      "practice": 28,
-      "chapterLinked": 1
+      "practice": 26,
+      "chapterLinked": 0
     },
     "9": {
       "ids": [
         "mcq-7a1406b4b7eebfa0139f33f4",
         "mcq-2424f3d42a504ae0a13087cd",
-        "mcq-ff32d387904a513e1d0cd5a1",
         "mcq-6885558109e8e77f5cee7a87",
         "mcq-c9d51b9f2f9b51f0a157938b",
-        "mcq-b636980ea067e5dc8b2d57c5",
-        "mcq-57c893ac288cd17663b1e3c3"
+        "mcq-b636980ea067e5dc8b2d57c5"
       ],
       "before": 0,
-      "past": 7,
+      "past": 5,
       "resolved": 4,
-      "fallback": 2,
+      "fallback": 0,
       "practice": 7,
       "chapterLinked": 1
     },
@@ -24944,6 +24900,7 @@
     },
     "11": {
       "ids": [
+        "mcq-4022e7f03af5b3eaeb7ba769",
         "mcq-ad6d7a87fc32ca548731a09f",
         "mcq-96c14291d2e808ba8a7b3d45",
         "mcq-b12477251a8488577c30c601",
@@ -24952,11 +24909,11 @@
         "mcq-a542a3a627e208dabd1e6265"
       ],
       "before": 7,
-      "past": 6,
+      "past": 7,
       "resolved": 3,
       "fallback": 1,
-      "practice": 36,
-      "chapterLinked": 2
+      "practice": 15,
+      "chapterLinked": 3
     },
     "12": {
       "ids": [],
@@ -24973,7 +24930,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 7,
+      "practice": 6,
       "chapterLinked": 0
     },
     "14": {
@@ -24992,15 +24949,14 @@
         "mcq-b345342fb42d42167d25ca2b",
         "mcq-8c8695c6e0e9292f086c2501",
         "mcq-e3a98b6ee3b58c73a12e6ed4",
-        "mcq-c67df43fb4f95364375f911d",
         "mcq-632ba530eb4611e16d60adfe",
         "mcq-be0342d1614ce894a9a67d87"
       ],
       "before": 4,
-      "past": 8,
+      "past": 7,
       "resolved": 6,
-      "fallback": 1,
-      "practice": 14,
+      "fallback": 0,
+      "practice": 8,
       "chapterLinked": 1
     },
     "16": {
@@ -25015,28 +24971,11 @@
       "chapterLinked": 0
     },
     "17": {
-      "ids": [
-        "mcq-08f6970a2d4d053f15197beb",
-        "mcq-64017e896e68192670a11fe2",
-        "mcq-9af80dd50d3021366172470f",
-        "mcq-265a3f4cda33cedc748cb1e7",
-        "mcq-914ae4da60a23fa3609f9656",
-        "mcq-e67fa2aa6374604736fbf3dd",
-        "mcq-f5025ceee46f239e675bf3b4",
-        "mcq-ddef9cf1f78256b78075c984",
-        "mcq-693f1143542d4d4e9cf87a06",
-        "mcq-971cda5e21170c33b0d0b53a",
-        "mcq-4b44b39c5b0c8af6453401f9",
-        "mcq-ab246d8a80dcfd2a5a047994",
-        "mcq-3743629a1b555477421d2cd9",
-        "mcq-a02930b506592f438ff8cb02",
-        "mcq-f236daa600ddb2c31e2d699f",
-        "mcq-ff5dff1131122d86e4378271"
-      ],
+      "ids": [],
       "before": 16,
-      "past": 16,
+      "past": 0,
       "resolved": 0,
-      "fallback": 16,
+      "fallback": 0,
       "practice": 5,
       "chapterLinked": 0
     },
@@ -25055,7 +24994,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 11,
+      "practice": 0,
       "chapterLinked": 0
     },
     "20": {
@@ -25081,35 +25020,32 @@
         "mcq-6dd18e86c2b0884c947a0130",
         "mcq-96e73d093ad671f5ad7ae40e",
         "mcq-89fe56c9f8817bf5df610ee7",
-        "mcq-d9dad11b70ff02c71e9f53e4",
         "mcq-9ede49a4be37835024268ced",
         "mcq-13327a29535d18ffb684c32a",
-        "mcq-55806966640834d88ff96fbd",
-        "mcq-5148c45e20a14edc6b3c205b",
         "mcq-95f642a729895dc17239d748",
         "mcq-6e143cb30a2a136307230c2d",
         "mcq-a542a3a627e208dabd1e6265",
-        "mcq-1003c2e78dcf195a31c9d5a2",
         "mcq-6394b74a1a69f2de3bcda7b2",
         "mcq-2d928ababba95770cc9cd5c7"
       ],
       "before": 39,
-      "past": 14,
+      "past": 10,
       "resolved": 4,
-      "fallback": 4,
-      "practice": 82,
-      "chapterLinked": 6
+      "fallback": 3,
+      "practice": 60,
+      "chapterLinked": 3
     },
     "23": {
       "ids": [
+        "mcq-e37ba64de1c10f62779e63e7",
         "mcq-a542a3a627e208dabd1e6265"
       ],
       "before": 0,
-      "past": 1,
+      "past": 2,
       "resolved": 1,
       "fallback": 0,
-      "practice": 19,
-      "chapterLinked": 0
+      "practice": 6,
+      "chapterLinked": 1
     },
     "24": {
       "ids": [],
@@ -25130,18 +25066,11 @@
       "chapterLinked": 0
     },
     "26": {
-      "ids": [
-        "mcq-2a733ae05cc2358d92d04f65",
-        "mcq-7425037b62dd263eb00a7790",
-        "mcq-892e75ca458f60b67b249129",
-        "mcq-ecd64ab60c729ac9474151bc",
-        "mcq-b057a2ce63d661c48b469edf",
-        "mcq-9976242ecf825d241593f4bd"
-      ],
+      "ids": [],
       "before": 0,
-      "past": 6,
+      "past": 0,
       "resolved": 0,
-      "fallback": 6,
+      "fallback": 0,
       "practice": 0,
       "chapterLinked": 0
     },
@@ -25155,15 +25084,14 @@
         "mcq-368d1c6ff706583ac2c3f156",
         "mcq-14024c36301bd94117cfdcb6",
         "mcq-db66212cedd8f17c624ba1ed",
-        "mcq-10f0de0773043fed8129feaf",
         "mcq-f065ded45c3214b7bc02b061",
         "mcq-18b0ad7f9e472a626caf7cbe"
       ],
       "before": 17,
-      "past": 11,
+      "past": 10,
       "resolved": 5,
-      "fallback": 3,
-      "practice": 23,
+      "fallback": 2,
+      "practice": 22,
       "chapterLinked": 3
     },
     "28": {
@@ -25197,7 +25125,7 @@
       "past": 6,
       "resolved": 2,
       "fallback": 1,
-      "practice": 48,
+      "practice": 34,
       "chapterLinked": 3
     },
     "31": {
@@ -25209,16 +25137,18 @@
       "past": 2,
       "resolved": 1,
       "fallback": 1,
-      "practice": 14,
+      "practice": 13,
       "chapterLinked": 0
     },
     "32": {
-      "ids": [],
+      "ids": [
+        "mcq-b53c26359f2994f24955cccd"
+      ],
       "before": 0,
-      "past": 0,
+      "past": 1,
       "resolved": 0,
-      "fallback": 0,
-      "practice": 12,
+      "fallback": 1,
+      "practice": 9,
       "chapterLinked": 0
     },
     "33": {
@@ -25229,7 +25159,7 @@
       "past": 1,
       "resolved": 0,
       "fallback": 0,
-      "practice": 26,
+      "practice": 21,
       "chapterLinked": 1
     },
     "34": {
@@ -25242,7 +25172,7 @@
       "past": 3,
       "resolved": 1,
       "fallback": 1,
-      "practice": 19,
+      "practice": 10,
       "chapterLinked": 1
     },
     "35": {
@@ -25262,7 +25192,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 29,
+      "practice": 15,
       "chapterLinked": 0
     },
     "37": {
@@ -25271,7 +25201,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 29,
+      "practice": 13,
       "chapterLinked": 0
     },
     "38": {
@@ -25297,7 +25227,7 @@
       "past": 5,
       "resolved": 4,
       "fallback": 0,
-      "practice": 44,
+      "practice": 31,
       "chapterLinked": 1
     },
     "40": {
@@ -25306,7 +25236,7 @@
       "past": 0,
       "resolved": 0,
       "fallback": 0,
-      "practice": 13,
+      "practice": 10,
       "chapterLinked": 0
     },
     "41": {
@@ -25349,7 +25279,6 @@
       "ids": [
         "mcq-5324b8a6225029bff2dabcee",
         "mcq-4cd9324a98a56ce5a20d1d9d",
-        "mcq-7a1406b4b7eebfa0139f33f4",
         "mcq-57c4cc79fa07a7e570f0a73b",
         "mcq-8bb3225a8c4eb0919527c5c1",
         "mcq-c24f583e2f83fe771a93990b",
@@ -25365,11 +25294,11 @@
         "mcq-3929e741ee0d01c333a58865"
       ],
       "before": 19,
-      "past": 16,
+      "past": 15,
       "resolved": 10,
       "fallback": 0,
-      "practice": 50,
-      "chapterLinked": 6
+      "practice": 49,
+      "chapterLinked": 5
     },
     "44": {
       "ids": [
@@ -25389,7 +25318,7 @@
       "past": 11,
       "resolved": 7,
       "fallback": 1,
-      "practice": 41,
+      "practice": 44,
       "chapterLinked": 3
     },
     "45": {
@@ -25397,7 +25326,6 @@
         "mcq-1dfbf73e2dc873a06712d01b",
         "mcq-96ca17572f1dc65de0f78ebe",
         "mcq-34ff8f5428c6552af1c3341b",
-        "mcq-7e29198920ca95a14795d359",
         "mcq-10be7c951b2f4755be8289f0",
         "mcq-66fec28ab46cb543ad7d9cf3",
         "mcq-b83da14732e3306ed9970cce",
@@ -25405,10 +25333,10 @@
         "mcq-6391efa1061274125cfe4d1b"
       ],
       "before": 3,
-      "past": 9,
+      "past": 8,
       "resolved": 5,
-      "fallback": 1,
-      "practice": 28,
+      "fallback": 0,
+      "practice": 24,
       "chapterLinked": 3
     },
     "46": {
@@ -25422,7 +25350,6 @@
         "mcq-c2f3239eca775e444df39c25",
         "mcq-45749d681803996f9d8c2392",
         "mcq-fd9d0f637d71d1ae1ad4cae6",
-        "mcq-fb612354b8ab97a21a687655",
         "mcq-d62027de720f4bc81315d771",
         "mcq-db33e5272b5446975d8f55e1",
         "mcq-3e85381471c86c4427c12e34",
@@ -25443,9 +25370,9 @@
         "mcq-57e9758f76f4b86d937420c0"
       ],
       "before": 26,
-      "past": 28,
+      "past": 27,
       "resolved": 18,
-      "fallback": 1,
+      "fallback": 0,
       "practice": 32,
       "chapterLinked": 9
     },
@@ -25481,20 +25408,16 @@
       "past": 25,
       "resolved": 18,
       "fallback": 0,
-      "practice": 68,
+      "practice": 72,
       "chapterLinked": 7
     },
     "48": {
-      "ids": [
-        "mcq-e3c3ec0e57070e39c010d2fe",
-        "mcq-e8ba38432f0a33923c977eb3",
-        "mcq-632ba530eb4611e16d60adfe"
-      ],
+      "ids": [],
       "before": 0,
-      "past": 3,
-      "resolved": 1,
-      "fallback": 2,
-      "practice": 0,
+      "past": 0,
+      "resolved": 0,
+      "fallback": 0,
+      "practice": 1,
       "chapterLinked": 0
     },
     "49": {
@@ -25532,7 +25455,6 @@
       "ids": [
         "mcq-d445375f0e6d51ddd11cf38f",
         "mcq-4f755479112a3e00ce0716a7",
-        "mcq-f61f4503b91e103bbd6d96d0",
         "mcq-54dfe84830860d7279d79548",
         "mcq-3bde7ff46a9992e97fc59c24",
         "mcq-8d483913bdc5a9afe5b428bb",
@@ -25542,11 +25464,11 @@
         "mcq-4b4661426332a286351b76b3"
       ],
       "before": 16,
-      "past": 10,
+      "past": 9,
       "resolved": 6,
       "fallback": 0,
-      "practice": 34,
-      "chapterLinked": 4
+      "practice": 17,
+      "chapterLinked": 3
     },
     "52": {
       "ids": [
@@ -25562,7 +25484,7 @@
       "past": 7,
       "resolved": 5,
       "fallback": 0,
-      "practice": 37,
+      "practice": 28,
       "chapterLinked": 2
     },
     "53": {
@@ -25585,7 +25507,7 @@
       "past": 13,
       "resolved": 5,
       "fallback": 5,
-      "practice": 20,
+      "practice": 18,
       "chapterLinked": 3
     },
     "54": {
@@ -25605,34 +25527,25 @@
         "mcq-bcae0dab35a2e9279066d221",
         "mcq-0a63b1fdce0707c8e2c49e60",
         "mcq-ef77c3f440fa29a46ca59282",
-        "mcq-f7cdd68518d6671b51791c12",
         "mcq-d77dd3b1ab1dbb492058f5df",
-        "mcq-584efd4ae05bbe5c48d0409f",
-        "mcq-6ba05d11f3ef3af2f94b0786",
-        "mcq-e9726c2e2313e5408517930a",
-        "mcq-fda71abd73e488940f33d8a8",
         "mcq-93ed9b58f5e9451decd9ae85",
         "mcq-f36a867b1cc82a728769c382",
         "mcq-2f6126281b7935fddb54098c",
         "mcq-7edc67e3460bd7dcaca620c0",
-        "mcq-f6c1d45922e1027bb5ab4324",
         "mcq-94046bbc8c7e9ec313c279d7",
         "mcq-7c8fa25ec27c548ea01bc678",
-        "mcq-92187e5ab10d4fe7ecd14771",
         "mcq-de35ec8f8613614fad033467",
         "mcq-9bbc0fdb792de2dfb28c9eb8",
-        "mcq-b68a3e95e9873facb2f5f6cc",
         "mcq-cb821058a8ec2093841fd0cb",
         "mcq-042c42b64a6aa877df1f6c7b",
         "mcq-5323c51583402673a5d61738",
         "mcq-403fd909d8963b5766ac33df",
-        "mcq-1bbe7663ed422d20fc60e429",
         "mcq-e494106a09620abcbc2a7e06"
       ],
       "before": 30,
-      "past": 29,
+      "past": 20,
       "resolved": 10,
-      "fallback": 13,
+      "fallback": 4,
       "practice": 31,
       "chapterLinked": 6
     },
@@ -25644,7 +25557,7 @@
       "past": 1,
       "resolved": 0,
       "fallback": 0,
-      "practice": 45,
+      "practice": 0,
       "chapterLinked": 1
     },
     "57": {
@@ -25761,28 +25674,30 @@
         "mcq-5df16a1d0d61c7ad67f08df6",
         "mcq-a27bfbe9359d6d1da40dbdc6",
         "mcq-a1dae018a6c6f55cc5b317e8",
-        "mcq-969d468917902ea022b54f50",
         "mcq-be30faa89f4f223edef3ac59",
         "mcq-4bec111cf773419535c13cb7",
         "mcq-987cf6b109f3fe9f8d976b83"
       ],
       "before": 68,
-      "past": 47,
+      "past": 46,
       "resolved": 13,
-      "fallback": 19,
-      "practice": 43,
+      "fallback": 18,
+      "practice": 29,
       "chapterLinked": 15
     },
     "60": {
       "ids": [
         "mcq-87f221efa3f09f65bf3d1d7a",
+        "mcq-1dfbf73e2dc873a06712d01b",
         "mcq-d9dad11b70ff02c71e9f53e4",
         "mcq-a783600c347387919b4a077a",
         "mcq-c0cc138e1a6ccfd5eaa9fa9d",
+        "mcq-77b00818873a0ab6f67a6a08",
         "mcq-663fcbfa80f7875e874f04c2",
         "mcq-e912594a9fb26110b2414061",
         "mcq-45b29368078d5d087a1a0b91",
         "mcq-c6a327d1e984cf14664a4c22",
+        "mcq-274382e2c38144a8f8c22a15",
         "mcq-18490c5933b53a866c445587",
         "mcq-57825e4b2e4819d0b41d9393",
         "mcq-4ea0e38022bf9d5645f8e014",
@@ -25799,14 +25714,15 @@
         "mcq-6655a23a9c4d6fc4c36f3cf9"
       ],
       "before": 5,
-      "past": 22,
-      "resolved": 15,
+      "past": 25,
+      "resolved": 16,
       "fallback": 1,
-      "practice": 31,
-      "chapterLinked": 6
+      "practice": 32,
+      "chapterLinked": 8
     },
     "61": {
       "ids": [
+        "mcq-4856c7ff9699788b6989204c",
         "mcq-5fc8a91de7d78511b9bbba72",
         "mcq-b722617aa8858adb7209c45d",
         "mcq-c1a3dda929d99ddfdddc6b5c",
@@ -25831,38 +25747,35 @@
         "mcq-704a1bc1d1352115cfd1c494",
         "mcq-7a90308e12b3ad9cc1b6f81a",
         "mcq-592ed9671a2804086a3079b9",
+        "mcq-d6cc2532e17ec18447c17651",
         "mcq-7c399ddd1ed048f9ccb52dbf"
       ],
       "before": 45,
-      "past": 25,
-      "resolved": 19,
+      "past": 27,
+      "resolved": 20,
       "fallback": 0,
-      "practice": 46,
-      "chapterLinked": 6
+      "practice": 39,
+      "chapterLinked": 7
     },
     "62": {
       "ids": [
         "mcq-fd265aa00a76f0d393b73d2a",
         "mcq-0ed5d2ae800de06734a63b64",
         "mcq-e6b1e9f6cadbead54a532673",
-        "mcq-b46cd8ffb128f21dac24b95e",
-        "mcq-c659381a9b8442881efcb5a1",
         "mcq-76c3fe4d0034388d48825975",
-        "mcq-1c216c76c7ca78a420618afe",
         "mcq-452a5972839367e2dbab3541",
         "mcq-04094d640ab7256b38fe0c81",
         "mcq-87d97d9a7a60602c31a10797",
-        "mcq-e093e5a4b6fbeef11a52e246",
         "mcq-ce5e6c2fec8b48bc7e0444b6",
         "mcq-f8e2b002ef51e8ed9620074a",
         "mcq-2bf17228f99344b4887b156b",
         "mcq-08ad58cb588514eb5cb52bcb"
       ],
       "before": 19,
-      "past": 15,
+      "past": 11,
       "resolved": 3,
-      "fallback": 9,
-      "practice": 23,
+      "fallback": 5,
+      "practice": 7,
       "chapterLinked": 3
     },
     "63": {
@@ -25894,7 +25807,7 @@
       "past": 22,
       "resolved": 14,
       "fallback": 0,
-      "practice": 34,
+      "practice": 21,
       "chapterLinked": 8
     },
     "64": {
@@ -25906,7 +25819,7 @@
       "past": 2,
       "resolved": 2,
       "fallback": 0,
-      "practice": 3,
+      "practice": 2,
       "chapterLinked": 0
     },
     "65": {
@@ -25947,24 +25860,22 @@
       "past": 1,
       "resolved": 0,
       "fallback": 0,
-      "practice": 17,
+      "practice": 8,
       "chapterLinked": 1
     },
     "67": {
       "ids": [
-        "mcq-e30d5b23a9f65b0c495739e2",
         "mcq-a7281baa9e47a1ae8a80819e",
-        "mcq-541d754d4b0be259fbc19247",
         "mcq-795f2687afa4d5918ddb65de",
         "mcq-4ec2512c26a7775166980a4b",
         "mcq-caa086c8705cdeb3606c5536",
         "mcq-8b2cfa55422f88f802142d29"
       ],
       "before": 15,
-      "past": 7,
+      "past": 5,
       "resolved": 4,
-      "fallback": 2,
-      "practice": 35,
+      "fallback": 0,
+      "practice": 28,
       "chapterLinked": 1
     },
     "68": {
@@ -25974,7 +25885,6 @@
         "mcq-77c63ac1cd72982a0e62f19f",
         "mcq-795f2687afa4d5918ddb65de",
         "mcq-d4597da4db93e15793da0f6a",
-        "mcq-34619531f641d311ae985624",
         "mcq-3e123a9bd8bb77dc77805cf5",
         "mcq-7e4990226f4077abd0308485",
         "mcq-dd85189b9b4331793e4d5fdc",
@@ -25988,10 +25898,10 @@
         "mcq-17e66840ae11bd49e4b668cf"
       ],
       "before": 21,
-      "past": 17,
+      "past": 16,
       "resolved": 13,
-      "fallback": 1,
-      "practice": 50,
+      "fallback": 0,
+      "practice": 47,
       "chapterLinked": 3
     },
     "69": {
@@ -26032,19 +25942,13 @@
     "72": {
       "ids": [
         "mcq-494727bd6d0b833fa37bea32",
-        "mcq-da1e76694d63f5b833729f75",
-        "mcq-7bd5c333fb742a1192c41f33",
-        "mcq-77439aa8a979ace4bbc4db8e",
-        "mcq-b548e0a478043a7ca7d21e89",
-        "mcq-48a5d49ae2033ae5ac32e7a1",
-        "mcq-3cb7ddba4d5a84d56620fbae",
-        "mcq-c96af8d727732c9078673e23"
+        "mcq-48a5d49ae2033ae5ac32e7a1"
       ],
       "before": 9,
-      "past": 8,
-      "resolved": 3,
-      "fallback": 5,
-      "practice": 12,
+      "past": 2,
+      "resolved": 1,
+      "fallback": 1,
+      "practice": 11,
       "chapterLinked": 0
     },
     "73": {
@@ -26061,7 +25965,7 @@
       "past": 7,
       "resolved": 4,
       "fallback": 0,
-      "practice": 36,
+      "practice": 6,
       "chapterLinked": 3
     },
     "74": {
@@ -26078,7 +25982,7 @@
       "past": 7,
       "resolved": 4,
       "fallback": 0,
-      "practice": 47,
+      "practice": 13,
       "chapterLinked": 3
     },
     "75": {
@@ -26103,7 +26007,7 @@
       "past": 15,
       "resolved": 12,
       "fallback": 0,
-      "practice": 32,
+      "practice": 2,
       "chapterLinked": 3
     },
     "76": {
@@ -26136,7 +26040,7 @@
       "past": 23,
       "resolved": 15,
       "fallback": 1,
-      "practice": 71,
+      "practice": 38,
       "chapterLinked": 7
     },
     "77": {
@@ -26158,44 +26062,45 @@
       "past": 12,
       "resolved": 10,
       "fallback": 1,
-      "practice": 125,
+      "practice": 32,
       "chapterLinked": 1
     },
     "78": {
       "ids": [
         "mcq-f2e44734c8fb8cb63c290f7f",
         "mcq-8c2e249d7c54762ff2a08ac6",
-        "mcq-8c6249eede6e862a64792745",
         "mcq-0248cf414c0e282383f0c986",
         "mcq-2cae81434ec4479d828221ef",
         "mcq-ee6477061bffbce186548a21"
       ],
       "before": 0,
-      "past": 6,
+      "past": 5,
       "resolved": 3,
       "fallback": 0,
-      "practice": 24,
-      "chapterLinked": 3
+      "practice": 9,
+      "chapterLinked": 2
     },
     "79": {
       "ids": [
         "mcq-dac12cb3fa30972172b47803",
         "mcq-58097bd742d304c155cd4494",
         "mcq-7faf3ea2990c59570295210c",
+        "mcq-1003c2e78dcf195a31c9d5a2",
         "mcq-ba95508abaa2e8c6c5b63ba6",
         "mcq-5c4353506d173329433ddcfd",
         "mcq-7559bbef5d36d19293f61fdb"
       ],
       "before": 5,
-      "past": 6,
+      "past": 7,
       "resolved": 3,
-      "fallback": 1,
-      "practice": 23,
+      "fallback": 2,
+      "practice": 17,
       "chapterLinked": 2
     },
     "80": {
       "ids": [
         "mcq-91b98ca785a73e91ef64d8b4",
+        "mcq-541d754d4b0be259fbc19247",
         "mcq-72e3ae0b41e7da23ee8ad9df",
         "mcq-5687d58f50abb0a5affaee3d",
         "mcq-122d9fc74517c768b3d882c2",
@@ -26205,10 +26110,10 @@
         "mcq-86b262840f3c7de29023078e"
       ],
       "before": 6,
-      "past": 8,
+      "past": 9,
       "resolved": 6,
-      "fallback": 0,
-      "practice": 98,
+      "fallback": 1,
+      "practice": 6,
       "chapterLinked": 2
     },
     "81": {
@@ -26232,7 +26137,7 @@
       "past": 14,
       "resolved": 11,
       "fallback": 0,
-      "practice": 36,
+      "practice": 23,
       "chapterLinked": 3
     },
     "82": {
@@ -26259,10 +26164,10 @@
         "mcq-8d91e921a4f3e6b38cc30ba0",
         "mcq-9534df35cf56acbc6bcb3f35",
         "mcq-7e475d72d1c6b9b8c726614b",
+        "mcq-afc82d0e912ff00e3c80ab3e",
         "mcq-7bd5c333fb742a1192c41f33",
         "mcq-7f71419177e54d446b41de5d",
         "mcq-eb4176cd70d5d177aafe8cc6",
-        "mcq-39fad91c5b4510f05efdb072",
         "mcq-34b4e39adec6e653936a4380",
         "mcq-5cc3bcb961bbfb9897e8af66",
         "mcq-37ef49b08af5012046c10790",
@@ -26273,7 +26178,7 @@
       "past": 12,
       "resolved": 9,
       "fallback": 2,
-      "practice": 78,
+      "practice": 13,
       "chapterLinked": 1
     },
     "84": {
@@ -26285,7 +26190,7 @@
       "past": 2,
       "resolved": 2,
       "fallback": 0,
-      "practice": 40,
+      "practice": 3,
       "chapterLinked": 0
     },
     "85": {
@@ -26301,7 +26206,7 @@
       "past": 6,
       "resolved": 1,
       "fallback": 0,
-      "practice": 33,
+      "practice": 2,
       "chapterLinked": 5
     },
     "86": {
@@ -26313,7 +26218,7 @@
       "past": 2,
       "resolved": 0,
       "fallback": 0,
-      "practice": 65,
+      "practice": 0,
       "chapterLinked": 2
     },
     "87": {
@@ -26337,7 +26242,7 @@
       "past": 14,
       "resolved": 11,
       "fallback": 0,
-      "practice": 67,
+      "practice": 65,
       "chapterLinked": 3
     },
     "88": {
@@ -26355,7 +26260,7 @@
       "past": 8,
       "resolved": 4,
       "fallback": 0,
-      "practice": 55,
+      "practice": 27,
       "chapterLinked": 4
     },
     "89": {
@@ -26369,7 +26274,7 @@
       "past": 4,
       "resolved": 3,
       "fallback": 0,
-      "practice": 12,
+      "practice": 9,
       "chapterLinked": 1
     },
     "90": {
@@ -26383,18 +26288,16 @@
       "past": 4,
       "resolved": 2,
       "fallback": 0,
-      "practice": 23,
+      "practice": 19,
       "chapterLinked": 2
     },
     "91": {
-      "ids": [
-        "mcq-c74de0a0c671ce548b7cd01d"
-      ],
+      "ids": [],
       "before": 0,
-      "past": 1,
+      "past": 0,
       "resolved": 0,
-      "fallback": 1,
-      "practice": 24,
+      "fallback": 0,
+      "practice": 18,
       "chapterLinked": 0
     },
     "92": {
@@ -26409,7 +26312,7 @@
       "past": 5,
       "resolved": 4,
       "fallback": 0,
-      "practice": 42,
+      "practice": 31,
       "chapterLinked": 1
     },
     "93": {
@@ -26422,21 +26325,20 @@
       "past": 3,
       "resolved": 3,
       "fallback": 0,
-      "practice": 31,
+      "practice": 22,
       "chapterLinked": 0
     },
     "94": {
       "ids": [
-        "mcq-e8b485ecde3675dc9786a734",
         "mcq-e3641c7ad953ca3a3d403746",
         "mcq-b64b2a93425c5569d9a155e6",
         "mcq-5967f5970f29d909cde6fe19"
       ],
       "before": 0,
-      "past": 4,
+      "past": 3,
       "resolved": 1,
-      "fallback": 2,
-      "practice": 53,
+      "fallback": 1,
+      "practice": 21,
       "chapterLinked": 1
     },
     "95": {
@@ -26454,7 +26356,7 @@
       "past": 8,
       "resolved": 6,
       "fallback": 0,
-      "practice": 36,
+      "practice": 18,
       "chapterLinked": 2
     },
     "96": {
@@ -26472,7 +26374,7 @@
       "past": 8,
       "resolved": 4,
       "fallback": 0,
-      "practice": 39,
+      "practice": 10,
       "chapterLinked": 4
     },
     "97": {
@@ -26497,7 +26399,7 @@
       "past": 15,
       "resolved": 12,
       "fallback": 0,
-      "practice": 70,
+      "practice": 23,
       "chapterLinked": 3
     },
     "98": {
@@ -26523,7 +26425,7 @@
       "past": 16,
       "resolved": 12,
       "fallback": 0,
-      "practice": 33,
+      "practice": 22,
       "chapterLinked": 4
     },
     "99": {
@@ -26564,7 +26466,7 @@
       "past": 31,
       "resolved": 23,
       "fallback": 5,
-      "practice": 62,
+      "practice": 45,
       "chapterLinked": 3
     },
     "100": {
@@ -26582,7 +26484,7 @@
       "past": 8,
       "resolved": 4,
       "fallback": 0,
-      "practice": 14,
+      "practice": 4,
       "chapterLinked": 4
     },
     "101": {
@@ -26595,15 +26497,14 @@
         "mcq-345208681a53f5565b36e6b5",
         "mcq-dd417a7bb5968ba747380bb0",
         "mcq-089f5e7bee6ff0439beb7058",
-        "mcq-0102d7d6e5b1cbbe232c2184",
         "mcq-dc6cb801b618efb366d202a9",
         "mcq-5e98e5b4f20aeaa91b485dcd"
       ],
       "before": 1,
-      "past": 11,
+      "past": 10,
       "resolved": 8,
-      "fallback": 1,
-      "practice": 87,
+      "fallback": 0,
+      "practice": 5,
       "chapterLinked": 2
     },
     "102": {
@@ -26624,7 +26525,7 @@
       "past": 11,
       "resolved": 5,
       "fallback": 0,
-      "practice": 23,
+      "practice": 12,
       "chapterLinked": 6
     },
     "103": {
@@ -26636,7 +26537,7 @@
       "past": 2,
       "resolved": 2,
       "fallback": 0,
-      "practice": 7,
+      "practice": 3,
       "chapterLinked": 0
     },
     "104": {
@@ -26657,7 +26558,7 @@
       "past": 11,
       "resolved": 6,
       "fallback": 0,
-      "practice": 296,
+      "practice": 10,
       "chapterLinked": 5
     },
     "105": {
@@ -26683,7 +26584,7 @@
       "past": 16,
       "resolved": 8,
       "fallback": 0,
-      "practice": 28,
+      "practice": 7,
       "chapterLinked": 8
     },
     "106": {
@@ -26718,7 +26619,7 @@
       "past": 5,
       "resolved": 2,
       "fallback": 0,
-      "practice": 13,
+      "practice": 7,
       "chapterLinked": 3
     },
     "108": {
@@ -26733,8 +26634,189 @@
       "past": 5,
       "resolved": 5,
       "fallback": 0,
-      "practice": 12,
+      "practice": 5,
       "chapterLinked": 0
     }
-  }
+  },
+  "harrisonCards": [
+    "ima-harrison-21e-ch122",
+    "ima-harrison-21e-ch128",
+    "ima-harrison-21e-ch129",
+    "ima-harrison-21e-ch131",
+    "ima-harrison-21e-ch137",
+    "ima-harrison-21e-ch138",
+    "ima-harrison-21e-ch142",
+    "ima-harrison-21e-ch16",
+    "ima-harrison-21e-ch20",
+    "ima-harrison-21e-ch239",
+    "ima-harrison-21e-ch240",
+    "ima-harrison-21e-ch264",
+    "ima-harrison-21e-ch274",
+    "ima-harrison-21e-ch275",
+    "ima-harrison-21e-ch28",
+    "ima-harrison-21e-ch284",
+    "ima-harrison-21e-ch293",
+    "ima-harrison-21e-ch294",
+    "ima-harrison-21e-ch297",
+    "ima-harrison-21e-ch300",
+    "ima-harrison-21e-ch303",
+    "ima-harrison-21e-ch304",
+    "ima-harrison-21e-ch305",
+    "ima-harrison-21e-ch306",
+    "ima-harrison-21e-ch308",
+    "ima-harrison-21e-ch310",
+    "ima-harrison-21e-ch311",
+    "ima-harrison-21e-ch321",
+    "ima-harrison-21e-ch337",
+    "ima-harrison-21e-ch344",
+    "ima-harrison-21e-ch370",
+    "ima-harrison-21e-ch372",
+    "ima-harrison-21e-ch39",
+    "ima-harrison-21e-ch40",
+    "ima-harrison-21e-ch41",
+    "ima-harrison-21e-ch425",
+    "ima-harrison-21e-ch45",
+    "ima-harrison-21e-ch46",
+    "ima-harrison-21e-ch48",
+    "ima-harrison-21e-ch50",
+    "ima-harrison-21e-ch52",
+    "ima-harrison-21e-ch53",
+    "ima-harrison-21e-ch54",
+    "ima-harrison-21e-ch55",
+    "ima-harrison-21e-ch63",
+    "ima-harrison-21e-ch64",
+    "ima-harrison-21e-ch65",
+    "ima-harrison-21e-ch66",
+    "ima-harrison-21e-ch73",
+    "ima-harrison-21e-ch74",
+    "ima-harrison-21e-ch75",
+    "ima-harrison-21e-ch95",
+    "ima-harrison-22e-ch100",
+    "ima-harrison-22e-ch102",
+    "ima-harrison-22e-ch104",
+    "ima-harrison-22e-ch107",
+    "ima-harrison-22e-ch108",
+    "ima-harrison-22e-ch111",
+    "ima-harrison-22e-ch113",
+    "ima-harrison-22e-ch116",
+    "ima-harrison-22e-ch120",
+    "ima-harrison-22e-ch121",
+    "ima-harrison-22e-ch123",
+    "ima-harrison-22e-ch127",
+    "ima-harrison-22e-ch133",
+    "ima-harrison-22e-ch134",
+    "ima-harrison-22e-ch135",
+    "ima-harrison-22e-ch136",
+    "ima-harrison-22e-ch139",
+    "ima-harrison-22e-ch14",
+    "ima-harrison-22e-ch142",
+    "ima-harrison-22e-ch143",
+    "ima-harrison-22e-ch147",
+    "ima-harrison-22e-ch149",
+    "ima-harrison-22e-ch15",
+    "ima-harrison-22e-ch153",
+    "ima-harrison-22e-ch16",
+    "ima-harrison-22e-ch17",
+    "ima-harrison-22e-ch18",
+    "ima-harrison-22e-ch183",
+    "ima-harrison-22e-ch198",
+    "ima-harrison-22e-ch20",
+    "ima-harrison-22e-ch204",
+    "ima-harrison-22e-ch22",
+    "ima-harrison-22e-ch23",
+    "ima-harrison-22e-ch243",
+    "ima-harrison-22e-ch246",
+    "ima-harrison-22e-ch247",
+    "ima-harrison-22e-ch252",
+    "ima-harrison-22e-ch253",
+    "ima-harrison-22e-ch258",
+    "ima-harrison-22e-ch26",
+    "ima-harrison-22e-ch262",
+    "ima-harrison-22e-ch265",
+    "ima-harrison-22e-ch267",
+    "ima-harrison-22e-ch269",
+    "ima-harrison-22e-ch270",
+    "ima-harrison-22e-ch272",
+    "ima-harrison-22e-ch275",
+    "ima-harrison-22e-ch285",
+    "ima-harrison-22e-ch286",
+    "ima-harrison-22e-ch288",
+    "ima-harrison-22e-ch295",
+    "ima-harrison-22e-ch296",
+    "ima-harrison-22e-ch30",
+    "ima-harrison-22e-ch303",
+    "ima-harrison-22e-ch304",
+    "ima-harrison-22e-ch305",
+    "ima-harrison-22e-ch308",
+    "ima-harrison-22e-ch309",
+    "ima-harrison-22e-ch311",
+    "ima-harrison-22e-ch314",
+    "ima-harrison-22e-ch315",
+    "ima-harrison-22e-ch316",
+    "ima-harrison-22e-ch317",
+    "ima-harrison-22e-ch319",
+    "ima-harrison-22e-ch321",
+    "ima-harrison-22e-ch322",
+    "ima-harrison-22e-ch326",
+    "ima-harrison-22e-ch332",
+    "ima-harrison-22e-ch335",
+    "ima-harrison-22e-ch337",
+    "ima-harrison-22e-ch340",
+    "ima-harrison-22e-ch347",
+    "ima-harrison-22e-ch348",
+    "ima-harrison-22e-ch353",
+    "ima-harrison-22e-ch355",
+    "ima-harrison-22e-ch357",
+    "ima-harrison-22e-ch369",
+    "ima-harrison-22e-ch370",
+    "ima-harrison-22e-ch375",
+    "ima-harrison-22e-ch379",
+    "ima-harrison-22e-ch382",
+    "ima-harrison-22e-ch384",
+    "ima-harrison-22e-ch387",
+    "ima-harrison-22e-ch388",
+    "ima-harrison-22e-ch39",
+    "ima-harrison-22e-ch396",
+    "ima-harrison-22e-ch398",
+    "ima-harrison-22e-ch40",
+    "ima-harrison-22e-ch41",
+    "ima-harrison-22e-ch415",
+    "ima-harrison-22e-ch416",
+    "ima-harrison-22e-ch417",
+    "ima-harrison-22e-ch419",
+    "ima-harrison-22e-ch42",
+    "ima-harrison-22e-ch423",
+    "ima-harrison-22e-ch43",
+    "ima-harrison-22e-ch433",
+    "ima-harrison-22e-ch436",
+    "ima-harrison-22e-ch437",
+    "ima-harrison-22e-ch438",
+    "ima-harrison-22e-ch439",
+    "ima-harrison-22e-ch44",
+    "ima-harrison-22e-ch458",
+    "ima-harrison-22e-ch459",
+    "ima-harrison-22e-ch47",
+    "ima-harrison-22e-ch472",
+    "ima-harrison-22e-ch48",
+    "ima-harrison-22e-ch49",
+    "ima-harrison-22e-ch492",
+    "ima-harrison-22e-ch50",
+    "ima-harrison-22e-ch51",
+    "ima-harrison-22e-ch52",
+    "ima-harrison-22e-ch53",
+    "ima-harrison-22e-ch55",
+    "ima-harrison-22e-ch56",
+    "ima-harrison-22e-ch57",
+    "ima-harrison-22e-ch58",
+    "ima-harrison-22e-ch65",
+    "ima-harrison-22e-ch66",
+    "ima-harrison-22e-ch67",
+    "ima-harrison-22e-ch69",
+    "ima-harrison-22e-ch70",
+    "ima-harrison-22e-ch75",
+    "ima-harrison-22e-ch78",
+    "ima-harrison-22e-ch79",
+    "ima-harrison-22e-ch80",
+    "ima-harrison-22e-ch83"
+  ]
 }
