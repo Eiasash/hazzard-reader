@@ -426,12 +426,6 @@
       "firstSix": "Although sympathetic outflow is greater with",
       "sha256": "20c1e68346b092140591d0298df191662c8a200bf9be1506f03a9ec5fb48c9e1"
     },
-    "question/mcq-63bf3798074f1dec36283b45/option/1@afe0567e3e331b2f6c42c8696f8db43bbb0793c167e061e402f1fe45228c1bda": {
-      "source": "articles/1_AGS-Beers-2023.pdf",
-      "locator": "PDF p. 17",
-      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
-      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
-    },
     "question/mcq-63bf3798074f1dec36283b45/option/1@e90bb57e1faef87c7ec1efd5fb0770ca9c73a685a02b54912b2be6b86e89ba75": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
@@ -15431,6 +15425,168 @@
       "locator": "p. 590",
       "firstSix": "Separation surgery is the circumferential excision",
       "sha256": "73f3b50923a662addf9c993f9bcfafedb1573b98ac368badbb45362c6af1537c"
+    },
+    "question/mcq-04a72cdfdccf99615b887760/option/3@9e7f7ef6b81c3e58cecd04db660ef4e04f65426eebb9cb778fe7667e2634eeed": {
+      "source": "Harrison 22e",
+      "locator": "p. 3456",
+      "firstSix": "Patients with hematomas 1 cm in",
+      "sha256": "a2574fb3bb349fc4a7cbf9a09ea539d9ac6fab2ece04aa9736bc941a8feb7d97"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/key-note@073696e65bcdfd0d8785621622d2db3b0a785040c04b23e0dddcf417b53e6780": {
+      "source": "Harrison 22e",
+      "locator": "p. 1055",
+      "firstSix": "Synovial cell counts averaging 100 000/uL",
+      "sha256": "80f41cf861d286293c035f7a5b846d6a38209ddfdb510026637007ed5c892aae"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/key-note@633cdf42720ec886aa99af4803c534e256b1514adf1a008ba86711835685a2a9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "Cultures of synovial fluid are positive",
+      "sha256": "0c40b95c272078849516bd2143e3c4c02edfe278f1e3270d38934fa115b5a210"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/key-note@af48a1a935546ee0b1a1fe01e2a87cad5cf18c9042db8970d5fd5d5a6592b143": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "and the glucose level is depressed",
+      "sha256": "1c46a1e89ca93a92fac2cd356a5c66d208e35821d0f92734947e100da48c0b33"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/option/0@69977b9727fd5a366f8790f5eb16eb55de4c6666bbcf5a10a01d64fdfbdd050b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "and the glucose level is depressed",
+      "sha256": "1c46a1e89ca93a92fac2cd356a5c66d208e35821d0f92734947e100da48c0b33"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/option/2@7ed146eb9eb9727f2b232763c996513b9de4645811fd46d745450372c367f994": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "Synovial fluid may be difficult to",
+      "sha256": "3dc13716f15d613b820e395483d118626f201337d3d7c8dd0ed7d92aa4296365"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0/option/3@c435fcd79523a4d2c4f7394ac967d505860e27b3bb4cc850452ee1326be51c28": {
+      "source": "Harrison 22e",
+      "locator": "p. 1057",
+      "firstSix": "and the glucose level is depressed",
+      "sha256": "1c46a1e89ca93a92fac2cd356a5c66d208e35821d0f92734947e100da48c0b33"
+    },
+    "question/mcq-1c41bd6a784295d55f4c2596/option/0@85697b9252f88571ee346868d2dec47432d968c7963e522497a20f3673b71542": {
+      "source": "Hazzard 8e",
+      "locator": "p. 83",
+      "firstSix": "Life expectancy as typically used in",
+      "sha256": "896deb600a72968bbeddd69c8980f48c74df2b1f725472107ad9ff02c05f19fd"
+    },
+    "question/mcq-1c41bd6a784295d55f4c2596/option/3@f9408ca62f48c05a224a7545c81cc0486231ab176364c002d751eddf10427d4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "For one thing heritability calculations show",
+      "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
+    },
+    "question/mcq-227a6daa38612e9f01223419/option/2@ed10e6d5b0c8f7ff0aa1d8715c791bf549cc20adc59da00387b01519d5ea5031": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1686",
+      "firstSix": "TABLE 105-4 PROGNOSTIC SCALES CURB-65 A",
+      "sha256": "579ab5b14d111855486242c7cd662da450e7b68c2976896d2d47d0c0ec97902f"
+    },
+    "question/mcq-3000a3b52a1c7be7af13bd6b/opening@b7c16832f42a8103cb1f0d74fa2ba657fcee2097e9b12d456c7b7a80771fbe4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "These curves were calculated using the",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976"
+    },
+    "question/mcq-3000a3b52a1c7be7af13bd6b/option/0@16ea4bac8d2413f9cc66472e5d4a124c1d221c2545592fefc1ad99f33776cbd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "These curves were calculated using the",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976"
+    },
+    "question/mcq-3000a3b52a1c7be7af13bd6b/option/1@abf6a56d30dd1b39c9a10c2e3d2e2bdb34cab399c564f3b3d96360a1c0a40fd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "These curves were calculated using the",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976"
+    },
+    "question/mcq-3000a3b52a1c7be7af13bd6b/option/2@b04fca0a0f0d949bcd3c7df47d7e3ae143cb055cb2c94e55ce17804c16008a75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "These curves were calculated using the",
+      "sha256": "e0c2d8f5b62c7eb28e356d6a82bcb2d7c69b578b792ddea67d4866cacdace976"
+    },
+    "question/mcq-4ea2377922759e0c039b487a/option/1@2127fb31d02641f4e3b8cbb8055bfdfaa509b594358665aff9966c0f60ef4fea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1520",
+      "firstSix": "Warfarin's narrow therapeutic window INR 2.0",
+      "sha256": "ddfc20fb302d22a23f0a873fc447be7202cc555e3f28d0fbca6f06056136e113"
+    },
+    "question/mcq-5508470dff13ec7409c790ee/option/3@063eafa65ed98d9f2d0240c811bf9a75bf86b5542aee36478f8ad9f1e0b582f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
+    },
+    "question/mcq-5508470dff13ec7409c790ee/option/3@3372b88e14f06d8ffb7b85492f385334ad15c91fe23b2505485199bba0a95159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Tamsulosin 0.4 0.8 mg once daily",
+      "sha256": "2900e7944e9e2ba082e07b8e1b31d264ec88d9f277c81cb8cb2327799cd957a3"
+    },
+    "question/mcq-589055450881a43205d5fec4/option/1@0a7f066685a123f382307b52d1a5578cda5245b315d0dfe97272927979d417d5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/2@2c4dd0d038c385eee73d5a2bd28c10a27495cdab9ba1db149f66226bed2f33d8": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7/option/2@ac3d9032b02fd5117ebfe06aae8093ce78402fca8f5efb707f22885137a22f15": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "question/mcq-63bf3798074f1dec36283b45/key-note@740eb9ef99255eb2f8e73fff451772c6b72213b15c89042680f66129ea858dda": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
+      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
+    },
+    "question/mcq-c97d4d9e4b8d84832ba06d5f/option/2@7ac2c1732946642c1f19d4eb48313d6b47cebe0f0686d243c8842c987a0987d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "Other wise the patient's heart failure",
+      "sha256": "90c6f203635ebb604252a1bd9a535ac6608ca50a2f580f4ef3e9bed58cd56005"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/1@f11d453ae5f383b930d15c54272091bb8e508a992dcc29dcc09f2c4182bd8a4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/3@532afee9cbf2b432c2e94a6ab86641bace2c3d62f32672f99d034afe925bb44d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1576",
+      "firstSix": "Metformin is contraindicated in patients with",
+      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d/option/1@505a3905692dbc9dac73a1065b13be98275eedd711d3db77085b6d3548b2e398": {
+      "source": "Hazzard 8e",
+      "locator": "p. 153",
+      "firstSix": "Traditional Mental Status Tools Tools commonly",
+      "sha256": "f3685035eb7b9612266a88f62559eac8721ff60f1f401485f9043f0de6d0bb63"
+    },
+    "question/pq-005f6c6ef89d060b/option/4@16c49c3b28a5effa0f93eed2b6bb115224c8ab2973f4dec769201f9570a1aca0": {
+      "source": "Harrison 22e",
+      "locator": "p. 371",
+      "firstSix": "The serum osmolality is calculated as",
+      "sha256": "884aaa10480d69939b5a956881c0a4b3f1a42848a5a0b53c9e37ec2662a13504"
+    },
+    "question/pq-0d37d74a40bca4b2/option/2@8f4edb61b602a13e394be8a8a061b219b6d6e1236ecbef0c380cb7ae8c47b339": {
+      "source": "Harrison 22e",
+      "locator": "p. 2256",
+      "firstSix": "For patients with resting hypoxemia resting",
+      "sha256": "4d19d3dba4c3a330651255b14e25cc57d63621a45cdb78d1f544c103bc6bce49"
     }
   },
   "corrections": {
@@ -15527,8 +15683,8 @@
       "change": "87eaac64b589b8f7df82d0d8438b640c1eaa21a2a4265d1b0559134585643e27"
     },
     "question/mcq-63bf3798074f1dec36283b45": {
-      "issue": "explain-x3#24",
-      "change": "81b3536345c68974e510f3bf60268e2f9b680322c8e75dbe7f236e663b95fe67"
+      "issue": "depth-d7#6",
+      "change": "d35e156e9ce5d0d0fb2b97b9b7a9b76a4046089d8fcc4f5e68de9c2969d89133"
     },
     "question/mcq-65f1b2348078e99a77093d23": {
       "issue": "explain-x3#40",
@@ -15783,8 +15939,8 @@
       "change": "337b12e3509916b6238b92bbae0e36e5d41f7595a8ae9c271338d4863fc007c9"
     },
     "question/mcq-c97d4d9e4b8d84832ba06d5f": {
-      "issue": "explain-x5#8",
-      "change": "ab97cac18740d836a2f0106bf83fadfea24ad5e3608894160a79cd2d2f2a2097"
+      "issue": "depth-d7#13",
+      "change": "76c0b7b083f23ded4f6e3c20a87e0dfcc21a2cd9e343b9f38f1aa4c9cdba5783"
     },
     "question/mcq-de3ff0b489d44ce2c80f99b8": {
       "issue": "explain-x5#53",
@@ -18099,8 +18255,8 @@
       "change": "5a59596cf96afdcc28944a778025d7c0cca69863f6628359eca2ac94827b1d13"
     },
     "question/mcq-d84fad091b9595eb8a034c32": {
-      "issue": "explain-q5#71",
-      "change": "50aa6d695f8bcc1e17c3748d6f3c7a03551a1437bdff66a0180be67dff4433ff"
+      "issue": "depth-d7#44",
+      "change": "557737f41bb6105a4b27311fa0ef2ae2b19027b6bab25d5eaf3d696b697daa7f"
     },
     "question/mcq-d9918949f3e9ed39a2c71970": {
       "issue": "explain-p1#30",
@@ -19949,6 +20105,54 @@
     "study/H80s": {
       "issue": "numbers-n3#174/175/176",
       "change": "419d32c64de6c42e5a7878273d65a42ac7b5f10a5b5aec52ba6a78c85ef2f40e"
+    },
+    "question/mcq-04a72cdfdccf99615b887760": {
+      "issue": "depth-d7#52",
+      "change": "106ca67be61855524772806d607bec39c713de81abd1b16f08c73da672f2c7e3"
+    },
+    "question/mcq-1b30d64df3b512d3c86507d0": {
+      "issue": "depth-d7#12",
+      "change": "04ab435dbf206050786681dc8e6abbe6078f3e37037d6209687608a00c2a2216"
+    },
+    "question/mcq-1c41bd6a784295d55f4c2596": {
+      "issue": "depth-d7#27",
+      "change": "a25ed11a398c1cae4e30dbfc170d47e31990eb86db6cd72598cf2428bf4081d6"
+    },
+    "question/mcq-227a6daa38612e9f01223419": {
+      "issue": "depth-d7#0",
+      "change": "d578c70f739e0fcc80ab59e3068132a366cea9f84de86ef1fecd7b5fd24a5130"
+    },
+    "question/mcq-3000a3b52a1c7be7af13bd6b": {
+      "issue": "depth-d7#10",
+      "change": "efaf3ed5c0a32ffcf1ed4e78eb73dd7afa4d5c3a0c0d981bd4439a423281d5d2"
+    },
+    "question/mcq-4ea2377922759e0c039b487a": {
+      "issue": "depth-d7#37",
+      "change": "4e6927db550c6b9e03818a5532ae58a44c4f68c039ae64130ea65cb4a8e42001"
+    },
+    "question/mcq-5508470dff13ec7409c790ee": {
+      "issue": "depth-d7#24",
+      "change": "2e946dd04a461be84e9759aec8184818f3384d1c0f5be9f867301b6f52ad3d26"
+    },
+    "question/mcq-589055450881a43205d5fec4": {
+      "issue": "depth-d7#36",
+      "change": "07c7a2820969a918fd2d456aea689d7adbb584ba5322d16d08905a04f224d13a"
+    },
+    "question/mcq-610da062dae0a19d869b2ef7": {
+      "issue": "depth-d7#4",
+      "change": "c615157d59ebcb878fb0d5b049e873f1375ca767fca318a0b2c990d8d1bbd776"
+    },
+    "question/mcq-df7971704247f167ddb8fe7d": {
+      "issue": "depth-d7#17",
+      "change": "986130861570e47751c9eae56c18c88d3a4dd3a858fb0a1d1616ca66483e7272"
+    },
+    "question/pq-005f6c6ef89d060b": {
+      "issue": "depth-d7#53",
+      "change": "24b3470bb0d25d5e916135f1450d1a5d9f8e2502c4e72a40c8c6e7bc3c872cb3"
+    },
+    "question/pq-0d37d74a40bca4b2": {
+      "issue": "depth-d7#48",
+      "change": "0234080943a43ecec4ecc9c1fc833ece9b03e3b42a9959571f3f3a5bc4ae59e4"
     }
   }
 }
