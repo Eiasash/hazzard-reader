@@ -8,7 +8,7 @@ Most of the everyday work of chronic illness happens at home, carried out by pat
 
 ### Core concepts and daily management
 
-Chronic conditions drive most morbidity, mortality, health care utilization, and costs among adults in developed countries. Alongside older age, chronic illness increases severe disease and death during acute infections. One clear example is coronavirus disease 2019 (COVID-19). As people age, they accumulate more complex chronic conditions and disabilities.
+Chronic conditions are the major causes of morbidity and mortality among adults in developed countries and the major drivers of health care utilization and costs. Alongside advanced age, chronic conditions were a major risk for severe disease and death from coronavirus disease 2019 (COVID-19). As people age, they accumulate more complex chronic conditions and disabilities.
 
 Chronic disease care aims to prevent progression, limit related conditions, mitigate disability, and curb costs. Older adults with multiple chronic conditions (MCC) may see several clinicians each month. Yet they manage regimens mostly at home, alone or with a care partner.
 
@@ -87,7 +87,7 @@ Individual behavioral coaching works best inside an organized ambulatory practic
 
 Ambulatory geriatric practice shares all of these whole-patient, team-based principles. It additionally addresses multimorbidity, functional impairment, frailty, and serious illness.
 
-Over the past 15 years, effective programs have blended behavioral theory with system redesign. Evidence suggests **self-management support works better inside a care delivery system** than in purely community programs. For example, home blood pressure monitoring helps only when patients know contact thresholds and teams respond between visits.
+Over the past 15 years, most programs have blended behavioral theory with system redesign. Evidence suggests **self-management support works better inside a care delivery system** than in purely community programs.
 
 <p class="section-sources">Sources: <a href="?chapter=25#p347">Hazzard p. 347–349</a>; Bodenheimer, 2014</p>
 
@@ -101,13 +101,13 @@ Older adults vary widely in health and function. <a href="?chapter=25#book-figur
 
 1. **Younger or fit, functional older adults with few chronic conditions**: these patients closely resemble single-disease randomized controlled trial (RCT) participants. Disease-based guidelines apply as consistent with care preferences, aiming to prolong life with few trade-offs.
 2. **Older adults with rising conditions, impaired function, and high treatment burden**: this middle group has no imminent life-limiting illness. Neither single-disease nor palliative guidelines fit well. Diverse short- and intermediate-term goals require Patient Priorities Care (PPC) and Current Care Planning to weigh trade-offs.
-3. **Advanced disease (last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief. Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. This applies even when advanced cancer or heart failure conflicts with disease-specific care.
+3. **Advanced disease (last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief. Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
 
 ### Why single-disease trials do not generalize to multimorbidity
 
 Most clinical practice guidelines come from narrowly designed single-disease RCTs. Those trials routinely exclude people with MCC, cognitive impairment, advanced age, serious illness, or disability. Thus, results cannot simply be extrapolated to complex older patients.
 
-Fewer than **15%** of cardiovascular guideline recommendations rest on the highest level of trial evidence. Complex geriatric decisions are often organized around the 5Ms of geriatrics:
+In cardiovascular guidelines, fewer than **15%** of recommendations rest on the highest level of trial evidence. Complex geriatric decisions are often organized around the 5Ms of geriatrics:
 
 - Mentation
 - Medication
@@ -115,7 +115,7 @@ Fewer than **15%** of cardiovascular guideline recommendations rest on the highe
 - Multicomplexity
 - What matters most
 
-Single-disease guidelines favor clinician-oriented process measures, such as lipid screening and high-density lipoprotein (HDL) control. They rarely focus on outcomes older adults prioritize. In contrast, care centered on what matters is linked to **decreased care burden and improved satisfaction**.
+Single-disease guidelines favor clinician-oriented process measures, such as lipid screening and high-density lipoprotein (HDL) control. They often miss the outcomes older adults prioritize. In contrast, emerging evidence links care centered on what matters to **decreased care burden and improved satisfaction**.
 
 **Algorithm — matching chronic disease management to health trajectory (p. 349)**
 
@@ -126,19 +126,19 @@ yes: Prioritize short-term quality of life, urgent symptom control, advance care
 no: If multimorbidity, functional impairment, or high treatment burden is present, shift to goal-directed Patient Priorities Care to weigh trade-offs (p. 350); otherwise apply single-disease clinical practice guidelines with structured self-management support (p. 349)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a></p>
+<p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p. 29 (cardiovascular guideline evidence)</p>
 
 ## Disease-specific self-management support
 
 ### Targets, formats and delivery strategies
 
-For middle-aged and healthy, functional older adults with few chronic conditions, disease-specific self-management support is well established. It can reduce symptoms, complications, disability, and health care utilization while improving health-related quality of life.
+For middle-aged and healthy, functional older adults with few chronic conditions, disease-specific self-management support is well established. Research has tested whether it reduces symptoms, complications, disability, and health care utilization and improves health-related quality of life; many programs improve selected patient outcomes.
 
 As <a href="?chapter=25#book-table-25-3">Table 25-3</a> shows, programs target many single chronic illnesses. **Most common targets** include:
 
 - Diabetes, hypertension, chronic obstructive pulmonary disease (COPD), and cardiovascular disease (CVD)
 - Heart failure (HF), asthma, and arthritis
-- Stroke, bipolar disorder, depression, rheumatoid arthritis, chronic low back pain, cancer-related fatigue, and oral anticoagulant use
+- Also studied: stroke, bipolar disorder, depression, rheumatoid arthritis, chronic low back pain, cancer-related fatigue, and oral anticoagulant use
 
 ### Delivery formats and home fit
 
@@ -163,11 +163,11 @@ Financial incentives, such as gift cards or cash for hypertension control, have 
 
 ### Heart failure and obesity nuances
 
-**Heart failure** mainly affects older adults, with either reduced or preserved ejection fraction. Daily care requires tracking symptoms, diet, activity, medications, weight, and edema. Multifaceted programs link clinical care, remote monitoring, telehealth, and home visits, including a 2017 Cochrane review. Overall, these programs yield only small to moderate improvements in HF outcomes.
+**Heart failure** mainly affects older adults, with either reduced or preserved ejection fraction. Daily care requires tracking symptoms, diet, activity, medications, weight, and edema. Multifaceted programs link clinical care, remote monitoring, telehealth, and sometimes home visits; a 2017 Cochrane review catalogued many of them. Overall, reviews show only small to moderate effects on some HF outcomes.
 
 Crucially, **fewer than 5%** of patients with HF have HF alone. Most carry 5 to 6 comorbidities, often alongside cognitive impairment and limited life expectancy. These realities push HF care toward a multimorbidity, goal-directed paradigm.
 
-Obesity self-management in older adults requires careful geriatric judgment. Body mass index (BMI) follows a **U-shaped relationship** with risk, so the overweight range may be protective. Both very low and very high BMIs predict poor outcomes. Aging brings muscle loss (sarcopenia, Chapter 30) and fat redistribution, so weight loss depletes muscle and worsens sarcopenia.
+Obesity self-management in older adults requires careful geriatric judgment. Body mass index (BMI) likely follows a **U-shaped relationship** with risk, and the overweight range may be protective. Both very low and very high BMIs are associated with poor outcomes. Aging brings muscle loss (sarcopenia, Chapter 30) and fat redistribution, so weight loss can remove muscle as well as fat and worsen sarcopenia.
 
 ### Sarcopenic obesity and weight-loss decisions
 
@@ -208,10 +208,10 @@ Component-level systematic reviews show how each delivery mode performs. They al
 | **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Consistently improved blood pressure and hemoglobin A1c (HbA1c); inconclusive on quality of life and mortality; better with trained nurses; **not effective in multimorbidity** |
 | **Peer support** | Diabetes and CVD risk factor studies | Mixed but promising; suggests better glycemic self-management and systolic blood pressure in diabetes, and less smoking in cardiovascular risk groups |
 | **Shared medical visits (group visits)** | Over 20 years of use, mainly in diabetes (**2012** review, updated **2014**, plus broader review) | Some improvement in glycemic control and diabetes knowledge; no difference in satisfaction; unclear subgroup or intensity effects |
-| **Telehealth** | **2017** metareview of **56 systematic reviews and 256 studies** (diabetes, hypertension, HF, COPD, asthma) | **Inconsistent results**, with only some studies improving physiological markers; can shift equipment troubleshooting to caregivers, and alerts fail outside clinical workflow |
+| **Telehealth** | **2017** metareview of **56 systematic reviews and 256 studies** (diabetes, hypertension, HF, COPD, asthma) | **Inconsistent results**: some but not all of the reviews showed improved physiological markers |
 | **Mobile and tablet apps** | Diabetes, obesity, COPD, hypertension | Acceptable and feasible, but short-term and methodologically weak, leaving effectiveness unclear |
 
-Apps are most useful when linked to a clinical team offering feedback. Growing digital interoperability with EHR workflows may further improve their clinical value.
+Apps become self-management support when linked to a clinical program that gives feedback. Growing digital interoperability with EHR workflows may further improve their clinical value.
 
 <p class="section-sources">Sources: <a href="?chapter=25#p351">Hazzard p. 351–353</a></p>
 
@@ -256,7 +256,7 @@ Evidence for older multimorbid adults in minority populations remains minimal. S
 
 Three clinical deficiencies explain why managing MCC by stacking single-disease guidelines fails to improve care. First, stacking guidelines raises **drug–drug, disease–disease, and drug–disease interactions** and polypharmacy harms. These adverse effects can outweigh disease-specific benefits, so pushing self-management for every guideline can increase harm.
 
-Second, single-disease guidelines miss outcomes older adults value most: living independently at home, physical function, and social relationships. Missing these goals erodes engagement. Third, competing regimens overwhelm patients, caregivers, and clinicians, and uncoordinated self-management support worsens that workload.
+Second, single-disease guidelines miss outcomes older adults value most: living independently at home, physical function, and social relationships. Missing these goals erodes engagement. Third, competing regimens overwhelm patients, caregivers, and clinicians, and self-management support may sometimes add to that workload.
 
 ### Measuring everyday workload and capacity
 
@@ -323,7 +323,7 @@ His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal tar
 | **6 scheduled clinicians** | Primary care and podiatry every 3 months; cardiology, endocrinology, and ophthalmology every 6 months; urology yearly |
 | **Monitoring, diet, and tests** | Twice-daily glucose checks; daily foot checks and weights; Dietary Approaches to Stop Hypertension (DASH) diet; quarterly HbA1c and metabolic panels; annual prostate-specific antigen (PSA), lipid panel, echocardiogram, and electrocardiogram |
 
-> Current practice (not the book): AGS Beers Criteria advise avoiding sulfonylureas, especially glyburide, due to hypoglycemia and cardiovascular risk. ADA guidelines advise de-intensifying sulfonylureas or insulin when burden or risk outweighs benefit.
+> Current practice (not the book): the American Geriatrics Society (AGS) Beers Criteria advise avoiding all sulfonylureas as first- or second-line monotherapy or add-on therapy unless there are substantial barriers to safer agents, because of higher cardiovascular-event, mortality and hypoglycemia risk; long-acting agents such as glyburide carry more prolonged hypoglycemia. The American Diabetes Association (ADA) recommends de-intensifying insulin, sulfonylureas, and meglitinides, or switching to a low-hypoglycemia class, in people at high risk of hypoglycemia, and simplifying complex regimens, especially insulin. — AGS Beers Criteria, 2023; ADA Standards of Care, section 13 (Older Adults), 2026.
 
 After acute illness was ruled out, Mr. T's chief complaint is **weakness and fatigue** keeping him off church steps. Unilateral drug changes failed. His primary clinician lowered his beta-blocker and insulin, only for cardiology and endocrinology to raise them back. He and his wife feel frightened, wanting more energy, church attendance, and less "work of being a patient".
 
@@ -390,9 +390,9 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 ## Book quirks
 
-- Health Belief Model prevention level differs between text and table: text links it most often to primary prevention (p347), whereas Table 25-1 lists secondary prevention (p348).
-- Case of Mr. T lists primary care alongside podiatry, cardiology, endocrinology, ophthalmology, and urology, but describes all six clinicians in the text as "six specialists" (p357).
-- Figure 25-3 caption misprints "serial trails" instead of "serial trials" (p356, p358).
+- Health Belief Model prevention level differs between text and table: text links it most often to primary prevention (<a href="?chapter=25#p347">p. 347</a>), whereas Table 25-1 lists secondary prevention (<a href="?chapter=25#p348">p. 348</a>).
+- Case of Mr. T lists primary care alongside podiatry, cardiology, endocrinology, ophthalmology, and urology, but describes all six clinicians in the text as "six specialists" (<a href="?chapter=25#p357">p. 357</a>).
+- Figure 25-3 caption misprints "serial trails" instead of "serial trials" (<a href="?chapter=25#p356">pp. 356</a>, <a href="?chapter=25#p358">358</a>).
 
 ## Key numbers
 
@@ -422,7 +422,7 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 | תחום כרוני (2025) | מדד איכות לאומי (QICH) | ביצוע ארצי (דוח 2026) |
 |---|---|---|
 | סוכרת (גיל 18–84) | ביצוע HbA1c; איזון (עד 7%, או עד 8% בגיל 75–84 ובוותיקים); חוסר איזון (מעל 9%) | **86.8%** ביצוע; **79.0%** מאוזנים; **7.1%** לא מאוזנים (שקף 34) |
-| סיבוכי סוכרת (גיל 18–84) | תיעוד eGFR; חלבון בשתן; עיניים; איזון לח״ד (עד 140/90); בדיקת כף רגל | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, עיניים **71.4%**, לח״ד **79.4%**, כף רגל **63.7%** (שקפים 37, 42–43) |
+| סיבוכי סוכרת (גיל 18–84) | תיעוד eGFR (קצב סינון כלייתי משוער); חלבון בשתן; עיניים; איזון לח״ד (עד 140/90); בדיקת כף רגל | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, עיניים **71.4%**, לח״ד **79.4%**, כף רגל **63.7%** (שקפים 37, 42–43) |
 | הגנה כלייתית בסוכרת | טיפול ב־SGLT-2i ו/או GLP-1RA בחולי סוכרת עם פגיעה כלייתית | **75.4%**, עלייה מ־**53.8%** ב־2021 (שקף 39) |
 | מניעה שניונית לבבית | LDL עד 55 מ״ג/ד״ל או סטטין בעצימות גבוהה לאחר צנתור/מעקפים (גיל 35–74) | **58.5%**; ב־2024: **76.3%** לפי סף עד 70 (שקף 100) |
 
@@ -486,7 +486,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="25s:9"><summary>How does cognitive impairment affect heart failure self-management?</summary>
 
-<strong>It impairs self-care ability, maintenance, management, and self-confidence</strong> in HFrEF (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p. 354)
+<strong>It impairs self-care ability, maintenance, management, and self-confidence</strong> in heart failure with reduced ejection fraction (14-study review), driving poor engagement, worse health outcomes, and increased mortality. (p. 354)
 
 </details>
 
