@@ -306062,7 +306062,7 @@
     "id": "pq-68381cfd31929b41",
     "sourceIndex": 5308,
     "kind": "practice",
-    "q": "An 18-year-old woman comes to the emergency room with new-onset, bilateral, severe headaches. She only takes tetracycline for acne. Her vital signs are blood pressure 124/78, heart rate 102, oxygen saturation 98%, and respiratory rate 14 breaths/min. The neurologic exam is within normal. Ophthalmoscopy of her left eye is shown in the figure below. Which of the following is the best recommendation for diagnosis and treatment?",
+    "q": "An 18-year-old woman comes to the emergency room with new-onset, bilateral, severe headaches. She only takes tetracycline for acne. Her vital signs are blood pressure 124/78, heart rate 102, oxygen saturation 98%, and respiratory rate 14 breaths/min. The neurologic examination is normal. Ophthalmoscopy of her left eye is shown in the figure below. Which of the following is the best recommendation for diagnosis and treatment?",
     "o": [
       "Check blood cultures and start empiric broad-spectrum antibiotics",
       "Check labs for elevated glucose and hemoglobin A1C and start insulin",
@@ -306168,7 +306168,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 34, 231, 375, 417, 441",
       "locator": "pp. 225, 227–229; p. 1771, Table 231-7; p. 2896, Table 375-4; p. 3223; p. 3466",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -307145,7 +307145,7 @@
     "id": "pq-2ce93d9c2f2325d0",
     "sourceIndex": 5332,
     "kind": "practice",
-    "q": "A 58-year-old man spent the past month camping in the woods alone while on a spiritual journey of self-isolation. After 1 month, he returned because of hip pain after a fall. Before going home, he decided to go to the emergency room for x-rays. On physical examination his vital signs were within normal limits. He had long hair and a long beard and appeared in no acute distress. His neurologic examination was normal. He had some right hip pain with active and passive motion. He had routine labs prior to imaging that was notable for a serum sodium (Na) of 126 mEq/dL, potassium (K) of 4.9, and creatinine (Cr) 1.0. He is given 2 L of normal saline over 4 hours. X-rays show no fractures. He is given recommendations for follow-up and pain control. He goes home and the next day he develops paraparesis so he calls 911 and is brought back to the emergency department. On examination he has 2/5 weakness of bilateral proximal and distal lower extremities. He is also having some speech difficulties. His basic metabolic panel is within normal: Na 140 mEq/dL, K 4.8, and Cr 0.9. Which is the anatomic location of the lesion most likely contributing to his symptoms?",
+    "q": "A 58-year-old man spent the past month camping in the woods alone while on a spiritual journey of self-isolation. After 1 month, he returned because of hip pain after a fall. Before going home, he decided to go to the emergency room for x-rays. On physical examination his vital signs were within normal limits. He had long hair and a long beard and appeared in no acute distress. His neurologic examination was normal. He had some right hip pain with active and passive motion. He had routine labs prior to imaging that was notable for a serum sodium (Na) of 126 mEq/L, potassium (K) of 4.9, and creatinine (Cr) 1.0. He is given 2 L of normal saline over 4 hours. X-rays show no fractures. He is given recommendations for follow-up and pain control. He goes home and the next day he develops paraparesis so he calls 911 and is brought back to the emergency department. On examination he has 2/5 weakness of bilateral proximal and distal lower extremities. He is also having some speech difficulties. His basic metabolic panel is within normal: Na 140 mEq/L, K 4.8, and Cr 0.9. Which is the anatomic location of the lesion most likely contributing to his symptoms?",
     "o": [
       "Cerebral motor cortex",
       "Cervical spine",
@@ -307241,7 +307241,16 @@
       {
         "text": "\nTrap: A lumbar spine lesion tempts because he fell and has weak legs, but it cannot explain his speech difficulty, and X-rays showed no fracture.\n\nReference · Harrison 22e, Ch. 26, p. 170; Ch. 56, p. 350; Ch. 453, pp. 3559–3560."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 26, p. 170; Ch. 56, p. 350; Ch. 453, pp. 3559–3560",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-8ec7d0de4ccd2d14",
@@ -308197,7 +308206,7 @@
     "kind": "practice",
     "q": "As part of an experiment, you infuse a nonmetabolized osmotically active solute into a peripheral vein of a subject, measuring serum osmolality at a distant vein every 2 minutes. When osmolality reaches about 285 mOsm/kg, you know that several physiologic changes will occur. These include all of the following EXCEPT:",
     "o": [
-      "Aquaporin-2 water channels will be actively inserted in the luminal membrane of the glomerular collecting duct.",
+      "Aquaporin-2 water channels will be actively inserted in the luminal membrane of the renal collecting duct.",
       "Neurons in the hypothalamus will release arginine vasopressin into the circulation via the posterior pituitary.",
       "The patient will feel thirsty.",
       "The renal medullary osmotic gradient will decrease.",
@@ -308211,7 +308220,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
     "ref": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
-    "explanation": "**When plasma osmolality rises to about 285 mOsm/kg, the hypothalamus triggers vasopressin release and thirst. Vasopressin then strengthens the concentration gradient in the renal medulla, so that gradient does not fall.**\n\n**A. Aquaporin-2 water channels will be actively inserted in the luminal membrane of the glomerular collecting duct.** Vasopressin acts on the principal cells of the collecting duct and causes aquaporin-2 channels to be inserted into the luminal membrane. Water can then be reabsorbed.\n**B. Neurons in the hypothalamus will release arginine vasopressin into the circulation via the posterior pituitary.** Vasopressin is made in hypothalamic neurons whose axons end in the posterior pituitary, from which it enters the blood. Release begins once osmolality passes about 285 mOsm/kg.\n**C. The patient will feel thirsty.** Thirst is switched on at about the same osmolality as vasopressin release, and its intensity then rises in a straight line as osmolality climbs.\n**D. The renal medullary osmotic gradient will decrease.** Vasopressin increases salt transport in the thick ascending limb, which raises solute concentration in the inner medulla. A falling gradient would weaken the kidney's ability to save water.\n**E. Urinary osmolality will rise.** As water leaves the collecting duct, the urine becomes concentrated, up to about 1200 mOsm/kg. Without vasopressin it can be as dilute as 30 to 50 mOsm/kg.\n\nTrap: Thirst tempts as the exception because it seems to need a higher osmolality than hormone release, but both are activated at about 285 mOsm/kg.\n\nReference · Harrison 22e, Ch. 56, pp. 344–345.",
+    "explanation": "**When plasma osmolality rises to about 285 mOsm/kg, the hypothalamus triggers vasopressin release and thirst. Vasopressin then strengthens the concentration gradient in the renal medulla, so that gradient does not fall.**\n\n**A. Aquaporin-2 water channels will be actively inserted in the luminal membrane of the renal collecting duct.** Vasopressin acts on the principal cells of the collecting duct and causes aquaporin-2 channels to be inserted into the luminal membrane. Water can then be reabsorbed.\n**B. Neurons in the hypothalamus will release arginine vasopressin into the circulation via the posterior pituitary.** Vasopressin is made in hypothalamic neurons whose axons end in the posterior pituitary, from which it enters the blood. Release begins once osmolality passes about 285 mOsm/kg.\n**C. The patient will feel thirsty.** Thirst is switched on at about the same osmolality as vasopressin release, and its intensity then rises in a straight line as osmolality climbs.\n**D. The renal medullary osmotic gradient will decrease.** Vasopressin increases salt transport in the thick ascending limb, which raises solute concentration in the inner medulla. A falling gradient would weaken the kidney's ability to save water.\n**E. Urinary osmolality will rise.** As water leaves the collecting duct, the urine becomes concentrated, up to about 1200 mOsm/kg. Without vasopressin it can be as dilute as 30 to 50 mOsm/kg.\n\nTrap: Thirst tempts as the exception because it seems to need a higher osmolality than hormone release, but both are activated at about 285 mOsm/kg.\n\nReference · Harrison 22e, Ch. 56, pp. 344–345.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -308228,7 +308237,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Aquaporin-2 water channels will be actively inserted in the luminal membrane of the glomerular collecting duct.** Vasopressin acts on the principal cells of the collecting duct and causes aquaporin-2 channels to be inserted into the luminal membrane. Water can then be reabsorbed."
+          "body": ". Aquaporin-2 water channels will be actively inserted in the luminal membrane of the renal collecting duct.** Vasopressin acts on the principal cells of the collecting duct and causes aquaporin-2 channels to be inserted into the luminal membrane. Water can then be reabsorbed."
         }
       ],
       [
@@ -308291,7 +308300,16 @@
       {
         "text": "\nTrap: Thirst tempts as the exception because it seems to need a higher osmolality than hormone release, but both are activated at about 285 mOsm/kg.\n\nReference · Harrison 22e, Ch. 56, pp. 344–345."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 56, pp. 344–345",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-dee85f2fc3baf5ee",
@@ -309334,7 +309352,7 @@
     "id": "pq-005f6c6ef89d060b",
     "sourceIndex": 5377,
     "kind": "practice",
-    "q": "An 18-year-old man with a history of depression presents to the emergency department after being found confused in his garage. He is noted to have a high anion gap metabolic acidosis, elevated creatinine to 3.6 mg/dL, and rectangular coffin lid–appearing crystals in his urine on microscopic analysis. Arterial pH is 7.20. Measured serum osmolality is 320 mmol; serum sodium is 130, blood urea nitrogen (BUN) is 28, and glucose is 180. Additional laboratory tests to identify etiology are pending. Which of the following is the next appropriate step?",
+    "q": "An 18-year-old man with a history of depression presents to the emergency department after being found confused in his garage. He is noted to have a high anion gap metabolic acidosis, elevated creatinine to 3.6 mg/dL, and envelope-shaped and needle-shaped calcium oxalate crystals in his urine on microscopic analysis. Arterial pH is 7.20. Measured serum osmolality is 320 mOsm/kg; serum sodium is 130, blood urea nitrogen (BUN) is 28, and glucose is 180. Additional laboratory tests to identify etiology are pending. Which of the following is the next appropriate step?",
     "o": [
       "Administer fomepizole",
       "Administer intravenous bicarbonate",
@@ -309350,7 +309368,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
     "ref": "Harrison 22e review question · Harrison ch. 58, Acidosis and Alkalosis",
-    "explanation": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280, so the osmolar gap is about 40 mOsm/kg.\n\n**A. Administer fomepizole.** Fomepizole competes with ethylene glycol for alcohol dehydrogenase and so limits formation of toxic metabolites. It is the antidote of choice, but alone it is not enough with a pH of 7.20 and kidney failure.\n**B. Administer intravenous bicarbonate.** Bicarbonate only buffers acid that has already formed. It neither stops metabolism of the glycol nor removes it, so it cannot replace the antidote and dialysis.\n**C. Await ethylene glycol level before initiating therapy.** Treatment should not wait for the drug level when both the anion gap and the osmolar gap are raised. Delay allows more glycolate and oxalate to form and injure the kidney.\n**D. Initiate emergent hemodialysis.** Dialysis is indicated by an arterial pH below 7.3, an osmolar gap above 20 mOsm/kg or kidney failure, and he has all three. It should be combined with fomepizole, not used in its place.\n**E. A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 and creatinine of 3.6 mg/dL.\n\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371.",
+    "explanation": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280 mOsm/kg, so the osmolar gap is about 40 mOsm/kg.\n\n**A. Administer fomepizole.** Fomepizole competes with ethylene glycol for alcohol dehydrogenase and so limits formation of toxic metabolites. It is the antidote of choice, but alone it is not enough with a pH of 7.20 and kidney failure.\n**B. Administer intravenous bicarbonate.** Bicarbonate only buffers acid that has already formed. It neither stops metabolism of the glycol nor removes it, so it cannot replace the antidote and dialysis.\n**C. Await ethylene glycol level before initiating therapy.** Treatment should not wait for the drug level when both the anion gap and the osmolar gap are raised. Delay allows more glycolate and oxalate to form and injure the kidney.\n**D. Initiate emergent hemodialysis.** Dialysis is indicated by an arterial pH below 7.3, an osmolar gap above 20 mOsm/kg or kidney failure, and he has all three. It should be combined with fomepizole, not used in its place.\n**E. A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL.\n\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371; Singh R et al., Ethylene glycol poisoning, Case Rep Crit Care 2016:9157393.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -309395,13 +309413,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 and creatinine of 3.6 mg/dL."
+          "body": ". A and D.** Both are needed: the antidote blocks further production of toxic acids, while dialysis is indicated by his pH of 7.20, osmolar gap of about 40 mOsm/kg and creatinine of 3.6 mg/dL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280, so the osmolar gap is about 40 mOsm/kg.\n"
+        "text": "**A high anion gap acidosis with a high osmolar gap and urinary oxalate crystals indicates ethylene glycol poisoning. Fomepizole should be given at once, and his severity also calls for hemodialysis.** His calculated osmolality is 280 mOsm/kg, so the osmolar gap is about 40 mOsm/kg.\n"
       },
       {
         "options": [
@@ -309428,9 +309446,18 @@
         ]
       },
       {
-        "text": "\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371."
+        "text": "\nTrap: Awaiting the ethylene glycol level tempts because it would confirm the diagnosis, but the two raised gaps and the crystals are sufficient evidence, and delay allows further organ damage.\n\nReference · Harrison 22e, Ch. 58, pp. 369–371; Singh R et al., Ethylene glycol poisoning, Case Rep Crit Care 2016:9157393."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.; Singh R et al., Case Rep Crit Care 2016 (crystal forms)",
+      "locator": "Ch. 58, pp. 369–371; PMC5099479, Discussion",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-16abb55cbfc1b78c",
@@ -310212,7 +310239,7 @@
     "id": "pq-f44b87f6e60284aa",
     "sourceIndex": 5397,
     "kind": "practice",
-    "q": "A 28-year-old woman has had pain and redness in her left hand for the last 3 months since falling and stopping the fall with that hand. Immediate radiographs showed no fracture. Over the last few days, she has developed forearm burning and edema. Range of motion is limited at her left shoulder and left wrist. She is unable to raise her arm above the level or her head or close her left hand. She also reports allodynia to touch over the back of her left hand. Her rheumatologic and radiographic evaluation has been unrevealing. She has no past medical history; is not sexually active; takes no medications; and does not use tobacco, alcohol, or illicit drugs. Which of the following is the most likely diagnosis?",
+    "q": "A 28-year-old woman has had pain and redness in her left hand for the last 3 months since falling and stopping the fall with that hand. Immediate radiographs showed no fracture. Over the last few days, she has developed forearm burning and edema. Range of motion is limited at her left shoulder and left wrist. She is unable to raise her arm above the level of her head or close her left hand. She also reports allodynia to touch over the back of her left hand. Her rheumatologic and radiographic evaluation has been unrevealing. She has no past medical history; is not sexually active; takes no medications; and does not use tobacco, alcohol, or illicit drugs. Which of the following is the most likely diagnosis?",
     "o": [
       "Acute gonococcal arthritis",
       "Carpal tunnel syndrome",
@@ -310308,7 +310335,16 @@
       {
         "text": "\nTrap: Carpal tunnel syndrome tempts because trauma can cause it and the pain may spread up the arm, but it does not produce a swollen limb, loss of shoulder movement and allodynia outside the median nerve area.\n\nReference · Harrison 22e, Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958; Ch. 457, p. 3613."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 14, pp. 96, 99; Ch. 135, p. 1057; Ch. 368, p. 2829; Ch. 382, p. 2943; Ch. 384, p. 2958; Ch. 457, p. 3613",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-0516500536da5a49",
@@ -310413,7 +310449,7 @@
     "id": "pq-907ac646f872b09f",
     "sourceIndex": 5401,
     "kind": "practice",
-    "q": "A 55-year-old man with a recent right-sided partial colectomy for stage 1 colon cancer comes back into the emergency room because of nausea and vomiting. Initial x-ray shows dilated loops of small bowel with air fluid levels. A nasogastric tube is placed and the following labs are obtained. Which of the following metabolic acid-base disorders does this patient have?\n\n||\n\n| Sodium | 145 mEq/L |\n| --- | --- |\n| Chloride | 100 mEq/L |\n| Glucose | 130 mg/dL |\n| HCO₃^– | 32 |\n| Creatinine | 2.8 (baseline 1.0) |\n| Potassium | 2.9 mEq/L |\n| Arterial pH | 7.50 |\n| PaCO₂ | 47 mmHg |",
+    "q": "A 55-year-old man with a recent right-sided partial colectomy for stage 1 colon cancer comes back into the emergency room because of nausea and vomiting. Initial x-ray shows dilated loops of small bowel with air fluid levels. A nasogastric tube is placed and the following labs are obtained. Which of the following acid-base disorders does this patient have?\n\n| Sodium | 145 mEq/L |\n| --- | --- |\n| Chloride | 100 mEq/L |\n| Glucose | 130 mg/dL |\n| HCO₃⁻ | 32 |\n| Creatinine | 2.8 (baseline 1.0) |\n| Potassium | 2.9 mEq/L |\n| Arterial pH | 7.50 |\n| PaCO₂ | 47 mmHg |",
     "o": [
       "Metabolic acidosis",
       "Metabolic alkalosis",
@@ -310509,7 +310545,16 @@
       {
         "text": "\nTrap: Combined metabolic alkalosis and respiratory acidosis tempts because the carbon dioxide is above 40 mmHg, but reduced breathing is the normal compensation for alkalosis and the rise is exactly as large as predicted.\n\nReference · Harrison 22e, Ch. 58, pp. 366–368, 373, Tables 58-1 and 58-2."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 58, pp. 366–368, 373, Tables 58-1 and 58-2",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-7c9dcca46226c581",
@@ -311320,7 +311365,7 @@
     "id": "pq-2fdc7662ad19995b",
     "sourceIndex": 5422,
     "kind": "practice",
-    "q": "A patient presents to you with 2 days of frequent vomiting. On examination, he has dry mucous membranes and diminished skin turgor. While supine, blood pressure and heart rate are 110/75 and 90 beats/min, respectively. When standing, blood pressure and heart rate are 85/55 and 110 beats/min, respectively. Serum pH is 7.45 with a bicarbonate level of 32 mEq/dL. You obtain a urine sample for testing. Which of the following do you expect to be true?",
+    "q": "A patient presents to you with 2 days of frequent vomiting. On examination, he has dry mucous membranes and diminished skin turgor. While supine, blood pressure and heart rate are 110/75 and 90 beats/min, respectively. When standing, blood pressure and heart rate are 85/55 and 110 beats/min, respectively. Serum pH is 7.45 with a bicarbonate level of 32 mEq/L. You obtain a urine sample for testing. Which of the following do you expect to be true?",
     "o": [
       "Urine specific gravity will be below 1.020.",
       "Urine chloride will be above 25 mM.",
@@ -311412,7 +311457,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 56, 58, 321",
       "locator": "p. 347; p. 373; p. 2379",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -312528,9 +312573,9 @@
     "id": "pq-add4edf74d818a87",
     "sourceIndex": 5448,
     "kind": "practice",
-    "q": "You are called in to consult on the curious case of Mr. Atah. He is a 21-year-old man who was admitted with mild pancreatitis. A CT scan showed no gallstones, and he fervently denies any history of alcohol intake. Strangely, his serum sodium is measured by the core laboratory as between 117 and 121 mEq/dL on repeated tests, and prior reports faxed from his primary care clinic indicate that his serum sodium 1 year previously (in a state of normal health) was 121 mEq/dL. On examination, he has an arcus senilis and tendinous xanthomas. What is the likely cause of this patient’s hyponatremia?",
+    "q": "You are called in to consult on the curious case of Mr. Atah. He is a 21-year-old man who was admitted with mild pancreatitis. A CT scan showed no gallstones, and he fervently denies any history of alcohol intake. Strangely, his serum sodium is measured by the core laboratory as between 117 and 121 mEq/L on repeated tests, and prior reports faxed from his primary care clinic indicate that his serum sodium 1 year previously (in a state of normal health) was 121 mEq/L. On examination, he has an arcus senilis and tendinous xanthomas. What is the likely cause of this patient’s hyponatremia?",
     "o": [
-      "A mutation leading to a constitutively active V2 aquaporin protein in the nephron",
+      "A mutation leading to a constitutively active V2 receptor in the nephron",
       "Cirrhosis",
       "Excess inappropriate activity of antidiuretic hormone",
       "Polydipsia",
@@ -312544,7 +312589,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
     "ref": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
-    "explanation": "**A stable low sodium in a man with corneal arcus, tendon xanthomas and unexplained pancreatitis suggests pseudohyponatremia from severe hyperlipidemia. Excess lipid takes up plasma volume and distorts the measurement.** A normal measured serum osmolality would support it.\n\n**A. A mutation leading to a constitutively active V2 aquaporin protein in the nephron.** A gain-of-function mutation of the V2 receptor makes the kidney retain water without vasopressin and causes true hyponatremia with low osmolality. It does not explain the xanthomas or the pancreatitis.\n**B. Cirrhosis.** Cirrhosis causes true hyponatremia through arterial vasodilation and raised vasopressin, with an increase in total body water and sodium. Nothing in his history or examination suggests liver disease.\n**C. Excess inappropriate activity of antidiuretic hormone.** Inappropriate antidiuresis is a true hyponatremia with effective osmolality below 275 mOsm/kg. It can be considered only after a spuriously low sodium has been excluded, and it does not explain his lipid deposits.\n**D. Polydipsia.** Excess drinking dilutes the plasma and produces very dilute urine, below 100 mOsm/kg. Nothing in his history suggests it, and the lipid signs would remain unexplained.\n**E. Pseudohyponatremia.** Most laboratories dilute the sample and assume that plasma is 93% water, which is wrong when lipid is extreme. Severe hypertriglyceridemia would also account for his pancreatitis.\n\nTrap: Inappropriate antidiuretic hormone activity tempts because it is the most frequent cause of hyponatremia with normal volume, but the tendon xanthomas and pancreatitis point to lipid that falsifies the result.\n\nReference · Harrison 22e, Ch. 56, pp. 348, 350; Ch. 359, p. 2744; Ch. 419, p. 3243.",
+    "explanation": "**A stable low sodium in a man with physical signs of a lipid disorder and unexplained pancreatitis suggests pseudohyponatremia from severe hyperlipidemia. Excess lipid takes up plasma volume and falsifies the measured sodium.** Corneal arcus and tendon xanthomas mark high low-density lipoprotein cholesterol, not high triglycerides. The sodium is falsified by very high triglycerides or by cholesterol-rich lipoprotein X, and the triglycerides would also explain the pancreatitis. A normal measured serum osmolality would support the diagnosis.\n\n**A. A mutation leading to a constitutively active V2 receptor in the nephron.** A gain-of-function mutation of the V2 receptor makes the kidney retain water without vasopressin and causes true hyponatremia with low osmolality. It does not explain the xanthomas or the pancreatitis.\n**B. Cirrhosis.** Cirrhosis causes true hyponatremia through arterial vasodilation and raised vasopressin, with an increase in total body water and sodium. Nothing in his history or examination suggests liver disease.\n**C. Excess inappropriate activity of antidiuretic hormone.** Inappropriate antidiuresis is a true hyponatremia with effective osmolality below 275 mOsm/kg. It can be considered only after a spuriously low sodium has been excluded, and it does not explain his lipid deposits.\n**D. Polydipsia.** Excess drinking dilutes the plasma and produces very dilute urine, below 100 mOsm/kg. Nothing in his history suggests it, and the lipid signs would remain unexplained.\n**E. Pseudohyponatremia.** Most laboratories dilute the sample and assume that plasma is 93% water, which is wrong when lipid is extreme. This error arises with very high triglycerides, which would also account for his pancreatitis, or with the cholesterol-rich lipoprotein X of severe cholestasis.\n\nTrap: Inappropriate antidiuretic hormone activity tempts because it is the most frequent cause of hyponatremia with normal volume, but the tendon xanthomas and pancreatitis together point to severe hyperlipidemia that falsifies the result.\n\nReference · Harrison 22e, Ch. 56, pp. 348, 350; Ch. 359, p. 2744; Ch. 419, pp. 3243, 3246–3247; Aziz F et al., Pseudohyponatremia, J Clin Med 2023;12:4076.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -312561,7 +312606,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A mutation leading to a constitutively active V2 aquaporin protein in the nephron.** A gain-of-function mutation of the V2 receptor makes the kidney retain water without vasopressin and causes true hyponatremia with low osmolality. It does not explain the xanthomas or the pancreatitis."
+          "body": ". A mutation leading to a constitutively active V2 receptor in the nephron.** A gain-of-function mutation of the V2 receptor makes the kidney retain water without vasopressin and causes true hyponatremia with low osmolality. It does not explain the xanthomas or the pancreatitis."
         }
       ],
       [
@@ -312589,13 +312634,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Pseudohyponatremia.** Most laboratories dilute the sample and assume that plasma is 93% water, which is wrong when lipid is extreme. Severe hypertriglyceridemia would also account for his pancreatitis."
+          "body": ". Pseudohyponatremia.** Most laboratories dilute the sample and assume that plasma is 93% water, which is wrong when lipid is extreme. This error arises with very high triglycerides, which would also account for his pancreatitis, or with the cholesterol-rich lipoprotein X of severe cholestasis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A stable low sodium in a man with corneal arcus, tendon xanthomas and unexplained pancreatitis suggests pseudohyponatremia from severe hyperlipidemia. Excess lipid takes up plasma volume and distorts the measurement.** A normal measured serum osmolality would support it.\n"
+        "text": "**A stable low sodium in a man with physical signs of a lipid disorder and unexplained pancreatitis suggests pseudohyponatremia from severe hyperlipidemia. Excess lipid takes up plasma volume and falsifies the measured sodium.** Corneal arcus and tendon xanthomas mark high low-density lipoprotein cholesterol, not high triglycerides. The sodium is falsified by very high triglycerides or by cholesterol-rich lipoprotein X, and the triglycerides would also explain the pancreatitis. A normal measured serum osmolality would support the diagnosis.\n"
       },
       {
         "options": [
@@ -312622,9 +312667,18 @@
         ]
       },
       {
-        "text": "\nTrap: Inappropriate antidiuretic hormone activity tempts because it is the most frequent cause of hyponatremia with normal volume, but the tendon xanthomas and pancreatitis point to lipid that falsifies the result.\n\nReference · Harrison 22e, Ch. 56, pp. 348, 350; Ch. 359, p. 2744; Ch. 419, p. 3243."
+        "text": "\nTrap: Inappropriate antidiuretic hormone activity tempts because it is the most frequent cause of hyponatremia with normal volume, but the tendon xanthomas and pancreatitis together point to severe hyperlipidemia that falsifies the result.\n\nReference · Harrison 22e, Ch. 56, pp. 348, 350; Ch. 359, p. 2744; Ch. 419, pp. 3243, 3246–3247; Aziz F et al., Pseudohyponatremia, J Clin Med 2023;12:4076."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.; Aziz F et al., J Clin Med 2023 (lipids and pseudohyponatremia)",
+      "locator": "Ch. 56, pp. 348, 350; Ch. 359, p. 2744; Ch. 419, pp. 3243, 3246–3247; PMC10299669, section 5.5",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-88a1db7643ee42ab",
@@ -313029,7 +313083,7 @@
     "id": "pq-a4e3ea567bf8e720",
     "sourceIndex": 5461,
     "kind": "practice",
-    "q": "A 58-year-old man spent the past month camping in the woods alone while on a spiritual journey of self-isolation. After 1 month, he returned because of hip pain after a fall. Before going home, he decided to go to the emergency room for x-rays. On physical examination his vital signs were within normal limits. He had long hair and a long beard and appeared in no acute distress. His neurologic examination was normal. He had some right hip pain with active and passive motion. He had routine labs prior to imaging that was notable for a serum sodium (Na) of 126 mEq/dL, potassium (K) of 4.9, and creatinine (Cr) 1.0. He is given 2 L of normal saline over 4 hours. X-rays show no fractures. He is given recommendations for follow-up and pain control. He goes home and the next day he develops paraparesis so he calls 911 and is brought back to the emergency department. On examination he has 2/5 weakness of bilateral proximal and distal lower extremities. He is also having some speech difficulties. His basic metabolic panel is within normal: Na 140 mEq/dL, K 4.8, and Cr 0.9.\n\nFor the patient described, what is the next best step in diagnosis or management?",
+    "q": "A 58-year-old man spent the past month camping in the woods alone while on a spiritual journey of self-isolation. After 1 month, he returned because of hip pain after a fall. Before going home, he decided to go to the emergency room for x-rays. On physical examination his vital signs were within normal limits. He had long hair and a long beard and appeared in no acute distress. His neurologic examination was normal. He had some right hip pain with active and passive motion. He had routine labs prior to imaging that was notable for a serum sodium (Na) of 126 mEq/L, potassium (K) of 4.9, and creatinine (Cr) 1.0. He is given 2 L of normal saline over 4 hours. X-rays show no fractures. He is given recommendations for follow-up and pain control. He goes home and the next day he develops paraparesis so he calls 911 and is brought back to the emergency department. On examination he has 2/5 weakness of bilateral proximal and distal lower extremities. He is also having some speech difficulties. His basic metabolic panel is within normal: Na 140 mEq/L, K 4.8, and Cr 0.9.\n\nFor the patient described, what is the next best step in diagnosis or management?",
     "o": [
       "Broad-spectrum antibiotics",
       "Lower his serum sodium",
@@ -313133,7 +313187,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 56, 318, 453, 458",
       "locator": "pp. 350–351; p. 2349; pp. 3562–3563; p. 3619",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -314325,7 +314379,7 @@
       "AVP acts on the V2 receptors in the proximal tubule to increase water reabsorption.",
       "AVP has a half-life in the circulation of 10–20 minutes; thus, changes in extracellular fluid volume and/or circulating osmolality can rapidly affect water homeostasis.",
       "AVP is synthesized within the hypothalamus and released from the posterior pituitary in response to various stimuli into the circulation.",
-      "AVP secretion is released to maintain human body fluid osmolality between 280−295 mOsm/kg.",
+      "AVP is released to maintain human body fluid osmolality between 280−295 mOsm/kg.",
       "Nausea is a potent stimulus for AVP release."
     ],
     "c": 0,
@@ -314336,7 +314390,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
     "ref": "Harrison 22e review question · Harrison ch. 56, Fluid and Electrolyte Disturbances",
-    "explanation": "**Vasopressin acts on V2 receptors in the thick ascending limb and in the principal cells of the collecting duct, not in the proximal tubule. In the collecting duct it inserts water channels that allow water to be reabsorbed.**\n\n**A. AVP acts on the V2 receptors in the proximal tubule to increase water reabsorption.** The site is wrong. The proximal tubule reabsorbs most filtered water together with solute, whereas vasopressin controls water reabsorption in the collecting duct through aquaporin-2 channels.\n**B. AVP has a half-life in the circulation of 10–20 minutes; thus, changes in extracellular fluid volume and/or circulating osmolality can rapidly affect water homeostasis.** Vasopressin disappears quickly from the blood, so its level follows changes in volume or osmolality quickly. This lets the kidney switch rapidly between saving and excreting water.\n**C. AVP is synthesized within the hypothalamus and released from the posterior pituitary in response to various stimuli into the circulation.** Large neurons in the hypothalamus make the hormone and carry it along their axons to the posterior pituitary. From there it is released into the blood.\n**D. AVP secretion is released to maintain human body fluid osmolality between 280−295 mOsm/kg.** Hormone release, thirst and water handling by the kidney together keep osmolality between 280 and 295 mOsm/kg. Release begins at about 285 mOsm/kg.\n**E. Nausea is a potent stimulus for AVP release.** Nausea strongly activates vasopressin release even when osmolality is normal. This is one reason why a nauseated patient given hypotonic fluid may develop hyponatremia.\n\nTrap: Nausea tempts as the false statement because vasopressin is thought of as responding to osmolality, but nausea, volume loss and several drugs are strong non-osmotic stimuli.\n\nReference · Harrison 22e, Ch. 56, pp. 344–345, 349; Ch. 393, p. 3015.",
+    "explanation": "**Vasopressin acts on V2 receptors in the thick ascending limb and in the principal cells of the collecting duct, not in the proximal tubule. In the collecting duct it inserts water channels that allow water to be reabsorbed.**\n\n**A. AVP acts on the V2 receptors in the proximal tubule to increase water reabsorption.** The site is wrong. The proximal tubule reabsorbs most filtered water together with solute, whereas vasopressin controls water reabsorption in the collecting duct through aquaporin-2 channels.\n**B. AVP has a half-life in the circulation of 10–20 minutes; thus, changes in extracellular fluid volume and/or circulating osmolality can rapidly affect water homeostasis.** Vasopressin disappears quickly from the blood, so its level follows changes in volume or osmolality quickly. This lets the kidney switch rapidly between saving and excreting water.\n**C. AVP is synthesized within the hypothalamus and released from the posterior pituitary in response to various stimuli into the circulation.** Large neurons in the hypothalamus make the hormone and carry it along their axons to the posterior pituitary. From there it is released into the blood.\n**D. AVP is released to maintain human body fluid osmolality between 280−295 mOsm/kg.** Hormone release, thirst and water handling by the kidney together keep osmolality between 280 and 295 mOsm/kg. Release begins at about 285 mOsm/kg.\n**E. Nausea is a potent stimulus for AVP release.** Nausea strongly activates vasopressin release even when osmolality is normal. This is one reason why a nauseated patient given hypotonic fluid may develop hyponatremia.\n\nTrap: Nausea tempts as the false statement because vasopressin is thought of as responding to osmolality, but nausea, volume loss and several drugs are strong non-osmotic stimuli.\n\nReference · Harrison 22e, Ch. 56, pp. 344–345, 349; Ch. 393, p. 3015.",
     "images": [],
     "topic": 60,
     "law": false,
@@ -314374,7 +314428,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". AVP secretion is released to maintain human body fluid osmolality between 280−295 mOsm/kg.** Hormone release, thirst and water handling by the kidney together keep osmolality between 280 and 295 mOsm/kg. Release begins at about 285 mOsm/kg."
+          "body": ". AVP is released to maintain human body fluid osmolality between 280−295 mOsm/kg.** Hormone release, thirst and water handling by the kidney together keep osmolality between 280 and 295 mOsm/kg. Release begins at about 285 mOsm/kg."
         }
       ],
       [
@@ -314424,7 +314478,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 56, 393",
       "locator": "pp. 344–345, 349; p. 3015",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -314678,7 +314732,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 14, Pain: Pathophysiology and Management",
     "ref": "Harrison 22e review question · Harrison ch. 14, Pain: Pathophysiology and Management",
-    "explanation": "**With long-term use, stomach irritation is a common side effect of aspirin and other nonsteroidal anti-inflammatory drugs, and the one that most often limits the dose.** Aspirin irritates the stomach most and can cause ulcers, bleeding or perforation.\n\n**A. Aspirin is a reversible inhibitor of COX-2.** Aspirin acetylates platelet cyclooxygenase irreversibly. This is why it interferes with clotting and makes gastrointestinal bleeding a particular risk.\n**B. COX-2-selective nonsteroidal anti-inflammatory drugs (NSAIDs) are contraindicated after surgery because they inhibit platelet aggregation.** Drugs selective for cyclooxygenase-2 do not affect clotting, which is an advantage for pain after surgery. It is the nonselective drugs, especially aspirin, that are usually avoided because of bleeding at the operative site.\n**C. COX-2-selective NSAIDs have a lower risk of nephrotoxicity than nonselective NSAIDs.** Selectivity for cyclooxygenase-2 reduces stomach irritation but does not appear to lower the risk of kidney damage. Patients with volume depletion should avoid the whole group.\n**D. Gastrointestinal irritation is the most common side effect of aspirin and NSAIDs.** Chronic use commonly irritates the stomach, and this most often limits the dose. Older age and previous gastrointestinal disease raise the risk.\n**E. NSAIDs may cause a decrease in blood pressure.** These drugs can raise blood pressure in some people, not lower it. Long-term treatment therefore calls for regular blood pressure checks.\n\nTrap: A lower risk of nephrotoxicity with selective drugs tempts because they are gentler on the stomach, but this advantage does not extend to the kidney.\n\nReference · Harrison 22e, Ch. 14, pp. 96–97.",
+    "explanation": "**Gastrointestinal irritation is the most common side effect of aspirin and other nonsteroidal anti-inflammatory drugs. With long-term use, stomach irritation is also the problem that most often limits the dose.** Aspirin irritates the stomach most and can cause ulcers, bleeding or perforation.\n\n**A. Aspirin is a reversible inhibitor of COX-2.** Aspirin acetylates platelet cyclooxygenase irreversibly. This is why it interferes with clotting and makes gastrointestinal bleeding a particular risk.\n**B. COX-2-selective nonsteroidal anti-inflammatory drugs (NSAIDs) are contraindicated after surgery because they inhibit platelet aggregation.** Drugs selective for cyclooxygenase-2 do not affect clotting, which is an advantage for pain after surgery. It is the nonselective drugs, especially aspirin, that are usually avoided because of bleeding at the operative site.\n**C. COX-2-selective NSAIDs have a lower risk of nephrotoxicity than nonselective NSAIDs.** Selectivity for cyclooxygenase-2 reduces stomach irritation but does not appear to lower the risk of kidney damage. Patients with volume depletion should avoid the whole group.\n**D. Gastrointestinal irritation is the most common side effect of aspirin and NSAIDs.** Gastrointestinal effects, from dyspepsia to erosions and ulcers, are more frequent than any other side effect of these drugs, and stomach irritation most often limits the dose. Older age and previous gastrointestinal disease raise the risk.\n**E. NSAIDs may cause a decrease in blood pressure.** These drugs can raise blood pressure in some people, not lower it. Long-term treatment therefore calls for regular blood pressure checks.\n\nTrap: A lower risk of nephrotoxicity with selective drugs tempts because they are gentler on the stomach, but this advantage does not extend to the kidney.\n\nReference · Harrison 22e, Ch. 14, pp. 96–97; Ch. 123, p. 943; Kuritzky L, Samraj GP, Nonsteroidal anti-inflammatory drugs in low back pain, J Pain Res 2012;5:579.",
     "images": [],
     "topic": 14,
     "law": false,
@@ -314716,7 +314770,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Gastrointestinal irritation is the most common side effect of aspirin and NSAIDs.** Chronic use commonly irritates the stomach, and this most often limits the dose. Older age and previous gastrointestinal disease raise the risk."
+          "body": ". Gastrointestinal irritation is the most common side effect of aspirin and NSAIDs.** Gastrointestinal effects, from dyspepsia to erosions and ulcers, are more frequent than any other side effect of these drugs, and stomach irritation most often limits the dose. Older age and previous gastrointestinal disease raise the risk."
         }
       ],
       [
@@ -314729,7 +314783,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**With long-term use, stomach irritation is a common side effect of aspirin and other nonsteroidal anti-inflammatory drugs, and the one that most often limits the dose.** Aspirin irritates the stomach most and can cause ulcers, bleeding or perforation.\n"
+        "text": "**Gastrointestinal irritation is the most common side effect of aspirin and other nonsteroidal anti-inflammatory drugs. With long-term use, stomach irritation is also the problem that most often limits the dose.** Aspirin irritates the stomach most and can cause ulcers, bleeding or perforation.\n"
       },
       {
         "options": [
@@ -314756,17 +314810,17 @@
         ]
       },
       {
-        "text": "\nTrap: A lower risk of nephrotoxicity with selective drugs tempts because they are gentler on the stomach, but this advantage does not extend to the kidney.\n\nReference · Harrison 22e, Ch. 14, pp. 96–97."
+        "text": "\nTrap: A lower risk of nephrotoxicity with selective drugs tempts because they are gentler on the stomach, but this advantage does not extend to the kidney.\n\nReference · Harrison 22e, Ch. 14, pp. 96–97; Ch. 123, p. 943; Kuritzky L, Samraj GP, Nonsteroidal anti-inflammatory drugs in low back pain, J Pain Res 2012;5:579."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
       "release": "v763",
       "route": "fix78-harden",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 14",
-      "locator": "pp. 96–97",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 14, 123; Kuritzky L, Samraj GP, J Pain Res 2012 (side effect frequency)",
+      "locator": "pp. 96–97; p. 943; PMC3526867, abstract",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -317298,7 +317352,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 266, Classification of Cardiomyopathy",
     "ref": "Harrison 22e review question · Harrison ch. 266, Classification of Cardiomyopathy",
-    "explanation": "**Heart failure with both conduction delay and ventricular ectopy should raise suspicion of cardiac sarcoidosis, and noncaseating granulomas on biopsy support it.** The heart is often involved without detectable lung disease, so a clear history does not exclude it.\n\n**A. Cardiac sarcoidosis.** Sarcoidosis causes conduction block and ventricular arrhythmias, and once the ejection fraction falls it usually looks like a dilated cardiomyopathy. The scattered granulomas are commonly missed on cardiac biopsy, so finding them carries weight.\n**B. Chagas disease.** Chagas disease can also cause conduction disease, ventricular arrhythmias and a dilated ventricle, but it is a protozoal infection endemic in rural South and Central America. Dense parasites forming pseudocysts would be expected in acute disease, not granulomas.\n**C. Eosinophilic myocarditis.** Biopsy in this disease shows lymphocytes, neutrophils and a high proportion of eosinophils. About three-fourths of diagnosed patients also have a raised blood eosinophil count.\n**D. Lyme myocarditis.** Lyme carditis most often presents with arthritis and conduction disease that resolves within 1–2 weeks of antibiotic treatment, and it is only rarely a cause of chronic heart failure.\n**E. Tuberculous myocarditis.** Tuberculosis can involve the heart muscle directly but rarely does so, and its typical lesion has caseous necrosis, which this biopsy lacks.\n\nTrap: Tuberculous myocarditis tempts because it is also granulomatous, but the granulomas here are noncaseating and tuberculosis rarely invades the myocardium.\n\nReference · Harrison 22e, Ch. 268, pp. 2013–2014; Ch. 183, p. 1384.",
+    "explanation": "**Heart failure with both conduction delay and ventricular ectopy should raise suspicion of cardiac sarcoidosis, and noncaseating granulomas on biopsy support it.** The heart is often involved without detectable lung disease, so a clear history does not exclude it.\n\n**A. Cardiac sarcoidosis.** Sarcoidosis causes conduction block and ventricular arrhythmias, and once the ejection fraction falls it usually looks like a dilated cardiomyopathy. The scattered granulomas are commonly missed on cardiac biopsy, so finding them carries weight.\n**B. Chagas disease.** Chagas disease can also cause conduction disease, ventricular arrhythmias and a dilated ventricle, but it is a protozoal infection endemic in rural South and Central America. Dense parasites forming pseudocysts would be expected in acute disease, not granulomas.\n**C. Eosinophilic myocarditis.** Biopsy in this disease shows lymphocytes, neutrophils and a high proportion of eosinophils. About three-fourths of diagnosed patients also have a raised blood eosinophil count.\n**D. Lyme myocarditis.** Lyme carditis typically causes atrioventricular block weeks after the erythema migrans rash, and the block resolves within 1–2 weeks of antibiotics. It rarely causes chronic heart failure.\n**E. Tuberculous myocarditis.** Tuberculosis can involve the heart muscle directly but rarely does so, and its typical lesion has caseous necrosis, which this biopsy lacks.\n\nTrap: Tuberculous myocarditis tempts because it is also granulomatous, but the granulomas here are noncaseating and tuberculosis rarely invades the myocardium.\n\nReference · Harrison 22e, Ch. 268, pp. 2013–2014; Ch. 183, p. 1384; Ch. 191, p. 1450.",
     "images": [
       "data/mcq/images/b7df2197e65e9f1e94a7.jpg"
     ],
@@ -317342,7 +317396,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lyme myocarditis.** Lyme carditis most often presents with arthritis and conduction disease that resolves within 1–2 weeks of antibiotic treatment, and it is only rarely a cause of chronic heart failure."
+          "body": ". Lyme myocarditis.** Lyme carditis typically causes atrioventricular block weeks after the erythema migrans rash, and the block resolves within 1–2 weeks of antibiotics. It rarely causes chronic heart failure."
         }
       ],
       [
@@ -317382,7 +317436,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tuberculous myocarditis tempts because it is also granulomatous, but the granulomas here are noncaseating and tuberculosis rarely invades the myocardium.\n\nReference · Harrison 22e, Ch. 268, pp. 2013–2014; Ch. 183, p. 1384."
+        "text": "\nTrap: Tuberculous myocarditis tempts because it is also granulomatous, but the granulomas here are noncaseating and tuberculosis rarely invades the myocardium.\n\nReference · Harrison 22e, Ch. 268, pp. 2013–2014; Ch. 183, p. 1384; Ch. 191, p. 1450."
       }
     ]
   },
@@ -317791,7 +317845,7 @@
     "id": "pq-5940a071f04d4dad",
     "sourceIndex": 5569,
     "kind": "practice",
-    "q": "A 45-year-old man who is in excellent health and takes no medications was running on a hot day for his typical 7-mile run. About 2 hours later he is found outside his house confused and unable to stand. Emergency Medical Services (EMS) is called and he is found to have a core temperature of 42.5°C with a blood pressure of 100/70, heart rate of 110, respiratory rate of 30, and oxygen saturation of 98%. He is brought to the hospital and admitted to the medical intensive care unit (MICU). His partner says he has been in excellent health and has no history of any drug or alcohol use. That morning was typical for them, and a 7-mile run is routine except the temperature was 90 degrees with high humidity. All of the following clinical manifestations of his condition are likely EXCEPT:",
+    "q": "A 45-year-old man who is in excellent health and takes no medications was running on a hot day for his typical 7-mile run. About 2 hours later he is found outside his house confused and unable to stand. Emergency Medical Services (EMS) is called and he is found to have a core temperature of 42.5°C with a blood pressure of 100/70, heart rate of 110, respiratory rate of 30, and oxygen saturation of 98%. He is brought to the hospital and admitted to the medical intensive care unit (MICU). His partner says he has been in excellent health and has no history of any drug or alcohol use. That morning was typical for them, and a 7-mile run is routine except the temperature was 32°C with high humidity. All of the following clinical manifestations of his condition are likely EXCEPT:",
     "o": [
       "Acute renal failure",
       "Cardiomyopathy",
@@ -317895,7 +317949,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 478",
       "locator": "pp. 3774–3775, Table 478-2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -318083,7 +318137,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 281, Pericardial Disease",
     "ref": "Harrison 22e review question · Harrison ch. 281, Pericardial Disease",
-    "explanation": "**Acute viral or idiopathic pericarditis is treated first with high-dose aspirin or another anti-inflammatory drug, together with stomach protection.** Pain worse on lying flat and breathing in, a three-part friction rub, and widespread ST elevation with PR depression make the diagnosis.\n\n**A. Aspirin 81 mg daily, metoprolol 25 mg twice daily, and atorvastatin 80 mg daily.** Low-dose aspirin, a beta blocker and a statin are treatment for coronary disease. His ST elevation is widespread with PR depression, and his troponin stayed undetectable, which fits pericarditis.\n**B. Aspirin 1 g every 8 hours with omeprazole 20 mg daily.** This gives 3 g of aspirin a day, within the recommended 2–4 g, with omeprazole to protect the stomach. It is continued for 1–2 weeks and then tapered, and colchicine should be added for 3 months to reduce recurrence.\n**C. Prednisone 40 mg daily for 2 weeks followed by a taper over the ensuing 2 months.** Glucocorticoids increase the risk of recurrence, so they are kept for patients who do not respond to or tolerate anti-inflammatory drugs and colchicine. Even then, full doses are given for only 2–4 days before tapering.\n**D. Referral for transthoracic echocardiogram.** Echocardiography is useful for finding an effusion, but the diagnosis is already clear, his blood pressure is normal with no hint of tamponade, and a scan should not take the place of treatment.\n**E. Start IV heparin, give high-dose aspirin and clopidogrel, and refer for emergent coronary angiography.** Anticoagulants should be avoided in pericarditis because they can cause bleeding into the pericardial cavity and tamponade. Urgent angiography would suit infarction, in which the ST elevation is convex upward and reciprocal depression is more prominent.\n\nTrap: Heparin with emergent coronary angiography tempts because he has chest pain with ST elevation, but the rub, the PR depression and two undetectable troponins point away from infarction, and anticoagulation could cause tamponade.\n\nReference · Harrison 22e, Ch. 281, pp. 2079–2081; Ch. 284, p. 2106.",
+    "explanation": "**Acute viral or idiopathic pericarditis is treated first with high-dose aspirin or another anti-inflammatory drug, together with stomach protection.** Pain worse on lying flat and breathing in, a three-part friction rub, and widespread ST elevation with PR depression make the diagnosis.\n\n**A. Aspirin 81 mg daily, metoprolol 25 mg twice daily, and atorvastatin 80 mg daily.** Low-dose aspirin, a beta blocker and a statin are treatment for coronary disease. His ST elevation is widespread with PR depression, and his troponin stayed undetectable, which fits pericarditis.\n**B. Aspirin 1 g every 8 hours with omeprazole 20 mg daily.** This gives 3 g of aspirin a day, within the recommended 2–4 g, with omeprazole to protect the stomach. It is continued for 1–2 weeks and then tapered, and colchicine should be added for 3 months to reduce recurrence.\n**C. Prednisone 40 mg daily for 2 weeks followed by a taper over the ensuing 2 months.** Glucocorticoids increase the risk of recurrence, so they are kept for patients who do not respond to or tolerate anti-inflammatory drugs and colchicine. Even then, full doses are given for only 2–4 days before tapering.\n**D. Referral for transthoracic echocardiogram.** Echocardiography is recommended to look for an effusion and can be done alongside treatment. His blood pressure is normal with no hint of tamponade, so referring him out for a scan does not replace starting high-dose aspirin now.\n**E. Start IV heparin, give high-dose aspirin and clopidogrel, and refer for emergent coronary angiography.** Anticoagulants should be avoided in pericarditis because they can cause bleeding into the pericardial cavity and tamponade. Urgent angiography would suit infarction, in which the ST elevation is convex upward and reciprocal depression is more prominent.\n\nTrap: Heparin with emergent coronary angiography tempts because he has chest pain with ST elevation, but the rub, the PR depression and two undetectable troponins point away from infarction, and anticoagulation could cause tamponade.\n\nReference · Harrison 22e, Ch. 281, pp. 2079–2081; Ch. 284, p. 2106; Xu and colleagues, Echo Res Pract 2018;5:R37.",
     "images": [
       "data/mcq/images/23d8cf644e9d016a7bec.jpg"
     ],
@@ -318123,7 +318177,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Referral for transthoracic echocardiogram.** Echocardiography is useful for finding an effusion, but the diagnosis is already clear, his blood pressure is normal with no hint of tamponade, and a scan should not take the place of treatment."
+          "body": ". Referral for transthoracic echocardiogram.** Echocardiography is recommended to look for an effusion and can be done alongside treatment. His blood pressure is normal with no hint of tamponade, so referring him out for a scan does not replace starting high-dose aspirin now."
         }
       ],
       [
@@ -318163,7 +318217,7 @@
         ]
       },
       {
-        "text": "\nTrap: Heparin with emergent coronary angiography tempts because he has chest pain with ST elevation, but the rub, the PR depression and two undetectable troponins point away from infarction, and anticoagulation could cause tamponade.\n\nReference · Harrison 22e, Ch. 281, pp. 2079–2081; Ch. 284, p. 2106."
+        "text": "\nTrap: Heparin with emergent coronary angiography tempts because he has chest pain with ST elevation, but the rub, the PR depression and two undetectable troponins point away from infarction, and anticoagulation could cause tamponade.\n\nReference · Harrison 22e, Ch. 281, pp. 2079–2081; Ch. 284, p. 2106; Xu and colleagues, Echo Res Pract 2018;5:R37."
       }
     ],
     "content_changed": true,
@@ -318171,9 +318225,9 @@
       "release": "v763",
       "route": "fix78-harden",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 281",
-      "locator": "pp. 2079–2081",
+      "locator": "pp. 2079–2081; Ch. 284, p. 2106",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -318382,7 +318436,7 @@
     "id": "pq-c93b409388cb384b",
     "sourceIndex": 5582,
     "kind": "practice",
-    "q": "A 45-year-old man who is in excellent health and takes no medications was running on a hot day for his typical 7-mile run. About 2 hours later he is found outside his house confused and unable to stand. Emergency Medical Services (EMS) is called and he is found to have a core temperature of 42.5°C with a blood pressure of 100/70, heart rate of 110, respiratory rate of 30, and oxygen saturation of 98%. He is brought to the hospital and admitted to the medical intensive care unit (MICU). His partner says he has been in excellent health and has no history of any drug or alcohol use. That morning was typical for them, and a 7-mile run is routine except the temperature was 90 degrees with high humidity. What is this patient suffering from?",
+    "q": "A 45-year-old man who is in excellent health and takes no medications was running on a hot day for his typical 7-mile run. About 2 hours later he is found outside his house confused and unable to stand. Emergency Medical Services (EMS) is called and he is found to have a core temperature of 42.5°C with a blood pressure of 100/70, heart rate of 110, respiratory rate of 30, and oxygen saturation of 98%. He is brought to the hospital and admitted to the medical intensive care unit (MICU). His partner says he has been in excellent health and has no history of any drug or alcohol use. That morning was typical for them, and a 7-mile run is routine except the temperature was 32°C with high humidity. What is this patient suffering from?",
     "o": [
       "Heat cramps",
       "Heat exhaustion",
@@ -318478,7 +318532,16 @@
       {
         "text": "\nTrap: Heat exhaustion tempts because it also follows exertion in hot weather and may cause headache, dizziness and unsteadiness, but marked brain impairment and a core temperature this high exclude it.\n\nReference · Harrison 22e, Ch. 478, pp. 3774–3775, Table 478-2; Ch. 263, p. 1975."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 478, pp. 3774–3775, Table 478-2; Ch. 263, p. 1975",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-025e92ec7c86e8fd",
@@ -320241,7 +320304,7 @@
     "id": "pq-476796449da826a4",
     "sourceIndex": 5625,
     "kind": "practice",
-    "q": "You are evaluating a 42-year-old woman with a history of Hashimoto thyroiditis who many years ago was treated successfully with radioactive iodine. She presents to the emergency department (ED) after passing out briefly at home. She is awake in the ED and reports several days of worsening lethargy and chest discomfort. She is short of breath with a resting heart rate of 110 beats/min and blood pressure of 77/62. Her extremities are cool and she seems sleepy. Her whole blood lactate is elevated and urine output for the first 2 hours of her stay is minimal. On cardiac monitor, she repeatedly has salvos of non-sustained ventricular tachycardia. Echocardiogram reveals a left ventricular ejection fraction of 15%, and an emergent endomyocardial biopsy shows diffuse granulomatous lesions surrounded by extensive inflammatory infiltrate. Which of the following is true regarding her diagnosis?",
+    "q": "You are evaluating a 42-year-old woman with a history of Hashimoto thyroiditis treated with levothyroxine. She presents to the emergency department (ED) after passing out briefly at home. She is awake in the ED and reports several days of worsening lethargy and chest discomfort. She is short of breath with a resting heart rate of 110 beats/min and blood pressure of 77/62. Her extremities are cool and she seems sleepy. Her whole blood lactate is elevated and urine output for the first 2 hours of her stay is minimal. On cardiac monitor, she repeatedly has salvos of non-sustained ventricular tachycardia. Echocardiogram reveals a left ventricular ejection fraction of 15%, and an emergent endomyocardial biopsy shows diffuse granulomatous lesions surrounded by extensive inflammatory infiltrate. Which of the following is true regarding her diagnosis?",
     "o": [
       "Most patients with this etiology of cardiomyopathy recover with supportive care.",
       "Steroids are highly effective in treating this form of cardiomyopathy.",
@@ -320349,7 +320412,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 268",
       "locator": "pp. 2011–2012, 2014",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -321086,7 +321149,7 @@
     "id": "pq-4d095876313c4e9a",
     "sourceIndex": 5643,
     "kind": "practice",
-    "q": "You are evaluating a new patient in the clinic. The 25-year-old patient was diagnosed with “heart failure” in another state and has since relocated. He has New York Heart Association class II symptoms and denies angina. He presents for evaluation and management. On review of systems, the patient has been wheelchair bound for many years and is unable to walk. He has no family history of hyperlipidemia. His physical examination is notable for elevated jugular veins, bilateral lung crackles, a S₃₃, and generalized weakness more notable in the lower extremities. An electrocardiogram is obtained in the clinic and shows tall R waves in V₁ and V₂ with deep Qs in V₅ and V₆. An echocardiogram reports severe global left ventricular dysfunction with reduced ejection fraction. What is the most likely diagnosis?",
+    "q": "You are evaluating a new patient in the clinic. The 25-year-old patient was diagnosed with “heart failure” in another state and has since relocated. He has New York Heart Association class II symptoms and denies angina. He presents for evaluation and management. On review of systems, the patient has been wheelchair bound for many years and is unable to walk. He has no family history of hyperlipidemia. His physical examination is notable for elevated jugular veins, bilateral lung crackles, an S₃, and generalized weakness more notable in the lower extremities. An electrocardiogram is obtained in the clinic and shows tall R waves in V₁ and V₂ with deep Qs in V₅ and V₆. An echocardiogram reports severe global left ventricular dysfunction with reduced ejection fraction. What is the most likely diagnosis?",
     "o": [
       "Amyotrophic lateral sclerosis",
       "Atrial septal defect",
@@ -321102,7 +321165,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 266, Classification of Cardiomyopathy",
     "ref": "Harrison 22e review question · Harrison ch. 266, Classification of Cardiomyopathy",
-    "explanation": "**Dilated heart failure in a young man who lost the ability to walk years ago through leg weakness points to Duchenne muscular dystrophy.** An inherited lack of normal dystrophin damages skeletal and heart muscle together.\n\n**A. Amyotrophic lateral sclerosis.** This disease selectively destroys motor neurons and typically starts with asymmetric weakness at the far end of one limb, with wasting and fasciculations. It would not account for his failing left ventricle.\n**B. Atrial septal defect.** A left-to-right shunt enlarges the right side of the heart, with fixed splitting of the second sound and often an incomplete right bundle branch block. It does not explain severe left ventricular dysfunction or leg weakness.\n**C. Chronic thromboembolic disease.** Obstructed pulmonary arteries cause pulmonary hypertension and strain the right ventricle, which can give tall R waves in lead V1. The wedge pressure is then normal, whereas he has lung crackles and a failing left ventricle.\n**D. Duchenne muscular dystrophy.** Weakness of the proximal leg muscles begins in early childhood and becomes general, and heart involvement is common and may lead to heart failure. One disease explains both his wheelchair dependence and his cardiomyopathy.\n**E. Ischemic cardiomyopathy.** Q waves can suggest ischemic heart disease, but he is 25, has no angina and has global rather than regional dysfunction, and coronary disease would not explain long-standing muscle weakness.\n\nTrap: Ischemic cardiomyopathy tempts because of the deep Q waves and the low ejection fraction, but his age, the absence of angina and years of muscle weakness point to an inherited muscle disease.\n\nReference · Harrison 22e, Ch. 460, p. 3638; Ch. 267, p. 2008; Ch. 264, p. 1985; Ch. 280, p. 2070; Ch. 294, pp. 2190–2191; Ch. 448, pp. 3520–3521.",
+    "explanation": "**Dilated heart failure in a young man who lost the ability to walk years ago through leg weakness points to Duchenne muscular dystrophy.** An inherited lack of normal dystrophin damages skeletal and heart muscle together.\n\n**A. Amyotrophic lateral sclerosis.** This disease selectively destroys motor neurons and typically starts with asymmetric weakness at the far end of one limb, with wasting and fasciculations. It would not account for his failing left ventricle.\n**B. Atrial septal defect.** A left-to-right shunt enlarges the right side of the heart, with fixed splitting of the second sound and often an incomplete right bundle branch block. It does not explain severe left ventricular dysfunction or leg weakness.\n**C. Chronic thromboembolic disease.** Obstructed pulmonary arteries cause pulmonary hypertension and strain the right ventricle, which can give tall R waves in lead V1. The wedge pressure is then normal, whereas he has lung crackles and a failing left ventricle.\n**D. Duchenne muscular dystrophy.** Weakness of the proximal leg muscles begins in early childhood and becomes general, and heart involvement is common and may lead to heart failure. Tall R waves in leads V1 and V2 with deep Q waves in the lateral leads are the typical posterolateral pattern of this cardiomyopathy.\n**E. Ischemic cardiomyopathy.** Q waves can suggest ischemic heart disease, but he is 25, has no angina and has global rather than regional dysfunction, and coronary disease would not explain long-standing muscle weakness.\n\nTrap: Ischemic cardiomyopathy tempts because of the deep Q waves and the low ejection fraction, but his age, the absence of angina and years of muscle weakness point to an inherited muscle disease.\n\nReference · Harrison 22e, Ch. 460, p. 3638; Ch. 267, p. 2008; Ch. 264, p. 1985; Ch. 280, p. 2070; Ch. 294, pp. 2190–2191; Ch. 448, pp. 3520–3521; Fayssoil and colleagues, J Neuromuscul Dis 2017;4:17; Du and colleagues, Cardiovasc Ultrasound 2010;8:49.",
     "images": [],
     "topic": 18,
     "law": false,
@@ -321144,7 +321207,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Duchenne muscular dystrophy.** Weakness of the proximal leg muscles begins in early childhood and becomes general, and heart involvement is common and may lead to heart failure. One disease explains both his wheelchair dependence and his cardiomyopathy."
+          "body": ". Duchenne muscular dystrophy.** Weakness of the proximal leg muscles begins in early childhood and becomes general, and heart involvement is common and may lead to heart failure. Tall R waves in leads V1 and V2 with deep Q waves in the lateral leads are the typical posterolateral pattern of this cardiomyopathy."
         }
       ],
       [
@@ -321184,9 +321247,18 @@
         ]
       },
       {
-        "text": "\nTrap: Ischemic cardiomyopathy tempts because of the deep Q waves and the low ejection fraction, but his age, the absence of angina and years of muscle weakness point to an inherited muscle disease.\n\nReference · Harrison 22e, Ch. 460, p. 3638; Ch. 267, p. 2008; Ch. 264, p. 1985; Ch. 280, p. 2070; Ch. 294, pp. 2190–2191; Ch. 448, pp. 3520–3521."
+        "text": "\nTrap: Ischemic cardiomyopathy tempts because of the deep Q waves and the low ejection fraction, but his age, the absence of angina and years of muscle weakness point to an inherited muscle disease.\n\nReference · Harrison 22e, Ch. 460, p. 3638; Ch. 267, p. 2008; Ch. 264, p. 1985; Ch. 280, p. 2070; Ch. 294, pp. 2190–2191; Ch. 448, pp. 3520–3521; Fayssoil and colleagues, J Neuromuscul Dis 2017;4:17; Du and colleagues, Cardiovasc Ultrasound 2010;8:49."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 460, p. 3638; Ch. 267, p. 2008; Ch. 264, p. 1985; Ch. 280, p. 2070; Ch. 294, pp. 2190–2191; Ch. 448, pp. 3520–3521",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-54b319b434cb7609",
@@ -322127,7 +322199,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 264, Heart Failure: Pathophysiology and Diagnosis",
     "ref": "Harrison 22e review question · Harrison ch. 264, Heart Failure: Pathophysiology and Diagnosis",
-    "explanation": "**Comfort at rest with symptoms on less than ordinary activity is New York Heart Association class 3.** A short walk to the car that brings on dyspnea and forces him to rest for several minutes is that degree of limitation.\n\n**A. Class 1.** In this class there is no limitation: ordinary physical activity does not cause undue fatigue, dyspnea, palpitations or angina.\n**B. Class 2.** Here the limitation is mild, with symptoms on ordinary exertion such as carrying heavy packages. His symptoms come with much less than that.\n**C. Class 3.** Limitation is moderate. The patient is comfortable at rest, but light activity such as getting dressed, or here a short walk, leads to symptoms.\n**D. Class 4.** Symptoms are present at rest and worsen with any activity, whereas he is comfortable at rest.\n**E. Class 5.** The scale has four classes and ends with symptoms at rest, so a fifth class does not exist.\n\nTrap: Class 2 tempts because he is comfortable at rest and has symptoms on walking, but that class requires ordinary exertion to bring them on, and a short walk to the car is less than that.\n\nReference · Harrison 22e, Ch. 264, p. 1982, Table 264-4.",
+    "explanation": "**Comfort at rest with symptoms on less than ordinary activity is New York Heart Association class 3.** A short walk to the car that brings on dyspnea and forces him to rest for several minutes is that degree of limitation.\n\n**A. Class 1.** In this class there is no limitation: ordinary physical activity does not cause undue fatigue, dyspnea, palpitations or angina.\n**B. Class 2.** Here the limitation is mild, with symptoms on ordinary exertion such as carrying heavy packages. His symptoms come with much less than that.\n**C. Class 3.** Limitation is moderate. The patient is comfortable at rest, but less than ordinary activity, such as walking a short distance on level ground, leads to symptoms.\n**D. Class 4.** Symptoms are present at rest and worsen with any activity, whereas he is comfortable at rest.\n**E. Class 5.** The scale has four classes and ends with symptoms at rest, so a fifth class does not exist.\n\nTrap: Class 2 tempts because he is comfortable at rest and has symptoms on walking, but that class requires ordinary exertion to bring them on, and a short walk to the car is less than that.\n\nReference · Harrison 22e, Ch. 264, p. 1982, Table 264-4; Ch. 284, p. 2093, Table 284-1.",
     "images": [],
     "topic": 18,
     "law": false,
@@ -322158,7 +322230,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Class 3.** Limitation is moderate. The patient is comfortable at rest, but light activity such as getting dressed, or here a short walk, leads to symptoms."
+          "body": ". Class 3.** Limitation is moderate. The patient is comfortable at rest, but less than ordinary activity, such as walking a short distance on level ground, leads to symptoms."
         }
       ],
       [
@@ -322205,7 +322277,7 @@
         ]
       },
       {
-        "text": "\nTrap: Class 2 tempts because he is comfortable at rest and has symptoms on walking, but that class requires ordinary exertion to bring them on, and a short walk to the car is less than that.\n\nReference · Harrison 22e, Ch. 264, p. 1982, Table 264-4."
+        "text": "\nTrap: Class 2 tempts because he is comfortable at rest and has symptoms on walking, but that class requires ordinary exertion to bring them on, and a short walk to the car is less than that.\n\nReference · Harrison 22e, Ch. 264, p. 1982, Table 264-4; Ch. 284, p. 2093, Table 284-1."
       }
     ],
     "content_changed": true,
@@ -322213,9 +322285,9 @@
       "release": "v763",
       "route": "fix78-harden",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 264",
-      "locator": "p. 1982, Table 264-4",
+      "locator": "p. 1982, Table 264-4; Ch. 284, p. 2093, Table 284-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -323875,7 +323947,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
     "ref": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
-    "explanation": "**Continuous-flow left ventricular assist pumps have no valves, so a valve in the outflow graft is not a feature that sets the HeartMate 3 apart.** Its real advances are a levitated rotor, wider flow paths and an intrinsic pulse.\n\n**A. The HM3 has a fully magnetically levitated motor.** The rotor is suspended by magnets and runs without friction, so the pump does not induce hemolysis or thrombosis. The HeartMate 2 is an older axial-flow pump.\n**B. The HM3 has a valve in the outflow graft.** Continuous-flow pumps were designed with few moving parts and no valves, which made them more durable than the early pulsatile devices. The newer pump keeps that design, so this statement is false.\n**C. The HM3 has intrinsic motor speed alterations.** The motor ramps its speed up and down every 2 seconds, which gives a fixed intrinsic pulse.\n**D. The HM3 has wider blood flow paths.** Wider paths, together with the levitated rotor and the intrinsic pulse, reduce hemolysis and the breakdown of large von Willebrand factor multimers.\n**E. Each of the above is a difference between the HM3 and HM2.** One of the four features, the outflow graft valve, does not exist in the newer pump, so the list as a whole cannot be right.\n\nTrap: Intrinsic motor speed alterations tempt as the exception because a continuous-flow pump is thought of as pulseless, but the programmed speed change every 2 seconds is one of the new design features.\n\nReference · Harrison 22e, Ch. 271, pp. 2030–2031.",
+    "explanation": "**Continuous-flow left ventricular assist pumps have no valves, so a valve in the outflow graft is not a feature that sets the HeartMate 3 apart.** Its real advances are a levitated rotor, wider flow paths and an intrinsic pulse.\n\n**A. The HM3 has a fully magnetically levitated motor.** The rotor is suspended by magnets and runs without friction, which markedly reduces pump thrombosis and hemolysis. The HeartMate 2 is an older axial-flow pump whose rotor runs on mechanical bearings.\n**B. The HM3 has a valve in the outflow graft.** Continuous-flow pumps were designed with few moving parts and no valves, which made them more durable than the early pulsatile devices. The newer pump keeps that design, so this statement is false.\n**C. The HM3 has intrinsic motor speed alterations.** The motor ramps its speed up and down every 2 seconds, which gives a fixed intrinsic pulse.\n**D. The HM3 has wider blood flow paths.** Wider paths, together with the levitated rotor and the intrinsic pulse, reduce hemolysis and the breakdown of large von Willebrand factor multimers.\n**E. Each of the above is a difference between the HM3 and HM2.** One of the four features, the outflow graft valve, does not exist in the newer pump, so the list as a whole cannot be right.\n\nTrap: Intrinsic motor speed alterations tempt as the exception because a continuous-flow pump is thought of as pulseless, but the programmed speed change every 2 seconds is one of the new design features.\n\nReference · Harrison 22e, Ch. 271, pp. 2030–2031; Moady and colleagues, Card Fail Rev 2022;8:e33.",
     "images": [
       "data/mcq/images/070b685a4f6762966454.jpg"
     ],
@@ -323894,7 +323966,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The HM3 has a fully magnetically levitated motor.** The rotor is suspended by magnets and runs without friction, so the pump does not induce hemolysis or thrombosis. The HeartMate 2 is an older axial-flow pump."
+          "body": ". The HM3 has a fully magnetically levitated motor.** The rotor is suspended by magnets and runs without friction, which markedly reduces pump thrombosis and hemolysis. The HeartMate 2 is an older axial-flow pump whose rotor runs on mechanical bearings."
         }
       ],
       [
@@ -323955,7 +324027,7 @@
         ]
       },
       {
-        "text": "\nTrap: Intrinsic motor speed alterations tempt as the exception because a continuous-flow pump is thought of as pulseless, but the programmed speed change every 2 seconds is one of the new design features.\n\nReference · Harrison 22e, Ch. 271, pp. 2030–2031."
+        "text": "\nTrap: Intrinsic motor speed alterations tempt as the exception because a continuous-flow pump is thought of as pulseless, but the programmed speed change every 2 seconds is one of the new design features.\n\nReference · Harrison 22e, Ch. 271, pp. 2030–2031; Moady and colleagues, Card Fail Rev 2022;8:e33."
       }
     ],
     "content_changed": true,
@@ -323965,7 +324037,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 271",
       "locator": "pp. 2030–2031",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -324129,7 +324201,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
     "ref": "Harrison 22e review question · Harrison ch. 271, Cardiac Transplantation and Prolonged Assisted Circulation",
-    "explanation": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the roof of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n\n**A. Coronary sinus.** The coronary sinus opens into the right atrium, and the donor right atrium is transplanted intact, so it travels with the graft.\n**B. Left atrium.** The recipient keeps the roof of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor.\n**C. Left ventricle.** The ventricles are the pump being replaced, so the donor left ventricle is taken whole and connected through the aorta.\n**D. Right atrium.** Joining the superior and inferior venae cavae, instead of the atria, keeps the donor right atrium whole. This supports early right heart output and may prevent atrial arrhythmias.\n**E. Right ventricle.** The donor right ventricle is moved whole and connected through the pulmonary artery. The graft's right heart output matters most in the early days after surgery.\n\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924.",
+    "explanation": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the posterior wall of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n\n**A. Coronary sinus.** The coronary sinus opens into the right atrium, and the donor right atrium is transplanted intact, so it travels with the graft.\n**B. Left atrium.** The recipient keeps the posterior wall of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor.\n**C. Left ventricle.** The ventricles are the pump being replaced, so the donor left ventricle is taken whole and connected through the aorta.\n**D. Right atrium.** Joining the superior and inferior venae cavae, instead of the atria, keeps the donor right atrium whole. This supports early right heart output and may prevent atrial arrhythmias.\n**E. Right ventricle.** The donor right ventricle is moved whole and connected through the pulmonary artery. The graft's right heart output matters most in the early days after surgery.\n\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924; Masarone and colleagues, J Clin Med 2023;12:5217.",
     "images": [],
     "topic": 18,
     "law": false,
@@ -324153,7 +324225,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left atrium.** The recipient keeps the roof of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor."
+          "body": ". Left atrium.** The recipient keeps the posterior wall of the left atrium with the pulmonary veins draining into it. The matching back part of the donor atrium is therefore not needed and stays in the donor."
         }
       ],
       [
@@ -324180,7 +324252,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the roof of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n"
+        "text": "**In the usual bicaval heart transplant, the donor left atrium is sutured to the posterior wall of the recipient's own left atrium, so part of the donor left atrium is left behind.**\n"
       },
       {
         "options": [
@@ -324207,7 +324279,7 @@
         ]
       },
       {
-        "text": "\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924."
+        "text": "\nTrap: Right atrium tempts because it is also a receiving chamber with large veins entering it, but its connections are made at the two venae cavae, so the chamber itself is kept whole.\n\nReference · Harrison 22e, Ch. 271, p. 2029; Ch. 252, p. 1924; Masarone and colleagues, J Clin Med 2023;12:5217."
       }
     ]
   },
@@ -325029,7 +325101,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
     "ref": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
-    "explanation": "**Peritoneal dialysis loses albumin and other proteins across the peritoneal membrane, so these patients need more dietary protein, not a strict low-protein diet.**\n\n**A. A PD fluid cell count of at least 100/µL with at least 50% polymorphonuclear neutrophils is sufficient for the diagnosis of PD-associated peritonitis.** Peritonitis is usually defined this way. The cutoff is lower than in spontaneous bacterial peritonitis because the fluid contains dextrose and bacteria multiply rapidly in it.\n**B. A typical dialysate infusion volume is between 1.5 and 3 L, with a dwell time of 2–4 hours per exchange.** Each exchange uses 1.5–3 L of dextrose-containing fluid, which usually stays in the peritoneal cavity for 2–4 hours.\n**C. Dextrose serves as the major driver of solute and fluid removal in dialysate solutions for PD.** Dextrose makes the fluid hypertonic, and that tonicity draws solute and water across the membrane. Hemodialysis depends instead on concentration gradients and transmembrane pressure.\n**D. Hyperglycemia is a common complication of PD.** Several hundred calories of dextrose are absorbed each day, so hyperglycemia and weight gain are common, and diabetes adds to the metabolic problems.\n**E. Patients undergoing PD should adhere to a strict low-protein diet.** Protein restriction would worsen the loss. Low blood protein calls for a higher protein intake to keep nitrogen in balance.\n\nTrap: The fluid cell count of 100 tempts as the false statement because spontaneous bacterial peritonitis uses a higher cutoff, but the lower figure is correct for peritoneal dialysis.\n\nReference · Harrison 22e, Ch. 323, pp. 2400–2401.",
+    "explanation": "**Peritoneal dialysis loses albumin and other proteins across the peritoneal membrane, so these patients need more dietary protein, not a strict low-protein diet.**\n\n**A. A PD fluid cell count of at least 100/µL with at least 50% polymorphonuclear neutrophils is sufficient for the diagnosis of PD-associated peritonitis.** Peritonitis is usually defined this way. The cutoff is lower than in spontaneous bacterial peritonitis because the fluid contains dextrose and bacteria multiply rapidly in it.\n**B. A typical dialysate infusion volume is between 1.5 and 3 L, with a dwell time of 2–4 hours per exchange.** Each exchange uses 1.5–3 L of dextrose-containing fluid, which usually stays in the peritoneal cavity for 2–4 hours.\n**C. Dextrose serves as the major driver of solute and fluid removal in dialysate solutions for PD.** Dextrose makes the fluid hypertonic. This osmotic gradient drives ultrafiltration and the convective removal of solute carried with the water, while small solutes also cross by diffusion down their concentration gradients.\n**D. Hyperglycemia is a common complication of PD.** Several hundred calories of dextrose are absorbed each day, so hyperglycemia and weight gain are common, and diabetes adds to the metabolic problems.\n**E. Patients undergoing PD should adhere to a strict low-protein diet.** Protein restriction would worsen the loss. Low blood protein calls for a higher protein intake to keep nitrogen in balance.\n\nTrap: The fluid cell count of 100 tempts as the false statement because spontaneous bacterial peritonitis uses a higher cutoff, but the lower figure is correct for peritoneal dialysis.\n\nReference · Harrison 22e, Ch. 323, pp. 2400–2401.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -325060,7 +325132,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Dextrose serves as the major driver of solute and fluid removal in dialysate solutions for PD.** Dextrose makes the fluid hypertonic, and that tonicity draws solute and water across the membrane. Hemodialysis depends instead on concentration gradients and transmembrane pressure."
+          "body": ". Dextrose serves as the major driver of solute and fluid removal in dialysate solutions for PD.** Dextrose makes the fluid hypertonic. This osmotic gradient drives ultrafiltration and the convective removal of solute carried with the water, while small solutes also cross by diffusion down their concentration gradients."
         }
       ],
       [
@@ -325695,7 +325767,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 408, Infertility and Contraception",
     "ref": "Harrison 22e review question · Harrison ch. 408, Infertility and Contraception",
-    "explanation": "**Actual effectiveness depends on how little a method asks of the user, so long-acting methods such as the progestin-containing intrauterine device perform best.** Its effectiveness is 99.8% both in theory and in real use.\n\n**A. Diaphragm.** It has to be used at every intercourse, and effectiveness drops from 94% in theory to 82% in practice.\n**B. Oral contraceptives with combined estrogen and progesterone.** Perfect use gives 99.7%, but actual effectiveness is 91%, because protection depends on taking a pill every day.\n**C. Progestin-containing intrauterine device.** Once inserted it needs no daily or intercourse-related action, so actual effectiveness stays at 99.8%. Its failure rate is about 0.1 pregnancies per 100 women per year.\n**D. Spermicide.** This is the least effective of these methods, at 72% in actual use and only 82% even with perfect use.\n**E. Withdrawal method.** It can reach 96% in theory but falls to 78% in practice, because it relies on correct behavior at every intercourse.\n\nTrap: Combined estrogen and progesterone oral contraceptives tempt because their theoretical effectiveness of 99.7% almost equals that of the device, but the question asks about actual use, where the figure is 91%.\n\nReference · Harrison 22e, Ch. 408, pp. 3152–3153, Table 408-3.",
+    "explanation": "**Actual effectiveness depends on how little a method asks of the user, so long-acting methods such as the progestin-containing intrauterine device perform best.** Its effectiveness is 99.8% both in theory and in real use.\n\n**A. Diaphragm.** It has to be used at every intercourse, and effectiveness drops from 94% in theory to 82% in practice.\n**B. Oral contraceptives with combined estrogen and progesterone.** Perfect use gives 99.7%, but actual effectiveness is 91%, because protection depends on taking a pill every day.\n**C. Progestin-containing intrauterine device.** Once inserted it needs no daily or intercourse-related action, so actual effectiveness stays at 99.8%. That means about 0.2 pregnancies per 100 women in the first year.\n**D. Spermicide.** This is the least effective of these methods, at 72% in actual use and only 82% even with perfect use.\n**E. Withdrawal method.** It can reach 96% in theory but falls to 78% in practice, because it relies on correct behavior at every intercourse.\n\nTrap: Combined estrogen and progesterone oral contraceptives tempt because their theoretical effectiveness of 99.7% almost equals that of the device, but the question asks about actual use, where the figure is 91%.\n\nReference · Harrison 22e, Ch. 408, pp. 3152–3153, Table 408-3.",
     "images": [],
     "topic": 68,
     "law": false,
@@ -325726,7 +325798,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Progestin-containing intrauterine device.** Once inserted it needs no daily or intercourse-related action, so actual effectiveness stays at 99.8%. Its failure rate is about 0.1 pregnancies per 100 women per year."
+          "body": ". Progestin-containing intrauterine device.** Once inserted it needs no daily or intercourse-related action, so actual effectiveness stays at 99.8%. That means about 0.2 pregnancies per 100 women in the first year."
         }
       ],
       [
@@ -327548,7 +327620,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 326, Glomerular Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 326, Glomerular Diseases",
-    "explanation": "**More than 90% of people with type 1 diabetes and nephropathy also have diabetic retinopathy, so proteinuria without retinopathy should prompt a search for another kidney disease.**\n\n**A. Kidney size is reduced.** The kidneys stay enlarged even in advanced diabetic nephropathy, whereas most other chronic kidney diseases leave them small.\n**B. Most patients also have diabetic retinopathy.** Both are small-vessel complications that develop over years of diabetes. The link is weaker in type 2 diabetes, in which only about 60% of patients with nephropathy have retinopathy.\n**C. Proteinuria is uncommon.** Rising albumin excretion marks the classic course, and proteinuria can range from 500 mg to 25 g in 24 hours.\n**D. Renal failure occurs within 1–2 years after the onset of proteinuria.** Filtration falls by about 1.8 to 14 mL/min per year, so kidney failure usually takes longer. One to 2 years after the onset of diabetes is when the first structural changes appear.\n**E. Urinalysis shows red blood cell casts.** Red blood cell casts point to glomerulonephritis. Hematuria is absent or slight in diabetic nephropathy.\n\nTrap: Reduced kidney size tempts because chronic kidney disease usually shrinks the kidneys, but diabetes is one of the exceptions in which they remain large.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2415, 2423–2424, Table 326-2; Ch. 319, p. 2357; Ch. 321, p. 2381.",
+    "explanation": "**More than 90% of people with type 1 diabetes and nephropathy also have diabetic retinopathy, so proteinuria without retinopathy should prompt a search for another kidney disease.**\n\n**A. Kidney size is reduced.** The kidneys stay enlarged even in advanced diabetic nephropathy, whereas most other chronic kidney diseases leave them small.\n**B. Most patients also have diabetic retinopathy.** Both are small-vessel complications that develop over years of diabetes. The link is weaker in type 2 diabetes, in which only about 60% of patients with nephropathy have retinopathy.\n**C. Proteinuria is uncommon.** Rising albumin excretion marks the classic course, and proteinuria can range from 500 mg to 25 g in 24 hours.\n**D. Renal failure occurs within 1–2 years after the onset of proteinuria.** Kidney failure usually follows the onset of overt proteinuria by about 5 to 10 years, and good treatment can delay it further. One to 2 years after the onset of diabetes is when the first structural changes appear.\n**E. Urinalysis shows red blood cell casts.** Red blood cell casts point to glomerulonephritis. Hematuria is absent or slight in diabetic nephropathy.\n\nTrap: Reduced kidney size tempts because chronic kidney disease usually shrinks the kidneys, but diabetes is one of the exceptions in which they remain large.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2415, 2423–2424, Table 326-2; Ch. 319, p. 2357; Ch. 321, p. 2381; Ch. 417, p. 3224, Figure 417-3; Samsu N, Diabetic nephropathy: challenges in pathogenesis, diagnosis, and treatment, Biomed Res Int 2021:1497449.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -327586,7 +327658,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Renal failure occurs within 1–2 years after the onset of proteinuria.** Filtration falls by about 1.8 to 14 mL/min per year, so kidney failure usually takes longer. One to 2 years after the onset of diabetes is when the first structural changes appear."
+          "body": ". Renal failure occurs within 1–2 years after the onset of proteinuria.** Kidney failure usually follows the onset of overt proteinuria by about 5 to 10 years, and good treatment can delay it further. One to 2 years after the onset of diabetes is when the first structural changes appear."
         }
       ],
       [
@@ -327626,7 +327698,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced kidney size tempts because chronic kidney disease usually shrinks the kidneys, but diabetes is one of the exceptions in which they remain large.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2415, 2423–2424, Table 326-2; Ch. 319, p. 2357; Ch. 321, p. 2381."
+        "text": "\nTrap: Reduced kidney size tempts because chronic kidney disease usually shrinks the kidneys, but diabetes is one of the exceptions in which they remain large.\n\nReference · Harrison 22e, Ch. 326, pp. 2414–2415, 2423–2424, Table 326-2; Ch. 319, p. 2357; Ch. 321, p. 2381; Ch. 417, p. 3224, Figure 417-3; Samsu N, Diabetic nephropathy: challenges in pathogenesis, diagnosis, and treatment, Biomed Res Int 2021:1497449."
       }
     ]
   },
@@ -329623,7 +329695,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
     "ref": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
-    "explanation": "**Sudden flank pain reaching the groin with blood in the urine suggests a ureteral stone. Noncontrast helical computed tomography is the preferred test, because it is highly sensitive and shows stones as small as 1 mm.**\n\n**A. 24-Hour urine collection.** This guides prevention after a stone has been diagnosed, using at least two collections on the patient's usual diet. It does not show whether a stone is blocking the ureter now.\n**B. Cystoscopy.** This is a route for placing a ureteral stent, not the first diagnostic test. Intervention is postponed unless there is infection, intractable pain or a stone unlikely to pass.\n**C. Magnetic resonance imaging.** Stones as small as 1 mm that computed tomography detects may be missed by other imaging methods, so this is not the preferred study for suspected renal colic.\n**D. Noncontrast computed tomography scan.** It shows the stone itself, including uric acid stones that plain films miss, and signs of obstruction or recent passage such as hydronephrosis and perinephric stranding. No contrast is needed.\n**E. Ultrasound.** It avoids radiation and shows hydronephrosis, but it images only the kidney and perhaps the upper ureter, so most ureteral stones are not seen.\n\nTrap: Ultrasound tempts because it is quick and free of radiation, but it is less sensitive and misses most stones in the ureter, where his pain suggests the stone lies.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2452.",
+    "explanation": "**Sudden flank pain reaching the groin with blood in the urine suggests a ureteral stone. Noncontrast helical computed tomography is the preferred test, because it is highly sensitive and shows stones as small as 1 mm.**\n\n**A. 24-Hour urine collection.** This guides prevention after a stone has been diagnosed, using at least two collections on the patient's usual diet. It does not show whether a stone is blocking the ureter now.\n**B. Cystoscopy.** This is a route for placing a ureteral stent, not the first diagnostic test. Intervention is postponed unless there is infection, intractable pain or a stone unlikely to pass.\n**C. Magnetic resonance imaging.** Urinary stones, calcium stones included, give almost no signal on magnetic resonance imaging, so small ones are easily missed. It is kept mainly for pregnancy, when ultrasound has not settled the diagnosis.\n**D. Noncontrast computed tomography scan.** It shows the stone itself, including uric acid stones that plain films miss, and signs of obstruction or recent passage such as hydronephrosis and perinephric stranding. No contrast is needed.\n**E. Ultrasound.** It avoids radiation and shows hydronephrosis, but it images only the kidney and perhaps the upper ureter, so most ureteral stones are not seen.\n\nTrap: Ultrasound tempts because it is quick and free of radiation, but it is less sensitive and misses most stones in the ureter, where his pain suggests the stone lies.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2452; European Association of Urology, Guidelines on Urolithiasis 2026, section 3.3.3.a.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -329654,7 +329726,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Magnetic resonance imaging.** Stones as small as 1 mm that computed tomography detects may be missed by other imaging methods, so this is not the preferred study for suspected renal colic."
+          "body": ". Magnetic resonance imaging.** Urinary stones, calcium stones included, give almost no signal on magnetic resonance imaging, so small ones are easily missed. It is kept mainly for pregnancy, when ultrasound has not settled the diagnosis."
         }
       ],
       [
@@ -329701,7 +329773,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ultrasound tempts because it is quick and free of radiation, but it is less sensitive and misses most stones in the ureter, where his pain suggests the stone lies.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2452."
+        "text": "\nTrap: Ultrasound tempts because it is quick and free of radiation, but it is less sensitive and misses most stones in the ureter, where his pain suggests the stone lies.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2452; European Association of Urology, Guidelines on Urolithiasis 2026, section 3.3.3.a."
       }
     ],
     "content_changed": true,
@@ -329711,7 +329783,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 330",
       "locator": "pp. 2450–2452",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -329965,7 +330037,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 323, Dialysis in the Treatment of Kidney Failure",
     "ref": "Harrison 22e review question · Harrison ch. 323, Dialysis in the Treatment of Kidney Failure",
-    "explanation": "**Peritoneal dialysis fluid contains dextrose, and several hundred calories are absorbed from it each day. A patient with diabetes is therefore prone to both hyperglycemia and hypertriglyceridemia.**\n\n**A. Hyperkalemia.** Peritoneal dialysis removes potassium continuously, which usually allows a more liberal diet, so high potassium is not its typical complication.\n**B. Hyperglycemia.** Dextrose absorbed from the dialysate commonly raises blood glucose and weight. This is a true complication, but not the only one listed.\n**C. Hyperphosphatemia.** Phosphorus, like potassium, is removed continuously. The treatment lowers the phosphate burden rather than adding to it.\n**D. Hypertriglyceridemia.** The daily dextrose load worsens the consequences of insulin resistance, including raised triglycerides, particularly in patients with diabetes. It is again only half of the answer.\n**E. B and D.** Both follow from absorbed dextrose in a patient who is already insulin resistant. Insulin can be added to the dialysate if needed.\n\nTrap: Hyperglycemia alone tempts because it is the obvious effect of a dextrose solution, but the same dextrose load also promotes hypertriglyceridemia.\n\nReference · Harrison 22e, Ch. 323, p. 2401.",
+    "explanation": "**Peritoneal dialysis fluid contains dextrose, and several hundred calories are absorbed from it each day. A patient with diabetes is therefore prone to both hyperglycemia and hypertriglyceridemia.**\n\n**A. Hyperkalemia.** Peritoneal dialysis removes potassium continuously, which usually allows a more liberal diet, so high potassium is not its typical complication.\n**B. Hyperglycemia.** Dextrose absorbed from the dialysate commonly raises blood glucose and weight. This is a true complication, but not the only one listed.\n**C. Hyperphosphatemia.** High phosphate is common in these patients, but it comes from the kidney failure itself, because failing kidneys excrete less phosphate. Peritoneal dialysis does not cause it and removes some, yet often not enough, so most patients still need phosphate binders.\n**D. Hypertriglyceridemia.** The daily dextrose load worsens the consequences of insulin resistance, including raised triglycerides, particularly in patients with diabetes. It is again only half of the answer.\n**E. B and D.** Both follow from absorbed dextrose in a patient who is already insulin resistant. Insulin can be added to the dialysate if needed.\n\nTrap: Hyperglycemia alone tempts because it is the obvious effect of a dextrose solution, but the same dextrose load also promotes hypertriglyceridemia.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Ch. 323, p. 2401; Cernaro V et al., Phosphate control in peritoneal dialysis patients, Nutrients 2023;15:3161.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -329996,7 +330068,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hyperphosphatemia.** Phosphorus, like potassium, is removed continuously. The treatment lowers the phosphate burden rather than adding to it."
+          "body": ". Hyperphosphatemia.** High phosphate is common in these patients, but it comes from the kidney failure itself, because failing kidneys excrete less phosphate. Peritoneal dialysis does not cause it and removes some, yet often not enough, so most patients still need phosphate binders."
         }
       ],
       [
@@ -330043,7 +330115,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hyperglycemia alone tempts because it is the obvious effect of a dextrose solution, but the same dextrose load also promotes hypertriglyceridemia.\n\nReference · Harrison 22e, Ch. 323, p. 2401."
+        "text": "\nTrap: Hyperglycemia alone tempts because it is the obvious effect of a dextrose solution, but the same dextrose load also promotes hypertriglyceridemia.\n\nReference · Harrison 22e, Ch. 322, pp. 2390–2391; Ch. 323, p. 2401; Cernaro V et al., Phosphate control in peritoneal dialysis patients, Nutrients 2023;15:3161."
       }
     ]
   },
@@ -330600,7 +330672,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 323, Dialysis in the Treatment of Kidney Failure",
     "ref": "Harrison 22e review question · Harrison ch. 323, Dialysis in the Treatment of Kidney Failure",
-    "explanation": "**Peritonitis during peritoneal dialysis usually follows a break in sterile technique, so gram-positive skin cocci such as *Staphylococcus* are the most common organisms.** Her fluid meets the usual definition: at least 100 leukocytes/μL, at least half of them neutrophils.\n\n**A. *Candida albicans*.** Fungal peritonitis is seen only in selected patients, particularly after antibacterial treatment, which she has not had. Yeast usually requires catheter removal.\n**B. *Escherichia coli*.** Gram-negative rods are a less common cause than skin cocci, because the usual entry route is contamination during an exchange.\n**C. *Mycobacterium tuberculosis*.** Mycobacterial infection is also limited to selected patients. Nothing in her history suggests it.\n**D. *Pseudomonas aeruginosa*.** This is one of the less common gram-negative causes. It matters because antibiotics alone are usually not enough and the catheter must be removed.\n**E. *Staphylococcus epidermidis*.** It is a gram-positive coccus that lives on the skin and can enter with the catheter or tubing during an exchange.\n\nTrap: *Escherichia coli* tempts because the infection is inside the abdomen, but in peritoneal dialysis the organisms usually come from the skin rather than the bowel.\n\nReference · Harrison 22e, Ch. 323, p. 2401.",
+    "explanation": "**Peritonitis during peritoneal dialysis usually follows a break in sterile technique, so gram-positive skin cocci such as *Staphylococcus* are the most common organisms.** Her fluid meets the usual definition: at least 100 leukocytes/μL, at least half of them neutrophils.\n\n**A. *Candida albicans*.** Fungal peritonitis is seen only in selected patients, particularly after antibacterial treatment, and nothing suggests recent antibiotic treatment here. Yeast usually requires catheter removal.\n**B. *Escherichia coli*.** Gram-negative rods are a less common cause than skin cocci, because the usual entry route is contamination during an exchange.\n**C. *Mycobacterium tuberculosis*.** Mycobacterial infection is also limited to selected patients. Nothing in her history suggests it.\n**D. *Pseudomonas aeruginosa*.** This is one of the less common gram-negative causes. It matters because antibiotics alone are usually not enough and the catheter must be removed.\n**E. *Staphylococcus epidermidis*.** It is a gram-positive coccus that lives on the skin and can enter with the catheter or tubing during an exchange.\n\nTrap: *Escherichia coli* tempts because the infection is inside the abdomen, but in peritoneal dialysis the organisms usually come from the skin rather than the bowel.\n\nReference · Harrison 22e, Ch. 323, p. 2401.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -330617,7 +330689,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". *Candida albicans*.** Fungal peritonitis is seen only in selected patients, particularly after antibacterial treatment, which she has not had. Yeast usually requires catheter removal."
+          "body": ". *Candida albicans*.** Fungal peritonitis is seen only in selected patients, particularly after antibacterial treatment, and nothing suggests recent antibiotic treatment here. Yeast usually requires catheter removal."
         }
       ],
       [
@@ -332147,7 +332219,7 @@
     "id": "pq-0e9f682ffd7b4345",
     "sourceIndex": 5819,
     "kind": "practice",
-    "q": "A 66-year-old woman presents to the emergency room with malaise, confusion, and headache. Blood pressure is found to be 220/105. Physical examination is notable for skin thickening of the arms and legs, facial telangiectasias, and decreased oral aperture. Laboratory studies show a creatinine of 3.5 mg/dL, hemoglobin of 7.0 g/dL, platelets of 75,000/dL, lactate dehydrogenase of 700. What is the appropriate initial treatment?",
+    "q": "A 66-year-old woman presents to the emergency room with malaise, confusion, and headache. Blood pressure is found to be 220/105. Physical examination is notable for skin thickening of the arms and legs, facial telangiectasias, and decreased oral aperture. Laboratory studies show a creatinine of 3.5 mg/dL, hemoglobin of 7.0 g/dL, platelets of 75,000/µL, lactate dehydrogenase of 700 U/L. What is the appropriate initial treatment?",
     "o": [
       "Amlodipine",
       "Captopril",
@@ -332243,7 +332315,16 @@
       {
         "text": "\nTrap: Plasmapheresis tempts because anemia, low platelets, confusion and a high lactate dehydrogenase resemble thrombotic thrombocytopenic purpura, but the thickened skin, small mouth and pressure of 220/105 identify scleroderma renal crisis.\n\nReference · Harrison 22e, Ch. 329, pp. 2445–2446; Ch. 372, pp. 2870–2871, 2875."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 329, pp. 2445–2446; Ch. 372, pp. 2870–2871, 2875",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-6bf0281542fc5b40",
@@ -335267,7 +335348,7 @@
     "id": "pq-052f3c7d276963f3",
     "sourceIndex": 5859,
     "kind": "practice",
-    "q": "In the patient described above, a noncontrast abdominal computed tomography (CT) scan is performed (see the figure). Which of the following is the most likely diagnosis?\n\nUsed with permission from Dr. Stuart Silverman, Brigham and Women’s Hospital.",
+    "q": "A 45-year-old man presents with sudden severe left flank pain radiating to the groin and microscopic hematuria. A noncontrast abdominal computed tomography scan is performed (see the figure). Which of the following is the most likely diagnosis?",
     "o": [
       "Appendicitis",
       "Nephrolithiasis",
@@ -335283,9 +335364,9 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
     "ref": "Harrison 22e review question · Harrison ch. 330, Nephrolithiasis",
-    "explanation": "**Bright calculi in the left kidney and the distal left ureter, with a dilated left collecting system and stranding of the fat around the kidney, show an obstructing ureteral stone.** Scanning without contrast is the preferred way to confirm nephrolithiasis.\n\n**A. Appendicitis.** It would show an appendix wider than 6 mm with a thick wall and stranding around it on the right. A stone at the right pelvic brim can mimic it clinically, but here the changes are on the left.\n**B. Nephrolithiasis.** The scan shows a 10-mm stone in the distal left ureter at the level of S1 and a 6-mm stone in the left kidney. Dilation and perinephric stranding are the expected effects of obstruction.\n**C. Renal cell carcinoma.** A tumor appears as a mass in the kidney and may cause hematuria, flank pain or a palpable lump. Dense calculi in the ureter with obstruction above them are not explained by it.\n**D. Pyelonephritis.** This is a diagnosis of fever, flank pain and infected urine. Infection behind a blocking stone is an emergency, but the images themselves show the stones.\n**E. Retroperitoneal hematoma.** Bleeding there collects as a mass of blood in the soft tissues. The scan shows small, very dense foci inside the urinary tract instead.\n\nTrap: Pyelonephritis tempts because the fat around the left kidney is stranded, but stranding with hydronephrosis is usual when a ureteral stone obstructs or has just passed, and the stones are visible.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2451, Figure 330-2; Ch. 342, p. 2596; Ch. 90, p. 688; Ch. 140, p. 1089; Ch. 121, p. 929.",
+    "explanation": "**Bright calculi in the left kidney and the distal left ureter, with a dilated left collecting system and stranding of the fat around the kidney, show an obstructing ureteral stone.** Scanning without contrast is the preferred way to confirm nephrolithiasis.\n\n**A. Appendicitis.** It would show an appendix wider than 6 mm with a thick wall and stranding around it on the right. A stone at the right pelvic brim can mimic it clinically, but here the pain and the changes are on the left.\n**B. Nephrolithiasis.** The scan shows a 10-mm stone in the distal left ureter at the level of S1 and a 6-mm stone in the left kidney. Dilation and perinephric stranding are the expected effects of obstruction.\n**C. Renal cell carcinoma.** A tumor appears as a mass in the kidney and may cause hematuria, flank pain or a palpable lump. Dense calculi in the ureter with obstruction above them are not explained by it.\n**D. Pyelonephritis.** This is a diagnosis of fever, flank pain and infected urine. Infection behind a blocking stone is an emergency, but the images themselves show the stones.\n**E. Retroperitoneal hematoma.** Bleeding there collects as a mass of blood in the soft tissues. The scan shows small, very dense foci inside the urinary tract instead.\n\nTrap: Pyelonephritis tempts because the fat around the left kidney is stranded, but stranding with hydronephrosis is usual when a ureteral stone obstructs or has just passed, and the stones are visible.\n\nReference · Harrison 22e, Ch. 330, pp. 2450–2451, Figure 330-2; Ch. 342, p. 2596; Ch. 90, p. 688; Ch. 140, p. 1089; Ch. 121, p. 929.",
     "images": [
-      "data/mcq/images/8faeac33f9a3f1460f7c.jpg"
+      "data/mcq/images/2594417c7207edfd4c8c.jpg"
     ],
     "topic": 24,
     "law": false,
@@ -335302,7 +335383,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Appendicitis.** It would show an appendix wider than 6 mm with a thick wall and stranding around it on the right. A stone at the right pelvic brim can mimic it clinically, but here the changes are on the left."
+          "body": ". Appendicitis.** It would show an appendix wider than 6 mm with a thick wall and stranding around it on the right. A stone at the right pelvic brim can mimic it clinically, but here the pain and the changes are on the left."
         }
       ],
       [
@@ -335370,10 +335451,10 @@
     "sourceChecked": {
       "release": "v763",
       "route": "fix78-harden",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 330",
-      "locator": "pp. 2450–2451, Figure 330-2",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 330, pp. 2450–2451, Figure 330-2; Ch. 342, p. 2596; Ch. 90, p. 688; Ch. 140, p. 1089; Ch. 121, p. 929",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -335575,7 +335656,9 @@
       {
         "text": "\nTrap: Focal segmental glomerulosclerosis tempts because it can hide behind a diagnosis of hypertensive kidney disease, but even with such cases counted, diabetes remains the most frequent cause.\n\nReference · Harrison 22e, Ch. 322, pp. 2386, 2388–2389, Table 322-4; Ch. 321, p. 2377; Ch. 326, p. 2423; Ch. 330, pp. 2448, 2450."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "duplicate of pq-4f29ca5039ae596e"
   },
   {
     "id": "pq-56f3431600b722f1",
@@ -336043,7 +336126,9 @@
       {
         "text": "\nTrap: Sepsis tempts because infections are common with vascular access and are a main cause of death on dialysis, but they come after cardiovascular disease.\n\nReference · Harrison 22e, Ch. 323, pp. 2398–2401; Ch. 322, pp. 2385, 2393."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "duplicate of pq-ad6b813f630a3af5"
   },
   {
     "id": "pq-1e89878f8db182c6",
@@ -338443,7 +338528,7 @@
       "A 19-year-old man with purpura fulminans associated with gonococcal sepsis",
       "A 37-year-old woman undergoing chemotherapy and radiation for advanced cervical cancer",
       "A 48-year-old man with chronic renal insufficiency due to hypertension that received iodinated contrast for an abdominal angiogram",
-      "A 53-year-old man with *Escherichia coli* 0157:H7–associated thrombotic thrombocytopenic purpura",
+      "A 53-year-old man with *Escherichia coli* O157:H7–associated hemolytic uremic syndrome",
       "An 85-year-old woman who resides in a nursing home with pyelonephritis and sepsis"
     ],
     "c": 1,
@@ -338454,7 +338539,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 321, Acute Kidney Injury",
     "ref": "Harrison 22e review question · Harrison ch. 321, Acute Kidney Injury",
-    "explanation": "**Hydronephrosis on both sides in acute kidney injury points to blocked urine outflow. Advanced cervical cancer is a classic cause, through tumor spread or fibrosis after pelvic radiation.** The other patients have injury within the kidney itself.\n\n**A. A 19-year-old man with purpura fulminans associated with gonococcal sepsis.** Purpura fulminans is a severe form of disseminated intravascular coagulation, so his injury comes from sepsis and clotting in small vessels inside the kidney, with urine flow unobstructed.\n**B. A 37-year-old woman undergoing chemotherapy and radiation for advanced cervical cancer.** Cervical cancer may obstruct the ureters or the bladder outlet and lead to bilateral hydronephrosis and renal failure, and pelvic radiation adds a risk of ureteral fibrosis. With two working kidneys, both sides must be blocked to cause marked kidney injury.\n**C. A 48-year-old man with chronic renal insufficiency due to hypertension that received iodinated contrast for an abdominal angiogram.** Contrast injures the tubules: creatinine starts to rise 24 to 48 hours after exposure and usually recovers within a week. Ultrasound in long-standing kidney disease usually shows small kidneys, not dilated ones.\n**D. A 53-year-old man with *Escherichia coli* 0157:H7–associated thrombotic thrombocytopenic purpura.** Shiga toxin enters cells of the small renal vessels and sets off platelet clumping there, which is an intrinsic injury and leaves the collecting system undilated.\n**E. An 85-year-old woman who resides in a nursing home with pyelonephritis and sepsis.** Severe infection of the kidney and sepsis injure the interstitium and tubules. Dilatation would appear only if an obstruction were also present, and nothing in her description suggests one.\n\nTrap: Pyelonephritis and sepsis tempts because infection can complicate a blocked kidney, but infection by itself does not dilate both collecting systems, while a pelvic tumor does.\n\nReference · Harrison 22e, Ch. 80, p. 588; Ch. 120, p. 933; Ch. 321, pp. 2375, 2377–2378, 2381; Ch. 329, p. 2444.",
+    "explanation": "**Hydronephrosis on both sides in acute kidney injury points to blocked urine outflow. Advanced cervical cancer is a classic cause, through tumor spread or fibrosis after pelvic radiation.** The other patients have injury within the kidney itself.\n\n**A. A 19-year-old man with purpura fulminans associated with gonococcal sepsis.** Purpura fulminans is a severe form of disseminated intravascular coagulation, so his injury comes from sepsis and clotting in small vessels inside the kidney, with urine flow unobstructed.\n**B. A 37-year-old woman undergoing chemotherapy and radiation for advanced cervical cancer.** Cervical cancer may obstruct the ureters or the bladder outlet and lead to bilateral hydronephrosis and renal failure, and pelvic radiation adds a risk of ureteral fibrosis. With two working kidneys, both sides must be blocked to cause marked kidney injury.\n**C. A 48-year-old man with chronic renal insufficiency due to hypertension that received iodinated contrast for an abdominal angiogram.** Contrast injures the tubules: creatinine starts to rise 24 to 48 hours after exposure and usually recovers within a week. Ultrasound in long-standing kidney disease usually shows small kidneys, not dilated ones.\n**D. A 53-year-old man with *Escherichia coli* O157:H7–associated hemolytic uremic syndrome.** Shiga toxin enters cells of the small renal vessels and sets off platelet clumping there, which is an intrinsic injury and leaves the collecting system undilated.\n**E. An 85-year-old woman who resides in a nursing home with pyelonephritis and sepsis.** Severe infection of the kidney and sepsis injure the interstitium and tubules. Dilatation would appear only if an obstruction were also present, and nothing in her description suggests one.\n\nTrap: Pyelonephritis and sepsis tempts because infection can complicate a blocked kidney, but infection by itself does not dilate both collecting systems, while a pelvic tumor does.\n\nReference · Harrison 22e, Ch. 80, p. 588; Ch. 120, p. 933; Ch. 321, pp. 2375, 2377–2378, 2381; Ch. 329, p. 2444.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -338492,7 +338577,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A 53-year-old man with *Escherichia coli* 0157:H7–associated thrombotic thrombocytopenic purpura.** Shiga toxin enters cells of the small renal vessels and sets off platelet clumping there, which is an intrinsic injury and leaves the collecting system undilated."
+          "body": ". A 53-year-old man with *Escherichia coli* O157:H7–associated hemolytic uremic syndrome.** Shiga toxin enters cells of the small renal vessels and sets off platelet clumping there, which is an intrinsic injury and leaves the collecting system undilated."
         }
       ],
       [
@@ -338534,7 +338619,16 @@
       {
         "text": "\nTrap: Pyelonephritis and sepsis tempts because infection can complicate a blocked kidney, but infection by itself does not dilate both collecting systems, while a pelvic tumor does.\n\nReference · Harrison 22e, Ch. 80, p. 588; Ch. 120, p. 933; Ch. 321, pp. 2375, 2377–2378, 2381; Ch. 329, p. 2444."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 80, p. 588; Ch. 120, p. 933; Ch. 321, pp. 2375, 2377–2378, 2381; Ch. 329, p. 2444",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-a6cbb447d375f4a9",
@@ -338606,7 +338700,7 @@
     "id": "pq-f91de0782fff94e7",
     "sourceIndex": 5898,
     "kind": "practice",
-    "q": "A 28-year-old woman who is in the 30th week of her second pregnancy has been followed closely because of mild hypertension. Her first pregnancy was complicated by preeclampsia. She now complains of worsening fatigue over the last day. Her blood pressure is 140/90, and she has a heart rate of 84 beats/min and room air oxygen saturation of 95%. Fetal monitoring shows no distress. Laboratory studies are notable for a hemoglobin of 6 g/dL (10 g/ dL 1 week ago) and platelet count of 80,000/dL (180,000/ dL 1 week ago). A peripheral blood smear shows schistocytes. All of the following statements are true about her condition EXCEPT:",
+    "q": "A 28-year-old woman who is in the 30th week of her second pregnancy has been followed closely because of mild hypertension. Her first pregnancy was complicated by preeclampsia. She now complains of worsening fatigue over the last day. Her blood pressure is 140/90, and she has a heart rate of 84 beats/min and room air oxygen saturation of 95%. Fetal monitoring shows no distress. Laboratory studies are notable for a hemoglobin of 6 g/dL (10 g/dL 1 week ago) and platelet count of 80,000/µL (180,000/µL 1 week ago). A peripheral blood smear shows schistocytes. All of the following statements are true about her condition EXCEPT:",
     "o": [
       "Glucocorticoids are effective in reducing morbidity and mortality.",
       "Her liver function enzymes are likely elevated.",
@@ -338702,7 +338796,16 @@
       {
         "text": "\nTrap: Renal failure tempts as the false statement because the name of the syndrome mentions only blood and liver, but the kidneys fail in about half of these women.\n\nReference · Harrison 22e, Ch. 329, pp. 2446–2447; Ch. 491, p. 3899."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 329, pp. 2446–2447; Ch. 491, p. 3899",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-71e8e8c6cddfc0ed",
@@ -338986,7 +339089,7 @@
     "id": "pq-92e9f1a923bdf895",
     "sourceIndex": 5903,
     "kind": "practice",
-    "q": "A 33-year-old previously healthy woman presents to the emergency department with malaise, confusion, and fever of 37.8°C. She had no preceding diarrheal illness. Computed tomography of the head is unremarkable. She is found to have platelets of 13,000/cu, hemoglobin of 9.0 g/dL, and creatinine of 2.3 mg/dL. Urinalysis shows pH 5.0, protein 1+, and 11 red blood cells/high-powered field. Which of the following laboratory findings would be expected with her diagnosis?",
+    "q": "A 33-year-old previously healthy woman presents to the emergency department with malaise, confusion, and fever of 37.8°C. She had no preceding diarrheal illness. Computed tomography of the head is unremarkable. She is found to have platelets of 13,000/µL, hemoglobin of 9.0 g/dL, and creatinine of 2.3 mg/dL. Urinalysis shows pH 5.0, protein 1+, and 11 red blood cells/high-powered field. Which of the following laboratory findings would be expected with her diagnosis?",
     "o": [
       "ADAMTS13 below 10%",
       "Anti-glomerular basement membrane antibodies",
@@ -339087,10 +339190,10 @@
     "sourceChecked": {
       "release": "v763",
       "route": "fix78-harden",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 329",
-      "locator": "p. 2445",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 105, pp. 793, 801, 803; Ch. 120, p. 924; Ch. 326, p. 2418; Ch. 329, p. 2445",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -339967,7 +340070,7 @@
       "Bartter's syndrome results from a loss-of-function mutation in one of five distinct genes affecting transporters in the loop of Henle.",
       "Calcium and magnesium are reabsorbed in the loop of Henle.",
       "Less than 33% of sodium reabsorption occurs in the thick ascending limb of the loop of Henle.",
-      "The Na⁺/K⁺/2Cl^− co-transporter is the primary target for loop diuretics."
+      "The Na⁺/K⁺/2Cl⁻ co-transporter is the primary target for loop diuretics."
     ],
     "c": 0,
     "accepted": [
@@ -339977,7 +340080,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 320, Cell Biology and Physiology of the Kidney",
     "ref": "Harrison 22e review question · Harrison ch. 320, Cell Biology and Physiology of the Kidney",
-    "explanation": "**Bartter's syndrome is a salt-wasting disorder of the thick ascending limb that causes low potassium and metabolic alkalosis, not high potassium and acidosis.** The fault lies in the same transport system that loop diuretics block.\n\n**A. Bartter's syndrome is a salt-wasting disease characterized by hyperkalemia and metabolic acidosis.** Both disturbances are reversed. Salt wasting in this syndrome comes with hypokalemia and alkalosis, together with high urinary calcium and poorly concentrated urine.\n**B. Bartter's syndrome results from a loss-of-function mutation in one of five distinct genes affecting transporters in the loop of Henle.** Loss of function in any of five genes can cause it: those for the sodium, potassium and chloride cotransporter, an apical potassium channel, two components of the basolateral chloride channel, or the calcium-sensing receptor.\n**C. Calcium and magnesium are reabsorbed in the loop of Henle.** Potassium recycling makes the lumen of the thick ascending limb electrically positive, and this drives calcium and magnesium back between the cells.\n**D. Less than 33% of sodium reabsorption occurs in the thick ascending limb of the loop of Henle.** The whole loop reabsorbs about 15 to 25% of filtered sodium chloride, mainly in the thick ascending limb, so the share is below a third.\n**E. The Na⁺/K⁺/2Cl^− co-transporter is the primary target for loop diuretics.** This cotransporter in the luminal membrane of the thick ascending limb is the molecular target of loop diuretics, the most potent diuretic class.\n\nTrap: The statement of less than 33% tempts because this limb is famous for salt transport, but the proximal tubule takes about 60% and the loop at most about 25%.\n\nReference · Harrison 22e, Ch. 319, p. 2362; Ch. 320, pp. 2366, 2369.",
+    "explanation": "**Bartter's syndrome is a salt-wasting disorder of the thick ascending limb that causes low potassium and metabolic alkalosis, not high potassium and acidosis.** The fault lies in the same transport system that loop diuretics block.\n\n**A. Bartter's syndrome is a salt-wasting disease characterized by hyperkalemia and metabolic acidosis.** Both disturbances are reversed. Salt wasting in this syndrome comes with hypokalemia and alkalosis, together with high urinary calcium and poorly concentrated urine.\n**B. Bartter's syndrome results from a loss-of-function mutation in one of five distinct genes affecting transporters in the loop of Henle.** Loss of function in any of five genes can cause it: those for the sodium, potassium and chloride cotransporter, an apical potassium channel, two components of the basolateral chloride channel, or the calcium-sensing receptor.\n**C. Calcium and magnesium are reabsorbed in the loop of Henle.** Potassium recycling makes the lumen of the thick ascending limb electrically positive, and this drives calcium and magnesium back between the cells.\n**D. Less than 33% of sodium reabsorption occurs in the thick ascending limb of the loop of Henle.** The whole loop reabsorbs about 15 to 25% of filtered sodium chloride, mainly in the thick ascending limb, so the share is below a third.\n**E. The Na⁺/K⁺/2Cl⁻ co-transporter is the primary target for loop diuretics.** This cotransporter in the luminal membrane of the thick ascending limb is the molecular target of loop diuretics, the most potent diuretic class.\n\nTrap: The statement of less than 33% tempts because this limb is famous for salt transport, but the proximal tubule takes about 60% and the loop at most about 25%.\n\nReference · Harrison 22e, Ch. 319, p. 2362; Ch. 320, pp. 2366, 2369.",
     "images": [],
     "topic": 24,
     "law": false,
@@ -340022,7 +340125,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". The Na⁺/K⁺/2Cl^− co-transporter is the primary target for loop diuretics.** This cotransporter in the luminal membrane of the thick ascending limb is the molecular target of loop diuretics, the most potent diuretic class."
+          "body": ". The Na⁺/K⁺/2Cl⁻ co-transporter is the primary target for loop diuretics.** This cotransporter in the luminal membrane of the thick ascending limb is the molecular target of loop diuretics, the most potent diuretic class."
         }
       ]
     ],
@@ -340057,7 +340160,16 @@
       {
         "text": "\nTrap: The statement of less than 33% tempts because this limb is famous for salt transport, but the proximal tubule takes about 60% and the loop at most about 25%.\n\nReference · Harrison 22e, Ch. 319, p. 2362; Ch. 320, pp. 2366, 2369."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 319, p. 2362; Ch. 320, pp. 2366, 2369",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-de4cb0b3686d1043",
@@ -342535,7 +342647,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 94, Gynecologic Malignancies",
     "ref": "Harrison 22e review question · Harrison ch. 94, Gynecologic Malignancies",
-    "explanation": "**Cervical cancer is the second most common cancer in women worldwide and the most lethal, with more than half a million new cases a year.** Smear screening needs laboratory services that many poorer countries lack.\n\n**A. Cervical cancer is an uncommon cancer worldwide.** The opposite is true: there are more than half a million new cases and over 300,000 deaths a year, with high incidence in Central and South America, the Caribbean, and southern and eastern Africa.\n**B. Her cancer is related to HPV infection.** High-risk types of human papillomavirus start the process in the vast majority of invasive cervical cancers, and her test is positive.\n**C. HPV vaccination before initiation of sexual activity can decrease the risk of developing an abnormal Pap smear.** Given before first exposure, the vaccine greatly lowers infection with high-risk types and the dysplasia that follows, which is what an abnormal smear detects. Vaccinated women still need screening.\n**D. She has stage I cervical cancer.** Stage I means a tumor confined to the cervix, as her biopsy shows. Stage II reaches the upper vagina or nearby tissue, and later stages the lower vagina, the pelvic wall or beyond.\n**E. With surgical therapy, her 5-year survival is above 80%.** Five-year survival in stage I is about 85%, compared with 65% in stage II and 35% once the tumor reaches the pelvic wall or lower vagina. Small stage I tumors can be treated surgically.\n\nTrap: The statement of survival above 80% tempts because invasive cancer sounds ominous, but disease confined to the cervix has a 5-year survival of about 85%.\n\nReference · Harrison 22e, Ch. 94, pp. 711, 713–714, Table 94-1.",
+    "explanation": "**Cervical cancer is far from uncommon: it is the fifth most common cancer in women worldwide, with about 604,000 new cases and 280,000 deaths a year, and their leading cause of cancer death in 26 countries.** Smear screening needs laboratory services that many poorer countries lack.\n\n**A. Cervical cancer is an uncommon cancer worldwide.** The opposite is true: there are about 604,000 new cases and 280,000 deaths a year, with high incidence in Central and South America, the Caribbean, and southern and eastern Africa.\n**B. Her cancer is related to HPV infection.** High-risk types of human papillomavirus start the process in the vast majority of invasive cervical cancers, and her test is positive.\n**C. HPV vaccination before initiation of sexual activity can decrease the risk of developing an abnormal Pap smear.** Given before first exposure, the vaccine greatly lowers infection with high-risk types and the dysplasia that follows, which is what an abnormal smear detects. Vaccinated women still need screening.\n**D. She has stage I cervical cancer.** Stage I means a tumor confined to the cervix, as her biopsy shows. Stage II reaches the upper vagina or nearby tissue, and later stages the lower vagina, the pelvic wall or beyond.\n**E. With surgical therapy, her 5-year survival is above 80%.** Five-year survival in stage I is about 85%, compared with 65% in stage II and 35% once the tumor reaches the pelvic wall or lower vagina. Small stage I tumors can be treated surgically.\n\nTrap: The statement of survival above 80% tempts because invasive cancer sounds ominous, but disease confined to the cervix has a 5-year survival of about 85%.\n\nReference · Harrison 22e, Ch. 94, pp. 711, 713–714, Table 94-1; World Health Organization, Cervical cancer, fact sheet, 10 November 2026.",
     "images": [
       "data/mcq/images/0e1430cfa63a0ab89cfa.jpg"
     ],
@@ -342554,7 +342666,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cervical cancer is an uncommon cancer worldwide.** The opposite is true: there are more than half a million new cases and over 300,000 deaths a year, with high incidence in Central and South America, the Caribbean, and southern and eastern Africa."
+          "body": ". Cervical cancer is an uncommon cancer worldwide.** The opposite is true: there are about 604,000 new cases and 280,000 deaths a year, with high incidence in Central and South America, the Caribbean, and southern and eastern Africa."
         }
       ],
       [
@@ -342588,7 +342700,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Cervical cancer is the second most common cancer in women worldwide and the most lethal, with more than half a million new cases a year.** Smear screening needs laboratory services that many poorer countries lack.\n"
+        "text": "**Cervical cancer is far from uncommon: it is the fifth most common cancer in women worldwide, with about 604,000 new cases and 280,000 deaths a year, and their leading cause of cancer death in 26 countries.** Smear screening needs laboratory services that many poorer countries lack.\n"
       },
       {
         "options": [
@@ -342615,7 +342727,7 @@
         ]
       },
       {
-        "text": "\nTrap: The statement of survival above 80% tempts because invasive cancer sounds ominous, but disease confined to the cervix has a 5-year survival of about 85%.\n\nReference · Harrison 22e, Ch. 94, pp. 711, 713–714, Table 94-1."
+        "text": "\nTrap: The statement of survival above 80% tempts because invasive cancer sounds ominous, but disease confined to the cervix has a 5-year survival of about 85%.\n\nReference · Harrison 22e, Ch. 94, pp. 711, 713–714, Table 94-1; World Health Organization, Cervical cancer, fact sheet, 10 November 2026."
       }
     ],
     "content_changed": true,
@@ -342625,7 +342737,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 94",
       "locator": "pp. 711, 713–714, Table 94-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     }
   },
   {
@@ -349460,7 +349572,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**Legionella multiplies inside cells, so treatment needs drugs that act on intracellular organisms. Macrolides and fluoroquinolones are first-line; a cephalosporin such as ceftriaxone is not a treatment option.** Severe cases usually start with intravenous therapy.\n\n**A. Azithromycin.** It is the preferred macrolide because it is better tolerated than erythromycin, has fewer drug interactions and reaches higher concentrations inside cells.\n**B. Ceftriaxone.** It appears among neither the first-line nor the secondary agents. In empirical treatment of pneumonia it is given together with azithromycin precisely because Legionella needs separate cover.\n**C. Levofloxacin.** Fluoroquinolones are potent first-line drugs for this infection, and some laboratory and observational data even favor them over macrolides.\n**D. Doxycycline.** It is a secondary agent, like minocycline and rifampin. Results have been mixed, but it has activity and has been used.\n\nTrap: Doxycycline tempts because it is not first-line, but it remains an accepted secondary agent, whereas a cephalosporin is not among the drugs for this organism.\n\nReference · Harrison 22e, Ch. 124, p. 963; Ch. 164, pp. 1269, 1275, Table 164-3.",
+    "explanation": "**Legionella multiplies inside cells, so treatment needs drugs that act on intracellular organisms. Macrolides and fluoroquinolones are first-line; a cephalosporin such as ceftriaxone is not a treatment option.** Severe cases usually start with intravenous therapy.\n\n**A. Azithromycin.** It is the preferred macrolide because it is better tolerated than erythromycin, has fewer drug interactions and reaches higher concentrations inside cells.\n**B. Ceftriaxone.** Beta-lactams such as ceftriaxone do not reach useful levels inside cells, where Legionella multiplies, so they do not treat it. In empirical treatment of pneumonia it is given together with azithromycin precisely because Legionella needs separate cover.\n**C. Levofloxacin.** Fluoroquinolones are potent first-line drugs for this infection, and some laboratory and observational data even favor them over macrolides.\n**D. Doxycycline.** It is a secondary agent, like minocycline and rifampin. Results have been mixed, but it has activity and has been used.\n\nTrap: Doxycycline tempts because it is not first-line, but it remains an accepted secondary agent, whereas a cephalosporin does not act on bacteria living inside cells.\n\nReference · Harrison 22e, Ch. 124, p. 963; Ch. 164, pp. 1269, 1275, Table 164-3; Liu L, Zhang B, Legionella Pneumonia in the Molecular Diagnostics Era: From Intracellular Pathogenesis to Precision Management, Diagnostics 16(21):3677, 2026, section 5.1.",
     "images": [
       "data/mcq/images/8ebcf5d554553da1f26a.jpg"
     ],
@@ -349486,7 +349598,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ceftriaxone.** It appears among neither the first-line nor the secondary agents. In empirical treatment of pneumonia it is given together with azithromycin precisely because Legionella needs separate cover."
+          "body": ". Ceftriaxone.** Beta-lactams such as ceftriaxone do not reach useful levels inside cells, where Legionella multiplies, so they do not treat it. In empirical treatment of pneumonia it is given together with azithromycin precisely because Legionella needs separate cover."
         }
       ],
       [
@@ -349529,16 +349641,16 @@
         ]
       },
       {
-        "text": "\nTrap: Doxycycline tempts because it is not first-line, but it remains an accepted secondary agent, whereas a cephalosporin is not among the drugs for this organism.\n\nReference · Harrison 22e, Ch. 124, p. 963; Ch. 164, pp. 1269, 1275, Table 164-3."
+        "text": "\nTrap: Doxycycline tempts because it is not first-line, but it remains an accepted secondary agent, whereas a cephalosporin does not act on bacteria living inside cells.\n\nReference · Harrison 22e, Ch. 124, p. 963; Ch. 164, pp. 1269, 1275, Table 164-3; Liu L, Zhang B, Legionella Pneumonia in the Molecular Diagnostics Era: From Intracellular Pathogenesis to Precision Management, Diagnostics 16(21):3677, 2026, section 5.1."
       }
     ],
     "sourceChecked": {
       "release": "v763",
       "route": "fix78-harden",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
-      "locator": "p. 1275, Table 164-3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 124, p. 963; Ch. 164, pp. 1269, 1275, Table 164-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     },
     "content_changed": true
   },
@@ -354355,7 +354467,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
     "ref": "Harrison 22e review question · Harrison ch. 185, Nontuberculous Mycobacterial Infections",
-    "explanation": "**An adherent gray membrane that bleeds when lifted, with a swollen neck, is respiratory diphtheria. Its toxin can damage the heart a week or more later and cause myocarditis.** Antitoxin has to be given early, because it cannot neutralize toxin already bound to cells.\n\n**A. Epidural abscess.** This is a localized bacterial infection, most often staphylococcal, which presents with back or neck pain, fever and limb weakness. Diphtheria harms distant organs through its toxin and not by forming abscesses.\n**B. Hepatitis.** Liver involvement with a sore throat fits infectious mononucleosis, in which liver tests are abnormal in more than 90% of cases. The recognized late targets of diphtheria toxin are the heart and the nerves.\n**C. Myocarditis.** Toxic cardiomyopathy accounts for 20 to 25% of deaths from diphtheria and shows itself as arrhythmias, heart block or heart failure, so the heart should be monitored.\n**D. Rheumatic fever.** It is an autoimmune reaction to group A streptococcal infection. Her rapid test is negative, and streptococcal exudate is not firmly attached to the tissue beneath it.\n\nTrap: Rheumatic fever tempts because it is the classic cardiac complication of a sore throat, but the bleeding adherent membrane identifies diphtheria, which injures the heart directly by its toxin.\n\nReference · Harrison 22e, Ch. 152, p. 1199; Ch. 155, pp. 1223–1225; Ch. 199, p. 1509; Ch. 371, p. 2854; Ch. 453, p. 3563.",
+    "explanation": "**An adherent gray membrane that bleeds when lifted, with a swollen neck, is respiratory diphtheria. Its toxin can damage the heart a week or more later and cause myocarditis.** Antitoxin has to be given early, because it cannot neutralize toxin already bound to cells.\n\n**A. Epidural abscess.** This is a localized bacterial infection, most often staphylococcal, which presents with back or neck pain, fever and limb weakness. Diphtheria harms distant organs through its toxin and not by forming abscesses.\n**B. Hepatitis.** Liver involvement with a sore throat fits infectious mononucleosis, in which liver tests are abnormal in more than 90% of cases. The recognized late targets of diphtheria toxin are the heart and the nerves.\n**C. Myocarditis.** Toxic cardiomyopathy develops in 10 to 20% of patients with respiratory diphtheria and accounts for 20 to 25% of deaths. It shows itself as arrhythmias, heart block or heart failure, so the heart should be monitored.\n**D. Rheumatic fever.** It is an autoimmune reaction to group A streptococcal infection. Her rapid test is negative, and streptococcal exudate is not firmly attached to the tissue beneath it.\n\nTrap: Rheumatic fever tempts because it is the classic cardiac complication of a sore throat, but the bleeding adherent membrane identifies diphtheria, which injures the heart directly by its toxin.\n\nReference · Harrison 22e, Ch. 152, p. 1199; Ch. 155, pp. 1223–1225; Ch. 199, p. 1509; Ch. 371, p. 2854; Ch. 453, p. 3563; Chanh HQ et al., Novel Clinical Monitoring Approaches for Reemergence of Diphtheria Myocarditis, Vietnam, Emerg Infect Dis 28(2):282, 2022.",
     "images": [
       "data/mcq/images/b4ac8923b24a20901a13.jpg"
     ],
@@ -354388,7 +354500,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Myocarditis.** Toxic cardiomyopathy accounts for 20 to 25% of deaths from diphtheria and shows itself as arrhythmias, heart block or heart failure, so the heart should be monitored."
+          "body": ". Myocarditis.** Toxic cardiomyopathy develops in 10 to 20% of patients with respiratory diphtheria and accounts for 20 to 25% of deaths. It shows itself as arrhythmias, heart block or heart failure, so the heart should be monitored."
         }
       ],
       [
@@ -354424,16 +354536,16 @@
         ]
       },
       {
-        "text": "\nTrap: Rheumatic fever tempts because it is the classic cardiac complication of a sore throat, but the bleeding adherent membrane identifies diphtheria, which injures the heart directly by its toxin.\n\nReference · Harrison 22e, Ch. 152, p. 1199; Ch. 155, pp. 1223–1225; Ch. 199, p. 1509; Ch. 371, p. 2854; Ch. 453, p. 3563."
+        "text": "\nTrap: Rheumatic fever tempts because it is the classic cardiac complication of a sore throat, but the bleeding adherent membrane identifies diphtheria, which injures the heart directly by its toxin.\n\nReference · Harrison 22e, Ch. 152, p. 1199; Ch. 155, pp. 1223–1225; Ch. 199, p. 1509; Ch. 371, p. 2854; Ch. 453, p. 3563; Chanh HQ et al., Novel Clinical Monitoring Approaches for Reemergence of Diphtheria Myocarditis, Vietnam, Emerg Infect Dis 28(2):282, 2022."
       }
     ],
     "sourceChecked": {
       "release": "v763",
       "route": "fix78-harden",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 155",
-      "locator": "pp. 1223–1225",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.",
+      "locator": "Ch. 152, p. 1199; Ch. 155, pp. 1223–1225; Ch. 199, p. 1509; Ch. 371, p. 2854; Ch. 453, p. 3563",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     },
     "content_changed": true
   },
@@ -360025,7 +360137,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
     "ref": "Harrison 22e review question · Harrison ch. 164, Legionella Infections",
-    "explanation": "**Polymerase chain reaction testing of a lower respiratory sample is the most sensitive test for Legionella, finding in some studies up to two to four times as many cases.** It can still detect the organism after antibiotics have been started.\n\n**A. Paired antibody titers.** Proof needs a fourfold rise between acute and convalescent samples, which comes too late for her, and 20 to 30% of proven cases never mount an adequate response. The test serves outbreak investigations.\n**B. Sputum culture on buffered charcoal yeast extract agar.** Culture is the reference method because it allows strains to be typed and compared, but it takes 3 to 5 days, loses sensitivity after antibiotics, and finds fewer cases than molecular testing.\n**C. Polymerase chain reaction testing of lavage fluid.** It amplifies bacterial genetic material directly from the site of infection and is more sensitive than culture. Most commercial assays detect L pneumophila only.\n**D. Urinary antigen test.** It is quick and very specific, but its sensitivity is about 70% even for serotype 1 of L pneumophila, and it misses most disease due to other serotypes and species.\n\nTrap: The urinary antigen test tempts because it is the fastest and easiest to obtain, but a negative result leaves roughly 3 in 10 serotype 1 infections undetected, and most others.\n\nReference · Harrison 22e, Ch. 164, pp. 1273–1275.",
+    "explanation": "**Polymerase chain reaction testing of a lower respiratory sample is the most sensitive test for Legionella, finding in some studies up to two to four times as many cases.** It can still detect the organism after antibiotics have been started.\n\n**A. Paired antibody titers.** Proof needs a fourfold rise between acute and convalescent samples, which comes too late for her, and 20 to 30% of proven cases never mount an adequate response. The test serves outbreak investigations.\n**B. Sputum culture on buffered charcoal yeast extract agar.** Culture is the reference method because it allows strains to be typed and compared, but it takes 3 to 5 days, loses sensitivity after antibiotics, and finds fewer cases than molecular testing.\n**C. Polymerase chain reaction testing of lavage fluid.** It amplifies bacterial genetic material directly from the site of infection and is more sensitive than culture. Most commercial assays detect L pneumophila only.\n**D. Urinary antigen test.** It is quick and very specific, but its sensitivity is about 70% even for serogroup 1 of L pneumophila, and it misses most disease due to other serogroups and species.\n\nTrap: The urinary antigen test tempts because it is the fastest and easiest to obtain, but a negative result leaves roughly 3 in 10 serogroup 1 infections undetected, and most others.\n\nReference · Harrison 22e, Ch. 164, pp. 1273–1275.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -360063,7 +360175,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urinary antigen test.** It is quick and very specific, but its sensitivity is about 70% even for serotype 1 of L pneumophila, and it misses most disease due to other serotypes and species."
+          "body": ". Urinary antigen test.** It is quick and very specific, but its sensitivity is about 70% even for serogroup 1 of L pneumophila, and it misses most disease due to other serogroups and species."
         }
       ]
     ],
@@ -360092,7 +360204,7 @@
         ]
       },
       {
-        "text": "\nTrap: The urinary antigen test tempts because it is the fastest and easiest to obtain, but a negative result leaves roughly 3 in 10 serotype 1 infections undetected, and most others.\n\nReference · Harrison 22e, Ch. 164, pp. 1273–1275."
+        "text": "\nTrap: The urinary antigen test tempts because it is the fastest and easiest to obtain, but a negative result leaves roughly 3 in 10 serogroup 1 infections undetected, and most others.\n\nReference · Harrison 22e, Ch. 164, pp. 1273–1275."
       }
     ],
     "sourceChecked": {
@@ -360101,7 +360213,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 164",
       "locator": "pp. 1273–1275",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:39:35+00:00"
+      "changedAt": "2026-12-14T11:22:23+00:00"
     },
     "content_changed": true
   },
@@ -364271,7 +364383,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 460, Muscular Dystrophies and Other Muscle Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 460, Muscular Dystrophies and Other Muscle Diseases",
-    "explanation": "**Hypothyroidism stands out among endocrine muscle disorders because creatine kinase is often raised, to as much as 10 times normal. In most of the others it is usually normal.** Muscle complaints are frequent in these patients, and about a third have proximal weakness.\n\n**A. Hyperaldosteronism.** Weakness comes from potassium loss, and creatine kinase may rise if potassium loss injures muscle fibers, but a tenfold rise is not a described feature of this disorder.\n**B. Hyperparathyroidism.** It causes proximal weakness, wasting and brisk reflexes, with a creatine kinase that is usually normal or only slightly raised.\n**C. Hyperthyroidism.** Proximal weakness is common and reflexes may be brisk, but the damage is atrophy rather than fiber destruction, so the enzyme is typically normal.\n**D. Hypoparathyroidism.** True myopathy is rare; the enzyme may rise after sustained tetany has injured muscle, which is a secondary effect and not a typical tenfold elevation.\n**E. Hypothyroidism.** Creatine kinase is often elevated, up to 10 times normal, along with cramps, stiffness and slow relaxation of the ankle reflex, while electromyography is typically normal.\n\nTrap: Hyperthyroidism tempts because it is the thyroid disorder best known for proximal weakness, but excess hormone wastes muscle without the enzyme leak seen when the hormone is lacking.\n\nReference · Harrison 22e, Ch. 460, p. 3647.",
+    "explanation": "**Hypothyroidism stands out among endocrine muscle disorders because creatine kinase is often raised, to as much as 10 times normal. In most of the others it is usually normal.** Muscle complaints are frequent in these patients, and about a third have proximal weakness.\n\n**A. Hyperaldosteronism.** Weakness comes from potassium loss, and severe hypokalemia can even cause rhabdomyolysis, but that is an acute complication of the low potassium; a chronic endocrine myopathy with creatine kinase often raised up to tenfold is the mark of hypothyroidism.\n**B. Hyperparathyroidism.** It causes proximal weakness, wasting and brisk reflexes, with a creatine kinase that is usually normal or only slightly raised.\n**C. Hyperthyroidism.** Proximal weakness is common and reflexes may be brisk, but the damage is atrophy rather than fiber destruction, so the enzyme is typically normal.\n**D. Hypoparathyroidism.** True myopathy is rare; the enzyme may rise after sustained tetany has injured muscle, which is a secondary effect and not a typical tenfold elevation.\n**E. Hypothyroidism.** Creatine kinase is often elevated, up to 10 times normal, along with cramps, stiffness and slow relaxation of the ankle reflex, while electromyography is typically normal.\n\nTrap: Hyperthyroidism tempts because it is the thyroid disorder best known for proximal weakness, but excess hormone wastes muscle without the enzyme leak seen when the hormone is lacking.\n\nReference · Harrison 22e, Ch. 398, p. 3061; Ch. 460, p. 3647.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -364288,7 +364400,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hyperaldosteronism.** Weakness comes from potassium loss, and creatine kinase may rise if potassium loss injures muscle fibers, but a tenfold rise is not a described feature of this disorder."
+          "body": ". Hyperaldosteronism.** Weakness comes from potassium loss, and severe hypokalemia can even cause rhabdomyolysis, but that is an acute complication of the low potassium; a chronic endocrine myopathy with creatine kinase often raised up to tenfold is the mark of hypothyroidism."
         }
       ],
       [
@@ -364349,7 +364461,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hyperthyroidism tempts because it is the thyroid disorder best known for proximal weakness, but excess hormone wastes muscle without the enzyme leak seen when the hormone is lacking.\n\nReference · Harrison 22e, Ch. 460, p. 3647."
+        "text": "\nTrap: Hyperthyroidism tempts because it is the thyroid disorder best known for proximal weakness, but excess hormone wastes muscle without the enzyme leak seen when the hormone is lacking.\n\nReference · Harrison 22e, Ch. 398, p. 3061; Ch. 460, p. 3647."
       }
     ]
   },
@@ -367949,7 +368061,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 377, Inflammatory Myopathies",
     "ref": "Harrison 22e review question · Harrison ch. 377, Inflammatory Myopathies",
-    "explanation": "**The antibody called anti-Jo-1 marks the antisynthetase syndrome, in which myositis comes with interstitial lung disease.** Nonerosive arthritis, Raynaud phenomenon, mechanic's hands and fever complete the picture, so her lungs need to be assessed even without symptoms.\n\n**A. Ankylosing spondylitis.** It belongs to the spondyloarthritis family, with inflammation of the spine and sacroiliac joints, and is tied to the human leukocyte antigen B27 gene, not to antibodies against synthetase enzymes.\n**B. Inflammatory bowel disease.** This is a companion of spondyloarthritis. It is not one of the features that travel with myositis and antisynthetase antibodies.\n**C. Interstitial lung disease.** It is a defining feature of the syndrome and may determine treatment, because lung involvement is harder to control and often calls for early rituximab.\n**D. Primary biliary cirrhosis.** This disease of the small bile ducts is recognized by antimitochondrial antibody, present in 95% of patients, rather than by the antibody she has.\n**E. Psoriasis.** Its sharply bordered plaques with silvery scale and its link with spondyloarthritis are unrelated to this antibody; the rash on her eyelids is the heliotrope rash of dermatomyositis.\n\nTrap: Psoriasis tempts because she has a facial rash and muscle weakness with an autoimmune antibody, but the antibody predicts disease of the lungs and joints, not a scaling skin disorder.\n\nReference · Harrison 22e, Ch. 52, p. 325; Ch. 60, p. 386; Ch. 374, pp. 2879–2880; Ch. 377, pp. 2911, 2913.",
+    "explanation": "**The antibody called anti-Jo-1 marks the antisynthetase syndrome, in which myositis comes with interstitial lung disease.** Nonerosive arthritis, Raynaud phenomenon, mechanic's hands and fever complete the picture, so her lungs need to be assessed even without symptoms.\n\n**A. Ankylosing spondylitis.** It belongs to the spondyloarthritis family, with inflammation of the spine and sacroiliac joints, and is tied to the human leukocyte antigen B27 gene, not to antibodies against synthetase enzymes.\n**B. Inflammatory bowel disease.** This is a companion of spondyloarthritis. It is not one of the features that travel with myositis and antisynthetase antibodies.\n**C. Interstitial lung disease.** It is a defining feature of the syndrome and may determine treatment, because lung involvement is harder to control and usually needs an added immunosuppressant such as mycophenolate early. Rituximab is added for refractory disease, and often early when the lung disease is difficult to treat.\n**D. Primary biliary cirrhosis.** This disease of the small bile ducts is recognized by antimitochondrial antibody, present in 95% of patients, rather than by the antibody she has.\n**E. Psoriasis.** Its sharply bordered plaques with silvery scale and its link with spondyloarthritis are unrelated to this antibody; the rash on her eyelids is the heliotrope rash of dermatomyositis.\n\nTrap: Psoriasis tempts because she has a facial rash and muscle weakness with an autoimmune antibody, but the antibody predicts disease of the lungs and joints, not a scaling skin disorder.\n\nReference · Harrison 22e, Ch. 52, p. 325; Ch. 60, p. 386; Ch. 374, pp. 2879–2880; Ch. 377, pp. 2911, 2913, 2915–2917.",
     "images": [],
     "topic": 54,
     "law": false,
@@ -367980,7 +368092,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Interstitial lung disease.** It is a defining feature of the syndrome and may determine treatment, because lung involvement is harder to control and often calls for early rituximab."
+          "body": ". Interstitial lung disease.** It is a defining feature of the syndrome and may determine treatment, because lung involvement is harder to control and usually needs an added immunosuppressant such as mycophenolate early. Rituximab is added for refractory disease, and often early when the lung disease is difficult to treat."
         }
       ],
       [
@@ -368027,7 +368139,7 @@
         ]
       },
       {
-        "text": "\nTrap: Psoriasis tempts because she has a facial rash and muscle weakness with an autoimmune antibody, but the antibody predicts disease of the lungs and joints, not a scaling skin disorder.\n\nReference · Harrison 22e, Ch. 52, p. 325; Ch. 60, p. 386; Ch. 374, pp. 2879–2880; Ch. 377, pp. 2911, 2913."
+        "text": "\nTrap: Psoriasis tempts because she has a facial rash and muscle weakness with an autoimmune antibody, but the antibody predicts disease of the lungs and joints, not a scaling skin disorder.\n\nReference · Harrison 22e, Ch. 52, p. 325; Ch. 60, p. 386; Ch. 374, pp. 2879–2880; Ch. 377, pp. 2911, 2913, 2915–2917."
       }
     ]
   },
@@ -369370,7 +369482,7 @@
     "o": [
       "Bariatric surgery.",
       "An oral appliance.",
-      "Supplementation oxygen.",
+      "Supplemental oxygen.",
       "Upper airway neurostimulation is the preferred treatment of mild sleep apnea in patients who have failed CPAP therapy.",
       "Upper airway surgery such as uvulopalatopharyngoplasty is as effective as oral appliances."
     ],
@@ -369382,7 +369494,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 308, Sleep Apnea",
     "ref": "Harrison 22e review question · Harrison ch. 308, Sleep Apnea",
-    "explanation": "**An oral appliance that holds the lower jaw forward is a good alternative to a pressure mask in mild or moderate obstructive sleep apnea.** His 13 events per hour fall in the mild range of 5 to 14, and he cannot tolerate the mask.\n\n**A. Bariatric surgery.** It can improve sleep apnea in obese patients, but it is accepted at a body mass index of at least 40, or at least 35 with a complication such as sleep apnea. His is 32 and his disease is mild.\n**B. An oral appliance.** Advancing the jaw pulls the tongue forward and opens the airway. In about two thirds of users, mostly with mild disease, it at least halves the number of events.\n**C. Supplementation oxygen.** Extra oxygen raises saturation, but there is little evidence that it reduces obstructive events or symptoms, because the airway still collapses.\n**D. Upper airway neurostimulation is the preferred treatment of mild sleep apnea in patients who have failed CPAP therapy.** Hypoglossal nerve stimulation is for selected patients who fail pressure therapy and have moderate to severe disease, with 15 to 65 events per hour. Mild disease does not qualify.\n**E. Upper airway surgery such as uvulopalatopharyngoplasty is as effective as oral appliances.** Results of this operation vary greatly, and on its own it often has limited efficacy, particularly in obese patients, so equal effectiveness cannot be claimed.\n\nTrap: Neurostimulation tempts because he has failed mask treatment, which is one of its entry conditions, but his 13 events per hour are below the minimum of 15.\n\nReference · Harrison 22e, Ch. 308, pp. 2280–2282, Table 308-2; Ch. 354, p. 2707.",
+    "explanation": "**An oral appliance that holds the lower jaw forward is a good alternative to a pressure mask in mild or moderate obstructive sleep apnea.** His 13 events per hour fall in the mild range of 5 to 14, and he cannot tolerate the mask.\n\n**A. Bariatric surgery.** It can improve sleep apnea in obese patients and is recommended from a body mass index of 35. Between 30 and 35 it is considered for metabolic disease or after nonsurgical treatment of obesity has failed; at 32 he has neither described, and his apnea is mild.\n**B. An oral appliance.** Advancing the jaw pulls the tongue forward and opens the airway. In about two thirds of users, mostly with mild disease, it at least halves the number of events.\n**C. Supplemental oxygen.** Extra oxygen raises saturation, but there is little evidence that it reduces obstructive events or symptoms, because the airway still collapses.\n**D. Upper airway neurostimulation is the preferred treatment of mild sleep apnea in patients who have failed CPAP therapy.** Hypoglossal nerve stimulation is for selected patients who fail pressure therapy and have moderate to severe disease, from 15 events per hour. Mild disease does not qualify.\n**E. Upper airway surgery such as uvulopalatopharyngoplasty is as effective as oral appliances.** Results of this operation vary greatly, and on its own it often has limited efficacy, particularly in obese patients, so equal effectiveness cannot be claimed.\n\nTrap: Neurostimulation tempts because he has failed mask treatment, which is one of its entry conditions, but his 13 events per hour are below the minimum of 15.\n\nReference · Harrison 22e, Ch. 308, pp. 2280–2282, Table 308-2; Eisenberg D et al., 2022 American Society of Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO) Indications for Metabolic and Bariatric Surgery, Obes Surg 33(1):3–14, 2023.",
     "images": [],
     "topic": 13,
     "law": false,
@@ -369399,7 +369511,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bariatric surgery.** It can improve sleep apnea in obese patients, but it is accepted at a body mass index of at least 40, or at least 35 with a complication such as sleep apnea. His is 32 and his disease is mild."
+          "body": ". Bariatric surgery.** It can improve sleep apnea in obese patients and is recommended from a body mass index of 35. Between 30 and 35 it is considered for metabolic disease or after nonsurgical treatment of obesity has failed; at 32 he has neither described, and his apnea is mild."
         }
       ],
       [
@@ -369413,14 +369525,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Supplementation oxygen.** Extra oxygen raises saturation, but there is little evidence that it reduces obstructive events or symptoms, because the airway still collapses."
+          "body": ". Supplemental oxygen.** Extra oxygen raises saturation, but there is little evidence that it reduces obstructive events or symptoms, because the airway still collapses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Upper airway neurostimulation is the preferred treatment of mild sleep apnea in patients who have failed CPAP therapy.** Hypoglossal nerve stimulation is for selected patients who fail pressure therapy and have moderate to severe disease, with 15 to 65 events per hour. Mild disease does not qualify."
+          "body": ". Upper airway neurostimulation is the preferred treatment of mild sleep apnea in patients who have failed CPAP therapy.** Hypoglossal nerve stimulation is for selected patients who fail pressure therapy and have moderate to severe disease, from 15 events per hour. Mild disease does not qualify."
         }
       ],
       [
@@ -369460,9 +369572,18 @@
         ]
       },
       {
-        "text": "\nTrap: Neurostimulation tempts because he has failed mask treatment, which is one of its entry conditions, but his 13 events per hour are below the minimum of 15.\n\nReference · Harrison 22e, Ch. 308, pp. 2280–2282, Table 308-2; Ch. 354, p. 2707."
+        "text": "\nTrap: Neurostimulation tempts because he has failed mask treatment, which is one of its entry conditions, but his 13 events per hour are below the minimum of 15.\n\nReference · Harrison 22e, Ch. 308, pp. 2280–2282, Table 308-2; Eisenberg D et al., 2022 American Society of Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO) Indications for Metabolic and Bariatric Surgery, Obes Surg 33(1):3–14, 2023."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "fix78-harden",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed.; Eisenberg D et al., Indications for Metabolic and Bariatric Surgery",
+      "locator": "Ch. 308, pp. 2280–2282, Table 308-2; Obes Surg 33(1):3–14, 2023",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:23+00:00"
+    }
   },
   {
     "id": "pq-7b78d2bb94f6739c",
