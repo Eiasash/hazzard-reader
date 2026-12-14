@@ -64,12 +64,12 @@ def steps(page, url):
         page.goto(url + route)
         settle(page, ms)
 
-    go('?tab=settings')
-    guide_link = '#settingsAdvanced a[href="guide.html"]'
+    go('?home=1')
+    guide_link = '#desk a[href="guide.html"]'
     page.locator(guide_link).scroll_into_view_if_needed()
     guide = box(page, guide_link)
     yield ('Reopen this guide',
-           'Open Settings and tap How to use this site under Advanced. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
+           'Tap How to use this site on Home. To keep the reader on your Android home screen, open Chrome’s menu and choose Add to Home screen.',
            120, [guide], [])
 
     go('?practice=1')

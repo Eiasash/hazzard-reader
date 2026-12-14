@@ -53,6 +53,13 @@ body #desk.page:not([hidden])>[hidden] {display:none}
 body #desk .dashboard-resume {padding-block:12px;margin:0}
 #statsViewport #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 
+#desk .home-help {display:flex;justify-content:space-between;align-items:center;gap:8px;
+  padding:0 12px}
+#desk .home-help a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);
+  text-decoration:none;font:600 var(--type-small)/1.3 var(--ui)}
+#desk .home-help a:focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+#desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
+
 #desk #homeRecent {padding:6px 0}
 #desk #homeRecent h2 {font:600 var(--type-small)/1.4 var(--ui);margin:4px var(--row-pad-inline) 3px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
