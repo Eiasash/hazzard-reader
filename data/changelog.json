@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v754",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapter 22: 55 questions to the question standard"
+      ]
+    },
+    {
       "version": "v753",
       "date": "2026-12-14",
       "changes": [
