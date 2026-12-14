@@ -194,6 +194,21 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     const fixedPractice=!mockMode&&(reviewMode||directoryRun||directoryPick||sessionIds!==null||savedOnly||!!sitting);
     host.classList.toggle('weak-practice',!!weakTopic);
     let weakSession=null;
+    const clearedSlots=new Set();
+    // A Back entry or shared link can outlive its set. Retain this attempt's
+    // grades, but never reopen a slot cleared in another set as a blank retry.
+    function reconcilePractice(){
+      if(!freshSitting()||params.get('redoSet')==='1'||setAllAnswered)return;
+      const list=visible(),pending=list.filter(q=>!retryAnswers.has(q.id));
+      if(!pending.length)return;
+      const ready=new Set(pick('ready',{rows:pending,answers,allowDue:savedOnly}).map(q=>q.id));
+      if(ready.size===pending.length)return;
+      const at=list[position]?.id;
+      for(const q of pending)if(!ready.has(q.id))clearedSlots.add(q.id);
+      const after=visible(),index=after.findIndex(q=>q.id===at);
+      position=index>=0?index:after.findIndex(q=>!doneInSet(q));
+      if(position<0)position=after.length;
+    }
     function weakURL(step){
       const url=new URL(location.href);
       url.searchParams.set('session',weakSession.ids.join(','));
@@ -413,7 +428,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const rest=[...list.children].slice(firstRows);
       for(const entry of rest)entry.hidden=true;
       const all=document.createElement('button');all.type='button';all.className='show-all';
-      all.textContent='Show all '+total;
+      all.textContent=list.matches('.practice-missed-list')?'Show all mistakes':'Show all saved topics';
       all.onclick=()=>{
         all.remove();
         if(expand)expand();
@@ -436,18 +451,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(!groups.has(key))groups.set(key,{href:url.search+url.hash,count:0});
           groups.get(key).count++;
         }
-        const open=host.closest('.today-complete')?.querySelector('.finish-actions>.saved-reading-open');
         if(!groups.size){
-          host.previousElementSibling?.remove();host.remove();open?.remove();
+          host.previousElementSibling?.remove();host.remove();
           return;
         }
         host.innerHTML=[...groups].map(([key,g])=>'<a href="'+escape(g.href)+'"><span><bdi>'+escape(window.HazzardChapterLabel?.(key)||key)+'</bdi><small> · '+g.count+' saved</small></span></a>').join('');
         showFirst(host);
-        // Read saved topics opens the newest saved topic, the first row.
-        if(open){
-          open.href=[...groups.values()][0].href;open.textContent='Read saved topics ('+groups.size+')';open.hidden=false;
-          HazzardSetComplete.promote(host.closest('.set-complete'));
-        }
       };
       const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
       if(!need.length){paint();return;}
@@ -514,6 +523,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(reviewMode&&reviewBatch)position=reviewDisplayPosition();
       if(loaded){
         rebuildAnswered();
+        reconcilePractice();
         if(activeId&&!mockMode&&!reviewMode){
           answeredIds.delete(currentId(activeId));
           const nextList=visible();
@@ -616,9 +626,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function savedCount(){return collectionRows().length;}
     function savedList(rows){
+      const count=pick('ready',{rows,answers}).length;
       const title='<h1 class="practice-sr-title">Saved questions</h1>';
       return title+revisionStatus()+(rows.length
-        ? '<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved">Practice saved questions ('+rows.length+')</button></div><div data-collection-list></div>'
+        ? '<div class="mcq-saved-actions"><button type="button" class="primary" data-mcq="practice-saved"'+(count?'':' data-redo')+'>'+(count?'Practice saved questions ('+count+')':'Redo saved questions')+'</button></div><div data-collection-list></div>'
         : savedFilter.unansweredOnly?'<p class="practice-empty" role="status">No unanswered saved questions.</p>'
         : '<div class="practice-empty"><h2>No saved questions yet</h2><p class="meta">Save a question while practicing to find it here.</p></div>');
     }
@@ -714,6 +725,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return redrawLists.get(key);
     }
     function visibleNow(includeHidden,includeAnswered){
+      const rows=selectedRows(includeHidden,includeAnswered);
+      return clearedSlots.size?rows.filter(q=>!clearedSlots.has(q.id)):rows;
+    }
+    function selectedRows(includeHidden,includeAnswered){
       if(directoryRows)return directoryRows;
       const badFlags=badItems();
       const allowed=q=>(!badFlags[currentId(q.id)]?.bad||hiddenTarget===q.id&&!savedOnly&&!savedView&&!reviewMode&&!mockMode)&&(includeHidden||!standoutHidden(q.id));
@@ -778,8 +793,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(retrySession&&params.get('from')==='tutor')return 'Tutor test';
        if(retrySession&&params.get('from')==='past-exam')return 'Past exam practice';
        if(retrySession&&params.get('from')==='missed')return 'Missed questions';
+       if(params.has('weakDrill'))return 'Weak-topic drill';
        if(retrySession)return params.has('weakConcept')?'Weak spots practice':params.has('chapterMisses')?'Practice missed':params.get('from')==='set'?'Review mistakes':'Today\u2019s mistakes';
-      if(params.has('weakDrill'))return 'Weak-topic drill';
       return reviewMode?'Review':'Questions';
     }
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
@@ -845,7 +860,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const clock=HazzardPlan.timer(),timed=clock&&clock.paperId===HazzardPlan.paperId(paper.ids)&&clock.start>=paper.startedAt-60000;
       const taken=timed?Math.min(clock.limit,((clock.pausedAt||paper.finishedAt)-clock.start)/1000):(paper.finishedAt-paper.startedAt)/1000;
       const elapsed=paper.startedAt&&paper.finishedAt?'<p>Time taken · '+HazzardPlan.clock(Math.max(0,Math.round(taken)))+'</p>':'';
-       return HazzardSetComplete.html({screen:'Test result',title:'Your score',dailyScore:HazzardMCQ.dailyScore(),score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' incorrect · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
+       return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' incorrect · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
          missedCount?{label:(blank?'Retry missed or unanswered':'Retry missed')+' ('+missedCount+')',attrs:'data-mcq="retry-missed"'}:null,
          {label:'Make another test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol>'+questions+'</ol></section>';
     }
@@ -1094,6 +1109,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          content.querySelector('h1').after(toggle);
          renderCollectionRows(content,rows);return;
        }
+      if(!list.length&&clearedSlots.size){
+        syncCompanionMetadata(null);
+        HazzardSetComplete.mount(content,{title:retrySession?'No mistakes left':'Questions complete',steps:nextSteps()});
+        return;
+      }
       if(setAllAnswered){
         syncCompanionMetadata(null);
         const n=setPool.length.toLocaleString('en-GB');
@@ -1127,14 +1147,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          const more=todayMode?(next.count>0?'Next questions ('+next.count+')':''):moreDue>0?'Review more ('+Math.min(HazzardReview.dailySize(),moreDue)+')':'';
          const ahead=[more?{label:more,attrs:'data-mcq="review-more"'}:null,
            missed.length?{label:'Review mistakes ('+missed.length+')',attrs:'data-mcq="review-todays-mistakes"'}:null];
-         const steps=todayMode?[...ahead,savedToday.length?{label:'Read saved topics',className:'saved-reading-open',hidden:true}:null,
+         const steps=todayMode?[...ahead,
              {label:'Flashcards',className:'today-flashcards',href:'?tab=flashcards&order=due&daily=1',hidden:true},ahead.some(Boolean)?null:HazzardSetComplete.practice()]:
            reviewMode?[...ahead,HazzardSetComplete.practice()]:[...ahead,...nextSteps()];
          const title=todayMode?(overdueMode?'Overdue reviews cleared':bonusMode?'Next questions complete':'Today questions complete'):weakTopic?'Weak spots practice complete':!list.length?'Nothing due today':reviewMode?'Review complete':'Questions complete';
          const reading=savedToday.length?'<h3 class="saved-reading-heading">Read the topics you saved today</h3><div class="practice-result-actions saved-reading" aria-label="Topics saved today"><p class="meta" role="status">Loading…</p></div>':'';
          const misses=missed.length?'<h3 class="practice-missed-heading">Missed</h3><ul class="practice-missed-list" aria-label="Questions missed"></ul>':'';
-         // Prev stays where it always is: the Prev/Next bar.
-         HazzardSetComplete.mount(content,{title,dailyScore:HazzardMCQ.dailyScore(),
+         // Prev inspects the last answer. Each next step has its own named action.
+         HazzardSetComplete.mount(content,{title,
            score:scored.length?(todayMode?'This set · ':'')+(scored.length-originalMisses.length)+' / '+scored.length+(todayMode?' right':' right first time'):'',
            notes:nextNote,steps,below:leftNote+reading+misses,bar:!!list.length,kind:todayMode?'today-complete':''});
          const missList=content.querySelector('.practice-missed-list');
@@ -1225,7 +1245,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        const navigatorLabel=HazzardIcon('list')+'List'+(fixedSession?' · '+numerator+' / '+denominator:'');
        const meter=savedOnly?'<progress class="question-position" max="'+list.length+'" value="'+(position+1)+'" aria-label="Question position"></progress>':'';
         const navigator=reviewMode?'':meter+'<button type="button" class="question-counter" data-mcq="navigate">'+navigatorLabel+'</button>';
-        const topicLabel=questionTopic(q);
+        const name=questionTopic(q),topicLabel=name===collectionName()||name===chapterTitles[chapter]?'':name;
         const nextDisabled=(!state.checked&&(reviewMode&&(!todayMode||bonusMode)||weakTopic&&position===list.length-1))||
           (!fixedPractice&&!mockMode&&nextPosition(list)<0);
       const answerOptions=()=>optionRowsHTML({q,order,accepted,pick:state.checked?state.selected:undefined,shown,locked:lockOptions,crossed:i=>crossed.has(q.id,i)});
@@ -1234,7 +1254,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const lastLine=last?'<p class="meta mcq-last-time" dir="ltr" lang="en">Last time: <bdi>'+(letters[order.indexOf(last.selected)]||'\u2014')+'</bdi> '+(accepted.includes(last.selected)?'\u2713':'\u2717')+' \u00b7 '+lastDay.format(last.at).replaceAll('/','.')+'</p>':'';
       // A list view shows the saved answer; Try again clears it for a new attempt.
       const tryAgain=shown&&state.checked&&!mockMode&&!reviewMode&&!freshSitting()&&!weakTopic?'<button type="button" class="mcq-pill" data-mcq="try-again">Try again</button>':'';
-      const answerFeedback=(state.checked&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!doneInSet(other))?'disabled':'')+'>Next unanswered</button>':'')+
+      const answerFeedback=(state.checked&&!fixedPractice&&!host.classList.contains('mcq-bank')&&!mockMode&&!reviewMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!doneInSet(other))?'disabled':'')+'>Next unanswered</button>':'')+
         (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+lastLine+tryAgain+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+(showExplanation?explanationSection(q,order)+citationHTML(q):'');
       if(keepQuestion){
         if(reviewMode){
@@ -1355,9 +1375,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const button=host.querySelector('[data-mcq="start"]'),input=host.querySelector('#testQuestionCount');
       if(!button||!input)return;
       if(poolTerm!==draft.term.trim()){button.disabled=true;return;}
-      const available=onePerDecision(builderPool()).length,count=input.valueAsNumber;
+      const pool=builderPool(),ready=pick('ready',{rows:pool});
+      const redo=pool.length>0&&!ready.length;
+      button.toggleAttribute('data-redo',redo);
+      const available=pick('testCount',{rows:redo?pool:ready}),count=input.valueAsNumber;
       button.disabled=!input.validity.valid||!available;
-       button.textContent=!available?'No matching questions':button.disabled?'Start timed test':'Start timed test ('+Math.min(count,available)+')';
+       button.textContent=!available?'No matching questions':button.disabled?'Start timed test':(redo?'Redo timed test':'Start timed test')+(available<count?' ('+available+')':'');
     }
     async function updatePoolSearch(){
       const turn=++searchTurn,status=host.querySelector('[data-pool-status]'),term=draft.term.trim();
@@ -1392,7 +1415,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     function newPaper(){
       if(poolTerm!==draft.term.trim())return;
-      const chosen=pick('test',{pool:builderPool(),size:draft.length});
+      const chosen=pick('test',{pool:builderPool(),size:draft.length,redo:host.querySelector('[data-mcq=start]').hasAttribute('data-redo')});
       startPaper(chosen,testTrack,false);
     }
     function startPaper(chosen,track,retry){
@@ -1591,9 +1614,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const sameTarget=target&&validView(view)&&currentId(view.id)===currentId(target);
         const restored=!specialScope()&&!freshCollection&&(!target||sameTarget)&&restoreView(view);
         if(freshCollection){filter=['past','practice','all','law','articles','drill'].includes(initialSource)?initialSource:'all';topic='all';year=[];level=[];savedView=savedOnly=false;position=0;}
-        if(savedOnly&&params.get('unanswered')==='1'){
-          // Freeze membership once. Grading an item must not remove it from this attempt.
-          const ids=history.state?.savedQuestionIds||pick('menu',{rows:savedQuestions(items),answers,unansweredOnly:true}).map(q=>q.id);
+        if(savedOnly){
+          // Freeze the ready subset on entry, so grading a question does not remove it.
+          const rows=pick('menu',{rows:savedQuestions(items),answers,unansweredOnly:params.has('unanswered')});
+          const ids=history.state?.savedQuestionIds||pick('ready',{rows,answers,redo:params.get('redoSet')==='1'}).map(q=>q.id);
           savedSelection=new Set(ids);
           if(!history.state?.savedQuestionIds)HazzardScreenResume.keep({savedQuestionIds:ids});
         }
@@ -1601,7 +1625,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(sitting){if(!items.some(q=>q.kind==='past'&&q.t===sitting))throw Error('That sitting is unavailable.');filter='past';track=dependencies.activeTrack=sitting.endsWith('-Basic')?'Basic':'Subspec';year=[];level=[];topic='all';sort='source';savedView=savedOnly=false;}
          if(sessionIds!==null){track=dependencies.activeTrack='both';filter=topic='all';year=[];level=[];sort='source';savedView=savedOnly=false;}
          if(weakTopic){
-           weakSession=HazzardMistakeCards.weakSession(params,sessionIds);
+           const byId=new Map(items.map(q=>[q.id,q]));
+           weakSession=HazzardMistakeCards.weakSession(params,sessionIds.map(id=>byId.get(currentId(id))).filter(servable()),answers);
            if(!weakSession||params.has('weakRun')&&params.get('weakRun')!==weakSession.token){
              HazzardRouter.go('?stats=1#weak-spots',{replace:true});return;
            }
@@ -1632,6 +1657,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           for(const [id,a] of sessionViewState?.retryAnswers||[])retryAnswers.set(currentId(id),a);
           if(sessionViewState?.finished||savedDrillState?.finished)position=visible().length;
           else if(!weakTopic&&!todayMode&&!askedSet&&!directoryRun&&!directoryPick&&(!explicitBuilder||tabVisit?.building)&&!(mockMode&&params.get('run')==='1'&&tabVisit?.building))restoreTabView(tabVisit);
+         // A completed mistakes run keeps its result on history and tab restores.
+         reconcilePractice();
+         if(retrySession&&!weakTopic&&visible().every(doneInSet)&&!sessionViewState?.id)position=visible().length;
          if(mockMode&&!building&&paper&&params.get('run')==='1'&&!reviewingPaper)position=paper.position;
         if(directoryPick&&target&&!directoryRows.some(q=>q.id===currentId(target))){
           host.innerHTML='<div class="mcq-page"><p>This question no longer matches the list.</p><a data-directory-back href="'+escape(directoryURL())+'">Return to questions</a></div>';return;
@@ -1724,7 +1752,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         flushErrorRule();
         HazzardRouter.go(HazzardSetComplete.TODAY,{replace:true,force:true});return;
       }
-      if(action==='next'&&HazzardRouter.finishedSet()){HazzardSetComplete.next(host);return;}
       if(action==='practice-result-question'||action==='prev'&&HazzardRouter.finishedSet()){
         const list=visible(),target=action==='prev'?list.length-1:list.findIndex(q=>q.id===button.dataset.id);
         if(target<0)return;
@@ -1747,7 +1774,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const built={ids:pick('set',{rows:setPool,answers,weakDrill:params.has('weakDrill'),redo:true,size:Number(params.get('setSize'))||0}).ids};
         const url=new URL(location.href);url.searchParams.set('redoSet','1');
         HazzardScreenResume.keep({practiceSet:built,sessionView:null},url);
-        retryAnswers.clear();setAllAnswered=false;showSet(built.ids);position=0;render();host.scrollTop=0;
+        retryAnswers.clear();clearedSlots.clear();setAllAnswered=false;showSet(built.ids);position=0;render();host.scrollTop=0;
         host.querySelector('.mcq-stem')?.focus({preventScroll:true});return;
       }
       if(button.dataset.cross!==undefined){
@@ -1795,11 +1822,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];savedOnly=false;position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q'])url.searchParams.delete(k);HazzardScreenResume.keep({},url);render();saveView();host.scrollTop=0;return;}
       if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
-      if(action==='practice-saved'&&(listTab||savedFilter.unansweredOnly)){
-        HazzardRouter.go('?chapter=bank&saved=1'+(savedFilter.unansweredOnly?'&unanswered=1':''));
+      if(action==='practice-saved'){
+        HazzardRouter.go('?chapter=bank&saved=1'+(savedFilter.unansweredOnly?'&unanswered=1':'')+(button.hasAttribute('data-redo')?'&redoSet=1':''));
         return;
       }
-      if(action==='practice-saved'){savedOnly=true;savedView=false;track=dependencies.activeTrack='both';filter=topic='all';year=[];level=[];sort='source';position=0;const url=new URL(location.href);url.hash='';url.searchParams.delete('q');url.searchParams.set('saved','1');HazzardScreenResume.keep({},url);render();host.scrollTop=0;return;}
        if(action==='start'){const count=host.querySelector('#testQuestionCount');if(count&&!count.reportValidity())return;if(count)settings.length=count.valueAsNumber;newPaper();return;}
        if(action==='builder'){flushErrorRule();building=true;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;const url=new URL(location.href);url.searchParams.delete('run');url.searchParams.delete('n');HazzardScreenResume.keep({mcqReviewingPaper:false},url);render();host.scrollTop=0;return;}
        // Resume on the Create a test screen is the reader's own resume: the clock restarts.

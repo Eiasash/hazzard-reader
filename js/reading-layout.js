@@ -692,7 +692,10 @@ window.HazzardReading = (() => {
     }
     if(next){
       const link=makeLink('Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
-      link.title=next.title;nav.append(link);
+      link.title=next.title;
+      // The required-articles index builds its links only on first expansion.
+      const indexed=copy.querySelector('.law-source-index')?.dataset.chapters?.split(' ').includes(nextId);
+      if(!indexed&&![...copy.querySelectorAll('a[href]')].some(a=>a.href===link.href&&!a.closest('details:not([open])')))nav.append(link);
     }
     nav.append(readButton);copy.after(nav);
   }
@@ -807,7 +810,8 @@ window.HazzardReading = (() => {
       if(!host)continue;
       // A table caption may already have moved into its title bar. Keep the
       // question link on the same visible frame, outside the toggle itself.
-      const frame=host.closest('[data-table-heading-copy]')?.nextElementSibling;
+      const caption=host.closest('[data-table-heading-copy]');
+      const frame=caption?.closest('.reading-table-frame')||caption?.nextElementSibling;
       if(footer.id){link.id=footer.id;footer.removeAttribute('id');}
       (frame?.matches('.reading-table-frame')?frame:host).append(link);return;
     }

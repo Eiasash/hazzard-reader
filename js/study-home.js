@@ -1,8 +1,7 @@
 window.HazzardHomeSummary ||= 'data/home-question-summary.json';
-/* Home measures the same official questions and first-try results as Statistics. */
+/* Shared catalog, chapter coverage and reading meters for Progress. */
 window.HazzardStudyHome = (() => {
   const element = id => document.getElementById(id);
-  let generation = 0;
 
   function meter(id,count,total){
     const bar=element(id),known=Number.isInteger(count)&&total>0;
@@ -79,84 +78,51 @@ window.HazzardStudyHome = (() => {
     const [stats,evidence,meta]=await Promise.all([HazzardStats.files(),HazzardEvidence.load(),HazzardMCQ.preload()]);
     return {stats,evidence,law:meta[3].israeliLawEthics.ids,articles:meta[3].suppliedArticles?.ids||[]};
   }
-  function showReading(reading){
-    const card=element('homeCoverage');
-    const completed=(reading||[]).filter(row=>Number.isInteger(row.read)&&row.total>0)
-      .map(row=>row.read+' of '+row.total+' '+row.label.toLowerCase());
-    meter('homeRead',reading?.[0].read,reading?.[0].total);
-    meter('homeStudied',reading?.[1].read,reading?.[1].total);
-    if(card.hidden&&completed.length){
-      // The reading meters are ready without downloading the question catalog.
-      meter('homeAnswered',null,0);meter('homePractice',null,0);
-      card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
-      card.querySelector('.home-ring').hidden=true;
-      card.hidden=false;
-    }
-    return completed;
+  // One card moves between the two routes. Never duplicate its IDs or compute a second score.
+  let card,turn=0;
+  function placeCard(host){
+    card ||= element('progressCard');
+    if(card.parentNode!==host)host.prepend(card);
   }
-  // On a fresh install the HTML already shows Home. Its genuine reading counts
-  // can paint with the manifest; returning notebooks wait for local recovery.
-  if(document.documentElement.hasAttribute('data-initial-home')&&window.indexedDB?.databases){
-    const key='hazzard-reading-progress-v1';
-    Promise.all([indexedDB.databases(),window.HazzardManifest])
-      .then(([databases,manifest])=>{
-        if(!manifest||!document.documentElement.hasAttribute('data-initial-home')||
-           databases.some(db=>db.name==='hazzard-reader-snapshots-v1')||localStorage.getItem(key)!==null)return;
-        showReading(readingCounts([manifest.chapters,{reading:key}]));
-      }).catch(()=>{ /* The regular Home refresh handles startup and recovery. */ });
+  function showProgress(host,model){
+    placeCard(host);
+    const {past,practice,today,coverage}=HazzardStats.progressCounts(model);
+    const accuracy=HazzardStats.firstTry(past);
+    meter('homeAnswered',past.answered,past.total);
+    meter('homePractice',practice.answered,practice.total);
+    const caption=card.querySelector('.home-ring>span');
+    caption.textContent='Right first time';
+    element('homeFirstTry').textContent=accuracy.enough?accuracy.percent+'%':'–';
+    element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
+    if(accuracy.enough){
+      const count=document.createElement('small');
+      count.append('Past exams',document.createElement('br'),past.clean+' of '+past.answered);
+      caption.append(count);
+    }
+    if(host.id==='stats-overview'){
+      const reading=readingCounts();
+      meter('homeRead',reading?.[0].read,reading?.[0].total);
+      meter('homeStudied',reading?.[1].read,reading?.[1].total);
+      const attempts=element('homeAnsweredToday');
+      attempts.hidden=!today?.answered;
+      if(!attempts.hidden)attempts.textContent=HazzardMCQ.attemptsLabel(today);
+    }
+    return coverage;
   }
-  async function refresh(chapters, keys) {
-    const ticket = ++generation;
-    const reading=readingCounts(),card=element('homeCoverage'),completed=showReading(reading);
-
-    const [catalog, changes, aliases] = await Promise.allSettled([
-      window.HazzardStudyHome.catalog(), window.HazzardHomeSummary?summary().then(x=>x.changes):HazzardChanged.load(),
-      HazzardMCQ.loadAliases()
-    ]);
-    if (ticket !== generation || element('desk').hidden) return;
-    await HazzardLoadScript('js/stats.js');
-    const stores = HazzardStats.snapshot();
-    const hasCatalog = catalog.status === 'fulfilled' && aliases.status === 'fulfilled';
-    let answered = null, total = 0;
-    const pace=element('homeExamPace');
-    pace.hidden=true;
-    if (hasCatalog && changes.status === 'fulfilled' && stores.answers.ok && stores.bad.ok) {
-      const model = HazzardStats.model({all:catalog.value, changes:changes.value}, stores);
-      const counts=HazzardStats.progressCounts(model);
-      answered=counts.past.answered;total=counts.past.total;
-      const tried=counts.past.answered+counts.practice.answered;
-      const firstActivity=Object.values(stores.log.value||{}).flat().reduce((first,event)=>Number.isFinite(event[0])?Math.min(first,event[0]*60000):first,Infinity);
-      const earliest=Object.values(stores.answers.value||{}).reduce((first,a)=>a?.at>0?Math.min(first,a.at):first,firstActivity);
-      element('desk').dataset.firstActivity=String(Number.isFinite(earliest)?earliest:0);
-      element('desk').dataset.answered=String(tried);
-      window.dispatchEvent(new Event('hazzard-home-counted'));
-      for(const button of element('desk').querySelectorAll('[data-home-experienced]'))button.hidden=tried===0;
-      const measure=counts.past,accuracy=HazzardStats.firstTry(measure);
-      if(total){
-        card.hidden=false;
-        card.querySelector('#homeCoverageLine').previousElementSibling.hidden=false;
-        card.querySelector('.home-ring').hidden=false;
-        meter('homeAnswered',answered,total);meter('homePractice',counts.practice.answered,counts.practice.total);
-        const accuracyLabel=element('homeFirstTry');
-        accuracyLabel.textContent=accuracy.enough?accuracy.percent+'%':'–';
-        const caption=card.querySelector('.home-ring>span');
-        caption.textContent='Right first time';
-        if(accuracy.enough){
-          const count=document.createElement('small');
-          count.append('Past exams',document.createElement('br'),measure.clean+' of '+measure.answered);
-          caption.append(count);
-        }
-        element('homeArc').setAttribute('stroke-dasharray',(accuracy.enough?accuracy.percent:0)+' 100');
-      }
+  async function refresh(){
+    const host=element('homeScore'),ticket=++turn;
+    placeCard(host);
+    try{
+      const [data]=await Promise.all([summary(),HazzardMCQ.loadAliases(),HazzardLoadScript('js/stats.js')]);
+      if(ticket!==turn||element('desk').hidden)return;
+      const model=HazzardStats.model({all:data.catalog,changes:data.changes});
+      if(!model.ready)throw Error('Progress unavailable');
+      showProgress(host,model);
+      host.hidden=false;
+    }catch{
+      if(ticket===turn)host.hidden=true;
     }
-    if(!total){
-      meter('homeAnswered',null,0);meter('homePractice',null,0);
-      card.querySelector('#homeCoverageLine').previousElementSibling.hidden=true;
-      card.querySelector('.home-ring').hidden=true;
-      card.hidden=!completed.length;
-    }
-    element('homeRetry').hidden = stores.review.ok && stores.log.ok && answered != null && !!reading;
   }
 
-  return {refresh, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
+  return {refresh, showProgress, catalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
 })();

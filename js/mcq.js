@@ -1252,9 +1252,27 @@ window.HazzardMCQ = (() => {
       return !(grade.right??accepted(q).includes(grade.selected));
     });
   }
+  // A save or a stale list is not permission to repeat a correct answer.
+  // Only the scheduler can make it due. A closed mistake stays closed.
+  function readyForPractice({rows,answers,allowDue=true,redo=false}){
+    if(redo)return rows;
+    const grades=answers??readStore().answers;
+    const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
+    const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
+    return rows.filter(q=>{
+      const id=currentId(q.id),raw=grades instanceof Map?grades.get(id):grades[id];
+      const entries=log[id]||[],a=standing(q,raw,entries);
+      const last=entries.findLast(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
+      // A logged grade survives changed choices and old backups with no answer row.
+      const right=last&&(!a?.checked||last[0]>Math.floor(a.at/60000))?last[1]==='c':
+        a?.checked&&(a.right??q.accepted?.includes(a.selected));
+      return !right||allowDue&&HazzardReview.isDue(HazzardReview.withGradeTime(review[id],raw),today);
+    });
+  }
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
   const pickers={
+    ready:readyForPractice,
     // Keep the menu order and row identities, even for grouped and linked questions.
     menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
     // Today's new questions (and Next questions): drawTodayNew over never-attempted past questions.
@@ -1269,11 +1287,12 @@ window.HazzardMCQ = (() => {
     overdue:({items})=>HazzardReview.overdueBatch(items),
     // A review queue kept from an older release (Review, Review more).
     review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
-    // Start questions, a chapter's Questions tab, Asked links, Progress rows, the weak-topic mix and Weak spots: the
-    // unanswered ones, or all of them for Redo these, in a fresh random order each start; size caps the set.
-    set:({rows,answers,redo=false,size=0,weakDrill=false})=>{
+    // Normal starts draw unanswered questions. A retry draws open work only.
+    // Only an explicit Redo may draw every question again.
+    set:({rows,answers,redo=false,retry=false,size=0,weakDrill=false})=>{
       if(weakDrill)rows=rows.filter(inSyllabusMix);
-      const open=redo?rows:unanswered(rows,answers),ids=shuffle(open).map(q=>q.id);
+      const open=redo?rows:retry?readyForPractice({rows,answers,allowDue:false}):unanswered(rows,answers);
+      const ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
     },
     // Review mistakes and a test's Retry missed: the set's misses, in the set's order.
@@ -1284,7 +1303,8 @@ window.HazzardMCQ = (() => {
       return order==='shuffled'?shuffledBank(list,seed,false):list.sort((a,b)=>Number(generated(a))-Number(generated(b))||a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex);
     },
     // Create a test: size questions from the builder's pool, one per decision group, in a fresh order.
-    test:({pool,size})=>onePerDecision(shuffle(pool)).slice(0,size).map(q=>q.id)
+    testCount:({rows})=>onePerDecision(rows).length,
+    test:({pool,size,redo=false})=>onePerDecision(shuffle(readyForPractice({rows:pool,redo}))).slice(0,size).map(q=>q.id)
   };
   function pick(kind,options){return pickers[kind](options);}
   // Count a committed attempt once by event ID. Repeating a question adds a review, never another first answer.

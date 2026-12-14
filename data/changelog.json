@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v782",
+      "date": "2026-12-14",
+      "changes": [
+        "Weak spots shows five topics where mistakes could cost the most exam marks. Practise the missed questions together or one topic at a time.",
+        "Home is shorter. Find your scores and Weak spots together in Practice. Correct answers wait until review is due unless you choose Redo."
+      ]
+    },
+    {
       "version": "v781",
       "date": "2026-12-14",
       "changes": [

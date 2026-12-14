@@ -127,7 +127,7 @@ body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {displ
 }
 
 /* The shared card edge and surface; each card's content sets its own spacing. */
-body #desk :is(#homeRecent,#homeStartChapters,.home-progress-card,.home-help),
+body #desk #homeRecent,body :is(#desk,#statsViewport) .home-progress-card,
 body #flashcardView :is(#flashcardArticle,#flashcardCompletion),
 body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
   > :is(.settings-appearance,.settings-exam-date,.settings-group):not(.settings-active-section) {

@@ -56,7 +56,6 @@ function rememberAfterRender(){setTimeout(()=>{if(!document.hidden)rememberScree
 document.addEventListener('reader-question-navigation',rememberAfterRender);
 document.addEventListener('reader-question-position',rememberAfterRender);
 addEventListener('hazzard-answers-saved',rememberAfterRender);
-addEventListener('hazzard-home-counted',rememberAfterRender);
 // A question screen gets its scroll back once it has rendered (chapters restore their own reading place).
 if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
   Promise.resolve(window.HazzardRouter?.settled?.()).then(()=>setTimeout(()=>{
@@ -371,7 +370,7 @@ navBack.onclick=()=>{
   if(router.finishedSet()){router.leaveSet(parentDestination(route)||'?practice=1');return;}
   if(router.stepBackInsideSet())return;
   if(route.has('weakTopic')&&Number(route.get('weakStep')||1)===1){
-    if(new URL(router.trail().previousURL||location.href).hash==='#weak-spots')router.back();
+    if(new URL(router.trail().previousURL||location.href).searchParams.has('stats'))router.back();
     else router.go('?stats=1#weak-spots',{replace:true});
     return;
   }
@@ -857,8 +856,7 @@ function closePanel(){
   if(closingHistory)return;
   if(router.canBack?.()){router.back();return;}
   const url=new URL(location.href);
-  if(url.searchParams.get('panel')==='whatsNew'){router.go('?home=1');return;}
-  if(url.searchParams.get('debug')==='1'||url.searchParams.get('panel')==='diagnostics'){
+  if(url.searchParams.get('debug')==='1'||['diagnostics','whatsNew'].includes(url.searchParams.get('panel'))){
     router.go('?tab=settings');return;
   }
   if(url.searchParams.has('panel')||url.searchParams.has('find')||url.searchParams.has('examPages')){
@@ -887,7 +885,7 @@ const offlineGroup=document.createElement('section');offlineGroup.className='set
 offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
 const advanced=document.createElement('section');advanced.id='settingsAdvanced';advanced.className='settings-appearance';advanced.setAttribute('aria-labelledby','advancedHeading');
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
-advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
+advanced.append($('#homeGuide'),$('#whatsNewButton'),$('#keepOnPhone'),$('#storageProtectionHelp'));
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append(settingsPage.querySelector('.settings-exam-date'),offlineGroup,advanced,settingsBackup);
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
@@ -898,8 +896,6 @@ for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.set
 const sectionHeading=document.createElement('div');sectionHeading.className='nav-page-title';
 const sectionTitle=document.createElement('h1');
 sectionHeading.append(sectionTitle);libraryHeader.after(sectionHeading);
-// The Weak spots and Saved questions cards' labels are in the page's markup; this adds only their counts, beside the
-// label in the count style (css/reader-design.css), none when the count cannot be read.
 function practiceCount(card,n){
    let count=card.querySelector('.practice-count');
    if(n===null){count?.remove();return;}
@@ -907,9 +903,6 @@ function practiceCount(card,n){
    count.textContent=' ('+n+')';
 }
 function showPracticeCounts(){
-   Promise.all([HazzardLoadScript('js/stats.js'),HazzardLoadScript('js/mistake-cards.js')]).then(()=>HazzardStats.weakSpots()).then(({rows})=>{
-      practiceCount($('#practiceWeakSpots'),rows.length);
-   }).catch(()=>practiceCount($('#practiceWeakSpots'),null));
    // The Saved questions card adds the Saved screen's count (HazzardMCQ.savedQuestions).
    Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()]).then(([all])=>{
       practiceCount($('#practiceSaved'),HazzardMCQ.savedQuestions(all).length);
@@ -1049,7 +1042,7 @@ function closeStatistics(){
 }
 async function renderStatistics(pane=null,snap=null){
   await HazzardLoadScript('js/stats.js');
-   const screen=location.hash==='#weak-spots'?'Weak spots':'Progress';
+   const screen='Progress';
    document.title=screen+' — Hazzard Reader';
   const title=$('#chapterHeaderTitle');
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,mcqActive:mcq?.active,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
@@ -3653,7 +3646,15 @@ function readingTableFrame(table,wrap,bar,caption,above,record,scan,he,boldCapti
   }
   if(scan){
     const note=wrap.querySelector('figcaption');
-    if(note&&!note.querySelector('a[href],button,[data-mark-key]')&&(titleOf(note)===caption||titleOf(note)===table.alt))note.dataset.tableHeadingCopy='';
+    if(note&&!note.querySelector('button,[data-mark-key]')){
+      // A printed caption can repeat the link just above it. Preserve its
+      // anchor and any unique destinations, including links in the notes.
+      const links=[...note.querySelectorAll('a[href]:not(.pg)')];
+      const previous=new Set([...above?.querySelectorAll('a[href]')||[]].map(a=>a.href));
+      const title=titleOf(note);
+      if((title===caption||title===table.alt||title===caption.replace(/\s*\(p\.\s*\d+\)$/i,''))&&
+         links.every(link=>previous.has(link.href)))note.dataset.tableHeadingCopy='';
+    }
   }
   const full=bar.querySelector('.open-table')||document.createElement('button');
   if(scan){
@@ -5045,21 +5046,18 @@ function paintTodayProgress(daily){
     const line=JSON.stringify({day:HazzardReview.day(),label,done});
     if(localStorage.getItem(TODAY_LINE_KEY)!==line)try{localStorage.setItem(TODAY_LINE_KEY,line);}catch{}
   }
-  for(const link of $$('[data-review-link]')){
+  const link=$('.practice-today [data-review-link]');
+  if(link){
     const count=link.querySelector('[data-practice-due]');
     const text=left>0?label+' · Stop anytime':label;
     if(count.textContent!==text)count.textContent=text;
     link.classList.toggle('nothing-due',done);
-    // Under each Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
+    // Under the Practice Today card: "Overdue reviews · N" with Clear them, gone when nothing is overdue.
     const line=link.nextElementSibling?.matches('[data-today-overdue]')?link.nextElementSibling:null;
     if(line&&line.dataset.todayOverdue!==String(daily?.overdue||0))line.remove();
     if(overdue&&!link.nextElementSibling?.matches('[data-today-overdue]'))link.insertAdjacentHTML('afterend',overdue);
   }
-  $('#desk').dataset.todayReady='';
-  const answered=$('#homeAnsweredToday');
-  answered.hidden=!daily?.answered;
-  const dayLabel=answered.hidden?'':HazzardMCQ.attemptsLabel(daily);
-  if(answered.textContent!==dayLabel)answered.textContent=dayLabel;
+
 }
 addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail));
 let todayProgressLoad;
@@ -5111,7 +5109,6 @@ function refreshResume(){
      resume.querySelector('.resume-actions').innerHTML=HazzardIcon('play')+'<span>Resume</span>';
     resume.ariaDescription=label.hidden?mode:null;
   }
-  $('#homeGuide').textContent='How to use this site';
   const shelf=$('#homeRecent'),list=shelf.querySelector('ul'),seen=new Set(saved?[base]:[]),rows=[];
   shelf.querySelector('h2').textContent=saved?'Recently read':'Start with these chapters';
   const suggestions=saved?places:manifestData.order.map(id=>({chapter:String(id)+'s'}));
@@ -5124,16 +5121,15 @@ function refreshResume(){
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
   list.replaceChildren(...rows);shelf.hidden=!rows.length;
-  HazzardStudyHome.refresh(manifestChapters,homeReadingKeys);
+  HazzardStudyHome.refresh().then(rememberAfterRender);
 }
 const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
-$('#homeRetry').onclick=refreshResume;
 const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
 const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
-// The last backup, read once for Home's foot row and the Backup card: the more recent of the last sent backup
+// The last backup, read once for the Backup card: the more recent of the last sent backup
 // and the last saved file, with its kind. Display only: the weekly reminder still counts from the sent date.
 function lastBackup(){
   const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
@@ -5141,17 +5137,16 @@ function lastBackup(){
   return {sent,at,kind:!at?null:sent>=exported?'sent':'file',receipt};
 }
 function refreshBackupStatus(){
-  const link=$('#homeBackup');
+  const label=$('#backupHeading span');
   try{
-    const {at}=lastBackup(),began=Number($('#desk').dataset.firstActivity),now=Date.now();
-    const deferred=Number(localStorage.getItem(REMIND_KEY))||0;
-    link.hidden=Number($('#desk').dataset.answered||0)<20||!began||now-began<WEEK||now-Math.max(at,deferred)<WEEK;
-    $('#homeBackupLabel').textContent='Back up your progress';
-  }catch{link.hidden=false;$('#homeBackupLabel').textContent='Check backup';}
+    const {at}=lastBackup(),now=Date.now(),deferred=Number(localStorage.getItem(REMIND_KEY))||0;
+    const grades=Object.values(readJSON(HazzardMCQ.KEY,{}).answers||{});
+    const due=grades.length>=20&&grades.some(a=>a.at>0&&now-a.at>=WEEK)&&now-Math.max(at,deferred)>=WEEK;
+    label.textContent=due?'Back up your progress':'Backup';
+  }catch{label.textContent='Check backup';}
 }
 refreshBackupStatus();
 addEventListener('pageshow',refreshBackupStatus);
-addEventListener('hazzard-home-counted',refreshBackupStatus);
 $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
 addEventListener('storage',refreshBackupStatus);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
