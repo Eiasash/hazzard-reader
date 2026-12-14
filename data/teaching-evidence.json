@@ -6378,6 +6378,877 @@
       "locator": "p. 3459",
       "firstSix": "Lysis of the red blood cells",
       "sha256": "2da7d019979987010b257fc2cf3725369c659bcd93f5eed713d3c87570191d03"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety@133cff86163ca0f1f3dd4e844479212025af72e92ef1f59ae072093f44aa263e": {
+      "source": "guidelines/PMC10563586-ACR-2020-gout-guideline-FitzGerald-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Febuxostat",
+      "firstSix": "Switching to an alternative oral ULT",
+      "sha256": "8b3cdadf8ed74c1d2310e61598beda081415bd065ac2c410b57fa48685d545a9"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety@307729633dff0f758fa2eb6c1a92e31ce4cc4e999f9d9308e09e74ccb60922be": {
+      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Critical drug therapy adverse event considerations in acute gout",
+      "firstSix": "Some examples include underlying moderate and",
+      "sha256": "a5f906f48bb844cf1c1c58317e0772070c38a88b7ee762d7960686708ea139aa"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety@3d9cd5f70d704a6e08447ad7df21758128fa473c05fe1dd3e7c32bdd809440a7": {
+      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Systemic and intra-articular corticosteroids, and ACTH",
+      "firstSix": "polyarticular joint involvement patient preference or",
+      "sha256": "3340f67600a411b44f47c7f44403a5e7d71e039e7ff75108a02296bc3f4c4170"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety@7a3d520ef44cd338294fbc5b42a71998730cfc7a948e34d8f9ee538d6de30157": {
+      "source": "guidelines/PMC3662546-ACR-2012-gout-guideline-part2-acute-gout-ArthritisCareRes-fulltext.xml",
+      "locator": "section: Systemic and intra-articular corticosteroids, and ACTH",
+      "firstSix": "polyarticular joint involvement patient preference or",
+      "sha256": "3340f67600a411b44f47c7f44403a5e7d71e039e7ff75108a02296bc3f4c4170"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety@f49811506b3f2c7e0062d9975c7531666e93f9a786e1dbc6df3b118d3fcc7043": {
+      "source": "guidelines/PMC10563586-ACR-2020-gout-guideline-FitzGerald-ArthritisCareRes-fulltext.xml",
+      "locator": "section: DISCUSSION",
+      "firstSix": "In contrast to the 2012 ACR",
+      "sha256": "d9e6c0129cfa63990c110a3766ae9eb6e46906995b0606c512b1e59279650674"
+    },
+    "concept/antidepressant-placebo-effect-and-monotherapy-titration@d7256e89cf245deecfb4d5b334fa3f8ea88da3260b6874fce636d1ac6dcc8c30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1015",
+      "firstSix": "There is no standard dosage for",
+      "sha256": "380fd6eda26aed0fd7ef50f9a1dd26b6e92472093add0210110b61c10c778e69"
+    },
+    "concept/aspiration-pneumonia-medication-risks@25e7c217a0cd44cc12856a3101bc097c49cfee6cdfd2d5f47c38570ef84ab210": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1680",
+      "firstSix": "A systematic review showed microaspiration risk",
+      "sha256": "f7cebfcb069b13cc3ebb39458962b88e96a55afd1aca478dc87d91d7e28ec0bf"
+    },
+    "concept/aspiration-pneumonia-medication-risks@3637d6f8f2ff33e6264be4dcea679a13cf1cc5892145b14ac31ce48fa37c49c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1691",
+      "firstSix": "The use of proton pump inhibitors",
+      "sha256": "248db36ff518f0e71a54c3d0ede77088cd2d136c46f76efaa1877d7637d072ff"
+    },
+    "concept/aspiration-pneumonia-medication-risks@4a104b1fd7b26e74f8c69d95e72ad66315f232f290aa5f468e4cd677d2f706a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1691",
+      "firstSix": "The use of proton pump inhibitors",
+      "sha256": "248db36ff518f0e71a54c3d0ede77088cd2d136c46f76efaa1877d7637d072ff"
+    },
+    "concept/aspiration-pneumonia-medication-risks@5653e6e07a918da54a6678df5e86233c49346a6b95d3cf569b0b8a00cc4ba48c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Oral hygiene should be performed daily",
+      "sha256": "61e81022e1b4edae4f545bbae477db75fa42960641ff8d791c37313ee34fdcbb"
+    },
+    "concept/aspiration-pneumonia-medication-risks@9bffef03f8aaab2d74b77cfe8d079f90bd6a5728bf39b509a0a7f0179729e0e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Oral hygiene should be performed daily",
+      "sha256": "61e81022e1b4edae4f545bbae477db75fa42960641ff8d791c37313ee34fdcbb"
+    },
+    "concept/aspiration-pneumonia-medication-risks@ace31c2de5060e3129c7b2f05804287edf12dc162694463ca1b03297b56c93da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "In older adults at risk of",
+      "sha256": "e3aa7b2ee8ac0feff317636913463f87111ad85258f7c15d35f74cd98c41bf06"
+    },
+    "concept/assistive-gait-devices-and-cane-stairs@2ab331e8cf2c9e2138f8ad737a78accb3212bb44893f354ef9f1d4f8e1036377": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "concept/assistive-gait-devices-and-cane-stairs@30481f780eed49f6d6b4bca040efaf86354aaa63c161994394e83ab3e52b8e0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "concept/assistive-gait-devices-and-cane-stairs@52f2e6dbd4597f0ad52cb3713b1d4f9006f5d87d428f7e06dd8ce73a4d79be78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "concept/avoiding-high-dose-bolus-vitamin-d@17a1837cc11658ae7c879f626cea1ef1ef0b67a6ca4e31816b2d94701eee05c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
+    },
+    "concept/avoiding-high-dose-bolus-vitamin-d@7abd787c8ba20a24b1466595747d13879a5301f979aa2f95975bb6371a4b1c45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
+    },
+    "concept/avoiding-high-dose-bolus-vitamin-d@9eaa98f4c1db8467d0f948fd24ddb2f528c52a92ebed476fbb7442b79e7635e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
+    },
+    "concept/avoiding-high-dose-bolus-vitamin-d@abf29ee060c26643732061c1ad169d5e19af11aaf629e3b0f276f3121f60a46b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 773",
+      "firstSix": "While frank vitamin D deficiency 30",
+      "sha256": "40b00bfcf37b226606912118481dffee2450e52b5e2484ad99c518b30c9e11f1"
+    },
+    "concept/barthel-index-versus-fim-burden-of-care@07d78ac1a1e155c9d72bd8d6e577cf5138f5abe102bef0ed5c63c34012e15762": {
+      "source": "required-reading/exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "The Barthel Index Mahoney Barthel 1965",
+      "sha256": "f161b6b8af5893dd142e744d196cf8fce76e42ee7b1b1a8b0ea337cf89210321"
+    },
+    "concept/brookdale-income-supplement-trend@2ee8ceb27ed59eaf350dbe261d6636040a1bc6a16856fbe5af585a0ea5c3b018": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 224",
+      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
+    },
+    "concept/brookdale-income-supplement-trend@9043db643b6cd9d19be642ee49753d39790820b7ed14f5b7c3ed5da20a6750cf": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 224",
+      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
+    },
+    "concept/brookdale-income-supplement-trend@c7f7a05af970f76d28dcee056149f442b7c8a20dedcd7bfec7a55f7067b73843": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 224",
+      "firstSix": "222 בני65 בישראל 2024 לוח3.18 מקבלי",
+      "sha256": "6f657490a3446ad6945b5160a34b3fa6c74105c609a9f9787c89a3b636dd936d"
+    },
+    "concept/brookdale-life-expectancy-at-65@80c48bb093859de053cb0d17400c3d0ed537bd07f5f9565f9e170ceadef0c8e8": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "בשנת2025 שנות חיים בריאים18 בגיל65 היו11.7",
+      "sha256": "5beaaae4612582cefd514059d442c998e13985b33b4641637ae165d0776c2cb2"
+    },
+    "concept/brookdale-life-expectancy-at-65@98786fc1d375aa2c40c6fd52a67d8c4a4245576376f55fd2c3a12316d6831c87": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "concept/brookdale-life-expectancy-at-65@a298d97b68e65b8548fcadc213bcc57343c0f6e2218ce05f48badcca225f99a0": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "כלומר א י שה שהגיעה לגיל65",
+      "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+    },
+    "concept/brookdale-life-expectancy-at-65@c603ea002b9527c3fd60eeb08ec31367f2c446a7e7b79da7a70afca5be102602": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "concept/brookdale-life-expectancy-at-65@c85f0bdb6e22aa8fa3dc60978f9bf4a005318f104eaf35ad60ed6b9bee925bd4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "בשנת2025 שנות חיים בריאים18 בגיל65 היו11.7",
+      "sha256": "5beaaae4612582cefd514059d442c998e13985b33b4641637ae165d0776c2cb2"
+    },
+    "concept/brookdale-life-expectancy-at-65@d2cb631900b7bdac47cd345b6b6cbc7ae96ce5b637f0b2998b833f5c8c4a3511": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "כלומר א י שה שהגיעה לגיל65",
+      "sha256": "ba5963a6dcc48f524834ada2fb2fea1988114ffb7b169d36498068d2ec5531ed"
+    },
+    "concept/brookdale-life-expectancy-at-65@d43ef9a1971970e6ea8f3300382ec1d0f486c4a80a23c9a7348ad81b20629a61": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 144",
+      "firstSix": "142 בני65 בישר אל 2024 לוח2.2",
+      "sha256": "d7a2f85782708215e84a0349ffc85645d9c6c6ba67bf18a34de6967a8968177a"
+    },
+    "concept/brookdale-life-expectancy-at-65@e092741485784820d651bab88f51ea5993293e56d0c942a1eb798e96cd23f161": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "concept/brookdale-life-expectancy-at-65@ea03a58322f9a8a5e119b453e44e5257d0d8de9f20a7ea43c3d327e988a76e6a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "concept/brookdale-life-expectancy-at-65@ec0553351a2355d91416f95668ac02bc5b8fde1902841edcde5545e95b2f19ee": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace"
+    },
+    "concept/brookdale-life-expectancy-at-65@fff080cdd658b5c224988793854942337f84b52616351274e31313d05ec02c87": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 144",
+      "firstSix": "142 בני65 בישר אל 2024 לוח2.2",
+      "sha256": "d7a2f85782708215e84a0349ffc85645d9c6c6ba67bf18a34de6967a8968177a"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes@ac473ed7564b81ff2c1fc40ab2bec585735e09a11405c645a98e56ac7ee66b1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Studies have also demonstrated equal effectiveness",
+      "sha256": "7f1946463a0e2ffe354d90ecc31936b16b9349996ad99c17a61b5ca1f9406a49"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes@ae882344d636c32cd159fae3b1fd5cbd849d504f742f0eabfd8194128d216a77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "In addition there was a dose-response",
+      "sha256": "5eee960448da78353cf45d14bc9676783e6dd6f2a6d96e98a8ca04ef671efa42"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes@e4853b950ac4d9141523d9b92017ce9562a027e5621dbf67d3c359af5eb2236f": {
+      "source": "guidelines/PubMed-34741536-Dibben-2021-Cochrane-exercise-based-cardiac-rehabilitation-CHD-abstract.txt",
+      "locator": "section: DATA COLLECTION AND ANALYSIS",
+      "firstSix": "Meta-regression showed benefits in outcomes were",
+      "sha256": "02709e47c01ad1c28213de2ee25657d72dd28ca23e7b021389109db9c5e18cd7"
+    },
+    "concept/ckd-anemia-esa-initiation-and-ceiling@9d0621cecd10a4336fc9ebb05b3fa73b536f133659b5ec6f494ac2265edc8c9f": {
+      "source": "guidelines/KDIGO-2026-anemia-in-CKD-guideline-fulltext.pdf",
+      "locator": "PDF p. 96",
+      "firstSix": "Suspend iron therapy during active infection",
+      "sha256": "51fc1928bc867618a14c7cc99cde2b701487cf34b001e7fac9ede38d6aa4eed3"
+    },
+    "concept/competent-refusal-dialysis-and-nutrition@16ed036a6194f468eba32b25dbec86bddb24a8ec66fd1dfe8a9c23336480db5c": {
+      "source": "required-reading/gov-site-items/A_dying-patient-law_nevo-consolidated.htm",
+      "locator": "section: איסור הפסקת טיפול רפואי רציף",
+      "firstSix": "אין בהוראות חוק זה כדי להתיר",
+      "sha256": "56f0e336f3a1371efa28498a38921c6c65d2160e93e0f7273c726f8be91d8875"
+    },
+    "concept/court-authority-to-dismiss-guardian@1fcb45338a994904cca8945dacfcd404add3402baab392d77090963532bf330c": {
+      "source": "law-sources-2026/guardianlaw0725.pdf",
+      "locator": "PDF p. 29",
+      "firstSix": "בית המשפט רשאי לפטר אפוטרופוס אם",
+      "sha256": "3d681882c1f3950413662426fd36ccef88c4b8b9d6b36a562946f5adf7b7c642"
+    },
+    "concept/delayed-tubular-nephrotoxicity-of-aminoglycosides@13fcd9db23b751be3b47bdc9a61248f222e2fd68ce2fdcf046847e608c2a3876": {
+      "source": "Harrison 22e",
+      "locator": "p. 2377",
+      "firstSix": "AKI typically manifests after 5-7 days",
+      "sha256": "bdb1d0423ac0b466ae290701af5f3da9250d6d7503549bab5aac6d7abb77e052"
+    },
+    "concept/delirium-dopamine-acetylcholine-imbalance@5300d2e2037fa19dc15ea35eda5810798f7e678d18b2892c239c5f300e54cdbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 881",
+      "firstSix": "Serotonergic activity may interact to regulate",
+      "sha256": "d245355411f2213d1520ed4a1fd3161ad903a8caefb28048802b0010919c0e26"
+    },
+    "concept/delirium-dopamine-acetylcholine-imbalance@b8c1fe3371fffd58784707481569a06355bffdba66de577e1e38bec28bd09a36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 881",
+      "firstSix": "Serotonergic activity may interact to regulate",
+      "sha256": "d245355411f2213d1520ed4a1fd3161ad903a8caefb28048802b0010919c0e26"
+    },
+    "concept/delirium-dopamine-acetylcholine-imbalance@bdee455453b553d3eaf83a02d070149e9eb3804c601f0823bab1f2eea3be0858": {
+      "source": "Hazzard 8e",
+      "locator": "p. 881",
+      "firstSix": "The stress response associated with severe",
+      "sha256": "18907586d22de2ad286642f709571c414a0b7592e7abd9eaa82fbbe312d3eeba"
+    },
+    "concept/dying-patient-responsible-physician@8f01bd4986b4f18cf48dfc1f7edc823815d4972ac3b098c00c34f9a2eb3e5b22": {
+      "source": "required-reading/gov-site-items/A_dying-patient-law_nevo-consolidated.htm",
+      "locator": "section: קביעת מצבו הרפואי של מטופל",
+      "firstSix": "א רופא אחראי מוסמך לקבוע כי",
+      "sha256": "9b0c2fb130ca6b218b07754d1f86f4543747c153c06889ab45aefd613e9f20f5"
+    },
+    "concept/early-nonsustained-vt-in-acute-stemi-reperfusion@15c1f2b0bac50595177d73db07206ab90f1e967a54c623de5e8c0cb56810be69": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Prophylactic antiar rhythmic therapy either intravenous",
+      "sha256": "acb323125855e821e43c55391ea2e9e3439eeba2185de7a7e17579011b68765c"
+    },
+    "concept/early-nonsustained-vt-in-acute-stemi-reperfusion@560249b6ba1ebe3b33b55d60f50fb46b13c69d542a675ece465be50cb5b3cb6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Prophylactic antiar rhythmic therapy either intravenous",
+      "sha256": "acb323125855e821e43c55391ea2e9e3439eeba2185de7a7e17579011b68765c"
+    },
+    "concept/early-nonsustained-vt-in-acute-stemi-reperfusion@f8281821eecec182dbe78e29c5e40b4f711d31e3aed7c76241497083c71dde96": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "If ventricular tachycardia does not stop",
+      "sha256": "3b68fac85d83af541bd1cb633bc556385d47fbd88e046666d96a14fdf1ae7da5"
+    },
+    "concept/early-postoperative-hip-mobilization@7d6b66b8e0e33cae8bb889e83c3f2b1779d4057d6ae0d46c60c56916f13e0dd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Patients should be mobilized the day",
+      "sha256": "962ea623aab3e9ed4ef20aff61fe8298ad8853498b1146a747d5d9de9157171f"
+    },
+    "concept/early-postoperative-hip-mobilization@c719b32c5a8f5dae17bc308cc0a9d14bf40ad1379e3e4dca2919eab4177973f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 797",
+      "firstSix": "Early mobilization has been shown to",
+      "sha256": "47c21cfe94d736906427d52b011621d5d9beea299b27a2806a28d89fa8bed222"
+    },
+    "concept/end-stage-dying-patient-emergency-withholding@7a25d27f56273946dedd831bb625e7f8ae5ea7e8ef8951b58931a155b3a3d96a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5"
+    },
+    "concept/end-stage-dying-patient-emergency-withholding@ab6aae04af4a1f4d30caa2a79bdb7091467894f42bea91e8e1874d1a986d62cf": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5"
+    },
+    "concept/end-stage-dying-patient-emergency-withholding@ee6377c311f63ec9edbd46452f8b75b49a73abefe8cc46500ae80cf8dbf2f363": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "concept/enduring-power-of-attorney-multiple-agents@815612298376a393852fdaf8246381574f8cae7866b75f9d321b29b0e161f245": {
+      "source": "law-sources-2026/guardianlaw0725.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "חוק הכשרות המשפטית והאפוטרופסות תשכ ב",
+      "sha256": "74f102a480cbd618a1e8c7ea43daba9053e6d2b624e9f938ef8b16a421c8c3e1"
+    },
+    "concept/fever-of-unknown-origin-causes-in-older-adults@6be7db71db4bd4426e5d5a14be87c8ded461dfaff86299c837b14e0b91458271": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "The cause of FUO can be",
+      "sha256": "4308a533eaa0db26f5478a2e7ae29c0845b8aae7ff498b4b7d09187eb84bb87b"
+    },
+    "concept/fever-of-unknown-origin-causes-in-older-adults@980ab555987bfa3d4705cbb7f44678f469a496673dd372fe7aa9b2be62227d54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "In contrast to young adults autoimmune",
+      "sha256": "62db148032fddda9cb9c2594c0b5e93faf142744441075445c15d30323979440"
+    },
+    "concept/fever-of-unknown-origin-causes-in-older-adults@ac1b0ffb2eabc8314c161793e7d97233e57b14ae0df8fe1f971157c3f2b56c12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1675",
+      "firstSix": "The cause of FUO can be",
+      "sha256": "4308a533eaa0db26f5478a2e7ae29c0845b8aae7ff498b4b7d09187eb84bb87b"
+    },
+    "concept/geriatric-functional-status-placement@24342c33b9639bdc1c45d260215fdcb6d94163a9c880a46ceb0e8145e8938a55": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633"
+    },
+    "concept/geriatric-functional-status-placement@3a76594094aab24aa87b4789922dcf4cf7ee1d0ea6e99a76b4f097b8002697c5": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85"
+    },
+    "concept/geriatric-functional-status-placement@4000012ebbd3e607be189bc481cc6f484c33a52aefa9f75a9af71c638a88372b": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83"
+    },
+    "concept/geriatric-functional-status-placement@42f04178ac9a2ae602eacc71b6b9283eb902705a312bb104f57cc8affed44ef9": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119"
+    },
+    "concept/geriatric-functional-status-placement@68bdbf06f0979f86685357c02337417fb08cf69c11dc162a2611f04de4db9ee9": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3"
+    },
+    "concept/geriatric-functional-status-placement@ab1a3e291fcf837f74613dfa2a86a20951a2ce3d35cc5567b39a9dfdc4cfa10d": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 אין לו שליטה על הסוגרים",
+      "sha256": "0833f986acdc672fda1eeb3dd8c00a08997462fcc551f41f1a4314957dcd66ba"
+    },
+    "concept/geriatric-functional-status-placement@bd002e4f0ef8c3cf1b7761eac78998f9f538bb180c9da75d340cfd3d3314ebe5": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "5.3 JJמצביםJשאינםJמונעיםJואינםJJדוחיםJטיפולJשיקומי א.JJ פצעJלחץJJאשרJלאJמונעJאתJביצועJטיפולJשיקומיJאיננוJמהווהJהתוויתJנגד להפניהJלמסגרתJשיקומית",
+      "sha256": "8674781637d480038204e2a36402fd3ff7c0cde38e6585bd30a9d352113d2114"
+    },
+    "concept/geriatric-functional-status-placement@c3d7322954e2cd36e068d487a75da3b1fae1238b0ac4e81d212aae5d71b53db9": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "concept/geriatric-functional-status-placement@ca07659f23f7cc1f5f25659fa18fc7842c18810d1266bd0c0836e9cbe295da31": {
+      "source": "required-reading/3MedicalDirectorProviding.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "מדינת ישראל משרד הבריאות החטיבה לענ",
+      "sha256": "44a5ff2d51b4b86d23d016c9184e1a01699b1e7be1a6fdcc851011e2a267ba5c"
+    },
+    "concept/geriatric-functional-status-placement@f456ae6932e660b76055c7da661e9d2479f815d10f1156bbd3e426be115baf74": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 צורך במתן עירוי נוזלים ו/או",
+      "sha256": "9deaa4d9fd41d137034029ed57c7bb352affd895bff328918e6e0ffd3628a9e0"
+    },
+    "concept/giant-cell-arteritis-1990-classification-criteria@ba899960884327b6f36506ab6326d59d39cef92463b0a765194181eb7d81cc9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1605",
+      "firstSix": "Temporal artery abnormality Temporal artery tenderness",
+      "sha256": "4181a55e26c6692fca4c48c174270a2f7dcd0ad2929604ece6846694b7dc1937"
+    },
+    "concept/glucocorticoid-red-flag-in-older-back-pain@e3b9d7a7c078c601b795d50b08f43b16f3b5de257de2849ab5dd79f92bfa9133": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1636",
+      "firstSix": "TABLE 102-7 RED FLAGS FOR BACK",
+      "sha256": "257f675d0dff1d5c28e52a64596d4186333e20a84dd2361342cbe3b8c4557f9f"
+    },
+    "concept/high-output-heart-failure-causes@8936cccde4992df833450fbd4bb16ebfc17012339f68bf29d0f05d0c9c0e3189": {
+      "source": "Harrison 22e",
+      "locator": "p. 1983",
+      "firstSix": "Cardiac cachexia Table 264-6 defined partially",
+      "sha256": "933df1c6ad0b5a006ed7ba9bb571ea8b5effe8cd72a0b508c8dc194ff0a523d1"
+    },
+    "concept/high-output-heart-failure-causes@972864174aec4137156d59145e2f700781a0f9b0e894c0fde61b53941ddf419a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "Similarly restrictive cardiomyopathy most commonly owing",
+      "sha256": "3bdf38ed52de92a68ec69a309af1e2cc4a14abcc73e00237af305898346ec1c7"
+    },
+    "concept/high-output-heart-failure-causes@99c3bca2b260911a89774a2b31fcac8ed63e9e989d2cac4f0fe3048e89d4fd8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "TABLE 76-4 COMMON PRECIPITANTS OF HEART",
+      "sha256": "fb2acd0165b2ab4b22d80403c6a09b9510ef08798c313d59bde247ab10c45f83"
+    },
+    "concept/hospital-guardianship-medical-certificate@2bd21d8de4d2547a94e2f60bd04d445802fb0ce27c8ed0ccb240b25132973d3b": {
+      "source": "required-reading/5MedicalGuardianHospitalization.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "המסמכיםJהנדרשיםJ JיוגשוJבמקור ו מודפסים JאוJבכתבJידJקריא Jבעברית",
+      "sha256": "3029e60e3a33f8d1310be9f3ff4360a28d816d8a5cac2e4c11539624eb229fb1"
+    },
+    "concept/hypokalemia-in-acute-colonic-pseudo-obstruction@b63486c25eb860b5de93f6a3b5c9869b483bd1bd256db76c8ecab32d00d15c6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1361",
+      "firstSix": "Hypokalemia should be excluded in cases",
+      "sha256": "00ac31092f68fe8f11bbd1fc06c4c179a7b0aa7a95e3ce551e67f02b1fb41604"
+    },
+    "concept/inpatient-post-fall-multifactorial-evaluation@12c91cb679dc69b1bb7bf367cd81c9346e475e60c58aca5b7c6325218a913198": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Such assessments should have good predictive",
+      "sha256": "cb5fe01ebaf8478f206561658b4298a6af86cc5ab03401b7eea340346eda5063"
+    },
+    "concept/inpatient-post-fall-multifactorial-evaluation@645350791cb1354ea2a7d5152c0c7aac4a8232e4bf65d7cccfaeb5732332f2f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab"
+    },
+    "concept/inpatient-post-fall-multifactorial-evaluation@c9b5fd9f4f40f426ced9668d3b60e5ecd60d20d13004303d6720360ce7088588": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab"
+    },
+    "concept/inpatient-post-fall-multifactorial-evaluation@ebf4d3c3d39ad732a6929a1e2eb9550755a1b0f3f456c2d127f5adc9577bc49b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "This information should then form the",
+      "sha256": "77259043878fc0faa12a66e917ea5e880adf6df15d59b579945a70fe8a8ec87f"
+    },
+    "concept/ischemic-heel-eschar-no-debridement@71c859cfd2d53854ab8ca210c4bd94946e3285103dab16d6b8480a60e1d0524e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A vascular assessment prior to debridement",
+      "sha256": "3750447a30fa30530b0e509ba228e36ef4b33a4e0cc15ce43fad0a5bde82133c"
+    },
+    "concept/lecanemab-cdr-sb-slowing-in-early-alzheimer@dab3f69e1160fee0316e925de6a54f89941f235dd0fbc2755173af75d45d9026": {
+      "source": "exam-cited/Dementia - Lecanemab trial NEJM 2023.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In that trial intravenous administration of",
+      "sha256": "b5a4340c092314302d5babfe36c5abc1a80db99bc14af056dbf28189bb675316"
+    },
+    "concept/lecanemab-cdr-sb-slowing-in-early-alzheimer@f5605d7b3edbcae692aa5dda97c5a6498cbef8a5b94ed65e7cbb3977cd0be2cd": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Alzheimer disease can be treated with",
+      "sha256": "c5a8b50d9cbc5a71cc1e66d0141317e77ff82ff5c9c1c1cd10c14cfe8690a660"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia@05cfd90f3afc9b1992d138738fbbeba0223372e80c3a5850c0917edcdb093b39": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "The neuropathologic basis for nearly one-half",
+      "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia@1ec25a3083cc03779ed9f64f1f8c9310763f9c944f74c538b61c4d4ad366ed9f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "In addition to changes in personality",
+      "sha256": "c004d3130d2d583c6d89a583928dfa64832afa43723622dc0c39b00555b037e4"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia@28709ebedc19bed538d73c418082dbec29f95dd6c1caf6aad82276f59f1a0aff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Structural magnetic resonance imaging MRI often",
+      "sha256": "8d088d0b7244c99bbec215b927ded98002ec142a70b116960a94d2b8a6feaf61"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia@6bcff5cf8ac750a0becdcae57d4b10d3f50f0f21b6ba281b8a2b0171e3b02da0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia@8b7dea521de756c7b05b6dcc1bbc540db8b1321fe551a7bc2cbfd334cf54bbec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "concept/long-term-ppi-adverse-effects@11502338cd5ff687c9f96cdad93569a053fe40242e8c1882cdff42851505757a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1322",
+      "firstSix": "The potential adverse effects of long-term",
+      "sha256": "c0f78d40f24872dcda0233122372f1d8791113addc1a0856c5115814fd926409"
+    },
+    "concept/long-term-ppi-adverse-effects@1fa5c1153d09b6278e358974c007e03269caa5fe2b156b7d2c139876d7fcea70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "Indeed meta-analyses have demonstrated that PPI",
+      "sha256": "ed1f8007de3e4efbaa5794c56b22a0200d21800363e2b76f74a357b9bf327abe"
+    },
+    "concept/long-term-ppi-adverse-effects@587eff005d73e464c45f10145a14dc901e8b7497c83fd6741760d8fe35a4adc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1323",
+      "firstSix": "A series of observational studies have",
+      "sha256": "21ba87ad9279027db2ef44bcc57c8a3fe421861836afed4cd779a86d9ba8216e"
+    },
+    "concept/lower-hba1c-floor-with-insulin-therapy@9ffc96967e01283be43526bbad51de3c9c8a7abddb8df094021e104148cf09d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "concept/malnutrition-and-bisphosphonate-avoidance-in-older-dialysis@1da757fa3ff3af5c33ded15e9b553c33004856ea78e90de920eb97f197d52adb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Bisphosphonates are contraindicated in patients with",
+      "sha256": "718c764f8b4dae4034c5c0d29807723244891ce11411a3e310e55a2c75cbc188"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis@1c29cbb928d693b881cc5e54558821386b17d0f4f80d113ff88b1d93d8a095a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "TABLE 133-3 The Modified Duke Criteria",
+      "sha256": "c287356aff1d30c27732ccbec652b1d098fa7c98742d27219e0fc779cf9029d3"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis@246400c326f894896789da1929c04f072e28ccf0877ea17684d3673109bed0e1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Echocardiography or cardiac CT showing vegetation",
+      "sha256": "24ff3307f5807b5833ce382df649d6b1c8628f752b80eb046371c3a3c94dcaf3"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis@a3972ff946a89c6a70cf286b5b53372afad2683e4458e49ef5f410df22fbc12c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Clinical criteria 2 major or 1",
+      "sha256": "b0be31f2e5b1285a814558e7468dbefed6d9a236f9ef455fc67ea2daa2b94eee"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis@b82679b5d1122244174ace18631887cd478a5cc997b104ec4e45043d81b5e688": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis@cee97dbf517100624ba81c421af49e004d48b23c702ba49296b2853482420193": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Clinical criteria 2 major or 1",
+      "sha256": "b0be31f2e5b1285a814558e7468dbefed6d9a236f9ef455fc67ea2daa2b94eee"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@175ab73d72746efadb10f141f8a1e62427f60881075c8b073e1527f143dbb7c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Unfortunately many of these studies use",
+      "sha256": "f217a8185e8e85e37a925b827d7095b2a21cf058689dcbd38d7a9a21ae7766a2"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@4b4da3a0c258c1f09eb8a15a19edfd08a5644b156f24fcdb297df694602c3ce2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1264",
+      "firstSix": "Subsequent studies have not reported data",
+      "sha256": "cb7ae81424fb1b3873960b4c7e2f698b261336d0e2b1c8263a0c4ed610e62708"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@c7e280b997219da3dde7e16aa882cb622e83812ae40ac020e88ec96c6ccc8f9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In a multisite study of 200",
+      "sha256": "f4df0a62907a6f2b1d44658a562e8cf9c5b2b868822b0e31883ca63a41d28876"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@ccab33f19485aae1c46b4142584420ce3215ef63f9668e978c5f59312e8d9044": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Management of Shortness of Breath Nonpharmacologic",
+      "sha256": "147bd2a854ef5400289304314bbb11f5a863e19d149a70da2cb184f76e1b7baa"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@d0c57f36a506d6e5bb72190553cc4d896de5b4dd5fa808aac9db39aa3fc3a301": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "Nonpharmacologic approaches that can be helpful",
+      "sha256": "4e447f95b474f57dd0c0241130f40638ffc22caabae6a5de1ad2757ac6566c1c"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea@f99bfbaffa05e2ccd2242a8ad08a46921202448402d62753da9664ad764eeac8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1074",
+      "firstSix": "In patients with refractory dyspnea opioids",
+      "sha256": "0933bccf99ffdebdee5ed969c1afccaba034344ec48ccf15bd98dc0d2368898e"
+    },
+    "concept/normal-cognitive-and-social-aging@35a59c167e364f11fe029c231e2f83fa517338b6aff004ecf6d3f158299eeba7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 855",
+      "firstSix": "Lastly semantic memory such as vocabulary",
+      "sha256": "84df02262b25cd1482b1fa44e773cd0ef8258b951203d63b2b4ada4afc51ad20"
+    },
+    "concept/obesity-risk-in-hand-osteoarthritis@c6672109a3d771ce7b890d783e28fd96f0b7e2264fcec0c81c2fc34417fbab75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 780",
+      "firstSix": "Obesity is also associated with having",
+      "sha256": "c23cb63c7bea4c05bf9215652de709930bbe7c15520b2516b6a49cd536816b4a"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk@02537fab5bdb76c0022f0ab0a1552e6f99db806b907330a022e3aad07177c87f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "For each standard deviation below peak",
+      "sha256": "8f9f67e37b5029332a9da0a90816c0d4bf21a13d46f0c55eefc59e39327616c6"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk@36cba13572548d05b4a73d1b729c716768663d097f4c450069cdca86d43048a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "However usually 2 years between tests",
+      "sha256": "33d3834fc4525abbcd99a9f61784c6d5c062d70953bbd85fffb7c8e89fcbdde4"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk@c13e9da4253b8abc0cebc239bf9ad3bb06efdc642064ee825545711187b8ff86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "Greater than 50 of all hip",
+      "sha256": "3ac1cd4a831d1e313d6a4a3e67d8841438213d27b795c5c6886b39593b87bda8"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk@f71163b7dc6a3ffe10a51276bf92f0bc53030fef8097f6638a163ade532dc00c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 759",
+      "firstSix": "In addition individuals with osteopenia could",
+      "sha256": "5d11895d8edc4bd1c1fb1b95e57d978cf0a9dd8534443638cebb62c34790ba51"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk@fcc8a2cbc185a4140a97747d02f3582af078d1687af79b22907551a07f92bab5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Biochemical markers of bone turnover yield",
+      "sha256": "15ac5c075fc0e995710ad02d486f5b47b8a577dc6f45f413bdf25bd08de1d84d"
+    },
+    "concept/parkinson-dementia-clinical-predictors@55debb6ac6ef366c61b0af3fce829d8b0162f6318eda17f9b8ad17b46e76391a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "concept/parkinson-dementia-clinical-predictors@ced9677ce3383ee31e0cb62f36cc7b162091545b67eed49bc3f840cad645401c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "concept/parkinson-dementia-clinical-predictors@d5cc40be4e97028501ec1e0db581da0c11339fa6023629a7eb7c0b8fe35be7bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Depression and visual hallucinations may increase",
+      "sha256": "cf8cc6a1bc21a639004f68a2e36fa16e5f49e29a80ac871c51301dc59ff5edcd"
+    },
+    "concept/pre-exercise-medication-review@8fe9ccb4f9198976819650ea11b5b746cf3c88c4572ddbaaa317b082d1691439": {
+      "source": "Hazzard 8e",
+      "locator": "p. 813",
+      "firstSix": "In older patients with diabetes mellitus",
+      "sha256": "2245b969e24173f61a74c080ca9273c53b8cdf449cbf604d6f53c2b9054c0f0b"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@0d20ddd14cd7a98ed450672d6bf6f5230e95e186bb9025680fd5c3b7cf34ebfe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Although a person who has already",
+      "sha256": "1ac0cc01fd907c7955f366056924429e271cdb52322dbf7ae694d3ea5c39cbf5",
+      "continues": true
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@1fe6cf912de57077fb6fc9bd66e8b5e9a64d03cebff47914c9992f0e424757f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@5eacf02c3af5f5059df9888ff3771f6d5dbece526b60f0826356a3409210ce06": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "First-line therapy for the management of",
+      "sha256": "992f6d8e3afc51503f03ceda10916697c912b151f25d86c2249c7a29713bad3c"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@70f37b0e67eab157e36562b8874e3b5082e1b3cde204c64188b051c038e611ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@71b17c8bed41dd4cf97579f9aba6b9aa8de0718b53034b6b9b8dec38173747c7": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "No recommendation was given for systematic",
+      "sha256": "5441c017aeed4b34f3a07742b749d5b80b8b250b4b8830d03e7ca96a210fcf84"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@a0ab6981409ad57f98d165392d76ebdf88ad74d50280d5721e49e1f795efb065": {
+      "source": "guidelines/PubMed-31641726-Dent-2019-ICFSR-physical-frailty-guidelines-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Protein/caloric supplementation is recommended when weight",
+      "sha256": "f62e256897059cc56e9f3f74664c8c0d33739d1d3b7012abd01a33dcc02f3c54"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@dcfc1680001898ac0cc7faf93d1e0bc8f6ac748d64dff24730e213dbe52e96a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "Those individuals who meet at least",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning@e725b2499565982465bf1e41938cbfd988ca7a4a4f1600d8cd91bccfa4100467": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "concept/pressure-injury-cellulitis-systemic-antibiotics@100b03dfd3f4ffe35340f64be3e4c40bf5f4c04f1b732ba0ca05f41d639fdd5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Do not rely on cultures of",
+      "sha256": "059010c1d5a607b5f6dea67a0ae857aaffeccf2e3c94ae541156163803ab5feb"
+    },
+    "concept/pressure-injury-cellulitis-systemic-antibiotics@15fd594e8ed60dd30174e4b2cb94f3fabee297bafbdaa014de78e987ad63e2b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Therefore NPWT therapy should begin after",
+      "sha256": "f154ba0c5a249307442c48e8fec8e2182d67cb66510dbf9e8f0e06c7993d0a12"
+    },
+    "concept/pressure-injury-cellulitis-systemic-antibiotics@19cc10900e49950a6b34c5199a62b83323a5fb13629b25d8642730eb1c0f0f9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "NPWT is intended for use in",
+      "sha256": "3b1a415f0dc60ce62eb8ccffd1c93b49e0230940ca7fded3dcfb9046135c2e43"
+    },
+    "concept/pressure-injury-dressing-selection@0e9e176b10e57bd3609d34e5e36caef4cc0063168e11af30a5fea737fddae942": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "concept/pressure-injury-dressing-selection@19cc10900e49950a6b34c5199a62b83323a5fb13629b25d8642730eb1c0f0f9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "NPWT is intended for use in",
+      "sha256": "3b1a415f0dc60ce62eb8ccffd1c93b49e0230940ca7fded3dcfb9046135c2e43"
+    },
+    "concept/pressure-injury-dressing-selection@2fc0e95454c5a4bc0729224f2df2b507ac0564094ca99b5002681879f06f252a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "May dry out should not be",
+      "sha256": "f8be2dc514441d10712e4a6a0552919ba64b239ed838121030654b81f031cf6e"
+    },
+    "concept/pressure-injury-dressing-selection@32a2a93594b7138a8b5065dd69f0b3d9e774bff45641c3c7a9c7ebfc92b13ab8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "These antiseptic agents have been shown",
+      "sha256": "1e95c7ebf07962aff31cee8e1f4d230f8380defe3a9ed553be8d298b78bb068a"
+    },
+    "concept/pressure-injury-dressing-selection@a3e93f5316ef630c1b48359a4d108790eaff94f4e247906e78d000cfc36f7caf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Some require wound irrigation for nontraumatic",
+      "sha256": "8dc22743aab685c009298514d8a718eef733b74c2249cfd9543c8c74b50913f5"
+    },
+    "concept/pressure-injury-dressing-selection@e304373e5442ba7076bc88f552bb1c57fbcadac1980d2cf9e5e4a37930ec09ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 694",
+      "firstSix": "Waterproof inert Hydrofibers Pads wafers ropes",
+      "sha256": "64aae1e8ebeebb339ffdb356d929b2d16543b61d8164f009fd56ae2e879d7a39"
+    },
+    "concept/pressure-injury-dressing-selection@fca918ed4c6048c00d09020c23ba4384b3d0f3bb1fd5f79507b8a47b624a08fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 693",
+      "firstSix": "Not indicated for heavy exudate limited",
+      "sha256": "70426fba1d66978298c5dee06640b3f2d35d3ee4d54b249484cd9c57c85a152c"
+    },
+    "concept/pressure-injury-zinc-protein-supplementation@01887d9051bd23ebedfc933828fa5e6a3f997ddc5f9e96edfef4cc22fd97fe7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "concept/pressure-injury-zinc-protein-supplementation@5cce043bdc2ec52d37c859664b6c42ef68c17a3ae1cb799fcc0b404d297a3d12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "concept/pressure-injury-zinc-protein-supplementation@d99318bd7a8373c9a3bf9963128838e8c5113f3d6738d5b36db1ba7ae2c5f4bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "concept/refeeding-syndrome-electrolyte-shifts@c560382893cfd03dc0c2d0bea6d3203df0bd61803eb7cbc2f8b133b2eff047b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 431",
+      "firstSix": "TABLE 30-12 ADVERSE EFFECTS OF ENTERAL",
+      "sha256": "0831d27545d3ff1423c46e15aefc9e9d43be9594718e6d525bf708b8ec2f1820"
+    },
+    "concept/stopping-spironolactone-in-hyperkalemia-and-low-egfr@126b8e8fdd261d37e17f2a7ee94ca9aca42ee9780acaa20a536ce1f8b9b9efb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "These agents are contraindicated in patients",
+      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
+    },
+    "concept/stopping-spironolactone-in-hyperkalemia-and-low-egfr@32462375e8dd351706c404d7a7811f73388b9a17fedb131fe37318794775cc3d": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients taking MRA whose serum",
+      "sha256": "4a01b88bbd9fd5635bbfc24a15c7bd911976fb4d7225626cda6a59c289183c07"
+    },
+    "concept/stopping-spironolactone-in-hyperkalemia-and-low-egfr@4a1b74987d0be171dfa97645f11a03e97bad9d1ff035662f417fcdc40bb915a4": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients taking MRA whose serum",
+      "sha256": "4a01b88bbd9fd5635bbfc24a15c7bd911976fb4d7225626cda6a59c289183c07"
+    },
+    "concept/surgical-evaluation-in-resectable-chest-wall-nsclc@0b501b553804408b4d23e51c7150cb85e4c247d820feecfb42996604ceafde69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage III NSCLC due",
+      "sha256": "5a788af99a5b8faf251295c013971b48fb2ed6082a7b84f03bec85560eb26ba8"
+    },
+    "concept/surgical-evaluation-in-resectable-chest-wall-nsclc@14641e526dbb980780dba2280c15071a7d259f751b801a19180eb8a7a74b0875": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage III NSCLC due",
+      "sha256": "5a788af99a5b8faf251295c013971b48fb2ed6082a7b84f03bec85560eb26ba8"
+    },
+    "concept/surgical-evaluation-in-resectable-chest-wall-nsclc@3aed9237840e1205c0d2ff3f28f62ec26d81b06c24e4d04b8f6e83d8a5d03af5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "However stage III is usually attributable",
+      "sha256": "2f519461381c08ba768133b2e8da44698634d26b50d0e6a23b87fdd2b80f60fa"
+    },
+    "concept/surgical-evaluation-in-resectable-chest-wall-nsclc@52bb7765dc2c3d3584cc809554841fb21807496a72a776f35a642f3c12cbc5cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "Patients with stage III NSCLC due",
+      "sha256": "5a788af99a5b8faf251295c013971b48fb2ed6082a7b84f03bec85560eb26ba8"
+    },
+    "concept/time-to-benefit-screening-and-bp@a3c2e221376a2dcc946c16ad988d40eb432096d2c41e04e68883daad7d75a375": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "In this analysis we found that",
+      "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
+    },
+    "concept/urgent-temporary-medical-decision-maker@53514a803044c9ee58e6127c9a425dc25741c43dd3562f641f64749ee07b1df8": {
+      "source": "law-sources-2026/amend16.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 לא היה ניתן לאתר במאמץ",
+      "sha256": "5c04316b7e50282873f197d6d839520604c1819c8b687b15e6e658ff836527e0"
+    },
+    "concept/urgent-temporary-medical-decision-maker@726f035e8866dd6abefd1fbee5eae3434e318a76b6484c6e3db06bcc7e0ba7e4": {
+      "source": "law-sources-2026/amend16.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
+      "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
     }
   },
   "corrections": {
@@ -9188,6 +10059,250 @@
     "question/pq-e4e74e53ea7131df": {
       "issue": "explain-p1#5",
       "change": "2579a03efd71b7f86cf8f3eeebb5fd15793ec716b8df3d594da313c32ab240ed"
+    },
+    "concept/acute-polyarticular-gout-and-urate-safety": {
+      "issue": "check-concepts#50",
+      "change": "7fca795e140da535087ed91910a76ada178e0cbc4f839cbfa475f7d7ce689116"
+    },
+    "concept/androgen-deprivation-cognitive-and-bone-harms": {
+      "issue": "check-concepts#46",
+      "change": "6f4282dc811482c2932f58ff6af2a379b3b946df06bc6d623767cdb246bb0f73"
+    },
+    "concept/antidepressant-placebo-effect-and-monotherapy-titration": {
+      "issue": "check-concepts#38",
+      "change": "df137a2f384557ee2c0dd8b3e33a41680eb7b5c6d5ab5f66ea9ded628cc60d92"
+    },
+    "concept/aspiration-pneumonia-medication-risks": {
+      "issue": "check-concepts#14",
+      "change": "c35f6806c322a85e2e5e25cbea459ba104985f190faa4f2170a9ff865b75dbb5"
+    },
+    "concept/assistive-gait-devices-and-cane-stairs": {
+      "issue": "check-concepts#25",
+      "change": "24c227d92fe020db5186ded16f40afdbb303b3ac70607f3a96bdd4f56113d345"
+    },
+    "concept/avoiding-high-dose-bolus-vitamin-d": {
+      "issue": "check-concepts#22",
+      "change": "240f1dddb1d5d682303f591a81778dcfab952cdbe39ae63181d3db4da82147fb"
+    },
+    "concept/barthel-index-versus-fim-burden-of-care": {
+      "issue": "check-concepts#26",
+      "change": "d9422e2889929fdf7cdd8937b97a88320cbef8cfbffc20c6f1ed04c29e7b75a5"
+    },
+    "concept/brookdale-income-supplement-trend": {
+      "issue": "check-concepts#9",
+      "change": "7d2d1592db6e1525ccbbf21293c102e272240fd1efbf42c072378ab2ff41e6d4"
+    },
+    "concept/brookdale-life-expectancy-at-65": {
+      "issue": "check-concepts#8",
+      "change": "ca661c44304d90ab2d0eb6887c07f7f51f93124814be2b0b299cc9aedc4f564a"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes": {
+      "issue": "check-concepts#71",
+      "change": "93f2c61ed930c7310b750d538725b12075e0d6dc7f9931f20ed22489fd72c3bf"
+    },
+    "concept/ckd-anemia-esa-initiation-and-ceiling": {
+      "issue": "check-concepts#44",
+      "change": "3dc4a1bdfeb8d9a8b9901bb7b2433c65071781c7d5004a302a11e826679237ec"
+    },
+    "concept/comfort-hand-feeding-versus-tubes-in-advanced-dementia": {
+      "issue": "check-concepts#33",
+      "change": "a03ae87da4533481425547886fc5ea552b8c8d97ad74810064a5880cc94359dd"
+    },
+    "concept/competent-refusal-dialysis-and-nutrition": {
+      "issue": "check-concepts#4",
+      "change": "5dbdf14f8982ae96c182bd04a05b22a7fe61199bb52de6cdc8aa034c95d913af"
+    },
+    "concept/court-authority-to-dismiss-guardian": {
+      "issue": "check-concepts#7",
+      "change": "bbb03d9c59f5f1f28a2f8d029481c040f8baa528e128536c6e122f1ffb82bb1a"
+    },
+    "concept/cte-postmortem-neuropathology": {
+      "issue": "check-concepts#36",
+      "change": "d929160b6a5e2279eb99e40fdc6267f27fd131d871750823918a2cff1ed53058"
+    },
+    "concept/curb65-pneumonia-severity-thresholds": {
+      "issue": "check-concepts#42",
+      "change": "ca448552c45dd65ca56ebef6189450c7379e2d742cfa30ebc31d6e6a77469799"
+    },
+    "concept/delayed-tubular-nephrotoxicity-of-aminoglycosides": {
+      "issue": "check-concepts#43",
+      "change": "46dbfb70bf6652c372102408ef2c725587d4abce1f58d12ea91b6a94db1ba68f"
+    },
+    "concept/delirium-dopamine-acetylcholine-imbalance": {
+      "issue": "check-concepts#30",
+      "change": "fa92d8d17d3340cc537140533ed4ca200b410a88a210cb7424c8887521bd71e8"
+    },
+    "concept/dying-patient-responsible-physician": {
+      "issue": "check-concepts#3",
+      "change": "03368d6da1bfee9507a1197a3fbfc10d56a79802ad0fe33a72339d7885ad8272"
+    },
+    "concept/early-nonsustained-vt-in-acute-stemi-reperfusion": {
+      "issue": "check-concepts#41",
+      "change": "ca77dafa2e0dfd3ca43692f2dc09e23123e47be2c967070db8dee8a8af678e71"
+    },
+    "concept/early-postoperative-hip-mobilization": {
+      "issue": "check-concepts#70",
+      "change": "85b84ac546d8530d6e66d4ef13f6994e7453b3e3bf0e998cb20c15d588d9655a"
+    },
+    "concept/ed-informant-versus-performance-dementia-screen": {
+      "issue": "check-concepts#12",
+      "change": "510100ce0c24380cb8866fe534bf9233fe9fb39de09802a05566f7d273597232"
+    },
+    "concept/end-stage-dying-patient-emergency-withholding": {
+      "issue": "check-concepts#5",
+      "change": "ffc21908215d4b87ab4ee95a31d0b723c7944661c8a819fe863d4d915921d11d"
+    },
+    "concept/enduring-power-of-attorney-multiple-agents": {
+      "issue": "check-concepts#0",
+      "change": "917287af7f9632a9a1db76a487375ba3345cd97f366239d7eb93a0ec08acf1b2"
+    },
+    "concept/fever-of-unknown-origin-causes-in-older-adults": {
+      "issue": "check-concepts#49",
+      "change": "1713ffd06849cc8eaf417ff3b43ee78b4086a4f0c0dcab28625b03dc8d648969"
+    },
+    "concept/geriatric-functional-status-placement": {
+      "issue": "check-concepts#1",
+      "change": "f20d8537dcc57bddb6ceab29168da110487f04210f8298b6b57531ab00bfd540"
+    },
+    "concept/giant-cell-arteritis-1990-classification-criteria": {
+      "issue": "check-concepts#87",
+      "change": "36a08ffd982a3bd82181cac3ccf405a4e86fda0eb307641af6e510b5ba76445c"
+    },
+    "concept/glucocorticoid-red-flag-in-older-back-pain": {
+      "issue": "check-concepts#51",
+      "change": "ce8805f9ad665f3fb8eeff5183038361e66d8202bf0f4d6e31032a3998ad9398"
+    },
+    "concept/high-output-heart-failure-causes": {
+      "issue": "check-concepts#81",
+      "change": "60f6fb8f352647a7b6130ff6d0b8a23cfb7b8b4f80b28c93a01e7a7a019203ea"
+    },
+    "concept/hospital-guardianship-medical-certificate": {
+      "issue": "check-concepts#56",
+      "change": "1edf3c0b45e74a16145576a52f4a80af4e526f34aa4dc21952602f20902037a3"
+    },
+    "concept/hypokalemia-in-acute-colonic-pseudo-obstruction": {
+      "issue": "check-concepts#85",
+      "change": "fd813cdd4923b1fa1d153bfdcab66f6d529c76380df20a1c98c6ea398cb75bdb"
+    },
+    "concept/inpatient-post-fall-multifactorial-evaluation": {
+      "issue": "check-concepts#17",
+      "change": "752e88cbc8e88595f80181b02bcdb73d8324d99a3d2997bde15fd6b2d6edb283"
+    },
+    "concept/ischemic-heel-eschar-no-debridement": {
+      "issue": "check-concepts#63",
+      "change": "d543bb359319eac774b53b476556519990dc922871174d70b95e6cba7f15bc64"
+    },
+    "concept/ischemic-stroke-carotid-and-lacunar-mechanisms": {
+      "issue": "check-concepts#35",
+      "change": "db70ef5f139ce6b93e78f03bc3608d8c07aeb539fa90d51972b25a4a6a76258e"
+    },
+    "concept/lecanemab-cdr-sb-slowing-in-early-alzheimer": {
+      "issue": "check-concepts#31",
+      "change": "e509c5b8faa2c2aeac7e8e0d84f2bb1d8077e9333a57fed85a40ab6f47e938ed"
+    },
+    "concept/lewy-body-versus-frontotemporal-dementia": {
+      "issue": "check-concepts#32",
+      "change": "ee4e837329eca2727975dd134a7f1822f315947d45978e6651ae680277c7fe96"
+    },
+    "concept/long-term-ppi-adverse-effects": {
+      "issue": "check-concepts#13",
+      "change": "63fb59edbb59a54d9a161781d24047366ba750df63e5f5fd5b9e4755ae1d299b"
+    },
+    "concept/lower-hba1c-floor-with-insulin-therapy": {
+      "issue": "check-concepts#48",
+      "change": "c9a586050adc7ae6efde753c30912d02389d1a25046d389392a94b26b55cb5ac"
+    },
+    "concept/malnutrition-and-bisphosphonate-avoidance-in-older-dialysis": {
+      "issue": "check-concepts#84",
+      "change": "6a22e01dbe41490c2ea9f4ebf2bb576f148b0730415ac98c60d99a2d9b51dbb1"
+    },
+    "concept/modified-duke-criteria-in-infective-endocarditis": {
+      "issue": "check-concepts#52",
+      "change": "9efc87c1a40fc4df0bf2f870dde6bf4c751f4a7cbe4afae257f6bb60120ac288"
+    },
+    "concept/noninvasive-ventilation-for-palliative-cancer-dyspnea": {
+      "issue": "check-concepts#39",
+      "change": "0a9e8f82fb917cd7888260d9b2bc8f32f0514b7fa41ae065f5ca45e363f491dd"
+    },
+    "concept/normal-cognitive-and-social-aging": {
+      "issue": "check-concepts#28",
+      "change": "926eed8355ed79b606e9c7d774c95595ad371882143fe7a8e8aabba3cdc82f68"
+    },
+    "concept/obesity-risk-in-hand-osteoarthritis": {
+      "issue": "check-concepts#23",
+      "change": "0d6ed7c7a4a265895b4e0d5015ea8313486d4b25bb77ff437406858d518cc2d6"
+    },
+    "concept/occupational-therapy-adl-role": {
+      "issue": "check-concepts#27",
+      "change": "2a8a3c3e48e759f70851f1e923e5d7d52cabe97af25b3586d1dae6dfdca318c1"
+    },
+    "concept/osteopenia-fracture-burden-and-clinical-risk": {
+      "issue": "check-concepts#21",
+      "change": "d07f685293b6ec3c5688414c5d9e014f677ed7ed9e336584364790cf5cb46f45"
+    },
+    "concept/overflow-diarrhea-from-fecal-impaction": {
+      "issue": "check-concepts#45",
+      "change": "d08917a57364cdad6e76e2dc436efa7956f91a656d7ee1854019a71b3dbd6078"
+    },
+    "concept/parkinson-dat-spect-versus-essential-tremor": {
+      "issue": "check-concepts#34",
+      "change": "915c625067004120f5243ae086bd90369ba2895e767efc04b97861011fe585fa"
+    },
+    "concept/parkinson-dementia-clinical-predictors": {
+      "issue": "check-concepts#77",
+      "change": "b3fa83261c02c7505076bfbd2d426aef0db4ded44c83b57eef616b378f4d5cc1"
+    },
+    "concept/phq9-depression-cutoff-and-symptom-counting": {
+      "issue": "check-concepts#37",
+      "change": "e679f99ed50e464872b2a24d8532c29b134edd9b677ea166dd2c09588625afb1"
+    },
+    "concept/pre-exercise-medication-review": {
+      "issue": "check-concepts#24",
+      "change": "cf5aa8a2465d4f3a8cd8d74e8c7e4f2f204262fdecc2ec4a49633d1c8a9086ee"
+    },
+    "concept/preoperative-frailty-prognosis-and-planning": {
+      "issue": "check-concepts#16",
+      "change": "e3852eb1bd20ea67282d4fcc92a8035ca25cd090b8cbeff24e006faeb508435e"
+    },
+    "concept/pressure-injury-cellulitis-systemic-antibiotics": {
+      "issue": "check-concepts#20",
+      "change": "412d0f3b282f51f60f0b78a35335ec2741424ad40cfc5531c663df42b9c96ec3"
+    },
+    "concept/pressure-injury-dressing-selection": {
+      "issue": "check-concepts#18",
+      "change": "cd2135058b571e12c55f711af93a2719927085d71b8886ea802f1e3e146ece7b"
+    },
+    "concept/pressure-injury-zinc-protein-supplementation": {
+      "issue": "check-concepts#66",
+      "change": "97f7ebce74e3e23107d6db860b59e8e7c67094fb34a0650f6d50540194599d41"
+    },
+    "concept/refeeding-syndrome-electrolyte-shifts": {
+      "issue": "check-concepts#61",
+      "change": "00ebbd66e76fa7b692dd8379582664fbe484451c4c3088429ed952dd4644e638"
+    },
+    "concept/statin-myopathy-incidence-and-interactions": {
+      "issue": "check-concepts#60",
+      "change": "f00905de4f1d9f1491b8e78da2a1a466a1f7032fb89a5e76fc79ddfa80e3cda5"
+    },
+    "concept/stopping-spironolactone-in-hyperkalemia-and-low-egfr": {
+      "issue": "check-concepts#40",
+      "change": "47e8506bd4d39353ba32350534cd136c3577d89a9b20c423773752c14fe1af51"
+    },
+    "concept/surgical-evaluation-in-resectable-chest-wall-nsclc": {
+      "issue": "check-concepts#47",
+      "change": "aff67d2e9e4b7f04bd1cfad0c31b3283317518eac993606a1c5991ff0b137c2c"
+    },
+    "concept/syphilitic-dementia-presentation-and-testing": {
+      "issue": "check-concepts#29",
+      "change": "d45d278106bfae7ebfb7dbd18ac9afac8f21878c0b4d2b6d6c1cd848140a3f3b"
+    },
+    "concept/time-to-benefit-screening-and-bp": {
+      "issue": "check-concepts#11",
+      "change": "da41ff8b04705c9935db6f5eeb90ea4b33499350f29f24df67867590ba7c9c27"
+    },
+    "concept/urgent-temporary-medical-decision-maker": {
+      "issue": "check-concepts#6",
+      "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91"
     }
   }
 }
