@@ -44,7 +44,7 @@ Slow **gait speed** alone predicts in-hospital death, major complications, and f
 | --- | --- | --- |
 | Frailty phenotype | 5 physical domains | Research use, postoperative delirium |
 | FRAIL Scale | Fatigue, resistance, ambulation, illnesses, weight loss | Delirium, emergency-surgery risk |
-| Edmonton Frail Scale | 10 domains, 11 items (max 17; printed table says "17 deficits") | Postoperative complications |
+| Edmonton Frail Scale | 9 domains, score 0–17. Printed table says "17 deficits" | Postoperative complications |
 | Clinical Frailty Scale (CFS) | 9-point judgment scale | Mortality, nonhome discharge |
 | Risk Analysis Index | 14 items (age, sex, cancer, comorbidities, residence, function) | Outcomes up to 1 year |
 | Frailty Index | At least 30 health variables | Mortality, sensitive to change |
@@ -64,7 +64,7 @@ Match the frailty instrument to the clinical workflow and outcome of interest. T
 - Physical or occupational therapist
 - Social worker or psychologist
 
-<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–620</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al. 2010</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p371">Hazzard pp. 371–373</a>, <a href="?chapter=27#p375">375</a>, <a href="?chapter=27#p379">379</a> · <a href="?chapter=27#book-table-27-2">Table 27-2</a> · <a href="?chapter=42#p619">Hazzard ch. 42, pp. 619–623</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20510798/">Makary et al. 2010</a></p>
 
 ## Nutrition, function, falls, cognition, and mood
 
@@ -166,7 +166,7 @@ Order **pharmacologic stress imaging**, such as dobutamine echocardiography, whe
 
 > Current practice (not the book): Before intermediate- or high-risk surgery, measure high-sensitivity troponin in patients with cardiovascular disease, cardiovascular risk factors, or **age 65 or older**. Also consider B-type natriuretic peptide (BNP) or N-terminal pro-BNP (NT-proBNP). — European Society of Cardiology (ESC) noncardiac surgery guideline, 2022.
 
-> Current practice (not the book): Continue chronic beta-blockers and statins. Start newly indicated beta-blockers more than 7 days before surgery, never on the day of surgery. Hold renin-angiotensin-aldosterone system (RAAS) inhibitors 24 hours before high-risk surgery when blood pressure is controlled. Avoid prophylactic clonidine — Harrison 22e, p. 3908, 2025; European Society of Cardiology (ESC) noncardiac surgery guideline, 2022.
+> Current practice (not the book): Continue chronic beta-blockers and statins, and avoid starting beta-blockers on the day of surgery (Harrison [p. 3908]). Start newly indicated beta-blockers more than 7 days before surgery (AHA/ACC perioperative guideline). Hold renin-angiotensin-aldosterone system (RAAS) inhibitors 24 hours before high-risk surgery when blood pressure is controlled (AHA/ACC perioperative guideline). Avoid prophylactic clonidine (Harrison [p. 3908]).
 
 ### Organ-system aging and perioperative implications
 
@@ -187,7 +187,7 @@ Lower lung recoil, chest-wall stiffness, and greater **ventilation–perfusion (
 | Hepatic | Lower blood flow and oxidation | Longer hepatic-drug half-life |
 | Endocrine | Insulin resistance, lower secretion | Perioperative hyperglycemia |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · Harrison 22e, pp. 3905–3908 · <a href="https://doi.org/10.1093/eurheartj/ehac270">European Society of Cardiology (ESC) noncardiac surgery guideline</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–377</a>, <a href="?chapter=27#p380">380</a> · <a href="?chapter=27#book-table-27-3">Table 27-3</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · Harrison 22e, pp. 3905–3908 · <a href="https://doi.org/10.1161/CIR.0000000000001285">AHA/ACC perioperative guideline, 2024</a> (>7 days beta-blocker start, 24-hour RAAS hold) · <a href="https://doi.org/10.1093/eurheartj/ehac270">European Society of Cardiology (ESC) noncardiac surgery guideline, 2022</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-77f06f1660813e299868c240,mcq-c69b8e39936a3e480b518b24">Asked 6x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Pulmonary, renal, infectious, aspiration, glucose, pressure-injury, and emergency-surgery risks
@@ -371,7 +371,7 @@ Postoperative delirium after cardiac surgery | 30% | p. 379
 Postoperative delirium after hip fracture (up to, one study) | 50% | p. 379
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · Evered et al., Br J Anaesth 2018 · <a href="https://doi.org/10.1093/eurheartj/ehac270">European Society of Cardiology (ESC) noncardiac surgery guideline</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10853429/">Frontiers in Cardiovascular Medicine review (Kashlan et al.)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p378">Hazzard pp. 378–380</a> · <a href="?chapter=27#book-table-27-4">Table 27-4</a> · <a href="?chapter=27#ch27-harrison-shoulder">Shoulder teaching</a> · AABB guideline (Carson et al., JAMA), 2023 · Evered et al., Br J Anaesth 2018 · <a href="https://doi.org/10.1093/eurheartj/ehac270">European Society of Cardiology (ESC) noncardiac surgery guideline</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10853429/">Frontiers in Cardiovascular Medicine review (Kashlan et al.)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
 ## Perioperative anticoagulants, antiplatelets, diabetes drugs, and thromboprophylaxis
@@ -400,7 +400,7 @@ Confirm postoperative hemostasis before resuming anticoagulation (p. 380)
 
 ### Antiplatelets and coronary stents
 
-Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis. Stent thrombosis peaks at 4 to 6 weeks. Delay elective surgery 14 days after balloon angioplasty and 30 days after a bare-metal stent (BMS).
+Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis. Stent thrombosis risk is greatest during the 4 to 6 weeks after stent implantation (Harrison [p. 3908]). Delay elective surgery 14 days after balloon angioplasty and 30 days after a bare-metal stent (BMS).
 
 Wait 6 months after a drug-eluting stent (DES) for stable CAD, or 12 months after an ACS DES. Time-sensitive surgery can be considered 3 months after a DES when its benefit outweighs the cardiac risk. Stop **clopidogrel** 5 to 7 days before elective surgery, such as knee arthroplasty 2 years after stenting. Continue aspirin unless bleeding would be catastrophic, and restart the P2Y12 inhibitor promptly.
 
@@ -421,7 +421,7 @@ For glucagon-like peptide-1 (GLP-1) receptor agonists, American Society of Anest
 | SGLT2 inhibitors | Hold ≥3–4 d (≥4 d ertugliflozin, ≥3 d empagliflozin) | Prevents euglycemic ketoacidosis, restart when eating |
 | GLP-1 receptor agonists | Hold >1 wk (weekly) or 1 d (daily) | Recent data support individualized aspiration check |
 
-Pharmacologic thromboprophylaxis generally outperforms mechanical devices. After elective arthroplasty, prophylaxis often continues **30 days** after hip replacement and 10 to 14 days after knee replacement.
+Pharmacologic thromboprophylaxis generally outperforms mechanical devices. After elective arthroplasty, prophylaxis often continues **30 days** after hip replacement and 10 to 14 days after knee replacement. [Harrison 22e, p. 953]
 
 In medical inpatients, a **Padua Prediction Score** of 4 or more marks high venous thromboembolism (VTE) risk. This scoring has been compulsory for nonsurgical inpatients in Israel since 2014 (Lavon et al., Sci Rep 2022).
 
@@ -446,7 +446,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 ## Book quirks
 
-- Table 27-2 prints the Edmonton Frail Scale as having "17 deficits" instead of a maximum score of 17 across 10 domains and 11 scored items (p. 373).
+- The surgical table prints the Edmonton Frail Scale as "17 deficits", but the scale has 9 domains scored 0–17. [pp. 373, 621]
 - Table 27-3 prints "↓ Half-life of drugs cleared by the kidney" even though reduced renal clearance lengthens drug half-life, as stated in the renal text (p. 375).
 - Table 27-3 prints "arteriovenous blocks" instead of "atrioventricular blocks," which the accompanying prose uses correctly (p. 375).
 - The infection text prints Clostridioides difficile under its former name, Clostridium difficile (p. 376).
@@ -467,7 +467,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Cardiac deaths | Estimated **25%–30%** of perioperative deaths | [p. 375](?chapter=27#p375) · 2020 |
 | Adverse-event timing | Half occur within **3 weeks** of surgery | [p. 376](?chapter=27#p376) · 2020 |
 | Age >80 y mortality | **26%** 30-day all-cause mortality after major noncardiac surgery with any complication vs 4% without | [p. 372](?chapter=27#p372) |
-| Fried frailty | **≥3 of 5** criteria (1–2 prefrail), unintentional weight loss >4.5 kg/yr (>10 lb) | [p. 372](?chapter=27#p372), [pp. 619](?chapter=42#p619)–[620](?chapter=42#p620) |
+| Fried frailty | **≥3 of 5** criteria (prefrail: 1–2 criteria [<a href="?chapter=42#p621">p. 621</a>]). Text counts 2 of 5 criteria as prefrail [<a href="?chapter=42#p619">p. 619</a>]. Unintentional weight loss >10 lb [<a href="?chapter=42#p620">p. 620</a>] | [<a href="?chapter=27#p372">p. 372</a>], [<a href="?chapter=42#p619">pp. 619–621</a>] |
 | Frailty scales | Edmonton max **17**, Clinical Frailty Scale 9-pt, Risk Analysis 14-item (1 yr), Frailty Index ≥30 items | [p. 373](?chapter=27#p373) |
 | Malnutrition & weight loss | **>10%** (6 mo) or >5% (1 mo) prompts Mini Nutritional Assessment (~1/3 community, 86% inpatient malnourished or at risk) | [p. 373](?chapter=27#p373) |
 | Functional dependency | **1 basic activity of daily living (ADL)** associated with 75% greater postoperative death odds, 4-item Short Simple Screening Test | [pp. 373](?chapter=27#p373)–[374](?chapter=27#p374) |
@@ -483,7 +483,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 | Cognitive decline | **26%** (>60 y) at 1 wk (abdominal/orthopedic), off-pump bypass seems lower early (21% vs 29%) but similar at 6 mo (31% vs 38%) | [p. 380](?chapter=27#p380) |
 | Warfarin hold & reversal | Goal INR 2.0–3.0: hold **4 doses** to INR <1.5, vitamin K **1 mg** intravenous or 2.5 mg oral (24 h), urgent fresh frozen plasma or four-factor prothrombin complex concentrate | [p. 380](?chapter=27#p380), [p. 1522](?chapter=96#p1522) |
 
-<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · <a href="?chapter=42#p619">pp. 619–620</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
+<p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · <a href="?chapter=42#p619">pp. 619–621</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -532,7 +532,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-5"><summary>Which renal cut-off scores on the Revised Cardiac Risk Index, and when should pharmacologic stress testing be ordered before noncardiac surgery?</summary>
 
-<strong>Creatinine >2.0 mg/dL (177 µmol/L) scores 1 RCRI point</strong>; stress test only if elevated risk, <4 METs or unknown capacity, and results alter management. (<a href="?chapter=27#p377">p. 377</a>)
+Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p377">p. 377</a>]. <strong>Serum creatinine >2 mg/dL</strong> is a Revised Cardiac Risk Index marker (Harrison [p. 3907]). Order pharmacologic stress testing only for poor (<4 METs) or unknown functional capacity if results would impact management (Harrison [p. 3906]).
 
 </details>
 
@@ -592,7 +592,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-13"><summary>How common is postoperative atrial fibrillation, and what hemoglobin thresholds trigger red-cell transfusion?</summary>
 
-<strong>Postoperative AF affects ~25%</strong> (no routine prophylaxis); transfuse for symptoms or Hb <7 g/dL (70 g/L), 7.5 (75) cardiac, and 8 (80) orthopedic/CVD. (<a href="?chapter=27#p380">p. 380</a>)
+<strong>Postoperative AF affects approximately 25%</strong> of older patients (no routine prophylaxis). [<a href="?chapter=27#p380">p. 380</a>] Reserve transfusions for symptoms and possibly Hb <7 g/dL. [<a href="?chapter=27#p380">p. 380</a>] Current practice (AABB guideline, not the book): 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or preexisting cardiovascular disease.
 
 </details>
 
@@ -606,7 +606,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 <details class="study-self-check" data-check-key="27s:recall-15"><summary>How are warfarin, DOACs, clopidogrel, and SGLT2 inhibitors held before elective surgery?</summary>
 
-<strong>Hold warfarin 4 doses (INR <1.5), DOACs 1–2d (or 1–4d), clopidogrel 5–7d, SGLT2i ≥3–4d</strong>; never bridge DOACs, keep stent aspirin, reverse with vitamin K/4F-PCC. (<a href="?chapter=27#p380">p. 380</a>)
+<strong>Hold warfarin 4 doses</strong> to normalize INR <1.5 (fresh frozen plasma for rapid reversal) [<a href="?chapter=27#p380">p. 380</a>]. Stop DOACs 1 to 4 days preoperatively (no perioperative bridging) [<a href="?chapter=27#p380">p. 380</a>]. Current practice holds DOACs 1–2 days (longer if renal function is impaired; Harrison [p. 953]). Delay elective noncardiac surgery 5 days after the last clopidogrel dose; continue stent aspirin (Harrison [p. 3908]). Interrupt SGLT-2 inhibitors at least 3–4 days before scheduled surgery (Harrison [p. 3908]). Reverse warfarin with vitamin K or four-factor PCC for immediate reversal [<a href="?chapter=96#p1522">p. 1522</a>].
 
 </details>
 
@@ -690,7 +690,7 @@ Chronologic age never defines operative risk alone. Disease burden, baseline fun
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Major orthopedic VTE prophylaxis duration** | Often **30 days** after elective hip replacement and **10–14 days** after knee replacement | **10–35 days** (aiming for **35 days** when possible) using **LMWH** first-line plus **intermittent pneumatic compression (IPC)** for elective hip/knee replacement and hip fracture repair |
+| **Major orthopedic VTE prophylaxis duration** | **21 to 31 days** after hip fracture surgery [p. 801]; no duration given for elective hip or knee replacement. Harrison [p. 953]: **30 days** after elective hip replacement and **10–14 days** after knee replacement. | **10–35 days** (aiming for **35 days** when possible) using **LMWH** first-line plus **intermittent pneumatic compression (IPC)** for elective hip/knee replacement and hip fracture repair |
 
 - **Perioperative aspirin and POISE-2:** In the **POISE-2** trial, stopping aspirin perioperatively did not reduce mortality or nonfatal MI, whereas patients with **prior PCI** may benefit from continuing aspirin (lower mortality and nonfatal MI). Patients with CAD without prior stenting may continue aspirin when ischemic risk outweighs bleeding risk, though aspirin is more commonly held for **spinal or ophthalmologic** surgery; do **not** start aspirin preoperatively de novo unless ischemic risk outweighs bleeding risk.
 - **Surgical VTE prophylaxis nuances:** **LMWH** is more effective than UFH for preventing DVT in hospitalized patients. For **major abdominal, pelvic, or gynecologic cancer surgery** without high bleeding risk, combine daily LMWH (or low-dose UFH TID) with IPC and extend LMWH for **4 weeks (28 days)** post-discharge; mechanical prophylaxis should **not** be used as monotherapy in surgical cancer patients.

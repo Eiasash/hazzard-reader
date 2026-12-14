@@ -160,7 +160,7 @@ no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormo
 
 Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-life care. Anxiety, financial stress, and existential concerns heighten breathlessness. Together, they worsen QoL, daily function, and health care utilization.
 
-**Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In one hospice survey, 24% of patients had dyspnea despite no known cardiopulmonary disease.
+**Work through three physiologic mechanisms.** Dyspnea stems from increased respiratory effort, neuromuscular weakness, or ventilation/perfusion mismatch. Neurologic disorders cause breathlessness through respiratory muscle weakness. In a hospice survey, 24% of patients with no known cardiopulmonary disease had dyspnea.
 
 **Physiologic mechanisms and clinical causes of breathlessness**
 
@@ -210,7 +210,7 @@ A fan blowing air across the face, or an open window, can ease breathlessness wi
 
 ### Oxygen therapy
 
-**Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term oxygen (at least 16 hours a day) improves QoL and survival in COPD with resting saturation ≤88%. That threshold is ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis. Moderate resting or exercise-only desaturation shows no clear benefit in mortality or QoL.
+**Oxygen helps hypoxic patients; without hypoxia, moving air works as well.** Long-term oxygen (at least 16 hours a day) improves QoL and survival in COPD with resting arterial oxygen pressure ≤55 mm Hg or saturation ≤88%. The thresholds are ≤59 mm Hg or ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis. Moderate resting or exercise-only desaturation shows no clear benefit in mortality or QoL.
 
 Less than half of dyspneic patients with advanced cancer are hypoxic. In two studies, hypoxic cancer patients gained more benefit from oxygen. Without hypoxia, nasal room air and nasal oxygen relieve dyspnea equally. Judge any oxygen trial in cancer by the patient's relief.
 
@@ -293,10 +293,10 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 | --- | --- | --- |
 | Up to 70%–100% | Constipation prevalence in palliative care | 2021 |
 | Daily | Constipation inquiry frequency in palliative care | 2021 |
-| **≤88%** (≤89% with cor pulmonale) | Resting oxygen saturation (SpO2) cutoff for long-term oxygen in chronic obstructive pulmonary disease | — |
-| Noninvasive ventilation (NIV) | May relieve dyspnea in selected advanced-cancer patients, even with preserved saturation | 2021 |
+| **Arterial oxygen pressure ≤55 mm Hg or saturation ≤88%** (≤59 mm Hg or ≤89% with heart failure or cor pulmonale, pulmonary hypertension, or erythrocytosis) | Resting cutoffs for long-term oxygen in chronic obstructive pulmonary disease | — |
+| Noninvasive ventilation (NIV) | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | 2021 |
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; Harrison 22e, p. 82</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; <a href="?chapter=81#p1264">p. 1264</a>; Harrison 22e, p. 82 (bowel-habit history; neither book gives an inquiry frequency); Nava et al., Lancet Oncol, 2013; December 2021 exam, Q46 (palliative constipation inquiry: accepted answer is daily inquiry) and Q47 (noninvasive ventilation in a patient with metastatic lung cancer and COPD, SpO2 92%: accepted answer is that it can relieve symptoms)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>
 
 ## Israeli context
@@ -466,7 +466,7 @@ Clear goals guide both starting and stopping burdensome care. At follow-up, ask 
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Opioid starting regimen** | Advises a weak opioid if opioid-naive or cautious titration of a strong opioid (no starting dose stated) | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
+| **Opioid starting regimen** | Reports no efficacy advantage of one opioid over another [<a href="?chapter=81#p1264">p. 1264</a>]. Early studies in opioid-naive advanced COPD used oral sustained-release morphine 10–30 mg. Titrate carefully to reported dyspnea [<a href="?chapter=81#p1264">p. 1264</a>]. | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
 | **Benzodiazepines and oxygen** | Warns against combining opioids with benzodiazepines; notes nonhypoxic patients gain no extra relief from nasal oxygen over room air | Notes benzodiazepines can relieve breathlessness-related anxiety (cautioning with opioids for oversedation and apnea) and lists supplemental oxygen among low-risk supportive measures regardless of cause |
 
 - **Additional low-risk environmental measures and reversible triggers:** Beyond a bedside fan and repositioning, Ham's includes **lowering room temperature** and **introducing humidity** as low-risk comfort measures. In the reversible differential, Ham's also highlights **inability to clear airway secretions** alongside pulmonary edema, anemia, bronchospasm, bronchial obstruction, anxiety, pulmonary embolism, and pneumonia.

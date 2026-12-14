@@ -38,7 +38,7 @@ Table 63-5 (p. 993): ten neurodegenerative syndromes with their history clues, u
 
 *[sic — MSA: the hot cross bun sign is in the pons (p. 986)]*
 
-<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a></p>
+<p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a>, <a href="?chapter=63#p987">987</a></p>
 
 ## Disorders associated with α-synuclein deposition
 
@@ -80,7 +80,7 @@ CT, computed tomography; DLB, dementia with Lewy bodies; EEG, electroencephalogr
 
 > Current practice (not the book): Table 63-3 reproduces the 2005 criteria; in the 2017 criteria REM sleep behavior disorder is a core clinical feature, severe sensitivity to antipsychotic agents is a supportive clinical feature, and reduced dopamine transporter uptake and low uptake on MIBG myocardial scintigraphy are indicative biomarkers — McKeith et al., DLB Consortium fourth consensus report, 2017.
 
-<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017</p>
+<p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard p. 983–986</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Wenning et al., MDS diagnostic criteria for MSA, 2022 (orthostatic hypotension ratio and time window)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-4856c7ff9699788b6989204c,mcq-11cd4c7df5f06368806ea398">Asked 15x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Neurodegenerative disorders associated with tau, TDP-43, or FUS pathology
@@ -232,7 +232,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-4"><summary>What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?</summary>
 
-<strong>≥20 mmHg SBP or ≥10 mmHg DBP</strong> drop (30 classic; ΔHR/ΔSBP <0.5, 3/10 min); nocturnal stridor predicts lower survival and sudden death. (<a href="?chapter=63#p986">p. 986</a>)
+<strong>≥20 mmHg SBP or ≥10 mmHg DBP</strong> drop (30 classic). Nocturnal stridor predicts lower survival and sudden death [<a href="?chapter=63#p986">p. 986</a>]. The MDS criteria add ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).
 
 </details>
 
@@ -250,7 +250,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-7"><summary>What distinguishes the three major autosomal-dominant FTD genes (MAPT, GRN, and C9orf72)?</summary>
 
-<strong>MAPT: FTDP-17 (~52 yr); GRN: 11% sporadic, 25% familial</strong> (TDP-A, autoimmunity, ~10% >70 yr); C9orf72: hexanucleotide repeat, TDP-B, 6th-decade FTD-ALS or psychiatric onset. (<a href="?chapter=63#p990">p. 990</a>)
+<strong>MAPT: FTDP-17.</strong> Mean onset ~52 yr. <strong>GRN: up to 11% of sporadic and 25% of familial FTD.</strong> GRN: TDP-A pathology. ~10% of GRN carriers stay symptom-free after age 70. Autoimmunity in >10% of GRN carriers. C9orf72: hexanucleotide repeat, TDP-B pathology. Onset typically in the sixth decade, FTD-ALS or psychiatric. (<a href="?chapter=63#p990">p. 990</a>)
 
 </details>
 
@@ -280,7 +280,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-12"><summary>How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?</summary>
 
-<strong>~15% of FTLD develops ALS; ~50% of ALS</strong> shows FTLD symptoms (~15% in pure ALS), linked by TDP-43; use riluzole, edaravone, or tofersen (SOD1). (<a href="?chapter=63#p991">p. 991</a>)
+<strong>~15% of FTLD develops ALS.</strong> <strong>~50% of ALS</strong> develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [<a href="?chapter=63#p991">p. 991</a>]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is also approved. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).
 
 </details>
 

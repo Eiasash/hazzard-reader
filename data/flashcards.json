@@ -10409,7 +10409,7 @@
     "id": "ch42-study-recall-2",
     "chapter": "42",
     "front": "What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?",
-    "back": "Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. (p. 619)",
+    "back": "Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. [pp. 619, 621]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-2"
@@ -10474,7 +10474,7 @@
     "id": "ch42-study-recall-7",
     "chapter": "42",
     "front": "How is Rockwood's Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?",
-    "back": "Unweighted ratio of deficits present to total considered (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. (p. 620)",
+    "back": "Unweighted ratio of deficits present to total considered (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. [pp. 620, 623]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-7"
@@ -12035,7 +12035,7 @@
     "id": "ch60-study-recall-7",
     "chapter": "60",
     "front": "What were the unmet-need rates in MIND at Home, and what caregiver strategies help with delusions/hallucinations and task overwhelm?",
-    "back": "99% of patients and 97% of caregivers had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. (p. 924)",
+    "back": "99% of patients and 97% of caregivers had unmet needs. Go along without arguing, ignore non-distressing symptoms, and give ≤2 choices or 1–2-step commands. [p. 924, 926]",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-7"
@@ -12373,7 +12373,7 @@
     "id": "ch63-study-recall-4",
     "chapter": "63",
     "front": "What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?",
-    "back": "≥20 mmHg SBP or ≥10 mmHg DBP drop (30 classic; ΔHR/ΔSBP <0.5, 3/10 min); nocturnal stridor predicts lower survival and sudden death. (p. 986)",
+    "back": "≥20 mmHg SBP or ≥10 mmHg DBP drop (30 classic). Nocturnal stridor predicts lower survival and sudden death [p. 986]. The MDS criteria add ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-4"
@@ -12412,7 +12412,7 @@
     "id": "ch63-study-recall-7",
     "chapter": "63",
     "front": "What distinguishes the three major autosomal-dominant FTD genes (MAPT, GRN, and C9orf72)?",
-    "back": "MAPT: FTDP-17 (~52 yr); GRN: 11% sporadic, 25% familial (TDP-A, autoimmunity, ~10% >70 yr); C9orf72: hexanucleotide repeat, TDP-B, 6th-decade FTD-ALS or psychiatric onset. (p. 990)",
+    "back": "MAPT: FTDP-17. Mean onset ~52 yr. GRN: up to 11% of sporadic and 25% of familial FTD. GRN: TDP-A pathology. ~10% of GRN carriers stay symptom-free after age 70. Autoimmunity in >10% of GRN carriers. C9orf72: hexanucleotide repeat, TDP-B pathology. Onset typically in the sixth decade, FTD-ALS or psychiatric. (p. 990)",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-7"
@@ -12477,7 +12477,7 @@
     "id": "ch63-study-recall-12",
     "chapter": "63",
     "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
-    "back": "~15% of FTLD develops ALS; ~50% of ALS shows FTLD symptoms (~15% in pure ALS), linked by TDP-43; use riluzole, edaravone, or tofersen (SOD1). (p. 991)",
+    "back": "~15% of FTLD develops ALS. ~50% of ALS develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [p. 991]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is also approved. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-12"
@@ -12594,7 +12594,7 @@
     "id": "ch87-study-recall-6",
     "chapter": "87",
     "front": "Which medication class has Level 1 constipation evidence, and how does black coffee compare with constipating drugs?",
-    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). (p. 1358)",
+    "back": "Anticholinergics have sole Level 1 evidence; black coffee boosts motility within 4 minutes (decaf too, not hot water); verapamil/nifedipine and oral iron constipate (no absorption gain above 325 mg/day). [pp. 1358–1360]",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-6"
@@ -12646,14 +12646,14 @@
     "id": "ch87-study-recall-10",
     "chapter": "87",
     "front": "How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?",
-    "back": "Diagnose at cecal ≥10 cm (mechanical ≥12, chronic >6.5); treat NPO/flatus/K+/Mg2+, neostigmine 2 mg IV (3–5 min, atropine), endoscopy, PEG; Mestinon is pyridostigmine. (p. 1361)",
+    "back": "Diagnose at cecal ≥10 cm [p. 1362]. Megacolon in mechanical obstruction is ≥12 cm [p. 1310]. Chronic dilatation is >6.5 cm [p. 1365]. Treat with NPO/flatus/K+/Mg2+, neostigmine 1–2 mg IV or SC [p. 1311], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-10"
     ],
     "fromRecall": true,
-    "anchor": "p1361",
-    "page": 1361
+    "anchor": "p1362",
+    "page": 1362
   },
   {
     "id": "ch87-study-recall-11",
@@ -12672,14 +12672,14 @@
     "id": "ch87-study-recall-12",
     "chapter": "87",
     "front": "What are the normal transit and balloon expulsion cutoffs, and when is colonoscopy indicated in constipation?",
-    "back": "≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). (p. 1365)",
+    "back": "≤5/24 markers day 5 (scintigraphy 48 h), balloon 1–5 min; colonoscopy for alarms (2% vs 12% bleeding cancer ≥80; avoid sodium phosphate in CKD). [p. 1368, 1365]",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p1365",
-    "page": 1365
+    "anchor": "p1368",
+    "page": 1368
   },
   {
     "id": "ch87-study-recall-13",
@@ -12724,7 +12724,7 @@
     "id": "ch99-study-recall-16",
     "chapter": "99",
     "front": "What share of older adults with diabetes have type 2 diabetes, and how does diabetes affect mortality and amputation risk in late life?",
-    "back": "About 90% have type 2 diabetes, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. (p. 1560)",
+    "back": "About 90% have type 2 diabetes, doubling age-matched all-cause mortality and raising lower-extremity amputation risk ~10-fold due to vascular and neuropathic injury. [pp. 1560, 1562, 1563]",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-16"
@@ -12737,7 +12737,7 @@
     "id": "ch99-study-recall-2",
     "chapter": "99",
     "front": "What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?",
-    "back": "eGFR <60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. (p. 1562)",
+    "back": "eGFR <60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. [pp. 1562, 1567]",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-2"
@@ -12867,7 +12867,7 @@
     "id": "ch99-study-recall-12",
     "chapter": "99",
     "front": "What is the eGFR contraindication for metformin, and how does current practice update SGLT-2 inhibitor eGFR cutoffs in CKD?",
-    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. (p. 1576)",
+    "back": "Metformin: contraindicated eGFR <30 mL/min/1.73 m²; ADA/KDIGO initiate SGLT2i at eGFR ≥20 (vs Hazzard 25–30) and continue below 20 until intolerance/dialysis for cardiorenal protection. [pp. 1576, 1578, 1580]",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-12"
@@ -12919,14 +12919,14 @@
     "id": "ch45-study-recall-1",
     "chapter": "45",
     "front": "What share of syncope in older adults is cardiac, what proportion remains unexplained, and what are the 1-year outcomes after an ED syncope visit?",
-    "back": "About one-third cardiac, up to 40% unexplained; 1-year ED outcomes are 7% mortality, 16% rehospitalization, 6.0% device insertion, as cardiac syncope raises mortality. (p. 665)",
+    "back": "About one-third of older-adult syncope is cardiac [p. 667]. Up to 40% of cases remain unexplained despite extensive workup [p. 666]. 1-year ED outcomes are 7% mortality, 16% recurrence requiring hospitalization, and 6.0% device insertion [p. 665].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p665",
-    "page": 665
+    "anchor": "p667",
+    "page": 667
   },
   {
     "id": "ch45-study-recall-2",
@@ -12945,7 +12945,7 @@
     "id": "ch45-study-recall-3",
     "chapter": "45",
     "front": "What blood pressure criteria define classical orthostatic hypotension, how should it be measured, and what threshold applies in supine hypertension?",
-    "back": "≥20 SBP and/or ≥10 DBP mmHg drop (≥30/≥15 if supine hypertensive); average 2 supine readings (5 min), recheck 0/1/3 min (>3 min: delayed OH). (p. 667)",
+    "back": "≥20 mm Hg SBP and/or ≥10 mm Hg DBP drop measured immediately and at 1 and 3 min standing [p. 667]. Average 2 supine readings over 5 min, then recheck at 1 and 3 min standing [p. 672]. A sustained drop after >3 min upright is delayed OH [p. 1194]. In supine hypertension (not in the book; AHA statement), a higher systolic drop threshold of 30 mm Hg has been recommended.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-3"
@@ -13024,7 +13024,7 @@
     "id": "ch45-study-recall-9",
     "chapter": "45",
     "front": "Which clinical features distinguish a generalized tonic-clonic seizure from convulsive syncope?",
-    "back": "Seizures last 30–60 s with minutes–hours postictal confusion (syncope: ≤15 s, <5 min), plus muscle soreness and tongue biting, because cortical discharge prolongs recovery. (p. 669)",
+    "back": "Seizures cause 30–60 s tonic-clonic movements and minutes to hours of postictal disorientation, whereas syncope jerks are never >15 s with <5 min disorientation, plus seizures often cause aching muscles and sometimes tongue biting (Harrison [p. 3419]). Hazzard notes brief myoclonic jerks and usually rapid recovery without giving time cutoffs [pp. 669–670].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-9"
@@ -13076,7 +13076,7 @@
     "id": "ch45-study-recall-13",
     "chapter": "45",
     "front": "How do episode duration and audiometry separate BPPV, Ménière disease, recurrent vestibulopathy, and acoustic neuroma?",
-    "back": "BPPV <1 min, normal hearing; Ménière 20min–12h, low-frequency SNHL; recurrent vestibulopathy spares hearing; acoustic neuroma causes gradual unilateral high-frequency SNHL (retrocochlear compression). (p. 670)",
+    "back": "BPPV <1 min (normal hearing); Ménière disease and recurrent vestibulopathy >120 min to 2 days (fluctuating low-frequency SNHL in Ménière vs spared hearing in recurrent vestibulopathy); acoustic neuroma causes gradual unilateral high-frequency SNHL [p. 670].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-13"
@@ -13089,7 +13089,7 @@
     "id": "ch45-study-recall-14",
     "chapter": "45",
     "front": "What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?",
-    "back": "45° head turn (~20° extension): torsional-upbeating nystagmus, 1–5s latency, 10–20s duration, fatigability. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke. (p. 673)",
+    "back": "45° head turn hanging below the table edge [p. 673]. Current guidance adds ~20° neck extension (AAO-HNS BPPV guideline, not the book). Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [pp. 673–674]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-14"
@@ -13102,7 +13102,7 @@
     "id": "ch45-study-recall-15",
     "chapter": "45",
     "front": "What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?",
-    "back": "Withdraw culprit OH drugs first (midodrine, droxidopa, fludrocortisone 0.05–0.2 mg/d if severe); dual-chamber pacing abolishes 85%–90% cardioinhibitory CSS syncope; Epley avoids restrictions or suppressants. (p. 675)",
+    "back": "Withdraw culprit OH drugs first; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [p. 675]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. Droxidopa is also used in current practice (not the book) as an approved OH pressor agent. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [p. 675]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-15"
@@ -13193,7 +13193,7 @@
     "id": "ch51-study-recall-7",
     "chapter": "51",
     "front": "At what glucocorticoid exposure does bone loss typically occur, how is glucocorticoid-induced osteoporosis prevented, and what is the sick-day rule for chronic steroid users?",
-    "back": "Loss peaks in 6 months at ≥7.5 mg/day (>3 months; assess ≥2.5); start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt >10 mg/day). (p. 769)",
+    "back": "Loss peaks in 6 months at ≥7.5 mg/day (>3 months; assess ≥2.5); start bisphosphonate/denosumab/PTH, Ca/D; fever ≥38.6°C triples replacement 3 days (exempt >10 mg/day). [pp. 769, 1532]",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-7"
@@ -13232,7 +13232,7 @@
     "id": "ch51-study-recall-10",
     "chapter": "51",
     "front": "What is the renal contraindication for alendronate and zoledronic acid, what is alendronate's time to benefit at age 70 or older, and what mortality benefit did zoledronic acid show after hip fracture?",
-    "back": "Avoid below eGFR/CrCl 35 mL/min or AKI (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). (p. 774)",
+    "back": "Avoid below eGFR/CrCl 35 mL/min or AKI (nephrotoxicity); alendronate needs 8 months (≥70), and yearly zoledronate 5 mg cuts post-hip mortality (9.6% vs 13%). [pp. 774, 775, 776]",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-10"
@@ -13245,7 +13245,7 @@
     "id": "ch51-study-recall-11",
     "chapter": "51",
     "front": "Why do missed denosumab doses trigger rapid bone loss and multiple vertebral fractures, and what does the 2024 boxed warning add for advanced CKD?",
-    "back": "Not bone-bound, stopping triggers rebound resorption and vertebral fractures in 12 months; eGFR <30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. (p. 774)",
+    "back": "Not bone-bound, stopping triggers rebound resorption and vertebral fractures in 12 months; eGFR <30 risks severe/fatal hypocalcemia (weeks 2–5), requiring CKD-MBD correction and monitoring. [pp. 774, 776]",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-11"
@@ -13648,7 +13648,7 @@
     "id": "ch57-study-recall-10",
     "chapter": "57",
     "front": "What distinguishes mixed vascular/Alzheimer dementia, LATE, and syphilitic dementia in prevalence, presentation, and treatment response?",
-    "back": "Mixed (20%–40%) resembles vascular dementia; LATE (5%–50% of autopsies, 80+) mimics Alzheimer; syphilitic (5–25 years) causes psychosis, ataxia, strokes with limited IV penicillin response. (p. 872)",
+    "back": "Mixed AD/VaD (20%–40%) resembles vascular dementia [p. 872]. LATE (5%–50% of autopsies aged 80 and older) mimics Alzheimer disease [p. 875]. Syphilitic dementia (5–25 years after infection) causes psychosis, ataxia, and strokes, with limited cognitive response to penicillin [pp. 876–877].",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-10"
@@ -13674,14 +13674,14 @@
     "id": "ch57-study-recall-15",
     "chapter": "57",
     "front": "In patients with HIV receiving combination antiretroviral therapy, how common is HIV-associated dementia versus milder cognitive deficits, and which domains are most affected?",
-    "back": "On cART, dementia is 2%–3% versus 50%–60% milder deficits, impairing processing/motor speed, attention, executive function, learning, prospective memory; early language/visuospatial stay intact. (p. 866)",
+    "back": "On combination antiretroviral therapy, HIV-associated dementia is rare (2%–3%) [p. 876]. Milder cognitive deficits are more common (50%–60%), impairing processing/motor speed, attention, executive function, learning, and prospective memory [p. 876]. Early language and visuospatial functions remain generally intact [p. 866].",
     "questionIds": [],
     "recallKeys": [
       "57s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p866",
-    "page": 866
+    "anchor": "p876",
+    "page": 876
   },
   {
     "id": "ch68-study-recall-1",
@@ -13882,7 +13882,7 @@
     "id": "ch81-study-recall-1",
     "chapter": "81",
     "front": "What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?",
-    "back": "Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). (p. 1236)",
+    "back": "Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). [pp. 1236, 1242–1243]",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-1"
@@ -13895,7 +13895,7 @@
     "id": "ch81-study-recall-2",
     "chapter": "81",
     "front": "At what GLI Z-score threshold is airflow obstruction defined, and what does a Z-score of −2.55 signify?",
-    "back": "FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55 (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. (p. 1236)",
+    "back": "FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55 (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. [pp. 1236, 1244, 1262]",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-2"
@@ -14012,7 +14012,7 @@
     "id": "ch81-study-recall-12",
     "chapter": "81",
     "front": "Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?",
-    "back": "FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted contraindicates volume-reduction surgery due to high early mortality (16% at 30 days in the NETT trial). (p. 1258)",
+    "back": "FEV₁ or DLCO below 20% predicted with homogeneous emphysema carries higher mortality after surgical volume reduction, so the book says not to operate. [p. 1258] In the NETT trial, patients with FEV₁ ≤20% predicted and either homogeneous emphysema or DLCO ≤20% predicted had a 30-day surgical mortality of 16%.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-12"
@@ -14051,7 +14051,7 @@
     "id": "ch81-study-recall-15",
     "chapter": "81",
     "front": "What PaCO₂ thresholds guide acute bilevel ventilation, post-exacerbation home ventilation, and chronic nocturnal noninvasive ventilation in COPD?",
-    "back": "Acute: PaCO₂ above 45 (pH ≤7.35); post-exacerbation: above 53; chronic: ≥50 mm Hg; noninvasive ventilation cuts readmissions and 12-month mortality. (p. 1257)",
+    "back": "Acute: PaCO₂ above 45–50 mm Hg with respiratory acidosis. Post-exacerbation: persistent PaCO₂ above 53 mm Hg, where noninvasive ventilation gives a longer time to readmission and lower 12-month mortality. Chronic nocturnal: daytime PaCO₂ ≥50 mm Hg. [p. 1257] GOLD describes acidosis as PaCO₂ above 45 mm Hg with pH below 7.35.",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-15"
@@ -14753,7 +14753,7 @@
     "id": "ch102-study-recall-12",
     "chapter": "102",
     "front": "How frequent are lumbar MRI abnormalities in pain-free older adults, and when is CT myelography indicated?",
-    "back": "Only 36% normal (>60: 36% HNP, 21% stenosis, 93% DDD; >65: 100% degeneration, 83% bulge); CT myelography for scoliosis or MRI intolerance (invasive, radiation). (p. 1636)",
+    "back": "All asymptomatic adults: only 36% have a normal lumbar MRI. Over age 60: 36% have HNP, 21% spinal stenosis, and 93% degenerative disc disease. Over age 65: 100% have disc degeneration and desiccation and 83% have a disc bulge. CT myelography is useful for scoliosis or MRI intolerance, though invasive with radiation [p. 1636].",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-12"
@@ -14779,7 +14779,7 @@
     "id": "ch102-study-recall-14",
     "chapter": "102",
     "front": "What did the 400-patient epidural steroid trial and SPORT show in lumbar spinal stenosis, and what best predicts favorable surgical outcomes?",
-    "back": "Minimal steroid benefit over lidocaine (6 wk); SPORT favored surgery (3 mo–2 yr; 52% 8-yr crossover); good health, low cardiovascular comorbidity predict success. (p. 1639)",
+    "back": "In the 400-older-adult trial, epidural steroid plus lidocaine showed minimal or no short-term benefit over lidocaine alone. SPORT favored surgery from 3 months to 2 years. By 8 years, 52% of nonoperative patients had undergone surgery. Good baseline health and low cardiovascular comorbidity predict surgical success [p. 1639].",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-14"
@@ -15637,7 +15637,7 @@
     "id": "ch75-study-recall-7",
     "chapter": "75",
     "front": "In asymptomatic severe aortic regurgitation with preserved LV function, how do ventricular dimensions guide surgical referral?",
-    "back": "LVESD >50 mm or progressive LVEDD >65 mm (>25 mm/m²; confirmed twice, low risk; LVEF ≤55%) prompts surgery before irreversible LV dysfunction. (p. 1155)",
+    "back": "LVESD >50 mm with normal LV function prompts surgery before irreversible LV dysfunction. Progressive LV dilatation >65 mm does so if surgical risk is low. LVEF <50% is also a trigger. Two consecutive studies should confirm the findings. [p. 1155] Current guideline: LVEF ≤55% or indexed LVESD >25 mm/m².",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-7"
@@ -15702,14 +15702,14 @@
     "id": "ch75-study-recall-12",
     "chapter": "75",
     "front": "How does operative mortality compare between mitral valve repair and replacement, overall and in patients older than 70?",
-    "back": "Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (>70 years) because preserving the subvalvular apparatus maintains postoperative LV geometry. (p. 1163)",
+    "back": "Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (>70 years) because preserving the subvalvular apparatus maintains postoperative LV geometry. [p. 1160]",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p1163",
-    "page": 1163
+    "anchor": "p1160",
+    "page": 1160
   },
   {
     "id": "ch75-study-recall-13",
@@ -15728,7 +15728,7 @@
     "id": "ch75-study-recall-14",
     "chapter": "75",
     "front": "Before elective surgery in a patient with a mechanical aortic valve and no risk factors, how does Hazzard manage warfarin interruption and bridging, and how does current practice differ?",
-    "back": "Hazzard: hold 48–72h, restart ≤24h, no bridge; today continue for minor procedures, stop ~5 days (major) because bridging raises bleeding without thrombosis benefit. (p. 1162)",
+    "back": "Hazzard: hold 48–72h, restart ≤24h, no bridge. [p. 1162] Today: continue VKA for minor procedures. For major surgery, interrupting 3–4 days before without bridging may be considered to reduce bleeding.",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-14"
@@ -16786,7 +16786,7 @@
     "id": "ch15-study-recall-14",
     "chapter": "15",
     "front": "Can generic post-ED vulnerability scores reliably separate all high- and low-risk patients?",
-    "back": "No; generic scores lack accuracy (LR+ ~0.98–1.40), and CFS (30-day mortality AUC 0.81) has undetermined benefit for returns or decline. (p. 214)",
+    "back": "No; generic scores lack accuracy. Carpenter et al. pooled LR+ ~0.98–1.40 for ISAR, TRST and VIP. Kaeppeli et al. found CFS 30-day mortality AUC 0.81. Its benefit for returns or decline is undetermined. [p. 214, 217]",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-14"
@@ -16929,7 +16929,7 @@
     "id": "ch15-study-recall-11",
     "chapter": "15",
     "front": "How did STRIDE, IMPROveFALL, and GAPcare compare on fall prevention outcomes?",
-    "back": "Only GAPcare (ED PT/pharmacy) cut 6-month revisits (all-cause IRR 0.47; fall-related 0.34); STRIDE and IMPROveFALL showed no significant fall reduction. (pp. 213–214)",
+    "back": "Only GAPcare (ED PT/pharmacy) cut 6-month revisits (Goldberg et al.: all-cause IRR 0.47; fall-related 0.34). STRIDE did not prevent the first injurious fall. IMPROveFALL had no significant effect on time to first fall. (pp. 213–214)",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-11"
@@ -16942,7 +16942,7 @@
     "id": "ch15-study-recall-12",
     "chapter": "15",
     "front": "Which outcome does the Clinical Frailty Scale (CFS) predict well in the ED, and which outcomes remain unproven?",
-    "back": "CFS accurately predicts 30-day mortality (AUC 0.81), while stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (p. 217)",
+    "back": "CFS accurately predicts 30-day mortality. Kaeppeli et al. found AUC 0.81. Stratifying ED returns, functional decline, or altering patient outcomes remains undetermined. (p. 217)",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-12"
@@ -17020,7 +17020,7 @@
     "id": "ch27-study-recall-5",
     "chapter": "27",
     "front": "Which renal cut-off scores on the Revised Cardiac Risk Index, and when should pharmacologic stress testing be ordered before noncardiac surgery?",
-    "back": "Creatinine >2.0 mg/dL (177 µmol/L) scores 1 RCRI point; stress test only if elevated risk, <4 METs or unknown capacity, and results alter management. (p. 377)",
+    "back": "Hazzard defers cardiac evaluation to ACC/AHA guidelines [p. 377]. Serum creatinine >2 mg/dL is a Revised Cardiac Risk Index marker (Harrison [p. 3907]). Order pharmacologic stress testing only for poor (<4 METs) or unknown functional capacity if results would impact management (Harrison [p. 3906]).",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-5"
@@ -17124,7 +17124,7 @@
     "id": "ch27-study-recall-13",
     "chapter": "27",
     "front": "How common is postoperative atrial fibrillation, and what hemoglobin thresholds trigger red-cell transfusion?",
-    "back": "Postoperative AF affects ~25% (no routine prophylaxis); transfuse for symptoms or Hb <7 g/dL (70 g/L), 7.5 (75) cardiac, and 8 (80) orthopedic/CVD. (p. 380)",
+    "back": "Postoperative AF affects approximately 25% of older patients (no routine prophylaxis). [p. 380] Reserve transfusions for symptoms and possibly Hb <7 g/dL. [p. 380] Current practice (AABB guideline, not the book): 7.5 g/dL for cardiac surgery and 8 g/dL for orthopedic surgery or preexisting cardiovascular disease.",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-13"
@@ -17150,7 +17150,7 @@
     "id": "ch27-study-recall-15",
     "chapter": "27",
     "front": "How are warfarin, DOACs, clopidogrel, and SGLT2 inhibitors held before elective surgery?",
-    "back": "Hold warfarin 4 doses (INR <1.5), DOACs 1–2d (or 1–4d), clopidogrel 5–7d, SGLT2i ≥3–4d; never bridge DOACs, keep stent aspirin, reverse with vitamin K/4F-PCC. (p. 380)",
+    "back": "Hold warfarin 4 doses to normalize INR <1.5 (fresh frozen plasma for rapid reversal) [p. 380]. Stop DOACs 1 to 4 days preoperatively (no perioperative bridging) [p. 380]. Current practice holds DOACs 1–2 days (longer if renal function is impaired; Harrison [p. 953]). Delay elective noncardiac surgery 5 days after the last clopidogrel dose; continue stent aspirin (Harrison [p. 3908]). Interrupt SGLT-2 inhibitors at least 3–4 days before scheduled surgery (Harrison [p. 3908]). Reverse warfarin with vitamin K or four-factor PCC for immediate reversal [p. 1522].",
     "questionIds": [],
     "recallKeys": [
       "27s:recall-15"
@@ -18984,7 +18984,7 @@
     "id": "ch9-study-21",
     "chapter": "9",
     "front": "What are the usual frequencies of rest, essential and cerebellar intention tremor?",
-    "back": "Rest ~4–7 Hz, essential 6–10 Hz, cerebellar <5 Hz, separating slower Parkinson disease and intention tremors from faster essential tremor. (p. 137)",
+    "back": "Rest ~4–7 Hz, essential 6–10 Hz, cerebellar <5 Hz, separating slower Parkinson disease and intention tremors from faster essential tremor. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Hazzard Table 9-3 prints rest tremor at 3–5 Hz, action or postural tremor at 10–15 Hz and intention tremor at 10–15 Hz. (p. 137)",
     "questionIds": [],
     "recallKeys": [
       "9s:21"
@@ -18997,7 +18997,7 @@
     "id": "ch9-study-22",
     "chapter": "9",
     "front": "How common is delirium in hospitalized older patients?",
-    "back": "Up to 20%–40% overall; 7%–80% prevalence and 8%–82% incidence by setting, because risk varies sharply across hospital units. (p. 148)",
+    "back": "Up to 20% of hospitalized patients [p. 148]. As many as half of those aged 65 and older are affected [p. 879]. Prevalence on admission is 7% to 80% and incidence during the stay is 8% to 82% [p. 880].",
     "questionIds": [],
     "recallKeys": [
       "9s:22"
@@ -19023,7 +19023,7 @@
     "id": "ch9-study-2",
     "chapter": "9",
     "front": "What are the normal and abnormal thresholds for forward/backward digit span, 10-word delayed recall, and 1-minute animal fluency?",
-    "back": "Forward 7 normal (<5 abnormal), backward 5 (<3), recall <5 abnormal, fluency ~18/min (<14), screening attention, memory, and executive retrieval. (p. 139)",
+    "back": "Forward 7 normal (<5 abnormal), backward 5 (<3), recall <5 abnormal, fluency ~18/min (<14), screening attention, memory, and executive retrieval. [pp. 139, 141]",
     "questionIds": [],
     "recallKeys": [
       "9s:2"
@@ -21837,7 +21837,7 @@
     "id": "ch84-study-20",
     "chapter": "84",
     "front": "When is fecal microbiota therapy offered for C. difficile infection in current practice?",
-    "back": "After antibiotics for a second recurrence (3rd episode or failed 6–8-week vancomycin taper), earlier if high-risk; avoid in severely immunocompromised adults. (p. 1305)",
+    "back": "Current practice: offer fecal microbiota-based therapy after antibiotics for a second recurrence (third episode), or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline). Hazzard's indication is 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305].",
     "questionIds": [],
     "recallKeys": [
       "84s:20"
@@ -21850,14 +21850,14 @@
     "id": "ch30-study-1",
     "chapter": "30",
     "front": "What degree of weight loss should prompt clinical investigation in an older adult?",
-    "back": "More than 5% weight loss over 6–12 months warrants investigation because it predicts higher morbidity and mortality. (p. 405)",
+    "back": "5% or more weight loss over 6–12 months warrants investigation because it predicts higher morbidity and mortality. [p. 406]",
     "questionIds": [],
     "recallKeys": [
       "30s:1"
     ],
     "fromRecall": true,
-    "anchor": "p405",
-    "page": 405
+    "anchor": "p406",
+    "page": 406
   },
   {
     "id": "ch30-study-2",
@@ -21889,7 +21889,7 @@
     "id": "ch30-study-4",
     "chapter": "30",
     "front": "What waist circumference and waist-to-hip ratio define abdominal or central obesity?",
-    "back": "Waist circumference >88 cm (women) or >102 cm (men) and waist-to-hip ratio >0.9 (women) or >1.0 (men) define central obesity. (p. 411)",
+    "back": "Waist circumference 89 cm or more (women) or 102 cm or more (men) defines abdominal obesity. A waist-to-hip ratio greater than 1.0 in men and 0.8 in women is another indicator of central obesity. (p. 411)",
     "questionIds": [],
     "recallKeys": [
       "30s:4"
@@ -22084,7 +22084,7 @@
     "id": "ch90-study-4",
     "chapter": "90",
     "front": "What surveillance schedule is described in the book?",
-    "back": "PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated; modern protocols space PSA 6+ months, DRE 1–2 years, plus MRI and periodic biopsy. (p. 1414)",
+    "back": "PSA 3-monthly, DRE 6-monthly, yearly biopsy if indicated [p. 1414]. Current practice (EAU): PSA at least every 6 months, DRE at least yearly, plus repeated biopsy.",
     "questionIds": [],
     "recallKeys": [
       "90s:4"
@@ -23814,7 +23814,7 @@
     "id": "ch72-study-recall-11",
     "chapter": "72",
     "front": "What outcomes occur when starting dialysis at age over 85 or in nursing-home residents?",
-    "back": "May not extend life at age >85 (multimorbidity, poor function); 1-year outcomes: 54% survival (octogenarians/nonagenarians) and 87% nursing-home mortality or functional loss. (p. 1103)",
+    "back": "May not extend life at age >85 (poor function, multiple chronic conditions). [p. 1103] Octogenarians and nonagenarians have 54% 1-year survival after starting dialysis. [p. 1296] Among nursing-home residents, 87% die or lose functional status within 1 year of starting hemodialysis. [p. 1296]",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-11"
@@ -24868,7 +24868,7 @@
     "id": "ch66-study-2",
     "chapter": "66",
     "front": "How does delusional disorder differ from schizophrenia?",
-    "back": "Persistent delusions (≥1 month) predominate without broader psychotic features, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms. (p. 1026)",
+    "back": "Persistent delusions (≥1 month) predominate without broader psychotic features, lacking schizophrenia's prominent hallucinations, disorganized speech or behavior, or negative symptoms (Harrison [p. 3672]). (p. 1026)",
     "questionIds": [],
     "recallKeys": [
       "66s:2"
@@ -24920,7 +24920,7 @@
     "id": "ch66-study-6",
     "chapter": "66",
     "front": "What symptom distinguishes generalized anxiety from ordinary transient concern?",
-    "back": "Excessive, uncontrollable, often irrational worry for ≥6 months about a broad range of life circumstances, with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning. (p. 1032)",
+    "back": "Excessive, uncontrollable, often irrational worry for ≥6 months about a broad range of life circumstances (Harrison [p. 3661]). It comes with ≥3 of 6 physical or cognitive symptoms, severely interfering with daily functioning (Harrison [p. 3661]). (p. 1032)",
     "questionIds": [],
     "recallKeys": [
       "66s:6"
@@ -25193,7 +25193,7 @@
     "id": "ch48-study-12",
     "chapter": "48",
     "front": "How should the patient and suspected abuser be interviewed, and what caregiver behaviors are clinical warning signs?",
-    "back": "Interview both separately and alone; warning signs include a caregiver who insists on providing the history or infantilizes the patient. (p. 722)",
+    "back": "Interview both separately and alone; warning signs include a caregiver who insists on providing the history or infantilizes the patient. [p. 722, 724]",
     "questionIds": [],
     "recallKeys": [
       "48s:12"
@@ -25973,7 +25973,7 @@
     "id": "ch36-study-12",
     "chapter": "36",
     "front": "What distinction does the book make about systemic hormone use after 65?",
-    "back": "New starts are contraindicated, while earlier therapy may continue individually at the lowest effective dose, never for disease prevention; current practice instead individualizes starts after 60 or over 10 years past menopause. (p. 540)",
+    "back": "New starts are contraindicated, while earlier therapy may continue individually at the lowest effective dose, never for disease prevention. Current practice instead individualizes starts at 60 or older or over 10 years past menopause (Harrison [p. 3148]). (p. 540)",
     "questionIds": [],
     "recallKeys": [
       "36s:12"
@@ -27001,7 +27001,7 @@
     "id": "ch33-study-3",
     "chapter": "33",
     "front": "How did lighting and contrast change measured acuity in the age-82 sample?",
-    "back": "Median acuity (n=900) fell from 6/9 (20/30) to 6/48 (20/160) under low contrast (~6/16.5 [20/55] bright, 6/36 [20/120] dim, 6/48 glare), showing optical degradation. (p. 471)",
+    "back": "At age 82, in a sample of 900 older observers, median acuity fell from 20/30 to 20/160 in low-contrast glare (20/55 low contrast with high luminance, 20/120 with low luminance), showing optical degradation. (p. 471)",
     "questionIds": [],
     "recallKeys": [
       "33s:3"
@@ -27066,7 +27066,7 @@
     "id": "ch33-study-8",
     "chapter": "33",
     "front": "Which findings justify referral for low-vision rehabilitation?",
-    "back": "Better-eye acuity below 6/15 (20/50) (worse than 6/12 [20/40]), field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy threaten independence. (p. 475)",
+    "back": "Better-eye acuity below 20/50, field loss, low contrast, glare/adaptation issues, TBI, or cataract surgery with maculopathy threaten independence. (p. 475)",
     "questionIds": [],
     "recallKeys": [
       "33s:8"
@@ -27586,7 +27586,7 @@
     "id": "ch54-study-3",
     "chapter": "54",
     "front": "Which group in LIFE showed the larger reduction in mobility disability?",
-    "back": "Participants with lower baseline physical function had HR 0.75 vs 0.95 with moderate impairment, but the difference was not significant (interaction P=0.19); overall HR 0.82 (P=0.03). (p. 807)",
+    "back": "Participants with lower baseline physical function had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807]. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).",
     "questionIds": [],
     "recallKeys": [
       "54s:3"
@@ -27703,7 +27703,7 @@
     "id": "ch54-study-12",
     "chapter": "54",
     "front": "How should exercise intensity be judged in an older adult with low reserve?",
-    "back": "Relative to the person's own fitness level, starting low in the deconditioned and progressing to tolerance; use Borg RPE 6–20 or the talk test when beta-blockers blunt heart rate. (p. 814)",
+    "back": "Relative to the person's own fitness level, starting low and progressing gradually [p. 814]. When beta-blockers blunt heart rate, monitor intensity with perceived exertion rather than heart rate (ICFSR consensus). The Borg Scale of Perceived Exertion runs from 6 (easy) to 20 (maximal) (ICFSR consensus).",
     "questionIds": [],
     "recallKeys": [
       "54s:12"
@@ -27729,7 +27729,7 @@
     "id": "ch54-study-14",
     "chapter": "54",
     "front": "Why can low blood glucose occur well after vigorous activity?",
-    "back": "Insulin sensitivity persists 24–48 h (risk: insulin/secretagogues); delay exercise if >14 mmol/L (250 mg/dL) with ketones; carbohydrate first if <5.0 (90); avoid isometric lifting with Valsalva in proliferative retinopathy. (p. 813)",
+    "back": "Insulin sensitivity persists 24–48 hours after vigorous exercise, risking delayed hypoglycemia [p. 813]. In type 1 diabetes, delay exercise if glucose is >14 mmol/L (250 mg/dL) with ketones and ingest carbohydrate before exercising if <5.0 mmol/L (90 mg/dL) (Harrison [p. 3206]). Avoid isometric lifting with Valsalva in proliferative retinopathy [p. 813].",
     "questionIds": [],
     "recallKeys": [
       "54s:14"
@@ -27742,7 +27742,7 @@
     "id": "ch54-study-15",
     "chapter": "54",
     "front": "Does an asymptomatic person planning moderate exercise require routine pre-exercise screening?",
-    "back": "No: asymptomatic people planning moderate-intensity exercise need no screening; start low and go slow, and tell the clinician because medications may need adjusting (on a beta-blocker, go by perceived exertion, not pulse). (pp. 813–814)",
+    "back": "No: asymptomatic people planning moderate-intensity exercise need no routine screening; start low and go slow, and tell the clinician because medications may need adjusting [pp. 813–814]. On a beta-blocker, monitor intensity by perceived exertion rather than heart rate (ICFSR consensus).",
     "questionIds": [],
     "recallKeys": [
       "54s:15"
@@ -28743,7 +28743,7 @@
     "id": "ch18-study-2",
     "chapter": "18",
     "front": "How frequent are posthospital medication discrepancies, uncommunicated pending labs, and postdischarge adverse events?",
-    "back": "30%–50% have medication discrepancies, ~1/3 uncommunicated labs (≥10% actionable), and 19% adverse events within 3 weeks; >50% of avoidable events reflect poor communication. (p. 250)",
+    "back": "30% to 50% have medication discrepancies. About one-third of patients leave with uncommunicated pending labs, at least 10% of these actionable. About one in five have an adverse event within 3 weeks. Forster et al. found 19%. More than half of avoidable events relate to poor communication. [p. 250, 252]",
     "questionIds": [],
     "recallKeys": [
       "18s:2"
@@ -28860,7 +28860,7 @@
     "id": "ch18-study-11",
     "chapter": "18",
     "front": "How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?",
-    "back": "Reductions (~1/3) lasted 180 days (52 weeks in TCM) via durable self-management despite brief contact, but both require home-visit acceptance and geographic proximity. (p. 258)",
+    "back": "The effect lasted up to 180 days, likely due to improved self-management, although contact lasts only a few weeks. Both cut rehospitalizations by about one-third. In the Naylor et al. heart-failure trial of TCM, readmissions were still fewer at 52 weeks. Both are limited to patients who agree to in-home supports and live within geographic reach of a home visit. [p. 258]",
     "questionIds": [],
     "recallKeys": [
       "18s:11"

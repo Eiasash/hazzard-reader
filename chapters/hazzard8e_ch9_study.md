@@ -124,7 +124,7 @@ Movement disorders are classified by speed, regularity, and relation to posture 
 | **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
 | **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
 
-<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard pp. 135–137</a> · Bhatia et al., Mov Disord 2018 (MDS tremor classification consensus) · Harrison 22e pp. 3508–3509</p>
 
 ## Speech, mutism and aphasia
 
@@ -264,7 +264,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 
 > Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Galvin et al. Neurology, 2005</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026)</p>
 
 ## Neuropsychiatric assessment
 
@@ -305,7 +305,7 @@ Patients with Alzheimer disease typically lack insight into their deficits. By c
 
 Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality rating scale exists, but the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)** can be used in the proper setting. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
 
-<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Christoph et al., Brain Res Bull 2025 (meta-analysis)</p>
 
 ## Cranial nerves
 
@@ -649,13 +649,13 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 <details class="study-self-check" data-check-key="9s:21"><summary>What are the usual frequencies of rest, essential and cerebellar intention tremor?</summary>
 
-<strong>Rest ~4–7 Hz, essential 6–10 Hz, cerebellar &lt;5 Hz</strong>, separating slower Parkinson disease and intention tremors from faster essential tremor. (<a href="?chapter=9#p137">p. 137</a>)
+<strong>Rest ~4–7 Hz, essential 6–10 Hz, cerebellar &lt;5 Hz</strong>, separating slower Parkinson disease and intention tremors from faster essential tremor. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Hazzard Table 9-3 prints rest tremor at 3–5 Hz, action or postural tremor at 10–15 Hz and intention tremor at 10–15 Hz. (<a href="?chapter=9#p137">p. 137</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="9s:22"><summary>How common is delirium in hospitalized older patients?</summary>
 
-<strong>Up to 20%–40% overall; 7%–80% prevalence and 8%–82% incidence by setting</strong>, because risk varies sharply across hospital units. (<a href="?chapter=9#p148">p. 148</a>)
+<strong>Up to 20% of hospitalized patients</strong> [<a href="?chapter=9#p148">p. 148</a>]. As many as half of those aged 65 and older are affected [<a href="?chapter=58#p879">p. 879</a>]. Prevalence on admission is 7% to 80% and incidence during the stay is 8% to 82% [<a href="?chapter=58#p880">p. 880</a>].
 
 </details>
 
@@ -667,7 +667,7 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 <details class="study-self-check" data-check-key="9s:2"><summary>What are the normal and abnormal thresholds for forward/backward digit span, 10-word delayed recall, and 1-minute animal fluency?</summary>
 
-<strong>Forward 7 normal (&lt;5 abnormal), backward 5 (&lt;3), recall &lt;5 abnormal, fluency ~18/min (&lt;14)</strong>, screening attention, memory, and executive retrieval. (<a href="?chapter=9#p139">p. 139</a>)
+<strong>Forward 7 normal (&lt;5 abnormal), backward 5 (&lt;3), recall &lt;5 abnormal, fluency ~18/min (&lt;14)</strong>, screening attention, memory, and executive retrieval. [<a href="?chapter=9#p139">pp. 139</a>, <a href="?chapter=9#p141">141</a>]
 
 </details>
 

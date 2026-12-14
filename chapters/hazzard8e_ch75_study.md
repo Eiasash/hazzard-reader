@@ -134,7 +134,7 @@ Severe AS average (5-yr) | 50% | p. 1151
 
 ![Echocardiographic classification of mild, moderate, and severe aortic stenosis (p. 1150)](hazzard8e_ch75_table75-1_p1150.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13); Harrison 22e, pp. 2037–2038.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard p. 1149–1153</a> (<a href="?chapter=75#book-table-75-1">Table 75-1</a>, <a href="?chapter=75#book-table-75-2">Table 75-2</a>, <a href="?chapter=75#book-table-75-3">Table 75-3</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); 2020 ACC/AHA valvular heart disease guideline (Table 13); 2025 ESC/EACTS valvular heart disease guideline; NOTION 10-year results (Thyregod, Eur Heart J 2024); Harrison 22e, pp. 2037–2038.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-e4cde6058ec0e9998ca3d55c">Asked 10x · 2026, 2025, 2024, 2023, 2020</a></p>
 
 ## Aortic insufficiency
@@ -408,7 +408,7 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 
 **Mechanical valves require lifelong warfarin**, since direct oral anticoagulants (DOACs) like apixaban or dabigatran are not approved. Antiplatelets alone cannot substitute for warfarin. Annual thromboembolism averages 1% to 2% for anticoagulated mechanical valves versus 0.7% for unanticoagulated bioprostheses. Rates are lower in the aortic than mitral position.
 
-Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin for risk factors.
+Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin with no 3-month limit for risk factors (aortic INR 2–3, mitral INR 2.5–3.5).
 
 > Current practice (not the book): The thromboembolic LV dysfunction threshold is LVEF <35%.
 
@@ -438,7 +438,7 @@ For temporary surgical interruption of a low-risk mechanical aortic valve, Hazza
 
 > Current practice (not the book): Omit vitamin K for nonbleeding INR 4.5–10. For major bleeding or urgent reversal, prefer four-factor prothrombin complex concentrate (PCC) over FFP. Add slow IV vitamin K 5–10 mg.
 
-> Current practice (not the book): Continue VKA for simple dental extraction. Stop warfarin 4–5 days before higher-risk surgery and resume within 24 hours. Skip routine bridging in low-risk mechanical aortic valves; individualize higher-risk valves.
+> Current practice (not the book): Continue VKA for simple dental extraction. Stop warfarin 3–4 days before major non-cardiac surgery with a low-risk mechanical aortic valve (at least 4 days with a mitral valve or risk factors) and resume within 24 hours. Skip routine bridging in low-risk mechanical aortic valves; individualize higher-risk valves.
 
 ### Prosthetic valve choices and specialized options
 
@@ -474,7 +474,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 > Current practice (not the book): No native valve disease qualifies, including bicuspid valve and MVP with or without regurgitation; after valve repair, prophylaxis is given only when prosthetic material was used — ESC endocarditis guideline, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>; 2017 FRAILTY-AVR cohort.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>; 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
 
 ## Book quirks
@@ -604,7 +604,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 <details class="study-self-check" data-check-key="75s:recall-7"><summary>In asymptomatic severe aortic regurgitation with preserved LV function, how do ventricular dimensions guide surgical referral?</summary>
 
-<strong>LVESD &gt;50 mm or progressive LVEDD &gt;65 mm</strong> (&gt;25 mm/m²; confirmed twice, low risk; LVEF &le;55%) prompts surgery before irreversible LV dysfunction. (<a href="?chapter=75#p1155">p. 1155</a>)
+<strong>LVESD &gt;50 mm</strong> with normal LV function prompts surgery before irreversible LV dysfunction. Progressive LV dilatation &gt;65 mm does so if surgical risk is low. LVEF &lt;50% is also a trigger. Two consecutive studies should confirm the findings. [<a href="?chapter=75#p1155">p. 1155</a>] Current guideline: LVEF &le;55% or indexed LVESD &gt;25 mm/m².
 
 </details>
 
@@ -634,7 +634,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 <details class="study-self-check" data-check-key="75s:recall-12"><summary>How does operative mortality compare between mitral valve repair and replacement, overall and in patients older than 70?</summary>
 
-<strong>Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (&gt;70 years)</strong> because preserving the subvalvular apparatus maintains postoperative LV geometry. (<a href="?chapter=75#p1163">p. 1163</a>)
+<strong>Repair vs replacement: 2% vs 6% overall; 0.7% vs 14% (&gt;70 years)</strong> because preserving the subvalvular apparatus maintains postoperative LV geometry. [<a href="?chapter=75#p1160">p. 1160</a>]
 
 </details>
 
@@ -646,7 +646,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 <details class="study-self-check" data-check-key="75s:recall-14"><summary>Before elective surgery in a patient with a mechanical aortic valve and no risk factors, how does Hazzard manage warfarin interruption and bridging, and how does current practice differ?</summary>
 
-<strong>Hazzard: hold 48–72h, restart &le;24h, no bridge</strong>; today continue for minor procedures, stop ~5 days (major) because bridging raises bleeding without thrombosis benefit. (<a href="?chapter=75#p1162">p. 1162</a>)
+<strong>Hazzard: hold 48–72h, restart &le;24h, no bridge.</strong> [<a href="?chapter=75#p1162">p. 1162</a>] Today: continue VKA for minor procedures. For major surgery, interrupting 3–4 days before without bridging may be considered to reduce bleeding.
 
 </details>
 
