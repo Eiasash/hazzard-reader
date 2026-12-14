@@ -325,7 +325,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | ≤20% / >20%–70% / >70% | Low, intermediate (stress testing most useful) and high pretest probability | — |
 | 80% → 63% | A negative treadmill at 80% pretest probability still leaves 63% | — |
 | 81 mg/day (>150 mg) | Aspirin dose for every older patient; no added efficacy above 150 mg/day, more bleeding | — |
-| ≥2.5 yr | Statin time to benefit: 1 major cardiovascular event prevented per 100 treated (primary prevention) | — |
+| ≥2.5 yr | Statin time to benefit: 1 major cardiovascular event prevented per 100 treated (primary prevention, trials at ages 50–75) | — |
 | 1.8–4.9 mmol/L | Low-density lipoprotein cholesterol 70–189 mg/dL: moderate-intensity statin at ≥75 "may be reasonable" (2018, Class IIb) | — |
 | ≤1 yr | REACH: beta-blocker benefit concentrated in the first year after MI | — |
 | 44% / 56% | TACTICS-TIMI 18 early invasive care (<48 h): 30-day death or MI cut at ≥65 / >75 | — |
@@ -375,7 +375,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <details class="study-self-check" data-check-key="74s:recall-4"><summary>What does Hazzard teach about statins at age ≥75 for secondary versus primary prevention, and what did STAREE add?</summary>
 
-<strong>Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin</strong>. Primary prevention &gt;75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (<a href="?chapter=74#p1141">pp. 1141–1142</a>)
+<strong>Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin</strong>. Primary prevention &gt;75y: no significant benefit in CTT (RR 0.92, 0.73–1.16). Moderate-intensity statins at ≥75y are Class IIb for LDL-C 70–189 mg/dL. Time to benefit in primary prevention is ≥2.5y (from trials at ages 50–75). STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (<a href="?chapter=74#p1141">pp. 1141–1142</a>)
 
 </details>
 

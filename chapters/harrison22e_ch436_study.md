@@ -85,7 +85,7 @@ Initial evaluation prioritizes airway/breathing/circulation, halting active seiz
 
 Seizures provoked solely by a reversible metabolic derangement or drug/toxin are treated by correcting or removing the precipitant without chronic antiseizure drugs (p. 3419). After resection of an epileptogenic structural lesion (tumor, abscess, vascular malformation), patients are typically kept on antiseizure medication for **6–12 months** before attempting withdrawal if seizure-free (p. 3419).
 
-- **When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Initiate antiseizure therapy immediately if **≥1 recurrence risk factor** is present: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** (p. 3420).
+- **When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Most patients with **≥1 recurrence risk factor** should be treated: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** [p. 3420].
 
 | Seizure type | First-line drugs (Table 436-8) | Key geriatric, safety & mechanism pearls |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 - **Discontinuing therapy:** Greatest chance of staying seizure-free with all 5 factors: **(1) seizure-free 1–5 years** (reasonable to try after **2 years**), **(2) single seizure type** (generalized > focal), **(3) normal neurologic exam including intelligence**, **(4) no family history of epilepsy**, and **(5) normal EEG** (p. 3424). Taper over **2–3 months**; most recurrences happen in the **first 3 months** (avoid driving/swimming) (p. 3424).
 - **Refractory epilepsy (~50% fail first drug; ~30% fail combinations):** Refer early for epilepsy surgery rather than prolonging futile trials. **Temporal lobectomy** achieves **~70% seizure freedom** (plus 15–25% with ≥90% reduction; complications **<5%**). Nonresectable/eloquent/multifocal cases use palliative neurostimulation: VNS (open-loop), **RNS** (closed-loop with chronic EEG; ~15% seizure-free), or anterior thalamic DBS (pp. 3424–3425).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> After a first unprovoked seizure in a patient with an old stroke, start an antiseizure drug <strong>immediately</strong> even if the next-day EEG is normal—a remote infarct independently confers high recurrence risk, and routine interictal EEG is normal in 50–80% of patients with epilepsy (pp. 3417, 3420). Similarly, a residual focal neurologic deficit (e.g., spastic hemiparesis) predicts high relapse risk when considering drug withdrawal (p. 3424).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> After a first unprovoked seizure in a patient with an old stroke, most patients should be treated with an antiseizure drug even if the next-day EEG is normal, because a prior brain insult is an accepted recurrence risk factor [p. 3420]. Similarly, a residual focal neurologic deficit (e.g., spastic hemiparesis) predicts high relapse risk when considering drug withdrawal (p. 3424).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 436, pp. 3412, 3415, 3419–3425, 3427; Tables 436-8, 436-9.</p>
 
@@ -145,7 +145,7 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 | Normal initial routine interictal EEG in epilepsy | 50–80% of patients | p. 3417 |
 | Motor duration: GTC seizure vs. syncope | 30–60 s vs. never >15 s (brief 1–10 s jerks common in syncope) | pp. 3418–3419 · 2023 |
 | Post-event disorientation: GTC seizure vs. syncope | Many minutes to hours vs. <5 min | p. 3419 · 2023 |
-| First-year recurrence after single unprovoked seizure | 31–71% (treat immediately if ≥1 risk factor) | p. 3420 |
+| First-year recurrence after single unprovoked seizure | 31–71%. Most patients with ≥1 risk factor should be treated | [p. 3420] |
 | Steady state before dose escalation / withdrawal taper | ≥5 half-lives / taper over 2–3 months (peak relapse in first 3 months) | p. 3424 |
 | Temporal lobectomy seizure freedom / complications | ~70% seizure-free (+15–25% ≥90% reduction) / <5% complications | p. 3425 |
 | Practical GCSE threshold / subtle SE onset | >5 min (traditional 15–30 min) / 30–45 min | pp. 3425–3426 |

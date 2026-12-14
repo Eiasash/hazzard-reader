@@ -3,8 +3,9 @@ import hashlib
 import json
 import re
 import unicodedata
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_UP
 from functools import lru_cache
+from itertools import product
 
 if __package__:
     from . import evidence_units
@@ -167,7 +168,37 @@ def converted(pair, claim, source):
     return result
 
 
-def verify_claim(claim, evidence, lookup):
+def _compatible(left, right):
+    return not left or not right or left == right
+
+
+def _product_units(left, right, result):
+    """Match left * right = result by cancelling equal units, without rescaling."""
+    a, _, b = left.partition("/")
+    c, _, d = right.partition("/")
+    x, _, y = result.partition("/")
+    return sorted((a, c, y)) == sorted((b, d, x))
+
+
+def _one_step(number, unit, inputs):
+    precision = Decimal(1).scaleb(number.as_tuple().exponent)
+
+    def matches(result):
+        return result.quantize(precision, rounding=ROUND_HALF_UP) == number
+
+    for (a, u), (b, v) in product(inputs, repeat=2):
+        if _compatible(u, v) and _compatible(unit, u or v):
+            if matches(a + b) or matches(a - b):
+                return True
+        unspecified = not unit or not (u or v)
+        if (unspecified or _product_units(u, v, unit)) and matches(a * b):
+            return True
+        if b and (unspecified or _product_units(unit, v, u)) and matches(a / b):
+            return True
+    return False
+
+
+def verify_claim(claim, evidence, lookup, question_inputs=()):
     fields = {"source", "locator", "firstSix", "sha256"}
     if not isinstance(evidence, dict) or not fields <= evidence.keys() <= fields | {"continues", "conversions"}:
         raise ValueError("use source, locator, firstSix, sha256 and optional continues or conversions only")
@@ -182,10 +213,15 @@ def verify_claim(claim, evidence, lookup):
     sentence = lookup(source, locator, continues).get(evidence["sha256"])
     if not sentence or receipt(source, locator, sentence)["firstSix"] != evidence["firstSix"]:
         raise ValueError("sentence or first six words do not match this locator")
-    facts, cited = set(quantities(claim)), set(quantities(sentence))
+    # Keep each printed precision. Decimal("1.5") and Decimal("1.50") compare equal.
+    facts, cited = list(quantities(claim)), set(quantities(sentence))
     supplied = {converted(pair, facts, cited) for pair in evidence.get("conversions", [])}
-    for number, unit in facts - supplied:
-        if not any(n == number and (not unit or not u or unit == u) for n, u in cited):
+    # Only direct inputs may be operands. Never feed a result back into the pool.
+    inputs = cited.union(*(quantities(text) for text in question_inputs))
+    for number, unit in facts:
+        if (number, unit) in supplied or any(n == number and _compatible(unit, u) for n, u in inputs):
+            continue
+        if not _one_step(number, unit, inputs):
             raise ValueError(f"unverified number {number} {unit}".rstrip())
 
 
@@ -212,9 +248,9 @@ def claim_map(key, text):
     return {key + "@" + sentence_hash(s): s for line in text.splitlines() for s in sentences(line)}
 
 
-def changes(base, root):
+def changes(base, root, *, question_inputs=None):
     before, old_items = evidence_units.snapshot(base)
-    after, new_items = evidence_units.snapshot(root)
+    after, new_items = evidence_units.snapshot(root, question_inputs=question_inputs)
     required, expired = {}, set()
     for key in before.keys() | after.keys():
         if before.get(key) == after.get(key):
@@ -245,7 +281,8 @@ def changes(base, root):
 
 def check(root, base, reader):
     """Check only new teaching against the local sources and the base's approvals."""
-    required, expired, additions, fixes = changes(base, root)
+    question_inputs = {}
+    required, expired, additions, fixes = changes(base, root, question_inputs=question_inputs)
     previous = read_object(base / LEDGER, {"claims": {}, "corrections": {}})
     data = read_object(root / LEDGER)
     allowed = read_object(base / APPROVALS, {"additions": {}, "unreadable": {}})
@@ -283,7 +320,8 @@ def check(root, base, reader):
             continue
         row = current[key]
         try:
-            verify_claim(text, row, lookup)
+            inputs = question_inputs[key.split("/", 2)[1]] if key.startswith("question/") else ()
+            verify_claim(text, row, lookup, inputs)
         except reader.NoText:
             manual = {"source": row["source"], "locator": row["locator"], "record": digest(row)}
             if allowed["unreadable"].get(key) != manual:

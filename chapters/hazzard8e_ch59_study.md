@@ -19,13 +19,13 @@ Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** o
 | **PSEN2** (presenilin 2) | Chr 1 | ~**4%** of familial cases |
 | **APOE** | Chr 19 | Only established late-onset susceptibility gene (ε4 raises risk 4×/12×; ε2 protective; neither necessary nor sufficient—avoid routine testing) |
 
-Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In one cohort of patients with AD (Lee, 2020), having >3 vascular risks (midlife hypertension, high cholesterol, diabetes, obesity, inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
+Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In a cohort of patients with AD (Lee), having >3 baseline vascular risks (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking, physical inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
 
 > Current practice (not the book): The 2024 Lancet Commission estimates a **45%** population-attributable fraction for **all-cause dementia** across 14 modifiable factors, adding midlife high LDL and late-life uncorrected vision loss; risk stays modifiable across *APOE* ε4 genotypes — Livingston et al., Lancet Commission on dementia, 2024.
 
 **Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **amyloid-β (Aβ) plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020; Harrison 22e, p. 3489.</p>
+<p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020, 2024; Lee et al., <em>J Am Geriatr Soc</em> 2020; Harrison 22e, p. 3489.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bec111cf773419535c13cb7,mcq-68133d1fcd7810143b5b5659,mcq-6983d574baa602f3d7b1fc45,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-f1b068fb860ad775dde65af8,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-41b2b9e9aed4c3e21ea1a031">Asked 11x · 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Clinical features and mild cognitive impairment
@@ -315,7 +315,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <details class="study-self-check" data-check-key="59s:recall-1"><summary>What global dementia prevalence, late-onset Alzheimer disease share, and median survival does Hazzard report?</summary>
 
-<strong>5%–9% (&gt;60y), &gt;95% late-onset (&gt;65y), 7–10-year median survival</strong>; cases double every 20 years with global aging. (<a href="?chapter=59#p893">pp. 893–894</a>)
+<strong>5%–9% (&gt;60y), &gt;95% late-onset (&gt;65y), 7–10-year median survival</strong>; cases double every 20 years with global aging. [pp. <a href="?chapter=59#p894">894</a>, <a href="?chapter=59#p897">897</a>, <a href="?chapter=59#p901">901</a>]
 
 </details>
 
@@ -351,7 +351,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <details class="study-self-check" data-check-key="59s:recall-7"><summary>What distinguishes subjective cognitive decline, mild cognitive impairment, and all-cause dementia in the NIA-AA clinical criteria?</summary>
 
-<strong>Objective deficits and functional loss distinguish them</strong>: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). (<a href="?chapter=59#p907">p. 907</a>)
+<strong>Objective deficits and functional loss distinguish them</strong>: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). [pp. <a href="?chapter=59#p895">895</a>, <a href="?chapter=59#p907">907</a>]
 
 </details>
 
@@ -416,7 +416,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Dementia prevalence and survival** | Global prevalence **5%–9%** above age 60 (**35%** at ≥90 yr); median survival **7–10 years** | Diagnosed dementia ~**4%** over age 65 (likely underestimated); life expectancy **3–10 years** |
+| **Dementia prevalence and survival** | Global prevalence **5%–9%** above age 60. Median survival **7–10 years**. | Diagnosed dementia ~**4%** over age 65 (likely underestimated). Life expectancy **3–10 years** |
 | **Early-onset familial AD share** | **1%–5%** of AD cases (onset <65 yr; typical onset late 40s–early 50s) | **<1%** of all AD cases (symptoms typically before age **60**) |
 | **APOE ε4 Alzheimer disease risk** | *APOE* ε4 heterozygotes **4-fold**, homozygotes **12-fold** risk | *APOE* ε4 heterozygotes **double**, homozygotes **8-fold** risk (Rotterdam Study) |
 
@@ -438,7 +438,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Amnestic MCI progression** | **12%–15% per year** | ~**15% over 2 years** in text (Table 17.3 cites **50%** overall progression) |
+| **Amnestic MCI progression** | **12%–15% per year** (all MCI; amnestic MCI is more likely to progress to AD). | ~**15% over 2 years** in text. Table cites **50%** overall progression |
 
 - **Normal cognitive aging vs MCI:** Normal aging preserves or even improves vocabulary and general knowledge while slowing neural processing speed, selective attention, and **prospective memory** (remembering to perform intended actions, such as keeping appointments); relying on calendars or lists without functional loss warrants reassurance. Some patients with MCI remain stable or improve once culprit medications are stopped or contributing medical conditions are treated.
 - **Stage progression and retained capacities:** Although no universal staging scale exists, tracking severity with **CDR** or **MoCA** helps anticipate stage-specific symptoms and leverage preserved abilities. In **mild dementia**, **anosognosia** often causes defensiveness or indifference, yet basic ADLs and capacity for simple medical consent, powers of attorney, and advance care planning are frequently preserved. In **moderate dementia**, multistep ADLs (dressing, bathing) break down despite intact individual motor skills, while verbal communication, family recognition, and reminiscing often persist. **Severe dementia** may last ≥1 year, marked by loss of hunger and thirst drives, dysmobility, functional incontinence, circadian dysregulation with increased sleep, and nonverbal communication.
@@ -514,9 +514,9 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **Memantine + AChEI combination** | Combination therapy not shown superior to monotherapy | Adding memantine to established AChEI therapy **may confer some benefit** |
-| **Donepezil 23 mg/day** | Listed for severe AD after ≥3 months on 10 mg/day | Higher adverse-effect rates **without additional clinical benefit** at 23 mg/day |
+| **Donepezil 23 mg daily** | Listed for moderate-to-severe AD after 3 months on 10 mg. | Higher adverse-effect rates **without additional clinical benefit** at 23 mg per day |
 | **AChEI titration and vascular dementia** | Titrate every **2–6 weeks**; first-line in AD and DLB (rivastigmine in PDD) | Titrate every **4–6 weeks**; states an AChEI trial is also appropriate in **vascular dementia** (memantine data in non-AD mixed, trial reasonable with monitoring) |
-| **Hearing loss and depression in prevention** | Hearing loss is a top modifiable risk factor (7%); recommends midlife hearing aids | Emphasizes no high-quality evidence yet proves treating hearing loss or late-life depression changes cognitive trajectory, though treating both improves quality of life and function |
+| **Hearing loss and depression in prevention** | Notes hearing loss may mimic cognitive dysfunction and advises asking about hearing symptoms and hearing aid use and fit. | Emphasizes no high-quality evidence yet proves treating hearing loss or late-life depression changes cognitive trajectory, though treating both improves quality of life and function |
 
 - **Disclosing the diagnosis:** On average, dementia diagnosis is delayed **≥2 years** after initial presentation, and clinicians often avoid disclosure even though surveys show most adults want to know (AD ranks second only to cancer among health fears). Include a trusted family member or friend for emotional support and information retention, frame where the patient lies on the impairment spectrum, schedule close follow-up visits, and follow a structured approach:
   - Assess patient and caregiver baseline knowledge and address misconceptions.
