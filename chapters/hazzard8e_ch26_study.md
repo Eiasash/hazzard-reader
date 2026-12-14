@@ -19,7 +19,7 @@ A patient with decision-making capacity decides on their own care; when capacity
 | 3. Damage | Compensable economic (income, medical costs) or noneconomic loss (pain, lost independence in walking, driving, or toileting) |
 | 4. Causation | General and proximate link proved to a reasonable (not absolute) degree of medical certainty |
 
-Causation requires showing the negligence was a "substantial factor" or "but for" cause. No unforeseeable superseding event, such as suicide after a delayed cancer diagnosis, may break that chain. Juries increasingly award substantial noneconomic damages when older patients lose independence.
+Causation requires showing the negligence was a "substantial factor" or "but for" cause. No unforeseeable superseding event, such as suicide after a delayed cancer diagnosis, may break that chain.
 
 **Punitive damages** are rare and punish reckless or ongoing neglect, such as severe pressure ulcers. Standard liability insurance policies ordinarily exclude punitive awards.
 
@@ -27,7 +27,7 @@ Causation requires showing the negligence was a "substantial factor" or "but for
 
 ## The standard of care and clinical practice guidelines
 
-**Reasonable care may exceed common practice.** Clinicians are traditionally judged against the knowledge and skill of competent peers nationally rather than only locally. Courts increasingly apply an objective "reasonableness" standard, meaning customary practice can still fall below the legal standard.
+**Reasonable care may exceed common practice.** Clinicians are traditionally judged against the knowledge and skill of competent, reasonable peers in similar circumstances. Courts increasingly apply an objective "reasonableness" standard, meaning customary practice can still fall below the legal standard.
 
 **Eight sources defining the clinical standard of care**
 
@@ -37,7 +37,7 @@ Causation requires showing the negligence was a "substantial factor" or "but for
 | Medical literature and drug references | Peer-reviewed journals, textbooks, Physician's Desk Reference (PDR), package inserts |
 | Rules and formal standards | Statutes or regulations, voluntary accreditation standards, clinical practice guidelines (CPGs) |
 
-**Guidelines cut both ways.** The Institute of Medicine defines clinical practice guidelines (CPGs) as systematic statements guiding decisions in specific clinical settings. Courts admit validated guidelines as evidence for either side. Attorneys also weigh guideline adherence when deciding whether to sue or settle.
+**Guidelines cut both ways.** The Institute of Medicine defines clinical practice guidelines (CPGs) as systematic statements guiding decisions in specific clinical settings. Courts increasingly admit validated guidelines as evidence for either side. Attorneys also weigh guideline adherence when deciding whether to sue or settle.
 
 Departing from a guideline may be permissible for an individual patient if you document the clinical justification. Similarly, the Choosing Wisely initiative promotes shared decisions about evidence-based, non-duplicative, necessary care.
 
@@ -57,7 +57,7 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 | Consider also disclosing | Complementary alternatives, cost implications, clinician track record or financial incentives, and medical uncertainty |
 | Disclosure standards | Professional custom (reasonable practitioner) versus patient materiality (what a reasonable patient finds relevant) |
 
-**Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent may be spoken for routine care or signed for intrusive or high-risk interventions.
+**Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent, spoken or written, suits intrusive or riskier care; spoken consent is usually legally adequate, but for particularly intrusive or risky interventions consider a separate signed form.
 
 **Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
 
@@ -67,7 +67,7 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 
 ## Decisional capacity
 
-**A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. Standard cognitive screening tests correlate poorly with decision-specific capacity.
+**A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. No single cognitive screening cut-off score determines capacity; screening results only prompt a closer assessment.
 
 **Five questions for assessing functional decisional capacity**
 
@@ -97,22 +97,22 @@ no: Obtain informed consent from an authorized surrogate using substituted judgm
 
 **Israeli support and guardianship rules.** A court-appointed [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant helps an adult who can decide with support obtain and understand information. The assistant does not decide for an incapacitated person.
 
-An expert medical certificate follows [guardianship in long-term hospitalization (MoH circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). Ministry of Health (MoH) rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+An expert medical certificate follows [guardianship in long-term hospitalization (Ministry of Health (MoH) circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). MoH rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
-<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152</a></p>
+<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152–153</a></p>
 
 ## Advance planning, surrogates and guardianship
 
-**Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity, and the patient must be notified to allow objection if capable.
+**Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity; the patient should be told when a springing proxy takes effect so that they can protest.
 
-**Substituted judgment guides surrogates.** Surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would based on the patient's known values. Still, even close relatives often fail to predict a patient's wishes accurately.
+**Substituted judgment guides surrogates.** Whenever realistically feasible, surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would based on the patient's known values. Still, even close relatives often fail to predict a patient's wishes accurately.
 
 Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
 
 **Workflow — surrogate decision-making hierarchy and guardianship escalation (pp. 366–367)**
 
 ```flow
-Patient lacks capacity for a specific decision: check for existing proxy directive (DPAHC) and instruction directive (p. 366)
+Patient lacks capacity for a specific decision: check for existing proxy directive (health care power of attorney) and instruction directive (p. 366)
 Valid proxy directive or lawful family surrogate available without irreconcilable conflict (p. 366)?
 yes: Notify patient if springing proxy activates and apply substituted judgment guided by patient values and prior directives (p. 366)
 no: Exhaust mediation or institutional ethics consultation first, pursuing court guardianship only as a last resort (p. 366)
@@ -156,7 +156,7 @@ no: Withhold disclosure to protect privacy and avoid civil liability or licensur
 
 **Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
 
-Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report whenever a condition impairs driving or risks sudden loss of control. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report chronic or permanent conditions that impair driving or risk sudden loss of control; for acute or temporary conditions, warn the patient not to drive until stable and document instead. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
 
 <p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5)</p>
 
@@ -164,8 +164,8 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~3 business days | Typical Administrator General confirmation time to activate enduring POA | 2026 |
-| MMSE 21/30 | Dementia driver score with impaired judgment requiring *מרב״ד* report | 2023 |
+| ~3 business days | Typical Administrator General confirmation time to activate an enduring power of attorney | 2026 |
+| No MMSE cut-off | Dementia with impaired judgment in an active driver requires a *מרב״ד* report, whatever the Mini-Mental State Examination (MMSE) score | 2023 |
 | ≥ 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
 | 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
 | 4 elements | Malpractice proof (preponderance): duty, breach, damage, causation | — |
@@ -174,7 +174,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
 | 8 proof sources | Sources establishing standard of care in malpractice claims | — |
 | Continuous oxygen | Chronic driving-impairing condition or sudden-incapacitation risk requiring Medical Institute for Road Safety report | 2026 |
-| Activation request | Enduring POA activation requires filing a request and the attorney-in-fact's signature | 2026 |
+| Activation request | Enduring power of attorney activation requires filing a request and the attorney-in-fact's signature | 2026 |
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-b057a2ce63d661c48b469edf,mcq-ecd64ab60c729ac9474151bc,mcq-7425037b62dd263eb00a7790,mcq-892e75ca458f60b67b249129,mcq-2a733ae05cc2358d92d04f65">Asked 6x · 2026, 2025, 2023, 2021</a></p>
@@ -400,7 +400,7 @@ All six past questions test Israeli statutes and Ministry of Health instructions
 
 <details class="study-self-check" data-check-key="26s:recall-12"><summary>Is capacity the same as competence, and does a low cognitive screening score settle capacity?</summary>
 
-<strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and cognitive screening tests correlate poorly with consent capacity. (<a href="?chapter=10#p152">p. 152</a>)
+<strong>No to both</strong>: capacity is clinical and decision-specific (competence is judicial), and no single cognitive screening cut-off score settles capacity. (<a href="?chapter=10#p152">pp. 152–153</a>)
 
 </details>
 
