@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v780",
+      "date": "2026-12-14",
+      "changes": [
+        "Source checks now allow a worked calculation to use the numbers in the question and its answer choices."
+      ]
+    },
+    {
       "version": "v779",
       "date": "2026-12-14",
       "changes": [
