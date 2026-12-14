@@ -28,35 +28,35 @@ Men at age 80 | 33% | p. 779
 Women at age 80 | 39% | p. 779
 ```
 
-**Obesity** is the strongest modifiable risk factor. Reaching normal weight cuts estimated knee OA incidence by 21% in men and 33% in women. Excess weight also raises hand and foot OA risk via systemic metabolic effects.
+**Obesity** is the strongest modifiable risk factor. Going from obese to normal weight would cut estimated knee OA incidence by 21% in men and 33% in women. Obesity is also associated with higher hand and foot OA risk.
 
-Links between obesity and hip OA are less consistent. Single-leg stance places 3 to 6 times body weight across the knee. Adipokines such as leptin also drive pain across non-weight-bearing joints.
+Links between obesity and hip OA are less consistent. Single-leg stance places 3 to 6 times body weight across the knee. High levels of leptin, an adipokine, are also associated with worse OA pain whichever joint is affected.
 
-**Occupational loading** in farmers and construction laborers raises knee and hip OA risk, especially alongside overweight. Squatting or kneeling over 30 minutes daily, or climbing over 10 flights daily, increases radiographic knee OA. Recreational walking and jogging do not appear to increase knee OA risk in older adults. In contrast, high-impact sports predispose specific joints through joint injury.
+**Occupational loading** in farmers and construction laborers raises knee and hip OA risk, especially alongside overweight. Squatting or kneeling over 30 minutes daily, or climbing over 10 flights daily, increases radiographic knee OA. Recreational walking and jogging do not appear to increase knee OA risk in older adults. In contrast, high-impact sports predispose specific joints, likely through joint injury.
 
 **Sports exposures and structural factors predisposing to osteoarthritis**
 
 | Exposure or structural factor | Predisposed OA joint |
 | --- | --- |
-| Contact football; soccer; ice hockey | Knees, feet, ankles (football/soccer); hips (soccer); knees (hockey) |
+| Contact football; soccer; ice hockey | Knees, feet, ankles (football); knees, hips, ankles (soccer); knee (hockey) |
 | Baseball; boxing | Shoulders and elbows (baseball); carpometacarpal joints (boxing) |
-| Prior dislocation, femoroacetabular impingement, dysplasia, cam deformity | Hip (especially ages 55–65 and <50 years) |
+| Prior dislocation, femoroacetabular impingement, dysplasia, cam deformity | Hip (dysplasia or cam deformity: especially ages 55–65 and <50 years) |
 | Ligament/meniscal injury, meniscectomy, varus alignment, quadriceps weakness | Knee (tibiofemoral and patellofemoral; worse with obesity) |
 | Prior foot or ankle injury; leg-length inequality, taller knee height, shorter index-to-ring finger | Foot (injury); radiographic knee (anatomic variants) |
 
-**Genetic factors** account for 60%–65% of hip or hand OA versus at most 30% of knee OA. Genome-wide association studies (GWAS) have identified 90 significant loci, each with a small individual effect. Implicated genes include:
+**Genetic factors** may account for nearly 60%–65% of hip or hand OA versus at most 30% of knee OA. Genome-wide association studies (GWAS) have identified 90 significant loci, each with a small individual effect. Implicated genes include:
 - Type II collagen (*COL2A1*)
 - Interleukins (*IL-1A*, *IL-1B*, *IL-1RN*, *IL-4R*, *IL-17A*, *IL-17F*, *IL-6*)
 - Hormone receptors, asporin, and hip shape genes
 
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–780</a></p>
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard p. 779–780</a>; Harrison 22e p. 2951–2952</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
 
 ## Classification and pathophysiology
 
 OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Primary OA typically targets the hands, knees, hips, spine, and feet. Only a minority have mild, intermittent swelling or redness. Erosive OA adds inflammatory erosions at distal interphalangeal (DIP) and proximal interphalangeal (PIP) joints.
 
-**Nodal generalized OA** usually occurs in middle-aged women with a family history. It pairs DIP, PIP, and first carpometacarpal (CMC) finger involvement with knee, hip, and spine disease.
+**Nodal generalized OA** usually occurs in middle-aged women with a family history. It pairs DIP, PIP, and first carpometacarpal (CMC) finger involvement with a predisposition to knee, hip, and spine OA.
 
 **Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Watch the endocrine distractor: hyperparathyroidism causes secondary OA, whereas hyperthyroidism causes secondary osteoporosis. Smoking does not cause secondary OA.
 
@@ -71,14 +71,14 @@ OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapt
 | Trauma or infection | Fracture, joint surgery, septic arthritis |
 | Other | Avascular necrosis, neuropathic (Charcot) joints |
 
-The **American College of Rheumatology (ACR)** classification criteria are designed for research rather than bedside diagnosis. They require age over 50 years, joint pain, and morning stiffness under 30 minutes. Supporting features include:
+The **American College of Rheumatology (ACR)** classification criteria are designed for research rather than bedside diagnosis. They combine features such as age over 50 years, joint pain, and morning stiffness under 30 minutes. Other features include:
 - Crepitus and bony enlargement
 - Normal inflammatory tests and negative rheumatoid factor (RF)
 - Non-inflammatory synovial fluid and osteophytes
 
 > Current practice (not the book): National Institute for Health and Care Excellence (NICE) guidelines diagnose OA clinically without imaging. Criteria require age 45 years or older, activity-related joint pain, and morning stiffness lasting 30 minutes or less.
 
-**Pathophysiology** reflects failed joint repair from mechanical trauma, chronic inflammation, metabolic stress, oxidative injury, and chondrocyte senescence. Superficial cartilage fibrillation with glycosaminoglycan loss progresses to subchondral fissures, fragmentation, and denuded bone. Subchondral bone thickens around healing microfractures and forms cyst-like cavities, while marginal osteophytes form as the hallmark. Unlike normal aging, the synovium becomes inflamed and hypertrophic.
+**Pathophysiology** reflects failed joint repair from mechanical trauma, chronic inflammation, metabolic stress, oxidative injury, and chondrocyte senescence. Superficial cartilage fibrillation with glycosaminoglycan loss progresses to subchondral fissures, fragmentation, and denuded bone. Subchondral bone may thicken, possibly from healing microfractures, and form cyst-like cavities, while marginal osteophytes are often considered the hallmark. Unlike normal aging, the synovium becomes inflamed and hypertrophic.
 
 **Key molecular mediators in osteoarthritis pathophysiology**
 
@@ -116,7 +116,7 @@ Loss of range of motion (ROM), contractures, deformity, and laxity emerge later.
 
 ## Evaluation
 
-OA is diagnosed **clinically** from history and examination; radiographs are unnecessary unless assessing severity or clarifying atypical presentations. First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with pain or walking ability. Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
+OA is diagnosed **clinically** from history and examination; radiographs are unnecessary unless assessing severity or clarifying atypical presentations. First exclude referred pain, inflammatory or crystal arthritis, and periarticular bursitis such as trochanteric or pes anserine bursitis. Radiographic OA is common in asymptomatic older adults and correlates poorly with symptoms. Classic radiographic signs are joint-space narrowing, osteophytes, subchondral sclerosis, subchondral cysts, and altered bone contours.
 
 **Characteristic osteoarthritis radiographic findings by joint**
 
@@ -135,9 +135,9 @@ Blood tests cannot diagnose OA and serve only to exclude mimics such as RA, gout
 
 ESR rises with age, and low-titer RF or ANA occur in healthy older adults. Check serum uric acid only when gout is suspected.
 
-Aspirate any acute, warm, or atypical joint effusion, because known OA never explains a warm effusion. Typical OA synovial fluid has **fewer than 2,000 white blood cells (WBC)/mm³** (2.0 × 10⁹/L) and no crystals.
+Arthrocentesis may help in presumed OA; aspirate any acute, warm, or atypical effusion, because OA effusions are typically cool. Typical OA synovial fluid has **fewer than 2,000 white blood cells (WBC)/mm³** (2.0 × 10⁹/L) and no crystals.
 
-Counts above 2,000 WBC/mm³ (such as 45,000/mm³) suggest inflammatory or infectious arthritis. These effusions require Gram stain, culture, and crystal search under polarized light. Crystals confirm gout or pseudogout without excluding coexisting infection. Serum hyaluronan and C-telopeptide of type II collagen (CTX-II) remain investigational.
+Counts above 2,000 WBC/mm³ (such as 45,000/mm³) suggest inflammatory or infectious arthritis. These effusions require Gram stain, culture, and crystal search under polarized light. Crystals point to gout or pseudogout but do not exclude coexisting infection. Serum hyaluronan and C-telopeptide of type II collagen (CTX-II) remain investigational.
 
 **Algorithm — clinical diagnosis and effusion workup in suspected osteoarthritis (pp. 781–783)**
 
@@ -160,26 +160,26 @@ Management aims to reduce pain, improve function, and optimize quality of life u
 
 **Quadriceps strengthening** particularly aids knee OA, and balance training improves postural stability. Combining strengthening and neuromuscular physical therapy improves symptoms in two-thirds of patients with advanced knee OA. However, strenuous stair climbing, heavy lifting, and running require caution.
 
-In **advanced OA**, rehabilitation starts with stretching and isometrics like chair leg extensions, wall sits, and hip extensions. First MTP OA also requires sesamoid mobilization and hallux plantar flexor strengthening. Patients then progress to isotonic strengthening (squats, wall slides, leg presses) and aerobic exercise. Isometric and range-of-motion exercises alone rarely suffice, while aquatic exercise unloads severely deconditioned joints.
+In **advanced OA**, rehabilitation starts with stretching and isometrics like chair leg extensions, wall sits, and hip extensions. First MTP OA also requires sesamoid mobilization and hallux plantar flexor strengthening. Patients then progress to isotonic strengthening (squats, wall slides, leg presses) and aerobic exercise. Water-based exercise is low impact and particularly helps severe OA with marked deconditioning.
 
-**Weight loss** improves pain, stiffness, and disability in overweight or obese patients with knee or hip OA. However, weight loss does not improve hand OA symptoms. Structured programs build steady dietary and activity habits with ongoing support, avoiding fad diets and rebound weight gain. A realistic initial goal is losing more than 5% of body weight within 20 weeks.
+**Weight loss** improves pain, stiffness, and disability in overweight or obese patients with knee or hip OA. Guidelines recommend weight loss for knee and hip OA, not hand OA (Figure 52-4). Structured programs build steady dietary and activity habits with ongoing support, avoiding fad diets and rebound weight gain. A realistic initial goal is losing more than 5% of body weight within 20 weeks.
 
 > Current practice (not the book): NICE notes 10% weight loss is likely better than 5%. 2026 ACR conditionally recommends a glucagon-like peptide-1 (GLP-1) receptor agonist with lifestyle therapy for knee OA with obesity.
 
 ### Mind-body therapies, thermal modalities, and assistive devices
-**Tai chi** combines slow movement, breathing, and relaxation to boost balance and lower fall risk in knee/hip OA. Acupuncture offers brief, controversial analgesia mainly for knee OA. Heat packs, warm water, ice, or paraffin baths for stiff hands relieve hand, knee, and hip OA temporarily. Cap each thermal application at 20-minute intervals.
+**Tai chi** combines slow movement, breathing, and relaxation and may boost balance and lower fall risk in knee/hip OA. Acupuncture offers brief, controversial analgesia mainly for knee OA. Heat packs, warm water, ice, or paraffin baths for stiff hands relieve hand, knee, and hip OA temporarily. Cap each thermal application at 20-minute intervals.
 
 | Intervention | 2019 ACR/AF recommendation | Joint-specific notes |
 | --- | --- | --- |
 | Self-management; exercise | Strongly recommended | All 3 joints (hand, knee, hip) |
 | Weight loss; tai chi; cane | Strongly recommended | Knee and hip only |
 | Tibiofemoral brace; first CMC orthosis | Strongly recommended | Knee (brace); hand thumb base (orthosis) |
-| Balance training; heat/cold; acupuncture; CBT | Conditionally recommended | Balance (knee/hip); heat/cold, acupuncture, cognitive behavioral therapy (CBT) (all 3) |
+| Balance training; heat/cold; acupuncture; cognitive behavioral therapy (CBT) | Conditionally recommended | Balance (knee/hip); heat/cold, acupuncture, CBT (all 3) |
 | Yoga; radiofrequency ablation (RFA); kinesiotaping; patellofemoral brace | Conditionally recommended | Yoga and RFA (knee); kinesiotaping (hand/knee); patellofemoral brace (knee) |
 | Transcutaneous electrical nerve stimulation (TENS) | Strongly recommended against | Knee and hip |
 | Wedged insoles; massage; manual therapy; modified shoes; pulsed vibration; iontophoresis | Conditionally recommended against | Wedged insoles/shoes/manual/massage (knee/hip); pulsed vibration (knee); iontophoresis (hand) |
 
-**Braces, orthoses, and canes** unload joints and prevent falls. A tibiofemoral brace stabilizes varus or valgus knee instability better than a neoprene sleeve. Medial patellar taping helps selected patients.
+**Braces, orthoses, and canes** unload joints and can lower fall risk. A tibiofemoral brace stabilizes varus or valgus knee instability better than a neoprene sleeve. Medial patellar taping helps selected patients.
 
 For first MTP OA, a rocker sole or stiffening insert reduces pain. An occupational therapist (OT) fits hand orthoses and adaptive tools. Hold a cane opposite the painful limb at greater trochanter height with 15°–20° elbow flexion. A walker provides additional support when needed.
 
@@ -194,9 +194,9 @@ For first MTP OA, a rocker sole or stiffening insert reduces pain. An occupation
 
 Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better tolerated. Capsaicin also helps foot OA, but it lacks hand efficacy and risks eye contamination. Salicylate rubefacients have scant data and often cause local burning or erythema.
 
-> Current practice (not the book): 2026 ACR strongly recommends topical over oral NSAIDs for knee and hand OA. Over-the-counter diclofenac gel limits use to two body areas and retains GI and cardiovascular warnings.
+> Current practice (not the book): 2026 ACR strongly recommends topical NSAIDs for knee and hand OA and conditionally prefers them over oral NSAIDs. Over-the-counter diclofenac gel limits use to two body areas and retains GI and cardiovascular warnings.
 
-**Acetaminophen** offers minimal benefit over placebo in meta-analyses, yet serves for short courses when NSAIDs are contraindicated. Chapter 52 sets a 3 g/day ceiling with regular hepatotoxicity monitoring during prolonged use. General adult dosing permits 4,000 mg/24 hours (2,000–3,000 mg/day in liver disease), whereas NICE advises against routine use.
+**Acetaminophen** offers no or minimal benefit over placebo in some meta-analyses, yet serves for short courses when NSAIDs are contraindicated. Chapter 52 sets a 3 g/day ceiling with regular hepatotoxicity monitoring during prolonged use. General adult dosing permits 4,000 mg/24 hours (2,000–3,000 mg/day in liver disease), whereas NICE advises against routine use.
 
 **Oral NSAIDs** inhibit cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2) for moderate-to-severe or multi-joint OA. They provide roughly 30% greater pain relief than high-dose acetaminophen, with similar efficacy across agents. Start a short-acting drug like ibuprofen at the lowest dose, or switch to meloxicam or naproxen.
 
@@ -206,14 +206,14 @@ Topical capsaicin relieves knee OA pain at 0.03% and 0.08%, with 0.03% better to
 | --- | --- | --- |
 | Upper GI | Peptic ulcers and bleeding rise with age, glucocorticoids, anticoagulants, and duration | Add a proton-pump inhibitor (PPI) or choose celecoxib (note: Hazzard calls meloxicam COX-2 selective, whereas American Geriatrics Society [AGS] Beers groups it with nonselective NSAIDs) |
 | Renal and heart failure | Sodium/water retention worsens heart failure, raises blood pressure, and blunts angiotensin-converting enzyme (ACE) inhibitors | Avoid systemic NSAIDs in chronic kidney disease (CKD) stage IV–V (estimated glomerular filtration rate [eGFR] <30 mL/min/1.73 m²) and symptomatic heart failure |
-| Cardiovascular and aspirin | Elevated myocardial infarction and stroke risk (especially diclofenac; naproxen and celecoxib ≤200 mg/day are safer); ibuprofen blunts low-dose aspirin | Use COX-2 agents cautiously in cardiovascular risk; PPIs and COX-2 selectivity do not prevent renal or cardiovascular injury |
+| Cardiovascular and aspirin | Elevated myocardial infarction and stroke risk (especially diclofenac; naproxen and celecoxib ≤200 mg/day are safer); ibuprofen may blunt low-dose aspirin | Use COX-2 agents cautiously in cardiovascular risk; PPIs and COX-2 selectivity do not prevent renal or cardiovascular injury |
 
 > Current practice (not the book): AGS Beers avoids oral and parenteral NSAIDs for creatinine clearance (CrCl) <30 mL/min or symptomatic heart failure. This includes nonacetylated salicylates, sulindac, nabumetone, and COX-2 inhibitors.
 
 ### Opioids, duloxetine, and intra-articular therapies
-**Tramadol** is a weak μ-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake. Hazzard reserves it if NSAIDs fail, noting nausea, dizziness, dependence, mortality risk, and less constipation than stronger opioids. Stronger opioids (oxycodone, hydrocodone, morphine) are last-resort options causing confusion, falls, and urinary retention. Tramadol also risks seizures at therapeutic doses, serotonin syndrome, and syndrome of inappropriate antidiuretic hormone secretion (SIADH).
+**Tramadol** is a weak μ-opioid receptor agonist that also inhibits serotonin and norepinephrine reuptake. Hazzard reserves it for NSAID contraindications, failure of other treatments, or poor surgical candidates, noting nausea, dizziness, dependence, mortality risk, and less constipation than stronger opioids. Stronger opioids (oxycodone, hydrocodone, morphine) are last-resort options causing confusion, falls, and urinary retention. Tramadol also risks seizures at therapeutic doses, serotonin syndrome, and syndrome of inappropriate antidiuretic hormone secretion (SIADH).
 
-> Current practice (not the book): The 2026 ACR update and NICE advise against all opioids, including tramadol, for OA. AGS Beers advises avoiding extended-release tramadol and reducing immediate-release doses at CrCl <30 mL/min.
+> Current practice (not the book): The 2026 ACR update conditionally recommends against opioids for OA; NICE does not offer strong opioids and does not routinely offer weak opioids such as tramadol. AGS Beers advises avoiding extended-release tramadol and reducing immediate-release doses at CrCl <30 mL/min.
 
 **Duloxetine**, a serotonin-norepinephrine reuptake inhibitor (SNRI), provides moderate knee OA relief alone or with NSAIDs, limited by tolerability. Glucosamine and chondroitin match placebo in low-bias trials, though Figures 52-4 and 52-5 conflict on hand chondroitin.
 
@@ -222,9 +222,9 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 > Current practice (not the book): 2026 ACR retains duloxetine and conditionally recommends methotrexate for erosive hand OA. It recommends against other SNRIs, tricyclic antidepressants (TCAs), gabapentinoids, glucosamine, and chondroitin for all joints.
 
 ### Intra-articular injections
-**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few painful knee or hip joints. They are ideal when systemic NSAIDs are contraindicated, such as stage IV CKD (eGFR 28 mL/min/1.73 m²). Knee injections are clinic-based, whereas hip injections require ultrasound or fluoroscopic guidance. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
+**Intra-articular glucocorticoids** (methylprednisolone, triamcinolone) treat one or a few knee or hip joints that stay painful despite oral drugs. They also suit patients in whom systemic NSAIDs are contraindicated, such as eGFR 28 mL/min/1.73 m². Knee injections are clinic-based, whereas hip injections are often ultrasound- or fluoroscopy-guided. Relief typically lasts up to 2 months, and Hazzard limits injections to 3 per 6 months.
 
-**Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. Osteoarthritis Research Society International (OARSI) and ACR/AF advise against PRP, MSCs, botulinum toxin, and prolotherapy.
+**Intra-articular hyaluronic acid** lacks clear benefit in bias-adjusted meta-analyses, especially in hip OA. Hazzard allows hyaluronic acid only as a last resort. Platelet-rich plasma (PRP) and mesenchymal stem cells (MSCs) are experimental, unapproved, and restricted to trials. The 2019 ACR/AF guideline (Figure 52-5) advises against PRP, MSCs, botulinum toxin, and prolotherapy.
 
 > Current practice (not the book): NICE notes 2–10 weeks of steroid relief. European Alliance of Associations for Rheumatology (EULAR) caps injections at 3–4/joint/year. The 2026 ACR update strongly advises hip ultrasound guidance and opposes hyaluronic acid.
 
@@ -232,13 +232,13 @@ No disease-modifying osteoarthritis drugs (DMOADs) are currently marketed. Bisph
 
 ```flow
 Combine core exercise, weight loss, and assistive devices with topical NSAIDs first-line for hand, knee, or foot OA (p. 787)
-Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or CV contraindications (p. 788)?
+Are symptoms persistent, polyarticular, or involving the hip without CKD stage IV-V (eGFR under 30) or major GI or cardiovascular contraindications (p. 788)?
 yes: Trial lowest-dose oral NSAID (add PPI or use COX-2 inhibitor for GI risk) with renal and cardiovascular monitoring (p. 788)
 no: Use intra-articular glucocorticoid injection (at most 3 per 6 months) for 1 to few painful knees or hips, short-term acetaminophen (max 3 g/day), or duloxetine (p. 789)
 Consider surgical referral if severe pain and disability persist despite maximal conservative therapy (p. 789)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); OARSI (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p785">Hazzard p. 785–789</a> (<a href="?chapter=68#p1062">Ch 68 p. 1062</a>; <a href="?chapter=76#p1173">Ch 76 p. 1173</a>); Harrison 22e p. 2955; OARSI (2019).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e">Asked 3x · 2024</a></p>
 
 ## Surgical interventions and prevention
@@ -249,9 +249,9 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 | Procedure | Primary indication | Outcomes and key risks |
 | --- | --- | --- |
-| Arthroscopic debridement and lavage | Loose bodies, meniscal tears, impinging osteophytes | No better than placebo or sham surgery; OARSI and NICE advise against |
+| Arthroscopic debridement and lavage | Loose bodies, meniscal tears, impinging osteophytes | In most studies no better than placebo or sham surgery; Osteoarthritis Research Society International (OARSI) and NICE advise against |
 | High tibial osteotomy | Unilateral knee OA with varus malalignment | Shifts load laterally and delays arthroplasty; ~25% failure at 10 years |
-| Total joint replacement | Severe, refractory hip or knee OA (mean knee age mid-60s) | Peak gain at 3–6 months, plateau at 9–12 months; implants last ≥15 years; 20%–30% dissatisfied; nearly 100% hip vs ~80% knee pain relief (~1%/year loosening/infection); higher revision with diabetes, obesity, or age <65 |
+| Total joint replacement | Severe, refractory hip or knee OA (mean knee age mid-60s) | Peak gain at 3–6 months, plateau at 9–12 months; implants typically last ≥15 years; 20%–30% dissatisfied; nearly 100% hip vs ~80% knee pain elimination (~1%/year loosening/infection); higher revision with diabetes, obesity, or age <65 |
 | Unicompartmental knee arthroplasty | Localized medial knee OA | Smaller incision, faster recovery, fewer deep-vein thrombosis (DVT) and infections, but shorter lifespan and higher revision rate |
 | Arthrodesis (joint fusion) | Severe wrist, ankle, or first MTP OA; salvage after failed knee replacement | Trades joint motion for stability and pain relief |
 | Hand procedures | Refractory thumb-base (first CMC), PIP, or DIP OA | Trapeziectomy preferred for first CMC (complex procedures raise complex regional pain syndrome and infection risk); silicone arthroplasty for PIP except second PIP (arthrodesis); arthrodesis for DIP |
@@ -262,7 +262,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 **No therapy currently prevents** structural progression of OA, although biomarker research targets preclinical intervention. Theoretical prevention focuses on normal body mass index (BMI), avoiding repetitive joint strain, and correcting malalignment. Regular aerobic activity, such as walking, also supports joint health. Aim for at least 150 minutes/week of moderate-intensity or 75 minutes/week of vigorous-intensity exercise.
 
-<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard p. 789–790</a>; OARSI (2019).</p>
+<p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard p. 789–790</a>; Harrison 22e p. 2956; OARSI (2019).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
 
 ## Book quirks
@@ -278,23 +278,23 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | Number | What it means | Asked? |
 | --- | --- | --- |
 | ≤20 min | Maximum duration per local heat or cold application | 2025 |
-| ≤30 min | Morning stiffness duration in OA (>1 h suggests inflammatory arthritis) | 2024 |
+| ≤30 min | Morning stiffness duration in osteoarthritis (OA) (>1 h suggests inflammatory arthritis) | 2024 |
 | Up to 2 months | Pain relief duration after intra-articular knee glucocorticoid injection | 2024 |
-| eGFR <30 mL/min/1.73 m² | CKD stage IV–V; avoid oral NSAIDs (exam vignette: eGFR 28) | 2024 |
-| <2,000 WBC/mm³ | Synovial fluid limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
-| >2 MCP joints | Hand involvement suggesting a type of arthritis other than OA | — |
-| >5% weight loss | Weight reduction over 20 weeks that improves knee/hip OA | — |
+| eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) of chronic kidney disease (CKD) stage IV–V; avoid oral nonsteroidal anti-inflammatory drugs (NSAIDs) | 2024 |
+| <2,000 WBC/mm³ | Synovial fluid white blood cell (WBC) limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
+| >2 MCP joints | Metacarpophalangeal (MCP) involvement suggesting a type of arthritis other than OA | — |
+| >5% weight loss | Realistic goal within 20 weeks for overweight knee/hip OA | — |
 | ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
 | 15°–20° | Elbow flexion for opposite-hand cane at greater trochanter height | — |
 | ≤3 g/day | Chapter 52 acetaminophen daily maximum; monitor liver if prolonged | — |
-| ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs | — |
+| ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs (Harrison 22e) | — |
 | 0.03% | Topical capsaicin concentration better tolerated than 0.08% (knee OA) | — |
-| ~30% | Greater pain relief from oral NSAIDs compared with acetaminophen | — |
-| ≤3 per 6 months | Maximum intra-articular glucocorticoid injections per joint | — |
+| ~30% | Greater pain relief from oral NSAIDs than high-dose acetaminophen (Harrison 22e) | — |
+| ≤3 per 6 months | Maximum intra-articular glucocorticoid injections | — |
 | 3–6 / 9–12 months | Peak gain / plateau timing after total joint replacement | — |
 | ≥15 years | Expected lifespan of a total joint replacement prosthesis | — |
 
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a></p>
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a>; Harrison 22e p. 2955</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-08422871dc127dcc0309a5da,mcq-21da5c61dfcebe5d355fab8f,mcq-df7cdf261f46a089b090d1a5,mcq-38f357fdf35289d175b07a3e,mcq-06ed2999f88c1ab0c78b66e4,mcq-7de65b6035bfccb52beb4ddb">Asked 7x · 2025, 2024, 2022, 2020</a></p>
 
 ## Israeli context

@@ -2,6 +2,48 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v743",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 76, 43, 105, 68, 87, 57, 81, 98, 75, 44, 102 and 106"
+      ]
+    },
+    {
+      "version": "v742",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 97, 83, 101, 53, 51, 104, 49, 82, 45, 27, 73 and 77"
+      ]
+    },
+    {
+      "version": "v741",
+      "date": "2026-12-14",
+      "changes": [
+        "Summary and Revision fixes: chapters 52, 15, 80, 95, 22, 92, 96, 69, 30, 67, 62 and 9"
+      ]
+    },
+    {
+      "version": "v740",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block: 100 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v739",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 93, 89, 74, 50, 103, 34, 79 and 1: 119 questions to the question standard"
+      ]
+    },
+    {
+      "version": "v738",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 9, 39, 108, 107, 78, 90, 85, 100 and 88: 144 questions to the question standard"
+      ]
+    },
+    {
       "version": "v737",
       "date": "2026-12-14",
       "changes": [
