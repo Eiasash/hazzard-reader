@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v765",
+      "date": "2026-12-14",
+      "changes": [
+        "v765-Harrison-review-questions-lane-h1"
+      ]
+    },
+    {
       "version": "v764",
       "date": "2026-12-14",
       "changes": [
