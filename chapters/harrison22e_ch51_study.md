@@ -50,7 +50,7 @@ Peptic ulcers are the **most common cause of UGIB** (~50% of UGIB hospitalizatio
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Distinguish aspirin indication carefully: <strong>continue/immediately restart low-dose aspirin for secondary CVD prevention</strong> (with PPI), but <strong>discontinue aspirin used for primary prevention</strong>. Also, clean-based ulcers do <strong>not</strong> need cautery or 48-hour IV PPI—discharge stable patients on once-daily oral PPI—whereas clipped high-risk vessels receive <strong>clear liquids for ~2 days (48 h)</strong> and 3 days of high-dose PPI (p. 317; Fig. 51-1).</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Ulcer stigmata ladder (Fig. 51-1)</strong></summary><div class="memory-hook-body"><ul><li><strong>High risk (Active / Visible vessel / Adherent clot):</strong> High-dose PPI × <strong>3 days</strong> + clear liquids <strong>~2 days</strong> + stay <strong>3 days</strong> (endoscopic therapy definite for active/visible vessel; consider for clot).</li><li><strong>Flat pigmented spot:</strong> No endoscopy, once-daily PPI, clear liquids ~1 day, stay ~1–2 days.</li><li><strong>Clean base / Erosions / Nonbleeding Mallory-Weiss:</strong> No endoscopy, <strong>regular diet</strong>, <strong>discharge after endoscopy</strong>.</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Ulcer stigmata ladder (Fig. 51-1)</strong></summary><div class="memory-hook-body"><ul><li><strong>High risk (Active / Visible vessel / Adherent clot):</strong> High-dose PPI × <strong>3 days</strong> + clear liquids <strong>~2 days</strong> + stay <strong>3 days</strong> (endoscopic therapy definite for active/visible vessel; consider for clot).</li><li><strong>Flat pigmented spot:</strong> No endoscopic therapy, once-daily PPI, clear liquids ~1 day, stay ~1–2 days.</li><li><strong>Clean base / Erosions / Nonbleeding Mallory-Weiss:</strong> No endoscopic therapy, <strong>regular diet</strong>, <strong>discharge after endoscopy</strong>.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 51, pp. 317–318; Fig. 51-1.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ff165e579599efa7428a1709,mcq-36b2081a17bce603a66607e3,mcq-061a9c2d5ed0ac98d4dcc4e2">Asked 3x · 2026, 2024, 2023</a></p>
@@ -85,7 +85,7 @@ Peptic ulcers are the **most common cause of UGIB** (~50% of UGIB hospitalizatio
 | Diverticular LGIB spontaneous cessation / Western 4–5 yr rebleeding | ≥90% / ~15% | p. 318 |
 | Restrictive transfusion threshold / Hb equilibration time | Hb <7 g/dL / up to 72 h | p. 318 |
 | Melena GI transit duration / nonbloody NG aspirate in UGIB hematochezia | ≥14 h (up to 3–5 days) / ~15% | pp. 318–319 |
-| Glasgow-Blatchford Score range & safe ED discharge cutoff | 0–23 / score 0–1 (~1% event rate) | p. 319 |
+| Glasgow-Blatchford Score range & safe ED discharge cutoff | 0–23 / score 0–1 (only ~1% of patients needing transfusion or hemostatic intervention, or dying, score 0–1) | [p. 319] |
 | Pre-endoscopic erythromycin dose & timing / UGIB endoscopy window | 250 mg IV 30–90 min prior / within 24 h | p. 319 |
 | Video capsule endoscopy yield / small-bowel share of obscure GIB | ~55% / ~75% | pp. 318, 320 |
 | FOBT colorectal cancer screening initiation age (average risk) | 45 years | p. 320 |

@@ -152,7 +152,7 @@ If maximally tolerated methotrexate fails, add a bDMARD or tsDMARD rather than o
 
 ```flow
 DMARD-naive moderate-to-high activity RA: start oral methotrexate monotherapy without glucocorticoids (p. 1616) -> Switch to subcutaneous methotrexate if not at target for better bioavailability (p. 1615) -> At remission or low disease activity on maximally tolerated methotrexate (p. 1616)?
-yes: Continue full DMARD doses for ≥6 months at target, taper only gradually if reduced (p. 1616)
+yes: Already at target ≥6 months: still continue all DMARDs at current dose; if reducing, lower dose rather than stop, and stop only gradually [p. 1616]
 no: Add bDMARD or tsDMARD over triple therapy, switch class if biologic fails, avoid anti-TNF in NYHA III-IV HF (p. 1616)
 ```
 
@@ -519,7 +519,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | Atlantoaxial (C1–C2) instability | RA >10 years; cervical radiographs pre-intubation | [p. 1612](?chapter=101#p1612) |
 | RA nodules and serositis | Nodules up to 40% (seropositive White patients); pleuritis/pericarditis 20%–30% | [p. 1613](?chapter=101#p1613) |
 | Hydroxychloroquine and leflunomide | Hydroxychloroquine 5 mg/kg/day (annual optical coherence tomography); leflunomide 14-day half-life (cholestyramine washout) | [p. 1614](?chapter=101#p1614) |
-| Disease-modifying antirheumatic drugs | Continue ≥6 months at target; serious infection within 12 months: add a conventional DMARD rather than a biologic; avoid anti-tumor necrosis factor (TNF) in class III–IV heart failure | [p. 1616](?chapter=101#p1616) |
+| Disease-modifying antirheumatic drugs | Already at target ≥6 months: still continue all DMARDs at current dose (preferred over reducing; reducing over stopping; gradual over abrupt stopping). Serious infection within 12 months: add a conventional DMARD rather than a biologic. Avoid anti-tumor necrosis factor (TNF) in NYHA class III–IV heart failure | [[p. 1616](?chapter=101#p1616)] |
 | Glucocorticoid infection risk | Short-term <3 months; prednisolone 5 mg/day serious infection +30% (3 months), +46% (6 months), +100% (3 years) | [p. 1618](?chapter=101#p1618) |
 | Tetanus after rituximab | Tetanus immunoglobulin if rituximab within prior 24 weeks | [p. 1619](?chapter=101#p1619) |
 | Lupus entry and aging ANA | ANA ≥1:80 (fever >38.3 °C, proteinuria >0.5 g/day); low-titer ANA may occur in up to 1/3 older adults; LOL anti-double-stranded DNA 31%–86%, anti-Smith 0%–24% | [p. 1620](?chapter=101#p1620) |
@@ -595,13 +595,13 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 
 <details class="study-self-check" data-check-key="101s:recall-7"><summary>Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?</summary>
 
-<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong>—treat latent TB ≥1 month first to prevent reactivation. (<a href="?chapter=101#p1614">p. 1614</a>)
+<strong>Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab</strong> [pp. <a href="?chapter=101#p1617">1617</a>, <a href="?chapter=101#p1614">1614</a>]. Treat latent TB ≥1 month first to prevent reactivation (per ACR/Harrison).
 
 </details>
 
 <details class="study-self-check" data-check-key="101s:recall-8"><summary>At what glucocorticoid doses, and with what reported infection risks, did older adults (&gt;75 years) with RA show increased serious-infection rates?</summary>
 
-<strong>≤5, >5–10, and >10 mg/day</strong> increased serious infections (20.0, 32.0, 46.8 vs 12.8/100 person-years; aHR 1.31, 1.74, 2.23) via dose-dependent immunosuppression. (<a href="?chapter=101#p1618">p. 1618</a>)
+<strong>≤5 mg, >5–10 mg, and >10 mg daily</strong> were reported by Hazzard as 20%, 32%, and 47% risk of serious infection vs 13% in nonusers via dose-dependent immunosuppression (see Book quirks regarding crude rates). [<a href="?chapter=101#p1618">p. 1618</a>]
 
 </details>
 
@@ -688,7 +688,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | --- | --- | --- |
 | **Hydroxychloroquine maximum dose** | Caps at **5 mg/kg/day** | **200–400 mg/day** in two divided doses, not to exceed **6.5 mg/kg** actual body weight |
 | **Pre-biologic screening and vaccines** | Latent TB and **hepatitis B** screening before anti-TNF or rituximab | Screen for **hepatitis C** alongside TB and hepatitis B before any biologic; update pneumococcal, influenza, and **varicella** vaccinations before DMARDs |
-| **Steroid osteoporosis prophylaxis** | Assess fracture risk at **≥2.5 mg/day** for >3 months | Consider osteoporosis prophylaxis at prednisone **≥7.5 mg/day** for **≥3 months** |
+| **Steroid osteoporosis prophylaxis** | Advises assessment and prophylaxis with no dose threshold. ACR guideline assesses fracture risk at **≥2.5 mg daily** for **>3 months**. | Consider osteoporosis prophylaxis at prednisone **≥7.5 mg daily** for **≥3 months** |
 | **Oral triple therapy** | Methotrexate + hydroxychloroquine + sulfasalazine | Methotrexate **(or leflunomide)** + hydroxychloroquine + sulfasalazine |
 
 - **Titration, escalation, and toxicity labs:** Start methotrexate low and increase by **5 mg every 1–2 months** (up to 7.5–25 mg once weekly) with daily folic acid; escalate or add agents if adequate response is not achieved within **3 months**. Check toxicity labs every **8–12 weeks** for methotrexate, sulfasalazine, and leflunomide, and check **TPMT** before starting azathioprine.
@@ -717,7 +717,7 @@ Continue **hydroxychloroquine** uninterrupted around vaccination. Hold acetamino
 | **Upadacitinib** | JAK inhibitor | 15 mg PO once daily | Increased risk of MACE, VTE, infections, and overall mortality |
 | **Anakinra** | IL-1 blocker | 100 mg SC daily (100 mg SC every other day in severe kidney disease) | Increased infection risk, injection-site reaction |
 
-<p class="section-sources">Sources: Ham's 8e, pp. 425–427</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 425–427; Hazzard p. 1618; ACR 2022 glucocorticoid-induced osteoporosis guideline</p>
 
 ### Systemic lupus erythematosus and late-onset lupus
 

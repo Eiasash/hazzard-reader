@@ -116,7 +116,7 @@ Diabetes mellitus has the strongest comorbid association across all ages. It inc
 | High PVR alone | Does not reliably predict UTI, never treat without symptoms |
 | *Staphylococcus aureus* or *Salmonella* without catheter | Suspect hematogenous seeding from bacteremia |
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1701">Hazzard pp. 1701–1702</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1701">Hazzard pp. 1701–1702</a> · Harrison 22e, p. 1088</p>
 
 ## Asymptomatic bacteriuria: whom to screen and treat
 
@@ -357,9 +357,9 @@ Several underlying conditions predispose older adults to treatment failure or co
 
 ### Older men and prostatitis
 
-Male sex alone does not make a UTI complicated. Afebrile men with bladder-confined symptoms can receive the same first-line drugs. Always send a urine culture in men.
+Male sex alone does not make a UTI complicated, and afebrile men with bladder-confined symptoms can receive the same first-line drugs. Send a urine culture in men and assess carefully for upper-tract infection or prostatitis.
 
-Assess carefully for upper-tract infection or prostatitis, which requires 2 to 4 weeks of a fluoroquinolone or TMP-SMX. For most older men with simple cystitis, 7 days suffices if response occurs within 72 hours.
+Acute bacterial prostatitis requires at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX (Harrison [p. 1094]). Chronic bacterial prostatitis typically requires a 4- to 6-week antibiotic course (Harrison [p. 1094]). For most older men with simple cystitis, 7 days suffices if response occurs within 72 hours.
 
 ```chart
 type: bar
@@ -372,7 +372,7 @@ Amoxicillin-clavulanate (up to, second-line) | 7 | p. 1709
 High-risk cystitis (≤72 h response) | 7 | p. 1710
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a></p>
+<p class="section-sources">Sources: <a href="?chapter=106#p1708">Hazzard pp. 1708–1711</a> · <a href="?chapter=106#book-table-106-6">Table 106-6</a> · <a href="?chapter=106#book-table-106-7">Table 106-7</a> · Harrison 22e, p. 1094</p>
 
 ## Treating complicated UTI
 

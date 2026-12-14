@@ -24,10 +24,39 @@ window.HazzardMistakeCards = (() => {
     return n === 1 ? '1 question' : n + ' questions';
   }
 
-  function redoHrefFor(card) {
-    const ids = (card.questions || []).map(q => normId(q.id)).filter(Boolean);
-    if (!ids.length) return '';
-    return HazzardMCQ.sessionURL(ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title);
+  // Only the card's question links and practice set share this filter. Keep
+  // the teaching, source passages and the open Sources fold in place.
+  function cardQuestions(footer, card) {
+    const rows = card.questions || [];
+    if (!rows.length) return;
+    const links = footer.querySelector('.mistake-foot-questions');
+    const action = document.createElement('a'), empty = document.createElement('p');
+    action.className = 'mistake-redo-link primary';
+    empty.className = 'meta';
+    empty.setAttribute('role', 'status');
+    empty.textContent = 'No unanswered questions on this card.';
+    const state = {unansweredOnly: rows.length > 1 && history.state?.unansweredConcept === card.id};
+    function draw() {
+      const visible = HazzardMCQ.pick('menu', {rows, unansweredOnly:state.unansweredOnly});
+      const ids = visible.map(q => normId(q.id));
+      links.innerHTML = visible.map((q, i) =>
+        '<a data-standalone-link href="?chapter=bank&amp;q=' + encodeURIComponent(ids[i]) + '">' + escape(q.label || q.id) + '</a>'
+      ).join('');
+      links.hidden = !ids.length;
+      if (ids.length) {
+        action.href = HazzardMCQ.sessionURL(ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title);
+        action.textContent = 'Practice ' + questionCountLabel(ids.length);
+        empty.replaceWith(action);
+      } else {
+        action.replaceWith(empty);
+      }
+    }
+    footer.prepend(action);
+    if (rows.length > 1) footer.prepend(HazzardMCQ.unansweredToggle(state, () => {
+      HazzardScreenResume.keep({unansweredConcept:state.unansweredOnly ? card.id : null});
+      draw();
+    }));
+    draw();
   }
 
   function load() {
@@ -202,7 +231,6 @@ window.HazzardMistakeCards = (() => {
     const isHe = card.lang === 'he';
     const dir = isHe ? 'rtl' : 'ltr';
     const lang = isHe ? 'he' : 'en';
-    const redoHref = redoHrefFor(card);
 
     let ruleBody = '';
     if (card.ruleType === 'table' && Array.isArray(card.ruleRows)) {
@@ -220,15 +248,7 @@ window.HazzardMistakeCards = (() => {
 
     const passages = sourceLinks(card.passages || []);
 
-    const questions = Array.isArray(card.questions) && card.questions.length
-      ? '<p class="mistake-foot-questions" dir="ltr">' + card.questions.map(q =>
-          '<a data-standalone-link href="?chapter=bank&amp;q=' + encodeURIComponent(normId(q.id)) + '">' + escape(q.label || q.id) + '</a>'
-        ).join(' · ') + '</p>'
-      : '';
-
-    const redoRow = redoHref
-      ? '<a class="mistake-redo-link primary" href="' + escape(redoHref) + '">Practice '+questionCountLabel(card.questions.length)+'</a>'
-      : '';
+    const questions = card.questions?.length ? '<p class="mistake-foot-questions" dir="ltr"></p>' : '';
 
     host.innerHTML = '<div class="weak-concepts-page">' +
       '<article class="mistake-card" dir="' + dir + '" lang="' + lang + '">' +
@@ -240,10 +260,11 @@ window.HazzardMistakeCards = (() => {
         '<section class="mistake-trap">' +
           '<p><bdi lang="en">Trap:</bdi> ' + escape(card.trap) + '</p>' +
         '</section>' +
-        '<footer class="mistake-foot" dir="ltr">'+redoRow+(passages||questions?'<details class="mistake-sources"><summary>Sources</summary>'+
+        '<footer class="mistake-foot" dir="ltr">'+(passages||questions?'<details class="mistake-sources"><summary>Sources</summary>'+
           (passages?'<ul>'+passages+'</ul>':'')+questions+'</details>':'')+'</footer>'+
       '</article>' +
     '</div>';
+    cardQuestions(host.querySelector('.mistake-foot'), card);
     const rule = host.querySelector('.mistake-rule');
     // Keep the existing table ID, title and saved destinations. Use a separate
     // invisible hit target so the table remains readable as a table.

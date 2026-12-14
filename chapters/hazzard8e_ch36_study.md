@@ -362,13 +362,13 @@ Postmenopausal bleeding affects up to 20% of women. Endometrial hyperplasia or n
 
 Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if due. Biopsy abnormal cervical lesions and add bimanual and rectal exams. **Regardless of other findings, postmenopausal bleeding mandates endometrial biopsy or transvaginal ultrasound.**
 
-Office biopsy sensitivity exceeds 99% for some devices. Hazzard favors biopsy over ultrasound alone in older women or recurrent bleeding. Aggressive cancers can still be missed below 4 mm.
+Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) allows sampling to be deferred at 4 mm or less, but prefers biopsy in older women or with recurrent or persistent bleeding, regardless of imaging [p. 539]. Cancers missed by ultrasound are frequently of the more aggressive type [p. 527].
 
 > Current practice (not the book): Start with transvaginal ultrasound. For postmenopausal bleeding, sample the endometrium at **4 mm or more**. A focal lesion or thickness over 4 mm warrants hysteroscopy. If bleeding recurs after a negative workup, reconsider hysteroscopy and biopsy even with a thin lining — Irish national guideline, 2023.
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
-<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 537–539</a>; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 527, 537–539</a>; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
 
 ## Adnexal masses and ovarian cancer
 
@@ -409,9 +409,9 @@ ACOG recommends incidental bilateral salpingectomy when feasible. Older women al
 
 Most women with ovarian cancer warrant surgery, even at advanced age, for staging and optimal debulking. **Outcomes are better on average when a gynecologic oncologist performs the initial surgery; a first partial operation followed by a second to finish staging is associated with worse outcomes.**
 
-> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival — Harrison 22e, p. 712, 2025.
+> Current practice (not the book): Germline *BRCA1/2* testing is recommended for all epithelial ovarian cancers. Maintenance oral poly-ADP ribose polymerase (PARP) inhibitors (niraparib, olaparib, rucaparib) after platinum chemotherapy improve survival. [Harrison 22e, pp. 710, 712]
 
-<p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a> · Harrison 22e pp. 710, 712, 2025</p>
 
 ## Menopause and hormone therapy
 
@@ -442,7 +442,7 @@ Estrogen plus progestin, pulmonary embolism | 2.13 | p. 540
 
 Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
 
-> Current practice (not the book): Systemic HT starting after 60 or >10 years post-menopause is individualized, not strictly contraindicated: consider it with caution, and avoid it if breast cancer or cardiovascular risk is moderate or high. Absolute cardiovascular, thromboembolic, and dementia risks are higher — Harrison 22e, pp. 3144–3148, 2025.
+> Current practice (not the book): Systemic HT starting at 60 or older or >10 years post-menopause is individualized, not strictly contraindicated: consider it with caution, and avoid it if breast cancer or cardiovascular risk is moderate or high. Absolute cardiovascular, thromboembolic, and dementia risks are higher — Harrison 22e, pp. 3144–3148, 2025.
 
 Decisions about systemic HT and low-dose local vaginal estrogen are separate. Risks from one route should not be extrapolated to the other.
 
@@ -566,7 +566,7 @@ Surgery is tailored to the prolapsing compartment and sexual goals. Reconstructi
 
 Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe bowel regimens to prevent constipation and straining after every POP repair. Counsel patients that reducing prolapse can unmask stress urinary incontinence.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a> · Bump et al., Am J Obstet Gynecol 1996 (credited under Hazzard Figure 36-7; not read here; the 1 cm and 2 cm stage limits above are not in the book text)</p>
 
 ## Book quirks
 
@@ -599,9 +599,9 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 | ≥60 yr / >10 yr | Starting systemic hormone therapy at or after these carries higher absolute risk (current practice; Hazzard: starting after 65 contraindicated) | — |
 | ~6%–9% | Malignancy risk in urethral diverticulum | — |
 | 1–3 months | Close pessary follow-up that less mobile or cognitively impaired patients may need | — |
-| 6 months | Maximum interval between pessary removals for cleaning and inspection | — |
+| 6 months | Maximum interval between pessary removals (current practice, NICE; Hazzard gives no interval) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a> · NICE guideline NG123, 2019 (pessary removal interval, not in Hazzard)</p>
 
 ## Israeli context
 
@@ -684,7 +684,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="36s:12"><summary>What distinction does the book make about systemic hormone use after 65?</summary>
 
-<strong>New starts are contraindicated, while earlier therapy may continue individually</strong> at the lowest effective dose, never for disease prevention; current practice instead individualizes starts after 60 or over 10 years past menopause. (p. 540)
+<strong>New starts are contraindicated, while earlier therapy may continue individually</strong> at the lowest effective dose, never for disease prevention. Current practice instead individualizes starts at 60 or older or over 10 years past menopause (Harrison [p. 3148]). (p. 540)
 
 </details>
 
