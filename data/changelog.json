@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v751",
+      "date": "2026-12-14",
+      "changes": [
+        "Chapters 3, 15, 22, 42, 59, 80 and 95: 100 questions to the question standard"
+      ]
+    },
+    {
       "version": "v750",
       "date": "2026-12-14",
       "changes": [
