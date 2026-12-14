@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BANK = "data/mcq/all.json"
 PENDING = "data/mcq/standard-pending.json"
+PAPER_ALLOWLIST = "tools/official-paper-v775.json"
 TRAP_EXEMPT = {
     "mcq-1b9947447ef263b529e44bd0",  # 2020, Q62
     "mcq-3d120d60b44ebbce0e55c23d",  # 2024 May basic, Q117
@@ -735,8 +736,36 @@ def revision_errors(previous, q):
     return problems
 
 
-def compare(old, bank, observed):
-    """The ID sequence and official content are invariants, never pending exceptions."""
+def paper_fields(before, after, approvals):
+    """Only exact, one-way transcriptions approved in the independent base."""
+    entries = approvals.get(before["id"], {})
+
+    def approved(field, old, new):
+        row = entries.get(field)
+        return (isinstance(row, dict) and row.get("stored") == old
+                and row.get("restored", row.get("paper")) == new
+                and isinstance(new, str) and bool(new.strip())
+                and isinstance(row.get("paperFile"), str) and row["paperFile"].lower().endswith(".pdf")
+                and type(row.get("page")) is int and row["page"] > 0)
+
+    allowed = set()
+    if approved("q", before.get("q"), after.get("q")):
+        allowed.add("q")
+        # The table is a materialized copy of an approved span of the stem.
+        table = entries["q"].get("labTable")
+        if (table and not changed_fields(before["labTable"], table["stored"])
+                and not changed_fields(after["labTable"], table["paper"])
+                and table["paper"]["span"] in after["q"]):
+            allowed.add("labTable")
+    old, new = before.get("o"), after.get("o")
+    if (isinstance(old, list) and isinstance(new, list) and len(old) == len(new)
+            and all(a == b or approved(f"o{i}", a, b) for i, (a, b) in enumerate(zip(old, new), 1))):
+        allowed.add("o")
+    return allowed
+
+
+def compare(old, bank, observed, *, approvals=None):
+    """Official records have no pending exceptions. The base can authorize a paper restoration."""
     issues = []
     if [q["id"] for q in old] != [q["id"] for q in bank]:
         issues.append("question IDs or order changed")
@@ -754,8 +783,11 @@ def compare(old, bank, observed):
         if q["kind"] != former["kind"]:
             issues.append(f"{qid}: question kind changed")
         if former["kind"] == "past" or q["kind"] == "past":
-            if fields - EXPLANATION:
-                issues.append(f"{qid}: official question changed {sorted(fields - EXPLANATION)}")
+            protected = fields - EXPLANATION
+            if protected and approvals:
+                protected -= paper_fields(former, q, approvals)
+            if protected:
+                issues.append(f"{qid}: official question changed {sorted(protected)}")
         if q.get("retired"):
             continue
         if fields & EXPLANATION:
@@ -788,6 +820,7 @@ def get_base(root, base_root, base_ref):
             raise ValueError("--base-root must be independent of the candidate")
         load = lambda path: read_json(other / path)
         has_pending = (other / PENDING).is_file()
+        has_paper = (other / PAPER_ALLOWLIST).is_file()
     else:
         def git(*args, optional=False):
             result = subprocess.run(["git", "-C", str(root), *args], stdout=subprocess.PIPE,
@@ -803,7 +836,9 @@ def get_base(root, base_root, base_ref):
         rev = git("rev-parse", "--verify", "--end-of-options", base_ref + "^{commit}").decode().strip()
         load = lambda path: json.loads(git("show", rev + ":" + path).decode("utf-8"))
         has_pending = bool(git("ls-tree", "--name-only", rev, "--", PENDING))
-    return load(BANK), load(PENDING) if has_pending else None, load(REFERENCES)["questions"]
+        has_paper = bool(git("ls-tree", "--name-only", rev, "--", PAPER_ALLOWLIST))
+    return (load(BANK), load(PENDING) if has_pending else None, load(REFERENCES)["questions"],
+            load(PAPER_ALLOWLIST) if has_paper else {})
 
 
 def pending_map(raw):
@@ -823,11 +858,11 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     root = Path(root)
     bank = load_bank(root)
     refs = read_json(root / REFERENCES)["questions"]
-    old, previous, old_refs = get_base(root, base_root, base_ref)
+    old, previous, old_refs, approvals = get_base(root, base_root, base_ref)
     validate_bank(old)
     observed = scan(bank, refs, previous=old)
     issues = []
-    issues.extend(compare(old, bank, observed))
+    issues.extend(compare(old, bank, observed, approvals=approvals))
     # First deployment: derive the ceiling from the trusted base, never
     # from a candidate-provided pending file.
     if previous is None:
