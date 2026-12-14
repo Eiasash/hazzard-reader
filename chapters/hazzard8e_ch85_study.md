@@ -141,9 +141,9 @@ Prokinetics did not heal esophagitis better than placebo (relative risk 0.71, 95
 
 > Current practice (not the book): Metoclopramide risks irreversible tardive dyskinesia with cumulative exposure, a particular danger in older adults. The Israeli Ministry of Health Pramin label generally limits adult use to 5 days outside diabetic gastroparesis and diagnostic procedures. The European Medicines Agency (EMA, 2013) also sets a 5-day limit (at most 10 mg three times daily) and no longer licenses it for chronic reflux, dyspepsia, or gastroparesis. The US label's 12-week cap for reflux is more permissive.
 
-**PPIs heal erosive esophagitis more effectively than histamine-2 receptor antagonists (H2RAs).** Across 34 trials (1314 participants), PPIs beat placebo for empiric heartburn relief (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
+**Across 34 trials (1314 participants), PPIs relieved heartburn better than H2-blockers (H2RAs) and prokinetics in empiric GERD and endoscopy-negative disease.** Against placebo, PPIs improved empiric heartburn across 2 trials (relative risk 0.37, 95% CI 0.32–0.44). They also outperformed placebo across 10 trials in endoscopy-negative disease (relative risk 0.71, 95% CI 0.65–0.78).
 
-Across 134 trials (35,978 patients), standard-dose PPIs healed esophagitis better than placebo (relative risk 0.22, 0.15–0.31). H2RAs beat placebo less strongly (0.74, 0.66–0.84), and PPIs beat H2RAs directly (0.51, 0.44–0.59).
+Across a 134-trial meta-analysis (35,978 patients), standard-dose PPIs and H2RAs, unlike prokinetics, healed esophagitis better than placebo. In the pooled comparisons, PPIs beat placebo (5 trials, 956 patients; relative risk 0.22, 0.15–0.31), H2RAs beat placebo less strongly (10 trials, 1241 patients; 0.74, 0.66–0.84), and PPIs beat H2RAs directly (26 trials, 4032 patients; 0.51, 0.44–0.59).
 
 > Current practice (not the book): Potassium-competitive acid blockers (PCABs) like vonoprazan are more potent than PPIs for erosive esophagitis; healing efficacy ranks PCABs above PPIs above H2RAs, especially in severe disease.
 
@@ -285,13 +285,13 @@ With antisecretory therapy or atrophic gastritis, *H. pylori* may persist only i
 | Stool antigen | Noninvasive; 94%–97%; shows active infection; monitoring after treatment | Less acceptable to some; active bleeding lowers specificity, not sensitivity |
 | Carbon-13 (13C)-urea breath test | Noninvasive; 91%–92%; shows active infection; monitoring after treatment | False negatives with PPIs, bismuth, antibiotics, or active ulcer bleeding |
 
-**Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. Use a noninvasive test for mild gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients.
+**Confirm eradication** at least 1 month after therapy to avoid false negatives, as symptom relief never proves cure. Perform repeat endoscopy with histology after peptic ulcer, gastric mucosa-associated lymphoid tissue (MALT) lymphoma, or severe gastritis. A noninvasive test may be used for mild or moderate chronic gastritis. The 13C-urea breath test outperforms serology in older adults and outperformed stool antigen testing in frail hospitalized patients.
 
 > Current practice (not the book): Test every treated patient for cure at least 4 weeks post-therapy via urea breath, stool antigen, or biopsy testing. Hold PPIs for 2 weeks and avoid bismuth and antibiotics for 4 weeks beforehand; never use serology.
 
 Serum pepsinogen I and II rise in nonatrophic *H. pylori* gastritis. Pepsinogen II then falls significantly after cure in older adults. A low pepsinogen I level or I/II ratio may identify corpus atrophy, whereas gastrin-17 reflects antral mucosa.
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard p. 1315, 1327–1328</a> (Key Clinical Point 2, Table 85-5); Chey et al., ACG H. pylori guideline (Am J Gastroenterol, 2024).</p>
 
 ## H. pylori eradication
 
@@ -578,7 +578,7 @@ For bleeding ulcers on low-dose aspirin, clarify the indication. The book resume
 | ≤ 5 mm; ≥ 75% | Los Angeles: A ≤5 mm, B >5 mm, C <75%, D ≥75% of circumference | — |
 | 4–8 wk / 8–12 wk | PPI course: nonerosive reflux disease or ulcer 4–8 wk; Los Angeles A–D 8–12 wk | — |
 | 95% vs 33% | 12-month remission continuing vs stopping maintenance PPI at 6 months | — |
-| ≥ 60 yr | Rapid urease sensitivity falls; only one-third have typical ulcer pain | — |
+| ≥ 60 yr | Rapid urease sensitivity falls [<a href="?chapter=85#p1327">p. 1327</a>]. Above 60 yr, only one-third have typical ulcer pain [<a href="?chapter=85#p1326">p. 1326</a>] | — |
 | ≥ 1 month | Wait after therapy before testing for *H. pylori* cure | — |
 | ≥ 7 days | Book triple therapy: PPI + clarithromycin 250–500 mg + amoxicillin 1 g, each twice daily | — |
 | < 15% / < 40% | Local resistance ceilings: clarithromycin / metronidazole | — |
@@ -663,7 +663,7 @@ In <strong>every older patient with dysphagia</strong> (with endoscopy) for hern
 
 <details class="study-self-check" data-check-key="85s:10"><summary>Why choose a breath or stool antigen test over antibody testing to check eradication?</summary>
 
-<strong>They detect active infection</strong>, unlike serology; wait at least 4 weeks after therapy, bismuth, or antibiotics, and stop PPIs 2 weeks beforehand. (pp. 1327–1328)
+<strong>They detect active infection</strong>, unlike serology [<a href="?chapter=85#p1328">p. 1328</a>]. Wait at least 1 month after therapy to minimize false negatives [<a href="?chapter=85#p1327">p. 1327</a>]. Per the ACG H. pylori guideline, stop PPIs for 2 weeks beforehand. Avoid bismuth and antibiotics for at least 4 weeks before a test of cure (ACG H. pylori guideline).
 
 </details>
 

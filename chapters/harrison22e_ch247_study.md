@@ -16,7 +16,7 @@ The surface ECG records depolarization and repolarization only from **working at
 
 | Frontal QRS axis | Angle range | Principal causes (pp. 1869–1870, 1872; Fig. 247-4) |
 | :--- | :--- | :--- |
-| **Normal axis** | **–30° to +100°** (shaded –30° to +90° in Fig. 247-4) | Normal adult myocardium |
+| **Normal axis** | **−30° to +100°** | Normal adult myocardium |
 | **Left axis deviation (LAD)** | More negative than **–30°** | **Left anterior fascicular block (axis < –45°; likely most common cause of marked LAD in adults)**, LVH, inferior MI, normal variant |
 | **Right axis deviation (RAD)** | More positive than **+90° to +100°** | RV overload (acute/chronic), lateral MI, **left/right arm lead reversal**, dextrocardia, left pneumothorax, **left posterior fascicular block (> +110° to +120°; very rare isolated)**, normal variant in youth |
 | **Extreme axis deviation** | **–90° to 180°** | Severe RVH, ventricular rhythms, lead misplacement |
