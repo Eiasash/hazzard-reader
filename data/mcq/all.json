@@ -18877,7 +18877,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In albuminuric kidney disease, a sodium–glucose cotransporter (SGLT-2) inhibitor slows progression and is started at an estimated glomerular filtration rate (eGFR) of 20 or more, whereas metformin is contraindicated below 30.**\n\n**A. Empagliflozin, which blocks renal glucose reabsorption.** With albuminuric kidney disease (albumin-to-creatinine ratio 420 mg/g, above 200 mg/g) and an eGFR of 26, above the 20 threshold, an SGLT-2 inhibitor slows the progression of his kidney disease.\n**B. Pioglitazone, which spares the kidney and causes no lows.** Thiazolidinediones cause fluid retention and fractures and do not slow kidney disease, so they do not meet his need.\n**C. Metformin at a renally reduced dose of 500 mg daily.** Metformin is contraindicated below an eGFR of 30 whatever the dose, so his eGFR of 26 bars even a reduced 500 mg daily dose.\n**D. Glipizide, which is cleared mainly by the liver.** Sulfonylureas should not be used in renal insufficiency and add hypoglycemia risk to his insulin.\n\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: Hazzard says SGLT-2 inhibitors are contraindicated below an eGFR of 30 and may be best avoided at 30 to 60, whereas the current Israeli nephrology guidance starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2.",
+    "explanation": "**In albuminuric kidney disease, a sodium–glucose cotransporter (SGLT-2) inhibitor slows progression and is started at an estimated glomerular filtration rate (eGFR) of 20 or more, whereas metformin is contraindicated below 30.**\n\n**A. Empagliflozin, which blocks renal glucose reabsorption.** With albuminuric kidney disease (albumin-to-creatinine ratio 420 mg/g, above 200 mg/g) and an eGFR of 26, above the 20 threshold, an SGLT-2 inhibitor slows the progression of his kidney disease.\n**B. Pioglitazone, which spares the kidney and causes no lows.** Thiazolidinediones cause fluid retention and fractures and do not slow kidney disease, so they do not meet his need.\n**C. Metformin at a renally reduced dose of 500 mg daily.** Metformin is contraindicated below an eGFR of 30 whatever the dose, so his eGFR of 26 bars even a reduced 500 mg daily dose.\n**D. Glipizide, which is cleared mainly by the liver.** Glipizide is cleared mainly by the liver and can be used in chronic kidney disease, so renal function does not rule it out. It is wrong here because it does not slow kidney disease and adds hypoglycemia risk on top of his insulin.\n\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 405, p. 3213, and Ch. 489, p. 3882, Table 489-4.",
     "ref": "Hazzard 8e, ch. 99, pp. 1576, 1579–1580; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2",
     "images": [],
     "topic": 22,
@@ -18919,7 +18919,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glipizide, which is cleared mainly by the liver.** Sulfonylureas should not be used in renal insufficiency and add hypoglycemia risk to his insulin."
+          "body": ". Glipizide, which is cleared mainly by the liver.** Glipizide is cleared mainly by the liver and can be used in chronic kidney disease, so renal function does not rule it out. It is wrong here because it does not slow kidney disease and adds hypoglycemia risk on top of his insulin."
         }
       ]
     ],
@@ -18948,7 +18948,7 @@
         ]
       },
       {
-        "text": "\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: Hazzard says SGLT-2 inhibitors are contraindicated below an eGFR of 30 and may be best avoided at 30 to 60, whereas the current Israeli nephrology guidance starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2."
+        "text": "\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 405, p. 3213, and Ch. 489, p. 3882, Table 489-4."
       }
     ],
     "content_changed": true
@@ -57287,7 +57287,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** The pooled symptom-score difference is -1.66 points, below the minimum clinically significant difference of 3 or more.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. His International Prostate Symptom Score of 15 falls in the moderate band of 8 to 19, whereas 0 to 7 is mild and 20 to 35 is severe.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms but does not treat erectile dysfunction, and it is contraindicated with tadalafil if his erections are later treated.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 567–568, and Ch. 47, p. 713, Table 47-12.",
+    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Adding it to an alpha-blocker gives no clear benefit over either drug alone, with a pooled symptom-score difference of -1.66 points below the minimum clinically significant difference of 3 or more.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. His International Prostate Symptom Score of 15 falls in the moderate band of 8 to 19, whereas 0 to 7 is mild and 20 to 35 is severe.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk. Nitrates and guanylate cyclase stimulators, rather than alpha-blockers, are the contraindicated drugs.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 566–568, and Ch. 47, p. 713, Table 47-12; Harrison 22e, Ch. 409, p. 3159; DailyMed Cialis prescribing information 2026, sections 4 and 5.6.",
     "ref": "Hazzard 8e, Ch. 38, pp. 564, 567–568, and Ch. 47, p. 713, Table 47-12",
     "images": [],
     "topic": 50,
@@ -57330,13 +57330,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms but does not treat erectile dysfunction, and it is contraindicated with tadalafil if his erections are later treated."
+          "body": ". Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk. Nitrates and guanylate cyclase stimulators, rather than alpha-blockers, are the contraindicated drugs."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** The pooled symptom-score difference is -1.66 points, below the minimum clinically significant difference of 3 or more.\n"
+        "text": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Adding it to an alpha-blocker gives no clear benefit over either drug alone, with a pooled symptom-score difference of -1.66 points below the minimum clinically significant difference of 3 or more.\n"
       },
       {
         "options": [
@@ -57359,7 +57359,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 567–568, and Ch. 47, p. 713, Table 47-12."
+        "text": "\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 566–568, and Ch. 47, p. 713, Table 47-12; Harrison 22e, Ch. 409, p. 3159; DailyMed Cialis prescribing information 2026, sections 4 and 5.6."
       }
     ],
     "content_changed": true
@@ -161117,7 +161117,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the potent hyperosmolar laxative for constipation that resists milder agents, without the magnesium load that kidney disease makes dangerous.**\n\n**A. Regular oral magnesium hydroxide.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur.\n**B. Regular oral polyethylene glycol.** Polyethylene glycol is more potent than lactulose and suits constipation that resisted milder laxatives.\n**C. Continued oral docusate monotherapy.** His 100 mg twice-daily dose targets motility poorly, as docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day.\n**D. Regular oral magnesium citrate.** Magnesium citrate is not recommended in older people, because it can promote colonic pseudo-obstruction.\n\nTrap: Regular magnesium citrate is tempting as the next potent laxative, but it risks pseudo-obstruction, whereas polyethylene glycol is safer.\n\nKey note: Hazzard reserves regular polyethylene glycol for high-risk people whose constipation has proved resistant to milder and cheaper alternatives, whereas this question offers no senna or lactulose option. Here it is best because the magnesium salts have no clear role in older people.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
+    "explanation": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the potent hyperosmolar laxative for constipation that resists milder agents, without the magnesium load that kidney disease makes dangerous.**\n\n**A. Regular oral magnesium hydroxide.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur.\n**B. Regular oral polyethylene glycol.** Polyethylene glycol is more potent than lactulose and suits constipation that resisted milder laxatives.\n**C. Continued oral docusate monotherapy.** His 100 mg twice-daily dose targets motility poorly, as docusate has no effect on colonic motility and little or no laxative action even at 300 mg/day.\n**D. Regular oral magnesium citrate.** Magnesium citrate is not recommended in older people, because it can promote colonic pseudo-obstruction.\n\nTrap: Regular magnesium citrate is tempting as the next potent laxative, but it risks pseudo-obstruction, whereas polyethylene glycol is safer.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11.",
     "ref": "Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11",
     "images": [],
     "topic": 12,
@@ -161188,7 +161188,7 @@
         ]
       },
       {
-        "text": "\nTrap: Regular magnesium citrate is tempting as the next potent laxative, but it risks pseudo-obstruction, whereas polyethylene glycol is safer.\n\nKey note: Hazzard reserves regular polyethylene glycol for high-risk people whose constipation has proved resistant to milder and cheaper alternatives, whereas this question offers no senna or lactulose option. Here it is best because the magnesium salts have no clear role in older people.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11."
+        "text": "\nTrap: Regular magnesium citrate is tempting as the next potent laxative, but it risks pseudo-obstruction, whereas polyethylene glycol is safer.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, Table 87-11."
       }
     ],
     "content_changed": true
@@ -202876,7 +202876,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**The stem gives neither severity nor culture results, so each drug answers part of his risk: bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n\n**A. INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected.\n**C. ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens.\n**D. CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here.\n\nTrap: Giving any of these drugs alone tempts, but Pseudomonas aeruginosa should be suspected in severe obstructive disease and bronchiectasis. Its directed treatment is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
+    "explanation": "**This question was cancelled because the stem gives neither illness severity nor culture results, so each listed antibiotic matches part of the risk profile without giving complete empiric coverage alone.** Bronchiectasis and severe chronic obstructive pulmonary disease raise suspicion for Pseudomonas aeruginosa, whereas repeated hospitalizations risk extended-spectrum beta-lactamase–producing Enterobacteriaceae.\n\n**A. INVANZ (ERTAPENEM).** Credited through cancellation, ertapenem targets extended-spectrum beta-lactamase–producing Enterobacteriaceae, which repeated admissions with antibiotic courses risk. Its directed spectrum covers Enterobacteriaceae and anaerobes rather than Pseudomonas aeruginosa.\n**B. AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Credited through cancellation, amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae. It is an inpatient option when resistant organisms such as Pseudomonas are not suspected.\n**C. ROCEPHINE (CEFTRIAXONE).** Credited through cancellation, ceftriaxone covers S pneumoniae and H influenzae and, paired with azithromycin or a fluoroquinolone, is a standard inpatient regimen without resistant-pathogen risk. It is a standard non-pseudomonal regimen in hospitalized patients.\n**D. CIPROXIN (CIPROFLOXACIN).** Credited through cancellation, ciprofloxacin has activity against susceptible Pseudomonas aeruginosa, which bronchiectasis and severe obstructive disease raise concern for here. When Pseudomonas is suspected, a quinolone such as ciprofloxacin is combined with an antipseudomonal beta-lactam.\n\nTrap: Overlooking Pseudomonas aeruginosa risk in severe obstructive disease and bronchiectasis tempts choosing empiric coverage solely for usual respiratory flora without prior cultures. Directed antipseudomonal therapy is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9.",
     "ref": "Hazzard 8e · p. 1682-1683 · Table 105-2,105-3",
     "images": [],
     "topic": 27,
@@ -202897,34 +202897,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". INVANZ (ERTAPENEM).** Repeated admissions with antibiotic courses are risk factors for extended-spectrum beta-lactamase–producing Enterobacteriaceae, for which ertapenem is the directed agent."
+          "body": ". INVANZ (ERTAPENEM).** Credited through cancellation, ertapenem targets extended-spectrum beta-lactamase–producing Enterobacteriaceae, which repeated admissions with antibiotic courses risk. Its directed spectrum covers Enterobacteriaceae and anaerobes rather than Pseudomonas aeruginosa."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae, and is a first-line inpatient choice when no resistant organism is suspected."
+          "body": ". AUGMENTIN (AMOXYCILLIN + CLAVULANIC ACID).** Credited through cancellation, amoxicillin–clavulanate covers the usual pathogens of smokers with chronic obstructive disease, such as S pneumoniae and H influenzae. It is an inpatient option when resistant organisms such as Pseudomonas are not suspected."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ROCEPHINE (CEFTRIAXONE).** Ceftriaxone also covers S pneumoniae and H influenzae and, with azithromycin or a fluoroquinolone, is a standard inpatient regimen without risk factors for resistant pathogens."
+          "body": ". ROCEPHINE (CEFTRIAXONE).** Credited through cancellation, ceftriaxone covers S pneumoniae and H influenzae and, paired with azithromycin or a fluoroquinolone, is a standard inpatient regimen without resistant-pathogen risk. It is a standard non-pseudomonal regimen in hospitalized patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". CIPROXIN (CIPROFLOXACIN).** Ciprofloxacin is one of the quinolones combined with an antipseudomonal beta-lactam when Pseudomonas aeruginosa is suspected, as bronchiectasis and severe obstructive disease suggest here."
+          "body": ". CIPROXIN (CIPROFLOXACIN).** Credited through cancellation, ciprofloxacin has activity against susceptible Pseudomonas aeruginosa, which bronchiectasis and severe obstructive disease raise concern for here. When Pseudomonas is suspected, a quinolone such as ciprofloxacin is combined with an antipseudomonal beta-lactam."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The stem gives neither severity nor culture results, so each drug answers part of his risk: bronchiectasis and severe obstructive lung disease point to Pseudomonas aeruginosa, while repeated admissions point to extended-spectrum beta-lactamase producers, the target of ertapenem.** Smoking and chronic obstructive disease also bring the usual pathogens, S pneumoniae and H influenzae.\n"
+        "text": "**This question was cancelled because the stem gives neither illness severity nor culture results, so each listed antibiotic matches part of the risk profile without giving complete empiric coverage alone.** Bronchiectasis and severe chronic obstructive pulmonary disease raise suspicion for Pseudomonas aeruginosa, whereas repeated hospitalizations risk extended-spectrum beta-lactamase–producing Enterobacteriaceae.\n"
       },
       {
         "options": [
@@ -202947,7 +202947,7 @@
         ]
       },
       {
-        "text": "\nTrap: Giving any of these drugs alone tempts, but Pseudomonas aeruginosa should be suspected in severe obstructive disease and bronchiectasis. Its directed treatment is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9."
+        "text": "\nTrap: Overlooking Pseudomonas aeruginosa risk in severe obstructive disease and bronchiectasis tempts choosing empiric coverage solely for usual respiratory flora without prior cultures. Directed antipseudomonal therapy is piperacillin–tazobactam, imipenem, meropenem or cefepime together with a quinolone such as ciprofloxacin or an aminoglycoside such as amikacin.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Bronchiectasis raises concern for Pseudomonas, and ciprofloxacin has activity against susceptible strains. The other drugs lack reliable coverage for this organism. Prior cultures and the severity of the current illness should guide treatment.\n\nReference · Hazzard 8e, Ch. 105, pp. 1682–1683, 1688, Tables 105-2, 105-3 and 105-9."
       }
     ]
   },
@@ -207768,7 +207768,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Hazzard states that injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995.",
+    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995.",
     "ref": "Hazzard 8e · p. 994-995",
     "images": [],
     "topic": 82,
@@ -207848,7 +207848,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Hazzard states that injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995."
+        "text": "\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995."
       }
     ]
   },
@@ -241268,7 +241268,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**For hip fracture surgery, regional and general anesthesia show no difference in 30-day mortality or serious events including delirium. Anticoagulant therapy heightens the risk of neuraxial bleeding and epidural hematoma.**\n\n**A. הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia is not limited by the bleeding risk of a neuraxial block on apixaban, so surgery need not wait.\n**B. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Anticoagulant use does not necessarily preclude spinal or epidural anesthesia, though it requires careful planning across the perioperative team. Regional anesthesia has been linked to better postoperative pain scores, lower opioid consumption, and fewer opioid-related side effects.\n**C. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** When either general or neuraxial anesthesia is appropriate for hip fracture repair, neuraxial anesthesia is often preferred. Consensus guidelines for medications that alter hemostasis guide when to stop the drug before a neuraxial block and when to restart it afterward.\n**D. הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** General anesthesia maintained with inhalational agents provides reliable control over anesthetic depth. It can be the better choice when an older patient cannot cooperate, is reluctant to stay awake, or needs a longer procedure.\n\nTrap: Proceeding with a neuraxial block without accounting for active anticoagulation is a serious clinical error because anticoagulants heighten the risk of neuraxial bleeding and epidural hematoma.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. General anesthesia can avoid delaying repair solely to allow a neuraxial block. Regional anesthesia has no established advantage for mortality or delirium in this comparison. Hazzard links reduced postoperative opioid consumption to regional anesthesia rather than to general anesthesia.\n\nReference · Hazzard 8e, ch. 28, pp. 384–385, 388–389, and ch. 53, p. 797.",
+    "explanation": "**This question was cancelled because neither regional nor general anesthesia lowers 30-day mortality or delirium in hip fracture surgery, and each option pairs a valid concept with an unsupported claim.** Anticoagulant therapy also heightens the risk of neuraxial bleeding and epidural hematoma.\n\n**A. הרדמה כללית, כי מאפשרת ניתוח מיידי.** Credited through cancellation, general anesthesia is not limited by the bleeding risk of a neuraxial block on apixaban, so surgery need not wait.\n**B. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Credited through cancellation, regional anesthesia has been linked to better postoperative pain scores and lower opioid consumption, though anticoagulant use requires careful perioperative timing before a neuraxial block.\n**C. הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Credited through cancellation, neuraxial anesthesia is often preferred when either general or neuraxial anesthesia is appropriate for hip fracture repair. Consensus hemostasis guidelines dictate when to stop anticoagulants before a neuraxial block and when to restart them afterward.\n**D. הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** Credited through cancellation, general anesthesia maintained with inhalational agents provides reliable control over anesthetic depth. It suits an older patient who cannot cooperate, prefers not to stay awake, or needs a longer procedure.\n\nTrap: Proceeding with a neuraxial block without accounting for active anticoagulation is a serious clinical error because anticoagulants heighten the risk of neuraxial bleeding and epidural hematoma.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. General anesthesia can avoid delaying repair solely to allow a neuraxial block. Regional anesthesia has no established advantage for mortality or delirium in this comparison, and regional rather than general anesthesia is linked to reduced postoperative opioid consumption.\n\nReference · Hazzard 8e, ch. 28, pp. 384–385, 388–389, and ch. 53, p. 797.",
     "ref": "Hazzard 8e · p. 869",
     "images": [],
     "topic": 38,
@@ -241294,34 +241294,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". הרדמה כללית, כי מאפשרת ניתוח מיידי.** General anesthesia is not limited by the bleeding risk of a neuraxial block on apixaban, so surgery need not wait."
+          "body": ". הרדמה כללית, כי מאפשרת ניתוח מיידי.** Credited through cancellation, general anesthesia is not limited by the bleeding risk of a neuraxial block on apixaban, so surgery need not wait."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Anticoagulant use does not necessarily preclude spinal or epidural anesthesia, though it requires careful planning across the perioperative team. Regional anesthesia has been linked to better postoperative pain scores, lower opioid consumption, and fewer opioid-related side effects."
+          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מורידה סיכון לדליריום.** Credited through cancellation, regional anesthesia has been linked to better postoperative pain scores and lower opioid consumption, though anticoagulant use requires careful perioperative timing before a neuraxial block."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** When either general or neuraxial anesthesia is appropriate for hip fracture repair, neuraxial anesthesia is often preferred. Consensus guidelines for medications that alter hemostasis guide when to stop the drug before a neuraxial block and when to restart it afterward."
+          "body": ". הרדמה אזורית לאחר יומיים של הפסקת APIXABAN, כי מפחיתה תמותה.** Credited through cancellation, neuraxial anesthesia is often preferred when either general or neuraxial anesthesia is appropriate for hip fracture repair. Consensus hemostasis guidelines dictate when to stop anticoagulants before a neuraxial block and when to restart them afterward."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** General anesthesia maintained with inhalational agents provides reliable control over anesthetic depth. It can be the better choice when an older patient cannot cooperate, is reluctant to stay awake, or needs a longer procedure."
+          "body": ". הרדמה כללית כי מפחיתה שימוש באופיואידים לאחר הניתוח.** Credited through cancellation, general anesthesia maintained with inhalational agents provides reliable control over anesthetic depth. It suits an older patient who cannot cooperate, prefers not to stay awake, or needs a longer procedure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For hip fracture surgery, regional and general anesthesia show no difference in 30-day mortality or serious events including delirium. Anticoagulant therapy heightens the risk of neuraxial bleeding and epidural hematoma.**\n"
+        "text": "**This question was cancelled because neither regional nor general anesthesia lowers 30-day mortality or delirium in hip fracture surgery, and each option pairs a valid concept with an unsupported claim.** Anticoagulant therapy also heightens the risk of neuraxial bleeding and epidural hematoma.\n"
       },
       {
         "options": [
@@ -241344,7 +241344,7 @@
         ]
       },
       {
-        "text": "\nTrap: Proceeding with a neuraxial block without accounting for active anticoagulation is a serious clinical error because anticoagulants heighten the risk of neuraxial bleeding and epidural hematoma.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. General anesthesia can avoid delaying repair solely to allow a neuraxial block. Regional anesthesia has no established advantage for mortality or delirium in this comparison. Hazzard links reduced postoperative opioid consumption to regional anesthesia rather than to general anesthesia.\n\nReference · Hazzard 8e, ch. 28, pp. 384–385, 388–389, and ch. 53, p. 797."
+        "text": "\nTrap: Proceeding with a neuraxial block without accounting for active anticoagulation is a serious clinical error because anticoagulants heighten the risk of neuraxial bleeding and epidural hematoma.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. General anesthesia can avoid delaying repair solely to allow a neuraxial block. Regional anesthesia has no established advantage for mortality or delirium in this comparison, and regional rather than general anesthesia is linked to reduced postoperative opioid consumption.\n\nReference · Hazzard 8e, ch. 28, pp. 384–385, 388–389, and ch. 53, p. 797."
       }
     ]
   },
@@ -255053,7 +255053,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.** Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n\n**A. Replete vitamin D first, then start weekly alendronate.** Her 25-hydroxyvitamin D level of 9 ng/mL falls in the frank-deficiency range below 30 nmol/L, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another.\n**B. Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it.\n**C. Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital.\n**D. Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group.\n\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778.",
+    "explanation": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and vitamin D deficiency is repleted before a bisphosphonate is started.** Her 25-hydroxyvitamin D level of 9 ng/mL is below the 12 ng/mL (30 nmol/L) deficiency cut-off. Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n\n**A. Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL falls below the 12 ng/mL (30 nmol/L) deficiency threshold, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another.\n**B. Start weekly alendronate at discharge with daily vitamin D.** This would suit a patient whose vitamin D is already replete. At 9 ng/mL she should be repleted before the first bisphosphonate dose rather than alongside it.\n**C. Start vitamin D and alendronate once radiographs show union.** Waiting for union leaves the deficiency untreated while it weakens bone and muscle and adds to her risk of falls. Repletion can begin now, in the hospital.\n**D. Give daily vitamin D and calcium as her long-term treatment.** Vitamin D and calcium support drug treatment but do not replace it in osteoporosis that needs a drug. Two fragility fractures place her in that group.\n\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778; Harrison 22e, Ch. 423, p. 3295.",
     "ref": "Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, p. 772",
     "images": [],
     "topic": 48,
@@ -255068,7 +255068,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replete vitamin D first, then start weekly alendronate.** Her 25-hydroxyvitamin D level of 9 ng/mL falls in the frank-deficiency range below 30 nmol/L, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another."
+          "body": ". Replete vitamin D first, then start weekly alendronate.** Her level of 9 ng/mL falls below the 12 ng/mL (30 nmol/L) deficiency threshold, so repletion comes first. Her creatinine clearance of 58 mL/min clears the 35 mL/min floor for alendronate, which follows because a hip and a vertebral fracture put her at high risk of another."
         }
       ],
       [
@@ -255095,7 +255095,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and a low vitamin D level, such as 9 ng/mL, is repleted before a bisphosphonate is started.** Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n"
+        "text": "**Drug treatment to prevent another fracture should be considered after a hip fracture, and vitamin D deficiency is repleted before a bisphosphonate is started.** Her 25-hydroxyvitamin D level of 9 ng/mL is below the 12 ng/mL (30 nmol/L) deficiency cut-off. Individuals with levels of 30 nmol/L or less should start a 50,000 international unit loading dose followed by 3,000 to 4,000 international units daily.\n"
       },
       {
         "options": [
@@ -255118,7 +255118,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778."
+        "text": "\nTrap: Starting alendronate at discharge with vitamin D is tempting because it avoids delay, but a level of 9 ng/mL is repleted first.\n\nReference · Hazzard 8e, ch. 53, pp. 796, 798; ch. 51, pp. 772, 774, 778; Harrison 22e, Ch. 423, p. 3295."
       }
     ],
     "sourceOptionOrder": true,
@@ -279732,7 +279732,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**After splenectomy the risk of serious bacterial infection is highest in the first 3 years, and the defining danger is encapsulated bacteria, above all Streptococcus pneumoniae.** This organism causes 40 to 70% of cases of overwhelming sepsis in these patients. About 25% of patients without a spleen have a serious infection at some time in their life.\n\n**A. סיכון מוגבר לזיהומים ויראלים.** No increase in viral infections has been noted without a spleen. What is lost is the clearing of opsonized bacteria from the blood and the making of antibodies to bacterial capsules.\n**B. הסיכון לזיהומים גבוה יותר בשלוש השנים הראשונות לאחר הניתוח.** Serious infections are most frequent within the first 3 years after the operation, although some risk continues for life.\n**C. סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria.\n**D. כ- 3-5% מהמטופלים יפתחו זיהום מסכן חיים במהלך חייהם.** The lifetime figure is much higher: about 25% develop a serious infection. Sepsis alone occurs in about 7% over 10 years.\n\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five times too low; roughly one patient in four has a serious infection.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990.",
+    "explanation": "**After splenectomy the risk of serious bacterial infection is highest in the first 3 years, and the defining danger is encapsulated bacteria, above all Streptococcus pneumoniae.** This organism causes 40 to 70% of cases of overwhelming sepsis in these patients. About 25% of patients without a spleen have a serious infection at some time in their life.\n\n**A. סיכון מוגבר לזיהומים ויראלים.** No increase in viral infections has been noted without a spleen. What is lost is the clearing of opsonized bacteria from the blood and the making of antibodies to bacterial capsules.\n**B. הסיכון לזיהומים גבוה יותר בשלוש השנים הראשונות לאחר הניתוח.** Serious infections are most frequent within the first 3 years after the operation, although some risk continues for life.\n**C. סיכון מוגבר לזיהומים בחיידקים גרהם שליליים.** This increase comes mainly from encapsulated species, Haemophilus influenzae and Neisseria meningitidis, and from some enteric bacteria.\n**D. כ- 3-5% מהמטופלים יפתחו זיהום מסכן חיים במהלך חייהם.** The lifetime figure is much higher: about 25% develop a serious infection. Sepsis alone occurs in about 7% over 10 years.\n\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five to eight times too low; the lifetime risk is about 25%.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990.",
     "optionRationales": [
       [
         {
@@ -279788,7 +279788,7 @@
         ]
       },
       {
-        "text": "\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five times too low; roughly one patient in four has a serious infection.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990."
+        "text": "\nTrap: A lifetime risk of 3 to 5% sounds reasonable, but it is about five to eight times too low; the lifetime risk is about 25%.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Infection risk is highest in the first three years and persists lifelong. Encapsulated bacteria predominate, including some gram-negative species. Pneumococcus remains the leading threat.\n\nReference · Harrison 22e, Ch. 70, p. 482; Harrison 22e, Ch. 127, p. 990."
       }
     ]
   },
@@ -392087,7 +392087,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 358, Approach to the Patient with Pancreatic Disease",
     "ref": "Harrison 22e review question · Harrison ch. 358, Approach to the Patient with Pancreatic Disease",
-    "explanation": "**Advanced kidney failure can raise serum amylase because renal clearance falls.** An isolated elevation therefore does not establish pancreatitis.\n\n**A. Esophageal carcinoma.** Certain tumors can produce amylase. That mechanism adds enzyme to the circulation rather than reducing its renal clearance.\n**B. Intestinal obstruction.** Obstruction or intestinal inflammation can raise circulating amylase, but these conditions do not directly explain impaired filtration of the enzyme.\n**C. Mumps with parotitis.** Mumps inflames the salivary glands and increases release of salivary amylase.\n**D. Pancreatic inflammation.** Acute pancreatitis releases pancreatic enzymes into the circulation, whereas the question asks about reduced elimination.\n**E. Advanced kidney failure.** Reduced glomerular filtration slows amylase removal. The serum level can rise without acute pancreatic injury.\n\nTrap: Mumps with parotitis increases serum amylase through release from inflamed salivary tissue, whereas kidney dysfunction reduces its clearance.\n\nReference · Harrison 22e, Ch. 358, p. 2741, Table 358-2. Where does serum amylase come from and where does it go?, Gastroenterol Clin North Am, PMID 1702756.",
+    "explanation": "**Advanced kidney failure can raise serum amylase because renal clearance falls.** An isolated elevation therefore does not establish pancreatitis.\n\n**A. Esophageal carcinoma.** Certain tumors can produce amylase. That mechanism adds enzyme to the circulation rather than reducing its renal clearance.\n**B. Intestinal obstruction.** Obstruction or intestinal inflammation can raise circulating amylase, but these conditions do not directly explain impaired filtration of the enzyme.\n**C. Mumps with parotitis.** Mumps inflames the salivary glands and increases release of salivary amylase.\n**D. Pancreatic inflammation.** Acute pancreatitis releases pancreatic enzymes into the circulation rather than raising serum amylase through reduced renal elimination.\n**E. Advanced kidney failure.** Reduced glomerular filtration slows amylase removal. The serum level can rise without acute pancreatic injury.\n\nTrap: Mumps with parotitis increases serum amylase through release from inflamed salivary tissue, whereas kidney dysfunction reduces its clearance.\n\nReference · Harrison 22e, Ch. 358, p. 2741, Table 358-2. Where does serum amylase come from and where does it go?, Gastroenterol Clin North Am, PMID 1702756.",
     "images": [],
     "topic": 62,
     "law": false,
@@ -392125,7 +392125,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pancreatic inflammation.** Acute pancreatitis releases pancreatic enzymes into the circulation, whereas the question asks about reduced elimination."
+          "body": ". Pancreatic inflammation.** Acute pancreatitis releases pancreatic enzymes into the circulation rather than raising serum amylase through reduced renal elimination."
         }
       ],
       [
