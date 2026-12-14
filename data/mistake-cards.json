@@ -24,14 +24,14 @@
         ],
         [
           "סיעודי",
-          "ריתוק קבוע למיטה או לכיסא גלגלים, או אי־שליטה קבועה בסוגרים"
+          "מתקיים לפחות מצב אחד: ריתוק למיטה או לכיסא גלגלים. לחלופין, אי־שליטה בסוגרים. לחלופין, הליכה בקושי רק עקב מחלה או סיבוכיה."
         ],
         [
           "סיעודי מורכב",
-          "חולה סיעודי הזקוק גם לטיפול מיומן כגון פצע לחץ עמוק, עירוי ממושך או המודיאליזה"
+          "סיעודי או תשוש נפש באופן קבוע הזקוק לטיפול מיומן, כגון פצע לחץ בדרגה 3–4. גם עירוי תוך־ורידי ממושך מזכה בהגדרה. כך גם צורך קבוע בהמודיאליזה."
         ]
       ],
-      "trap": "חמצן במשקפי אף או פצע לחץ אינם שוללים שיקום פעיל בירידה תפקודית חדשה עם שיתוף פעולה, ואילו עריריות והזנחה באדם המתהלך ושולט בסוגרים מגדירות תשוש ולא סיעודי.",
+      "trap": "פצע לחץ שאינו מונע טיפול שיקומי אינו התוויית נגד להפניה לשיקום. מטופל בעל פוטנציאל שיקום אינו מתאים לאשפוז במחלקה לסיעוד מורכב. הצורך בעזרה חלקית בפעולות היומיום עקב תפקוד ירוד הוא שמגדיר מטופל תשוש, ולא עריריות או הזנחה כשלעצמן.",
       "passages": [
         {
           "label": "נוהל קביעת סטטוס ומסגרות",
@@ -40,6 +40,10 @@
         {
           "label": "חוזר קביעת מצב תפקודי",
           "href": "?chapter=laws&examBack=1#law-card-ima-2026-02"
+        },
+        {
+          "label": "חוזר אמות מידה לשיקום קשישים",
+          "href": "?chapter=laws&examBack=1#law-card-ima-2026-03"
         }
       ],
       "questions": [
@@ -72,7 +76,7 @@
       "ruleRows": [
         [
           "קביעת מעמד נוטה למות",
-          "הרופא האחראי (מנהל מחלקה או יחידה, מומחה שמונה לכך, או רופא מחוזי בקהילה) לאחר התייעצות רפואית"
+          "תנאי המעמד הם בעיה רפואית חשוכת מרפא ותוחלת חיים שאינה עולה על שישה חודשים אף בטיפול רפואי. הרופא האחראי (מנהל מחלקה או יחידה, מומחה שמונה לכך, או רופא מחוזי בקהילה) לאחר התייעצות רפואית"
         ],
         [
           "הוצאה מחזקת כשרות",
@@ -120,7 +124,7 @@
         ],
         [
           "טיפול רציף קיים (כגון הנשמה רציפה)",
-          "אסור לנתק פעולה רציפה קיימת העלולה להביא למות החולה, גם לבקשתו"
+          "בחולה הנוטה למות אסור להפסיק טיפול רציף קיים העלול לגרום למותו, ללא תלות בכשרותו של המטופל"
         ]
       ],
       "trap": "הפסקת דיאליזה בחולה כשיר אינה מותנית בהגדרת נוטה למות או במינוי מיופה כוח, וסירוב של חולה נוטה למות כשיר לאכול אינו מתיר הזנה תוך־ורידית או צינורית כפויה.",
@@ -132,6 +136,12 @@
         {
           "label": "עיקרי חוק החולה הנוטה למות",
           "href": "?chapter=laws&examBack=1#law-card-ima-2026-04"
+        },
+        {
+          "href": "?chapter=83&examBack=1#p1296"
+        },
+        {
+          "href": "?chapter=83&examBack=1#p1297"
         }
       ],
       "questions": [
@@ -155,7 +165,7 @@
       "chapter": "law",
       "chapterTitle": "Israel Law & Brookdale Data",
       "title": "הימנעות מטיפול חירום בחולה הנוטה למות בשלב סופי",
-      "concept": "חוק החולה הנוטה למות הופך את ברירת המחדל במצב חירום רפואי כאשר מטופל שאינו כשיר הוגדר כחולה בשלב סופי (תוחלת חיים של עד שבועיים וכשל רב־מערכתי).",
+      "concept": "חוק החולה הנוטה למות משנה את ברירת המחדל במצב חירום רפואי כאשר המטופל מוגדר כחולה בשלב סופי. שלב סופי מוגדר ככשל של כמה מערכות חיוניות ותוחלת חיים שאינה עולה על שבועיים אף בטיפול רפואי.",
       "ruleType": "table",
       "ruleHeaders": [
         "מעמד החולה במצב חירום",
@@ -167,7 +177,7 @@
           "חובה להעניק טיפול חירום מציל חיים אלא אם נקבע כדין שהמטופל סירב לו"
         ],
         [
-          "חולה הנוטה למות בשלב סופי וסובל",
+          "חולה בשלב סופי",
           "מותר להימנע מטיפול מציל חיים בחירום (כגון היפרקלמיה חריפה), אלא אם ידוע שרצה בטיפול כזה"
         ]
       ],
@@ -194,7 +204,7 @@
       "concept": "כאשר מטופל בגיר זקוק לטיפול רפואי דחוף ואינו מסוגל להסכים, ואין לו אפוטרופוס או מיופה כוח פעיל, מתמנה נציג זמני מתוך קרוביו הבגירים לפי סדר קדימויות קבוע בחוק.",
       "ruleType": "list",
       "ruleItems": [
-        "סדר הקדימויות לקרוב בגיר: (1) בן זוג, (2) ילד, (3) הורה, (4) אח — ובהיעדר שלושת הראשונים, האח שנבחר בהסכמה בין האחים.",
+        "סדר הקדימויות לבן משפחה בגיר הוא בן זוג, ילד, הורה ולבסוף אח. התפקיד עובר למדרג הבא אם לא ניתן לאתר את בן המשפחה במאמץ סביר, אם אינו מסוגל להבין בענייני המטופל הרפואיים או אם אינו מעוניין לשמש בתפקיד, וכשיש כמה ילדים, הורים או אחים באותו מדרג הם מסכימים ביניהם מי ישמש מקבל החלטות זמני.",
         "הרופא המומחה, העובד הסוציאלי ומנהל המוסד מאשרים את ההליך אך אינם מתמנים בעצמם למקבלי החלטות זמניים."
       ],
       "trap": "אין לבחור בעובד סוציאלי, ברופא המטפל או במנהל בית החולים כמקבל החלטות זמני במקום בן המשפחה הבגיר שבמדרג.",
@@ -223,7 +233,7 @@
         "אין הגבלה מספרית על כמות מיופי הכוח שניתן למנות, וניתן למנות גם אדם קרוב שאינו בן משפחה.",
         "הממנה רשאי לחלק תחומים שונים בין מיופי כוח שונים או לקבוע שיפעלו במשותף, ביחד ולחוד, או כמיופה כוח מחליף."
       ],
-      "trap": "אין תקרה של מיופה כוח יחיד או שלושה מיופי כוח, ומינוי אדם שאינו קרוב משפחה מדרגה ראשונה הוא חוקי לחלוטין.",
+      "trap": "לממנה מותר למנות כמה מיופי כוח וגם מי שאינו קרוב משפחה, אך אותו אדם אינו יכול לשמש מיופה כוח עבור יותר משלושה ממנים אלא אם הוא קרוב שלהם.",
       "passages": [
         {
           "label": "ייפוי כוח מתמשך",
@@ -247,7 +257,7 @@
       "chapter": "law",
       "chapterTitle": "Israel Law & Brookdale Data",
       "title": "המומחים הרשאים לחתום על תעודת רופא למינוי אפוטרופוס באשפוז",
-      "concept": "בבקשה למינוי אפוטרופוס לענייני גוף למטופל מאושפז שאינו מתמצא ואינו מסוגל לתת הסכמה לפעולה מתוכננת, החוק מסמיך חמישה תחומי מומחיות לערוך את תעודת הרופא.",
+      "concept": "בבקשה למינוי אפוטרופוס לענייני גוף למטופל מאושפז שאינו מתמצא ואינו מסוגל לתת הסכמה לפעולה מתוכננת, חוזר מינהל הרפואה מסמיך חמישה תחומי מומחיות לערוך את תעודת הרופא.",
       "ruleType": "list",
       "ruleItems": [
         "המומחים המוסמכים לחתום על תעודת הרופא: רפואה פנימית, רפואת משפחה, גריאטריה, נוירולוגיה או פסיכיאטריה.",
@@ -276,7 +286,7 @@
       "concept": "כאשר עולה חשד שאפוטרופוס ממונה פועל בניגוד לטובת החסוי או מנצל את כספו, הצוות הרפואי והסוציאלי פועל להגנת המטופל ולדיווח, אך עצם ביטול המינוי שמור לערכאה השיפוטית.",
       "ruleType": "list",
       "ruleItems": [
-        "לפי סעיף 61 לחוק הכשרות המשפטית והאפוטרופסות, בית המשפט בלבד מוסמך לפטר אפוטרופוס שלא מילא את תפקידו כראוי.",
+        "לפי סעיף 61 לחוק הכשרות המשפטית והאפוטרופסות, בית המשפט בלבד מוסמך לפטר אפוטרופוס שלא מילא את תפקידו כראוי. בית המשפט מוסמך לפטר אפוטרופוס גם אם מצא סיבה אחרת לפיטוריו.",
         "מנהל בית החולים, פסיכיאטר או עובד סוציאלי אינם רשאים לבטל או לפטר אפוטרופוס שמונה בצו שיפוטי."
       ],
       "trap": "בירור מוסדי של התנהלות פסולה מצדיק דיווח ופנייה דחופה לערכאות, אך אינו מקנה למנהל בית החולים או לעובד הסוציאלי סמכות פיטורים.",
@@ -330,16 +340,24 @@
       "ruleType": "table",
       "ruleHeaders": [
         "קבוצה בגיל 65 בישראל",
-        "גיל תמותה ממוצע צפוי"
+        "תוחלת חיים צפויה בגיל 65"
       ],
       "ruleRows": [
         [
-          "אישה שהגיעה לגיל 65",
-          "כ־87.0 שנים (יתרת חיים של כ־22.0 שנים)"
+          "אישה שהגיעה לגיל 65 (נתוני 2018–2022, שנתון 2024)",
+          "גיל ממוצע צפוי כ־87.0 שנים. יתרת תוחלת החיים היא 22.0 שנים."
         ],
         [
-          "גבר שהגיע לגיל 65",
-          "כ־84.4 שנים (יתרת חיים של כ־19.4 שנים)"
+          "גבר שהגיע לגיל 65 (נתוני 2018–2022, שנתון 2024)",
+          "גיל ממוצע צפוי כ־84.4 שנים. יתרת תוחלת החיים היא 19.4 שנים."
+        ],
+        [
+          "אישה בת 65 — עדכון הלשכה המרכזית לסטטיסטיקה 2025",
+          "יתרת תוחלת חיים של 23.0 שנים"
+        ],
+        [
+          "גבר בן 65 — עדכון הלשכה המרכזית לסטטיסטיקה 2025",
+          "יתרת תוחלת חיים של 20.2 שנים"
         ]
       ],
       "trap": "הערכה של 80 שנה לגבר בן 65 או 85 שנה בלבד לאישה בת 75 מתעלמת מכך שמי שכבר חצה את גילאי התמותה המוקדמים צפוי לגיל פטירה ממוצע גבוה יותר.",
@@ -362,11 +380,11 @@
       "chapter": "law",
       "chapterTitle": "Israel Law & Brookdale Data",
       "title": "שנתון ברוקדייל: מגמת הירידה במקבלי השלמת הכנסה בקשישים",
-      "concept": "לפי נתוני מכון ברוקדייל והמוסד לביטוח לאומי, שיעור בני 65 ומעלה המקבלים תוספת השלמת הכנסה לקצבת הזקנה נמצא במגמת ירידה רב־עשורית עקבית.",
+      "concept": "שיעור מקבלי השלמת ההכנסה מתוך כלל מקבלי קצבת זקנה ושאירים מהמוסד לביטוח לאומי ירד במידה ניכרת מאז 1980, עם ירידה רצופה משנה לשנה בשנים 2005–2021.",
       "ruleType": "table",
       "ruleHeaders": [
         "שנה",
-        "שיעור בני 65+ המקבלים השלמת הכנסה"
+        "שיעור ממקבלי קצבת זקנה ושאירים המקבלים השלמת הכנסה"
       ],
       "ruleRows": [
         [
@@ -386,7 +404,7 @@
           "19.7% (ירידה רצופה מדי שנה בין 2005 ל־2018)"
         ]
       ],
-      "trap": "הזדקנות האוכלוסייה לא העלתה את שיעור מקבלי השלמת ההכנסה: בזכות התרחבות הפנסיה התעסוקתית חלה ירידה רציפה בכל שנה לאורך התקופה.",
+      "trap": "למרות הירידה הרצופה בשנים 2005–2021, המגמה לא הייתה חד־כיוונית בכל שנה לאורך כל התקופה: נרשמו עליות בין 1990 ל־1995 ובשנת 2022.",
       "passages": [
         {
           "label": "שנתון ברוקדייל לבני 65+",
@@ -521,7 +539,7 @@
         ],
         [
           "Intensive blood-pressure lowering at age ≥60",
-          "Prevents 1 major adverse cardiovascular event (MACE) per 100 patients over ~3 years"
+          "Prevents 1 major adverse cardiovascular event (MACE) per 100 patients over about 3 years"
         ]
       ],
       "trap": "Applying the 10-year cancer-screening threshold to antihypertensive or secondary-prevention statin therapy withholds cardiovascular protection whose benefit arrives within three years.",
@@ -531,8 +549,7 @@
           "href": "?chapter=11&examBack=1#p161"
         },
         {
-          "label": "Hazzard 8e · Ch. 79, p. 1227",
-          "href": "?chapter=79&examBack=1#p1227"
+          "href": "?chapter=11&examBack=1#p164"
         }
       ],
       "questions": [
@@ -577,6 +594,9 @@
         {
           "label": "Hazzard 8e · Ch. 15, p. 212",
           "href": "?chapter=15&examBack=1#p212"
+        },
+        {
+          "href": "?chapter=15&examBack=1#p213"
         }
       ],
       "questions": [
@@ -689,7 +709,7 @@
       "ruleRows": [
         [
           "Clostridioides difficile infection, community pneumonia, fractures, hypomagnesemia, vitamin B12 deficiency",
-          "Recognized associations of chronic acid suppression"
+          "Long-term PPI use carries widespread potential adverse effects. Observational studies suggest an association with community-acquired pneumonia. However, meta-analyses do not show an increased risk of hospitalization for community-acquired pneumonia with long-term use."
         ],
         [
           "Acute interstitial nephritis and chronic kidney disease",
@@ -705,6 +725,9 @@
         {
           "label": "Hazzard 8e · Ch. 85, p. 1322",
           "href": "?chapter=85&examBack=1#p1322"
+        },
+        {
+          "href": "?chapter=85&examBack=1#p1323"
         },
         {
           "label": "Hazzard 8e · Ch. 83, p. 1287",
@@ -749,10 +772,6 @@
         {
           "label": "Hazzard 8e · Ch. 100, p. 1598",
           "href": "?chapter=100&examBack=1#p1598"
-        },
-        {
-          "label": "Hazzard 8e · Ch. 77, p. 1201",
-          "href": "?chapter=77&examBack=1#p1201"
         }
       ],
       "questions": [
@@ -784,8 +803,12 @@
           "May lower aspiration risk in selected hypertensive/stroke patients by enhancing substance P and the cough reflex"
         ],
         [
-          "Starting a proton-pump inhibitor (omeprazole) or routine chlorhexidine rinses for gingivitis",
-          "Does not prevent aspiration pneumonia; acid suppression facilitates gastric bacterial overgrowth and raises pneumonia risk"
+          "Starting a proton-pump inhibitor",
+          "Acid suppression causes achlorhydria and stomach bacteria with debated pneumonia risk, so proton-pump inhibitors need clear justification. Proton-pump inhibitors are listed among drug risk factors for microaspiration."
+        ],
+        [
+          "Chlorhexidine gluconate rinses for gingivitis",
+          "Recommended in gingivitis as part of daily oral hygiene. However, randomized trial efficacy for preventing pneumonia was not demonstrated in highest-risk groups such as nursing-home residents."
         ]
       ],
       "trap": "Prescribing omeprazole to 'neutralize' aspirated acid backfires by promoting bacterial colonization of gastric contents and increasing pneumonia incidence.",
@@ -795,8 +818,14 @@
           "href": "?chapter=31&examBack=1#p446"
         },
         {
+          "href": "?chapter=105&examBack=1#p1680"
+        },
+        {
           "label": "Hazzard 8e · Ch. 105, p. 1690",
           "href": "?chapter=105&examBack=1#p1690"
+        },
+        {
+          "href": "?chapter=105&examBack=1#p1691"
         }
       ],
       "questions": [
@@ -843,10 +872,25 @@
       "ruleItems": [
         "Assess frailty preoperatively to counsel patients accurately on postprocedural prognosis and recovery.",
         "Use identified deficits to build personalized perioperative care plans (delirium prevention, nutrition, early mobilization).",
-        "Frailty alone is not an automatic contraindication to performing a procedure."
+        "Frailty alone is not an automatic contraindication to performing a procedure.",
+        "In the Fried phenotype, meeting at least three of five criteria defines frailty, while two of five criteria define prefrailty. The five criteria are weakness, slowness, low activity, exhaustion, and unintentional weight loss. Low activity is below 383 kcal per week in men and below 270 kcal per week in women.",
+        "Transitions toward greater frailty occur more often than improvement, and returning from frail to nonfrail is very unlikely. Because older adults gradually progress through frailty states, early prevention is warranted.",
+        "Under International Conference of Frailty and Sarcopenia Research (ICFSR) guidelines, first-line management includes a multicomponent physical activity program with resistance training. Protein or caloric supplementation is reserved for weight loss or undernutrition. Systematic vitamin D supplementation is not recommended for frailty."
       ],
       "trap": "Treating frailty as an exclusion gate denies high-risk patients beneficial procedures, whereas deferring to cardiac scores alone misses vulnerability to postoperative functional decline.",
       "passages": [
+        {
+          "href": "?chapter=42&examBack=1#p619"
+        },
+        {
+          "href": "?chapter=42&examBack=1#p620"
+        },
+        {
+          "href": "?chapter=42&examBack=1#p626"
+        },
+        {
+          "href": "?chapter=42&examBack=1#p627"
+        },
         {
           "label": "Hazzard 8e · Ch. 42, p. 628",
           "href": "?chapter=42&examBack=1#p628"
@@ -885,8 +929,11 @@
           "Drop (hypokalemia and hypomagnesemia)"
         ]
       ],
-      "trap": "Distractors pair hypophosphatemia with hypoglycemia or hyperkalemia; refeeding produces hyperglycemia alongside simultaneous drops in phosphate, potassium, and magnesium.",
+      "trap": "Distractors swap hypokalemia for hypernatremia or hyperkalemia, or add hypoglycemia; refeeding produces hyperglycemia alongside simultaneous drops in phosphate, potassium, and magnesium.",
       "passages": [
+        {
+          "href": "?chapter=30&examBack=1#p431"
+        },
         {
           "label": "Hazzard 8e · Ch. 30, p. 432",
           "href": "?chapter=30&examBack=1#p432"
@@ -945,13 +992,13 @@
       "chapter": "43",
       "chapterTitle": "Falls",
       "title": "Hospital inpatient post-fall multifactorial evaluation",
-      "concept": "After an inpatient or fall-related fracture admission, evaluation targets modifiable bedside fall risk factors that directly shape an individualized hospital and discharge prevention plan.",
+      "concept": "All hospital inpatients aged 65 or older, as well as inpatients aged 50 to 64 with a predisposing condition like a recent stroke, are presumed at fall risk and receive automatic multifactorial evaluation and intervention. Ward evaluation focuses on modifiable inpatient drivers including postural instability, cognitive impairment, visual impairment, continence, and medications. These findings guide an individualized fall prevention plan.",
       "ruleType": "list",
       "ruleItems": [
         "Assess postural stability and lower-limb strength, culprit medications, cognition/delirium, visual impairment, and urinary continence.",
         "Reserve brain imaging or electroencephalography for focal neurologic deficits, head trauma criteria, or clear seizure/syncope features."
       ],
-      "trap": "Ordering reflexive brain computed tomography, magnetic resonance imaging, or electroencephalography for standing instability bypasses the modifiable medication, balance, vision, and continence drivers of hospital falls.",
+      "trap": "Waiting until age 65 or a fall misses inpatients aged 50 to 64 with a high-risk condition like recent stroke, who warrant automatic multifactorial fall evaluation. Ordering reflexive brain computed tomography, magnetic resonance imaging, or electroencephalography for standing instability bypasses the modifiable medication, balance, vision, and continence drivers of hospital falls.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 43, p. 637",
@@ -993,13 +1040,20 @@
         [
           "Malodorous end-of-life stage 4 wound",
           "Topical metronidazole gel or crushed tablets in the wound bed"
+        ],
+        [
+          "Moderate to heavy exudate",
+          "Absorptive foam suits moderate to large exudate. Alginate dressings also suit moderate to large exudate. Hydrofiber dressings also absorb moderate to large exudate."
         ]
       ],
-      "trap": "Povidone-iodine delays granulation and fails against anaerobic odor, hydrocolloids drown in heavy exudate, and negative-pressure therapy worsens pain and infected necrosis.",
+      "trap": "Povidone-iodine is toxic to fibroblasts and impairs wound healing in laboratory studies. Hydrocolloids are not indicated for heavy exudate. Negative-pressure therapy is intended for wounds free of necrotic tissue.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 46, p. 693",
           "href": "?chapter=46&examBack=1#p693"
+        },
+        {
+          "href": "?chapter=46&examBack=1#p694"
         },
         {
           "label": "Hazzard 8e · Ch. 46, p. 697",
@@ -1048,7 +1102,7 @@
         ],
         [
           "Wet, boggy, fluctuant, purulent, or surrounded by spreading erythema",
-          "Debride and treat underlying deep infection"
+          "Assess lower-extremity vascular supply before debridement. Debride and treat underlying deep infection"
         ]
       ],
       "trap": "Surgically or enzymatically removing dry heel eschar on an ischemic limb exposes poorly perfused calcaneal bone and precipitates osteomyelitis.",
@@ -1075,14 +1129,17 @@
       "ruleType": "list",
       "ruleItems": [
         "Start broad-spectrum systemic antibiotics covering gram-positive cocci, aerobic gram-negative bacilli, and anaerobes.",
-        "Do not tailor systemic therapy strictly to a superficial wound swab, which reflects surface colonizers such as Pseudomonas rather than deep tissue pathogens.",
-        "Avoid negative-pressure wound therapy on an actively infected, purulent ulcer."
+        "Do not tailor systemic therapy strictly to a superficial wound swab, which shows only surface contamination.",
+        "Negative-pressure therapy is intended for wounds free of necrotic tissue. It begins after debridement."
       ],
       "trap": "Local wound care alone fails once surrounding cellulitis develops, and narrowing antibiotics to a surface swab misses uncultured deep anaerobes and cocci.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 46, p. 695",
           "href": "?chapter=46&examBack=1#p695"
+        },
+        {
+          "href": "?chapter=46&examBack=1#p697"
         }
       ],
       "questions": [
@@ -1101,20 +1158,20 @@
       "concept": "In older adults with Stage 2 or deeper pressure injuries and no documented baseline micronutrient deficiency, single-vitamin pills fail, whereas enriched multinutrient high-protein formulas accelerate healing.",
       "ruleType": "table",
       "ruleHeaders": [
-        "Supplement given ≥4 weeks without deficiency",
+        "Supplement given without deficiency",
         "Evidence for wound healing"
       ],
       "ruleRows": [
         [
           "Zinc (as part of a high-calorie, high-protein arginine-zinc-antioxidant formula)",
-          "Improves pressure-injury healing over ≥4 weeks"
+          "Improves pressure-injury healing when given for more than 4 weeks"
         ],
         [
           "Standalone vitamin C, vitamin A, or iron",
           "No proven benefit without documented deficiency"
         ]
       ],
-      "trap": "Routine standalone vitamin C is a classic distractor that failed randomized pressure-injury trials when no baseline scurvy/deficiency was present.",
+      "trap": "Routine standalone vitamin C is a classic distractor, as no evidence supports supplemental vitamins or minerals for pressure-injury healing without a specific deficiency.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 46, p. 692",
@@ -1234,17 +1291,21 @@
       "chapter": "51",
       "chapterTitle": "Osteoporosis",
       "title": "Why most hip fractures occur above the −2.5 osteoporosis T-score cutoff",
-      "concept": "Although individual fracture risk roughly doubles per standard-deviation drop in bone mineral density (BMD), the population with osteopenia outnumbers severe osteoporosis so greatly that over half of hip fractures occur at T-scores better than −2.5.",
+      "concept": "A woman's fracture risk roughly doubles per standard-deviation drop in bone mineral density (BMD). Individuals with osteopenia are still at risk of fracture. Over half of hip fractures occur at T-scores better than −2.5.",
       "ruleType": "list",
       "ruleItems": [
         "Combine dual-energy x-ray absorptiometry (DXA) BMD with clinical risk factors—especially age and prior fracture—to estimate 10-year fracture risk.",
-        "Follow patients with osteopenia for progressive bone loss rather than relying on BMD cutoffs alone."
+        "Follow patients with osteopenia for progressive bone loss rather than relying on BMD cutoffs alone.",
+        "Judging response to treatment by DXA usually needs 2 years between scans. Bone turnover markers show compliance and success of therapy much sooner."
       ],
       "trap": "Bone turnover markers do not replace DXA for diagnosis, 6-month repeat DXA scans are too frequent, and age weighs heavily alongside BMD in absolute 10-year risk.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 51, p. 759",
           "href": "?chapter=51&examBack=1#p759"
+        },
+        {
+          "href": "?chapter=51&examBack=1#p771"
         }
       ],
       "questions": [
@@ -1274,6 +1335,14 @@
         [
           "Daily moderate vitamin D supplementation",
           "Preferred safe maintenance strategy"
+        ],
+        [
+          "Frank vitamin D deficiency (30 nmol/L or below)",
+          "Loading dose of 50,000 IU cholecalciferol or ergocalciferol"
+        ],
+        [
+          "All other patients",
+          "Appropriate daily dose of 1000 to 4000 IU cholecalciferol"
         ]
       ],
       "trap": "Megadose vitamin D is avoided because randomized trials demonstrated more falls—not because it impairs intestinal calcium absorption or causes jaw osteonecrosis.",
@@ -1299,7 +1368,7 @@
       "concept": "Obesity is the strongest modifiable risk factor for osteoarthritis across both weight-bearing lower-limb joints and non-weight-bearing finger joints.",
       "ruleType": "list",
       "ruleItems": [
-        "Overweight and obesity roughly double the risk of hand osteoarthritis through systemic metabolic and adipokine-mediated cartilage inflammation.",
+        "Obesity is associated with an increased risk of hand osteoarthritis, even though finger joints bear no body weight.",
         "Smoking, hypertension, and hyperthyroidism are not primary drivers of nodal hand osteoarthritis."
       ],
       "trap": "Assuming obesity injures cartilage solely via mechanical body-weight load leads clinicians to miss excess weight as the modifiable risk factor behind hand osteoarthritis deformities.",
@@ -1352,10 +1421,14 @@
       "ruleType": "list",
       "ruleItems": [
         "Patients on chronic medications should notify their clinician before starting exercise so dosages and hemodynamic/glycemic risks can be reviewed.",
-        "Patients should never preemptively raise, cut, or stop prescribed chronic medications on their own."
+        "Patients should never preemptively raise, cut, or stop prescribed chronic medications on their own.",
+        "In older patients with diabetes, insulin sensitivity stays improved for 24 to 48 hours after vigorous exercise, so exercise-induced hypoglycemia is possible during that time."
       ],
       "trap": "Fitness gains may eventually lower—not raise—antihypertensive or hypoglycemic dose requirements, and any adjustment belongs to clinical follow-up rather than self-titration.",
       "passages": [
+        {
+          "href": "?chapter=54&examBack=1#p813"
+        },
         {
           "label": "Hazzard 8e · Ch. 54, p. 814",
           "href": "?chapter=54&examBack=1#p814"
@@ -1374,7 +1447,7 @@
       "chapter": "55",
       "chapterTitle": "Rehabilitation",
       "title": "Postoperative day-1 hip mobilization for recovery and delirium prevention",
-      "concept": "Getting older patients out of bed and walking by postoperative day 1 after hip arthroplasty or stable hip-fracture repair accelerates functional recovery and reduces postoperative delirium.",
+      "concept": "Mobilize older patients on the day of surgery when possible and by postoperative day 1 at the latest. Early mobilization safely limits deconditioning and lowers the risk of complications including delirium.",
       "ruleType": "table",
       "ruleHeaders": [
         "Postoperative goal",
@@ -1399,6 +1472,9 @@
         {
           "label": "Hazzard 8e · Ch. 58, p. 887",
           "href": "?chapter=58&examBack=1#p887"
+        },
+        {
+          "href": "?chapter=53&examBack=1#p797"
         }
       ],
       "questions": [
@@ -1436,6 +1512,10 @@
         [
           "Advanced Parkinson disease, vertigo, or severe dementia",
           "Avoid four-wheeled rollators in festinating parkinsonism (roll-away falls), single canes in vertigo, and motorized chairs in dementia"
+        ],
+        [
+          "Parkinson disease",
+          "Two-wheeled rolling walker is the device listed. A four-wheeled rollator is less stable than a standard or rolling walker."
         ]
       ],
       "trap": "Stepping upstairs first with the injured leg forces it to lift the entire body weight, and four-wheeled rollators accelerate forward falls during parkinsonian freezing.",
@@ -1443,6 +1523,9 @@
         {
           "label": "Hazzard 8e · Ch. 55, p. 827",
           "href": "?chapter=55&examBack=1#p827"
+        },
+        {
+          "href": "?chapter=55&examBack=1#p828"
         }
       ],
       "questions": [
@@ -1478,11 +1561,10 @@
           "Measures 'burden of care'—the exact type and amount of assistance required"
         ]
       ],
-      "trap": "Reversing the two definitions—claiming FIM measures 'what the patient can do' and Barthel measures 'burden of care'—is the classic exam distractor.",
+      "trap": "Both global activities of daily living tools are reviewed by Cournan for inpatient rehabilitation. Reversing the two definitions—claiming FIM measures 'what the patient can do' and Barthel measures 'burden of care'—is the classic exam distractor.",
       "passages": [
         {
-          "label": "Hazzard 8e · Ch. 55, p. 823",
-          "href": "?chapter=55&examBack=1#p823"
+          "href": "?chapter=50&examBack=1#p743"
         }
       ],
       "questions": [
@@ -1507,8 +1589,10 @@
       "trap": "Planned discharge to a skilled nursing unit never makes occupational therapy futile, nor is its primary role administrative facility inspection.",
       "passages": [
         {
-          "label": "Hazzard 8e · Ch. 55, p. 825",
-          "href": "?chapter=55&examBack=1#p825"
+          "href": "?chapter=55&examBack=1#p823"
+        },
+        {
+          "href": "?chapter=55&examBack=1#p829"
         }
       ],
       "questions": [
@@ -1557,7 +1641,7 @@
         "Cardiac rehabilitation reduces hospital readmissions, with dose-dependent mortality benefit across sessions attended.",
         "Home-based and center-based cardiac rehabilitation programs achieve comparable clinical outcomes."
       ],
-      "trap": "Assuming center-based programs outperform home-based rehab, or that benefits are independent of session attendance or hospital admissions, contradicts trial evidence.",
+      "trap": "Assuming center-based programs outperform home-based rehabilitation contradicts evidence of equal effectiveness. Lower mortality with higher session attendance reflects a dose-response comparison by sessions attended. In a Cochrane meta-regression of randomized trials, cardiac rehabilitation outcome benefits did not depend on exercise dose or program setting.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 55, p. 830",
@@ -1589,16 +1673,15 @@
           "Preserved or modestly improved into late life"
         ],
         [
-          "Social impression updating",
-          "Greater reliance on initial impressions about a person or event, updating judgments less readily"
-        ],
-        [
           "Social isolation",
           "Not a normal aging change (older adults prune peripheral ties selectively while maintaining emotionally close relationships)"
         ]
       ],
-      "trap": "Declining vocabulary signals pathologic language/dementia change rather than normal aging, whereas anchoring to first social impressions is an established normal aging trait.",
+      "trap": "Vocabulary knowledge stays largely unchanged in normal aging until very late in life.",
       "passages": [
+        {
+          "href": "?chapter=57&examBack=1#p855"
+        },
         {
           "label": "Hazzard 8e · Ch. 57, p. 856",
           "href": "?chapter=57&examBack=1#p856"
@@ -1629,6 +1712,9 @@
         {
           "label": "Hazzard 8e · Ch. 57, p. 876",
           "href": "?chapter=57&examBack=1#p876"
+        },
+        {
+          "href": "?chapter=57&examBack=1#p877"
         }
       ],
       "questions": [
@@ -1660,8 +1746,8 @@
           "Decreased (explaining vulnerability to anticholinergic medications)"
         ],
         [
-          "Serotonergic, noradrenergic, and gamma-aminobutyric acid tone",
-          "Altered alongside neuroinflammation and stress-axis activation (never unchanged)"
+          "Serotonergic activity and the stress response",
+          "Serotonin levels may be increased or decreased (not unchanged). Severe illness or surgery brings sympathetic and immune system activation."
         ]
       ],
       "trap": "Selecting cholinergic activation or unchanged serotonin reverses the core acetylcholine-deficiency / dopamine-excess model of delirium.",
@@ -1669,6 +1755,9 @@
         {
           "label": "Hazzard 8e · Ch. 58, p. 880",
           "href": "?chapter=58&examBack=1#p880"
+        },
+        {
+          "href": "?chapter=58&examBack=1#p881"
         }
       ],
       "questions": [
@@ -1750,13 +1839,14 @@
       "ruleType": "list",
       "ruleItems": [
         "Both groups worsened at 18 months on the Clinical Dementia Rating–Sum of Boxes (CDR-SB): +1.21 points on lecanemab vs +1.66 on placebo (−0.45 difference; 27% less decline), with no established threshold for clinical meaningfulness.",
-        "Overall trial mortality did not differ from placebo (0.7% vs 0.8%), though amyloid-related edema and microhemorrhages are highest in apolipoprotein E epsilon-4 homozygotes (who are excluded or restricted, never preferentially recommended)."
+        "Overall trial mortality did not differ from placebo (0.7% vs 0.8%), though amyloid-related edema and microhemorrhages are highest in apolipoprotein E epsilon-4 homozygotes (who are excluded or restricted, never preferentially recommended).",
+        "The figures come from the van Dyck et al. trial of lecanemab in early Alzheimer disease (Clarity AD)."
       ],
       "trap": "Waiting until moderate dementia misses lecanemab's early-stage window, claiming excess trial mortality misstates Clarity AD results, and recommending therapy specifically for epsilon-4 homozygotes inverts safety risk.",
       "passages": [
         {
-          "label": "Hazzard 8e · Ch. 59, p. 911",
-          "href": "?chapter=59&examBack=1#p911"
+          "label": "Article: amyloid antibody treatment in early Alzheimer disease",
+          "href": "?chapter=articles&examBack=1#law-card-ima-article-dementia-prevention-treatment-2024"
         }
       ],
       "questions": [
@@ -1785,14 +1875,17 @@
         ],
         [
           "Behavioral-variant frontotemporal dementia (bvFTD)",
-          "Early social disinhibition, sweet hyperphagia, and clock-hand executive errors despite high Mini-Mental State score; tau pathology"
+          "Tau accounts for nearly half, and TDP–43 aggregates for a similar share, of frontotemporal degeneration. Early social disinhibition, sweet hyperphagia, and clock-hand executive errors despite high Mini-Mental State score; tau pathology"
         ]
       ],
-      "trap": "Routine spinal fluid or medial temporal atrophy does not diagnose DLB like orthostatic hypotension does, and early disinhibition without hallucinations reflects tau rather than alpha-synuclein.",
+      "trap": "Severe autonomic dysfunction such as orthostatic hypotension is a supportive feature of DLB rather than a standalone diagnostic test. Probable DLB requires two core features, or one core feature and at least one suggestive feature. Medial temporal atrophy is less marked in DLB than in Alzheimer disease. Early abnormalities in social conduct should raise the possibility of frontotemporal dementia rather than DLB.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 63, p. 983",
           "href": "?chapter=63&examBack=1#p983"
+        },
+        {
+          "href": "?chapter=63&examBack=1#p984"
         },
         {
           "label": "Hazzard 8e · Ch. 63, p. 987",
@@ -1883,12 +1976,10 @@
       "trap": "Inserting a gastrostomy tube to 'prevent aspiration pneumonia' or 'heal pressure ulcers' in advanced dementia fails clinically while increasing restraint use.",
       "passages": [
         {
-          "label": "Hazzard 8e · Ch. 30, p. 431",
-          "href": "?chapter=30&examBack=1#p431"
+          "href": "?chapter=30&examBack=1#p435"
         },
         {
-          "label": "Hazzard 8e · Ch. 31, p. 444",
-          "href": "?chapter=31&examBack=1#p444"
+          "href": "?chapter=31&examBack=1#p451"
         },
         {
           "label": "Choosing Wisely summary",
@@ -1929,6 +2020,9 @@
         {
           "label": "Hazzard 8e · Ch. 61, p. 940",
           "href": "?chapter=61&examBack=1#p940"
+        },
+        {
+          "href": "?chapter=61&examBack=1#p941"
         }
       ],
       "questions": [
@@ -1978,11 +2072,11 @@
       ],
       "ruleRows": [
         [
-          "Marked bradykinesia, postural instability/gait difficulty, older age, visual hallucinations",
+          "Older age at motor onset, bradykinesia, non-tremor predominance, bilateral motor onset, and declining levodopa response. Depression and visual hallucinations also raise risk.",
           "Higher risk of developing Parkinson disease dementia"
         ],
         [
-          "Tremor-predominant phenotype, younger age at motor onset, side of onset",
+          "Tremor-predominant phenotype, younger age at motor onset, unilateral onset (left or right)",
           "Lower risk or unrelated to dementia progression"
         ]
       ],
@@ -2059,8 +2153,13 @@
       "trap": "Blaming the common carotid artery rather than >70% internal carotid stenosis, or claiming patent foramen ovale stroke is exclusively paradoxical venous thrombosis, misstates stroke pathophysiology.",
       "passages": [
         {
-          "label": "Hazzard 8e · Ch. 62, p. 958",
-          "href": "?chapter=62&examBack=1#p958"
+          "href": "?chapter=62&examBack=1#p957"
+        },
+        {
+          "href": "?chapter=62&examBack=1#p960"
+        },
+        {
+          "href": "?chapter=62&examBack=1#p962"
         }
       ],
       "questions": [
@@ -2170,6 +2269,12 @@
       "trap": "Prior concussions plus frontal atrophy or memory loss raise clinical suspicion only; no in-life imaging or clinical history confirms CTE definitively.",
       "passages": [
         {
+          "href": "?chapter=64&examBack=1#p997"
+        },
+        {
+          "href": "?chapter=64&examBack=1#p1000"
+        },
+        {
           "label": "Hazzard 8e · Ch. 64, p. 1004",
           "href": "?chapter=64&examBack=1#p1004"
         }
@@ -2210,8 +2315,14 @@
       "trap": "Counting 'several days' (score 1) responses on items 1–8 overdiagnoses major depression or persistent dysthymia in older adults reporting recent mild fatigue.",
       "passages": [
         {
+          "href": "?chapter=65&examBack=1#p1009"
+        },
+        {
           "label": "Hazzard 8e · Ch. 65, p. 1011",
           "href": "?chapter=65&examBack=1#p1011"
+        },
+        {
+          "href": "?chapter=65&examBack=1#p1012"
         }
       ],
       "questions": [
@@ -2244,7 +2355,7 @@
         ],
         [
           "Antidepressant trial expectations",
-          "Placebo response is large in milder depression; antidepressants show poor efficacy in depression complicated by dementia; minor depression does not use 'low-dose' drugs"
+          "Dose-response data do not support a minimum effective dose or a narrow therapeutic window. Placebo response is large in milder depression; antidepressants show poor efficacy in depression complicated by dementia; minor depression does not use 'low-dose' drugs"
         ]
       ],
       "trap": "Adding mirtazapine or quetiapine after only 2 weeks on a 5 mg starting dose causes premature polypharmacy before completing an adequate therapeutic monotherapy trial.",
@@ -2252,6 +2363,12 @@
         {
           "label": "Hazzard 8e · Ch. 65, p. 1014",
           "href": "?chapter=65&examBack=1#p1014"
+        },
+        {
+          "href": "?chapter=65&examBack=1#p1015"
+        },
+        {
+          "href": "?chapter=60&examBack=1#p929"
         }
       ],
       "questions": [
@@ -2343,11 +2460,11 @@
       "ruleRows": [
         [
           "Noninvasive ventilation",
-          "Reduces breathlessness and lowers required morphine doses more than supplemental oxygen alone, even when oxygen saturation is ≥90%"
+          "Reduces breathlessness and lowers required morphine doses more than supplemental oxygen alone"
         ],
         [
           "Opioids and nonpharmacologic relaxation/fans",
-          "Morphine (not oxycodone) is the primary evidence-based opioid; fans, positioning, and relaxation are used upfront alongside drugs"
+          "Opioids may help refractory dyspnea. Many studies of opioids used morphine. No opioid, oxycodone included, has been shown better than another. Fans, breathing techniques, and relaxation can help. Nonpharmacologic measures have few side effects and avoid polypharmacy"
         ]
       ],
       "trap": "Withholding respiratory support because room-air oxygen saturation is 92%, or waiting for drugs to fail before using nonpharmacologic breathlessness measures, undertreats palliative dyspnea.",
@@ -2355,6 +2472,9 @@
         {
           "label": "Hazzard 8e · Ch. 69, p. 1074",
           "href": "?chapter=69&examBack=1#p1074"
+        },
+        {
+          "href": "?chapter=81&examBack=1#p1264"
         }
       ],
       "questions": [
@@ -2449,14 +2569,17 @@
         ],
         [
           "Low-output or restrictive states",
-          "Hypothyroidism, cardiac amyloidosis, and cachexia"
+          "Cardiac amyloidosis (restrictive cardiomyopathy). Hypothyroidism (non-high-output heart failure precipitant)."
         ]
       ],
-      "trap": "Hypothyroidism and cardiac amyloidosis cause low-output bradycardic or restrictive failure, whereas thiamine deficiency produces a vasodilated high-output state reversible with vitamin B1.",
+      "trap": "Cardiac cachexia is a muscle-wasting feature of longstanding severe heart failure rather than a cause of high-output failure. Hypothyroidism and cardiac amyloidosis cause low-output bradycardic or restrictive failure, whereas thiamine deficiency produces a vasodilated high-output state reversible with vitamin B1.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 76, p. 1172",
           "href": "?chapter=76&examBack=1#p1172"
+        },
+        {
+          "href": "?chapter=76&examBack=1#p1171"
         }
       ],
       "questions": [
@@ -2475,7 +2598,7 @@
       "concept": "Aldosterone receptor antagonists (spironolactone, eplerenone) reduce heart-failure mortality, but older adults with stage 4 chronic kidney disease face life-threatening hyperkalemia.",
       "ruleType": "list",
       "ruleItems": [
-        "Mineralocorticoid antagonists are contraindicated or must be stopped when estimated glomerular filtration rate (eGFR) falls below 30 mL/min/1.73 m² or serum potassium exceeds 5.5 mmol/L.",
+        "Mineralocorticoid antagonists are contraindicated in significant renal dysfunction (creatinine at least 2.5 mg/dL) or preexisting hyperkalemia. The American Heart Association heart failure guideline advises against starting them at estimated glomerular filtration rate (eGFR) 30 mL/min/1.73 m² or below, or potassium 5.0 mmol/L or above. It advises stopping them when potassium cannot be kept below 5.5 mmol/L.",
         "In symptomatic hyperkalemia (such as potassium 5.8 mmol/L with bradycardia and eGFR 22 mL/min/1.73 m²), discontinue spironolactone completely and recheck potassium."
       ],
       "trap": "Merely halving spironolactone to 12.5 mg or switching to eplerenone (which carries the exact same potassium-retaining hazard) leaves severe hyperkalemia active.",
@@ -2540,11 +2663,11 @@
         "In a hemodynamically stable patient whose 5-second ventricular tachycardia episodes resolved spontaneously, proceed directly to urgent coronary angiography and primary percutaneous coronary intervention.",
         "Do not administer prophylactic intravenous lidocaine or amiodarone boluses, and do not sedate for synchronized cardioversion when the patient is back in sinus rhythm."
       ],
-      "trap": "Electrical cardioversion treats an ongoing unstable tachyarrhythmia—never a self-terminated 5-second run—and prophylactic lidocaine in STEMI increases bradyarrhythmic mortality without benefit.",
+      "trap": "Electrical cardioversion is for ventricular tachycardia that does not stop promptly, not for a brief self-terminated run. Prophylactic lidocaine in STEMI may increase mortality.",
       "passages": [
         {
-          "label": "Harrison 22e · Ch. 286, p. 2119",
-          "href": "?chapter=articles&lawCard=ima-harrison-22e-ch286&examBack=1#law-card-ima-harrison-22e-ch286"
+          "href": "?chapter=articles&lawCard=ima-harrison-22e-ch286&examBack=1#law-card-ima-harrison-22e-ch286",
+          "label": "Harrison: STEMI reperfusion and ventricular arrhythmias"
         }
       ],
       "questions": [
@@ -2608,6 +2731,9 @@
       "trap": "A respiratory rate of 25/min scores 0 (cutoff is ≥30/min), whereas diastolic pressure ≤60 mm Hg (such as 96/54 mm Hg) scores 1 full point even when systolic pressure is above 90 mm Hg.",
       "passages": [
         {
+          "href": "?chapter=105&examBack=1#p1686"
+        },
+        {
           "label": "Hazzard 8e · Ch. 105, p. 1687",
           "href": "?chapter=105&examBack=1#p1687"
         }
@@ -2665,13 +2791,16 @@
       "ruleType": "list",
       "ruleItems": [
         "Monitor body weight, dietary intake, and serum albumin closely, involving a renal dietitian to prevent malnutrition.",
-        "Avoid oral bisphosphonates such as alendronate in end-stage kidney disease on dialysis (contraindicated at severe renal failure and hazardous in adynamic bone disease)."
+        "Bisphosphonates are contraindicated when creatinine clearance is below 35 mL/min, so avoid them in end-stage kidney disease on dialysis."
       ],
       "trap": "Starting alendronate to prevent falls-related fractures in a hemodialysis patient risks worsening low-turnover renal bone disease, whereas dietitian-guided nutrition directly protects function and survival.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 83, p. 1295",
           "href": "?chapter=83&examBack=1#p1295"
+        },
+        {
+          "href": "?chapter=97&examBack=1#p1542"
         }
       ],
       "questions": [
@@ -2732,7 +2861,7 @@
       "trap": "Ruling out aminoglycoside acute kidney injury because the antibiotic was stopped several days earlier—or expecting hypermagnesemia—reverses its classic tubular presentation.",
       "passages": [
         {
-          "label": "Harrison 22e · Ch. 321, p. 2379",
+          "label": "Harrison: aminoglycoside kidney injury",
           "href": "?chapter=articles&lawCard=ima-harrison-22e-ch321&examBack=1#law-card-ima-harrison-22e-ch321"
         }
       ],
@@ -2765,11 +2894,14 @@
           "Observe without ESA; targeting normal or ≥11.5 g/dL hemoglobin increases stroke and thrombosis risk"
         ]
       ],
-      "trap": "Low serum iron with low transferrin and ferritin >300 ng/mL is functional/inflammatory iron block rather than iron deficiency, and giving an ESA at hemoglobin 11.1 g/dL causes vascular harm.",
+      "trap": "The Kidney Disease: Improving Global Outcomes (KDIGO) anemia guideline advises considering ESA initiation based on symptoms, generally at hemoglobin 8.5 to 10 g/dL. Low serum iron with low transferrin and ferritin >300 ng/mL is functional/inflammatory iron block rather than iron deficiency, and giving an ESA at hemoglobin 11.1 g/dL causes vascular harm.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 94, p. 1480",
           "href": "?chapter=94&examBack=1#p1480"
+        },
+        {
+          "href": "?chapter=83&examBack=1#p1294"
         }
       ],
       "questions": [
@@ -2930,6 +3062,18 @@
         {
           "label": "Hazzard 8e · Ch. 47, p. 701",
           "href": "?chapter=47&examBack=1#p701"
+        },
+        {
+          "href": "?chapter=47&examBack=1#p717"
+        },
+        {
+          "href": "?chapter=87&examBack=1#p1363"
+        },
+        {
+          "href": "?chapter=87&examBack=1#p1376"
+        },
+        {
+          "href": "?chapter=87&examBack=1#p1378"
         }
       ],
       "questions": [
@@ -2951,7 +3095,7 @@
         "Hypokalemia impairs neuronal acetylcholine stimulation of gut smooth muscle, prolonging colonic transit and precipitating pseudo-obstruction.",
         "Initial management combines bowel rest, intravenous fluids, electrolyte correction (especially potassium), and stopping opioids/anticholinergics before considering neostigmine."
       ],
-      "trap": "Hyponatremia and hypoglycemia are common postoperative lab findings, but hypokalemia is the classic smooth-muscle conduction electrolyte culprit in colonic pseudo-obstruction.",
+      "trap": "Hyponatremia and hypoglycemia are not listed as causes of colonic ileus; hypokalemia must be excluded in colonic pseudo-obstruction.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 84, p. 1311",
@@ -3127,8 +3271,7 @@
           "href": "?chapter=88&examBack=1#p1390"
         },
         {
-          "label": "Hazzard 8e · Ch. 90, p. 1416",
-          "href": "?chapter=90&examBack=1#p1416"
+          "href": "?chapter=90&examBack=1#p1417"
         }
       ],
       "questions": [
@@ -3144,13 +3287,13 @@
       "chapter": "91",
       "chapterTitle": "Lung Cancer",
       "title": "Upfront surgical evaluation for resectable chest-wall non-small-cell lung cancer",
-      "concept": "In fit older adults with node-negative, nonmetastatic non-small-cell lung cancer (NSCLC) invading the chest wall (stage T3 N0 M0, stage IIB), complete en bloc surgical resection offers the best local control and cure potential.",
+      "concept": "In fit older adults with nonmetastatic non-small-cell lung cancer (NSCLC) invading the chest wall with no or limited nodal involvement, surgical resection improves local control.",
       "ruleType": "list",
       "ruleItems": [
-        "Refer physiologically fit patients with resectable T3 N0 M0 chest-wall NSCLC upfront for surgical resection evaluation (followed by adjuvant therapy as indicated).",
+        "Refer physiologically fit patients with resectable chest-wall NSCLC and no or limited nodal involvement upfront for surgical resection evaluation (followed by adjuvant therapy as indicated). Mediastinal nodal involvement precludes upfront resection.",
         "Reserve definitive chemoradiotherapy plus consolidation durvalumab for unresectable locally advanced disease."
       ],
-      "trap": "Treating a resectable, node-negative chest-wall tumor as unresectable stage III disease by defaulting to definitive chemoradiation or upfront durvalumab forfeits curative-intent resection.",
+      "trap": "Defaulting to definitive chemoradiation for a resectable chest-wall tumor with no or limited nodal involvement forfeits surgical evaluation for improved local control.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 91, p. 1426",
@@ -3326,7 +3469,8 @@
       "ruleType": "list",
       "ruleItems": [
         "Low HbA1c values in older adults treated with insulin or sulfonylureas are strongly associated with severe hypoglycemia and increased mortality.",
-        "Meeting the target HbA1c range never reduces the need for ongoing, detailed hypoglycemia screening at every visit."
+        "Meeting the target HbA1c range never reduces the need for ongoing, detailed hypoglycemia screening at every visit.",
+        "With insulin or sulfonylureas the HbA1c range is at least 7.0% and below 7.5% in good health, at least 7.5% and below 8.0% in intermediate health, and at least 8.0% and below 8.5% in poor health (such as moderate to severe dementia)."
       ],
       "trap": "The lower HbA1c floor does not equalize targets across healthy, intermediate, and poor-health tiers, nor does it reflect glycosuria or permit looser hypoglycemia surveillance.",
       "passages": [
@@ -3353,7 +3497,7 @@
       "ruleItems": [
         "1. Age at disease onset ≥50 years",
         "2. New-onset localized headache",
-        "3. Temporal artery abnormality (tenderness to palpation or decreased pulsation)",
+        "3. Temporal artery abnormality (palpation tenderness or reduced pulsation unrelated to cervical arteriosclerosis)",
         "4. Westergren erythrocyte sedimentation rate ≥50 mm/h",
         "5. Temporal artery biopsy showing vasculitis with predominant mononuclear cell infiltration or granulomatous inflammation (usually with multinucleated giant cells)"
       ],
@@ -3377,7 +3521,7 @@
       "chapter": "104",
       "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
       "title": "Fever of unknown origin etiology in older versus younger adults",
-      "concept": "In adults aged 60 and older, fever of unknown origin (FUO) is diagnosed more often than in youth (~70%–90% yield), led by infection and a sharp age-related rise in noninfectious multisystem inflammatory disease.",
+      "concept": "A cause of fever of unknown origin (FUO) is found in about 90% of cases. About one-third of FUO cases are treatable infections. In adults aged 60 and older, autoimmune disease is a more frequent cause than in young adults.",
       "ruleType": "table",
       "ruleHeaders": [
         "Etiologic category in older FUO",
@@ -3400,6 +3544,9 @@
       "trap": "Claiming malignancy causes over half of older-adult FUO, naming lupus as the common autoimmune culprit, or shortening the FUO definition to 1 week all fail.",
       "passages": [
         {
+          "href": "?chapter=104&examBack=1#p1675"
+        },
+        {
           "label": "Hazzard 8e · Ch. 104, p. 1676",
           "href": "?chapter=104&examBack=1#p1676"
         }
@@ -3421,7 +3568,7 @@
       "chapter": "articles",
       "chapterTitle": "Required articles",
       "title": "Acute polyarticular gout flare regimens and cardiovascular urate-drug safety",
-      "concept": "Older adults with acute gout frequently have renal or cardiovascular comorbidities that favor short oral glucocorticoid courses and rule out high-dose colchicine or febuxostat.",
+      "concept": "Older adults with acute gout often have kidney or heart comorbidities that make colchicine and nonsteroidal anti-inflammatory drugs riskier. Oral glucocorticoids for polyarticular gout follow the American College of Rheumatology guideline. Allopurinol is the preferred first-line urate-lowering drug. With a history of cardiovascular disease, switching from febuxostat to another urate-lowering drug is conditionally recommended by the American College of Rheumatology.",
       "ruleType": "table",
       "ruleHeaders": [
         "Gout therapy choice",
@@ -3430,7 +3577,7 @@
       "ruleRows": [
         [
           "Oral glucocorticoids for polyarticular gout",
-          "Prednisone ~0.5 mg/kg/day for 5–10 days (or 2–5 days full dose followed by a 7–10 day taper)"
+          "Prednisone or prednisolone at least 0.5 mg/kg/day for 5–10 days (or 2–5 days full dose followed by a taper over 7–10 days)"
         ],
         [
           "Colchicine and nonsteroidal anti-inflammatory drugs",
@@ -3477,7 +3624,7 @@
           "Classic mechanical sign of lumbar spinal stenosis, not systemic disease"
         ]
       ],
-      "trap": "Symptom duration just over 2 weeks (red-flag cutoff is >4–6 weeks) or uncomplicated diabetes without steroid use does not carry the dual fracture-and-infection red-flag weight of chronic glucocorticoids.",
+      "trap": "Diabetes mellitus is also listed as a red flag (immunosuppression), but prolonged glucocorticoid use is the item listed with osteoporosis. Symptom duration just over 2 weeks (red-flag cutoff is >4–6 weeks) or uncomplicated diabetes without steroid use does not carry the dual fracture-and-infection red-flag weight of chronic glucocorticoids.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 102, p. 1636",
@@ -3559,7 +3706,7 @@
       "chapter": "ima-harrison-22e-ch133",
       "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
       "title": "Single positive culture and imaging rules in Modified Duke criteria",
-      "concept": "Definite infective endocarditis requires 2 major, 1 major + 3 minor, or 5 minor criteria; with fever ≥38.0 °C (1 minor), aortic stenosis (1 minor), and a vegetation (1 major), one more minor criterion confirms definite disease.",
+      "concept": "Definite infective endocarditis requires 2 major, 1 major + 3 minor, or 5 minor criteria. Fever above 38.0 °C and more than mild aortic stenosis are each 1 minor criterion. A vegetation on echocardiography is a major criterion. Added to a vegetation, fever and valve stenosis, a further minor criterion makes the diagnosis definite.",
       "ruleType": "table",
       "ruleHeaders": [
         "Finding",
@@ -3582,7 +3729,7 @@
       "trap": "Assuming one viridans streptococcal culture carries no weight overlooks the minor microbiological rule, and new stenosis, C-reactive protein, or proteinuria never count.",
       "passages": [
         {
-          "label": "Harrison 22e · Ch. 133, p. 1039",
+          "label": "Harrison: Modified Duke criteria for infective endocarditis",
           "href": "?chapter=articles&lawCard=ima-harrison-22e-ch133&examBack=1#law-card-ima-harrison-22e-ch133"
         }
       ],
