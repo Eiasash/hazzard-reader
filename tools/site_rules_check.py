@@ -169,21 +169,26 @@ _INSPECT = r"""([view, retiredLabels]) => {
   if (view === 'Home') {
     check(all('#appTabs [data-tab]').map(e => e.dataset.tab).join() === 'home,chapters,practice,tools',
           'ROUTES main navigation order');
-    check(all('#desk [data-review-link]').length === 1 &&
+    check(all('#desk [data-review-link]').length === (split ? 1 : 0) &&
           all('[data-pane=practice] [data-review-link]').length === 1 &&
           all('[data-review-link]').every(e => e.getAttribute('href') === '?chapter=bank&review=1&today=1'),
-          'ROUTES Home and Practice must open the same Today set');
-    if (split) {
-      check(all('#desk .home-progress-card').length === 1 && all('#desk .home-ring').length === 1,
-            'ROUTES one progress card with one ring');
-    } else {
-      check(!all('#desk .home-progress-card,#desk .home-ring,#desk [data-practice-due],#desk [data-today-overdue]').length,
-            'ROUTES Home repeats progress or daily counts');
+          'ROUTES one Today destination in Practice after v781');
+    if (!split) {
+      check(!all('#desk [data-practice-due],#desk [data-today-overdue],#desk #homeAnsweredToday,#desk #homeRead,#desk #homeStudied').length,
+            'ROUTES daily work belongs in Practice and detailed totals in Progress');
+    }
+  }
+  if (view === 'Home' || (view === 'Progress' && !split)) {
+    const scope = view === 'Home' ? '#desk' : '#statsViewport';
+    const cards = all(scope + ' .home-progress-card');
+    check(cards.length === 1 && all(scope + ' .home-ring').length === 1, 'ROUTES one progress card with one ring');
+    if (!split) {
+      check(all('.home-progress-card').length === 1 && cards[0]?.querySelectorAll('.home-bar').length === 2 &&
+            cards[0].querySelector('#homeAnswered') && cards[0].querySelector('#homePractice'),
+            'ROUTES one shared ring card with past and practice bars');
     }
   }
   if (view === 'Progress' && !split) {
-    check(all('#statsViewport .home-progress-card').length === 1 && all('#statsViewport .home-ring').length === 1,
-          'ROUTES one progress card with one ring in Progress');
     check(all('#weak-spots').length === 1 && !all('#stats-weak').length, 'ROUTES one topic list in Progress');
   }
   if (view === 'Practice') {
@@ -275,9 +280,13 @@ def _views(page, size):
     page.locator(f'#sizeChoices [data-size="{size}"]').click()
     if page.locator("html").get_attribute("data-text-size") != size:
         faults.append(f"CONTROLS could not select {size}")
-    visit("Home", "?home=1", "#desk [data-review-link]")
+    visit("Home", "?home=1", "#desk .home-ring")
+    shared = page.locator("#desk .home-progress-card").element_handle()
     visit("Practice", "?practice=1", "#openStatistics")
     visit("Progress", "?stats=1", "#stats-overview")
+    if not page.evaluate("""card => HazzardRelease.version === 'v781' ||
+            card === document.querySelector('#statsViewport .home-progress-card')""", shared):
+        faults.append(f"ROUTES Home and Progress must reuse the same score card ({size})")
     visit("Saved", "?chapter=bank#changed", ".practice-empty")
     if page.evaluate("location.hash") != "#saved":
         faults.append("ROUTES legacy changed route must resolve to Saved")
