@@ -6,9 +6,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
     json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,proseWalker,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
-    revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLinkLabel,sourceTitle,
+    revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     standoutHidden,stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
     todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
     writeCursor,pick,servable,explanationSection,finishExplanation
@@ -454,107 +454,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const need=found.map(r=>r.q).filter(q=>!HazzardQuestionData.ready(q));
       if(!need.length){paint();return;}
       HazzardQuestionData.hydrate(need).then(paint).catch(()=>{if(host.isConnected)host.innerHTML='<p class="meta" role="alert">Saved topics could not be loaded.</p>';});
-    }
-    const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
-    // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
-    // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
-    function sourceLine(content,targets){
-      const section=content.querySelector('.mcq-explanation'),citations=content.querySelector('.mcq-citations'),row=citations?.querySelector('.mcq-source-row');
-      const refPara=[...(section?.querySelectorAll('.mcq-mixed p')||[])].find(p=>/^(?:Reference|אסמכתא)\s*·\s*/u.test(p.textContent.trim()));
-      const line=section?.querySelector('.answer-reference')||refPara||row;
-      if(!line||!targets)return;
-      line.classList.add('mcq-ref-bar');
-      line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
-      if(refPara&&row)row.hidden=true;
-      const same=href=>new URL(href,location.href).href;
-      const shown=new Set([...(citations?.querySelectorAll('a[href]')||[])].filter(a=>!a.closest('[hidden]')).map(a=>a.href));
-      const whole=line.querySelector('a.mcq-ref-link');
-      if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
-      for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
-      const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
-      if(pages.length&&targets.supportOnly){
-        // Supporting book pages belong to a separate work. Register one line, so both the
-        // Sources count and the page links retain their identity beside the primary source.
-        const support=document.createElement('p');
-        support.dataset.answerCitation='';support.dir='ltr';support.lang='en';
-        support.append('Hazzard 8e, '+(pages.length>1?'pp. ':'p. '));
-        for(const {href,page} of pages){
-          if(shown.has(same(href)))continue;
-          if(support.childElementCount)support.append(', ');
-          const link=document.createElement('a');link.href=href;link.textContent=page;
-          link.className='mcq-ref-page';link.dataset.standaloneLink='';
-          support.append(link);shown.add(link.href);
-        }
-        section.append(support);
-      }else if(pages.length&&!whole){
-        const text=line.querySelector('.mcq-source-text')||line,walker=proseWalker(text),nodes=[];
-        while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a'))nodes.push(walker.currentNode);
-        for(const node of nodes){
-          const spots=[];
-          for(const list of node.data.matchAll(PAGE_LIST)){
-            const from=list.index+list[0].length-list[1].length;
-            for(const item of list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)){
-              let first=Number(item[1]),last=item[2]?Number(item[2]):first;
-              if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]); // 1232-3 is 1232 to 1233
-              const hit=pages.find(l=>!shown.has(same(l.href))&&first<=l.page&&l.page<=last);
-              if(hit){shown.add(same(hit.href));spots.push([from+item.index,item[0].length,hit.href]);}
-            }
-          }
-          for(const [at,length,href] of spots.reverse()){
-            const range=document.createRange(),link=document.createElement('a');
-            range.setStart(node,at);range.setEnd(node,at+length);
-            link.className='mcq-ref-page';link.href=href;link.setAttribute('data-standalone-link','');
-            range.surroundContents(link);
-          }
-        }
-      }
-      if(refPara&&targets.refLinkHref&&!/[?&]chapter=laws?(?:[&#]|$)/.test(targets.refLinkHref)&&!whole&&!line.querySelector('a.mcq-ref-page')){
-        const link=HazzardEvidence.linkifyReferenceParagraph(line,targets.refLinkHref);
-        if(link)shown.add(link.href);
-      }
-      // A page the line already prints (alone or inside a printed range) is not added again as a link of its own.
-      const printed=[...line.textContent.matchAll(PAGE_LIST)].flatMap(list=>[...list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(item=>{
-        let first=Number(item[1]),last=item[2]?Number(item[2]):first;
-        if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]);
-        return [first,last];
-      }));
-      const extra=document.createElement('span');
-      const he=section?.lang==='he';
-      extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir=he?'rtl':'ltr';extra.lang=he?'he':'en';
-      const add=(href,label,page)=>{
-        if(!href||shown.has(same(href)))return;
-        shown.add(same(href));
-        const link=document.createElement('a');
-        const pageLabel=page&&!/^(?:#book-(?:table|figure)|#table-|#figure-)/i.test(new URL(href,location.href).hash);
-        if(pageLabel&&printed.some(([first,last])=>first<=Number(page)&&Number(page)<=last))return;
-        link.href=href;link.textContent=pageLabel?'p. '+page:sourceLinkLabel(label.replace(/^Teaching passage\s*·\s*/i,''),he);
-        if(pageLabel){link.dir='ltr';link.lang='en';}
-        link.setAttribute('data-standalone-link','');
-        extra.append(' · ',link);
-      };
-      add(targets.readHref,targets.readLabel,targets.readPage);
-      for(const l of targets.extraReadLinks||[])add(l.href,l.label,l.page);
-      if(extra.childNodes.length)line.append(extra);
-      keepObjectNumbers(line);
-    }
-    // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.
-    const OBJECT_LIST=/(?:\b(?:Tables?|Figures?|Fig\.|Box(?:es)?)|טבל(?:ה|אות)|איור(?:ים)?)\s+(\d{1,3}-\d{1,3}[a-z]?(?:(?:\s*,\s*|\s+(?:and|to)\s+|\s*[–—]\s*|\s*(?:ו|עד)[־-]?\s*)\d{1,3}-\d{1,3}[a-z]?)*)/giu;
-    function keepObjectNumbers(line){
-      const walker=proseWalker(line),nodes=[];
-      while(walker.nextNode())nodes.push(walker.currentNode);
-      for(const node of nodes){
-        const spots=[];
-        for(const list of node.data.matchAll(OBJECT_LIST)){
-          const from=list.index+list[0].length-list[1].length;
-          for(const n of list[1].matchAll(/\d{1,3}-\d{1,3}/g))spots.push([from+n.index,n[0].length]);
-        }
-        for(const [at,length] of spots.reverse()){
-          const range=document.createRange(),span=document.createElement('span');
-          range.setStart(node,at);range.setEnd(node,at+length);
-          span.style.whiteSpace='nowrap';
-          range.surroundContents(span);
-        }
-      }
     }
      function restoreSourceLink(content,q){
        const source=history.state?.answerSource;

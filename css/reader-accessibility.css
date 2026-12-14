@@ -47,7 +47,7 @@
 #copy :is(p, li, blockquote)[lang="he"] { line-height: 1.68; }
 #copy :is(ul,ol):has(>li[dir=rtl]):not(:has(>li:not([dir=rtl]))) { direction:rtl; }
 #copy :is(ul,ol):has(>li[dir=rtl]):has(>li:not([dir=rtl])) { padding-inline-end:var(--s6); }
-#readerScroll, .has-exam-return #readerScroll, #mcqViewport {
+#readerScroll, #mcqViewport {
   scroll-padding-block-start: calc(var(--reading-top-clearance, var(--active-header-height, 48px)) + 8px);
 }
 :where(button, input:not([type=checkbox],[type=radio]), select, [role=button]):not(.point-badge, [data-mark-key]) {

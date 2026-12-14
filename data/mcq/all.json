@@ -722,7 +722,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Persistent systolic hypertension in an older adult can be treated with a long-acting dihydropyridine such as amlodipine.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Sustained systolic pressure of 165 mm Hg warrants attention even in an active older person.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazides can improve bone mineral density. Osteoporosis alone is no reason to avoid them.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha blockade predisposes to postural hypotension and was associated with more heart failure admissions than diuretic treatment.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting calcium channel blockers effectively lower systolic pressure. Monitor for edema and tolerability.\n\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, ch. 79, AccessMedicine pp. 11–15, Table 79-4.",
+    "explanation": "**Persistent systolic hypertension in an older adult can be treated with a long-acting dihydropyridine such as amlodipine.**\n\n**A. המטופלת עם סיכון קרדיו-וסקולרי נמוך. אין צורך בטיפול להורדת לחצי הדם.** Sustained systolic pressure of 165 mm Hg warrants attention even in an active older person.\n**B. הימנעות מטיפול ב- HYDOCHLOROTHIASIDE עקב אוסטאופורוזיס.** Thiazides can improve bone mineral density. Osteoporosis alone is no reason to avoid them.\n**C. טיפול ב- DOXAZOCIN (CADEX) כקו ראשון.** Alpha blockade predisposes to postural hypotension and was associated with more heart failure admissions than diuretic treatment.\n**D. טיפול ב- AMLODIPINE (AMLO) כקו ראשון.** Long-acting calcium channel blockers effectively lower systolic pressure. Monitor for edema and tolerability.\n\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, Ch. 79, p. 1226, Table 79-4.",
     "ref": "Hazzard 7e · p. 1231",
     "images": [],
     "topic": 19,
@@ -790,7 +790,7 @@
         ]
       },
       {
-        "text": "\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, ch. 79, AccessMedicine pp. 11–15, Table 79-4."
+        "text": "\nTrap: Osteoporosis makes a diuretic sound undesirable, but thiazides have a favorable effect on bone density.\n\nReference · Hazzard 8e, Ch. 79, p. 1226, Table 79-4."
       }
     ]
   },
@@ -904,7 +904,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**At steady state, filtration varies roughly with the reciprocal of serum creatinine. Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.**\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. The proportional loss is large but begins at a lower clearance.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, ch. 82, AccessMedicine pp. 2–3, Figure 82-1.",
+    "explanation": "**At steady state, filtration varies roughly with the reciprocal of serum creatinine. Comparing the changes in that reciprocal identifies the first interval as the largest absolute decline.**\n\n**A. בעליית קריאטנין מ-0.8 ל-1.5.** The reciprocal falls by about 0.58, the largest change and therefore the largest estimated loss.\n**B. בעליית קריאטנין מ-1.5 ל-3.** The reciprocal falls by about 0.33. The proportional loss is large but begins at a lower clearance.\n**C. בעליית קריאטנין מ-3 ל-5.5.** The reciprocal falls by only about 0.15, despite the largest numerical creatinine increase.\n**D. בכולם יש ירידה דומה ב-GFR.** The clearance curve is steepest at low creatinine and flattens as creatinine rises.\n\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1.",
     "ref": "Hazzard 7e · Figure 86-1",
     "images": [],
     "topic": 24,
@@ -972,7 +972,7 @@
         ]
       },
       {
-        "text": "\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, ch. 82, AccessMedicine pp. 2–3, Figure 82-1."
+        "text": "\nTrap: The last creatinine rise is numerically largest, but it begins at a much lower filtration rate.\n\nReference · Hazzard 8e, Ch. 82, p. 1268, Figure 82-1."
       }
     ]
   },
@@ -1080,7 +1080,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**When delirium causes agitation, reduce unnecessary restrictions while protecting essential care.**\n\n**A. הטיפול התרופתי יעיל מאוד במקרה זה.** Drugs have limited evidence of benefit. Reserve them for dangerous agitation or interference with essential care.\n**B. ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Remove unnecessary equipment that restricts movement, while retaining any monitoring still needed after the infarction.\n**C. הגבלה פיזית היא חיונית במקרה כזה.** Restraint can worsen agitation, immobility and injury risk.\n**D. מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Night dosing still risks oversedation and worsening confusion.\n\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, ch. 58, AccessMedicine pp. 6–8, 17–20.",
+    "explanation": "**When delirium causes agitation, reduce unnecessary restrictions while protecting essential care.**\n\n**A. הטיפול התרופתי יעיל מאוד במקרה זה.** Drugs have limited evidence of benefit. Reserve them for dangerous agitation or interference with essential care.\n**B. ההמלצות הטיפוליות כוללות גמילה מקתטר שתן וניתוק ממוניטור.** Remove unnecessary equipment that restricts movement, while retaining any monitoring still needed after the infarction.\n**C. הגבלה פיזית היא חיונית במקרה כזה.** Restraint can worsen agitation, immobility and injury risk.\n**D. מומלץ טיפול בבנזודיאזפינים בשעות בלילה בלבד.** Night dosing still risks oversedation and worsening confusion.\n\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889.",
     "ref": "Hazzard 7e · p. 712,713,718",
     "images": [],
     "topic": 5,
@@ -1153,7 +1153,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, ch. 58, AccessMedicine pp. 6–8, 17–20."
+        "text": "\nTrap: Tying the patient down may seem safest after an assault, but further agitation can increase injury risk.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 887–889."
       }
     ]
   },
@@ -2917,7 +2917,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Absence of obvious choking cannot rule out aspiration after stroke. The risk is substantial among patients who have difficulty swallowing.**\n\n**A. כ- 25% מהאנשים שנה לאחר שבץ מוחי סובלים מאי שליטה על שתן.** High rates occur early. By six months prevalence approaches that in the general population.\n**B. כ- 10% מהאנשים הסובלים מחולשת יד יסבלו מכאבים בכתף.** Reported rates after stroke range from 34% to 84%.\n**C. כ- 5% מהאנשים לאחר שבץ סובלים מדיכאון.** Estimates vary from 15% to 70%.\n**D. בכ- 30% מהחולים הסובלים מדיספגיה יכולות להופיע אספירציות שקטות.** Up to one third of patients with poststroke dysphagia may aspirate silently.\n\nTrap: Early bladder problems are common, which makes it tempting to carry the initial prevalence forward to one year.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 27–28.",
+    "explanation": "**Absence of obvious choking cannot rule out aspiration after stroke. The risk is substantial among patients who have difficulty swallowing.**\n\n**A. כ- 25% מהאנשים שנה לאחר שבץ מוחי סובלים מאי שליטה על שתן.** High rates occur early. By six months prevalence approaches that in the general population.\n**B. כ- 10% מהאנשים הסובלים מחולשת יד יסבלו מכאבים בכתף.** Reported rates after stroke range from 34% to 84%.\n**C. כ- 5% מהאנשים לאחר שבץ סובלים מדיכאון.** Estimates vary from 15% to 70%.\n**D. בכ- 30% מהחולים הסובלים מדיספגיה יכולות להופיע אספירציות שקטות.** Up to one third of patients with poststroke dysphagia may aspirate silently.\n\nTrap: Early bladder problems are common, which makes it tempting to carry the initial prevalence forward to one year.\n\nReference · Hazzard 8e, Ch. 55, p. 831.",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 20,
@@ -2990,7 +2990,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early bladder problems are common, which makes it tempting to carry the initial prevalence forward to one year.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 27–28."
+        "text": "\nTrap: Early bladder problems are common, which makes it tempting to carry the initial prevalence forward to one year.\n\nReference · Hazzard 8e, Ch. 55, p. 831."
       }
     ]
   },
@@ -3098,7 +3098,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Observe how a person who falls with a rollator actually walks, turns and controls the device.**\n\n**A. המלצה לביצוע HOLTER בחשד להפרעות קצב.** No loss of consciousness or rhythm-related clue is described.\n**B. בדיקת MMSE חוזרת.** A score alone cannot show whether the patient can operate the walker safely.\n**C. הערכת יכולת שימוש נכון ב- ROLATOR.** Observe walking, turning and braking. A four-wheeled walker requires coordination to control its brakes.\n**D. המלצה לביצוע MRI מוח.** The history gives no new focal deficit or head injury to prioritize imaging over a gait assessment.\n\nTrap: A rhythm monitor can help with suspected syncope, but the falls described have no reported loss of consciousness.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 19–22, Table 55-5.",
+    "explanation": "**Observe how a person who falls with a rollator actually walks, turns and controls the device.**\n\n**A. המלצה לביצוע HOLTER בחשד להפרעות קצב.** No loss of consciousness or rhythm-related clue is described.\n**B. בדיקת MMSE חוזרת.** A score alone cannot show whether the patient can operate the walker safely.\n**C. הערכת יכולת שימוש נכון ב- ROLATOR.** Observe walking, turning and braking. A four-wheeled walker requires coordination to control its brakes.\n**D. המלצה לביצוע MRI מוח.** The history gives no new focal deficit or head injury to prioritize imaging over a gait assessment.\n\nTrap: A rhythm monitor can help with suspected syncope, but the falls described have no reported loss of consciousness.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5.",
     "ref": "Hazzard 7e · p. 434",
     "images": [],
     "topic": 4,
@@ -3166,7 +3166,7 @@
         ]
       },
       {
-        "text": "\nTrap: A rhythm monitor can help with suspected syncope, but the falls described have no reported loss of consciousness.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 19–22, Table 55-5."
+        "text": "\nTrap: A rhythm monitor can help with suspected syncope, but the falls described have no reported loss of consciousness.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5."
       }
     ]
   },
@@ -3378,7 +3378,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Progressive resistance training can rebuild muscle mass and function after immobility.**\n\n**A. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** This is below the usual target of 1–1.2 g/kg daily for healthy older adults. Individualize intake during illness.\n**B. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** An increase in mass alone does not establish a functional benefit or justify routine hormonal treatment.\n**C. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Progressive resistance exercises for the arms and legs can improve muscle mass and function.\n**D. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** A recent loss of mobility gives a specific functional target for supervised exercise.\n\nTrap: A familiar protein allowance can seem sufficient even when illness increases nutritional needs.\n\nReference · Hazzard 8e, ch. 49, AccessMedicine pp. 13–14.",
+    "explanation": "**Progressive resistance training can rebuild muscle mass and function after immobility.**\n\n**A. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** This is below the usual target of 1–1.2 g/kg daily for healthy older adults. Individualize intake during illness.\n**B. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** An increase in mass alone does not establish a functional benefit or justify routine hormonal treatment.\n**C. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Progressive resistance exercises for the arms and legs can improve muscle mass and function.\n**D. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** A recent loss of mobility gives a specific functional target for supervised exercise.\n\nTrap: A familiar protein allowance can seem sufficient even when illness increases nutritional needs.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738.",
     "ref": "Hazzard 7e · p. 1840-1941",
     "images": [],
     "topic": 36,
@@ -3449,7 +3449,7 @@
         ]
       },
       {
-        "text": "\nTrap: A familiar protein allowance can seem sufficient even when illness increases nutritional needs.\n\nReference · Hazzard 8e, ch. 49, AccessMedicine pp. 13–14."
+        "text": "\nTrap: A familiar protein allowance can seem sufficient even when illness increases nutritional needs.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738."
       }
     ]
   },
@@ -3469,7 +3469,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**The low lumbar T-score supports fracture prevention treatment with a drug such as weekly alendronate.**\n\n**A. תוספת תכשירי סידן במינון 3000 מ\"ג ליום.** This exceeds the suggested total daily intake of 1,200–1,500 mg.\n**B. תוספת ויטמין D במינון 500 יחידות ליום.** This is below the suggested minimum of 800 units and would be insufficient as sole treatment.\n**C. טיפול ב- ALENDRONAE במינון 70 מ\"ג אחת לשבוע.** The L2–L4 T-score is −3.5. Weekly oral alendronate is a treatment option if suitable.\n**D. על פי הממצאים בבדיקה אין אינדיקציה לטיפול לאוסטאופורוזיס.** A T-score this low supports active treatment even in an independent person.\n\nTrap: Calcium supports bone health, but simply giving a very high dose cannot replace osteoporosis therapy.\n\nReference · Hazzard 8e, ch. 51, AccessMedicine pp. 1, 23, 25.",
+    "explanation": "**The low lumbar T-score supports fracture prevention treatment with a drug such as weekly alendronate.**\n\n**A. תוספת תכשירי סידן במינון 3000 מ\"ג ליום.** This exceeds the suggested total daily intake of 1,200–1,500 mg.\n**B. תוספת ויטמין D במינון 500 יחידות ליום.** This is below the suggested minimum of 800 units and would be insufficient as sole treatment.\n**C. טיפול ב- ALENDRONAE במינון 70 מ\"ג אחת לשבוע.** The L2–L4 T-score is −3.5. Weekly oral alendronate is a treatment option if suitable.\n**D. על פי הממצאים בבדיקה אין אינדיקציה לטיפול לאוסטאופורוזיס.** A T-score this low supports active treatment even in an independent person.\n\nTrap: Calcium supports bone health, but simply giving a very high dose cannot replace osteoporosis therapy.\n\nReference · Hazzard 8e, Ch. 51, pp. 759, 772, 774.",
     "ref": "Hazzard 7e · p. 1813-1819",
     "images": [
       "data/mcq/images/c86f9b50229651697177.png"
@@ -3539,7 +3539,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calcium supports bone health, but simply giving a very high dose cannot replace osteoporosis therapy.\n\nReference · Hazzard 8e, ch. 51, AccessMedicine pp. 1, 23, 25."
+        "text": "\nTrap: Calcium supports bone health, but simply giving a very high dose cannot replace osteoporosis therapy.\n\nReference · Hazzard 8e, Ch. 51, pp. 759, 772, 774."
       }
     ],
     "sourceOptionOrder": true
@@ -3560,7 +3560,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Mortality after hip fracture is substantial and is higher in men during the first year.**\n\n**A. הסיכון לתמותה תוך שנה בגברים לאחר שבר בצואר הירך מגיע ל- 36%.** The estimate is about 36% in men and 18% in women, with the greatest risk early after fracture.\n**B. 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to half of previously independent patients may still need an aid.\n**C. הסיכון לפצעי לחץ לאחר שבר בצואר הירך הוא כ- 10% בחודש הראשון.** The reported estimate is about 5% for stage 2 or worse within 21 days, a different interval and endpoint.\n**D. דיכאון משני לשבר בצואר הירך נשאר בדרך כלל לטווח ארוך לאחר השיפור התפקודי.** Depressive symptoms often improve within two months, although persistent symptoms need attention.\n\nTrap: Walking aids are common during rehabilitation, but early use need not persist for a year.\n\nReference · Hazzard 8e, ch. 53, AccessMedicine pp. 2, 13–14.",
+    "explanation": "**Mortality after hip fracture is substantial and is higher in men during the first year.**\n\n**A. הסיכון לתמותה תוך שנה בגברים לאחר שבר בצואר הירך מגיע ל- 36%.** The estimate is about 36% in men and 18% in women, with the greatest risk early after fracture.\n**B. 75% מהאנשים שעברו שבר בצואר הירך יזדקקו לאביזרי עזר בהליכה לאחר שנה.** Up to half of previously independent patients may still need an aid.\n**C. הסיכון לפצעי לחץ לאחר שבר בצואר הירך הוא כ- 10% בחודש הראשון.** The reported estimate is about 5% for stage 2 or worse within 21 days, a different interval and endpoint.\n**D. דיכאון משני לשבר בצואר הירך נשאר בדרך כלל לטווח ארוך לאחר השיפור התפקודי.** Depressive symptoms often improve within two months, although persistent symptoms need attention.\n\nTrap: Walking aids are common during rehabilitation, but early use need not persist for a year.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 801.",
     "ref": "Hazzard 7e · p. 1827,1832,1834",
     "images": [],
     "topic": 4,
@@ -3640,7 +3640,7 @@
         ]
       },
       {
-        "text": "\nTrap: Walking aids are common during rehabilitation, but early use need not persist for a year.\n\nReference · Hazzard 8e, ch. 53, AccessMedicine pp. 2, 13–14."
+        "text": "\nTrap: Walking aids are common during rehabilitation, but early use need not persist for a year.\n\nReference · Hazzard 8e, Ch. 53, pp. 793, 801."
       }
     ]
   },
@@ -3748,7 +3748,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**An uncertain vaccination history should not exclude a high-risk older adult from pneumococcal prevention. Check the history and apply the schedule for prior doses.**\n\n**A. יש להתחסן ב-PCV13 (PREVENAR) בלבד.** A single older conjugate vaccine is not a complete plan without reviewing prior vaccination.\n**B. אם יש ספק בעניין חיסון קודם מותר לתת חיסון חוזר.** Prior vaccination does not automatically preclude another indicated dose. Check the product and interval before proceeding.\n**C. אין חשיבות לחיסון בגיל 85 באם לא חוסן עד כה.** Advanced age and chronic cardiopulmonary disease increase the importance of prevention.\n**D. באם סבל מדלקת ריאות ב-5 שנים האחרונות, יש לתת חיסון PCV13 ו-PPSV23.** Eligibility depends on age, risk and immunization history, not a pneumonia episode within five years.\n\nTrap: Concern about duplicate vaccination can lead to withholding an indicated dose. Confirm timing whenever possible.\n\nReference · Hazzard 8e, ch. 11, AccessMedicine p. 16, and Israel Ministry of Health, Adult Pneumococcal Vaccines, November 2024, pp. 3–4.",
+    "explanation": "**An uncertain vaccination history should not exclude a high-risk older adult from pneumococcal prevention. Check the history and apply the schedule for prior doses.**\n\n**A. יש להתחסן ב-PCV13 (PREVENAR) בלבד.** A single older conjugate vaccine is not a complete plan without reviewing prior vaccination.\n**B. אם יש ספק בעניין חיסון קודם מותר לתת חיסון חוזר.** Prior vaccination does not automatically preclude another indicated dose. Check the product and interval before proceeding.\n**C. אין חשיבות לחיסון בגיל 85 באם לא חוסן עד כה.** Advanced age and chronic cardiopulmonary disease increase the importance of prevention.\n**D. באם סבל מדלקת ריאות ב-5 שנים האחרונות, יש לתת חיסון PCV13 ו-PPSV23.** Eligibility depends on age, risk and immunization history, not a pneumonia episode within five years.\n\nTrap: Concern about duplicate vaccination can lead to withholding an indicated dose. Confirm timing whenever possible.\n\nReference · Hazzard 8e, Ch. 11, p. 165; Israel Ministry of Health, Adult Pneumococcal Vaccines, November 2024, pp. 3–4.",
     "ref": "Hazzard 7e · p. 1953-1954",
     "images": [],
     "topic": 44,
@@ -3817,7 +3817,7 @@
         ]
       },
       {
-        "text": "\nTrap: Concern about duplicate vaccination can lead to withholding an indicated dose. Confirm timing whenever possible.\n\nReference · Hazzard 8e, ch. 11, AccessMedicine p. 16, and Israel Ministry of Health, Adult Pneumococcal Vaccines, November 2024, pp. 3–4."
+        "text": "\nTrap: Concern about duplicate vaccination can lead to withholding an indicated dose. Confirm timing whenever possible.\n\nReference · Hazzard 8e, Ch. 11, p. 165; Israel Ministry of Health, Adult Pneumococcal Vaccines, November 2024, pp. 3–4."
       }
     ]
   },
@@ -3837,7 +3837,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Interacting medicines such as amiodarone can increase the risk of statin muscle toxicity.**\n\n**A. כ- 1% מהמטופלים בסטטינים יכולים לפתח רבדומיוליזיס.** The estimate is about 0.1%. The 1% figure describes myositis.\n**B. רוב המיופתיות מתייצגות תוך חודש מתחילת הטיפול בסטטינים.** The median time to symptoms is six months, and onset can be much later.\n**C. עליה של CPK נצפית בעד 10% מהמטופלים בסטטינים.** The 5%–10% estimate concerns muscle symptoms with normal enzyme levels.\n**D. טיפול ב- AMIODARONE יכול לעלות סיכון למיופתיה של סטטינים.** An interaction through hepatic drug metabolism can increase susceptibility to statin myopathy.\n\nTrap: The familiar 5%–10% figure describes symptoms that can occur with normal creatine kinase.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 17.",
+    "explanation": "**Interacting medicines such as amiodarone can increase the risk of statin muscle toxicity.**\n\n**A. כ- 1% מהמטופלים בסטטינים יכולים לפתח רבדומיוליזיס.** The estimate is about 0.1%. The 1% figure describes myositis.\n**B. רוב המיופתיות מתייצגות תוך חודש מתחילת הטיפול בסטטינים.** The median time to symptoms is six months, and onset can be much later.\n**C. עליה של CPK נצפית בעד 10% מהמטופלים בסטטינים.** The 5%–10% estimate concerns muscle symptoms with normal enzyme levels.\n**D. טיפול ב- AMIODARONE יכול לעלות סיכון למיופתיה של סטטינים.** An interaction through hepatic drug metabolism can increase susceptibility to statin myopathy.\n\nTrap: The familiar 5%–10% figure describes symptoms that can occur with normal creatine kinase.\n\nReference · Hazzard 8e, Ch. 100, p. 1598.",
     "ref": "Hazzard 7e · p. 1847",
     "images": [],
     "topic": 8,
@@ -3910,7 +3910,7 @@
         ]
       },
       {
-        "text": "\nTrap: The familiar 5%–10% figure describes symptoms that can occur with normal creatine kinase.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 17."
+        "text": "\nTrap: The familiar 5%–10% figure describes symptoms that can occur with normal creatine kinase.\n\nReference · Hazzard 8e, Ch. 100, p. 1598."
       }
     ]
   },
@@ -4562,7 +4562,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A selective serotonin reuptake inhibitor is a reasonable first medication for persistent anxiety after a limited response to psychological treatment.**\n\n**A. Donepezil (Memorit).** This treats symptoms of Alzheimer dementia rather than persistent anxiety.\n**B. Citralopam (Cipramil ).** It belongs to the preferred antidepressant class. Start low and account for cardiac rhythm risk.\n**C. Oxazepam (Vaben).** Sedation, dependence and falls limit benzodiazepine use in later life.\n**D. Quetiapine (Seroquel).** An antipsychotic carries substantial risks in dementia and is inappropriate for uncomplicated anxiety.\n\nTrap: Insomnia can make oxazepam appealing, but short-term sedation does not address chronic worry safely.\n\nReference · Hazzard 8e, ch. 66, AccessMedicine pp. 22–23, and ch. 60, AccessMedicine pp. 19–20, 24–25, and ch. 59, AccessMedicine p. 33.",
+    "explanation": "**A selective serotonin reuptake inhibitor is a reasonable first medication for persistent anxiety after a limited response to psychological treatment.**\n\n**A. Donepezil (Memorit).** This treats symptoms of Alzheimer dementia rather than persistent anxiety.\n**B. Citralopam (Cipramil ).** It belongs to the preferred antidepressant class. Start low and account for cardiac rhythm risk.\n**C. Oxazepam (Vaben).** Sedation, dependence and falls limit benzodiazepine use in later life.\n**D. Quetiapine (Seroquel).** An antipsychotic carries substantial risks in dementia and is inappropriate for uncomplicated anxiety.\n\nTrap: Insomnia can make oxazepam appealing, but short-term sedation does not address chronic worry safely.\n\nReference · Hazzard 8e, Ch. 66, pp. 1034, 1038; Ch. 60, pp. 927, 929, 931; Ch. 59, p. 912.",
     "ref": "Hazzard 7e · p. 1076",
     "images": [],
     "topic": 6,
@@ -4630,7 +4630,7 @@
         ]
       },
       {
-        "text": "\nTrap: Insomnia can make oxazepam appealing, but short-term sedation does not address chronic worry safely.\n\nReference · Hazzard 8e, ch. 66, AccessMedicine pp. 22–23, and ch. 60, AccessMedicine pp. 19–20, 24–25, and ch. 59, AccessMedicine p. 33."
+        "text": "\nTrap: Insomnia can make oxazepam appealing, but short-term sedation does not address chronic worry safely.\n\nReference · Hazzard 8e, Ch. 66, pp. 1034, 1038; Ch. 60, pp. 927, 929, 931; Ch. 59, p. 912."
       }
     ]
   },
@@ -4747,7 +4747,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Early support and movement protect a weak shoulder against subluxation and contracture after stroke.**\n\n**A. הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** Support reduces subluxation risk and early range-of-motion exercises help prevent contractures.\n**B. מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** The presentation does not establish a central pain syndrome. Assess mechanical causes first.\n**C. אם לא משתפר ספונטנית לאחר חצי שנה, יש מקום לטיפול בגירוי חשמלי מקומי.** Some benefit can persist for six months after stimulation. This is not a required waiting period.\n**D. מומלץ להפחית את אינטנסיביות הטיפול השיקומי עד להפחתת הכאב.** Adapt therapy to protect the shoulder while maintaining movement.\n\nTrap: Six months describes how long pain relief may last, not how long treatment should be deferred.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 27–28.",
+    "explanation": "**Early support and movement protect a weak shoulder against subluxation and contracture after stroke.**\n\n**A. הטיפול כולל מתלה תומך למניעת תת-פריקה ותרגולים למניעת קונטרקטורות.** Support reduces subluxation risk and early range-of-motion exercises help prevent contractures.\n**B. מדובר ברוב המקרים בכאב ממקור מרכזי ולכן טיפול ב- PREGABALIN (LYRICA) יכול לעזור.** The presentation does not establish a central pain syndrome. Assess mechanical causes first.\n**C. אם לא משתפר ספונטנית לאחר חצי שנה, יש מקום לטיפול בגירוי חשמלי מקומי.** Some benefit can persist for six months after stimulation. This is not a required waiting period.\n**D. מומלץ להפחית את אינטנסיביות הטיפול השיקומי עד להפחתת הכאב.** Adapt therapy to protect the shoulder while maintaining movement.\n\nTrap: Six months describes how long pain relief may last, not how long treatment should be deferred.\n\nReference · Hazzard 8e, Ch. 55, p. 831.",
     "ref": "Hazzard 7e · p. 437",
     "images": [],
     "topic": 36,
@@ -4815,7 +4815,7 @@
         ]
       },
       {
-        "text": "\nTrap: Six months describes how long pain relief may last, not how long treatment should be deferred.\n\nReference · Hazzard 8e, ch. 55, AccessMedicine pp. 27–28."
+        "text": "\nTrap: Six months describes how long pain relief may last, not how long treatment should be deferred.\n\nReference · Hazzard 8e, Ch. 55, p. 831."
       }
     ]
   },
@@ -5387,7 +5387,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Lumbar spinal stenosis causes position-dependent symptoms. Extension worsens the pain, while bending forward often helps.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Pain with this transition suggests a mechanical source.\n**B. הכאב מחמיר בהליכה בעליה.** Leaning forward may ease symptoms. Downhill walking more often puts the lumbar spine in extension.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Pain during lifting is less characteristic than pain with prolonged standing or walking.\n**D. הכאב מחמיר בשכיבה על הגב.** Supine lying can relieve symptoms. Lying prone is the extension posture more likely to aggravate them.\n\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, ch. 102, AccessMedicine pp. 6–8, Table 102-3 (printed p. 1632).",
+    "explanation": "**Lumbar spinal stenosis causes position-dependent symptoms. Extension worsens the pain, while bending forward often helps.**\n\n**A. הכאב מחמיר במעבר משכיבה לישיבה.** Pain with this transition suggests a mechanical source.\n**B. הכאב מחמיר בהליכה בעליה.** Leaning forward may ease symptoms. Downhill walking more often puts the lumbar spine in extension.\n**C. הכאב מחמיר בהרמה של חפצים כבדים.** Pain during lifting is less characteristic than pain with prolonged standing or walking.\n**D. הכאב מחמיר בשכיבה על הגב.** Supine lying can relieve symptoms. Lying prone is the extension posture more likely to aggravate them.\n\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632–1633, Table 102-3.",
     "ref": "Hazzard 7e · p. 1884",
     "images": [],
     "topic": 14,
@@ -5461,7 +5461,7 @@
         ]
       },
       {
-        "text": "\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, ch. 102, AccessMedicine pp. 6–8, Table 102-3 (printed p. 1632)."
+        "text": "\nTrap: Uphill walking takes effort, but the forward lean may actually increase space for the nerve roots.\n\nKey note: The key credits worsening when supine. Chapter 102 describes relief in that position.\n\nReference · Hazzard 8e, Ch. 102, pp. 1632–1633, Table 102-3."
       }
     ]
   },
@@ -5763,7 +5763,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Stroke prevention after atrial fibrillation depends on embolic risk even after sinus rhythm returns. Age and previous infarction favor anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** The history does not support dose reduction, and adding it to aspirin increases bleeding exposure.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** The usual dose fits the reported renal function and weight. Reassess the need for aspirin after a remote infarction.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** This reduced dose is poorly matched to normal renal function and would retain aspirin.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin does not provide the anticoagulation indicated by this stroke risk.\n\nTrap: The fall after tripping on a rug can dominate the history, but it does not remove the embolic risk.\n\nReference · Hazzard 8e, ch. 77, AccessMedicine pp. 17, 19–21, 23–25, Tables 77-7 and 77-8.",
+    "explanation": "**Stroke prevention after atrial fibrillation depends on embolic risk even after sinus rhythm returns. Age and previous infarction favor anticoagulation.**\n\n**A. הוספת טיפול ב- APIXABAN 2.5mg (ELIQUIS) פעמיים ביום.** The history does not support dose reduction, and adding it to aspirin increases bleeding exposure.\n**B. הפסקת טיפול ב-ASPIRIN והתחלת טיפול ב-APIXABAN 5mg (ELIQUIS) פעמיים ביום.** The usual dose fits the reported renal function and weight. Reassess the need for aspirin after a remote infarction.\n**C. הוספת טיפול ב-RIVAROXABAN 15mg (XARELTO) פעם ביום.** This reduced dose is poorly matched to normal renal function and would retain aspirin.\n**D. המשך טיפול ב ASPIRIN בלבד.** Aspirin does not provide the anticoagulation indicated by this stroke risk.\n\nTrap: The fall after tripping on a rug can dominate the history, but it does not remove the embolic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9.",
     "ref": "Hazzard 7e · p. 1209",
     "images": [],
     "topic": 41,
@@ -5831,7 +5831,7 @@
         ]
       },
       {
-        "text": "\nTrap: The fall after tripping on a rug can dominate the history, but it does not remove the embolic risk.\n\nReference · Hazzard 8e, ch. 77, AccessMedicine pp. 17, 19–21, 23–25, Tables 77-7 and 77-8."
+        "text": "\nTrap: The fall after tripping on a rug can dominate the history, but it does not remove the embolic risk.\n\nReference · Hazzard 8e, Ch. 77, pp. 1202–1205, Tables 77-7, 77-8 and 77-9."
       }
     ]
   },
@@ -5939,7 +5939,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**A tolerated antidepressant can be titrated before switching when the current dose has produced no benefit.**\n\n**A. מאחר והחולה לא הגיבה לטיפול ב-SERTRALINE (LUSTRAL), מומלץ לשנות לתרופה חלופית מאותה הקבוצה (SSRI), כגון ESCITALOPRAM (CIPRALEX).** A switch is an option after an adequate trial. There is room to adjust the tolerated treatment first.\n**B. נוכח סבילות טובה לטיפול, מומלץ להמשיך בו ולהוסיף טיפול בתרופה מקבוצה אחרת כגון SNRI.** Combination treatment adds potential interactions before the initial drug has been optimized.\n**C. מומלץ להעלות מינון של SERTRALINE (LUSTRAL) בהדרגה ל-100 מ\"ג ביום ולבחון מחדש תועלת הטיפול מספר שבועות לאחר הגעה למינון זה.** A gradual increase from 50 mg is within the dosing range. Reassess symptoms and adverse effects over subsequent weeks.\n**D. מומלץ ללכת במקביל לטיפול פסיכולוגי שכן הסבירות להשגת שיפור עם טיפול תרופתי בלבד הינה נמוכה.** Psychotherapy can help, but failure at this dose does not predict failure after adjustment.\n\nTrap: Six months sounds like a full trial, but time at one dose does not establish that a higher tolerated dose would fail.\n\nReference · Hazzard 8e, ch. 65, AccessMedicine pp. 9–13, and ch. 60, AccessMedicine p. 24, Table 60-9.",
+    "explanation": "**A tolerated antidepressant can be titrated before switching when the current dose has produced no benefit.**\n\n**A. מאחר והחולה לא הגיבה לטיפול ב-SERTRALINE (LUSTRAL), מומלץ לשנות לתרופה חלופית מאותה הקבוצה (SSRI), כגון ESCITALOPRAM (CIPRALEX).** A switch is an option after an adequate trial. There is room to adjust the tolerated treatment first.\n**B. נוכח סבילות טובה לטיפול, מומלץ להמשיך בו ולהוסיף טיפול בתרופה מקבוצה אחרת כגון SNRI.** Combination treatment adds potential interactions before the initial drug has been optimized.\n**C. מומלץ להעלות מינון של SERTRALINE (LUSTRAL) בהדרגה ל-100 מ\"ג ביום ולבחון מחדש תועלת הטיפול מספר שבועות לאחר הגעה למינון זה.** A gradual increase from 50 mg is within the dosing range. Reassess symptoms and adverse effects over subsequent weeks.\n**D. מומלץ ללכת במקביל לטיפול פסיכולוגי שכן הסבירות להשגת שיפור עם טיפול תרופתי בלבד הינה נמוכה.** Psychotherapy can help, but failure at this dose does not predict failure after adjustment.\n\nTrap: Six months sounds like a full trial, but time at one dose does not establish that a higher tolerated dose would fail.\n\nReference · Hazzard 8e, Ch. 65, p. 1015; Ch. 60, p. 929, Table 60-9.",
     "ref": "Hazzard 7e · p. 1105",
     "images": [],
     "topic": 7,
@@ -6016,7 +6016,7 @@
         ]
       },
       {
-        "text": "\nTrap: Six months sounds like a full trial, but time at one dose does not establish that a higher tolerated dose would fail.\n\nReference · Hazzard 8e, ch. 65, AccessMedicine pp. 9–13, and ch. 60, AccessMedicine p. 24, Table 60-9."
+        "text": "\nTrap: Six months sounds like a full trial, but time at one dose does not establish that a higher tolerated dose would fail.\n\nReference · Hazzard 8e, Ch. 65, p. 1015; Ch. 60, p. 929, Table 60-9."
       }
     ]
   },
@@ -6310,7 +6310,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A low cognitive screening score should prompt direct assessment of inhaler technique.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Deconditioning and mobility limitations are reasons to assess rehabilitation needs.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, ch. 81, AccessMedicine pp. 2, 32, 45–46.",
+    "explanation": "**A low cognitive screening score should prompt direct assessment of inhaler technique.**\n\n**A. עקב BMI 28 מומלץ לפנות לתזונאי/ת לירידה במשקל.** The number alone does not establish a need to lose weight. Assess muscle mass and functional status.\n**B. עקב MMSE 23 יתכן ולא משתמש במשאפים בצורה נכונה.** Scores below 24 on the Mini-Mental State Examination are associated with difficulty learning the technique. Ask for a demonstration.\n**C. עקב GDS-8 יש הגבלה בטיפול תרופתי שיכול לקבל לדיכאון.** The score calls for clinical assessment. It does not identify a medication contraindication.\n**D. עקב מבחן GET UP AND GO פתולוגי לא יצליח ליהנות משיקום נשימתי.** Deconditioning and mobility limitations are reasons to assess rehabilitation needs.\n\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258.",
     "ref": "Hazzard 7e · p. 1257",
     "images": [],
     "topic": 21,
@@ -6383,7 +6383,7 @@
         ]
       },
       {
-        "text": "\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, ch. 81, AccessMedicine pp. 2, 32, 45–46."
+        "text": "\nTrap: Slow mobility may make rehabilitation seem impractical even when deconditioning is a treatment target.\n\nReference · Hazzard 8e, Ch. 81, pp. 1247, 1255, 1257–1258."
       }
     ]
   },
@@ -6579,7 +6579,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**A left ventricular assist device may improve both survival and quality of life in carefully selected patients with refractory systolic failure.**\n\n**A. השתלת לב.** Age and substantial comorbidity limit candidacy at many centers.\n**B. מכשיר תומך בחדר שמאל Left ventricular assisted device.** Selected patients unsuitable for transplant may gain both survival and quality of life. Assess frailty, comorbidities and procedural risks first.\n**C. הזלפת תכשירים אינוטרופיים כגון DOBUTAMINE או MILRINONE.** They may relieve symptoms or provide a bridge, but have no established survival benefit and can provoke serious arrhythmias.\n**D. אין מה שיכול לשפר את מצבה, יש להעבירה לטיפול פליאטיבי בלבד.** Supportive care should accompany evaluation. The history does not establish that every advanced option is unsuitable.\n\nTrap: Inotropes can relieve symptoms, but that benefit cannot be equated with longer survival.\n\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 47–48.",
+    "explanation": "**A left ventricular assist device may improve both survival and quality of life in carefully selected patients with refractory systolic failure.**\n\n**A. השתלת לב.** Age and substantial comorbidity limit candidacy at many centers.\n**B. מכשיר תומך בחדר שמאל Left ventricular assisted device.** Selected patients unsuitable for transplant may gain both survival and quality of life. Assess frailty, comorbidities and procedural risks first.\n**C. הזלפת תכשירים אינוטרופיים כגון DOBUTAMINE או MILRINONE.** They may relieve symptoms or provide a bridge, but have no established survival benefit and can provoke serious arrhythmias.\n**D. אין מה שיכול לשפר את מצבה, יש להעבירה לטיפול פליאטיבי בלבד.** Supportive care should accompany evaluation. The history does not establish that every advanced option is unsuitable.\n\nTrap: Inotropes can relieve symptoms, but that benefit cannot be equated with longer survival.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190.",
     "ref": "Hazzard 7e · p. 1202",
     "images": [],
     "topic": 18,
@@ -6652,7 +6652,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inotropes can relieve symptoms, but that benefit cannot be equated with longer survival.\n\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 47–48."
+        "text": "\nTrap: Inotropes can relieve symptoms, but that benefit cannot be equated with longer survival.\n\nReference · Hazzard 8e, Ch. 76, pp. 1189–1190."
       }
     ]
   },
@@ -6861,7 +6861,7 @@
       0
     ],
     "t": "2020-Subspec",
-    "explanation": "**Mild cognitive impairment can make complex tasks harder without causing broad dependence in daily life.**\n\n**A. מתפקד באופן עצמאי אך עלול להזדקק לעזרה בפעולות מורכבות, כמו ניווט למקומות לא מוכרים.** A person may need help with unfamiliar routes or finances while retaining overall independence.\n**B. סובל מהפרעה בזיכרון לטווח קצר ללא פגיעה בשאר התפקודים הקוגניטיביים.** One or more domains may be affected, including language or executive function.\n**C. תפקודו הקוגניטיבי לא יכול להשתפר.** Some people subsequently perform within normal limits.\n**D. קיימת חוסר מודעות להפרעה הקוגניטיבית.** The person, an informant or a clinician may first notice the change.\n\nTrap: Memory loss is a familiar presentation, but restricting the diagnosis to isolated memory loss misses other patterns.\n\nReference · Hazzard 8e, ch. 57, AccessMedicine pp. 24–25.",
+    "explanation": "**Mild cognitive impairment can make complex tasks harder without causing broad dependence in daily life.**\n\n**A. מתפקד באופן עצמאי אך עלול להזדקק לעזרה בפעולות מורכבות, כמו ניווט למקומות לא מוכרים.** A person may need help with unfamiliar routes or finances while retaining overall independence.\n**B. סובל מהפרעה בזיכרון לטווח קצר ללא פגיעה בשאר התפקודים הקוגניטיביים.** One or more domains may be affected, including language or executive function.\n**C. תפקודו הקוגניטיבי לא יכול להשתפר.** Some people subsequently perform within normal limits.\n**D. קיימת חוסר מודעות להפרעה הקוגניטיבית.** The person, an informant or a clinician may first notice the change.\n\nTrap: Memory loss is a familiar presentation, but restricting the diagnosis to isolated memory loss misses other patterns.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869.",
     "ref": "Hazzard 7e · p. 944",
     "images": [],
     "topic": 6,
@@ -6934,7 +6934,7 @@
         ]
       },
       {
-        "text": "\nTrap: Memory loss is a familiar presentation, but restricting the diagnosis to isolated memory loss misses other patterns.\n\nReference · Hazzard 8e, ch. 57, AccessMedicine pp. 24–25."
+        "text": "\nTrap: Memory loss is a familiar presentation, but restricting the diagnosis to isolated memory loss misses other patterns.\n\nReference · Hazzard 8e, Ch. 57, pp. 868–869."
       }
     ]
   },
@@ -7041,7 +7041,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**The Norton scale uses five bedside observations covering condition, movement and continence.**\n\n**A. גיל, משקל, גובה ורמת חלבון בדם.** These measurements omit mobility and continence and do not constitute the Norton domains.\n**B. מצב פיזי, מצב מנטלי, פעילות יום יומית, ניידות ושליטה על הסוגרים.** These are the five observations. Activity describes how much the person gets up, while mobility concerns changing position.\n**C. גיל, משקל, חלבון ומצב תפקודי.** A general functional measure cannot replace the separate activity and mobility ratings.\n**D. מחלות רקע, מצב קוגניטיבי ו- TOTAL LYMPHOCYTE COUNT.** Mental status matters, but this scale requires no blood count.\n\nTrap: Nutrition influences pressure injury risk, so a serum protein level can sound like a scoring item even though Norton uses no laboratory value.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 7, and NICE CG179, Appendix O, Table 1, p. 9.",
+    "explanation": "**The Norton scale uses five bedside observations covering condition, movement and continence.**\n\n**A. גיל, משקל, גובה ורמת חלבון בדם.** These measurements omit mobility and continence and do not constitute the Norton domains.\n**B. מצב פיזי, מצב מנטלי, פעילות יום יומית, ניידות ושליטה על הסוגרים.** These are the five observations. Activity describes how much the person gets up, while mobility concerns changing position.\n**C. גיל, משקל, חלבון ומצב תפקודי.** A general functional measure cannot replace the separate activity and mobility ratings.\n**D. מחלות רקע, מצב קוגניטיבי ו- TOTAL LYMPHOCYTE COUNT.** Mental status matters, but this scale requires no blood count.\n\nTrap: Nutrition influences pressure injury risk, so a serum protein level can sound like a scoring item even though Norton uses no laboratory value.\n\nReference · NICE CG179, Appendix O, Table 1, p. 9.",
     "ref": "Hazzard 7e · p. 787",
     "images": [],
     "topic": 10,
@@ -7109,7 +7109,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nutrition influences pressure injury risk, so a serum protein level can sound like a scoring item even though Norton uses no laboratory value.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine p. 7, and NICE CG179, Appendix O, Table 1, p. 9."
+        "text": "\nTrap: Nutrition influences pressure injury risk, so a serum protein level can sound like a scoring item even though Norton uses no laboratory value.\n\nReference · NICE CG179, Appendix O, Table 1, p. 9."
       }
     ]
   },
@@ -8129,7 +8129,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Persistent dribbling with difficulty starting urination suggests leakage from incomplete emptying.**\n\n**A. אי נקיטת שתן מסוג דחף (urge).** This usually follows a sudden compelling need to void.\n**B. אי נקיטת שתן מסוג דחק (stress).** Cough, exertion or another rise in abdominal pressure typically triggers leakage.\n**C. אי נקיטת שתן מסוג overflow.** Hesitancy and persistent dribbling with prostatic enlargement suggest chronic retention. Check the residual after voiding.\n**D. אי נקיטת שתן תפקודית (functional).** No mobility, cognitive or access barrier explains the difficulty starting the stream.\n\nTrap: Being wet without warning may suggest urgency, but there is no compelling urge before leakage.\n\nReference · Hazzard 8e, ch. 47, AccessMedicine pp. 8, 11–12.",
+    "explanation": "**Persistent dribbling with difficulty starting urination suggests leakage from incomplete emptying.**\n\n**A. אי נקיטת שתן מסוג דחף (urge).** This usually follows a sudden compelling need to void.\n**B. אי נקיטת שתן מסוג דחק (stress).** Cough, exertion or another rise in abdominal pressure typically triggers leakage.\n**C. אי נקיטת שתן מסוג overflow.** Hesitancy and persistent dribbling with prostatic enlargement suggest chronic retention. Check the residual after voiding.\n**D. אי נקיטת שתן תפקודית (functional).** No mobility, cognitive or access barrier explains the difficulty starting the stream.\n\nTrap: Being wet without warning may suggest urgency, but there is no compelling urge before leakage.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 705.",
     "ref": "Hazzard 7e · p. 806",
     "images": [],
     "topic": 11,
@@ -8205,7 +8205,7 @@
         ]
       },
       {
-        "text": "\nTrap: Being wet without warning may suggest urgency, but there is no compelling urge before leakage.\n\nReference · Hazzard 8e, ch. 47, AccessMedicine pp. 8, 11–12."
+        "text": "\nTrap: Being wet without warning may suggest urgency, but there is no compelling urge before leakage.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 705."
       }
     ]
   },
@@ -8505,7 +8505,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Functional vulnerability after emergency care is multidimensional. A living arrangement or a medication count alone cannot predict an individual outcome.**\n\n**A. מטופל שגר לבד.** Check whether help is available and whether the patient manages daily activities independently.\n**B. דיכאון.** Mood symptoms can increase vulnerability. Assess mood alongside cognition and function.\n**C. טיפול ביותר מ- 5 תרופות.** Review drug effects and interactions. A count does not identify which exposures impair function.\n**D. מטופל שנזקק לטיפול של עובד זר.** The need for assistance can signal preexisting disability. Distinguish baseline dependence from new decline.\n\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nReference · Hazzard 8e, ch. 15, AccessMedicine pp. 5, 7, 13–17.",
+    "explanation": "**Functional vulnerability after emergency care is multidimensional. A living arrangement or a medication count alone cannot predict an individual outcome.**\n\n**A. מטופל שגר לבד.** Check whether help is available and whether the patient manages daily activities independently.\n**B. דיכאון.** Mood symptoms can increase vulnerability. Assess mood alongside cognition and function.\n**C. טיפול ביותר מ- 5 תרופות.** Review drug effects and interactions. A count does not identify which exposures impair function.\n**D. מטופל שנזקק לטיפול של עובד זר.** The need for assistance can signal preexisting disability. Distinguish baseline dependence from new decline.\n\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217.",
     "ref": "Hazzard 7e · p. 259",
     "images": [],
     "topic": 39,
@@ -8576,7 +8576,7 @@
         ]
       },
       {
-        "text": "\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nReference · Hazzard 8e, ch. 15, AccessMedicine pp. 5, 7, 13–17."
+        "text": "\nTrap: Living alone can sound equivalent to having no support, yet the two circumstances can differ substantially.\n\nReference · Hazzard 8e, Ch. 15, pp. 209, 214, 217."
       }
     ]
   },
@@ -8789,7 +8789,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning.\n**D. GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: All four choices received credit. Table 68-8 broadly labels gabapentinoids contraindicated in renal impairment, whereas the 2023 Beers renal table distinguishes dose reduction from avoidance.\n\nReference · Hazzard 8e, ch. 68, AccessMedicine pp. 21–25, and AGS Beers Criteria 2023, Table 6, p. 2073.",
+    "explanation": "**Kidney function limits treatment of painful diabetic neuropathy. At a creatinine clearance of 25 mL/min, distinguish avoidance from dose reduction.**\n\n**A. DULOXETINE (CYMBALTA).** Avoid below a creatinine clearance of 30 mL/min because gastrointestinal adverse effects increase.\n**B. PREGABALIN (LYRICA).** Reduced clearance increases central adverse effects. Renal dosing and close monitoring are necessary.\n**C. מריחה מקומית של CAPSAICIN (ZOSTRIX ).** Local treatment can relieve neuropathic pain, although initial application may increase burning.\n**D. GABAPENTIN.** Impaired kidney function increases the risk of dizziness and confusion. Dose reduction is important.\n\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: All four choices received credit. Table 68-8 broadly labels gabapentinoids contraindicated in renal impairment, whereas the 2023 Beers renal table distinguishes dose reduction from avoidance.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073.",
     "ref": "Hazzard 7e · p. 858-859",
     "images": [],
     "topic": 14,
@@ -8860,7 +8860,7 @@
         ]
       },
       {
-        "text": "\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: All four choices received credit. Table 68-8 broadly labels gabapentinoids contraindicated in renal impairment, whereas the 2023 Beers renal table distinguishes dose reduction from avoidance.\n\nReference · Hazzard 8e, ch. 68, AccessMedicine pp. 21–25, and AGS Beers Criteria 2023, Table 6, p. 2073."
+        "text": "\nTrap: Renal impairment can make both gabapentinoids appear equivalent to duloxetine, but their renal prescribing recommendations differ.\n\nKey note: All four choices received credit. Table 68-8 broadly labels gabapentinoids contraindicated in renal impairment, whereas the 2023 Beers renal table distinguishes dose reduction from avoidance.\n\nReference · Hazzard 8e, Ch. 68, pp. 1063–1064, Table 68-8; AGS Beers Criteria 2023, Table 6, p. 2073."
       }
     ]
   },
@@ -9156,7 +9156,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Disabling motor fluctuations with preserved cognition can justify specialist evaluation for deep brain stimulation in Parkinson disease.**\n\n**A. בת 74, סובלת ממחלת פרקינסון מתקדמת, דמנציה והזיות.** Significant cognitive difficulty reduces suitability for surgery and can worsen afterward.\n**B. בן 82 הסובל מפרקינסוניזם קשה על רקע טיפול נוירולפטי.** This is a drug-associated syndrome rather than the motor fluctuations targeted by stimulation.\n**C. בן 77, סובל מפרקינסוניזם על רקע ווסקולארי.** A vascular cause does not establish the medication-responsive Parkinson syndrome that benefits most.\n**D. בן 83 הסובל מדיסקינזיות, מצבי On-off ותפקוד קוגניטיבי שמור.** These are appropriate reasons for specialist evaluation when cognition is preserved. Referral does not establish surgical suitability.\n\nTrap: The severity of drug-induced parkinsonism can be striking, but severity alone does not establish surgical suitability.\n\nReference · Hazzard 8e, ch. 61, AccessMedicine p. 29.",
+    "explanation": "**Disabling motor fluctuations with preserved cognition can justify specialist evaluation for deep brain stimulation in Parkinson disease.**\n\n**A. בת 74, סובלת ממחלת פרקינסון מתקדמת, דמנציה והזיות.** Significant cognitive difficulty reduces suitability for surgery and can worsen afterward.\n**B. בן 82 הסובל מפרקינסוניזם קשה על רקע טיפול נוירולפטי.** This is a drug-associated syndrome rather than the motor fluctuations targeted by stimulation.\n**C. בן 77, סובל מפרקינסוניזם על רקע ווסקולארי.** A vascular cause does not establish the medication-responsive Parkinson syndrome that benefits most.\n**D. בן 83 הסובל מדיסקינזיות, מצבי On-off ותפקוד קוגניטיבי שמור.** These are appropriate reasons for specialist evaluation when cognition is preserved. Referral does not establish surgical suitability.\n\nTrap: The severity of drug-induced parkinsonism can be striking, but severity alone does not establish surgical suitability.\n\nReference · Hazzard 8e, Ch. 61, p. 949.",
     "ref": "Hazzard 7e · p. 3129",
     "images": [],
     "topic": 40,
@@ -9229,7 +9229,7 @@
         ]
       },
       {
-        "text": "\nTrap: The severity of drug-induced parkinsonism can be striking, but severity alone does not establish surgical suitability.\n\nReference · Hazzard 8e, ch. 61, AccessMedicine p. 29."
+        "text": "\nTrap: The severity of drug-induced parkinsonism can be striking, but severity alone does not establish surgical suitability.\n\nReference · Hazzard 8e, Ch. 61, p. 949."
       }
     ]
   },
@@ -9521,7 +9521,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Prolonged proton pump inhibition is associated with an increased risk of Clostridioides difficile infection.**\n\n**A. שימוש ממושך ב- ASPIRIN.** Its use does not provide the sustained acid suppression implicated here.\n**B. שימוש ממושך ב- ESOMEPRAZOLE (NEXIUM).** Long-term proton pump inhibitor exposure is associated with a higher risk of Clostridioides difficile infection.\n**C. שימוש ממושך ב- ALENDRONATE (FOSALAN).** This drug does not produce the prolonged inhibition of gastric acid secretion involved here.\n**D. שימוש ממושך בפרוביוטיקה.** They do not reproduce the effect of a proton pump inhibitor on gastric acidity.\n\nTrap: Aspirin may draw attention because of its gastrointestinal effects, but it does not suppress acid secretion in the same way.\n\nReference · Hazzard 8e, ch. 85, AccessMedicine p. 14.",
+    "explanation": "**Prolonged proton pump inhibition is associated with an increased risk of Clostridioides difficile infection.**\n\n**A. שימוש ממושך ב- ASPIRIN.** Its use does not provide the sustained acid suppression implicated here.\n**B. שימוש ממושך ב- ESOMEPRAZOLE (NEXIUM).** Long-term proton pump inhibitor exposure is associated with a higher risk of Clostridioides difficile infection.\n**C. שימוש ממושך ב- ALENDRONATE (FOSALAN).** This drug does not produce the prolonged inhibition of gastric acid secretion involved here.\n**D. שימוש ממושך בפרוביוטיקה.** They do not reproduce the effect of a proton pump inhibitor on gastric acidity.\n\nTrap: Aspirin may draw attention because of its gastrointestinal effects, but it does not suppress acid secretion in the same way.\n\nReference · Hazzard 8e, Ch. 85, p. 1323.",
     "ref": "Hazzard 7e · p. 1386",
     "images": [],
     "topic": 8,
@@ -9594,7 +9594,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aspirin may draw attention because of its gastrointestinal effects, but it does not suppress acid secretion in the same way.\n\nReference · Hazzard 8e, ch. 85, AccessMedicine p. 14."
+        "text": "\nTrap: Aspirin may draw attention because of its gastrointestinal effects, but it does not suppress acid secretion in the same way.\n\nReference · Hazzard 8e, Ch. 85, p. 1323."
       }
     ],
     "sourceOptionOrder": true
@@ -9618,7 +9618,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Memantine may provide modest functional benefit in moderate to severe Alzheimer disease.**\n\n**A. יעיל לטיפול במחלת אלצהיימר קלה-בינונית.** Evidence supports use in moderate to severe disease. Benefit in early disease remains uncertain.\n**B. הוכח כמשפר ADL.** Trials in moderate to severe disease found better functional outcomes with treatment.\n**C. משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** High concentrations can inhibit mechanisms involved in learning and memory.\n**D. יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** Combination treatment has not shown superior cognitive, functional or behavioral outcomes over either agent alone.\n\nTrap: Combining two drugs with different mechanisms sounds additive, but clinical outcomes have not shown consistent superiority.\n\nKey note: All options received credit. The functional benefit is supported, but the early-stage, high-dose and combination claims are not.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 42–46.",
+    "explanation": "**Memantine may provide modest functional benefit in moderate to severe Alzheimer disease.**\n\n**A. יעיל לטיפול במחלת אלצהיימר קלה-בינונית.** Evidence supports use in moderate to severe disease. Benefit in early disease remains uncertain.\n**B. הוכח כמשפר ADL.** Trials in moderate to severe disease found better functional outcomes with treatment.\n**C. משפר תפקודי למידה וזיכרון כאשר ניתן במינונים גבוהים.** High concentrations can inhibit mechanisms involved in learning and memory.\n**D. יעילות הטיפול עולה במתן יחד עם מעכבי כולין אסטרז.** Combination treatment has not shown superior cognitive, functional or behavioral outcomes over either agent alone.\n\nTrap: Combining two drugs with different mechanisms sounds additive, but clinical outcomes have not shown consistent superiority.\n\nKey note: All options received credit, but the trial evidence supports a modest functional benefit in moderate to severe disease. It does not establish the claims about early disease, high doses or a consistently greater effect with combination therapy.\n\nReference · Hazzard 8e, Ch. 59, p. 911.",
     "ref": "Hazzard 7e · p. 1006-1007",
     "images": [],
     "topic": 6,
@@ -9689,7 +9689,7 @@
         ]
       },
       {
-        "text": "\nTrap: Combining two drugs with different mechanisms sounds additive, but clinical outcomes have not shown consistent superiority.\n\nKey note: All options received credit. The functional benefit is supported, but the early-stage, high-dose and combination claims are not.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 42–46."
+        "text": "\nTrap: Combining two drugs with different mechanisms sounds additive, but clinical outcomes have not shown consistent superiority.\n\nKey note: All options received credit, but the trial evidence supports a modest functional benefit in moderate to severe disease. It does not establish the claims about early disease, high doses or a consistently greater effect with combination therapy.\n\nReference · Hazzard 8e, Ch. 59, p. 911."
       }
     ]
   },
@@ -9800,7 +9800,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**In an asymptomatic patient, the nature of planned urinary instrumentation determines whether a culture will guide prevention.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Clarify the procedural risk. When instrumentation is expected to traumatize mucosa, culture can guide targeted antibiotics.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Bacteriuria is common with a long-term catheter and routine exchange alone does not establish infection.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** Without urinary features, examine other sources of illness when leukocyte esterase and nitrites are negative.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** Without recurrent symptoms, routine testing for bacterial clearance is unnecessary.\n\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nReference · Hazzard 8e, ch. 106, AccessMedicine pp. 8, 13–14, 17, 20, 28.",
+    "explanation": "**In an asymptomatic patient, the nature of planned urinary instrumentation determines whether a culture will guide prevention.**\n\n**A. בן 85 נשא נפרוסטום המתוכנן להחלפה אלקטיבית של הנפרוסטום, אסימפטומטי.** Clarify the procedural risk. When instrumentation is expected to traumatize mucosa, culture can guide targeted antibiotics.\n**B. בן 78, נשא קתטר קבוע, מתוכנן להחלפה של הקתטר.** Bacteriuria is common with a long-term catheter and routine exchange alone does not establish infection.\n**C. בת 73, דיירת מחלקה סיעודית, חום 38, בחילות והקאות, סטיק שתן תקין.** Without urinary features, examine other sources of illness when leukocyte esterase and nitrites are negative.\n**D. בת 78, חודש לאחר טיפול אנטיביוטי עקב צמיחת E. COLI בשתן.** Without recurrent symptoms, routine testing for bacterial clearance is unnecessary.\n\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703–1704, 1707–1708, 1710.",
     "ref": "Hazzard 7e · p. 1974-1978",
     "images": [],
     "topic": 27,
@@ -9874,7 +9874,7 @@
         ]
       },
       {
-        "text": "\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nReference · Hazzard 8e, ch. 106, AccessMedicine pp. 8, 13–14, 17, 20, 28."
+        "text": "\nTrap: Any tube exchange may sound invasive. The relevant distinction is the likelihood of mucosal injury.\n\nReference · Hazzard 8e, Ch. 106, pp. 1703–1704, 1707–1708, 1710."
       }
     ],
     "sourceOptionOrder": true
@@ -10441,7 +10441,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Depression can accompany Alzheimer disease and may first be noticed as a change in behavior. A shorter temper is one clue to ask about.**\n\n**A. רוב חולי ה- AD סובלים גם מדיכאון.** Depressive symptoms affect more than 30% of people with AD. This does not establish that most have a depressive disorder.\n**B. דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Withdrawal or reduced energy alongside irritability strengthens the case for evaluating mood.\n**D. סימן מוקדם לדיכאון בחולי AD הינו מחשבות אובדניות.** Ask about suicidal thoughts during assessment. They are not a characteristic early signal in this presentation.\n\nTrap: Sleep and appetite changes can look like part of the dementia itself. A recent change should prompt a mood assessment.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 8, 15–16, 22.",
+    "explanation": "**Depression can accompany Alzheimer disease and may first be noticed as a change in behavior. A shorter temper is one clue to ask about.**\n\n**A. רוב חולי ה- AD סובלים גם מדיכאון.** Depressive symptoms affect more than 30% of people with AD. This does not establish that most have a depressive disorder.\n**B. דיכאון בחולי AD מתבטא פחות בהפרעות שינה ותיאבון.** Changes in both sleep and appetite are among the early manifestations to ask about.\n**C. סימן מוקדם לדיכאון בחולי AD יכול להיות עליה באיריטביליות.** Withdrawal or reduced energy alongside irritability strengthens the case for evaluating mood.\n**D. סימן מוקדם לדיכאון בחולי AD הינו מחשבות אובדניות.** Ask about suicidal thoughts during assessment. They are not a characteristic early signal in this presentation.\n\nTrap: Sleep and appetite changes can look like part of the dementia itself. A recent change should prompt a mood assessment.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 901.",
     "ref": "Hazzard 7e · p. 998-999",
     "images": [],
     "topic": 6,
@@ -10509,7 +10509,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sleep and appetite changes can look like part of the dementia itself. A recent change should prompt a mood assessment.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 8, 15–16, 22."
+        "text": "\nTrap: Sleep and appetite changes can look like part of the dementia itself. A recent change should prompt a mood assessment.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 901."
       }
     ]
   },
@@ -10618,7 +10618,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range.\n**B. למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nReference · Hazzard 8e, ch. 99, AccessMedicine pp. 2, 5, Table 99-1.",
+    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range.\n**B. למטופלת אבחנה של סוכרת.** The value is below the diabetes threshold of 6.5%, and the nonfasting result does not establish diabetes.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1.",
     "ref": "Hazzard 7e · p. 1640 · Table 110-1",
     "images": [],
     "topic": 22,
@@ -10694,7 +10694,7 @@
         ]
       },
       {
-        "text": "\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nReference · Hazzard 8e, ch. 99, AccessMedicine pp. 2, 5, Table 99-1."
+        "text": "\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1."
       }
     ]
   },
@@ -11339,7 +11339,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Noninvasive ventilation can relieve breathlessness in selected patients with advanced cancer who tolerate the mask.**\n\n**A. מתן חמצן רק אם הסטורציה פחות מ- 90%.** Hypoxemia predicts greater benefit, but a single saturation threshold cannot determine the whole symptom plan.\n**B. OXYCODONE היא תרופת הבחירה לקוצר נשימה.** Opioids may help refractory breathlessness. Evidence does not establish unique superiority for oxycodone.\n**C. טכניקת הרפיה מועילה רק במידה וטיפול תרופתי נכשל.** Relaxation and distraction can be used alongside other measures.\n**D. הנשמה לא פולשנית יכולה לעזור בהקלת הסימפטומים.** In selected patients with advanced cancer it can reduce breathlessness and opioid requirements. Mask intolerance and anxiety can limit use.\n\nTrap: A numeric oxygen threshold seems simple, but breathlessness and hypoxemia do not always occur together.\n\nReference · Hazzard 8e, ch. 69, AccessMedicine pp. 6–7.",
+    "explanation": "**Noninvasive ventilation can relieve breathlessness in selected patients with advanced cancer who tolerate the mask.**\n\n**A. מתן חמצן רק אם הסטורציה פחות מ- 90%.** Hypoxemia predicts greater benefit, but a single saturation threshold cannot determine the whole symptom plan.\n**B. OXYCODONE היא תרופת הבחירה לקוצר נשימה.** Opioids may help refractory breathlessness. Evidence does not establish unique superiority for oxycodone.\n**C. טכניקת הרפיה מועילה רק במידה וטיפול תרופתי נכשל.** Relaxation and distraction can be used alongside other measures.\n**D. הנשמה לא פולשנית יכולה לעזור בהקלת הסימפטומים.** In selected patients with advanced cancer it can reduce breathlessness and opioid requirements. Mask intolerance and anxiety can limit use.\n\nTrap: A numeric oxygen threshold seems simple, but breathlessness and hypoxemia do not always occur together.\n\nReference · Hazzard 8e, Ch. 69, p. 1074.",
     "ref": "Hazzard 7e · p. 865-866",
     "images": [],
     "topic": 28,
@@ -11413,7 +11413,7 @@
         ]
       },
       {
-        "text": "\nTrap: A numeric oxygen threshold seems simple, but breathlessness and hypoxemia do not always occur together.\n\nReference · Hazzard 8e, ch. 69, AccessMedicine pp. 6–7."
+        "text": "\nTrap: A numeric oxygen threshold seems simple, but breathlessness and hypoxemia do not always occur together.\n\nReference · Hazzard 8e, Ch. 69, p. 1074."
       }
     ]
   },
@@ -11433,7 +11433,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Obesity can contribute to disability and urinary incontinence in older adults.**\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** Survival in older adults has a complex relationship to body mass. These two values do not establish a large difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, ch. 30, AccessMedicine pp. 14–16, Table 30-4.",
+    "explanation": "**Obesity can contribute to disability and urinary incontinence in older adults.**\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** Survival in older adults has a complex relationship to body mass. These two values do not establish a large difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4.",
     "ref": "Hazzard 7e · p. 493-495",
     "images": [],
     "topic": 9,
@@ -11510,7 +11510,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, ch. 30, AccessMedicine pp. 14–16, Table 30-4."
+        "text": "\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4."
       }
     ]
   },
@@ -11530,7 +11530,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Antipsychotic use in dementia carries increased mortality and cardiovascular risk.**\n\n**A. QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Sedation and postural hypotension are typical concerns. Severe motor effects are more characteristic of haloperidol.\n**B. HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** This is not the characteristic safety signal distinguishing haloperidol. Movement disorders and increased mortality are important concerns.\n**C. טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Cardiovascular and cerebrovascular events accompany the increased risk of death with antipsychotics in dementia.\n**D. הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk appears dose-related and is highest soon after treatment begins.\n\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 19–22, Table 60-8.",
+    "explanation": "**Antipsychotic use in dementia carries increased mortality and cardiovascular risk.**\n\n**A. QUETIAPINE (SEROQUEL) מגביר רעד ונוקשות ברוב החולים.** Sedation and postural hypotension are typical concerns. Severe motor effects are more characteristic of haloperidol.\n**B. HALOPERIDOL מעלה סיכון לפקקת ורידים עמוקה.** This is not the characteristic safety signal distinguishing haloperidol. Movement disorders and increased mortality are important concerns.\n**C. טיפול אנטי פסיכוטי מעלה תמותה מסיבות קרדיווסקולרית.** Cardiovascular and cerebrovascular events accompany the increased risk of death with antipsychotics in dementia.\n**D. הסיכון של טיפול אנטי פסיכוטי הוא אידיוסינקרטי ואינו תלוי במינון.** Mortality risk appears dose-related and is highest soon after treatment begins.\n\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, Table 60-8.",
     "ref": "Hazzard 7e · p. 963",
     "images": [],
     "topic": 5,
@@ -11606,7 +11606,7 @@
         ]
       },
       {
-        "text": "\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 19–22, Table 60-8."
+        "text": "\nTrap: Motor toxicity is familiar with haloperidol, but attributing frequent severe rigidity to quetiapine confuses drug profiles.\n\nReference · Hazzard 8e, Ch. 60, pp. 927–928, Table 60-8."
       }
     ]
   },
@@ -12634,7 +12634,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Watching the feet can compensate for impaired position sense. A wide base and loss of balance when looking away suggest sensory ataxia from peripheral neuropathy.**\n\n**A. מחלת פרקינסון מתקדמת.** Typical clues are short shuffling steps, reduced arm swing and rigidity. None explains the marked reliance on watching each footfall.\n**B. שבץ מוחי עם פגיעה בקורטקס המוטורי.** A spastic, weak leg may scuff the floor or swing out to the side. No unilateral deficit is described.\n**C. בלט דיסק צווארי עם לחץ שורשי.** An isolated cervical root lesion does not explain impaired position feedback from both feet.\n**D. נוירופתיה סוכרתית מתקדמת.** Diabetes can impair distal sensory input, leaving vision to guide where the feet land.\n\nTrap: Recurrent falls can suggest Parkinson disease, but the most informative detail is what happens when she turns her gaze.\n\nReference · Hazzard 8e, ch. 9, AccessMedicine pp. 26, 28, Table 9-12 and Gait in the Elderly, Fall Prevention, PDF pp. 7–8.",
+    "explanation": "**Watching the feet can compensate for impaired position sense. A wide base and loss of balance when looking away suggest sensory ataxia from peripheral neuropathy.**\n\n**A. מחלת פרקינסון מתקדמת.** Typical clues are short shuffling steps, reduced arm swing and rigidity. None explains the marked reliance on watching each footfall.\n**B. שבץ מוחי עם פגיעה בקורטקס המוטורי.** A spastic, weak leg may scuff the floor or swing out to the side. No unilateral deficit is described.\n**C. בלט דיסק צווארי עם לחץ שורשי.** An isolated cervical root lesion does not explain impaired position feedback from both feet.\n**D. נוירופתיה סוכרתית מתקדמת.** Diabetes can impair distal sensory input, leaving vision to guide where the feet land.\n\nTrap: Recurrent falls can suggest Parkinson disease, but the most informative detail is what happens when she turns her gaze.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8.",
     "ref": "Gait in the Elderly, Fall Prevention",
     "images": [],
     "topic": 4,
@@ -12706,7 +12706,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recurrent falls can suggest Parkinson disease, but the most informative detail is what happens when she turns her gaze.\n\nReference · Hazzard 8e, ch. 9, AccessMedicine pp. 26, 28, Table 9-12 and Gait in the Elderly, Fall Prevention, PDF pp. 7–8."
+        "text": "\nTrap: Recurrent falls can suggest Parkinson disease, but the most informative detail is what happens when she turns her gaze.\n\nReference · Hazzard 8e, Ch. 9, pp. 147–148, Table 9-12; Gait in the Elderly, Fall Prevention, PDF pp. 7–8."
       }
     ]
   },
@@ -12902,7 +12902,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Barrett esophagus is the precursor condition most directly associated with esophageal adenocarcinoma.**\n\n**A. טיפול ממושך ב- PPI's.** Acid suppression is used in patients with reflux. It has not been shown to increase malignant progression of Barrett esophagus.\n**B. שתיית אלכוהול.** The question concerns adenocarcinoma specifically. Alcohol exposure does not identify the Barrett-related pathway.\n**C. רקע של Barrett esophagus.** This mucosal change is associated with the development of adenocarcinoma in the esophagus.\n**D. אכלזיה.** An esophageal motility disorder can explain dysphagia without establishing the precursor lesion for this tumor.\n\nTrap: Alcohol is familiar as a risk factor for esophageal cancer, but distinguishing the histologic subtype changes the answer.\n\nReference · Hazzard 8e, ch. 92, AccessMedicine p. 22, and ch. 85, AccessMedicine p. 13.",
+    "explanation": "**Barrett esophagus is the precursor condition most directly associated with esophageal adenocarcinoma.**\n\n**A. טיפול ממושך ב- PPI's.** Acid suppression is used in patients with reflux. It has not been shown to increase malignant progression of Barrett esophagus.\n**B. שתיית אלכוהול.** The question concerns adenocarcinoma specifically. Alcohol exposure does not identify the Barrett-related pathway.\n**C. רקע של Barrett esophagus.** This mucosal change is associated with the development of adenocarcinoma in the esophagus.\n**D. אכלזיה.** An esophageal motility disorder can explain dysphagia without establishing the precursor lesion for this tumor.\n\nTrap: Alcohol is familiar as a risk factor for esophageal cancer, but distinguishing the histologic subtype changes the answer.\n\nReference · Hazzard 8e, Ch. 92, p. 1449; Ch. 85, p. 1322.",
     "ref": "Hazzard 7e · p. 1378",
     "images": [],
     "topic": 26,
@@ -12975,7 +12975,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alcohol is familiar as a risk factor for esophageal cancer, but distinguishing the histologic subtype changes the answer.\n\nReference · Hazzard 8e, ch. 92, AccessMedicine p. 22, and ch. 85, AccessMedicine p. 13."
+        "text": "\nTrap: Alcohol is familiar as a risk factor for esophageal cancer, but distinguishing the histologic subtype changes the answer.\n\nReference · Hazzard 8e, Ch. 92, p. 1449; Ch. 85, p. 1322."
       }
     ]
   },
@@ -13180,7 +13180,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Diabetes is one of the chronic illnesses that predispose older adults to pneumonia.**\n\n**A. סכרת.** Diabetes increases susceptibility to pneumonia.\n**B. מין נקבה.** Male sex is the association described for microaspiration.\n**C. טיפול ב- ENALADEX ליתר לחץ דם.** The increase in cough reflex sensitivity with this drug class may be protective.\n**D. קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza vaccination helps prevent infection. The timing alone does not implicate the vaccine.\n\nTrap: The recent vaccine stands out chronologically, but timing alone is poor evidence of causation.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine pp. 3, 25.",
+    "explanation": "**Diabetes is one of the chronic illnesses that predispose older adults to pneumonia.**\n\n**A. סכרת.** Diabetes increases susceptibility to pneumonia.\n**B. מין נקבה.** Male sex is the association described for microaspiration.\n**C. טיפול ב- ENALADEX ליתר לחץ דם.** The increase in cough reflex sensitivity with this drug class may be protective.\n**D. קבלת חיסון נגד שפעת 10 ימים לפני האשפוז.** Influenza vaccination helps prevent infection. The timing alone does not implicate the vaccine.\n\nTrap: The recent vaccine stands out chronologically, but timing alone is poor evidence of causation.\n\nReference · Hazzard 8e, Ch. 105, pp. 1680, 1690–1691.",
     "ref": "Hazzard 7e · p. 1958",
     "images": [],
     "topic": 27,
@@ -13249,7 +13249,7 @@
         ]
       },
       {
-        "text": "\nTrap: The recent vaccine stands out chronologically, but timing alone is poor evidence of causation.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine pp. 3, 25."
+        "text": "\nTrap: The recent vaccine stands out chronologically, but timing alone is poor evidence of causation.\n\nReference · Hazzard 8e, Ch. 105, pp. 1680, 1690–1691."
       }
     ]
   },
@@ -14017,7 +14017,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Physical restraint can precipitate delirium after surgery by restricting mobility and increasing distress.**\n\n**A. פיזיותרפיה בעיתוי מוקדם מדי לאחר הניתוח.** Early supported mobility helps prevent immobility and delirium.\n**B. הוצאת הצנתר מכיס השתן.** Removing an unnecessary catheter reduces restriction, and there is no residual urine.\n**C. קשירה של הידיים.** Physical restraints restrict movement and can increase agitation, worsening delirium.\n**D. תגובה ממושכת לתרופות אינדוקציה סביב הניתוח.** No continuing anesthetic exposure is demonstrated. The restraint is an identifiable ongoing trigger.\n\nTrap: Catheter removal is the recent change, but there is no retained urine to explain the confusion.\n\nReference · Hazzard 8e, ch. 58, AccessMedicine pp. 6–7, 13, 17–19.",
+    "explanation": "**Physical restraint can precipitate delirium after surgery by restricting mobility and increasing distress.**\n\n**A. פיזיותרפיה בעיתוי מוקדם מדי לאחר הניתוח.** Early supported mobility helps prevent immobility and delirium.\n**B. הוצאת הצנתר מכיס השתן.** Removing an unnecessary catheter reduces restriction, and there is no residual urine.\n**C. קשירה של הידיים.** Physical restraints restrict movement and can increase agitation, worsening delirium.\n**D. תגובה ממושכת לתרופות אינדוקציה סביב הניתוח.** No continuing anesthetic exposure is demonstrated. The restraint is an identifiable ongoing trigger.\n\nTrap: Catheter removal is the recent change, but there is no retained urine to explain the confusion.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 888.",
     "ref": "Hazzard 7e · p. 712 · Table 47-1",
     "images": [],
     "topic": 5,
@@ -14090,7 +14090,7 @@
         ]
       },
       {
-        "text": "\nTrap: Catheter removal is the recent change, but there is no retained urine to explain the confusion.\n\nReference · Hazzard 8e, ch. 58, AccessMedicine pp. 6–7, 13, 17–19."
+        "text": "\nTrap: Catheter removal is the recent change, but there is no retained urine to explain the confusion.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 888."
       }
     ]
   },
@@ -21953,7 +21953,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A cognitive screening score gains clinical meaning when compared with prior abilities and daily performance.**\n\n**A. רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** A substantial decline from a high starting level can leave a seemingly adequate score.\n**B. לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Educational opportunity affects expected performance and can make a low score misleading.\n**C. דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Previous abilities, occupational demands and an informant’s account establish whether there has been meaningful change.\n**D. מדויקים לצורך הערכת כשירות.** Understanding a particular decision needs a separate assessment.\n\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 6, 17, 21–24, 49.",
+    "explanation": "**A cognitive screening score gains clinical meaning when compared with prior abilities and daily performance.**\n\n**A. רגישים באבחנה של ירידה קוגניטיבית בחולים עם תפקוד קוגניטיבי בסיסי גבוה.** A substantial decline from a high starting level can leave a seemingly adequate score.\n**B. לרוב יצביעו על ירידה קוגניטיבית אמתית גם בחולים עם רמת השכלה נמוכה.** Educational opportunity affects expected performance and can make a low score misleading.\n**C. דורשים השוואה לתפקוד קוגניטיבי קודם לצורך החלטה על המשמעות הקלינית שלהם.** Previous abilities, occupational demands and an informant’s account establish whether there has been meaningful change.\n**D. מדויקים לצורך הערכת כשירות.** Understanding a particular decision needs a separate assessment.\n\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904, 906, 916.",
     "ref": "Hazzard 7e · p. 999-1000",
     "images": [],
     "topic": 6,
@@ -22021,7 +22021,7 @@
         ]
       },
       {
-        "text": "\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 6, 17, 21–24, 49."
+        "text": "\nTrap: A score in the usual range can be falsely reassuring in someone who previously functioned at a very high level.\n\nReference · Hazzard 8e, Ch. 59, pp. 895, 904, 906, 916."
       }
     ]
   },
@@ -178307,7 +178307,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Marked ketonuria and acidosis after surgery raise concern for ketoacidosis associated with dapagliflozin.**\n\n**A. METFORMIN.** Reduced perfusion can increase the risk of lactic acidosis, which does not explain the prominent ketones.\n**B. DAPAGLIFLOZIN (FORXIGA).** This drug increases urinary glucose loss and can cause volume depletion. It increases ketoacidosis risk in susceptible patients.\n**C. LINAGLIPTINE (TRAJENTA).** Its glucose-dependent action on insulin secretion differs from the urinary glucose loss implicated here.\n**D. DISOTHIAZIDE.** Volume loss alone does not account for the characteristic medication association with ketoacidosis.\n\nTrap: Hypotension makes metformin-associated lactic acidosis plausible, but the ketones demand a separate explanation.\n\nReference · Hazzard 8e, ch. 99, AccessMedicine pp. 38, 40, 45–46, 55.",
+    "explanation": "**Marked ketonuria and acidosis after surgery raise concern for ketoacidosis associated with dapagliflozin.**\n\n**A. METFORMIN.** Reduced perfusion can increase the risk of lactic acidosis, which does not explain the prominent ketones.\n**B. DAPAGLIFLOZIN (FORXIGA).** This drug increases urinary glucose loss and can cause volume depletion. It increases ketoacidosis risk in susceptible patients.\n**C. LINAGLIPTINE (TRAJENTA).** Its glucose-dependent action on insulin secretion differs from the urinary glucose loss implicated here.\n**D. DISOTHIAZIDE.** Volume loss alone does not account for the characteristic medication association with ketoacidosis.\n\nTrap: Hypotension makes metformin-associated lactic acidosis plausible, but the ketones demand a separate explanation.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1578, 1580, 1585.",
     "ref": "Hazzard 7e · p. 1659",
     "images": [],
     "topic": 22,
@@ -178442,7 +178442,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypotension makes metformin-associated lactic acidosis plausible, but the ketones demand a separate explanation.\n\nReference · Hazzard 8e, ch. 99, AccessMedicine pp. 38, 40, 45–46, 55."
+        "text": "\nTrap: Hypotension makes metformin-associated lactic acidosis plausible, but the ketones demand a separate explanation.\n\nReference · Hazzard 8e, Ch. 99, pp. 1576–1578, 1580, 1585."
       }
     ]
   },
@@ -179091,7 +179091,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**New hypoxemic pulmonary congestion during persistent oliguria calls for urgent assessment for fluid removal if medical measures cannot control it.**\n\n**A. עודף נוזלים.** Breathlessness, saturation of 88% and pulmonary congestion indicate a threat to respiratory function.\n**B. היפרקלמיה.** Potassium of 6.2 mmol/L still requires urgent treatment. Refractoriness to medical therapy is not established.\n**C. קריאטנין מוגבר שלא יורד.** The concentration alone does not determine the need for emergency dialysis.\n**D. חמצת מטבולית.** The pH and bicarbonate have improved. Severe refractory acidosis would change the decision.\n\nTrap: The potassium value is dangerous, but the new respiratory compromise is the clearest deterioration despite initial treatment.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine p. 11.",
+    "explanation": "**New hypoxemic pulmonary congestion during persistent oliguria calls for urgent assessment for fluid removal if medical measures cannot control it.**\n\n**A. עודף נוזלים.** Breathlessness, saturation of 88% and pulmonary congestion indicate a threat to respiratory function.\n**B. היפרקלמיה.** Potassium of 6.2 mmol/L still requires urgent treatment. Refractoriness to medical therapy is not established.\n**C. קריאטנין מוגבר שלא יורד.** The concentration alone does not determine the need for emergency dialysis.\n**D. חמצת מטבולית.** The pH and bicarbonate have improved. Severe refractory acidosis would change the decision.\n\nTrap: The potassium value is dangerous, but the new respiratory compromise is the clearest deterioration despite initial treatment.\n\nReference · Hazzard 8e, Ch. 83, p. 1283.",
     "ref": "Hazzard 7e · p. 1306 · Table 88-2",
     "images": [],
     "topic": 24,
@@ -179223,7 +179223,7 @@
         ]
       },
       {
-        "text": "\nTrap: The potassium value is dangerous, but the new respiratory compromise is the clearest deterioration despite initial treatment.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine p. 11."
+        "text": "\nTrap: The potassium value is dangerous, but the new respiratory compromise is the clearest deterioration despite initial treatment.\n\nReference · Hazzard 8e, Ch. 83, p. 1283."
       }
     ]
   },
@@ -179524,7 +179524,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Negative antinuclear antibodies are compatible with polymyalgia rheumatica. No single laboratory result confirms it.**\n\n**A. rheumatoid factor חיובי.** This raises the possibility of late-onset rheumatoid arthritis.\n**B. ANA שלילי.** This is the usual pattern, although a negative result cannot confirm the diagnosis.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Such changes are unusual and warrant evaluation for a primary muscle disorder.\n**D. אנמיה מיקרוציטית.** The associated anemia is typically normocytic and normochromic.\n\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 22.",
+    "explanation": "**Negative antinuclear antibodies are compatible with polymyalgia rheumatica. No single laboratory result confirms it.**\n\n**A. rheumatoid factor חיובי.** This raises the possibility of late-onset rheumatoid arthritis.\n**B. ANA שלילי.** This is the usual pattern, although a negative result cannot confirm the diagnosis.\n**C. ב- EMG סימנים אופייניים של inflammatory myopathy.** Such changes are unusual and warrant evaluation for a primary muscle disorder.\n**D. אנמיה מיקרוציטית.** The associated anemia is typically normocytic and normochromic.\n\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, Ch. 100, p. 1601.",
     "ref": "Hazzard 7e · p. 1849-1850",
     "images": [],
     "topic": 54,
@@ -179597,7 +179597,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 22."
+        "text": "\nTrap: Inflammatory muscle findings sound plausible in a painful girdle syndrome but should prompt consideration of myopathy.\n\nReference · Hazzard 8e, Ch. 100, p. 1601."
       }
     ]
   },
@@ -180205,7 +180205,7 @@
       1
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Among these causes of prolonged unexplained fever in older adults, temporal arteritis and polymyalgia rheumatica together account for the largest share.**\n\n**A. לימפומה.** Lymphoma and other hematologic cancers together account for about 10% of cases.\n**B. דלקת עורקי הרקה (Temporal arteritis )/ Polymyalgia Rheumatica.** This pair accounts for about 19%, the largest individual group offered.\n**C. אנדוקרדיטיס זיהומית (infective endocarditis).** Infections collectively predominate, but endocarditis accounts for about 10%.\n**D. תסחיף ריאתי (pulmonary embolism).** Emboli are occasional causes within a smaller group that also includes drug fever.\n\nTrap: Infection leads as a broad category. Endocarditis alone accounts for only part of it.\n\nReference · Hazzard 8e, ch. 104, AccessMedicine pp. 15–16, Table 104-2.",
+    "explanation": "**Among these causes of prolonged unexplained fever in older adults, temporal arteritis and polymyalgia rheumatica together account for the largest share.**\n\n**A. לימפומה.** Lymphoma and other hematologic cancers together account for about 10% of cases.\n**B. דלקת עורקי הרקה (Temporal arteritis )/ Polymyalgia Rheumatica.** This pair accounts for about 19%, the largest individual group offered.\n**C. אנדוקרדיטיס זיהומית (infective endocarditis).** Infections collectively predominate, but endocarditis accounts for about 10%.\n**D. תסחיף ריאתי (pulmonary embolism).** Emboli are occasional causes within a smaller group that also includes drug fever.\n\nTrap: Infection leads as a broad category. Endocarditis alone accounts for only part of it.\n\nReference · Hazzard 8e, Ch. 104, p. 1675, Table 104-2.",
     "ref": "Hazzard 7e · p. 1953 · Table 125-2",
     "images": [],
     "topic": 27,
@@ -180274,7 +180274,7 @@
         ]
       },
       {
-        "text": "\nTrap: Infection leads as a broad category. Endocarditis alone accounts for only part of it.\n\nReference · Hazzard 8e, ch. 104, AccessMedicine pp. 15–16, Table 104-2."
+        "text": "\nTrap: Infection leads as a broad category. Endocarditis alone accounts for only part of it.\n\nReference · Hazzard 8e, Ch. 104, p. 1675, Table 104-2."
       }
     ]
   },
@@ -184389,7 +184389,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Mild cognitive impairment increases dementia risk, with annual progression approaching 15% in some cohorts.**\n\n**A. כ- 15% מהחולים בכל שנה יתקדמו לאבחנה של דמנציה.** An estimated 12%–15% progress annually to Alzheimer or another dementia.\n**B. אין קשר בין סוג הפגיעה הקוגניטיבית לסיכוי להתקדם למחלת אלצהיימר.** Memory involvement increases the likelihood of progression to Alzheimer disease.\n**C. כ- 50% מהאנשים מעל גיל 65 סובלים מ MCI.** The estimate for older adults is up to 15%–20%.\n**D. MCI נבדל מ Subjective cognitive decline (SCD) בכך שב- MCI יש פגיעה בתפקוד היומיומי.** Objective test impairment makes the distinction. Tasks may take longer while independence remains intact.\n\nTrap: Needing extra time for a task can look like dependence even when the person completes it independently.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 6, 25–26.",
+    "explanation": "**Mild cognitive impairment increases dementia risk, with annual progression approaching 15% in some cohorts.**\n\n**A. כ- 15% מהחולים בכל שנה יתקדמו לאבחנה של דמנציה.** An estimated 12%–15% progress annually to Alzheimer or another dementia.\n**B. אין קשר בין סוג הפגיעה הקוגניטיבית לסיכוי להתקדם למחלת אלצהיימר.** Memory involvement increases the likelihood of progression to Alzheimer disease.\n**C. כ- 50% מהאנשים מעל גיל 65 סובלים מ MCI.** The estimate for older adults is up to 15%–20%.\n**D. MCI נבדל מ Subjective cognitive decline (SCD) בכך שב- MCI יש פגיעה בתפקוד היומיומי.** Objective test impairment makes the distinction. Tasks may take longer while independence remains intact.\n\nTrap: Needing extra time for a task can look like dependence even when the person completes it independently.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 907.",
     "ref": "Hazzard 7e · p. 1004-1005",
     "images": [],
     "topic": 6,
@@ -184457,7 +184457,7 @@
         ]
       },
       {
-        "text": "\nTrap: Needing extra time for a task can look like dependence even when the person completes it independently.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 6, 25–26."
+        "text": "\nTrap: Needing extra time for a task can look like dependence even when the person completes it independently.\n\nReference · Hazzard 8e, Ch. 59, pp. 896, 907."
       }
     ]
   },
@@ -184574,7 +184574,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A lightly draining pressure wound without clear signs of invasive infection can often be managed conservatively. Select a dressing that maintains moisture and matches the amount of fluid.**\n\n**A. הטריה כירורגית.** Rapid sharp removal is more compelling with extensive necrosis or an urgent need to clear the wound bed. Neither is established here.\n**B. לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Slough and scant drainage alone cannot diagnose infection. Assess for infection before making antimicrobial treatment the plan.\n**C. חבישה מסוג של FOAM (למשל פולימם).** Polymeric membrane foam manages wound fluid while protecting the surface and limiting trauma during dressing changes.\n**D. חבישה מסוג ג'ל אנזימתי (פלמינל).** The Hydro formulation suits light to moderate drainage. A more absorbent formulation is used for heavier exudate.\n\nTrap: Yellow material can resemble pus. The appearance alone cannot distinguish slough from clinically important infection.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–29, 31, PolyMem Pad or Roll instructions, PDF p. 6 and Flen Health, Flaminal FAQ, application and dressing choice.",
+    "explanation": "**A lightly draining pressure wound without clear signs of invasive infection can often be managed conservatively. Select a dressing that maintains moisture and matches the amount of fluid.**\n\n**A. הטריה כירורגית.** Rapid sharp removal is more compelling with extensive necrosis or an urgent need to clear the wound bed. Neither is established here.\n**B. לקחת תרבית עמוקה מהפצע וטיפול אנטיביוטי לפי תשובה.** Slough and scant drainage alone cannot diagnose infection. Assess for infection before making antimicrobial treatment the plan.\n**C. חבישה מסוג של FOAM (למשל פולימם).** Polymeric membrane foam manages wound fluid while protecting the surface and limiting trauma during dressing changes.\n**D. חבישה מסוג ג'ל אנזימתי (פלמינל).** The Hydro formulation suits light to moderate drainage. A more absorbent formulation is used for heavier exudate.\n\nTrap: Yellow material can resemble pus. The appearance alone cannot distinguish slough from clinically important infection.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice.",
     "ref": "GRS — Pressure Ulcers — Wound Care Products",
     "images": [
       "data/mcq/images/f1ac14f29fa84384352d.png"
@@ -184644,7 +184644,7 @@
         ]
       },
       {
-        "text": "\nTrap: Yellow material can resemble pus. The appearance alone cannot distinguish slough from clinically important infection.\n\nReference · Hazzard 8e, ch. 46, AccessMedicine pp. 26–29, 31, PolyMem Pad or Roll instructions, PDF p. 6 and Flen Health, Flaminal FAQ, application and dressing choice."
+        "text": "\nTrap: Yellow material can resemble pus. The appearance alone cannot distinguish slough from clinically important infection.\n\nReference · Hazzard 8e, Ch. 46, pp. 693–697; PolyMem Pad or Roll instructions, PDF p. 6; Flen Health, Flaminal FAQ, application and dressing choice."
       }
     ]
   },
@@ -184664,7 +184664,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A new normocytic anemia soon after hip fracture repair is most consistent with a postoperative complication. Start with the timing and the other blood counts before attributing it to chronic illness.**\n\n**A. אנמיה של Myelodysplastic Syndrome.** The white cell and platelet counts are preserved. Persistent unexplained anemia would justify further evaluation for marrow disease.\n**B. אנמיה של מחלה כרונית.** No preceding chronic illness is described and creatinine is within the stated range.\n**C. אנמיה פוסט ניתוחית.** The low hemoglobin was detected on transfer to rehabilitation immediately after fracture fixation, a setting in which anemia is a recognized complication.\n**D. אנמיה של חסר ברזל.** The mean cell volume is 88 fL and ferritin is 145 ng/mL. These findings do not show depleted iron stores.\n\nTrap: The serum iron is near the lower end of its range, which can suggest deficiency. Interpret it with the ferritin and the recent surgery.\n\nReference · Hazzard 8e, ch. 53, AccessMedicine p. 16 and ch. 94, AccessMedicine pp. 11–12.",
+    "explanation": "**A new normocytic anemia soon after hip fracture repair is most consistent with a postoperative complication. Start with the timing and the other blood counts before attributing it to chronic illness.**\n\n**A. אנמיה של Myelodysplastic Syndrome.** The white cell and platelet counts are preserved. Persistent unexplained anemia would justify further evaluation for marrow disease.\n**B. אנמיה של מחלה כרונית.** No preceding chronic illness is described and creatinine is within the stated range.\n**C. אנמיה פוסט ניתוחית.** The low hemoglobin was detected on transfer to rehabilitation immediately after fracture fixation, a setting in which anemia is a recognized complication.\n**D. אנמיה של חסר ברזל.** The mean cell volume is 88 fL and ferritin is 145 ng/mL. These findings do not show depleted iron stores.\n\nTrap: The serum iron is near the lower end of its range, which can suggest deficiency. Interpret it with the ferritin and the recent surgery.\n\nReference · Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480.",
     "ref": "GRS — Hematology",
     "images": [],
     "topic": 25,
@@ -184811,7 +184811,7 @@
         ]
       },
       {
-        "text": "\nTrap: The serum iron is near the lower end of its range, which can suggest deficiency. Interpret it with the ferritin and the recent surgery.\n\nReference · Hazzard 8e, ch. 53, AccessMedicine p. 16 and ch. 94, AccessMedicine pp. 11–12."
+        "text": "\nTrap: The serum iron is near the lower end of its range, which can suggest deficiency. Interpret it with the ferritin and the recent surgery.\n\nReference · Hazzard 8e, Ch. 53, p. 802; Ch. 94, p. 1480."
       }
     ]
   },
@@ -185031,7 +185031,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**In heart failure with preserved ejection fraction, symptom relief, admission rates and survival are separate outcomes. Digoxin showed a possible reduction in heart-failure admissions without a survival benefit.**\n\n**A. כל חוסמי הבטא הוכחו כמפחיתים תמותה (class effect ).** Trials in patients with ejection fraction of at least 50% did not establish a survival benefit for the class.\n**B. טיפול ב- DIGOXIN הוכח כמפחית אשפוזים, אך לא מפחית תמותה.** The estimate favored fewer admissions for heart failure, but its confidence interval included no effect. Admissions for acute coronary syndromes offset the apparent gain.\n**C. טיפול ב- FUROSEMIDE הוכח כמפחית אשפוזים ומאריך חיים.** Loop diuretics relieve congestion. Excess diuresis can reduce cardiac output, and relief of edema does not demonstrate longer survival.\n**D. מעכבי SGLT2 הוכחו כמפחיתים תמותה בחולי סוכרת בלבד.** Empagliflozin improved a combined outcome mainly through fewer heart-failure admissions, with similar effects with and without diabetes.\n\nTrap: Furosemide often gives prompt relief of breathlessness. A symptomatic response can be mistaken for evidence of a mortality benefit.\n\nKey note: The credited answer calls the fall in admissions proven. The trial estimate for heart-failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 39, 42–46, Table 76-11 and Digoxin.",
+    "explanation": "**In heart failure with preserved ejection fraction, symptom relief, admission rates and survival are separate outcomes. Digoxin showed a possible reduction in heart-failure admissions without a survival benefit.**\n\n**A. כל חוסמי הבטא הוכחו כמפחיתים תמותה (class effect ).** Trials in patients with ejection fraction of at least 50% did not establish a survival benefit for the class.\n**B. טיפול ב- DIGOXIN הוכח כמפחית אשפוזים, אך לא מפחית תמותה.** The estimate favored fewer admissions for heart failure, but its confidence interval included no effect. Admissions for acute coronary syndromes offset the apparent gain.\n**C. טיפול ב- FUROSEMIDE הוכח כמפחית אשפוזים ומאריך חיים.** Loop diuretics relieve congestion. Excess diuresis can reduce cardiac output, and relief of edema does not demonstrate longer survival.\n**D. מעכבי SGLT2 הוכחו כמפחיתים תמותה בחולי סוכרת בלבד.** Empagliflozin improved a combined outcome mainly through fewer heart-failure admissions, with similar effects with and without diabetes.\n\nTrap: Furosemide often gives prompt relief of breathlessness. A symptomatic response can be mistaken for evidence of a mortality benefit.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nReference · Hazzard 8e, Ch. 76, pp. 1185–1188, Table 76-11 and Digoxin.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -185098,7 +185098,7 @@
         ]
       },
       {
-        "text": "\nTrap: Furosemide often gives prompt relief of breathlessness. A symptomatic response can be mistaken for evidence of a mortality benefit.\n\nKey note: The credited answer calls the fall in admissions proven. The trial estimate for heart-failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 39, 42–46, Table 76-11 and Digoxin."
+        "text": "\nTrap: Furosemide often gives prompt relief of breathlessness. A symptomatic response can be mistaken for evidence of a mortality benefit.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nReference · Hazzard 8e, Ch. 76, pp. 1185–1188, Table 76-11 and Digoxin."
       }
     ]
   },
@@ -185211,7 +185211,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**When renal perfusion falls, drugs that affect filtration or circulating volume can contribute to acute kidney injury. Escitalopram is the exception among these choices.**\n\n**A. Etoricoxib ( ארקוקסיה).** This anti-inflammatory drug can impair renal perfusion, especially when combined with a renin–angiotensin blocker.\n**B. Empagliflozin ( ג'רדיינס).** Long-term kidney protection can coexist with an acute fall in filtration when fluid loss causes volume depletion.\n**C. Candesartan ( אטקנד).** Angiotensin receptor blockade can reduce filtration during hypovolemia, particularly with a concurrent anti-inflammatory drug.\n**D. Ecitralopam ( ציפרלקס).** This antidepressant lacks the characteristic effect on glomerular pressure or circulating volume shared by the other choices.\n\nTrap: Empagliflozin is used to protect kidney function. That long-term benefit can obscure the importance of acute fluid losses.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine pp. 5, 11 and Jardiance prescribing information, §5.3, pp. 3–4.",
+    "explanation": "**When renal perfusion falls, drugs that affect filtration or circulating volume can contribute to acute kidney injury. Escitalopram is the exception among these choices.**\n\n**A. Etoricoxib ( ארקוקסיה).** This anti-inflammatory drug can impair renal perfusion, especially when combined with a renin–angiotensin blocker.\n**B. Empagliflozin ( ג'רדיינס).** Long-term kidney protection can coexist with an acute fall in filtration when fluid loss causes volume depletion.\n**C. Candesartan ( אטקנד).** Angiotensin receptor blockade can reduce filtration during hypovolemia, particularly with a concurrent anti-inflammatory drug.\n**D. Ecitralopam ( ציפרלקס).** This antidepressant lacks the characteristic effect on glomerular pressure or circulating volume shared by the other choices.\n\nTrap: Empagliflozin is used to protect kidney function. That long-term benefit can obscure the importance of acute fluid losses.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1282; Jardiance prescribing information, §5.3, pp. 3–4.",
     "ref": "GRS — Nephrology — Acute Kidney Injury",
     "images": [],
     "topic": 24,
@@ -185278,7 +185278,7 @@
         ]
       },
       {
-        "text": "\nTrap: Empagliflozin is used to protect kidney function. That long-term benefit can obscure the importance of acute fluid losses.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine pp. 5, 11 and Jardiance prescribing information, §5.3, pp. 3–4."
+        "text": "\nTrap: Empagliflozin is used to protect kidney function. That long-term benefit can obscure the importance of acute fluid losses.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1282; Jardiance prescribing information, §5.3, pp. 3–4."
       }
     ]
   },
@@ -185474,7 +185474,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Immune heparin-induced thrombocytopenia causes clotting despite a falling platelet count. A new thrombus strengthens the suspicion when sepsis could also explain the fall.**\n\n**A. PTT מאורך.** This clotting time does not establish the immune reaction. The clinical assessment uses the platelet fall, timing, thrombosis and alternative causes.\n**B. ירידה בטסיות 48 שעות לאחר התחלת טיפול ב- Heparin.** Without recent heparin exposure the typical onset is on days 5–10, making a fall this early less supportive.\n**C. ממצא של DVT חדש.** Antibody-driven platelet activation promotes venous and arterial clots while consuming circulating platelets.\n**D. בדיקת דם חיובית ל- anti IIb/IIIa antibodies.** The relevant antibodies recognize platelet factor 4 complexes, a different target from the platelet surface receptor in this choice.\n\nTrap: A rapid fall after heparin looks like a direct drug reaction. Recent exposure matters when judging such early onset.\n\nReference · Hazzard 8e, ch. 96, AccessMedicine p. 12 and Thrombosis Canada, Heparin-Induced Thrombocytopenia, pp. 3–4, Table 1.",
+    "explanation": "**Immune heparin-induced thrombocytopenia causes clotting despite a falling platelet count. A new thrombus strengthens the suspicion when sepsis could also explain the fall.**\n\n**A. PTT מאורך.** This clotting time does not establish the immune reaction. The clinical assessment uses the platelet fall, timing, thrombosis and alternative causes.\n**B. ירידה בטסיות 48 שעות לאחר התחלת טיפול ב- Heparin.** Without recent heparin exposure the typical onset is on days 5–10, making a fall this early less supportive.\n**C. ממצא של DVT חדש.** Antibody-driven platelet activation promotes venous and arterial clots while consuming circulating platelets.\n**D. בדיקת דם חיובית ל- anti IIb/IIIa antibodies.** The relevant antibodies recognize platelet factor 4 complexes, a different target from the platelet surface receptor in this choice.\n\nTrap: A rapid fall after heparin looks like a direct drug reaction. Recent exposure matters when judging such early onset.\n\nReference · Hazzard 8e, Ch. 96, p. 1514; Thrombosis Canada, Heparin-Induced Thrombocytopenia, pp. 3–4, Table 1.",
     "ref": "GRS — Hematology — Thrombocytopenia",
     "images": [],
     "topic": 25,
@@ -185544,7 +185544,7 @@
         ]
       },
       {
-        "text": "\nTrap: A rapid fall after heparin looks like a direct drug reaction. Recent exposure matters when judging such early onset.\n\nReference · Hazzard 8e, ch. 96, AccessMedicine p. 12 and Thrombosis Canada, Heparin-Induced Thrombocytopenia, pp. 3–4, Table 1."
+        "text": "\nTrap: A rapid fall after heparin looks like a direct drug reaction. Recent exposure matters when judging such early onset.\n\nReference · Hazzard 8e, Ch. 96, p. 1514; Thrombosis Canada, Heparin-Induced Thrombocytopenia, pp. 3–4, Table 1."
       }
     ]
   },
@@ -185825,7 +185825,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Idiopathic pulmonary fibrosis progresses despite treatment. Introduce palliative support alongside antifibrotic therapy so that breathlessness and other needs are addressed early.**\n\n**A. רוב החולים מגיבים זמנית לטיפול בסטרואידים במינון גבוה.** Routine corticosteroids have no established disease-modifying benefit, and even during acute exacerbations the benefit of high doses is uncertain.\n**B. הטיפול בשילוב של סטרואידים, azathioprine ו- N-acetylcysteine הוכח כמפחית אשפוזים אך לא כמאריך תוחלת חיים.** Combining a steroid, azathioprine and acetylcysteine increased deaths and serious adverse events compared with placebo.\n**C. הטיפול ב- pirfenidone משפר איכות חיים אך ללא השפעה משמעותית על מהלך המחלה.** Pirfenidone slows loss of lung function. Symptoms and quality of life may show little immediate improvement.\n**D. יש לשלב טיפול פליאטיבי משלב מוקדם של המחלה.** Patients and families can receive symptom relief and psychosocial support while treatment aimed at slowing progression continues.\n\nTrap: Pirfenidone cannot reverse existing fibrosis. That limitation is easy to confuse with having no effect on future decline.\n\nReference · Hazzard 8e, ch. 80, AccessMedicine p. 5 and NICE CG163, full guideline, pp. 41, 248–249.",
+    "explanation": "**Idiopathic pulmonary fibrosis progresses despite treatment. Introduce palliative support alongside antifibrotic therapy so that breathlessness and other needs are addressed early.**\n\n**A. רוב החולים מגיבים זמנית לטיפול בסטרואידים במינון גבוה.** Routine corticosteroids have no established disease-modifying benefit, and even during acute exacerbations the benefit of high doses is uncertain.\n**B. הטיפול בשילוב של סטרואידים, azathioprine ו- N-acetylcysteine הוכח כמפחית אשפוזים אך לא כמאריך תוחלת חיים.** Combining a steroid, azathioprine and acetylcysteine increased deaths and serious adverse events compared with placebo.\n**C. הטיפול ב- pirfenidone משפר איכות חיים אך ללא השפעה משמעותית על מהלך המחלה.** Pirfenidone slows loss of lung function. Symptoms and quality of life may show little immediate improvement.\n**D. יש לשלב טיפול פליאטיבי משלב מוקדם של המחלה.** Patients and families can receive symptom relief and psychosocial support while treatment aimed at slowing progression continues.\n\nTrap: Pirfenidone cannot reverse existing fibrosis. That limitation is easy to confuse with having no effect on future decline.\n\nReference · Hazzard 8e, Ch. 80, p. 1231; NICE CG163, full guideline, pp. 41, 248–249.",
     "ref": "GRS — Pulmonology — Idiopathic Pulmonary Fibrosis",
     "images": [],
     "topic": 28,
@@ -185892,7 +185892,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pirfenidone cannot reverse existing fibrosis. That limitation is easy to confuse with having no effect on future decline.\n\nReference · Hazzard 8e, ch. 80, AccessMedicine p. 5 and NICE CG163, full guideline, pp. 41, 248–249."
+        "text": "\nTrap: Pirfenidone cannot reverse existing fibrosis. That limitation is easy to confuse with having no effect on future decline.\n\nReference · Hazzard 8e, Ch. 80, p. 1231; NICE CG163, full guideline, pp. 41, 248–249."
       }
     ]
   },
@@ -186637,7 +186637,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**A new prescription for a drug-induced symptom can create a cascade, as with bladder treatment after donepezil.**\n\n**A. טיפול במצב פסיכוטי על ידי HAPOERIDOL -> הופעת סימנים אקסטרא-פירמידלים -> החלפת הטיפול ב- QUETHIAPINE (סרוקוול).** Switching the suspected drug addresses its motor adverse effects without adding a treatment for parkinsonism.\n**B. טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** The sequence resembles a cascade only if the initial drug caused the gout. A clearer example involves a thiazide.\n**C. טיפול ב- DONEPEZIL לדמנציה -> הופעת אי שליטה על שתן -> התחלת טיפול ב- FESOTERODINE ( טוביאז).** A cholinesterase inhibitor can worsen continence. Adding an anticholinergic may counteract its cognitive benefit.\n**D. טיפול בבחילות על ידי METOCHLOPRAMIDE ( פראמין) -> הופעת פרקינסוניזם -> הפסקת התרופה.** Stopping the suspected cause of parkinsonism avoids a cascade.\n\nTrap: The switch from haloperidol adds a new drug name, but the offending treatment is being replaced.\n\nReference · Hazzard 8e, ch. 22, AccessMedicine pp. 6–8.",
+    "explanation": "**A new prescription for a drug-induced symptom can create a cascade, as with bladder treatment after donepezil.**\n\n**A. טיפול במצב פסיכוטי על ידי HAPOERIDOL -> הופעת סימנים אקסטרא-פירמידלים -> החלפת הטיפול ב- QUETHIAPINE (סרוקוול).** Switching the suspected drug addresses its motor adverse effects without adding a treatment for parkinsonism.\n**B. טיפול בכאב גב על ידי טיפול ב- ETODOLAC ( אטופן) -> הופעת גאוט -> טיפול ב- ALLOPURINOL.** The sequence resembles a cascade only if the initial drug caused the gout. A clearer example involves a thiazide.\n**C. טיפול ב- DONEPEZIL לדמנציה -> הופעת אי שליטה על שתן -> התחלת טיפול ב- FESOTERODINE ( טוביאז).** A cholinesterase inhibitor can worsen continence. Adding an anticholinergic may counteract its cognitive benefit.\n**D. טיפול בבחילות על ידי METOCHLOPRAMIDE ( פראמין) -> הופעת פרקינסוניזם -> הפסקת התרופה.** Stopping the suspected cause of parkinsonism avoids a cascade.\n\nTrap: The switch from haloperidol adds a new drug name, but the offending treatment is being replaced.\n\nReference · Hazzard 8e, Ch. 22, pp. 304–306.",
     "ref": "Hazzard 7e · p. 352",
     "images": [],
     "topic": 8,
@@ -186709,7 +186709,7 @@
         ]
       },
       {
-        "text": "\nTrap: The switch from haloperidol adds a new drug name, but the offending treatment is being replaced.\n\nReference · Hazzard 8e, ch. 22, AccessMedicine pp. 6–8."
+        "text": "\nTrap: The switch from haloperidol adds a new drug name, but the offending treatment is being replaced.\n\nReference · Hazzard 8e, Ch. 22, pp. 304–306."
       }
     ]
   },
@@ -186995,7 +186995,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Syncope with hypotension, tachycardia and anemia raises concern for blood loss. Look for gastrointestinal bleeding during the urgent assessment of circulation.**\n\n**A. בדיקה רקטלית בשאלה של דימום ממערכת העיכול.** Ibuprofen increases the concern for ulcer bleeding. Stool on examination may reveal melena even without a history of vomiting blood.\n**B. אקו לב בשאלה של AORTIC STENOSIS.** No murmur or exertional trigger is described, and valve obstruction alone would not account for the anemia.\n**C. CT אנגיו של הריאות בחשד לתסחיף ריאתי.** Tachycardia and collapse can occur with pulmonary embolism, but no new dyspnea is described and the anemia needs an explanation.\n**D. אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** The patient describes dizziness and loss of vision before falling onto a chair. Her superficial injuries do not explain the anemia and hypotension.\n\nTrap: Aortic stenosis is a familiar cause of syncope in older people. The accompanying anemia makes a search for bleeding more urgent.\n\nReference · Hazzard 8e, ch. 45, AccessMedicine p. 14 and ch. 85, AccessMedicine pp. 29–30.",
+    "explanation": "**Syncope with hypotension, tachycardia and anemia raises concern for blood loss. Look for gastrointestinal bleeding during the urgent assessment of circulation.**\n\n**A. בדיקה רקטלית בשאלה של דימום ממערכת העיכול.** Ibuprofen increases the concern for ulcer bleeding. Stool on examination may reveal melena even without a history of vomiting blood.\n**B. אקו לב בשאלה של AORTIC STENOSIS.** No murmur or exertional trigger is described, and valve obstruction alone would not account for the anemia.\n**C. CT אנגיו של הריאות בחשד לתסחיף ריאתי.** Tachycardia and collapse can occur with pulmonary embolism, but no new dyspnea is described and the anemia needs an explanation.\n**D. אנמנזה מכוונת בחשד להתעמרות על ידי בעלה.** The patient describes dizziness and loss of vision before falling onto a chair. Her superficial injuries do not explain the anemia and hypotension.\n\nTrap: Aortic stenosis is a familiar cause of syncope in older people. The accompanying anemia makes a search for bleeding more urgent.\n\nReference · Hazzard 8e, Ch. 45, p. 673; Ch. 85, pp. 1331–1332.",
     "ref": "GRS — Syncope + Gastroenterology",
     "images": [],
     "topic": 4,
@@ -187106,7 +187106,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aortic stenosis is a familiar cause of syncope in older people. The accompanying anemia makes a search for bleeding more urgent.\n\nReference · Hazzard 8e, ch. 45, AccessMedicine p. 14 and ch. 85, AccessMedicine pp. 29–30."
+        "text": "\nTrap: Aortic stenosis is a familiar cause of syncope in older people. The accompanying anemia makes a search for bleeding more urgent.\n\nReference · Hazzard 8e, Ch. 45, p. 673; Ch. 85, pp. 1331–1332."
       }
     ]
   },
@@ -187220,7 +187220,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Tumor stage describes the cancer but cannot predict how an older adult will manage treatment. Assess this patient’s function, reserve and support before selecting a regimen.**\n\n**A. אשפוז בשיקום גריאטרי לפני התחלת טיפול כימותרפי.** A fall warrants functional assessment. It does not by itself establish a need for inpatient rehabilitation or suitability for chemotherapy.\n**B. הפנייה לטיפול פליאטיבי לאיזון תסמינים.** Early symptom control can accompany cancer treatment, but it addresses only part of the recent decline.\n**C. ביצוע הערכה גריאטרית כוללנית.** The fall, hospitalization and move to his daughter’s home suggest a change in independence that may alter treatment tolerance and support needs.\n**D. התחלת טיפול כימותרפי לפי פרוטוקול מקובל.** Choosing treatment by stage alone overlooks comorbidity and functional vulnerabilities that may limit delivery.\n\nTrap: Moving in with family after a fall makes inpatient rehabilitation seem inevitable. The extent and cause of dependence still need assessment.\n\nReference · Hazzard 8e, ch. 88, AccessMedicine pp. 8–9 and ch. 67, AccessMedicine p. 4.",
+    "explanation": "**Tumor stage describes the cancer but cannot predict how an older adult will manage treatment. Assess this patient’s function, reserve and support before selecting a regimen.**\n\n**A. אשפוז בשיקום גריאטרי לפני התחלת טיפול כימותרפי.** A fall warrants functional assessment. It does not by itself establish a need for inpatient rehabilitation or suitability for chemotherapy.\n**B. הפנייה לטיפול פליאטיבי לאיזון תסמינים.** Early symptom control can accompany cancer treatment, but it addresses only part of the recent decline.\n**C. ביצוע הערכה גריאטרית כוללנית.** The fall, hospitalization and move to his daughter’s home suggest a change in independence that may alter treatment tolerance and support needs.\n**D. התחלת טיפול כימותרפי לפי פרוטוקול מקובל.** Choosing treatment by stage alone overlooks comorbidity and functional vulnerabilities that may limit delivery.\n\nTrap: Moving in with family after a fall makes inpatient rehabilitation seem inevitable. The extent and cause of dependence still need assessment.\n\nReference · Hazzard 8e, Ch. 88, pp. 1386, 1388; Ch. 67, p. 1047.",
     "ref": "GRS — Oncology",
     "images": [],
     "topic": 2,
@@ -187287,7 +187287,7 @@
         ]
       },
       {
-        "text": "\nTrap: Moving in with family after a fall makes inpatient rehabilitation seem inevitable. The extent and cause of dependence still need assessment.\n\nReference · Hazzard 8e, ch. 88, AccessMedicine pp. 8–9 and ch. 67, AccessMedicine p. 4."
+        "text": "\nTrap: Moving in with family after a fall makes inpatient rehabilitation seem inevitable. The extent and cause of dependence still need assessment.\n\nReference · Hazzard 8e, Ch. 88, pp. 1386, 1388; Ch. 67, p. 1047."
       }
     ]
   },
@@ -187395,7 +187395,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Compare remaining life expectancy with the delay before treatment helps. A person expected to live less than a decade is unlikely to benefit from routine colorectal cancer screening.**\n\n**A. אין תועלת לבדיקת גילוי מוקדם לסרטן המעי הגס אם תוחלת החיים הצפויה היא פחות מ- 10 שנים.** It takes about ten years of screening 1,000 people to prevent one colorectal cancer death, while procedural harms can occur immediately.\n**B. אין תועלת בטיפול בנוגדי דיכאון אם תוחלת החיים הצפויה היא פחות מחצי שנה.** Major depression may improve within six to eight weeks, leaving time for meaningful symptom relief.\n**C. אין תועלת בסטטינים למניעה שניונית של מחלה קרדיו-ווסקולרית אם תוחלת החיים הצפויה היא פחות מ- 5 שנים.** Lipid lowering after myocardial infarction reduces recurrent events. A universal five-year exclusion overlooks the early period of high risk.\n**D. אין תועלת באיזון לחץ דם למניעה ראשונה של מחלה קרדיו-ווסקולרית אם תוחלת החיים הצפויה היא פחות מ- 5 שנים.** In older adults with hypertension, more intensive control prevented one major cardiovascular event per 100 treated over roughly three years.\n\nTrap: Long preventive treatment can suggest a long delay before any benefit. The delay differs between cancer screening and cardiovascular prevention.\n\nReference · Hazzard 8e, ch. 11, AccessMedicine pp. 10–11, ch. 65, p. 11, ch. 74, p. 12 and Time to Clinical Benefit of Intensive Blood Pressure Lowering, 2022, Conclusions.",
+    "explanation": "**Compare remaining life expectancy with the delay before treatment helps. A person expected to live less than a decade is unlikely to benefit from routine colorectal cancer screening.**\n\n**A. אין תועלת לבדיקת גילוי מוקדם לסרטן המעי הגס אם תוחלת החיים הצפויה היא פחות מ- 10 שנים.** It takes about ten years of screening 1,000 people to prevent one colorectal cancer death, while procedural harms can occur immediately.\n**B. אין תועלת בטיפול בנוגדי דיכאון אם תוחלת החיים הצפויה היא פחות מחצי שנה.** Major depression may improve within six to eight weeks, leaving time for meaningful symptom relief.\n**C. אין תועלת בסטטינים למניעה שניונית של מחלה קרדיו-ווסקולרית אם תוחלת החיים הצפויה היא פחות מ- 5 שנים.** Lipid lowering after myocardial infarction reduces recurrent events. A universal five-year exclusion overlooks the early period of high risk.\n**D. אין תועלת באיזון לחץ דם למניעה ראשונה של מחלה קרדיו-ווסקולרית אם תוחלת החיים הצפויה היא פחות מ- 5 שנים.** In older adults with hypertension, more intensive control prevented one major cardiovascular event per 100 treated over roughly three years.\n\nTrap: Long preventive treatment can suggest a long delay before any benefit. The delay differs between cancer screening and cardiovascular prevention.\n\nReference · Hazzard 8e, Ch. 11, p. 161; Ch. 65, p. 1014; Ch. 74, p. 1141; Time to Clinical Benefit of Intensive Blood Pressure Lowering, 2022, Conclusions.",
     "ref": "GRS — Prognostication — Table 1",
     "images": [],
     "topic": 44,
@@ -187462,7 +187462,7 @@
         ]
       },
       {
-        "text": "\nTrap: Long preventive treatment can suggest a long delay before any benefit. The delay differs between cancer screening and cardiovascular prevention.\n\nReference · Hazzard 8e, ch. 11, AccessMedicine pp. 10–11, ch. 65, p. 11, ch. 74, p. 12 and Time to Clinical Benefit of Intensive Blood Pressure Lowering, 2022, Conclusions."
+        "text": "\nTrap: Long preventive treatment can suggest a long delay before any benefit. The delay differs between cancer screening and cardiovascular prevention.\n\nReference · Hazzard 8e, Ch. 11, p. 161; Ch. 65, p. 1014; Ch. 74, p. 1141; Time to Clinical Benefit of Intensive Blood Pressure Lowering, 2022, Conclusions."
       }
     ]
   },
@@ -187666,7 +187666,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Improved breathing is only one part of stability after pneumonia. Persistent abnormal vital signs argue for continued observation.**\n\n**A. היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Oral therapy becomes reasonable after stabilization. The pulse of 106 and temperature of 37.8°C still warrant reassessment before discharge.\n**B. לאור גילה של המטופלת ומחלות הרקע יש להשלים 7 ימים טיפול אנטיביוטי באשפוז ללא התייחסות לסימנים החיוניים.** Age and comorbidity can slow recovery but do not dictate a fixed inpatient course.\n**C. עקב חום וטכיקרדיה מדובר בכישלון טיפולי ומומלץ לשקול שדרוג של הטיפול האנטיביוטי.** Delayed stabilization can occur despite improvement. Reassess the cause before changing coverage.\n**D. המשך החום והטכיקרדיה מהווים אינדיקציה להמשך טיפול אנטיביוטי באשפוז ואף שיקול להארכת משך הטיפול האנטיביוטי.** Persistent fever and tachycardia support observation. Continued instability beyond three days can justify extending therapy.\n\nTrap: Day four can tempt an automatic antibiotic escalation. Frail patients may take longer to stabilize.\n\nKey note: The key also permits discharge now. The discharge criteria include heart rate below 100/min and axillary temperature below 37.2°C.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine pp. 18, 24.",
+    "explanation": "**Improved breathing is only one part of stability after pneumonia. Persistent abnormal vital signs argue for continued observation.**\n\n**A. היות ויש שיפור קליני ניתן לשחררה לביתה עם טיפול ב- Levofloxacin (טבניק) פומי.** Oral therapy becomes reasonable after stabilization. The pulse of 106 and temperature of 37.8°C still warrant reassessment before discharge.\n**B. לאור גילה של המטופלת ומחלות הרקע יש להשלים 7 ימים טיפול אנטיביוטי באשפוז ללא התייחסות לסימנים החיוניים.** Age and comorbidity can slow recovery but do not dictate a fixed inpatient course.\n**C. עקב חום וטכיקרדיה מדובר בכישלון טיפולי ומומלץ לשקול שדרוג של הטיפול האנטיביוטי.** Delayed stabilization can occur despite improvement. Reassess the cause before changing coverage.\n**D. המשך החום והטכיקרדיה מהווים אינדיקציה להמשך טיפול אנטיביוטי באשפוז ואף שיקול להארכת משך הטיפול האנטיביוטי.** Persistent fever and tachycardia support observation. Continued instability beyond three days can justify extending therapy.\n\nTrap: Day four can tempt an automatic antibiotic escalation. Frail patients may take longer to stabilize.\n\nKey note: The key also permits discharge now, but the pulse of 106/min exceeds the discharge threshold. The stated criteria include a heart rate below 100/min and an axillary temperature below 37.2°C.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687, 1690.",
     "ref": "Hazzard 7e · p. 1966-1968",
     "images": [],
     "topic": 27,
@@ -187739,7 +187739,7 @@
         ]
       },
       {
-        "text": "\nTrap: Day four can tempt an automatic antibiotic escalation. Frail patients may take longer to stabilize.\n\nKey note: The key also permits discharge now. The discharge criteria include heart rate below 100/min and axillary temperature below 37.2°C.\n\nReference · Hazzard 8e, ch. 105, AccessMedicine pp. 18, 24."
+        "text": "\nTrap: Day four can tempt an automatic antibiotic escalation. Frail patients may take longer to stabilize.\n\nKey note: The key also permits discharge now, but the pulse of 106/min exceeds the discharge threshold. The stated criteria include a heart rate below 100/min and an axillary temperature below 37.2°C.\n\nReference · Hazzard 8e, Ch. 105, pp. 1687, 1690."
       }
     ],
     "sourceOptionOrder": true
@@ -188033,7 +188033,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Progressive memory loss can reflect both Alzheimer disease and vascular injury. The vascular history makes chronic ischemic changes plausible even with a normal neurological examination.**\n\n**A. במבחן GDS יקבל תוצאה של 11.** Apathy and agitation can accompany dementia and cannot predict a specific Geriatric Depression Scale score.\n**B. בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** The Alzheimer pattern has raised tau but reduced amyloid beta 42 in cerebrospinal fluid.\n**C. בבדיקת MRI מוח צפויים שינויים איסכמיים כרוניים.** Hypertension and diabetes favor small-vessel injury that can appear on magnetic resonance imaging.\n**D. EMG ידגים איטיות של גלי GAMMA.** Electromyography assesses muscle activity, whereas brain rhythms are recorded by electroencephalography.\n\nTrap: More amyloid in brain tissue makes a high fluid concentration sound plausible. The two measurements describe different compartments.\n\nKey note: Both the fluid and imaging answers receive credit, although the fluid option gives the wrong direction for amyloid beta 42.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 22–25, 30–31, ch. 102, p. 15 and Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2.",
+    "explanation": "**Progressive memory loss can reflect both Alzheimer disease and vascular injury. The vascular history makes chronic ischemic changes plausible even with a normal neurological examination.**\n\n**A. במבחן GDS יקבל תוצאה של 11.** Apathy and agitation can accompany dementia and cannot predict a specific Geriatric Depression Scale score.\n**B. בנוזל ספינלי צפויה עליה באמילויד בטא וב- TAU.** The Alzheimer pattern has raised tau but reduced amyloid beta 42 in cerebrospinal fluid.\n**C. בבדיקת MRI מוח צפויים שינויים איסכמיים כרוניים.** Hypertension and diabetes favor small-vessel injury that can appear on magnetic resonance imaging.\n**D. EMG ידגים איטיות של גלי GAMMA.** Electromyography assesses muscle activity, whereas brain rhythms are recorded by electroencephalography.\n\nTrap: More amyloid in brain tissue makes a high fluid concentration sound plausible. The two measurements describe different compartments.\n\nKey note: Both the fluid and imaging answers receive credit, but the printed fluid option reverses the direction of the change. Cerebrospinal fluid amyloid beta 42 typically falls in Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906, 909; Ch. 102, p. 1637; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2.",
     "ref": "Hazzard 7e · p. 1003-1004",
     "images": [],
     "topic": 6,
@@ -188107,7 +188107,7 @@
         ]
       },
       {
-        "text": "\nTrap: More amyloid in brain tissue makes a high fluid concentration sound plausible. The two measurements describe different compartments.\n\nKey note: Both the fluid and imaging answers receive credit, although the fluid option gives the wrong direction for amyloid beta 42.\n\nReference · Hazzard 8e, ch. 59, AccessMedicine pp. 22–25, 30–31, ch. 102, p. 15 and Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2."
+        "text": "\nTrap: More amyloid in brain tissue makes a high fluid concentration sound plausible. The two measurements describe different compartments.\n\nKey note: Both the fluid and imaging answers receive credit, but the printed fluid option reverses the direction of the change. Cerebrospinal fluid amyloid beta 42 typically falls in Alzheimer disease.\n\nReference · Hazzard 8e, Ch. 59, pp. 905–906, 909; Ch. 102, p. 1637; Alzheimer’s & Dementia 2017, 13, p. 280, §3.5.2."
       }
     ]
   },
@@ -188127,7 +188127,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Joint pain with a pericardial rub suggests inflammation involving both joints and a serosal surface. Recent hydralazine use raises suspicion of a drug-induced lupus syndrome.**\n\n**A. DERMATOMYOSITIS.** No muscle weakness or characteristic rash is described to suggest an inflammatory muscle disorder.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** Hydralazine can cause a lupus-like illness, and pericarditis fits the combination of chest pain and a friction rub.\n**C. POLYMIALGIA RHEUMATICA.** Shoulder pain fits, but the asymmetric wrist and shoulder symptoms with pericarditis are poorly explained by a proximal girdle syndrome.\n**D. FELTY SYNDROME.** This usually complicates long-standing rheumatoid arthritis with neutropenia and splenic enlargement. Those features are absent from the history.\n\nTrap: Shoulder pain in an older woman suggests polymyalgia. The recent change in antihypertensive treatment links the joint and chest symptoms.\n\nReference · Hazzard 8e, ch. 101, AccessMedicine pp. 7, 12, 29, 35–37, 39, Table 101-10.",
+    "explanation": "**Joint pain with a pericardial rub suggests inflammation involving both joints and a serosal surface. Recent hydralazine use raises suspicion of a drug-induced lupus syndrome.**\n\n**A. DERMATOMYOSITIS.** No muscle weakness or characteristic rash is described to suggest an inflammatory muscle disorder.\n**B. SYSTEMIC LUPUS ERYTHEMATOSIS.** Hydralazine can cause a lupus-like illness, and pericarditis fits the combination of chest pain and a friction rub.\n**C. POLYMIALGIA RHEUMATICA.** Shoulder pain fits, but the asymmetric wrist and shoulder symptoms with pericarditis are poorly explained by a proximal girdle syndrome.\n**D. FELTY SYNDROME.** This usually complicates long-standing rheumatoid arthritis with neutropenia and splenic enlargement. Those features are absent from the history.\n\nTrap: Shoulder pain in an older woman suggests polymyalgia. The recent change in antihypertensive treatment links the joint and chest symptoms.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10.",
     "ref": "GRS — Rheumatology + Heart Failure",
     "images": [
       "data/mcq/images/a741abc09513ed08a0bc.png"
@@ -188196,7 +188196,7 @@
         ]
       },
       {
-        "text": "\nTrap: Shoulder pain in an older woman suggests polymyalgia. The recent change in antihypertensive treatment links the joint and chest symptoms.\n\nReference · Hazzard 8e, ch. 101, AccessMedicine pp. 7, 12, 29, 35–37, 39, Table 101-10."
+        "text": "\nTrap: Shoulder pain in an older woman suggests polymyalgia. The recent change in antihypertensive treatment links the joint and chest symptoms.\n\nReference · Hazzard 8e, Ch. 101, pp. 1610, 1613, 1620, 1624–1625, Table 101-10."
       }
     ]
   },
@@ -188216,7 +188216,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Degenerative narrowing commonly causes acquired lumbar stenosis with symptoms relieved by forward flexion.**\n\n**A. Ankylosing spondylitis.** An inflammatory spinal disorder is less typical of this acquired degenerative pattern.\n**B. אוסטיאוארתריטיס ( Degenerative Arthritis ).** Degenerative changes in the facets, discs and ligaments commonly narrow the lumbar canal.\n**C. מחלת פאג'ט של העצם (Paget disease of bone ).** This is a possible systemic cause of back pain but does not explain most acquired stenosis.\n**D. דלקת מפרקים שגרונית ( Rheumatoid arthritis ).** The common mechanism here is degenerative narrowing rather than inflammatory arthritis.\n\nTrap: Paget disease can affect the spine, but a possible cause is not necessarily the most common one.\n\nReference · Hazzard 8e, ch. 102, AccessMedicine pp. 3, 6–8, 14–15.",
+    "explanation": "**Degenerative narrowing commonly causes acquired lumbar stenosis with symptoms relieved by forward flexion.**\n\n**A. Ankylosing spondylitis.** An inflammatory spinal disorder is less typical of this acquired degenerative pattern.\n**B. אוסטיאוארתריטיס ( Degenerative Arthritis ).** Degenerative changes in the facets, discs and ligaments commonly narrow the lumbar canal.\n**C. מחלת פאג'ט של העצם (Paget disease of bone ).** This is a possible systemic cause of back pain but does not explain most acquired stenosis.\n**D. דלקת מפרקים שגרונית ( Rheumatoid arthritis ).** The common mechanism here is degenerative narrowing rather than inflammatory arthritis.\n\nTrap: Paget disease can affect the spine, but a possible cause is not necessarily the most common one.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1632, 1636.",
     "ref": "Hazzard 7e · p. 1884",
     "images": [
       "data/mcq/images/2447fa7b7c6ea1e3c470.png"
@@ -188294,7 +188294,7 @@
         ]
       },
       {
-        "text": "\nTrap: Paget disease can affect the spine, but a possible cause is not necessarily the most common one.\n\nReference · Hazzard 8e, ch. 102, AccessMedicine pp. 3, 6–8, 14–15."
+        "text": "\nTrap: Paget disease can affect the spine, but a possible cause is not necessarily the most common one.\n\nReference · Hazzard 8e, Ch. 102, pp. 1630, 1632, 1636."
       }
     ]
   },
@@ -188500,7 +188500,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The changing ventricular complexes suggest a polymorphic arrhythmia. Citalopram has a prominent dose-related QT warning.**\n\n**A. Citralopam ( ציפרמיל).** Prolonged repolarization can predispose to torsades de pointes. The older-adult ceiling is 20 mg daily.\n**B. Duloxetine ( סימבלטה).** Its typical adverse effects include dry mouth and urinary hesitancy. It lacks the same dose-specific QT warning.\n**C. Bupropion Hydrobromide (וולבוטרין).** QT changes have been described in overdose, a different setting from routine treatment.\n**D. Hypericum perforatum ( רמוטיב).** The more specific match to dose-related QT prolongation among these treatments is citalopram.\n\nTrap: Bupropion overdose can affect the tracing, but the history gives no evidence of overdose.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 24–26, Table 60-9, and ACLP How To Guide on QT prolongation, pp. 3–5.",
+    "explanation": "**The changing ventricular complexes suggest a polymorphic arrhythmia. Citalopram has a prominent dose-related QT warning.**\n\n**A. Citralopam ( ציפרמיל).** Prolonged repolarization can predispose to torsades de pointes. The older-adult ceiling is 20 mg daily.\n**B. Duloxetine ( סימבלטה).** Its typical adverse effects include dry mouth and urinary hesitancy. It lacks the same dose-specific QT warning.\n**C. Bupropion Hydrobromide (וולבוטרין).** QT changes have been described in overdose, a different setting from routine treatment.\n**D. Hypericum perforatum ( רמוטיב).** The more specific match to dose-related QT prolongation among these treatments is citalopram.\n\nTrap: Bupropion overdose can affect the tracing, but the history gives no evidence of overdose.\n\nReference · Hazzard 8e, Ch. 60, p. 929, Table 60-9; ACLP How To Guide on QT prolongation, pp. 3–5.",
     "ref": "Hazzard 7e · p. 1078",
     "images": [
       "data/mcq/images/dbf28bc657ff74dd2edf.png"
@@ -188574,7 +188574,7 @@
         ]
       },
       {
-        "text": "\nTrap: Bupropion overdose can affect the tracing, but the history gives no evidence of overdose.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 24–26, Table 60-9, and ACLP How To Guide on QT prolongation, pp. 3–5."
+        "text": "\nTrap: Bupropion overdose can affect the tracing, but the history gives no evidence of overdose.\n\nReference · Hazzard 8e, Ch. 60, p. 929, Table 60-9; ACLP How To Guide on QT prolongation, pp. 3–5."
       }
     ]
   },
@@ -189591,7 +189591,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**An extracardiac finding can suggest transthyretin deposition in a patient with possible heart failure. Carpal tunnel syndrome is the most informative clue here.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** Reduced systolic function has many causes, including her known coronary disease. It does not identify amyloid deposition.\n**B. היותה אישה.** Sex alone does not distinguish an infiltrative cause from the other causes of dyspnea in this patient.\n**C. CARPAL TUNNEL SYNDROME.** Median nerve compression, particularly when bilateral, is a recognized extracardiac warning sign for transthyretin amyloidosis.\n**D. חוסר עליה של BNP.** A disproportionately high natriuretic peptide concentration would arouse suspicion. A value within the stated range supplies no such clue.\n\nTrap: An abnormal ejection fraction draws attention because it is a cardiac measurement. The nerve compression history is more distinctive.\n\nKey note: All four choices receive credit. Only the carpal tunnel history supplies a specific warning sign among these findings.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35 and Hazzard 8e, ch. 76, AccessMedicine pp. 20–22.",
+    "explanation": "**An extracardiac finding can suggest transthyretin deposition in a patient with possible heart failure. Carpal tunnel syndrome is the most informative clue here.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** Reduced systolic function has many causes, including her known coronary disease. It does not identify amyloid deposition.\n**B. היותה אישה.** Sex alone does not distinguish an infiltrative cause from the other causes of dyspnea in this patient.\n**C. CARPAL TUNNEL SYNDROME.** Median nerve compression, particularly when bilateral, is a recognized extracardiac warning sign for transthyretin amyloidosis.\n**D. חוסר עליה של BNP.** A disproportionately high natriuretic peptide concentration would arouse suspicion. A value within the stated range supplies no such clue.\n\nTrap: An abnormal ejection fraction draws attention because it is a cardiac measurement. The nerve compression history is more distinctive.\n\nKey note: All four choices receive credit, but only the carpal tunnel history points to a specific warning sign in the guideline table. Bilateral involvement is especially suggestive.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35; Hazzard 8e, Ch. 76, pp. 1174–1175.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -189658,7 +189658,7 @@
         ]
       },
       {
-        "text": "\nTrap: An abnormal ejection fraction draws attention because it is a cardiac measurement. The nerve compression history is more distinctive.\n\nKey note: All four choices receive credit. Only the carpal tunnel history supplies a specific warning sign among these findings.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35 and Hazzard 8e, ch. 76, AccessMedicine pp. 20–22."
+        "text": "\nTrap: An abnormal ejection fraction draws attention because it is a cardiac measurement. The nerve compression history is more distinctive.\n\nKey note: All four choices receive credit, but only the carpal tunnel history points to a specific warning sign in the guideline table. Bilateral involvement is especially suggestive.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35; Hazzard 8e, Ch. 76, pp. 1174–1175."
       }
     ]
   },
@@ -189678,7 +189678,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Choose blood pressure treatment that also improves outcomes in the accompanying illness. An angiotensin-converting enzyme inhibitor is a strong choice after myocardial infarction.**\n\n**A. סוכרת- BETA BLOCKERS.** Diabetes alone is no compelling reason for a beta blocker. Coronary disease or systolic dysfunction can supply one.\n**B. אי ספיקת כליות כרונית - DIURETICS.** A diuretic can help with fluid excess, but renin–angiotensin blockade also reduces proteinuria in appropriate patients.\n**C. אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Some agents slow the heart and depress contraction, so heart failure alone does not favor the whole class.\n**D. מצב לאחר אוטם שריר הלב- ANGIOTENSIN COVERTIN ENZYME INHIBITORS.** These drugs lower pressure and improve survival after infarction, particularly with impaired ventricular function or heart failure.\n\nTrap: Kidney disease often causes fluid retention, making a diuretic attractive. The presence of kidney disease alone does not establish congestion.\n\nReference · Hazzard 8e, ch. 74, AccessMedicine p. 15, ch. 79, AccessMedicine p. 15, ch. 83, p. 5 and ch. 76, p. 44.",
+    "explanation": "**Choose blood pressure treatment that also improves outcomes in the accompanying illness. An angiotensin-converting enzyme inhibitor is a strong choice after myocardial infarction.**\n\n**A. סוכרת- BETA BLOCKERS.** Diabetes alone is no compelling reason for a beta blocker. Coronary disease or systolic dysfunction can supply one.\n**B. אי ספיקת כליות כרונית - DIURETICS.** A diuretic can help with fluid excess, but renin–angiotensin blockade also reduces proteinuria in appropriate patients.\n**C. אי ספיקת לב- CALCIUM CHANNEL BLOCKERS.** Some agents slow the heart and depress contraction, so heart failure alone does not favor the whole class.\n**D. מצב לאחר אוטם שריר הלב- ANGIOTENSIN COVERTIN ENZYME INHIBITORS.** These drugs lower pressure and improve survival after infarction, particularly with impaired ventricular function or heart failure.\n\nTrap: Kidney disease often causes fluid retention, making a diuretic attractive. The presence of kidney disease alone does not establish congestion.\n\nReference · Hazzard 8e, Ch. 74, p. 1143; Ch. 79, p. 1226; Ch. 83, p. 1279; Ch. 76, p. 1187.",
     "ref": "GRS — Hypertension — Table 1",
     "images": [],
     "topic": 19,
@@ -189745,7 +189745,7 @@
         ]
       },
       {
-        "text": "\nTrap: Kidney disease often causes fluid retention, making a diuretic attractive. The presence of kidney disease alone does not establish congestion.\n\nReference · Hazzard 8e, ch. 74, AccessMedicine p. 15, ch. 79, AccessMedicine p. 15, ch. 83, p. 5 and ch. 76, p. 44."
+        "text": "\nTrap: Kidney disease often causes fluid retention, making a diuretic attractive. The presence of kidney disease alone does not establish congestion.\n\nReference · Hazzard 8e, Ch. 74, p. 1143; Ch. 79, p. 1226; Ch. 83, p. 1279; Ch. 76, p. 1187."
       }
     ]
   },
@@ -189951,7 +189951,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Stable kidney disease can cause mild anemia through reduced erythropoietin production. At a hemoglobin of 11.1 g/dL, monitoring while assessing reversible causes is reasonable.**\n\n**A. למטופל אנמיה משנית לאי ספיקה כלייתית ומומלץ להתחיל טיפול בתכשיר אריתרופוייטין.** In nondialysis kidney disease, treatment is individualized by symptoms and usually considered at a much lower hemoglobin, around 8.5–10 g/dL.\n**B. למטופל אנמיה מחסר ברזל ומומלץ טיפול בברזל תוך ורידי.** Serum iron is low, but ferritin is 354 ng/mL and transferrin is low. Assess iron availability before assuming absolute deficiency.\n**C. למטופל אנמיה משנית לאי ספיקה כלייתית ואין צורך בטיפול תרופתי בשלב זה.** The kidney disease is stable, other cell counts are preserved and the vitamin results are within range. Follow the blood count and iron indices.\n**D. יש צורך בהמשך ברור אנמיה על ידי בדיקת מח עצם.** An invasive marrow study is more appropriate when initial testing suggests a hematologic malignancy or leaves a concerning unexplained anemia.\n\nTrap: A low serum iron draws attention to iron deficiency. The low transferrin and raised ferritin make an isolated low value misleading.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine p. 30, ch. 94, p. 11 and KDIGO 2026 anemia guideline, PDF pp. 19, 96, Appendix Figure 2.",
+    "explanation": "**Stable kidney disease can cause mild anemia through reduced erythropoietin production. At a hemoglobin of 11.1 g/dL, monitoring while assessing reversible causes is reasonable.**\n\n**A. למטופל אנמיה משנית לאי ספיקה כלייתית ומומלץ להתחיל טיפול בתכשיר אריתרופוייטין.** In nondialysis kidney disease, treatment is individualized by symptoms and usually considered at a much lower hemoglobin, around 8.5–10 g/dL.\n**B. למטופל אנמיה מחסר ברזל ומומלץ טיפול בברזל תוך ורידי.** Serum iron is low, but ferritin is 354 ng/mL and transferrin is low. Assess iron availability before assuming absolute deficiency.\n**C. למטופל אנמיה משנית לאי ספיקה כלייתית ואין צורך בטיפול תרופתי בשלב זה.** The kidney disease is stable, other cell counts are preserved and the vitamin results are within range. Follow the blood count and iron indices.\n**D. יש צורך בהמשך ברור אנמיה על ידי בדיקת מח עצם.** An invasive marrow study is more appropriate when initial testing suggests a hematologic malignancy or leaves a concerning unexplained anemia.\n\nTrap: A low serum iron draws attention to iron deficiency. The low transferrin and raised ferritin make an isolated low value misleading.\n\nReference · Hazzard 8e, Ch. 83, p. 1294; Ch. 94, p. 1480; KDIGO 2026 anemia guideline, PDF pp. 19, 96, Appendix Figure 2.",
     "ref": "GRS — Nephrology — Chronic Kidney Disease",
     "images": [],
     "topic": 25,
@@ -190101,7 +190101,7 @@
         ]
       },
       {
-        "text": "\nTrap: A low serum iron draws attention to iron deficiency. The low transferrin and raised ferritin make an isolated low value misleading.\n\nReference · Hazzard 8e, ch. 83, AccessMedicine p. 30, ch. 94, p. 11 and KDIGO 2026 anemia guideline, PDF pp. 19, 96, Appendix Figure 2."
+        "text": "\nTrap: A low serum iron draws attention to iron deficiency. The low transferrin and raised ferritin make an isolated low value misleading.\n\nReference · Hazzard 8e, Ch. 83, p. 1294; Ch. 94, p. 1480; KDIGO 2026 anemia guideline, PDF pp. 19, 96, Appendix Figure 2."
       }
     ]
   },
@@ -190668,7 +190668,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**After decompensated heart failure with an ejection fraction of 30%, review drugs that improve survival once the patient is stable. Both adding spironolactone and choosing carvedilol address that goal.**\n\n**A. הגבלת שתיה ל- 4 כוסות ליממה, הוספת טיפול ב- SPIRONOLACTONE ומעקב רמות אשלגן.** Spironolactone can improve survival if renal function and potassium permit. Monitor both closely and individualize the fluid limit.\n**B. הגבלת שתיה ל- 8 כוסות ליממה, החלפת ה- PROPRANOLOL ב-CARVEDILOL.** Carvedilol has demonstrated benefit in systolic heart failure. Propranolol is not among the beta blockers with that evidence, and fluid needs depend on congestion.\n**C. הגבלת צריכת מלח עד 1 גרם ליממה והימנעות מביצוע מאמצים.** Extreme restriction can compromise nutrition, while avoiding activity promotes deconditioning. Structured exercise can improve function.\n**D. התחלת טיפול ביתי בעירוי FUROSEMIDE שלוש פעמים בשבוע.** Intravenous dosing can relieve acute congestion when oral absorption is poor. No persistent failure of oral therapy is described.\n\nTrap: The two fixed drinking limits invite a choice based on cup count. Assess volume status separately from the long-term medication decisions.\n\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 26–27, 30, 32–35.",
+    "explanation": "**After decompensated heart failure with an ejection fraction of 30%, review drugs that improve survival once the patient is stable. Both adding spironolactone and choosing carvedilol address that goal.**\n\n**A. הגבלת שתיה ל- 4 כוסות ליממה, הוספת טיפול ב- SPIRONOLACTONE ומעקב רמות אשלגן.** Spironolactone can improve survival if renal function and potassium permit. Monitor both closely and individualize the fluid limit.\n**B. הגבלת שתיה ל- 8 כוסות ליממה, החלפת ה- PROPRANOLOL ב-CARVEDILOL.** Carvedilol has demonstrated benefit in systolic heart failure. Propranolol is not among the beta blockers with that evidence, and fluid needs depend on congestion.\n**C. הגבלת צריכת מלח עד 1 גרם ליממה והימנעות מביצוע מאמצים.** Extreme restriction can compromise nutrition, while avoiding activity promotes deconditioning. Structured exercise can improve function.\n**D. התחלת טיפול ביתי בעירוי FUROSEMIDE שלוש פעמים בשבוע.** Intravenous dosing can relieve acute congestion when oral absorption is poor. No persistent failure of oral therapy is described.\n\nTrap: The two fixed drinking limits invite a choice based on cup count. Assess volume status separately from the long-term medication decisions.\n\nReference · Hazzard 8e, Ch. 76, pp. 1176–1179, 1181–1182.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -190743,7 +190743,7 @@
         "text": "\nTrap: The two fixed drinking limits invite a choice based on cup count. Assess volume status separately from the long-term medication decisions."
       },
       {
-        "text": "\nReference · Hazzard 8e, ch. 76, AccessMedicine pp. 26–27, 30, 32–35."
+        "text": "\nReference · Hazzard 8e, Ch. 76, pp. 1176–1179, 1181–1182."
       }
     ]
   },
@@ -190856,7 +190856,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Involuntary bladder contractions are common with aging and occur in a substantial share of incontinent older adults.**\n\n**A. רוב הקשישים עם אי שליטה על שתן סובלים מהתכווצויות לא רצוניות של השלפוחית (involuntary bladder contractions).** These occur in about 40%–75% of older adults with leakage. They are common, although estimates vary.\n**B. שאריות שתן לאחר ריקון ( residual urine volume) יורדת עם הגיל.** Residual volume generally increases with age.\n**C. קיבולת השלפוחית (functional bladder capacity ) עולה עם הגיל.** Functional bladder capacity tends to decrease.\n**D. בנשים בנות 80 ומעלה יש עליה בסיכון לאי שליטה על שתן ככל שעברו יותר לידות.** The association between childbirth and incontinence weakens after age 65.\n\nTrap: Repeated childbirth is a familiar risk factor earlier in life, but its association weakens in older women.\n\nReference · Hazzard 8e, ch. 47, AccessMedicine p. 4.",
+    "explanation": "**Involuntary bladder contractions are common with aging and occur in a substantial share of incontinent older adults.**\n\n**A. רוב הקשישים עם אי שליטה על שתן סובלים מהתכווצויות לא רצוניות של השלפוחית (involuntary bladder contractions).** These occur in about 40%–75% of older adults with leakage. They are common, although estimates vary.\n**B. שאריות שתן לאחר ריקון ( residual urine volume) יורדת עם הגיל.** Residual volume generally increases with age.\n**C. קיבולת השלפוחית (functional bladder capacity ) עולה עם הגיל.** Functional bladder capacity tends to decrease.\n**D. בנשים בנות 80 ומעלה יש עליה בסיכון לאי שליטה על שתן ככל שעברו יותר לידות.** The association between childbirth and incontinence weakens after age 65.\n\nTrap: Repeated childbirth is a familiar risk factor earlier in life, but its association weakens in older women.\n\nReference · Hazzard 8e, Ch. 47, p. 701.",
     "ref": "Hazzard 7e · p. 802-804",
     "images": [],
     "topic": 11,
@@ -190933,7 +190933,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeated childbirth is a familiar risk factor earlier in life, but its association weakens in older women.\n\nReference · Hazzard 8e, ch. 47, AccessMedicine p. 4."
+        "text": "\nTrap: Repeated childbirth is a familiar risk factor earlier in life, but its association weakens in older women.\n\nReference · Hazzard 8e, Ch. 47, p. 701."
       }
     ]
   },
@@ -191048,7 +191048,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The 1990 classification of giant cell arteritis requires three of five findings. Tenderness over the temporal artery is one of them.**\n\n**A. ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** The expected pattern is predominantly mononuclear infiltration or granulomatous inflammation, often with multinucleated giant cells.\n**B. CRP מוגבר פי 3 מהנורמה.** The inflammatory marker in these criteria is an erythrocyte sedimentation rate of at least 50 mm in the first hour.\n**C. לויקופניה.** A low white cell count is outside the five findings. Age at onset of at least 50 years and a new headache are two others.\n**D. רגישות במישוש סביב העורק הטמפורלי.** Localized tenderness or reduced pulsation qualifies if unrelated to cervical arterial atherosclerosis.\n\nTrap: “Polynuclear” sounds like “multinucleated giant cells.” The first term does not describe the required pattern of arterial inflammation.\n\nKey note: All four responses receive credit, although only the temporal artery examination finding matches the specified criteria.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 30, Table 100-5.",
+    "explanation": "**The 1990 classification of giant cell arteritis requires three of five findings. Tenderness over the temporal artery is one of them.**\n\n**A. ממצאים בביופסיה של העורק הטמפורלי עם הסננת תאים פולינוקלארים.** The expected pattern is predominantly mononuclear infiltration or granulomatous inflammation, often with multinucleated giant cells.\n**B. CRP מוגבר פי 3 מהנורמה.** The inflammatory marker in these criteria is an erythrocyte sedimentation rate of at least 50 mm in the first hour.\n**C. לויקופניה.** A low white cell count is outside the five findings. Age at onset of at least 50 years and a new headache are two others.\n**D. רגישות במישוש סביב העורק הטמפורלי.** Localized tenderness or reduced pulsation qualifies if unrelated to cervical arterial atherosclerosis.\n\nTrap: “Polynuclear” sounds like “multinucleated giant cells.” The first term does not describe the required pattern of arterial inflammation.\n\nKey note: All four responses receive credit, although only the temporal artery examination finding matches the specified criteria.\n\nReference · Hazzard 8e, Ch. 100, p. 1605, Table 100-5.",
     "ref": "GRS — Rheumatology",
     "images": [],
     "topic": 54,
@@ -191115,7 +191115,7 @@
         ]
       },
       {
-        "text": "\nTrap: “Polynuclear” sounds like “multinucleated giant cells.” The first term does not describe the required pattern of arterial inflammation.\n\nKey note: All four responses receive credit, although only the temporal artery examination finding matches the specified criteria.\n\nReference · Hazzard 8e, ch. 100, AccessMedicine p. 30, Table 100-5."
+        "text": "\nTrap: “Polynuclear” sounds like “multinucleated giant cells.” The first term does not describe the required pattern of arterial inflammation.\n\nKey note: All four responses receive credit, although only the temporal artery examination finding matches the specified criteria.\n\nReference · Hazzard 8e, Ch. 100, p. 1605, Table 100-5."
       }
     ]
   },
@@ -191489,7 +191489,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The risk of prolonged cardiac repolarization limits citalopram dosing in older adults.**\n\n**A. מינון גבוה של התרופה יכולה לגרום לעלייה בערכי לחץ דם.** Dose-related hypertension is more characteristic of venlafaxine.\n**B. מינון גבוה של התרופה יכול לגרום לאגירת נוזלים והגברת תאבון.** Increased appetite is more typical of mirtazapine. This combination does not explain the dose limit.\n**C. מינון גבוה יכול לגרום להפרעת קצב.** Citalopram above 20 mg daily can prolong the corrected QT interval and increase arrhythmia risk.\n**D. עלית במינון של התרופה מעלה סיכון לשבר.** Fall risk merits attention during antidepressant therapy, but it does not explain this specific ceiling.\n\nTrap: Fractures are an important geriatric concern, but the specific dose ceiling addresses cardiac rhythm.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 24–25, Table 60-9 (printed p. 929).",
+    "explanation": "**The risk of prolonged cardiac repolarization limits citalopram dosing in older adults.**\n\n**A. מינון גבוה של התרופה יכולה לגרום לעלייה בערכי לחץ דם.** Dose-related hypertension is more characteristic of venlafaxine.\n**B. מינון גבוה של התרופה יכול לגרום לאגירת נוזלים והגברת תאבון.** Increased appetite is more typical of mirtazapine. This combination does not explain the dose limit.\n**C. מינון גבוה יכול לגרום להפרעת קצב.** Citalopram above 20 mg daily can prolong the corrected QT interval and increase arrhythmia risk.\n**D. עלית במינון של התרופה מעלה סיכון לשבר.** Fall risk merits attention during antidepressant therapy, but it does not explain this specific ceiling.\n\nTrap: Fractures are an important geriatric concern, but the specific dose ceiling addresses cardiac rhythm.\n\nReference · Hazzard 8e, Ch. 60, p. 929, Table 60-9.",
     "ref": "Hazzard 7e · p. 956-957",
     "images": [],
     "topic": 8,
@@ -191561,7 +191561,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fractures are an important geriatric concern, but the specific dose ceiling addresses cardiac rhythm.\n\nReference · Hazzard 8e, ch. 60, AccessMedicine pp. 24–25, Table 60-9 (printed p. 929)."
+        "text": "\nTrap: Fractures are an important geriatric concern, but the specific dose ceiling addresses cardiac rhythm.\n\nReference · Hazzard 8e, Ch. 60, p. 929, Table 60-9."
       }
     ]
   },
@@ -191846,7 +191846,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Prolonged acid suppression has been linked to intestinal infection, fractures and kidney injury. Worsening chronic obstructive pulmonary disease is the exception here.**\n\n**A. החמרת COPD.** Concern about community-acquired pneumonia addresses a different respiratory outcome from an exacerbation of chronic airflow obstruction.\n**B. אי ספיקה כלייתית.** Proton pump inhibitors can cause acute interstitial nephritis, which may reduce kidney function.\n**C. זיהום ב- Clostridium difficile.** Reduced gastric acidity alters the barrier to enteric pathogens and is associated with increased infection risk.\n**D. שברים בעצמות.** Long-term use has been associated with fractures of the hip, wrist or spine, particularly with repeated daily dosing.\n\nTrap: A possible association with pneumonia makes the pulmonary choice sound familiar. A lung infection and deterioration in underlying obstructive disease are distinct outcomes.\n\nReference · Hazzard 8e, ch. 85, AccessMedicine p. 14 and ch. 83, AccessMedicine pp. 18–19.",
+    "explanation": "**Prolonged acid suppression has been linked to intestinal infection, fractures and kidney injury. Worsening chronic obstructive pulmonary disease is the exception here.**\n\n**A. החמרת COPD.** Concern about community-acquired pneumonia addresses a different respiratory outcome from an exacerbation of chronic airflow obstruction.\n**B. אי ספיקה כלייתית.** Proton pump inhibitors can cause acute interstitial nephritis, which may reduce kidney function.\n**C. זיהום ב- Clostridium difficile.** Reduced gastric acidity alters the barrier to enteric pathogens and is associated with increased infection risk.\n**D. שברים בעצמות.** Long-term use has been associated with fractures of the hip, wrist or spine, particularly with repeated daily dosing.\n\nTrap: A possible association with pneumonia makes the pulmonary choice sound familiar. A lung infection and deterioration in underlying obstructive disease are distinct outcomes.\n\nReference · Hazzard 8e, Ch. 85, pp. 1322–1323; Ch. 83, p. 1287.",
     "ref": "GRS — Gastroenterology — Gastroesophageal Reflux",
     "images": [],
     "topic": 8,
@@ -191913,7 +191913,7 @@
         ]
       },
       {
-        "text": "\nTrap: A possible association with pneumonia makes the pulmonary choice sound familiar. A lung infection and deterioration in underlying obstructive disease are distinct outcomes.\n\nReference · Hazzard 8e, ch. 85, AccessMedicine p. 14 and ch. 83, AccessMedicine pp. 18–19."
+        "text": "\nTrap: A possible association with pneumonia makes the pulmonary choice sound familiar. A lung infection and deterioration in underlying obstructive disease are distinct outcomes.\n\nReference · Hazzard 8e, Ch. 85, pp. 1322–1323; Ch. 83, p. 1287."
       }
     ],
     "sourceOptionOrder": true
@@ -192209,7 +192209,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**For an unstable osteoarthritic knee, a suitable brace can improve stability and lower fall risk.**\n\n**A. ירידה במשקל עוזרת רק בירידה של מעל 10% מהמשקל.** Smaller reductions can improve symptoms. A realistic initial goal can be just over 5%.\n**B. קירור מקומי עם קרח יעיל בהפחתת כאב ודלקת אם הטיפול נמשך 30 דקות לפחות בכל פעם.** Cold packs should be limited to 20 minutes per application.\n**C. יש להדריך את החולה להשתמש במקל הליכה ביד של אותו צד של הרגל הפגועה.** Holding the cane in the opposite hand reduces joint loading.\n**D. שימוש בסד ברך (knee brace ) מייצב את הברך ומונע נפילות.** A tibiofemoral brace can improve walking and reduce instability, particularly with varus or valgus laxity.\n\nTrap: Using a cane beside the sore knee feels intuitive, but the opposite side provides better unloading.\n\nReference · Hazzard 8e, ch. 52, AccessMedicine pp. 10, 13–14.",
+    "explanation": "**For an unstable osteoarthritic knee, a suitable brace can improve stability and lower fall risk.**\n\n**A. ירידה במשקל עוזרת רק בירידה של מעל 10% מהמשקל.** Smaller reductions can improve symptoms. A realistic initial goal can be just over 5%.\n**B. קירור מקומי עם קרח יעיל בהפחתת כאב ודלקת אם הטיפול נמשך 30 דקות לפחות בכל פעם.** Cold packs should be limited to 20 minutes per application.\n**C. יש להדריך את החולה להשתמש במקל הליכה ביד של אותו צד של הרגל הפגועה.** Holding the cane in the opposite hand reduces joint loading.\n**D. שימוש בסד ברך (knee brace ) מייצב את הברך ומונע נפילות.** A tibiofemoral brace can improve walking and reduce instability, particularly with varus or valgus laxity.\n\nTrap: Using a cane beside the sore knee feels intuitive, but the opposite side provides better unloading.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–787.",
     "ref": "Hazzard 7e · p. 1795-1796",
     "images": [],
     "topic": 16,
@@ -192281,7 +192281,7 @@
         ]
       },
       {
-        "text": "\nTrap: Using a cane beside the sore knee feels intuitive, but the opposite side provides better unloading.\n\nReference · Hazzard 8e, ch. 52, AccessMedicine pp. 10, 13–14."
+        "text": "\nTrap: Using a cane beside the sore knee feels intuitive, but the opposite side provides better unloading.\n\nReference · Hazzard 8e, Ch. 52, pp. 785–787."
       }
     ]
   },
@@ -193387,7 +193387,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Starting a statin for primary prevention after age 75 requires individual assessment. The 86-year-old smoker has risk factors but no stated vascular disease or diabetes.**\n\n**A. בן 86, ברקע יתר לחץ דם ועישון.** A statin can still be reasonable after discussing benefit and burden. Evidence is limited for routinely starting one in this age group.\n**B. בת 89 לאחר אוטם והכנסת תומכן.** Established coronary disease makes this secondary prevention, for which benefits extend to older adults.\n**C. בן 75, עם סוכרת מאוזנת.** He is within the 40–75 age group for which diabetes supports statin therapy even without a previous vascular event.\n**D. בת 79, עם PVD.** Atherosclerotic peripheral arterial disease is established vascular disease, so statin treatment serves secondary prevention.\n\nTrap: Choosing the oldest patient overlooks her infarction. A history of vascular disease changes the reason for treatment.\n\nReference · Hazzard 8e, ch. 74, AccessMedicine pp. 12–13 and American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19.",
+    "explanation": "**Starting a statin for primary prevention after age 75 requires individual assessment. The 86-year-old smoker has risk factors but no stated vascular disease or diabetes.**\n\n**A. בן 86, ברקע יתר לחץ דם ועישון.** A statin can still be reasonable after discussing benefit and burden. Evidence is limited for routinely starting one in this age group.\n**B. בת 89 לאחר אוטם והכנסת תומכן.** Established coronary disease makes this secondary prevention, for which benefits extend to older adults.\n**C. בן 75, עם סוכרת מאוזנת.** He is within the 40–75 age group for which diabetes supports statin therapy even without a previous vascular event.\n**D. בת 79, עם PVD.** Atherosclerotic peripheral arterial disease is established vascular disease, so statin treatment serves secondary prevention.\n\nTrap: Choosing the oldest patient overlooks her infarction. A history of vascular disease changes the reason for treatment.\n\nReference · Hazzard 8e, Ch. 74, p. 1141; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19.",
     "ref": "GRS — Cardiovascular Disease",
     "images": [],
     "topic": 17,
@@ -193454,7 +193454,7 @@
         ]
       },
       {
-        "text": "\nTrap: Choosing the oldest patient overlooks her infarction. A history of vascular disease changes the reason for treatment.\n\nReference · Hazzard 8e, ch. 74, AccessMedicine pp. 12–13 and American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19."
+        "text": "\nTrap: Choosing the oldest patient overlooks her infarction. A history of vascular disease changes the reason for treatment.\n\nReference · Hazzard 8e, Ch. 74, p. 1141; American Diabetes Association, Standards of Medical Care in Diabetes 2020, pp. S111, S117, recommendation 10.19."
       }
     ]
   },
@@ -239913,7 +239913,7 @@
       0
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**After a flatus tube and correction of potassium and magnesium, persistent colonic pseudo-obstruction is treated with neostigmine if there is no cardiac contraindication, then endoscopic decompression.**\n\n**A. Neostigmine (Mestinon).** Neostigmine is the next step once decompression and electrolyte correction fail, provided there is no cardiac contraindication; Mestinon, the brand named, is pyridostigmine, a related cholinesterase inhibitor.\n**B. Polyethylene Glycol (Normalax).** Polyethylene glycol is given after the dilatation resolves to reduce recurrence, rather than to treat the acute dilatation.\n**C. Bisacodyl (Laxadine) בכדורים.** Oral bisacodyl is a stimulant for chronic constipation and is not part of the staged treatment of pseudo-obstruction.\n**D. Bisacodyl (Laxadine) בנרות.** Bisacodyl suppositories treat rectal outlet delay when glycerin fails, rather than a dilated colon.\n\nTrap: Polyethylene glycol is tempting for a constipated, distended bowel, but it is given after resolution to prevent recurrence, whereas neostigmine treats the dilatation.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1377.",
+    "explanation": "**After a flatus tube and correction of potassium and magnesium, persistent colonic pseudo-obstruction is treated with neostigmine if there is no cardiac contraindication, then endoscopic decompression.**\n\n**A. Neostigmine (Mestinon).** Neostigmine is the next step once the rectal flatus tube and potassium and magnesium correction fail, provided there is no cardiac contraindication; Mestinon, the brand named, is pyridostigmine, a related cholinesterase inhibitor.\n**B. Polyethylene Glycol (Normalax).** Polyethylene glycol is given after the dilatation resolves to reduce recurrence, rather than to treat the acute dilatation.\n**C. Bisacodyl (Laxadine) בכדורים.** Oral bisacodyl is a stimulant for chronic constipation and is not part of the staged treatment of pseudo-obstruction.\n**D. Bisacodyl (Laxadine) בנרות.** Bisacodyl suppositories treat rectal outlet delay when glycerin fails, rather than a dilated colon.\n\nTrap: Polyethylene glycol is tempting for a constipated, distended bowel, but it is given after resolution to prevent recurrence, whereas neostigmine treats the dilatation.\n\nReference · Hazzard 8e, ch. 87, pp. 1362, 1377.",
     "ref": "Hazzard 8e · p. 1362",
     "images": [
       "data/mcq/images/1242108888470144002a.png"
@@ -239933,7 +239933,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Neostigmine (Mestinon).** Neostigmine is the next step once decompression and electrolyte correction fail, provided there is no cardiac contraindication; Mestinon, the brand named, is pyridostigmine, a related cholinesterase inhibitor."
+          "body": ". Neostigmine (Mestinon).** Neostigmine is the next step once the rectal flatus tube and potassium and magnesium correction fail, provided there is no cardiac contraindication; Mestinon, the brand named, is pyridostigmine, a related cholinesterase inhibitor."
         }
       ],
       [
