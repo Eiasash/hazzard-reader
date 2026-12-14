@@ -18,11 +18,11 @@ In **vision**, acuity declines with cataract, glaucoma, and macular degeneration
 
 ### Motor, sensory, gait and reflexes
 
-Muscle bulk declines mainly in intrinsic hand, foot, and shoulder girdle muscles. Electrophysiologic studies show type II fibre atrophy and denervation. Weak abdominal muscles accentuate lumbar lordosis and low back pain. Mild bradykinesia or dysmetria can also appear on coordination testing.
+Muscle bulk declines mainly in intrinsic hand, foot, and shoulder girdle muscles. Electrophysiologic studies show denervation, and muscle biopsy shows type II fibre atrophy. Weak abdominal muscles may accentuate lumbar lordosis and contribute to low back pain. Mild bradykinesia or dysmetria can also appear on coordination testing.
 
 **Vibration sense** declines most in the legs, progressing from toe to ankle and knee. Mild swaying can occur on the Romberg test. Pain and temperature perception also diminish mildly with age.
 
-Tandem, heel, and toe walking become harder with age, yet postural righting reflexes remain adequate. Spontaneous falls are not normal aging and suggest disease such as Parkinson disease. Medication adverse effects and interactions are major contributors to falls. The **Achilles reflex** is most often reduced or absent, while other reflexes remain present at lower amplitude.
+Tandem, heel, and toe walking become harder with age, yet many older adults keep adequate postural righting reflexes. Spontaneous falls are not normal aging and suggest disease such as Parkinson disease. Medication adverse effects and interactions are major contributors to falls. The **Achilles reflex** is most often reduced or absent, while other reflexes remain present at lower amplitude.
 
 ### Pathologic signs and testing precautions
 
@@ -42,7 +42,7 @@ When a patient reports memory loss, ask for specific examples. Examples include 
 
 ### Arousal states and altered consciousness
 
-Altered alertness usually reflects an underlying, treatable medical illness and should never be attributed to aging. Decreasing arousal forms a continuum from drowsiness to unresponsiveness.
+Altered alertness always signals an underlying medical illness, which is almost always treatable, and should never be attributed to aging. Decreasing arousal forms a continuum from drowsiness to unresponsiveness.
 
 **Levels of arousal and their defining clinical features**
 
@@ -77,13 +77,13 @@ Always document arousal before recording a cognitive score. An inattentive or dr
 
 ## Appearance, emotion, behavior and movement
 
-Observation begins during the interview by watching posture, eye contact, orientation to voice, and spontaneous bilateral limb use. Grooming or dressing only one side suggests spatial neglect. Compare current appearance with baseline habits (<a href="?chapter=9#book-table-9-2">Table 9-2</a>).
+Observation begins during the interview by watching posture, eye contact, orientation to voice, and spontaneous bilateral limb use. Grooming or dressing only one side suggests spatial neglect. Compare current appearance with baseline habits.
 
 A disheveled appearance suggests dementia, delirium, frontal lobe dysfunction, schizophrenia, or psychotic depression. Flamboyant grooming raises concern for mania or frontal dysfunction. Parkinson disease produces a flexed posture, whereas **progressive supranuclear palsy (PSP)** produces an extended, rigid posture.
 
 ### Mood, affect and behavior
 
-Depression is the most common mood disorder in older adults. Screen for medical, neurologic, and drug-induced contributors alongside primary psychiatric illness. Common causes of depression include:
+Depression is the most common mood disorder in older adults. Screen for medical, neurologic, and drug-induced contributors alongside primary psychiatric illness. Common causes of depression (<a href="?chapter=9#book-table-9-2">Table 9-2</a>) include:
 
 - Bereavement, insomnia, head trauma, or substance intoxication and withdrawal
 - Stroke, epilepsy, multiple sclerosis, or hypothyroidism
@@ -136,7 +136,7 @@ Judge spontaneous speech by rate, rhythm, volume, latency, and prosody. Accelera
 
 ### Fluent versus nonfluent aphasia
 
-Fluent aphasias show normal or excessive output, preserved melody, low informational content, and poor insight. Patients often produce phonemic or semantic paraphasias. Nonfluent aphasias show sparse, effortful, telegraphic output, agrammatism, and poor initiation. Insight remains intact with frustration, though swearing and well-learned singing may persist.
+Fluent aphasias show normal or excessive output, preserved melody, low informational content, and poor insight. Patients may produce phonemic or semantic paraphasias. Nonfluent aphasias show sparse, effortful, telegraphic output, agrammatism, and poor initiation. Insight remains intact with frustration, though swearing and well-learned singing may persist.
 
 **Repetition** separates the aphasia syndromes (<a href="?chapter=9#book-table-9-4">Table 9-4</a>). Normal repetition marks transcortical, pure anomic, and thalamic aphasias; poor repetition marks Broca, Wernicke, conduction, and global aphasias. Always test both command following and sentence repetition. A nonfluent patient who repeats accurately has transcortical motor rather than Broca aphasia.
 
@@ -158,7 +158,7 @@ Fluent aphasias show normal or excessive output, preserved melody, low informati
 
 - **Step 1 — Check repetition:** impaired repetition maps to perisylvian lesions (**Broca, Wernicke, conduction, global**); intact repetition maps to **transcortical**, **pure anomia**, or **thalamic** aphasias.
 - **Step 2 — Split by fluency and comprehension:** nonfluent + good comprehension = Broca (or transcortical motor if repetition is intact); fluent + poor comprehension = Wernicke (or transcortical sensory if repetition is intact); fluent + good comprehension + poor repetition = conduction.
-- **Exam trap:** a nonfluent patient with good comprehension who repeats sentences accurately has **transcortical motor** aphasia (watershed/SMA), not Broca aphasia.
+- **Exam trap:** a nonfluent patient with good comprehension who repeats sentences accurately has **transcortical motor** aphasia (watershed/supplementary motor area), not Broca aphasia.
 
 **Algorithm — bedside localization of major aphasia syndromes (p. 138)**
 
@@ -170,15 +170,15 @@ no: Preserved repetition indicates transcortical motor (nonfluent), transcortica
 
 ### Primary progressive aphasia, comprehension and writing
 
-**Primary progressive aphasia** reflects asymmetric dominant-hemisphere frontotemporal degeneration. Progressive nonfluent aphasia reflects left frontal or frontotemporal atrophy and causes agrammatism, paraphasias, and anomia. Semantic dementia reflects predominant left anterior temporal atrophy. It causes progressive loss of word, object, and person knowledge with visual agnosia.
+**Primary progressive aphasia** reflects asymmetric dominant-hemisphere frontotemporal degeneration. Progressive nonfluent aphasia reflects left frontal or frontotemporal atrophy and causes agrammatism, paraphasias, and anomia. Semantic dementia reflects predominant left anterior temporal atrophy. It causes progressive loss of word, object, and person knowledge, often with visual agnosia.
 
 Confirm adequate hearing, then test comprehension from one-step commands to complex syntax. For example, ask, "If a lion is killed by a tiger, which animal is dead?" Impaired comprehension typically localizes to the left parietotemporal region.
 
 Confirm vision and object recognition before diagnosing anomia or alexia. Failing to name a seen object recognized by touch points to **visual agnosia**.
 
-Most aphasias include alexia, though alexia with or without agraphia can occur in isolation. Mechanical agraphia results from paresis, apraxia, tremor, or chorea. Aphasic or disconnection agraphia reflects **Gerstmann syndrome** or corpus callosum injury. Gerstmann syndrome combines acalculia, agraphia, finger agnosia, and right–left disorientation.
+Most aphasias include alexia, though alexia with or without agraphia can occur in isolation. Mechanical agraphia results from paresis, apraxia, tremor, or chorea. Aphasic agraphia accompanies aphasia, whereas agraphia without aphasia occurs in **Gerstmann syndrome**, alexia with agraphia, and disconnection agraphia from corpus callosum injury. Gerstmann syndrome combines acalculia, agraphia, finger agnosia, and right–left disorientation.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133</a>, <a href="?chapter=9#p137">137–140</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133</a>, <a href="?chapter=9#p137">137–140</a>; Harrison 22e pp. 187, 202</p>
 
 ## Cognitive assessment
 
@@ -194,9 +194,9 @@ Reciting months backward adds a sustained-attention demand because distractible 
 
 Ensure the patient encodes words before testing retention. Immediate repetition and **3-minute** recall of three words is brief. However, high-functioning patients may rely on primacy and recency effects. On a 10-word list, delayed recall of fewer than five words is abnormal.
 
-When free recall fails, offer a category cue or recognition choices to separate retrieval from storage. Improvement with cues indicates a retrieval deficit in frontal–basal ganglia circuitry. Persistent failure despite cues suggests an amnestic storage deficit in hippocampal–thalamic circuitry.
+When free recall fails, offer a category cue or recognition choices to separate retrieval from storage. Improvement with cues points to a retrieval deficit, likely from frontal–basal ganglia circuitry. Persistent failure despite cues suggests an amnestic storage deficit, thought to arise in hippocampal–thalamic circuitry.
 
-Check remote memory using personal and historical events verified by an informant. Organic amnesia spares older remote memories formed before onset. By contrast, psychogenic amnesia often creates patchy gaps for major life events.
+Check remote memory using personal and historical events verified by an informant. Organic amnesia spares older remote memories formed before onset. By contrast, psychogenic amnesia may create patchy gaps for major life events.
 
 ### Orientation, abstraction, judgment, visuospatial skills and calculation
 
@@ -229,16 +229,16 @@ Backward digit span normal | 5 | p. 141
 Backward digit span abnormal (<3) | 3 | p. 141
 ```
 
-Brief informant questionnaires require no special training and capture functional change over time. Endorsing two or more of the eight **AD8** items indicates cognitive dysfunction and warrants formal evaluation. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia. Useful informant tools include:
+Brief informant questionnaires require no special training and capture functional change over time. Endorsing two or more of the eight items on the Eight-Item Interview to Differentiate Aging and Dementia (**AD8**) suggests cognitive dysfunction and warrants formal evaluation. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia. Useful informant tools include:
 
-- Eight-Item Interview to Differentiate Aging and Dementia (AD8) and Quick Dementia Rating System (QDRS)
+- AD8 and Quick Dementia Rating System (QDRS)
 - Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE)
 - Functional Activities Questionnaire (FAQ) and Physical Self-Maintenance Scale
 - Instrumental Activities of Daily Living (IADL) Scale and Barthel index
 
 ### Brief screening tests (not in this chapter)
 
-Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-table-8-4">Table 8-4</a> compares three common tools. Each balances testing time against education and language biases.
+Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-table-8-4">Table 8-4</a> compares seven; three common ones follow. Each balances testing time against education and language biases.
 
 **Cognitive screening tools, administration times, and key biases**
 
@@ -251,7 +251,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 **How to read Mini-Cog, MoCA, and MMSE**
 
 - **Mini-Cog (2–4 min):** fastest screen with minimal language or education bias.
-- **MoCA (10–15 min):** preferred for detecting mild cognitive impairment; normal is ≥26/30 (18–25 mild impairment; add +1 point for ≤12 school years).
+- **MoCA (10–15 min):** designed to detect mild cognitive impairment, with an education bias at ≤12 school years; score cutoffs follow below.
 - **MMSE (7–10 min):** prone to age, education, language, and ceiling biases, so a normal MMSE can miss early impairment in highly educated adults.
 
 > Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years). For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician.
@@ -295,7 +295,7 @@ Any of three indicative biomarkers can replace a second core feature. These biom
 
 Patients with Alzheimer disease typically lack insight into their deficits. By contrast, patients with vascular dementia or DLB often show appropriate concern. Right parietal lobe lesions produce unawareness, neglect, or denial of contralateral deficits.
 
-Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality scale exists, so clinicians use the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)**. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
+Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality rating scale exists, but the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)** can be used in the proper setting. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
 
 <p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a></p>
 
@@ -373,7 +373,7 @@ A central (supranuclear) lesion flattens the contralateral nasolabial fold while
 - Sarcoidosis, neoplasms, trauma, or pregnancy
 - Diabetes-related mononeuropathy, acute intermittent porphyria, lead poisoning, or rarely brainstem infarction
 
-Idiopathic Bell palsy peaks within 48 hours and may cause retroauricular pain, taste loss, and hyperacusis. Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Use artificial tears and night eyelid taping to protect the cornea. Antivirals add benefit only if vesicles appear in the ear canal or palate.
+Idiopathic Bell palsy peaks within 48 hours and may cause retroauricular pain, taste loss, and hyperacusis. Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Use artificial tears and night eyelid taping to protect the cornea. Trials show no added benefit from antivirals, but give one if vesicles appear in the ear canal or palate.
 
 ### Hearing, tinnitus and vertigo
 
@@ -395,7 +395,7 @@ The **spinal accessory nerve (XI)** supplies the upper trapezius and sternocleid
 
 The **hypoglossal nerve (XII)** innervates the tongue, which deviates toward the weak side on protrusion. Lateral tongue atrophy or fasciculations signal lower motor neuron disease. Bilateral spastic tongue weakness occurs in pseudobulbar palsy.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; Harrison 22e pp. 3554–3555</p>
 
 ## Motor examination
 
@@ -426,11 +426,11 @@ Grade **muscle strength** from 0 to 5. Check carefully for gravity movement and 
 - **3/5 (the gravity line):** moves full range against gravity, but collapses against any added resistance.
 - **4/5–5/5 (against resistance):** 4 = overcomes partial resistance (4−/4/4+); 5 = full normal strength. Always check flicker and gravity-eliminated motion before calling paralysis, and localize proximal (myopathy) vs distal (neuropathy).
 
-The **Hoover test** is the most useful bedside sign of functional weakness or malingering. Voluntary hip extension appears weak, yet the weak heel presses down when the opposite hip flexes against resistance.
+The **Hoover test** is the most useful bedside sign of functional weakness. Voluntary hip extension appears weak, yet the weak heel presses down when the opposite hip flexes against resistance.
 
 Tremor is categorized as rest (disappearing with action) or action and postural (<a href="?chapter=9#book-table-9-3">Table 9-3</a>). **Essential tremor** is a usually benign hereditary postural and action tremor affecting arms, legs, head, chin, or voice. It often improves with small amounts of alcohol and worsens with stress. Roughly half of patients have a family history, and standard treatments are beta-blockers (propranolol) and primidone.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137</a>, <a href="?chapter=9#p146">146</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137</a>, <a href="?chapter=9#p146">146</a>; Harrison 22e p. 3509</p>
 
 ## Sensory, cerebellar and gait examination
 
@@ -466,7 +466,7 @@ Observe walking straight for at least **9 m**, turning, and passing through a na
 
 ## Reflexes and higher cortical function
 
-Stretch reflexes decrease in muscle, peripheral nerve, and root disorders, and increase in upper motor neuron lesions. Lateralized hyperreflexia with spasticity and a **Babinski sign** (great toe dorsiflexion) localizes to a contralateral pyramidal lesion. While Achilles reflexes often vanish in normal aging, knee reflexes persist. In cervical or lumbar spondylosis, reflexes may initially be brisk and later diminish with root compression.
+Stretch reflexes decrease in muscle, peripheral nerve, and root disorders, and increase in upper motor neuron lesions. Lateralized hyperreflexia with spasticity and a **Babinski sign** (great toe dorsiflexion) localizes to a contralateral pyramidal lesion. While Achilles reflexes may vanish in normal aging, knee reflexes persist. In cervical or lumbar spondylosis, reflexes may initially be brisk and later diminish with root compression.
 
 Pathologic and primitive (frontal release) reflexes help localize cerebral disease, though most prefrontal lesion patients lack them. An isolated Babinski sign is less reliable than tone, strength, and coordination. Primitive reflexes appear mainly with large structural lesions reaching the premotor frontal lobe or with metabolic encephalopathy.
 
@@ -484,7 +484,7 @@ Pathologic and primitive (frontal release) reflexes help localize cerebral disea
 
 Complete every neurologic examination with a **neurovascular assessment**. Auscultate for cranial and carotid bruits, palpate peripheral pulses, and measure lying, sitting, and standing blood pressure.
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p147">147–148</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p147">147–148</a>; Harrison 22e pp. 208, 3381</p>
 
 ## Dementia versus delirium
 
@@ -510,18 +510,18 @@ Cognitive decline in a **clear sensorium** indicates dementia from neurodegenera
 ```flow
 Document level of arousal and gather informant history of baseline and onset (p. 135) -> Altered sensorium, impaired attention, or disrupted sleep-wake cycle (p. 148)?
 yes: Evaluate for delirium by reviewing medications, infection, head injury, and metabolic derangements (p. 148)
-no: Clear sensorium favors dementia, characterize clinical profile (AD, FTD, DLB) and exclude B12 deficiency, hypothyroidism, or cerebrovascular disease (p. 148)
+no: Clear sensorium favors dementia, characterize clinical profile (Alzheimer disease, frontotemporal dementia, DLB) and exclude B12 deficiency, hypothyroidism, or cerebrovascular disease (p. 148)
 ```
 
 Delirium occurs in up to **20%** of hospitalized patients, and risk rises with age and stay length. Predisposing factors include advanced age, baseline dementia, poor physical or mental health, sensory deprivation (impaired vision or hearing), and intensive care admission.
 
-Nearly one-third of delirium cases are medication-related, most often from anticholinergic or sedative agents (<a href="?chapter=9#book-table-9-14">Table 9-14</a>). Always review the medication list whenever consciousness changes acutely. Common drug culprits include:
+Medications contribute to 30% or more of delirium cases, most often psychoactive (sedative, opioid) and anticholinergic agents (<a href="?chapter=9#book-table-9-14">Table 9-14</a>). Always review the medication list whenever consciousness changes acutely. Common drug culprits include:
 
 - **Anticholinergics, sedatives, and analgesics:** antihistamines, tricyclic antidepressants, benzodiazepines, barbiturates, chloral hydrate, opioids, dextromethorphan, and ethanol
 - **Psychotropics and neurologic agents:** antipsychotics, dopaminergic agents, lithium, phenytoin, and steroids
 - **Cardiovascular and other drugs:** histamine-2 (H2) blockers, digoxin, furosemide, clonidine, alpha-methyldopa, reserpine, nifedipine, propranolol, theophylline, cocaine, and phencyclidine
 
-<p class="section-sources">Sources: <a href="?chapter=9#p148">Hazzard pp. 148–149</a>; <a href="?chapter=58#p879">Ch. 58 p. 879</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p148">Hazzard pp. 148–149</a>; <a href="?chapter=58#p879">Ch. 58 pp. 879–882</a></p>
 
 ## Book quirks
 
@@ -544,21 +544,21 @@ Nearly one-third of delirium cases are medication-related, most often from antic
 | --- | --- | --- |
 | **3/5** | Muscle movement against gravity only, not against resistance (key cutoff) | 2025 |
 | 0/5 | No muscle contraction (1 flicker, 2 no-gravity, 4 resistance, 5 normal) | 2025 |
-| ≥2 / 8 (AD8) | Informant screen abnormal; prompts formal cognitive evaluation (0–1 normal) | — |
+| ≥2 / 8 (AD8) | Eight-Item Interview to Differentiate Aging and Dementia (AD8): informant screen abnormal, prompting formal cognitive evaluation (0–1 normal) | — |
 | <5 / <3 digits | Abnormal digit span (normal: 7 forward, 5 backward) | — |
-| <5 words (3 min) | Abnormal 10-word recall (normal ≥5; cues may aid retrieval, not storage) | — |
+| <5 of 10 words | Abnormal delayed 10-word recall (normal ≥5; cues may aid retrieval, not storage) | — |
 | <14 animals / 1 min | Abnormal animal fluency (~18/min normal; sensitive, nonspecific) | — |
 | >1 hour off | Abnormal time orientation (within 1 hour is normal) | — |
 | ≤1 mm | Physiologic pupil size difference (normal anisocoria limit) | — |
-| 60–80 mg/day × 5 d | Prednisone for idiopathic Bell palsy, then 5-day taper | — |
+| 60–80 mg/day × 5 d | Prednisone for idiopathic Bell palsy, then 5-day taper (Harrison 22e) | — |
 | 512 Hz / 128 Hz | Tuning forks for hearing (512 Hz) and vibration (128 Hz) | — |
 | ≈36 cm / ≥9 m | Near vision card distance (14 in in book); minimum gait observation | — |
 | 1–2 steps | Normal retropulsion recovery steps on pull test | — |
-| Up to 60% | Older adults with ≥1 neurologic sign (examine every older patient) | — |
+| Up to 60% | Older patients with a primary or secondary neurologic sign or symptom (examine every older patient) | — |
 | Up to 20% | Hospitalized patients who develop delirium | — |
-| MoCA abstraction | Tests shared categories, similarities, or proverbs between concepts | 2026 |
+| MoCA abstraction | Montreal Cognitive Assessment (MoCA) item: name the shared category linking two items (similarities) | 2026 |
 
-<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a></p>
+<p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a>; Harrison 22e pp. 3380, 3555</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 ## Test yourself
