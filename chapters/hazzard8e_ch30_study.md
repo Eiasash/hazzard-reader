@@ -12,15 +12,15 @@ Nutrition in older adults is judged by trajectory and function rather than by a 
 
 Lean body mass (LBM) falls mainly in skeletal muscle, especially fast-twitch type II fibers. Splanchnic organs are relatively spared. Skeletal muscle drops up to 45% from the third to eighth decades, accelerating after age 65.
 
-Fat shifts from peripheral sites to central visceral depots. Older adults therefore carry more visceral fat at any given waist circumference. Body weight usually stabilizes after age 60 and declines afterward. Weight-loss risk rises yearly after age 70, with more causes emerging beyond age 75.
+Fat shifts from peripheral sites to central visceral depots. Older adults carry more visceral fat at any given waist circumference. Body weight usually stabilizes after age 60 and declines afterward. Weight-loss risk rises yearly after age 70, with more causes emerging beyond age 75.
 
 ### Muscle preservation and barriers to intake
 
 **Muscle requires both activity and nutrition.** Just 1 to 2 weeks of bed rest reduces muscle mass, strength, and function despite adequate calories. Overfeeding during bed rest merely adds fat.
 
-Nutrition alone cannot restore muscle or endurance in frail older adults with recent weight loss. Progressive resistance training plus high protein (up to 1.6 g/kg/day) builds muscle in healthy older men. In trauma or sepsis, suppressed ketogenesis makes glucose the main fuel. Muscle gluconeogenesis makes LBM vital, and losing over 40% of baseline lean mass is incompatible with life.
+Nutrition alone cannot restore muscle or endurance in frail older adults with recent weight loss. In studies of healthy older men, progressive resistance training plus high protein (up to 1.6 g/kg/day) may build muscle best. In trauma or sepsis, suppressed ketogenesis makes glucose the main fuel. Muscle gluconeogenesis makes LBM vital, and studies suggest losing over 40% of baseline lean mass is incompatible with life.
 
-**Multiple barriers impair oral intake.** Dropping restrictive diets, such as low-salt or low-cholesterol plans, often improves appetite when they add little benefit. Eating with family or friends boosts intake. Depression is a common, treatable cause of poor oral intake.
+**Multiple barriers impair oral intake.** Dropping restrictive diets, such as low-salt or low-cholesterol plans, may help, since they often make meals less appetizing and may add little benefit. Eating with family or friends boosts intake. Depression is a common, treatable cause of poor oral intake.
 
 **Socioeconomic, physiologic, and psychological contributors to poor nutritional intake**
 
@@ -39,9 +39,9 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 
 **Think beyond the mortality curve.** Hazzard defines normal body mass index (BMI) as 19 to 25 kg/m². Overweight is 25 to under 30 kg/m², and obesity is 30 kg/m² or more.
 
-Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity leaves patients heavy yet too weak to stand.
+Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity (heavy but with relatively little muscle) can go unrecognized, and its disability risk is especially high.
 
-> Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². Abdominal obesity means waist over 102 cm (men) or 88 cm (women), or WHR over 1.0 or 0.9.
+> Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². Abdominal obesity means waist over 102 cm (men) or 88 cm (women), or WHR over 1.0 or 0.9 — Harrison's Principles of Internal Medicine 22e, 2025.
 
 **Organ-system conditions caused or worsened by excess weight**
 
@@ -53,7 +53,7 @@ Central adiposity means waist circumference of 89 cm or more in women and 102 cm
 
 ### Mortality paradox in older adults
 
-**Mortality relationships are complex in old age.** Obesity is common between ages 65 and 80, then declines after age 70, partly from cohort effects. Community-dwelling older adults show a J-shaped mortality curve, with higher mortality below BMI 19 kg/m² from low protein reserves.
+**Mortality relationships are complex in old age.** Obesity is common in the young-old (ages 65 to 80), and its prevalence falls with each decade after age 70, partly from cohort effects. Community-dwelling older adults show a J-shaped mortality curve, with higher mortality below BMI 19 kg/m², probably reflecting recent disease-related weight loss; low protein reserves may be the critical factor.
 
 Smoking, survivor selection, and illness-related weight loss confound observational studies. Optimal BMI for survival and the mortality threshold for obesity therefore remain unclear.
 
@@ -63,11 +63,11 @@ After age 65, overweight or mild obesity may lower fracture risk and improve sur
 
 **Prescribe weight loss selectively.** First verify that excess weight limits function and that the patient can exercise and eat adequate nutrients. Diet-only weight loss depletes muscle and bone. Calorie restriction also worsens nitrogen balance in frail patients already losing weight.
 
-Use moderate energy restriction (1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week, targeting a modest 10% reduction.
+Use moderate energy restriction (1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week or less, targeting a modest 10% reduction.
 
 Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined.
 
-> Current practice (not the book): Semaglutide cut major cardiovascular events (hazard ratio 0.80) in non-diabetic obesity with cardiovascular disease. It also improved symptoms in obesity-related heart failure with preserved ejection fraction (HFpEF), though muscle-loss risk needs assessment.
+> Current practice (not the book): Semaglutide cut major cardiovascular events (hazard ratio 0.80) in overweight or obesity with cardiovascular disease and without diabetes. It also improved symptoms in obesity-related heart failure with preserved ejection fraction (HFpEF), though muscle-loss risk needs assessment — SELECT (Lincoff et al.) and STEP-HFpEF (Kosiborod et al.), NEJM 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-obesity">Hazzard Table 30-4, pp. 411, 413</a> · <a href="?chapter=30#p413">p. 413</a> · <a href="?chapter=30#p414">pp. 413–415</a></p>
 
@@ -77,9 +77,9 @@ Surgical and pharmacologic data in older adults remain limited. Semaglutide, a g
 
 **Energy needs fall faster than micronutrient needs.** Between the third and ninth decades, energy needs per kilogram drop by up to 33%. Resting metabolic rate (RMR), 60% to 75% of expenditure, and activity (15% to 35%) both decline.
 
-Because micronutrient needs drop less than energy needs, meals must be nutrient dense. Negative energy balance below 30 kcal/kg (126 kJ/kg) precipitates negative nitrogen balance. Risk is highest in bed-bound patients with injury, infection, inflammation, or high-dose corticosteroids.
+Because micronutrient needs drop less than energy needs, meals must be nutrient dense. Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance. Risk is highest in bed-bound patients with injury, infection, inflammation, or high-dose corticosteroids.
 
-The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Many experts advise 1.0 to 1.25 g/kg/day for older adults. Give at least 1.5 g/kg/day during acute illness or major surgery when renal and hepatic function allow.
+The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Some experts advise 1.0 to 1.25 g/kg/day for older adults. Give at least 1.5 g/kg/day during acute illness or major surgery when renal and hepatic function allow.
 
 Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by 1.3 (mild), 1.5 (moderate), or 1.7–1.8 (severe illness). Pairing adequate protein with resistance training helps rebuild strength.
 
@@ -91,7 +91,7 @@ Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by
 | --- | --- | --- |
 | Energy (Table 30-9) | 25–30 kcal/kg/day (tends to overestimate in older/obese adults) | Stress 30–40 kcal/kg/day; sepsis 40–50 kcal/kg/day |
 | Protein (Table 30-9) | RDA 0.8 g/kg/day; minimal stress 1.0 g/kg/day | Injury/illness 1.2–1.4 g/kg/day; severe stress/sepsis 1.4–1.8 g/kg/day |
-| Macronutrients | Protein ~15%, fat < 30% (minimum ≥ 10%), carbohydrate 55%–70% | ≥ 50–100 g/day carbohydrate prevents ketosis; high-fat diets help frail patients losing weight |
+| Macronutrients | Protein ~15%, fat < 30% (minimum ≥ 10%), carbohydrate 55%–70% | ≥ 50–100 g/day carbohydrate prevents ketosis; high-fat diets may be needed for frail patients losing weight |
 | Fiber & water | Fiber 20–35 g/day (10–13 g/1000 kcal); water 1–3 L/day (~30 mL/kg/day) | Increase fiber slowly with fluid; soluble fiber lowers low-density lipoprotein (LDL) cholesterol 3%–10% |
 
 ```chart
@@ -106,7 +106,7 @@ Severe stress or sepsis (up to) | 1.8 | p. 425
 
 ### Dietary pattern, fiber, and hydration
 
-**Mediterranean eating and fiber support bowel and vascular health.** A Mediterranean pattern emphasizes plant oils, nuts, fish, whole grains, and legumes. Insoluble fiber adds stool bulk and shortens transit. Soluble fiber slows transit and lowers LDL cholesterol by 3% to 10%.
+**Mediterranean eating and fiber support bowel and vascular health.** Some experts support a Mediterranean-style pattern built on vegetables, fruit, legumes, and whole grains, with olive oil, nuts, fatty fish and other seafood, and white meat, and little red or processed meat. Insoluble fiber adds stool bulk and shortens transit. Soluble fiber slows transit and lowers LDL cholesterol by 3% to 10%.
 
 Impaired thirst and reduced urinary water conservation heighten dehydration risk in old age. Common clinical triggers include:
 
@@ -130,7 +130,7 @@ Screen with serum B12 in suspected deficiency. Neurologic deficits can occur wit
 - Neurologic clues: peripheral neuropathy, gait disorders, or unexplained neuropsychiatric symptoms
 - Specific deficits: dorsal-column vibration or position-sense loss, sensory ataxia, orthostatic hypotension, extensor plantar responses, or cognitive changes
 
-Serum B12 below 200 pg/mL (150 pmol/L) is deficient, and 200–350 pg/mL (150–260 pmol/L) is borderline. Many patients below 350 pg/mL have elevated methylmalonic acid (MMA, above 270 nmol/L) that normalizes with supplementation. Treat asymptomatic deficiency with oral B12 1 mg daily and recheck at 1 month. Give intramuscular loading plus monthly maintenance for symptomatic disease.
+Serum B12 below 200 pg/mL (150 pmol/L) is deficient, and 200–350 pg/mL (150–260 pmol/L) is borderline. Many patients below 350 pg/mL have elevated methylmalonic acid (MMA, above 270 nmol/L) that improves with supplementation. Treat asymptomatic deficiency with oral B12 1 mg daily and recheck at 1 month. Give intramuscular loading plus monthly maintenance for symptomatic disease.
 
 Always exclude B12 deficiency before giving folate alone. Giving folate alone in B12 deficiency risks neurologic progression. Folate deficiency itself stems from poor intake or folate antagonists:
 
@@ -141,7 +141,7 @@ Always exclude B12 deficiency before giving folate alone. Giving folate alone in
 
 **Avoid routine high-dose vitamins and antioxidants.** Recommended vitamin D intake is 600 international units (IU)/day up to age 70 and 800 IU/day above 70. The tolerable upper limit (UL) is 4000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
 
-Recommended calcium intake is 1000 mg/day for men aged 51–70. Women over 50 and all adults over 70 need 1200 mg/day (UL 2000 mg/day over age 50). Food sources are preferred over supplements. Calcium carbonate needs stomach acid and worsens constipation, whereas calcium citrate absorbs without acid.
+Hazzard advises 1000–1200 mg/day of elemental calcium (UL 2000 mg/day over age 50). Food sources are preferred over supplements. Calcium carbonate is cheapest but needs gastric acid, so take it with food; calcium citrate absorbs without acid, which suits achlorhydria or acid-suppressing drugs such as proton pump inhibitors. Calcium supplements can worsen constipation in some people.
 
 Patients with calcium-oxalate stones should not sharply restrict dietary calcium because gut calcium binds oxalate. Routine high-dose vitamins or antioxidants do not prevent cancer, cardiovascular disease, cataracts, or dementia in replete adults. Supplemental beta-carotene, vitamin E, and selenium are linked to harm.
 
@@ -149,9 +149,9 @@ The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progr
 
 > Current practice (not the book): In 10-year AREDS2 follow-up, beta-carotene nearly doubled lung-cancer odds (odds ratio 1.82). Lutein/zeaxanthin did not and beat beta-carotene for late AMD (hazard ratio 0.85); omega-3s remained ineffective.
 
-> Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides.
+> Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides — REDUCE-IT (Bhatt et al.), N Engl J Med, 2019.
 
-<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425)</p>
+<p class="section-sources">Sources: <a href="?chapter=30#p415">Hazzard pp. 414–415</a> · <a href="?chapter=30#ch30-med">pp. 416–418</a> · <a href="?chapter=30#ch30-b12">pp. 418–421</a> · <a href="?chapter=30#p419">p. 419</a> · <a href="?chapter=30#p420">pp. 420–421</a> · <a href="?chapter=30#p421">p. 421</a> · Table 30-5 · Table 30-7 · Table 30-9 (p. 425); Harrison 22e pp. 3262 and 3301 (calcium carbonate and citrate absorption)</p>
 
 ## Weight loss, BMI and serum proteins
 
@@ -163,7 +163,7 @@ The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progr
 
 Compare prior recorded weights, confirm whether loss was intentional, and account for fluid shifts. Loss of 5% or more over 6 to 12 months warrants outpatient investigation. On screening, loss of 5% or more within 3 months signals a potentially serious problem. Loss of 10% or more over 6 months to 3 years also signals high risk.
 
-**Assess actual intake directly.** Use a 24-hour recall or 3-day food diary in outpatients, and record measured intake in hospitals and nursing homes. Over 20% of non-terminally ill hospitalized older patients average under half of maintenance needs, carrying a sevenfold mortality risk.
+**Assess actual intake directly.** Use a 24-hour recall or 3-day food diary in outpatients, and record measured intake in hospitals and nursing homes. In one study, over 20% of non-terminally ill hospitalized older patients average under half of maintenance needs, carrying a sevenfold mortality risk.
 
 Daily intake monitoring prevents missed undernutrition in the hospital. Measure intake daily when patients show any of these signs:
 
@@ -200,7 +200,7 @@ Prealbumin (transthyretin, half-life 2–3 days) falls after 3 to 5 days of low 
 - **Severity (pp. 425, 427)** — Read the findings in each column together as a clinical pattern because the chapter gives no definitive severity criteria.
 - **Laboratory values** — Inflammation can lower albumin independently of intake, so interpret these results alongside the dietary history and examination (pp. 423–425).
 
-> Current practice (not the book): GLIM requires one phenotypic (weight loss, low BMI, low muscle) and one etiologic criterion (low intake, inflammation). At 70+, BMI < 22 is moderate; < 20 is severe.
+> Current practice (not the book): The Global Leadership Initiative on Malnutrition (GLIM) requires one phenotypic (weight loss, low BMI, low muscle) and one etiologic criterion (low intake, inflammation). At 70+, BMI < 22 is moderate; < 20 is severe.
 
 ### Prevalence, causes, and timing of support
 
@@ -208,7 +208,7 @@ Nutritional inadequacy affects 6%–15% of outpatients, 12%–50% of hospitalize
 
 Cancer is rarely occult, as careful history, physical examination, and basic tests find most cases. Active surveillance is preferred over extensive undirected testing for the ~25% left unexplained.
 
-Start hospital nutritional support after 5 to 7 days of severely limited intake or over 10% weight loss. In sepsis or major injury, lean-mass losses approach 0.6 kg/day. Early enteral feeding within 24 hours showed clinical benefits.
+One approach starts hospital nutritional support after 5 to 7 days of severely limited intake or over 10% weight loss. In sepsis or major injury, lean-mass losses approach 0.6 kg/day. In one trial in major injury, enteral feeding started within 24 hours had clinical benefits over later tube feeding.
 
 <p class="section-sources">Sources: <a href="?chapter=30#exam-p424-mcq-7b26cdc007e22b5187d35b3b">Hazzard Outpatient assessment, p. 424</a> · <a href="?chapter=30#ch30-albumin">Serum proteins, pp. 422–425</a> · <a href="?chapter=30#p424">p. 424</a> · <a href="?chapter=30#ch30-loss">Starvation and cachexia, pp. 424–425; Figure 30-8, p. 427</a> · Table 30-8 (p. 424)</p>
 
@@ -242,9 +242,9 @@ Megestrol adds mostly fat and risks thrombosis, edema, adrenal–pituitary suppr
 
 Supplements produce modest (~2%) weight gain without proven functional or length-of-stay gains. They may lower complications and mortality, especially in hospitalized malnourished patients aged 75 or older. Consider a standard daily multivitamin for all older adults with PEM.
 
-**Combine activity with nutritional support.** Weight gained from stimulants or nutrition alone is largely fat and water. Growth hormone fails to improve strength and raised mortality in intensive care and heart failure. Testosterone's benefit remains unclear, while physical activity improves both appetite and function.
+**Combine activity with nutritional support.** Weight gained from stimulants or nutrition alone may be largely fat and water. Growth hormone fails to improve strength and raised mortality in intensive care and heart failure. Testosterone's benefit remains unclear, while physical activity improves both appetite and function.
 
-Oxandrolone is reserved for weight loss from burns or acquired immunodeficiency syndrome (AIDS). It risks hepatitis, hirsutism, and fluid retention, and is contraindicated in breast or prostate cancer.
+Oxandrolone has shown some benefit for weight loss with burns or acquired immunodeficiency syndrome (AIDS), with preliminary data in COPD. It risks hepatitis, hirsutism, and fluid retention, and is contraindicated in breast or prostate cancer.
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-drugs">Hazzard Medication classes, p. 410</a> · <a href="?chapter=30#ch30-loss">Weight-loss algorithm, p. 427</a> · <a href="?chapter=30#ch30-oral">Oral approaches, pp. 427–429</a> · <a href="?chapter=30#ch30-supplement">Calorie density and timing, p. 428</a> · pp. 406, 422</p>
 
@@ -302,7 +302,7 @@ Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overl
 
 **Monitor electrolytes and tolerance closely.** Check serum phosphate, magnesium, and potassium when restarting nutrition in depleted patients. Follow glucose, daily weight, fluid balance, and gastrointestinal tolerance until stable.
 
-Cardiac or renal impairment magnifies fluid-retention risk. Prior intake duration and weight loss predict refeeding risk better than feeding route. Refeeding lowers rather than raises calcium; hypercalcemia in bed-bound patients suggests immobilization or excess parenteral calcium.
+Cardiac or renal impairment magnifies fluid-retention risk. Refeeding risk follows the depth of malnutrition, whichever feeding route is used. Refeeding lowers rather than raises calcium; hypercalcemia in bed-bound patients suggests immobilization or excess parenteral calcium.
 
 **Timeline — refeeding syndrome after restarting nutrition (p. 432)**
 
@@ -311,9 +311,9 @@ Prolonged poor intake or severe malnutrition precedes feeding initiation (p. 432
 High potassium and phosphorus needs arise in the first few days alongside fluid-retention risk in cardiac or renal disease (p. 432) -> Check daily weights, glucose, electrolytes, and GI tolerance until stable (p. 432)
 ```
 
-> Current practice (not the book): Advance feeds over 3 days in malnourished adults, checking phosphate, magnesium, potassium, and thiamine (even mild deficiency needs treatment). ASPEN defines refeeding by electrolyte drops within 5 days.
+> Current practice (not the book): During the first 3 days of enteral or parenteral feeding in malnourished older adults, watch phosphate, magnesium, potassium, and thiamine and supplement even mild deficiency — ESPEN geriatric nutrition guideline 2022. ASPEN defines refeeding syndrome by falls in these electrolytes within 5 days of feeding — ASPEN consensus 2020.
 
-<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a></p>
+<p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a>; Harrison 22e p. 2626 (insulin release on refeeding)</p>
 
 ## Parenteral nutrition and special settings
 
@@ -341,7 +341,7 @@ In nursing homes, fortified favorites, snacks, and assisted meals help stabilize
 
 **Item 8: Avoid appetite stimulants or high-calorie supplements for anorexia or cachexia.** Instead optimize social supports, provide feeding assistance, and clarify goals of care. High-calorie supplements add weight without proven gains in quality of life, mood, function, or survival.
 
-The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to avoid. In the Cochrane meta-analysis versus placebo cited by AGS Choosing Wisely (mainly cancer/AIDS trials), megestrol produced one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23), while risking thrombosis and fluid retention. Agents lacking adequate evidence include:
+The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to avoid. In the Cochrane meta-analysis versus placebo cited by AGS Choosing Wisely (mainly cancer/AIDS trials), megestrol produced one additional patient with weight gain per 12 treated (number needed to treat [NNT] 12) and one additional death per 23 treated (number needed to harm [NNH] 23), while risking thrombosis and fluid retention. Agents lacking adequate evidence include:
 
 - Cannabinoids, docosahexaenoic acid (DHA), and eicosapentaenoic acid (EPA)
 - Thalidomide, anabolic steroids, and mirtazapine without depression
@@ -363,7 +363,7 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 | --- | --- | --- |
 | **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** | Unintentional weight loss requiring full nutritional workup | 2024 |
 | First few days | Refeeding onset; monitor phosphate, potassium, magnesium, glucose, thiamine | 2023, 2020 |
-| BMI ≥ 30 kg/m² | Obesity threshold; overweight is 25–<30 kg/m² | 2021 |
+| BMI ≥ 30 kg/m² | Body mass index (BMI) obesity threshold; overweight is 25–<30 kg/m² | 2021 |
 | BMI < 19 kg/m² | Underweight cutoff linked to higher mortality in old age | 2021 |
 | Albumin ~20 d; prealbumin 2–3 d | Half-lives; both drop with inflammation alone | — |
 | > 20% weight loss; albumin < 21 g/L | Severe malnutrition (transferrin < 1 g/L, lymphocytes < 800/µL) | — |
@@ -372,7 +372,7 @@ The 2012 AGS Beers Criteria list both megestrol acetate and cyproheptadine to av
 | 0.8–1.5 g/kg/day protein | Baseline 0.8; older adults ≥ 1.0; acute illness ≥ 1.5 | — |
 | 1.5–2.0 kcal/mL | Oral nutritional supplements given between meals | — |
 | ≥ 75 yr | Hospitalized malnourished age group where supplements may reduce mortality | — |
-| 600–800 IU/day vitamin D | 600 IU (≤ 70 yr); 800 IU (> 70 yr) | — |
+| 600–800 IU/day vitamin D | 600 international units (IU) (≤ 70 yr); 800 IU (> 70 yr) | — |
 | 1000–1200 mg/day calcium | Daily target; upper limit 2000 mg/day (> 50 yr) | — |
 | Vitamin B12 < 200 pg/mL | Exclude B12 deficiency before giving folate alone | — |
 | Nasal tube < 30 d; gastrostomy > 4 wk | Enteral access duration threshold | — |
