@@ -7249,6 +7249,42 @@
       "locator": "PDF p. 4",
       "firstSix": "אופן קביעת מקבל החלטות זמני למטופל",
       "sha256": "2da1cee69391d7a23b525d0b752e9e8ea72b997ab567a4a22b159ad4501a9965"
+    },
+    "question/mcq-04ea2ac93db30b1025979f93/option/0@fd15850e211e3dfe9cb661d795cbe07782a4d066ffcfe3971cca7f2a59d7e9f9": {
+      "firstSix": "Those individuals who meet at least",
+      "locator": "p. 619",
+      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4856c7ff9699788b6989204c/option/3@3c50db1aa042da811f97a9a3613f6fd804eca7a5f5ec0b7ad9fa15498ad2bfb5": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ef2bb73ec06eb89fbd6291e8/option/0@4bfd3d1665961c119494d204e7aa3c6ef8bf865e2b21ccbe823da5ff27749ea8": {
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "locator": "p. 1202",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1fde009618dd32afd7dc7b73/option/3@a78faec3718f3adcd3683e45a531ece337614d4e5592ed60fecf316494376292": {
+      "firstSix": "E DIAGNOSIS Laboratory Diagnosis Even if",
+      "locator": "p. 2958",
+      "sha256": "b63b9917e1393c282abed4023d9674f17f0d9d6c86c6b87a24edd89e6183c2b3",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-1fde009618dd32afd7dc7b73/option/3@a2c5eacedaf573ae6f11e7620ba47c1735061c4b2d7c5fce6b4a2eaf418dff60": {
+      "firstSix": "The synovial fluid should be examined",
+      "locator": "p. 1057",
+      "sha256": "1a3c66c9b3583bc94a84b6fa85d84569a5feaefb9037e07edf5a01c61b305c8d",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-6ba05d11f3ef3af2f94b0786/option/2@5db0fa8dd760dcdb3ca7872a606bd260d2ed1308c20da8eb1580a8c0ce077966": {
+      "firstSix": "שיקוםJבעקבותJי רידהJתפקודיתJעקבJמחלהJ JJ econditioning D JJ",
+      "locator": "PDF p. 4",
+      "sha256": "7d93cc37d4ca068a12a8fcdcef04fce4bce727661c51cffa821ad47a94de15d0",
+      "source": "required-reading/3MedicalDirectorProviding.pdf"
     }
   },
   "corrections": {
@@ -10303,6 +10339,26 @@
     "concept/urgent-temporary-medical-decision-maker": {
       "issue": "check-concepts#6",
       "change": "23366b8120a8d83c634e3abc3dbbed9fa52a41eb7d74769ce79bcaa1f880cc91"
+    },
+    "question/mcq-04ea2ac93db30b1025979f93": {
+      "issue": "depth-d1#2",
+      "change": "efee660eef2441fe18b324391866fd05b5990d64a6a2d3ffb91650664b29518e"
+    },
+    "question/mcq-4856c7ff9699788b6989204c": {
+      "issue": "depth-d1#7",
+      "change": "a9b6c87a6bba4c5b89372735f9d8372b4439de18533618d2593df4d28fefad67"
+    },
+    "question/mcq-ef2bb73ec06eb89fbd6291e8": {
+      "issue": "depth-d1#10",
+      "change": "853aed89e4725304cbd6b39cfff2eaaa581599d1180a85fd87e724121ff97ee1"
+    },
+    "question/mcq-1fde009618dd32afd7dc7b73": {
+      "issue": "depth-d1#15",
+      "change": "7cf5791eba06281db6cb04ff8a584777fb65bda0face1c6d12238cffeae43a89"
+    },
+    "question/mcq-6ba05d11f3ef3af2f94b0786": {
+      "issue": "depth-d1#17",
+      "change": "ef65c5ed59f0810b802ec15a66fefe7871b80c7981d2016d00af822ff3928fe1"
     }
   }
 }
