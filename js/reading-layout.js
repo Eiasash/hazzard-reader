@@ -165,7 +165,10 @@ window.HazzardReading = (() => {
   function collectSources(node,sources){
     const put=(text,href)=>addSource(sources,text,href);
     const selected=node.matches(sourcesSelect)?[node,...node.querySelectorAll(sourcesSelect)]:node.querySelectorAll(sourcesSelect);
-    for(const cite of selected){
+    for(const part of selected){
+      // When the citation is the entire link, move its target with its text.
+      const link=part.parentElement?.closest('a[href]');
+      const cite=link&&clean(link.textContent)===clean(part.textContent)?link:part;
        if(!proseOnly(cite)||cite.closest('.section-sources,.reading-section-footer,.reading-source-former,.study-abbr,nav,.law-source-index,.law-source-directory,[data-reader-metadata="abbr-expansion"]'))continue;
       if(cite.closest('details')!==node.closest('details')&&node.tagName!=='DETAILS')continue;
       if(cite.querySelector('img')||cite.matches('a')&&cite.closest('summary'))continue;
@@ -520,6 +523,18 @@ window.HazzardReading = (() => {
       let end=text.length;
       for(const pos of split.reverse()){
         const range=sliceContents(p,pos,end);if(!range)continue;
+        // Splitting at a citation edge must move the link itself. Extracting
+        // only its text leaves a second, empty tab stop in the original paragraph.
+        for(const start of [true,false]){
+          let node=start?range.startContainer:range.endContainer;
+          if(start?range.startOffset!==0:range.endOffset!==node.length)continue;
+          while(node.parentNode!==p&&node===(start?node.parentNode.firstChild:node.parentNode.lastChild)){
+            node=node.parentNode;
+            if(!node.matches('a[href]'))continue;
+            if(start)range.setStartBefore(node);else range.setEndAfter(node);
+            break;
+          }
+        }
         const part=document.createElement('p');for(const attr of ['lang','dir'])if(p.hasAttribute(attr))part.setAttribute(attr,p.getAttribute(attr));
         part.append(range.extractContents());p.after(part);
         if(register)for(const unit of part.querySelectorAll('span[data-unit]'))register(unit);
