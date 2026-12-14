@@ -83,8 +83,11 @@ def source_language(q, reference=None):
     source = " ".join(str(x or "") for x in (
         q.get("t"), q.get("ref"), (q.get("sourceChecked") or {}).get("source"),
         (reference or {}).get("reference")))
-    if re.search(r"\b(?:Israeli law|Israel(?:i)? Ministry of Health|MoH (?:circular|procedure))\b"
+    if re.search(r"\b(?:Israeli law|MoH (?:circular|procedure))\b"
                  r"|משרד הבריאות|חוזר מינהל|חוק החולה|חוק הכשרות", source, re.I):
+        return "he"
+    # A Hazzard item may cite the Ministry in English for its Current practice line; its teaching stays English.
+    if re.search(r"\bIsrael(?:i)? Ministry of Health\b", source, re.I) and not re.match(r"Hazzard\b", str(q.get("t") or "")):
         return "he"
     # A chapter/collection flag alone does not turn an English textbook into Israeli law.
     return "en"

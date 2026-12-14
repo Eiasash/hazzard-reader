@@ -12515,7 +12515,7 @@
     "id": "ch63-study-recall-15",
     "chapter": "63",
     "front": "How is mild TBI (concussion) defined, and what are the prevalence and injury-severity relationship of postconcussive syndrome?",
-    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; Hazzard states injury severity does not directly correlate with developing PCS (the May 2024 exam key also accepted severity correlation). (pp. 994–995)",
+    "back": "LOC <30 min, PTA <24 h, GCS 13–15 define mild TBI; PCS affects 30%–80% (headache, vertigo, mood, fatigue), managed supportively; injury severity does not directly correlate with developing PCS. (pp. 994–995)",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-15"
@@ -13257,7 +13257,7 @@
     "id": "ch51-study-recall-12",
     "chapter": "51",
     "front": "What are Hazzard's indications for teriparatide, why was it limited to 2 years, and what must follow an anabolic course?",
-    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit (3 max) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
+    "back": "T-score <−3.5, fracture <−2.5, 2-year bisphosphonate failure, very high risk; 2-year limit (3 max in Israel) from rat osteosarcoma; follow with antiresorptive to keep BMD gains. (p. 776)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-12"
@@ -17384,7 +17384,7 @@
     "id": "ch73-study-recall-10",
     "chapter": "73",
     "front": "What echocardiographic features define aortic sclerosis, and what cardiovascular risk does it carry?",
-    "back": "Thickened/calcified leaflets without obstruction (jet <2.5 m/s, gradient <25 mm Hg) carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
+    "back": "Thickened/calcified leaflets without significant obstruction (jet ≤2.5 m/s, gradient ≤25 mm Hg) carry 1.5× cardiovascular mortality; statins do not slow AS progression. (p. 1119)",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-10"
@@ -17488,7 +17488,7 @@
     "id": "ch82-study-recall-7",
     "chapter": "82",
     "front": "Is proteinuria a normal feature of human kidney aging, when should a patient be referred to nephrology, and what benign exceptions exist?",
-    "back": "No; refer at stage 4 CKD (15–29 mL/min/1.73 m²); transient (<1 g/24 h) or orthostatic is benign; sustained proteinuria warrants workup and dialysis planning. (p. 1269)",
+    "back": "No; sustained proteinuria needs a full work-up; transient (<1 g/24 h) or orthostatic is benign; refer at stage 4 CKD (15–29 mL/min/1.73 m²) for complications and replacement-therapy planning. (p. 1269)",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-7"
@@ -17774,7 +17774,7 @@
     "id": "ch53-study-recall-14",
     "chapter": "53",
     "front": "How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?",
-    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ ulcer rate is per exam, while 36.1% of patients develop one by day 32. (p. 801)",
+    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (p. 801)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-14"
@@ -17787,7 +17787,7 @@
     "id": "ch53-study-recall-15",
     "chapter": "53",
     "front": "How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?",
-    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/6–8 steps). (p. 800)",
+    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (p. 800)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-15"
@@ -23071,7 +23071,7 @@
     "id": "ch62-study-recall-3",
     "chapter": "62",
     "front": "What are the five ischemic stroke etiologic subtypes and their approximate shares?",
-    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); cardioembolic reaches 40% in oldest old, guiding prevention. (p. 954)",
+    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. (p. 954, p. 961)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-3"
@@ -23110,7 +23110,7 @@
     "id": "ch62-study-recall-6",
     "chapter": "62",
     "front": "What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?",
-    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (p. 966)",
+    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (p. 966; maximum dose: Harrison 22e, p. 3441)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-6"
@@ -23123,7 +23123,7 @@
     "id": "ch62-study-recall-7",
     "chapter": "62",
     "front": "How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?",
-    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970)",
+    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970; stopping the infusion: Harrison 22e, p. 3441)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-7"
@@ -23149,7 +23149,7 @@
     "id": "ch62-study-recall-9",
     "chapter": "62",
     "front": "How long should dual antiplatelet therapy (aspirin plus clopidogrel) continue after minor ischemic stroke or high-risk TIA?",
-    "back": "21 days (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%) without 90-day major hemorrhage excess (0.9% vs 0.4%). (p. 971)",
+    "back": "21 days (start ≤24h without IV thrombolysis), reducing recurrent stroke (8.2% vs 11.7%, CHANCE) without significantly more bleeding; POINT (3 months of dual therapy) had more major hemorrhage (0.9% vs 0.4%). (p. 971)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-9"
@@ -23162,7 +23162,7 @@
     "id": "ch62-study-recall-10",
     "chapter": "62",
     "front": "What degree of symptomatic carotid stenosis warrants early carotid endarterectomy, and within what ideal timeframe?",
-    "back": "70%–99% or 50%–69% stenosis within 2 weeks of small stroke/TIA (high vs 1.5%/yr ARR); withhold if <5-year life expectancy, defer severe strokes (reperfusion injury). (p. 972)",
+    "back": "70%–99% stenosis (high benefit), or selected 50%–69% stenosis (small benefit: 1.5%/yr absolute risk reduction), up to 2 weeks after a small stroke or TIA; for 50%–69%, withhold if life expectancy is under 5 years; defer after extensive strokes (reperfusion injury). (p. 972)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-10"
