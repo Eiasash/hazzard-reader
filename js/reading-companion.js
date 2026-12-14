@@ -145,11 +145,48 @@ window.HazzardRouter=(()=>{
     if(exit.getAttribute('aria-expanded')!=='true')exit.click();
     return true;
   }
+  // A finished set (HazzardSetComplete): Back leaves it for the screen it was started from, never for one of its questions.
+  // A Weak spots set keeps one entry per question (weakRun); every other set is one entry.
+  const finishedSet=()=>document.querySelector('#readerViewport:not([hidden]) #mcqViewport:not([hidden]) .set-complete');
+  const weakRun=href=>new URL(href,location.href).searchParams.get('weakRun');
+  function entryBefore(index,accepts=()=>true){
+    const run=weakRun(trail.entries[trail.cursor]?.url||location.href);
+    for(let i=index-1;i>=0;i--){
+      const url=new URL(trail.entries[i].url,location.href);
+      if((!run||weakRun(url)!==run)&&accepts(url))return i;
+    }
+    return -1;
+  }
+  const startedFrom=accepts=>trail.entries[entryBefore(trail.cursor,accepts)]?.url||'';
+  function stepTo(index){
+    saveCurrentSnapshot(trail.entries[trail.cursor]?.url,leave?.());
+    traversing=true;history.go(index-trail.cursor);
+  }
+  function leaveSet(fallback){
+    const index=entryBefore(trail.cursor);
+    if(index<0)go(fallback,{replace:true});else stepTo(index);
+  }
+  // A Back to button: the nearest earlier visit to that screen, where it was left; opened anew when there is none.
+  function returnTo(href){
+    const target=canonical(new URL(href,location.href)).href,index=entryBefore(trail.cursor,url=>url.href===target);
+    if(index<0)go(target);else stepTo(index);
+  }
+  // The phone's Back on a finished Weak spots set lands on its last question: carry on to where the set was started.
+  function passFinishedSet(){
+    const run=weakRun(trail.entries[trail.cursor]?.url||location.href),ref=history.state?.hazzardTrail;
+    if(!run||weakRun(location.href)!==run||ref?.sessionId!==trail.sessionId||!finishedSet())return false;
+    const at=trail.entries.findIndex(entry=>entry.id===ref.id);
+    if(at<0||at>=trail.cursor)return false;
+    const index=entryBefore(at);
+    if(index>=0)history.go(index-at);
+    else{trail.cursor=at;go('?stats=1#weak-spots',{replace:true});}
+    return true;
+  }
   // The phone's Back inside a question set he started steps to the previous question and keeps the set's own entry;
   // from a question opened from a list row it returns to the list (HazzardMCQ.openedFromList).
   function stepBackInsideSet(url){
     const outgoing=trail.entries[trail.cursor],host=document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden])');
-    if(!host||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
+    if(!host||finishedSet()||!outgoing?.url||new URL(outgoing.url,location.href).searchParams.has('weakTopic')||window.HazzardMCQ?.openedFromList(outgoing.url))return false;
     const prev=host.querySelector('.mcq-actions [data-mcq=prev]:not(:disabled)');
     if(!prev)return false;
     history.pushState({...history.state,hazzardPreviousURL:url.href},'',outgoing.url);
@@ -206,7 +243,7 @@ window.HazzardRouter=(()=>{
     ensureInitialEntry();
     function restoreEntry(fromCache){
       const url=new URL(location.href);
-      if(!fromCache&&(askToLeaveExam(url,true)||stepBackInsideSet(url))){traversing=false;return;}
+      if(!fromCache&&(askToLeaveExam(url,true)||stepBackInsideSet(url)||passFinishedSet())){traversing=false;return;}
       if(fromCache)readTrail();
       const ref=history.state?.hazzardTrail;
       const outgoing=trail.entries[trail.cursor];
@@ -243,13 +280,14 @@ window.HazzardRouter=(()=>{
          link.hasAttribute('download')||link.target&&link.target!=='_self')return;
       const url=new URL(link.href);
       if(!owns(url)||!url.search&&!url.hash)return;
+      if(link.hasAttribute('data-set-back')){event.preventDefault();returnTo(url.href);return;}
       const startsAttempt=url.searchParams.has('startPractice')||url.searchParams.get('retry')==='1';
       event.preventDefault();go(url,{state:startsAttempt?{hazzardFreshAttempt:true}:{}});
     });
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,finishedSet,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
