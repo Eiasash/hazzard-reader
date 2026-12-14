@@ -92,19 +92,19 @@ Painful diverticular disease causes crampy left lower quadrant pain relieved by 
 
 ### Diverticulitis and segmental colitis
 
-Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease. **Reduced visceral sensation** blunts rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
+Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease (Harrison [p. 2578]). **Reduced visceral sensation** blunts rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
 
-**Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis. Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
+**Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis (Harrison [p. 2579]). Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
 
 ### Diagnosis, treatment, and surgery
 
 **Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves to avoid perforation.
 
-> Current practice (not the book): Perform colonoscopy 6 to 8 weeks after complicated diverticulitis or a first uncomplicated episode resolves. Skip it if high-quality colonoscopy occurred within the past year.
+> Current practice (not the book): Perform colonoscopy 6 to 8 weeks after complicated diverticulitis or a first uncomplicated episode resolves. Skip it if high-quality colonoscopy occurred within the past year — AGA clinical practice update (Peery et al.).
 
 **Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
 
-> Current practice (not the book): Give antibiotics in uncomplicated diverticulitis for frailty, comorbidities, vomiting, refractory symptoms, or immunocompromise. Also treat if C-reactive protein exceeds 140 mg/L or white blood cells exceed 15 × 10⁹/L.
+> Current practice (not the book): Give antibiotics in uncomplicated diverticulitis for frailty, comorbidities, vomiting, refractory symptoms, or immunocompromise. Also treat if C-reactive protein exceeds 140 mg/L or white blood cells exceed 15 × 10⁹/L — AGA clinical practice update (Peery et al.).
 
 **Surgery.** Interventional radiology or surgical drainage treats abscesses. Surgery is indicated when medical therapy fails within 72 hours, or for refractory abscess, obstruction, or bladder involvement. Elective segmental resection is individualized by disease severity, surgical risk, and patient preference rather than episode count.
 
@@ -116,7 +116,7 @@ Initial care prioritizes intravenous fluids and blood products. Once stabilized,
 
 Consider surgery for refractory bleeding, instability, or transfusion over **3 units** of packed red cells in 24 hours. Preoperative localization allows limited resection instead of blind total colectomy.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a>; Harrison 22e, pp. 2578–2579; AGA clinical practice update (Peery et al.), 2021</p>
 
 ## Diarrhea
 
@@ -193,7 +193,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 
 > Current practice (not the book): Bezlotoxumab was studied as an antibiotic adjunct in high-risk patients to reduce recurrence. It is not a treatment for refractory infection.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a>; AGA fecal microbiota-based therapies guideline (Peery et al.), 2024; AGA Clinical Practice Update on <em>C. difficile</em>, 2026</p>
 
 ## Microscopic colitis
 
@@ -251,11 +251,11 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Sulfasalazine | **4 to 6 g/day** | Nausea, folate deficiency, hemolysis in glucose-6-phosphate dehydrogenase (G6PD) deficiency |
 | Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated |
 | Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, hyperglycemia, hypertension, cataracts, myopathy |
-| Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg** (usual 2–3 and 1–1.5 mg/kg) | Slow onset (6 to 12 weeks in Hazzard; up to 4 to 6 months); pancreatitis, pancytopenia, hepatitis, skin cancer |
+| Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg**. Usual 2–3 and 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset (6 to 12 weeks in Hazzard). Up to 4 to 6 months (Harrison [p. 2565]); pancreatitis, pancytopenia, hepatitis, skin cancer |
 | Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy |
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; irreversible neuropathy (metronidazole), tendon rupture and diarrhea (ciprofloxacin) |
 
-> Current practice (not the book): Check thiopurine methyltransferase activity before starting thiopurines (deficient in 1 in 300, intermediate in 11%). Monitor blood counts regularly for delayed dose-related myelosuppression.
+> Current practice (not the book): Check thiopurine methyltransferase activity before starting thiopurines (deficient in 1 in 300, intermediate in 11%). Monitor blood counts regularly for delayed dose-related myelosuppression. [Harrison 22e, p. 2565]
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
@@ -267,7 +267,7 @@ For refractory, fulminant, steroid-dependent, or dysplastic UC, **total proctoco
 
 ### Colorectal cancer surveillance
 
-Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population.
+Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC. In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population. [Harrison 22e, p. 2570]
 
 ```chart
 type: line
@@ -278,9 +278,9 @@ After 30 years of disease | 18% | p. 1309
 
 Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
 
-> Current practice (not the book): Perform annual or biennial surveillance starting 8 to 10 years after extensive colitis, or 12 to 15 years after proctosigmoiditis. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis.
+> Current practice (not the book): Perform annual or biennial surveillance starting 8 to 10 years after extensive colitis, or 12 to 15 years after proctosigmoiditis. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis. [Harrison 22e, p. 2570]
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570</p>
 
 ## Small bowel ischemia
 
@@ -358,7 +358,7 @@ For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigm
 - Asthma and bradycardia.
 - Peptic ulcer disease and beta-blocker use.
 
-> Current practice (not the book): Wait up to 72 hours of conservative failure and exclude mechanical obstruction. Then give neostigmine 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready.
+> Current practice (not the book): Wait up to 72 hours of conservative failure and exclude mechanical obstruction. Then give neostigmine 2 mg intravenously over 3 to 5 minutes with cardiac monitoring and atropine ready — ASGE guideline.
 
 Patients failing medical therapy may undergo careful colonoscopic decompression without excess air insufflation, or surgical cecostomy. Prognosis remains guarded, with in-hospital mortality approaching **30%**, largely from underlying illness. Colonic perforation occurred in 3% of cases in one series.
 
@@ -371,7 +371,7 @@ yes: Give neostigmine 1-2 mg intravenously or subcutaneously if no absolute cont
 no: Continue conservative support and treat underlying illness (most recover, though overall in-hospital mortality approaches 30%) (p. 1311)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; <a href="?chapter=87#p1361">Ch. 87, pp. 1361–1362</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; <a href="?chapter=87#p1361">Ch. 87, pp. 1361–1362</a>; ASGE guideline on acute colonic pseudo-obstruction (Naveed et al.), 2020</p>
 
 ## Lower gastrointestinal bleeding
 
@@ -383,7 +383,7 @@ The **first priority is resuscitation and hemodynamic stabilization** using crys
 
 Low mean corpuscular volume suggests chronic blood loss. Elevated international normalized ratio (INR) prompts reversal during significant bleeding. Because older adults tolerate hypotension and anemia poorly, maintain a low admission threshold and review antithrombotics early.
 
-Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A BUN-to-creatinine ratio above 20:1 suggests an upper source. Hazzard relies on a bloodless, bilious nasogastric aspirate, yet it misses 15% of brisk upper bleeds. Unstable hematochezia therefore warrants urgent upper endoscopy before colonic evaluation.
+Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A BUN-to-creatinine ratio above 20:1 suggests an upper source. Hazzard relies on a bloodless, bilious nasogastric aspirate, yet it misses 15% of brisk upper bleeds (Harrison [p. 319]). Unstable hematochezia therefore warrants urgent upper endoscopy before colonic evaluation.
 
 ### Localization and treatment
 
@@ -399,12 +399,12 @@ Vascular ectasias are age-related degenerated submucosal veins caused by chronic
 
 Bleeding is painless and often chronic, though occasionally brisk. Endoscopic options include electrocoagulation, injection, heater probe, and argon plasma coagulation. Patients with bleeding ectasias and aortic stenosis (**Heyde syndrome**) often improve after aortic valve replacement.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1311">Hazzard p. 1311–1313</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1311">Hazzard p. 1311–1313</a>; Harrison 22e, p. 319 (nonbloody nasogastric aspirate)</p>
 
 ## Book quirks
 
 - Segmental colitis associated with diverticulosis (SCAD) is expanded as "associated with diverticulitis" on p. 1303, whereas its cited source uses "diverticulosis".
-- The vancomycin retention enema dose for fulminant Clostridioides difficile infection is misprinted as "100 mg" instead of 500 mg (p. 1305).
+- The vancomycin retention enema is printed as "500 mg in 100 mg normal saline" instead of milliliters for the saline volume (the 500 mg dose is correct) [p. 1305].
 - Table 84-10 misprints glucose-6-phosphate dehydrogenase (G6PD) as "glucose-6-phosphatase dehydrogenase" (p. 1307).
 - Table 84-9 states that ulcerative colitis depth is mucosal (p. 1306), whereas the text describes it as involving the mucosa and submucosa (p. 1308).
 - Table 84-8 lists "sulfadiazine" among other anti-inflammatory drugs for microscopic colitis (p. 1306); the aminosalicylate meant is presumably sulfasalazine, which this Summary names.
@@ -431,7 +431,7 @@ Bleeding is painless and often chronic, though occasionally brisk. Endoscopic op
 | 4–6 g/d; ≤4.8 g/d | Inflammatory bowel disease (IBD): sulfasalazine and mesalamine; prednisone ≤60 mg/day | — |
 | 3 mg/kg; 5–10 mg/kg | IBD: azathioprine and infliximab (anti-tumor necrosis factor; not in class III–IV heart failure) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a></p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a>; <a href="?chapter=87#p1362">Ch. 87, p. 1362</a> (Ogilvie cecal dilation)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>
 
 ## Israeli context
@@ -572,7 +572,7 @@ Past-exam questions linked to this chapter (2):
 
 <details class="study-self-check" data-check-key="84s:20"><summary>When is fecal microbiota therapy offered for C. difficile infection in current practice?</summary>
 
-<strong>After antibiotics for a second recurrence</strong> (3rd episode or failed 6–8-week vancomycin taper), earlier if high-risk; avoid in severely immunocompromised adults. (p. 1305)
+<strong>Current practice: offer fecal microbiota-based therapy after antibiotics for a second recurrence (third episode)</strong>, or earlier if at high risk for further recurrence (AGA Clinical Practice Update). Avoid fecal microbiota-based therapies in severely immunocompromised adults (AGA guideline). Hazzard's indication is 3 or more mild-to-moderate episodes and failure of a 6- to 8-week vancomycin taper [p. 1305].
 
 </details>
 

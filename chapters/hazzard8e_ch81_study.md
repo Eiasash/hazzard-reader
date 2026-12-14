@@ -128,13 +128,13 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 
 | Diagnostic standard | Obstruction cutoff | Severity bands and older-adult performance |
 |---|---|---|
-| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70 | Percent predicted ≥80%, 50%–79%, 30%–49%, <30% (37.7% labeled) |
+| GOLD fixed | Post-bronchodilator FEV₁/FVC <0.70. | Percent predicted ≥80%, 50%–79%, <50% (37.7% labeled). Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). |
 | ATS/ERS LLN | FEV₁/FVC <5th percentile | Legacy ≥70%, 50%–69%, <50% (stops at age 80, 19.2% labeled) |
 | GLI Z-score | FEV₁/FVC Z-score <−1.64 | Z ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe (15.4% labeled) |
 
 **How to read COPD spirometry diagnostic standards (Table 81-5)**
 
-- **GOLD fixed (<0.70):** grades FEV₁ % predicted in **80–50–30 steps** (≥80% mild, 50%–79% moderate, 30%–49% severe, <30% very severe), but over-labels **37.7%** of older adults (mostly healthy never-smokers).
+- **GOLD fixed:** grades FEV₁ % predicted as **≥80% mild, 50%–79% moderate, <50% severe**, but over-labels **37.7%** of older adults (mostly healthy never-smokers).
 - **Age-adjusted LLN & GLI Z-score:** **GLI Z-score <−1.64** works up to age 95 (15.4% labeled; severe **<−2.55**) and better predicts symptoms, frailty, hospitalization, and death; ATS/ERS LLN stops at age 80.
 - **Exam trap (pseudo-normalization):** kyphosis, scoliosis, obesity, or respiratory muscle weakness lowers FVC, artificially **raising FEV₁/FVC** and masking true COPD.
 
@@ -286,7 +286,7 @@ Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructi
 
 Annual influenza vaccination cuts exacerbations. At age ≥65, the high-dose quadrivalent vaccine was 24.2% more effective than standard dose.
 
-The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed once by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart per Chapter 11, without repeating every 5 years. Skip *Haemophilus influenzae* type b vaccination for COPD alone.
+The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart [p. 165]. Skip *Haemophilus influenzae* type b vaccination for COPD alone.
 
 > Current practice (not the book): Israel recommends annual influenza vaccine (standard or high-dose at ≥65). Give one 20-valent conjugate (PCV20) dose to everyone ≥65 and to adults ≥18 with chronic airway disease including COPD. Discuss one respiratory syncytial virus (RSV) vaccine dose from age 60 (≥18 high risk, including COPD); adult RSV vaccines are outside the health basket — Ministry of Health influenza vaccines guide, August 2026; pneumococcal vaccines guide, May 2025; RSV vaccines guide, August 2026; winter preparedness circular 9/2026. GOLD favors PCV20 or PCV21 and one respiratory syncytial virus (RSV) vaccine dose for all adults ≥75 and those 50 to 74 with chronic heart or lung disease — GOLD 2027 Report.
 
@@ -346,7 +346,7 @@ yes: Start acute noninvasive BPAP ventilation promptly to avoid intubation (p. 1
 no: Evaluate chronic home NIV indications: add home NIV if PaCO2 persists >53 mm Hg within 4 weeks post-flare (cuts readmission and death), or consider nocturnal NPPV for stable daytime PaCO2 ≥50 mm Hg or sleep hypoventilation >5 min on ≥2 L/min O2 (p. 1257)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a></p>
+<p class="section-sources">Sources: <a href="?chapter=81#p1255">Hazzard pp. 1255–1257</a>, <a href="?chapter=81#book-table-81-11">Table 81-11</a> · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-6a3a4989b7a53b19593f44a7,mcq-26e8f15baa3a145e21c8d533">Asked 3x · 2024, 2023</a></p>
 
 ## Pulmonary rehabilitation, lung volume reduction, and transplantation
@@ -563,7 +563,7 @@ Sleep disturbances | 40% | p. 1263
 | Chronic bronchitis & bronchiectasis | Cough/sputum ≥3 mo/yr × 2 yr; bronchiectasis in up to 30% | [p. 1239](?chapter=81#p1239) |
 | Extrapulmonary burden | Frailty ~2-fold; muscle dysfunction ~30%; sarcopenia ~22% (up to 63% nursing homes); ~40% left ventricular dysfunction if ventilated | [p. 1241](?chapter=81#p1241) |
 | Multimorbidity & flare deaths | Mean 3.7 conditions, 35 prescriptions/yr; autopsies (n = 43): heart failure 37%, pneumonia 28%, pulmonary embolism 21%, respiratory failure 14% | [p. 1247](?chapter=81#p1247) |
-| GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥−1.64 mild, −1.64 to −2.55 moderate, <−2.55 severe; GOLD FEV₁ ≥80% mild, 50%–79% moderate, 30%–49% severe, <30% very severe | [p. 1244](?chapter=81#p1244) |
+| GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥ –1.64 mild, < –1.64 but ≥ –2.55 moderate, < –2.55 severe. GOLD FEV₁ ≥80% mild, 50%–79% moderate, <50% severe. Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). | [<a href="?chapter=81#p1244">p. 1244</a>] |
 | Phenotype & alpha-1-antitrypsin cutoffs | Flares ≥2/yr; overlap ≥10 pack-yr; eosinophils >200–300/µL; suspect deficiency ≤45 yr, treat <11 µmol/L (≥18 yr) | [p. 1246](?chapter=81#p1246) |
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: soft-mist 40%–60%, DPI 10%–40%, pressurized metered-dose 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & long-acting bronchodilator watch | Add ICS ≥300/µL (nearly 40% eosinophilic in one cohort; >2 flares/yr survival benefit); cardiac watch 30 d after starting a long-acting β₂-agonist (LABA) or muscarinic antagonist (LAMA) | [p. 1253](?chapter=81#p1253) |
@@ -606,13 +606,13 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-1"><summary>What are the two fundamental age-related flaws in the GOLD spirometric criteria for COPD?</summary>
 
-<strong>Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted</strong> misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). (<a href="?chapter=81#p1236">p. 1236</a>)
+<strong>Fixed FEV₁/FVC below 0.70 and FEV₁ % predicted</strong> misclassify aging; older never-smokers fall below 0.70, and variability grows ≥50% (age 80 vs 40). [<a href="?chapter=81#p1236">pp. 1236</a>, <a href="?chapter=81#p1242">1242–1243</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="81s:recall-2"><summary>At what GLI Z-score threshold is airflow obstruction defined, and what does a Z-score of −2.55 signify?</summary>
 
-<strong>FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55</strong> (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. (<a href="?chapter=81#p1236">p. 1236</a>)
+<strong>FEV₁/FVC below −1.64 (5th percentile) defines obstruction; FEV₁ below −2.55</strong> (0.5th) defines severe obstruction, flagging resistant pathogens and uncontrolled symptoms. [<a href="?chapter=81#p1236">pp. 1236</a>, <a href="?chapter=81#p1244">1244</a>, <a href="?chapter=81#p1262">1262</a>]
 
 </details>
 
@@ -666,7 +666,7 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-12"><summary>Which lung-function and emphysema-distribution findings identify patients at high mortality risk from surgical lung volume reduction?</summary>
 
-<strong>FEV₁ ≤20% predicted plus homogeneous emphysema or DLCO ≤20% predicted</strong> contraindicates volume-reduction surgery due to high early mortality (16% at 30 days in the NETT trial). (<a href="?chapter=81#p1258">p. 1258</a>)
+<strong>FEV₁ or DLCO below 20% predicted with homogeneous emphysema</strong> carries higher mortality after surgical volume reduction, so the book says not to operate. [<a href="?chapter=81#p1258">p. 1258</a>] In the NETT trial, patients with FEV₁ ≤20% predicted and either homogeneous emphysema or DLCO ≤20% predicted had a 30-day surgical mortality of 16%.
 
 </details>
 
@@ -684,7 +684,7 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-15"><summary>What PaCO₂ thresholds guide acute bilevel ventilation, post-exacerbation home ventilation, and chronic nocturnal noninvasive ventilation in COPD?</summary>
 
-<strong>Acute: PaCO₂ above 45 (pH ≤7.35); post-exacerbation: above 53; chronic: ≥50 mm Hg</strong>; noninvasive ventilation cuts readmissions and 12-month mortality. (<a href="?chapter=81#p1257">p. 1257</a>)
+<strong>Acute: PaCO₂ above 45–50 mm Hg with respiratory acidosis.</strong> Post-exacerbation: persistent PaCO₂ above 53 mm Hg, where noninvasive ventilation gives a longer time to readmission and lower 12-month mortality. Chronic nocturnal: daytime PaCO₂ ≥50 mm Hg. [<a href="?chapter=81#p1257">p. 1257</a>] GOLD describes acidosis as PaCO₂ above 45 mm Hg with pH below 7.35.
 
 </details>
 
@@ -783,7 +783,7 @@ Past-exam questions linked to this chapter (14):
 | --- | --- | --- |
 | **Daily LTOT duration** | **≥16 hours/day** (Table 81-11; prose >16 h/day) | Cites NOTT, MRC, and LOTT showing survival benefit requires **≥15 hours/day** in resting hypoxemia (SpO₂ ≤88%) |
 | **Chronic home NIV PaCO₂ cutoff** | **>53 mm Hg** within 4 weeks post-flare, or **≥50 mm Hg** stable daytime | Defines chronic hypercarbic respiratory failure for nocturnal NIV (BPAP-ST, ASV, VAPS) as **PaCO₂ ≥55 mm Hg** |
-| **Pneumococcal and adult vaccines** | **PCV13 followed once by PPSV23** (no 5-year repeat) | Recommends **PCV20 or PCV15** (or PCV13) plus PPSV23 (1 year later if immunocompetent; **8 weeks** if immunocompromised, mentioning a 5-year repeat PPSV23); also adds **RSV** (≥75 yr, and 60–74 at high risk) and **two COVID-19 doses ~4 months apart** at ≥65 yr |
+| **Pneumococcal and adult vaccines** | **PCV13 followed in 6 to 12 months by PPSV23** after age 65 (no repeat interval stated). | Recommends **PCV20 or PCV15** and PPSV23 for age ≥65. Give PCV20 first, then PPSV23 1 year later if immunocompetent or **8 weeks** if immunocompromised. Notes a second PPSV23 at 5 years if ≥65 and ≥1 year after PCV13. Also adds **RSV** (≥75 yr, and 60–74 at high risk). Recommends **two COVID-19 doses ~4 months apart** at ≥65 yr |
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>Home oxygen reassessment and nocturnal O2 timeline (From Ham's 8e, pp. 611–612)</strong></p>
 <pre data-reader-metadata="hams-visual"><code class="language-flow">Home oxygen started during an acute hospitalization?
@@ -796,7 +796,7 @@ no: Review chronic home oxygen or ventilation every 6–12 months for goal align
 - **Smoking cessation and vaping:** Uses a **three-step model** (Ask, Advise and offer pharmacotherapy/behavioral support, Connect to post-visit support). **"Cold turkey"** quitting may outperform gradual reduction, yet 6-month abstinence is only **22%**; even multimodal therapy succeeds in roughly **1 in 4** quit attempts, making repeated offers essential. Although older adults may view **vaping** as safer or less stigmatizing, robust older-adult trials are lacking and reports of **acute lung injury** mean clinicians should **not recommend** vaping for smoking cessation.
 - **Influenza vaccine nuance:** Annual influenza vaccination lowers influenza infection by roughly **50%**; patients with prior severe allergic reactions may still be able to receive vaccination in supervised settings after clinician review.
 
-<p class="section-sources">Sources: Ham's 8e, pp. 607, 611–613</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 607, 611–613 · <a href="?chapter=11#p165">Hazzard p. 165</a> · June 2023 exam Q85 (official answer: one-time PCV13 and Pneumovax, no 5-year repeat; Hazzard gives no repeat interval)</p>
 
 ### Acute COPD exacerbations
 

@@ -68,7 +68,7 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 - Shared living arrangements and social isolation
 - External stress and prior family violence
 
-<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al., Lancet Glob Health, 2017</a></p>
 
 ## Why it happens: three theories
 
@@ -173,7 +173,7 @@ no: Rely on private history, collateral observations, multidisciplinary assessme
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a></p>
+<p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/18928055/">Yaffe et al. 2008</a></p>
 
 ## Management: safety, capacity and support
 
@@ -238,7 +238,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>)</p>
+<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); MoH circular 22/03, 2003, s. 1.3 (protection-order periods)</p>
 
 ## Mistreatment in long-term care
 
@@ -275,7 +275,7 @@ Over 50% of nursing aides report being hit by a resident in the past year. These
 | 20.2% | Monthly resident-to-resident mistreatment in long-term care | — |
 | Caregiver-present silence | Refusal to answer while caregiver is present signals psychological mistreatment; interview patient alone | 2022 |
 
-<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016</p>
+<p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016; MoH circular 22/03, s. 9 (24 h); Penal Law s. 368A (18 years)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>
 
 ## Israeli context
@@ -403,7 +403,7 @@ Over 50% of nursing aides report being hit by a resident in the past year. These
 
 <details class="study-self-check" data-check-key="48s:12"><summary>How should the patient and suspected abuser be interviewed, and what caregiver behaviors are clinical warning signs?</summary>
 
-<strong>Interview both separately and alone</strong>; warning signs include a caregiver who insists on providing the history or infantilizes the patient. (<a href="?chapter=48#p722">p. 722</a>)
+<strong>Interview both separately and alone</strong>; warning signs include a caregiver who insists on providing the history or infantilizes the patient. [<a href="?chapter=48#p722">p. 722</a>, <a href="?chapter=48#p724">724</a>]
 
 </details>
 
