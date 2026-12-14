@@ -220,9 +220,18 @@ window.HazzardMCQ = (() => {
   function resetReviewBatch(session){
     return {scope:'today',day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
   }
+  // A review can teach a Harrison chapter while belonging to a numbered Hazzard study set.
+  const studyChapter=q=>q?.studyChapter??q?.chapter;
+  // Only automatic study draws use this rule. An official slot stays eligible
+  // even when the reader assigns it to an off-syllabus chapter.
+  const inSyllabusMix=q=>q.kind!=='practice'||!window.HazzardElectiveChapters?.has(String(studyChapter(q)));
   function dailyReviewBatch(items,session=todaySession(null)){
-    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(items,false,false);
-    return batch.extra?{...batch,ids:[],position:0,extra:false}:batch;
+    const pool=items.filter(inSyllabusMix);
+    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool,false,false);
+    if(batch.extra)return {...batch,ids:[],position:0,extra:false};
+    // A saved batch can predate a syllabus change. Keep its storage untouched.
+    const live=new Set(pool.map(q=>q.id));
+    return {...batch,ids:batch.ids.filter(id=>live.has(currentId(id)))};
   }
   function revisionMessage(message){
     revisionNotice=message;
@@ -359,7 +368,7 @@ window.HazzardMCQ = (() => {
   ]);
   const excluded=id=>P005_IDS.has(currentId(id));
   // Retired IDs also stay out of due and hidden-setting counts.
-  const RETIRED_IDS=new Set(["mcq-011ced50ff0e95a7c2d36b7d", "mcq-019bf231802c4f0babcf3e65", "mcq-035772140143b94b98a3cfcc", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-073b9a7d0bcb3934f98309b1", "mcq-07d656d350160581b0bc7267", "mcq-09ff26e2548551d17575e9ed", "mcq-0f5a41d1ea056cf046c126a8", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-10e277586d2f7f61487d08fa", "mcq-11cda3cf800da67d87b7ef1e", "mcq-130d97e08ddb84a7858b4c55", "mcq-14e2e5ff163e497053d7130d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-20be0cad52ddc8e488192bbf", "mcq-2104f7bc0e98089cbf014728", "mcq-239f0c13003ce65b950cb76e", "mcq-27c9522f7399889d7b6d97f2", "mcq-297fb7e6f60e37619a03938c", "mcq-2a0e19fa9b6faf6858428b34", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-2b057944259328001d2b7de2", "mcq-2c112419b704cf2ee7c61fc6", "mcq-2c327c2b9f89ad81edc2adb4", "mcq-308fd50fb061d108ca145814", "mcq-321439623b418bc450fb8b55", "mcq-33ddccb3cf8b212727819548", "mcq-34337a8c30021c8cfb10d7f7", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-39dfcd43e2048d61f5739915", "mcq-3a9307f8035b13b33778beee", "mcq-3aa4068599e84cb1fc02b213", "mcq-3afbf0f9b72106238069c283", "mcq-3b739e5674dffc8044abd0f4", "mcq-3cb90368c2ed36db8f6675e3", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-4383c4d92923a12de298515f", "mcq-445940e74ca4e81988f72948", "mcq-475269ffe6e67d4223caa928", "mcq-49cc0543456718a3076c6045", "mcq-4eb7d8c6ec78250e52740308", "mcq-4ec2588aabe3af775206f353", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-54c5288e90331e34de673c84", "mcq-5507c165c4e52230feb53668", "mcq-5590fc958a0c9be33349042f", "mcq-59f7f6afbb89778d1f176255", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-62185f4e4e3506551c73d2aa", "mcq-62ca800059668ecc4185efea", "mcq-660fc34f37f3fe1432f26a67", "mcq-66c7b713ba79de02b490ed75", "mcq-66cfb59089803f7958244223", "mcq-66df9fb2064c7277ae4c8acf", "mcq-689864a7022e7275995b1be0", "mcq-699b4273355c31992364f1f1", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-6f8b4823d7eda84189604783", "mcq-74a0305090fcc330100088db", "mcq-78b26021e830fa359de80e66", "mcq-7db87995a797f5e507720fae", "mcq-8044e5976524be641141c648", "mcq-85fc106feb538a0c7bf7475a", "mcq-87ded8958c78f614611129e7", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-8d25fea5556f4c89b2cf5562", "mcq-90f12c9da219a8f407f8e65a", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-9f8d7037088960a8ef814358", "mcq-a123634fe43e01ca9d3ed602", "mcq-a5e6caf253e655dda8018c77", "mcq-a70b0f47b2d732cef02426c9", "mcq-a7166eeee0950320121fee29", "mcq-a9ee28406aba3bbef8715ceb", "mcq-ab85e9f80243ed93ba23123b", "mcq-af2450a26aa2622ff6b15272", "mcq-b06df8d06b254d4a88344a1c", "mcq-b1165d1cc2f7176dcde22187", "mcq-b4f4cd298cb9dc69bfec895a", "mcq-b76c93838a260bf35155ca1f", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-c34569120a71dde31a3d8c16", "mcq-c896abd73d775364b49421ad", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-cd6be951aac49e6e00a15063", "mcq-cfcb08dc21c429cd1042b522", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-d83b57579731130f5223d128", "mcq-d979aae832677997cb1ec3a5", "mcq-d9e9b335f768d1e86d09bef0", "mcq-db0c9a824f90f89b3788d4ac", "mcq-db45546407640bceabe83264", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-e2100ebcbca4dd2867150799", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-e74765c6da8535f2c44c9733", "mcq-eb930fa58023870834e4de2a", "mcq-f30028539307c40ad42d8153", "mcq-f9f713a941f2f2e330c614bc", "mcq-fbaf9e3019b3dc8782080787", "pq-23abe77085e0962a", "pq-360aa2c895cb3cd1", "pq-64bbb64fddb70eea", "pq-7a57ddb7095bc9b7", "pq-a2fd2efdd72d7758", "pq-ae821b7a55192bb9", "pq-b3537a90293e0b50", "pq-cb14bd17ee05e7b4", "pq-dc13c51df95e9a1d", "pq-e20bf98031cf2692", "pq-e41790f43737ac03", "pq-f1a85e6715d71bd6", "pq-f6b9af67b02c2d05"]);
+  const RETIRED_IDS=new Set(["mcq-011ced50ff0e95a7c2d36b7d", "mcq-019bf231802c4f0babcf3e65", "mcq-035772140143b94b98a3cfcc", "mcq-06686a5c7dc4ec3d4dc6d195", "mcq-073b9a7d0bcb3934f98309b1", "mcq-07d656d350160581b0bc7267", "mcq-09ff26e2548551d17575e9ed", "mcq-0f5a41d1ea056cf046c126a8", "mcq-0ffda5fbb58a859d45f59ae2", "mcq-10e277586d2f7f61487d08fa", "mcq-11cda3cf800da67d87b7ef1e", "mcq-130d97e08ddb84a7858b4c55", "mcq-14e2e5ff163e497053d7130d", "mcq-19ad34bdc28aa3fc70e9218f", "mcq-20be0cad52ddc8e488192bbf", "mcq-2104f7bc0e98089cbf014728", "mcq-239f0c13003ce65b950cb76e", "mcq-27c9522f7399889d7b6d97f2", "mcq-297fb7e6f60e37619a03938c", "mcq-2a0e19fa9b6faf6858428b34", "mcq-2adaf9f02ab22b76cfbad1a5", "mcq-2b057944259328001d2b7de2", "mcq-2c112419b704cf2ee7c61fc6", "mcq-2c327c2b9f89ad81edc2adb4", "mcq-308fd50fb061d108ca145814", "mcq-321439623b418bc450fb8b55", "mcq-33ddccb3cf8b212727819548", "mcq-34337a8c30021c8cfb10d7f7", "mcq-38bc0abf7bc576c5c5482c6c", "mcq-39dfcd43e2048d61f5739915", "mcq-3a9307f8035b13b33778beee", "mcq-3aa4068599e84cb1fc02b213", "mcq-3afbf0f9b72106238069c283", "mcq-3b739e5674dffc8044abd0f4", "mcq-3cb90368c2ed36db8f6675e3", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-4383c4d92923a12de298515f", "mcq-445940e74ca4e81988f72948", "mcq-475269ffe6e67d4223caa928", "mcq-49cc0543456718a3076c6045", "mcq-4eb7d8c6ec78250e52740308", "mcq-4ec2588aabe3af775206f353", "mcq-52b5b64f0fdb2a8b735c0dd8", "mcq-54c5288e90331e34de673c84", "mcq-5507c165c4e52230feb53668", "mcq-5590fc958a0c9be33349042f", "mcq-59f7f6afbb89778d1f176255", "mcq-60e52c35d1bcd2882f47e4c3", "mcq-62185f4e4e3506551c73d2aa", "mcq-62ca800059668ecc4185efea", "mcq-660fc34f37f3fe1432f26a67", "mcq-66c7b713ba79de02b490ed75", "mcq-66cfb59089803f7958244223", "mcq-66df9fb2064c7277ae4c8acf", "mcq-689864a7022e7275995b1be0", "mcq-699b4273355c31992364f1f1", "mcq-6ee2eef5c88ab3ac513515a8", "mcq-6f8b4823d7eda84189604783", "mcq-74a0305090fcc330100088db", "mcq-78b26021e830fa359de80e66", "mcq-7db87995a797f5e507720fae", "mcq-8044e5976524be641141c648", "mcq-85fc106feb538a0c7bf7475a", "mcq-87ded8958c78f614611129e7", "mcq-8a2e0e6afcc4d6dfc3547d1b", "mcq-8bea8ae54a779d9c3020bb7f", "mcq-8d25fea5556f4c89b2cf5562", "mcq-90f12c9da219a8f407f8e65a", "mcq-9ab7a193bf2d0761bf9a5daf", "mcq-9ed22b7ade1cc183850a9d59", "mcq-9f3576cbe0819766129ac2e3", "mcq-9f8d7037088960a8ef814358", "mcq-a123634fe43e01ca9d3ed602", "mcq-a5e6caf253e655dda8018c77", "mcq-a70b0f47b2d732cef02426c9", "mcq-a7166eeee0950320121fee29", "mcq-a9ee28406aba3bbef8715ceb", "mcq-ab85e9f80243ed93ba23123b", "mcq-af2450a26aa2622ff6b15272", "mcq-b06df8d06b254d4a88344a1c", "mcq-b1165d1cc2f7176dcde22187", "mcq-b4f4cd298cb9dc69bfec895a", "mcq-b76c93838a260bf35155ca1f", "mcq-c2c8a32c3fc69de1efe77d40", "mcq-c34569120a71dde31a3d8c16", "mcq-c896abd73d775364b49421ad", "mcq-cb6654e5a0acd74f57b0b70e", "mcq-cd6be951aac49e6e00a15063", "mcq-cfcb08dc21c429cd1042b522", "mcq-d6e4989704d2ecdd8b9bcf09", "mcq-d83b57579731130f5223d128", "mcq-d979aae832677997cb1ec3a5", "mcq-d9e9b335f768d1e86d09bef0", "mcq-db0c9a824f90f89b3788d4ac", "mcq-db45546407640bceabe83264", "mcq-dbca0ec187cc977ffcb45a5e", "mcq-e2100ebcbca4dd2867150799", "mcq-e3f19e69e262a88b0d55fb6b", "mcq-e74765c6da8535f2c44c9733", "mcq-eb930fa58023870834e4de2a", "mcq-f30028539307c40ad42d8153", "mcq-f9f713a941f2f2e330c614bc", "mcq-fbaf9e3019b3dc8782080787", "pq-23abe77085e0962a", "pq-2ae3fd9bd316f3fb", "pq-360aa2c895cb3cd1", "pq-64bbb64fddb70eea", "pq-7a57ddb7095bc9b7", "pq-a2fd2efdd72d7758", "pq-ae821b7a55192bb9", "pq-b3537a90293e0b50", "pq-cb14bd17ee05e7b4", "pq-dc13c51df95e9a1d", "pq-e20bf98031cf2692", "pq-e41790f43737ac03", "pq-f1a85e6715d71bd6", "pq-f6b9af67b02c2d05"]);
   const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
@@ -397,17 +406,25 @@ window.HazzardMCQ = (() => {
   function linkedOptions(q){
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
+  function answerLabels(q,order=q.o.map((_,i)=>i),accepted=q.accepted||[q.c]){
+    const letters=questionScript(q).letters;
+    return order.flatMap((n,i)=>accepted.includes(n)?[letters[i]||String(i+1)]:[]).join(', ');
+  }
   // One answer-option row piece for every question screen (question bank, Today, sets, timed tests, full past papers
   // and their reviews). pick: the option chosen (undefined when none); shown: right and wrong are revealed; locked:
   // the choice can no longer change; attr: the choice's data attribute (option on question screens, choice in past papers).
   function optionRowsHTML({q,order=q.o.map((_,i)=>i),accepted=q.accepted||[q.c],pick,shown=false,locked=false,crossed=()=>false,attr='option'}){
     const script=questionScript(q),letters=script.letters;
-    return '<div class="mcq-options" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+order.map((i,display)=>{
+    const table=q.optionTable;
+    const cells=row=>row.map(value=>'<bdi dir="auto">'+escape(value)+'</bdi>').join(' ');
+    const heading=table?'<div class="mcq-column-heads"><span>'+cells(table.header)+'</span></div>':'';
+    return '<div class="mcq-options'+(table?' mcq-tabular':'')+'" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+heading+order.map((i,display)=>{
       const letter=letters[display]||String(display+1),picked=pick===i,right=shown&&accepted.includes(i),wrong=shown&&picked&&!right,out=!!crossed(i),note='mcq-option-note-'+q.id+'-'+i;
       return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
         '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+(shown?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?'✓':wrong?'✕':'')+'</span>':'')+
         '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
-        '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span></button>'+
+        (table?'<span class="mcq-mixed" dir="'+script.dir+'">'+cells(table.rows[i])+'</span>':
+          '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span>')+'</button>'+
         '<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+out+'" aria-label="'+(out?'Restore':'Cross out')+' option '+letter+'"'+(locked?' hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';
     }).join('')+'</div>';
   }
@@ -458,7 +475,7 @@ window.HazzardMCQ = (() => {
   }
   let questionExplanation;
   function questionExplanationAPI(){
-    return questionExplanation ||= HazzardCreateQuestionExplanation({isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML});
+    return questionExplanation ||= HazzardCreateQuestionExplanation({answerLabels, isProseRange, proseWalker, questionScript, optionOrder, escape, rich, optionHTML, questionImagesHTML});
   }
   const explanationText=(...args)=>questionExplanationAPI().explanationText(...args);
   const summaryPassage=(...args)=>questionExplanationAPI().summaryPassage(...args);
@@ -511,6 +528,7 @@ window.HazzardMCQ = (() => {
   }
   function sourceLabel(q) {
     if (q.sourceLine) return q.sourceLine;
+    if (q.source === 'harrison-rq' && q.t) return q.t;
     // The catalogue, direct links and hydrated questions use the same checked bibliography.
     // Keep source names and years here. Full citations stay in Sources.
     if (q.sourceChecked?.source) return q.sourceChecked.source
@@ -526,7 +544,11 @@ window.HazzardMCQ = (() => {
     if (!match) return 'Shlav A';
     return q.examNumber ? HazzardEvidence.label({sitting:q.t,number:q.examNumber}) : HazzardEvidence.sittingLabel(q.t);
   }
-  function chapterLabel(q,titles={}){
+  function chapterLabel(q,titles={},{withSource=false}={}){
+    if(withSource&&q.chapter&&window.HazzardChapterLabel){
+      const label=HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
+      return label.startsWith('Ch. ')?'Hazzard ch. '+label.slice(4):label;
+    }
     const title=(titles[q.chapter]||q.chapterTitle||'').replace(/^Harrison \d+e ch\.?\s*\d+\s*[-–—:]\s*/i,'').trim();
     if(/^ST[- ]Segment Elevation Myocardial Infarction$/i.test(title))return 'STEMI';
     return title||({law:'Israeli law',articles:'Required articles'}[q.chapter])||'';
@@ -852,7 +874,16 @@ window.HazzardMCQ = (() => {
     if(!table||!table.span||!q.q.includes(table.span))return stem(table?q.q:boldLabResults(q.q));
     const at=q.q.indexOf(table.span);
     const cell=value=>table.direction==='rtl'?rich(value):String(value).split(/(\d+(?:[.,]\d+)*(?:\s*[-\u2013\u2212]\s*\d+(?:[.,]\d+)*)?)/g).map((part,i)=>i%2?'<span class="mcq-lab-number">'+escape(part)+'</span>':escape(part)).join('');
-    return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table" dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead><tbody>'+table.rows.map(row=>'<tr>'+row.map((v,i)=>i===0?'<th scope="row">'+cell(v)+'</th>':'<td>'+(table.header[i]?.startsWith('Value')?'<strong>'+cell(v)+'</strong>':cell(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+stem(q.q.slice(at+table.span.length));
+    let start=0;
+    const body=(table.groups||[table.rows.length]).map(size=>{
+      const rows=table.rows.slice(start,start+size);start+=size;
+      return '<tbody>'+rows.map((row,r)=>'<tr>'+row.map((v,i)=>{
+        if(!i&&table.groups)return r?'':'<th scope="rowgroup" rowspan="'+size+'">'+cell(v)+'</th>';
+        if(i===(table.groups?1:0))return '<th scope="row">'+cell(v)+'</th>';
+        return '<td>'+(table.header[i]?.startsWith('Value')?'<strong>'+cell(v)+'</strong>':cell(v))+'</td>';
+      }).join('')+'</tr>').join('')+'</tbody>';
+    }).join('');
+    return stem(q.q.slice(0,at))+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="'+escape(table.caption||'Laboratory results')+'"><table class="mcq-lab-table" dir="'+(table.direction==='rtl'?'rtl':'ltr')+'"><thead><tr>'+table.header.map(h=>'<th scope="col">'+cell(h)+'</th>').join('')+'</tr></thead>'+body+'</table></div>'+stem(q.q.slice(at+table.span.length));
   }
   // Retain the full, ordered image list for offline and saved sessions. Only
   // the diagnostic images belong above the choices. Teaching figures follow
@@ -1021,7 +1052,7 @@ window.HazzardMCQ = (() => {
     const take=(pool,n)=>{
       const groups=new Map();
       for(const q of pool){
-        const key=String(q.chapter??''),group=groups.get(key)||[];
+        const key=String(studyChapter(q)??''),group=groups.get(key)||[];
         group.push(q);groups.set(key,group);
       }
       while(n>0&&groups.size){
@@ -1045,7 +1076,8 @@ window.HazzardMCQ = (() => {
         for(const rank of ranks){
           const group=byRank.get(rank);if(left<=0||!group.length)continue;
           const q=group.splice(Math.floor(random()*group.length),1)[0];
-          selected.push(q);picked.set(String(q.chapter??''),(picked.get(String(q.chapter??''))||0)+1);left--;
+          const key=String(studyChapter(q)??'');
+          selected.push(q);picked.set(key,(picked.get(key)||0)+1);left--;
         }
       }
       weakSlots=Math.max(0,weakSlots-(selected.length-start));
@@ -1060,6 +1092,7 @@ window.HazzardMCQ = (() => {
   }
   let initialReloadURL=performance.getEntriesByType('navigation')[0]?.type==='reload'?location.href:null;
   function todayQuestions(items,batch,session=history.state?.todaySession){
+    items=items.filter(inSyllabusMix);
     const byId=new Map(items.map(q=>[currentId(q.id),q]));
     const answers=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers);
     const available=servable();
@@ -1087,11 +1120,11 @@ window.HazzardMCQ = (() => {
       if(q&&answered(q,a)&&HazzardReview.day(a.at)===batch.day)ownedNew.add(id);
     }
     if(run)for(const id of scheduled)if(oldSession.answers?.[id]?.checked)ownedDue.add(id);
-    const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize();
+    const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize(items);
     // Reviews cleared in the Overdue set count as Today's, up to the day's review slots.
     // A restored notebook has the scheduled batch but no device cursor. Never let
     // an additional review displace a graded slot merely because its log key is older.
-    const assigned=[...scheduled].filter(id=>ownedDue.has(id));
+    const assigned=[...scheduled].filter(id=>ownedDue.has(id)&&byId.has(id));
     const completedDue=new Set(assigned);
     if(!batch.extra&&!fixedReviews)for(const id of ownedDue){
       if(completedDue.size>=dueCount)break;
@@ -1176,9 +1209,9 @@ window.HazzardMCQ = (() => {
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
   const pickers={
     // Today's new questions (and Next questions): drawTodayNew over never-attempted past questions.
-    todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates,count,day,run,topics,weakSlots),
+    todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates.filter(inSyllabusMix),count,day,run,topics,weakSlots),
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
-    todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions,day,run,previous),
+    todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),
     // Today's review batch for the day (the run's own list after Start today again).
     todayBatch:({items,session})=>dailyReviewBatch(items,session),
     // Next questions: up to 30 never-attempted questions, never one of the last Next set.
@@ -1189,7 +1222,8 @@ window.HazzardMCQ = (() => {
     review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
     // Start questions, a chapter's Questions tab, Asked links, Progress rows, the weak-topic mix and Weak spots: the
     // unanswered ones, or all of them for Redo these, in a fresh random order each start; size caps the set.
-    set:({rows,answers,redo=false,size=0})=>{
+    set:({rows,answers,redo=false,size=0,weakDrill=false})=>{
+      if(weakDrill)rows=rows.filter(inSyllabusMix);
       const open=redo?rows:unanswered(rows,answers),ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
     },
@@ -1210,9 +1244,12 @@ window.HazzardMCQ = (() => {
   function dayAttempts(day){
     const log=rawValue(LOG_KEY,validLog,emptyLog);
     if(attemptsCache?.log===log&&attemptsCache.day===day&&attemptsCache.aliases===aliases)return attemptsCache;
-    const today=new Map(),attempted=new Set(),undone=new Set(),fresh=new Set();
-    let n=0;
+    const today=new Map(),attempted=new Set(),undone=new Set();
+    let n=0,fresh=0,firstRight=0;
     for(const [id,entries] of Object.entries(mergeLog(emptyLog(),log).items)){
+      // A fixed Today set contains reviews. The daily first-try score instead
+      // follows the first committed answer per ID, across all sets and retries.
+      const first=firstAttempt(entries);
       for(const e of entries){
         if(e[4]!=='answer')continue;
         if(e[5]){undone.add(id);continue;}
@@ -1220,13 +1257,18 @@ window.HazzardMCQ = (() => {
         if(HazzardReview.day(e[0]*60000)!==day)continue;
         if(!today.has(id))today.set(id,[]);
         today.get(id).push(e);
-        if(e[2]===1)fresh.add(id);
+        if(e===first){fresh++;if(e[1]==='c')firstRight++;}
         n++;
       }
     }
-    return attemptsCache={log,day,aliases,today,attempted,undone,counts:{answered:n,new:fresh.size,reviews:n-fresh.size}};
+    return attemptsCache={log,day,aliases,today,attempted,undone,counts:{answered:n,new:fresh,firstRight,reviews:n-fresh}};
   }
   const answeredToday=(day=HazzardReview.day())=>dayAttempts(day).counts;
+  function dailyScore(counts){
+    // A damaged history should not prevent the completed set itself from opening.
+    if(counts===undefined)try{counts=answeredToday();}catch{return '';}
+    return counts?.new?counts.firstRight+' / '+counts.new+' right first try':'';
+  }
   function attemptsLabel({answered:n,new:fresh,reviews}){
     return 'All practice today · '+n+(n===1?' attempt':' attempts')+' · '+fresh+' new, '+reviews+(reviews===1?' review':' reviews');
   }
@@ -1385,7 +1427,7 @@ window.HazzardMCQ = (() => {
     EXCLUDED_NOTE,KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,excluded,failedNotes,generated,includeStandout,isAnnulledOfficial,
-    json,loadAliases,logAction,matchesLevel,matchesYear,membership,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
@@ -1396,7 +1438,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answered,standing,firstAttempt,answeredToday,attemptsLabel,gradesSaved,pick,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
+  return {answerLabels,answered,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,loadIndex,preload,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

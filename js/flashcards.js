@@ -38,7 +38,7 @@ window.HazzardFlashcards = (() => {
       const byId=new Map(items.map(q=>[HazzardMCQ.currentId(q.id),q]));
       const log=HazzardMCQ.rawValue(HazzardMCQ.LOG_KEY,HazzardMCQ.validLog,HazzardMCQ.emptyLog),rates=new Map();
       for(const [id,entries] of Object.entries(log.items)){
-        const q=byId.get(HazzardMCQ.currentId(id)),ch=String(q?.chapter||'').replace(/s$/,'')+'s';
+        const q=byId.get(HazzardMCQ.currentId(id)),ch=String(HazzardMCQ.studyChapter(q)||'').replace(/s$/,'')+'s';
         if(!aids[ch]?.length)continue;
         const scores=entries.filter(e=>!e[5]&&e[4]==='answer'&&HazzardReview.day(e[0]*60000)===plan.day);
         if(!scores.length)continue;

@@ -347,6 +347,19 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .mcq-option .mcq-short-bracket{overflow-wrap:normal}
 .mcq-option .mcq-mixed[lang=en]{text-align:left}
 .mcq-option .mcq-mixed[lang=he],.mcq-options[dir=rtl] .mcq-option .mcq-mixed{text-align:right}
+/* A paired choice stays a single tappable option. The two column headings
+   share the answer grid and allow for the extra mark on a graded row. */
+#mcqViewport .mcq-tabular{--lead:3.15em;--cross:44px;border:1px solid var(--rule)}
+#mcqViewport .mcq-tabular:has(.mcq-answer-mark){--lead:4.5em}
+#mcqViewport .mcq-tabular:has(.mcq-cross[hidden]){--cross:0px}
+#mcqViewport .mcq-column-heads{padding-inline:var(--lead) calc(var(--cross) + .5em);font-weight:700;background:var(--soft);border-block-end:1px solid var(--rule)}
+#mcqViewport .mcq-tabular :is(.mcq-column-heads>span,.mcq-option>.mcq-mixed){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;text-align:center}
+#mcqViewport .mcq-tabular :is(.mcq-column-heads,.mcq-option) bdi{padding-block:.3em;text-align:center;white-space:nowrap}
+#mcqViewport .mcq-tabular bdi+bdi{border-right:1px solid var(--rule)}
+#mcqViewport .mcq-tabular .mcq-column-heads{font-size:var(--type-body)}
+#mcqViewport .mcq-tabular .mcq-option{align-items:center;padding-block:.3em}
+#mcqViewport .mcq-lab-table th[scope=rowgroup]{vertical-align:top;background:var(--soft)}
+#mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) tbody tr:last-child>*{font-weight:700;background:var(--soft)}
 /* Picked: the letter filled; while answers are hidden the row is tinted too. */
 #mcqViewport .mcq-option.selected .mcq-letter{border-color:var(--primary-blue);background:var(--primary-blue);color:#fff}
 #mcqViewport .mcq-option-row:has(>.mcq-option.selected:not(.correct,.wrong)){background:var(--accent-soft)}
@@ -367,3 +380,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-cross[aria-pressed=true] svg{border-radius:3px;background:var(--accent-soft)}
 :root[data-theme=dark] body #mcqViewport.question-run .mcq-options{margin-block:12px;padding:6px;border:1px solid #626a72;border-radius:10px;background:#11171c;color:#f5f7f9}
 :root[data-theme=dark] #mcqViewport .mcq-option-row:last-child{border-block-end:0}
+
+body #mcqViewport table.mcq-lab-table:has(th[scope=rowgroup]){table-layout:auto}
+body #mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) :is(th,td){overflow-wrap:normal;word-break:normal}

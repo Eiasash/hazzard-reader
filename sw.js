@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v775';
+const CACHE_VERSION = 'v776';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -232,7 +232,7 @@ async function copyUnchanged(cache,pack,previous,checkRunning){
   return intact;
 }
 
-async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,repair=false,recent=[],control=null,servingReady=false}={}){
+async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,repair=false,recent=[],servingReady=false}={}){
   const {byId,totalFiles,totalBytes,assets}=release;
   const present=new Set((await cache.keys()).map(r=>r.url));
   const saved=await cache.match(LIST_URL);
@@ -247,7 +247,6 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
   let verifiedFiles=0,verifiedBytes=0,resumedBytes=0;
   const started=performance.now();
   async function checkRunning(){
-    if(control?.aborted)throw Error('Offline repair cancelled');
     if(navBusyUntil>Date.now())await waitWhileNavBusy();
   }
   async function report(){
@@ -290,7 +289,7 @@ async function populate(scope,cache,release,notify,{fresh=false,coreOnly=false,r
 // A tab-owned worker performs cold downloads. The serving slot never doubles as manual staging.
 async function prepareRelease(scope, notify, options={}){
   verifiedCopy = null;
-  const {fresh=false,cacheMode='no-store',control=null,recent=[]}=options;
+  const {fresh=false,cacheMode='no-store',recent=[]}=options;
   const prepare=async()=>{
     const release=await readRelease(scope,cacheMode);
     const active=await activeShellName();
@@ -303,7 +302,7 @@ async function prepareRelease(scope, notify, options={}){
       await cache.put(REBUILD_URL,new Response(expected));
       await cache.delete(READY_URL);
       const servingReady=!!(await caches.match(READY_URL,{cacheName:active}))?.ok;
-      await populate(scope,cache,release,notify,{fresh,recent,control,servingReady});
+      await populate(scope,cache,release,notify,{fresh,recent,servingReady});
       await navigator.locks.request(publishLock,async()=>{
         if(staging===OTHER_SHELL_CACHE)await cache.put(SERVING_URL,new Response(CACHE_VERSION));
         await caches.delete(active);
@@ -322,7 +321,7 @@ async function prepareRelease(scope, notify, options={}){
       }
       const recheck=repair||!!await cache.match(READY_URL);
       await cache.delete(READY_URL);
-      await populate(scope,cache,release,notify,{recent,repair:recheck,control});
+      await populate(scope,cache,release,notify,{recent,repair:recheck});
     }
     if(!self.registration || self.registration.active===self.serviceWorker)await pruneOldCaches();
   };
@@ -472,8 +471,6 @@ self.addEventListener('message', event => {
           report({phase:'skipped'});
           return;
         }
-        await activate();
-        return;
       } catch (initialError) {
         if (refresh) { report({phase:'skipped'}); return; }
         const cache = await openShellCache();
@@ -483,38 +480,27 @@ self.addEventListener('message', event => {
           return;
         }
         report({ phase: 'downloading', error: initialError?.message || 'Update incomplete' });
-        const control = { aborted: false };
-        const repair = prepareRelease(self.registration.scope, async (progress, metrics) => {
-          report({ phase: 'downloading', progress });
-          const clients = await self.clients.matchAll({ includeUncontrolled: true });
-          for (const client of clients) if (client.url.startsWith(self.registration.scope)) {
-            client.postMessage({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress, metrics });
-          }
-        }, { cacheMode: 'reload', control });
-        const timeoutMs = port ? 20000 : 10000;
-        let timer;
         try {
-          await Promise.race([
-            repair,
-            new Promise((_, reject) => { timer = setTimeout(() => { control.aborted = true; reject(new Error('Offline repair timed out')); }, timeoutMs); }),
-          ]);
-          clearTimeout(timer);
-          await activate();
+          await prepareRelease(self.registration.scope, async (progress, metrics) => {
+            report({ phase: 'downloading', progress });
+            await notifyPages({ type: 'HAZZARD_OFFLINE_STATUS', version: CACHE_VERSION, complete: false, progress, metrics });
+          }, { cacheMode: 'reload' });
         } catch (repairError) {
           await workerError('update repair',repairError);
-          clearTimeout(timer);
-          control.aborted = true;
-          repair.catch(() => {});
           await cache.delete(READY_URL).catch(() => {});
           if (self.navigator?.onLine !== false) {
             report({ phase: 'fallback', error: repairError?.message || 'Offline repair failed' });
-            await activate();
           } else {
             report({ phase: 'error', error: repairError?.message || 'Update incomplete while offline' });
+            return;
           }
         }
       }
-    })());
+      await activate();
+    })().catch(async error=>{
+      report({phase:'error',error:'Update failed'});
+      await workerError('worker activate',error);
+    }));
     return;
   }
   if (event.data?.type !== 'HAZZARD_OFFLINE_STATUS') return;

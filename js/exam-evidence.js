@@ -31,7 +31,10 @@ window.HazzardEvidence = (() => {
   function load() {
     return promise ||= Promise.all([references(),HazzardQuestionData.catalog()]).then(([data,bank]) => {
       const all=bank;data.currentChapters={};
-      for(const q of all)if(!q.retired&&q.chapter!=null)(data.currentChapters[String(q.chapter)]||=[]).push(q.id);
+      for(const q of all){
+        const chapter=HazzardMCQ.studyChapter(q);
+        if(!q.retired&&chapter!=null)(data.currentChapters[String(chapter)]||=[]).push(q.id);
+      }
       // A bibliography can cite two chapters or name one chapter and print a page in another.
       for(const [chapter, membership] of Object.entries(data.study)){
         data.currentChapters[chapter]=[...new Set([...(data.currentChapters[chapter]||[]),...membership.ids])];
@@ -329,17 +332,20 @@ window.HazzardEvidence = (() => {
     examMembership.set(copy,exams);
     return exams;
   }
-  function chapterCitationNotes(copy,exams){
+  function chapterCitationNotes(copy,exams,chapter){
     // Older front matter hard-coded counts or a negative citation claim.
-    // Leave the original unit in place for anchors, and preserve the syllabus note.
+    // The header owns the syllabus label. Keep the original units for anchors
+    // and retain the separate reading assignment and exam links here.
     for(const paragraph of copy.querySelectorAll('.note > p')){
       const text=paragraph.textContent.trim();
       const claim=text.match(/^(?:(.*?P005-2026\))[.;] )?(?:not cited|cited) in the 20\d\d[-–]\d{2,4} past papers(?: \(Hazzard 7e, linked by chapter\))?\.$/i);
-      if(!claim)continue;
+      const frontNote=window.HazzardChapterLabel?.syllabus?.(chapter)&&text.includes('P005-2026');
+      if(!claim&&!frontNote)continue;
+      const article=frontNote&&text.match(/separately assigns (.*)\.$/i);
       const years=[...new Set([...exams.values()].map(e=>e.sitting.slice(0,4)))];
       const status=years.length?'Linked exam questions \u00b7 '+exams.size+' ('+years.join(', ')+').':'No past paper cites this chapter.';
       const label=document.createElement('p');label.dataset.readerMetadata='exam';
-      label.textContent=(claim[1]?claim[1]+'. ':'')+status;
+      label.textContent=article?'The syllabus separately assigns '+article[1]+'.':status;
       paragraph.hidden=true;paragraph.after(label);
     }
   }
@@ -402,7 +408,7 @@ window.HazzardEvidence = (() => {
     if(!/^\d+$/.test(sourceChapter))return;
     const data=await forChapter(sourceChapter);
     const exams=registerExams(copy,sourceChapter,data);
-    chapterCitationNotes(copy,exams);
+    chapterCitationNotes(copy,exams,sourceChapter);
     if(study)refreshExamList(copy,exams);
     if(study&&HazzardStudyPage.structured(copy)){
       bindExamReturnClick(copy);

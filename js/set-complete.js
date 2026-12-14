@@ -33,9 +33,9 @@ window.HazzardSetComplete=(()=>{
     const href=HazzardRouter.startedFrom(url=>!mistakesSet(url));
     return href?back(screenName(new URL(href,location.href)),href):null;
   }
-  // steps: what to do next, most useful first; the first one is the main button and Next does the same. A step is
+  // The first visible step is the main button. Each step is
   // {label, href | attrs, back}; hidden: shown later by its owner; ready: a promise of the rest of the step (null drops it).
-  function html({screen='',title,score='',notes='',steps,below='',bar=false,kind=''}){
+  function html({screen='',title,score='',dailyScore='',notes='',steps,below='',bar=false,kind=''}){
     const seen=new Set(),shown=steps.filter(step=>step&&!seen.has(step.label)&&seen.add(step.label)).slice(0,MAX_STEPS);
     const main=shown.findIndex(step=>!step.hidden);
     const actions=shown.map((step,i)=>{
@@ -45,7 +45,9 @@ window.HazzardSetComplete=(()=>{
         (step.hidden?' hidden':'')+(step.ready?' role="link" aria-busy="true" data-step="'+steps.indexOf(step)+'"':'')+'>'+escape(step.label||'')+'</'+tag+'>';
     }).join('');
     return '<section class="practice-result set-complete'+(kind?' '+kind:'')+'">'+(screen?'<h1 class="practice-sr-title">'+escape(screen)+'</h1>':'')+
-      '<h2 tabindex="-1">'+escape(title)+'</h2>'+(score?'<p class="mcq-score-value">'+escape(score)+'</p>':'')+notes+
+      '<h2 tabindex="-1">'+escape(title)+'</h2>'+
+      (dailyScore?'<p class="daily-first-score">Today · '+escape(dailyScore)+'</p>':'')+
+      (score?'<p class="mcq-score-value">'+escape(score)+'</p>':'')+notes+
       (actions?'<div class="practice-result-actions finish-actions">'+actions+'</div>':'')+below+'</section>'+
       (bar?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Prev</button><button class="mcq-pill" data-mcq="next">Next</button></div>':'');
   }
@@ -71,7 +73,12 @@ window.HazzardSetComplete=(()=>{
     }
     return root;
   }
-  // Next on an end screen does what the main button does.
-  function next(host){host.querySelector('.set-complete .finish-actions>.primary')?.click();}
+  // A retry or redo is a new attempt. Only its named button starts it.
+  function next(host){
+    const actions=host.querySelector('.set-complete .finish-actions'),main=actions?.querySelector(':scope > .primary');
+    if(!main?.matches('[data-mcq="review-todays-mistakes"],[data-mcq="redo-set"]')){main?.click();return;}
+    const parent=actions.querySelector('[data-set-back]');
+    if(parent)parent.click();else HazzardRouter.leaveSet('?practice=1');
+  }
   return {WEAK,TODAY,EXAMS,back,practice,origin,html,mount,promote,next};
 })();

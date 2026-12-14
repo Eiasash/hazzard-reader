@@ -95,7 +95,10 @@ window.HazzardRouter=(()=>{
     }
     trail.entries=trail.entries.slice(0,trail.cursor+1);
     const id=makeId();
-    trail.entries.push({id,url:href,snapshot:state?.hazzardSnapshot||null});
+    const entry={id,url:href,snapshot:state?.hazzardSnapshot||null};
+    // The same retry can be resumed from another tab. Keep its original result in this trail.
+    if(state?.mistakesParent&&new URL(href).searchParams.get('retry')==='1')entry.mistakesParent=state.mistakesParent;
+    trail.entries.push(entry);
     if(trail.entries.length>MAX_ENTRIES){
       const drop=trail.entries.length-MAX_ENTRIES;
       trail.entries.splice(0,drop);
@@ -173,7 +176,9 @@ window.HazzardRouter=(()=>{
   const finishedSet=()=>document.querySelector('#readerViewport:not([hidden]) #mcqViewport:not([hidden]) .set-complete');
   const weakRun=href=>new URL(href,location.href).searchParams.get('weakRun');
   function entryBefore(index,accepts=()=>true){
-    const run=weakRun(trail.entries[trail.cursor]?.url||location.href);
+    const entry=trail.entries[trail.cursor],run=weakRun(entry?.url||location.href);
+    const parent=trailIndex(entry?.mistakesParent);
+    if(parent>=0&&parent<index&&accepts(new URL(trail.entries[parent].url,location.href)))return parent;
     for(let i=index-1;i>=0;i--){
       const url=new URL(trail.entries[i].url,location.href);
       if((!run||weakRun(url)!==run)&&accepts(url))return i;
@@ -203,12 +208,14 @@ window.HazzardRouter=(()=>{
     const target=canonical(new URL(href,location.href)).href,index=entryBefore(trail.cursor,url=>url.href===target);
     if(index<0)go(target);else stepTo(index);
   }
-  // The phone's Back on a finished Weak spots set lands on its last question: carry on to where the set was started.
+  // Native Back can first land on an intermediate visit or a Weak spots question.
   function passFinishedSet(){
     const run=weakRun(trail.entries[trail.cursor]?.url||location.href),ref=history.state?.hazzardTrail;
-    if(!run||weakRun(location.href)!==run||ref?.sessionId!==trail.sessionId||!finishedSet())return false;
-    const at=trail.entries.findIndex(entry=>entry.id===ref.id);
+    if(ref?.sessionId!==trail.sessionId||!finishedSet())return false;
+    const at=trailIndex(ref),parent=trailIndex(trail.entries[trail.cursor]?.mistakesParent);
     if(at<0||at>=trail.cursor)return false;
+    if(parent>=0&&parent<at){history.go(parent-at);return true;}
+    if(!run||weakRun(location.href)!==run)return false;
     const index=entryBefore(at);
     if(index>=0)history.go(index-at);
     else{trail.cursor=at;go('?stats=1#weak-spots',{replace:true});}

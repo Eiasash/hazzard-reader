@@ -20,7 +20,11 @@ window.HazzardDrugs = (() => {
     return pending=(early||fetch(path)).then(response => {
       if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
       return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
-    }).then(data => ({entries:data.filter(entry=>entry.passages>0||entry.questions>0)})).catch(error => { pending = null; throw error; });
+    }).then(data => ({
+      entries:data.filter(entry=>entry.passages>0||entry.questions>0),
+      // An unlisted class can still contribute search names to its members.
+      classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
+    })).catch(error => { pending = null; throw error; });
   }
   async function loadEntry(entry){
     const file=entry.detailFile;
@@ -428,15 +432,10 @@ window.HazzardDrugs = (() => {
 
     function terms(){
       if(searchIndex)return searchIndex;
-      if(data.entries.every(e=>typeof e.search==='string')){
-        searchIndex=new Map(data.entries.map(e=>[e.id,{text:e.search,words:e.search?e.search.split(' '):[]}]));
-        return searchIndex;
-      }
-      const classes=new Map(data.entries.filter(e=>e.kind==='class').map(e=>[normalize(e.name),e.aliases.join(' ')]));
+      // Build the search text once, only if the reader types a query.
       searchIndex=new Map(data.entries.map(e=>{
-        const brands=e.brandNames||e.israeliBrands?.flatMap(b=>[b.name,b.hebrewName].filter(Boolean))||[];
-        const classAliases=(e.class||'').split(' / ').map(name=>classes.get(normalize(name))||'');
-        return [e.id,HazzardSearchTerms.prepare([e.name,e.class||'',...e.aliases,...brands,...classAliases].join(' '))];
+        const aliases=(e.class||'').split(' / ').map(name=>data.classAliases.get(HazzardSearchTerms.normalize(name))||'');
+        return [e.id,HazzardSearchTerms.prepare([e.name,e.class||'',...e.aliases,...aliases].join(' '))];
       }));
       return searchIndex;
     }

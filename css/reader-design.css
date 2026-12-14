@@ -315,7 +315,7 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
   }
 }
 
-body :is(#desk,#library).page:not([hidden]),
+body :is(#desk,#library).page,
 body #readerViewport #readerScroll>#reader.page,
 body #readerViewport :is(#mcqViewport,#statsViewport)>.mcq-page {
   --column-inset:max(0px,calc((100% - var(--app-column)) / 2));

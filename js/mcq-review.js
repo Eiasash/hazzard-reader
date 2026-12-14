@@ -150,12 +150,14 @@ window.HazzardReview = (() => {
   // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
   // A day keeps the size it started with: today's set, built at 30, keeps 30 after its overdue questions are answered.
   const DAY_REVIEWS=15,BACKLOG_REVIEWS=30;
-  function dailySize(){
+  function dailySize(all){
     try{
       const v=read(),today=day();
       // Keep old settings intact in backups. Only the review queue sets today's size.
       if(v.batch?.day===today&&!v.batch.extra&&v.batch.ids.length>DAY_REVIEWS)return BACKLOG_REVIEWS;
-      return due(v,today,false,true).length?BACKLOG_REVIEWS:DAY_REVIEWS;
+      // A review outside today's eligible pool cannot enlarge the fresh batch.
+      const overdue=all?catalogDue(all,Date.now(),true):due(v,today,false,true);
+      return overdue.length?BACKLOG_REVIEWS:DAY_REVIEWS;
     }catch{return DAY_REVIEWS;}
   }
   function cleanBatchAnswers(ids, rawAnswers){
@@ -183,6 +185,7 @@ window.HazzardReview = (() => {
   // Clear overdue: while any review is overdue, every overdue review plus yesterday's misses (first), then oldest due
   // first, no daily cap. One list for the set and for N on Today's line, so each answer in the set takes N down by one.
   function overdueSet(all){
+    all=all.filter(HazzardMCQ.inSyllabusMix);
     const today=day(),overdue=catalogDue(all,Date.now(),true);
     return overdue.length?[...new Set([...yesterdayMisses(all,catalogDue(all),today),...overdue])]:[];
   }
@@ -193,7 +196,7 @@ window.HazzardReview = (() => {
   }
   function nextBatch(all, official=false){
     const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
-    const size=dailySize();
+    const size=dailySize(all);
     const fresh=yesterdayMisses(all,dueIds,today);
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);

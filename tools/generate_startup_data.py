@@ -5,7 +5,6 @@ from pathlib import Path
 import hashlib
 import json
 import re
-import unicodedata
 
 if __package__:
     from .generate_question_data import clean_question
@@ -15,13 +14,6 @@ else:
     from build_exam_references import compute_exam_shares
 
 ROOT = Path(__file__).resolve().parents[1]
-
-
-def _normalize_search(value):
-    decomposed = unicodedata.normalize("NFKD", str(value or ""))
-    stripped = "".join(ch for ch in decomposed if not unicodedata.combining(ch)).lower()
-    cleaned = "".join(ch if unicodedata.category(ch)[0] in ("L", "N") else " " for ch in stripped)
-    return " ".join(cleaned.split())
 
 
 def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
@@ -74,7 +66,7 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
         # Only teaching text the full Summary shows is a passage (findStudyTarget lands on nothing else): "Test yourself"
         # only links back to questions, and Key numbers and the memory hooks show only on Revision.
         body = re.sub(r"\n## (?:Test yourself|Key numbers|Past[ -]exam questions)[ \t]*\n.*?(?=\n## |\n<h2\b|<nav\b[^>]*\bchapter-nav\b|\Z)", "\n", body, flags=re.S)
-        qids = {positions[qid] for qid in re.findall(r"mcq-[a-f0-9]{24}", body) if qid in positions}
+        qids = {positions[qid] for qid in re.findall(r"mcq-[a-f0-9]{24}|pq-[a-f0-9]{16}", body) if qid in positions}
         pages = set()
         # A section's Sources line is a bare page list (the layout moves it into the section's Sources fold), not a passage.
         clinical_lines = [
@@ -151,7 +143,6 @@ def generate(out, paths):
     src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
     # The chapter search needs drug names, not the full book and exam passages.
     drugs = json.loads((src / "data/drug-index.json").read_bytes())["entries"]
-    class_aliases = {_normalize_search(d["name"]): d.get("aliases", []) for d in drugs if d.get("kind") == "class"}
     lookup = []
     buckets = {}
     for drug in drugs:
@@ -165,15 +156,8 @@ def generate(out, paths):
         part = f"data/drug-details/{bucket}.json"
         buckets.setdefault(part, {})[drug["id"]] = drug
         dedup_aliases = list(dict.fromkeys(a for a in aliases if a))
-        expanded_class = [
-            alias
-            for cls_name in (drug.get("class") or "").split(" / ")
-            for alias in class_aliases.get(_normalize_search(cls_name), [])
-            if alias
-        ]
-        search_text = _normalize_search(" ".join([drug["name"], drug.get("class", ""), *dedup_aliases, *expanded_class]))
         lookup.append({**({"previousId": drug["previousId"]} if "previousId" in drug else {}), "detailFile": part, "bankOnly": drug.get("bankOnly", False), "id": drug["id"], "name": drug["name"], "class": drug.get("class", ""),
-                       "kind": drug["kind"], "aliases": dedup_aliases, "search": search_text,
+                       "kind": drug["kind"], "aliases": dedup_aliases,
                        "bookPages": len({(p["chapter"], p["page"]) for p in drug["passages"] if p["kind"] == "chapter" and p.get("page")}), "passages": len(drug["passages"]), "questions": len(drug["questions"])})
     for name, entries in buckets.items():
         path = out / name
@@ -209,8 +193,10 @@ def generate(out, paths):
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):
-        if not q.get("retired") and q.get("chapter") is not None:
-            chapters.setdefault(str(q["chapter"]), []).append(i)
+        # A Harrison review keeps its numbered study set independent of its source chapter.
+        study_chapter = q.get("studyChapter", q["chapter"])
+        if not q.get("retired") and study_chapter is not None:
+            chapters.setdefault(str(study_chapter), []).append(i)
     for chapter, record in evidence["study"].items():
         chapters[chapter] = list(dict.fromkeys(chapters.get(chapter, []) + [positions[k] for k in record["ids"] if k in positions]))
     compact = {"questions": [[q["id"], 1 if q["kind"] == "past" else 0, q["accepted"], int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
@@ -235,11 +221,12 @@ def generate(out, paths):
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_text(json.dumps(subset, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
         paths.add(path)
-    # Shared directory for filtering and sorting. Only the displayed question needs its full text.
+    # The optional last column keeps the existing compact row layout for ordinary questions.
     compact["statsRows"] = [
         [q["topic"], q.get("topics"), q["t"], q["chapter"], q["sourceIndex"], q["c"], q["law"],
          q.get("source"), q.get("mockEligible"),
-         ({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"} if isinstance(q.get("sourceChecked"), dict) else None)]
+         ({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"} if isinstance(q.get("sourceChecked"), dict) else None),
+         *([q["studyChapter"]] if "studyChapter" in q else [])]
         for q in catalog
     ]
     # The initial Bank list is small. Full-text search and deeper pages may request the full catalogue.
