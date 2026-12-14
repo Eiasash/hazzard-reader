@@ -3560,7 +3560,12 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const identity=scan?(table.dataset.src||table.getAttribute('src')):JSON.stringify([...table.rows].map(row=>[...row.cells].map(cell=>{
     const clone=cell.cloneNode(true);
     clone.querySelectorAll('[data-reader-metadata],button,.point-badge,.exam-count').forEach(el=>el.remove());
-    return tableText(clone);
+    const text=tableText(clone);
+    // These LTR lab tables originally indexed the reference range before
+    // its Hebrew label. Keep the bookmark identity when the label leads.
+    if(kind==='stem'&&table.classList.contains('mcq-lab-table')&&cell.cellIndex===3)
+      return text.replace(/^(אשה|גבר) (\d+(?:\.\d+)?-\d+(?:\.\d+)?)$/u,'$2 $1');
+    return text;
   })));
   const hash=kind+'-'+HazzardChapterContent.textKey(identity);
   const key=hash+'-'+(counts.get(hash)||0);
