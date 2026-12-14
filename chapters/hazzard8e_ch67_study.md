@@ -129,7 +129,7 @@ For aspiration pneumonia, antibiotics were associated with improved survival, si
 
 Begin ACP early while the patient can participate (<a href="?chapter=67#book-table-67-1">Table 67-1</a>) and continue with surrogates as disease progresses. When surrogates understand the terminal prognosis, residents receive fewer burdensome interventions. Hospice enrollment is also associated with greater satisfaction with care. Irreversible weight loss, low body mass index (BMI), functional dependence, and advanced age signal limited prognosis.
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>; Husebo 2011; McCarthy 1997; Mitchell 2015.</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, pp1058–1059</a>; Husebo 2011; McCarthy 1997; Mitchell 2015; Warden 2003 (PAINAD).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-a7281baa9e47a1ae8a80819e">Asked 4x · 2025, 2023, 2021</a></p>
 
 ## Frailty and multimorbidity
@@ -261,11 +261,11 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 | **Oxygen vs room air** | Non-hypoxemic refractory dyspnea | Nasal room air and oxygen relieve dyspnea equally; prefer less burdensome measures after a brief trial |
 | **Noninvasive ventilation (NIV)** | Selected COPD; advanced solid tumors with acute respiratory failure | Improves quality of life and survival in COPD; eased dyspnea and cut morphine use in cancer, though mask intolerance and anxiety increased dropout |
 
-Constipation is common: **36%** of older adults in one population-based symptom survey reported it, and it develops in **41% to 94%** of opioid users, the commonest gut effect of opioids. Anticholinergics, inactivity, and poor intake add to it near the end of life. Whenever prescribing an opioid, routinely start a preemptive stimulant or laxative and screen daily for constipation.
+Constipation is common: **36%** of older adults in one population-based symptom survey reported it, and it develops in **41% to 94%** of opioid users, the commonest gut effect of opioids. Anticholinergics, inactivity, and poor intake add to it near the end of life. Whenever prescribing an opioid, start a preemptive stimulant or laxative and ask about constipation routinely.
 
 Noisy respiratory secretions near death ("death rattle") can distress families but are unlikely to cause the patient discomfort. Reassure the family, reposition the patient to drain secretions, and **do not suction**: suction is usually ineffective and causes discomfort. Trial an antimuscarinic (hyoscine [scopolamine], glycopyrronium, or atropine) only if secretions distress the patient. Review at least every 12 hours, watching for dry mouth, urinary retention, delirium, or sedation.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp1071, 1073–1075</a>; <a href="?chapter=81#p1256">Ch. 81, pp1256, 1264</a>; <a href="?chapter=87#p1377">Ch. 87, p1377</a>; Abernethy 2010; NICE NG31 (2015); Harrison 22e p. 91 (Table 13-9, death rattle)</p>
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp1071, 1073–1075</a>; <a href="?chapter=81#p1256">Ch. 81, pp1256, 1264</a>; <a href="?chapter=87#p1377">Ch. 87, pp1355, 1377</a>; Abernethy 2010; NICE NG31 (2015); Harrison 22e p. 91 (Table 13-9, death rattle)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
 
 ## Book quirks
@@ -278,8 +278,8 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 | --- | --- | --- |
 | 11.6 vs 8.9 mo | Median survival in metastatic non-small-cell lung cancer (NSCLC), early palliative vs usual care (Temel trial) | 2026 |
 | 0–10 (5 items) | Pain Assessment in Advanced Dementia (PAINAD) observational score when self-report fails | 2023 |
-| Oxygen saturation (SpO2) ≤88% | Resting cutoff for long-term oxygen in chronic obstructive pulmonary disease (COPD); ≤89% with cor pulmonale (Chapter 81) | 2022 |
-| 41%–94% | Constipation in opioid users, their commonest gut effect (Chapter 87); start a laxative with every opioid and ask daily | 2021 |
+| Oxygen saturation (SpO2) ≤88% | Resting cutoff for long-term oxygen in chronic obstructive pulmonary disease (COPD), or arterial oxygen pressure (PaO2) ≤55 mm Hg [<a href="?chapter=81#p1256">p. 1256</a>]. Cutoff is SpO2 ≤89% (PaO2 ≤59 mm Hg) with heart failure, cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit >55%) [<a href="?chapter=81#p1256">p. 1256</a>]. | 2022 |
+| 41%–94% | Constipation in opioid users, their commonest gut effect [<a href="?chapter=87#p1377">p. 1377</a>]. Start a laxative with every opioid [<a href="?chapter=69#p1075">p. 1075</a>]. Ask about constipation routinely [<a href="?chapter=87#p1355">p. 1355</a>]. | 2021 |
 | >30 days | Hospice enrollment after which the highest-quality outcomes tend to occur | — |
 | 3–5x | Clinicians tend to overestimate survival by this factor; prognostic indices may improve estimates | — |
 | 1 year | Surprise question horizon to trigger goals-of-care discussion | — |
@@ -287,7 +287,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 | 6–12 mo | High mortality window in end-stage frailty (4–5 criteria) with low albumin/cholesterol | — |
 | 17% / 7% | In-hospital cardiopulmonary resuscitation (CPR) over 65: survive to discharge / discharged home | — |
 
-<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, p. 1071</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; Temel 2010</p>
+<p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, pp. 1071, 1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, pp. 1355, 1377</a>; Temel 2010; Husebo 2011 (BMJ); Warden 2003 (PAINAD)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -347,7 +347,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 <details class="study-self-check" data-check-key="67s:recall-3"><summary>What outcomes were associated with early concurrent palliative care in metastatic non-small-cell lung cancer (Temel trial), and what did ENABLE III find for 1-year survival?</summary>
 
-<strong>Better QoL, less depression (16% vs 38%), survival 11.6 vs 8.9 months</strong>; ENABLE III raised 1-year survival (48% to 63%) without 3-month delay. (<a href="?chapter=67#p1047">p. 1047</a>)
+<strong>Better QoL, less depression (16% vs 38%)</strong> (Temel et al., N Engl J Med). <strong>Median survival 11.6 vs 8.9 months</strong> in the same trial. ENABLE III raised 1-year survival (48% to 63%) without 3-month delay [<a href="?chapter=67#p1047">p. 1047</a>].
 
 </details>
 
@@ -377,7 +377,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 <details class="study-self-check" data-check-key="67s:recall-7"><summary>What pain-treatment approach reduced behavioral symptoms in a nursing-home trial?</summary>
 
-<strong>An empiric stepwise pain protocol</strong> (step-1 acetaminophen, opioids for nonresponders; PAINAD assessment) reduced agitation by 17% because untreated pain drives behavioral symptoms. (<a href="?chapter=67#p1048">p. 1048</a>)
+<strong>An empiric stepwise pain protocol</strong> (first-step acetaminophen, opioids for nonresponders; PAINAD assessment) [<a href="?chapter=67#p1048">p. 1048</a>] reduced agitation by 17% (Husebo et al., BMJ) because untreated pain drives behavioral symptoms.
 
 </details>
 

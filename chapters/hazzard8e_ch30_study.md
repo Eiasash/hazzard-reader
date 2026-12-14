@@ -39,7 +39,7 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 
 **Think beyond the mortality curve.** Hazzard defines normal body mass index (BMI) as 19 to 25 kg/m². Overweight is 25 to under 30 kg/m², and obesity is 30 kg/m² or more.
 
-Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity (heavy but with relatively little muscle) can go unrecognized, and its disability risk is especially high.
+Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 1.0 in men and 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity (heavy but with relatively little muscle) can go unrecognized, and its disability risk is especially high.
 
 > Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². Abdominal obesity means waist over 102 cm (men) or 88 cm (women), or WHR over 1.0 or 0.9 — Harrison's Principles of Internal Medicine 22e, 2025.
 
@@ -421,7 +421,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** | Unintentional weight loss requiring full nutritional workup | 2024 |
+| **≥ 5% (6–12 mo)** | Weight loss of 5% or more over 6 to 12 months should prompt investigation [pp. 406, 424]. Screening cut-offs for a potentially serious nutritional problem: **≥ 5% (3 mo); ≥ 10% (6 mo–3 yr)** [p. 422]. | 2024 |
 | First few days | Refeeding onset; monitor phosphate, potassium, magnesium, glucose, thiamine | 2023, 2020 |
 | BMI ≥ 30 kg/m² | Body mass index (BMI) obesity threshold; overweight is 25–<30 kg/m² | 2021 |
 | BMI < 19 kg/m² | Underweight cutoff linked to higher mortality in old age | 2021 |
@@ -475,7 +475,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 
 <details class="study-self-check" data-check-key="30s:1"><summary>What degree of weight loss should prompt clinical investigation in an older adult?</summary>
 
-<strong>More than 5% weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. (<a href="?chapter=30#p405">p. 405</a>)
+<strong>5% or more weight loss over 6–12 months</strong> warrants investigation because it predicts higher morbidity and mortality. [<a href="?chapter=30#p406">p. 406</a>]
 
 </details>
 
@@ -493,7 +493,7 @@ They reflect <strong>inflammatory status, disease severity, and morbidity risk</
 
 <details class="study-self-check" data-check-key="30s:4"><summary>What waist circumference and waist-to-hip ratio define abdominal or central obesity?</summary>
 
-<strong>Waist circumference >88 cm (women) or >102 cm (men)</strong> and waist-to-hip ratio >0.9 (women) or >1.0 (men) define central obesity. (<a href="?chapter=30#p411">p. 411</a>)
+<strong>Waist circumference 89 cm or more (women) or 102 cm or more (men)</strong> defines abdominal obesity. A waist-to-hip ratio greater than 1.0 in men and 0.8 in women is another indicator of central obesity. (<a href="?chapter=30#p411">p. 411</a>)
 
 </details>
 

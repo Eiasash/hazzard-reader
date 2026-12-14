@@ -282,7 +282,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 <details class="study-self-check" data-check-key="46s:recall-8"><summary>When should you reconsider a pressure-injury treatment plan, and what are the daily calorie and protein targets for healing in Hazzard?</summary>
 
-<strong>Reassess at 2 weeks (immediately if deteriorating); 30–35 kcal/kg, 1.3–1.5 g/kg protein</strong> daily (orally), plus arginine/zinc supplements >4 weeks for healing. (<a href="?chapter=46#p689">p. 689</a>)
+<strong>Reassess at 2 weeks (immediately if deteriorating)</strong> [<a href="?chapter=46#p689">p. 689</a>]. Give <strong>30–35 kcal/kg and 1.3–1.5 g/kg protein</strong> daily orally [<a href="?chapter=46#p692">p. 692</a>]. Combined arginine, zinc, antioxidant, and micronutrient supplements for >4 weeks aid healing [<a href="?chapter=46#p692">p. 692</a>].
 
 </details>
 
@@ -324,7 +324,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 <details class="study-self-check" data-check-key="46s:recall-15"><summary>How are pain and offensive odor managed in procedural and palliative pressure-injury care?</summary>
 
-<strong>Moist nonadherent dressings, opioids/NSAIDs 30–40 min prior, topical metronidazole</strong> (plus EMLA/diamorphine gel, absorptive dressings) reduce procedural pain, odor, and changes. (<a href="?chapter=46#p697">p. 697</a>)
+<strong>Moist nonadherent dressings</strong> reduce pain on removal [<a href="?chapter=46#p697">p. 697</a>]. Give <strong>opioids or NSAIDs 30 min before and after painful procedures</strong> (or topical anesthetics/opioids such as EMLA or diamorphine gel) [<a href="?chapter=46#p697">p. 697</a>]. In palliative care, give pain medication 30–40 min before repositioning [<a href="?chapter=46#p698">p. 698</a>]. Treat foul odor with topical metronidazole [<a href="?chapter=46#p698">p. 698</a>]. Use highly absorptive dressings to reduce dressing changes [<a href="?chapter=46#p698">p. 698</a>].
 
 </details>
 
