@@ -64,7 +64,7 @@ exam_shares, exam_share_order, exam_yield_order = compute_exam_shares(manifest, 
 manifest['examShares'] = exam_shares
 manifest['examShareOrder'] = exam_share_order
 manifest['examYieldOrder'] = exam_yield_order
-paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/index.json', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
+paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 paths.add('js/reader-debug-export.js')
 paths.add('data/book-table-rows.json')
 paths.add(dimensions_path)
@@ -104,7 +104,6 @@ for chapter in manifest['chapters']:
     if not path.is_file() or path.read_bytes() != text.encode('utf-8'): path.write_text(text, encoding='utf-8', newline='\n')
     chapter['markUnits'] = name
     paths.add(name)
-mcq_index = json.loads((ROOT / 'data/mcq/index.json').read_text(encoding='utf-8'))
 paths.add('js/changed-questions.js')
 paths.add('data/abbreviations.json')
 paths.update({'js/flashcards.js', 'css/flashcards.css'})
@@ -117,14 +116,9 @@ if (ROOT / 'data/mistake-cards.json').exists():
     paths.add('data/mistake-cards.json')
 paths.update({'js/reading-companion.js', 'css/reading-companion.css'})
 paths.update({'js/reader-sections.js', 'css/reader-sections.css'})
-for chapter in [*mcq_index, 'all']:
-    path = f'data/mcq/{chapter}.json'
-    # Numeric chapters use the catalogue; retain every question image and nonnumeric file.
-    if chapter not in ('all', 'law') and not str(chapter).isdigit():
-        paths.add(path)
-    if (ROOT / path).exists():
-        for question in json.loads((ROOT / path).read_text(encoding='utf-8')):
-            paths.update(question['images'])
+# The bank is the source for question images. There are no per-chapter bank slices.
+for question in json.loads((ROOT / 'data/mcq/all.json').read_bytes()):
+    paths.update(question['images'])
 self_graded_question = re.compile(
     r'^\*\*\d+\.\s+[\s\S]+?\*\*[ \t]*\n+[ \t]*<details><summary>[^<]*</summary>[\s\S]*?</details>',
     re.MULTILINE,

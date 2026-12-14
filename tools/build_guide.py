@@ -144,19 +144,21 @@ def steps(page, url):
            558, [control('#homeGuide')])
 
     go('?practice=1')
-    page.locator('#practiceSaved .practice-count').wait_for(state='attached', timeout=5500)
+    page.locator('#openStatistics').wait_for()
     yield ('Start Today',
            'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews.',
-           362, [control('.practice-today [data-review-link]')])
+           292, [control('.practice-today [data-review-link]')])
 
-    go('?chapter=bank&browse=1&kind=past')
-    page.locator('.directory-question').first.wait_for()
-    only = control('#mcqViewport [data-filter-unanswered]')
+    control('#openStatistics').click()
+    control('#weak-spots .topic-performance-row').wait_for()
+    control('#questions > summary').click()
+    control('#questions .directory-question').wait_for()
+    only = control('#questions [data-filter-unanswered]')
     only.click()
     page.locator('.directory-start:visible').wait_for()
     assert only.get_attribute('aria-pressed')=='true'
     yield ('Find questions you haven’t answered',
-           'In Practice, open Past exams or Practice questions. Tap Not answered yet, then Start questions. Tap the filter again to see the full list. You can also use it in a chapter’s Questions tab.',
+           'In Practice, tap Questions & progress, then All questions. Choose past exams, practice questions or both. You can narrow the list by topic, track or exam sitting. Tap Not answered yet, then Start questions.',
            HEIGHT, [only, control('.directory-start')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
@@ -167,7 +169,7 @@ def steps(page, url):
            546, [cross])
 
     yield ('Save a question',
-           'Tap Save above a question. Find it later under Saved questions in Practice. Tap Saved to remove it from that list.',
+           'Tap Save above a question. To find it again, open Practice, tap Questions & progress, then Saved questions. Tap Saved on the question to remove it from the list.',
            (70,8), [(control('#mcqViewport [data-review-later]'),'left')])
     control('#mcqViewport [data-review-later]').click()
     page.locator('#mcqViewport [data-review-later][aria-pressed=true]').wait_for()
@@ -197,13 +199,13 @@ def steps(page, url):
     assert page.locator('#weak-spots .topic-performance-row').count()==5
     assert not page.locator('#weak-spots .all-topics').evaluate('e=>e.parentElement.open')
     yield ('Practise your weak spots',
-           'In Practice, tap Progress & weak spots. The list shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions or tap Practice a mix of these.',
-           548, [control('#weak-spots [data-weak-drill]')])
+           'Open Questions & progress in Practice. Weak spots shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions or tap Practice a mix of these.',
+           HEIGHT, [control('#weak-spots [data-weak-drill]')])
 
     centre(control('#stats-overview'))
     yield ('Read your progress',
-           'Tap All topics for the full list. The ring on Home and Progress shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
-           (49,313), [control('#weak-spots .all-topics')])
+           'Tap All topics for the full list. Scroll down to see the same ring as on Home. It shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
+           (49,435), [control('#weak-spots .all-topics')])
 
     go('?tab=flashcards&order=due')
     page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
@@ -216,16 +218,18 @@ def steps(page, url):
     page.locator('#flashcardReveal:visible').click()
     page.locator('[data-flash-grade=know]:enabled').wait_for()
 
-    go('?chapter=mock&n=20')
+    go('?stats=1')
+    control('#statsViewport [data-timed-test]').click()
     page.locator('[data-mcq=start]:enabled').wait_for()
     yield ('Create a timed test',
-           'In Practice, tap Create a test. Tap Choose questions to narrow the list. Set the number of questions and tap Start timed test. Submit the test to get your score.',
+           'In Questions & progress, tap Create a test. Use Choose questions to narrow the list. Set the number of questions and tap Start timed test. Submit the test to get your score.',
            366, [control('[data-mcq=start]')])
 
-    go('?chapter=mock&simulation=1')
+    go('?stats=1')
+    control('#statsViewport a[href*="simulation=1"]').click()
     control('[data-exam-sitting]').click()
     yield ('Sit a full past paper',
-           'In Practice, tap Create a test, then Full past papers. Choose the date and track. Check the time limit, then tap Start exam.',
+           'In Questions & progress, tap Full past papers. Choose a date and track. Check the time limit, then tap Start exam.',
            373, [control('.exam-start-card [type=submit]')])
 
     go('?tab=chapters')

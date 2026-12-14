@@ -55,12 +55,10 @@ def build(write=True):
         content = (ROOT / 'chapters' / chapter['file']).read_text(encoding='utf-8')
         for ident in re.findall(r'<p class="study-question-row">.*?q=(mcq-[0-9a-f]{24})', content):
             harrison.setdefault(ident, []).append(match[1])
-    index = read(DATA / 'index.json')
     prev_study = read(DATA / 'exam-references.json').get('study', {}) if (DATA / 'exam-references.json').exists() else {}
     study = {}
     for chapter in toc:
-        ch_file = DATA / (chapter + '.json')
-        before = sum(q['kind']=='past' for q in read(ch_file)) if chapter in index and ch_file.exists() else prev_study.get(chapter, {}).get('before', 0)
+        before = prev_study.get(chapter, {}).get('before', 0)
         study[chapter] = dict(ids=[], before=before, past=0,
                               resolved=0, fallback=0, practice=0, chapterLinked=0)
 

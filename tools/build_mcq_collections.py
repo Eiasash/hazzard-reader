@@ -15,7 +15,6 @@ def build(root=ROOT):
     data = root / 'data/mcq'
     bank = json.loads((data/'all.json').read_text(encoding='utf-8'))
     topics = json.loads((data/'topics.json').read_text(encoding='utf-8'))
-    index = json.loads((data/'index.json').read_text(encoding='utf-8'))
     matches = [{'id':q['id'],'sourceIndex':q['sourceIndex'],'sitting':q['t'],'question':q['examNumber'],'type':q['sourceType'],'reference':q['ref'],'source':q['referenceSource']} for q in bank if q.get('israeliSystem')]
     ids = list(dict.fromkeys(q['id'] for q in matches))
     catalog = {'israeliSystem': {'enabled':len(ids)>=3,'ids':ids}, 'suppliedArticles':{'enabled':True,'ids':[q['id'] for q in bank if q.get('suppliedArticle')]+[i for i in SUPPLIED_PRACTICE if not any(q['id']==i and q.get('suppliedArticle') for q in bank)]}, 'topicFallbacks':{}}
@@ -28,13 +27,11 @@ def build(root=ROOT):
         topic = mapping[chapter]['topic']
         items = sorted((q for q in bank if topic in membership(q) and not q.get('retired')), key=lambda q:(q['kind']!='past',q['sourceIndex']))
         counts = Counter(q['kind'] for q in items)
-        index[chapter].update(past=counts['past'],practice=counts['practice'],topicFallback=topic)
         catalog['topicFallbacks'][chapter]={'topic':topic,'name':topics[topic], 'past':counts['past'],'practice':counts['practice']}
     report={'rule':'Rendered IMA reference lists: law, MoH procedure/circular, statistical yearbook/Brookdale. X rows resolved from rendered question paper. No keyword classifier.',
             'count':len(ids),'matches':matches,'topicFallbacks':catalog['topicFallbacks']}
     (data/'collections.json').write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     (data/'israeli-system-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
-    (data/'index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     return report
 
 

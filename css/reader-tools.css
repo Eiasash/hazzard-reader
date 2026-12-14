@@ -232,11 +232,11 @@ body.nav-page-open #chapterHeader>.nav-page-title{display:block!important;font:6
 body.nav-page-open #bottomSlot{z-index:10}
 body.nav-page-open.keyboard-open #panel[data-primary=true]{inset-block-end:var(--vv-bottom-gap,0px)}
 #resumeNotice{flex:1 1 auto;min-inline-size:0;padding-inline:8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:center;color:var(--muted);font:500 var(--type-small)/1.3 var(--ui)}
-/* Desktop has no reading bar: it appears as one slim row only while the note is shown. */
+/* With the desktop outline open, the reading bar appears only for this notice. */
 #readerActions:not(.show-resume)>#resumeNotice{display:none}
-#readerActions.show-resume{display:flex;align-items:center;min-block-size:36px}
-/* Leave the two jump buttons their tap targets on the phone's Sections strip. */
-@media(max-width:1199px){
+#readerActions.show-resume{display:flex;align-items:center;min-block-size:36px;margin-block-end:var(--tabs-height)}
+/* Leave the two jump buttons their tap targets on the Sections strip. */
+@media(width < 1200px){
   #readerActions.show-resume>#resumeNotice{margin-inline-end:calc(84px + env(safe-area-inset-right,0px));white-space:normal}
 }
 @media(prefers-reduced-motion:no-preference){

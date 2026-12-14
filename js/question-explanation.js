@@ -334,7 +334,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
       }
       if(!group.textContent.trim())group.remove();
     }
-    for(const row of fold.querySelectorAll('p'))linkRow(row);
+    for(const row of fold.querySelectorAll('p')){labelPageOwners(row);linkRow(row);}
     section.append(fold);
   }
 
@@ -367,6 +367,28 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
   }
 
   const PAGE_LIST=new RegExp(String.raw`(?:\bpp?\.?\s*|\bpages?\s+|עמ[׳']?\s*|עמוד(?:ים)?\s+)(`+HazzardChapterContent.PAGE_LIST+')','giu');
+  // Label the visible citation, after merging its sources. A question's filing
+  // chapter need not be the one named by the preceding page or range.
+  function labelPageOwners(line){
+    for(const link of line.querySelectorAll('a[href]')){
+      const id=new URL(link.href,location.href).searchParams.get('chapter');
+      if(!id||!/^\d+$/.test(id)||link.querySelector('[data-reader-metadata="page-owner"]'))continue;
+      const text=link.textContent.replace(/\u2060/g,'').trim();
+      // A Harrison or Ministry citation may point to related teaching in the
+      // reader. Its own printed pages still belong to the cited work.
+      if(!link.matches('.mcq-ref-page')&&
+          !(/^(?:Hazzard\b|pp?\.)/i.test(text)&&text.match(PAGE_LIST)))continue;
+      const cited=document.createRange();
+      cited.setStart(line,0);cited.setEndAfter(link);
+      const clause=cited.toString().replace(/\u2060/g,'').split(/;(?!\s*(?:tables?|figures?)\b)|\bHazzard\b/iu).at(-1);
+      const last=[...clause.matchAll(/\bch(?:apter)?\.?\s*(\d+)|פרק\s*(\d+)/giu)].at(-1);
+      if((last?.[1]||last?.[2])===id)continue;
+      const tag=document.createElement('bdi');
+      // Keep the leading space between the citation and its label in either direction.
+      tag.dataset.readerMetadata='page-owner';tag.dir=link.closest('[dir]')?.dir==='rtl'?'rtl':'ltr';
+      tag.textContent=' (ch. '+id+')';link.append(tag);
+    }
+  }
   // One line of source and reading links: the explanation's own Reference paragraph, or the source row when it has none.
   // Each cited page is a link; whatever the text does not name follows as a labelled link, then Summary and the sitting.
   function sourceLine(content,targets){
@@ -437,19 +459,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
       if(last<first)last=Number(item[1].slice(0,item[1].length-item[2].length)+item[2]);
       return [first,last];
     }));
-    // A printed page or range may already be a link. Add its chapter only
-    // if the preceding citation has not already named the destination.
-    for(const link of line.querySelectorAll('a.mcq-ref-page')){
-      const id=pageChapter(link.href);
-      if(!chapterPrefix(link.href)||link.querySelector('[data-reader-metadata="page-owner"]'))continue;
-      const before=document.createRange();
-      before.setStart(line,0);before.setEndBefore(link);
-      const last=[...before.toString().matchAll(/\bch(?:apter)?\.?\s*(\d+)/gi)].at(-1);
-      if(last?.[1]===id)continue;
-      const tag=document.createElement('bdi');
-      tag.dataset.readerMetadata='page-owner';tag.dir='ltr';
-      tag.textContent=' (ch. '+id+')';link.append(tag);
-    }
     const extra=document.createElement('span');
     const he=section?.lang==='he';
     extra.className='mcq-ref-links';extra.dataset.readerMetadata='ref-links';extra.dir=he?'rtl':'ltr';extra.lang=he?'he':'en';
@@ -467,6 +476,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseRange, proseWalke
     add(targets.readHref,targets.readLabel,targets.readPage);
     for(const l of targets.extraReadLinks||[])add(l.href,l.label,l.page);
     if(extra.childNodes.length)line.append(extra);
+    if(section?.dataset.answerLayout)labelPageOwners(line);
     keepObjectNumbers(line);
   }
   // A chapter-table or figure number in the source line ("Tables 60-2 and 60-4") never breaks at its hyphen; the text is unchanged.

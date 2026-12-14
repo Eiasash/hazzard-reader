@@ -36,6 +36,22 @@ window.HazzardRouter=(()=>{
       if(!url.searchParams.has('chapter')){const prior=new URLSearchParams(url.search);url.search='';url.searchParams.set('chapter','bank');for(const [key,value] of prior)url.searchParams.append(key,value);}
       if(url.searchParams.get('queue')==='today')url.searchParams.delete('queue');
     }
+    const params=url.searchParams;
+    if(params.get('chapter')==='bank'){
+      params.delete('redo');
+      if(!params.has('q')&&!params.has('session')){
+        // Old question menus keep their source and search filters. Actual sittings
+        // and individual questions must never be rewritten as menus.
+        const saved=['#saved','#unsure','#changed'].includes(url.hash)||params.has('lists');
+        const weak=params.has('concepts')||url.hash==='#missed';
+        if(url.hash==='#flags'){url.search='?practice=1';url.hash='';}
+        else if(weak||saved||(!url.hash&&!['review','saved','practiceResume','sitting','concept','weakDrill','startPractice'].some(key=>params.has(key)))){
+          for(const key of ['chapter','browse','lists','concepts','practiceResume'])params.delete(key);
+          params.set('stats','1');
+          url.hash=weak?'weak-spots':saved?'saved':'questions';
+        }
+      }
+    }
     return url;
   }
   function ensureInitialEntry(){
@@ -332,7 +348,7 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,returnTo,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {
@@ -366,8 +382,19 @@ window.HazzardScreenResume = (() => {
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
     lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
     rememberScreen(record){
-      const raw=JSON.stringify(record);
-      try{if(localStorage.getItem(last)!==raw)localStorage.setItem(last,raw);}catch{}
+      let raw=JSON.stringify(record);
+      try{
+        const prior=localStorage.getItem(last);
+        if(prior!==raw){
+          // A renamed route still describes the same place. Keep its saved
+          // bytes until the reader moves, filters the list or changes screen.
+          const old=read(last);
+          if(typeof old?.url==='string'&&old.url!==record.url&&old.url.startsWith('?')&&
+            JSON.stringify({...old,url:record.url})===raw&&
+            HazzardRouter.canonical(new URL(old.url,location.href)).href===new URL(record.url,location.href).href)raw=prior;
+          else localStorage.setItem(last,raw);
+        }
+      }catch{}
       HazzardStorage.saveLaunch(raw);
     },
     get(name,store){return read(store)[name];},

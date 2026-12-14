@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v783",
+      "date": "2026-12-15",
+      "changes": [
+        "In Practice, open Questions & progress for Weak spots, Saved questions and All questions. Choose past exams or practice questions, filter by track or sitting, or start a timed test or full paper.",
+        "Question counts and results now use the same saved grades. Page links show their chapter, and the desktop reading bar leaves more room for text."
+      ]
+    },
+    {
       "version": "v782",
       "date": "2026-12-14",
       "changes": [

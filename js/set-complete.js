@@ -9,7 +9,7 @@ window.HazzardSetComplete=(()=>{
   // The name of the screen an address shows, for the way back to it.
   function screenName(url){
     const p=url.searchParams,chapter=p.get('chapter')||'',tab=p.get('tab');
-    if(p.has('stats'))return url.hash==='#weak-spots'?'Weak spots':'Progress';
+    if(p.has('stats'))return url.hash==='#saved'?'Saved questions':url.hash==='#weak-spots'?'Weak spots':'Questions & progress';
     if(tab==='notebook'||p.get('panel')==='notebook')return 'Notebook';
     if(tab==='flashcards')return 'Flashcards';
     if(tab==='chapters')return 'Chapters';
@@ -36,7 +36,15 @@ window.HazzardSetComplete=(()=>{
   // The first visible step is the main button. Each step is
   // {label, href | attrs, back}; hidden: shown later by its owner; ready: a promise of the rest of the step (null drops it).
   function html({screen='',title,score='',notes='',steps,below='',bar=false,kind=''}){
-    const seen=new Set(),shown=steps.filter(step=>step&&!seen.has(step.label)&&seen.add(step.label)).slice(0,MAX_STEPS);
+    // The chapter switch and the active Practice tab stay on screen at the end
+    // of a set. Keep a fallback if there would otherwise be no next step.
+    const tabs=new Set([...document.querySelectorAll('#chapterHeader .chapter-switch:not([hidden]) a[href]')]
+      .map(a=>a.href));
+    if(document.querySelector('#appTabs [data-tab="practice"][aria-current="page"]'))
+      tabs.add(new URL('?practice=1',location.href).href);
+    const seen=new Set(),choices=steps.filter(step=>step&&!seen.has(step.label)&&seen.add(step.label));
+    const unique=choices.filter(step=>!step.href||!tabs.has(new URL(step.href,location.href).href));
+    const shown=(unique.some(step=>!step.hidden&&!step.ready)?unique:choices).slice(0,MAX_STEPS);
     const main=shown.findIndex(step=>!step.hidden);
     const actions=shown.map((step,i)=>{
       const tag=step.attrs&&!step.href?'button':'a';
