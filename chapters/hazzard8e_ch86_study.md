@@ -283,7 +283,7 @@ Severity ranges from mild (no organ failure) to moderate (transient failure) and
 
 ### Management of acute pancreatitis
 
-Hazzard advises bowel rest, IV fluids (improving outcomes within 72 hours), and analgesia. In gallstone pancreatitis, reserve **urgent ERCP with sphincterotomy and stone extraction** for cholangitis or biliary obstruction. Do not perform urgent ERCP in routine uncomplicated disease. Provide a brief inpatient AUD intervention and addiction referral for alcohol-related AP.
+Hazzard advises bowel rest, IV fluids (when given within the first 72 hours of presentation, they can improve outcomes), and analgesia. In gallstone pancreatitis, reserve **urgent ERCP with sphincterotomy and stone extraction** for cholangitis or biliary obstruction. Do not perform urgent ERCP in routine uncomplicated disease. Provide a brief inpatient AUD intervention and addiction referral for alcohol-related AP.
 
 > Current practice (not the book): Use lactated Ringer's resuscitation (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg/h) with volume reassessment. Start low-fat oral feeding within 24–48 hours in mild acute pancreatitis.
 

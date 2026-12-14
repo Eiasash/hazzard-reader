@@ -416,9 +416,9 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | ≥3 mo | Minimum widespread pain duration required across diagnostic criteria | — |
 | ≥11/18 | American College of Rheumatology (ACR) 1990 tender-point cutoff (sensitivity 88.4%, specificity 81.1%; Wolfe 1990) | — |
 | WPI ≥7 + SS ≥5 | Widespread pain index (WPI) with symptom severity (SS) score, 2011 and 2016; or WPI 3–6 + SS ≥9 (2016: 4–6); 2016 adds ≥4/5 regions | — |
-| Total ≥13 | 2010/2011 WPI+SS cutoff (96.6% sensitivity, 91.8% specificity) | — |
+| Total ≥13 | Cutoff with 96.6% sensitivity and 91.8% specificity. From the 2011 self-report survey. Uses the WPI + SS scale (0–31) | — |
 | ≥6/9 regions | ACTTION-APS Pain Taxonomy (AAPT) 2019 pain-site cutoff plus moderate-to-severe sleep/fatigue | — |
-| ≥30 mg/day | High-dose prednisone equivalent linked to toxic steroid myopathy (exclude) | — |
+| 30 mg per day | High-dose prednisone equivalents linked to toxic steroid myopathy (exclude) | — |
 | 20–60 mg/day | Duloxetine: authors start 20 mg and reach 60 mg over weeks; avoid at creatinine clearance (CrCl) <30 mL/min | — |
 | 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
 | ≤20 mg/day | Maximum citalopram dose over age 65 (QT prolongation) | — |
@@ -427,7 +427,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | 50–100 mg every 6 h | Tramadol immediate-release as needed; max 300 mg/day over 75 yr; every 12 h, max 200 mg/day, at CrCl <30 mL/min | — |
 | QTc >500 ms | Corrected QT (QTc) above which a tricyclic antidepressant (TCA) is not started or continued (or a rise ≥60 ms) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a></p>
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a> · Wolfe et al., J Rheumatol 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>
 
 ## Test yourself

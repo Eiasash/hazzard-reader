@@ -16,7 +16,7 @@ Because women outlive men, older women more often face illness and aging without
 
 | Israeli demographic indicator | Women aged ≥65 | Men aged ≥65 |
 |---|---|---|
-| Life expectancy (2025) | 85.9 years | 81.4 years |
+| Life expectancy at birth (2025) | 85.9 years | 81.4 years |
 | Married (end-2024) | 48% | 76% |
 | Widowed (end-2024) | 31% (~70% at ≥85 years) | 9% |
 | Living alone (2025) | 32% | 14% |
@@ -225,7 +225,7 @@ no: Continue nonhormonal therapy and regular sexual or pelvic-floor activity to 
 
 ### Interest, arousal, and off-label therapies
 
-Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Neither **flibanserin** nor bremelanotide is approved for postmenopausal women.
+Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women; current FDA labeling covers flibanserin for women under 65 regardless of menopausal status (bremelanotide remains premenopausal only).
 
 Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors. A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
 
@@ -237,7 +237,7 @@ Systematic reviews show no efficacy for systemic DHEA in interest/arousal disord
 
 Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in women. For SSRI-induced sexual dysfunction, data are limited, but dose reduction, switching antidepressants, or adding bupropion may help some women. Use TCAs and anticonvulsants cautiously for vulvovestibulitis because central nervous system (CNS) adverse effects may be exaggerated in older women.
 
-<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p534">Ch 36 pp. 534</a>, <a href="?chapter=36#p536">536</a>; NICE NG23 2024 (vaginal estrogen after breast cancer); ACOG 2021; NAMS 2020; Davis et al. 2019 (Global Consensus on testosterone); FDA labels (ospemifene, prasterone, flibanserin, bremelanotide)</p>
+<p class="section-sources">Sources: <a href="?chapter=35#p521">Hazzard p. 521</a>–<a href="?chapter=35#p523">523</a>; <a href="?chapter=36#p534">Ch 36 pp. 534</a>, <a href="?chapter=36#p536">536</a>; NICE NG23 2024 (vaginal estrogen after breast cancer); ACOG 2021; NAMS 2020; Davis et al. 2019 (Global Consensus on testosterone); FDA labels (ospemifene, prasterone, flibanserin 2025, bremelanotide)</p>
 
 ## Book quirks
 
@@ -339,7 +339,7 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 <details class="study-self-check" data-check-key="35s:10"><summary>Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?</summary>
 
-<strong>Lubricants, moisturizers 2–3×/week, physical therapy, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily</strong>; breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT). (<a href="?chapter=35#p522">p. 522</a>)
+<strong>Lubricants, moisturizers 2–3×/week, physical therapy, dilators, and low-dose vaginal estrogen</strong> [<a href="?chapter=35#p522">p. 522</a>]. <strong>Prasterone 6.5 mg daily</strong> [<a href="?chapter=36#p536">p. 536</a>]. <strong>Ospemifene 60 mg daily</strong> (FDA Osphena label); breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT).
 
 </details>
 

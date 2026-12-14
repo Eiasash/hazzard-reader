@@ -352,13 +352,13 @@ Motor recovery follows **seven Brunnstrom stages**, progressing from flaccid are
 |---|---|
 | **Stage 1** | Flaccid areflexia (no voluntary movement) |
 | **Stages 2–3** | Early spasticity with synergies (2), progressing to peak spasticity with voluntary synergy (3) |
-| **Stage 4** | Movement begins breaking out of spastic synergy patterns |
-| **Stages 5–7** | Isolated joint control (5) progressing to near-normal (6) and normal motor control (7) |
+| **Stage 4** | Spasticity declines. Synergistic movements still predominate |
+| **Stage 5 onward** | Spasticity wanes. Patients can move out of synergies, though synergies remain present. Stage 6: spasticity disappears and individual joint movements become possible. Coordination and movement patterns approach normal. Stage 7: normal motor control |
 
 **How to read the Brunnstrom motor recovery stages (1–7)**
 
 - **Stages 1–3 (flaccidity → peak spasticity):** **1** = flaccid areflexia; **2** = emerging spasticity/synergies; **3** = peak spasticity with voluntary movement locked inside synergy patterns.
-- **Stages 4–7 (breaking synergies → normal):** **4** = movement starts breaking out of synergies; **5** = isolated joint control; **6** = near-normal; **7** = normal motor control.
+- **Declining spasticity (stages 4–5):** movement starts returning as spasticity declines (**4**), and more difficult movement combinations become possible as spasticity declines further (**5**); see table above for the final stages.
 - **Clinical trap:** do not routinely treat lower-limb spasticity unless painful or disabling, because extensor tone helps support standing.
 
 **Stepwise poststroke spasticity management options and cautions**
@@ -371,7 +371,7 @@ Motor recovery follows **seven Brunnstrom stages**, progressing from flaccid are
 
 ### Vascular territories, lacunar syndromes, and brainstem crossed syndromes
 
-Anterior and posterior circulation strokes localize motor, sensory, visual, and cortical deficits. Lacunar infarcts are small cavities (<10–12 mm) from hypertensive lipohyalinosis.
+Anterior and posterior circulation strokes localize motor, sensory, visual, and cortical deficits. Lacunar infarcts are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>].
 
 **Cerebral vascular territories and lacunar stroke syndromes**
 
@@ -386,7 +386,7 @@ Anterior and posterior circulation strokes localize motor, sensory, visual, and 
 
 - **Weakness pattern:** leg more than arm points to the anterior cerebral artery; face and arm more than leg points to the middle cerebral artery; a field cut without weakness points to the posterior cerebral artery.
 - **Cortical signs:** aphasia (left) or neglect (right) places the stroke in the middle cerebral artery cortex; a pure motor or pure sensory deficit without cortical signs points to a lacune.
-- **Exam trap:** lacunes are small deep infarcts (<10–12 mm) from hypertensive small-vessel disease, so they spare language, neglect and visual fields.
+- **Exam trap:** lacunes are small noncortical infarcts (up to 1.5–2 cm from a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]), so they spare cortical signs such as language, neglect, and visual fields.
 
 Isolated **brainstem strokes** generally spare cognition. They pair ipsilateral cranial nerve (CN) palsies with contralateral limb deficits.
 
@@ -432,7 +432,7 @@ Communication disorders including **aphasia** affect one-third of stroke survivo
 
 Never classify aphasia by word-error style alone. **Nonfluent speech with intact comprehension and poor repetition** defines Broca aphasia even if neologisms occur. Mixed transcortical is also called isolation aphasia. Anomic aphasia is fluent aside from word-finding pauses, though some rehabilitation texts rate it mildly nonfluent.
 
-**Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension. The right hemisphere attends to both visual fields in over 90% of people. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
+**Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension. The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
 
 - **Ideomotor apraxia:** Left-hemisphere lesion where movement on command fails.
 - **Ideational apraxia:** Bilateral parietal lesion where task sequencing fails.
@@ -461,7 +461,7 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 |---|---|---|
 | **GDS-30** (Geriatric Depression Scale-30) | Verbal patients | >11 |
 | **PHQ-9** (Patient Health Questionnaire-9) | Verbal patients | >10 |
-| **HADS** (Hospital Anxiety and Depression Scale) | Verbal patients | Elevated anxiety/depression |
+| **HADS** (Hospital Anxiety and Depression Scale) | Verbal patients | Depression subscale 8/9 (high sensitivity) or 10/11 (high specificity) |
 | **SAD-Q** (Stroke Aphasic Depression Questionnaire) | Patients with aphasia | >15 |
 | **ADRS** (Aphasic Depression Rating Scale) | Patients with aphasia | >9 |
 
@@ -479,7 +479,7 @@ Hemiplegic shoulder pain (34–84%) | 84% | p. 831
 Poststroke depression (15–70%) | 70% | p. 831
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a></p>
+<p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, 2, 3, and 7</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-ef77c3f440fa29a46ca59282,mcq-bcae0dab35a2e9279066d221">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Parkinsonism, osteoarthritis, arthroplasty, hip fracture, sarcopenia, and postrehabilitation
@@ -538,7 +538,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **Posterolateral hip precautions** | May need to avoid hip flexion >90°, leg crossing, and inward/outward rotation for initial months; raised toilet seat | [p. 832](?chapter=55#p832) · 2024 |
 | **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch. 53, p. 797](?chapter=53#p797) · 2023 |
 | **Heart failure cardiac rehab** | Fluid-stable ≥3–4 wk; peak oxygen consumption +15%–30%, symptoms/daily activities +15%–50% (quality of life by 2 mo), death/hospitalization −28%, death −29% | [p. 830](?chapter=55#p830) · 2023 |
-| **Poststroke silent aspiration** | May be silent in up to 1/3 (~30%) of patients with dysphagia | [p. 831](?chapter=55#p831) · 2020 |
+| **Poststroke silent aspiration** | May be silent in up to a third of patients with dysphagia. | [<a href="?chapter=55#p831">p. 831</a>] · 2020 |
 | **Hemiplegic shoulder pain** | Affects 34%–84% poststroke; some evidence electric stimulation may ease pain up to 6 mo | [p. 831](?chapter=55#p831) · 2020 |
 | **Barthel Index** | 10 items scored 0, 5, 10, or 15; total 0–100 (100 = independent) | [Ch. 50, p. 743](?chapter=50#p743) |
 | **FIM locomotion cutoffs** | Score >2 requires ≈46 m walking or 12–14 stairs; level 5 household exception ≥15 m or 4–6 stairs | Cournan (2011); FIM manual (2012) |
@@ -665,7 +665,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-3"><summary>How do the Barthel Index and FIM differ in what they measure, and why must discharge planners inspect individual FIM items?</summary>
 
-<strong>Barthel rates ability; FIM gauges care burden</strong> (10 items, 0–100 vs 18 [13 motor/5 cognitive], 1–7); mobility (6) masks low cognition (2–3) needing supervision. (<a href="?chapter=55#p820">p. 820</a>)
+<strong>Barthel rates ability; FIM gauges care burden</strong> (10 items, 0–100 vs 18 [13 motor/5 cognitive], 1–7); mobility (6) masks low cognition (2–3) needing supervision. [<a href="?chapter=50#p743">p. 743</a>] (<a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>)
 
 </details>
 
@@ -713,7 +713,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-11"><summary>What stability period is required before exercise in heart failure, and what outcomes does cardiac rehabilitation achieve in heart failure trials?</summary>
 
-<strong>Require ≥3–4 weeks of clinical/fluid stability</strong>; rehab raises peak VO2 15%–30% and dyspnea/ADLs/mood/QoL 15%–50% (2 months), cutting total mortality/hospitalization 28% and death 29%. (<a href="?chapter=55#p830">p. 830</a>)
+<strong>Require ≥3–4 weeks of clinical and fluid stability before starting.</strong> Cardiac rehab raises peak VO2 by 15%–30%. Dyspnea, ADLs, anxiety, depression, and well-being improve 15%–50%, with quality-of-life gains appearing as early as 2 months. Total mortality and hospitalization fall 28%, and death rate falls 29%. [<a href="?chapter=55#p830">p. 830</a>]
 
 </details>
 
@@ -737,7 +737,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-15"><summary>What are the early posterolateral total hip replacement precautions, how does knee replacement rehab differ, and what loading is preferred after hip fracture?</summary>
 
-<strong>Posterolateral THR avoids leg-crossing, &gtlexion, and in/out rolling</strong>; TKR uniquely prioritizes intensive ROM; stable hip fractures mobilize early with weight-bearing as tolerated over touchdown. (<a href="?chapter=55#p832">p. 832</a>)
+<strong>Posterolateral THR avoids leg-crossing, hip flexion &gt;90°, and in/out leg rolling.</strong> TKR uniquely demands intensive early ROM work. After hip fracture, initial rehab focuses on early mobilization. When fracture stability allows, weight-bearing as tolerated is preferred over touchdown. [<a href="?chapter=55#p832">p. 832</a>]
 
 </details>
 
@@ -862,10 +862,10 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **Poststroke depression prevalence** | **15% to 70%** | **Up to one-third** of stroke patients |
-| **Peak neurologic recovery window** | Intrinsic repair peaks at **1–3 months** and mostly plateaus by 6 months | Most neurologic gains occur in the **first 2 months** (though slower gains continue with ongoing home/community therapy) |
-| **Botulinum toxin duration in spasticity** | Effect lasts **≤6 months** (onset 3–7 days) | Effect lasts about **12 weeks**, requiring repeat injections |
+| **Peak neurologic recovery window** | Stroke Rehabilitation Clinician Handbook: peaks within **1–3 months**. Majority of recovery occurs within 6 months. | Most neurologic gains occur in the **first 2 months**. Slower gains can still continue with ongoing home/community therapy |
+| **Botulinum toxin duration in spasticity** | Stroke Rehabilitation Clinician Handbook: effects last **up to 6 months**. Benefits appear in 3–7 days. | Effects last **12 weeks**, requiring repeat injections |
 
-- **Acute BP, SSRIs, and prognosis over age 85:** Although acute ischemic stroke BP targets remain debated, **systolic BP >200 mmHg** can preclude therapy participation and warrants cautious lowering to permit rehabilitation. Ham's cites a meta-analysis in which **citalopram** (reproducible benefit, unlike **fluoxetine**) improved poststroke depression, anxiety, motor function, cognition, and dependence (note Hazzard's 2026 guideline avoids routine prophylactic antidepressants). In patients **>85 years**, **premorbid dependence, hemiplegia, and cognitive impairment** predict ADL dependence, favoring slower-paced subacute rehabilitation over intensive inpatient therapy.
+- **Acute BP, SSRIs, and prognosis over age 85:** Although acute ischemic stroke BP targets remain debated, **systolic BP >200 mmHg** can preclude therapy participation and warrants cautious lowering to permit rehabilitation. Ham's cites a meta-analysis in which **citalopram** (reproducible benefit, unlike **fluoxetine**) improved poststroke depression, anxiety, motor function, cognition, and dependence (contrast the AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span>: it avoids routine prophylactic antidepressants). In patients **>85 years**, **premorbid dependence, hemiplegia, and cognitive impairment** predict ADL dependence, favoring slower-paced subacute rehabilitation over intensive inpatient therapy.
 - **Unilateral gait progression, tone patterns, and orthotics:**
   - Hemiparetic gait training often progresses from a **fixed handrail** to a **hemiwalker** (wide base of support, though bulky and harder to advance) and then to a **quad cane** or **single-point cane**.
   - Lower-limb **hypotonicity** causes knee instability, foot drop (weak ankle dorsiflexors), and hip-flexor weakness impairing step initiation. **Hypertonicity** appears in an **extension pattern** (difficulty flexing the knee during swing and foot drop from strong plantar flexors) or a **flexion pattern** (difficulty extending the knee for weight bearing plus anterior hip tightness).
@@ -890,7 +890,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <figure><img src="hams8e_ch15_figure-15-6_d4e40339.webp" alt="Figure 15.6"><figcaption>GivMohr supportive sling for hemiplegic shoulder subluxation without internal-rotation contracture (Ham's 8e, Fig. 15.6, p. 145)</figcaption></figure>
 
-<p class="section-sources">Sources: Ham's 8e, pp. 142–145</p>
+<p class="section-sources">Sources: Ham's 8e, pp. 142–145; Stroke Rehabilitation Clinician Handbook 2020, Ch. 2–3; AHA/ASA adult stroke rehabilitation guideline (Richards et al., 2026)</p>
 
 ### Parkinsonism, osteoarthritis, arthroplasty, hip fracture, sarcopenia, and postrehabilitation
 

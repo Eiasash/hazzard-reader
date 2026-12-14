@@ -114,7 +114,7 @@ Families often ask whether remote head trauma explains dementia and whether a sc
 
 No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, p. 3576</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
 
 ## CTE neuropathology: the diagnostic lesion
 
@@ -267,6 +267,8 @@ Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can 
 
 Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
 
+<p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
+
 ## Book quirks
 
 - Hazzard prints the shorter loss-of-consciousness category in Crane et al. as '< 1 hour' rather than '≤ 1 hour' as defined in the original study (p. 999).
@@ -323,7 +325,7 @@ Document <strong>severity (GCS, LOC, PTA), frequency, focal or diffuse type, blu
 
 <details class="study-self-check" data-check-key="64s:2"><summary>What conclusion about later cognition is supported across injuries of different severities?</summary>
 
-<strong>TBI of all severities increases all-cause dementia risk (63–96%)</strong>, greatest after severe injury, although the responsible neuropathology remains largely unknown. (p. 997)
+<strong>TBI of all severities raises dementia risk, though the underlying neuropathology remains largely unknown</strong> [<a href="?chapter=64#p997">p. 997</a>]. Across mild to severe injuries, all-cause dementia risk increases by 63–96% — Harrison [p. 3576]. Risk rises along a severity gradient, highest after severe injury — Harrison [p. 3576].
 
 </details>
 
@@ -389,7 +391,7 @@ Document <strong>severity (GCS, LOC, PTA), frequency, focal or diffuse type, blu
 
 <details class="study-self-check" data-check-key="64s:13"><summary>Can cognitive or behavioral symptoms diagnose CTE in a living former athlete?</summary>
 
-<strong>No; CTE diagnosis requires postmortem neuropathology</strong>, because no imaging, laboratory, or cognitive test, nor 2021 TES research criteria, can definitively diagnose CTE during life. (pp. 997, 1000, 1005)
+<strong>No; CTE can only be diagnosed by postmortem neuropathology</strong> [<a href="?chapter=64#p1005">p. 1005</a>]. No neuroimaging, laboratory, or cognitive test can definitively diagnose CTE during life [<a href="?chapter=64#p997">p. 997</a>]. Nor do the NINDS TES research criteria establish a CTE diagnosis (Katz et al., Neurology).
 
 </details>
 
@@ -413,19 +415,19 @@ Document <strong>severity (GCS, LOC, PTA), frequency, focal or diffuse type, blu
 
 <details class="study-self-check" data-check-key="64s:17"><summary>What do the 2021 traumatic encephalopathy syndrome (TES) criteria require, and what do they not establish?</summary>
 
-<strong>Substantial repetitive head impacts (excluding single moderate–severe TBI), progressive cognitive/neurobehavioral dysregulation, and no better explanation</strong>; these are research criteria, not CTE. (<a href="?chapter=64#p1000">p. 1000</a>)
+<strong>Substantial exposure to repetitive head impacts, progressive cognitive impairment and/or neurobehavioral dysregulation, and no alternative explanation</strong> — Harrison [p. 3577] and Katz et al., Neurology. A single moderate–severe TBI does not meet TES exposure criteria (Katz et al., Neurology). These NINDS criteria are meant primarily for research and do not establish a CTE diagnosis (Katz et al., Neurology). Hazzard notes CTE currently remains a postmortem neuropathological diagnosis [<a href="?chapter=64#p1005">p. 1005</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:18"><summary>An 82-year-old on apixaban hits her head without loss of consciousness and has no other CT indication. What does current practice advise, and how is apixaban reversed if she bleeds?</summary>
 
-<strong>Consider head CT within 8 hours (1 hour if &gt;8 hours); reverse bleeding with 4-factor PCC 25–50 units/kg</strong> (andexanet alfa withdrawn). (<a href="?chapter=64#p997">p. 997</a>)
+<strong>Consider a head CT within 8 hours of injury (or within the hour if presenting &gt;8 hours after injury)</strong> (NICE head injury guideline). <strong>Reverse bleeding with four-factor PCC 25–50 units/kg</strong> — Harrison [p. 954]. AstraZeneca ended US commercial sales of andexanet alfa (FDA safety communication). Hazzard notes hemorrhage as a secondary TBI lesion without covering acute CT or anticoagulation reversal [<a href="?chapter=64#p997">p. 997</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="64s:19"><summary>Is dexamethasone used for chronic subdural hematoma?</summary>
 
-<strong>No; dexamethasone worsened 6-month favorable outcomes vs placebo (83.9% vs 90.3%)</strong> and increased adverse events, despite reducing repeat surgery. (<a href="?chapter=64#p997">p. 997</a>)
+<strong>No; dexamethasone resulted in fewer favorable outcomes and more adverse events than placebo at 6 months, despite fewer repeat operations</strong> (Dex-CSDH trial, Hutchinson et al., N Engl J Med). Favorable outcomes occurred in 83.9% with dexamethasone versus 90.3% with placebo (Dex-CSDH trial, Hutchinson et al., N Engl J Med). Hazzard notes hemorrhage as a secondary TBI lesion without covering dexamethasone for chronic subdural hematoma [<a href="?chapter=64#p997">p. 997</a>].
 
 </details>
 

@@ -230,7 +230,7 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| Stage 3–4 | Pressure injury needing Complex Nursing (if Nursing baseline) | 2026, 2024 |
+| Stage 3–4 | Pressure injury qualifying for Complex Nursing. Requires permanent Nursing or Mentally Frail baseline | <span class="exam-chip">2026, 2024</span> |
 | ≥40% (age ≥18) | Psychiatric disability threshold for Rehabilitation Basket (*סל שיקום*) | 2024 |
 | >1/day | Suction or inhalation frequency qualifying for Complex Nursing | 2024 |
 | Stage ≤2 | Pressure injury managed in standard Nursing ward | 2023 |
@@ -355,7 +355,7 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 
 <details class="study-self-check" data-check-key="17s:16"><summary>How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?</summary>
 
-<strong>LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care; 95%</strong> in Israel stay home (OECD ~70%) per elder preference. (<a href="?chapter=17#p237">p. 237</a>)
+<strong>LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care.</strong> In Israel, <strong>95%</strong> of care-dependent older people are cared for at home (OECD ~70%; State Comptroller). [<a href="?chapter=17#p237">p. 237</a>]
 
 </details>
 
@@ -415,7 +415,7 @@ Tested: [2020 Q27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 Q79](?
 
 <details class="study-self-check" data-check-key="17s:11"><summary>How do CAPABLE and MIND at Home differ in team composition and trial outcomes?</summary>
 
-<strong>CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs;</strong> MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (<a href="?chapter=17#p239">p. 239</a>)
+<strong>CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs.</strong> MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. [pp. <a href="?chapter=17#p243">243</a>–<a href="?chapter=17#p244">244</a>, <a href="?chapter=17#p239">239</a>]
 
 </details>
 

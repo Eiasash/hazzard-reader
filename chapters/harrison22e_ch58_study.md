@@ -15,7 +15,7 @@ Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (
 | **Respiratory alkalosis — Acute** | [HCO₃⁻] ↓ 0.2 mmol/L per mmHg ↓ PaCO₂ (2 mmol/L per 10 mmHg) | High | Low | Low |
 | **Respiratory alkalosis — Chronic** (>3–5 d) | [HCO₃⁻] ↓ 0.4 mmol/L per mmHg ↓ PaCO₂ (text p. 376: 0.4–0.5 mmol/L; rarely <12 mmol/L) | High (may normalize) | Low | Low |
 | **Respiratory acidosis — Acute** | [HCO₃⁻] ↑ 0.1 mmol/L per mmHg ↑ PaCO₂ (1 mmol/L per 10 mmHg) | Low | High | High |
-| **Respiratory acidosis — Chronic** (>24 h) | [HCO₃⁻] ↑ 0.4 mmol/L per mmHg ↑ PaCO₂ (4 mmol/L per 10 mmHg; rarely >38 mmol/L) | Low | High | High |
+| **Respiratory acidosis — Chronic** (>24 h). | Serum bicarbonate ↑ 0.4 mmol/L per mmHg rise in arterial carbon dioxide. Increases 4 mmol/L per 10 mmHg rise [p. 375]. Rarely >38 mmol/L [p. 375] | Low | High | High |
 
 <p data-content-block="how-to-read"><strong>How to read compensation, the anion gap, and mixed disorders</strong></p>
 
@@ -26,7 +26,7 @@ Normal arterial pH is **7.35–7.45** and steady-state PaCO₂ is **~40 mmHg** (
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> With albumin of 2.1 g/dL, an anion gap of 10 mmol/L corrects to 16 mmol/L. This reveals a raised gap but does not identify its cause. In June 2026 Q139, pH 7.56 and bicarbonate 33 mmol/L indicate metabolic alkalosis. The arterial carbon dioxide pressure of 38 mm Hg is lower than expected for compensation, indicating <strong>concurrent respiratory alkalosis</strong>. Table 58-2 gives cirrhosis with ascites on diuretics. The question specifies spironolactone, which can instead cause hyperkalemic normal-gap acidosis. All four options received credit (pp. 368, 372, 374).</p></div>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 366–369; Tables 58-1, 58-2, 58-3; Fig. 58-1.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 366–369, 375–376; Tables 58-1, 58-2, 58-3; Fig. 58-1.</p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6b1235fad552c0a632e1a78,mcq-94ca023ca886f4441d3756ee">Asked 2x · 2026, 2024</a></p>
 
@@ -71,18 +71,18 @@ Non-AG metabolic acidosis is defined by **normal AG with hyperchloremia** (ΔCl�
 
 Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **hypochloremia and hypokalemia**) requires a **generation phase** (HCO₃⁻ gain or H⁺ loss) plus a **maintenance phase** preventing renal HCO₃⁻ excretion. Symptoms mimic hypocalcemia (confusion, obtundation, seizures, paresthesias, cramps, tetany, arrhythmias, worsened hypoxemia in COPD). **Geriatric note:** Nursing home residents on **enteral tube feedings** have a higher incidence of metabolic alkalosis than those on regular diets.
 
-- **Saline-responsive (low urine [Cl⁻] <20 mEq/L; ECFV contraction, normal/low BP with orthostasis, secondary hyperreninemic hyperaldosteronism):**
-  - *GI causes:* **Vomiting, gastric suction**, villous adenoma, congenital chloridorrhea. During **active vomiting**, bicarbonaturia obligates **high urine [Na⁺] and [K⁺]** (alkaline urine), while **urine [Cl⁻] remains low**; once vomiting stops, urine becomes relatively acid with low Na⁺, K⁺, and Cl⁻.
+- **Saline-responsive (low urine [Cl⁻] [p. 373]; <25 mM suggests hypovolemia in hypochloremic alkalosis [p. 347]; ECFV contraction, normal/low BP with orthostasis, secondary hyperreninemic hyperaldosteronism):**
+  - *GI causes:* **Vomiting, gastric suction**, villous adenoma, congenital chloridorrhea. During **active vomiting**, bicarbonaturia obligates **high urine [Na⁺] and [K⁺]** (alkaline urine), while **urine [Cl⁻] remains low** (typically **<10 mmol/L** in vomiting [pp. 356–357]); once vomiting stops, urine becomes relatively acid with low Na⁺, K⁺, and Cl⁻.
   - *Renal/exogenous causes:* **Loop and thiazide diuretics** (furosemide, bumetanide, torsemide — contraction alkalosis + increased distal Na⁺ delivery driving H⁺/K⁺ secretion), **posthypercapnic state**, recovery from lactic/ketoacidosis ("rebound alkalosis"), nonreabsorbable anions (IV carbenicillin/ticarcillin), exogenous alkali in CHF/low ECFV (NaHCO₃, citrate loads from transfusions/apheresis, milk-alkali).
   - *Treatment:* Stop H⁺ loss (**PPIs** for gastric loss, **discontinue diuretics**), restore ECFV and Cl⁻ with **isotonic NaCl**, and **always repair K⁺ deficits (KCl)**. If CHF precludes saline, give **acetazolamide 125–250 mg IV** (adequate kidney function required; monitor and replace urinary K⁺ losses). **Dilute IV HCl (0.1 N) is not advised** (hemolysis and administration errors).
-- **Saline-unresponsive (urine [Cl⁻] >20 mEq/L):**
+- **Saline-unresponsive (urine [Cl⁻] >20 mEq/L in a patient not receiving diuretics suggests primary mineralocorticoid excess [p. 373]):**
   - *ECFV expansion + hypertension + hypokalemia + mineralocorticoid excess:* **High renin** (renal artery stenosis, accelerated HTN, renin-secreting tumor, estrogen) vs **Low renin** (**primary aldosteronism** [adenoma/hyperplasia/carcinoma], Cushing's, 11β-/17α-hydroxylase deficiency, **licorice**, carbenoxolone, chewing tobacco) → treat underlying disorder.
   - ***Liddle's syndrome*:** Gain-of-function **ENaC** mutation causing HTN, hypokalemia, metabolic alkalosis, and **hyporeninemic hypoaldosteronism** → treat with **amiloride or triamterene**.
   - *Normotensive with non-depressed urine Na⁺/K⁺/Cl⁻:* **Current diuretics**, **Mg²⁺ deficiency**, **severe K⁺ depletion** (upregulates ammoniagenesis and distal H⁺,K⁺-ATPase; resistant to NaCl alone, corrects with K⁺ repair), **Bartter's** (TALH) vs **Gitelman's** (DCT, distinguished by **hypocalciuria**).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In active vomiting, <strong>do not be fooled by a high urine [Na⁺]</strong>—bicarbonaturia pulls Na⁺ into the urine despite severe hypovolemia. A <strong>low urine [Cl⁻]</strong> confirms saline-responsive alkalosis needing <strong>NaCl and KCl</strong> (avoid acetazolamide in volume-depleted patients).</p></div>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 373–375; Table 58-6.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 373–375; Table 58-6; Ch. 56, pp. 347, 356–357; Fig. 56-7.</p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7552a6dd542e23f1abd1283c">Asked 1x · 2023</a></p>
 
@@ -111,10 +111,10 @@ Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **h
 | Fomepizole regimen (ethylene glycol / methanol) | 15 mg/kg IV over 30 min, then 10 mg/kg q12h × 4 until pH normal or osmolar gap <10 mOsm/kg H₂O | p. 371 |
 | CKD chronic oral alkali dose & [HCO₃⁻] target | 1.0–1.5 mmol/kg/d (NaHCO₃ 650 mg = 7.8 mEq); maintain [HCO₃⁻] >22–24 mmol/L | p. 372 |
 | Type 4 RTA typical [K⁺] & patiromer dosing | [K⁺] 5.2–6.0 mmol/L; patiromer 8.4 g PO BID (max 25.2 g/d) | pp. 372–373 · 2025, 2024 |
-| Urine [Cl⁻] threshold in metabolic alkalosis | <20 mEq/L saline-responsive; >20 mEq/L saline-unresponsive / mineralocorticoid excess | p. 373 |
+| Urine [Cl⁻] in metabolic alkalosis | Low urine [Cl⁻] in saline-responsive alkalosis [p. 373]. In hypochloremic alkalosis, <25 mM suggests hypovolemia [p. 347]. Typical vomiting gives <10 mmol/L [pp. 356–357]. >20 mEq/L in a patient not receiving diuretics suggests primary mineralocorticoid excess [p. 373]. | [pp. 347, 356–357, 373] |
 | Max renal compensation ceilings (respiratory disorders) | Chronic resp acidosis [HCO₃⁻] rarely >38 mmol/L; chronic resp alkalosis rarely <12 mmol/L | pp. 375–376 |
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 366–376.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 58, pp. 366–376; Ch. 56, pp. 347, 356–357; Fig. 56-7.</p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6b1235fad552c0a632e1a78,mcq-a048ac58a4684acecde15357,mcq-99459c812e2b52319571977f,mcq-94ca023ca886f4441d3756ee,mcq-0ba172a800956db1ad8340e2,mcq-7552a6dd542e23f1abd1283c,mcq-dd7ed65ce061caa70a48b6d8">Asked 7x · 2026, 2025, 2024, 2023, 2022</a></p>
 
@@ -152,7 +152,7 @@ Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **h
 
 <details class="study-self-check" data-check-key="h58:recall-4"><summary>Why is urine chloride—rather than urine sodium—the right test during active vomiting with metabolic alkalosis?</summary>
 
-During active vomiting, filtered HCO₃⁻ exceeds proximal reabsorptive capacity, so <strong>urinary HCO₃⁻ excretion obligates high urine [Na⁺] and [K⁺]</strong> despite severe ECFV depletion; <strong>urine [Cl⁻] stays low (&lt;20 mEq/L)</strong>, confirming saline-responsive alkalosis treated with <strong>NaCl and KCl</strong>. (Harrison 22e, pp. 373–374)
+During active vomiting, filtered bicarbonate exceeds proximal reabsorptive capacity, so <strong>urinary bicarbonate excretion obligates high urine [Na⁺] and [K⁺]</strong> despite severe ECFV depletion, while <strong>urine [Cl⁻] stays low</strong>, confirming saline-responsive alkalosis treated with <strong>NaCl and KCl</strong> (Harrison [pp. 373–374]). Urine Cl⁻ <strong>&lt;10 mmol/L</strong> is typical of vomiting (Harrison [pp. 356–357]).
 
 </details>
 
