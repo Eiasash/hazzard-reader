@@ -13,7 +13,7 @@ Patient-reported surveys complement the clinical record. They reveal worries, be
 - Cost-driven care avoidance
 - Neighborhood barriers
 
-Primary care clinicians hold a trusted role. Yet brief visits often miss key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
+Primary care clinicians hold a trusted role. Yet brief visits do not always cover key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
 
 Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
 
@@ -36,7 +36,7 @@ Cross-sectional survey waves also carry nonresponse and recall limitations. Diff
 
 Worry about developing dementia is widespread in midlife and older age. People with a family history or past caregiving experience feel this most. Concern often drives use of brain games, vitamins, fish oil, or over-the-counter memory supplements.
 
-Yet clinical conversations about dementia prevention remain uncommon. The Israeli Ministry of Health estimates that 25% to 50% of dementia cases in developed countries go undiagnosed. Silence leaves worried adults relying on unproven products. In fact, **no major research studies support the effectiveness of supplements to enhance memory**.
+Yet clinical conversations about dementia prevention remain uncommon. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025). Silence leaves worried adults relying on unproven products. In fact, **no major research studies support the effectiveness of supplements to enhance memory**.
 
 Evidence for preventing or delaying cognitive decline supports five modifiable approaches:
 
@@ -60,11 +60,11 @@ Routine refill visits rarely assess the entire regimen, and pharmacist-led CMRs 
 
 ### Leftover antibiotics
 
-Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet many patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives, or anticipate trouble reaching care. Others simply forget to discard leftover pills or do not know how to dispose of them.
+Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet some patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives. Others simply forget to discard leftover pills or do not know how to dispose of them.
 
 Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Prescribe the **exact pill quantity** needed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
 
-Clinicians should also address barriers to timely medical access. Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
+Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
 
 ### Opioid counseling, leftovers, and pain management
 
@@ -112,7 +112,7 @@ Women often avoid raising leakage for several reasons:
 - Viewing leakage as normal aging or feeling embarrassed
 - Doubting treatment helps or never being asked
 
-Yet even mild leakage reduces quality of life and deters exercise or travel. Clinicians should **normalize the conversation without normalizing the symptom** as inevitable. Ask about bother, toilet barriers, avoided activities, and treatment preferences rather than judging severity by frequency alone.
+Yet any leakage can diminish quality of life, and leakage that deters exercise can harm overall health. Clinicians should **normalize the conversation without normalizing the symptom** as inevitable. Ask about bother, toilet barriers, avoided activities, and treatment preferences rather than judging severity by frequency alone.
 
 ### Dental care and oral health
 
@@ -124,7 +124,7 @@ Other common barriers include dental fear, lack of time, and difficulty finding 
 
 ### Overuse of low-value health care services
 
-Low-value medications, tests, and procedures rarely improve outcomes and expose older adults to avoidable harm. Patient demand does not drive most overuse. Older adults largely reject the belief that **"more is usually better"**. Many actually view clinicians as recommending unnecessary tests or treatments.
+Low-value medications, tests, and procedures rarely improve outcomes and expose older adults to avoidable harm. Patient demand may not be what drives most overuse. Older adults largely reject the belief that **"more is usually better"**. Many actually view clinicians as recommending unnecessary tests or treatments.
 
 When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
@@ -155,7 +155,7 @@ Digital divides compound these clinical limits in Israel, especially at ages 75 
 | Online health information search (among internet users) | 67.2% | Not reported |
 | Household mobile phone ownership | 95.9% | 91.0% among older adults living alone |
 
-Older adults also face steeper technology and comfort barriers when activating patient portals. Younger retirees more often report simply not having taken the time. An unactivated portal is not a refusal of care, so digital-first workflows risk widening inequities. Match the visit modality to the task, lower setup barriers, and **preserve reliable telephone communication**.
+Older adults also face steeper technology and comfort barriers when activating patient portals. Adults aged 50 to 64 more often report simply not having taken the time. An unactivated portal is not a refusal of care, so digital-first workflows risk widening inequities. Match the visit modality to the task, lower setup barriers, and **preserve reliable telephone communication**.
 
 ### Emergency department use and out-of-pocket costs
 
@@ -168,7 +168,7 @@ Older adults weigh several factors before visiting an ED:
 - Hospital admission
 - Transportation home
 
-Many patients prefer contacting their primary care clinician or clinic staff first. Inability to secure a timely outpatient appointment drives avoidable ED visits. Rather than simply advising against ED use, ask what triggered prior visits and confirm discharge understanding. Provide an accessible urgent-change plan and discuss out-of-pocket costs openly.
+Many patients prefer contacting their primary care clinician or clinic staff first. Inability to secure a timely outpatient appointment drives some ED visits. Rather than simply advising against ED use, ask what triggered prior visits and confirm discharge understanding. Provide an accessible urgent-change plan and discuss out-of-pocket costs openly.
 
 Financial strain also causes silent care avoidance. In Israel, 19.9% of adults aged 65 and older report difficulty covering monthly household expenses. Among those needing non-dental care, 8.0% forwent it over the prior year due to cost. That rate was 9.8% at ages 65 to 74 versus 5.8% at ages 75 and older.
 
@@ -213,6 +213,11 @@ Ageism encompasses stereotypes, prejudice, and discrimination toward older adult
 | Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding; assuming the person does nothing valuable; insisting on helping with tasks they can do alone |
 | Internalized ageism (2 forms) | Believing that feeling lonely, depressed, sad, or worried is simply part of getting older |
 
+**How to read the everyday ageism categories**
+
+- **Rows:** each row is one category, and the count in brackets is how many of the nine forms it holds (2 + 5 + 2). The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
+- **What went with poorer health:** in the poll, reporting three or more of the nine forms, from any category, went with worse physical and mental health, more chronic disease and more depressive symptoms.
+
 Adults facing multiple forms of everyday ageism report worse physical and mental health. They also report higher chronic disease burden and more depressive symptoms. In contrast, those with positive views on aging report better health.
 
 Cross-sectional survey associations do not prove causation in an individual visit. Still, dismissing a new, evaluable symptom as "normal aging" reinforces ageism. Challenge stereotypes and reinforce positive views of aging. Ask patients directly what they want to try and what support would help.
@@ -254,7 +259,7 @@ no: Review mobility, chronic-condition, and support-network plans for severe wea
 
 ### Pets
 
-Pets support daily life for many older adults (<a href="?chapter=21#book-figure-21-9">Figure 21-9</a>). Reported benefits are strongest when living alone or in fair or poor health:
+Pets support daily life for many older adults (<a href="?chapter=21#book-figure-21-9">Figure 21-9</a>). Owners living alone or in fair or poor health report help with coping even more often. Reported benefits include:
 
 - Enjoying life, feeling loved, lower stress, purpose, and stronger social connection
 - Staying active (especially dog owners) and keeping a routine
@@ -262,7 +267,7 @@ Pets support daily life for many older adults (<a href="?chapter=21#book-figure-
 
 Pets also bring practical trade-offs, including budget strain and pet-related falls or injuries. Some owners prioritize a pet's care over their own health. Reported benefits do not mean adopting a pet fits every lonely patient.
 
-Unaddressed worry about **who will care for a pet** can derail care plans. It can delay hospitalization, rehabilitation, or evacuation. Ask about pets rather than mistaking hesitation for care refusal.
+Pets can **help or hinder** self-care and adherence to treatment plans. Ask about pets when building a care plan.
 
 ### Dementia caregiving
 
@@ -279,7 +284,7 @@ Routinely ask caregivers about their duties, training, backup help, and respite.
 
 ### Loneliness and built environment
 
-Chronic loneliness worsens memory, mental and physical health, and longevity. Assessment in <a href="?chapter=21#book-figure-21-10">Figure 21-10</a> distinguishes three indicators:
+Chronic loneliness can harm memory, mental and physical health, and longevity. Assessment in <a href="?chapter=21#book-figure-21-10">Figure 21-10</a> distinguishes three indicators:
 
 - Lack of companionship
 - Feeling isolated from others
@@ -297,7 +302,7 @@ Loneliness is subjective and distinct from living alone or contact frequency alo
 | Have friends to meet or call | 86.8% | Not reported |
 | Loneliness or lacking support (social-service registrants with defined need, 2025) | 14.9% | Among about 201,200 adults aged 65+ registered |
 
-Home and neighborhood features also shape whether public health advice is realistic. Safe indoor isolation space, a balcony or yard, and a nature view support well-being. Walkable greenspace also promotes activity and lowers loneliness. However, access varies widely by socioeconomic status, housing type, and health.
+Home and neighborhood features also shape whether public health advice is realistic. Safe indoor isolation space, a balcony or yard, and a nature view support well-being. Walkable greenspace also goes with more outdoor activity and less loneliness. However, access varies widely by socioeconomic status, housing type, and health.
 
 In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
 
@@ -314,11 +319,10 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 | 7-day supply | Emergency medications, health supplies, food, water; verify electric backup power | — |
 | ≤1 time/week | Infrequent social contact outside home; distinguish subjective loneliness from living alone | — |
 | 5 strategies | Cognitive protection: exercise, diabetes control, smoking cessation, hypertension, hearing | — |
-| 4 checks | Appraise surveys: eligible population, exact wording, time window, denominator | — |
-| 3 categories, 9 forms | Everyday ageism scope; never dismiss new symptoms as normal aging | — |
-| 25%–50% | Estimated undiagnosed dementia rate in developed countries | — |
+| 3 categories, 9 forms | Everyday ageism scope; reporting ≥3 forms went with worse physical and mental health | — |
+| 25%–50% | Estimated undiagnosed dementia in developed countries (Brookdale 2025) | — |
 | 95% | Care-dependent older adults receiving care at home (Israel) | — |
-| ~2.5x | ED visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419.0; Israel) | — |
+| ~2.5x | Emergency department visits per 1,000 aged 85+ vs 65–74 (1,046.8 vs 419.0; Israel) | — |
 | 5.7% | Adults 65+ needing medications who forwent them due to cost in past year (Israel) | — |
 | 26.6% | Adults 65+ feeling lonely occasionally or often (32.2% women vs 19.9% men; Israel) | — |
 
@@ -330,7 +334,7 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 - **Older-adult population, living alone, and disability**: About **1,316,700** residents aged 65+ (**13.3%** of Israel's population) at end-2025; about **24%** (~**292,000**) live alone (**about 32%** women versus **about 14%** men); about **583,700** aged 65+ are in the disability register (**42.2%** of all registered) (CBS 344/2026, 2025 data).
 - **Home caregiving and long-term care**: **95%** of care-dependent older adults in Israel are cared for at home (versus **about 70%** across the OECD), with about **392,000** National Insurance long-term care benefit recipients (**about 30%** of pension-age adults) at end-2025 (State Comptroller, June 2026).
-- **Dementia underdiagnosis**: Israeli Ministry of Health estimates **25% to 50%** underdiagnosis in developed countries (Brookdale Shnaton 2025, p136).
+- **Dementia underdiagnosis**: underdiagnosis in developed countries is estimated at **25% to 50%**, so the Israeli Ministry of Health regards its dementia counts as an underestimate (Brookdale Shnaton 2025, p136).
 - **Emergency department and hospital use**: Adults aged 65+ accounted for **23.3%** of all hospital ED visits in 2022 (**559.5** per 1,000 versus **300.0** overall; **419.0** ages 65–74, **712.3** ages 75–84, **1,046.8** ages 85+), with **22.2%** repeat ED visits within **30 days** (versus **17.5%** overall) (Shnaton 2025, p133, p162), and **38.8%** of all general hospitalizations in 2023 (mean stay **4.7 days**) (Shnaton 2025, pp133–134).
 - **Financial strain and cost-related care avoidance (aged 65+)**: **19.9%** had difficulty covering monthly household expenses; over the prior year, **8.0%** of those needing non-dental medical care forwent care, **5.7%** of those needing medications forwent medications, and **4.0%** forwent a hot meal at least once every two days due to cost (2022–2024 CBS Social Survey average, Shnaton 2025, p233); dental care comprised **25.1%** of household health spending (**29.3%** among adults 65+ living alone) (2022, Shnaton 2025, p231).
 - **Digital access (aged 65+)**: **73.7%** used the internet in the prior 3 months (versus **89.0%** aged 20+), falling from **79.9%** (ages 65–74) to **64.7%** (ages 75+); among older internet users, **67.3%** used video/phone calls and **67.2%** searched health information (2022–2024 CBS Social Survey average, Shnaton 2025, p255), while **95.9%** of 65+ households (**91.0%** living alone) owned a mobile phone (2022, Shnaton 2025, p187).
@@ -402,7 +406,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:10"><summary>Why distinguish telehealth availability from clinical suitability and digital equity?</summary>
 
-<strong>Availability does not guarantee appropriate virtual care</strong> because of exam, sensory, and privacy limits (internet: 73.7% aged 65+, 64.7% aged 75+); preserve phone access. (pp. 293–294, 300)
+<strong>Availability does not guarantee appropriate virtual care</strong> because of exam, sensory, and privacy limits (Israeli internet use: 73.7% aged 65+, 64.7% aged 75+, Brookdale 2025); preserve phone access. (pp. 293–294, 300)
 
 </details>
 
@@ -426,7 +430,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% aged 65+); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)
+<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)
 
 </details>
 

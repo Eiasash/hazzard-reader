@@ -11,10 +11,10 @@ Medical decisions look different through each stakeholder's lens. Patients' and 
 - **Patient:** may prioritize comfort over survival.
 - **Family caregiver:** may feel overwhelmed by caregiving demands.
 - **Clinician:** may recommend expensive chemotherapy for survival.
-- **Health care system:** gains infusion revenue from therapy.
-- **Society:** questions high costs for marginal value.
+- **Health care system:** may be eager for infusion revenue from therapy.
+- **Society:** may question high costs for marginal value.
 
-Modern patient-centered care rests on **autonomy**. Patients or surrogates hold the right to direct or refuse treatment via informed consent. Over the twentieth century, courts reinforced this right by shifting nonconsensual procedures from battery to negligence. See the Israeli context below for local statutory rules.
+Modern patient-centered care rests on **autonomy**. Patients or surrogates hold the right to direct or refuse treatment via informed consent. From the early twentieth century, courts charged physicians with battery for nonconsensual operations, later softening this to negligence while continuing to affirm the right. See the Israeli context below for local statutory rules.
 
 ### Cognitive framing and prospect theory
 
@@ -54,7 +54,7 @@ In younger adults, care typically targets a discrete disease to achieve survival
 
 ### Patient priorities, capacity, and family roles
 
-Older adults show **variable patient priorities** across competing outcome domains. Many favor comfort or function over survival. Optimal decision making integrates three core clinical steps:
+Older adults show **variable patient priorities** across competing outcome domains. In certain instances, some may opt for comfort or function over survival. Optimal decision making integrates three core clinical steps:
 
 - Articulate the patient's specific goals.
 - Estimate prognosis using both disease and non-disease factors.
@@ -99,7 +99,7 @@ Ordering a test requires judging how meaningfully it shifts pretest probability 
 - Acceptable test risks
 - Available effective treatment
 
-Aging and comorbidities alter sensitivity, specificity, and predictive value. Age-referenced norms also exist for few labs, so most tests carry lower value. Before testing, verify practical feasibility and goal alignment. For instance, severe gait impairment precludes treadmill testing, and dyslipidemia screening is irrelevant in advanced cancer.
+Aging and comorbidities alter sensitivity, specificity, and predictive value. Consequently, most tests carry lower value, and age-referenced norms exist for some, but not most, laboratory tests. Before testing, verify practical feasibility and goal alignment. For instance, severe gait impairment precludes treadmill testing, and dyslipidemia screening is irrelevant in advanced cancer.
 
 Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both how results will guide care and whether testing is accurate locally.
 
@@ -119,11 +119,11 @@ Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsi
 ```flow
 Older adult with TIA and >70% carotid stenosis on Doppler ultrasound: assess comorbidities, functional status, and surgical availability (p. 112)
 Would the patient consider carotid endarterectomy and benefit despite comorbidities (p. 112)?
-yes: Verify local imaging accuracy and counsel that noninvasive testing alone may require intra-arterial angiography (p. 112)
+yes: Verify local imaging accuracy and counsel that intra-arterial angiography will likely be needed, because noninvasive testing alone cannot justify endarterectomy (pp. 112–113)
 no: Further confirmatory carotid imaging is not warranted, manage medically aligned with patient goals (p. 112)
 ```
 
-Hazzard reviewed 41 studies (2,541 symptomatic patients) comparing noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:
+A systematic review of 41 studies (2,541 symptomatic patients) compared noninvasive carotid imaging against intra-arterial angiography. Table 7-2 summarizes accuracy for 70%–99% stenosis:
 
 **Diagnostic accuracy of carotid artery imaging modalities**
 
@@ -145,7 +145,7 @@ Doppler ultrasonography (DUS) | 5.6 | p. 112
 Noncontrast MRA | 5.5 | p. 112
 ```
 
-> Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies.
+> Current practice (not the book): Evaluate carotid stenosis with duplex ultrasound, CTA, or MRA. Before endarterectomy, confirm duplex results with CTA, MRA, or second-operator duplex; reserve digital subtraction angiography (DSA) for major discrepancies. — European Society for Vascular Surgery carotid guideline (Recommendations 1, 2, 5), 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2)</p>
 
@@ -173,7 +173,7 @@ Hearing, visual, and cognitive impairments are common. Use a **quiet, well-lit, 
 - Translating preferences into care plans
 - Documenting advance directives
 
-Offer voluntary shared decision making to patients at risk of life-threatening events from serious illness or **advanced frailty**. Record actionable orders under local statutory rules, as detailed in the Israeli context below. Cover key treatment choices together:
+It may be appropriate to offer voluntary shared decision making to patients at risk of life-threatening events from serious illness or **advanced frailty**. Record actionable orders under local statutory rules, as detailed in the Israeli context below. Cover key treatment choices together:
 
 - Cardiopulmonary resuscitation (CPR)
 - Intensive care unit (ICU) care
@@ -189,7 +189,7 @@ ACP and goals-of-care talks occur across clinics, **emergency departments (EDs)*
 - Functional or cognitive changes
 - Care transitions, such as hospitalization
 
-Open by normalizing the conversation. Say: *"We're taking a step back to talk about the big picture with your care."* Add: *"I do this with all my patients to provide the care you would want."* Introduce four core steps gradually (Table 7-3), spending **5 minutes or less** per concept:
+Open by normalizing the conversation. Say: *"We're taking a step back to talk about the big picture with your care."* Add: *"I do this with all my patients to provide the care you would want."* Introduce four core steps gradually (Table 7-3), often spending **5 minutes or less** per concept:
 
 - **Step 1, readiness and barriers:** Ask permission to discuss future care and check whether existing advance directives are current.
 - **Step 2, trusted decision maker:** Name who will apply overarching goals if capacity is lost and invite them to visits.
@@ -250,14 +250,14 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | ≤2 weeks | Final-stage dying patient cutoff with multi-organ failure | 2026 |
 | 2 witnesses | Disinterested, non-proxy witnesses for Dying Patient Act forms | 2025, 2021 |
 | 2 criteria | Cumulative "close person" test: devotion plus continuous contact | 2025 |
-| ≤3 business days | Routine Administrator General approval for medical EPOA activation | 2024 |
+| ≤3 business days | Routine Administrator General approval for medical enduring power of attorney (EPOA) activation | 2024 |
 | 5 years | Maximum Dying Patient Act document validity before renewal | 2021 |
 | ≥18 years | Minimum age for Medical-only EPOA (Form D) | — |
-| ≤5 min | Typical time per ACP step across 4 steps | — |
-| 70%–99% | Symptomatic carotid stenosis surgical range; confirm (book: intra-arterial angiography) only if endarterectomy would be considered and change management | — |
-| 89% / 84% | Carotid DUS sensitivity / specificity (+LR 5.6, −LR 0.13) | — |
-| 95% / 93% | Contrast-enhanced MRA sensitivity / specificity (+LR 13, −LR 0.06) | — |
-| 77% / 95% | Carotid CTA sensitivity / specificity (+LR 15, −LR 0.24) | — |
+| ≤5 minutes | Often the time per advance care planning (ACP) step, across 4 steps | — |
+| 70%–99% | Symptomatic carotid stenosis range in the imaging review; confirm (book: intra-arterial angiography) only if endarterectomy would be considered and change management | — |
+| 89% / 84% | Carotid Doppler ultrasonography (DUS) sensitivity / specificity (positive likelihood ratio [+LR] 5.6, negative likelihood ratio [−LR] 0.13) | — |
+| 95% / 93% | Contrast-enhanced magnetic resonance angiography (MRA) sensitivity / specificity (+LR 13, −LR 0.06) | — |
+| 77% / 95% | Carotid computed tomographic angiography (CTA) sensitivity / specificity (+LR 15, −LR 0.24) | — |
 | Capable refusal | Honor capable dying patient's refusal; gently encourage oxygen, food, fluids, routine, and palliative care | 2026 |
 | Final-stage care | Incapacitated final-stage dying patients (≤2 weeks) with significant suffering and a determined wish (§5) not to prolong life: withhold accompanying care and food, continuing fluids unless the responsible physician determines fluids cause suffering or harm (§17) | 2026 |
 | Physician or nurse | Explains Dying Patient Act directives before capable non-dying adults sign | 2025 |
@@ -290,13 +290,13 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 <span data-practice-ids="mcq-347194b95c71c6d4fcbb34f4 mcq-25977eff884454c1df2ec0a8 mcq-1491a19270cfe5e385a4c663" data-reader-metadata="exam"></span>**עריכת הנחיות מקדימות, ייפוי כוח לסוף החיים, מאגר וועדות (סעיפים 22, 30–52).** כל אדם בעל כשרות (**מגיל 17**, גם בהיותו בריא או לפני ניתוח לממאירות מקומית בת־ריפוי) רשאי לתת **הנחיות רפואיות מקדימות** (תוספת ראשונה), למנות **מיופה כוח** (power of attorney [POA], תוספת שנייה, כולל מחליף), או לשלב ביניהם (סעיפים 30–31, 37). לפני חתימה על הנחיות — או על ייפוי כוח המתייחס למצבים או טיפולים מסוימים — מי **שאינו** חולה נוטה למות מקבל הסבר רפואי **מרופא או מאחות מוסמכת (registered nurse [RN])**, ואילו מי שכבר הוגדר **חולה נוטה למות** חייב לקבל הסבר **מרופא מומחה** (סעיפים 32(א)–(ב), 37(ד)). חותמים בפני **2 עדים** נטולי אינטרס כלכלי או אחר שאינם מיופי הכוח (אחד העדים יכול להיות מוסר המידע; סעיפים 33(א), 38(א)). התוקף הוא **5 שנים** (או פחות אם נקבע) וניתן להארכה עד **5 שנים** בכל פעם (תוספת שלישית), עם תזכורת ממאגר משרד הבריאות (Ministry of Health [MoH]) לפחות אחת ל־**5 שנים** (סעיפים 34(א), 39(א), 44(ג)). מסמך מאוחר גובר; ביטול נעשה בתוספת רביעית בפני **2 עדים** (או בעל פה בפני **עד אחד** בחירום לטובת הרצון לחיות; סעיף 43). בסתירה ללא הוראת עדיפות **ההנחיה המקדימה עדיפה**, אלא אם ייפוי הכוח ניתן תקופה משמעותית לאחריה — ואז מכריעה **הוועדה המוסדית** (סעיף 42(ג)).
 
-**ועדה מוסדית** (סעיפים 22, 45–47) מונה **9 חברים** (3 רופאים מומחים שאינם מטפלים, פסיכיאטר לא מטפל, אחות מוסמכת, עובד סוציאלי [social worker, SW] או פסיכולוג קליני, איש אקדמיה בפילוסופיה/אתיקה, משפטן הכשיר לשופט מחוזי ואיש דת לפי דת החולה); קוורום **≥5** (משפטן, רופא ושניים שאינם רופאים), ובהליך דחוף **≥3** (רופא, אחות/עו״ס/פסיכולוג, ואקדמאי/משפטן/איש דת). היא מכריעה במחלוקות על כשרות, רצון לחיות, הגדרת חולה נוטה למות/שלב סופי, אדם קרוב, הנחיות לא ברורות, מיופה כוח, עדיפות בין מסמכים, קטינים וחסויים; עד להכרעה משמרים את חיי החולה רצוי בטיפול לא רציף (סעיף 22). **הוועדה הארצית** (**24** חברים — 4 מכל אחד מ־6 תחומים; מותב של **6**, נציג מכל תחום) דנה בחילוקי דעות בוועדה מוסדית, במקרים עקרוניים ובעררים (סעיפים 50–52).
+**ועדה מוסדית** (סעיפים 22, 45–47) מונה **9 חברים** (3 רופאים מומחים שאינם מטפלים, פסיכיאטר לא מטפל, אחות מוסמכת, עובד סוציאלי [social worker, SW] או פסיכולוג קליני, איש אקדמיה בפילוסופיה/אתיקה, משפטן הכשיר לשופט מחוזי ואיש דת לפי דת החולה); קוורום **≥5** (משפטן, רופא ושניים שאינם רופאים), ובהליך דחוף **≥3** (רופא, אחות/עו״ס/פסיכולוג, ואקדמאי/משפטן/איש דת). היא מכריעה במחלוקות על כשרות, רצון לחיות, הגדרת חולה נוטה למות/שלב סופי, אדם קרוב, הנחיות לא ברורות, מיופה כוח, עדיפות בין מסמכים, קטינים וחסויים; עד להכרעה משמרים את חיי החולה, ככל האפשר בטיפול שאינו רציף (סעיף 22). **הוועדה הארצית** (**24** חברים — 4 מכל אחד מ־6 תחומים; מותב של **6**, נציג מכל תחום) דנה בחילוקי דעות בוועדה מוסדית, במקרים עקרוניים ובעררים (סעיפים 50–52).
 
 ### חוק הכשרות המשפטית והאפוטרופסות (1962), הפעלה דחופה ומקבל החלטות זמני
 
 <span data-exam-ids="mcq-e72e8a76b8db84bd613defc5" data-practice-ids="mcq-2420c29631c2ef60e0dcfac5 mcq-46770db589a259ce0b35d4b0 mcq-30ca809d5327e7a3f40fa96f mcq-34851c7f12c60ea021445215" data-reader-metadata="exam"></span>**ייפוי כוח מתמשך כללי מול רפואי בלבד (סעיפים 32א–32יז).** כל בגיר (**בן 18+**) בעל כשירות רשאי לערוך **ייפוי כוח מתמשך (enduring power of attorney [EPOA])** לענייניו האישיים (הכוללים עניינים רפואיים אלא אם הוחרגו; סעיף 32יג(ג)), לעניינים רפואיים בלבד, או לרכושו. מיופה הכוח הוא **יחיד בן 18+** (לא תאגיד), שאינו פסול/מיוצג, משמש ל־**≤3** שאינם קרוביו, אינו מספק לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, ואינו עורך הדין או בעל המקצוע שבפניו נחתם המסמך (סעיף 32ג); ניתן למנות כמה מיופי כוח במשותף או בנפרד וכן מחליף (סעיפים 32ד–32ה). **ייפוי כוח מתמשך כללי** נחתם רק בפני **עורך דין שעבר הכשרה ייעודית** של האפוטרופוס הכללי ואין לו עניין אישי (סעיף 32יד(א)), ואילו **ייפוי כוח רפואי בלבד** (טופס ד׳) יכול להיחתם בפני **כל עורך דין, רופא מורשה, אח/אחות מוסמכים, עובד סוציאלי או פסיכולוג רשום** (סעיף 32טו(א); [משרד הבריאות והאפוטרופוס הכללי, 07.08.2023](https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf)). הפקדה אצל האפוטרופוס הכללי היא תנאי להפעלה; ייפוי כוח רפואי שלא הופקד תקף ל־**שנה אחת** (וממשיך אם הופעל במהלכה; סעיף 32יז(ב)), האפוטרופוס הכללי שולח תזכורת אחת ל־**3 שנים** (סעיף 32כא(ב)), והמאוחר קובע (סעיף 32יז(ג)). להסמכה לבדיקה, טיפול או אשפוז פסיכיאטרי **בניגוד להתנגדות עכשווית** דרושה חתימה גם **בפני פסיכיאטר**, האשפוז מוגבל ל־**48 שעות**, והסמכות בטלה אם הממנה כשיר באותה שעה (סעיפים 32ו(ג)(2), 32טו(ב)).
 
-**כניסה רגילה לתוקף ושימור אוטונומיה (סעיפים 32ח–32י, 32יט–32כ, 32לא).** ייפוי כוח מתמשך נכנס לתוקף כשהממנה חדל להיות **״מסוגל להבין בדבר״** — אינו מסוגל להבין בעניין המסוים שלפניו ולקבל בו החלטה (כגון דליריום חריף לפני כריתת כיס מרה או צנתר דיאליזה, תרדמת בדימום תת־דוראלי, מונשם באלח דם הזקוק לטרכאוסטומיה, או דמנציה בינונית שאינה מבינה החלטה על כריתת גפה איסכמית). דמנציה, גיל, ליווי בן משפחה, ירידה בשמיעה או אשפוז לבדם אינם מפעילים אותו אם המטופל מבין לאחר הנגשה (כמכשיר שמיעה). ברירת המחדל להוכחת אי־המסוגלות היא **חוות דעת מומחה** אלא אם הממנה קבע אחרת — אך לעולם לא בידי מיופה הכוח בלבד (סעיף 32יט(ג)); רק ברכוש מותר לקבוע תחילה מוקדמת בעודו מבין (סעיף 32יט(ב)). מיופה הכוח מיידע את הממנה, האדם המיודע והקרוב/מנהל המעון ומגיש הצהרה וחוות דעת לקבלת **אישור כניסה לתוקף** מהאפוטרופוס הכללי (בדרך כלל תוך **3 ימי עסקים**). ההפעלה **אינה שוללת כשרות משפטית** (סעיף 32כ): יש לשתף את הממנה, להסביר בפשטות, לפעול לפי הנחיותיו המקדימות, **ובעניין אישי או רפואי מהותי אסור לפעול בניגוד להתנגדותו העכשווית** (סעיפים 32ח, 32ט(ה), 32לא(ד)(2)).
+**כניסה רגילה לתוקף ושימור אוטונומיה (סעיפים 32ח–32י, 32יט–32כ, 32לא).** ייפוי כוח מתמשך נכנס לתוקף כשהממנה חדל להיות **״מסוגל להבין בדבר״** — אינו מסוגל להבין בעניין המסוים שלפניו ולקבל בו החלטה (כגון דליריום חריף לפני כריתת כיס מרה או צנתר דיאליזה, תרדמת בדימום תת־דוראלי, מונשם באלח דם הזקוק לטרכאוסטומיה, או דמנציה בינונית שאינה מבינה החלטה על כריתת גפה איסכמית). דמנציה, גיל, ליווי בן משפחה, ירידה בשמיעה או אשפוז לבדם אינם מפעילים אותו אם המטופל מבין לאחר הנגשה (כמכשיר שמיעה). ברירת המחדל להוכחת אי־המסוגלות היא **חוות דעת מומחה** אלא אם הממנה קבע אחרת — אך לעולם לא בידי מיופה הכוח בלבד (סעיף 32יט(ג)); רק ברכוש מותר לקבוע תחילה מוקדמת בעודו מבין (סעיף 32יט(ב)). מיופה הכוח מיידע את הממנה, את מי שקבע הממנה בייפוי הכוח ואת הקרוב/מנהל המעון (סעיף 32יט(ד)) ומגיש הצהרה וחוות דעת לקבלת **אישור כניסה לתוקף** מהאפוטרופוס הכללי (בדרך כלל תוך **3 ימי עסקים**). ההפעלה **אינה שוללת כשרות משפטית** (סעיף 32כ): יש לשתף את הממנה, להסביר בפשטות, לפעול לפי הנחיותיו המקדימות, **ובעניין אישי או רפואי מהותי אסור לפעול בניגוד להתנגדותו העכשווית** (סעיפים 32ח, 32ט(ה), 32לא(ד)(2)).
 
 **הפעלה דחופה בבתי חולים ללא אישור מוקדם (הנחיית משרד הבריאות והאפוטרופוס הכללי, 07.08.2023).** במקרים דחופים וחריגים בבית חולים שבהם לא ניתן להמתין לאישור האפוטרופוס הכללי (כגון ניקוז דימום תת־דוראלי או כריתת גפה דחופה), רשאים הרופאים לקבל את הסכמת מיופה הכוח **לפני האישור** בהתקיים **שלושה תנאים**: (**1**) הרופאים המטפלים התרשמו שהממנה אינו מסוגל לתת הסכמה מדעת, (**2**) הטיפול נחוץ בהקדם, ו־(**3**) נראה שההפעלה תואמת את רצונו שבמסמך. מיופה הכוח **מציג את המסמך ומתחייב לפעול בהקדם** מול האפוטרופוס הכללי (במינוי משותף נדרשת הסכמה והתחייבות **מכולם**); מתעדים ברשומה העתק והתחייבות, מסייעים באישורים רפואיים, **ולאחר 5 ימים** מצרפים את אישור הכניסה לתוקף או תיעוד הסבר לעיכוב.
 
@@ -408,25 +408,25 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:12"><summary>Under Israel's Dying Patient Act (2005), what two thresholds activate advance directives or a dying-patient proxy, and who removes the presumption of competence?</summary>
 
-<strong>Incurable ≤6-month prognosis plus incapacity</strong>; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (<a href="?chapter=7#p111">p. 111</a>)
+<strong>Incurable ≤6-month prognosis plus incapacity</strong>; competence (from 17) ends only via responsible physician's reasoned, documented post-consultation decision, safeguarding autonomy. (<a href="?chapter=laws&amp;lawCard=ima-2026-04#law-card-ima-2026-04">Dying Patient Act</a>; see also <a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:13"><summary>Under Israel's Dying Patient Act (2005), how do rules on food and fluids differ between an incapacitated dying patient and an incapacitated final-stage patient?</summary>
 
-<strong>Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish</strong>, continuing fluids unless harmful. (<a href="?chapter=7#p113">p. 113</a>)
+<strong>Dying (≤6 months): never withhold food/fluids; final-stage (≤2 weeks, organ failure, suffering): withhold artificial nutrition per wish</strong>, continuing fluids unless harmful. (<a href="?chapter=laws&amp;lawCard=ima-2026-04#law-card-ima-2026-04">Dying Patient Act</a>; see also <a href="?chapter=7#p113">p. 113</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:14"><summary>Under Israel's Dying Patient Act (2005), how does the law distinguish continuous versus cyclic treatment, and what two criteria define a close person?</summary>
 
-<strong>Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted.</strong> Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (<a href="?chapter=7#p111">p. 111</a>)
+<strong>Stopping continuous treatment is prohibited; not renewing cyclic treatment (dialysis) is permitted.</strong> Close person: family/emotional devotion plus continuous familiarity (guardians excluded). (<a href="?chapter=laws&amp;lawCard=ima-2026-04#law-card-ima-2026-04">Dying Patient Act</a>; see also <a href="?chapter=7#p111">p. 111</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="7s:15"><summary>In Israel, when does a medical enduring power of attorney apply instead of the Dying Patient Act, who may witness a medical-only form, and what is the urgent hospital activation pathway?</summary>
 
-<strong>Non-terminal incapacity</strong>; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (<a href="?chapter=7#p113">p. 113</a>)
+<strong>Non-terminal incapacity</strong>; witnessed by lawyer, physician, RN, social worker, or psychologist. Urgent: physicians confirm incapacity, urgency, alignment; all proxies consent; 5-day filing. (<a href="?chapter=laws&amp;lawCard=ima-2026-07#law-card-ima-2026-07">Enduring Power of Attorney</a>; see also <a href="?chapter=7#p114">p. 114</a>)
 
 </details>
 

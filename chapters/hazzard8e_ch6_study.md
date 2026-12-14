@@ -43,7 +43,7 @@ Population-level socioeconomic gaps show where structural barriers cluster. They
 
 ### Name the determinant, the unequal outcome and the aim of intervention
 
-Social determinants of health influence an estimated **80%** of health outcomes. They act directly when air pollution triggers asthma exacerbations. They also act indirectly when chronic social stressors drive respiratory and cardiovascular disease. A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
+Social determinants of health influence an estimated **80%** of health outcomes. They act directly when air pollution triggers asthma exacerbations. They also act indirectly when chronic social and environmental stressors are linked to higher rates of respiratory and cardiovascular disease. A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
 
 A health difference is simply an observation. A health disparity arises from unjust or inequitable conditions. Health equity requires changing those conditions rather than giving identical leaflets when housing, transport, or cost blocks care.
 
@@ -70,26 +70,26 @@ Figure 6-2 outlines a life-course framework linking external exposures to clinic
 
 Racism operates at systemic or institutional, interpersonal, and **internalized** levels. Internalized racism occurs when people absorb biases from broader racial narratives.
 
-Among older adults of color, racism often compounds ageism. Figure 6-3 illustrates intersectionality through an older Black woman's experience. Her risk reflects interacting ageism, racism, and gender discrimination, not simple addition. Ask how each patient identifies and which experiences matter most to their care.
+Among older adults of color, racism often compounds ageism. Figure 6-3 illustrates intersectionality through an older Black woman's experience. Her risk reflects interacting ageism, racism, and gender discrimination, which are not always simply additive. Ask how each patient identifies and which experiences matter most to their care.
 
 ### Why history belongs in a present-day assessment
 
-Historical policies shape present-day housing, environmental hazards, and family wealth. For African-Americans, slavery, sharecropping, Reconstruction backlash, and 10 decades of segregation blocked inherited wealth. The Great Migration (roughly 1916 to 1970) also pushed families into hazardous work. Discriminatory **1930s** redlining denied credit, while 2000s reverse redlining targeted Black and Latinx communities with high-cost subprime loans.
+Historical policies shape present-day housing, environmental hazards, and family wealth. In one historical example, slavery, segregation, and state-sponsored lending bias blocked inherited wealth for African-American families across generations. Home equity is often the main source of family wealth. Redlining denied credit by neighborhood, while later reverse redlining steered high-cost loans to Black and Latinx neighborhoods.
 
 Segregated and restricted neighborhoods carry disproportionate environmental and infrastructure harms. Other historical policies also disrupt income, family ties, and trust.
 
 - Neighborhood harms: industrial zoning, highways, poorer air and water quality, and fewer grocery stores or green spaces.
-- Policy harms: colonial dispossession, institutionalization of people with disabilities, benefit exclusions, and disproportionate incarceration.
+- Policy harms: colonial dispossession, forced sterilization of people with disabilities, benefit exclusions, and disproportionate incarceration.
 
 Some patients hesitate to share sensitive history. Explain why you ask, who sees the answers, and how the information helps.
 
-More adults aged 65 and older now stay in the workforce, and late-life poverty has declined. Still, poverty affects about **10%** of older adults and nearly double that among racial and ethnic minorities. Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
+Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes, rising to 19.9% among older people living alone versus 8.5% among those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29). Population gaps justify removing barriers and funding resources, never assuming an individual patient's income or wishes.
 
 ### Developmental timing, cumulative exposure and resilience
 
 Figure 6-4 maps exposures across infancy, childhood, early and middle adulthood, and late life. It tracks outcomes from fetal health to life expectancy. Arrows show that onset and duration vary rather than following a rigid timetable. The developmental perspective highlights **critical windows** when early adversity leaves lasting effects.
 
-The structural perspective asks why housing insecurity, dangerous work, and restricted education recur across life. The **weathering hypothesis** links cumulative structural disadvantage to earlier and heavier chronic disease burden. Asking only about deficits misses protective assets like spiritual practices, community meals, and lifelong coping skills. However, resilience never excuses leaving structural barriers unaddressed.
+The structural perspective asks why housing insecurity, dangerous work, and restricted education recur across life. The **weathering hypothesis** links chronic exposure to structural disadvantage to disproportionate rates of disease. Asking only about deficits misses protective assets like spiritual practices, community meals, and lifelong coping skills. However, resilience does not remove the need to address structural barriers.
 
 **Timeline — life-course social determinants and health disparities pathway (p. 97, 100–101)**
 
@@ -101,7 +101,6 @@ Fetal and infant critical developmental windows: early adversity can leave lasti
 
 Indigenous older adults face displacement and uneven care alongside strong cultural resources. Immigrant subpopulations are highly diverse, so avoid broad Latinx or Asian generalizations. Clarify each patient's preferred language, disrupted support networks, and legal eligibility.
 
-- Common countries of origin: Mexico, China, India, the Philippines, and El Salvador.
 - Legal statuses affecting eligibility: naturalized citizen, lawful permanent resident, unauthorized immigrant, and refugee.
 
 Rural older adults face higher mortality, poverty, and outdated infrastructure. They also encounter limited healthy food, fewer exercise spaces, and long travel for specialty care. These barriers compound when a rural resident is Indigenous, Latinx, or Black.
@@ -112,7 +111,7 @@ Among incarcerated people, **age 50** often marks older age. Imprisonment can ac
 
 ### Use a life story to choose one useful action
 
-Table 6-1 pairs open life-story questions with social domains. Asking about a usual day or stopped activities reveals practical barriers better than generic social screening. Common barriers include a cancelled bus route, steep stairs, caregiver fatigue, and unaffordable medications. Separate a positive screen from what the patient prioritizes and accepts, using more than one visit when needed.
+Table 6-1 pairs open life-story questions with social domains. Asking about a usual day or stopped activities may reveal practical barriers better than a structured screening template. Common barriers include a cancelled bus route, steep stairs, caregiver fatigue, and unaffordable medications. Separate a positive screen from what the patient prioritizes and accepts, using more than one visit when needed.
 
 A brief chart note like "lives with family" hides real caregiving roles. The patient may receive care, provide all household care, or both. Record the treatment implication, confirm the preferred next step, and follow three core prohibitions.
 
@@ -147,7 +146,7 @@ no: Document protective coping strengths and revisit social context as health or
 
 ### Community-based services: match the service to the actual bottleneck
 
-More than **20%** of older adults regularly use CBSS, totaling over 3 million regular and 9 million intermittent users. These programs address nutrition, wellness, counseling, financial, safety, and housing needs.
+In Israel, about 201,200 people aged 65 or older were registered with social welfare services in 2025 (Central Bureau of Statistics (CBS) release 344/2026). Community-based supports and services address educational, wellness, nutrition, counseling, financial, safety, and housing needs.
 
 Effective CBSS use reduces skipped meals, improves nutrition and social contact, lowers caregiver burden, and delays institutionalization. However, service availability, quality, waiting lists, and rural travel distances vary widely by region.
 
@@ -155,7 +154,7 @@ Effective CBSS use reduces skipped meals, improves nutrition and social contact,
 
 | Service example (Table 6-2) | Primary focus and practical bottleneck |
 | --- | --- |
-| Aging coordinating centers | Serve adults aged **60** or older; connect to local long-term services and resource locators |
+| Aging coordinating centers | Connect older adults to local long-term services and resource locators |
 | Meal programs and senior centers | Improve food security and social contact; check waiting lists and delivery or transit access |
 | Adult day services | Provide supervision, activity, and caregiver respite; verify hours, medical support, transport, and fees |
 | Home-based programs such as Community Aging in Place: Advancing Better Living for Elders (CAPABLE) | Align functional goals with home modifications and nursing care for low-income older adults |
@@ -192,9 +191,10 @@ No past exam questions are mapped to this chapter in the 2020–2026 reference l
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 80% | Estimated share of health outcomes in which SDOH play a role | — |
+| 80% | Estimated share of health outcomes in which social determinants of health (SDOH) play a role | — |
 | 5 domains; 5 levels | SDOH domains and Social Ecological Model action levels | — |
 | Age ≥50 years | Often-cited incarcerated older-adult cutoff; incarceration may accelerate aging by 10–15 years | — |
+| 14.8%; 19.9% | Israel 2023: poor families headed by someone aged 65+ after transfers and taxes; 65+ living alone (Myers-JDC-Brookdale Institute yearbook 2025) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a></p>
 

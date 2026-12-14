@@ -50,7 +50,7 @@ In complex older adults, interacting illnesses produce **overlapping deficits an
 
 After surgical fracture repair, a patient may still fail to return home. Delirium, lost mobility, and missing meal assistance often block discharge. Both universal-coverage and private health systems struggle with this complexity. Clinical responses across clinicians, nursing homes, and home care remain uneven and non-standardized.
 
-<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard p. 179–180</a>, <a href="?chapter=13#book-figure-13-1">Figure 13-1</a></p>
+<p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard p. 179–180</a>, <a href="?chapter=13#book-figure-13-1">Figure 13-1</a>; Harrison 22e, chs. 485 and 489</p>
 
 ## Emergence of geriatric medicine and standardized assessment
 
@@ -58,7 +58,7 @@ After surgical fracture repair, a patient may still fail to return home. Deliriu
 
 Geriatric medicine emerged in the mid-twentieth century, later than most organ- and procedure-oriented specialties. Institutionalized older adults often had hidden diagnoses and impairments **resolvable through diagnostic review and rehabilitation**. Teams can still improve mobility, nutrition, or continence despite chronic illness. Outcomes must therefore track daily function, living setting, and care needs.
 
-This approach applies across all care settings. Disease presentations and treatment responses often differ in very old versus middle-aged adults. Social and physical context also shapes functional recovery. In some developing nations, the specialty does not exist at all.
+This approach applies across all care settings. Disease presentations and treatment responses may differ in very old versus middle-aged adults. Social and physical context also shapes functional recovery. In some developing nations, the specialty may not exist at all.
 
 Specialty adoption varies widely across and within nations. Four factors explain this uneven spread:
 
@@ -75,7 +75,7 @@ Specialty adoption varies widely across and within nations. Four factors explain
 | Post-acute units | Manage transfers after acute triage on subacute hospital wards or inside long-term care facilities |
 | Outside hospitals | Serve as primary long-term care physicians or as consultants to primary care clinicians |
 
-One specialty title covers varied workloads and clinical relationships. Because of these broad demands, most jurisdictions perceive a **shortage of geriatricians**. Specialists who consult across the entire care spectrum remain relatively rare.
+One specialty title covers varied workloads and clinical relationships. Because of these broad demands, most jurisdictions perceive a **shortage of geriatricians**. Specialists who consult across the entire care spectrum are probably relatively rare.
 
 ### Cross-setting and cross-national comparison with standardized assessment
 
@@ -163,7 +163,7 @@ Density per 100,000 aged 65 or older spans over two orders of magnitude in <a hr
 
 Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older. That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
 
-> Current practice (not the book): The British Geriatrics Society (BGS) now targets **1 full-time-equivalent consultant geriatrician per 500 people aged over 85**. In Israel, 2024 reporting shows 1.05 geriatricians per 1,000 aged 75+ (versus 1.07 in 2020).
+> Current practice (not the book): The British Geriatrics Society (BGS) now targets **1 full-time-equivalent consultant geriatrician per 500 people aged over 85**. In Israel, 2024 reporting shows 1.05 geriatricians per 1,000 aged 75+ (versus 1.07 in 2020). — British Geriatrics Society, 2026; Israel State Comptroller, 2026.
 
 Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
 
@@ -185,7 +185,7 @@ no: Expand certified training programs and non-physician geriatrics specializati
 
 Across the 63 surveyed countries, geriatricians practice in multiple overlapping settings. Respondents could select more than one option. Percentages show **the share of countries reporting each site**, not patient access, coverage, or exclusive hours. In many nations, general practitioners (GPs) lead medical care inside long-term care rather than geriatricians.
 
-> Current practice (not the book): In Israel in 2023, adults aged 65 or older accounted for **38.8%** of general hospital admissions.
+> Current practice (not the book): In Israel in 2023, adults aged 65 or older accounted for **38.8%** of general hospital admissions. — Myers-JDC-Brookdale, Statistical Yearbook 2025 (Table 2.23).
 
 **Common geriatric practice sites reported across surveyed countries**
 
@@ -271,7 +271,7 @@ Nations also adopt standardized assessment tools and legislative reforms. These 
 | Peru, Costa Rica & Mexico | Dementia laws; integrated-care laws; National Institute of Geriatrics | Legal mandates; nationwide Departments of Geriatrics |
 | Serbia & Luxembourg | National older-adult health program; national plan | Coordinated national aging strategies |
 
-> Current practice (not the book): Updated World Health Organization Integrated Care for Older People screening flags **5 chair rises exceeding 14 seconds** for full assessment. By end-2025, about 392,000 Israelis received National Insurance long-term care benefits.
+> Current practice (not the book): Updated World Health Organization Integrated Care for Older People screening flags **5 chair rises exceeding 14 seconds** for full assessment. By end-2025, about 392,000 Israelis received National Insurance long-term care benefits. — World Health Organization ICOPE Handbook, 2024; Israel State Comptroller, 2026.
 
 Across reforms, passing laws, funding programs, assigning teams, and achieving patient access remain distinct milestones. Overall, geriatrics remains a **small field almost everywhere**. It is more developed in high-income than developing nations. Still, training programs and clinical oversight continue expanding worldwide.
 
@@ -286,30 +286,20 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 1 in 6 | Projected global population aged ≥65 by 2050 | — |
-| 58.8 to 73.5 years | Global life expectancy rise (1970 to 2019) | — |
-| 74% / 63% | Noncommunicable disease share of global deaths / DALYs (2019) | — |
-| 171 to 327 million | Adults aged ≥65 in developed countries (2000 to 2050) | — |
-| 249 to 1,175 million | Adults aged ≥65 in developing countries (2000 to 2050) | — |
-| 3× (37 to 121 million) | Adults aged ≥80 in developed countries (2000 to 2050) | — |
-| ~9× (34 to 305 million) | Adults aged ≥80 in developing countries (2000 to 2050) | — |
-| 1–4 years | Geriatrics training after IM or FM residency | — |
-| 4–5 years | Combined IM and geriatrics training after medical school | — |
-| 2 per 100,000 ≥75 | Proposed consultative geriatrician density criterion cited by Hazzard from RCP (actual RCP 2013 report: 1 WTE per 50,000 total population, ~25 per 100,000 >75) | — |
-| 0 of 28 | Low-income countries represented among respondents (63-country survey) | — |
-| 87% (55/63) | Surveyed countries requiring certified geriatrics training | — |
-| 62% | Surveyed countries requiring a standardized geriatrics exam | — |
-| <1 per 100,000 ≥65 | Geriatrician density in 14 of 63 surveyed countries | — |
-| >100 per 100,000 ≥65 | Geriatrician density in Israel, Argentina, Belgium, Portugal | — |
-| 11 / 32 / 60 per 100,000 | Geriatricians per 100,000 ≥65 in UK / France / Italy | — |
-| 97% / 87% / 81% | Practice sites: hospital / outpatient / long-term care | — |
-| 68% / 62% / 59% | Practice sites: home / post-acute / palliative care | — |
-| 63% / 38% / 35% | Hospital teams: orthopedics / emergency / cancer | — |
-| 87% / 69% / 55% / 29% | Outpatient clinics: general / dementia / falls / incontinence | — |
-| 98% / 53% | Geriatrician payment: salaried / fee-for-service | — |
-| Age ≥70 years | Germany mandatory geriatrician cutoff for hip fracture | — |
-| Age ≥60 years | Nicaragua Todos con Vos program age cutoff | — |
-| Age ≥90 years | Israel cutoff for paid geriatrician assessment of home-service eligibility (with functional impairment) | — |
+| 3×, then >3× | Older population tripled over the past 50 years; projected to more than triple again over the next 50 | — |
+| 171 → 327 / 249 → 1,175 million | Adults aged ≥65 in developed / developing countries, 2000 → 2050 (Figure 13-1) | — |
+| 37 → 121 / 34 → 305 million | Adults aged ≥80 in developed (about 3×) / developing (about 9×) countries, 2000 → 2050 | — |
+| 63 countries; 0 of 28 | Survey respondents; low-income countries among them | — |
+| 87% (55/63) / 62% | Surveyed countries requiring certified geriatrics training / a standardized exam | — |
+| 1–4 years / 4–5 years | Geriatrics training after internal medicine (IM) or family medicine (FM) residency / combined IM and geriatrics after medical school | — |
+| 2 per 100,000 aged ≥75 | Royal College of Physicians consultative criterion, as cited by Hazzard (see Book quirks) | — |
+| >100 / <1 per 100,000 aged ≥65 | Geriatrician density: Israel, Argentina, Belgium, Portugal / 14 of 63 countries | — |
+| 97% / 87% / 81% / 68% / 62% / 59% | Practice sites: hospital / outpatient / long-term care / home / post-acute and rehabilitation / hospice and palliative care | — |
+| 63% / 38% / 35% | Hospital collaborative teams: orthopedics / emergency / cancer | — |
+| 87% / 69% / 55% / 29% | Outpatient clinics: general geriatrics / dementia / falls / incontinence | — |
+| 98% / 53% / 45% | Countries with salaried geriatricians / fee-for-service payment / geriatrician assessment sometimes required for paid services | — |
+| Age ≥70 years | Germany: geriatricians obligatory in hip fracture care (United Kingdom: all hip fracture patients) | — |
+| Age ≥90 years | Israel: Social Security (National Insurance) can pay geriatricians to assess home-service eligibility (functional impairment) | — |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 

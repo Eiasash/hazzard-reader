@@ -2,7 +2,7 @@
 
 # The Role of Social Workers
 
-Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, improves psychosocial outcomes, lowers mortality, and helps control care costs across hospitals, nursing homes, and patients' homes (p277). This chapter follows geriatric social work across the continuum from community living to end-of-life care—covering core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
+Clinical plans for older adults often fail not because the medical regimen is wrong, but because social, financial, cultural, cognitive, or safety barriers keep the plan from working at home. Although most social workers in health care settings encounter older patients, specialist geriatric training is not universal; care from gerontologically trained professionals, including social workers, can improve psychosocial outcomes, reduce mortality, and cut the cost of care by 10% a year across hospitals, nursing homes, and patients' homes (p277). This chapter follows geriatric social work across the continuum from community living to end-of-life care—covering core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
 
 ## Key roles for geriatric social workers
 
@@ -171,23 +171,23 @@ Hospice and palliative social workers practice across hospitals, nursing homes, 
 | Hospice setting | Staffing and access | Typical patient fit |
 | --- | --- | --- |
 | **Home** | Relies on independent function or caregiver support; assess fears like overnight symptom control | Preferred by most patients (**80%** endorse wishing to die at home) |
-| **Assisted living and nursing homes** | **24-hour** nursing access without continuous **1:1** bedside support; recipient pays room and board | Residents needing ongoing nursing-home-level support |
+| **Assisted living and nursing homes** | **24-hour** nursing access in skilled nursing facilities and some assisted living facilities, without continuous **1:1** bedside support; recipient pays room and board | Residents needing ongoing nursing-home-level support |
 | **General inpatient care** | Inpatient intensive symptom control | Aggressive pain control, uncontrolled nausea or vomiting, or severe dyspnea unsafe outside inpatient care |
 | **Hospice home (residence)** | Similar entry criteria to general inpatient care | Patients very near the end of life |
 
 Hospice social workers act as liaisons, educators, mediators, advocates, brokers, and counselors. They assess palliative readiness and address psychological, spiritual, financial, and cultural needs. They also help complete advance directives, last wishes, and funeral plans. Care continues after death through **bereavement support**, including individual counseling, support groups, children's grief camps, and memorial ceremonies.
 
-Early involvement matters because family caregivers face major financial and work disruption. Roughly three-quarters of family caregivers are women. In cited studies, **40%** of primary caregivers felt forced to quit work.
+Early involvement matters because family caregivers often face major financial and work disruption.
 
-Both current and bereaved caregivers carry elevated mortality. Helping families settle relationships and say goodbye reduces the risk of a difficult grief process.
+Both current and bereaved caregivers have higher mortality than people who are not caregivers. Relatives who had no chance to say goodbye often have a more difficult grief process, so help families settle relationships in time.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a></p>
+<p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a>; Harrison 22e, pp. 86–87</p>
 
 ## Vulnerable populations and barriers to care
 
 ### Racial, ethnic, and cultural diversity
 
-Geriatric social work prioritizes older adults facing heightened vulnerability from discrimination, oppression, and poverty. Help-seeking is often blocked by **stigma, denial, fragmented access, and historic discrimination** that erodes trust. Marginalized racial and ethnic minorities experience persistent care disparities, and unconscious clinician stereotyping reinforces unequal treatment. Effective cross-cultural communication improves satisfaction, adherence, and outcomes, making trained interpreters and routine social screening essential.
+Geriatric social work prioritizes older adults facing heightened vulnerability from discrimination, oppression, and poverty. Help-seeking is often blocked by **stigma, denial, fragmented access, and historic discrimination** that erodes trust. Marginalized racial and ethnic minorities experience persistent care disparities, and unconscious clinician stereotyping may contribute to lower-quality care. Better communication is linked to better satisfaction, adherence, and outcomes, so use trained interpreters and ask about social needs routinely.
 
 Culturally responsive assessment begins by asking rather than assuming preferences from perceived group membership. **Racial, ethnic, and cultural groups are not homogeneous.** Wide within-group variation spans history, language, religion, nationality, caregiving norms, and experiences of bias. Clinicians should explore:
 
@@ -232,19 +232,13 @@ Older adults encounter human immunodeficiency virus and acquired immunodeficienc
 
 Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Never assume an older patient lacks sexual health needs or that family members know an HIV diagnosis. Social workers protect confidentiality, educate patients, and strengthen medical and informal care. They also coordinate respite, home health, hospice, counseling, and financial aid.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a></p>
+<p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a>; Harrison 22e, pp. 66–67</p>
 
 ## Abuse, neglect, cognitive impairment, mental health, and substance misuse
 
 ### Elder abuse and neglect
 
-Elder mistreatment frequently comes to light in healthcare settings. A global meta-analysis of 52 community studies across 28 countries estimated past-year elder abuse prevalence at **15.7%**. That equals roughly 1 in 6 adults aged 60 or older (<a href="?chapter=20#book-table-20-4">Table 20-4</a>). Past-year subtypes include:
-
-- Psychological abuse: 11.6%
-- Financial abuse: 6.8%
-- Neglect: 4.2%
-- Physical abuse: 2.6%
-- Sexual abuse: 0.9%
+Elder mistreatment frequently comes to light in healthcare settings. Hazzard's elder mistreatment chapter reports that as many as 10% of community-dwelling older adults are mistreated each year (<a href="?chapter=48#p720">Chapter 48, p. 720</a>); newer meta-analytic estimates are in that chapter's Summary. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
 
 **Elder abuse and neglect categories with warning signs**
 
@@ -256,7 +250,7 @@ Elder mistreatment frequently comes to light in healthcare settings. A global me
 | **Financial exploitation** | Sudden unexplained financial difficulty or unexpected asset transfers; alongside identity theft, harder to detect in clinic and complicated by lost capacity |
 | **Sexual abuse** | Contusions on the breasts or genital area, or unexplained vaginal or anal bleeding; uncommon, but causes severe physical and psychological harm |
 
-A single red flag prompts structured evaluation without prematurely assigning intent. Disability, poverty, caregiver overload, self-neglect, and deliberate harm produce overlapping signs. Document objective findings, clarify needed help, and **interview the older adult alone** free of intimidation. Detection often takes several visits, and complaints from cognitively impaired adults require serious attention.
+A single red flag prompts structured evaluation without prematurely assigning intent. Disability, poverty, caregiver overload, self-neglect, and deliberate harm produce overlapping signs. Document objective findings, clarify needed help, and **interview the older adult alone** free of intimidation. Detection may take several contacts, and complaints from cognitively impaired adults require serious attention.
 
 Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
 
@@ -330,7 +324,7 @@ Medication interactions pose major risks in older adults. Three pharmacologic ha
 
 - **Mixing alcohol with psychoactive medications**, causing dangerous sedation, confusion, or falls.
 - **Chronic opioid therapy** for chronic pain. Opioids are often chosen because nonsteroidal anti-inflammatory drugs (**NSAIDs**) cause frequent serious adverse effects in older adults. A fine balance separates analgesia from opioid use disorder.
-- **Simultaneous opioids and benzodiazepines**, sharply raising serious adverse events including falls and motor vehicle crashes.
+- **Simultaneous opioids and benzodiazepines**, raising the risk of serious adverse events such as falls and motor vehicle crashes.
 
 Social workers identify concrete exposures and harms. They explore the pain, isolation, or grief driving use so the underlying symptom is not dismissed. They also coordinate treatment with the medical team. For older adults unaware that drinking or medication use is hazardous, they deliver **educational interventions**.
 
@@ -348,15 +342,8 @@ Effective follow-up across every setting tests one practical outcome. Clinicians
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| 80% | Patients preferring to die at home when supported | — |
-| 24 hours | Hospice nursing access in LTC (not 1:1 bedside care) | — |
-| >75 years | Age when poverty risk rises (women, rural, marginalized groups) | — |
-| >60 years | Migration age adding work-history, institutional, and language barriers | — |
-| ~75% | Family caregivers of terminally ill patients who are women | — |
-| ~40% | Primary caregivers in end-stage cancer feeling forced to quit work | — |
-| 15.7% (age 60+) | Past-year community elder abuse prevalence (~1 in 6) | — |
-| 11.6% / 6.8% | Elder abuse subtypes: psychological (11.6%) and financial (6.8%) | — |
-| 4.2% / 2.6% / 0.9% | Elder abuse: neglect (4.2%), physical (2.6%), sexual (0.9%) | — |
+| 80% | Patients who wish to die at home, the setting most hospice patients prefer | — |
+| 24 hours | Hospice nursing access in long-term care (LTC) facilities, without 1:1 bedside care | — |
 | ~7% (>65 years) | Dementia prevalence; high cognitive reserve can mask decline | — |
 | 5% (up to 44%) | Depression overall (5%); up to 44% in some homebound or socially isolated older adults | — |
 | ~5% | Anxiety prevalence; high comorbidity with depression | — |
@@ -375,7 +362,7 @@ Effective follow-up across every setting tests one practical outcome. Clinicians
 
 | מסגרת בישראל | תפקיד העובד הסוציאלי (עו״ס) | תקן / מספר מפתח |
 |---|---|---|
-| קהילה (מחלקות רווחה) | ליווי תפקודי, מיצוי זכויות, תמיכה בבדידות והגנה על חסרי ישע | כ־**201,200** בני 65+ ברווחה ב־2025 (**34.9%** טיפול אישי, **14.9%** בדידות; למ״ס 344/2026) |
+| קהילה (מחלקות רווחה) | ליווי תפקודי, מיצוי זכויות, תמיכה בבדידות והגנה על חסרי ישע | כ־**201,200** בני 65+ ברווחה ב־2025 (**34.9%** טיפול אישי, **14.9%** בדידות; הלשכה המרכזית לסטטיסטיקה (למ״ס) 344/2026) |
 | אשפוז סיעודי מסובסד (״קוד״) | חבר חובה בוועדת הסיווג (גריאטר מחוזי, אחות ועו״ס); בירור סוציו־כלכלי | התכנסות לפחות **אחת לשבועיים**; דיון חוזר תוך **14 ימי עבודה** (חוזר 20/2009; מנכ״ל 8/2018) |
 | מחלקת סיעוד מורכב (36 מיטות) | ליווי מטופלים ומשפחות וייעוץ בטיפול תומך במחלקה ובבית החולים | תקן **0.5 משרת עו״ס** ל־36 מיטות, עם חובת הכשרה פליאטיבית (חוזר 4/2010, עמ׳ 5) |
 | מינוי אפוטרופוס באשפוז ממושך | ריכוז ההליך, איסוף תעודת מומחה ודו״ח סוציאלי והנחיית המשפחה | פנייה לבית המשפט לענייני משפחה ([כרטיס אפוטרופסות](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06)) |
