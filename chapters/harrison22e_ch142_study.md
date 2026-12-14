@@ -102,7 +102,7 @@ Because specific antiviral therapy is life-saving in HSV (and relevant in VZV/CM
 | CSF PMN pleocytosis in WNV encephalitis | ~45% | p. 1112 |
 | HSV CSF PCR sensitivity / specificity | ~96% / ~99% | p. 1112 |
 | HSV CSF PCR early false-negative window & acyclovir durability | ≤72 h (repeat 1–3 d later); 98% positive during week 1 of acyclovir | pp. 1112, 1114 · 2025, 2024 |
-| CSF WNV IgM seropositivity by day 7 | 70–80% (rises ~10%/day) | pp. 1113–1114 · 2025 |
+| CSF WNV IgM positivity by the end of the first week | 70–80% (rises ~10%/day) in the table [p. 1114]. The text says 80% or higher on day 7 [p. 1113]. | [pp. 1113–1114] · 2025 |
 | HSV temporal-lobe MRI sensitivity (standard / + FLAIR & DWI) | ~80% / >90% (CT normal in 20–35%) | pp. 1113–1114 · 2025, 2024 |
 | HSV EEG abnormality rate & periodic spike interval | >75% abnormal; 2–3 s periodic spikes (days 2–15, low-amplitude background) | p. 1113 · 2024 |
 | Post-HSV anti-NMDA receptor antibody frequency | Up to 25% of recovering patients | p. 1114 |
