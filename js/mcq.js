@@ -371,6 +371,7 @@ window.HazzardMCQ = (() => {
   for(const id of ["mcq-2104f7bc0e98089cbf014728", "mcq-401fbc2cfe7b6b0384e9cb1d", "mcq-f30028539307c40ad42d8153", "mcq-b06df8d06b254d4a88344a1c", "mcq-b4f4cd298cb9dc69bfec895a"])RETIRED_IDS.add(id);
   for(const id of ["pq-e20bf98031cf2692"])RETIRED_IDS.add(id);
   for(const id of ["pq-360aa2c895cb3cd1"])RETIRED_IDS.add(id);
+  for(const id of ["pq-b3537a90293e0b50", "pq-7a57ddb7095bc9b7", "pq-23abe77085e0962a"])RETIRED_IDS.add(id);
 const retired=id=>RETIRED_IDS.has(currentId(id));
   const STANDOUT_IDS=new Set(["mcq-06a15a9053f355094b929a71","mcq-200f8271168f1ad2caf96ecd","mcq-7b70f07311595f68ed7aa9ea","mcq-8e03aa83677e26959c3ac715","mcq-d3b0cdb450de242399ac74be"]);
   for(const id of RETIRED_IDS)STANDOUT_IDS.delete(id);
