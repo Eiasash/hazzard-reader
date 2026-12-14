@@ -228,6 +228,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <script data-on-demand src="js/search-terms.js"></script>
 <script data-on-demand src="js/practice-directory.js"></script>
 <script defer src="js/mcq.js"></script>
+<script data-on-demand src="js/set-complete.js"></script>
 <script data-on-demand src="js/mcq-view.js"></script>
 <script data-on-demand src="js/question-explanation.js"></script>
 <script data-on-demand src="js/answer-highlight-view.js"></script>
@@ -257,7 +258,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 const readerModuleNames=Array.from(document.querySelector('#readerModules').content.querySelectorAll('script[defer]'),script=>script.getAttribute('src').slice(3,-3));
 const readerContentNames=['chapter-content','exam-evidence','reader-sections','reader-input'];
 const readerBookNames=['reader-chapter','marked.min','reader-markdown','study-page','reading-layout'];
-const readerQuestionNames=['question-data','question-explanation','answer-highlight-view','search-terms','question-search','practice-directory','mistake-cards'];
+const readerQuestionNames=['question-data','question-explanation','answer-highlight-view','search-terms','question-search','practice-directory','mistake-cards','set-complete'];
 const readerParams=new URLSearchParams(location.search);
 if(!location.search&&!location.hash){
   try{
@@ -311,7 +312,7 @@ window.HazzardBootFailure=error=>{
   }
 };
 </script>
-<template id="readerBoot"><script src="js/reader-app.js?release=v749" integrity="sha256-m8qcQ6/cNuA6MTGCgjPqpn4abvER3n9/j5mSavU46iw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v760" integrity="sha256-J1BXIbRionxDPM1I3RzXBcnPIdeyT/lYFxC/vmI2qhc="></script></template>
 <script>
 {
   const spec=document.querySelector('#readerBoot').content.firstElementChild;
@@ -884,7 +885,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v749</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v760</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

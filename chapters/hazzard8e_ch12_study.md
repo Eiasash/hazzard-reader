@@ -8,7 +8,7 @@ An aging population with complex multimorbidity and a constrained health care wo
 
 ### The Triple Aim, the AFHS framework, and team outcomes
 
-Older adults with multiple chronic conditions and functional decline require reliable **interprofessional team (IPT)** care. Patients and families expect respect, compassion, clarity about future health, and trust in their clinicians. Geriatric IPT care improves function and cognition, lowers depression, boosts well-being, and cuts readmissions and outpatient visits. Specialized teams targeting heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.
+Older adults with multiple chronic conditions and functional decline require reliable **interprofessional team (IPT)** care. Patients and families expect respect, compassion, clarity about future health, and trust in their clinicians. Geriatric IPT care is associated with better function and cognition, less depression, and better well-being, and has been shown to cut readmissions and outpatient visits. Specialized teams targeting heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.
 
 Workforce shortages spurred **Age-Friendly Health Systems (AFHS)** (<a href="?chapter=12#book-figure-12-1">Figure 12-1</a>). The John A. Hartford Foundation and the Institute for Healthcare Improvement (IHI) founded the initiative. It grew from the IHI Triple Aim: better care experience, population health, and lower per capita cost.
 
@@ -16,7 +16,7 @@ These three domains measure distinct aspects of care. Asking what matters tracks
 
 ### What makes a team high-functioning
 
-Clinicians hold deep expertise in their own fields. However, professions differ in values, explanatory models, treatments, and visit styles. Medical disciplines emphasize diagnostic tests and biology, whereas psychology and social work focus on psychosocial drivers. The **4Ms (What Matters, Medication, Mentation, and Mobility)** give teams a shared framework while preserving specialty skills.
+Clinicians hold deep expertise in their own fields. However, professions differ in values, explanatory models, treatments, and visit styles. Medical disciplines may emphasize diagnostic tests and biology, whereas psychology and social work may focus on psychosocial drivers. The **4Ms (What Matters, Medication, Mentation, and Mobility)** give teams a shared framework while preserving specialty skills.
 
 High-functioning teams excel across two pillars: operational function and team relationships. Neglecting either pillar undermines coordinated patient care.
 
@@ -27,7 +27,7 @@ High-functioning teams excel across two pillars: operational function and team r
 | Function (effectiveness) | Shared purpose and methods, clear roles, routine meetings, clear communication, and timely action on clinical information |
 | Relationships (engagement) | Civility, respect, psychological safety, and cohesiveness |
 
-**Relationship balance matters** because low engagement erodes trust, whereas excessive cohesion stifles honest debate. A pharmacist's drug alert, a therapist's gait concern, and a caregiver's insight fail without clear follow-up ownership.
+**Relationship balance matters** because low engagement can erode trust, whereas excessive cohesion can stifle honest debate. A pharmacist's drug alert, a therapist's gait concern, and a caregiver's insight fail without clear follow-up ownership.
 
 <p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard p. 171–172</a> · <a href="?chapter=12#book-figure-12-1">Figure 12-1</a></p>
 
@@ -46,7 +46,7 @@ An AFHS delivers the **4Ms as an integrated set** across every setting (<a href=
 | Mentation | Prevent, identify, treat, and manage dementia, depression, and delirium |
 | Mobility | Ensure safe daily movement to maintain function and support What Matters |
 
-Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. In parallel, Harrison 22e organizes geriatric care around the "5Ms of geriatrics." That framework adds multicomplexity and social determinants of health alongside mentation, medication, mobility, and matters most.
+Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. A related framework, the "5Ms of geriatrics," adds multicomplexity to mentation, medication, mobility, and matters most. Social determinants of health are a further, separate consideration.
 
 Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted. Discharge planning then unites all four elements.
 
@@ -58,7 +58,7 @@ The team stops sedating acute drugs and checks home walking paths. Clinicians al
 What Matters: elicit and document specific outcome goals, daily priorities, and advance care preferences (p. 172–173) -> Medication: review necessity, affordability, and Beers or STOPP/START alerts so drugs do not impair goals, mentation, or mobility (p. 173–175) -> Mentation: prevent, identify, and manage dementia, delirium, and depression across settings (p. 173, 175–176) -> Mobility: preserve safe daily movement through sensory exams, exercise, and avoiding sedatives (p. 173, 176) -> Handoffs: communicate progress across all 4Ms at every care transition (p. 172)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 
 ## What Matters
 
@@ -70,7 +70,7 @@ Vague notes such as "wants to do well" offer little guidance. Specific, shared p
 
 Shared decision-making builds trust while cutting fragmented care and clinician burden. A Yale network trial used three preference surveys, including the Treatment Burden Questionnaire (TBQ). Priorities-aligned care increased deprescribing of unnecessary medications.
 
-Patients needed fewer tests, referrals, and procedures, achieving a **5-point lower TBQ score at 6 months**. Still, lower perceived burden does not prove prevented events or justify skipping needed evaluation.
+Patients needed fewer tests, referrals, and procedures, achieving a **5-point TBQ score decrease from baseline at 6 months**. Still, lower perceived burden does not prove prevented events or justify skipping needed evaluation.
 
 ### Advance care planning in serious illness and end of life
 
@@ -100,7 +100,7 @@ Language barriers, low literacy, distrust, past trauma, and cultural norms can d
 | Trust and health beliefs | Address fears of experimentation or side effects, unfamiliarity with Western medicine, and alternative therapies |
 | Trauma history | Screen records for refugee status, violence, genocide, or torture; proceed gently and reassure confidentiality |
 | Acculturation and gender | Assess acculturation in both recent and long-term immigrants; consider how gender identity shapes decisions |
-| Family decision-making | Respect family and community roles without allowing relatives to override the patient's own voice |
+| Family decision-making | Recognize family and community decision-making rather than automatically excluding it in favor of individual autonomy |
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–174</a> · <a href="?chapter=12#book-table-12-1">Table 12-1</a></p>
 
@@ -108,9 +108,9 @@ Language barriers, low literacy, distrust, past trauma, and cultural norms can d
 
 ### Medication overload, adherence barriers, and age-friendly prescribing
 
-Age-friendly prescribing ensures drugs are necessary, affordable, understood, and aligned with cognition, mobility, and patient goals. **Deprescribing may be even more important** than starting new therapy. Approximately 20% of older adults take 10 or more drugs. Eliminating medication overload improves outcomes, and polypharmacy increases delirium risk after emergency admission.
+Age-friendly prescribing ensures drugs are necessary, affordable, understood, and aligned with cognition, mobility, and patient goals. **Deprescribing may be even more important** than starting new therapy. Approximately 20% of older adults take 10 or more drugs. Eliminating medication overload can improve outcomes, and polypharmacy increases delirium risk after emergency admission.
 
-Complex regimens erode adherence across five barrier categories: patient, medication, prescriber, system-based, and other factors. **Cost-related medication nonadherence** causes many older adults to skip or cut doses due to expenses. Electronic medication lists miss affordability and functional side effects. Clinicians should ask patients and caregivers what is actually taken and simplify regimens whenever possible.
+Complex regimens erode adherence across five barrier categories: patient, medication, prescriber, system-based, and other factors. **Cost-related medication nonadherence** can lead older adults to skip or cut doses due to expenses. Electronic medication lists miss affordability and functional side effects. Clinicians should ask patients and caregivers what is actually taken and simplify regimens whenever possible.
 
 ### Decision support, explicit criteria, and team-based deprescribing
 
@@ -119,9 +119,9 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
 - **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) improved prescribing and lowered falls and all-cause mortality.
 
-> Current practice (not the book): The 2023 Beers Criteria avoid primary-prevention aspirin, sulfonylureas, rivaroxaban for atrial fibrillation or venous thromboembolism, and baclofen below estimated glomerular filtration rate (eGFR) 60 mL/min, and add opioids to delirium-exacerbating drugs.
+> Current practice (not the book): The 2023 Beers Criteria advise against initiating primary-prevention aspirin, all sulfonylureas as first- or second-line therapy, rivaroxaban for long-term treatment of nonvalvular atrial fibrillation or venous thromboembolism, and baclofen below estimated glomerular filtration rate (eGFR) 60 mL/min, and add opioids to delirium-exacerbating drugs. — American Geriatrics Society Beers Criteria, 2023.
 
-> Current practice (not the book): STOPP/START version 3 (2023) expands by 66.7% to 190 criteria (133 STOPP, 57 START, adding coagulation and renal sections) and notes software alerts need clinical interpretation.
+> Current practice (not the book): STOPP/START version 3 (2023) expands by 66.7% to 190 criteria (133 STOPP, 57 START, adding START coagulation and renal sections) and notes software alerts need clinical interpretation. — O'Mahony et al., STOPP/START version 3, 2023.
 
 Explicit lists and alerts flag review opportunities rather than automatic stops. Clinicians must weigh each drug's indication, prognosis, function, and patient preference. They should also communicate changes so stopped agents are not restarted.
 
@@ -152,7 +152,7 @@ Mentation addresses mood and memory by targeting **dementia, delirium, and depre
 
 Dementia becomes more common with age but is not normal aging. **Person-centered care (PCC)** significantly improves overall quality of life and neuropsychiatric symptoms. A meta-analysis of randomized trials favored PCC for reducing agitation and its severity. <a href="?chapter=12#book-table-12-2">Table 12-2</a> outlines the six Alzheimer's Association fundamentals for dementia care.
 
-**Three fundamental practices for person-centered dementia care**
+**Six fundamental practices for person-centered dementia care**
 
 | Fundamental | Care practice |
 | :--- | :--- |
@@ -165,17 +165,17 @@ Dementia becomes more common with age but is not normal aging. **Person-centered
 
 ### Delirium recognition, sequelae, and family-involved prevention
 
-The American Psychiatric Association (APA) DSM-5 defines **delirium** as an acute disturbance in attention and awareness. It develops over hours to days from baseline, and severity fluctuates across the day. Direct physiological causes include medical illness (excluding dementia) or medication toxicity.
+The American Psychiatric Association (APA) Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) defines **delirium** as an acute disturbance in attention and awareness. It develops over hours to days from baseline, and severity fluctuates across the day. Direct physiological causes include medical illness (excluding dementia) or medication toxicity.
 
 Hospitalized patients with delirium face major postoperative complications and prolonged length of stay (LOS). They also experience functional loss, cognitive decline, higher mortality, and greater system burden. Because delirium changes from baseline, input from family and bedside caregivers is vital.
 
-The **Tailored, Family-Involved Hospital Elder Life Program (t-HELP)** improves detection and speeds delirium treatment. It also prevents postoperative delirium, aids recovery, and shortens hospital stays. Evidence-based protocols target mobilization, orientation, sensory adaptation, social interaction, and meal or hydration support.
+The **Tailored, Family-Involved Hospital Elder Life Program (t-HELP)** improves detection and speeds delirium treatment. It can also reduce or prevent postoperative delirium, aids recovery, and shortens hospital stays. Evidence-based protocols target mobilization, orientation, sensory adaptation, social interaction, and meal or hydration support.
 
-> Current practice (not the book): The 2025 APA delirium guideline recommends Hospital Elder Life Program (HELP) bundles (risk ratio 0.74, 95% confidence interval [CI] 0.61–0.89), baseline-anchored assessments, and transition medication reviews, advising against antipsychotics and unnecessary benzodiazepines.
+> Current practice (not the book): Within 24 hours of admission, assess at-risk people for factors contributing to delirium and give a tailored multicomponent intervention package through a multidisciplinary team. Consider short-term haloperidol (usually 1 week or less) only when the person is distressed or a risk to themselves or others and de-escalation has failed, with extra caution in Parkinson disease and dementia with Lewy bodies. — National Institute for Health and Care Excellence (NICE) guideline CG103, 2023 update.
 
 ### Screening and following up on depression
 
-Depression is a serious, life-threatening condition with an **estimated prevalence of 10% to 30%** in older adults. Clinicians evaluate three main presentations plus recent grief events:
+Depression is a serious, potentially life-threatening condition with an **estimated prevalence of 10% to 30%** in older adults. Clinicians evaluate three main presentations plus recent grief events:
 
 - **Major depression:** severe symptoms disrupting sleep, appetite, concentration, work, and enjoyment.
 - **Persistent depressive disorder (dysthymia):** milder depressive symptoms lasting at least 2 years.
@@ -220,7 +220,7 @@ Local program evaluations require rigorous interpretation. Observational between
 
 Hartford Hospital launched **Actions to enhance Delirium Assessment Prevention and Treatment (ADAPT)** in 2012. Dedicated resources supported this interprofessional pathway.
 
-The pathway paired initial delirium screening with three-times-daily rescreening and a quality registry. Targeted activities addressed mobilization, nutrition, sleep, and cognitive connection. Screening alone did not help; positive screens triggered active multidisciplinary responses.
+The pathway paired initial delirium screening with three-times-daily rescreening and a quality registry. Targeted activities addressed mobilization, nutrition, sleep, and cognitive connection. The pathway kept delirium prevention, treatment, and management an interprofessional priority throughout the stay and at transitions.
 
 Institutional data from July 2015 to June 2016 highlight the severe clinical toll of delirium (<a href="?chapter=12#book-table-12-3">Table 12-3</a>). Compared with unaffected stays, delirium tripled length of stay and sharply lowered home discharge.
 
@@ -232,7 +232,7 @@ Institutional data from July 2015 to June 2016 highlight the severe clinical tol
 | Discharged home | 30% | 70% |
 | In-hospital mortality | 10% | Less than 1% |
 
-Observational gaps reflect differences in baseline frailty and illness severity rather than program effects alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days. The hospital later expanded this workflow to post-acute care, home care, and underserved primary care clinics.
+These observational gaps may partly reflect differences in baseline frailty and illness severity rather than delirium alone. Separately, ADAPT implementation shortened stays among delirium patients from **16 to 10.6 days** and reduced delirium-attributable hospital days. The hospital has since taken steps to scale up the program, with potential expansion to post-acute and home care and a focus on underserved primary care clinics.
 
 ```chart
 type: bar
@@ -253,10 +253,10 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 
 ## Book quirks
 
-- On p. 175, Hazzard expands STOPP and START as "Screening Tool of Older Person's potentially inappropriate Prescriptions" and "Screening Tool of Alert doctors to the Right Treatment" instead of the standard names (Screening Tool of Older Persons' Prescriptions; Screening Tool to Alert to Right Treatment).
+- On p. 174, Hazzard expands STOPP and START as "Screening Tool of Older Person's potentially inappropriate Prescriptions" and "Screening Tool of Alert doctors to the Right Treatment" instead of the standard names (Screening Tool of Older Persons' Prescriptions; Screening Tool to Alert to Right Treatment).
 - On p. 175, Hazzard prints a 39% control discontinuation rate for the D-PRESCRIBE deprescribing trial; the published 2018 trial reported 43% intervention versus 12% usual-care discontinuation at 6 months.
-- On p. 175–176, Hazzard misprints the publisher of DSM-5 as the "American Psychological Association" instead of the American Psychiatric Association.
-- On p. 175–176, Hazzard misprints delirium as a "psychological" rather than physiological consequence of another etiology.
+- On p. 176, Hazzard misprints the publisher of DSM-5 as the "American Psychological Association" instead of the American Psychiatric Association.
+- On p. 176, Hazzard misprints delirium as a "psychological" rather than physiological consequence of another etiology.
 
 ## Key numbers
 
@@ -264,16 +264,16 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 | :--- | :--- | :--- |
 | 4 elements | Age-Friendly 4Ms: What Matters, Medication, Mentation, Mobility | — |
 | ≥ 65 years | 2023 Beers Criteria target age (outside hospice and end-of-life care) | — |
-| eGFR < 60 mL/min | 2023 Beers Criteria renal cutoff for baclofen (avoid below threshold) | — |
+| eGFR < 60 mL/min | 2023 Beers Criteria renal cutoff (estimated glomerular filtration rate, eGFR) for baclofen (avoid below threshold) | — |
 | ≥ 10 medications | High-burden polypharmacy (~20% of older adults); polypharmacy is a risk factor for delirium after emergency admission | — |
 | Hours–days | Typical acute onset of delirium (fluctuates daily) | — |
-| 3 times daily (after initial screen) | Inpatient delirium rescreening schedule in Hartford Hospital's ADAPT program | — |
-| Annual | Depression screening interval (or when symptomatic; PHQ-2, PHQ-9, GDS) | — |
+| 3 times daily (after initial screen) | Inpatient delirium rescreening schedule in Hartford Hospital's Actions to enhance Delirium Assessment Prevention and Treatment (ADAPT) program | — |
+| Annual | Depression screening interval (or when symptomatic; Patient Health Questionnaire-2 or -9 [PHQ-2, PHQ-9], Geriatric Depression Scale [GDS]) | — |
 | ≥ 2 years | Minimum symptom duration for persistent depressive disorder | — |
 | 10%–30% | Estimated prevalence of depression in older adults | — |
 | 10 items | Culturally appropriate What Matters assessment checklist | — |
 
-<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a></p>
+<p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a>; American Geriatrics Society Beers Criteria, 2023</p>
 
 ## Israeli context
 
@@ -350,7 +350,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="12s:11"><summary>When should clinicians screen older adults for depression, and which four instruments are supported by evidence?</summary>
 
-<strong>Screen annually, post-grief, or when symptomatic</strong> using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)
+<strong>Screen annually or when symptomatic</strong> using PHQ-2, PHQ-9, Geriatric Depression Scale, or short form; positive results require clinical evaluation and treatment. (p. 176)
 
 </details>
 
@@ -372,7 +372,7 @@ No past-exam questions are currently linked to this chapter.
 
 </details>
 
-<details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when citing the Hartford ADAPT clinical data?</summary>
+<details class="study-self-check" data-check-key="12s:15"><summary>How can routine primary care and hospital pathways operationalize the 4Ms, and what must be kept separate when interpreting the Hartford ADAPT clinical data?</summary>
 
 <strong>Preventive visits and ADAPT's 3x/day delirium rescreening pathway (after initial screen)</strong>; separate delirium-vs-none (12 vs 4 days, 30% vs 70% home, 10% vs &lt;1% mortality) from ADAPT (16→10.6 days). (p. 177)
 
