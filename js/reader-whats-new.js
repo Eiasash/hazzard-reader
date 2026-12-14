@@ -2,12 +2,14 @@
 (() => {
   const KEY = 'hazzard-whats-new-seen-v1';
   const button = document.getElementById('whatsNewButton');
+  const label = button.textContent;
   const pane = document.querySelector('[data-pane="whatsNew"]');
   const list = document.getElementById('whatsNewList');
   let releases, loading = false, renderedVersion = '', seen = '';
   try { seen = localStorage.getItem(KEY) || ''; } catch {}
   const version = () => window.HazzardRelease?.version || '';
   function dot() {
+    if (version()) button.textContent = label + ' · ' + version();
     try { seen = localStorage.getItem(KEY) || ''; } catch {}
     // A first visit has no earlier release to announce: start from the current one.
     if (!seen && version()) { seen = version(); try { localStorage.setItem(KEY, seen); } catch {} }

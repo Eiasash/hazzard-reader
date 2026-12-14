@@ -856,7 +856,8 @@ function closePanel(){
   if(closingHistory)return;
   if(router.canBack?.()){router.back();return;}
   const url=new URL(location.href);
-  if(url.searchParams.get('debug')==='1'||['diagnostics','whatsNew'].includes(url.searchParams.get('panel'))){
+  if(url.searchParams.get('panel')==='whatsNew'){router.go('?home=1');return;}
+  if(url.searchParams.get('debug')==='1'||url.searchParams.get('panel')==='diagnostics'){
     router.go('?tab=settings');return;
   }
   if(url.searchParams.has('panel')||url.searchParams.has('find')||url.searchParams.has('examPages')){
@@ -885,7 +886,7 @@ const offlineGroup=document.createElement('section');offlineGroup.className='set
 offlineGroup.innerHTML='<h2 id="offlineHeading">'+HazzardIcon('download')+'<span>Offline</span><button type="button" class="tip" popovertarget="offlineNotebookNote" aria-label="About the offline copy">'+HazzardIcon('info')+'</button></h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div><p id="offlineNotebookNote" popover class="tip-text">The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.</p>';
 const advanced=document.createElement('section');advanced.id='settingsAdvanced';advanced.className='settings-appearance';advanced.setAttribute('aria-labelledby','advancedHeading');
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
-advanced.append($('#homeGuide'),$('#whatsNewButton'),$('#keepOnPhone'),$('#storageProtectionHelp'));
+advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append(settingsPage.querySelector('.settings-exam-date'),offlineGroup,advanced,settingsBackup);
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
