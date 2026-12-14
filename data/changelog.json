@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v746",
+      "date": "2026-12-14",
+      "changes": [
+        "Israeli law block: second 100 questions to the question standard"
+      ]
+    },
+    {
       "version": "v745",
       "date": "2026-12-14",
       "changes": [
