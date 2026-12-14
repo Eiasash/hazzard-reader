@@ -124,13 +124,18 @@ def build(write=True):
                 status = 'topic-8e' if mapping.get('topicOnly') else 'chapter-only'
                 entry.update(status=status, reason='Topic match to the eighth edition.' if status=='topic-8e'
                              else 'The bibliography names the chapter without giving a printed page.')
-        if entry['status'] == 'unresolved' and record['type'] == 'Harrison' and ident in harrison:
+        # A mapped Summary was read and answers the question, whatever edition the bibliography cites.
+        summaries = mapping.get('harrisonChapters') or (harrison.get(ident) if record['type'] == 'Harrison' else None)
+        if entry['status'] == 'unresolved' and summaries:
             # Chapter links are distinct from Hazzard page evidence. Prefer the
             # actual 22e assignment when several summaries teach the topic.
             assigned = str(question.get('chapter', '')).removeprefix('ima-harrison-22e-ch')
-            links = sorted(set(harrison[ident]), key=lambda n: (n != assigned, int(n)))
+            links = sorted(set(summaries), key=lambda n: (n != assigned, int(n)))
             entry.update(status='harrison-22e', harrisonChapters=links,
-                         reason='Harrison 22e Summary linked by official question ID.')
+                         reason='Harrison 22e Summary that teaches the answer.' if 'harrisonChapters' in mapping
+                         else 'Harrison 22e Summary linked by official question ID.')
+        elif entry['status'] == 'unresolved' and entry.get('relatedTeaching'):
+            entry.update(status='site-teaching', reason='A passage on this site teaches the answer. The official source gives no Hazzard 8e page.')
         membership = {str(mapping.get('bankChapter', question.get('chapter'))), *entry['chapters']}
         for chapter in membership.intersection(study):
             row = study[chapter]
