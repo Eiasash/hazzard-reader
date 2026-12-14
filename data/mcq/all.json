@@ -5109,7 +5109,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither.\n**B. Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal.\n**D. Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical.\n\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3.",
+    "explanation": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither.\n**B. Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal.\n**D. Multisystem Atrophy.** Orthostatic hypotension is defined as a decline of at least 20 mm Hg systolic or 10 mm Hg diastolic blood pressure on standing. Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical.\n\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 45, p. 667; ch. 61, pp. 939, 943, Table 61-3.",
     "ref": "Hazzard 7e · p. 1035,1021",
     "images": [],
     "topic": 40,
@@ -5148,7 +5148,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical."
+          "body": ". Multisystem Atrophy.** Orthostatic hypotension is defined as a decline of at least 20 mm Hg systolic or 10 mm Hg diastolic blood pressure on standing. Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical."
         }
       ]
     ],
@@ -5177,7 +5177,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3."
+        "text": "\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 45, p. 667; ch. 61, pp. 939, 943, Table 61-3."
       }
     ]
   },
@@ -15085,7 +15085,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**הזנה בזונדה ופצע לחץ שאינם מונעים טיפול שיקומי אינם התוויית נגד להפניה, ולכן מטופל יציב רפואית יתקבל לשיקום בתנאי שהוא מסכים ומשתף פעולה.** רק בעיה חריפה וחמורה, כמו זיהום חריף, דוחה שיקום, ובתום האירוע החריף נעשית הערכה מחודשת.\n\n**א. בשל פצע לחץ דרגה 3 מתאים למחלקה לסיעוד מורכב בלבד.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית, ולכן אינו מגביל את המטופל לסיעוד מורכב.\n**ב. לצורך קבלתו למחלקת שיקום יש לגמול אותו קודם מזונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את הטיפול השיקומי אינה התוויית נגד, ולכן אין צורך בגמילה לפני הקבלה.\n**ג. יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** זיהום חריף וחמור הוא התוויית נגד זמנית שבתומה נעשית הערכה מחודשת, ולכן המתנה עד לחלוף הזיהום היא גישה סבירה, אף שהחוזר אינו דורש ערכי מעבדה תקינים.\n**ד. ניתן לקבלו למחלקה שיקומית בתנאי שמסכים ומשתף פעולה בטיפול.** הטיפול השיקומי ניתן רק לאחר הסכמה מדעת ובתנאי שהמטופל משתף פעולה ברמה המאפשרת שיקום, והזונדה ופצע הלחץ אינם מונעים אותו כל עוד הוא יציב.\n\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. אפשר להתחיל שיקום כשהמטופל יציב, מסכים ומסוגל להשתתף. זיהום חריף שמונע השתתפות מצדיק דחייה והערכה חוזרת, אך אין חובה להמתין לנרמול כל מדדי הדלקת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3.",
+    "explanation": "**הזנה בזונדה ופצע לחץ שאינם מונעים טיפול שיקומי אינם התוויית נגד להפניה, ולכן מטופל יציב רפואית יתקבל לשיקום בתנאי שהוא מסכים ומשתף פעולה.** רק בעיה חריפה וחמורה, כמו זיהום חריף, דוחה שיקום, ובתום האירוע החריף נעשית הערכה מחודשת.\n\n**א. בשל פצע לחץ דרגה 3 מתאים למחלקה לסיעוד מורכב בלבד.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית, ולכן אינו מגביל את המטופל לסיעוד מורכב.\n**ב. לצורך קבלתו למחלקת שיקום יש לגמול אותו קודם מזונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את הטיפול השיקומי אינה התוויית נגד, ולכן אין צורך בגמילה לפני הקבלה.\n**ג. יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** בעיות חריפות חמורות המונעות מאמצים שיקומיים, כמו זיהום אקוטי חריף, הן התוויית נגד זמנית, ובתום האירוע החריף נעשית הערכה מחודשת לקבלה לשיקום.\n**ד. ניתן לקבלו למחלקה שיקומית בתנאי שמסכים ומשתף פעולה בטיפול.** הטיפול השיקומי ניתן רק לאחר הסכמה מדעת ובתנאי שהמטופל משתף פעולה ברמה המאפשרת שיקום, והזונדה ופצע הלחץ אינם מונעים אותו כל עוד הוא יציב.\n\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. אפשר להתחיל שיקום כשהמטופל יציב, מסכים ומסוגל להשתתף. זיהום חריף שמונע השתתפות מצדיק דחייה והערכה חוזרת, אך אין חובה להמתין לנרמול כל מדדי הדלקת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -15128,7 +15128,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** זיהום חריף וחמור הוא התוויית נגד זמנית שבתומה נעשית הערכה מחודשת, ולכן המתנה עד לחלוף הזיהום היא גישה סבירה, אף שהחוזר אינו דורש ערכי מעבדה תקינים."
+          "body": ". יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** בעיות חריפות חמורות המונעות מאמצים שיקומיים, כמו זיהום אקוטי חריף, הן התוויית נגד זמנית, ובתום האירוע החריף נעשית הערכה מחודשת לקבלה לשיקום."
         }
       ],
       [
@@ -186942,7 +186942,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The Fried phenotype counts five criteria, and spending most of the day sitting reflects the low-activity criterion, added to his 7-kg unintentional weight loss.** Cognition, admissions and cardiac measures are not among the criteria.\n\n**A. המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year.\n**B. למטופל ציון מינימנטל (MMSE) של 23/30.** A cognitive screening score of 23 is not a criterion, because the physical phenotype lacks any cognitive dimension.\n**C. המטופל אושפז פעמיים בשנה האחרונה.** Hospital admissions are outcomes that frailty predicts rather than criteria that define it.\n**D. באקו לב מקטע הפליטה של חדר שמאל 35%.** An ejection fraction of 35% describes heart disease, which is linked to frailty but is not one of the five criteria.\n\nTrap: The ejection fraction of 35% tempts because heart failure limits activity, but only the measured low activity counts toward the phenotype, not its cardiac cause.\n\nReference · Hazzard 8e, pp. 619–620, 626, 628, Table 42-2.",
+    "explanation": "**The Fried phenotype counts five criteria, and spending most of the day sitting reflects the low-activity criterion, added to his 7-kg unintentional weight loss.** Cognition, admissions and cardiac measures are not among the criteria.\n\n**A. המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year. Those meeting two of five criteria are prefrail, whereas at least three of five define frailty, so low activity advances him toward diagnosis.\n**B. למטופל ציון מינימנטל (MMSE) של 23/30.** A cognitive screening score of 23 is not a criterion, because the physical phenotype lacks any cognitive dimension.\n**C. המטופל אושפז פעמיים בשנה האחרונה.** Hospital admissions are outcomes that frailty predicts rather than criteria that define it.\n**D. באקו לב מקטע הפליטה של חדר שמאל 35%.** An ejection fraction of 35% describes heart disease, which is linked to frailty but is not one of the five criteria.\n\nTrap: The ejection fraction of 35% tempts because heart failure limits activity, but only the measured low activity counts toward the phenotype, not its cardiac cause.\n\nReference · Hazzard 8e, pp. 619–620, 626, 628, Table 42-2.",
     "ref": "Hazzard 7e · p. 695-696",
     "images": [],
     "topic": 3,
@@ -186960,7 +186960,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year."
+          "body": ". המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year. Those meeting two of five criteria are prefrail, whereas at least three of five define frailty, so low activity advances him toward diagnosis."
         }
       ],
       [
@@ -213987,7 +213987,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Age 65 to 74, female sex, diabetes and hypertension give her 4 points, which carries an adjusted stroke risk of about 4% a year, rising to 15.2% at the maximum score.**\n\n**A. 4% לשנה.** Four points correspond to an adjusted stroke rate of about 4% a year.\n**B. 15% לשנה.** About 15% a year belongs to the top score of 9, rather than 4 points.\n**C. 25% לשנה.** No score reaches 25% a year, because the maximum is 15.2%.\n**D. 40% לשנה.** No score reaches 40% a year, so this is about 10 times her risk.\n\nTrap: About 15% is tempting as a high figure, but it belongs to the maximum score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
+    "explanation": "**Age 65 to 74, female sex, diabetes and hypertension give her 4 points, which carries an adjusted stroke risk of about 4% a year, rising to 15.2% at the maximum score.**\n\n**A. 4% לשנה.** Age 65 or older (1 point), female sex (1 point), diabetes (1 point), and hypertension (1 point) sum to 4 points, which corresponds to an adjusted stroke risk of 4.0% per year.\n**B. 15% לשנה.** About 15% a year belongs to the top score of 9, rather than 4 points.\n**C. 25% לשנה.** No score reaches 25% a year, because the maximum is 15.2%.\n**D. 40% לשנה.** No score reaches 40% a year, so this is about 10 times her risk.\n\nTrap: About 15% is tempting as a high figure, but it belongs to the maximum score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
     "ref": "Hazzard 8e · p. 1202 · Table 77-7",
     "images": [],
     "topic": 41,
@@ -214013,7 +214013,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 4% לשנה.** Four points correspond to an adjusted stroke rate of about 4% a year."
+          "body": ". 4% לשנה.** Age 65 or older (1 point), female sex (1 point), diabetes (1 point), and hypertension (1 point) sum to 4 points, which corresponds to an adjusted stroke risk of 4.0% per year."
         }
       ],
       [
@@ -276000,7 +276000,7 @@
     "images": [
       "data/mcq/images/geri_2025_basic_q136.webp"
     ],
-    "explanation": "**The red, swollen joint at the base of his big toe is a classic podagra, the typical first attack of gout, and can be treated on the clinical picture. Colchicine works best when it is started early.** Gout flares involve this joint in 70 to 90% of cases. His kidney function is normal, so low-dose colchicine is suitable.\n\n**A. התחלת טיפול אנטיביוטי ב- CEFAMEZIN.** Cefazolin treats a likely staphylococcal joint infection, but joint fluid and blood should be sampled before antibiotics are given. Starting it blindly would obscure the diagnosis.\n**B. הפניה לצילום רנטגן.** Plain films show erosions with overhanging edges in advanced gout, not in an early attack. They cannot show crystals or exclude infection.\n**C. התחלת טיפול ב- COLCHICINE.** Colchicine is a mainstay for acute gout, and low doses work as well as the older high doses with fewer side effects. Starting early helps to abort the flare, and with normal kidney function the dose need not be cut.\n**D. ניקור של המפרק.** Aspiration is the ideal way to confirm gout, by showing needle-shaped urate crystals, but in a classic podagra treatment need not wait for it. It is done when infection remains a real concern, and the fluid is then also stained and cultured, because bacteria can coexist with crystals.\n\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. The painful red great toe suggests gout, but fever and leukocytosis raise concern for septic arthritis. Urgent joint aspiration is important. Colchicine treats gout and does not treat infection.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria.",
+    "explanation": "**The red, swollen joint at the base of his big toe is a classic podagra, the typical first attack of gout, and can be treated on the clinical picture. Colchicine works best when it is started early.** Gout flares involve this joint in 70 to 90% of cases. His kidney function is normal, so low-dose colchicine is suitable.\n\n**A. התחלת טיפול אנטיביוטי ב- CEFAMEZIN.** Cefazolin treats a likely staphylococcal joint infection, but joint fluid and blood should be sampled before antibiotics are given. Starting it blindly would obscure the diagnosis.\n**B. הפניה לצילום רנטגן.** Plain films show erosions with overhanging edges in advanced gout, not in an early attack. They cannot show crystals or exclude infection.\n**C. התחלת טיפול ב- COLCHICINE.** Colchicine is a mainstay for acute gout, and low doses work as well as the older high doses with fewer side effects. Starting early helps to abort the flare, and with normal kidney function the dose need not be cut.\n**D. ניקור של המפרק.** Presumptive gout should ideally be confirmed by needle aspiration showing intracellular and extracellular needle-shaped monosodium urate crystals. Synovial fluid should be examined for crystals and infection, because septic arthritis can mimic gout and coexist with crystal-induced disease.\n\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. The painful red great toe suggests gout, but fever and leukocytosis raise concern for septic arthritis. Urgent joint aspiration is important. Colchicine treats gout and does not treat infection.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria.",
     "optionRationales": [
       [
         {
@@ -276027,7 +276027,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ניקור של המפרק.** Aspiration is the ideal way to confirm gout, by showing needle-shaped urate crystals, but in a classic podagra treatment need not wait for it. It is done when infection remains a real concern, and the fluid is then also stained and cultured, because bacteria can coexist with crystals."
+          "body": ". ניקור של המפרק.** Presumptive gout should ideally be confirmed by needle aspiration showing intracellular and extracellular needle-shaped monosodium urate crystals. Synovial fluid should be examined for crystals and infection, because septic arthritis can mimic gout and coexist with crystal-induced disease."
         }
       ]
     ],
