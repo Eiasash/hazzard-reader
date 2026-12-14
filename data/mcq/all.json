@@ -309907,7 +309907,7 @@
     "id": "pq-c0345ed60211c388",
     "sourceIndex": 5387,
     "kind": "practice",
-    "q": "A 58-year-old man comes to the clinic for a routine physical examination. He has a history of hyperlipidemia and hypertension controlled with atorvastatin and enalapril. Despite counseling, he smokes 1 pack of cigarettes per day. On physical examination, you notice some ulcerations in the mouth below the tongue (Figure I-93). The lesions are not painful, and the patient reports no recent mouth symptoms.\n\n**Figure I-93**\n\nThis patient is at greatest risk of which of the following disorders?",
+    "q": "A 58-year-old man comes to the clinic for a routine physical examination. He has a history of hyperlipidemia and hypertension controlled with atorvastatin and enalapril. Despite counseling, he smokes 1 pack of cigarettes per day. On physical examination, you notice a firm, painless white plaque with a small central ulcer on the floor of the mouth below the tongue (Figure I-93). The patient says that it has been present for at least 2 months and has not bothered him.\n\n**Figure I-93**\n\nThis patient is at greatest risk of which of the following disorders?",
     "o": [
       "Celiac disease",
       "Crohn disease",
@@ -309923,7 +309923,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 38, Oral Manifestations of Disease",
     "ref": "Harrison 22e review question · Harrison ch. 38, Oral Manifestations of Disease",
-    "explanation": "**A painless ulcer or white patch in the mouth of a smoker is squamous cell carcinoma or its precursor until a biopsy shows otherwise.** The picture shows a thick white plaque under the tongue. The floor of the mouth and the underside of the tongue are high-risk sites.\n\n**A. Celiac disease.** The oral lesions here are recurrent aphthous ulcers, which are painful, heal and come back. They may stop when gluten is removed from the diet.\n**B. Crohn disease.** This can cause aphthous-like ulcers with granulomatous inflammation on biopsy. It does not explain a white plaque in a smoker without bowel symptoms.\n**C. Oral candidiasis.** Thrush forms creamy, curd-like patches that scrape off and leave a raw, bleeding surface. It is seen with high-dose glucocorticoids, broad-spectrum antibiotics or advanced immune deficiency, none of which is reported here.\n**D. Reactive arthritis.** Its mouth ulcers look like aphthae and hurt less than usual, but he has no other features of the disease and the lesion is a fixed white plaque.\n**E. Squamous cell carcinoma.** Tobacco is a major risk factor, the site is high risk and early cancer is not prominently painful. A lesion that lasts more than 2 weeks needs early biopsy, because early cancer is far more treatable.\n\nTrap: Reactive arthritis tempts because its mouth ulcers cause little pain, but a lasting plaque under the tongue of a smoker should raise concern for cancer first.\n\nReference · Harrison 22e, Ch. 38, pp. 261, 263, 264, Tables 38-1 and 38-3.",
+    "explanation": "**A painless ulcer or white patch in the mouth of a smoker is squamous cell carcinoma or its precursor until a biopsy shows otherwise.** The lesion is a thick white plaque under the tongue. The floor of the mouth and the underside of the tongue are high-risk sites.\n\n**A. Celiac disease.** The oral lesions here are recurrent aphthous ulcers, which are painful, heal and come back. They may stop when gluten is removed from the diet.\n**B. Crohn disease.** This can cause aphthous-like ulcers with granulomatous inflammation on biopsy. It does not explain a white plaque in a smoker without bowel symptoms.\n**C. Oral candidiasis.** Thrush forms creamy, curd-like patches that scrape off and leave a raw, bleeding surface. It is seen with high-dose glucocorticoids, broad-spectrum antibiotics or advanced immune deficiency, none of which is reported here.\n**D. Reactive arthritis.** Its mouth ulcers look like aphthae and hurt less than usual, but he has no other features of the disease and the lesion is a fixed white plaque.\n**E. Squamous cell carcinoma.** Tobacco is a major risk factor, the site is high risk and early cancer is not prominently painful. A lesion that lasts more than 2 weeks needs early biopsy, because early cancer is far more treatable.\n\nTrap: Reactive arthritis tempts because its mouth ulcers cause little pain, but a lasting plaque under the tongue of a smoker should raise concern for cancer first.\n\nReference · Harrison 22e, Ch. 38, pp. 261, 263, 264, Tables 38-1 and 38-3.",
     "images": [
       "data/mcq/images/dda13da147417081aafc.jpg"
     ],
@@ -309977,7 +309977,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A painless ulcer or white patch in the mouth of a smoker is squamous cell carcinoma or its precursor until a biopsy shows otherwise.** The picture shows a thick white plaque under the tongue. The floor of the mouth and the underside of the tongue are high-risk sites.\n"
+        "text": "**A painless ulcer or white patch in the mouth of a smoker is squamous cell carcinoma or its precursor until a biopsy shows otherwise.** The lesion is a thick white plaque under the tongue. The floor of the mouth and the underside of the tongue are high-risk sites.\n"
       },
       {
         "options": [
@@ -310013,7 +310013,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 38",
       "locator": "pp. 261, 263, 264, Tables 38-1 and 38-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:57+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -311863,7 +311863,7 @@
     "q": "You are reading a fascinating historical account of human experiments done in the mid-to-early 20th century to discover the physiologic effects of hypoxia. In these experiments, men reside in a large compression chamber for 1 month. The scientists then slowly reduce the oxygen content in the room’s air by 0.5% per day until they reach a level where the men have a resting hemoglobin oxygen saturation of 87%. The men then reside in this state for 2 weeks. While you question the ethical considerations involved, you also think of the physiologic changes in the men residing in the compression chamber. You know that these men are likely to experience all of the following EXCEPT:",
     "o": [
       "Dilation of systemic arterioles",
-      "Elevated expression of hypoxia-induced factor 1",
+      "Elevated expression of hypoxia-inducible factor 1",
       "Elevated expression of vascular endothelial growth factor",
       "Decreased right ventricular afterload",
       "Systemic venoconstriction"
@@ -311876,7 +311876,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 42, Hypoxia and Cyanosis",
     "ref": "Harrison 22e review question · Harrison ch. 42, Hypoxia and Cyanosis",
-    "explanation": "**Hypoxia constricts the pulmonary arteries, which raises pulmonary vascular resistance and therefore increases right ventricular afterload.** Systemic arterioles do the opposite and dilate.\n\n**A. Dilation of systemic arterioles.** This is true. Low oxygen reduces the energy supply of vascular smooth muscle, which opens potassium channels and relaxes the arterioles.\n**B. Elevated expression of hypoxia-induced factor 1.** This is true. This transcription factor is the main switch that turns on the genes for adapting to low oxygen.\n**C. Elevated expression of vascular endothelial growth factor.** This is true. It is one of the growth factors increased during hypoxia under the control of hypoxia-inducible factor 1, as is erythropoietin.\n**D. Decreased right ventricular afterload.** The direction is reversed. Pulmonary vasoconstriction improves the match of ventilation and perfusion, at the price of a higher load on the right ventricle.\n**E. Systemic venoconstriction.** This is true. Hypoxia stimulates the chemoreceptor reflex, which constricts the veins at the same time as the systemic arteries dilate.\n\nTrap: Dilation of systemic arterioles tempts because hypoxia is best known for constricting vessels, but that applies to the pulmonary arteries and not to the systemic ones.\n\nReference · Harrison 22e, Ch. 42, pp. 276–277.",
+    "explanation": "**Hypoxia constricts the pulmonary arteries, which raises pulmonary vascular resistance and therefore increases right ventricular afterload.** Systemic arterioles do the opposite and dilate.\n\n**A. Dilation of systemic arterioles.** This is true. Low oxygen reduces the energy supply of vascular smooth muscle, which opens potassium channels and relaxes the arterioles.\n**B. Elevated expression of hypoxia-inducible factor 1.** This is true. This transcription factor is the main switch that turns on the genes for adapting to low oxygen.\n**C. Elevated expression of vascular endothelial growth factor.** This is true. It is one of the growth factors increased during hypoxia under the control of hypoxia-inducible factor 1, as is erythropoietin.\n**D. Decreased right ventricular afterload.** The direction is reversed. Pulmonary vasoconstriction improves the match of ventilation and perfusion, at the price of a higher load on the right ventricle.\n**E. Systemic venoconstriction.** This is true. Hypoxia stimulates the chemoreceptor reflex, which constricts the veins at the same time as the systemic arteries dilate.\n\nTrap: Dilation of systemic arterioles tempts because hypoxia is best known for constricting vessels, but that applies to the pulmonary arteries and not to the systemic ones.\n\nReference · Harrison 22e, Ch. 42, pp. 276–277.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -311900,7 +311900,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Elevated expression of hypoxia-induced factor 1.** This is true. This transcription factor is the main switch that turns on the genes for adapting to low oxygen."
+          "body": ". Elevated expression of hypoxia-inducible factor 1.** This is true. This transcription factor is the main switch that turns on the genes for adapting to low oxygen."
         }
       ],
       [
@@ -311956,7 +311956,16 @@
       {
         "text": "\nTrap: Dilation of systemic arterioles tempts because hypoxia is best known for constricting vessels, but that applies to the pulmonary arteries and not to the systemic ones.\n\nReference · Harrison 22e, Ch. 42, pp. 276–277."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 42",
+      "locator": "pp. 276–277",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-0b8482434f9e8ee8",
@@ -313906,7 +313915,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 35, Disorders of Smell and Taste",
     "ref": "Harrison 22e review question · Harrison ch. 35, Disorders of Smell and Taste",
-    "explanation": "**Taste from the epiglottis travels in the vagus (tenth) nerve, not in the glossopharyngeal (ninth) nerve.** The facial nerve serves the front of the tongue and the soft palate, the glossopharyngeal nerve the back of the tongue, and the vagus the epiglottis, larynx and upper esophagus.\n\n**A. Seventh nerve: anterior tongue.** The match is correct. The fibers run in the chorda tympani, a branch of the facial nerve that passes through the middle ear, so ear surgery can damage taste.\n**B. Seventh nerve: soft palate.** The match is correct. The facial nerve supplies the whole soft palate as well as the front of the tongue, because its greater petrosal branch also belongs to the taste pathway.\n**C. Ninth nerve: posterior tongue.** The match is correct. The back of the tongue is the taste territory of the glossopharyngeal nerve, whereas the front belongs to the facial nerve.\n**D. Ninth nerve: soft epiglottis.** The nerve is wrong. The laryngeal surface of the epiglottis belongs to the vagus, together with the larynx and the upper esophagus.\n**E. Tenth nerve: larynx.** The match is correct. Taste buds are present in the larynx and upper esophagus, and the vagus carries their signals.\n\nTrap: Tenth nerve: larynx tempts as the mismatch because the larynx is not usually thought of as an organ of taste, but it does contain taste buds supplied by the vagus.\n\nReference · Harrison 22e, Ch. 35, pp. 237, 239, 242.",
+    "explanation": "**Taste from the epiglottis travels in the vagus (tenth) nerve, not in the glossopharyngeal (ninth) nerve.** The facial nerve serves the front of the tongue and the soft palate, the glossopharyngeal nerve the back of the tongue, and the vagus the epiglottis, larynx and upper esophagus.\n\n**A. Seventh nerve: anterior tongue.** The match is correct. The fibers run in the chorda tympani, a branch of the facial nerve that passes through the middle ear, so ear surgery can damage taste.\n**B. Seventh nerve: soft palate.** The match is correct. The greater (superficial) petrosal branch of the facial nerve carries taste from the soft palate, while the chorda tympani carries it from the front of the tongue.\n**C. Ninth nerve: posterior tongue.** The match is correct. The back of the tongue is the taste territory of the glossopharyngeal nerve, whereas the front belongs to the facial nerve.\n**D. Ninth nerve: soft epiglottis.** The nerve is wrong. The laryngeal surface of the epiglottis belongs to the vagus, together with the larynx and the upper esophagus.\n**E. Tenth nerve: larynx.** The match is correct. Taste buds are present in the larynx and upper esophagus, and the vagus carries their signals.\n\nTrap: Tenth nerve: larynx tempts as the mismatch because the larynx is not usually thought of as an organ of taste, but it does contain taste buds supplied by the vagus.\n\nReference · Harrison 22e, Ch. 35, pp. 237, 239, 242; Gent et al., J Oral Maxillofac Surg, 2003.",
     "images": [
       "data/mcq/images/6010f2b7bba57a9f24b5.jpg"
     ],
@@ -313933,7 +313942,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Seventh nerve: soft palate.** The match is correct. The facial nerve supplies the whole soft palate as well as the front of the tongue, because its greater petrosal branch also belongs to the taste pathway."
+          "body": ". Seventh nerve: soft palate.** The match is correct. The greater (superficial) petrosal branch of the facial nerve carries taste from the soft palate, while the chorda tympani carries it from the front of the tongue."
         }
       ],
       [
@@ -313987,7 +313996,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tenth nerve: larynx tempts as the mismatch because the larynx is not usually thought of as an organ of taste, but it does contain taste buds supplied by the vagus.\n\nReference · Harrison 22e, Ch. 35, pp. 237, 239, 242."
+        "text": "\nTrap: Tenth nerve: larynx tempts as the mismatch because the larynx is not usually thought of as an organ of taste, but it does contain taste buds supplied by the vagus.\n\nReference · Harrison 22e, Ch. 35, pp. 237, 239, 242; Gent et al., J Oral Maxillofac Surg, 2003."
       }
     ],
     "sourceChecked": {
@@ -317672,7 +317681,7 @@
     "id": "pq-16e7eff287c10e32",
     "sourceIndex": 5584,
     "kind": "practice",
-    "q": "Mr. Rhodes is a 45-year-old man who presented to his primary care physician with 4 months of worsening dyspnea. Pulmonary function tests and CT chest are normal. Echocardiogram shows elevated right ventricular systolic pressure estimates by Doppler velocities and left ventricular diastolic dysfunction with normal systolic function. Based on this information he undergoes a right heart catheterization. Hemodynamics are shown below.\n\n||\n\n| Right atrium | 10 mmHg |\n| --- | --- |\n| Pulmonary artery | 55/35 (42) mmHg |\n| Pulmonary capillary wedge pressure | 34 mmHg |\n| Left ventricular end-diastolic pressure | 34 mmHg |\n| Cardiac output | 4.5 L/min |\n| Pulmonary vascular resistance | 1.8 Wood unit |\n\nWhich of the following is the most likely cause of Mr. Rhodes’ pulmonary hypertension?",
+    "q": "Mr. Rhodes is a 45-year-old man who presented to his primary care physician with 4 months of worsening dyspnea. Pulmonary function tests and CT chest are normal. Echocardiogram shows elevated right ventricular systolic pressure estimates by Doppler velocities and left ventricular diastolic dysfunction with normal systolic function. Based on this information he undergoes a right heart catheterization. Hemodynamics are shown below.\n\n| Right atrium | 10 mmHg |\n| --- | --- |\n| Pulmonary artery | 55/35 (42) mmHg |\n| Pulmonary capillary wedge pressure | 34 mmHg |\n| Left ventricular end-diastolic pressure | 34 mmHg |\n| Cardiac output | 4.5 L/min |\n| Pulmonary vascular resistance | 1.8 Wood unit |\n\nWhich of the following is the most likely cause of Mr. Rhodes’ pulmonary hypertension?",
     "o": [
       "Chronic lung disease",
       "Chronic thromboembolic pulmonary hypertension",
@@ -317768,7 +317777,16 @@
       {
         "text": "\nTrap: Mitral stenosis tempts because it gives the same postcapillary pattern, but equal wedge and left ventricular end-diastolic pressures place the problem in the ventricle and not at the valve.\n\nReference · Harrison 22e, Chs. 249 and 294, pp. 1905, 2190–2192."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 249 and 294",
+      "locator": "pp. 1905, 2190–2192",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-649a5251d090558a",
@@ -321132,7 +321150,7 @@
     "id": "pq-0ce36306fac12c03",
     "sourceIndex": 5685,
     "kind": "practice",
-    "q": "You perform a right heart catheterization with vasodilator testing (using inhaled nitric oxide) on a patient with known idiopathic pulmonary arterial hypertension. The hemodynamics are listed below.\n\n||\n\n|  | Baseline | With Inhaled Nitric Oxide |\n| --- | --- | --- |\n| Pulmonary artery pressure (mmHg) | 90/50 (65) | 45/20 (28) |\n| Pulmonary capillary wedge pressure (mmHg) | 6 | 8 |\n| Cardiac output (L/min) | 4.2 | 5.2 |\n| Pulmonary vascular resistance (Wood units) | 14 | 3.8 |\n\nBased on these data, which is the best therapy for this patient?",
+    "q": "You perform a right heart catheterization with vasodilator testing (using inhaled nitric oxide) on a patient with known idiopathic pulmonary arterial hypertension. The hemodynamics are listed below.\n\n|  | Baseline | With Inhaled Nitric Oxide |\n| --- | --- | --- |\n| Pulmonary artery pressure (mmHg) | 90/50 (65) | 45/20 (28) |\n| Pulmonary capillary wedge pressure (mmHg) | 6 | 8 |\n| Cardiac output (L/min) | 4.2 | 5.2 |\n| Pulmonary vascular resistance (Wood units) | 14 | 3.8 |\n\nBased on these data, which is the best therapy for this patient?",
     "o": [
       "Bosentan",
       "Epoprostenol",
@@ -321228,7 +321246,16 @@
       {
         "text": "\nTrap: Epoprostenol tempts because a baseline pulmonary vascular resistance of 14 Wood units is a high-risk finding, but up-front infused prostacyclin is the plan for high-risk patients who fail to respond to the vasodilator.\n\nReference · Harrison 22e, Ch. 294, pp. 2191, 2194, 2196."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 294",
+      "locator": "pp. 2191, 2194, 2196",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-ec70a0dd89d6caaf",
@@ -338088,7 +338115,7 @@
     "q": "An 85-year-old man presents because of urinary hesitancy, straining, and a weak stream. This has been going on for approximately the last 20 years but now is getting quite bothersome. On a digital rectal examination he is noted to have an enlarged prostate without any masses. He has a prostatic-specific antigen of 3 ng/mL, which has been stable for the past 10 years. You prescribe tamsulosin for him. What is the proposed mechanism of action that might improve symptoms with this medication?",
     "o": [
       "Decreases prostate volume",
-      "Prolongs the effect of nitrous oxide",
+      "Prolongs the effect of nitric oxide",
       "Reduces parasympathetic tone",
       "Reduces sympathetic tone"
     ],
@@ -338100,7 +338127,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 92, Benign and Malignant Diseases of the Prostate",
     "ref": "Harrison 22e review question · Harrison ch. 92, Benign and Malignant Diseases of the Prostate",
-    "explanation": "**Tamsulosin blocks alpha-adrenergic receptors, which lowers sympathetic tone at the bladder outlet, reduces resistance and improves urine flow.** It treats the dynamic part of the obstruction in benign prostatic hyperplasia, not the size of the gland.\n\n**A. Decreases prostate volume.** Shrinking the gland is the action of 5α-reductase inhibitors, which treat the static part of the obstruction. Their effect on symptoms is similar but delayed.\n**B. Prolongs the effect of nitrous oxide.** Phosphodiesterase-5 inhibitors such as sildenafil work through this type of pathway by increasing vasodilation that depends on nitric oxide. They also improve lower urinary tract symptoms, but tamsulosin is not one of them.\n**C. Reduces parasympathetic tone.** Reducing cholinergic, or parasympathetic, activity is the action of anticholinergic drugs, the most common drugs for overactive bladder symptoms. Tamsulosin acts on adrenergic receptors instead.\n**D. Reduces sympathetic tone.** Hesitancy, straining and a weak stream are obstructive symptoms. Alpha blockade relaxes the bladder outlet, so resistance falls and flow improves.\n\nTrap: Decreases prostate volume tempts because the gland is enlarged, but that is the slower effect of a 5α-reductase inhibitor, which also prevents progression of the disease.\n\nReference · Harrison 22e, Chs. 92 and 294, pp. 703–704, 2194.",
+    "explanation": "**Tamsulosin blocks alpha-adrenergic receptors, which lowers sympathetic tone at the bladder outlet, reduces resistance and improves urine flow.** It treats the dynamic part of the obstruction in benign prostatic hyperplasia, not the size of the gland.\n\n**A. Decreases prostate volume.** Shrinking the gland is the action of 5α-reductase inhibitors, which treat the static part of the obstruction. Their effect on symptoms is similar but takes months to appear, and it is seen mainly in larger glands.\n**B. Prolongs the effect of nitric oxide.** Phosphodiesterase-5 inhibitors such as sildenafil work through this type of pathway by increasing vasodilation that depends on nitric oxide. They also improve lower urinary tract symptoms, but tamsulosin is not one of them.\n**C. Reduces parasympathetic tone.** Reducing cholinergic, or parasympathetic, activity is the action of anticholinergic drugs, the most common drugs for overactive bladder symptoms. Tamsulosin acts on adrenergic receptors instead.\n**D. Reduces sympathetic tone.** Hesitancy, straining and a weak stream are obstructive symptoms. Alpha blockade relaxes the bladder outlet, so resistance falls and flow improves.\n\nTrap: Decreases prostate volume tempts because the gland is enlarged, but that is the slower effect of a 5α-reductase inhibitor, which also prevents progression of the disease.\n\nReference · Harrison 22e, Chs. 92, 294 and 411, pp. 703–704, 2194, 3175; Hazzard 8e, Ch. 38, p. 566.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -338117,14 +338144,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Decreases prostate volume.** Shrinking the gland is the action of 5α-reductase inhibitors, which treat the static part of the obstruction. Their effect on symptoms is similar but delayed."
+          "body": ". Decreases prostate volume.** Shrinking the gland is the action of 5α-reductase inhibitors, which treat the static part of the obstruction. Their effect on symptoms is similar but takes months to appear, and it is seen mainly in larger glands."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prolongs the effect of nitrous oxide.** Phosphodiesterase-5 inhibitors such as sildenafil work through this type of pathway by increasing vasodilation that depends on nitric oxide. They also improve lower urinary tract symptoms, but tamsulosin is not one of them."
+          "body": ". Prolongs the effect of nitric oxide.** Phosphodiesterase-5 inhibitors such as sildenafil work through this type of pathway by increasing vasodilation that depends on nitric oxide. They also improve lower urinary tract symptoms, but tamsulosin is not one of them."
         }
       ],
       [
@@ -338167,9 +338194,18 @@
         ]
       },
       {
-        "text": "\nTrap: Decreases prostate volume tempts because the gland is enlarged, but that is the slower effect of a 5α-reductase inhibitor, which also prevents progression of the disease.\n\nReference · Harrison 22e, Chs. 92 and 294, pp. 703–704, 2194."
+        "text": "\nTrap: Decreases prostate volume tempts because the gland is enlarged, but that is the slower effect of a 5α-reductase inhibitor, which also prevents progression of the disease.\n\nReference · Harrison 22e, Chs. 92, 294 and 411, pp. 703–704, 2194, 3175; Hazzard 8e, Ch. 38, p. 566."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 92, 294 and 411; Hazzard 8e, Ch. 38, p. 566",
+      "locator": "pp. 703–704, 2194, 3175",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-c548e129a0f429cf",
@@ -338918,7 +338954,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 92, Benign and Malignant Diseases of the Prostate",
     "ref": "Harrison 22e review question · Harrison ch. 92, Benign and Malignant Diseases of the Prostate",
-    "explanation": "**Prostate-specific antigen (PSA) is specific to the prostate, not to prostate cancer, so staining a tumor for PSA shows where it came from.** In blood, a raised level does not by itself separate cancer from benign disease.\n\n**A. Men with elevated PSAs should be treated with antibiotics, whether or not they have symptoms.** Routine antibiotics are discouraged in a man without symptoms who has an elevated level. A course of antibiotics before biopsy is for symptomatic bacterial prostatitis.\n**B. PSA immunohistochemical staining can be used to establish a prostate cancer diagnosis.** PSA is one of the most specific tissue markers of tumor origin. Tumor staining for PSA gives confirmatory evidence of prostate cancer, for example in a man with blastic bone metastases.\n**C. PSA is produced by prostate cancer cells but not by normal prostate cells.** Both nonmalignant and malignant prostate epithelial cells produce PSA. This is why prostatitis and benign prostatic hyperplasia can also raise the serum level.\n**D. Serum levels can be increased up to 10-fold after digital rectal examination.** The recognized causes of a raised serum level are prostatitis, benign prostatic hyperplasia and prostate cancer. A digital rectal examination is not among them.\n**E. The U.S. Preventive Services Task Force recommends PSA screening for men up to age 80.** The advice is an individual, shared decision from 55 to 69 years of age. Screening is recommended against from the age of 70.\n\nTrap: The statement that PSA is produced by prostate cancer cells but not normal cells tempts because the test is used to look for cancer, but benign prostate epithelium makes PSA too.\n\nReference · Harrison 22e, Chs. 92 and 97, pp. 696–697, 732, 735.",
+    "explanation": "**Prostate-specific antigen (PSA) is specific to the prostate, not to prostate cancer, so staining a tumor for PSA shows where it came from.** In blood, a raised level does not by itself separate cancer from benign disease.\n\n**A. Men with elevated PSAs should be treated with antibiotics, whether or not they have symptoms.** Routine antibiotics are discouraged in a man without symptoms who has an elevated level. Antibiotics are for a man with symptoms of bacterial prostatitis, not a way to lower PSA in a man without symptoms.\n**B. PSA immunohistochemical staining can be used to establish a prostate cancer diagnosis.** PSA is one of the most specific tissue markers of tumor origin. Tumor staining for PSA gives confirmatory evidence of prostate cancer, for example in a man with blastic bone metastases.\n**C. PSA is produced by prostate cancer cells but not by normal prostate cells.** Both nonmalignant and malignant prostate epithelial cells produce PSA. This is why prostatitis and benign prostatic hyperplasia can also raise the serum level.\n**D. Serum levels can be increased up to 10-fold after digital rectal examination.** A digital rectal examination raises the serum level little if at all, far from tenfold. Prostatitis, benign prostatic hyperplasia and cancer are the recognized causes of a real rise.\n**E. The U.S. Preventive Services Task Force recommends PSA screening for men up to age 80.** The advice is an individual, shared decision from 55 to 69 years of age. Screening is recommended against from the age of 70.\n\nTrap: The statement that PSA is produced by prostate cancer cells but not normal cells tempts because the test is used to look for cancer, but benign prostate epithelium makes PSA too.\n\nReference · Harrison 22e, Chs. 92 and 97, pp. 696–697, 732, 735; Crawford et al., JAMA, 1992.",
     "images": [],
     "topic": 26,
     "law": false,
@@ -338936,7 +338972,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Men with elevated PSAs should be treated with antibiotics, whether or not they have symptoms.** Routine antibiotics are discouraged in a man without symptoms who has an elevated level. A course of antibiotics before biopsy is for symptomatic bacterial prostatitis."
+          "body": ". Men with elevated PSAs should be treated with antibiotics, whether or not they have symptoms.** Routine antibiotics are discouraged in a man without symptoms who has an elevated level. Antibiotics are for a man with symptoms of bacterial prostatitis, not a way to lower PSA in a man without symptoms."
         }
       ],
       [
@@ -338957,7 +338993,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serum levels can be increased up to 10-fold after digital rectal examination.** The recognized causes of a raised serum level are prostatitis, benign prostatic hyperplasia and prostate cancer. A digital rectal examination is not among them."
+          "body": ". Serum levels can be increased up to 10-fold after digital rectal examination.** A digital rectal examination raises the serum level little if at all, far from tenfold. Prostatitis, benign prostatic hyperplasia and cancer are the recognized causes of a real rise."
         }
       ],
       [
@@ -338997,7 +339033,7 @@
         ]
       },
       {
-        "text": "\nTrap: The statement that PSA is produced by prostate cancer cells but not normal cells tempts because the test is used to look for cancer, but benign prostate epithelium makes PSA too.\n\nReference · Harrison 22e, Chs. 92 and 97, pp. 696–697, 732, 735."
+        "text": "\nTrap: The statement that PSA is produced by prostate cancer cells but not normal cells tempts because the test is used to look for cancer, but benign prostate epithelium makes PSA too.\n\nReference · Harrison 22e, Chs. 92 and 97, pp. 696–697, 732, 735; Crawford et al., JAMA, 1992."
       }
     ],
     "sourceChecked": {
@@ -342151,7 +342187,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
-    "explanation": "**Human immunodeficiency virus (HIV) spreads by sexual contact, by blood and from mother to infant, and there is no evidence of transmission by any other route.** A mosquito or tick bite is therefore not a way to acquire it.\n\n**A. Genital ulcerations increase the risk of HIV transmission.** This is true. Genital ulcers from syphilis, chancroid or herpes simplex raise both the susceptibility of the exposed partner and the infectivity of the infected one.\n**B. HIV may be transmitted to infants in maternal breast milk.** This is true. Breastfeeding accounts for about 12% to 20% of mother-to-child transmission, and the rest occurs before or during birth.\n**C. HIV may be transmitted via a mosquito or tick bite.** The statement is false. Four decades of observation support only sexual, blood-borne and mother-to-infant spread, and insect bites are none of these.\n**D. The probability of acquiring HIV is greater during receptive anal intercourse than insertive anal intercourse.** This is true. The estimated risk is 138 per 10,000 receptive exposures compared with 11 per 10,000 insertive exposures, because the rectal mucosa is thin and easily injured.\n**E. The quantity of HIV in plasma is a primary determinant of the risk of HIV transmission.** This is true. Transmission is rare at low viral loads, and when treatment lowers the load below 20 copies/mL there is essentially no chance of sexual transmission.\n\nTrap: Transmission to infants in maternal breast milk tempts because infection during birth is better known, but breastfeeding is a proven route that continues after delivery.\n\nReference · Harrison 22e, Ch. 208, pp. 1562–1563, 1565, Table 208-3.",
+    "explanation": "**Human immunodeficiency virus (HIV) spreads by sexual contact, by blood and from mother to infant, and there is no evidence of transmission by any other route.** A mosquito or tick bite is therefore not a way to acquire it.\n\n**A. Genital ulcerations increase the risk of HIV transmission.** This is true. Genital ulcers from syphilis, chancroid or herpes simplex raise both the susceptibility of the exposed partner and the infectivity of the infected one.\n**B. HIV may be transmitted to infants in maternal breast milk.** This is true. Breastfeeding accounts for about 12% to 20% of mother-to-child transmission, and the rest occurs before or during birth.\n**C. HIV may be transmitted via a mosquito or tick bite.** The statement is false. Four decades of observation support only sexual, blood-borne and mother-to-infant spread, and insect bites are none of these.\n**D. The probability of acquiring HIV is greater during receptive anal intercourse than insertive anal intercourse.** This is true. The estimated risk is 138 per 10,000 receptive exposures compared with 11 per 10,000 insertive exposures, because the rectal mucosa is thin and easily injured.\n**E. The quantity of HIV in plasma is a primary determinant of the risk of HIV transmission.** This is true. Transmission is rare at low viral loads, and when treatment keeps the load below 200 copies/mL there is effectively no sexual transmission.\n\nTrap: Transmission to infants in maternal breast milk tempts because infection during birth is better known, but breastfeeding is a proven route that continues after delivery.\n\nReference · Harrison 22e, Ch. 208, pp. 1562–1563, 1565, Table 208-3; Rodger et al., Lancet, 2019.",
     "images": [],
     "topic": 51,
     "law": false,
@@ -342197,7 +342233,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". The quantity of HIV in plasma is a primary determinant of the risk of HIV transmission.** This is true. Transmission is rare at low viral loads, and when treatment lowers the load below 20 copies/mL there is essentially no chance of sexual transmission."
+          "body": ". The quantity of HIV in plasma is a primary determinant of the risk of HIV transmission.** This is true. Transmission is rare at low viral loads, and when treatment keeps the load below 200 copies/mL there is effectively no sexual transmission."
         }
       ]
     ],
@@ -342230,7 +342266,7 @@
         ]
       },
       {
-        "text": "\nTrap: Transmission to infants in maternal breast milk tempts because infection during birth is better known, but breastfeeding is a proven route that continues after delivery.\n\nReference · Harrison 22e, Ch. 208, pp. 1562–1563, 1565, Table 208-3."
+        "text": "\nTrap: Transmission to infants in maternal breast milk tempts because infection during birth is better known, but breastfeeding is a proven route that continues after delivery.\n\nReference · Harrison 22e, Ch. 208, pp. 1562–1563, 1565, Table 208-3; Rodger et al., Lancet, 2019."
       }
     ],
     "sourceChecked": {
@@ -345493,7 +345529,7 @@
     "id": "pq-423ce79bba194860",
     "sourceIndex": 6249,
     "kind": "practice",
-    "q": "A 47-year-old woman with known human immunodeficiency virus (HIV) infection and acquired immunodeficiency syndrome (AIDS) who is not currently taking treatment (CD4⁺ lymphocyte = 106/μL and viral load = 35,000/mL) presents with painful growths on the side of her tongue, as shown in the figure below. Which of the following is the most likely diagnosis?\n\n**Figure.**",
+    "q": "A 47-year-old woman with known human immunodeficiency virus (HIV) infection and acquired immunodeficiency syndrome (AIDS) who is not currently taking treatment (CD4⁺ lymphocyte = 106/μL and viral load = 35,000/mL) presents with a sore mouth and painful white, cheesy plaques on a red soft palate and uvula, as shown in the figure below. Which of the following is the most likely diagnosis?\n\n**Figure.**",
     "o": [
       "Aphthous ulcers",
       "Hairy leukoplakia",
@@ -345509,7 +345545,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
-    "explanation": "**White, cheesy exudate on a red soft palate in a patient with a low CD4 count is oral candidiasis, also called thrush.** It usually appears once the CD4 T-cell count is below 300/μL and signals advanced immune decline.\n\n**A. Aphthous ulcers.** These are painful ulcers of the posterior oropharynx that can interfere with swallowing. The picture shows a widespread white exudate on the palate and uvula, not a discrete ulcer.\n**B. Hairy leukoplakia.** This gives white, frondlike lesions along the lateral borders of the tongue and is associated with Epstein-Barr virus. In the picture the exudate lies on the palate and uvula, over red mucosa.\n**C. Herpes stomatitis.** Recurrent herpes simplex inside the mouth causes small painful vesicles on the palate and gingiva that rupture and coalesce. It does not produce a cheesy white coating.\n**D. Oral candidiasis.** Thrush is a white, cheesy exudate, often on red mucosa, and is most often seen on the soft palate. Scraping the lesion and finding pseudohyphae confirms it.\n**E. Oral Kaposi sarcoma.** Kaposi sarcoma is a vascular tumor, so in the mouth it appears as a reddish to purple discoloration or nodule. The lesion shown is white.\n\nTrap: Hairy leukoplakia tempts because it also occurs at low CD4 counts and the history places the lesions on the side of the tongue, but the picture shows a cheesy exudate on the palate.\n\nReference · Harrison 22e, Chs. 38 and 208, pp. 262, 1598, 1611–1612, Table 38-1.",
+    "explanation": "**White, cheesy exudate on a red soft palate in a patient with a low CD4 count is oral candidiasis, also called thrush.** It usually appears once the CD4 T-cell count is below 300/μL and signals advanced immune decline.\n\n**A. Aphthous ulcers.** These are painful ulcers of the posterior oropharynx that can interfere with swallowing. The picture shows a widespread white exudate on the palate and uvula, not a discrete ulcer.\n**B. Hairy leukoplakia.** This gives white, frondlike lesions along the lateral borders of the tongue and is associated with Epstein-Barr virus. In the picture the exudate lies on the palate and uvula, over red mucosa.\n**C. Herpes stomatitis.** Recurrent herpes simplex inside the mouth causes small painful vesicles on the palate and gingiva that rupture and coalesce. It does not produce a cheesy white coating.\n**D. Oral candidiasis.** Thrush is a white, cheesy exudate, often on red mucosa, and is most often seen on the soft palate. Scraping the lesion and finding pseudohyphae confirms it.\n**E. Oral Kaposi sarcoma.** Kaposi sarcoma is a vascular tumor, so in the mouth it appears as a reddish to purple discoloration or nodule. The plaques shown are white.\n\nTrap: Hairy leukoplakia tempts because it also occurs at low CD4 counts and is white, but it lies on the lateral tongue borders, is usually painless and does not scrape off.\n\nReference · Harrison 22e, Chs. 38 and 208, pp. 262, 264, 1598, 1611–1612, Tables 38-1 and 38-3; Shanahan et al., Oral Maxillofac Surg, 2018.",
     "images": [
       "data/mcq/images/7961fb0c6ede458e9d19.jpg",
       "data/mcq/images/af2df40b195b12463bf2.jpg",
@@ -345561,7 +345597,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Oral Kaposi sarcoma.** Kaposi sarcoma is a vascular tumor, so in the mouth it appears as a reddish to purple discoloration or nodule. The lesion shown is white."
+          "body": ". Oral Kaposi sarcoma.** Kaposi sarcoma is a vascular tumor, so in the mouth it appears as a reddish to purple discoloration or nodule. The plaques shown are white."
         }
       ]
     ],
@@ -345594,16 +345630,16 @@
         ]
       },
       {
-        "text": "\nTrap: Hairy leukoplakia tempts because it also occurs at low CD4 counts and the history places the lesions on the side of the tongue, but the picture shows a cheesy exudate on the palate.\n\nReference · Harrison 22e, Chs. 38 and 208, pp. 262, 1598, 1611–1612, Table 38-1."
+        "text": "\nTrap: Hairy leukoplakia tempts because it also occurs at low CD4 counts and is white, but it lies on the lateral tongue borders, is usually painless and does not scrape off.\n\nReference · Harrison 22e, Chs. 38 and 208, pp. 262, 264, 1598, 1611–1612, Tables 38-1 and 38-3; Shanahan et al., Oral Maxillofac Surg, 2018."
       }
     ],
     "sourceChecked": {
       "release": "v763",
       "route": "redo1p-h3",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 38 and 208",
-      "locator": "pp. 262, 1598, 1611–1612, Table 38-1",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 38 and 208; Shanahan et al., Oral Maxillofac Surg, 2018",
+      "locator": "pp. 262, 264, 1598, 1611–1612, Tables 38-1 and 38-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:36:58+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -352256,7 +352292,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
-    "explanation": "**Testing for human immunodeficiency virus (HIV) is part of routine medical care, with at least one test for everyone between 13 and 64 years of age.** It does not depend on finding a risk factor, because many infected people do not know their status.\n\n**A. A 25-year-old man with no past medical history who has sex with women.** He should be tested because of his age alone. Heterosexual contact is also the most common route of infection worldwide.\n**B. A 59-year-old woman who has had two male sex partners in the past.** She is within the 13 to 64 year age range, so she should be tested at least once. A small number of partners does not remove the recommendation.\n**C. A 32-year-old man who has had multiple tattoos.** He should be tested because of his age, whether or not the tattoos carried any risk. Routine testing needs no specific exposure.\n**D. A 41-year-old woman with a history of injection drug use in the past.** She should be tested by age, and sharing injection equipment is a recognized route of infection. People with ongoing high-risk behavior should be tested more often than once.\n**E. Each of the patients described above.** All four are between 13 and 64 years old, so each needs at least one test. Patients are told about the test and can decline it.\n\nTrap: The 41-year-old woman with a history of injection drug use tempts as the one person to test because her risk is obvious, but testing by risk alone misses people who do not know they are infected.\n\nReference · Harrison 22e, Ch. 208, pp. 1562, 1564, 1615, 1625–1626.",
+    "explanation": "**The US recommendation makes testing for human immunodeficiency virus (HIV) part of routine medical care, with at least one test for everyone between 13 and 64 years of age.** It does not depend on finding a risk factor, because many infected people do not know their status.\n\n**A. A 25-year-old man with no past medical history who has sex with women.** He should be tested because of his age alone. Heterosexual contact is also the most common route of infection worldwide.\n**B. A 59-year-old woman who has had two male sex partners in the past.** She is within the 13 to 64 year age range, so she should be tested at least once. A small number of partners does not remove the recommendation.\n**C. A 32-year-old man who has had multiple tattoos.** He should be tested because of his age, whether or not the tattoos carried any risk. Routine testing needs no specific exposure.\n**D. A 41-year-old woman with a history of injection drug use in the past.** She should be tested by age, and sharing injection equipment is a recognized route of infection. People with ongoing high-risk behavior should be tested more often than once.\n**E. Each of the patients described above.** All four are between 13 and 64 years old, so each needs at least one test. Patients are told about the test and can decline it.\n\nTrap: The 41-year-old woman with a history of injection drug use tempts as the one person to test because her risk is obvious, but testing by risk alone misses people who do not know they are infected.\n\nCurrent practice: In Israel, the Ministry of Health makes testing routine in pregnancy: its circular 2/2022 calls for a test in every pregnancy, preferably in the first trimester, and the woman may refuse. For other adults, its circular 8/2013 encourages voluntary testing but gives no age range and no list of indicator conditions. A 2023 Israeli Medical Association position paper notes that orderly guidance on testing is lacking.\n\nReference · Harrison 22e, Ch. 208, pp. 1562, 1564, 1615, 1625–1626; Israel Ministry of Health, Public Health Services circular 2/2022, 2022; Israel Ministry of Health, Director General circular 8/2013, 2013; Israeli Medical Association, position paper on ending AIDS in Israel by 2030, 2023.",
     "images": [],
     "topic": 51,
     "law": false,
@@ -352308,7 +352344,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Testing for human immunodeficiency virus (HIV) is part of routine medical care, with at least one test for everyone between 13 and 64 years of age.** It does not depend on finding a risk factor, because many infected people do not know their status.\n"
+        "text": "**The US recommendation makes testing for human immunodeficiency virus (HIV) part of routine medical care, with at least one test for everyone between 13 and 64 years of age.** It does not depend on finding a risk factor, because many infected people do not know their status.\n"
       },
       {
         "options": [
@@ -352335,7 +352371,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 41-year-old woman with a history of injection drug use tempts as the one person to test because her risk is obvious, but testing by risk alone misses people who do not know they are infected.\n\nReference · Harrison 22e, Ch. 208, pp. 1562, 1564, 1615, 1625–1626."
+        "text": "\nTrap: The 41-year-old woman with a history of injection drug use tempts as the one person to test because her risk is obvious, but testing by risk alone misses people who do not know they are infected.\n\nCurrent practice: In Israel, the Ministry of Health makes testing routine in pregnancy: its circular 2/2022 calls for a test in every pregnancy, preferably in the first trimester, and the woman may refuse. For other adults, its circular 8/2013 encourages voluntary testing but gives no age range and no list of indicator conditions. A 2023 Israeli Medical Association position paper notes that orderly guidance on testing is lacking.\n\nReference · Harrison 22e, Ch. 208, pp. 1562, 1564, 1615, 1625–1626; Israel Ministry of Health, Public Health Services circular 2/2022, 2022; Israel Ministry of Health, Director General circular 8/2013, 2013; Israeli Medical Association, position paper on ending AIDS in Israel by 2030, 2023."
       }
     ],
     "sourceChecked": {
@@ -356158,7 +356194,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 447, Tremor, Chorea, and Other Movement Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 447, Tremor, Chorea, and Other Movement Disorders",
-    "explanation": "**Huntington disease is an autosomal dominant disorder caused by more than 40 polyglutamine repeats in the huntingtin gene on chromosome 4.** The more repeats there are, the earlier the disease appears.\n\n**A. HD is sporadic and not genetically based.** Huntington disease is inherited and highly penetrant. A new expansion in a patient with no family history is rare.\n**B. HD is caused by an autosomal dominant mutation in the transthyretin (*aTTR*) gene.** The dominant inheritance is right but the gene is wrong. Transthyretin mutations cause hereditary amyloidosis that damages peripheral and autonomic nerves and the heart.\n**C. HD is caused by an increase in polyglutamine repeats in the *huntingtin* gene.** The repeat number is the cause and the basis of the genetic test. Carriers of 36 to 39 repeats have reduced penetrance and usually milder disease.\n**D. HD is caused by mutations in the cystic fibrosis transmembrane conductance regulator (CFTR) gene.** This gene encodes a chloride channel that keeps mucosal surfaces hydrated. Its mutations cause cystic fibrosis.\n**E. HD is caused by mutations in the nuclear lamin (LMNA) gene.** This gene encodes nuclear lamins A and C. Its mutations cause lipodystrophies, Emery-Dreifuss muscular dystrophy and progeria syndromes.\n\nTrap: An autosomal dominant mutation in the transthyretin gene tempts because Huntington disease is autosomal dominant, but that gene causes amyloid disease of nerves and heart.\n\nReference · Harrison 22e, Chs. 117, 125, 447 and 479, pp. 899, 967, 3512–3513, 3787.",
+    "explanation": "**Huntington disease is an autosomal dominant disorder caused by 40 or more cytosine-adenine-guanine (CAG, polyglutamine) repeats in the huntingtin gene on chromosome 4.** The more repeats there are, the earlier the disease appears.\n\n**A. HD is sporadic and not genetically based.** Huntington disease is inherited and highly penetrant. A new expansion in a patient with no family history is rare.\n**B. HD is caused by an autosomal dominant mutation in the transthyretin (*aTTR*) gene.** The dominant inheritance is right but the gene is wrong. Transthyretin mutations cause hereditary amyloidosis that damages peripheral and autonomic nerves and the heart.\n**C. HD is caused by an increase in polyglutamine repeats in the *huntingtin* gene.** The repeat number is the cause and the basis of the genetic test. Carriers of 36 to 39 repeats have reduced penetrance and usually milder disease.\n**D. HD is caused by mutations in the cystic fibrosis transmembrane conductance regulator (CFTR) gene.** This gene encodes a chloride channel that keeps mucosal surfaces hydrated. Its mutations cause cystic fibrosis.\n**E. HD is caused by mutations in the nuclear lamin (LMNA) gene.** This gene encodes nuclear lamins A and C. Its mutations cause lipodystrophies, Emery-Dreifuss muscular dystrophy and progeria syndromes.\n\nTrap: An autosomal dominant mutation in the transthyretin gene tempts because Huntington disease is autosomal dominant, but that gene causes amyloid disease of nerves and heart.\n\nReference · Harrison 22e, Chs. 117, 125, 435, 447 and 479, pp. 899, 967, 3405, 3512–3513, 3787; GeneReviews, Huntington Disease, 2026.",
     "images": [],
     "topic": 40,
     "law": false,
@@ -356210,7 +356246,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Huntington disease is an autosomal dominant disorder caused by more than 40 polyglutamine repeats in the huntingtin gene on chromosome 4.** The more repeats there are, the earlier the disease appears.\n"
+        "text": "**Huntington disease is an autosomal dominant disorder caused by 40 or more cytosine-adenine-guanine (CAG, polyglutamine) repeats in the huntingtin gene on chromosome 4.** The more repeats there are, the earlier the disease appears.\n"
       },
       {
         "options": [
@@ -356237,7 +356273,7 @@
         ]
       },
       {
-        "text": "\nTrap: An autosomal dominant mutation in the transthyretin gene tempts because Huntington disease is autosomal dominant, but that gene causes amyloid disease of nerves and heart.\n\nReference · Harrison 22e, Chs. 117, 125, 447 and 479, pp. 899, 967, 3512–3513, 3787."
+        "text": "\nTrap: An autosomal dominant mutation in the transthyretin gene tempts because Huntington disease is autosomal dominant, but that gene causes amyloid disease of nerves and heart.\n\nReference · Harrison 22e, Chs. 117, 125, 435, 447 and 479, pp. 899, 967, 3405, 3512–3513, 3787; GeneReviews, Huntington Disease, 2026."
       }
     ],
     "sourceChecked": {
@@ -357045,7 +357081,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 438, Ischemic Stroke",
     "ref": "Harrison 22e review question · Harrison ch. 438, Ischemic Stroke",
-    "explanation": "**Nonvalvular atrial fibrillation with a stroke risk score of 2 or more calls for an oral anticoagulant, and apixaban needs no routine blood monitoring.** He scores 2, with one point for heart failure and one for diabetes.\n\n**A. In-office electrical cardioversion.** The duration of his arrhythmia is unknown, so cardioversion could release a left atrial clot. It needs either 3 weeks of anticoagulation first or imaging that excludes a clot.\n**B. Initiate amiodarone therapy.** Amiodarone helps maintain sinus rhythm and can be used in heart failure, but it does not prevent stroke. Restoring sinus rhythm with a drug before anticoagulation also carries a risk of embolism.\n**C. Initiate apixaban therapy.** Compared with warfarin, apixaban lowered stroke and systemic embolism, 1.27% compared with 1.6%, and caused less major bleeding. The usual dose is 5 mg twice daily, and his normal renal function allows it.\n**D. Initiate clopidogrel therapy.** Antiplatelet drugs are inferior to anticoagulants for preventing stroke in atrial fibrillation. Clopidogrel with aspirin is for patients who cannot take an anticoagulant, and he can.\n**E. Initiate warfarin therapy.** Warfarin prevents stroke, but the dose has to be adjusted with frequent blood tests, and food and other drugs alter its effect. He cannot get routine blood draws easily.\n\nTrap: Warfarin tempts because it is effective and long established in atrial fibrillation, but it depends on regular blood monitoring that this patient cannot manage.\n\nReference · Harrison 22e, Chs. 258 and 438, pp. 1949, 1951–1952, 3445, 3450–3451, Table 438-3.",
+    "explanation": "**Nonvalvular atrial fibrillation with a stroke risk score of 2 or more calls for an oral anticoagulant, and apixaban needs no routine blood monitoring.** He scores 2, with one point for heart failure and one for diabetes.\n\n**A. In-office electrical cardioversion.** The duration of his arrhythmia is unknown, so cardioversion could release a left atrial clot. It needs either 3 weeks of anticoagulation first or imaging that excludes a clot.\n**B. Initiate amiodarone therapy.** Amiodarone helps maintain sinus rhythm and can be used in heart failure, but it does not prevent stroke. Restoring sinus rhythm with a drug before anticoagulation also carries a risk of embolism.\n**C. Initiate apixaban therapy.** Compared with warfarin, apixaban lowered stroke and systemic embolism, 1.27% per year compared with 1.60% per year, and caused less major bleeding. The usual dose is 5 mg twice daily, and his normal renal function allows it.\n**D. Initiate clopidogrel therapy.** Antiplatelet drugs are inferior to anticoagulants for preventing stroke in atrial fibrillation. Clopidogrel with aspirin is for patients who cannot take an anticoagulant, and he can.\n**E. Initiate warfarin therapy.** Warfarin prevents stroke, but the dose has to be adjusted with frequent blood tests, and food and other drugs alter its effect. He cannot get routine blood draws easily.\n\nTrap: Warfarin tempts because it is effective and long established in atrial fibrillation, but it depends on regular blood monitoring that this patient cannot manage.\n\nReference · Harrison 22e, Chs. 258 and 438, pp. 1949, 1951–1952, 3445, 3450–3451, Table 438-3; Granger et al., N Engl J Med, 2011.",
     "images": [],
     "topic": 20,
     "law": false,
@@ -357076,7 +357112,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initiate apixaban therapy.** Compared with warfarin, apixaban lowered stroke and systemic embolism, 1.27% compared with 1.6%, and caused less major bleeding. The usual dose is 5 mg twice daily, and his normal renal function allows it."
+          "body": ". Initiate apixaban therapy.** Compared with warfarin, apixaban lowered stroke and systemic embolism, 1.27% per year compared with 1.60% per year, and caused less major bleeding. The usual dose is 5 mg twice daily, and his normal renal function allows it."
         }
       ],
       [
@@ -357123,7 +357159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Warfarin tempts because it is effective and long established in atrial fibrillation, but it depends on regular blood monitoring that this patient cannot manage.\n\nReference · Harrison 22e, Chs. 258 and 438, pp. 1949, 1951–1952, 3445, 3450–3451, Table 438-3."
+        "text": "\nTrap: Warfarin tempts because it is effective and long established in atrial fibrillation, but it depends on regular blood monitoring that this patient cannot manage.\n\nReference · Harrison 22e, Chs. 258 and 438, pp. 1949, 1951–1952, 3445, 3450–3451, Table 438-3; Granger et al., N Engl J Med, 2011."
       }
     ]
   },
@@ -357411,7 +357447,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 438, Ischemic Stroke",
     "ref": "Harrison 22e review question · Harrison ch. 438, Ischemic Stroke",
-    "explanation": "**Blood pressure that stays above 185/110 mmHg despite treatment is a contraindication to intravenous thrombolysis in acute ischemic stroke.** The other items either are not contraindications or fall outside their time limits.\n\n**A. Age above 65.** Treatment is indicated from 18 years of age, with no upper limit in the first 3 hours. Patients older than 80 years were excluded only from the trial of treatment between 3 and 4.5 hours.\n**B. Blood pressure elevation above 185/110.** His pressure remains 195/120 mmHg after intravenous drugs, so he cannot be treated now. If it can be brought down and held below the limit within 4.5 hours of onset, this barrier is removed.\n**C. GI bleeding within the last 3 months.** Gastrointestinal bleeding is a contraindication only within the preceding 21 days. His bleed was 3 months ago.\n**D. Major surgery within the last 3 months.** Major surgery is a contraindication only within the preceding 14 days. A 3-month window is too wide to exclude him.\n**E. Prior embolic stroke.** An ischemic stroke 12 months ago is not a contraindication. The related exclusions are recent head injury and intracerebral hemorrhage.\n\nTrap: Gastrointestinal bleeding within the last 3 months tempts because it needed transfusion, but the limit is 21 days and his bleed was well before that.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1.",
+    "explanation": "**Blood pressure that stays above 185/110 mmHg despite treatment is a contraindication to intravenous thrombolysis in acute ischemic stroke.** The other items either are not contraindications or fall outside their time limits.\n\n**A. Age above 65.** Treatment is indicated from 18 years of age, with no upper limit in the first 3 hours. Patients older than 80 years were excluded only from the trial of treatment between 3 and 4.5 hours.\n**B. Blood pressure elevation above 185/110.** His pressure remains 195/120 mmHg after intravenous drugs, so he cannot be treated now. If it can be brought down and held below the limit within 4.5 hours of onset, this barrier is removed.\n**C. GI bleeding within the last 3 months.** Gastrointestinal bleeding is a contraindication only within the preceding 21 days. His bleed was 3 months ago.\n**D. Major surgery within the last 3 months.** Major surgery is a contraindication only within the preceding 14 days. A 3-month window is too wide to exclude him.\n**E. Prior embolic stroke.** An ischemic stroke 12 months ago is not a contraindication. An ischemic stroke within the previous 3 months is a contraindication; his was 12 months ago, so it does not exclude him.\n\nTrap: Gastrointestinal bleeding within the last 3 months tempts because it needed transfusion, but the limit is 21 days and his bleed was well before that.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1; Hasan et al., Biomedicines, 2021 (2019 AHA/ASA guideline criteria).",
     "images": [],
     "topic": 20,
     "law": false,
@@ -357457,7 +357493,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Prior embolic stroke.** An ischemic stroke 12 months ago is not a contraindication. The related exclusions are recent head injury and intracerebral hemorrhage."
+          "body": ". Prior embolic stroke.** An ischemic stroke 12 months ago is not a contraindication. An ischemic stroke within the previous 3 months is a contraindication; his was 12 months ago, so it does not exclude him."
         }
       ]
     ],
@@ -357490,7 +357526,7 @@
         ]
       },
       {
-        "text": "\nTrap: Gastrointestinal bleeding within the last 3 months tempts because it needed transfusion, but the limit is 21 days and his bleed was well before that.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1."
+        "text": "\nTrap: Gastrointestinal bleeding within the last 3 months tempts because it needed transfusion, but the limit is 21 days and his bleed was well before that.\n\nReference · Harrison 22e, Ch. 438, pp. 3440–3441, Table 438-1; Hasan et al., Biomedicines, 2021 (2019 AHA/ASA guideline criteria)."
       }
     ],
     "sourceChecked": {
@@ -358025,7 +358061,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 447, Tremor, Chorea, and Other Movement Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 447, Tremor, Chorea, and Other Movement Disorders",
-    "explanation": "**An action tremor of both hands that eases with alcohol is essential tremor, and a resting heart rate of 52 beats per minute makes primidone the drug to start.** Beta blockers and primidone are the standard drugs, and they help in about half of cases.\n\n**A. Bilateral hand botulinum toxin injections.** Botulinum toxin may help limb tremor, but it can weaken the muscles. That is a poor first step in hands she needs for eating, when a standard oral drug has not been tried.\n**B. L-dopa.** Levodopa treats Parkinson disease, in which the tremor is mainly present at rest and is suppressed by voluntary action. Her tremor does the opposite.\n**C. Primidone.** Primidone is a standard drug for essential tremor, and the bradycardia warning belongs to propranolol. Start at 12.5 mg and raise the dose gradually to avoid sedation, nausea and dizziness.\n**D. Propranolol.** Propranolol is contraindicated in bradycardia and in asthma. Her rate of 52 beats per minute rules it out, even though it reflects her fitness.\n**E. Two glasses of beer per night.** Improvement with alcohol is a typical feature that supports the diagnosis of essential tremor. The standard treatments are a beta blocker or primidone.\n\nTrap: Propranolol tempts because it is a standard drug that usually works at low doses, but it is contraindicated with her slow heart rate.\n\nReference · Harrison 22e, Chs. 446 and 447, pp. 3507, 3509.",
+    "explanation": "**An action tremor of both hands that eases with alcohol is essential tremor, and a resting heart rate of 52 beats per minute makes primidone the drug to start.** Beta blockers and primidone are the standard drugs, and they help in about half of cases.\n\n**A. Bilateral hand botulinum toxin injections.** Botulinum toxin may help limb tremor, but it can weaken the muscles. That is a poor first step in hands she needs for eating, when a standard oral drug has not been tried.\n**B. L-dopa.** Levodopa treats Parkinson disease, in which the tremor is mainly present at rest and is suppressed by voluntary action. Her tremor does the opposite.\n**C. Primidone.** Slowing of the heart is not among the usual side effects of primidone, so it is the standard drug that her rate of 52 allows. Start at 12.5 mg and raise the dose gradually to avoid sedation, nausea and dizziness.\n**D. Propranolol.** Propranolol is contraindicated in bradycardia and in asthma. Her rate of 52 beats per minute rules it out, even though it reflects her fitness.\n**E. Two glasses of beer per night.** Improvement with alcohol is a typical feature that supports the diagnosis of essential tremor. Alcohol helps for only a few hours, the tremor can rebound afterwards, and regular drinking risks dependence and falls, so it is not prescribed as treatment.\n\nTrap: Propranolol tempts because it is a standard drug that usually works at low doses, but it is contraindicated with her slow heart rate.\n\nReference · Harrison 22e, Chs. 446, 447 and 489, pp. 3507, 3509, 3887; Mostile and Jankovic, Movement Disorders, 2010; Rajput and Rajput, Journal of Central Nervous System Disease, 2014.",
     "images": [],
     "topic": 40,
     "law": false,
@@ -358057,7 +358093,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Primidone.** Primidone is a standard drug for essential tremor, and the bradycardia warning belongs to propranolol. Start at 12.5 mg and raise the dose gradually to avoid sedation, nausea and dizziness."
+          "body": ". Primidone.** Slowing of the heart is not among the usual side effects of primidone, so it is the standard drug that her rate of 52 allows. Start at 12.5 mg and raise the dose gradually to avoid sedation, nausea and dizziness."
         }
       ],
       [
@@ -358071,7 +358107,7 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Two glasses of beer per night.** Improvement with alcohol is a typical feature that supports the diagnosis of essential tremor. The standard treatments are a beta blocker or primidone."
+          "body": ". Two glasses of beer per night.** Improvement with alcohol is a typical feature that supports the diagnosis of essential tremor. Alcohol helps for only a few hours, the tremor can rebound afterwards, and regular drinking risks dependence and falls, so it is not prescribed as treatment."
         }
       ]
     ],
@@ -358104,7 +358140,7 @@
         ]
       },
       {
-        "text": "\nTrap: Propranolol tempts because it is a standard drug that usually works at low doses, but it is contraindicated with her slow heart rate.\n\nReference · Harrison 22e, Chs. 446 and 447, pp. 3507, 3509."
+        "text": "\nTrap: Propranolol tempts because it is a standard drug that usually works at low doses, but it is contraindicated with her slow heart rate.\n\nReference · Harrison 22e, Chs. 446, 447 and 489, pp. 3507, 3509, 3887; Mostile and Jankovic, Movement Disorders, 2010; Rajput and Rajput, Journal of Central Nervous System Disease, 2014."
       }
     ],
     "sourceChecked": {
@@ -359550,7 +359586,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 437, Introduction to Cerebrovascular Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 437, Introduction to Cerebrovascular Diseases",
-    "explanation": "**Endarterectomy clearly helps a symptomatic patient with at least 70% stenosis, but the benefit becomes questionable when the surgeon's perioperative stroke rate is above 6%.** In such patients surgery lowered the 2-year risk of stroke on that side from 26% to 9%.\n\n**A. Perioperative mortality rate for the surgeon performing his case.** Death is part of the operative risk, but the figure that decides whether this surgeon's operation is worthwhile is the stroke rate. Above 6% the benefit is in doubt.\n**B. Perioperative stroke rate for the surgeon performing his case.** His recent arm weakness and 75% stenosis on the matching side already make him a good candidate. The open question is whether this surgeon causes fewer strokes than the operation prevents.\n**C. Risk of stroke in the next 90 days.** This can already be estimated from his age, arm weakness and 4-hour duration, at about 12% or more without surgery. It does not show how safely this surgeon can lower it.\n**D. Risk of stroke in the next year.** Symptomatic stenosis carries a known risk of about 13% per year, compared with about 2% per year without symptoms. That argues for treatment but leaves out the risk of the operation.\n**E. The surgeon cannot schedule his surgery for 6 weeks.** Surgery helps most when it is done within 2 weeks of symptoms, so a 6-week wait misses the best period. That is a reason to arrange an earlier date, and it does not measure the risk of the operation.\n\nTrap: The perioperative mortality rate tempts because death is the gravest complication, but the surgeon's stroke rate is the figure that decides whether the operation prevents more strokes than it causes.\n\nReference · Harrison 22e, Ch. 438, pp. 3448, 3451, Table 438-5.",
+    "explanation": "**Endarterectomy clearly helps a symptomatic patient with at least 70% stenosis, but the benefit becomes questionable when the surgeon's perioperative stroke rate is above 6%.** In such patients surgery lowered the 2-year risk of stroke on that side from 26% to 9%.\n\n**A. Perioperative mortality rate for the surgeon performing his case.** Death is part of the operative risk, but the figure that decides whether this surgeon's operation is worthwhile is the stroke rate. Above 6% the benefit is in doubt.\n**B. Perioperative stroke rate for the surgeon performing his case.** His recent arm weakness and 75% stenosis on the matching side already make him a good candidate. The open question is whether this surgeon causes fewer strokes than the operation prevents.\n**C. Risk of stroke in the next 90 days.** This can already be estimated, at about 10% to 15% in the 90 days after a transient ischemic attack, higher with a high ABCD2 score (age, blood pressure, clinical features, duration, diabetes). It does not show how safely this surgeon can lower it.\n**D. Risk of stroke in the next year.** Symptomatic stenosis carries a known risk of about 13% per year, compared with about 2% per year without symptoms. That argues for treatment but leaves out the risk of the operation.\n**E. The surgeon cannot schedule his surgery for 6 weeks.** Surgery helps most when it is done within 2 weeks of symptoms, so a 6-week wait misses the best period. That is a reason to arrange an earlier date, and it does not measure the risk of the operation.\n\nTrap: The perioperative mortality rate tempts because death is the gravest complication, but the surgeon's stroke rate is the figure that decides whether the operation prevents more strokes than it causes.\n\nReference · Harrison 22e, Ch. 438, pp. 3448, 3451, Table 438-5.",
     "images": [],
     "topic": 20,
     "law": false,
@@ -359581,7 +359617,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Risk of stroke in the next 90 days.** This can already be estimated from his age, arm weakness and 4-hour duration, at about 12% or more without surgery. It does not show how safely this surgeon can lower it."
+          "body": ". Risk of stroke in the next 90 days.** This can already be estimated, at about 10% to 15% in the 90 days after a transient ischemic attack, higher with a high ABCD2 score (age, blood pressure, clinical features, duration, diabetes). It does not show how safely this surgeon can lower it."
         }
       ],
       [
@@ -360022,7 +360058,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
     "ref": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
-    "explanation": "**Hyponatremia is a feared complication of subarachnoid hemorrhage, so it is prevented and corrected and never induced as treatment.** It is one of the four main causes of delayed neurologic deficit, together with rerupture, hydrocephalus and delayed cerebral ischemia.\n\n**A. Catheter-directed aneurysm repair.** Early repair prevents rerupture. An untreated aneurysm ruptures again in about 30% of patients in the first month, and rerupture carries a 50% mortality.\n**B. Oral nimodipine.** Nimodipine 60 mg every 4 hours improves outcome. It may do so by preventing ischemic injury rather than by reducing vasospasm.\n**C. Pneumatic lower extremity compression.** Pneumatic compression is applied in every patient to prevent pulmonary emboli. Subcutaneous heparin can be added within 1 to 2 days after the aneurysm has been treated.\n**D. Prophylactic lumbar drainage.** Draining cerebrospinal fluid by the lumbar route lowers the rates of delayed cerebral injury, vasospasm and death. Its drawback is that it confounds measurement of the true intracranial pressure.\n**E. Therapeutic hyponatremia.** These patients already lose both salt and water and become hyponatremic and hypovolemic. Treatment is saline with oral salt, and water restriction is contraindicated because hypovolemia can precipitate cerebral ischemia.\n\nTrap: Prophylactic lumbar drainage tempts because draining spinal fluid after a brain hemorrhage sounds dangerous, but after a subarachnoid bleed it lowers vasospasm and mortality.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461.",
+    "explanation": "**Hyponatremia is a feared complication of subarachnoid hemorrhage, so it is prevented and corrected and never induced as treatment.** It is one of the four main causes of delayed neurologic deficit, together with rerupture, hydrocephalus and delayed cerebral ischemia.\n\n**A. Catheter-directed aneurysm repair.** Early repair prevents rerupture. An untreated aneurysm ruptures again in about 30% of patients in the first month, and rerupture carries a 50% mortality.\n**B. Oral nimodipine.** Nimodipine 60 mg every 4 hours improves outcome. It may do so by preventing ischemic injury rather than by reducing vasospasm.\n**C. Pneumatic lower extremity compression.** Pneumatic compression is applied in every patient to prevent pulmonary emboli. Subcutaneous heparin can be added within 1 to 2 days after the aneurysm has been treated.\n**D. Prophylactic lumbar drainage.** Draining cerebrospinal fluid by the lumbar route after the aneurysm is secured lowers secondary infarction and improves functional outcome at 6 months.\n**E. Therapeutic hyponatremia.** These patients already lose both salt and water and become hyponatremic and hypovolemic. Treatment is saline with oral salt, and water restriction is contraindicated because hypovolemia can precipitate cerebral ischemia.\n\nTrap: Prophylactic lumbar drainage tempts because draining spinal fluid after a brain hemorrhage sounds dangerous, but after a subarachnoid bleed it lowers delayed ischemic injury and improves outcome.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461; EARLYDRAIN trial, JAMA Neurology, 2023.",
     "images": [],
     "topic": 20,
     "law": false,
@@ -360061,7 +360097,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prophylactic lumbar drainage.** Draining cerebrospinal fluid by the lumbar route lowers the rates of delayed cerebral injury, vasospasm and death. Its drawback is that it confounds measurement of the true intracranial pressure."
+          "body": ". Prophylactic lumbar drainage.** Draining cerebrospinal fluid by the lumbar route after the aneurysm is secured lowers secondary infarction and improves functional outcome at 6 months."
         }
       ],
       [
@@ -360101,7 +360137,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prophylactic lumbar drainage tempts because draining spinal fluid after a brain hemorrhage sounds dangerous, but after a subarachnoid bleed it lowers vasospasm and mortality.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461."
+        "text": "\nTrap: Prophylactic lumbar drainage tempts because draining spinal fluid after a brain hemorrhage sounds dangerous, but after a subarachnoid bleed it lowers delayed ischemic injury and improves outcome.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461; EARLYDRAIN trial, JAMA Neurology, 2023."
       }
     ],
     "sourceChecked": {
@@ -360876,7 +360912,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
     "ref": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
-    "explanation": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 100 at 72 hours marks the severe form.\n\n**A. Acute left heart failure from the stress of the transplant operation.** The echocardiogram shows normal left ventricular function. An even fluid balance, good urine output and no edema also argue against a cardiac cause.\n**B. Acute respiratory distress syndrome from an acute infection.** Infection is the other common cause of early trouble after transplant, and it is commonly bacterial. He is afebrile, and primary graft dysfunction gives the same picture without infection.\n**C. Drug reaction from induction immunosuppression.** Most early illness after a lung transplant comes from primary graft dysfunction or infection. Nothing in the case ties his decline to a drug dose.\n**D. Primary allograft dysfunction.** The donor lung is injured when its blood supply is cut off and then restored. Care is supportive, and most cases are mild and resolve.\n**E. Noncardiogenic pulmonary edema related to anesthesia during the surgery.** The injury here comes from ischemia and reperfusion of the graft and not from the anesthetic. Infiltrates that progress on day 2 in newly transplanted lungs fit that injury.\n\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286.",
+    "explanation": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 200 at 72 hours marks the severe form (grade 3).\n\n**A. Acute left heart failure from the stress of the transplant operation.** The echocardiogram shows normal left ventricular function. An even fluid balance, good urine output and no edema also argue against a cardiac cause.\n**B. Acute respiratory distress syndrome from an acute infection.** Infection is the other common cause of early trouble after transplant, and it is commonly bacterial. He is afebrile, and primary graft dysfunction gives the same picture without infection.\n**C. Drug reaction from induction immunosuppression.** Most early illness after a lung transplant comes from primary graft dysfunction or infection. Nothing in the case ties his decline to a drug dose.\n**D. Primary allograft dysfunction.** The donor lung is injured when its blood supply is cut off and then restored. Care is supportive, and most cases are mild and resolve.\n**E. Noncardiogenic pulmonary edema related to anesthesia during the surgery.** The injury here comes from ischemia and reperfusion of the graft and not from the anesthetic. Infiltrates that progress on day 2 in newly transplanted lungs fit that injury.\n\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286; International Society for Heart and Lung Transplantation grading of 2016, as tabulated in Frontiers in Immunology, 2024.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -360927,7 +360963,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 100 at 72 hours marks the severe form.\n"
+        "text": "**New diffuse infiltrates and poor oxygenation in the first days after a lung transplant, without infection or heart failure, are primary graft dysfunction.** The ratio of arterial oxygen pressure to inspired oxygen fraction is below 300. A ratio below 200 at 72 hours marks the severe form (grade 3).\n"
       },
       {
         "options": [
@@ -360954,7 +360990,7 @@
         ]
       },
       {
-        "text": "\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286."
+        "text": "\nTrap: Acute respiratory distress syndrome from an acute infection tempts because it also causes bilateral infiltrates with hypoxemia, but he has no fever and the graft itself is the likely site of injury.\n\nReference · Harrison 22e, Ch. 309, p. 2286; International Society for Heart and Lung Transplantation grading of 2016, as tabulated in Frontiers in Immunology, 2024."
       }
     ]
   },
@@ -361080,7 +361116,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
     "ref": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
-    "explanation": "**Roflumilast lowers the exacerbation rate in severe chronic obstructive pulmonary disease with chronic bronchitis and previous exacerbations, which is exactly his picture.** He has daily sputum, three admissions in a year and a forced expiratory volume in 1 second below 50% of predicted.\n\n**A. Azithromycin 250 mg three times weekly.** Azithromycin does reduce exacerbations, but the regimen that was tested was daily, and it worked best in milder disease. His severe obstruction with chronic bronchitis matches roflumilast more closely.\n**B. Continuous oxygen at 2 L/min.** Continuous oxygen lowers mortality when resting saturation is 88% or less, or 89% with right heart failure or erythrocytosis. His is 91%, and oxygen for moderate hypoxemia improved neither survival nor symptoms.\n**C. Nocturnal bilevel positive airway pressure with an inspiratory pressure of 18 cmH₂O and expiratory pressure of 12 cmH₂O.** Long-term ventilation at night may help stable patients who have chronic hypercapnia. No raised carbon dioxide is described here.\n**D. Roflumilast 500 μg daily.** This selective phosphodiesterase 4 inhibitor prevents exacerbations, but its effect on airflow and symptoms is modest. Nausea, diarrhea and weight loss are common.\n**E. Theophylline 300 mg daily.** The bronchodilators that reduce exacerbations are the long-acting inhaled muscarinic antagonists and, to a lesser extent, beta agonists. Theophylline is an oral drug with a narrow therapeutic window and many interactions.\n\nTrap: Azithromycin three times weekly tempts because he is an older former smoker and the drug does prevent exacerbations, but the proven schedule was daily and the effect was greatest in milder disease.\n\nReference · Harrison 22e, Chs. 298 and 303, pp. 2224, 2255–2257.",
+    "explanation": "**Roflumilast lowers the exacerbation rate in severe chronic obstructive pulmonary disease with chronic bronchitis and previous exacerbations, which is exactly his picture.** He has daily sputum, three admissions in a year and a forced expiratory volume in 1 second below 50% of predicted.\n\n**A. Azithromycin 250 mg three times weekly.** Azithromycin was shown to reduce exacerbations when taken every day. The lower dose offered here, 250 mg three times weekly, eases productive cough but is not proven to reduce exacerbations.\n**B. Continuous oxygen at 2 L/min.** Continuous oxygen lowers mortality when resting saturation is 88% or less, or 89% with right heart failure or erythrocytosis. His is 91%, and oxygen for moderate hypoxemia improved neither survival nor symptoms.\n**C. Nocturnal bilevel positive airway pressure with an inspiratory pressure of 18 cmH₂O and expiratory pressure of 12 cmH₂O.** Long-term ventilation at night may help stable patients who have chronic hypercapnia. No raised carbon dioxide is described here.\n**D. Roflumilast 500 μg daily.** This selective phosphodiesterase 4 inhibitor prevents exacerbations, but its effect on airflow and symptoms is modest. Nausea, diarrhea and weight loss are common.\n**E. Theophylline 300 mg daily.** The bronchodilators that reduce exacerbations are the long-acting inhaled muscarinic antagonists and, to a lesser extent, beta agonists. Theophylline is an oral drug with a narrow therapeutic window and many interactions.\n\nTrap: Azithromycin three times weekly tempts because the drug prevents exacerbations when taken daily, but this lower dose is not proven to do so. A forced expiratory volume in 1 second below 50% with chronic bronchitis and repeated exacerbations is the specific indication for roflumilast.\n\nReference · Harrison 22e, Chs. 298 and 303, pp. 2224, 2255–2257; Berkhof et al., Respiratory Research, 2013.",
     "images": [],
     "topic": 21,
     "law": false,
@@ -361097,7 +361133,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Azithromycin 250 mg three times weekly.** Azithromycin does reduce exacerbations, but the regimen that was tested was daily, and it worked best in milder disease. His severe obstruction with chronic bronchitis matches roflumilast more closely."
+          "body": ". Azithromycin 250 mg three times weekly.** Azithromycin was shown to reduce exacerbations when taken every day. The lower dose offered here, 250 mg three times weekly, eases productive cough but is not proven to reduce exacerbations."
         }
       ],
       [
@@ -361158,7 +361194,7 @@
         ]
       },
       {
-        "text": "\nTrap: Azithromycin three times weekly tempts because he is an older former smoker and the drug does prevent exacerbations, but the proven schedule was daily and the effect was greatest in milder disease.\n\nReference · Harrison 22e, Chs. 298 and 303, pp. 2224, 2255–2257."
+        "text": "\nTrap: Azithromycin three times weekly tempts because the drug prevents exacerbations when taken daily, but this lower dose is not proven to do so. A forced expiratory volume in 1 second below 50% with chronic bronchitis and repeated exacerbations is the specific indication for roflumilast.\n\nReference · Harrison 22e, Chs. 298 and 303, pp. 2224, 2255–2257; Berkhof et al., Respiratory Research, 2013."
       }
     ]
   },
@@ -362027,10 +362063,10 @@
     "id": "pq-381a930d5c3397f2",
     "sourceIndex": 6595,
     "kind": "practice",
-    "q": "A 35-year-old female is admitted to the intensive care unit with respiratory failure secondary to influenza pneumonia. She is intubated and sedated. Her initial ventilator settings on volume control mode are tidal volume 420 mL, respiratory rate 35, fraction of inspired oxygen (FiO₂) 0.60, and positive end-expiratory pressure (PEEP) 12 cm H₂0. Her blood gas after 30 minutes on those settings reveals a pH of 7.22, partial pressure of carbon dioxide (PCO₂) 64, and arterial partial pressure of oxygen (PaO₂) 68. Her plateau pressure is 24 cm of water. Her blood pressure is 118/65, heart rate is 100, and saturation is 92%. Her ideal body weight is 70 kg. The most appropriate next step in terms of ventilator management is:",
+    "q": "A 35-year-old female is admitted to the intensive care unit with respiratory failure secondary to influenza pneumonia. She is intubated and sedated. Her initial ventilator settings on volume control mode are tidal volume 420 mL, respiratory rate 35, fraction of inspired oxygen (FiO₂) 0.60, and positive end-expiratory pressure (PEEP) 12 cm H₂O. Her blood gas after 30 minutes on those settings reveals a pH of 7.22, partial pressure of carbon dioxide (PCO₂) 64, and arterial partial pressure of oxygen (PaO₂) 68. Her plateau pressure is 24 cm of water. Her blood pressure is 118/65, heart rate is 100, and saturation is 92%. Her ideal body weight is 70 kg. The most appropriate next step in terms of ventilator management is:",
     "o": [
       "Increase FiO₂ to 80%",
-      "Increase PEEP to 14 cm H₂0",
+      "Increase PEEP to 14 cm H₂O",
       "Increase respiratory rate to 40",
       "Increase tidal volume to 480 mL",
       "Maintain current settings"
@@ -362043,7 +362079,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 312, Acute Respiratory Distress Syndrome",
     "ref": "Harrison 22e review question · Harrison ch. 312, Acute Respiratory Distress Syndrome",
-    "explanation": "**Her settings already protect the lung, and a pH of 7.22 from low tidal volumes can be accepted as permissive hypercapnia.** Her tidal volume is 6 mL/kg, her plateau pressure is below 30 cm of water and her saturation lies within the target of 88% to 95%.\n\n**A. Increase FiO₂ to 80%.** Her saturation of 92% is on target, so more oxygen gains nothing. The aim is to keep the inspired oxygen fraction at 0.6 or lower.\n**B. Increase PEEP to 14 cm H₂0.** More end-expiratory pressure is used to reopen collapsed alveoli when oxygenation is poor, and hers is adequate. Excess pressure can cause barotrauma and lower the blood pressure by reducing venous return.\n**C. Increase respiratory rate to 40.** A faster rate is the usual way to clear carbon dioxide at low tidal volumes, but she is already at the upper limit of 35. The acidosis is still within the tolerated range.\n**D. Increase tidal volume to 480 mL.** This is almost 7 mL/kg. Keeping to 6 mL/kg instead of 12 mL/kg lowered mortality from 40% to 31%, so larger breaths are accepted only if the acidosis progresses.\n**E. Maintain current settings.** Respiratory acidosis is often tolerated down to a pH of about 7.2. Her blood pressure is stable and her oxygenation is adequate, so nothing has to change now.\n\nTrap: Increasing the respiratory rate to 40 tempts because it would clear carbon dioxide, but 35 breaths per minute is already the ceiling and a pH of 7.22 is tolerable.\n\nReference · Harrison 22e, Chs. 312 and 313, pp. 2302–2303, 2307.",
+    "explanation": "**Her settings already protect the lung, and a pH of 7.22 from low tidal volumes can be accepted as permissive hypercapnia.** Her tidal volume is 6 mL/kg, her plateau pressure is below 30 cm of water and her saturation lies within the target of 88% to 95%.\n\n**A. Increase FiO₂ to 80%.** Her saturation of 92% is on target, so more oxygen gains nothing. The aim is to keep the inspired oxygen fraction at 0.6 or lower.\n**B. Increase PEEP to 14 cm H₂O.** More end-expiratory pressure is used to reopen collapsed alveoli when oxygenation is poor, and hers is adequate. Excess pressure can cause barotrauma and lower the blood pressure by reducing venous return.\n**C. Increase respiratory rate to 40.** A faster rate is the usual way to clear carbon dioxide at low tidal volumes, but she is already at the upper limit of 35. The acidosis is still within the tolerated range.\n**D. Increase tidal volume to 480 mL.** This is almost 7 mL/kg. Keeping to 6 mL/kg instead of 12 mL/kg lowered mortality from 40% to 31%, so larger breaths are accepted only if the acidosis progresses.\n**E. Maintain current settings.** Respiratory acidosis is often tolerated down to a pH of about 7.2. Her blood pressure is stable and her oxygenation is adequate, so nothing has to change now.\n\nTrap: Increasing the respiratory rate to 40 tempts because it would clear carbon dioxide, but 35 breaths per minute is already the ceiling and a pH of 7.22 is tolerable.\n\nReference · Harrison 22e, Chs. 312 and 313, pp. 2302–2303, 2307.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -362068,7 +362104,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase PEEP to 14 cm H₂0.** More end-expiratory pressure is used to reopen collapsed alveoli when oxygenation is poor, and hers is adequate. Excess pressure can cause barotrauma and lower the blood pressure by reducing venous return."
+          "body": ". Increase PEEP to 14 cm H₂O.** More end-expiratory pressure is used to reopen collapsed alveoli when oxygenation is poor, and hers is adequate. Excess pressure can cause barotrauma and lower the blood pressure by reducing venous return."
         }
       ],
       [
@@ -362131,7 +362167,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 312 and 313",
       "locator": "pp. 2302–2303, 2307",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:37:00+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -362319,7 +362355,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
     "ref": "Harrison 22e review question · Harrison ch. 303, Chronic Obstructive Pulmonary Disease",
-    "explanation": "**In an exacerbation of chronic obstructive pulmonary disease with acute respiratory acidosis, noninvasive positive-pressure ventilation lowers mortality, intubation, complications and length of stay.** It is indicated when the arterial carbon dioxide pressure is above 45 mmHg and the pH is 7.35 or lower. Hers are 78 mmHg and 7.26.\n\n**A. Administration of inhaled bronchodilators.** Inhaled beta agonists and muscarinic antagonists are routine in every exacerbation. The proven fall in mortality in acute respiratory acidosis comes from noninvasive ventilation.\n**B. Administration of IV glucocorticoids.** Systemic glucocorticoids shorten the stay, speed recovery and reduce relapse, and oral prednisone 40 mg for 5 days is the usual course. A fall in mortality is not among these benefits.\n**C. Early administration of broad-spectrum antibiotics with coverage of *Pseudomonas aeruginosa*.** Antibiotics for 5 to 7 days are usual in moderate or severe exacerbations. The choice follows local susceptibility of common organisms such as pneumococcus and Haemophilus influenzae.\n**D. Early intubation with mechanical ventilation.** Intubation is for patients who fail noninvasive ventilation or have respiratory arrest, instability or markedly impaired mental status. Hospital mortality in ventilated patients is 17% to 49%.\n**E. Use of noninvasive positive-pressure ventilation.** She has acute hypercapnic acidosis and no impaired consciousness or instability is described. Inability to clear copious secretions would be a contraindication, so her sputum clearance has to be watched.\n\nTrap: Early intubation tempts because she is in severe distress, but noninvasive ventilation is tried first and itself reduces the need for intubation.\n\nReference · Harrison 22e, Ch. 303, p. 2259.",
+    "explanation": "**In an exacerbation of chronic obstructive pulmonary disease with acute respiratory acidosis, noninvasive positive-pressure ventilation lowers mortality, intubation, complications and length of stay.** It is indicated when the arterial carbon dioxide pressure is above 45 mmHg and the pH is 7.35 or lower. Hers are 78 mmHg and 7.26.\n\n**A. Administration of inhaled bronchodilators.** Inhaled beta agonists and muscarinic antagonists are routine in every exacerbation. The proven fall in mortality in acute respiratory acidosis comes from noninvasive ventilation.\n**B. Administration of IV glucocorticoids.** Systemic glucocorticoids shorten the stay, speed recovery and reduce relapse, and oral prednisone 40 mg for 5 days is the usual course. A fall in mortality is not among these benefits.\n**C. Early administration of broad-spectrum antibiotics with coverage of *Pseudomonas aeruginosa*.** Antibiotics for 5 to 7 days, aimed at common organisms such as pneumococcus and Haemophilus influenzae, improve recovery in purulent exacerbations. Routine antipseudomonal cover has not been shown to lower mortality and is kept for patients with risk factors for *Pseudomonas*.\n**D. Early intubation with mechanical ventilation.** Intubation is for patients who fail noninvasive ventilation or have respiratory arrest, instability or markedly impaired mental status. Hospital mortality in ventilated patients is 17% to 49%.\n**E. Use of noninvasive positive-pressure ventilation.** She has acute hypercapnic acidosis and no impaired consciousness or instability is described. Inability to clear copious secretions would be a contraindication, so her sputum clearance has to be watched.\n\nTrap: Early intubation tempts because she is in severe distress, but noninvasive ventilation is tried first and itself reduces the need for intubation.\n\nReference · Harrison 22e, Ch. 303, p. 2259; Hazzard 8e, Ch. 81, p. 1260; Schroeder et al., Journal of Critical Care, 2021.",
     "images": [],
     "topic": 21,
     "law": false,
@@ -362350,7 +362386,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Early administration of broad-spectrum antibiotics with coverage of *Pseudomonas aeruginosa*.** Antibiotics for 5 to 7 days are usual in moderate or severe exacerbations. The choice follows local susceptibility of common organisms such as pneumococcus and Haemophilus influenzae."
+          "body": ". Early administration of broad-spectrum antibiotics with coverage of *Pseudomonas aeruginosa*.** Antibiotics for 5 to 7 days, aimed at common organisms such as pneumococcus and Haemophilus influenzae, improve recovery in purulent exacerbations. Routine antipseudomonal cover has not been shown to lower mortality and is kept for patients with risk factors for *Pseudomonas*."
         }
       ],
       [
@@ -362397,7 +362433,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early intubation tempts because she is in severe distress, but noninvasive ventilation is tried first and itself reduces the need for intubation.\n\nReference · Harrison 22e, Ch. 303, p. 2259."
+        "text": "\nTrap: Early intubation tempts because she is in severe distress, but noninvasive ventilation is tried first and itself reduces the need for intubation.\n\nReference · Harrison 22e, Ch. 303, p. 2259; Hazzard 8e, Ch. 81, p. 1260; Schroeder et al., Journal of Critical Care, 2021."
       }
     ]
   },
@@ -362812,7 +362848,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
     "ref": "Harrison 22e review question · Harrison ch. 309, Lung Transplantation",
-    "explanation": "**Diffuse infiltrates with a ratio of arterial oxygen pressure to inspired oxygen fraction below 100 at 72 hours after lung transplant define severe primary graft dysfunction.** It is ischemia-reperfusion injury of the graft. When it worsens despite maximal support, extracorporeal membrane oxygenation can become necessary.\n\n**A. Acute rejection.** Acute cellular rejection is a lymphocytic infiltrate around small vessels and airways that can appear at any time in the first year. Primary graft dysfunction is the typical cause of severe failure in the first 3 days and is not a rejection process.\n**B. Chronic rejection.** Chronic rejection develops over years and is present in about half of recipients by 5 years. Its classic form is obliterative bronchiolitis with obstruction of the small airways.\n**C. Disseminated fungal infection.** Invasive fungal infection peaks between 10 days and 2 months after transplant. Early infections in the first month are mostly bacterial.\n**D. Hyperacute rejection.** Hyperacute rejection is extremely uncommon, because blood group and tissue type are matched before transplant.\n**E. Primary graft dysfunction.** His ratio of 90 on day 3 with diffuse infiltrates meets the severe definition. Severe cases carry higher mortality and a greater risk of chronic graft dysfunction later.\n\nTrap: Acute rejection tempts because about half of recipients have an episode in the first year, but severe diffuse injury within 72 hours is reperfusion damage to the graft.\n\nReference · Harrison 22e, Ch. 309, pp. 2286–2287.",
+    "explanation": "**Diffuse infiltrates with a ratio of arterial oxygen pressure to inspired oxygen fraction below 200 at 72 hours after lung transplant define severe primary graft dysfunction.** It is ischemia-reperfusion injury of the graft. When it worsens despite maximal support, extracorporeal membrane oxygenation can become necessary.\n\n**A. Acute rejection.** Acute cellular rejection is a lymphocytic infiltrate around small vessels and airways that can appear at any time in the first year. Primary graft dysfunction is the typical cause of severe failure in the first 3 days and is not a rejection process.\n**B. Chronic rejection.** Chronic rejection develops over years and is present in about half of recipients by 5 years. Its classic form is obliterative bronchiolitis with obstruction of the small airways.\n**C. Disseminated fungal infection.** Invasive fungal infection peaks between 10 days and 2 months after transplant. Early infections in the first month are mostly bacterial.\n**D. Hyperacute rejection.** Hyperacute rejection is extremely uncommon, because blood group and tissue type are matched before transplant.\n**E. Primary graft dysfunction.** His ratio of 90 on day 3 with diffuse infiltrates is well within the severe grade. Severe cases carry higher mortality and a greater risk of chronic graft dysfunction later.\n\nTrap: Acute rejection tempts because almost 30% of recipients are treated for an episode in the first year, but severe diffuse injury within 72 hours is reperfusion damage to the graft.\n\nReference · Harrison 22e, Ch. 309, pp. 2286–2287; Van Slambrouck et al., Cells, 2022 (International Society for Heart and Lung Transplantation grading of 2016); Roden and Tazelaar, Pathology of Lung Rejection, 2018 (the Society's registry report of 2015).",
     "images": [],
     "topic": 63,
     "law": false,
@@ -362857,13 +362893,13 @@
         {
           "prefix": "**",
           "sourceLabel": "E",
-          "body": ". Primary graft dysfunction.** His ratio of 90 on day 3 with diffuse infiltrates meets the severe definition. Severe cases carry higher mortality and a greater risk of chronic graft dysfunction later."
+          "body": ". Primary graft dysfunction.** His ratio of 90 on day 3 with diffuse infiltrates is well within the severe grade. Severe cases carry higher mortality and a greater risk of chronic graft dysfunction later."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Diffuse infiltrates with a ratio of arterial oxygen pressure to inspired oxygen fraction below 100 at 72 hours after lung transplant define severe primary graft dysfunction.** It is ischemia-reperfusion injury of the graft. When it worsens despite maximal support, extracorporeal membrane oxygenation can become necessary.\n"
+        "text": "**Diffuse infiltrates with a ratio of arterial oxygen pressure to inspired oxygen fraction below 200 at 72 hours after lung transplant define severe primary graft dysfunction.** It is ischemia-reperfusion injury of the graft. When it worsens despite maximal support, extracorporeal membrane oxygenation can become necessary.\n"
       },
       {
         "options": [
@@ -362890,7 +362926,7 @@
         ]
       },
       {
-        "text": "\nTrap: Acute rejection tempts because about half of recipients have an episode in the first year, but severe diffuse injury within 72 hours is reperfusion damage to the graft.\n\nReference · Harrison 22e, Ch. 309, pp. 2286–2287."
+        "text": "\nTrap: Acute rejection tempts because almost 30% of recipients are treated for an episode in the first year, but severe diffuse injury within 72 hours is reperfusion damage to the graft.\n\nReference · Harrison 22e, Ch. 309, pp. 2286–2287; Van Slambrouck et al., Cells, 2022 (International Society for Heart and Lung Transplantation grading of 2016); Roden and Tazelaar, Pathology of Lung Rejection, 2018 (the Society's registry report of 2015)."
       }
     ]
   },
@@ -363361,7 +363397,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
     "ref": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
-    "explanation": "**Granulation tissue filling the small airways, alveolar ducts and alveoli after a subacute flulike illness is cryptogenic organizing pneumonia, which is treated with corticosteroids.** Improvement can be substantial, but treatment usually continues for at least 6 months because relapse is common.\n\n**A. Azathioprine 100 mg daily.** Azathioprine is a cytotoxic drug, not the treatment that brings the initial improvement. In organizing pneumonia, drugs such as mycophenolate, cyclophosphamide or rituximab are used to help control the disease and reduce the need for steroids.\n**B. Nintedanib 150 mg twice daily.** Nintedanib is an antifibrotic that slows the loss of lung function in idiopathic pulmonary fibrosis. That biopsy shows honeycombing and fibroblast foci, not plugs of granulation tissue.\n**C. Pirfenidone 2403 mg daily.** Pirfenidone is the other antifibrotic for idiopathic pulmonary fibrosis, which begins gradually with dry cough and basal reticular changes. Two months of fever with patchy airspace infiltrates point to a different disease.\n**D. Prednisone 1 mg/kg daily.** Organizing pneumonia with inflammation of the alveolar walls is the lesion that responds to corticosteroids. The subacute fever, cough, dyspnea, crackles and mild restriction are its usual presentation.\n**E. Referral for lung transplantation.** Transplantation is for advanced or rapidly progressive interstitial lung disease. She has mild restriction and has not yet received a treatment that is likely to help.\n\nTrap: Nintedanib tempts because this is an interstitial lung disease with restriction, but the biopsy shows organizing pneumonia and not the fibrosis that an antifibrotic slows.\n\nReference · Harrison 22e, Ch. 304, pp. 2260, 2262, 2264–2265.",
+    "explanation": "**Granulation tissue filling the small airways, alveolar ducts and alveoli after a subacute flulike illness is cryptogenic organizing pneumonia, which is treated with corticosteroids.** Improvement can be substantial, but treatment usually continues for at least 6 months because relapse is common.\n\n**A. Azathioprine 100 mg daily.** Azathioprine can be added later to spare steroids when relapses recur, but corticosteroids bring the initial improvement and come first.\n**B. Nintedanib 150 mg twice daily.** Nintedanib is an antifibrotic that slows the loss of lung function in idiopathic pulmonary fibrosis. That biopsy shows honeycombing and fibroblast foci, not plugs of granulation tissue.\n**C. Pirfenidone 2403 mg daily.** Pirfenidone is the other antifibrotic for idiopathic pulmonary fibrosis, which begins gradually with dry cough and basal reticular changes. Two months of fever with patchy airspace infiltrates point to a different disease.\n**D. Prednisone 1 mg/kg daily.** Organizing pneumonia with inflammation of the alveolar walls is the lesion that responds to corticosteroids. The subacute fever, cough, dyspnea, crackles and mild restriction are its usual presentation.\n**E. Referral for lung transplantation.** Transplantation is for advanced or rapidly progressive interstitial lung disease. She has mild restriction and has not yet received a treatment that is likely to help.\n\nTrap: Nintedanib tempts because this is an interstitial lung disease with restriction, but the biopsy shows organizing pneumonia and not the fibrosis that an antifibrotic slows.\n\nReference · Harrison 22e, Ch. 304, pp. 2260, 2262, 2264–2265; World Journal of Clinical Cases (organizing pneumonia after infection), 2024.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -363378,7 +363414,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Azathioprine 100 mg daily.** Azathioprine is a cytotoxic drug, not the treatment that brings the initial improvement. In organizing pneumonia, drugs such as mycophenolate, cyclophosphamide or rituximab are used to help control the disease and reduce the need for steroids."
+          "body": ". Azathioprine 100 mg daily.** Azathioprine can be added later to spare steroids when relapses recur, but corticosteroids bring the initial improvement and come first."
         }
       ],
       [
@@ -363439,7 +363475,7 @@
         ]
       },
       {
-        "text": "\nTrap: Nintedanib tempts because this is an interstitial lung disease with restriction, but the biopsy shows organizing pneumonia and not the fibrosis that an antifibrotic slows.\n\nReference · Harrison 22e, Ch. 304, pp. 2260, 2262, 2264–2265."
+        "text": "\nTrap: Nintedanib tempts because this is an interstitial lung disease with restriction, but the biopsy shows organizing pneumonia and not the fibrosis that an antifibrotic slows.\n\nReference · Harrison 22e, Ch. 304, pp. 2260, 2262, 2264–2265; World Journal of Clinical Cases (organizing pneumonia after infection), 2024."
       }
     ]
   },
@@ -363463,7 +363499,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 305, Disorders of the Pleura",
     "ref": "Harrison 22e review question · Harrison ch. 305, Disorders of the Pleura",
-    "explanation": "**In a ventilated patient, high inspiratory pressures with an enlarged, silent, hyperresonant hemithorax, mediastinal shift and hypotension mean tension pneumothorax, which needs immediate needle decompression.** The diagnosis is clinical, and a rush of gas through the needle confirms it.\n\n**A. Administer high-dose IV corticosteroids.** Corticosteroids do not let the trapped gas out. The positive pleural pressure goes on blocking ventilation and venous return until it is released.\n**B. Insert a chest tube into the right pleural space.** A chest tube is the second step. The needle goes in first and stays in place until the tube can be inserted, because untreated tension soon causes death from low cardiac output or hypoxemia.\n**C. Perform needle decompression in the right second anterior intercostal space.** A large-bore needle through the second anterior intercostal space relieves the pressure at once. This restores venous return to the heart and lets the lung be ventilated.\n**D. Perform thoracentesis to analyze pleural fluid.** An effusion is dull to percussion, whereas this side is hyperresonant, so the space holds gas and not fluid. There is nothing to send for analysis.\n**E. Start broad-spectrum antibiotics immediately.** Infection does not explain a sudden rise in inspiratory pressure with one enlarged, hyperresonant side and a shifted trachea. Antibiotics would leave the cause of the hypotension untreated.\n\nTrap: Inserting a chest tube into the right pleural space tempts because she will need a tube, but the pressure must be relieved with a needle first while the tube is prepared.\n\nReference · Harrison 22e, Chs. 295 and 305, pp. 2200, 2271.",
+    "explanation": "**In a ventilated patient, high inspiratory pressures with an enlarged, silent, hyperresonant hemithorax, mediastinal shift and hypotension mean tension pneumothorax, which needs immediate needle decompression.** The diagnosis is clinical, and a rush of gas through the needle confirms it.\n\n**A. Administer high-dose IV corticosteroids.** Corticosteroids do not let the trapped gas out. The positive pleural pressure goes on blocking ventilation and venous return until it is released.\n**B. Insert a chest tube into the right pleural space.** A chest tube is the second step. The needle goes in first and stays in place until the tube can be inserted, because untreated tension soon causes death from low cardiac output or hypoxemia.\n**C. Perform needle decompression in the right second anterior intercostal space.** A large-bore needle through the second anterior intercostal space relieves the pressure at once, which restores venous return to the heart and lets the lung be ventilated. In adults, current trauma teaching prefers the fourth or fifth intercostal space just in front of the mid-axillary line, because the chest wall at the second space is often too thick for a standard needle.\n**D. Perform thoracentesis to analyze pleural fluid.** An effusion is dull to percussion, whereas this side is hyperresonant, so the space holds gas and not fluid. There is nothing to send for analysis.\n**E. Start broad-spectrum antibiotics immediately.** Infection does not explain a sudden rise in inspiratory pressure with one enlarged, hyperresonant side and a shifted trachea. Antibiotics would leave the cause of the hypotension untreated.\n\nTrap: Inserting a chest tube into the right pleural space tempts because she will need a tube, but the pressure must be relieved with a needle first while the tube is prepared.\n\nReference · Harrison 22e, Chs. 295 and 305, pp. 2200, 2271; Joint Trauma System thoracic injury guideline, 2018; Injury (needle decompression sites), 2016; Journal of Clinical Medicine (invasive resuscitation techniques), 2022.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -363494,7 +363530,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Perform needle decompression in the right second anterior intercostal space.** A large-bore needle through the second anterior intercostal space relieves the pressure at once. This restores venous return to the heart and lets the lung be ventilated."
+          "body": ". Perform needle decompression in the right second anterior intercostal space.** A large-bore needle through the second anterior intercostal space relieves the pressure at once, which restores venous return to the heart and lets the lung be ventilated. In adults, current trauma teaching prefers the fourth or fifth intercostal space just in front of the mid-axillary line, because the chest wall at the second space is often too thick for a standard needle."
         }
       ],
       [
@@ -363541,7 +363577,7 @@
         ]
       },
       {
-        "text": "\nTrap: Inserting a chest tube into the right pleural space tempts because she will need a tube, but the pressure must be relieved with a needle first while the tube is prepared.\n\nReference · Harrison 22e, Chs. 295 and 305, pp. 2200, 2271."
+        "text": "\nTrap: Inserting a chest tube into the right pleural space tempts because she will need a tube, but the pressure must be relieved with a needle first while the tube is prepared.\n\nReference · Harrison 22e, Chs. 295 and 305, pp. 2200, 2271; Joint Trauma System thoracic injury guideline, 2018; Injury (needle decompression sites), 2016; Journal of Clinical Medicine (invasive resuscitation techniques), 2022."
       }
     ]
   },
@@ -365654,7 +365690,7 @@
     "id": "pq-6eea66288968c73a",
     "sourceIndex": 6650,
     "kind": "practice",
-    "q": "A 48-year-old female is admitted to the neurological intensive care unit with a subarachnoid hemorrhage from a previously unknown saccular aneurysm of his middle cerebral artery. He is treated with endovascular coiling and requires ventriculostomy for intracranial pressure monitoring because of altered mental status. He is on nimodipine for prevention of cerebral vasospasm. He is slowly improving, but on hospital day 6 he is noted to have worsening confusion. His laboratory data at the time are notable for a serum sodium of 125 mEq/dL. Which of the following is most likely true about his hyponatremia?",
+    "q": "A 48-year-old man is admitted to the neurological intensive care unit with a subarachnoid hemorrhage from a previously unknown saccular aneurysm of his middle cerebral artery. He is treated with endovascular coiling and requires ventriculostomy for intracranial pressure monitoring because of altered mental status. He is on nimodipine for prevention of cerebral vasospasm. He is slowly improving, but on hospital day 6 he is noted to have worsening confusion. His laboratory data at the time are notable for a serum sodium of 125 mEq/L. Which of the following is most likely true about his hyponatremia?",
     "o": [
       "He likely has hypervolemic hyponatremia that can be treated with normal saline infusion.",
       "His hyponatremia is likely caused by a natriuresis induced by nimodipine.",
@@ -365750,7 +365786,16 @@
       {
         "text": "\nTrap: Fluid and free water restriction tempts because it is the long-standing treatment of chronic hyponatremia, but after subarachnoid hemorrhage the patient is volume depleted and restriction can cause cerebral ischemia.\n\nReference · Harrison 22e, Chs. 56 and 440, pp. 348, 351, 3459, 3461."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 56 and 440",
+      "locator": "pp. 348, 351, 3459, 3461",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-c63bebdcaaea00ac",
@@ -366667,7 +366712,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 299, Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
     "ref": "Harrison 22e review question · Harrison ch. 299, Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
-    "explanation": "**Severe asthma, sinus disease, eosinophilia and fever followed by a sudden peroneal nerve palsy point to eosinophilic granulomatosis with polyangiitis.** More than three-quarters of these patients have neurologic involvement, and the peroneal nerve is the one most often affected.\n\n**A. Compression of the common peroneal nerve at the fibular head.** Compression gives the same foot drop and numbness, so the examination alone cannot separate the two. It does not explain months of fever and fatigue, sinus disease or eosinophilia, and no pressure on the nerve is described.\n**B. Lumbar L5 nerve root compression from intervertebral disk herniation.** A fifth lumbar (L5) root lesion also weakens inversion of the ankle, because it affects invertors as well as evertors. It is a local mechanical problem and leaves the fever, sinus disease and eosinophilia unexplained.\n**C. Metabolic mononeuropathy related to diabetes mellitus.** Diabetes can cause a peroneal neuropathy at the fibular head. She has no known diabetes, and it would not cause eosinophilia or months of fever.\n**D. Progressive degeneration of upper and lower motor neurons.** Motor neuron disease spares sensation even in its late stages. She has clear sensory loss, and her weakness appeared within 48 hours in the territory of one nerve.\n**E. Systemic small-vessel vasculitis associated with asthma and eosinophilia.** Eosinophilic vasculitis damages peripheral nerves and typically causes mononeuritis multiplex. Repeated oral corticosteroids for asthma can suppress the vasculitic signs and delay the diagnosis.\n\nTrap: Compression of the common peroneal nerve tempts because the deficit fits that nerve exactly, but the asthma, sinusitis, fever and eosinophilia point to vasculitis as the cause of the damage.\n\nReference · Harrison 22e, Chs. 299, 448 and 457, pp. 2232–2233, 3521, 3604, 3614.",
+    "explanation": "**Severe asthma, sinus disease, eosinophilia and fever followed by a sudden peroneal nerve palsy point to eosinophilic granulomatosis with polyangiitis.** More than three-quarters of these patients have neurologic involvement, and the peroneal nerve is the one most often affected.\n\n**A. Compression of the common peroneal nerve at the fibular head.** Compression gives the same foot drop and numbness, so the examination alone cannot separate the two. It does not explain months of fever and fatigue, sinus disease or eosinophilia, and no pressure on the nerve is described.\n**B. Lumbar L5 nerve root compression from intervertebral disk herniation.** A fifth lumbar (L5) root lesion weakens ankle inversion as well as dorsiflexion and eversion, whereas a peroneal palsy spares inversion. It is a local mechanical problem and leaves the fever, sinus disease and eosinophilia unexplained.\n**C. Metabolic mononeuropathy related to diabetes mellitus.** Diabetes can cause a peroneal neuropathy at the fibular head. She has no known diabetes, and it would not cause eosinophilia or months of fever.\n**D. Progressive degeneration of upper and lower motor neurons.** Motor neuron disease spares sensation even in its late stages. She has clear sensory loss, and her weakness appeared within 48 hours in the territory of one nerve.\n**E. Systemic small-vessel vasculitis associated with asthma and eosinophilia.** Eosinophilic vasculitis damages peripheral nerves and typically causes mononeuritis multiplex. Repeated oral corticosteroids for asthma can suppress the vasculitic signs and delay the diagnosis.\n\nTrap: Compression of the common peroneal nerve tempts because the deficit fits that nerve exactly, but the asthma, sinusitis, fever and eosinophilia point to vasculitis as the cause of the damage.\n\nReference · Harrison 22e, Chs. 299, 448 and 457, pp. 2232–2233, 3521, 3604, 3614; Saber and Agrawal, Journal of Spine Research and Surgery, 2026.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -366691,7 +366736,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lumbar L5 nerve root compression from intervertebral disk herniation.** A fifth lumbar (L5) root lesion also weakens inversion of the ankle, because it affects invertors as well as evertors. It is a local mechanical problem and leaves the fever, sinus disease and eosinophilia unexplained."
+          "body": ". Lumbar L5 nerve root compression from intervertebral disk herniation.** A fifth lumbar (L5) root lesion weakens ankle inversion as well as dorsiflexion and eversion, whereas a peroneal palsy spares inversion. It is a local mechanical problem and leaves the fever, sinus disease and eosinophilia unexplained."
         }
       ],
       [
@@ -366745,7 +366790,7 @@
         ]
       },
       {
-        "text": "\nTrap: Compression of the common peroneal nerve tempts because the deficit fits that nerve exactly, but the asthma, sinusitis, fever and eosinophilia point to vasculitis as the cause of the damage.\n\nReference · Harrison 22e, Chs. 299, 448 and 457, pp. 2232–2233, 3521, 3604, 3614."
+        "text": "\nTrap: Compression of the common peroneal nerve tempts because the deficit fits that nerve exactly, but the asthma, sinusitis, fever and eosinophilia point to vasculitis as the cause of the damage.\n\nReference · Harrison 22e, Chs. 299, 448 and 457, pp. 2232–2233, 3521, 3604, 3614; Saber and Agrawal, Journal of Spine Research and Surgery, 2026."
       }
     ]
   },
@@ -366756,7 +366801,7 @@
     "q": "A 25-year-old woman presents for evaluation after testing negative for antibodies to the hepatitis B vaccine when she was previously vaccinated. She reports recurrent sinus infections for which she received antibiotics about three times per year and one prior hospitalization for bacterial pneumonia. Laboratory testing shows modestly decreased immunoglobulin G (IgG) and immunoglobulin M (IgM) levels with normal B and T lymphocyte counts. Which of the following is the likely diagnosis?",
     "o": [
       "Autosomal dominant hyper-immunoglobulin E syndrome",
-      "Combined variable immunodeficiency",
+      "Common variable immunodeficiency",
       "GATA2 (zinc finger transcription factor) deficiency",
       "Severe combined immunodeficiency"
     ],
@@ -366768,7 +366813,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 362, Primary Immune Deficiency Diseases",
     "ref": "Harrison 22e review question · Harrison ch. 362, Primary Immune Deficiency Diseases",
-    "explanation": "**An adult with recurrent sinus and lung infections, low immunoglobulins, a poor antibody response to vaccine and normal lymphocyte counts has common variable immunodeficiency.** Immunoglobulin replacement is guided by whether infections occur and not by the laboratory values alone.\n\n**A. Autosomal dominant hyper-immunoglobulin E syndrome.** This syndrome combines recurrent skin and lung infections, often with air-filled lung cysts, and a high immunoglobulin E level. Unusual facial features, retained primary teeth, scoliosis and lax joints are further clues, and none is recorded here.\n**B. Combined variable immunodeficiency.** Low levels of one or more immunoglobulins with at least a partly defective response to vaccines define this disorder. It is recognized mostly in adults, and B-cell counts are often normal, as hers are.\n**C. GATA2 (zinc finger transcription factor) deficiency.** This gene defect lowers monocytes, dendritic cells, B cells and natural killer cells and leads to nontuberculous mycobacterial infection. Her B-cell count is normal and her infections are the ordinary bacterial kind.\n**D. Severe combined immunodeficiency.** T cells are completely absent in this disorder, and it shows itself within 3 to 6 months of birth. She is 25 with a normal T-cell count.\n\nTrap: Autosomal dominant hyper-immunoglobulin E syndrome tempts because it also causes lung infections and partly defective antibody production, but no skin infections or skeletal features are recorded and her problem is low immunoglobulins.\n\nReference · Harrison 22e, Ch. 362, pp. 2796, 2798, 2800, 2802.",
+    "explanation": "**An adult with recurrent sinus and lung infections, low immunoglobulins, a poor antibody response to vaccine and normal lymphocyte counts has common variable immunodeficiency.** Immunoglobulin replacement is guided by whether infections occur and not by the laboratory values alone.\n\n**A. Autosomal dominant hyper-immunoglobulin E syndrome.** This syndrome combines recurrent skin and lung infections, often with air-filled lung cysts, and a high immunoglobulin E level. Unusual facial features, retained primary teeth, scoliosis and lax joints are further clues, and none is recorded here.\n**B. Common variable immunodeficiency.** Low levels of one or more immunoglobulins with at least a partly defective response to vaccines define this disorder. It is recognized mostly in adults, and B-cell counts are often normal, as hers are.\n**C. GATA2 (zinc finger transcription factor) deficiency.** This gene defect lowers monocytes, dendritic cells, B cells and natural killer cells and leads to nontuberculous mycobacterial infection. Her B-cell count is normal and her infections are the ordinary bacterial kind.\n**D. Severe combined immunodeficiency.** T cells are completely absent in this disorder, and it shows itself within 3 to 6 months of birth. She is 25 with a normal T-cell count.\n\nTrap: Autosomal dominant hyper-immunoglobulin E syndrome tempts because it also causes lung infections and partly defective antibody production, but no skin infections or skeletal features are recorded and her problem is low immunoglobulins.\n\nReference · Harrison 22e, Ch. 362, pp. 2796, 2798, 2800, 2802.",
     "images": [],
     "topic": 51,
     "law": false,
@@ -366793,7 +366838,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Combined variable immunodeficiency.** Low levels of one or more immunoglobulins with at least a partly defective response to vaccines define this disorder. It is recognized mostly in adults, and B-cell counts are often normal, as hers are."
+          "body": ". Common variable immunodeficiency.** Low levels of one or more immunoglobulins with at least a partly defective response to vaccines define this disorder. It is recognized mostly in adults, and B-cell counts are often normal, as hers are."
         }
       ],
       [
@@ -366845,7 +366890,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 362",
       "locator": "pp. 2796, 2798, 2800, 2802",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:37:01+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -367887,7 +367932,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
     "ref": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
-    "explanation": "**A heavy current smoker with centrilobular nodules and ground-glass opacities most likely has respiratory bronchiolitis with interstitial lung disease, and the treatment is to stop smoking.** Rales are common in this disease, clubbing is rare, and long survival is usual.\n\n**A. Azathioprine.** Azathioprine is a cytotoxic drug that has been tried in small studies of smoking-related lung disease, with no strong evidence that it prevents decline.\n**B. Nintedanib.** Nintedanib is an antifibrotic that slows decline in idiopathic pulmonary fibrosis. That disease shows basal subpleural reticulation with honeycombing, not centrilobular nodules.\n**C. Prednisone.** Prednisone has been tried as well, but there is no strong evidence that it improves symptoms or lung function in smoking-related disease.\n**D. Sirolimus.** Sirolimus is also an immunosuppressive drug. Immunosuppression has no proven benefit in smoking-related lung disease.\n**E. Smoking cessation.** Tobacco smoke is felt to cause this disease, so removing it treats the cause. Counseling or a formal cessation program is the recommended treatment.\n\nTrap: Prednisone tempts because ground-glass opacities suggest inflammation that steroids could calm, but the evidence for a benefit in smoking-related lung disease is weak.\n\nReference · Harrison 22e, Chs. 64 and 304, pp. 433, 2260–2262, 2264, Table 304-1.",
+    "explanation": "**A heavy current smoker with centrilobular nodules and ground-glass opacities most likely has respiratory bronchiolitis with interstitial lung disease, and the treatment is to stop smoking.** Rales are common in this disease, clubbing is rare, and long survival is usual.\n\n**A. Azathioprine.** Azathioprine is a cytotoxic drug that has been tried in small studies of smoking-related lung disease, with no strong evidence that it prevents decline.\n**B. Nintedanib.** Nintedanib is an antifibrotic that slows decline in idiopathic pulmonary fibrosis. That disease shows basal subpleural reticulation with honeycombing, not centrilobular nodules.\n**C. Prednisone.** Prednisone has been tried as well, but there is no strong evidence that it improves symptoms or lung function in smoking-related disease.\n**D. Sirolimus.** Sirolimus is the treatment for lymphangioleiomyomatosis, a cystic lung disease that mainly affects women, and has no established role in smoking-related bronchiolitis.\n**E. Smoking cessation.** Tobacco smoke is felt to cause this disease, so removing it treats the cause. Counseling or a formal cessation program is the recommended treatment.\n\nTrap: Prednisone tempts because ground-glass opacities suggest inflammation that steroids could calm, but the evidence for a benefit in smoking-related lung disease is weak.\n\nReference · Harrison 22e, Ch. 304, pp. 2260–2262, 2264, Table 304-1; American Thoracic Society and Japanese Respiratory Society lymphangioleiomyomatosis guideline, 2016.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -367926,7 +367971,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Sirolimus.** Sirolimus is also an immunosuppressive drug. Immunosuppression has no proven benefit in smoking-related lung disease."
+          "body": ". Sirolimus.** Sirolimus is the treatment for lymphangioleiomyomatosis, a cystic lung disease that mainly affects women, and has no established role in smoking-related bronchiolitis."
         }
       ],
       [
@@ -367966,7 +368011,7 @@
         ]
       },
       {
-        "text": "\nTrap: Prednisone tempts because ground-glass opacities suggest inflammation that steroids could calm, but the evidence for a benefit in smoking-related lung disease is weak.\n\nReference · Harrison 22e, Chs. 64 and 304, pp. 433, 2260–2262, 2264, Table 304-1."
+        "text": "\nTrap: Prednisone tempts because ground-glass opacities suggest inflammation that steroids could calm, but the evidence for a benefit in smoking-related lung disease is weak.\n\nReference · Harrison 22e, Ch. 304, pp. 2260–2262, 2264, Table 304-1; American Thoracic Society and Japanese Respiratory Society lymphangioleiomyomatosis guideline, 2016."
       }
     ],
     "sourceChecked": {
@@ -368599,7 +368644,7 @@
     "kind": "practice",
     "q": "A 27-year-old man presents with 5 days of cough, mild dyspnea, and wheezing. Two weeks earlier he returned from a trip to rural Southeast Asia, where he frequently ate locally prepared food and worked in agricultural fields. He reports one episode of blood-tinged sputum but otherwise feels well. Physical examination reveals scattered expiratory wheezes. Laboratory testing shows a white blood cell count of 11,000/µL with 18% eosinophils. Chest radiograph demonstrates patchy pulmonary infiltrates. Which of the following is the most likely cause of this patient’s pulmonary findings?",
     "o": [
-      "Allergic bronchopulmonary aspergillosi",
+      "Allergic bronchopulmonary aspergillosis",
       "*Ascaris lumbricoides* larval migration",
       "Bird antigen hypersensitivity pneumonitis",
       "Reactivation of *Strongyloides stercoralis*",
@@ -368613,7 +368658,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 299, Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
     "ref": "Harrison 22e review question · Harrison ch. 299, Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
-    "explanation": "**Cough, wheeze, lung infiltrates and eosinophilia soon after tropical travel suggest Löffler syndrome: worm larvae passing through the lungs, most often the roundworm *Ascaris*.** It is transient and usually settles on its own.\n\n**A. Allergic bronchopulmonary aspergillosi.** This allergy to *Aspergillus* complicates asthma or cystic fibrosis and typically brings up brownish mucus plugs. He has neither background disease.\n**B. *Ascaris lumbricoides* larval migration.** Recent travel, cough, wheeze, blood-tinged sputum, infiltrates and eosinophilia together match the passage of larvae through the lungs. Hookworm larvae can cause the same picture.\n**C. Bird antigen hypersensitivity pneumonitis.** This follows exposure to bird feathers, droppings or serum proteins, and acute symptoms typically start 4 to 8 hours after contact. No contact with birds is described.\n**D. Reactivation of *Strongyloides stercoralis*.** Chronic *Strongyloides* infection causes recurrent respiratory symptoms, and severe hyperinfection occurs in immunocompromised patients or those on glucocorticoids. He is healthy and this is a first, mild episode.\n**E. Respiratory syncytial virus infection.** This virus causes severe lower respiratory illness mainly in children and the elderly. Infectious lung disease with eosinophilia is largely due to helminths, not viruses.\n\nTrap: Reactivation of Strongyloides tempts because it is also a worm that causes lung symptoms with eosinophilia, but it produces repeated attacks, or severe illness when immunity is impaired.\n\nReference · Harrison 22e, Chs. 204 and 299, pp. 1533, 2229–2230, 2233–2234, Table 299-4.",
+    "explanation": "**Cough, wheeze, lung infiltrates and eosinophilia soon after tropical travel suggest Löffler syndrome: worm larvae passing through the lungs, most often the roundworm *Ascaris*.** It is transient and usually settles on its own.\n\n**A. Allergic bronchopulmonary aspergillosis.** This allergy to *Aspergillus* complicates asthma or cystic fibrosis and typically brings up brownish mucus plugs. He has neither background disease.\n**B. *Ascaris lumbricoides* larval migration.** Recent travel, cough, wheeze, blood-tinged sputum, infiltrates and eosinophilia together match the passage of larvae through the lungs. Hookworm larvae can cause the same picture.\n**C. Bird antigen hypersensitivity pneumonitis.** This follows exposure to bird feathers, droppings or serum proteins, and acute symptoms typically start 4 to 8 hours after contact. No contact with birds is described.\n**D. Reactivation of *Strongyloides stercoralis*.** Chronic *Strongyloides* infection causes recurrent respiratory symptoms, and severe hyperinfection occurs in immunocompromised patients or those on glucocorticoids. He is healthy and this is a first, mild episode.\n**E. Respiratory syncytial virus infection.** This virus causes severe lower respiratory illness mainly in children and the elderly. Infectious lung disease with eosinophilia is largely due to helminths, not viruses.\n\nTrap: Reactivation of Strongyloides tempts because it is also a worm that causes lung symptoms with eosinophilia, but it produces repeated attacks, or severe illness when immunity is impaired.\n\nReference · Harrison 22e, Chs. 204 and 299, pp. 1533, 2229–2230, 2233–2234, Table 299-4.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -368630,7 +368675,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Allergic bronchopulmonary aspergillosi.** This allergy to *Aspergillus* complicates asthma or cystic fibrosis and typically brings up brownish mucus plugs. He has neither background disease."
+          "body": ". Allergic bronchopulmonary aspergillosis.** This allergy to *Aspergillus* complicates asthma or cystic fibrosis and typically brings up brownish mucus plugs. He has neither background disease."
         }
       ],
       [
@@ -368693,7 +368738,16 @@
       {
         "text": "\nTrap: Reactivation of Strongyloides tempts because it is also a worm that causes lung symptoms with eosinophilia, but it produces repeated attacks, or severe illness when immunity is impaired.\n\nReference · Harrison 22e, Chs. 204 and 299, pp. 1533, 2229–2230, 2233–2234, Table 299-4."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 204 and 299",
+      "locator": "pp. 1533, 2229–2230, 2233–2234, Table 299-4",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-f7530b02b04af8a1",
@@ -368949,7 +369003,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
     "ref": "Harrison 22e review question · Harrison ch. 304, Interstitial Lung Disease",
-    "explanation": "**This scan in an older ex-smoker is enough to diagnose idiopathic pulmonary fibrosis, so start an antifibrotic drug.** Pirfenidone and nintedanib slow the loss of lung function and may improve survival, but they do not reverse the fibrosis.\n\n**A. Antifibrotic therapy.** It slows decline in idiopathic pulmonary fibrosis and is the drug treatment shown to help, so there is no reason to wait once the diagnosis is made.\n**B. Bronchoalveolar lavage to exclude infection.** Six months of slowly progressive dyspnea with a dry cough and basal honeycombing does not suggest infection. Bronchoscopic samples are also usually insufficient to diagnose this group of diseases.\n**C. Empiric corticosteroid therapy.** Immunosuppression used to be common in idiopathic pulmonary fibrosis, but it is associated with increased morbidity and mortality.\n**D. Referral for lung transplantation evaluation.** Referral should be considered even at diagnosis, but a transplant benefits only a subset of patients who meet the criteria. It is planned alongside drug treatment and does not replace it.\n**E. Video-assisted thoracoscopic surgery (VATS) lung biopsy.** A typical scan in the right clinical setting can spare the patient a biopsy. The short-term mortality of surgical biopsy can reach 5%, and the risk is higher in idiopathic pulmonary fibrosis.\n\nTrap: Empiric corticosteroid therapy tempts because steroids help several other interstitial lung diseases, but in idiopathic pulmonary fibrosis immunosuppression does harm.\n\nReference · Harrison 22e, Chs. 304 and 309, pp. 2262–2263, 2283.",
+    "explanation": "**This scan in an older ex-smoker is enough to diagnose idiopathic pulmonary fibrosis, so start an antifibrotic drug.** Pirfenidone and nintedanib slow the loss of lung function and may improve survival, but they do not reverse the fibrosis.\n\n**A. Antifibrotic therapy.** It slows decline in idiopathic pulmonary fibrosis and is the drug treatment shown to help, so there is no reason to wait once the diagnosis is made.\n**B. Bronchoalveolar lavage to exclude infection.** Six months of slowly progressive dyspnea with a dry cough and basal honeycombing does not suggest infection. Bronchoscopic samples are also usually insufficient to diagnose this group of diseases.\n**C. Empiric corticosteroid therapy.** Immunosuppression used to be common in idiopathic pulmonary fibrosis, but it is associated with increased morbidity and mortality.\n**D. Referral for lung transplantation evaluation.** Referral can start early, but a transplant is a later option for a subset of patients and does not slow the disease now. The antifibrotic is the step that changes his course today and runs alongside any referral.\n**E. Video-assisted thoracoscopic surgery (VATS) lung biopsy.** A typical scan in the right clinical setting can spare the patient a biopsy. The short-term mortality of surgical biopsy can reach 5%, and the risk is higher in idiopathic pulmonary fibrosis.\n\nTrap: Empiric corticosteroid therapy tempts because steroids help several other interstitial lung diseases, but in idiopathic pulmonary fibrosis immunosuppression does harm.\n\nReference · Harrison 22e, Chs. 304 and 309, pp. 2262–2263, 2283.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -368988,7 +369042,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Referral for lung transplantation evaluation.** Referral should be considered even at diagnosis, but a transplant benefits only a subset of patients who meet the criteria. It is planned alongside drug treatment and does not replace it."
+          "body": ". Referral for lung transplantation evaluation.** Referral can start early, but a transplant is a later option for a subset of patients and does not slow the disease now. The antifibrotic is the step that changes his course today and runs alongside any referral."
         }
       ],
       [
@@ -370353,7 +370407,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 360, Introduction to the Immune System",
     "ref": "Harrison 22e review question · Harrison ch. 360, Introduction to the Immune System",
-    "explanation": "**A tuberculin skin test is read at 48 to 72 hours because the induration comes from T cells and macrophages, which is delayed-type hypersensitivity.** A positive test shows earlier exposure to tuberculosis.\n\n**A. Cytotoxic reaction of antibody.** Here antibodies bind to cells or tissues and activate complement, which destroys them. Examples are red cell lysis in transfusion reactions and Goodpasture's syndrome.\n**B. Delayed-type hypersensitivity reaction.** The reaction is started by mononuclear cells and not by antibody alone. It appears 48 to 72 hours after the antigen, which matches the timing of her induration.\n**C. Immediate-type hypersensitivity reaction.** This reaction depends on preformed antibody or mediators from basophils and appears within 12 hours. A reaction at 72 hours is too late for it.\n**D. Immune complex formation.** Complexes of antigen, antibody and complement that are not cleared settle in vessel walls and glomeruli. The result is vasculitis or glomerulonephritis, not firm skin at a test site.\n\nTrap: Immediate-type hypersensitivity tempts because it is the reaction seen in ordinary allergy skin testing, but it is driven by antibody and appears within hours and not days.\n\nReference · Harrison 22e, Chs. 360 and 363, pp. 2782–2783, 2810.",
+    "explanation": "**A tuberculin skin test is read at 48 to 72 hours because the induration comes from T cells and macrophages, which is delayed-type hypersensitivity.** A positive test shows earlier exposure to tuberculosis.\n\n**A. Cytotoxic reaction of antibody.** Here antibodies bind to cells or tissues and activate complement, which destroys them. Examples are red cell lysis in transfusion reactions and Goodpasture's syndrome.\n**B. Delayed-type hypersensitivity reaction.** The reaction is started by mononuclear cells and not by antibody alone. It appears 48 to 72 hours after the antigen, which matches the timing of her induration.\n**C. Immediate-type hypersensitivity reaction.** This reaction depends on preformed antibody or mediators from basophils and appears within minutes, the wheal and flare peaking at 15 to 20 minutes. A reaction at 72 hours is too late for it.\n**D. Immune complex formation.** Complexes of antigen, antibody and complement that are not cleared settle in vessel walls and glomeruli. The result is vasculitis or glomerulonephritis, not firm skin at a test site.\n\nTrap: Immediate-type hypersensitivity tempts because it is the reaction seen in ordinary allergy skin testing, but it is driven by antibody and appears within minutes and not days.\n\nReference · Harrison 22e, Chs. 360 and 363, pp. 2782–2783, 2810; World Allergy Organization position paper on allergy diagnostics, 2020; Rodríguez-Pérez et al., Int J Mol Sci, 2023.",
     "images": [],
     "topic": 51,
     "law": false,
@@ -370384,7 +370438,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Immediate-type hypersensitivity reaction.** This reaction depends on preformed antibody or mediators from basophils and appears within 12 hours. A reaction at 72 hours is too late for it."
+          "body": ". Immediate-type hypersensitivity reaction.** This reaction depends on preformed antibody or mediators from basophils and appears within minutes, the wheal and flare peaking at 15 to 20 minutes. A reaction at 72 hours is too late for it."
         }
       ],
       [
@@ -370420,7 +370474,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immediate-type hypersensitivity tempts because it is the reaction seen in ordinary allergy skin testing, but it is driven by antibody and appears within hours and not days.\n\nReference · Harrison 22e, Chs. 360 and 363, pp. 2782–2783, 2810."
+        "text": "\nTrap: Immediate-type hypersensitivity tempts because it is the reaction seen in ordinary allergy skin testing, but it is driven by antibody and appears within minutes and not days.\n\nReference · Harrison 22e, Chs. 360 and 363, pp. 2782–2783, 2810; World Allergy Organization position paper on allergy diagnostics, 2020; Rodríguez-Pérez et al., Int J Mol Sci, 2023."
       }
     ]
   },
@@ -371602,7 +371656,7 @@
     "id": "pq-81195db5950f781b",
     "sourceIndex": 6753,
     "kind": "practice",
-    "q": "A 57-year-old man with a known history of congestive heart failure presents to the emergency department with increasing dyspnea and lower extremity edema. On examination he has an elevated jugular venous pressure and bilateral lower extremity pitting edema. He also has increased dullness to percussion, decreased tactile fremitus, and diminished breath sounds at his right base. Chest radiograph reveals a moderate right pleural effusion, a small left pleural effusion, and pulmonary vascular congestion. He is afebrile and denies any chest discomfort. His breathing improves with IV furosemide. Pleural fluid analysis from a right-sided thoracentesis reveals a pH of 7.42, lactate dehydrogenase of 280, pleural fluid protein of 4 mg/dL, and serum protein of 7.5 mg/dL. Based on these results, you recommend which of the following?",
+    "q": "A 57-year-old man with a known history of congestive heart failure presents to the emergency department with increasing dyspnea and lower extremity edema. On examination he has an elevated jugular venous pressure and bilateral lower extremity pitting edema. He also has increased dullness to percussion, decreased tactile fremitus, and diminished breath sounds at his right base. Chest radiograph reveals a moderate right pleural effusion, a small left pleural effusion, and pulmonary vascular congestion. He is afebrile and denies any chest discomfort. His breathing improves with IV furosemide. Pleural fluid analysis from a right-sided thoracentesis reveals a pH of 7.42, lactate dehydrogenase of 280, pleural fluid protein of 4 g/dL, and serum protein of 7.5 g/dL. Based on these results, you recommend which of the following?",
     "o": [
       "Continued management for congestive heart failure; the effusion is likely a transudate that has been misclassified as an exudate.",
       "IV antibiotics for possible pneumonia and parapneumonic effusion.",
@@ -371698,7 +371752,16 @@
       {
         "text": "\nTrap: Thoracoscopy and pleural biopsy to exclude malignancy or tuberculosis tempts because a true exudate needs further tests for its cause, but this one is a mislabeled transudate in a patient who is improving.\n\nReference · Harrison 22e, Ch. 305, pp. 2267–2268, 2270."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 305",
+      "locator": "pp. 2267–2268, 2270",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-ece7edd2f504ada9",
@@ -372660,7 +372723,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
     "ref": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
-    "explanation": "**A sudden severe headache on exertion with a stiff neck and vomiting must be investigated as subarachnoid hemorrhage. If the scan does not show it, lumbar puncture looks for blood or its yellow breakdown pigment.** The absence of focal signs is typical of aneurysm rupture.\n\n**A. A head computed tomography scan will likely be unrevealing.** More than 95% of cases have enough blood to be seen on a high-quality noncontrast scan within 72 hours, so the scan is likely to show the cause.\n**B. She probably has meningitis and needs urgent antibiotics, neuroimaging, and a lumbar puncture.** Meningitis is suggested by a severe headache with a stiff neck and fever. She is at 37.3°C, and an abrupt onset during exertion fits hemorrhage better.\n**C. The lack of significant hypertension probably means that this is not related to a vascular issue.** The feature that matters most is sudden onset, not blood pressure. Apart from head trauma, the most common cause is rupture of a saccular aneurysm, which is a vascular lesion.\n**D. This is most likely a thunderclap headache and should be managed with analgesics.** Thunderclap headache is a migraine variant that imitates this hemorrhage. It can be accepted only after a definitive workup for aneurysm, so analgesics alone are unsafe.\n**E. Xanthochromia on a lumbar puncture would suggest the presence of blood in the cerebrospinal fluid from a subarachnoid hemorrhage.** Red cells break down and their hemoglobin is converted to bilirubin, which stains the fluid yellow within 6 to 12 hours. The color peaks at 48 hours and lasts 1 to 4 weeks.\n\nTrap: A thunderclap headache managed with analgesics tempts because she has no focal deficit, but sudden headache without focal signs is the hallmark of aneurysm rupture and has to be excluded first.\n\nReference · Harrison 22e, Chs. 17 and 440, pp. 114, 3457–3459.",
+    "explanation": "**A sudden severe headache on exertion with a stiff neck and vomiting must be investigated as subarachnoid hemorrhage. If the scan does not show it, lumbar puncture looks for blood or its yellow breakdown pigment.** The absence of focal signs is typical of aneurysm rupture.\n\n**A. A head computed tomography scan will likely be unrevealing.** More than 95% of cases have enough blood to be seen on a high-quality noncontrast scan within 72 hours, so the scan is likely to show the cause.\n**B. She probably has meningitis and needs urgent antibiotics, neuroimaging, and a lumbar puncture.** Meningitis is suggested by a severe headache with a stiff neck and fever. She is at 37.3°C, and an abrupt onset during exertion fits hemorrhage better.\n**C. The lack of significant hypertension probably means that this is not related to a vascular issue.** The feature that matters most is sudden onset, not blood pressure. Apart from head trauma, the most common cause is rupture of a saccular aneurysm, which is a vascular lesion.\n**D. This is most likely a thunderclap headache and should be managed with analgesics.** Her headache is a thunderclap headache by definition; a benign primary thunderclap headache can be accepted only after subarachnoid hemorrhage has been excluded by scan and lumbar puncture, so analgesics alone are unsafe.\n**E. Xanthochromia on a lumbar puncture would suggest the presence of blood in the cerebrospinal fluid from a subarachnoid hemorrhage.** Red cells break down and their hemoglobin is converted to bilirubin, which stains the fluid yellow within 6 to 12 hours. The color peaks at 48 hours and lasts 1 to 4 weeks.\n\nTrap: A thunderclap headache managed with analgesics tempts because the name fits her sudden onset and she has no focal deficit, but sudden headache without focal signs is the hallmark of aneurysm rupture, which has to be excluded first.\n\nReference · Harrison 22e, Chs. 17, 440 and 441, pp. 114, 3457–3459, 3474.",
     "images": [],
     "topic": 20,
     "law": false,
@@ -372699,7 +372762,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". This is most likely a thunderclap headache and should be managed with analgesics.** Thunderclap headache is a migraine variant that imitates this hemorrhage. It can be accepted only after a definitive workup for aneurysm, so analgesics alone are unsafe."
+          "body": ". This is most likely a thunderclap headache and should be managed with analgesics.** Her headache is a thunderclap headache by definition; a benign primary thunderclap headache can be accepted only after subarachnoid hemorrhage has been excluded by scan and lumbar puncture, so analgesics alone are unsafe."
         }
       ],
       [
@@ -372739,7 +372802,7 @@
         ]
       },
       {
-        "text": "\nTrap: A thunderclap headache managed with analgesics tempts because she has no focal deficit, but sudden headache without focal signs is the hallmark of aneurysm rupture and has to be excluded first.\n\nReference · Harrison 22e, Chs. 17 and 440, pp. 114, 3457–3459."
+        "text": "\nTrap: A thunderclap headache managed with analgesics tempts because the name fits her sudden onset and she has no focal deficit, but sudden headache without focal signs is the hallmark of aneurysm rupture, which has to be excluded first.\n\nReference · Harrison 22e, Chs. 17, 440 and 441, pp. 114, 3457–3459, 3474."
       }
     ],
     "sourceChecked": {
@@ -372989,7 +373052,7 @@
     "id": "pq-1670cde551234f06",
     "sourceIndex": 6773,
     "kind": "practice",
-    "q": "A 44-year-old woman with acquired immunodeficiency syndrome has acute hypoxemic respiratory failure due to *Pneumocystis jiroveci*. She is intubated and mechanically ventilated with the following settings: assist control, tidal volume 350 mL (6 mL/kg ideal body weight), fraction of inspired oxygen (FiO₂) 1.0, respiratory rate 28 breaths/min, and positive end-expiratory pressure 12 cmH₂O. Her arterial blood gas values on these settings are as follows: pH 7.28, partial pressure of arterial oxygen (PaO₂) 68 mmHg, and partial pressure of arterial carbon dioxide (PaCO₂) 64 mmHg. Her inspiratory plateau pressure is 26 cmH₂O. You are called acutely to the bedside when her blood pressure abruptly drops to 70/40 mmHg. At the same time, the high-pressure alarms on the ventilator begin to alarm with peak airway pressures now registering at 55 cmH₂O. Breath sounds are inaudible on the right side and are clear on the left. What is the best course of action at this time?",
+    "q": "A 44-year-old woman with acquired immunodeficiency syndrome has acute hypoxemic respiratory failure due to *Pneumocystis jirovecii*. She is intubated and mechanically ventilated with the following settings: assist control, tidal volume 350 mL (6 mL/kg ideal body weight), fraction of inspired oxygen (FiO₂) 1.0, respiratory rate 28 breaths/min, and positive end-expiratory pressure 12 cmH₂O. Her arterial blood gas values on these settings are as follows: pH 7.28, partial pressure of arterial oxygen (PaO₂) 68 mmHg, and partial pressure of arterial carbon dioxide (PaCO₂) 64 mmHg. Her inspiratory plateau pressure is 26 cmH₂O. You are called acutely to the bedside when her blood pressure abruptly drops to 70/40 mmHg. At the same time, the high-pressure alarms on the ventilator begin to alarm with peak airway pressures now registering at 55 cmH₂O. Breath sounds are inaudible on the right side and are clear on the left. What is the best course of action at this time?",
     "o": [
       "Administer a fluid bolus to improve venous return.",
       "Disconnect the patient from the ventilator to allow a full exhalation.",
@@ -373093,7 +373156,7 @@
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 305 and 311",
       "locator": "pp. 2271, 2295–2296",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:37:03+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -373901,7 +373964,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 296, Disturbances of Respiratory Function",
     "ref": "Harrison 22e review question · Harrison ch. 296, Disturbances of Respiratory Function",
-    "explanation": "**Severe hypoxemia that persists on pure oxygen is caused by shunt, in which blood passes through alveoli that receive no ventilation.** In multilobar pneumonia the alveoli are flooded, so extra inspired oxygen never reaches the blood flowing past them.\n\n**A. Hypoventilation alone.** Hypoventilation means an arterial carbon dioxide pressure above 40 mmHg. Hers is 32 mmHg, so she is hyperventilating and her low pH is from a metabolic acidosis.\n**B. Hypoventilation and ventilation-perfusion mismatch.** The arterial carbon dioxide pressure of 32 mmHg rules out the hypoventilation half of this choice. Mismatch alone usually responds to oxygen.\n**C. Shunt.** Her arterial oxygen pressure is only 54 mmHg on an inspired oxygen fraction of 1.0. Raising inspired oxygen cannot help alveoli that are perfused but not ventilated.\n**D. Ventilation-perfusion mismatch.** Poorly ventilated alveoli still take in some gas, so supplemental oxygen raises the arterial oxygen pressure. Her lack of response to pure oxygen points to alveoli with no ventilation.\n\nTrap: Ventilation-perfusion mismatch tempts because it is the more common cause of hypoxemia in lung disease, but it typically corrects with supplemental oxygen and hers did not.\n\nReference · Harrison 22e, Chs. 296 and 311, pp. 2204, 2294.",
+    "explanation": "**Severe hypoxemia that persists on pure oxygen is caused by shunt, in which blood passes through alveoli that receive no ventilation.** In multilobar pneumonia the alveoli are flooded, so extra inspired oxygen never reaches the blood flowing past them.\n\n**A. Hypoventilation alone.** Hypoventilation means a raised arterial carbon dioxide pressure, 45 mmHg or above. Hers is 32 mmHg, so she is hyperventilating and her low pH is from a metabolic acidosis.\n**B. Hypoventilation and ventilation-perfusion mismatch.** The arterial carbon dioxide pressure of 32 mmHg rules out the hypoventilation half of this choice. Mismatch alone usually responds to oxygen.\n**C. Shunt.** Her arterial oxygen pressure is only 54 mmHg on an inspired oxygen fraction of 1.0. Raising inspired oxygen cannot help alveoli that are perfused but not ventilated.\n**D. Ventilation-perfusion mismatch.** Poorly ventilated alveoli still take in some gas, so supplemental oxygen raises the arterial oxygen pressure. Her lack of response to pure oxygen points to alveoli with no ventilation.\n\nTrap: Ventilation-perfusion mismatch tempts because it is the more common cause of hypoxemia in lung disease, but it typically corrects with supplemental oxygen and hers did not.\n\nReference · Harrison 22e, Chs. 296, 307 and 311, pp. 2204, 2274, 2294.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -373918,7 +373981,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypoventilation alone.** Hypoventilation means an arterial carbon dioxide pressure above 40 mmHg. Hers is 32 mmHg, so she is hyperventilating and her low pH is from a metabolic acidosis."
+          "body": ". Hypoventilation alone.** Hypoventilation means a raised arterial carbon dioxide pressure, 45 mmHg or above. Hers is 32 mmHg, so she is hyperventilating and her low pH is from a metabolic acidosis."
         }
       ],
       [
@@ -373968,7 +374031,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ventilation-perfusion mismatch tempts because it is the more common cause of hypoxemia in lung disease, but it typically corrects with supplemental oxygen and hers did not.\n\nReference · Harrison 22e, Chs. 296 and 311, pp. 2204, 2294."
+        "text": "\nTrap: Ventilation-perfusion mismatch tempts because it is the more common cause of hypoxemia in lung disease, but it typically corrects with supplemental oxygen and hers did not.\n\nReference · Harrison 22e, Chs. 296, 307 and 311, pp. 2204, 2274, 2294."
       }
     ]
   },
@@ -374307,7 +374370,7 @@
     "o": [
       "Early use of paralytic agents",
       "Fluid restriction",
-      "Glucocorticoids",
+      "High-frequency oscillatory ventilation",
       "Low tidal volume ventilation",
       "Prone positioning"
     ],
@@ -374319,7 +374382,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 312, Acute Respiratory Distress Syndrome",
     "ref": "Harrison 22e review question · Harrison ch. 312, Acute Respiratory Distress Syndrome",
-    "explanation": "**Glucocorticoids are the measure here without supporting evidence in acute respiratory distress syndrome, and routine use is not recommended.** Low-dose hydrocortisone is considered only for conditions that often accompany it, namely septic shock with refractory hypotension and severe community-acquired pneumonia.\n\n**A. Early use of paralytic agents.** One randomized trial of 48 hours of early paralysis in severe disease showed better survival and more ventilator-free days. A later trial did not confirm this, so it is now used selectively, mainly when the patient fights the ventilator despite sedation.\n**B. Fluid restriction.** Keeping left atrial filling pressure low limits lung edema and shortens both the intensive care stay and the time on the ventilator. The limits are hypotension and poor organ perfusion.\n**C. Glucocorticoids.** They have been tried in both early and late disease to reduce lung inflammation, and few studies have shown any significant mortality benefit.\n**D. Low tidal volume ventilation.** Using 6 mL/kg of predicted body weight instead of 12 mL/kg lowered mortality from 40% to 31%. This is the best-supported treatment.\n**E. Prone positioning.** Early prone positioning in severe disease lowered 28-day mortality from 32.8% to 16.0%. It needs an experienced team because turning can dislodge tubes and lines.\n\nTrap: Early use of paralytic agents tempts because a later trial found no mortality benefit, but an earlier randomized trial did show better survival, which steroids lack.\n\nReference · Harrison 22e, Ch. 312, pp. 2302–2303, Table 312-3.",
+    "explanation": "**High-frequency oscillatory ventilation is the measure here without evidence of benefit in acute respiratory distress syndrome, and it may raise mortality.** It is not recommended, and standard ventilation with low tidal volumes remains the basis of care.\n\n**A. Early use of paralytic agents.** One randomized trial of 48 hours of early paralysis in severe disease showed better survival and more ventilator-free days. A later trial did not confirm this, so it is now used selectively, mainly when the patient fights the ventilator despite sedation.\n**B. Fluid restriction.** Keeping left atrial filling pressure low limits lung edema and shortens both the intensive care stay and the time on the ventilator. The limits are hypotension and poor organ perfusion.\n**C. High-frequency oscillatory ventilation.** It was meant to reduce ventilator injury, but two large randomized trials in adults showed no survival benefit. In one of them hospital mortality was higher, 47% compared with 35% on low tidal volume ventilation.\n**D. Low tidal volume ventilation.** Using 6 mL/kg of predicted body weight instead of 12 mL/kg lowered mortality from 40% to 31%. This is the best-supported treatment.\n**E. Prone positioning.** Early prone positioning in severe disease lowered 28-day mortality from 32.8% to 16.0%. It needs an experienced team because turning can dislodge tubes and lines.\n\nTrap: Early use of paralytic agents tempts because a later trial found no mortality benefit, but an earlier randomized trial did show better survival, while the large trials of high-frequency oscillatory ventilation showed no benefit or higher mortality.\n\nCurrent practice: Dexamethasone started early in moderate to severe disease now has trial support: it shortened ventilation and lowered mortality in a randomized trial (Lancet Respiratory Medicine, 2020). Harrison's textbook (2025) still does not support routine glucocorticoids.\n\nReference · Harrison 22e, Ch. 312, pp. 2302–2303, Table 312-3; Ferguson et al., N Engl J Med, 2013; Young et al., N Engl J Med, 2013; Villar et al., Lancet Respir Med, 2020.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -374351,7 +374414,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Glucocorticoids.** They have been tried in both early and late disease to reduce lung inflammation, and few studies have shown any significant mortality benefit."
+          "body": ". High-frequency oscillatory ventilation.** It was meant to reduce ventilator injury, but two large randomized trials in adults showed no survival benefit. In one of them hospital mortality was higher, 47% compared with 35% on low tidal volume ventilation."
         }
       ],
       [
@@ -374371,7 +374434,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Glucocorticoids are the measure here without supporting evidence in acute respiratory distress syndrome, and routine use is not recommended.** Low-dose hydrocortisone is considered only for conditions that often accompany it, namely septic shock with refractory hypotension and severe community-acquired pneumonia.\n"
+        "text": "**High-frequency oscillatory ventilation is the measure here without evidence of benefit in acute respiratory distress syndrome, and it may raise mortality.** It is not recommended, and standard ventilation with low tidal volumes remains the basis of care.\n"
       },
       {
         "options": [
@@ -374398,16 +374461,16 @@
         ]
       },
       {
-        "text": "\nTrap: Early use of paralytic agents tempts because a later trial found no mortality benefit, but an earlier randomized trial did show better survival, which steroids lack.\n\nReference · Harrison 22e, Ch. 312, pp. 2302–2303, Table 312-3."
+        "text": "\nTrap: Early use of paralytic agents tempts because a later trial found no mortality benefit, but an earlier randomized trial did show better survival, while the large trials of high-frequency oscillatory ventilation showed no benefit or higher mortality.\n\nCurrent practice: Dexamethasone started early in moderate to severe disease now has trial support: it shortened ventilation and lowered mortality in a randomized trial (Lancet Respiratory Medicine, 2020). Harrison's textbook (2025) still does not support routine glucocorticoids.\n\nReference · Harrison 22e, Ch. 312, pp. 2302–2303, Table 312-3; Ferguson et al., N Engl J Med, 2013; Young et al., N Engl J Med, 2013; Villar et al., Lancet Respir Med, 2020."
       }
     ],
     "sourceChecked": {
       "release": "v763",
       "route": "redo1p-h3",
-      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 312",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 312; Ferguson et al., N Engl J Med, 2013; Young et al., N Engl J Med, 2013; Villar et al., Lancet Respir Med, 2020",
       "locator": "pp. 2302–2303, Table 312-3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T10:37:04+00:00"
+      "changedAt": "2026-12-14T11:22:46+00:00"
     }
   },
   {
@@ -374463,7 +374526,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 311, Approach to the Patient with Critical Illness",
     "ref": "Harrison 22e review question · Harrison ch. 311, Approach to the Patient with Critical Illness",
-    "explanation": "**Brain death is established at the bedside: deep coma, no brainstem reflexes and apnea, from a known irreversible cause, after confounders are excluded.** He has all the clinical signs, so the remaining step is to exclude confounders and show that the signs are sustained.\n\n**A. Administer naloxone to exclude opioid intoxication.** Naloxone is for suspected opioid overdose, which gives pinpoint pupils. His pupils are dilated, his toxicology screen is negative and the hemorrhage explains the coma.\n**B. Initiate withdrawal of life support without further evaluation.** The ventilator can be disconnected once brain death has been properly determined. Stopping before the determination is complete skips a required safeguard.\n**C. Obtain computed tomography (CT) perfusion imaging.** Blood flow studies are for an uncertain cause of coma or when a confirmatory test is wanted, and his cause is known. The usual ones are radionuclide scanning, cerebral angiography and transcranial Doppler, not computed tomography perfusion.\n**D. Perform CT angiography of the cerebral vessels.** Showing absent cerebral blood flow is an optional confirmation and does not replace the clinical examination. Here the cause is clear and the bedside tests can be completed.\n**E. Repeat neurologic examination after ensuring no confounding factors.** Sedatives, hypothermia, hypoxemia, neuromuscular blockade and severe hypotension must be ruled out. Some centers also observe for a short period between two examiners' tests to show that the signs persist.\n\nTrap: Angiography of the cerebral vessels tempts because absent brain blood flow supports the diagnosis, but it is optional when the cause is known and the clinical tests can be done.\n\nReference · Harrison 22e, Chs. 30 and 311, pp. 189, 192, 2298–2299.",
+    "explanation": "**Brain death is established at the bedside: deep coma, no brainstem reflexes and apnea, from a known irreversible cause, after confounders are excluded.** He has all the clinical signs, so the remaining step is to exclude confounders and show that the signs are sustained.\n\n**A. Administer naloxone to exclude opioid intoxication.** Naloxone is for suspected opioid overdose, which gives pinpoint pupils. His pupils are dilated, his toxicology screen is negative and the hemorrhage explains the coma.\n**B. Initiate withdrawal of life support without further evaluation.** The ventilator can be disconnected once brain death has been properly determined. Stopping before the determination is complete skips a required safeguard.\n**C. Obtain computed tomography (CT) perfusion imaging.** Blood flow studies are for an uncertain cause of coma or when a confirmatory test is wanted, and his cause is known. The usual ones are radionuclide scanning, cerebral angiography and transcranial Doppler, not computed tomography perfusion.\n**D. Perform CT angiography of the cerebral vessels.** By the clinical standard, showing absent cerebral blood flow is an optional confirmation and does not replace the clinical examination. Here the cause is clear and the bedside tests can be completed.\n**E. Repeat neurologic examination after ensuring no confounding factors.** Sedatives, hypothermia, hypoxemia, neuromuscular blockade and severe hypotension must be ruled out. Some centers also observe for a short period between two examiners' tests to show that the signs persist.\n\nTrap: Angiography of the cerebral vessels tempts because absent brain blood flow supports the diagnosis, but by the clinical standard it is optional when the cause is known and the clinical tests can be done.\n\nCurrent practice: In Israel, the Brain-Respiratory Death Act, 2008, and Ministry of Health Director General circular 27/2009 require an instrumental confirmatory test in every determination, in addition to the clinical examination and the apnea test. One test from a fixed list is enough, and the list includes transcranial Doppler and computed tomography angiography. In Israel this patient would therefore also need such a test before brain death is declared.\n\nReference · Harrison 22e, Chs. 30 and 311, pp. 189, 192, 2298–2299; Israel, Brain-Respiratory Death Act, 2008; Israel Ministry of Health, Director General circular 27/2009, 2009.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -374502,7 +374565,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Perform CT angiography of the cerebral vessels.** Showing absent cerebral blood flow is an optional confirmation and does not replace the clinical examination. Here the cause is clear and the bedside tests can be completed."
+          "body": ". Perform CT angiography of the cerebral vessels.** By the clinical standard, showing absent cerebral blood flow is an optional confirmation and does not replace the clinical examination. Here the cause is clear and the bedside tests can be completed."
         }
       ],
       [
@@ -374542,7 +374605,7 @@
         ]
       },
       {
-        "text": "\nTrap: Angiography of the cerebral vessels tempts because absent brain blood flow supports the diagnosis, but it is optional when the cause is known and the clinical tests can be done.\n\nReference · Harrison 22e, Chs. 30 and 311, pp. 189, 192, 2298–2299."
+        "text": "\nTrap: Angiography of the cerebral vessels tempts because absent brain blood flow supports the diagnosis, but by the clinical standard it is optional when the cause is known and the clinical tests can be done.\n\nCurrent practice: In Israel, the Brain-Respiratory Death Act, 2008, and Ministry of Health Director General circular 27/2009 require an instrumental confirmatory test in every determination, in addition to the clinical examination and the apnea test. One test from a fixed list is enough, and the list includes transcranial Doppler and computed tomography angiography. In Israel this patient would therefore also need such a test before brain death is declared.\n\nReference · Harrison 22e, Chs. 30 and 311, pp. 189, 192, 2298–2299; Israel, Brain-Respiratory Death Act, 2008; Israel Ministry of Health, Director General circular 27/2009, 2009."
       }
     ],
     "sourceChecked": {
@@ -374763,7 +374826,7 @@
     "id": "pq-0566a8c4bada6fa5",
     "sourceIndex": 6802,
     "kind": "practice",
-    "q": "A 56-year-old woman is admitted to the intensive care unit (ICU) with a thunderclap headache and a rupture of an aneurysm of the anterior cerebral artery. She is treated with endovascular coiling. On admission to the ICU, she was originally intubated and sedated. Over the course of 4 days, she is extubated but continues to demonstrate right hemiparesis and aphasia. Seven days after her presentation, she abruptly declines with alert mental status and marked worsening of her hemiparesis. A head CT is performed urgently and does not show any progression of bleeding or widening of the ventricles. She has been on nimodipine 60 mg every 4 hours since presentation.\n\nWhat treatment would you recommend for the patient at this time?",
+    "q": "A 56-year-old woman is admitted to the intensive care unit (ICU) with a thunderclap headache and a rupture of an aneurysm of the anterior cerebral artery. She is treated with endovascular coiling. On admission to the ICU, she was originally intubated and sedated. Over the course of 4 days, she is extubated but continues to demonstrate right hemiparesis and aphasia. Seven days after her presentation, she abruptly declines with altered mental status and marked worsening of her hemiparesis. A head CT is performed urgently and does not show any progression of bleeding or widening of the ventricles. She has been on nimodipine 60 mg every 4 hours since presentation.\n\nWhat treatment would you recommend for the patient at this time?",
     "o": [
       "Consult neurosurgery for clipping of the aneurysm",
       "Free water restriction",
@@ -374779,7 +374842,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
     "ref": "Harrison 22e review question · Harrison ch. 440, Subarachnoid Hemorrhage",
-    "explanation": "**New focal decline about 7 days after subarachnoid hemorrhage, with no new blood or larger ventricles, is delayed cerebral ischemia from vasospasm. The treatment is to raise cerebral perfusion pressure, with angioplasty if that fails.** She is already on nimodipine, so treatment has to be stepped up.\n\n**A. Consult neurosurgery for clipping of the aneurysm.** Clipping or coiling prevents rebleeding. Her aneurysm has already been coiled and the scan shows no new blood, so closing it again would not restore flow.\n**B. Free water restriction.** This is contraindicated after subarachnoid hemorrhage when delayed ischemia is a risk. It can cause hypovolemia and hypotension, which bring on ischemia.\n**C. Placement of a ventriculostomy.** Ventricular drainage treats hydrocephalus and raised intracranial pressure. Her ventricles have not widened.\n**D. Intubation with hyperventilation and treatment with mannitol.** Mannitol is for raised intracranial pressure from severe brain swelling. Her scan shows no new bleeding or hydrocephalus, and her deficit comes from too little blood flow.\n**E. IV norepinephrine and consultation for percutaneous transluminal angioplasty.** A vasopressor raises arterial pressure and so cerebral perfusion, which is safer now that the aneurysm is secured. If ischemia persists, angioplasty widens the artery and its effect appears permanent.\n\nTrap: Placement of a ventriculostomy tempts because hydrocephalus also causes decline after this hemorrhage, but her ventricles are not wider and the change is focal.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461.",
+    "explanation": "**New focal decline about 7 days after subarachnoid hemorrhage, with no new blood or larger ventricles, is delayed cerebral ischemia from vasospasm. The treatment is to raise cerebral perfusion pressure, with angioplasty if that fails.** She is already on nimodipine, so treatment has to be stepped up.\n\n**A. Consult neurosurgery for clipping of the aneurysm.** Clipping or coiling prevents rebleeding. Her aneurysm has already been coiled and the scan shows no new blood, so closing it again would not restore flow.\n**B. Free water restriction.** This is contraindicated after subarachnoid hemorrhage when delayed ischemia is a risk. It can cause hypovolemia and hypotension, which bring on ischemia.\n**C. Placement of a ventriculostomy.** Ventricular drainage treats hydrocephalus and raised intracranial pressure. Her ventricles have not widened.\n**D. Intubation with hyperventilation and treatment with mannitol.** Mannitol is for raised intracranial pressure from severe brain swelling, but her scan shows no new bleeding or hydrocephalus and her deficit comes from too little blood flow. Hyperventilation constricts the cerebral arteries and would deepen the ischemia that vasospasm is already causing.\n**E. IV norepinephrine and consultation for percutaneous transluminal angioplasty.** A vasopressor raises arterial pressure and so cerebral perfusion, which is safer now that the aneurysm is secured. If ischemia persists, angioplasty widens the artery and its effect appears permanent.\n\nTrap: Placement of a ventriculostomy tempts because hydrocephalus also causes decline after this hemorrhage, but her ventricles are not wider and the change is focal.\n\nReference · Harrison 22e, Chs. 318 and 440, pp. 2345, 3459–3461.",
     "images": [],
     "topic": 20,
     "law": false,
@@ -374817,7 +374880,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intubation with hyperventilation and treatment with mannitol.** Mannitol is for raised intracranial pressure from severe brain swelling. Her scan shows no new bleeding or hydrocephalus, and her deficit comes from too little blood flow."
+          "body": ". Intubation with hyperventilation and treatment with mannitol.** Mannitol is for raised intracranial pressure from severe brain swelling, but her scan shows no new bleeding or hydrocephalus and her deficit comes from too little blood flow. Hyperventilation constricts the cerebral arteries and would deepen the ischemia that vasospasm is already causing."
         }
       ],
       [
@@ -374857,9 +374920,18 @@
         ]
       },
       {
-        "text": "\nTrap: Placement of a ventriculostomy tempts because hydrocephalus also causes decline after this hemorrhage, but her ventricles are not wider and the change is focal.\n\nReference · Harrison 22e, Ch. 440, pp. 3459–3461."
+        "text": "\nTrap: Placement of a ventriculostomy tempts because hydrocephalus also causes decline after this hemorrhage, but her ventricles are not wider and the change is focal.\n\nReference · Harrison 22e, Chs. 318 and 440, pp. 2345, 3459–3461."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 318 and 440",
+      "locator": "pp. 2345, 3459–3461",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-c71d9c02fa0fe965",
@@ -375200,7 +375272,7 @@
     "id": "pq-f5463be9692e335c",
     "sourceIndex": 6809,
     "kind": "practice",
-    "q": "A 56-year-old woman is admitted to the intensive care unit (ICU) with a thunderclap headache and a rupture of an aneurysm of the anterior cerebral artery. She is treated with endovascular coiling. On admission to the ICU, she was originally intubated and sedated. Over the course of 4 days, she is extubated but continues to demonstrate right hemiparesis and aphasia. Seven days after her presentation, she abruptly declines with alert mental status and marked worsening of her hemiparesis. A head CT is performed urgently and does not show any progression of bleeding or widening of the ventricles. She has been on nimodipine 60 mg every 4 hours since presentation. What is the most likely diagnosis for her worsened condition?",
+    "q": "A 56-year-old woman is admitted to the intensive care unit (ICU) with a thunderclap headache and a rupture of an aneurysm of the anterior cerebral artery. She is treated with endovascular coiling. On admission to the ICU, she was originally intubated and sedated. Over the course of 4 days, she is extubated but continues to demonstrate right hemiparesis and aphasia. Seven days after her presentation, she abruptly declines with altered mental status and marked worsening of her hemiparesis. A head CT is performed urgently and does not show any progression of bleeding or widening of the ventricles. She has been on nimodipine 60 mg every 4 hours since presentation. What is the most likely diagnosis for her worsened condition?",
     "o": [
       "Cerebral edema",
       "Hydrocephalus",
@@ -375296,7 +375368,16 @@
       {
         "text": "\nTrap: Rerupture of the coiled aneurysm tempts because its peak is also in the first week, but early coiling removes most of that risk and the scan shows no further bleeding.\n\nReference · Harrison 22e, Ch. 440, pp. 3459, 3461."
       }
-    ]
+    ],
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "v763",
+      "route": "redo1p-h3",
+      "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 440",
+      "locator": "pp. 3459, 3461",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-14T11:22:46+00:00"
+    }
   },
   {
     "id": "pq-172df9966041cfea",
