@@ -113,9 +113,9 @@ Long-term PPIs roughly **double the risk** of *Clostridioides difficile* and rai
 - Acute interstitial nephritis (AIN)
 - Clopidogrel inhibition via cytochrome P450 2C19 (CYP2C19)
 
-Meta-analyses show no rise in community-acquired pneumonia hospitalization, though Beers 2023 lists pneumonia and gastrointestinal malignancies. Worsening chronic obstructive pulmonary disease (COPD) is not a PPI harm. The 2022 American Gastroenterological Association (AGA) guidance advises **stepping down twice-daily dosing** to once daily. Trial deprescribing when no definitive indication exists, warning of transient rebound acid.
+Meta-analyses show no rise in community-acquired pneumonia hospitalization, though Beers 2023 lists pneumonia and gastrointestinal malignancies. Worsening chronic obstructive pulmonary disease (COPD) is not a PPI harm. In most patients on twice-daily dosing, consider **stepping down** to once daily. Trial deprescribing when no definitive indication exists, warning of transient rebound acid.
 
-Continue long-term PPI therapy when a definitive high-risk indication exists. Key AGA maintenance indications include:
+Continue long-term PPI therapy when a definitive high-risk indication exists. Key maintenance indications include:
 
 - Complicated GERD and Barrett esophagus
 - Eosinophilic esophagitis
@@ -161,7 +161,7 @@ Over 100 medications have been implicated in DIL. Alongside hydralazine and proc
 - Anti-infectives and anti-inflammatory agents: isoniazid, minocycline, sulfasalazine, penicillamine
 - Also linked, though not among the strongest: tumor necrosis factor (TNF) antagonists and interferon-alpha (autoantibodies are common; clinical lupus is uncommon)
 
-<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a></p>
+<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a> (Table 22-1), <a href="?chapter=60#p928">Ch. 60 p. 928</a> (Table 60-8), <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>, <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>, <a href="?chapter=101#p1624">Ch. 101 pp. 1624–1625</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">Targownik et al., Gastroenterology, 2022</a> (stopping PPIs)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1003c2e78dcf195a31c9d5a2,mcq-a542a3a627e208dabd1e6265,mcq-2d928ababba95770cc9cd5c7,mcq-5148c45e20a14edc6b3c205b,mcq-55806966640834d88ff96fbd,mcq-13327a29535d18ffb684c32a,mcq-d9dad11b70ff02c71e9f53e4,mcq-96e73d093ad671f5ad7ae40e">Asked 8x · 2026, 2025, 2022, 2021, 2020</a></p>
 
 ## Prescribing cascades

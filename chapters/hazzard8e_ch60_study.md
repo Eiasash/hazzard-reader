@@ -42,21 +42,6 @@ Nonpharmacologic care is **first-line** for almost all BPSD via **DICE**: **Desc
 
 <div hidden data-study-aid="Early psychotropic exceptions" data-reader-metadata="study-aid"></div>
 
-Table 60-5 (p. 925): supportive care for a patient with dementia, from safety and driving to end-of-life wishes.
-
-**Supportive care for the patient with dementia**
-
-| # | Supportive care |
-|---|---|
-| 1 | Carefully evaluate the patient’s dementia-related needs. |
-| 2 | Provide education about the diagnosis and trajectory of dementia to the patient (if appropriate) and caregiver. |
-| 3 | Manage medical comorbidities: Encourage routine follow-up with primary care, dental, vision, and hearing specialists. Assist with medical decision making. |
-| 4 | Address safety needs, particularly regarding falls, wandering, driving, ability to live alone, environmental hazards (eg, access to weapons, removing items patients may stumble upon), and medication management. Consider obtaining a home safety evaluation and driving evaluation. Encourage the use of monitoring devices. |
-| 5 | Provide comfort and emotional support. |
-| 6 | Provide meaningful activities, stimulation, and socialization. This may be achieved through adult day care, senior centers, and in-home activities. |
-| 7 | Maintain and document wishes for end-of-life care and distribution of finances after death. These should be addressed while individuals still have decision-making capacity. |
-| 8 | Provide quality nursing care in advanced stages. |
-
 Table 60-4 (p. 924): what belongs to each step of DICE (Describe, Investigate, Create, Evaluate).
 
 ![Table 60-4: Describe, Investigate, Create, and Evaluate (DICE) approach (p. 924)](hazzard8e_ch60_table60-4.webp)
@@ -125,9 +110,9 @@ Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antide
 
 ![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
 
-> *[sic — Table 60-9's bupropion row (mild anticholinergic effects, hypotension, high sedation, serotonin syndrome, increased appetite) is contradicted by Harrison's textbook, p. 3666 ("no anticholinergic, sedating, or orthostatic side effects") and by the US label, which lists insomnia, agitation, anxiety, anorexia and dry mouth among the common reactions and warns of raised blood pressure and dose-related seizures. Use formulation-specific dosing and labeling.]* [Bupropion prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=004d8121-59d4-46c4-acb8-b2dd097bf556).
+*[sic — bupropion is not anticholinergic, sedating or hypotensive (Harrison's textbook, p. 3666); it can cause insomnia, agitation and dose-related seizures]*
 
-<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia).</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p928">Hazzard pp. 928–932</a>; <a href="?chapter=60#book-table-60-9">Table 60-9</a>; Banerjee et al., Lancet, 2021 (SYMBAD); Remeron (mirtazapine) label, 2025 (hyponatremia); bupropion label (insomnia, agitation, seizures).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-63bf3798074f1dec36283b45,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Book quirks

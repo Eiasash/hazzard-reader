@@ -108,7 +108,7 @@ Table 46-2 (p. 693): uses and limits of each dressing type, from films to hydrof
 
 ![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
 
-> Note: the table lists hydrogels as absorbing low to moderate drainage; they suit dry or low-exudate wounds, as in the dressing table above.
+> Note: hydrogels suit dry or low-exudate wounds, not moderate drainage.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c42934955cd7ee9c0f7b5a69,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-86d32add6a699a7f5fa6ff43,mcq-d62027de720f4bc81315d771,mcq-c2f3239eca775e444df39c25,mcq-f0cf190da9e686f97d19c9b9">Asked 7x · 2025, 2024, 2023, 2022, 2021</a></p>
@@ -294,7 +294,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 
 <details class="study-self-check" data-check-key="46s:recall-10"><summary>How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?</summary>
 
-<strong>Films (minimal), hydrocolloids/hydrogels (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
+<strong>Hydrogels (dry–low), films (minimal), hydrocolloids (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
 
 </details>
 

@@ -157,7 +157,7 @@ Severe hypothermia carries a mortality above 50%, worse with age and comorbidity
 
 Heat dissipation requires sweating, skin blood flow, and higher cardiac output, which decline with age. During heat waves, mortality rises when poor fitness, immobility, or absent cooling compounds cardiac disease. Anticholinergics can block sweating, diuretics can deplete volume, and neuroleptics carry a rare risk of **neuroleptic malignant syndrome**. Heart failure, diabetes, chronic obstructive pulmonary disease (COPD), and alcoholism add further risk.
 
-Heat exhaustion causes fatigue, weakness, nausea, headache, dizziness, or mild confusion without severe central nervous system (CNS) collapse. Classic **heatstroke** combines core temperature above 40°C (40.5°C in Harrison 22e) with CNS dysfunction. Patients show delirium, seizures, or coma alongside typically hot, dry skin.
+Heat exhaustion causes fatigue, weakness, nausea, headache, dizziness, or mild confusion without severe central nervous system (CNS) collapse. Classic **heatstroke** combines core temperature above 40°C (40.5°C in Harrison's textbook) with CNS dysfunction. Patients show delirium, seizures, or coma alongside typically hot, dry skin.
 
 Immediate care removes excess clothing, cools the skin, and supports circulation. Monitor core temperature closely to prevent cooling overshoot. Assess aspiration risk before offering oral hydration to confused patients.
 
@@ -230,7 +230,7 @@ Hyponatremia in hospitalized or institutionalized adults (up to) | 50% | p. 586
 
 Urine concentration separates extrarenal from renal water loss. Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access. Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg points to osmotic diuresis or diabetes insipidus. Diabetes insipidus is now termed arginine vasopressin deficiency or resistance.
 
-Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison's textbook uses total body water fractions of 50% in women and 60% in men. Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours; Harrison 22e gives the deficit over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
+Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**. Harrison's textbook uses total body water fractions of 50% in women and 60% in men. Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours; Harrison's textbook gives the deficit over 48–72 hours. Adjust fluid rates using serial sodium checks and ongoing losses.
 
 **Initial fluid selection for hypernatremia by clinical presentation**
 

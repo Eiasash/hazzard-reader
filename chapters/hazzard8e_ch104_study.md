@@ -245,8 +245,6 @@ Table 104-1 (p. 1672): first antibiotic choice and key comments for each outpati
 
 > Outpatient CAP prints '2nd gen cephalexin' *[sic — cephalexin is 1st-generation and unsuitable for CAP; the intended oral beta-lactam is a 2nd-generation cephalosporin such as cefuroxime, or 3rd-generation cefpodoxime]*
 
-> Current practice (not the book): fidaxomicin is preferred over oral vancomycin for C. difficile, and nitrofurantoin is avoided at a creatinine clearance below 30 mL/min — IDSA/SHEA focused update, 2021; AGS Beers Criteria, 2023.
-
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · Harrison 22e, pp. 991 (Listeria), 1065–1066 (tissue cultures), 1085 (vancomycin route) · <a href="https://doi.org/10.1093/eurheartj/ehad193">European Society of Cardiology (ESC) endocarditis guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 

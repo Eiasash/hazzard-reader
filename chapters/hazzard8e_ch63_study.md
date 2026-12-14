@@ -30,7 +30,13 @@ Table 63-5 (p. 993): ten neurodegenerative syndromes with their history clues, u
 
 ![Table 63-5: Neurodegenerative disorders (p. 993)](hazzard8e_ch63_table63-5_p993.webp)
 
-> *[Book misprint in bvFTD Underlying Pathology cell: "Tau, TDP-43, less commonly" omits "FUS" (p. 987).] [Row "Logogenic variant": the book's own text (p. 987) gives logopenic.] [lvPPA "poor comprehension": the book's own text (p. 987) specifies impaired syntactic comprehension.] [MSA "T2 pontomedullary hyperintensity": the book's own text (p. 986) and Harrison's textbook (p. 3549) place the hot cross bun sign in the pons.]*
+*[sic — bvFTD pathology: tau, TDP-43 or, less commonly, FUS (p. 987)]*
+
+*[sic — "Logogenic variant" is the logopenic variant (p. 987)]*
+
+*[sic — logopenic variant: impaired syntactic comprehension (p. 987)]*
+
+*[sic — MSA: the hot cross bun sign is in the pons (p. 986)]*
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard p. 981–982</a></p>
 
@@ -68,7 +74,7 @@ Table 63-3 (p. 984): the 2005 McKeith criteria for dementia with Lewy bodies, by
 | Supportive features | Abnormal MIBG scintigraphy |
 | Supportive features | Prominent slow wave activity on EEG with temporal lobe transient sharp waves |
 
-Probable DLB requires two core features or one core feature and at least one suggestive feature. Possible DLB requires one or more suggestive features. *[sic — the book's own text (p. 984) also gives one core feature without suggestive features as possible DLB]* Probable DLB should not be based on suggestive features alone.
+Probable DLB requires two core features or one core feature and at least one suggestive feature. Possible DLB: one core feature alone, or one or more suggestive features without a core feature. Probable DLB should not be based on suggestive features alone.
 
 CT, computed tomography; DLB, dementia with Lewy bodies; EEG, electroencephalogram; MIBG, metaiodobenzylguanidine scintigraphy; MRI, magnetic resonance imaging; PET, positron emission tomography; SPECT, single-photon emission computed tomography.
 
@@ -137,6 +143,8 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 - Prose misprints probable DLB as "1 supportive feature" instead of "1 suggestive feature", and the criteria table lists RBD as suggestive while text counts it among core features.
 - Narrative states DLB research criteria require cognitive symptoms to "predate parkinsonism by 12 months," stricter than the standard 1-year rule (dementia before or within 1 year of parkinsonism = DLB; later = PDD).
+- Table 63-3 gives possible DLB only as one or more suggestive features, whereas the text also accepts one core feature alone (p. 984).
+- Table 63-5 omits FUS from bvFTD pathology, prints "Logogenic" for logopenic and "poor comprehension" for impaired syntactic comprehension, and places the hot cross bun sign of MSA in the pontomedullary region instead of the pons (p. 993).
 
 ## Key numbers
 
