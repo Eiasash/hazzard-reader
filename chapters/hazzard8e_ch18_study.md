@@ -21,7 +21,7 @@ Several clinical and social factors predict rehospitalization. Recognizable pati
 - Prior hospitalization and socioeconomic disadvantage
 - Difficulty with medication or treatment adherence
 
-Poorly managed transitions cause predictable, measurable harms. The table below summarizes the main postdischarge adverse outcomes.
+Poorly managed transitions cause predictable, measurable harms. The main ones are adverse events, uncommunicated test results, medication discrepancies, and early rehospitalization.
 
 **Postdischarge adverse events, frequency, and underlying mechanisms**
 
@@ -30,31 +30,33 @@ Poorly managed transitions cause predictable, measurable harms. The table below 
 | Adverse events within 3 weeks | **19%** (~1 in 5 medical patients); 66% adverse drug events (ADEs), ~1/3 preventable and ~1/3 ameliorable | Over half of avoidable events stem from poor inter-provider communication |
 | Uncommunicated pending tests | **~1/3** of discharged patients; ≥10% actionable | Results never reach the receiving team |
 | Medication discrepancies | **30%–50%** of posthospital patients; causes ED visits, readmission, or death | Incomplete reconciliation or inadequate caregiver preparation |
-| Early 30-day rehospitalization | Often before first outpatient visit; nearly half avoidable per Hazzard (~25% in systematic reviews) | Fragmented follow-up in complex older adults |
+| Early 30-day rehospitalization | Nearly half could be avoided with better transitional care | Fragmented follow-up in complex older adults |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a></p>
+> Current practice (not the book): A systematic review of 34 studies found a median of **27.1%** of hospital readmissions judged avoidable. Estimates ranged from 5% to 79% and mostly rested on subjective criteria, so the true share remains unclear — van Walraven et al., CMAJ, 2011.
+
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares); <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
 ## Post-acute and long-term care clinical continuum
 
-Matching medical acuity, rehabilitation potential, nursing needs, and overnight home support to setting capacity is essential. **Poorly matched placement increases rehospitalization** in both directions. An under-resourced setting risks clinical deterioration and loss of family confidence. An overly intensive setting triggers another handoff via rapid step-down transfer.
+Matching medical acuity, rehabilitation potential, nursing needs, and overnight home support to setting capacity is essential. **Poorly matched placement can raise rehospitalization risk** in both directions. An under-resourced setting risks clinical deterioration and loss of family confidence. An overly intensive setting triggers another handoff via rapid step-down transfer.
 
 **Post-acute and long-term care settings by acuity**
 
-| Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical stay or threshold |
+| Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical patient |
 | --- | --- | --- |
-| Extended complex-care hospital | Multidisciplinary care (e.g. prolonged mechanical ventilation); daily physician visits | ~27 days |
-| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician ≥3 days/week | ≥3 hours/day therapy, 5 days/week; ~12 days |
-| Post-acute nursing ward | 24-hour nursing for major ADL deficits; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | ~14–25 days |
-| Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care for chronic physical or cognitive impairment | ~26 months |
-| Home health care | Intermittent skilled nursing or therapy for homebound patients; no 24-hour custodial care | Visits ≤1/day |
-| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants; minimal licensed nursing; no on-site physician | ~28 months |
-| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU) with 24/7 on-call clinician; no continuous home custodial care | Expected survival ≤6 months; ~72 days |
+| Extended complex-care hospital | Multidisciplinary team; daily physician visits | Clinically complex problems needing extended care (e.g. prolonged mechanical ventilation) |
+| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician visits several days a week | Acute orthopedic or neurologic injury, able to take intense daily therapy |
+| Post-acute nursing ward | 24-hour nursing; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | Major ADL deficits after a hospital stay |
+| Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care | Chronic physical or mental impairment needing regular care not available in the community |
+| Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
+| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training; minimal licensed nursing; no physician on staff | Wide spectrum of needs with little professional nursing on site |
+| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU); nursing or physician on call 24 hours a day, 7 days a week; no custodial care outside the IPU | Terminally ill patients, expected survival 6 months or less |
 
-**How to read the post-acute and LTC acuity continuum**
+**How to read the post-acute and long-term care acuity continuum**
 
-- **High-acuity post-acute (top 3 rows):** complex-care hospital (~27 d, daily physician), intensive inpatient rehab (~12 d, ≥3 h/day therapy 5 d/wk), and post-acute nursing ward (~14–25 d, 24-h nursing with limited therapy).
-- **Chronic & community settings (middle 3 rows):** nursing homes provide 24-h RN/CNA care; home health gives intermittent visits (≤1/day, no 24-h custodial care); assisted living has minimal licensed nursing and no on-site physician.
-- **Hospice & placement rule:** hospice targets ≤6-month prognosis without continuous home custodial care; mismatching acuity in either direction raises rehospitalization.
+- **Top to bottom:** acuity, physician presence and therapy intensity fall from the complex-care hospital (daily physician) through inpatient rehabilitation (intense therapy) and the post-acute nursing ward (24-hour nursing, limited therapy) to the nursing home (24-hour supportive care for chronic impairment).
+- **Community settings:** home health gives intermittent visits without 24-hour custodial care; assisted living has minimal licensed nursing and no physician on staff; hospice has a clinician on call but no continuous custodial care at home.
+- **Placement rule:** match the setting to acuity, therapy needs and overnight support; a mismatch in either direction can raise rehospitalization.
 
 Facility names and funding rules vary widely across countries. Before discharge, verify actual staffing, pharmacy access, equipment, and overnight caregiving.
 
@@ -64,9 +66,9 @@ Facility names and funding rules vary widely across countries. Before discharge,
 
 Three systemic weaknesses turn routine discharges into clinical failures. First, clinicians train mainly on acute wards and lack familiarity with post-acute staffing, pharmacy, and home-care limits. Orders written without understanding receiving-setting capacity often cannot be executed safely after transfer.
 
-Second, **patient and caregiver underpreparation** stems from overwhelming jargon during brief discharge encounters, not insufficient printed pages. Patients feel anxious during short-notice discharges and cannot decode clinician-oriented summaries. Caregivers often feel excluded from decisions, blindsided by unexplained drug changes, and unable to reach a consistent contact.
+Second, **patient and caregiver underpreparation** often reflects overwhelming, complex information in brief discharge teaching rather than too little information. Patients feel anxious during short-notice discharges and struggle with summaries written for clinicians. Caregivers often feel excluded from decisions, blindsided by unexplained drug changes, and unable to reach a consistent contact.
 
-Families frequently do not recognize they are unprepared until a care failure occurs at home. Missed follow-up is then wrongly labeled "noncompliance."
+Families frequently do not recognize they are unprepared until a care failure occurs at home. Missed follow-up may then be wrongly labeled "noncompliance."
 
 ### Inter-provider communication gaps and timing targets
 
@@ -85,11 +87,11 @@ Third, **delayed and incomplete inter-provider communication** leaves receiving 
 
 Modern National Institute for Health and Care Excellence (NICE) guidelines recommend assigning a single **discharge coordinator**. This coordinator anchors accountability across care settings.
 
-<p class="section-sources">Sources: <a href="?chapter=18#p252">Hazzard p. 252–255</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p252">Hazzard p. 252–255</a>; Kripalani et al. 2007; NICE NG27, 2015</p>
 
 ## High-quality transitional care and discharge communication
 
-Multicomponent interventions tailored to individual needs and integrated across sending and receiving teams work best. Engage caregivers early and distinguish **willingness from practical capacity**, especially when delirium, dementia, or acute illness limits retention. Four pillars anchor safe transitions.
+Multicomponent interventions tailored to individual needs and integrated across sending and receiving teams are likely most effective. Engage caregivers early and distinguish **willingness from practical capacity**, especially when delirium, dementia, or acute illness limits retention. Four pillars anchor safe transitions.
 
 First, engage patients and caregivers early to align goals, expectations, and feasibility. Avoid focusing solely on shortening **length of stay (LOS)**.
 
@@ -116,7 +118,7 @@ Many receiving facilities lack on-site pharmacies and central supply. Phone unav
 | Cognition, elimination, and nutrition | Dementia behaviors, safety attendant use, calming strategies; continence, perineal skin, last bowel movement (BM), catheter plan; swallowing, feeding devices, weight |
 | Follow-up and tests | Scheduled appointments (who, when, where, phone) plus all pending and needed laboratory tests |
 
-Fourth, perform **high-quality medication reconciliation** at every care interface. The next section details the required sources and five sequential steps.
+Fourth, perform **high-quality medication reconciliation** at every care interface. It rests on three history sources and five sequential steps.
 
 **Algorithm — safe hospital discharge and inter-team handoff pathway (p. 251–252, 255–257)**
 
@@ -136,7 +138,7 @@ Complete formal medication reconciliation and reinforce learning through early p
 
 Build an accurate preadmission medication history using **three complementary sources**. Combine patient and caregiver interviews, past medical records, and community pharmacy or external provider records.
 
-Document full regimen details and adherence patterns during the interview. Record every element below:
+Document full regimen details and adherence patterns during the interview. Record every one of these elements:
 
 - Exact administration times, prescribers, and dispensing pharmacies
 - Nonoral agents (eye drops, patches, inhalers, suppositories, creams)
@@ -146,7 +148,7 @@ Document full regimen details and adherence patterns during the interview. Recor
 
 ### Five sequential reconciliation steps
 
-Execute **five core steps** in sequence at every care transition. Never skip verification:
+Execute **five core steps** in sequence at every care transition:
 
 1. Build the current medication list.
 2. Build the list of medications to be prescribed.
@@ -154,7 +156,7 @@ Execute **five core steps** in sequence at every care transition. Never skip ver
 4. Make explicit clinical decisions on every discrepancy.
 5. Communicate the unified list to the patient, caregivers, and receiving team while documenting all changes.
 
-To prevent postdischarge drift, World Health Organization (WHO) guidance stresses documenting **stop dates** for temporary inpatient courses. Also specify hold parameters, required monitoring laboratory tests, and temporarily held chronic medications needing outpatient reassessment.
+To prevent postdischarge drift, check every medicine at each transition for its **stop date**, for example a temporary inpatient course. Also check hold parameters, required monitoring laboratory tests, and held medicines that should be restarted.
 
 **Workflow — formal medication reconciliation across care interfaces (p. 257)**
 
@@ -166,11 +168,11 @@ no: Confirm appropriateness of each medication and dose for the receiving settin
 Communicate the unified reconciled medication list to the patient, caregiver, and next clinical team (p. 257)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a>; Harrison 22e (medication review at care transitions)</p>
 
 ## Evidence-based transitional care models
 
-Most proven transitional care programs position **nurses as clinical leaders** within interdisciplinary teams. These programs coordinate medication safety, self-management coaching, and early follow-up. Emerging post-acute clinical decision-support tools also show promise for matching patients to appropriate settings and potentially lowering readmissions.
+Many transitional care programs position **nurses as clinical leaders** within interdisciplinary teams. These programs coordinate medication safety, self-management coaching, and early follow-up. Emerging post-acute clinical decision-support tools also show promise for matching patients to appropriate settings and potentially lowering readmissions.
 
 **Hospital-to-community transitional care models and evidence**
 
@@ -178,9 +180,9 @@ Most proven transitional care programs position **nurses as clinical leaders** w
 | --- | --- | --- |
 | Care Transitions Intervention (CTI) | Transition coach (nurse, social worker, or community health worker); home visits | ~1/3 fewer 30- and 90-day readmissions; durable to 180 days; requires home-visit reach |
 | Transitional Care Model (TCM) | Master's-prepared advanced practice nurses (APNs); home visits | ~1/3 fewer readmissions; fewer 52-week heart failure readmissions; requires home-visit reach |
-| Coordinated-Transitional Care (C-TraC) | Nurse case manager; hospital visits plus intensive phone calls; spaced retrieval | Preliminary ~1/3 fewer 30-day readmissions; reaches remote and cognitively impaired patients; RCT needed |
-| Project Re-Engineered Discharge (RED) | Nurse discharge advocate, booklet, and 2–4 day clinical pharmacist call | Combined 30-day utilization incidence rate ratio (IRR) 0.695 (*P* = 0.009); mean age 49.9 years |
-| Project Better Outcomes for Older Adults through Safe Transitions (BOOST) | 8P risk screen, teach-back, reconciliation, and 72-hour call | 30-day readmissions fell 14.7% to 12.7% across 11 hospitals (*P* = 0.010) |
+| Coordinated-Transitional Care (C-TraC) | Nurse case manager; hospital visits plus intensive phone calls; spaced retrieval | Preliminary ~1/3 fewer 30-day readmissions; reaches remote and cognitively impaired patients; randomized controlled trial needed |
+| Project Re-Engineered Discharge (RED) | Nurse discharge advocate, booklet, and 2–4 day clinical pharmacist call | Fewer 30-day emergency visits but no significant effect on rehospitalization; combined 30-day utilization incidence rate ratio (IRR) 0.695 (*P* = 0.009); mean age 49.9 years |
+| Project Better Outcomes for Older Adults through Safe Transitions (BOOST) | Toolkit (screening for high-risk patients, patient and caregiver education, better communication) with a physician mentor | Pre–post study, 11 hospitals: 30-day readmissions fell from 14.7% to 12.7% (*P* = 0.010; versus control units *P* = 0.054) |
 
 ### Nursing-home transfer reduction (INTERACT)
 
@@ -191,11 +193,11 @@ Nursing-home residents frequently undergo burdensome, potentially avoidable hosp
 - A hospital transfer review tool
 - A standardized transfer form
 
-Observational studies suggest benefit in engaged facilities. Full-time on-site nurse practitioners (NPs) or advanced practice registered nurses (APRNs) were associated with 30% fewer hospitalizations.
+Data suggest the tools can decrease rehospitalizations in engaged facilities that implement them fully. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations.
 
-> Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training alone did not cut hospitalizations** (*P* = 0.25). Readmissions (*P* = 0.36) and ED visits (*P* = 0.83) also stayed unchanged without embedded on-site clinicians.
+> Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training and implementation support alone did not significantly cut hospitalizations** (*P* = 0.25). 30-day readmissions (*P* = 0.36) and ED visits without admission (*P* = 0.83) also did not change significantly — Kane et al., JAMA Intern Med, 2017.
 
-<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; Harrison 22e, p. 3896; Kane et al. 2017; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a></p>
 
 ## Cognitive impairment and end-of-life transitions
 
@@ -213,7 +215,7 @@ Develop longitudinal care plans and dementia-specific advance directives early t
 
 A classic case involved an 87-year-old woman with Alzheimer disease (cognitive score 23/30) needing thickened liquids after pneumonia. At discharge, diet orders were omitted and her **primary care physician (PCP)** was never notified. Staff also made flawed assumptions about teaching and capacity, and she was readmitted 5 days later with aspiration pneumonia. This case underscores the need for reliable order transmission and individualized assessment.
 
-Late-life care transitions are common. Over **80%** experience at least one transition in the last 6 months of life. One-third experience four or more transitions during that period. Persons with dementia undergo more transitions in the last 3 months of life than those without.
+Late-life care transitions are common. Over **80%** experience at least one transition in the last 6 months of life. About one-third experience four or more transitions during that period. Persons with dementia undergo more transitions in the last 3 months of life than those without.
 
 ```chart
 type: bar
@@ -225,8 +227,8 @@ Four or more transitions (approximately) | 33% | p. 260
 Burdensome late-life transfers may not improve quality of life. They include three high-risk patterns:
 
 - Transfers in the last 3 days of life
-- Multiple hospitalizations within 90 days
-- Lost nursing-home continuity
+- Multiple hospitalizations in the last 90 days of life
+- Lost nursing-home continuity after hospitalization in the last 90 days of life
 
 Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV pressure ulcers. Early advance care planning may reduce these avoidable transitions.
 
@@ -234,36 +236,27 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 ## Book quirks
 
-- Hazzard p. 252 prints the hospice expected survival criterion as "<6 months" rather than ≤6 months.
 - Hazzard p. 258 misprints Care Transitions Intervention (CTI) as "Transitions of Care Intervention" and states both CTI and the Transitional Care Model (TCM) use nurse practitioner home visits, whereas CTI uses a transition coach.
 
 ## Key numbers
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≤24 hours | Deliver discharge summary to primary care; patient gets copy | — |
-| 24–72 hours | Postdischarge phone or visit follow-up if at readmission risk (≤24 hours if palliative) | — |
-| 2–4 days | Pharmacist follow-up call after discharge (Project RED) | — |
-| 3 sources | Medication reconciliation: interview, prior records, community pharmacy | — |
-| ≥3 h/day, 5 days/wk | Intensive inpatient rehab therapy; physician ≥3 days/wk (~12-day stay) | — |
-| ~14–25 days | Post-acute nursing ward typical stay; 24-hour nursing | — |
-| ~27 days | Extended complex-care hospital stay; daily physician visits | — |
-| ~26 months | Long-term care nursing home stay; continuous supportive nursing | — |
-| ~28 months | Assisted living stay; minimal nursing, no on-site physician | — |
-| ≤6 months | Hospice survival eligibility prognosis (~72-day typical stay) | — |
-| 19% (≤3 weeks) | Medical patients with postdischarge adverse event (two-thirds drug events) | — |
-| >50% | Avoidable postdischarge adverse events related to poor inter-provider communication | — |
-| 30%–50% | Patients affected by posthospital medication discrepancies | — |
-| ~1/3 (≥10% actionable) | Discharged patients with uncommunicated pending laboratory tests | — |
-| ~25%–50% | Early rehospitalizations considered preventable (Hazzard ~50%; reviews ~25%) | — |
-| ~40% | Higher rehospitalization risk associated with dementia | — |
-| 8P | BOOST readmission risk screen domains (plus teach-back, 72-hour call) | — |
-| ~1/3 fewer | Readmissions cut by CTI/TCM (up to 180 days); preliminary 30-day drop in C-TraC | — |
-| 30% | All-cause hospitalization drop at one INTERACT site with embedded NPs/APRNs | — |
-| >80% | Older adults having ≥1 transition in the last 6 months of life | — |
-| ~1/3 | Older adults having ≥4 transitions in the last 6 months of life | — |
+| 8 physicians/year | Average for older adults with one or more chronic conditions; the patient is often the only link | — |
+| 1 in 5 | Medical patients with an adverse event within 3 weeks of discharge | — |
+| >50% | Avoidable postdischarge events due to poor communication between providers | — |
+| ~1/3 (≥10% actionable) | Patients discharged with pending laboratory tests not passed on | — |
+| 30%–50% | Patients with medication errors or discrepancies after hospital discharge | — |
+| Nearly half | Early rehospitalizations that better transitional care could avoid (current practice: median 27% judged avoidable in a systematic review, range 5%–79%) | — |
+| Up to 30 days | Hospital discharge orders may direct nursing-facility care | — |
+| 3 sources, 5 steps | Medication reconciliation: history sources, then the reconciliation steps | — |
+| ~1/3 fewer | Rehospitalizations with the Care Transitions Intervention (CTI) and Transitional Care Model (TCM), lasting up to 180 days; 30-day drop in Coordinated-Transitional Care (C-TraC) pilot | — |
+| 50 years | Mean age in the Project Re-Engineered Discharge (RED) trial: fewer emergency visits, no significant effect on rehospitalization | — |
+| 30% | Fewer all-cause hospitalizations at one Interventions to Reduce Acute Care Transfers (INTERACT) site with on-site nurse practitioners | — |
+| ~40% | Higher rehospitalization risk with dementia | — |
+| >80%; ~1/3 | Older adults with at least one transition, and with four or more, in the last 6 months of life | — |
 
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–261</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 
 ## Israeli context
 
@@ -318,7 +311,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:7"><summary>What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?</summary>
 
-<strong>Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact</strong>—preventing missed results or dropped chronic therapy. (<a href="?chapter=18#p250">p. 250</a>)
+<strong>Pending test or change rationale, start/stop dates, last dose, responsible reviewer, and contact</strong>—preventing missed results or dropped chronic therapy. (<a href="?chapter=18#p253">p. 253</a>)
 
 </details>
 
@@ -360,13 +353,13 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 <details class="study-self-check" data-check-key="18s:14"><summary>What are the four tools of INTERACT, and what does randomized trial evidence show about implementation?</summary>
 
-<strong>SBAR communication, early warning, transfer review, and transfer form</strong>; RCT training alone did not cut hospitalizations, unlike engaged facilities with embedded NPs (30% drop). (<a href="?chapter=18#p259">p. 259</a>)
+<strong>SBAR communication, early warning, transfer review, and transfer form</strong>; in a randomized trial, training alone did not cut hospitalizations; one site with on-site NPs saw a 30% drop. (<a href="?chapter=18#p259">p. 259</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="18s:15"><summary>What must be addressed during transitions for patients with dementia or nearing the end of life?</summary>
 
-<strong>Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement</strong>; spaced retrieval and advance planning may reduce burdensome transitions. (<a href="?chapter=18#p253">p. 253</a>)
+<strong>Relay baseline cognition, triggers, calming strategies; keep familiar cues/caregivers; include mild-moderate patients; counsel bereavement</strong>; spaced retrieval and advance planning may reduce burdensome transitions. (<a href="?chapter=18#p259">p. 259</a>)
 
 </details>
 
