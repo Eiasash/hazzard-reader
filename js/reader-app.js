@@ -251,6 +251,13 @@ for(const entry of manifestChapters){
   }
 }
 const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrder(String(a.number),String(b.number)));
+// The chapters with a Summary and Questions, in the order Next chapter follows.
+const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
+const summaryChapters=()=>orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===summaryId(c)));
+function nextChapterQuestions(chapter){
+  const list=summaryChapters(),at=list.findIndex(c=>String(c.number)===baseChapterId(chapter)),next=at<0?null:list[at+1];
+  return next?'?chapter='+summaryId(next)+'&view=questions':'';
+}
 // Common Hebrew topic names also used in these chapters’ study pages.
 const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(['2','3','4','5','6','34','62']);
 const chapterSearchNames={'42':'שבריריות','43':'נפילות TUG timed up and go','46':'פצעי לחץ','47':'אי נקיטת שתן urinary incontinence','51':'אוסטאופורוזיס','55':'FIM functional independence measure','76':'אי ספיקת לב','79':'יתר לחץ דם','58':'דליריום CAM confusion assessment method','59':'דמנציה DLB normal pressure hydrocephalus dementia with lewy bodies','61':'פרקינסון','99':'סוכרת','law':'חוק ישראל ברוקדייל','articles':'מאמרים P005 Beers AA IWG VASCOG'};
@@ -363,6 +370,7 @@ function parentDestination(route){
 }
 navBack.onclick=()=>{
   const route=new URLSearchParams(location.search);
+  if(router.finishedSet()){router.leaveSet(parentDestination(route)||'?practice=1');return;}
   const setPrev=!route.has('weakTopic')&&!window.HazzardMCQ?.openedFromList(location.href)&&document.querySelector('#readerViewport:not([hidden]) #mcqViewport.question-run:not([hidden]) .mcq-actions [data-mcq=prev]:not(:disabled)');
   if(setPrev){setPrev.click();return;}
   if(route.has('weakTopic')&&Number(route.get('weakStep')||1)===1){
@@ -4960,11 +4968,11 @@ function chapterNavigation(){
     questions.onclick=()=>openChapter(study,{view:'questions',...(viaPractice?{via:'practice'}:{})});if(currentMode==='questions')questions.setAttribute('aria-current','page');
     modes.append(questions);
   }
-  const sequence=isStudy?orderedChapters.filter(c=>c.number==='articles'||manifestChapters.some(s=>String(s.number)===(c.number==='law'?'laws':c.number+'s'))):orderedChapters;
+  const sequence=isStudy?summaryChapters():orderedChapters;
   if(currentMode==='questions'||copy.dataset.notLoaded)return;
   const next=sequence[sequence.indexOf(chapter)+1];
    HazzardReading.finish(copy,{next,readButton:readingToggle(cid),
-    nextId:next?(isStudy||next.studyOnly?(next.number==='articles'?'articles':next.number==='law'?'laws':next.number+'s'):String(next.number)):''});
+    nextId:next?(isStudy||next.studyOnly?summaryId(next):String(next.number)):''});
 }
 syncTabs();
 // Notebook backups still round-trip legacy opaque values. No timer runs or creates a store.
@@ -5259,7 +5267,7 @@ function mountQuestionView(chapter,readOnlyChapter=false,resumeView=null){
   const mcqCss=document.querySelector('link[href="css/mcq.css"]');if(mcqCss&&mcqCss.media!=='all')mcqCss.media='all';
   const owner=chapter==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'?HazzardSimulation:HazzardMCQ;
   return owner.mount({chapter,readOnlyChapter,resumeView,viewport:$('#readerViewport'),readerScroll,onHeader:setQuestionHeader,
-    resumeTodayBonus,
+    resumeTodayBonus,nextChapterQuestions,
     onShow:()=>{scrollIntentUntil=0;closeStatistics();dismissMarkBar();setHeaderHidden(false)},
     onNotes:()=>{delete chapterHeader.dataset.questionSearch;scrollIntentUntil=0;syncMarkingUI();closeStatistics();setHeaderHidden(false);},openImage:openZoom});
 }
@@ -5828,7 +5836,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(pane==='notebook')modules.push(scripts(['question-data','search-terms','question-explanation','answer-highlight-view']),loadNotebook());
   if(stats||hub||tab==='chapters'||pane==='flashcards')modules.push(scripts(['question-data','chapter-content','exam-evidence','stats','changed-questions']));
   if(books&&launchParams.has('cardSource'))modules.push(scripts(['flashcard-reading','flashcards']));
-  if(pane==='flashcards')modules.push(scripts(['flashcard-reading','flashcards','memory-aids','marked.min','reader-markdown','question-explanation','reading-layout']));
+  if(pane==='flashcards')modules.push(scripts(['flashcard-reading','set-complete','flashcards','memory-aids','marked.min','reader-markdown','question-explanation','reading-layout']));
   if(pane==='backup'||pane==='tools'||settingsParts.has(pane))modules.push(loadBackup());
   if(pane==='syllabus')modules.push(scripts(['chapter-content']));
   if((books||questions)&&wideReader.matches)modules.push(loadCompanion());

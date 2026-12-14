@@ -6,11 +6,11 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ## Scope of geriatric assessment and settings
 
-**Geriatric assessment looks beyond disease to function.** It evaluates cognitive, affective, social, economic, environmental, spiritual, and functional domains, plus advance care planning. Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician or an interdisciplinary team can perform comprehensive geriatric assessment (CGA).
+**Geriatric assessment looks beyond disease to function.** It evaluates cognitive, affective, social, economic, environmental, spiritual, and functional domains, plus advance care planning. Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician can perform geriatric assessment; comprehensive geriatric assessment (CGA) is the interdisciplinary version.
 
 **Ask systematically, because older patients underreport problems.** Many do not recognize falls as treatable. Others feel embarrassed by urinary incontinence or assume hearing loss is untreatable with age.
 
-**Match the assessment to the clinical setting.** In hospital, prioritize the acute illness and baseline change, adding social and environmental planning near discharge. Acute illness causes temporary dependence. Direct observation by nurses or therapists predicts rehabilitation potential better than self-report.
+**Match the assessment to the clinical setting.** In hospital, prioritize the acute illness and baseline change, adding social and environmental planning near discharge. Acute illness may cause temporary dependence. Patients may overestimate their function, so direct observation by nurses or therapists is more accurate than self-report.
 
 **Tailor nursing-home and home visits to daily realities.** In nursing homes, focus on nutrition and self-care rather than instrumental activities of daily living (IADLs) like shopping. At home, inspect home safety and cleanliness.
 
@@ -20,11 +20,11 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Vision screening targets common, treatable impairment.** Cataract, age-related macular degeneration, diabetic retinopathy, glaucoma, and presbyopia all increase with age. They raise risks of falls, immobility, depression, and functional decline. Measure best-corrected visual acuity using the patient's glasses on a Snellen chart at 6 meters.
 
-**Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. Ask about difficulties with reading, medications, and mobility. A home-printable telemedicine visual acuity test is also validated.
+**Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. A home-printable telemedicine visual acuity test is also validated.
 
-> Current practice (not the book): The Israeli Ministry of Health advises older adults to have an eye examination every two years to look for eye disease.
+> Current practice (not the book): The Israeli Ministry of Health advises older adults to have an eye examination every two years to look for eye disease — Israeli Ministry of Health, periodic checkups in older age page, 2026.
 
-**Hearing loss affects one-third of adults aged 65 or older.** It impairs cognition, mood, and social participation, while increasing hospitalizations and delirium. Amplification improves function and quality of life. Ask whether hearing feels difficult, or run an office screen before formal audiometry.
+**Hearing loss affects one-third of adults aged 65 or older.** It is linked to poorer cognition, mood, and social participation, and to more hospitalizations and delirium. Amplification improves function and quality of life. Ask whether hearing feels difficult, or run an office screen before formal audiometry.
 
 **Office hearing screening tests, failure rules, and accuracy**
 
@@ -45,13 +45,13 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates.
 
+> Current practice (not the book): The Israeli Ministry of Health advises evaluating hearing as needed; the family physician can refer to an ear, nose and throat specialist or an audiologist — Israeli Ministry of Health, periodic checkups in older age page, 2026.
+
 ### Preventive screening and life expectancy
 
-**Weigh life expectancy against time to benefit before screening.** Fasting glucose or hemoglobin A1c (HbA1c) may be checked after age 65. Breast and colorectal screening are reasonable above 10 years of expected survival. Modeling supports biennial mammography at 9.5 years or more.
+**Weigh life expectancy against time to benefit before screening.** Guidelines recommend screening everyone older than 65 for diabetes with fasting plasma glucose or hemoglobin A1c (HbA1c) (<a href="?chapter=99#p1561">p1561</a>). Breast and colorectal screening may be most appropriate above 10 years of expected survival (<a href="?chapter=11#p161">p161</a>). Modeling suggests biennial mammography stays cost-effective at a life expectancy of 9.5 years or more (<a href="?chapter=11#p161">p161</a>).
 
-> Current practice (not the book): The Israeli Ministry of Health advises evaluating hearing as needed; the family physician can refer to an ear, nose and throat specialist or an audiologist.
-
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=99#p1561">p. 1561</a></p>
 
 ## Malnutrition and weight loss
 
@@ -63,11 +63,11 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ### Inpatient and nursing-home nutrition
 
-**In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition increases mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
+**In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition is associated with higher mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
 
-**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Hazzard notes albumin (half-life about 18 days) may reflect baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation lowers both acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
+**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Serum albumin (half-life about 18 days) may give an idea of baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation, stress, trauma or surgery can lower albumin acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
 
-> Current practice (not the book): Albumin and prealbumin are negative acute-phase reactants with poor sensitivity and specificity and are not recommended as malnutrition indicators.
+> Current practice (not the book): Do not use albumin or prealbumin to diagnose malnutrition. Both are negative acute-phase reactants: inflammation, injury or illness lowers them, and they have poor sensitivity and specificity for malnutrition — Harrison's Principles of Internal Medicine, 22nd ed., 2025, pp. 2617–2618.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a></p>
 
@@ -104,20 +104,20 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 **Observe gait and balance maneuvers directly.** Watch the patient walk into the room, resist a nudge, and make a 360-degree turn. Test three 10-second stances: side-by-side, semitandem, and full-tandem.
 
-**Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands. Keep arms crossed across the chest with the chair directly behind to prevent pushing off. Slowness flags a limiting step that requires diagnostic evaluation.
+**Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands.
 
 **Gait and balance tests, protocols, and fall-risk cutoffs**
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | ≥ 12 seconds flags fall risk; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
+| Timed Up and Go (TUG) | Rise from armchair, walk 3 meters, turn, walk back, sit | > 12 seconds prompts further evaluation; Table 8-3 gives 88% sensitivity and 94% specificity at > 15 seconds |
 | Gait speed | Time a 10-meter walk | > 13 seconds (< 0.8 meters/second) doubles recurrent fall odds (LR 2.0, 95% confidence interval [CI] 1.5–2.7) |
 | Short Physical Performance Battery (SPPB; 5–7 min) | Combines chair stands, standing balance, and gait speed | Scored 0 (worst) to 12 (best) |
 | Functional reach (2 min) | Measure forward reach distance | Adjusted odds of > 2 falls in 6 months: 8.1 if unable, 4.0 if ≤ 15 cm, 2.0 if 15 to < 25 cm |
 
 **How to read gait and balance fall-risk tests**
 
-- **Timed Up and Go (TUG):** ≥12 seconds flags fall risk, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3).
+- **Timed Up and Go (TUG):** >12 seconds prompts further evaluation, and >15 seconds gives 88% sensitivity and 94% specificity (Table 8-3).
 - **Gait speed:** taking >13 seconds over 10 meters (<0.8 m/s) doubles recurrent fall odds (LR 2.0).
 - **SPPB (0–12):** combines chair stands, balance stances, and gait speed from 0 (worst) to 12 (best).
 - **Functional reach:** inability to reach carries 8.1× adjusted odds of >2 falls in 6 months, ≤15 cm carries 4.0× odds, and 15 to <25 cm carries 2.0× odds.
@@ -130,7 +130,7 @@ Reach ≤15 cm | 4.0 | p. 121
 Unable to reach | 8.1 | p. 121
 ```
 
-> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence.
+> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence — World Falls Guidelines, 2022.
 
 ### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
@@ -140,7 +140,7 @@ Unable to reach | 8.1 | p. 121
 
 **Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
@@ -149,7 +149,7 @@ Unable to reach | 8.1 | p. 121
 
 **Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit. The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications.
 
-> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia.
+> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia — STOPP/START version 3, 2023; AGS Beers Criteria, 2023.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
@@ -163,12 +163,12 @@ Unable to reach | 8.1 | p. 121
 
 | Screen (time) | Sensitivity / specificity | Features and limitations |
 | --- | --- | --- |
-| Mini-Cog (2–4 min) | 76% / 89% | 3-item recall plus clock drawing; low education or language bias; word-list variability, needs in-person clock |
-| Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Verbal memory only; low education bias; omits executive and visuospatial skills |
-| General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Low education bias; indeterminate score needs informant input; informant section alone has low specificity |
+| Mini-Cog (2–4 min) | 76% / 89% | 3-item recall plus clock drawing; little education or language bias; word-list variability, needs in-person clock |
+| Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Verbal memory only; little education bias; omits executive and visuospatial skills |
+| General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Little education bias; indeterminate score needs informant input; informant section alone has low specificity |
 | Brief Alzheimer Screen (BAS; < 5 min) | 92% / 97% | No visual tasks; hard for clinicians to recall items; insensitive to mild cognitive impairment (MCI) |
-| Mini-Mental State Examination (MMSE; 7–10 min) | Not listed | Requires purchase; affected by education and age |
-| Montreal Cognitive Assessment (MoCA; 10–15 min) | Not listed | Designed for MCI; requires paid certification; bias with ≤ 12 years schooling |
+| Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase; affected by education and age |
+| Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | Designed for MCI; requires paid certification; bias with ≤ 12 years schooling |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
 
 **How to read brief cognitive screens**
@@ -190,7 +190,7 @@ Unable to reach | 8.1 | p. 121
 
 ## Mood
 
-**Depression is common, underdiagnosed, and treatable.** Underreporting, atypical presentations, cognitive impairment, or Parkinson disease often mask affective disorders. Unrecognized depression worsens disability, morbidity, mortality, and health care use. Gather caregiver input when needed.
+**Depression is common, underdiagnosed, and treatable.** Underreporting, atypical presentations, cognitive impairment, or Parkinson disease often mask affective disorders. Unrecognized depression is associated with more disability, morbidity, mortality, and health care use. Gather caregiver input when needed.
 
 **Screen with the Patient Health Questionnaire-2 (PHQ-2) and confirm with PHQ-9.** Ask about depressed mood and anhedonia over the past 2 weeks. Follow a positive PHQ-2 with the nine-item PHQ-9 to monitor severity. A PHQ-9 score of 10 or more has 88% sensitivity and 88% specificity for major depression.
 
@@ -228,7 +228,7 @@ Unable to reach | 8.1 | p. 121
 
 ### The Clinical Frailty Scale
 
-**Ask about a typical day before scoring the Clinical Frailty Scale (CFS).** The nine-level CFS spans 1 (very fit) to 9 (terminally ill). It reflects activity, dependence in activities of daily living (ADLs) and IADLs, and life expectancy. Age alone never assigns a score.
+**Ask about a typical day before scoring the Clinical Frailty Scale (CFS).** The nine-level CFS spans 1 (very fit) to 9 (terminally ill). It reflects activity, dependence in activities of daily living (ADLs) and IADLs, and life expectancy. Age is not one of its criteria.
 
 **Probe outside activities, housekeeping, bathing, and dressing separately.** Living alone does not exclude dependence on others for bathing or shopping. Walking slowly with a walker can still be independent.
 
@@ -239,7 +239,7 @@ Unable to reach | 8.1 | p. 121
 | 1–3 | Very fit to managing well | 1: robust, exercises regularly; 2: fit, occasionally active; 3: controlled illness, limited to ordinary walking |
 | 4 | Living with very mild frailty | Not dependent for daily help, but symptoms limit activity; often feels "slowed up" or tired |
 | 5 | Mild frailty | Needs help with higher-order tasks (finances, transport, heavy housework); progressive limits in shopping, solo walking, meals, medicines |
-| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and minimal dressing assistance |
+| 6 | Moderate frailty | Needs help with all outside activities and housekeeping; stair problems; needs bathing help and may need minimal dressing assistance |
 | 7 | Severe frailty | Completely dependent for personal care (physical or cognitive), yet stable without high 6-month mortality risk |
 | 8 | Very severe frailty | Completely dependent and approaching end of life; typically cannot recover even from minor illness |
 | 9 | Terminally ill | Expected survival under 6 months in someone not otherwise living with severe frailty |
@@ -247,9 +247,9 @@ Unable to reach | 8.1 | p. 121
 **How to read the Clinical Frailty Scale (CFS 1–9)**
 
 - **1–3 (fit to managing well) vs 4 (very mild frailty):** 1–3 are active or controlled; 4 is still independent for daily help but feels slowed up or symptom-limited.
-- **5 (mild) vs 6 (moderate):** 5 needs help with high-order IADLs (finances, transport, heavy housework); 6 needs help with all outside tasks, housekeeping, bathing, and minimal dressing (ADLs begin).
+- **5 (mild) vs 6 (moderate):** 5 needs help with high-order IADLs (finances, transport, heavy housework); 6 needs help with all outside tasks, housekeeping, and bathing, and may need minimal dressing help (ADLs begin).
 - **7–9 (severe to terminal):** 7 is completely dependent for personal care yet stable (<6-month death not imminent), 8 cannot recover even from minor illness, and 9 has <6-month survival without severe frailty.
-- **Exam trap:** age alone never assigns a CFS score, living alone does not rule out dependence, and walking slowly with a walker can still be independent.
+- **Exam trap:** age is not a CFS criterion, living alone does not rule out dependence, and walking slowly with a walker can still be independent.
 
 **Frailty generally parallels dementia severity.** In mild dementia (roughly CFS 5), patients forget recent event details, repeat questions, and withdraw socially. Moderate dementia (CFS 6) impairs recent memory and requires prompting for personal care.
 
@@ -275,7 +275,7 @@ Unable to reach | 8.1 | p. 121
 - **Objective vs self-report items:** weakness (grip strength by sex/BMI) and slowness (4.6-m walk ≥6 or ≥7 s by height/sex) require measurement; shrinking (>4.5 kg or 5%/yr, or BMI <19), exhaustion, and low kcal/wk capture weight, energy, and activity.
 - **Clinical trigger:** early weakness or slow gait prompts evaluation for underlying disease and intervention with strength, activity, and nutrition while the patient can still participate.
 
-**A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points, 3 or more carried 4.2 times the 2-year risk of death or decline.
+**A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points; in the original study, 3 or more carried 4.2 times the 2-year risk of death or functional decline.
 
 **VES-13 points come from age, health, physical tasks, and daily activities.** Points accumulate across three groups:
 
@@ -283,7 +283,7 @@ Unable to reach | 8.1 | p. 121
 - Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
 - Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/11844005/">Saliba et al. 2001</a></p>
 
 ## Social support, finances, environment and spirituality
 
@@ -364,11 +364,11 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 **Specialty adaptations extend CGA beyond geriatric wards.** Nongeriatric ward comanagement shortens hospital stays and improves function. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
 
-**In oncology, tumor stage does not predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
+**In oncology, chronological age does not reliably predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
 
-> Current practice (not the book): American Society of Clinical Oncology recommends geriatric assessment for all patients over 65 with cancer to guide systemic therapy, reducing grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls.
+> Current practice (not the book): European and international oncology societies recommend geriatric assessment before cancer treatment, especially systemic treatment, at age 70 or older and from age 65 when possible; in the GAP70+ trial (age 70 or older, advanced cancer), assessment-guided management cut grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls — European medical oncology and international geriatric oncology societies (ESMO/SIOG) position paper, 2024.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Eamer et al. Cochrane 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al. 2021</a> (GAP70+)</p>
 
 ## Book quirks
 
@@ -385,30 +385,27 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| CFS grade 6 | Moderate frailty: all outside, housekeeping, bathing; may need minimal dressing help | 2026 |
-| ≥ 9.5 yr | Biennial mammography cost-effective life expectancy threshold (modeling studies) | 2024 |
-| < 10 / > 10 yr | Breast/colorectal screening: avoid < 10 yr, offer > 10 yr | 2024 |
-| > 65 yr | Cancer age cutoff recommended for geriatric assessment after staging | 2022 |
+| Clinical Frailty Scale (CFS) 6 | Moderate frailty: help with all outside activities, housekeeping and bathing; may need minimal help with dressing | 2026 |
+| ≥ 9.5 yr | Life expectancy keeping biennial mammography cost-effective (modeling; ch. 11) | 2024 |
+| > 10 yr | Life expectancy for which breast and colorectal screening may be most appropriate (ch. 11) | 2024 |
+| ≥ 65 yr | Age from which comprehensive geriatric assessment (CGA) identifies higher chemotherapy-toxicity risk (ch. 88) | 2022 |
 | 6 m; 20/40 | Snellen vision screen at 6 m (with glasses); fail if unable to read all 20/40 letters | — |
 | 40 dB (1, 2 kHz) | AudioScope 3 hearing screen fail; refer for audiometry | — |
 | > 4% in 1 yr | Weight loss threshold requiring evaluation | — |
 | ≥ 5% / 30 d; ≥ 10% / 180 d | Nursing-home weight loss or gain triggering malnutrition evaluation | — |
 | ≥ 6 d/yr | Urinary leakage frequency screening positive for incontinence | — |
 | ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
-| ≥ 12 sec | Timed Up and Go fall-risk cutoff (World Falls: > 15 sec) | — |
+| > 12 sec | Timed Up and Go cutoff for further evaluation (at > 15 sec: 88% sensitivity, 94% specificity) | — |
 | < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
-| < 10 M; < 9 F | 30-sec chair stand low norm (ages 80–84) | — |
-| 0–12 pts | Short Physical Performance Battery score range | — |
-| ≤ 10 min | Brief cognitive screen duration (Mini-Cog, MIS, GPCOG, RUDAS) | — |
-| ≥ 10 | PHQ-9 depression screen cutoff (88% sensitivity/specificity) | — |
+| < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 | — |
+| ≥ 10 | Patient Health Questionnaire-9 (PHQ-9) cutoff: 88% sensitivity and specificity | — |
 | ≥ 6 | Cornell Scale depression cutoff in dementia | — |
 | ≥ 3 of 5 | Physical Frailty Phenotype frailty cutoff (1–2 prefrail) | — |
-| ≥ 6–7 sec / 4.6 m | Slow walking speed criterion in Frailty Phenotype | — |
 | ≥ 3 of 10 | Vulnerable Elders Survey-13 (VES-13) vulnerability cutoff | — |
 | CFS 9: < 6 mo | Terminally ill life expectancy without severe frailty | — |
-| RR 1.06; RR 0.80 | Inpatient CGA raises home living (1.06), cuts nursing home (0.80) | — |
+| RR 1.06; RR 0.80 | Inpatient CGA units: living at home (1.06), nursing-home admission (0.80) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=88#p1388">p. 1388</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>
 
 ## Israeli context
@@ -469,7 +466,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>
 
-<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s (≥12 s) flags fall risk</strong>, prompting multifactorial evaluation. (<a href="?chapter=8#p121">p. 121</a>)
+<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s warrants further evaluation</strong>, such as a multifactorial falls assessment. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 
@@ -517,7 +514,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary>
 
-<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p117">p. 117</a>)
+<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p130">p. 130</a>)
 
 </details>
 
