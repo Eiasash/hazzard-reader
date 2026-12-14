@@ -10864,7 +10864,7 @@
     "id": "ch44-study-recall-7",
     "chapter": "44",
     "front": "What iron threshold guides RLS supplementation, which drug class is now favored first-line, and is magnesium a recommended treatment?",
-    "back": "Ferritin ≤75 µg/L (IV 75–100; transferrin saturation <20%), α2δ ligands, no magnesium; iron corrects brain deficiency while α2δ ligands avoid dopaminergic augmentation. (p. 652)",
+    "back": "Ferritin <75 µg/L [p. 652]. α2δ ligands first-line (avoiding dopaminergic augmentation), no magnesium [p. 652]. Hazzard also notes IV iron evidence below 300 µg/L in moderate-to-severe RLS [p. 652]. Per AASM, give oral/IV iron at ferritin ≤75 µg/L or transferrin saturation <20%, and IV only at 75–100 µg/L; iron corrects brain deficiency.",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-7"
@@ -10903,7 +10903,7 @@
     "id": "ch44-study-recall-10",
     "chapter": "44",
     "front": "What is the first-line pharmacologic and nonpharmacologic management of RBD in older adults, and which antidepressant is the exception among RBD precipitants?",
-    "back": "Bedroom safety, immediate-release melatonin (3–15 mg), and bupropion (safe antidepressant exception); melatonin lowers injury risk while avoiding benzodiazepine falls in older adults. (p. 655)",
+    "back": "Bedroom safety, melatonin first-line, and bupropion (safe antidepressant exception); melatonin lowers injury risk while avoiding benzodiazepine falls in older adults [p. 655]. Per AASM, immediate-release melatonin is dosed 3–15 mg.",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-10"
@@ -10942,7 +10942,7 @@
     "id": "ch44-study-recall-13",
     "chapter": "44",
     "front": "What is first-line treatment for chronic insomnia in older adults, and what are the exact time rules for stimulus control and sleep restriction?",
-    "back": "CBT-I; exit bed at ~20 min; set bed time to sleep +15 min, advancing 15 min at 80%–85% efficiency since sleep hygiene fails. (p. 659)",
+    "back": "CBT-I is first-line since sleep hygiene fails [p. 659]. Exit bed at ~20 min [p. 662]. Set time in bed to sleep +15 min [p. 662]. Advance 15 min earlier at 80%–85% sleep efficiency [p. 662].",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-13"
@@ -11762,14 +11762,14 @@
     "id": "ch59-study-recall-1",
     "chapter": "59",
     "front": "What global dementia prevalence, late-onset Alzheimer disease share, and median survival does Hazzard report?",
-    "back": "5%–9% (>60y), >95% late-onset (>65y), 7–10-year median survival; cases double every 20 years with global aging. (pp. 893–894)",
+    "back": "5%–9% (>60y), >95% late-onset (>65y), 7–10-year median survival; cases double every 20 years with global aging. [pp. 894, 897, 901]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p893",
-    "page": 893
+    "anchor": "p894",
+    "page": 894
   },
   {
     "id": "ch59-study-recall-2",
@@ -11840,14 +11840,14 @@
     "id": "ch59-study-recall-7",
     "chapter": "59",
     "front": "What distinguishes subjective cognitive decline, mild cognitive impairment, and all-cause dementia in the NIA-AA clinical criteria?",
-    "back": "Objective deficits and functional loss distinguish them: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). (p. 907)",
+    "back": "Objective deficits and functional loss distinguish them: SCD (normal tests/function), MCI (≥1 domain, independent), dementia (≥2/5 domains, impairs function, not delirium/psychiatric). [pp. 895, 907]",
     "questionIds": [],
     "recallKeys": [
       "59s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p907",
-    "page": 907
+    "anchor": "p895",
+    "page": 895
   },
   {
     "id": "ch59-study-recall-8",
@@ -13817,7 +13817,7 @@
     "id": "ch68-study-recall-11",
     "chapter": "68",
     "front": "What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?",
-    "back": "4,000 mg/day (2,000–3,000 mg/day hepatic/alcohol); avoid indomethacin and ketorolac, counting all sources and avoiding systemic/COX-2 NSAIDs if CrCl <30 mL/min. (p. 1062)",
+    "back": "Acetaminophen maximum daily dose is 4,000 mg across all sources. Lower the daily maximum to 2,000–3,000 mg in hepatic impairment or alcohol use, and avoid indomethacin and ketorolac. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl <30 mL/min. [pp. 1062, 1063]",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-11"
@@ -13830,7 +13830,7 @@
     "id": "ch68-study-recall-12",
     "chapter": "68",
     "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
-    "back": "Avoid duloxetine CrCl <30, baclofen eGFR <60; reduce gabapentinoids <60 mL/min, monitoring BP, encephalopathy, and avoiding concurrent opioids. (p. 1063)",
+    "back": "Per AGS Beers Criteria, avoid duloxetine if CrCl <30 and reduce gabapentinoids if CrCl <60 mL/min. Avoid baclofen if eGFR <60 mL/min due to encephalopathy. Monitor BP, avoid concurrent opioids, and note Hazzard lists renal impairment as a contraindication to gabapentinoids. [p. 1063]",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-12"
@@ -14532,20 +14532,20 @@
     "id": "ch101-study-recall-7",
     "chapter": "101",
     "front": "Which mandatory infection screens must precede anticytokine (anti-TNF) and rituximab therapy in RA?",
-    "back": "Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab—treat latent TB ≥1 month first to prevent reactivation. (p. 1614)",
+    "back": "Latent TB (TST/IGRA, CXR) before anti-TNF; viral hepatitis (especially HBV) before anti-TNF/rituximab [pp. 1617, 1614]. Treat latent TB ≥1 month first to prevent reactivation (per ACR/Harrison).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1614",
-    "page": 1614
+    "anchor": "p1617",
+    "page": 1617
   },
   {
     "id": "ch101-study-recall-8",
     "chapter": "101",
     "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
-    "back": "≤5, >5–10, and >10 mg/day increased serious infections (20.0, 32.0, 46.8 vs 12.8/100 person-years; aHR 1.31, 1.74, 2.23) via dose-dependent immunosuppression. (p. 1618)",
+    "back": "≤5 mg, >5–10 mg, and >10 mg daily were reported by Hazzard as 20%, 32%, and 47% risk of serious infection vs 13% in nonusers via dose-dependent immunosuppression (see Book quirks regarding crude rates). [p. 1618]",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-8"
@@ -14818,7 +14818,7 @@
     "id": "ch104-study-recall-2",
     "chapter": "104",
     "front": "In what fraction of older adults with serious infection is fever absent, and when can lower temperatures indicate fever in a nursing-home resident?",
-    "back": "Up to one-third lack fever (blunted pyrogenesis); LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline. (p. 1669)",
+    "back": "Up to a third lack fever (blunted pyrogenesis) [p. 1669]. Revised McGeer/IDSA LTC criteria: single oral >37.8°C, repeated >37.2°C (rectal >37.5°C), or >1.1°C rise over baseline.",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-2"
@@ -14844,7 +14844,7 @@
     "id": "ch104-study-recall-4",
     "chapter": "104",
     "front": "Why does \"start low, go slow\" NOT apply to initial antibiotics in serious infection, what dosing frequency cuts adherence, and how does facility-level antibiotic use affect untreated LTC residents?",
-    "back": "Give full initial doses; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. (p. 1667)",
+    "back": "Give full initial doses; time to therapeutic levels drives outcomes, >2×/day cuts adherence, and high-use LTC facilities raise untreated 2-year CDI/MDRO risk. [pp. 1667, 1670]",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-4"
@@ -14948,14 +14948,14 @@
     "id": "ch104-study-recall-13",
     "chapter": "104",
     "front": "In older adults, what fraction of FUO is ultimately autoimmune, and which two conditions replace systemic lupus erythematosus (SLE) as the leading autoimmune causes?",
-    "back": "Nearly 1 in 4 (>60); GCA and PAN replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. (p. 1668)",
+    "back": "Nearly 1 in 4 (>60); GCA and PAN replace SLE because GCA causes ~1 in 6 FUOs ≥60 (absent <50) while SLE disappears. [pp. 1675, 1668]",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p1668",
-    "page": 1668
+    "anchor": "p1675",
+    "page": 1675
   },
   {
     "id": "ch104-study-recall-14",
@@ -15520,7 +15520,7 @@
     "id": "ch65-study-recall-13",
     "chapter": "65",
     "front": "How should antidepressant tapering be individualized, and how does fluoxetine's long half-life affect dose reduction?",
-    "back": "Taper SSRIs/SNRIs/mirtazapine 2–4 weeks, tricyclics months (proportionally); fluoxetine's half-life avoids tapering (or alternate-day at 20 mg/day, gradual 40–60 mg/day; 20 mg rescues withdrawal). (p. 1016)",
+    "back": "Taper SSRIs, SNRIs and mirtazapine over 2–4 weeks; tricyclics need several months. Fluoxetine's long half-life means it needs no taper. If withdrawal symptoms persist despite a long taper, a single dose of fluoxetine 20 mg can help. [p. 1016]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-13"
@@ -16053,7 +16053,7 @@
     "id": "ch77-study-recall-9",
     "chapter": "77",
     "front": "In AF, which rate-control drugs are avoided when LVEF is reduced, and which antiarrhythmic drugs are usable for rhythm control in coronary disease versus reduced EF or heart failure?",
-    "back": "Avoid diltiazem, verapamil (LVEF ≤40%); CAD uses Class III; HFrEF only amiodarone or dofetilide, avoiding Class Ic and dronedarone mortality risk. (p. 1201)",
+    "back": "Avoid diltiazem and verapamil if LVEF <40%. CAD uses Class III; HFrEF allows only amiodarone or dofetilide, avoiding Class Ic and dronedarone mortality risk. [p. 1201]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-9"
@@ -16105,7 +16105,7 @@
     "id": "ch77-study-recall-13",
     "chapter": "77",
     "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
-    "back": "Apixaban, edoxaban lower ≥75 major bleeding; full-dose dabigatran, rivaroxaban raise GI bleeding; Andexxa withdrawn (Dec 2025, safety); use 4-factor PCC (25–50 units/kg) or aPCC. (p. 1202)",
+    "back": "Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding. Andexxa sales ended in December 2025 for safety. Use 4-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. 1202, 1205]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
@@ -16131,7 +16131,7 @@
     "id": "ch77-study-recall-15",
     "chapter": "77",
     "front": "What are the primary-prevention ICD criteria for ischemic cardiomyopathy, including post-event waiting periods?",
-    "back": "On GDMT, >40 days post-MI or >90 days post-revascularization: LVEF ≤35% (NYHA II–III) or ≤30% (NYHA I), survival >1 year, allowing myocardial recovery. (p. 1206)",
+    "back": "On GDMT, >40 days post-MI or >90 days post-revascularization: LVEF ≤35% (NYHA II–III) or <30% (NYHA I), allowing myocardial recovery. Per AHA/ACC/HRS guideline, meaningful survival >1 year is also expected. [p. 1206]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-15"
@@ -16157,7 +16157,7 @@
     "id": "ch83-study-recall-2",
     "chapter": "83",
     "front": "What are the main triggers for nephrology referral in CKD, and at what eGFR should dialysis preferences be discussed?",
-    "back": "Refer for GFR <30, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. (p. 1278)",
+    "back": "Refer for GFR <30, AKI, severe albuminuria, progression, RBC casts, refractory HTN, persistent dyskalemia, recurrent stones, hereditary disease; discuss dialysis <~20 to prepare. [pp. 1278, 1280]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-2"
@@ -16170,7 +16170,7 @@
     "id": "ch83-study-recall-3",
     "chapter": "83",
     "front": "What are Hazzard's vs current KDIGO 2024 blood pressure targets in CKD, and why should an ACE inhibitor and an ARB not be combined?",
-    "back": "Hazzard targets 120–130/<90 mm Hg (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. (p. 1279)",
+    "back": "Hazzard targets 120–130/<90 mm Hg (<130/80 in diabetes); KDIGO 2024 targets SBP <120 (relax if frail); avoid ACEi+ARB because dual blockade increases complications. [pp. 1279, 1286]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-3"
@@ -16222,14 +16222,14 @@
     "id": "ch83-study-recall-7",
     "chapter": "83",
     "front": "Which drugs most commonly cause AKI in older adults, how do NSAIDs affect risk after age 65, and what are the indications for urgent dialysis in AKI?",
-    "back": "NSAIDs, diuretics, ACEi, ARBs, antibiotics; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. (p. 1280)",
+    "back": "NSAIDs, diuretics, ACEi, ARBs, antibiotics; NSAIDs double risk >65 (worse with ACEi/ARB). Dialyze for refractory overload, hyperkalemia, acid–base crisis, or uremia, never creatinine alone. [pp. 1282, 1283, 1280]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1280",
-    "page": 1280
+    "anchor": "p1282",
+    "page": 1282
   },
   {
     "id": "ch83-study-recall-8",
@@ -16261,7 +16261,7 @@
     "id": "ch83-study-recall-10",
     "chapter": "83",
     "front": "What proportion of older patients with acute interstitial nephritis recover partially or completely within 6 months, and what is the single most important management step?",
-    "back": "~80% recover partially/completely within 6 months; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury; consider steroids within 14 days. (p. 1287)",
+    "back": "~80% recover partially/completely within 6 months; stop the offending drug (PPIs, NSAIDs, antibiotics, diuretics) to halt injury. Consider steroids within 14 days after first symptoms. [p. 1287]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-10"
@@ -16287,7 +16287,7 @@
     "id": "ch83-study-recall-12",
     "chapter": "83",
     "front": "How can uremia present atypically in older adults, what did early vs late dialysis start trials show, and how long is a time-limited dialysis trial?",
-    "back": "Behavior/cognitive decline, failure to thrive, worsening HF; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. (p. 1291)",
+    "back": "Behavior/cognitive decline, failure to thrive, worsening HF; early dialysis (GFR 10–15 vs 7) lacks benefit; 4–6-week trial as uremia clears in 3–4 weeks. [pp. 1291, 1293]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-12"
@@ -16313,14 +16313,14 @@
     "id": "ch83-study-recall-14",
     "chapter": "83",
     "front": "How does bone disease differ between older and younger dialysis patients, and how should nutrition be monitored on dialysis?",
-    "back": "Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification; track weight, diet interviews, albumin (insufficient alone) with a dietitian. (p. 1291)",
+    "back": "Phosphate, osteodystrophy, 1,25(OH)₂D₃ match, yet older patients have more bone pain, fractures, calcification; track weight, diet interviews, albumin (insufficient alone) with a dietitian. [pp. 1295, 1291]",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p1291",
-    "page": 1291
+    "anchor": "p1295",
+    "page": 1295
   },
   {
     "id": "ch83-study-recall-15",
@@ -17670,7 +17670,7 @@
     "id": "ch53-study-recall-6",
     "chapter": "53",
     "front": "What happens to muscle mass, fat mass, and contralateral hip bone density in the year after a hip fracture?",
-    "back": "Lose 3–6% muscle, gain 3–4% fat, lose >4.5% contralateral BMD (~3% total hip vs 0.5% expected), warranting secondary prevention in both sexes. (p. 796)",
+    "back": "Lose 3–6% muscle and gain 3–4% fat. Contralateral BMD falls >4.5% at the femoral neck and nearly 3% at the total hip. Femoral-neck loss is 12.5× the 0.5% expected, warranting secondary prevention in both sexes. [p. 796]",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-6"
@@ -17696,7 +17696,7 @@
     "id": "ch53-study-recall-8",
     "chapter": "53",
     "front": "What outcomes did orthogeriatric comanagement improve in the 18-study meta-analysis and the randomized ward trial?",
-    "back": "Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83), shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. (p. 796)",
+    "back": "Meta-analysis: lower in-hospital (RR 0.60), long-term mortality (RR 0.83), shorter stay; geriatric-ward trial improved 4-month mobility without reducing in-hospital delirium. [p. 796] (RRs: Grigoryan)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-8"
@@ -17709,14 +17709,14 @@
     "id": "ch53-study-recall-9",
     "chapter": "53",
     "front": "What is the evidence on surgical timing (6 h vs. 24–48 h) and spinal versus general anesthesia, including when a patient takes apixaban?",
-    "back": "Repair within 24–48 h; spinal equals general anesthesia (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. (p. 795)",
+    "back": "Repair within 24–48 h; spinal equals general anesthesia (6 h no 90-day gain); on apixaban (≥72-h neuraxial hold), general plus nerve block avoids delay. [p. 797] (timing/hold: AAOS, HIP ATTACK, ASRA)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-9"
     ],
     "fromRecall": true,
-    "anchor": "p795",
-    "page": 795
+    "anchor": "p797",
+    "page": 797
   },
   {
     "id": "ch53-study-recall-10",
@@ -17774,7 +17774,7 @@
     "id": "ch53-study-recall-14",
     "chapter": "53",
     "front": "How long should DVT prophylaxis continue after hip fracture surgery, and how should the reported 5% pressure-ulcer rate be interpreted?",
-    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. (p. 801)",
+    "back": "Continue DVT prophylaxis 21–31 days from surgery; ~5% stage II+ within 21 days is Hazzard's incidence rate, while 36.1% developed one by day 32 in one cohort. [p. 801] (cohort: Baumgarten)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-14"
@@ -17787,14 +17787,15 @@
     "id": "ch53-study-recall-15",
     "chapter": "53",
     "front": "How is the Functional Independence Measure (FIM) structured, why must motor and cognitive subscores be read separately, and what walking/stair thresholds blunt its responsiveness?",
-    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). (p. 800)",
+    "back": "18 items (13 motor, 5 cognitive), scored 1–7; read separately for safety supervision; >2 needs 46 m or 12–14 stairs (level 5: ≥15 m/4–6 stairs). [p. 743] (Cournan / FIM manual)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-15"
     ],
     "fromRecall": true,
-    "anchor": "p800",
-    "page": 800
+    "anchor": "p743",
+    "page": 743,
+    "readChapter": "50"
   },
   {
     "id": "ch67-study-recall-1",
@@ -18333,7 +18334,7 @@
     "id": "ch95-study-recall-14",
     "chapter": "95",
     "front": "Why does a negative SPEP not exclude multiple myeloma, and which bone-modifying agent is used in severe renal impairment (with what precaution)?",
-    "back": "~20% light-chain myeloma (free light chains, immunofixation); denosumab 120 mg SC q4wk avoids nephrotoxicity; give Ca/vitamin D, monitor Ca (hypocalcemia if CrCl <30 mL/min). (p. 1501)",
+    "back": "~20% are light-chain myeloma (check free light chains and immunofixation; Harrison) [p. 1501]. Denosumab avoids nephrotoxicity in renal impairment [p. 1505] and is dosed 120 mg SC every 4 weeks with calcium and vitamin D (Xgeva label). Monitor serum calcium because hypocalcemia risk rises if CrCl <30 mL/min (Xgeva label).",
     "questionIds": [],
     "recallKeys": [
       "95s:recall-14"
@@ -18528,7 +18529,7 @@
     "id": "ch50-study-3",
     "chapter": "50",
     "front": "How do you interpret an SPPB score below 10, and what change is meaningful?",
-    "back": "<10 flags disability risk; 0.5 (small)/1.0 (substantial) changes are meaningful; EWGSOP2 (ch. 49, not this chapter) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality). (p. 743)",
+    "back": "<10 flags disability risk [p. 743]. 0.5 (small) and 1.0 (substantial) point changes are meaningful. EWGSOP2 (consensus paper, not Hazzard) uses ≤8 for low performance (severe sarcopenia with low strength and muscle quantity/quality).",
     "questionIds": [],
     "recallKeys": [
       "50s:3"
@@ -18606,7 +18607,7 @@
     "id": "ch50-study-9",
     "chapter": "50",
     "front": "How does a stride differ from a step?",
-    "back": "Steps span opposite feet (~0.5 m); strides span same-foot contacts (2× step length when symmetric), revealing gait asymmetry during walking. (p. 747)",
+    "back": "Steps span opposite feet; strides span same-foot contacts (twice step length when symmetric), revealing gait asymmetry during walking [p. 747]. A normal step is ~0.5 m [p. 750].",
     "questionIds": [],
     "recallKeys": [
       "50s:9"
@@ -19622,7 +19623,7 @@
     "id": "ch74-study-recall-4",
     "chapter": "74",
     "front": "What does Hazzard teach about statins at age ≥75 for secondary versus primary prevention, and what did STAREE add?",
-    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16), Class IIb at LDL-C 1.8–4.9 mmol/L, time to benefit ≥2.5y. STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (pp. 1141–1142)",
+    "back": "Secondary prevention: moderate-intensity statins cut events at ≥75y; continue a tolerated high-intensity statin. Primary prevention >75y: no significant benefit in CTT (RR 0.92, 0.73–1.16). Moderate-intensity statins at ≥75y are Class IIb for LDL-C 70–189 mg/dL. Time to benefit in primary prevention is ≥2.5y (from trials at ages 50–75). STAREE (≥70y, atorvastatin 40 mg; NEJM 2026): MACE HR 0.70, but it did not prolong disability-free survival. (pp. 1141–1142)",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-4"
@@ -19804,7 +19805,7 @@
     "id": "ch89-study-recall-3",
     "chapter": "89",
     "front": "Which features may preclude breast-conserving surgery?",
-    "back": "≥2 multiquadrant tumors, >5 cm tumor-to-breast ratio, diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision risk local failure. (p. 1400)",
+    "back": "≥2 multiquadrant tumors, large tumor-to-breast ratio (mass >5 cm), diffuse suspicious microcalcifications, prior chest irradiation, or positive margins despite re-excision risk local failure. [p. 1400]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-3"
@@ -23110,7 +23111,7 @@
     "id": "ch62-study-recall-6",
     "chapter": "62",
     "front": "What are the IV alteplase dose, post-thrombolysis blood pressure ceiling, and permissive hypertension ceiling without reperfusion?",
-    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. (p. 966; maximum dose: Harrison 22e, p. 3441)",
+    "back": "Alteplase 0.9 mg/kg (max 90 mg; 10% bolus, 90% over 1h); keep BP <180/105 mmHg ≥24h post-lysis, or SBP ≤220 mmHg 24–48h without reperfusion. [pp. 966, 969, 970] (maximum dose: Harrison)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-6"
@@ -23188,7 +23189,7 @@
     "id": "ch62-study-recall-12",
     "chapter": "62",
     "front": "How do pontine and cerebellar hemorrhages present differently, and what BP target applies in acute ICH?",
-    "back": "Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). (p. 975)",
+    "back": "Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). [pp. 975, 977]",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-12"
@@ -25647,7 +25648,7 @@
     "id": "ch23-study-2",
     "chapter": "23",
     "front": "Why do DSM-5 SUD criteria often underestimate substance problems in older adults?",
-    "back": "Lowered tolerance, masked role impairment, and subtle withdrawal obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. (p. 318)",
+    "back": "Lowered tolerance, masked role impairment, and subtle withdrawal obscure use; aging misattribution leaves many as diagnostic orphans meeting only 1 criterion. [pp. 318, 322]",
     "questionIds": [],
     "recallKeys": [
       "23s:2"
@@ -27286,7 +27287,7 @@
     "id": "ch35-study-10",
     "chapter": "35",
     "front": "Which nonhormonal and prescription options treat GSM-related painful penetration, and what are the breast-cancer cautions?",
-    "back": "Lubricants, moisturizers 2–3×/week, physical therapy, dilators; low-dose vaginal estrogen, prasterone 6.5 mg, ospemifene 60 mg daily; breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT). (p. 522)",
+    "back": "Lubricants, moisturizers 2–3×/week, physical therapy, dilators, and low-dose vaginal estrogen [p. 522]. Prasterone 6.5 mg daily [p. 536]. Ospemifene 60 mg daily (FDA Osphena label); breast cancer: start nonhormonal (prasterone unstudied; avoid ospemifene, endometrial/stroke/DVT).",
     "questionIds": [],
     "recallKeys": [
       "35s:10"
@@ -28092,14 +28093,14 @@
     "id": "ch71-study-12",
     "chapter": "71",
     "front": "How should clinicians communicate an uncertain prognosis in a multimorbid older adult?",
-    "back": "State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios, validate with NURSE, and focus on present steps. (p. 1090)",
+    "back": "State 100% accuracy is impossible; give time ranges and best, worst, most likely scenarios, validate with NURSE, and focus on present steps. [pp. 1094, 1090]",
     "questionIds": [],
     "recallKeys": [
       "71s:12"
     ],
     "fromRecall": true,
-    "anchor": "p1090",
-    "page": 1090
+    "anchor": "p1094",
+    "page": 1094
   },
   {
     "id": "ch71-study-13",
@@ -29119,7 +29120,7 @@
     "id": "ch17-study-16",
     "chapter": "17",
     "front": "How do community-based long-term services and supports (LTSS) differ from home-based medical care (HBMC), and what proportion of care-dependent older people in Israel are cared for at home?",
-    "back": "LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care; 95% in Israel stay home (OECD ~70%) per elder preference. (p. 237)",
+    "back": "LTSS is non-physician nursing, personal, social care; HBMC is physician/NP/PA care. In Israel, 95% of care-dependent older people are cared for at home (OECD ~70%; State Comptroller). [p. 237]",
     "questionIds": [],
     "recallKeys": [
       "17s:16"
@@ -29249,14 +29250,14 @@
     "id": "ch17-study-11",
     "chapter": "17",
     "front": "How do CAPABLE and MIND at Home differ in team composition and trial outcomes?",
-    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs; MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. (p. 239)",
+    "back": "CAPABLE (5-month OT/nurse/handyperson) improves ADLs, cuts hospital/LTC use/costs. MIND at Home (community health workers, dementia team) delays transition, reduces unmet needs and inpatient/LTSS costs, improves QoL. [pp. 243–244, 239]",
     "questionIds": [],
     "recallKeys": [
       "17s:11"
     ],
     "fromRecall": true,
-    "anchor": "p239",
-    "page": 239
+    "anchor": "p243",
+    "page": 243
   },
   {
     "id": "ch17-study-12",

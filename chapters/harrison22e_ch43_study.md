@@ -59,7 +59,7 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 | :--- | :--- |
 | **Renal vasoconstriction** | **NSAIDs**, **cyclosporine** |
 | **Arteriolar dilation (antihypertensives & vasodilators)** | Direct arterial/arteriolar vasodilators (**hydralazine, clonidine, methyldopa, guanethidine, minoxidil**), **calcium channel antagonists**, **α-adrenergic antagonists** |
-| **Augmented renal Na⁺ reabsorption / hormonal** | **Steroid hormones** (**glucocorticoids, anabolic steroids, estrogens, progestins**), **thiazolidinediones**, **growth hormone** |
+| **Augmented renal Na⁺ reabsorption / hormonal** | **Steroid hormones** (**glucocorticoids, anabolic steroids, estrogens, progestins**), **thiazolidinediones** |
 | **Capillary damage / immunotherapies** | **Interleukin 2**, **OKT3 monoclonal antibody** |
 
 - **Localized, unilateral, and nonpitting edema (p. 282):**
@@ -117,6 +117,6 @@ Lymphatic obstruction raises <strong>both intracapillary pressure and interstiti
 
 <details class="study-self-check" data-check-key="h43:recall-4"><summary>Which four mechanisms explain drug-induced edema, and which common geriatric antihypertensives/urologic drugs appear in Table 43-2?</summary>
 
-The four mechanisms are <strong>renal vasoconstriction</strong> (NSAIDs, cyclosporine), <strong>arteriolar dilation</strong> (hydralazine, <strong>clonidine</strong>, methyldopa, guanethidine, minoxidil, <strong>calcium channel antagonists</strong>, <strong>α-adrenergic antagonists</strong>), <strong>augmented renal Na⁺ reabsorption</strong> (steroid hormones, thiazolidinediones), and <strong>capillary damage</strong> (IL-2, OKT3; plus growth hormone). (Harrison 22e, p. 282; Table 43-2)
+The mechanisms are <strong>renal vasoconstriction</strong> (NSAIDs, cyclosporine), <strong>arteriolar dilation</strong> (hydralazine, <strong>clonidine</strong>, methyldopa, guanethidine, minoxidil, <strong>calcium channel antagonists</strong>, <strong>α-adrenergic antagonists</strong>), <strong>augmented renal Na⁺ reabsorption</strong> (steroid hormones, thiazolidinediones), and <strong>capillary damage</strong> (interleukin 2, OKT3); Table 43-2 also lists growth hormone without a mechanism. (Harrison 22e, p. 282; Table 43-2)
 
 </details>

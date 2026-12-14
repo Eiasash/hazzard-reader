@@ -139,7 +139,7 @@ Untreated or unresponsive AML may be rapidly fatal (median survival below 2 mont
 |---|---|---|
 | Fit, minimal comorbidity | Anthracycline plus cytarabine (add midostaurin if *FLT3*-mutated) | Follow with oral azacitidine maintenance or reduced-intensity allogeneic HSCT |
 | Secondary AML (aged 60–75 years) | Liposomal cytarabine–daunorubicin (CPX-351) | Improves overall survival over standard induction |
-| Unfit or aged ≥75 years | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax | B-cell lymphoma 2 (BCL-2) inhibitor improved median overall survival from 9.6 to 14.7 months |
+| Unfit or aged ≥75 years | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax. | Venetoclax plus azacitidine improved median overall survival from 9.6 to 14.7 months versus azacitidine alone |
 
 Pretreatment geriatric assessment predicts outcomes across treatment intensities. In adults aged 60 years or older receiving intensive therapy, **92.6% had at least one impairment**. Baseline impairments included distress (50%), comorbidity (40%), ADLs (34%), physical performance (31%), depression (26%), and cognition (24%).
 
@@ -616,7 +616,7 @@ Check <strong>reticulocyte count and direct Coombs (antiglobulin: IgG, C3)</stro
 
 <details class="study-self-check" data-check-key="95s:recall-14"><summary>Why does a negative SPEP not exclude multiple myeloma, and which bone-modifying agent is used in severe renal impairment (with what precaution)?</summary>
 
-<strong>~20% light-chain myeloma</strong> (free light chains, immunofixation); denosumab 120 mg SC q4wk avoids nephrotoxicity; give Ca/vitamin D, monitor Ca (hypocalcemia if CrCl &lt;30 mL/min). (<a href="?chapter=95#p1501">p. 1501</a>)
+<strong>~20% are light-chain myeloma</strong> (check free light chains and immunofixation; Harrison) [<a href="?chapter=95#p1501">p. 1501</a>]. Denosumab avoids nephrotoxicity in renal impairment [<a href="?chapter=95#p1505">p. 1505</a>] and is dosed 120 mg SC every 4 weeks with calcium and vitamin D (Xgeva label). Monitor serum calcium because hypocalcemia risk rises if CrCl &lt;30 mL/min (Xgeva label).
 
 </details>
 
