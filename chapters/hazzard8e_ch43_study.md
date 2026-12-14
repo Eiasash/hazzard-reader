@@ -272,6 +272,10 @@ Expedited 1st-eye cataract surgery | 34% | p. 639
 Community exercise (64 trials) | 23% | p. 638
 ```
 
+Table 43-3 (p. 638): what the four exercise programs that prevent falls consist of, with home, daily-life, group and tai chi options.
+
+![Table 43-3: Examples of effective exercise fall prevention strategies (p. 638)](hazzard8e_ch43_table43-3_p638.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a>, <a href="?chapter=43#p638">p. 638–641</a> (<a href="?chapter=43#book-table-43-3">Table 43-3</a>, <a href="?chapter=43#book-figure-43-2">Figures 43-2</a>–<a href="?chapter=43#book-figure-43-4">43-4</a>); <a href="?chapter=45#p669">Ch. 45 p. 669</a>, <a href="?chapter=45#p675">p. 675</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ebb48fc2c1941aee8ce92d21,mcq-ff953c4f5cde2966a8ac98cc,mcq-e71329f82512960352dd33a0,mcq-c24f583e2f83fe771a93990b,mcq-57c4cc79fa07a7e570f0a73b">Asked 5x · 2025, 2024, 2023, 2022, 2021</a></p>
 
@@ -307,6 +311,10 @@ Community exercise (64 trials) | 23% | p. 638
 | Care Home Falls Risk Screen (CaHFRiS) | Mini-Mental State Examination (MMSE) <17 plus impulsivity, poor balance, walking frame, prior-year fall, or antidepressant/hypnotic/anxiolytic: 6-month risk 0% (0 items) to 100% (≥6 items) | [p. 637](?chapter=43#p637) |
 | Rapid stepping training | 52% fewer falls (meta-analysis of 7 RCTs) | [p. 638](?chapter=43#p638) |
 | Subacute & post-discharge exercise | Subacute hospital balance/mobility programs can prevent falls (3 RCTs); a post-discharge home-based program increased falls by 43% in one trial; single exercise did not reduce falls in long-term stroke | [p. 639](?chapter=43#p639) |
+
+Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, from strong to little or none.
+
+![Table 43-1: Risk factors for falls (p. 635)](hazzard8e_ch43_table43-1_p635.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>; Tiedemann et al. Age Ageing 2008.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

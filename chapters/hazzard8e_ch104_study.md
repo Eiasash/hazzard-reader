@@ -237,6 +237,14 @@ Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic
 
 > Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam are further first-line cystitis options; like nitrofurantoin, fosfomycin reaches low renal tissue levels and is not used for pyelonephritis — Harrison 22e, p. 1093, 2025; AGS Beers Criteria, 2023.
 
+Table 104-1 (p. 1672): first antibiotic choice and key comments for each outpatient, inpatient and hospital-acquired infection.
+
+![Table 104-1: Suggested empiric antimicrobial therapy for common infections in older adults (p. 1672)](hazzard8e_ch104_table104-1_p1672.webp)
+
+![Table 104-1 (continued): Suggested empiric antimicrobial therapy for common infections in older adults (p. 1673)](hazzard8e_ch104_table104-1_p1673.webp)
+
+> Outpatient CAP prints '2nd gen cephalexin' *[sic — cephalexin is 1st-generation and unsuitable for CAP; the intended oral beta-lactam is a 2nd-generation cephalosporin such as cefuroxime, or 3rd-generation cefpodoxime]*
+
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard p. 1668</a>, <a href="?chapter=104#p1671">pp. 1671–1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · Harrison 22e, pp. 991 (Listeria), 1065–1066 (tissue cultures), 1085 (vancomycin route) · <a href="https://doi.org/10.1093/eurheartj/ehad193">European Society of Cardiology (ESC) endocarditis guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 

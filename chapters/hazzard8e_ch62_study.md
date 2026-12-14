@@ -201,6 +201,10 @@ Lacunar infarcts occur most often in the lenticular nuclei and putamen (**65%**)
 | Caudate | 24% |
 | Frontal white matter | 17% |
 
+Figure 62-2 (p. 956): territories of the middle cerebral artery (lateral view) and anterior cerebral artery (medial view) over the motor, sensory, language and visual areas.
+
+![Figure 62-2: Branches and distribution of the middle and anterior cerebral arteries with the principal regions of cerebral localization (p. 956)](hazzard8e_ch62_figure-62-2_p956.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=62#p955">Hazzard pp. 955–960</a>; Teasell et al. <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, pp. 6–24 (<a href="?chapter=62#ch62-praxis">praxis</a>, <a href="?chapter=62#ch62-aphasia">aphasia</a>, <a href="?chapter=62#ch62-crossed">crossed signs</a>)</p>
 
 ## Evaluation and reperfusion

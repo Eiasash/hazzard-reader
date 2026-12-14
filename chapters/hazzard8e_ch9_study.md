@@ -30,6 +30,10 @@ An **extensor plantar response** (Babinski sign) is never normal aging and alway
 
 Confirm that the patient can see, hear, and understand each task before scoring cognition or language. Allow enough time on speeded tasks so slow processing is not mistaken for inability to learn. New inability to learn, abrupt changes in alertness, focal weakness, or marked sensory loss always require diagnostic evaluation.
 
+Table 9-1 (p. 134): every neurologic change that normal aging can explain, from smaller pupils and reduced upward gaze to a depressed Achilles reflex.
+
+![Table 9-1: Neurologic changes associated with normal aging (p. 134)](hazzard8e_ch9_table-9-1_p134.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–135</a>, <a href="?chapter=9#p140">140</a>, <a href="?chapter=9#p144">144</a>, <a href="?chapter=9#p148">148–150</a></p>
 
 ## Neurologic history and level of arousal
@@ -177,6 +181,10 @@ Confirm adequate hearing, then test comprehension from one-step commands to comp
 Confirm vision and object recognition before diagnosing anomia or alexia. Failing to name a seen object recognized by touch points to **visual agnosia**.
 
 Most aphasias include alexia, though alexia with or without agraphia can occur in isolation. Mechanical agraphia results from paresis, apraxia, tremor, or chorea. Aphasic agraphia accompanies aphasia, whereas agraphia without aphasia occurs in **Gerstmann syndrome**, alexia with agraphia, and disconnection agraphia from corpus callosum injury. Gerstmann syndrome combines acalculia, agraphia, finger agnosia, and right–left disorientation.
+
+Table 9-4 (p. 138): full comparison of nine aphasias, including naming, writing, written comprehension and the associated deficits.
+
+![Table 9-4: Characteristics of aphasias (p. 138)](hazzard8e_ch9_table-9-4_p138.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133</a>, <a href="?chapter=9#p137">137–140</a>; Harrison 22e pp. 187, 202</p>
 
@@ -394,6 +402,14 @@ Combined loss of gag and cough reflexes impairs secretion clearance. Glossophary
 The **spinal accessory nerve (XI)** supplies the upper trapezius and sternocleidomastoid muscles. Frank weakness is pathologic. A delayed shoulder shrug can indicate mild ipsilateral hemiparesis.
 
 The **hypoglossal nerve (XII)** innervates the tongue, which deviates toward the weak side on protrusion. Lateral tongue atrophy or fasciculations signal lower motor neuron disease. Bilateral spastic tongue weakness occurs in pseudobulbar palsy.
+
+Table 9-5 (p. 143): causes of small and large pupils, then pupil size, light response and accommodation by site of lesion.
+
+![Table 9-5: Causes of pupillary changes in older adults (p. 143)](hazzard8e_ch9_table-9-5_p143.webp)
+
+Table 9-10 (p. 145): how nystagmus, hearing loss and other signs place vertigo in the labyrinth, vestibular nerve, cerebellopontine angle, brain stem or cortex.
+
+![Table 9-10: Causes of vertigo and associated findings (p. 145)](hazzard8e_ch9_table-9-10_p145.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; Harrison 22e pp. 3554–3555</p>
 

@@ -49,6 +49,10 @@ Under GEDA, case discussions about a new drug or device do not qualify as geriat
 - Medication safety
 - Vulnerability
 
+Table 15-2 (p. 209): a sample emergency department protocol for each of seven geriatric syndromes.
+
+![Table 15-2: Geriatric emergency department syndromes and sample policies or protocols (p. 209)](hazzard8e_ch15_table-15-2_p209.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard p. 207–208</a>; Rosenberg et al. 2014 (Geriatric Emergency Department Guidelines).</p>
 
 ## Delirium and cognitive screening
@@ -171,6 +175,10 @@ no: Screen for underlying cognitive impairment (AMT4, O3DY, or informant cAD8) a
 ```
 
 <div hidden data-study-aid="AMT4 orientation items" data-reader-metadata="study-aid"></div>
+
+Figure 15-3 (p. 212): the full questions and cut-offs of the Caregiver AD8, the Abbreviated Mental Test-4 and the Ottawa 3DY.
+
+![Figure 15-3: Emergency department dementia screening instruments (p. 212)](hazzard8e_ch15_figure-15-3_p212.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard p. 209–213</a>; <a href="?chapter=58#p880">Hazzard Ch 58 p. 880–884</a> (UB-CAM/3D-CAM; persistence of delirium); Han et al. 2013 (DTS and bCAM accuracy); Han et al. 2015 (RASS accuracy).</p>
 
@@ -358,6 +366,10 @@ Improving emergency care for older adults does not require building a dedicated 
 | 33% (>65); 50% (>80) | Annual fall incidence in community-dwelling older adults | — |
 | 36%–50% | 1-year recurrent fall, ED revisit, or death after an ED fall visit | — |
 | CAM (2 core + 1) | Confusion Assessment Method (CAM) requires acute fluctuating course and inattention; disorientation alone cannot diagnose delirium | 2024 |
+
+Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the Richmond Agitation-Sedation Scale levels, where a score other than 0 only raises suspicion of delirium.
+
+![Figure 15-2 (continued): 4AT and Richmond Agitation-Sedation Scale panels of the emergency department delirium screening instruments (p. 211)](hazzard8e_ch15_figure-15-2-continued_p211.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>

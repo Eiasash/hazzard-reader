@@ -25,6 +25,10 @@ Ischemic muscle is more deformation-sensitive than skin, so irreversible deep da
 
 **Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
 
+Table 46-1 (p. 683): what to do for each risk factor, from immobility to dry skin.
+
+![Table 46-1: Pressure injury prevention interventions (p. 683)](hazzard8e_ch46_table46-1.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; AHRQ Preventing Pressure Ulcers toolkit (Braden and Norton score ranges and cut-offs); Harrison 22e, p. 385; DermNet, Asteatotic eczema, 2014</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc7ff82449b55e43a32f82c6,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-afc82d0e912ff00e3c80ab3e,mcq-985fc997b31032490b29395b">Asked 4x · 2024, 2022, 2020</a></p>
 
@@ -54,6 +58,12 @@ Stage by the deepest visible layer (National Pressure Injury Advisory Panel, **N
 
 **Mucous membrane pressure injuries** (endotracheal/nasogastric tubes, catheters) cannot be staged; terminal sacral skin failure occurs near death.
 
+Figure 46-1 (p. 687): definition and photograph of stages 1 to 4, unstageable injury and deep tissue pressure injury.
+
+![Figure 46-1: Stages of pressure injury (p. 687)](hazzard8e_ch46_figure46-1a.webp)
+
+![Figure 46-1 (continued): Stages of pressure injury (p. 688)](hazzard8e_ch46_figure46-1b.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=46#p685">Hazzard p. 685–688</a>, <a href="?chapter=46#p680">p. 680</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-fb612354b8ab97a21a687655,mcq-fd5c824187f1c0a2dd0dfcf3">Asked 2x · 2022, 2020</a></p>
 
@@ -64,6 +74,16 @@ Track wounds weekly (Pressure Ulcer Scale for Healing [PUSH] Tool 3.0 scores 0�
 **Healing nutrition:** **30–35 kcal/kg/day** and **1.3–1.5 g/kg/day protein** orally. Combined oral formulas (arginine, zinc, antioxidants, micronutrients) for **>4 weeks** aid healing; isolated vitamins A/E/C/iron lack benefit without deficiency. **Exam traps:** Megestrol fails and adds steroid harms; **enteral tube feeding (gastrostomy or nasogastric) has not consistently improved pressure-injury healing** and often increases aspiration, diarrhea, tube problems, and mortality.
 
 > Current practice (not the book): for healing, estimate energy at ~25–30 kcal/kg/day and give older adults 1.2–1.5 g/kg/day protein, checking renal function — International Pressure Injury Guideline (NPIAP/EPUAP/PPPIA), 4th ed., 2026.
+
+Figure 46-3 (p. 690): how to score a wound by surface area, exudate and tissue type to follow healing.
+
+![Figure 46-3: Pressure Ulcer Scale for Healing (PUSH) Tool 3.0 (p. 690)](hazzard8e_ch46_figure46-3.webp)
+
+**How to read Figure 46-3**
+
+- Add three subscores: length × width (0–10), exudate amount (0–3) and tissue type (0–4).
+- Tissue type: any necrotic tissue scores 4; slough without necrosis 3; clean granulation 2; epithelial tissue 1; closed 0.
+- Compare totals over time: the change shows improvement or deterioration.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p688">Hazzard p. 688–692</a>, <a href="?chapter=46#p680">p. 680</a>, <a href="?chapter=46#p698">p. 698</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-bda874582d05d3ff86418724,mcq-06bc1c4a093014e7bcb4f943,mcq-45749d681803996f9d8c2392,mcq-4b4070c930367032e194dba4">Asked 6x · 2025, 2024, 2022, 2020</a></p>
@@ -81,6 +101,14 @@ Cleanse clean granulating beds with **normal saline** (0.9% sodium chloride; low
 | Mod–heavy | **Alginates / hydrofibers** | Pack cavities and bleeders; **avoid on dry/low-exudate beds**; needs cover |
 | Mod–heavy | Foams & fillers | Nonadherent absorption (polymeric membrane foam has cleanser/glycerin) |
 | Heavy & infected | Silver alginate / hydrofiber | Absorbs cavity drainage and lowers bioburden |
+
+Table 46-2 (p. 693): uses and limits of each dressing type, from films to hydrofibers, by how much exudate it absorbs.
+
+![Table 46-2: General characteristics of moisture retentive dressing categories (p. 693)](hazzard8e_ch46_table46-2_p693.webp)
+
+![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
+
+> Note: hydrogels suit dry or low-exudate wounds, not moderate drainage.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692–694</a>, <a href="?chapter=46#p697">p. 697</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c42934955cd7ee9c0f7b5a69,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-86d32add6a699a7f5fa6ff43,mcq-d62027de720f4bc81315d771,mcq-c2f3239eca775e444df39c25,mcq-f0cf190da9e686f97d19c9b9">Asked 7x · 2025, 2024, 2023, 2022, 2021</a></p>
@@ -110,6 +138,10 @@ Chronic wounds commonly harbor ≥10⁵ organisms/mL without infection; **biofil
 
 Advanced adjuncts require a clean, uninfected bed and good nutrition: **electrical stimulation** (strongest randomized-trial data for stage 2–4; conditional in the 2026 International Pressure Injury Guideline), noncontact low-frequency ultrasound (**NCLFUS**; evolving DTPI only), and negative pressure wound therapy (**NPWT**; only after full debridement). Flap reconstruction heals **70%–80%** at discharge but carries ≤50% complications, 30%–70% recurrence, 30% new sites, and 50%–68% long-term mortality in older adults.
 
+Figure 46-2 (p. 689): photographs of epithelium, granulation, slough and eschar, with which ones need debridement.
+
+![Figure 46-2: Tissue types in pressure injuries (p. 689)](hazzard8e_ch46_figure46-2.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=46#p695">Hazzard p. 695–697</a>, <a href="?chapter=46#p688">p. 688–689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4bd44c1b63181235607f0841,mcq-ea02383bbc4243f1efda6af0,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-db33e5272b5446975d8f55e1">Asked 5x · 2026, 2024, 2023</a></p>
 
@@ -132,6 +164,12 @@ Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, f
 | Turning & offloading | Bed q2–3h, 30° side tilt, lowest safe head; chair hourly (shift q15min), 90° hips; intensive care unit (ICU) silicone foam: number needed to treat (NNT) 10 | [p. 683](?chapter=46#p683), [p. 684](?chapter=46#p684), [p. 685](?chapter=46#p685) · 2024, 2022 |
 | Osteomyelitis & healing | 32% of stage 4 have osteomyelitis; deep tissue pressure injury (DTPI) appears 48–72 h post-pressure; reassess at 2 wk; 60-d healing 75% stage 2 vs 17% stage 3–4; scar 40% tensile strength | [p. 682](?chapter=46#p682), [p. 685](?chapter=46#p685), [p. 689](?chapter=46#p689), [p. 695](?chapter=46#p695) · 2024 |
 | Moist care, pain & sepsis | Moist wound healing re-epithelializes up to 40% faster than open air (moist dressings preferred over dry gauze; change hydrocolloids/foams q3–5d); analgesia 30 min pre-procedure; bacteremia mortality 48%; nursing-home 6-mo mortality 64% unhealed vs 11% healed | [p. 680](?chapter=46#p680), [p. 693](?chapter=46#p693), [p. 697](?chapter=46#p697) |
+
+Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or low-exudate wounds.
+
+![Table 46-2: General characteristics of moisture retentive dressing categories (p. 693)](hazzard8e_ch46_table46-2_p693.webp)
+
+![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -256,7 +294,7 @@ Prevent dressing pain with moist nonadherent dressings (cooling **hydrogels**, f
 
 <details class="study-self-check" data-check-key="46s:recall-10"><summary>How should you match moisture-retentive dressings to exudate level and macerated margins, and how fast do moist wounds re-epithelialize?</summary>
 
-<strong>Films (minimal), hydrocolloids/hydrogels (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
+<strong>Hydrogels (dry–low), films (minimal), hydrocolloids (low–moderate), alginates/foams/hydrofibers (heavy/macerated); 40% faster</strong> re-epithelialization than open air; avoid alginates on low exudate. (<a href="?chapter=46#p693">p. 693</a>)
 
 </details>
 

@@ -201,6 +201,10 @@ Assess five **activities of daily living (ADLs)**, five instrumental ADLs (IADLs
 | Instrumental ADLs (5) | Meals, shopping, money, phone, medications |
 | Diabetes tasks | Glucose testing and insulin injections |
 
+Table 99-4 (p. 1567): checklist for evaluating an older patient with diabetes: general assessment, general tests and diabetes-specific checks.
+
+![Table 99-4: Evaluation of older patients with diabetes (p. 1567)](hazzard8e_ch99_table99-4_p1567.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=99#p1566">Hazzard pp. 1566–1568</a> (<a href="?chapter=99#book-table-99-4">Table 99-4</a>); ADA Standards of Care 2026, section 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-c2279ef45642c96c7994044f,mcq-fb7008659f533ecc9b813801,mcq-5e41e7a32048963dcee0a671">Asked 4x · 2026, 2024, 2021</a></p>
 
@@ -333,6 +337,30 @@ Diabetic neuropathy involves both somatic and autonomic nerves. Watch closely fo
 Hazzard lists **pregabalin, gabapentin, and duloxetine** as initial pain therapy. Amitriptyline, venlafaxine, tramadol, and topical capsaicin are probably effective, while lidocaine patch is possibly effective.
 
 > Current practice (not the book): Initial pain options include gabapentinoids and serotonin-norepinephrine reuptake inhibitors. Tricyclic antidepressants and sodium channel blockers also work; avoid opioids and tramadol.
+
+Table 99-7 (p. 1572): cardiovascular risk factors in older adults with diabetes, beyond fasting glucose, including age-related heart and artery changes.
+
+**Cardiovascular disease risk factors among older adults with diabetes, in addition to fasting plasma glucose level**
+
+| Type | Factor |
+|---|---|
+| Risk factor | Elevated systolic blood pressure |
+| Risk factor | Cigarette use |
+| Risk factor | Obesity |
+| Risk factor | Elevated total cholesterol |
+| Risk factor | High non-HDL cholesterol |
+| Risk factor | Long duration of diabetes |
+| Risk factor | Elevated 2-h plasma glucose concentration during an oral glucose tolerance test |
+| Age-related change: heart | Slowing kinetics of diastolic filling |
+| Age-related change: heart | Left ventricular wall thickening |
+| Age-related change: heart | Left atrial enlargement |
+| Age-related change: heart | Augmentation in the atrial contribution to diastolic ventricular filling |
+| Age-related change: heart | Decreased cardiovascular reserve function |
+| Age-related change: heart | Increased risk for arrhythmia |
+| Age-related change: heart | Altered regulation of cardiomyocyte calcium homeostasis |
+| Age-related change: arterial system | Diffuse intimal thickening |
+| Age-related change: arterial system | Stiffening of the aorta and carotid arteries |
+| Age-related change: arterial system | Endothelial dysfunction |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1570">Hazzard pp. 1570–1574</a> (<a href="?chapter=99#book-table-99-7">Table 99-7</a>, <a href="?chapter=99#book-table-99-8">Table 99-8</a>, <a href="?chapter=99#book-figure-99-8">Figure 99-8</a>); ADA Standards of Care 2026, sections 10, 12 and 13</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-2816a676311ac49e2dafcfb5">Asked 3x · 2026, 2025, 2024</a></p>
@@ -550,6 +578,10 @@ If stopping insulin in Stage D, use daily urinalysis and give 6 units rapid-acti
 | BP, statins & renal cutoffs | Blood pressure <140/90 mm Hg (<130/80 high risk; diastolic <70 may ↑ mortality); statins benefit 1–2 yr; metformin contraindicated estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m²; sodium-glucose cotransporter-2 (SGLT-2) inhibitors avoid <25–30 (<30 text; practice ≥20) | [p. 1571](?chapter=99#p1571), [p. 1572](?chapter=99#p1572), [p. 1577](?chapter=99#p1577), [p. 1578](?chapter=99#p1578), [p. 1580](?chapter=99#p1580) · 2026, 2024, 2023, 2020 |
 | Basal insulin & end-of-life care | Basal insulin: start 0.1–0.2 U/kg/d (10–20 U/d), titrate 2–5 U q3–5d (q7d for long-acting analogs). End-of-life glucose target: 108–270 mg/dL (6–15 mmol/L) across stages (avoid ≥350 mg/dL symptoms); Stage B (months): simplify regimens and relax diet | [p. 1581](?chapter=99#p1581), [p. 1582](?chapter=99#p1582), [p. 1586](?chapter=99#p1586) · 2026–2021 |
 | SGLT-2 inhibitor ketoacidosis & prandial swap | SGLT-2 inhibitors risk rare diabetic ketoacidosis (incl. postoperative; not hypomagnesemia); simplify low-dose (≤10 U) mealtime insulin to noninsulin agent (e.g., sitagliptin; ADA practice) | [p. 1578](?chapter=99#p1578), [p. 1580](?chapter=99#p1580), [p. 1582](?chapter=99#p1582) · 2026–2020 |
+
+Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, bedtime and hemoglobin A1C targets with and without drugs that cause hypoglycemia.
+
+![Table 99-6: Conceptual framework for considering overall health and patient values in determining clinical targets in adults aged 65 and older (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard pp. 1560–1563</a> · <a href="?chapter=99#p1565">pp. 1565–1568</a> · <a href="?chapter=99#p1571">pp. 1571–1584</a> · <a href="?chapter=99#p1586">p. 1586</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-2d103bb25f66fd57f375f554,mcq-ab8aa14b6cb35dc299bb7f20,mcq-37b56e13ad45cb6e9d57eec9,mcq-2c6e1f31c4d665fa00c72e98,mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-00447e6d3dddf948ba023322,mcq-d3d6c26e0d495cd5b61653e7,mcq-803bd75b3c3a8ecbbb228d97,mcq-dfd19ed053a8fd2e83f6dd49,mcq-4521ba287fc28c4115f1d742,mcq-120672035ba2e91f922d8ff3,mcq-e8ffe5e4732e7d63293662ad,mcq-c2279ef45642c96c7994044f,mcq-f705217fdbb945bd5ee28a3c,mcq-fb7008659f533ecc9b813801,mcq-2d266bac558345e208370988,mcq-2816a676311ac49e2dafcfb5,mcq-f603c1f000f2b50035e3edce,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-eab9b27c6d0193e1d23c6a83,mcq-90bbae3292be580263244c30,mcq-1b9947447ef263b529e44bd0,mcq-04182e576b08982e7e75a1af">Asked 31x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
