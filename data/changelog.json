@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v778",
+      "date": "2026-12-14",
+      "changes": [
+        "Source-checked corrections to 742 questions and explanations: past-exam explanations, practice questions, Israeli law items and concept cards"
+      ]
+    },
+    {
       "version": "v777",
       "date": "2026-12-14",
       "changes": [
