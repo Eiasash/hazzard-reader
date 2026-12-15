@@ -26144,19 +26144,7 @@
       "sha256": "afaed337924fbadcf0306b8ebf4a865e2f57c06ad8cc772c972c345304fb35d0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-57e9758f76f4b86d937420c0/opening@3df3ff3add90330ad52c471619818c0864bcdaf5dfc77bdf0890723272177635": {
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "locator": "p. 1359",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/option/0@3d1cad7e304ef96bb041bfd6b6f45efe4cb39abcb139cfdd73489892a307e6c5": {
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "locator": "p. 1359",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/trap@46466f7ec85f7892ce8b015fc3075aee92d395ef556edfca25cf0cbd9d8e6e69": {
       "firstSix": "Enteral nutrition Constipation is a recognized",
       "locator": "p. 1359",
       "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3",
@@ -26594,12 +26582,6 @@
       "sha256": "7bf4c3fc1f2451b182b2918f758d98f5902a9150bf104eac47b428945b2dcbc4",
       "source": "Hazzard 8e"
     },
-    "question/mcq-89aeb9862614a5d1971d95fa/opening@28f08c321fb368a151b98222c34a5c27a88a50adc8f83fd555a636e3298d0197": {
-      "firstSix": "This protocol was demonstrated to be",
-      "locator": "p. 889",
-      "sha256": "77ce828a5322a8215e36132c4e675ff31a5cda2c81c1855d703d84261f7da3cd",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-8ba98206be744a9ddeed0c83/option/1@456fab9606cf400fc8c2cf0113bf9f95b66000312323e53e8f1a21ae4c534303": {
       "firstSix": "These agents also carry risks of",
       "locator": "p. 754",
@@ -26665,12 +26647,6 @@
       "locator": "p. 696",
       "sha256": "3750447a30fa30530b0e509ba228e36ef4b33a4e0cc15ce43fad0a5bde82133c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-92095288eae48f2eb7420b46/option/3@cbab9a08897518dfc4f1658cd8096ccf34da0f2843e4ac405c68aeb8841afe5c": {
-      "firstSix": "Graduated compression stockings of 30-40 mmHg",
-      "locator": "p. 2181",
-      "sha256": "c1ff59ebbc0aa1454587042c2a54510b2d120a313439f26c9c7c5afe12b4d1bc",
-      "source": "Harrison 22e"
     },
     "question/mcq-963812e713694ce3d74a4909/opening@c07b582317a1fed904197c97250ee375b266c3e884fb2865ea205539b5eefc0f": {
       "firstSix": "Central nervous system Antidepressants with strong",
@@ -27392,12 +27368,6 @@
       "sha256": "1d3690d010276e341a0c71c7290ec435922bdebc05ddcf07b9e5d778574832b3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@0ea9bb3d7e49844d50b5d0384031d95ea4071151bfe07cdbfc8323b07aeed114": {
-      "firstSix": "Men develop ARHL earlier than women",
-      "locator": "p. 489",
-      "sha256": "a3bf2e05a36a2a2380470a60913a44df11ee8a1a43a873432eca7e125045cf46",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-db9b505b636e803c1bb580ce/opening@22b8298782ab313569d1f1ee848c4441be132b64019b711b34b113c4dcf97a72": {
       "firstSix": "Diabetes mellitus and cardiovascular disease two",
       "locator": "p. 489",
@@ -27780,12 +27750,6 @@
       "firstSix": "Based on this evidence colonoscopy is",
       "locator": "section: BEST PRACTICE ADVICE 3:",
       "sha256": "1d18f308df987263d390e785e4aec9a9c1f194d0916d5aa654a92bb31afef108",
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json"
-    },
-    "study/84s/sentence/3345439ca4fc4ff3288e@77919c2ccf0cca6f91cc91caf35271286dc1268314d7f1385426212444fb72d6": {
-      "firstSix": "Antibiotic treatment is advised in patients",
-      "locator": "section: BEST PRACTICE ADVICE 7:",
-      "sha256": "062a1f917bf3f29e6530a8e95eab5da6bd159155403b9680b1a21d3aa0a256f0",
       "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json"
     },
     "study/84s/sentence/bff591d5002522abe3e4@bff591d5002522abe3e431c3c74a0baae93ecbcd07b0c108513af2d706103a39": {
