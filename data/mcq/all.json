@@ -131492,7 +131492,7 @@
     "o": [
       "Restore the previous full dose",
       "Switch to a full-dose rotigotine patch",
-      "Taper to the lowest dose she tolerates",
+      "Use the lowest tolerated dose",
       "Add quetiapine to permit withdrawal"
     ],
     "c": 2,
@@ -131500,7 +131500,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n\n**A. Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior.\n**B. Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class.\n**C. Taper to the lowest dose she tolerates.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction.\n**D. Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder.\n\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes.",
+    "explanation": "**When agonist withdrawal prevents complete discontinuation, aim for the lowest tolerated dose while monitoring the impulse control disorder.**\n\n**A. Restore the previous full dose.** Returning to the original exposure risks recurrence of the dose-related gambling behavior.\n**B. Switch to a full-dose rotigotine patch.** Transdermal delivery still exposes her to a dopamine agonist. Impulsive behavior is a risk across this class.\n**C. Use the lowest tolerated dose.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction.\n**D. Add quetiapine to permit withdrawal.** Quetiapine lacks supporting evidence as treatment for the underlying impulse control disorder.\n\nTrap: Restoring the previous full dose could relieve withdrawal but would restore the exposure associated with gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes.",
     "ref": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
     "images": [],
     "topic": 40,
@@ -131514,7 +131514,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
       "locator": "Hazzard 8e, ch. 61, pp. 943–944, 946. Witt et al., J Neurol 2024, Impulse control disorders and Höglinger et al., Neurol Res Pract 2024, Akinetic crisis and withdrawal syndromes",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:33:17+00:00"
+      "changedAt": "2026-12-15T23:17:55+00:00"
     },
     "optionRationales": [
       [
@@ -131535,7 +131535,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taper to the lowest dose she tolerates.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction."
+          "body": ". Use the lowest tolerated dose.** Further reduction has twice caused severe withdrawal, and the gambling already responded to dose reduction."
         }
       ],
       [
@@ -494209,20 +494209,20 @@
     "id": "mcq-3543840e328e2cd5c3b73618",
     "sourceIndex": 7106,
     "kind": "practice",
-    "q": "A 74-year-old with type 2 diabetes and disabling hand arthritis uses morning glargine and 10 units of aspart with dinner. Fasting glucose ranges from 110 to 135 mg/dL. A suitable noninsulin drug is being added to reduce injections. Which initial change fits?",
+    "q": "A 74-year-old man with type 2 diabetes and painful hand arthritis asks to reduce his injection burden. At the clinic he draws up insulin correctly but with difficulty. He takes glargine each morning and aspart with breakfast and dinner, 10 and 14 units respectively. His fasting values are 112 to 138 mg/dL. A suitable noninsulin agent will be added. Which initial breakfast and dinner doses of aspart best fit the simplification algorithm?",
     "o": [
-      "Halve the aspart dose",
-      "Reduce basal coverage",
-      "Use bedtime corrections",
-      "Stop the meal bolus"
+      "Breakfast 0 units, dinner 7 units",
+      "Breakfast 0 units, dinner 0 units",
+      "Breakfast 5 units, dinner 7 units",
+      "Breakfast 10 units, dinner 7 units"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**A mealtime dose of 10 units is at the cutoff for discontinuation during simplification. The new noninsulin agent replaces that injection.**\n\n**A. Halve the aspart dose.** A reduction of 50% is used for larger mealtime doses. That approach starts above 10 units per injection.\n**B. Reduce basal coverage.** His fasting readings are within the 90 to 150 mg/dL range, with no low fasting pattern to prompt reduction.\n**C. Use bedtime corrections.** Rapid-acting insulin at bedtime is inappropriate during simplification even if meal dosing is inconvenient.\n**D. Stop the meal bolus.** The dose permits withdrawal of prandial insulin when the replacement agent is introduced.\n\nTrap: Halving aspart seems conservative, but a dose of exactly 10 units can be stopped when replacement therapy starts.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13.",
-    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13",
+    "explanation": "**Stop a mealtime dose of 10 units or less when adding noninsulin treatment. Halve the larger dinner dose to 7 units as noninsulin treatment starts.**\n\n**A. Breakfast 0 units, dinner 7 units.** Adding noninsulin therapy allows the 10-unit breakfast injection to stop. Halving the 14-unit dinner dose leaves 7 units.\n**B. Breakfast 0 units, dinner 0 units.** The 14-unit dinner dose requires an initial 50% reduction and further tapering as replacement therapy increases.\n**C. Breakfast 5 units, dinner 7 units.** Halving both injections treats a dose of exactly 10 units as if it exceeded the cutoff.\n**D. Breakfast 10 units, dinner 7 units.** Keeping the full breakfast dose misses the opportunity to remove that injection when adding the alternative agent.\n\nTrap: Breakfast 5 units appears cautious, but the reduction branch starts above 10 units per injection.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13.",
+    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13",
     "images": [],
     "topic": 22,
     "law": false,
@@ -494232,46 +494232,43 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-agy",
-      "route": "practice-rewrite",
-      "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:56:39+00:00"
+      "source": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+      "locator": "Figure 13.3, PDF p. 13",
+      "outcome": "VERIFIED"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Halve the aspart dose.** A reduction of 50% is used for larger mealtime doses. That approach starts above 10 units per injection."
+          "body": ". Breakfast 0 units, dinner 7 units.** Adding noninsulin therapy allows the 10-unit breakfast injection to stop. Halving the 14-unit dinner dose leaves 7 units."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reduce basal coverage.** His fasting readings are within the 90 to 150 mg/dL range, with no low fasting pattern to prompt reduction."
+          "body": ". Breakfast 0 units, dinner 0 units.** The 14-unit dinner dose requires an initial 50% reduction and further tapering as replacement therapy increases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use bedtime corrections.** Rapid-acting insulin at bedtime is inappropriate during simplification even if meal dosing is inconvenient."
+          "body": ". Breakfast 5 units, dinner 7 units.** Halving both injections treats a dose of exactly 10 units as if it exceeded the cutoff."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stop the meal bolus.** The dose permits withdrawal of prandial insulin when the replacement agent is introduced."
+          "body": ". Breakfast 10 units, dinner 7 units.** Keeping the full breakfast dose misses the opportunity to remove that injection when adding the alternative agent."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A mealtime dose of 10 units is at the cutoff for discontinuation during simplification. The new noninsulin agent replaces that injection.**\n"
+        "text": "**Stop a mealtime dose of 10 units or less when adding noninsulin treatment. Halve the larger dinner dose to 7 units as noninsulin treatment starts.**\n"
       },
       {
         "options": [
@@ -494294,10 +494291,9 @@
         ]
       },
       {
-        "text": "\nTrap: Halving aspart seems conservative, but a dose of exactly 10 units can be stopped when replacement therapy starts.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 13."
+        "text": "\nTrap: Breakfast 5 units appears cautious, but the reduction branch starts above 10 units per injection.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, PDF p. 13."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-0147c39573ff333a2a38b385",
@@ -494483,20 +494479,20 @@
     "id": "mcq-2a98558ad5630e49964afd55",
     "sourceIndex": 7109,
     "kind": "practice",
-    "q": "A 79-year-old with type 2 diabetes and a body mass index of 29 kg/m² now needs help dressing and rising from a chair. Grip dynamometry shows decline. She consumes 0.9 g/kg of protein daily and can exercise under supervision. Which outcome should guide her lifestyle program?",
+    "q": "A 79-year-old woman weighing 70 kg attends a nutrition clinic with type 2 diabetes and a body mass index of 28 kg/m². Her Clinical Frailty Scale score is 6, grip strength is falling and she has trouble rising from a chair. She eats about 42 g of protein daily. Renal function is normal. Which initial goal best integrates her nutritional and functional findings?",
     "o": [
-      "Greater muscle strength",
-      "Lower body weight",
-      "Increased dietary satiety",
-      "Tighter glucose control"
+      "At least 56 g daily plus resistance training",
+      "Maintain 42 g daily plus resistance training",
+      "At least 56 g daily plus 7% weight loss",
+      "Increase to 105 g daily for tighter glycemia"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**Frailty shifts the primary goal to better physical function. Protein intake already exceeds the minimum of 0.8 g/kg daily but may need individual adjustment for recovery.**\n\n**A. Greater muscle strength.** Protein support combined with resistance exercise targets the loss of strength now limiting daily activities.\n**B. Lower body weight.** Intentional weight reduction is appropriate for selected nonfrail adults with overweight, whereas her loss of independence argues against that priority.\n**C. Increased dietary satiety.** A higher protein intake can increase satiety, but appetite control does not address her functional decline.\n**D. Tighter glucose control.** Increasing protein beyond general recommendations has no established glycemic advantage to justify that as the main goal.\n\nTrap: Lower body weight is tempting because she can exercise despite excess weight. Frailty changes the aim to restoring function.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9.",
-    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9",
+    "explanation": "**At 70 kg the minimum daily protein intake is 56 g. The primary aim in frailty is improved function.**\n\n**A. At least 56 g daily plus resistance training.** At 0.8 g/kg, her minimum is 56 g daily. Combining protein with resistance work supports muscle mass and strength.\n**B. Maintain 42 g daily plus resistance training.** Her current 42 g daily falls below the 0.8 g/kg minimum even though the exercise component is appropriate.\n**C. At least 56 g daily plus 7% weight loss.** The 5% to 7% weight-loss option fits selected adults with excess weight who can exercise safely. Her frailty shifts the primary aim to improving function.\n**D. Increase to 105 g daily for tighter glycemia.** A higher individualized amount can have other uses, but additional protein has no established glycemic advantage.\n\nTrap: Targeting weight loss on the basis of excess weight alone applies evidence from nonfrail older adults to a patient with functional decline.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9.",
+    "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9",
     "images": [],
     "topic": 22,
     "law": false,
@@ -494506,46 +494502,43 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-agy",
-      "route": "practice-rewrite",
-      "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:56:39+00:00"
+      "source": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+      "locator": "Recommendations 13.11a, 13.11b and 13.12, PDF p. 9",
+      "outcome": "VERIFIED"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Greater muscle strength.** Protein support combined with resistance exercise targets the loss of strength now limiting daily activities."
+          "body": ". At least 56 g daily plus resistance training.** At 0.8 g/kg, her minimum is 56 g daily. Combining protein with resistance work supports muscle mass and strength."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lower body weight.** Intentional weight reduction is appropriate for selected nonfrail adults with overweight, whereas her loss of independence argues against that priority."
+          "body": ". Maintain 42 g daily plus resistance training.** Her current 42 g daily falls below the 0.8 g/kg minimum even though the exercise component is appropriate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased dietary satiety.** A higher protein intake can increase satiety, but appetite control does not address her functional decline."
+          "body": ". At least 56 g daily plus 7% weight loss.** The 5% to 7% weight-loss option fits selected adults with excess weight who can exercise safely. Her frailty shifts the primary aim to improving function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Tighter glucose control.** Increasing protein beyond general recommendations has no established glycemic advantage to justify that as the main goal."
+          "body": ". Increase to 105 g daily for tighter glycemia.** A higher individualized amount can have other uses, but additional protein has no established glycemic advantage."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Frailty shifts the primary goal to better physical function. Protein intake already exceeds the minimum of 0.8 g/kg daily but may need individual adjustment for recovery.**\n"
+        "text": "**At 70 kg the minimum daily protein intake is 56 g. The primary aim in frailty is improved function.**\n"
       },
       {
         "options": [
@@ -494568,10 +494561,9 @@
         ]
       },
       {
-        "text": "\nTrap: Lower body weight is tempting because she can exercise despite excess weight. Frailty changes the aim to restoring function.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 9."
+        "text": "\nTrap: Targeting weight loss on the basis of excess weight alone applies evidence from nonfrail older adults to a patient with functional decline.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Recommendations 13.11a, 13.11b and 13.12, PDF p. 9."
       }
-    ],
-    "content_changed": true
+    ]
   },
   {
     "id": "mcq-62349cbe16a19eb0ff21199d",
@@ -499783,20 +499775,20 @@
     "id": "mcq-ded2cf582b13dbcd1f961240",
     "sourceIndex": 7167,
     "kind": "practice",
-    "q": "A 74-year-old with mild Alzheimer dementia has moderate daytime agitation despite individualized behavioral support. Her husband is overwhelmed, helps with dressing and occasionally gives prescribed rescue lorazepam. The team discusses citalopram. Beyond calmer behavior, which goal has the strongest support for counseling?",
+    "q": "A 74-year-old with Alzheimer dementia remains severely distressed and repeatedly strikes carers throughout the day despite individualized care and an adequate citalopram trial. Medical triggers have been addressed. She sleeps well and supervision keeps everyone safe. After discussing risks with her family, which drug should be tried next?",
     "o": [
-      "Reduced caregiver distress",
-      "More independent dressing",
-      "Fewer rescue doses needed",
-      "Better cognitive performance"
+      "Olanzapine",
+      "Trazodone",
+      "Gabapentin",
+      "Prazosin"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023",
-    "explanation": "**Citalopram can reduce caregiver distress alongside agitation. Cognitive and cardiac adverse effects limit use of the studied dose of 30 mg per day.**\n\n**A. Reduced caregiver distress.** Caregiver distress improved with citalopram added to psychosocial care, a relevant goal for her husband.\n**B. More independent dressing.** Improved behavior did not translate into a demonstrable gain in activities of daily living.\n**C. Fewer rescue doses needed.** Despite the overall behavioral improvement, a reduction in rescue lorazepam use was not demonstrated.\n**D. Better cognitive performance.** Cognition worsened at the studied dose despite the improvement in behavioral symptoms.\n\nTrap: Fewer rescue doses seem a natural consequence of calmer behavior, but that benefit was not established.\n\nKey note: Hazzard describes better daily function and less rescue medication. The original trial instead found no significant improvement in either outcome.\n\nReference · Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023, Figure 2, Panel 2, print 2024, pp. 251–262. Porsteinsson et al., JAMA 2014, Results and Conclusions and Hazzard 8e, p. 929.",
-    "ref": "Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023, Figure 2, Panel 2, print 2024, pp. 251–262. Porsteinsson et al., JAMA 2014, Results and Conclusions and Hazzard 8e, p. 929",
+    "explanation": "**Severe agitation persisting after antidepressant therapy warrants considering an atypical antipsychotic. Olanzapine is an option when emergency sedation is unnecessary.**\n\n**A. Olanzapine.** Her sustained aggression and distress justify a supervised oral trial. Use the lowest effective dose and review the need for withdrawal once symptoms are controlled.\n**B. Trazodone.** This is an initial option for disturbed nights, whereas she sleeps well and becomes aggressive throughout the day.\n**C. Gabapentin.** An anticonvulsant is a later option after insufficient improvement with an antipsychotic. Gabapentin belongs at that step.\n**D. Prazosin.** This alternative is used for agitation resistant to antipsychotics, a class she has yet to try.\n\nTrap: Gabapentin is tempting after one drug failure, but citalopram failure does not establish resistance to antipsychotics.\n\nReference · Cummings et al., International Psychogeriatrics, online 2023, print 2024, pp. 251–262, Integrating Pharmacologic Interventions, Figure 2, Panels 1–3.",
+    "ref": "Cummings et al., International Psychogeriatrics, online 2023, print 2024, pp. 251–262, Integrating Pharmacologic Interventions, Figure 2, Panels 1–3",
     "images": [],
     "topic": 49,
     "law": false,
@@ -499808,44 +499800,44 @@
     "sourceChecked": {
       "release": "practice-rewrite-12",
       "route": "practice-rewrite",
-      "source": "Cummings et al.",
-      "locator": "Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023, Figure 2, Panel 2, print 2024, pp. 251–262. Porsteinsson et al., JAMA 2014, Results and Conclusions and Hazzard 8e, p. 929",
+      "source": "Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023",
+      "locator": "Cummings et al., International Psychogeriatrics, online 2023, print 2024, pp. 251–262, Integrating Pharmacologic Interventions, Figure 2, Panels 1–3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-15T23:17:55+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Reduced caregiver distress.** Caregiver distress improved with citalopram added to psychosocial care, a relevant goal for her husband."
+          "body": ". Olanzapine.** Her sustained aggression and distress justify a supervised oral trial. Use the lowest effective dose and review the need for withdrawal once symptoms are controlled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". More independent dressing.** Improved behavior did not translate into a demonstrable gain in activities of daily living."
+          "body": ". Trazodone.** This is an initial option for disturbed nights, whereas she sleeps well and becomes aggressive throughout the day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fewer rescue doses needed.** Despite the overall behavioral improvement, a reduction in rescue lorazepam use was not demonstrated."
+          "body": ". Gabapentin.** An anticonvulsant is a later option after insufficient improvement with an antipsychotic. Gabapentin belongs at that step."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Better cognitive performance.** Cognition worsened at the studied dose despite the improvement in behavioral symptoms."
+          "body": ". Prazosin.** This alternative is used for agitation resistant to antipsychotics, a class she has yet to try."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Citalopram can reduce caregiver distress alongside agitation. Cognitive and cardiac adverse effects limit use of the studied dose of 30 mg per day.**\n"
+        "text": "**Severe agitation persisting after antidepressant therapy warrants considering an atypical antipsychotic. Olanzapine is an option when emergency sedation is unnecessary.**\n"
       },
       {
         "options": [
@@ -499868,7 +499860,7 @@
         ]
       },
       {
-        "text": "\nTrap: Fewer rescue doses seem a natural consequence of calmer behavior, but that benefit was not established.\n\nKey note: Hazzard describes better daily function and less rescue medication. The original trial instead found no significant improvement in either outcome.\n\nReference · Cummings et al., Agitation algorithm, International Psychogeriatrics, online 2023, Figure 2, Panel 2, print 2024, pp. 251–262. Porsteinsson et al., JAMA 2014, Results and Conclusions and Hazzard 8e, p. 929."
+        "text": "\nTrap: Gabapentin is tempting after one drug failure, but citalopram failure does not establish resistance to antipsychotics.\n\nReference · Cummings et al., International Psychogeriatrics, online 2023, print 2024, pp. 251–262, Integrating Pharmacologic Interventions, Figure 2, Panels 1–3."
       }
     ],
     "content_changed": true
@@ -500523,20 +500515,20 @@
     "id": "mcq-096dbcbc56e225b6e08d0da6",
     "sourceIndex": 7175,
     "kind": "practice",
-    "q": "A 72-year-old with hypertension has a seated pressure of 145/76 mm Hg. He fell during previous titration but now stands without dizziness. He favors aiming below 120 instead of 130 mm Hg because he expects earlier stroke prevention. Which statement should guide the decision?",
+    "q": "A 78-year-old with hypertension and metastatic cancer takes two antihypertensives. Seated pressure averages 146/76 mm Hg without a postural drop. He would accept another tablet for meaningful cardiovascular prevention. His oncologist estimates 18 months of life. Which new information would most strongly favor intensifying treatment?",
     "o": [
-      "Stricter goals showed later benefit",
-      "Efficacy disappeared above age 70",
-      "Initial tolerance predicted safety",
-      "Both strategies worked equally soon"
+      "Survival revised to 4 years",
+      "Higher predicted event risk",
+      "Normal kidney function",
+      "A goal below 120 mm Hg"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
-    "explanation": "**A more aggressive target need not bring earlier cardiovascular protection. Benefit emerged later with targets below 120 mm Hg than with targets below 130 mm Hg.**\n\n**A. Stricter goals showed later benefit.** Earlier hypotension, falls or kidney injury may offset initial gains during more aggressive treatment.\n**B. Efficacy disappeared above age 70.** Benefit has been observed even beyond age 75, so his age alone does not settle the target.\n**C. Initial tolerance predicted safety.** Tolerance of current treatment does not exclude syncope or kidney injury after further intensification.\n**D. Both strategies worked equally soon.** The timing estimate should reflect the treatment intensity being considered, since more aggressive targets showed a different pattern.\n\nTrap: Expecting both strategies to work equally soon sounds reasonable for two preventive strategies, but lowering the goal further did not accelerate benefit.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Discussion and Limitations, pp. 660–667.",
-    "ref": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Discussion and Limitations, pp. 660–667",
+    "explanation": "**With expected survival beyond 3 years, cardiovascular benefit is more likely to outweigh early treatment harms. His willingness to take another drug matters when that balance improves.**\n\n**A. Survival revised to 4 years.** This moves him beyond the 3-year horizon favoring intensive control, with good current tolerance and a preference for prevention.\n**B. Higher predicted event risk.** A higher event risk makes prevention attractive, but it is uncertain whether that risk translates into earlier protection within 18 months.\n**C. Normal kidney function.** Preserved function today does not eliminate the risk of acute kidney injury or hypotension after treatment is intensified.\n**D. A goal below 120 mm Hg.** A lower systolic goal cannot be relied on to make protection arrive sooner and may increase early harm.\n\nTrap: Higher predicted event risk suggests more to gain, but it does not establish that benefit will arrive within his remaining lifetime.\n\nReference · Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions.",
+    "ref": "Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions",
     "images": [],
     "topic": 19,
     "law": false,
@@ -500548,44 +500540,44 @@
     "sourceChecked": {
       "release": "practice-rewrite-12",
       "route": "practice-rewrite",
-      "source": "Chen et al.",
-      "locator": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Discussion and Limitations, pp. 660–667",
+      "source": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
+      "locator": "Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-15T23:17:55+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stricter goals showed later benefit.** Earlier hypotension, falls or kidney injury may offset initial gains during more aggressive treatment."
+          "body": ". Survival revised to 4 years.** This moves him beyond the 3-year horizon favoring intensive control, with good current tolerance and a preference for prevention."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Efficacy disappeared above age 70.** Benefit has been observed even beyond age 75, so his age alone does not settle the target."
+          "body": ". Higher predicted event risk.** A higher event risk makes prevention attractive, but it is uncertain whether that risk translates into earlier protection within 18 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Initial tolerance predicted safety.** Tolerance of current treatment does not exclude syncope or kidney injury after further intensification."
+          "body": ". Normal kidney function.** Preserved function today does not eliminate the risk of acute kidney injury or hypotension after treatment is intensified."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Both strategies worked equally soon.** The timing estimate should reflect the treatment intensity being considered, since more aggressive targets showed a different pattern."
+          "body": ". A goal below 120 mm Hg.** A lower systolic goal cannot be relied on to make protection arrive sooner and may increase early harm."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A more aggressive target need not bring earlier cardiovascular protection. Benefit emerged later with targets below 120 mm Hg than with targets below 130 mm Hg.**\n"
+        "text": "**With expected survival beyond 3 years, cardiovascular benefit is more likely to outweigh early treatment harms. His willingness to take another drug matters when that balance improves.**\n"
       },
       {
         "options": [
@@ -500608,7 +500600,7 @@
         ]
       },
       {
-        "text": "\nTrap: Expecting both strategies to work equally soon sounds reasonable for two preventive strategies, but lowering the goal further did not accelerate benefit.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Discussion and Limitations, pp. 660–667."
+        "text": "\nTrap: Higher predicted event risk suggests more to gain, but it does not establish that benefit will arrive within his remaining lifetime.\n\nReference · Chen et al., JAMA Internal Medicine 2022, corrected version, pp. 660–667, Discussion, Limitations and Conclusions."
       }
     ],
     "content_changed": true
@@ -508801,20 +508793,20 @@
     "id": "mcq-8d774248eb010d21dd2abaad",
     "sourceIndex": 7268,
     "kind": "practice",
-    "q": "An 82-year-old with Alzheimer disease is comfortable after risperidone relieved severe psychosis. Her daughter fears recurrence during a supervised taper. The original symptoms were equally distressing and have all resolved. Which feature of the pretreatment history should particularly influence relapse counseling?",
+    "q": "An 82-year-old with Alzheimer dementia started risperidone 4 months ago for terrifying delusions and assaults despite individualized care. Each of two supervised reductions brought back the same symptoms, which resolved on restoring the dose. She tolerates treatment. Which plan best addresses the family's concern about recurrence?",
     "o": [
-      "Seeing strangers indoors",
-      "Hearing voices when alone",
-      "Believing neighbors stole money",
-      "Pacing in visible distress"
+      "Repeat withdrawal this month",
+      "Defer a further taper",
+      "Give a long-acting injection",
+      "Substitute oral haloperidol"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Severe hallucinations before treatment increase concern about relapse. Hearing voices carries particular prognostic weight after an initial response.**\n\n**A. Seeing strangers indoors.** Visual hallucinations can be distressing but did not carry the same relapse association as voices.\n**B. Hearing voices when alone.** These auditory hallucinations predicted relapse even after initial improvement on treatment.\n**C. Believing neighbors stole money.** A theft delusion can accompany severe hallucinations but does not explain their association with relapse.\n**D. Pacing in visible distress.** The specific warning came from hallucinations rather than severe motor agitation at presentation.\n\nTrap: Seeing strangers indoors also indicates hallucinations, but the sensory modality matters for counseling about recurrence.\n\nReference · Hazzard 8e, ch. 60, pp. 923 and 927 and Patel et al., American Journal of Psychiatry 2017, Baseline NPI domain scores and prediction of relapse.",
-    "ref": "Hazzard 8e, ch. 60, pp. 923 and 927 and Patel et al., American Journal of Psychiatry 2017, Baseline NPI domain scores and prediction of relapse",
+    "explanation": "**Recurrence during previous reductions is an exception to the usual withdrawal attempt within 4 months. Review the actual benefits and risks with the family before another attempt.**\n\n**A. Repeat withdrawal this month.** The 4-month recommendation allows an exception for precisely her history of repeated relapse during dose reduction.\n**B. Defer a further taper.** Two recurrences despite initial improvement justify postponing another reduction. During continued treatment use the lowest effective dose and monitor for harms.\n**C. Give a long-acting injection.** An injectable maintenance preparation requires a separate indication such as a coexisting chronic psychotic disorder, not recurrent psychosis due to dementia.\n**D. Substitute oral haloperidol.** Haloperidol carries a higher observed mortality risk than risperidone. It is a poor default substitute for nonemergency treatment when the current drug works.\n\nTrap: Repeating withdrawal at month 4 seems timely, but the return of dangerous delusions on both reductions changes that plan.\n\nReference · Hazzard 8e, ch. 60, p. 927, and Reus et al., American Journal of Psychiatry 2016, statements 11, 12, 14 and 15.",
+    "ref": "Hazzard 8e, ch. 60, p. 927, and Reus et al., American Journal of Psychiatry 2016, statements 11, 12, 14 and 15",
     "images": [],
     "topic": 49,
     "law": false,
@@ -508825,43 +508817,43 @@
       "release": "practice-rewrite-12",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 923 and 927 and Patel et al., American Journal of Psychiatry 2017, Baseline NPI domain scores and prediction of relapse",
+      "locator": "Hazzard 8e, ch. 60, p. 927, and Reus et al., American Journal of Psychiatry 2016, statements 11, 12, 14 and 15",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-15T23:17:55+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Seeing strangers indoors.** Visual hallucinations can be distressing but did not carry the same relapse association as voices."
+          "body": ". Repeat withdrawal this month.** The 4-month recommendation allows an exception for precisely her history of repeated relapse during dose reduction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hearing voices when alone.** These auditory hallucinations predicted relapse even after initial improvement on treatment."
+          "body": ". Defer a further taper.** Two recurrences despite initial improvement justify postponing another reduction. During continued treatment use the lowest effective dose and monitor for harms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Believing neighbors stole money.** A theft delusion can accompany severe hallucinations but does not explain their association with relapse."
+          "body": ". Give a long-acting injection.** An injectable maintenance preparation requires a separate indication such as a coexisting chronic psychotic disorder, not recurrent psychosis due to dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pacing in visible distress.** The specific warning came from hallucinations rather than severe motor agitation at presentation."
+          "body": ". Substitute oral haloperidol.** Haloperidol carries a higher observed mortality risk than risperidone. It is a poor default substitute for nonemergency treatment when the current drug works."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe hallucinations before treatment increase concern about relapse. Hearing voices carries particular prognostic weight after an initial response.**\n"
+        "text": "**Recurrence during previous reductions is an exception to the usual withdrawal attempt within 4 months. Review the actual benefits and risks with the family before another attempt.**\n"
       },
       {
         "options": [
@@ -508884,7 +508876,7 @@
         ]
       },
       {
-        "text": "\nTrap: Seeing strangers indoors also indicates hallucinations, but the sensory modality matters for counseling about recurrence.\n\nReference · Hazzard 8e, ch. 60, pp. 923 and 927 and Patel et al., American Journal of Psychiatry 2017, Baseline NPI domain scores and prediction of relapse."
+        "text": "\nTrap: Repeating withdrawal at month 4 seems timely, but the return of dangerous delusions on both reductions changes that plan.\n\nReference · Hazzard 8e, ch. 60, p. 927, and Reus et al., American Journal of Psychiatry 2016, statements 11, 12, 14 and 15."
       }
     ],
     "content_changed": true
