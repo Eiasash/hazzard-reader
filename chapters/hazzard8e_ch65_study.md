@@ -38,9 +38,9 @@ Only **~10%** receive adequate depression treatment in routine primary care; **c
 
 **ECT** is **by far the most effective** treatment, safe with few side effects, and an early option for severe or psychotic depression or limited medication response (**>80% response, >60% remission** in most studies; older patients respond even better; usual course 2–3 treatments a week, 6–12 sessions in total); **transient short-term memory loss almost always resolves within weeks**, but benefit decays and maintenance ECT is sometimes needed.
 
-**Six antidepressant prescribing principles:** (1) expect **6–8 weeks** for a measurable effect; (2) placebo effects are large (drug advantage rises with severity and may vanish in mild depression); (3) **do not prescribe for minor depression or routinely in uncomplicated dementia** (questionable efficacy in dementia generally; if tried for comorbid major depression, continue only with measurable benefit); (4) start low and titrate slowly over several visits (better adherence) — there is no standard effective dose, and safety, side effects and interactions set the maximum; (5) **verify adherence before switching**; (6) proactively ask about sexual and adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** improved psychological well-being more than switching to bupropion, with only numerically higher remission.
+**Six antidepressant prescribing principles:** (1) expect **6–8 weeks** for a measurable effect; (2) placebo effects are large (drug advantage rises with severity and may vanish in mild depression); (3) **do not prescribe for minor depression or routinely in uncomplicated dementia** (questionable efficacy in dementia generally; if tried for comorbid major depression, continue only with measurable benefit); (4) start low and titrate slowly over several visits (better adherence) — there is no standard effective dose, and safety, side effects and interactions set the maximum; (5) **verify adherence before switching**; (6) proactively ask about sexual and adverse effects. For treatment-resistant late-life depression, **OPTIMUM** showed **aripiprazole augmentation** outperformed switching to bupropion.
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; Lenze et al., N Engl J Med 2023;388:1067</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1014">pp. 1014–1015</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-80f153dd89506d38a83cdd6b,mcq-e7a9b86ecadd6d67e6f524b1,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-efa1a6064be7ba2a539f8ad4,mcq-a699e7fd3c5f532783da5870">Asked 7x · 2026, 2025, 2024, 2022, 2020</a></p>
 
 ## Adverse effects, treatment duration, overuse, and discontinuation
@@ -55,7 +55,7 @@ Roughly **half** of nursing-home residents receive antidepressants (frequent ove
 
 <div hidden data-study-aid="Antidepressant discontinuation symptoms" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">pp. 1015–1016</a>; <a href="?chapter=60#p929">Hazzard Ch 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a>; NICE depression in adults guideline NG222, 2022 (continuation at least 6 months)</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">pp. 1015–1016</a>; <a href="?chapter=60#p929">Hazzard Ch 60 p. 929</a>; <a href="?chapter=68#p1061">Ch 68 p. 1061</a>; NICE depression in adults guideline NG222, 2022 (continuation at least 6 months)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 5x · 2024, 2022, 2020</a></p>
 
 ## Approach to the patient, suicide risk, long-term care, and specialty referral
@@ -82,12 +82,12 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
 | Prevalence, screening & grief | Major depression ~5% (lower than younger adults); cancer 17%–25%; Cornell Scale (dementia) ≥6: 93% sensitivity, 97% specificity; Patient Health Questionnaire-9 (PHQ-9) ≥10: 88% sensitivity and specificity; persistent grief lasts 6 or 12 mo (9%–25% of older bereaved) | [p. 1007](?chapter=65#p1007), [Ch. 8, p. 123](?chapter=8#p123), [Ch. 4, p. 80](?chapter=4#p80), [Ch. 88, p. 1392](?chapter=88#p1392) · 2022, 2021 |
-| PHQ-9 scores & counts | 0–4 minimal, 5–9 mild, 10–14 moderate, 15–19 moderately severe, 20–27 severe (≥10 screens positive); items 1–8 count at ≥2, item 9 at ≥1, item 10 impaired → ≥5 (incl. item 1 or 2) major, 2–4 (incl. item 1 or 2) minor, 3–4 (incl. item 2, for 2 yr) probable dysthymia | [p. 1009](?chapter=65#p1009), [p. 1010](?chapter=65#p1010), [p. 1011](?chapter=65#p1011) · 2025–2020 |
+| PHQ-9 scores & counts | Scores 0–4 indicate minimal symptoms, 5–9 mild, 10–14 moderate, 15–19 moderately severe, and 20–27 severe depression. Scores of 10 or higher typically correlate with major depression. For syndrome counts with functional impairment (item 10), items 1–8 count at more than half the days (≥2) and item 9 counts if present at all (≥1). Five or more items including item 1 or 2 indicates major depression; 2 to 4 items including item 1 or 2 indicates minor depression; 3 to 4 items including item 2 for 2 years indicates probable dysthymia. | [<a href="?chapter=65#p1009">p. 1009</a>], [<a href="?chapter=65#p1010">p. 1010</a>], [<a href="?chapter=65#p1011">p. 1011</a>], [<a href="?chapter=65#p1012">p. 1012</a>] · <span class="exam-chip">2025–2020</span> |
 | Suicide checklist triggers | PHQ-9 item 9 ≥1, Montgomery-Asberg Depression Rating Scale item 10 ≥3, Quick Inventory of Depressive Symptomatology–Self Scale item 12 ≥1 | [p. 1013](?chapter=65#p1013) · 2023 |
 | Lag, ECT & SSRI ceilings | Most antidepressants take 6–8 wk; electroconvulsive therapy (ECT) >80% response, >60% remission (most studies), course 2–3/wk, 6–12 sessions; selective serotonin reuptake inhibitor (SSRI) maxima >60 yr: escitalopram 5–10 mg/d, sertraline 25–200 mg/d, citalopram ≤20 mg/d (corrected QT prolongation) | [p. 1014](?chapter=65#p1014), [Ch. 60, p. 929](?chapter=60#p929) · 2026–2020 |
 | Tapering | SSRIs, serotonin-norepinephrine reuptake inhibitors and mirtazapine 2–4 wk; tricyclics several mo; fluoxetine none (single 20 mg dose rescues withdrawal); nursing homes: almost half on an antidepressant | [p. 1015](?chapter=65#p1015), [p. 1016](?chapter=65#p1016) · 2024 |
 
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate)</p>
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate); American Psychiatric Association (2026), What Is Electroconvulsive Therapy (ECT)? (typical course 2–3 times/wk, 6–12 treatments; Hazzard p. 1014 prints "three to six treatments per week for 2 to 4 weeks")</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -146,7 +146,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-2"><summary>Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?</summary>
 
-<strong>Anhedonia (lost interest/pleasure) and hopelessness</strong> erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. [[pp. 1008–1009](?chapter=65#p1008)]
+<strong>Anhedonia (lost interest/pleasure) and hopelessness</strong> erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (<a href="?chapter=65#p1008">p. 1008</a>)
 
 </details>
 
@@ -158,7 +158,7 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-4"><summary>How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?</summary>
 
-<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). [[pp. 1011–1012](?chapter=65#p1011)]
+<strong>0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment</strong>; dysthymia needs 3–4 symptoms including item 2 (2 years). (<a href="?chapter=65#p1010">p. 1010</a>)
 
 </details>
 
@@ -194,19 +194,19 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-10"><summary>Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?</summary>
 
-<strong>Evidence shows no benefit in minor depression and questionable efficacy generally in dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [[pp. 1012, 1015](?chapter=65#p1012)]
+<strong>Evidence shows no benefit in minor depression and questionable efficacy generally in dementia</strong>; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (<a href="?chapter=65#p1012">p. 1012</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-11"><summary>How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?</summary>
 
-<strong>Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld</strong> because personalized attention and fewer side effects prevent unannounced stopping. [[pp. 1014–1015](?chapter=65#p1014)]
+<strong>Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld</strong> because personalized attention and fewer side effects prevent unannounced stopping. (<a href="?chapter=65#p1014">p. 1014</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-12"><summary>What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?</summary>
 
-<strong>Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations</strong>; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. [[pp. 1015–1016](?chapter=65#p1015)]
+<strong>Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations</strong>; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (<a href="?chapter=65#p1015">p. 1015</a>)
 
 </details>
 
@@ -218,13 +218,13 @@ Figure 65-3 (p. 1013): the suicide risk checklist, with the scores that trigger 
 
 <details class="study-self-check" data-check-key="65s:recall-14"><summary>What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?</summary>
 
-<strong>Assess suicidal thoughts, intent, plans, and lethal means</strong>; a rehearsed or near-action plan (especially with a firearm) and command hallucinations signal especially high risk, while uncontrolled pain is a suicide risk factor (especially in older men). [[pp. 1008, 1018](?chapter=65#p1008)]
+<strong>Assess suicidal thoughts, intent, plans, and lethal means</strong>; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (<a href="?chapter=65#p1008">p. 1008</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="65s:recall-15"><summary>When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?</summary>
 
-<strong>General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis.</strong> In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. [[pp. 1018–1019](?chapter=65#p1018)]
+<strong>General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis.</strong> In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (<a href="?chapter=65#p1018">p. 1018</a>)
 
 </details>
 

@@ -470,13 +470,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-1"><summary>How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?</summary>
 
-<strong>WHO DXA T-score categories: normal &gt;−1, osteopenia ≤−1 (table prints ≤1 [sic]) but &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [<a href="?chapter=51#p760">p. 760</a>].</strong> Young-adult T-scores expose age-related bone loss, yet &gt;50% of hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
+<strong>Normal ≥−1.0, osteopenia &lt;−1.0 to &gt;−2.5, osteoporosis ≤−2.5</strong> (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet &gt;50% of hip fractures occur &gt;−2.5. (<a href="?chapter=51#p759">p. 759</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-2"><summary>How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?</summary>
 
-<strong>Resorption lasts ~30 days in cortical bone [<a href="?chapter=51#p762">p. 762</a>].</strong> Trabecular resorption lasts ~43 days [<a href="?chapter=51#p762">p. 762</a>]. The full remodeling cycle lasts 6–9 months [<a href="?chapter=51#p763">p. 763</a>]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [<a href="?chapter=51#p764">p. 764</a>]. Sclerostin inhibits Wnt osteoblast formation [<a href="?chapter=51#p762">p. 762</a>].
+<strong>~30 days cortical, 43 trabecular resorption; 6–9 months remodeling;</strong> RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (<a href="?chapter=51#p762">p. 762</a>)
 
 </details>
 
@@ -498,7 +498,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-5"><summary>Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?</summary>
 
-<strong>Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [<a href="?chapter=51#p768">p. 768</a>].</strong> Overall repeat fracture risk within the first year is 20% [<a href="?chapter=51#p768">p. 768</a>].
+<strong>Hip, vertebral, or wrist fragility fractures warrant therapy without DXA</strong> (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (<a href="?chapter=51#p768">p. 768</a>)
 
 </details>
 
@@ -544,7 +544,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f755479112a3e00ce0716a7"><span>December 2021 Q11</span> When to consider a drug holiday</a> <a class="study-source-link" href="?chapter=51#p777" aria-label="8e teaching passage, p777">p777</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4f755479112a3e00ce0716a7"><span>December 2021 Q11</span> When to consider a drug holiday</a> <a class="study-source-link" href="?chapter=51#p776" aria-label="8e teaching passage, p776">p776</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-54dfe84830860d7279d79548"><span>June 2022 Q99</span> Denosumab complications</a> <a class="study-source-link" href="?chapter=51#p776" aria-label="8e teaching passage, p776">p776</a></p>
 
@@ -566,13 +566,13 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-14"><summary>How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?</summary>
 
-<strong>ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [<a href="?chapter=51#p777">p. 777</a>].</strong> AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [<a href="?chapter=51#p777">p. 777</a>]. Evaluate thigh or groin pain with an X-ray [<a href="?chapter=51#p776">p. 776</a>]. A bone scan or MRI may be needed [<a href="?chapter=51#p776">p. 776</a>].
+<strong>ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture</strong> (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (<a href="?chapter=51#p776">p. 776</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="51s:recall-15"><summary>When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?</summary>
 
-<strong>Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [<a href="?chapter=51#p777">p. 777</a>].</strong> Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [<a href="?chapter=51#p778">p. 778</a>]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [<a href="?chapter=51#p778">p. 778</a>]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [<a href="?chapter=51#p778">p. 778</a>]. Bisphosphonates are first-line, with IV dosing improving adherence [<a href="?chapter=51#p778">p. 778</a>].
+<strong>Holiday at 3–5 yr (low/moderate risk);</strong> nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (<a href="?chapter=51#p777">p. 777</a>)
 
 </details>
 
@@ -675,7 +675,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Risedronate renal cutoff** | Gives a renal limit for alendronate only: contraindicated below eGFR 35 mL/min [p. 774]. | Specifically distinguishes **CrCl <30 mL/min** for **risedronate**. **CrCl <35 mL/min** applies to alendronate, ibandronate, and zoledronic acid |
+| **Risedronate renal cutoff** | Single cut-off: bisphosphonates contraindicated below eGFR 35 mL/min [p. 774]. | Specifically distinguishes **CrCl <30 mL/min** for **risedronate**. **CrCl <35 mL/min** applies to alendronate, ibandronate, and zoledronic acid |
 | **Anabolic lifetime duration** | Lists 2-year limits separately for teriparatide and abaloparatide | Specifies a **2-year combined lifetime cap** inclusive of both teriparatide and abaloparatide; notes post-marketing surveillance found **no** increased human osteosarcoma and the boxed warning was removed (still use caution after external beam radiation) |
 
 - **Bisphosphonate trial evidence and administration:**

@@ -160,7 +160,7 @@ Match the rehabilitation site to medical needs, nursing demands, caregiver suppo
 - **Neurological severity:** Poststroke or neurological injury with FIM below 75 or Barthel below 16/20 requires inpatient rehabilitation.
 - **Specialized needs or non-weight-bearing:** Deficits needing specialized resources or temporary non-weight-bearing mandate inpatient care. Community care applies only if the patient or proxy consents.
 
-Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke function and discharge home. See Israeli context below for mandatory referral rules and timelines.
+Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke survival, function, and discharge home. See Israeli context below for mandatory referral rules and timelines.
 
 > Current practice (not the book): Match poststroke rehabilitation intensity to tolerance using coordinated multidisciplinary inpatient care. In mild-to-moderate stroke, early supported discharge with a rehabilitation team yields comparable outcomes, unlike family-led discharge alone — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
 
@@ -278,7 +278,7 @@ Programs typically encourage exercise **3 or more times weekly** to moderate dys
 
 Cardiac rehabilitation combines monitored exercise with risk-factor control. It serves patients after coronary events, revascularization, stable angina, or heart failure. Exercise lowers coagulability and C-reactive protein while boosting fibrinolysis and endothelial vasodilation. Home- and center-based programs match in low-risk patients, and clinician referral boosts adherence.
 
-Heart failure patients need clinical stability and controlled fluid status for **at least 3 to 4 weeks** before starting. Exercise improves muscle vasodilation, lowers sympathetic drive, and raises peak cardiac output without harming left ventricular function.
+Heart failure patients need clinical stability and controlled fluid status for **at least 3 to 4 weeks** before starting. Exercise improves muscle vasodilation, lowers sympathetic drive, and raises peak cardiac output without harming left ventricular function. A low ejection fraction does not exclude stable patients.
 
 Heart failure trials show 15% to 30% higher peak oxygen consumption (VO2), while quality-of-life gains can appear as early as 2 months. Symptoms and ADLs improve by 15% to 50%. Combined mortality and hospitalization drop 28%, and total death drops 29%.
 
@@ -533,7 +533,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| **Functional Independence Measure (FIM) structure & item reading** | 18 items (13 motor, 5 cognitive). Scored 1–7. Total 18–126. Level 5 = supervision/setup, 6 = modified independence. Motor 6 with problem solving 2 or memory 3 needs supervision. Walk/stairs 1 despite intact transfers/cognition points to non-weight-bearing. | [IMA FIM](?chapter=laws&lawCard=ima-2026-15#law-card-ima-2026-15) · 2026. 2021 |
+| **Functional Independence Measure (FIM) structure & item reading** | FIM is an 18-item measure with 13 motor items and 5 cognitive items. Each item is scored 1 to 7, giving a total score of 18 to 126. Level 5 is supervision or setup. Level 6 is modified independence. Intact motor items (level 6) with impaired problem solving (level 2) or memory (level 3) still require supervision. Walking and stairs at level 1 despite intact transfers and cognition point to non-weight-bearing. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>; Cournan (2011); FIM manual (2012); <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2026, 2021</span> |
 | **Timed rise to standing** | 5 rises from sitting to standing; screens leg strength for ambulation and stairs | [p. 820](?chapter=55#p820) · 2026 |
 | **Posterolateral hip precautions** | May need to avoid hip flexion >90°, leg crossing, and inward/outward rotation for initial months; raised toilet seat | [p. 832](?chapter=55#p832) · 2024 |
 | **Hip surgery mobilization** | Surgery day or by postoperative day 1; weight bearing as tolerated when stable | [p. 832](?chapter=55#p832), [Ch. 53, p. 797](?chapter=53#p797) · 2023 |
@@ -552,7 +552,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ![Table 55-5: Key features and clinical situations where ambulatory devices might be beneficial (p. 828)](hazzard8e_ch55_table55-5_p828.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard pp. 820–821</a>, <a href="?chapter=55#p824">824–828</a>, <a href="?chapter=55#p829">829–832</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></p>
+<p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard pp. 820–821</a>, <a href="?chapter=55#p824">824–828</a>, <a href="?chapter=55#p829">829–832</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, Cournan (2011), FIM Training Manual (2012), <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-042c42b64a6aa877df1f6c7b,mcq-cb821058a8ec2093841fd0cb,mcq-e494106a09620abcbc2a7e06,mcq-1bbe7663ed422d20fc60e429,mcq-2bf17228f99344b4887b156b,mcq-403fd909d8963b5766ac33df,mcq-b68a3e95e9873facb2f5f6cc,mcq-9bbc0fdb792de2dfb28c9eb8,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-92187e5ab10d4fe7ecd14771,mcq-7c8fa25ec27c548ea01bc678,mcq-94046bbc8c7e9ec313c279d7,mcq-f6c1d45922e1027bb5ab4324,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-ae0d624a5184f046705b0afe,mcq-7edc67e3460bd7dcaca620c0,mcq-2f6126281b7935fddb54098c,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-f36a867b1cc82a728769c382,mcq-93ed9b58f5e9451decd9ae85,mcq-fda71abd73e488940f33d8a8,mcq-6ba05d11f3ef3af2f94b0786,mcq-584efd4ae05bbe5c48d0409f,mcq-d77dd3b1ab1dbb492058f5df,mcq-e9726c2e2313e5408517930a,mcq-f7cdd68518d6671b51791c12,mcq-ef77c3f440fa29a46ca59282,mcq-0a63b1fdce0707c8e2c49e60,mcq-bcae0dab35a2e9279066d221,mcq-9e41920180218015f9a52e2c,mcq-610da062dae0a19d869b2ef7">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Israeli context
@@ -683,7 +683,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-6"><summary>What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?</summary>
 
-<strong>Reciprocal stairs need ≥90° knee flexion. Overhead reach needs 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), and TENS (pacemakers/defibrillators/sensory-cognitive loss). [<a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p826">826</a>]
+<strong>Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction.</strong> Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools &lt;32.2°C. (<a href="?chapter=55#p825">p. 825</a>)
 
 </details>
 
@@ -701,13 +701,13 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-9"><summary>Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.</summary>
 
-<strong>Amputee (non-weight-bearing): standard pick-up; Parkinson: two-wheeled rolling.</strong> <strong>Dyspnea (cardiopulmonary): 4-wheeled rollator</strong>—rollators provide a resting seat and need hand-brake coordination, while rolling walkers smooth gait. [<a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">828</a>]
+<strong>Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator</strong>—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (<a href="?chapter=55#p827">p. 827</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="55s:recall-10"><summary>Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?</summary>
 
-<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests). Power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). [<a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">828</a>]
+<strong>Fixed footrests risk falls</strong> (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (<a href="?chapter=55#p827">p. 827</a>)
 
 </details>
 
@@ -731,7 +731,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 <details class="study-self-check" data-check-key="55s:recall-14"><summary>How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?</summary>
 
-<strong>ACA: contralateral leg weakness more than shoulder, with abulia and incontinence [<a href="?chapter=62#p958">p. 958</a>].</strong> MCA stem: complete contralateral hemiplegia of face, arm and leg, with aphasia (dominant) or neglect (nondominant) [<a href="?chapter=62#p958">p. 958</a>]. Lower pons: ipsilateral CN VI (Raymond) or CN VII (Millard-Gubler) palsy with contralateral hemiparesis (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-crossed">crossed signs note</a>). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; <a href="?chapter=62#ch62-praxis">praxis note</a>).
+<strong>ACA: leg&gt;arm (abulia, incontinence); MCA: face/arm&gt;leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler).</strong> Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (<a href="?chapter=55#p831">p. 831</a>)
 
 </details>
 

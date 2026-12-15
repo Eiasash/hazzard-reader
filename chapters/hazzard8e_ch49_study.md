@@ -292,18 +292,18 @@ Always evaluate **muscle function** before naming a wasting syndrome. Comparing 
 
 | Syndrome | Key diagnostic pattern | Distinction from sarcopenia |
 | --- | --- | --- |
-| Malnutrition | Three phenotypic and two etiologic Global Leadership Initiative on Malnutrition (GLIM) criteria | Low mass with normal function points to malnutrition |
+| Malnutrition | ≥1 of 3 phenotypic + ≥1 of 2 etiologic Global Leadership Initiative on Malnutrition (GLIM) criteria | Low mass with normal function points to malnutrition |
 | Cachexia | Severe wasting in cancer, human immunodeficiency virus (HIV) infection, or end-stage organ failure | Excess catabolism; fails sarcopenia therapy |
 | Physical frailty | Fried score ≥3 of 5 (1–2 prefrail, 0 robust) | Includes exhaustion and low activity; nonmuscular causes exist |
 
 **How to read the wasting-syndrome criteria**
 
-- **GLIM malnutrition:** checks three phenotypic criteria (weight loss, low BMI, low muscle mass) and two etiologic criteria (low intake or assimilation, inflammation or disease burden); low mass with normal grip and gait points to malnutrition.
+- **GLIM malnutrition:** needs at least one phenotypic criterion (weight loss, low BMI, low muscle mass) plus one etiologic criterion (low intake or assimilation, inflammation or disease burden); low mass with normal grip and gait points to malnutrition.
 - **Fried frailty:** count the five criteria (weight loss, weakness, slowness, exhaustion, low activity): 3 or more frail, 1–2 prefrail, 0 robust; three of them overlap with sarcopenia.
 
 ### Distinguishing overlapping syndromes
 
-When low muscle mass is found, checking the other four **Global Leadership Initiative on Malnutrition (GLIM)** criteria helps determine whether malnutrition is present. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. When low mass coexists with preserved handgrip strength and gait speed, malnutrition is the main diagnosis.
+The **Global Leadership Initiative on Malnutrition (GLIM)** requires at least one phenotypic and one etiologic criterion. Finding low muscle mass should prompt reviewing weight change, intake, and disease duration. When low mass coexists with preserved handgrip strength and gait speed, malnutrition is the main diagnosis.
 
 - **GLIM criteria:** Phenotypic (weight loss, low BMI, low muscle mass) plus etiologic (reduced intake or inflammation).
 - **Malnutrition-driven sarcopenia:** When both mass and function drop in an undernourished patient, malnutrition has usually triggered secondary sarcopenia.
@@ -473,19 +473,19 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-3"><summary>Which domain is assessed by BIA and DXA, handgrip, and SPPB?</summary>
 
-<strong>BIA and DXA estimate muscle mass</strong> [<a href="?chapter=49#p735">p. 735</a>]. Handgrip dynamometry measures muscle strength [<a href="?chapter=49#p734">p. 734</a>]. The Short Physical Performance Battery (SPPB) measures composite physical performance [<a href="?chapter=49#p735">p. 735</a>]. Combining these domains separates tissue loss from functional decline [<a href="?chapter=49#p734">p. 734</a>].
+<strong>Muscle mass (BIA/DXA), strength (handgrip), composite physical performance (SPPB)</strong>; combining domains separates tissue loss from functional decline. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-4"><summary>What are all five SARC-F components?</summary>
 
-<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> [<a href="?chapter=49#p734">p. 734</a>]. The items ask about difficulty lifting 10 pounds, walking across a room, transferring from a chair or bed, climbing 10 steps, and falls in the past year [<a href="?chapter=51#p771">p. 771</a>].
+<strong>Strength, Assistance walking, Rising, Climbing stairs, past-year Falls</strong> (4.5 kg/10 lb, room, chair/bed, 10 steps up); self-report rapidly screens sarcopenia risk. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="49s:recall-5"><summary>What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?</summary>
 
-<strong>Low cutoffs (>1) favor sensitivity, whereas high cutoffs (>4) give good specificity</strong> [<a href="?chapter=49#p734">p. 734</a>]. A score ≥4 predicts clinically important sarcopenia [<a href="?chapter=51#p771">p. 771</a>]. SARC-F has high specificity (~95%) [<a href="?chapter=51#p771">p. 771</a>]. Screening cost-effectiveness is unproven universally or in defined care settings [<a href="?chapter=49#p734">p. 734</a>].
+<strong>Cutoffs >1 favor sensitivity, ≥4/10 (>4, ~95% specificity) favor specificity; cost-effectiveness is unproven</strong> universally or in selected settings. (<a href="?chapter=49#p734">p. 734</a>)
 
 </details>
 
@@ -515,7 +515,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-10"><summary>What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?</summary>
 
-<strong>No pharmacologic agent is currently approved for sarcopenia</strong> [<a href="?chapter=49#p737">p. 737</a>]. Testosterone may increase muscle mass in men with low serum testosterone (<200–300 ng/dL), without clear functional benefit [<a href="?chapter=49#p737">p. 737</a>]. Current practice (not Hazzard): in TRAVERSE, testosterone was noninferior to placebo for major cardiac events (Lincoff et al., NEJM). Higher atrial fibrillation, acute kidney injury, and pulmonary embolism occurred with testosterone (Lincoff et al., NEJM).
+<strong>No drug is approved; TRAVERSE found testosterone MACE noninferiority (more AF, AKI, PE)</strong>, and <200–300 ng/dL (6.9–10.4 nmol/L) adds mass without functional benefit. (<a href="?chapter=49#p737">pp. 737–738</a>)
 
 </details>
 
@@ -545,7 +545,7 @@ Substantial clinical improvement is a **gait-speed gain of 0.1 m/s or more**. A 
 
 <details class="study-self-check" data-check-key="49s:recall-15"><summary>Which functional changes are clinically relevant when assessing treatment?</summary>
 
-<strong>Improvements over 0.1 m/s in gait speed or over 1 point in SPPB are clinically relevant</strong> [<a href="?chapter=49#p738">p. 738</a>]. Small meaningful change in gait speed is 0.05 m/s and substantial change is 0.10 m/s [<a href="?chapter=50#p744">p. 744</a>]. Muscle mass alone omits mobility, domestic activities, falls, fatigue, and quality of life [<a href="?chapter=49#p738">p. 738</a>].
+<strong>Gait speed ≥0.1 m/s (0.05 small) or SPPB ≥1 point</strong> marks substantial benefit; mass alone omits patient-prioritized mobility, domestic activities, falls, fatigue, QoL. (<a href="?chapter=49#p738">p. 738</a>)
 
 </details>
 
