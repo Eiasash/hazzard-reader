@@ -572,7 +572,9 @@ window.HazzardMCQ = (() => {
     // An English closing bracket can also connect to the next Latin atom.
     const connector = String.raw`(?<=[\p{Script=Latin}0-9)+-])[ \t]*[&–—-][ \t]*(?=[\p{Script=Latin}0-9])`;
     const plus = String.raw`(?<=[\p{Script=Latin}0-9])\++[ \t]+(?=[\p{Script=Latin}0-9]|[<>\u2264\u2265][ \t]?[0-9])`;
-    const sign = String.raw`(?:(?<![^ \t(=:])[-−](?=\d)|(?:(?<![^ \t(=:])|(?<=[\u05d0-\u05ea]-))[<>≤≥][ \t]?(?=\d)|[~≈±](?=\d))?`;
+    // A comparison belongs to its value even beside Hebrew or a right-to-left mark.
+    // Leave the mark in the surrounding prose so the signed value reads left to right.
+    const sign = String.raw`(?:(?<![^ \t(=:])[-−](?=\d)|(?:[<>]=?|[≤≥])[ \t\u00a0]*(?=\d)|[~≈±](?=\d))?`;
     const join = `(?:[.,'’°^/\\\\:+%−–<>=≤≥±×→←-]+\\u2060?|(?<=\\d);(?=\\d)|${connector})`;
     const token = `${sign}${word}(?:${join}${word})*`;
     // Only this token, not an earlier word in the run, may qualify its suffix.
@@ -672,11 +674,6 @@ window.HazzardMCQ = (() => {
       for (const match of node.data.matchAll(runs)) {
         let start = match.index, textMatch = match[0];
         if (block?.dir === 'rtl') {
-          const leadOp = /^[<>≤≥][ \t]?(?=\d)/u.exec(textMatch);
-          if (leadOp && /[\u05d0-\u05ea]["'״׳]?\s*$/u.test(node.data.slice(0, start))) {
-            start += leadOp[0].length;
-            textMatch = textMatch.slice(leadOp[0].length);
-          }
           const clause = hebrewClauseNumber(node.data.slice(0, start), textMatch);
           // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
           if (clause) { const number = /^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(textMatch)[0].length, run = document.createElement('bdi'); run.dir = 'ltr'; run.textContent = textMatch.slice(0, number); fragment.append(document.createTextNode(prose(node.data.slice(end, start))), run); end = start + number; }
@@ -729,11 +726,6 @@ window.HazzardMCQ = (() => {
       const output=document.createDocumentFragment();let end=0;
       for(const m of text.matchAll(runs)){
         let start=m.index,matchText=m[0];
-        const leadOp=/^[<>≤≥][ \t]?(?=\d)/u.exec(matchText);
-        if(leadOp&&/[\u05d0-\u05ea]["'״׳]?\s*$/u.test(text.slice(0,start))){
-          start+=leadOp[0].length;
-          matchText=matchText.slice(leadOp[0].length);
-        }
         {const clause=hebrewClauseNumber(text.slice(0,start),matchText);
           // The clause's own number stays one left-to-right run (a range 2–3 must not read 3–2).
           if(clause){const number=/^\d+(?:[.,\u2013-]\u2060?\d+)*/u.exec(matchText)[0].length,bdi=document.createElement('bdi');bdi.dir='ltr';bdi.className='mcq-latin-run';if(/[\u05d0-\u05ea]/.test(text[start-1]||''))bdi.classList.add('mcq-gap-before');output.append(slice(end,start));bdi.append(slice(start,start+number));output.append(bdi);end=start+number;}
@@ -818,17 +810,19 @@ window.HazzardMCQ = (() => {
       }
       for(const bdi of block.querySelectorAll('bdi'))if(isProseNode(bdi)&&!bdi.textContent)bdi.remove();
     }
-    // Keep a journal citation's page range together without altering its text.
+    // Keep a comparison sign with its value and a journal's page range together, without changing the text.
     const rangeWalker=proseWalker(box),rangeNodes=[];
     while(rangeWalker.nextNode())rangeNodes.push(rangeWalker.currentNode);
     for(const node of rangeNodes){
-      const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)/g)];
+      const matches=[...node.data.matchAll(/\b\d{4};\d+(?:\(\d+\))?:(\d+[-\u2013]\d+)|(?:[<>]=?|[≤≥])[ \t\u00a0]+\d+(?:[.,]\d+)*%?/gu)];
       if(!matches.length)continue;
       const fragment=document.createDocumentFragment();let end=0;
       for(const m of matches){
-        const start=m.index+m[0].length-m[1].length;
+        const value=m[1]||m[0],start=m.index+m[0].length-value.length;
         fragment.append(document.createTextNode(node.data.slice(end,start)));
-        const span=document.createElement('span');span.className='mcq-page-range';span.textContent=m[1];fragment.append(span);end=start+m[1].length;
+        const span=document.createElement('span');
+        span.className=m[1]?'mcq-page-range':'mcq-lab-number';
+        span.textContent=value;fragment.append(span);end=start+value.length;
       }
       fragment.append(document.createTextNode(node.data.slice(end)));node.replaceWith(fragment);
     }
