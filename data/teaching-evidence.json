@@ -23216,6 +23216,10 @@
     "question/pq-eac16bcf27d327fc": {
       "issue": "depfix#22",
       "change": "0a910edb95d1660e4bc3f7c174a03d58a7ec851102b4ea25a6b35fdba2ca9360"
+    },
+    "study/articles": {
+      "issue": "r3-law#0/1/2/3/4/5/6/7/8/9/10",
+      "change": "b804b0d41832cb902330b796e2dc2e7854ef960e8f819fe699d634c76bc3736e"
     }
   }
 }
