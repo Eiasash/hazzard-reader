@@ -984,30 +984,6 @@
       "sha256": "f09ce76924465d53bbd73fadc49882f7c792152424071095a4e7217755bc75f5",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0a2bbe7fd99b0fd813c86536/opening@201424936d6369e41fc606896ffe4ec0d7dbbb0fee6bcdcfc1cc6c1839f720c4": {
-      "firstSix": "The CaHFRis items are MMSE less",
-      "locator": "p. 637",
-      "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0a2bbe7fd99b0fd813c86536/opening@cf7b1d44360c39337828bdb804ce0fd548367a07c93806a61d211d8bff206fc3": {
-      "firstSix": "While described as a fall risk",
-      "locator": "p. 637",
-      "sha256": "ad284febdf3289c320cb6ad132e983e7082691c8d5aa936374a5e1c040d0768d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0a2bbe7fd99b0fd813c86536/option/0@56ac677a0744cb68ba0ae15ae9c51445f6ca2e8894406f319ed559a3493edbbe": {
-      "firstSix": "While described as a fall risk",
-      "locator": "p. 637",
-      "sha256": "ad284febdf3289c320cb6ad132e983e7082691c8d5aa936374a5e1c040d0768d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0a2bbe7fd99b0fd813c86536/option/3@251e69992e988f2659dc9ea413b9731dcb4df4a9e33b6bdf2c54ba5483007211": {
-      "firstSix": "While described as a fall risk",
-      "locator": "p. 637",
-      "sha256": "ad284febdf3289c320cb6ad132e983e7082691c8d5aa936374a5e1c040d0768d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0b52c61d654f02debc281edf/trap@9b3e9b21e5581137d4a6aa3717d5eab341efa82f9769c8b936be1108ac7e0e68": {
       "firstSix": "Difficulty with slowed dark adaptation can",
       "locator": "p. 472",
@@ -1048,18 +1024,6 @@
       "firstSix": "Whether or not DR without malnutrition",
       "locator": "p. 6",
       "sha256": "1da0cf8dba207da6ef7dd2a184eceb39daebb81f5a116f4677e0978169024ec1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1216dd5c0559f27d9bddba59/option/2@3dd8214d056a5c94ae151786f48a3325fce36e04e0cb3f8ba604ba06d3307959": {
-      "firstSix": "The first examined the efficacy of",
-      "locator": "p. 639",
-      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1216dd5c0559f27d9bddba59/option/2@6d2b92109411fe155acc6333054ffaaf8897dae8726c816a8c05bdf1ef8fca64": {
-      "firstSix": "Single intervention strategies shown to successfully",
-      "locator": "p. 638",
-      "sha256": "825a829616fa3b0852cfb928f89f890266a44b8db2a5e2d373322a610550a90c",
       "source": "Hazzard 8e"
     },
     "question/mcq-175ac56cfe5d87f88aa8450c/option/0@c7639b89ace7186a0dcb97ba5a29d2cf2adbc70b3d0faa1cda863dc0738216bf": {
@@ -1158,12 +1122,6 @@
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
-    "question/mcq-25799cb10876fe18ed8a0064/option/1@3f895adf5875d074ca187821fdc442f93799ff6579ec9fdd817f4589ad70f8ed": {
-      "firstSix": "Such assessments should have good predictive",
-      "locator": "p. 637",
-      "sha256": "cb5fe01ebaf8478f206561658b4298a6af86cc5ab03401b7eea340346eda5063",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-290d5c9089628e6abf7b00fc/opening@49be25b23e09ff287b4d497a66a72d1fd8e08bab2046eb27b0816ae78e85b902": {
       "firstSix": "Efficacy for prevention of postherpetic neuralgia",
       "locator": "section: Summary of Findings",
@@ -1180,18 +1138,6 @@
       "firstSix": "The ACIP recommends the two-dose RZV",
       "locator": "p. 165",
       "sha256": "e8fcba9f47f6bc385969874bfc11446f01f26efb3fd18e8b5b4fee3b9522b9bc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2a9e9dc698a61ad525fdace2/option/0@6e3bca985a379bb67d2d6d4f4f1c84f132c0b2c6679f3c68c40e76cfc2801523": {
-      "firstSix": "The evidence for exercise programs in",
-      "locator": "p. 639",
-      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2a9e9dc698a61ad525fdace2/option/0@a52200bd83a4fbd1c52533ca0453b1e6f8c1489ead0da0e374d4a24c90cfe964": {
-      "firstSix": "The evidence for exercise programs in",
-      "locator": "p. 639",
-      "sha256": "a6160b3b4ad3a784611a303e3c7a792ea20c423bc810c2efa77acf8b80893a62",
       "source": "Hazzard 8e"
     },
     "question/mcq-2e8fc0eac1e23a8f562d32b3/option/3@d9548a1d7d699309a19543cb2782b1a4178d1f9779d623381e3393e1ba92dfa4": {
@@ -1276,12 +1222,6 @@
       "firstSix": "Strategies to reduce injuries and develop",
       "locator": "p. 202",
       "sha256": "a2c2bfe9241f6b77bf83983a316fd7d8636ff9efdd217e234bb84d118e92261b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-3a43b08d8d123ee3f7cab26c/option/3@a797836f24a3e38bd3c97c5feaae12acf22d0363b3f7adc2a3b20b2aff5694d4": {
-      "firstSix": "While initial trials found withdrawing centrally",
-      "locator": "p. 639",
-      "sha256": "96aa68c7fe5756cb8fb63c275974bd4b23f59316bda4ec67ad6acaeae8e590cc",
       "source": "Hazzard 8e"
     },
     "question/mcq-3e7c62d9b62210466487aeee/option/3@2dc3900cab461795b2b9da2cf380773228ba77f991fdc3909c9bcd4cc02171bb": {
@@ -2152,18 +2092,6 @@
       "firstSix": "These results suggest PPC is effective",
       "locator": "p. 358",
       "sha256": "86439e6b140691b93029c41106e193d7399a1008bcdae368debcf9505c4da79d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc89e56274e02da369c46c1b/option/3@4bcb8ed2fe1f4d17d93b64d0ff8792255d15a30dcf89088d66126ba64ffde05d": {
-      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
-      "locator": "p. 639",
-      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-fc89e56274e02da369c46c1b/option/3@7224823c3fe16295aee894dde6e57cb0ca7dafa607a71c0d8c5fc72ab70ca015": {
-      "firstSix": "On the other hand certain conditions",
-      "locator": "p. 634",
-      "sha256": "19a256462878d890417998201c0a4304317f92a7906fc977cfa508f0e830756c",
       "source": "Hazzard 8e"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92/trap@af3f8a7664f451bbda7e1f8459384ec02c022b2ca31e045229de87a18561a45f": {
@@ -17718,18 +17646,6 @@
       "firstSix": "Although bleeding risk scoring systems to",
       "sha256": "c305df7400b5c620f15422d4b357e33f30ec9e6cf03665c380218b17e6cd89ca"
     },
-    "question/mcq-723d1e36937ce93b26dd50b4/opening@4676db093a5311b9d466183d3386116c1cae9b33577982306ed038e2264ac988": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "However the addition of cognitive behavioral",
-      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e"
-    },
-    "question/mcq-723d1e36937ce93b26dd50b4/opening@dd4c910d5d020479d6dc256870ff61290a73fa70c4ff96e0d9b43884c5f46f54": {
-      "source": "Hazzard 8e",
-      "locator": "p. 641",
-      "firstSix": "Most cognitive behavioral programs when implemented",
-      "sha256": "dd282e99ba0260c841a8775b9efbfd036eedc51ab24cb5f7ee405877aa6823a0"
-    },
     "question/mcq-ef2bb73ec06eb89fbd6291e8/option/0@2b59eb1aab9c62fd0fc328154b987d45395b0e2a343e03ac55855882f13b85fd": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
@@ -18761,24 +18677,6 @@
       "locator": "section: TABLE 6",
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "question/mcq-89a9e29e4ffdeda09dd3618a/opening@bde243bed27d504585de45ff7516e7e576090946eea61ecf29b31a4b959649a1": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "NEURONTIN Dosage Based on Renal Function",
-      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628"
-    },
-    "question/mcq-89a9e29e4ffdeda09dd3618a/option/2@565a76fdbdc93ebbce730a035f592f30637f4823c3f9f80650004a0970fc761c": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "question/mcq-89a9e29e4ffdeda09dd3618a/option/2@9bfe231426744ad2bb92e7d57d098f7dc2f2b14170de6585b5dba813edd4828c": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "NEURONTIN Dosage Based on Renal Function",
-      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628"
     },
     "question/mcq-8c0fb8ad00ebe291dfb5c64c/opening@40462075964db4692268cbc482b4ec96f427422b4ede3fe44c3f6da97cc0de4e": {
       "source": "Hazzard 8e",
@@ -37368,42 +37266,6 @@
       "firstSix": "Long-acting testosterone formulations intramuscular testosterone undecanoate",
       "locator": "p. 1535",
       "sha256": "a607f5a8c1bd50d4784279753962a0b107766db2dd31384914aae2a84f10f09e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/0@1e7eeef65e8043d3153b895e08e97684f87f2b0113d22fdcce349b7ec06071c5": {
-      "firstSix": "In fact a study in the",
-      "locator": "p. 661",
-      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/0@c201307be15a1b27ec3c834fcdfe47700d9115c0f4d48a28f37f04d6e01ccce1": {
-      "firstSix": "In fact a study in the",
-      "locator": "p. 661",
-      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/1@7bc0577dcd2b318ad13ad5ce34781aa855ffd4c51ba67d5de461ed5d23509e57": {
-      "firstSix": "Trazodone 25 50 25 150 Reportedly",
-      "locator": "p. 660",
-      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/1@c2555cb50773fb95e1748365171ec2584d7302dc3ba8cc26cc9337045e975551": {
-      "firstSix": "Trazodone 25 50 25 150 Reportedly",
-      "locator": "p. 660",
-      "sha256": "33ec24c88772d664f2403f28d5ebcf87315262bfad2284e5b78f2a7802bd6ca3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/2@dc9b25e6423b3d95cfee98dafafe69ec99f1304ab84ae911c0082534158559e8": {
-      "firstSix": "Trazadone has been associated with daytime",
-      "locator": "p. 661",
-      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0ad2e280b2ada605b831cf90/option/3@d407803113313d7741e42ceb24d55710d662f7c94c13b05b5fc54c7f503a40e0": {
-      "firstSix": "Thus the benefits may be very",
-      "locator": "p. 661",
-      "sha256": "f15776f54e5639c90a011f53265ace4dbad2da8a5f294347c5fb06ffa366e02c",
       "source": "Hazzard 8e"
     },
     "question/mcq-0b3a1e91eb40ee076419243b/opening@c4c5f555699c184ba36a91a6bcf2a2d84693c2fcd87278b4a5a767fe8e4cdd1c": {
@@ -103211,6 +103073,2022 @@
       "locator": "PDF p. 3",
       "sha256": "5c5a680b6ef51a10db9b38b7866cee8c9e9b7e4f563d233a5e2b9cec49ade6c0",
       "source": "guidelines/DailyMed-oxybutynin-Oxytrol-patch-2024.pdf"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/0@f201fc76c07b01c5a880b350987905d258fe22c1ca319a2ea7f69ad45cd49965": {
+      "firstSix": "This visual intervention involved counseling as",
+      "locator": "p. 639",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/2@7f03a2fc1006b809ad6fcc90ee8b986be9eee0164e2842200060064372e2c0e1": {
+      "firstSix": "The intervention may be harmful however",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "6c44b66a8c794290b528a3cf19ff3e2f1af57a436d60ea1c916b7e5cf21492f4",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/2@a60bc4d5c9d2666eed7acaf5ac5538e5db923f641eeefc54f0e073e612a64225": {
+      "firstSix": "With appropriate counselling provision of single",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "16a4e8b19a667d57449e5333c0ccd0a88a86597a208417051d1158c5e153355a",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/3@128769e5775a9770ba639606e88f66ec04c6f0e2d1c96d66d2d8d7774eec9aa6": {
+      "firstSix": "Assessment Community Older people living in",
+      "locator": "p. 637",
+      "sha256": "a70ac424146dfb6f9b8a8a3eaead871eba5a88da55727aa4b6814c3334f51928",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/3@7560eca8940b2cadaa34182a2519b83d1582df3ed3015671904cc4b5e581298b": {
+      "firstSix": "With appropriate counselling provision of single",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "16a4e8b19a667d57449e5333c0ccd0a88a86597a208417051d1158c5e153355a",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/trap@ece22c73f502a5175efae9657ab7b3bc87ef93f95401387bf6ae99d8d61afbd4": {
+      "firstSix": "The intervention may be harmful however",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "6c44b66a8c794290b528a3cf19ff3e2f1af57a436d60ea1c916b7e5cf21492f4",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/option/1@03cd7541ebcf070560ebc7a9467e3f2ed7b8adace309b651b9ae22a9018319ec": {
+      "firstSix": "In contrast the evidence for updating",
+      "locator": "p. 639",
+      "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/opening@c491eb10c7beaee1fba0f6e7ff0147e815970a774a1af34825fe9168320ccb76": {
+      "firstSix": "The intervention may be harmful however",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "6c44b66a8c794290b528a3cf19ff3e2f1af57a436d60ea1c916b7e5cf21492f4",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72/opening@798965d9c490233b772f4ba2de746b387d8e794131196c661c42e303bea86588": {
+      "firstSix": "The intervention may be harmful however",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "6c44b66a8c794290b528a3cf19ff3e2f1af57a436d60ea1c916b7e5cf21492f4",
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/0@a0f76064717dc3df89a452fe57c4c6a1165ea5afd56681aff0a6a62048a0a704": {
+      "firstSix": "Clinicians should consider inpatient tapering when",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "e2ccc5361062507747d3db1b2806d7455005132dfa48c6c7c6a7a05a259dee18",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/0@d1cc450262c13915edd69acfff2c8b65349ea64518575991a84cd31bb83d7e61": {
+      "firstSix": "For example patients who have significant",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "90f70e0e378acf098f417cf9e0878ada8665d336f76dd1a490a93ee284e3e1b8",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/trap@c9ce04d04f709d8715948eb1513b0a09744c79b80e0dd0aec0bd62e4e8ed704a": {
+      "firstSix": "Clinicians should consider inpatient tapering when",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "e2ccc5361062507747d3db1b2806d7455005132dfa48c6c7c6a7a05a259dee18",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/2@b945fef8ef1281449d84423c7ccaecaab6085bf92381e8cae22f3d48c89492cb": {
+      "firstSix": "Benzodiazepines shorter-acting ones are not safer",
+      "locator": "PDF p. 15",
+      "sha256": "b5a1892e6aa5b61a1f31121818531da8ea06a942db139dcc437f85af49026f1c",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/2@2c2c04701e4038b5a6ad4a866f63d2576d8e6e7b315caf9195f17e5dde982278": {
+      "firstSix": "For example patients who have experienced",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "43682e1a3e7e907971ec7f24c7d78896f962a99be949c0826aafbd752418e6c2",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/opening@b6c01f68a6a5ba8992ef761c317750d82baca838a8ce9d678f43400c8502738a": {
+      "firstSix": "Although withdrawal risk is difficult to",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "4b6368db567529424e5b62a83509a74bbc16d247789df9664318aa20fc41e302",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/opening@ed47f00b140f08dfdd93244991242359905bc55cf01d8644116ce769b918030f": {
+      "firstSix": "For example patients who have experienced",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "43682e1a3e7e907971ec7f24c7d78896f962a99be949c0826aafbd752418e6c2",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/1@96fdb546d8d90b5b6d5025f5abfd8276a6e32d5ec785925d810f55f16fb38b4a": {
+      "firstSix": "Tapering StrategiesBZDs should not be discontinued",
+      "locator": "section: The Tapering Process",
+      "sha256": "c96f87b7f9a2a14ce226df14c0102c512c993986d1e9a6b95460fa9a1bcf5084",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/1@70b873f5303a7e35eae579f0dceb87eb3fa007c94b27740ed4a2174cc0f3f006": {
+      "firstSix": "Tapering StrategiesBZDs should not be discontinued",
+      "locator": "section: The Tapering Process",
+      "sha256": "c96f87b7f9a2a14ce226df14c0102c512c993986d1e9a6b95460fa9a1bcf5084",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-18af6d8bdc109874f84de1b7/option/3@6b56e47ecf20b76c03ff4606dbb16567e8e364f15845297269e80c5f247c73f4": {
+      "firstSix": "Although BZD tapering can typically be",
+      "locator": "section: Level of Care Considerations",
+      "sha256": "bd2e3c724b4b5e3abffb18f23f097ba7469b4ba0a7025c2fe152ccbc49298c92",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/trap@8968bcca6a1a00e77d94a7c85e794b44460760c1665dbc4559c58bf2f2a68529": {
+      "firstSix": "The dose should be maintained at",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "c27f5017f8cb335fbba0c1d73988a33852f50ab1b24581673d1ec15fc33befdb",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/0@bd54dd63d5fead2c88bd1f2c9512e2457309d80eff8d663045c4bc0a8ce8fb3d": {
+      "firstSix": "Nonbenzodiazepine benzodiazepine receptor agonist hypnotics Z-drugs",
+      "locator": "PDF p. 9",
+      "sha256": "b4de93e90cf3fa92b5e5a2bed5d7e7c814bab4502e8a0809d4bb15135f403252",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/2@13e3cb6a75ffacec01c2b447c9ed3c8c73f7030101b327f1770bf97e813ba657": {
+      "firstSix": "This may occur when the risks",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "c9245306b3142b840d62890d4bbea34951f97d366acdb0d2049373988c3e64c9",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/2@5f5938fb86460f6ca3eb23ee3091b14fbe603eca140353cd0234cd2ff1492b6c": {
+      "firstSix": "This may occur when the risks",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "c9245306b3142b840d62890d4bbea34951f97d366acdb0d2049373988c3e64c9",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/3@8b87c40daca93fedbc57126bcbe94d34405e6ec0c4d62e072237e3e5733e434a": {
+      "firstSix": "Removing exacerbating medications addressing aggravating factors",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "f28c09f64b9ab645d92095cc7bf4f3a5d54f5c2a4ee18a44c64fb1214a8f8be7",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/3@4148e44cdae912ba3a17cc4a76525cd08a762185c34f4ae7e76dab2d9a2fae18": {
+      "firstSix": "The dose should be maintained at",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "c27f5017f8cb335fbba0c1d73988a33852f50ab1b24581673d1ec15fc33befdb",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/1@4b90eeb8f8a0151dda2f2b252acac2a0417643b8a8626d15621ca0e0f9fe6f45": {
+      "firstSix": "The CGC noted that clinicians should",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "f6d4ceb1e1825e6e15b224aa56dd8929c0d43b12117d85a96e14659cbce48835",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/1@7c80be8a60c06ab76bf43b0ed7905a25023e93db40d762910c25bef7cffbb274": {
+      "firstSix": "The CGC noted that clinicians should",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "f6d4ceb1e1825e6e15b224aa56dd8929c0d43b12117d85a96e14659cbce48835",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/opening@47963798b0daee2d75ebdb0572c1ec070aefaf8ed93806593c7433d521f82f13": {
+      "firstSix": "This may occur when the risks",
+      "locator": "section: Adjusting the Taper Strategy",
+      "sha256": "c9245306b3142b840d62890d4bbea34951f97d366acdb0d2049373988c3e64c9",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/opening@62e458d116615c2fc6940a4b354e98c1924b5d2e40ca10711c39a8e96e6d3766": {
+      "firstSix": "Removing exacerbating medications addressing aggravating factors",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "f28c09f64b9ab645d92095cc7bf4f3a5d54f5c2a4ee18a44c64fb1214a8f8be7",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/0@9371d0fcbcc9f15259714e944eb517561d1c573f5a2812d32397e80fcf41a2ee": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/0@e103ca2b026d5623d00b7de077309c7ce6578661215895587d549174d1f9edaa": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/trap@d5eea3af4fb9496c9298cc352d3194817a9ef5bb646cf413d16751327dc5cd27": {
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "locator": "PDF p. 8",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/1@4561e8110b19b004148018edc23739caa9da78d0c1f5b175cf9532993ee9a38d": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/opening@9fbea1994a09714a1047753731dd4759c11a5e11b70b7ba7ac215c5d8e3e131b": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/opening@9d54f31949aecf82a0768018d662751c07563bb0acb4a7195626d260d04f1caa": {
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "locator": "PDF p. 8",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/2@16e505fd8cafde70d85799769275db0425822baeee426bb66064a2e0271babc7": {
+      "firstSix": "Among nonantihypertensive medications tricyclic antidepressants99 notably",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "a855e06883d655688fca61f917319c29c6270966ab1f7cd772b278da8b30d3d6",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/3@bb4eb2ce0ab14335105f2b320ce6551e8eeb21ecc21b3123ca026bf10baeceea": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd/option/3@a5d907fcb762c5e3df678de064f1835b090ced3f1eb582ca6709c06037d2f2b2": {
+      "firstSix": "Central nervous system Antidepressants with strong",
+      "locator": "PDF p. 8",
+      "sha256": "db67364dc54ff6e9e46ec5247314ccea269935a73f4ed38bd2eb19f91266e2d7",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/0@55ef614697f96cc7b9eb6ee6cbf41ea6bc7caf246a723a96dc9afef878d45739": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/trap@2d6b21c8f6e25d4596db4bd527498c6d8cf8b82c5a2a4ea32206efb27f47325d": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@9991bfd26b24a9c6b35e04ee85ed0562fb2d0b7d7187dd95e7170ae885bfc9c8": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@f7614f98190385a542b327baa2dcda0295cb9b373dd242d36662334e9500b5b5": {
+      "firstSix": "Z-drugs zolpidem zopiclone zaleplon for insomnia",
+      "locator": "PDF p. 5",
+      "sha256": "12e7e1733f5d109d5eed7db4b6f905db83a8e1d920f41ff8d25210beb039623b",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/1@85c84a5e46fde4c6638732796c568de35a9ed1bcde8181329542dfecd22a2448": {
+      "firstSix": "Z-drugs zolpidem zopiclone zaleplon for insomnia",
+      "locator": "PDF p. 5",
+      "sha256": "12e7e1733f5d109d5eed7db4b6f905db83a8e1d920f41ff8d25210beb039623b",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/1@51d50eef47c07e51c73992c36f85d62b75674bd213b9b69540105bce5712fc72": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/3@0b07558650a1413efa467b7abb68a79e8adc174f0811033aacc291a7093c6f75": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/3@fa28c7842f75cb74abeea4ea3696b89d8a5eb5274d9ee98b43829ed8773ebbbc": {
+      "firstSix": "Nonpharmacological approaches to the management of",
+      "locator": "p. 639",
+      "sha256": "ad05feaed1dae546740e520685e76ec293d33b1ac50bbb5786aae502acccbfa4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/opening@65d10ce18eece2a2a15ed179f15afddf0c2c68766d23ab3526b414cd8898a97a": {
+      "firstSix": "Z-drugs zolpidem zopiclone zaleplon for insomnia",
+      "locator": "PDF p. 5",
+      "sha256": "12e7e1733f5d109d5eed7db4b6f905db83a8e1d920f41ff8d25210beb039623b",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/opening@c83bc4b6f9dfff8148a674ecdc63b8c513318f658fdaaa84d799307b9ac48870": {
+      "firstSix": "Hypnotic Z-drugs i.e zopiclone zolpidem zaleplon",
+      "locator": "PDF p. 9",
+      "sha256": "d7a6004cfcad96901a775bb67a3156b69c8b68a40191cc564701eb555f7033ad",
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/opening@01d4ba627f49060ea20c8dc6ae72450cc1ea851aa7459f75f81fe9de9a016249": {
+      "firstSix": "Have had 2 or more falls",
+      "locator": "section: 1.1.3",
+      "sha256": "6aad6cbdc81e70c25ba5c1a6a5547a76448cc2257aec71fb7c83fc4485595f28",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/opening@d53d3f2052a1846acfbe91d3aa73271933683e6c44bf578359435b7aa9352e95": {
+      "firstSix": "Although there is insufficient evidence to",
+      "locator": "section: 1.3.4",
+      "sha256": "29036eba08fb2bd667c88c6af0635487be897f1842311acb3d57d1f5288d83b7",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/2@2ed004941adc37a027c17ec14cf80f3e6c92c6848b228f5008d5d19cec6be23d": {
+      "firstSix": "If older adults are considered at",
+      "locator": "section: Vitamin D interventions",
+      "sha256": "2b072595b936f7d122df5a2f1d83060179025d053d64c76749cf171407cddd38",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/2@efe5ddb561d64e685e5ce9da3360a34ae8d840fb3f0d906876a8cee55ec93d92": {
+      "firstSix": "Have had 2 or more falls",
+      "locator": "section: 1.1.3",
+      "sha256": "6aad6cbdc81e70c25ba5c1a6a5547a76448cc2257aec71fb7c83fc4485595f28",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/3@7319f93f5a2f96081178b575de2b3d48743cc1da8250493c41102299eada4a5c": {
+      "firstSix": "Current evidence from systematic reviews and",
+      "locator": "p. 639",
+      "sha256": "f4a761a41718115640f7b361e271e2f0a6a8b6384f844a9391f055e3f4694352",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/3@ed6f2f5b8a537a4eb51bbfe049f00bc7cb721cfe55965486f3130452e52c2d84": {
+      "firstSix": "Common strategies in multifactorial prevention programs",
+      "locator": "p. 641",
+      "sha256": "6bcc2ede00961105573f0a8e9241623c33b383722a71a78832a6923012756fb5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/1@92e8d05a64ec7635173e3de854b990fc9d8371b170c42b5da812a9d990eaf533": {
+      "firstSix": "Falls prevention exercise programmes should be",
+      "locator": "section: 1.3.10",
+      "sha256": "61f88fbff49c61dd3ed3cb5b442fcb26671b91435dee8158ad1ddcbf4a8f5bca",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/1@8a2ab9d7c8b03f5177b42d1e44508cc35055061d9c7c77ce6034433d596021d2": {
+      "firstSix": "Although there is insufficient evidence to",
+      "locator": "section: 1.3.4",
+      "sha256": "29036eba08fb2bd667c88c6af0635487be897f1842311acb3d57d1f5288d83b7",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/0@244ab59a76b8dd3b86da97e18c03d3bd57fa1e4eb838cc380cc064863d8c5ff0": {
+      "firstSix": "Offer a home hazard assessment and",
+      "locator": "section: 1.3.5",
+      "sha256": "2c4153b358e6ba3ccce5428545f4415a40ad91ad2d97f3cc276553f1f7f8fb76",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/option/0@2e1b7c1c43eb100092e49775dcc0bc97fb24dce23403bbcdb16a7c748afa84fb": {
+      "firstSix": "Have had 2 or more falls",
+      "locator": "section: 1.1.3",
+      "sha256": "6aad6cbdc81e70c25ba5c1a6a5547a76448cc2257aec71fb7c83fc4485595f28",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3a43b08d8d123ee3f7cab26c/trap@93f541f4be15572a90afe5c8c77d8c98118bef13a50d4444e3e641db4f1289dc": {
+      "firstSix": "Ensure that interventions to reduce the",
+      "locator": "section: 1.3.1",
+      "sha256": "3628f849f88a8b657179a9276d1e831f1cd90071c53cd58500fcf52f647714df",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/opening@661788728ec91d973b22190c1e406f5456bb3e4420d5ea6c72bad57cda3752c9": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/opening@eee3e57b76ef37998eefc495a7d8e122741b495d851ff0a14f3910edc909dc53": {
+      "firstSix": "A targeted home safety assessment and",
+      "locator": "p. 639",
+      "sha256": "fe5c58dfcea48e7cc262281f0872dfa6f4d7f7b74822eb6c0c09f2ee5ebc4ec9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/trap@ef1906f8d8dafd9eea1011fe9e8fd1055e74bf0c4ecea32ef3e2de777002f578": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/3@79f806710374bd25f19867ab72286394fee99399e17efff2b88dd84d4ca8838c": {
+      "firstSix": "A targeted home safety assessment and",
+      "locator": "p. 639",
+      "sha256": "fe5c58dfcea48e7cc262281f0872dfa6f4d7f7b74822eb6c0c09f2ee5ebc4ec9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/3@9c01ec1a432c3fecd16511ae90ba9aad5831fefd4ca406a31fcfbfa3b904ca38": {
+      "firstSix": "GRADE E Recommendation details and justificationEvidence",
+      "locator": "section: Vision interventions",
+      "sha256": "f93e3abf2c3e794d71676c500644294c5b1e419bc2c6798db9b6bb16a8dd63e8",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/2@d7fe95474eff23a7be6caed84ac250cb4ebd3cc319fd3fd7bf3072ac26d286a8": {
+      "firstSix": "In fact it is recommended that",
+      "locator": "section: Vision interventions",
+      "sha256": "8968fd1067564fac8f01d28dba0fa62089b7dd1e46cf1393753c2b8dfecbe105",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/2@63030de0279746e28f51b786262163114ff50025ef7d47f87c402f2acf7150f9": {
+      "firstSix": "In contrast the evidence for updating",
+      "locator": "p. 639",
+      "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/1@442ce1f8d06989c44623cd2cf1e413040b87a17c4e293e38eb70bca6bc7e0d28": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/1@5c387706728dcfb275ade2fefccabedf67e503919bd8838c210c2e09998e6920": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/0@4ca63f71901c55a970c897efc851f64df6f48893ac142972ceaaf036e54b8e68": {
+      "firstSix": "It is also more likely effective",
+      "locator": "section: Environmental interventions",
+      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1/option/0@5bfe6910e6d540c15d03bd87dbd46e23bd0da848a066ed62194553f4983581fd": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/trap@cea54f97e6378719c1e06763cc00419bd2028e9ad1c27fb0162013d35844c8ea": {
+      "firstSix": "However metabolic changes associated with aging",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "2dec14b2524708753d287505429cf076c4b2d36d9394424d275c51d851088d17",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/1@ef8cb48ce77c8ae575194a30251b0f7277660324b42c1495a64e934302032bd3": {
+      "firstSix": "However metabolic changes associated with aging",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "2dec14b2524708753d287505429cf076c4b2d36d9394424d275c51d851088d17",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/1@9ac6f507bd3debd9ba6b494c74ab6768179d52427d385df6048438ebe4b0bda1": {
+      "firstSix": "In general all benzodiazepines increase the",
+      "locator": "PDF p. 9",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/2@eb7fc2c5322f93d0557be993f47d59561b4246d51549e29675373e3d4c41951f": {
+      "firstSix": "No standard benzodiazepine tapering schedule is",
+      "locator": "section: The Tapering Process",
+      "sha256": "d6e6eb741d616d7336ef84214d884d7ebce1f2844edfc62c8d4896ba09737ac6",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/2@205763b71a4aff1d22f4e496347783b8ec3f01c29cd59f1462c59dc15c8bfd3b": {
+      "firstSix": "However metabolic changes associated with aging",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "2dec14b2524708753d287505429cf076c4b2d36d9394424d275c51d851088d17",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/3@aa676147f6f573da664322ee1b2e80740bac36fd90804b5f60e96a223d8a0d2e": {
+      "firstSix": "Avoid Moderate Strong Older adults have",
+      "locator": "PDF p. 9",
+      "sha256": "2dbc163c9e8a231cea0484b0d2ffe07c37eff5f95c00c5b1415eb60daaa30816",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/0@14ef4c743ffb22b44704a89af2296205d6cf877b1b0c37bb6138f26fe2946a62": {
+      "firstSix": "Benzodiazepines shorter-acting ones are not safer",
+      "locator": "PDF p. 15",
+      "sha256": "b5a1892e6aa5b61a1f31121818531da8ea06a942db139dcc437f85af49026f1c",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/option/0@9834cfed747522b38c55ada05f79b99ca0e1d597c1578f70222ea0d8213df24e": {
+      "firstSix": "For people taking psychotropic medicines review",
+      "locator": "section: 1.3.3",
+      "sha256": "b392d6ac5de39cd80540aa050879599d102f59396ebffc06fa4b79cfe6d33063",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/opening@08d0e889687e8eaa4233f9e7b790b72453bf4cdf2164d231bc6cc4f1c5990c38": {
+      "firstSix": "Avoid Moderate Strong Older adults have",
+      "locator": "PDF p. 9",
+      "sha256": "2dbc163c9e8a231cea0484b0d2ffe07c37eff5f95c00c5b1415eb60daaa30816",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9/opening@547356e363c8ce1d100a4308af7a33ab740a6cc688108698fcbca1223029d770": {
+      "firstSix": "However metabolic changes associated with aging",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "2dec14b2524708753d287505429cf076c4b2d36d9394424d275c51d851088d17",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/trap@7a4013b9e82fac3c8bc3e295404757e86bdb3b846e8589a638fb8cd53b015f04": {
+      "firstSix": "Instead regimens should be optimized and",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "f20e40f8e63f1a3563cf006848602b5853d0afbfbd9d3ee98650bf67830521e5",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/2@c3d90334df429aa6a1fb04a52ecf2dc2d29d488dc72de1926ca10a7c6a345e69": {
+      "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
+      "locator": "PDF p. 7",
+      "sha256": "630372d29ea3c96b98aa2ee4e91215bb55cc26b3001450f09deeafde4fa153bf",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/2@13009f17a92c189d6b8942f9d3b7dc51dd8d76b263f08b103c2667e7933ce72d": {
+      "firstSix": "Patients should be monitored carefully after",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "48e756da1f0c2f7757d986110f0e74248ae744227f352b143f257a048016386a",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/1@ed56f31ac4a90bfbb3ead821af06612ad4dc02b8e1eaec1cb6ca4f7dc1fecd9e": {
+      "firstSix": "Thus removing first-line antihypertensive agents should",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "116b076377a02c63ecb0165985ea915fc9f9b47914067bc4f3a159d4acb88da1",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/3@7796c023453a00bb5b2f4877892e761d3bd94c7bf55e9660a0fd58008af0ee7b": {
+      "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
+      "locator": "PDF p. 7",
+      "sha256": "630372d29ea3c96b98aa2ee4e91215bb55cc26b3001450f09deeafde4fa153bf",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/3@2a2de406f0240d6249b00ad1b44f558b19cb8e4eca9b880c3bc96b5af149a65d": {
+      "firstSix": "Avoid Moderate Strong Non-selective peripheral alpha-1",
+      "locator": "PDF p. 7",
+      "sha256": "630372d29ea3c96b98aa2ee4e91215bb55cc26b3001450f09deeafde4fa153bf",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/opening@9446feb1545b34b9176fd864bb901fdaf6d7d12125bb11d0c19e1313c0901887": {
+      "firstSix": "Instead regimens should be optimized and",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "sha256": "f20e40f8e63f1a3563cf006848602b5853d0afbfbd9d3ee98650bf67830521e5",
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/opening@a16464d7df0979e2b8c27efad49cca10aae14eb3d2ddebeea6e3ef0929d79b4b": {
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "locator": "p. 667",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/0@91b5c9fafb39a3309d6e3265d5972b02f2028332e596f0c3c2be44ac306cb21e": {
+      "firstSix": "Moderate Strong Central alpha-agonists for the",
+      "locator": "PDF p. 7",
+      "sha256": "33908bf8f39c5ee9224210a66f76c115a200af94c9a808f0b906eb83e974b0c5",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08/option/0@d11c9493dfeb773b944ecc6692fd02d8b4b0e930aec87be0f86d01250d666091": {
+      "firstSix": "Moderate Strong Central alpha-agonists for the",
+      "locator": "PDF p. 7",
+      "sha256": "33908bf8f39c5ee9224210a66f76c115a200af94c9a808f0b906eb83e974b0c5",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/opening@1aa1e2aa87c2993510f8676c4e480e5de8a6e5528a52625536d69485473ff7e0": {
+      "firstSix": "For older people taking psychotropic medicines",
+      "locator": "section: 1.3.22",
+      "sha256": "dc8d58db32e3ea6c27352d3b5faf9345e00963d33bc4fa71c7607c2922afe3fc",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/opening@335475ecce125ddc57c054b7f57386e25cf005073bd465e8c626f2e1bfc73b7b": {
+      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
+      "locator": "section: TABLE 5",
+      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/trap@a239fcb0cbf142eb0243d383e21f752a1d2e3b746ed8eb71b58c120cb6932332": {
+      "firstSix": "cMay be required to treat concurrent",
+      "locator": "PDF p. 16",
+      "sha256": "19a3189932c9160dcf8f7f004376434b7be30694c3f9fed5b53afed1231f65e3",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/2@303bedc114e9fcbcd0bad2abd24415c9475283591a1021f33c54f75619c7f991": {
+      "firstSix": "cMay be required to treat concurrent",
+      "locator": "PDF p. 16",
+      "sha256": "19a3189932c9160dcf8f7f004376434b7be30694c3f9fed5b53afed1231f65e3",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/2@f1f10c651eaebd43be8112cfbe9de4372acbbce4d6991451b608b212e939cc0b": {
+      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
+      "locator": "section: TABLE 5",
+      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/0@b5a56b16e3f4eb9eb284df08326ec77e94ee68075a4b630f8b7c9c5c8facf523": {
+      "firstSix": "Avoid concurrent use of 3 CNS-active",
+      "locator": "section: TABLE 5",
+      "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/0@54552442bc0b1567e7d5cd4ae4905842f27b745409d8df03a466701a1ec8dfea": {
+      "firstSix": "Moderate Strong Antiepileptics including gabapentinoids Antidepressants",
+      "locator": "section: TABLE 5",
+      "sha256": "d1b676cf70022e72f768d1ffcc55871e41543ea7636b2b9a010ea0d93bb2a1ab",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/3@511d6b3fd3ca4fed2ba2dcd67634374a9ab578400293d1f1774a1a07aa1d2620": {
+      "firstSix": "In general all benzodiazepines increase the",
+      "locator": "PDF p. 9",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/3@2bf66302620ec263e519c8711ba9b3623e9c19ac371481b1ca7cf3ed5d389bb2": {
+      "firstSix": "Avoid concurrent use of 3 CNS-active",
+      "locator": "section: TABLE 5",
+      "sha256": "3a636e718db66b7727e9e2f40bce3c01fd5b0c5fdd8676e55bceeaf65a6d6277",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/1@05eea3eaac2d9018e4d637479df050f549b14c27e5a78dcad786c630a9dfbc05": {
+      "firstSix": "Avoid except in FDA-approved indications such",
+      "locator": "PDF p. 8",
+      "sha256": "0454dce909e341631627743a56672f02332e31c08f1e0e47925abe5908fa2fc5",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a/option/1@3dd83edc396ce2b359eb3bcb9e3fa54d877abb8c5e57b7b23837a05bcf85efb4": {
+      "firstSix": "If one of the drugs must",
+      "locator": "PDF p. 15",
+      "sha256": "ad2e88c8f5a827a912fcd6c153b952bff6b7a89b1c2c6b93fba449a471d5d40a",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/opening@4e234deb4bef4efc50083cf51db5a2b303fe83be6c88f1297a842ea07940402c": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/opening@48f788092f593e68bd73480f44d10561f6f59ec723b7186f4d415dbbeb8c279d": {
+      "firstSix": "A test time 10 sec to",
+      "locator": "p. 637",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/2@b1c87947b2e2940d5aeaa9157b2a432a73ccb2e0143efcd8dcb9d6e35aede4c6": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/2@8d08401f58c1ed7c5c7846eccbf6dd40be6eaf08bf6be40539b6380d7ddd7e98": {
+      "firstSix": "A test time 10 sec to",
+      "locator": "p. 637",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/0@167658c46046b7edf54e3d962db47fade7eb7f76e65426dc471fb212a1b28a2c": {
+      "firstSix": "A test time 10 sec to",
+      "locator": "p. 637",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/0@9de3190fe3ea0d1ca9166600c72568cd11cb37e6317594a2519b5881ad53827e": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/1@0e1a106a898a088a0397312741aa8f72a818ac2da8d63ce3db2ab47f58a39f20": {
+      "firstSix": "A test time 10 sec to",
+      "locator": "p. 637",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/trap@681d5b4fa8cbc3a65f2d797acf6b76143ce77147f7ffc6b857c47f61f166b669": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/3@e7837f704e95353717948304f5f995f70a0935f376728300fe2ce3ab249d0637": {
+      "firstSix": "Do not use falls risk prediction",
+      "locator": "section: 1.1.1",
+      "sha256": "3588f22cf8ea82e2b5e56397c706fcc1c1d0ab25a34887acde5bf963e195bcfa",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6/option/3@6b63719df9795232b9d9c33859721bd77c2a181f7a4da3e1fc2cd7ec0f699108": {
+      "firstSix": "A test time 10 sec to",
+      "locator": "p. 637",
+      "sha256": "b37ea7f79e31d720d01bca95e8b79ba53d5a07ad3e4bdc7a48182b1105c36156",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/2@ffb7eace5e3bfc291ba37cb9f26e571703df51a273a60d46316381ca709adcc0": {
+      "firstSix": "The focus of implementation interventions should",
+      "locator": "section: Falls in care homes",
+      "sha256": "1ad7d5cf36183ce4840d2d7cb64bbe3043fa640c3b0e7533bad7ec9d5dd64f66",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/2@a99a9969cf0428ddea3d9c2bae4bc70fc3bb3b2afc38423e6ffad75b42d60f33": {
+      "firstSix": "Do not use of physical restraints",
+      "locator": "section: Falls in care homes",
+      "sha256": "bb0e82bb8578a95331bbb3ae7c7b3855d0d45d9e73bc1b9bdf1ed66c80ca9d0c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/0@6829038bd39329bc5d8c87de461b4c19f80bffba78e23b0d2f359a585ad406e9": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/0@11a9ed21054bde4875963c929059a6b4e5c666a856f1c6fb46d0b62091400d9d": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/3@a4fe652769674325a0170e1fd2d5d8bc899b6d6733636ae91aba1b6c4c738fe6": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/3@b533f8e9f436b5342eb1d160caf8d7c5209754a8d154e3974f9f249cbf71f8e0": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/1@e86b42fb69e4e165db282b0c3984291d6bd6c7f8958869738de399dea6701314": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/1@47e0808b25848f8a4837ab938443505f926b526159fb8ce8b51a9473c9df686d": {
+      "firstSix": "The focus of implementation interventions should",
+      "locator": "section: Falls in care homes",
+      "sha256": "1ad7d5cf36183ce4840d2d7cb64bbe3043fa640c3b0e7533bad7ec9d5dd64f66",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/opening@5c95f2c9abbf81f0a04f4bb2ccc8b7ed8ac1f38c237f3d88656313603c2a37a3": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/opening@e6fd0476a34a86b44a7cbc3a84ebce2b11bbd9bcc702f0212a714f5f563b843a": {
+      "firstSix": "Do not use of physical restraints",
+      "locator": "section: Falls in care homes",
+      "sha256": "bb0e82bb8578a95331bbb3ae7c7b3855d0d45d9e73bc1b9bdf1ed66c80ca9d0c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/trap@b9259913a0c01021f6d006f706e60fc4aef3caf6216e55c24ab2df275dc9915d": {
+      "firstSix": "The focus of implementation interventions should",
+      "locator": "section: Falls in care homes",
+      "sha256": "1ad7d5cf36183ce4840d2d7cb64bbe3043fa640c3b0e7533bad7ec9d5dd64f66",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/opening@1529a496c56699c9bd4c89d6c782b4ca9b5db6d8c6725fd6b3a81bd0358ff37e": {
+      "firstSix": "LiFE program Integration of balance and",
+      "locator": "p. 638",
+      "sha256": "9a25dc79d5f3183413d2e3e26245e313ab0dcbecccf09c5683f60d8cc9733ab9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/opening@ce8509e8f0afafe944aa090dc107ec6608f74667a858a87babd8a6bcb3ee7cb2": {
+      "firstSix": "Exercise programmes for fall prevention for",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/1@1937b290c42a675e128e1a4e624309bb7bc2bd565a91ee333dba21bae30c9db2": {
+      "firstSix": "The strategies to improve balance include",
+      "locator": "p. 638",
+      "sha256": "852e7165eef96e7311ea963f84fe68c3938856b4e638c3346e53d79eac126cf8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/1@6d8b210e7adc7ec7e6b343595ed929cdb1ac0644cbc24c7d3b000b2dfe2cbeb1": {
+      "firstSix": "Exercise programmes for fall prevention for",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/3@4c11c596242c9b60d9c656c078e50b3bea30c5b6aad2183ff86d050abed139a4": {
+      "firstSix": "This work also showed that exercise",
+      "locator": "p. 638",
+      "sha256": "797a32b1f52a54c0025d075bfde16bb3d6449f5a19074e0780f441bdd3fdf998",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/3@49dd439d7daecb10ed516a27a0c0af3cd8e6828102ba3fea4589b0224a0aca11": {
+      "firstSix": "Encourage change and address potential barriers",
+      "locator": "section: 1.4.1",
+      "sha256": "1bb8d452e35705ceb769797961eae8b058150ece0423832f499bf1fff8f9f652",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/0@1a5fd45aa74ccd3fbff38f5a2eb67d2d9f0e10379ba0d3aede73a3f16ad1ecd8": {
+      "firstSix": "Exercise programmes for fall prevention for",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/0@a333782df21faa20d3b7f879ce74fcd7313833657ca71f44ffe42b30a697db30": {
+      "firstSix": "Falls prevention exercise programmes should be",
+      "locator": "section: 1.3.10",
+      "sha256": "61f88fbff49c61dd3ed3cb5b442fcb26671b91435dee8158ad1ddcbf4a8f5bca",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/option/2@4811a3e9f6e087453e6f9d16d8c83889247a47478ae83fade0d4aa591e47de1b": {
+      "firstSix": "The strategies to improve balance include",
+      "locator": "p. 638",
+      "sha256": "852e7165eef96e7311ea963f84fe68c3938856b4e638c3346e53d79eac126cf8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820/trap@e781761578e15e609a555969698acf39018abd934256b20edff39d8189673049": {
+      "firstSix": "The strategies to improve balance include",
+      "locator": "p. 638",
+      "sha256": "852e7165eef96e7311ea963f84fe68c3938856b4e638c3346e53d79eac126cf8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/3@b98cde22eda36a843040546b693910dc7dd8200a413ee077414707b9be440b8d": {
+      "firstSix": "Benzodiazepines shorter-acting ones are not safer",
+      "locator": "PDF p. 15",
+      "sha256": "b5a1892e6aa5b61a1f31121818531da8ea06a942db139dcc437f85af49026f1c",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/3@78f28aabf81f3b2732e7a9d1491d8184b03aa675395c6ff98dcd7510ab8c1888": {
+      "firstSix": "Benzodiazepines shorter-acting ones are not safer",
+      "locator": "PDF p. 15",
+      "sha256": "b5a1892e6aa5b61a1f31121818531da8ea06a942db139dcc437f85af49026f1c",
+      "source": "articles/1_AGS-Beers-2023.pdf"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/trap@771448e3edd7aca5fd08af3897297e9f75bff596dbdb5c4dafb47eb672e9783a": {
+      "firstSix": "However the addition of cognitive behavioral",
+      "locator": "p. 641",
+      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/opening@0a5df980741aa1e053b08508c544b26eb61d2d8f929c3b83badbd89ee42e7c91": {
+      "firstSix": "Fear of falling and depression both",
+      "locator": "p. 636",
+      "sha256": "f4ab0401b986bb98bac116f486a6433098bf2a1ed522020a146cc73a48ec3f0c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/opening@7ad81a8047274fe676bf079ebcc42a6e288273360c1ea08fd27e28e53f377758": {
+      "firstSix": "Consider cognitive behavioural interventions for people",
+      "locator": "section: 1.3.11",
+      "sha256": "6a4061d95ee9a2da23fb108412fd9566aab1f0219a1415f89f90a10ac3424f6b",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/0@b46dc4a800858e32e8f89c3e2783ec3cf0697b65c2310ee6ba149a00b78067ea": {
+      "firstSix": "Fear of falling and depression both",
+      "locator": "p. 636",
+      "sha256": "f4ab0401b986bb98bac116f486a6433098bf2a1ed522020a146cc73a48ec3f0c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/1@d7a2b2e3250d9e6b1a908683886b819fe65b748676b3278facaec1497358e9c1": {
+      "firstSix": "Consider cognitive behavioural interventions for people",
+      "locator": "section: 1.3.11",
+      "sha256": "6a4061d95ee9a2da23fb108412fd9566aab1f0219a1415f89f90a10ac3424f6b",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/1@9366b160c7f59959081e9901d2e1d162875fafbefa074e403ca84a7a6c2fb6d8": {
+      "firstSix": "Consider cognitive behavioural interventions for people",
+      "locator": "section: 1.3.11",
+      "sha256": "6a4061d95ee9a2da23fb108412fd9566aab1f0219a1415f89f90a10ac3424f6b",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-723d1e36937ce93b26dd50b4/option/2@df0a7afaa9a7d1ef2f56d0e7ddb8f658e3466169d7df4580efee9ccefa1ec112": {
+      "firstSix": "We recommend exercise cognitive behavioural therapy",
+      "locator": "section: Concerns about falling and falls interventions",
+      "sha256": "956d72b9526c80fe2dccbe8be12dbf635d6100e112f94c236af6a61976e23686",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/1@9602568cd9434647fcd441f5e39de8433fac1dd5fc3dbc11025f763f65516832": {
+      "firstSix": "Use of several education modes e.g",
+      "locator": "section: Falls in hospitals",
+      "sha256": "edce548c6142a8203840480af4670413f252c0284bda5fcbf52a33e1374ab990",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/1@a4d727334d9699c45a254d1b018c1f3264dec5010d6bf954c3d3492b67240231": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in hospitals",
+      "sha256": "6b7970b945c950fcba190c41e4d85a9f70b2b408fb8966263f69ff145b9a3a74",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/trap@2faeb25a955172da1303a29f07b16866e9846e8be3b2c598a20d1f5811ea2cfa": {
+      "firstSix": "Reduction in falls rates was judged",
+      "locator": "section: Falls in hospitals",
+      "sha256": "97c29b98365d768ab874ea2b97875254253b2f7d07616907d3bbb5a9b8ad624d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/3@6534bda1650c49f2d20d8ead228eb76638ab01f725446e0c52243fc09b1020c7": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in hospitals",
+      "sha256": "6b7970b945c950fcba190c41e4d85a9f70b2b408fb8966263f69ff145b9a3a74",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/3@7e30624cbadecde60ea047c467f0e7318f1a0eb5da890756bc1d3d9bf64fc0c0": {
+      "firstSix": "How to move around safely and",
+      "locator": "section: 1.5.2",
+      "sha256": "24c0051f865632d63b156ad396a55385bfd72e516b5895b5aac97ddeeae9f8c7",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/opening@1357b424a1b536863f1e8c5d20bd74693725ff78eb36a7b5526494a356e51a4f": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in hospitals",
+      "sha256": "6b7970b945c950fcba190c41e4d85a9f70b2b408fb8966263f69ff145b9a3a74",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/opening@d50332b771aa37cdb7eccf42915ec0abe31f6f2ef729f29434f814becebc1990": {
+      "firstSix": "How to move around safely and",
+      "locator": "section: 1.5.2",
+      "sha256": "24c0051f865632d63b156ad396a55385bfd72e516b5895b5aac97ddeeae9f8c7",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/2@c75b234b2b0f43f5dac6395a259d40e6c53cbf966fb26651b50f3b03169fa63f": {
+      "firstSix": "Encourage people to remain active during",
+      "locator": "section: 1.3.19",
+      "sha256": "07b935f800a9f2509d2e925b962b6cd445f45586d20950e3b219b6a8635df633",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/2@63d5c8b09dce94b441a4234f13943a3085245792f63f0926e9df33a1983b3d6c": {
+      "firstSix": "Encourage people to remain active during",
+      "locator": "section: 1.3.19",
+      "sha256": "07b935f800a9f2509d2e925b962b6cd445f45586d20950e3b219b6a8635df633",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/0@5eb4a859b19bc84d6d162e8914aa0051bcda7b65c051f443c63da028956192e7": {
+      "firstSix": "Reduction in falls rates was judged",
+      "locator": "section: Falls in hospitals",
+      "sha256": "97c29b98365d768ab874ea2b97875254253b2f7d07616907d3bbb5a9b8ad624d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-25799cb10876fe18ed8a0064/option/0@3f482c2f1d2e46da783f5caccc3641843504abb69c12d3bb2e433bf5035e82c0": {
+      "firstSix": "Reduction in falls rates was judged",
+      "locator": "section: Falls in hospitals",
+      "sha256": "97c29b98365d768ab874ea2b97875254253b2f7d07616907d3bbb5a9b8ad624d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/0@62f296c38b803828993929c0eb764a86105aa85b201f461dbec4a08dc80481c2": {
+      "firstSix": "The Pelli Robson chart is recommended",
+      "locator": "p. 475",
+      "sha256": "ed1ea1ed15514deeb4fd0835cad9144904f0306999b9dd07c8ccf36e4eedb4de",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/0@df26cb6a4ba7625c2c759d1a2df2aa2acd2680eb4fc707eb4ae92370b8d2b8e7": {
+      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
+      "locator": "p. 636",
+      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/2@d551020f352319f0e3a8ba21fd9df39f32938d2150d13451cdce92869145c72a": {
+      "firstSix": "Contrast sensitivity assessments of edge stimuli",
+      "locator": "p. 640",
+      "sha256": "4924745101efab61b535cde0a7db7442d3424dac4fa79a2a1791318daf7c7e0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/2@52dbd7f095a3efb23d370e8a70c2505baaf3478fe543e6ec09065e05fefab729": {
+      "firstSix": "Because of field restrictions the patients",
+      "locator": "p. 474",
+      "sha256": "890d821d14e18b07bb2bd3af1366c2a52ad31e8c44c155466007c0380f5657fa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/opening@a1fcb6e0ca034a4aa073a49c21c577b9c998ee7e4d669c7471fd9580d51b8d57": {
+      "firstSix": "Contrast sensitivity assessments of edge stimuli",
+      "locator": "p. 640",
+      "sha256": "4924745101efab61b535cde0a7db7442d3424dac4fa79a2a1791318daf7c7e0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/opening@d73b031a7fc7b867ec014c225c5b672782bfa98345605d64db45f1984740993b": {
+      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
+      "locator": "p. 636",
+      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/trap@8ead31a97b8b5d7ad7032f48159186984b799dc95e446eb1ab0ef1de8e92564f": {
+      "firstSix": "Patients likely to benefit from vision",
+      "locator": "p. 475",
+      "sha256": "9e77552c4885c588b68ba95943bf62f3a55101a5339174a6df27b4bd1047cbb8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/1@c850fb8e4e4ba53a839e518ee0f93f65fb3066b22b465ccac589b78711c94a29": {
+      "firstSix": "Patients likely to benefit from vision",
+      "locator": "p. 475",
+      "sha256": "9e77552c4885c588b68ba95943bf62f3a55101a5339174a6df27b4bd1047cbb8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/1@e8ce3456082ae4712ee0b82fe0dcfafab06114820466e15f21cd47ede2be381f": {
+      "firstSix": "Patients likely to benefit from vision",
+      "locator": "p. 475",
+      "sha256": "9e77552c4885c588b68ba95943bf62f3a55101a5339174a6df27b4bd1047cbb8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/3@3bc53c3f5739f2c9e78ebecc36fe690a0006c8cf45b1a5701b1de570defad976": {
+      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
+      "locator": "p. 636",
+      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7/option/3@c9ba8592ecc0ebd24ec402a1127886b96c89b7b14faf41deaf7aac81a4d9ee97": {
+      "firstSix": "Impaired vision particularly reduced contrast sensitivity",
+      "locator": "p. 636",
+      "sha256": "296b181d30488e26ede0fe87fc948dbb3efe6fa9eb663adfad7fbf83fe7259b9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/option/1@b846c0ef4c884f1f20ef635727da68b9c5c22a85166ccb23590d996c06204d73": {
+      "firstSix": "Take a multifaceted approach to falls",
+      "locator": "section: Falls in care homes",
+      "sha256": "4d281c168e50fbd37cd1e91669867d9fdbb1d1d6cb4faf1067af7e1c6f9c8a96",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/option/1@bdcc31f27222fe4a3d497dd5b8853b067e6185a8d335ad742253982612043fc2": {
+      "firstSix": "Programmes likely to be the most",
+      "locator": "section: Falls in care homes",
+      "sha256": "fe03d5a3133c5955cb3ffd48f44b9da6663ad84345407366647ac720427c6e8d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/trap@3480cb079db6ffd38a4b8c92d5a605dbf42fb24b26eff5f9c6e89436f43864a0": {
+      "firstSix": "Take a multifaceted approach to falls",
+      "locator": "section: Falls in care homes",
+      "sha256": "4d281c168e50fbd37cd1e91669867d9fdbb1d1d6cb4faf1067af7e1c6f9c8a96",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/option/0@5756ea728eed79c56a7daae2138b50f02612e699385def74e2022151ca6c47d8": {
+      "firstSix": "Multifactorial interventions successful at reducing falls",
+      "locator": "p. 641",
+      "sha256": "b0f43102dbff4c5b3f890fb4a0d290ec3229f8b270bfcdd403578f66aa96c735",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/opening@3ab811b3fba3a7774817c109c94c0f8cb51186a5db828dcc9e41f3c53d6e3ec3": {
+      "firstSix": "Take a multifaceted approach to falls",
+      "locator": "section: Falls in care homes",
+      "sha256": "4d281c168e50fbd37cd1e91669867d9fdbb1d1d6cb4faf1067af7e1c6f9c8a96",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/opening@8d45887e091dadc002628691cf79ce10535024d6826532008876ca06b758f0ad": {
+      "firstSix": "Take a multifaceted approach to falls",
+      "locator": "section: Falls in care homes",
+      "sha256": "4d281c168e50fbd37cd1e91669867d9fdbb1d1d6cb4faf1067af7e1c6f9c8a96",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/option/2@b4800c1e5aa8e09ba16c28034f61e6c185b0ea57bf3744c4fef45fa18baec77c": {
+      "firstSix": "Include the promotion of exercise training",
+      "locator": "section: Falls in care homes",
+      "sha256": "31510809550f5c2a2e0e253a075a56208f7f9bcd34460aab2d8d58e18501558d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c/option/3@0fc5e93a816b0832d05e5eb47455245958f17a4db54d2f149e1b58e72c3fd557": {
+      "firstSix": "Take a multifaceted approach to falls",
+      "locator": "section: Falls in care homes",
+      "sha256": "4d281c168e50fbd37cd1e91669867d9fdbb1d1d6cb4faf1067af7e1c6f9c8a96",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/1@eb539cd5991e9f1c349648ab5944c44ec5cfbeb1bd0c745290bfbb27b65ed373": {
+      "firstSix": "In contrast the evidence for updating",
+      "locator": "p. 639",
+      "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/1@1080012c20fa19da29b82474651648ee29e9dddde9412a2e9af781641859a500": {
+      "firstSix": "In contrast the evidence for updating",
+      "locator": "p. 639",
+      "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/0@72b416821a6f9cdd276cf12977785776699ae907d4a00ccd18d5db5c80f6163a": {
+      "firstSix": "These interventions included a comprehensive evaluation",
+      "locator": "p. 640",
+      "sha256": "582279aa7330598e61b177763135d15bb4def0282038c7c9acff41c324433500",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/2@4a00f9bfa3b6697734897ebae1eed4ad017b246d4411ba30e1e27874d31dfc70": {
+      "firstSix": "If the person has visual impairment",
+      "locator": "section: 1.3.7",
+      "sha256": "2a6f49ca4db55ca7fdcd841cf3551d66bc0e174f5b3a364004c6ae6216dfe719",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/2@d60dc9b1a4ab3ae843dc84174b1f83d35d56fbd198454123e4be992ea1deadf1": {
+      "firstSix": "Falls prevention exercise programmes should be",
+      "locator": "section: 1.3.10",
+      "sha256": "61f88fbff49c61dd3ed3cb5b442fcb26671b91435dee8158ad1ddcbf4a8f5bca",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/3@349723b1a4d44d5fde00430cf609a65be57a2d08578e054ae91438cbf1afe0f4": {
+      "firstSix": "The first examined the efficacy of",
+      "locator": "p. 639",
+      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/option/3@dd82405c2db8792d5b22aa50c3ca745cb4701a38bd89c1bbf0dddb61968a85b2": {
+      "firstSix": "If the person has visual impairment",
+      "locator": "section: 1.3.7",
+      "sha256": "2a6f49ca4db55ca7fdcd841cf3551d66bc0e174f5b3a364004c6ae6216dfe719",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/trap@b8cc687699c8f3ff0c105023527c19eaba031ebd6dd617bf7066881552d0614d": {
+      "firstSix": "In contrast the evidence for updating",
+      "locator": "p. 639",
+      "sha256": "2010bbb92c08bae60a5619883728944cf522590bfec159f68412390c48edc985",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/opening@934df65e5622e8bc8d3e52e5df928a06ae55f219641d6832d1a956c6739b3b66": {
+      "firstSix": "If the person has visual impairment",
+      "locator": "section: 1.3.7",
+      "sha256": "2a6f49ca4db55ca7fdcd841cf3551d66bc0e174f5b3a364004c6ae6216dfe719",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-1216dd5c0559f27d9bddba59/opening@07295b7399a85f096d80fa9b9b3de503a4207fd100bb72d04a5e1194c0f0d061": {
+      "firstSix": "The first examined the efficacy of",
+      "locator": "p. 639",
+      "sha256": "46c5b1413329bd296c0e4395b0236a117f843ab6e0b6f0fb33d3a751a69f2651",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/0@45d25a761d9b73ee904ed0bd3a8182ecdaa5708a205372185a90ce13cd4ec5e3": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/0@c5bb9244c3cf32b890bcecb21c0fced5931c2599a7ee2fd0de5e1366dc5b58e0": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/1@6f176679b83781a67d46fa2dfd7e0e2bdccdc74d80524b5cc551563638affe55": {
+      "firstSix": "Fear of falling and depression both",
+      "locator": "p. 636",
+      "sha256": "f4ab0401b986bb98bac116f486a6433098bf2a1ed522020a146cc73a48ec3f0c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/2@02ef7cad7531ff9644d88cfb047816128b388dba300e04166a9047bfce7291ce": {
+      "firstSix": "Falls that do not result in",
+      "locator": "p. 633",
+      "sha256": "6957938f6aaa7f90127712cb04f7f8a50dd581032a18a6326e84f301a6e66383",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/2@1aa6e1cd0d9e4bf0ee0e8c9012e629c02c79e8390847e1e2b43c47ad764968cc": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/trap@c900e5a53299b7a44e8d57f572ca80e5260043832439204e109925cbd1c341cc": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/3@1b18265805ab11a7146870b752216db4931dfc8f5d97ceca8195f1fe87fe561f": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/option/3@4315978c51c7443dfbaa9b927aeb2a7dc3da05becd16de325791ed299d1c3476": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/opening@02addfcd745fd60a6746f744f0658c22da4abe73eeb030dffd48d5beb77a5f65": {
+      "firstSix": "Fear of falling and depression both",
+      "locator": "p. 636",
+      "sha256": "f4ab0401b986bb98bac116f486a6433098bf2a1ed522020a146cc73a48ec3f0c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c/opening@c0217bc2aaefb2d2b1111937fff1b97bdac56d73cf73b0821407c216290f38de": {
+      "firstSix": "Older people with high levels of",
+      "locator": "p. 636",
+      "sha256": "09f3d2ff92cc0ee9bac558faaa830eae10207c5c5b6c44bba209101a06874c0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/opening@de63a3aa1f027a631a62e365f66ace4466719be57023d3a090a185c35d818c0b": {
+      "firstSix": "Perform a comprehensive multifactorial assessment at",
+      "locator": "section: Falls in care homes",
+      "sha256": "7a6a3079a24ffbffdf1f02595029cfbcf59a3958035cc4ef41fbe3e9ea5d381a",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/opening@a2d68ebff021fbb3aa6279c1b0df3b56994014e4cfb20d9dcdc8d23ae0b62b4e": {
+      "firstSix": "Do not perform falls risk screening",
+      "locator": "section: Falls in care homes",
+      "sha256": "5d9c059fb2e3f45a9f7baa0b8ae4fc250b06ed2fb6037afaea464d32d9669cd4",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/option/1@c61859d244cae3b0852a511d5648d60db75d1df79e79503106a980dba521c39b": {
+      "firstSix": "The CaHFRis items are MMSE less",
+      "locator": "p. 637",
+      "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/trap@22894b9638d218abbb4d468ca51476d23315ef643443b4783286afe311b1457b": {
+      "firstSix": "Perform a comprehensive multifactorial assessment at",
+      "locator": "section: Falls in care homes",
+      "sha256": "7a6a3079a24ffbffdf1f02595029cfbcf59a3958035cc4ef41fbe3e9ea5d381a",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/option/3@dd99ff07e17d8c05c823be2ac1aa7befbf814be8e7fa490a0f390418945a3011": {
+      "firstSix": "Perform a comprehensive multifactorial assessment at",
+      "locator": "section: Falls in care homes",
+      "sha256": "7a6a3079a24ffbffdf1f02595029cfbcf59a3958035cc4ef41fbe3e9ea5d381a",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/option/2@752e916f7d967c42bb453ffec11520d01f91bcef5a87163ca5e4599c35fa6500": {
+      "firstSix": "Do not use falls risk prediction",
+      "locator": "section: 1.1.1",
+      "sha256": "3588f22cf8ea82e2b5e56397c706fcc1c1d0ab25a34887acde5bf963e195bcfa",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-94fa0f8b0de3312e6d25d7a5/option/0@db4f9e910d3796da3a178e9129669450e1c3585c5c9c98153e98f2d1bdb97c91": {
+      "firstSix": "The CaHFRis items are MMSE less",
+      "locator": "p. 637",
+      "sha256": "9cd99cdfb816942af0c3e36460d9d75ff8480b83f6fbcb62145a560a56c20ef1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/option/0@d613f67ca0415c244d3b2fae5efcb192f46c8a4dfa493ac95c9c382f5b992a51": {
+      "firstSix": "Have had 2 or more falls",
+      "locator": "section: 1.1.3",
+      "sha256": "6aad6cbdc81e70c25ba5c1a6a5547a76448cc2257aec71fb7c83fc4485595f28",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/trap@86d74a66cd369b1ed625e805f7fd8e5cff884910d43772c375b4dc1b07c10b52": {
+      "firstSix": "Both untreated depression and antidepressant use",
+      "locator": "section: Depression assessment",
+      "sha256": "5180649154c4c0d208cf5057114262964eea148b53e2c84738a9ea33cdfbf0b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/opening@8c540fa5874969eabee7cda2c698ff1c9dd90272eab2a8aa2a91defdc373c480": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/opening@ffe030cbeaea025d0056ba6172daa09940bebc593a90ca16a448085d1630b92c": {
+      "firstSix": "Both untreated depression and antidepressant use",
+      "locator": "section: Depression assessment",
+      "sha256": "5180649154c4c0d208cf5057114262964eea148b53e2c84738a9ea33cdfbf0b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/option/1@2c389e32d905e69ba6a7f0492f367bd5e7353fe5d13d064d04adaf80a4fc87c1": {
+      "firstSix": "Both untreated depression and antidepressant use",
+      "locator": "section: Depression assessment",
+      "sha256": "5180649154c4c0d208cf5057114262964eea148b53e2c84738a9ea33cdfbf0b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/option/2@851a09e8f304bc1a3e5aea9e5c2622f389e63f9a370cb5bd90f76177ba5acf86": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-26844a3bf8bbc1e26307caa8/option/3@ab513a718216fe15abdeabfba1b11fcccb52e460be04be3f915a976e79c6ded2": {
+      "firstSix": "It negatively influences gait and balance",
+      "locator": "section: Depression assessment",
+      "sha256": "eb9ef30dff6ca4daa8afa40cbba1de70a4963df2a9a6d5a4944af56cecaf1bac",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/option/1@a22d471e00f529adef5c9da6f9c4600290efe29eebfffc528c58ce0482de7365": {
+      "firstSix": "Opioids avoid except for pain management",
+      "locator": "section: TABLE 3",
+      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/option/2@236d80674877d6906b4f070051d59357619a2a87973e93d01f350fe16c46b355": {
+      "firstSix": "Opioids avoid except for pain management",
+      "locator": "section: TABLE 3",
+      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/option/0@bd1774c784ea0ce7b06737624845dfc3ab771dcd83575e6e33f6dd84ebc1c842": {
+      "firstSix": "Weak opioids are preferably avoided as",
+      "locator": "section: Pain interventions",
+      "sha256": "e96b446eba45df3042a5467b5c7f46080661b45484f6d7a3aac56e6626f2d4e6",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/opening@f4b441b8c42d592f95c4690b3de0e7b656f25f9c631769badf0f46149a66c6db": {
+      "firstSix": "The mechanisms of fall risk associated",
+      "locator": "section: Pain interventions",
+      "sha256": "cb96352448f143d12414393af900ef0c60b32910a616ea945e4415ac0e9ba3c2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/opening@9cd8f4af8bbd37c702d541597df8eca2f9c082aa2a0c162f5b1c691e0c13781d": {
+      "firstSix": "Opioids avoid except for pain management",
+      "locator": "section: TABLE 3",
+      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/trap@8526861bb194fef6048c7d8ac2ae28a0550031500b51c5f54a750c011a574c4a": {
+      "firstSix": "Opioids avoid except for pain management",
+      "locator": "section: TABLE 3",
+      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-418181d0d42e11ba5022305b/option/3@f835a45dc91e1d495cf0464e0a21854cf67ce9f93cd4d1a0465df3d79355a405": {
+      "firstSix": "Opioids avoid except for pain management",
+      "locator": "section: TABLE 3",
+      "sha256": "eea06cb2efb325367c4fc236bd9c4824e6edd1e2bbf6dd83c2ca53d9e82379b7",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/opening@d819cf35b7893643abdc0998484667f42d4c569a0edb5e86a61089a66c17ddaf": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/opening@4dade9b54baa0f661ac49b6399e8e36c3862fbfca839da7a8486f5778f2680a0": {
+      "firstSix": "Fracture liaison services which identify people",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "35429bfc3f12ee28275bfe965df8c099455b063fc98b6adb74db25406ae96244",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/option/1@ca7921fd08485e0f5d3c809f1cd4f0760f08dd6c33d8bb9b377cb1154ea28e8b": {
+      "firstSix": "In this regard fracture risk assessment",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "acec113cd03be591506868401b90215dbff9e9c830a2b49758014135f99b4cd9",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/option/2@cbf210e0a65bccd889194e70b1b6d8fce41a20c97fab09aaa27cee56a26183aa": {
+      "firstSix": "Both bone fragility and propensity to",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "085b5cca762605e1e2c15a4dfc779018acc6c78e86b3bc9e519d833c3450ade5",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/option/3@972db76ac6a9e11bf20ee5031d3b3b32b5499ce5528cb28f1754da773367333e": {
+      "firstSix": "Both bone fragility and propensity to",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "085b5cca762605e1e2c15a4dfc779018acc6c78e86b3bc9e519d833c3450ade5",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/option/0@24631c71d59a9dffa23ff41d86920fa0b61ba1b95c96ab372eca30c85c2dca59": {
+      "firstSix": "International consensus advises that fracture prevention",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "175806d6751a0f394e8812bff81466948a107e21d9038d65e030c8e8900ea141",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85/trap@030b6e0590d1779f93bbe852693d2ec51baa5be627f38138e7164346540f15ee": {
+      "firstSix": "Fracture liaison services which identify people",
+      "locator": "section: Assessment of fracture risk",
+      "sha256": "35429bfc3f12ee28275bfe965df8c099455b063fc98b6adb74db25406ae96244",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/option/2@800ee1a81f7518379ead9343a6de1c510616044b22a1193f25c799789a8f7dd9": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/option/3@203242418f7896afa37e5d91b1dee32fcd204a097e5fab27d57c93762ca704b1": {
+      "firstSix": "Four contrasting examples of effective exercise",
+      "locator": "p. 638",
+      "sha256": "c8fc192d44d437dd50fd5fa81a76cc4c7584ab89b2798db61f8365527901a944",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/trap@5c08918771381a088865a76a45d9dc6f961d8cbc840e630fc3676546a3b21239": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/opening@244bb0646a64caddbf5f56857158763bfc692bd83d0a758248648f15b9296486": {
+      "firstSix": "Tai chi Group exercise involving practiced",
+      "locator": "p. 638",
+      "sha256": "757945c2f69219da4b932d404e409d025a7962c38c1ee1b7d92cb84b7bf9860b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/opening@dd034d8a8e1a4adad7309e9bff4ac258a620b017a978d7fba0f50c50dd228ff0": {
+      "firstSix": "A test time 12 sec to",
+      "locator": "p. 637",
+      "sha256": "3ebaa8b917fee049234edc1e795b59f02bd9db2da931e3c4233bd1de42b01a92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/option/0@f67147068810e9813d969d789e6e5d049e2f69be65ffb62af3155b6af50d4cdd": {
+      "firstSix": "Tai chi Group exercise involving practiced",
+      "locator": "p. 638",
+      "sha256": "757945c2f69219da4b932d404e409d025a7962c38c1ee1b7d92cb84b7bf9860b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b/option/1@d69cf865295a62149bc0d2ab5213e2b47860d1ecbb35a4bfbf2f09c1cb8f3834": {
+      "firstSix": "Fall prevention exercise should focus on",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "sha256": "d841a4154ed12d1a1f317ab5da2d34a4be8d17642134f489febd2d2c6df51cb5",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/option/3@3827a7739a0f34642ccfd925135ba2a5766ea0ede93040205003fcd76f3724f8": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/option/1@3ea3ee681e4b426322f049fe130a93792a80ee29a6e92d7ea3345d1728b8f445": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/option/0@1433bd4f053d0b790126f192a1216b0ec2353540d2b49238bbe25f0047d8cbd3": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/opening@13f783d45d7493334d8795eecaf761331ae6107920068c839d730ac802aeb841": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/trap@aeac591464ce59c41bafbbe4c81a5f11dcf4157cfe7c4a31235f3c9949727e3c": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-89a9e29e4ffdeda09dd3618a/option/2@065801c936910a39eb7ba3ea6b9728e50c7113ca6ee30eff6eb1b47e3682b694": {
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "locator": "section: TABLE 6",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/opening@98204c3b0b70754cd7a663c09e1feb864719ef49de6d19f59c191c5f024a2fe2": {
+      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
+      "locator": "p. 639",
+      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/opening@0e7851658ca1c5271603b9a3a153c1c7778a2b43a43edc185089a09cc51f1dd5": {
+      "firstSix": "Trazadone has been associated with daytime",
+      "locator": "p. 661",
+      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/option/3@284eeded0b63f48f40d0f10b091b86ec30b21b9e8937a4f5582e216a8391ead1": {
+      "firstSix": "It negatively influences gait and balance",
+      "locator": "section: Depression assessment",
+      "sha256": "eb9ef30dff6ca4daa8afa40cbba1de70a4963df2a9a6d5a4944af56cecaf1bac",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/option/2@1c6b4b0829740cc8a74e505d041447f78935054dd7e375050484c4b3d1886d6e": {
+      "firstSix": "Trazadone has been associated with daytime",
+      "locator": "p. 661",
+      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/option/0@6944e5f682a69940074b548ed6f44df72971736cfa802604156bd8ea8b3888bb": {
+      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
+      "locator": "p. 639",
+      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/trap@84d3d39294364dc3ba8e2d49563d06c41b10d66efaaa46bf1d878bd12fcbb2f2": {
+      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
+      "locator": "p. 639",
+      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2/option/1@9c2924a58c23c7164032f3fc265a589eb60b2cc01c9d7a12ab743157016f5236": {
+      "firstSix": "These findings also need to be",
+      "locator": "p. 636",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/option/0@4692d4bd3d8503714708a09e463a075865087f98ca35fb1f0347b120477d390f": {
+      "firstSix": "How to use unfamiliar equipment during",
+      "locator": "section: 1.5.2",
+      "sha256": "a2724ed1955c07fe173ff63cb5fb55c371585f7de7f45d484f3b1bfbda534532",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/option/2@50facba8cb9ed73d6d63d97b0e271eaadc52335a4b75713948047868238810d9": {
+      "firstSix": "Do not use falls risk prediction",
+      "locator": "section: 1.1.1",
+      "sha256": "3588f22cf8ea82e2b5e56397c706fcc1c1d0ab25a34887acde5bf963e195bcfa",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/trap@b62061d096f94c5e94dfd232edf9ba66a14ff8475e7a8c26b2f29bf7752f91c6": {
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "locator": "p. 637",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/option/3@a32526c07111edce5586daaebcc827c73d8eddc2a04069b1593ffce1085046d7": {
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "locator": "p. 637",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/option/1@90b68c16984bb6c8fe0be5d4c3bd6d32d31fcaa8da899b7224c0e609edf71504": {
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "locator": "p. 637",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/opening@41a74a9d819505803a99da558254a7a1a162f7a9f17791e91a50f764c447171d": {
+      "firstSix": "Assessment Hospitals The UK NICE guidelines",
+      "locator": "p. 637",
+      "sha256": "7d329966e4f099881a4f96c39e737e0e8d2a561b0c63b3d617469e9263824eab",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/option/1@6ee46b4fd5486b9d9ed3f98e9d8280f8e223707b3634dc180355ca124bf70a1c": {
+      "firstSix": "Prolonged external or internal ambulatory cardiac",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "f3a150125485cdf303b35cdeb0172ff628d1ff06666a54c9316da19442900a85",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/option/2@e20e65f7d9155f8165827da7749d1c12adf93d683b1659fac427a20806ff9b18": {
+      "firstSix": "It is also common in older",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "b8f4166a89599440094c4b5b76e9173b636bced95ef8d1d4c72fcd7032afb494",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/trap@c1b21c01ff3779112c377ab402d0499c2db4a4a5c0da6e58926c15cffaf453db": {
+      "firstSix": "It is also common in older",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "b8f4166a89599440094c4b5b76e9173b636bced95ef8d1d4c72fcd7032afb494",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/opening@9ac9b05716c487ea71f6245b55c45218bda9d414b4f97781ac199e181519fff9": {
+      "firstSix": "It is also common in older",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "b8f4166a89599440094c4b5b76e9173b636bced95ef8d1d4c72fcd7032afb494",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/opening@e08bd385fb91b3524d2f81f7f65c67a67dc80b5d96db2ba180b5bfd8de4737a5": {
+      "firstSix": "Prolonged external or internal ambulatory cardiac",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "f3a150125485cdf303b35cdeb0172ff628d1ff06666a54c9316da19442900a85",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/option/0@7006177299f1c970b41ef087e7b9c50b0c3c837c54c0285509443a1d3fb1f495": {
+      "firstSix": "In the absence of abnormalities on",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d/option/3@d2153aa3084439c0fccca2511890ac36de20d026b0eb39226d5fdf3043b56507": {
+      "firstSix": "We recommend that the further cardiovascular",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/option/2@c165c128a632878a8c6037a673a3f85fe8a0a4fb30dc4a54afeb4e749f3d3dc0": {
+      "firstSix": "Pendent or wrist alarms telehealth falls",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "631a549e7f0eded62659f319123ef867e60a9c8d64b8118f101899dc73193a9d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/opening@dca46c870ab99caa81b74cadd554b1779be0a4b4eb0113462a20e161dc2fef91": {
+      "firstSix": "However the oldest old often still",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/opening@9757e3cd83571f01934605f65192ab3e2b2cd601da988b05d442ed31a1aa6a38": {
+      "firstSix": "Lying on the floor for more",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "5841e10105f2a7410c30a2965a4cb8c8470abd6eb2f3769e881de4a22c8f30df",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/option/1@53c383c830a010f25fd5276a9a98649a4240ab8028f790766af13a439539764c": {
+      "firstSix": "However the oldest old often still",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/option/3@4baa8cdb4eeee4ca64e3cb5ac4549e0253020b86a940c2e26cc58d1b059ca777": {
+      "firstSix": "However the oldest old often still",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/trap@0fd1b9f6b9781932ccbf2e6a4204b999ef3990bb585d45ca7ba15a6f715d8785": {
+      "firstSix": "However the oldest old often still",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-72296826b63625a72baab975/option/0@6f503a5ff3b0573cf0e671ea4a920e28000f20d32448a4b4410fcbfebb702220": {
+      "firstSix": "However the oldest old often still",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "ac2201905a77d2fb4395f90ea68de029d2c275a3f84e3780197f7fbee565184f",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/option/2@621f53c4b5f05aba7d0a295c7ccc348a715d7a48c48c0a576a6d2d853b4eec46": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in care homes",
+      "sha256": "946f6f40fa3458c666df090bd4a069578fdafb70e451d5c4b00067fd4e3bb5c4",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/option/1@acbbd03850e8b7bd1759a1ee85af0e9091010c4800acc84c34dd1fe2c22994d4": {
+      "firstSix": "EPIDEMIOLOGY OF FALLS AND FALL RELATED",
+      "locator": "p. 633",
+      "sha256": "e06a11c89caffe15e11206208a4bf72b69365533aae3acf4ad4e3ec798fef792",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/trap@0277220d20aa010046cfb45dc89b1bb09f232401990081c8b0fa832b00c37ec8": {
+      "firstSix": "EPIDEMIOLOGY OF FALLS AND FALL RELATED",
+      "locator": "p. 633",
+      "sha256": "e06a11c89caffe15e11206208a4bf72b69365533aae3acf4ad4e3ec798fef792",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/opening@1093d0559a5f5bd86376a8a42d2b75b4038ce93e028303cf906c9b1b1a357053": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in care homes",
+      "sha256": "946f6f40fa3458c666df090bd4a069578fdafb70e451d5c4b00067fd4e3bb5c4",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/opening@48f8cf8b04e83eccb3279c4ebb2263a898fdbc4e40d242b706bfc5174c390b72": {
+      "firstSix": "EPIDEMIOLOGY OF FALLS AND FALL RELATED",
+      "locator": "p. 633",
+      "sha256": "e06a11c89caffe15e11206208a4bf72b69365533aae3acf4ad4e3ec798fef792",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/option/0@28f8674b10a1ad3d660880db54818233dc0af37abc3a250429b0d1ab0f52ee04": {
+      "firstSix": "We recommend conducting a post-fall assessment",
+      "locator": "section: Falls in care homes",
+      "sha256": "946f6f40fa3458c666df090bd4a069578fdafb70e451d5c4b00067fd4e3bb5c4",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7196000e69f57e8809d9d052/option/3@99d4a88da8ddc250d6dd37402410a8206ca3ee9fc2e4d029b4473d2ca4392dbb": {
+      "firstSix": "EPIDEMIOLOGY OF FALLS AND FALL RELATED",
+      "locator": "p. 633",
+      "sha256": "e06a11c89caffe15e11206208a4bf72b69365533aae3acf4ad4e3ec798fef792",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e28447616f635d907504906c/option/2@45582dbd5e4f3b325452b43ab657422de3be526e041423fd729eba4101fe1642": {
+      "firstSix": "These findings also need to be",
+      "locator": "p. 636",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e28447616f635d907504906c/option/3@575a8b589e849092acfad76c30df2ff763267ee77bec78c80b00579c619769c8": {
+      "firstSix": "The time-risk analysis demonstrated a significantly",
+      "locator": "section: RESULTS",
+      "sha256": "a7c9b5192a2c94e3ddc351dbebb396e69b2b09b12b38416c7475d5850a8a2b03",
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt"
+    },
+    "question/mcq-e28447616f635d907504906c/opening@f6190f7ae96a6e473e9a217c3bcc5c1ca1d0c45dd957773fd972e5eae9b3e424": {
+      "firstSix": "These findings also need to be",
+      "locator": "p. 636",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e28447616f635d907504906c/opening@98047146b232d460df7cbabd5a5f0c5df41a30b7cd71d548187f042fead5315a": {
+      "firstSix": "The time-risk analysis demonstrated a significantly",
+      "locator": "section: RESULTS",
+      "sha256": "a7c9b5192a2c94e3ddc351dbebb396e69b2b09b12b38416c7475d5850a8a2b03",
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt"
+    },
+    "question/mcq-e28447616f635d907504906c/option/0@be62897ad745d2b7fbb038b9847b488e6cf010b78a200af7037dfa90d34d86cf": {
+      "firstSix": "The time-risk analysis demonstrated a significantly",
+      "locator": "section: RESULTS",
+      "sha256": "a7c9b5192a2c94e3ddc351dbebb396e69b2b09b12b38416c7475d5850a8a2b03",
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt"
+    },
+    "question/mcq-e28447616f635d907504906c/option/1@e9894f433f04aa3b4a5d6c0c75dbc8490bb43666b63731fc00d247a5192944d9": {
+      "firstSix": "The time-risk analysis demonstrated a significantly",
+      "locator": "section: RESULTS",
+      "sha256": "a7c9b5192a2c94e3ddc351dbebb396e69b2b09b12b38416c7475d5850a8a2b03",
+      "source": "guidelines/PubMed-29087440-Kahlaee-2018-AmJHypertens-antihypertensives-falls-time-risk-meta-analysis-abstract.txt"
+    },
+    "question/mcq-e28447616f635d907504906c/trap@1d206277e496cb20a951c9370963eb823cebdcdbf253034456dfeac2f0eabb93": {
+      "firstSix": "These findings also need to be",
+      "locator": "p. 636",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/1@79ff5f64ccdd6b0c8a234e281f7e61c0cefa9509fad9c745be2f835c4711b7d7": {
+      "firstSix": "For risk stratification we recommend use",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/3@e6f100ffd583be39eaf456b328b1a72199f8953c1913beb695616f8bd17f2656": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/trap@94b468774eb807396de507f1c9dcb5bf7a89a0cf44c1c2616206997fdd851545": {
+      "firstSix": "Were injured in a fall and",
+      "locator": "section: 1.1.3",
+      "sha256": "c4b5ea7fd4cab2712116fc91d01f3d93f79dcaffeffc2cd127485e73701466d5",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/2@20b2ed5fad843113476cd9a9d07940fca0380a0204ce34dd9a60ac18b346b559": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/option/0@54e2e959f25de67398d6db88a9e751c9b9b802d698ef92db1dc2636cdd18acdf": {
+      "firstSix": "Were injured in a fall and",
+      "locator": "section: 1.1.3",
+      "sha256": "c4b5ea7fd4cab2712116fc91d01f3d93f79dcaffeffc2cd127485e73701466d5",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/opening@3714de6513ddf149ad08c91315e73852b84d38d71b4392c6b278fcb1a4b4a227": {
+      "firstSix": "An adult who sustains an injury",
+      "locator": "section: Falls risk stratification and algorithm",
+      "sha256": "2d01a14e7b8a08679285271cb449168ada1abe791f4c5aedf77188d5fe6ee125",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7239d9834e172e57d85c9352/opening@e7f859de96849d8be67f4250ae86a0ca782d64e15e4096f89800b5fcbec2156f": {
+      "firstSix": "Were injured in a fall and",
+      "locator": "section: 1.1.3",
+      "sha256": "c4b5ea7fd4cab2712116fc91d01f3d93f79dcaffeffc2cd127485e73701466d5",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/option/1@81bc3451a7af9b00d590a25f5547d50e6331478b937c5d8fa7fd709043c6080e": {
+      "firstSix": "provision of foot orthoses and/or new",
+      "locator": "p. 641",
+      "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/trap@b77d15ad846abdf1c70b9083eb387a7729b73c9457548ab7ab8d4972fcf3cc2f": {
+      "firstSix": "provision of foot orthoses and/or new",
+      "locator": "p. 641",
+      "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/opening@9b7c0081946ac41bde1de62fc16391283c7c8f6dd646c16944cc6b7c12af0e5a": {
+      "firstSix": "Feet and footwear Multifaceted podiatry interventions",
+      "locator": "p. 640",
+      "sha256": "ac53d8130282406ddee137d2b33088abcad22c6790893fae9e5fecd7b02967dd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/opening@3c5d02c433102e1b8a77f2b8b7705232fc7a79bd9d1cff541539435d2e70291f": {
+      "firstSix": "provision of foot orthoses and/or new",
+      "locator": "p. 641",
+      "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/option/3@ddeb50a621a868aabfd33b5d95f62bd3f5c5509237fab61783879cc678303678": {
+      "firstSix": "provision of foot orthoses and/or new",
+      "locator": "p. 641",
+      "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/option/0@7e62d3011e05fd90018c1897c18546586d4c379608440c2da9aa737f9d14c80c": {
+      "firstSix": "Recommendation details and justificationA multifactorial falls",
+      "locator": "section: Multifactorial falls risk assessment",
+      "sha256": "b50002e716647d638c29388460dd8eb9c521e77b8503963d2c1ac405fd0b32fb",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a/option/2@f28cf0333a6977b7547e0511353eb7e6e3fde47306b0f35107f382b02cef0598": {
+      "firstSix": "provision of foot orthoses and/or new",
+      "locator": "p. 641",
+      "sha256": "9edccc24d51f451e6446a835715d124c3898aca7e2a4bfa1230e4e1c019b46e8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/trap@0b4931d8aa52a9832daf389e33e06117f18f51287a09f2b7ba3d880c4b7fcf4d": {
+      "firstSix": "In the absence of abnormalities on",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/option/0@aba90f206fb51dcdce482217fc1fd85ec10916c6c2699f3c3422e86665fb3aa4": {
+      "firstSix": "In the absence of abnormalities on",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/option/3@ad88dd6cc51eeb15117e24fca6e2ec35ad0330dd94341f404c3238ed751c4c95": {
+      "firstSix": "We recommend that the further cardiovascular",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/option/2@7305746a5fd69aeb3b2af9e16a6a60049c4ea4042667fe55dc77639e5d3ee34f": {
+      "firstSix": "In the absence of abnormalities on",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/opening@2278bb5173ace85e598710e1f2750a5808b2862dfd15ea89fa6ca02acb98b354": {
+      "firstSix": "In the absence of abnormalities on",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/opening@07067fe892f4f26ff403dc15a5044e909e3e89bf3271a280ea2070712f5a6adc": {
+      "firstSix": "We recommend that the further cardiovascular",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd/option/1@7a902dd9e5046faf064ec05c45e3f4559ff5106567257381bace4b3b9bfb3acc": {
+      "firstSix": "We recommend that the further cardiovascular",
+      "locator": "section: Cardiovascular assessment",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/option/3@78fa2f624ed6bd11d2647acb00db4a996a9e531201f44e0d92c34d8ef082c321": {
+      "firstSix": "At discharge from hospital consider referring",
+      "locator": "section: 1.3.16",
+      "sha256": "3ed5584baef5d893725ec21afc234bb9e936e820356e995f4eb106736856cdf3",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/option/0@9ab8c30244e15f246a6173c6a15d1bf9225320d619622d96c861662926ccff98": {
+      "firstSix": "This can be done by taking",
+      "locator": "section: 1.3.15",
+      "sha256": "e9e2395d3a9acdb12a09e3cd528ee453c236e5b07707cede324bd29282fb5ee4",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/option/1@a53ba52e03aa6d678e8352cfcd3fd8b819d04e15f4abaf39fc83310ae1b20e9e": {
+      "firstSix": "This can be done by taking",
+      "locator": "section: 1.3.15",
+      "sha256": "e9e2395d3a9acdb12a09e3cd528ee453c236e5b07707cede324bd29282fb5ee4",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/option/2@66642de0ec7ea880d83a4f257e4db0afdf334cf851f0c26f3726b9dd7816060f": {
+      "firstSix": "At discharge from hospital consider referring",
+      "locator": "section: 1.3.16",
+      "sha256": "3ed5584baef5d893725ec21afc234bb9e936e820356e995f4eb106736856cdf3",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/opening@3fb2f1aa157eb81d33a45f1247adbbd0746a9cb9e8bcf147d76f2b488b289739": {
+      "firstSix": "This can be done by taking",
+      "locator": "section: 1.3.15",
+      "sha256": "e9e2395d3a9acdb12a09e3cd528ee453c236e5b07707cede324bd29282fb5ee4",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/opening@ffcc63a8c6b256cb53f75ecad6406f487ebb9599f9abca067e1a4db711b7c367": {
+      "firstSix": "At discharge from hospital consider referring",
+      "locator": "section: 1.3.16",
+      "sha256": "3ed5584baef5d893725ec21afc234bb9e936e820356e995f4eb106736856cdf3",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68/trap@5a4019513ae706422c84d83be10f38267faa1ff8749f646bfb5c1a3686f2eef3": {
+      "firstSix": "At discharge from hospital consider referring",
+      "locator": "section: 1.3.16",
+      "sha256": "3ed5584baef5d893725ec21afc234bb9e936e820356e995f4eb106736856cdf3",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/trap@17e057acbe7fecba66cbb90951850d33bc004d70d10d257d015cf31bdc7cd056": {
+      "firstSix": "Perform nutritional optimisation including food rich",
+      "locator": "section: Falls in care homes",
+      "sha256": "823d4397c95b5ba99e51664f1edabd4e271ac5a92276606ca70890a3d5105ded",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/opening@c2c96ff5efd2e672522397bb0d0d8f32ff545ba31e97e1e422e841aa1da2e1ea": {
+      "firstSix": "Perform nutritional optimisation including food rich",
+      "locator": "section: Falls in care homes",
+      "sha256": "823d4397c95b5ba99e51664f1edabd4e271ac5a92276606ca70890a3d5105ded",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/opening@8ee3c88feaa415cd010123daa6a2c84f9943ec890e0d6646047c9c269262a9a3": {
+      "firstSix": "Diet fluid intake and weight loss",
+      "locator": "section: 1.2.2",
+      "sha256": "499380eafc83aa308da67c898ea6ddb0e306911bbf38b105561537dc9debf7e4",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/option/3@0cd4d0f412a9cd26e44c4d7ba0f4407083b3abe020da6df58da02d096f42a90e": {
+      "firstSix": "Perform nutritional optimisation including food rich",
+      "locator": "section: Falls in care homes",
+      "sha256": "823d4397c95b5ba99e51664f1edabd4e271ac5a92276606ca70890a3d5105ded",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/option/2@48859d300cfb58e23723088e6494df1084c229cdb2f860b55b7af864266292e0": {
+      "firstSix": "In particular being at risk of",
+      "locator": "section: Nutritional assessment including vitamin D",
+      "sha256": "c097b41ad5abe611f67ca23823aeb21be3e3d9126814b61a70624b7af2f1cbda",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/option/1@f05707627323c0feec224158cd8aba2b92e6d651f4447d552dace525de3c0210": {
+      "firstSix": "Perform nutritional optimisation including food rich",
+      "locator": "section: Falls in care homes",
+      "sha256": "823d4397c95b5ba99e51664f1edabd4e271ac5a92276606ca70890a3d5105ded",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-0a2bbe7fd99b0fd813c86536/option/0@f958a1029ca0dd4869392d0e4fc61b43f1ab0a9e402cfab8976ceb6b8de69b40": {
+      "firstSix": "Perform nutritional optimisation including food rich",
+      "locator": "section: Falls in care homes",
+      "sha256": "823d4397c95b5ba99e51664f1edabd4e271ac5a92276606ca70890a3d5105ded",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/option/0@a9a4619015c0a3b6b4ac0e1afb40f9d093503f3a85b6bfc462f46a43d57eaae9": {
+      "firstSix": "Such exercises include sit-to-stand squats reaching",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "sha256": "483e613a44759b7bb5736ace6d421065ec7b73c0b15188fa89d26b3b08f42602",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/option/1@39f93686ecce51b151fe44c345c8204fa77f31b638f6c70e5fb2ce2331712133": {
+      "firstSix": "A systematic review showed that greater",
+      "locator": "p. 638",
+      "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/trap@9a55e4bfadd9ba08ea5efcb745303814237f5e9422522dccd3867a4f4ba3c2f3": {
+      "firstSix": "Fall prevention exercise should focus on",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "sha256": "d841a4154ed12d1a1f317ab5da2d34a4be8d17642134f489febd2d2c6df51cb5",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/option/3@d340eb53219cf40ff35ebfada3154a0f38b2cfe286857191b4210f0a5535e4ed": {
+      "firstSix": "Such exercises include sit-to-stand squats reaching",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "sha256": "483e613a44759b7bb5736ace6d421065ec7b73c0b15188fa89d26b3b08f42602",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/option/2@39c8c529691778904e292ead16f09b6901ef6ee639ac75d588903e59306dfa0f": {
+      "firstSix": "Fall prevention exercise should focus on",
+      "locator": "section: Interventions for community dwelling older adults at intermediate fall risk",
+      "sha256": "d841a4154ed12d1a1f317ab5da2d34a4be8d17642134f489febd2d2c6df51cb5",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/opening@4cd1589e4904913dd8b4f3c3f6e77e889c630afb6861d9d9bf67d91a9b2c3238": {
+      "firstSix": "Exercise programmes for fall prevention for",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "faa36f9e31153f2a450207321d2e88f1a8b58a1d484eda3d12258ceb26f2c092",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d/opening@a328d5254a5c1f4a73856bf0492071acdb086c3a84d2f1917d13f39f6e2fa07c": {
+      "firstSix": "A systematic review showed that greater",
+      "locator": "p. 638",
+      "sha256": "aed54812588f53a7137c830d12c42e06511d600ee480a3a92c982f760499dd15",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/option/0@f1da5093f9a216de30705c27df0ca341ee199ac62735c795992334eedb44158c": {
+      "firstSix": "Use of some of these items",
+      "locator": "section: Falls in care homes",
+      "sha256": "2ee7b66bc0e721dda1a8419369770851df310ede3e804229be378817c43bf423",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/option/1@be26b4a92bfcb294c810688d303681f66092b63a4d51df535599123fb5472cc0": {
+      "firstSix": "Programmes likely to be the most",
+      "locator": "section: Falls in care homes",
+      "sha256": "fe03d5a3133c5955cb3ffd48f44b9da6663ad84345407366647ac720427c6e8d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/opening@1668fb8b893b3b76b90ec3945a5b9985a9ddf1157664cfa796d8c7466680c5b9": {
+      "firstSix": "Programmes likely to be the most",
+      "locator": "section: Falls in care homes",
+      "sha256": "fe03d5a3133c5955cb3ffd48f44b9da6663ad84345407366647ac720427c6e8d",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/opening@d9ec1f622881af63b8f4d7660016611a720afb5c8267cc8deaf20ac8e6b7453a": {
+      "firstSix": "In people with more severe cognitive",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "985761da76e69cd598ca7a44fb2bc20c0ce3e17f8956f67ee5be1a1dbf6dc2b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/trap@046c0bf0fea26e0415eee88b1713679fccf0b06fabe2f4b1969e7a5dc3d47483": {
+      "firstSix": "In people with more severe cognitive",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "985761da76e69cd598ca7a44fb2bc20c0ce3e17f8956f67ee5be1a1dbf6dc2b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/option/2@82f9f4ea556ee7af21ce4b1710356bb5184b3cfaff5d8d1f6a555757041226b1": {
+      "firstSix": "Programmes should be tailored to the",
+      "locator": "section: 1.3.25",
+      "sha256": "13df45cded40b43672c4c6f44710c76bc981ef6e2969c201b59bb683a65a1300",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-2a9e9dc698a61ad525fdace2/option/3@6353d6831f37d0e12f9753e8fac619c9a0dcb0136beaa7371c9514d881023512": {
+      "firstSix": "In people with more severe cognitive",
+      "locator": "section: Exercise and physical activity interventions",
+      "sha256": "985761da76e69cd598ca7a44fb2bc20c0ce3e17f8956f67ee5be1a1dbf6dc2b2",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/opening@27a844226d27bf8f7920a699255db2eba66c96eaa6d84af881d92e18cb5ce283": {
+      "firstSix": "To reduce the risk of injurious",
+      "locator": "section: GOOD PRACTICE STATEMENT",
+      "sha256": "0d57190ad36d75160f9853154ec262db6f95dcda6b70781a4f2aaaca4f1e7478",
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/opening@27cf5887ca5440232c280a0f1af9ad2d3f445305d0176d76def1bb13dfa0d62f": {
+      "firstSix": "It is critically important to help",
+      "locator": "section: GOOD PRACTICE STATEMENT",
+      "sha256": "a5a118edb5bb401ff11440f8ac1985c5d66e9e3af46140f09786977cdbfae9a2",
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/option/1@51845a32af4a1901ee4154c2d9fb9a1096893f515e2635b2ed03356ba81bc3c5": {
+      "firstSix": "To reduce the risk of injurious",
+      "locator": "section: GOOD PRACTICE STATEMENT",
+      "sha256": "0d57190ad36d75160f9853154ec262db6f95dcda6b70781a4f2aaaca4f1e7478",
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/option/2@e8f3a8dc6c9bcb95a8e6a5a0b8e01662616842b452b8a500f348f51d097c1e08": {
+      "firstSix": "Patients with severe uncontrolled RBD should",
+      "locator": "section: GOOD PRACTICE STATEMENT",
+      "sha256": "96006b6f9d5d2540226fde9dca7ce6491785ccc0133b428521730f0523c73cef",
+      "source": "guidelines/PMC10071384-AASM-2023-RBD-management-guideline-Howell-fulltext.html"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/option/3@b52d4bf5762eaf7947c49a78971b4a749505ca2219c8e570d30eda9bc6121fed": {
+      "firstSix": "A single-center retrospective study of RBD",
+      "locator": "p. 655",
+      "sha256": "33a5ad56f657bb6b4756c7804314deb0fd230ca5765200f8ee7461bf6f9d5850",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/option/0@f75c4ad565c2ef430886ea7ec661cbd51343bdb9aa88fac5b08c3eff1bc2e873": {
+      "firstSix": "Alarms have been developed to wake",
+      "locator": "p. 655",
+      "sha256": "7b20b85f18db2d5f8ecd9845584a4c301f36adc6d12ba7855b31748a26e707cf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92/trap@60c2b878bf3f8c77b6130d7a6403cf78277748ddb63bb56fd8ef8b21d4403d61": {
+      "firstSix": "Alarms have been developed to wake",
+      "locator": "p. 655",
+      "sha256": "7b20b85f18db2d5f8ecd9845584a4c301f36adc6d12ba7855b31748a26e707cf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/option/0@82d3590aa0f96cb7cbf9892891561fb032569787104ab5389112336cf228496e": {
+      "firstSix": "Signs and symptoms of hyponatremia include",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e1e945496f653e4995815acb1c6d862c97f16b896f0b60689528e0f442ce1026",
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/option/3@61c3cb0f870b2791c671070cdd9843b72ba55db3e2a302b45aac1b9ed19591b7": {
+      "firstSix": "AChEIs cause bradycardia and should be",
+      "locator": "section: TABLE 3",
+      "sha256": "eaa75d05e73107ec0bdc84e24f4261468dfa98666d91c3145fc7f2c20681e53d",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/trap@b0435163b8ea5300aec6638239dbf63a350e4bf3bd13db6d1ae16b69a0a60229": {
+      "firstSix": "5.4 Orthostatic Hypotension and Syncope Hypotension",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "b3241d5663668bcbeb598b95ebb5712b8af00c20ebc04a12240c35a834b316a9",
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/opening@2bf408343e3330357a67558796b5a93f1b5d3bc6523f9c4cbfcd608c9dc7466f": {
+      "firstSix": "Signs and symptoms of hyponatremia include",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "e1e945496f653e4995815acb1c6d862c97f16b896f0b60689528e0f442ce1026",
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/opening@f88a846a70a3a0e233beceaeba4bdd5a4ae0f40279cdf7b6633de9a0906b9d5b": {
+      "firstSix": "5.11 Hyponatremia Hyponatremia may occur as",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "96b3dbfc18a83edca9772de636bc53feca734fbe1ff0638b129f5146fd377726",
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/option/2@88cebb95ed4a9c752f512066dfa98049ecfe7b5b1314de9ce6020128730a203d": {
+      "firstSix": "Trazadone has been associated with daytime",
+      "locator": "p. 661",
+      "sha256": "06e67faf3be177d1391b1b379a2e2d58ddc7e2951d089643b0903edf333f3ff3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0ad2e280b2ada605b831cf90/option/1@34adec5736ad1e73bdd662c6317e39d908f6305a8b03fc9fb638b8c74bfed5eb": {
+      "firstSix": "5.4 Orthostatic Hypotension and Syncope Hypotension",
+      "locator": "section: results[0].warnings_and_cautions",
+      "sha256": "b3241d5663668bcbeb598b95ebb5712b8af00c20ebc04a12240c35a834b316a9",
+      "source": "guidelines/FDA-label-trazodone-hydrochloride-tablets-2026-openFDA.json"
     }
   },
   "corrections": {
@@ -103635,12 +105513,12 @@
       "issue": "explain-q2#1/explain-q2#65"
     },
     "question/mcq-0a2bbe7fd99b0fd813c86536": {
-      "change": "dcd260abf15b86b8e0f651c3dba6173cb5f4d4764b2a16af012f09b3b502cff5",
-      "issue": "explain-q2#75"
+      "issue": "cover-14/clinical-decision-mcq-0a2bbe7fd99b0fd813c86536",
+      "change": "3e809177c3e51a0fb07bc4b624a88ecbe028bf9af0e3c950ff9f79e5a5942180"
     },
     "question/mcq-0ad2e280b2ada605b831cf90": {
-      "change": "e9e3aebf64dbf01f32e1ff6eb946aabb8ce1203eff830a94a73245e0c6ab33f6",
-      "issue": "depth-w11#32"
+      "issue": "cover-14/clinical-decision-mcq-0ad2e280b2ada605b831cf90",
+      "change": "229e3a5af1d38c75c862de19670868ac8f3080c728e2f53e6c2bf689854e3f25"
     },
     "question/mcq-0b52c61d654f02debc281edf": {
       "change": "abb27833af8e6f8e1970f72413b0c9d28905de49f6fecaba58e287d2f359ae2a",
@@ -103667,8 +105545,8 @@
       "issue": "explain-q1#0"
     },
     "question/mcq-1216dd5c0559f27d9bddba59": {
-      "change": "ffafd2d537331d97a21ba0bceb10dec4c388aefd4375d504a448c02a8a8c4915",
-      "issue": "explain-q2#76"
+      "issue": "cover-14/clinical-decision-mcq-1216dd5c0559f27d9bddba59",
+      "change": "e9b2af910997c7dd617afc074fefa27b773cb37574c932cc5f40a78b0019cdd5"
     },
     "question/mcq-12bd8ee2ecd178423b7bd568": {
       "change": "5068f8b5d7433658e95d77119f6a81068fdb93103bd092a40159a1aded697b6f",
@@ -103687,8 +105565,8 @@
       "issue": "explain-q1#10"
     },
     "question/mcq-18af6d8bdc109874f84de1b7": {
-      "change": "573165c7792e1c245d427bf5ef20354a0c4acbf28e4464508e85e325a066a6e8",
-      "issue": "explain-q2#77"
+      "issue": "cover-14/clinical-decision-mcq-18af6d8bdc109874f84de1b7",
+      "change": "ef8d71314f7cd1b6f9258fe8ca1c08b572bd5fd395dd43f2b2d26e9b712885e3"
     },
     "question/mcq-19759f76896b95f89f613959": {
       "change": "6c7b43d53602681c510c2f705586ba73f4cdb21abacd134ef0d041edd22c9633",
@@ -103743,12 +105621,12 @@
       "issue": "explain-q2#78"
     },
     "question/mcq-25799cb10876fe18ed8a0064": {
-      "change": "f1762af4c6d7f6487d38df6c54fb678499e5eb054517a2f973da32b2af71ea1d",
-      "issue": "explain-q2#79"
+      "issue": "cover-14/clinical-decision-mcq-25799cb10876fe18ed8a0064",
+      "change": "7bc1c20d70b1c5e15766351a1efb736635991e4af2335b76d8c5fcd164aa9c5e"
     },
     "question/mcq-26844a3bf8bbc1e26307caa8": {
-      "change": "c231a7ff1e1fa76e4259fb9c5beaf63a5f37175cca4ce66fc22db40e4713c398",
-      "issue": "explain-q2#80"
+      "issue": "cover-14/clinical-decision-mcq-26844a3bf8bbc1e26307caa8",
+      "change": "e80cf6a9e4606ffbb99ff4b71fec20714fb0be7370b901e61563cea12a4a1ef1"
     },
     "question/mcq-2836661fd991fdeac05b22e3": {
       "change": "287f97ff99c6e1252f4a97a350c97ecb79bc8bd0a1a02dec2b781c9341ae8b7c",
@@ -103759,8 +105637,8 @@
       "issue": "explain-q1#29"
     },
     "question/mcq-2a9e9dc698a61ad525fdace2": {
-      "change": "97a089e9510e66cea44ee0f7753b013adf8f14b3e71e1b8dfd5485f3fb41da52",
-      "issue": "explain-q2#81"
+      "issue": "cover-14/clinical-decision-mcq-2a9e9dc698a61ad525fdace2",
+      "change": "928411bf3640da0249b7437b77453408c13f8b5edff423e66d7051902cb004e1"
     },
     "question/mcq-2bed597c32fe379c447c85c9": {
       "issue": "cover-12/clinical-decision-mcq-2bed597c32fe379c447c85c9",
@@ -103815,8 +105693,8 @@
       "issue": "depth-w20#26"
     },
     "question/mcq-3a43b08d8d123ee3f7cab26c": {
-      "change": "c217d602cb264ab2cac407d678856fa94a12a206019d837cfdb55ccea953e6bc",
-      "issue": "explain-q2#83"
+      "issue": "cover-14/clinical-decision-mcq-3a43b08d8d123ee3f7cab26c",
+      "change": "b75a57ad6652c5d0172e2cb29669613b6747db6a3f983ffac7e8605f9475b801"
     },
     "question/mcq-3e0f156f46dd9c8f6fe5cb23": {
       "change": "37ce935ccee769a6bfa20b20eab5a70f492ae77c1a6836bf24c5004ede7283fd",
@@ -103947,8 +105825,8 @@
       "issue": "depth-w9#28"
     },
     "question/mcq-723d1e36937ce93b26dd50b4": {
-      "issue": "depth-d1#26",
-      "change": "711e4725fea9edf318c58e74229bec43c7d3a891ae98d9af474daa7a169bd243"
+      "issue": "cover-14/clinical-decision-mcq-723d1e36937ce93b26dd50b4",
+      "change": "c71fc57c56838878164db420a7ff6d0df9de38b4f60614d0be04169504021953"
     },
     "question/mcq-72a136f4a9ba1ace859fd966": {
       "change": "d4f3561d3140fb3e76f0a0bad0b2d199b9af79c0e56e1db8238daf46ce8ddd3e",
@@ -104075,8 +105953,8 @@
       "change": "5059d936075411ffd867e36b8d25427490fb881c588dce17089331c94208cb6e"
     },
     "question/mcq-94fa0f8b0de3312e6d25d7a5": {
-      "change": "0dd8e6cfa175175961604a95737764e3f163f14ad9263734620804076cec762a",
-      "issue": "explain-q2#86"
+      "issue": "cover-14/clinical-decision-mcq-94fa0f8b0de3312e6d25d7a5",
+      "change": "7945442e2fefe3ddceb04bef35382d24cfe07700732e4b7ed9307c773f393b0e"
     },
     "question/mcq-986832787945cc2fb45c9931": {
       "issue": "cover-12/clinical-decision-mcq-986832787945cc2fb45c9931",
@@ -104351,8 +106229,8 @@
       "issue": "explain-q1#13"
     },
     "question/mcq-fc89e56274e02da369c46c1b": {
-      "change": "27f51715b59e9dd3f5fd6189fd3d643bcc1afd3cf8f08ee218c53cdc1a89610c",
-      "issue": "explain-q2#89"
+      "issue": "cover-14/clinical-decision-mcq-fc89e56274e02da369c46c1b",
+      "change": "a5feba61478bae603654d0c310a7484a810fdf60de4e97e9bbc4b73fd0419d87"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92": {
       "change": "f6c192797be7a64edb872b07925cf627c78d88815917f2c4c5da36a4873e29dd",
@@ -109279,8 +111157,8 @@
       "change": "fc8e99ab0861b4083a5f20673c306490ace16ae13e9d9fe19cf8cbf864bac52a"
     },
     "question/mcq-89a9e29e4ffdeda09dd3618a": {
-      "issue": "depth-d5#26",
-      "change": "c169860fd9bb72e2f2b2cd94523ee9c9beff8e63186ff7e9dcf9286f458ba5e2"
+      "issue": "cover-14/clinical-decision-mcq-89a9e29e4ffdeda09dd3618a",
+      "change": "2d73a4381025050935e94c0e7b272211d83461b3385a2c40aba1d6a421de0197"
     },
     "question/mcq-a1dae018a6c6f55cc5b317e8": {
       "issue": "depth-d5#6",
@@ -113745,6 +115623,118 @@
     "question/mcq-413d3e0dbdfd7b412154d731": {
       "issue": "cover-13/clinical-decision-mcq-413d3e0dbdfd7b412154d731",
       "change": "cf47c09cc25c3777019206988d645c52a6397bcb4ee44a70a13c87fa94da4576"
+    },
+    "question/mcq-7f305fad6d80bcc05afcae72": {
+      "issue": "cover-14/clinical-decision-mcq-7f305fad6d80bcc05afcae72",
+      "change": "56d189a9c497bb62a758d4d30f06cd15706eba3ad9080abf36f01c8d379fc3a8"
+    },
+    "question/mcq-12201a8c68b6de2900b0bfbd": {
+      "issue": "cover-14/clinical-decision-mcq-12201a8c68b6de2900b0bfbd",
+      "change": "bf065909c646a9e737288c6b70a6545f189f6d8456513154e3f6626183e035f0"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526": {
+      "issue": "cover-14/clinical-decision-mcq-93b284dfc4d5668ada0aa526",
+      "change": "0add04c48655210999f255c214ca19d4d73829c25b62d1ffb14142ad9ccf92dd"
+    },
+    "question/mcq-6044b79c758751bd5fc2b0a1": {
+      "issue": "cover-14/clinical-decision-mcq-6044b79c758751bd5fc2b0a1",
+      "change": "bdaecbcef2f532385d2020abb3f7b68bed220e3c457e342ec90543cb7bb08eb0"
+    },
+    "question/mcq-8d57282c9555b69f98f7e0a9": {
+      "issue": "cover-14/clinical-decision-mcq-8d57282c9555b69f98f7e0a9",
+      "change": "0c01f66071aca4687c798b63f775598d1612cec63520aa599564fc893efe8c25"
+    },
+    "question/mcq-d395c70b56fb704455cf3e08": {
+      "issue": "cover-14/clinical-decision-mcq-d395c70b56fb704455cf3e08",
+      "change": "3b07000df7a40c9e534beb8c3eabe9f0515a7b45d6550ef74760a7af14038df0"
+    },
+    "question/mcq-3b7a57035f29f2d6cd61c69a": {
+      "issue": "cover-14/clinical-decision-mcq-3b7a57035f29f2d6cd61c69a",
+      "change": "43da79fbdd36c53c612aa38c990a9bdc99da0a3c88c9d9fe3f6f71bfafd2f20c"
+    },
+    "question/mcq-a0f0930ec8107ebe4ba2ebf6": {
+      "issue": "cover-14/clinical-decision-mcq-a0f0930ec8107ebe4ba2ebf6",
+      "change": "c605dbbe0fb4e31ada27ca97f817a8ac2ce888ce6460fae929677013747b066a"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6": {
+      "issue": "cover-14/clinical-decision-mcq-bf2d0132ed3e486603bae1b6",
+      "change": "b04779d9a616854709b2390c2ef7c7e3c31df0e6bf17a100857750755264d330"
+    },
+    "question/mcq-3c3d1e09c1e9b32d1f73f820": {
+      "issue": "cover-14/clinical-decision-mcq-3c3d1e09c1e9b32d1f73f820",
+      "change": "f596eb7c7036da9092afac7188dac82daf28fbdf3133eac0eeda77c979c62794"
+    },
+    "question/mcq-a38a0960ff44d5f32d5124d7": {
+      "issue": "cover-14/clinical-decision-mcq-a38a0960ff44d5f32d5124d7",
+      "change": "8bda278a3904090f9f036d4f7b2e6e32481ebceca8f35f9bb0f77cabcd1a3ac9"
+    },
+    "question/mcq-7c45ee9d917fc38c357d984c": {
+      "issue": "cover-14/clinical-decision-mcq-7c45ee9d917fc38c357d984c",
+      "change": "209292e114c7df676707fdbf9784cb8a65e86a26e89f5bfcce95ebb225a00c4e"
+    },
+    "question/mcq-a43a185659e0ae9a0c4b978c": {
+      "issue": "cover-14/clinical-decision-mcq-a43a185659e0ae9a0c4b978c",
+      "change": "c0189db95acd16bfc85693c3760aa11dd0a68f9bd923a9c39ae7f7dfc5112e31"
+    },
+    "question/mcq-418181d0d42e11ba5022305b": {
+      "issue": "cover-14/clinical-decision-mcq-418181d0d42e11ba5022305b",
+      "change": "9b8c385c0477a198e001713ecb42b99f8d99340a86c17e95e89ff3d130871a46"
+    },
+    "question/mcq-ea3d2af67e4232079cd66c85": {
+      "issue": "cover-14/clinical-decision-mcq-ea3d2af67e4232079cd66c85",
+      "change": "fc5c38d12d49252d5a75cc8b29d473183fa021ebad2831ee16caa176a95d5bce"
+    },
+    "question/mcq-c690f2b82df1963b9414a09b": {
+      "issue": "cover-14/clinical-decision-mcq-c690f2b82df1963b9414a09b",
+      "change": "b189ce64c0fbdfb22d6077cc2f405d274056c9aedce873207fff5646570f4122"
+    },
+    "question/mcq-917558c3c12c22174ec59bd2": {
+      "issue": "cover-14/clinical-decision-mcq-917558c3c12c22174ec59bd2",
+      "change": "4d766e5bc49015660c137f50cb606beb7e299b20a1da623d2e5188b1ed085e35"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7": {
+      "issue": "cover-14/clinical-decision-mcq-aea652bf81788c6adfc302f7",
+      "change": "9115f5c4a407a1fab9151ebd1fbb9e73536e92f6c84ab57bb41d55c2b8f7e3aa"
+    },
+    "question/mcq-b6044b05ab6f0de0afb98f4d": {
+      "issue": "cover-14/clinical-decision-mcq-b6044b05ab6f0de0afb98f4d",
+      "change": "edd038bd8021f11b79cbd0e4b920595cfebb6182aeaabddcf6b39ca29c9f5479"
+    },
+    "question/mcq-72296826b63625a72baab975": {
+      "issue": "cover-14/clinical-decision-mcq-72296826b63625a72baab975",
+      "change": "fb84e8ecd99d23588b900c3b354b277a20b0339b9cb42fd8a6f6e882ec078d41"
+    },
+    "question/mcq-7196000e69f57e8809d9d052": {
+      "issue": "cover-14/clinical-decision-mcq-7196000e69f57e8809d9d052",
+      "change": "8d4b9041fd05092a5584515a310f4be6d4fce6d601ad259b22d50dfb035351f1"
+    },
+    "question/mcq-e28447616f635d907504906c": {
+      "issue": "cover-14/clinical-decision-mcq-e28447616f635d907504906c",
+      "change": "7f7939313569f00d2cd2d1953bec2783d8ac777f96e1262177529f032eb02109"
+    },
+    "question/mcq-7239d9834e172e57d85c9352": {
+      "issue": "cover-14/clinical-decision-mcq-7239d9834e172e57d85c9352",
+      "change": "ec7844a3852059b53cbe863bb7dc9c311b431d509054c6a71f7fc1872a1f01d4"
+    },
+    "question/mcq-7e9c8c91fe0d9495c3538d2a": {
+      "issue": "cover-14/clinical-decision-mcq-7e9c8c91fe0d9495c3538d2a",
+      "change": "7091caf69c0fceac215c8f12046cacf0e0c5949cd46915dd4d804d0bcb803036"
+    },
+    "question/mcq-8080400e2eba97bdb3c8cedd": {
+      "issue": "cover-14/clinical-decision-mcq-8080400e2eba97bdb3c8cedd",
+      "change": "de6149d61dcc13a09489bbcc37fcf4f7e8d7fea14662d84f9ea23831279e3ed9"
+    },
+    "question/mcq-483ba137e7521258bd3c1d68": {
+      "issue": "cover-14/clinical-decision-mcq-483ba137e7521258bd3c1d68",
+      "change": "3508be469aa2c5b7274572270760871c12389debae9dc5f1e75ef55d7a4552f4"
+    },
+    "question/mcq-53f9cbaf7821f01a14a18c0d": {
+      "issue": "cover-14/clinical-decision-mcq-53f9cbaf7821f01a14a18c0d",
+      "change": "4e9b973ee4bc8cbfafb44d3839a6159ef4a9203490e3baac47cb1d69cde73f87"
+    },
+    "question/mcq-ff33e1e4856c0c6432b0fb92": {
+      "issue": "cover-14/clinical-decision-mcq-ff33e1e4856c0c6432b0fb92",
+      "change": "e6c3b64c5e2b8662ae40548abb334a4c6231d5fe6ddc1513f4aef19d9a9da49a"
     }
   }
 }
