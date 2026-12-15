@@ -42,7 +42,7 @@ Begin with **respiratory rate** (tachypnea/hypopnea) and **pulse oximetry** (at 
 | **Auscultation — crackles** | Basal alveolar vs "Velcro" interstitial crackles | Pulmonary edema/pneumonia vs **IPF**. **"Wet" vs "dry" crackles is unreliable**—use **egophony** (present in **pneumonia**, absent in **IPF**) |
 | **Extrapulmonary signs** | **Pulsus paradoxus**, **edema**, **clubbing**, **cyanosis** | **Pulsus paradoxus** in obstructive disease = **ominous sign of impending respiratory failure**; symmetric pedal edema + JVD = **cor pulmonale**; asymmetric edema = **DVT/PE**; clubbing = CF, IPF, lung cancer; **cyanosis** requires **>5 g/dL** deoxygenated Hb |
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Pulsus paradoxus</strong> is a classic ominous finding in <strong>severe obstructive lung disease (such as severe COPD or asthma)</strong>—driven by large negative inspiratory intrathoracic (pleural) pressures—rather than uncomplicated left ventricular failure or anterior myocardial infarction (p. 2200). Also remember that <strong>not all wheezing is asthma</strong> (CHF peribronchial edema causes diffuse wheezes; bronchogenic carcinoma causes monophonic wheezing), and <strong>egophony</strong>—not "wet vs dry" crackles—distinguishes pneumonia from IPF (p. 2200).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Pulsus paradoxus</strong> is a classic ominous finding in <strong>severe obstructive lung disease (such as severe COPD or asthma)</strong>—driven by large negative inspiratory intrathoracic (pleural) pressures and signaling impending respiratory failure [p. 2200]. Also remember that <strong>not all wheezing is asthma</strong> (CHF peribronchial edema causes diffuse wheezes; bronchogenic carcinoma causes monophonic wheezing), and <strong>egophony</strong>—not "wet vs dry" crackles—distinguishes pneumonia from IPF (p. 2200).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 295, p. 2200.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-99f116fb26b48e73ef681993">Asked 1x · 2024</a></p>
@@ -60,13 +60,13 @@ Evaluate **acute** respiratory presentations with multiple simultaneous tests to
 
 <p data-content-block="how-to-read"><strong>How to read ABG, imaging, and secondary studies</strong></p>
 
-- **Arterial blood gas (p. 2201):** Calculate the resting alveolar–arterial oxygen difference **(A–a)DO₂**—it is **increased** in **ventilation–perfusion (V/Q) mismatch** or **shunt** physiology (e.g., PE, asthma, pneumonia), whereas hypoxemia with **hypercarbia** and a normal (A–a)DO₂ points to pure hypoventilation (e.g., sedative/opioid overdose). **Hypercarbia (↑ PaCO₂)** accompanies ventilatory disorders such as **severe airway obstruction (COPD)** or **progressive restriction**.
+- **Arterial blood gas [p. 2201]:** Calculate the resting **alveolar–arterial oxygen difference**—it is **increased** in **ventilation–perfusion (V/Q) mismatch** or **shunt** physiology (e.g., PE, asthma, pneumonia) [p. 2201], whereas hypercapnia with normal pulmonary function, respiratory muscle strength, and a normal alveolar–arterial oxygen difference points to a respiratory drive defect such as sedative or opioid hypoventilation [p. 2275]. **Hypercarbia (↑ PaCO₂)** accompanies ventilatory disorders such as **severe airway obstruction (COPD)** or **progressive restriction**.
 - **Chest imaging (p. 2201):** Start with **chest ultrasound** (rapidly detects **pneumothorax, pleural effusion, and parenchymal consolidation**) or **PA and lateral chest radiographs**. Crucially, **many airway and pulmonary vascular diseases have a normal chest radiograph**. **Chest CT** defines parenchyma, pleura, nodules/masses, and large airways; **IV contrast** evaluates **pulmonary emboli** and **lymph nodes**; **PET-CT** assesses metabolic activity to separate malignancy from scar.
 - **Further studies (p. 2201):** Tailored by clinical suspicion—**bronchoscopy** (large-airway lesions, BAL, nonsurgical biopsies), blood tests (hypercoagulability, infectious/rheumatologic serologies, eosinophils, genetic tests), sputum (microbiology, cytology), **echocardiogram** (RV/LV function), and occasionally surgical lung biopsy.
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>DLCO breaks the tie in restrictive and normal-volume dyspnea</strong></summary><div class="memory-hook-body"><ul><li><strong>Low TLC (&lt;80%) + Low DLCO:</strong> <strong>Parenchymal</strong> lung disease (ILD/IPF) (p. 2200).</li><li><strong>Low TLC (&lt;80%) + Normal DLCO:</strong> <strong>Chest wall/pleura</strong> (kyphoscoliosis) or <strong>neuromuscular weakness</strong> (check MIP/MEP) (p. 2200).</li><li><strong>Normal spirometry &amp; TLC + Low DLCO:</strong> <strong>Pulmonary vascular disease</strong> (pp. 2200–2201).</li></ul></div></details>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 295, pp. 2200–2201.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 295, pp. 2200–2201; Ch. 307, p. 2275.</p>
 
 ## Key numbers
 
@@ -84,7 +84,7 @@ Evaluate **acute** respiratory presentations with multiple simultaneous tests to
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-99f116fb26b48e73ef681993"><span>September 2024 Basic Q111</span> Clinical condition associated with pulsus paradoxus (severe COPD) (p. 2200)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6a2f29526e115eaa"><span>Harrison Review</span> Using the (A–a)DO₂ difference on ABG to identify hypoventilation from narcotic overdose (p. 2201)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6a2f29526e115eaa"><span>Harrison Review</span> Using the (A–a)DO₂ difference on ABG to identify hypoventilation from narcotic overdose (pp. 2201, 2275)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ea29e2a42ff8aee6"><span>Harrison Review</span> Distinguishing RA-associated interstitial lung disease from kyphoscoliosis using TLC and DLCO (p. 2200)</a></p>
 
 <details class="study-self-check" data-check-key="h295:recall-1"><summary>What causes pulsus paradoxus in obstructive lung disease, and what does its appearance signify?</summary>

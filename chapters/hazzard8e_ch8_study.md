@@ -138,9 +138,9 @@ Unable to reach | 8.1 | p. 121
 
 **Measure four-stage balance and 4-meter gait speed.** The four-stage balance test holds feet together, semitandem, tandem, and one-leg stances for 10 seconds each. Time usual gait speed over 4 meters between 2-meter acceleration and deceleration zones. Speed below 0.8 meters/second is slow.
 
-**Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. A 0.1-meter-per-second gait speed gain links to 12% lower mortality (hazard ratio 0.88, 95% CI 0.87–0.90). Acting on validated mobility screens is central to age-friendly care.
+**Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. Each 0.1 m/s faster baseline gait speed across observational cohorts associates with higher survival (pooled hazard ratio 0.88, 95% CI 0.87–0.90; Studenski et al., JAMA). Acting on validated mobility screens is central to age-friendly care.
 
-<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p120">Hazzard p. 120–121</a>; <a href="?chapter=8#book-table-8-3">Table 8-3</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21205966/">Studenski et al., JAMA 2011</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
 ## Medicines and polypharmacy
@@ -514,7 +514,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:15"><summary>In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?</summary>
 
-<strong>Inpatient geriatric units and preventive home assessments</strong> (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (<a href="?chapter=8#p130">p. 130</a>)
+<strong>Inpatient geriatric units and preventive home assessments</strong> show the best evidence for comprehensive geriatric assessment [<a href="?chapter=8#p118">p. 118</a>]. Inpatient units improve living at home (RR 1.06) and lower nursing-home admission (RR 0.80) at 3 to 12 months [<a href="?chapter=8#p130">p. 130</a>]. Home assessments target patients at low rather than high risk of nursing-home admission [<a href="?chapter=8#p131">p. 131</a>]. Home assessments consistently reduce functional decline (with clinical exam) and overall mortality among younger patients (73–78 years) [<a href="?chapter=8#p131">p. 131</a>].
 
 </details>
 

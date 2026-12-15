@@ -402,7 +402,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:11"><summary>What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?</summary>
 
-<strong>Quiet, well-lit, unhurried multiple visits; six barriers: financial, doctor behavior, communication chasm, family beliefs, health system, cultural/religious</strong>; never assume group identity predicts wishes. (<a href="?chapter=7#p113">p. 113</a>)
+<strong>Quiet, well-lit, unhurried setting across multiple encounters</strong> [<a href="?chapter=7#p113">p. 113</a>]. Multiethnic end-of-life care barriers include finance/health insurance, doctor behaviors, communication chasm, and family beliefs/behaviors [<a href="?chapter=7#p114">p. 114</a>]. Health system and cultural/religious barriers complete the six multiethnic barriers, and clinicians should never assume group identity predicts individual wishes [<a href="?chapter=7#p115">p. 115</a>].
 
 </details>
 
