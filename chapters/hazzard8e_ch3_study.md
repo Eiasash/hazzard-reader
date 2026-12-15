@@ -134,7 +134,7 @@ Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and C
 
 High-dose and adjuvanted influenza vaccines improve immune responses in older adults. One trial summarized by Hazzard compared high-dose and standard-dose vaccines. The high-dose vaccine showed **24% relative efficacy** for preventing influenza-like illness.
 
-> Current practice (not the book): The underlying trial's primary outcome was laboratory-confirmed influenza with protocol-defined influenza-like illness. It was not influenza-like illness alone.
+> Current practice (not the book): The underlying trial's primary outcome was laboratory-confirmed influenza with protocol-defined influenza-like illness — DiazGranados et al., N Engl J Med. It was not influenza-like illness alone.
 
 **Vaccine responses and immune mechanisms in older adults**
 
@@ -158,7 +158,7 @@ Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a></p>
+<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; DiazGranados et al., <em>N Engl J Med</em> 2014</p>
 
 ## Summary
 

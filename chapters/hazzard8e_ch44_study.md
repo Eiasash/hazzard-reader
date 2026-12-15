@@ -115,13 +115,13 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 
 > Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy, and FDA approval raised the BMI warning limit from ≤32 to ≤40. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m².
 
-> Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with diet and exercise. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
+> Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with a reduced-calorie diet and increased physical activity — Zepbound prescribing information; Malhotra et al., SURMOUNT-OSA. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
 
 Large randomized trials have not shown fewer cardiovascular events with CPAP. Low adherence and excluding sleepy patients likely explain this. Coexisting insomnia and psychiatric illnesses like anxiety, depression, and posttraumatic stress disorder (PTSD) require concurrent treatment. Declining therapy is reasonable in minimally symptomatic older adults, whereas **treatment is imperative in a sleepy driver**.
 
 ![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; ESC HF guideline, 2026; FDA PMA P130008/S090 (2023)</p>
+<p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; ESC HF guideline, 2026; FDA PMA P130008/S090 (2023); Malhotra et al., <em>N Engl J Med</em> 2024; Zepbound (tirzepatide) prescribing information</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
 ## Restless legs syndrome and periodic limb movement disorder
@@ -228,7 +228,7 @@ No drug is approved specifically for RBD, so treatment prioritizes injury preven
 
 In a single-center retrospective study, both melatonin and clonazepam improved RBD symptoms. Only melatonin lowered injuries and falls with fewer side effects. Always respect patient preferences when counseling about future neurodegeneration.
 
-> Current practice (not the book): AASM 2023 conditionally suggests immediate-release melatonin (3–15 mg) or clonazepam for RBD. Prolonged-release melatonin lacks evidence, and 4 mg failed in Parkinson disease.
+> Current practice (not the book): AASM 2023 conditionally suggests immediate-release melatonin (3–15 mg) or clonazepam for RBD. Prolonged-release melatonin lacks evidence, and 4 mg failed in Parkinson disease — Gilat et al., Mov Disord.
 
 ### Other parasomnias
 
@@ -244,7 +244,7 @@ In older adults, the main concern is **drug-induced complex sleep behaviors** su
 | Arousal and dream recall | Easy to wake, vivid matching dream | Hard to wake, no dream memory |
 | Usual older-adult cause | Alpha-synucleinopathy or SSRI/SNRI trigger | Z-drug complex sleep behavior |
 
-<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a></p>
+<p class="section-sources">Sources: <a href="?chapter=44#p653">Hazzard pp. 653–655</a>; <a href="?chapter=44#book-figure-44-8">Figure 44-8</a>; Gilat et al., <em>Mov Disord</em> 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e047bf953f0e6f426a35fb0,mcq-4c92bbd3cca86626e195a256,mcq-eebcff8ec2efad1443c4bb06">Asked 3x · 2025, 2024</a></p>
 
 ## Circadian rhythm disorders
@@ -280,9 +280,9 @@ In circadian phase disorders, sleep normalizes once patients follow their prefer
 
 Irregular rhythms improve with strong daytime light, alerting activities, and dark, quiet nights. Tasimelteon is a melatonin receptor type 1 and type 2 (MT1 and MT2) agonist. Hazzard describes it as approved only for non–24-hour disorder in adults.
 
-> Current practice (not the book): Tasimelteon also treats nighttime sleep disturbances in Smith-Magenis syndrome. Use capsules from age 16 years and oral suspension at ages 3–15 years.
+> Current practice (not the book): Tasimelteon also treats nighttime sleep disturbances in Smith-Magenis syndrome — Hetlioz prescribing information. Use capsules from age 16 years and oral suspension at ages 3–15 years.
 
-<p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a></p>
+<p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a>; Hetlioz (tasimelteon) prescribing information, 2026</p>
 
 ## Insomnia
 
@@ -347,7 +347,7 @@ Dual orexin receptor antagonists (DORAs) include suvorexant, lemborexant, and da
 - REM-instability symptoms
 - Cytochrome P450 3A4 (CYP3A4) interactions
 
-> Current practice (not the book): The trial randomized 285 patients (277 completed), adding 28 sleep minutes at week 4. Suvorexant is approved for adult insomnia generally, not dementia specifically.
+> Current practice (not the book): The trial randomized 285 patients (277 completed), adding 28 sleep minutes at week 4. Suvorexant is approved for adult insomnia generally, not dementia specifically — Herring et al., Alzheimers Dement; Belsomra prescribing information.
 
 **Insomnia drugs: doses, half-lives, and Beers cautions**
 
@@ -399,7 +399,7 @@ Table 44-5 (p. 660): starting dose, usual dose, half-life and cautions for each 
 
 ![Table 44-5: Prescription medications commonly used for insomnia in older adults (p. 660)](hazzard8e_ch44_table44-5_p660.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a></p>
+<p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–662</a>; <a href="?chapter=44#book-table-44-3">Table 44-3</a>; <a href="?chapter=44#book-table-44-5">Table 44-5</a>; <a href="?chapter=44#book-table-44-6">Table 44-6</a>; <a href="?chapter=44#book-table-44-7">Table 44-7</a>; <a href="?chapter=44#book-table-44-8">Table 44-8</a>; Herring et al., <em>Alzheimers Dement</em> 2020; Belsomra (suvorexant) prescribing information</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bec9f7bc700b6732cb9a08cd,mcq-b7bab775e701c6dacdbdbbcc,mcq-940e1a2218bb564522f838ea">Asked 3x · 2022, 2020</a></p>
 
 ## Sleep in residential care

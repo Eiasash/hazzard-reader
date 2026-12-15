@@ -108,7 +108,7 @@ Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pac
 
 Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. The USPSTF and American Cancer Society advise individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years, and recommend against screening over age 70 [pp. 162, 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
-> Current practice (not the book): Israel’s Ministry of Health advises against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
+> Current practice (not the book): The Israeli Ministry of Health prostate cancer report notes professional bodies advised against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
 
 ```chart
 type: bar
@@ -128,7 +128,7 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
 | Prostate | >10 years. | Cites USPSTF/ACS: individualized decision at 55–69 if life expectancy >10–15 years, no screening over 70 [pp. 162, 164]. Authors advise against routine screening | Routine PSA screening advised against |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a></p>
+<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; Israel Ministry of Health / ICDC prostate cancer report, 2024</p>
 
 ## Treating asymptomatic chronic conditions
 

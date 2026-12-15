@@ -272,7 +272,7 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 - **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
 - **Exam trap:** fever is often absent (next line) — do not wait for a temperature >38.1°C when mental status, SpO₂, or oral intake worsens.
 
-> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection. In long-term care, fever means a single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — European Centre for Disease Prevention and Control long-term care survey protocol, 2016.
+> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection — IDSA long-term care fever guideline (High et al.). In long-term care, fever means a single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — European Centre for Disease Prevention and Control long-term care survey protocol, 2016.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the clinical face sheet to the receiving facility.
 

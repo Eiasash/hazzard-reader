@@ -100,7 +100,7 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 **Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves to avoid perforation.
 
-> Current practice (not the book): Perform colonoscopy 6 to 8 weeks after complicated diverticulitis or a first uncomplicated episode resolves. Skip it if high-quality colonoscopy occurred within the past year — AGA clinical practice update <span class="study-source-link">(Peery et al., 2021)</span>.
+> Current practice (not the book): Perform colonoscopy after complicated diverticulitis, and after uncomplicated disease only with alarm symptoms or outdated colorectal cancer screening — ACG colonic diverticulitis guideline. Skip it if high-quality colonoscopy occurred within the past year — AGA clinical practice update <span class="study-source-link">(Peery et al., 2021)</span>.
 
 **Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
 
@@ -116,7 +116,7 @@ Initial care prioritizes intravenous fluids and blood products. Once stabilized,
 
 Consider surgery for refractory bleeding, instability, or transfusion over **3 units** of packed red cells in 24 hours. Preoperative localization allows limited resection instead of blind total colectomy.
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a>; Harrison 22e, pp. 2578–2579; AGA clinical practice update (Peery et al.), 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a>; Harrison 22e, pp. 2578–2579; AGA clinical practice update (Peery et al.), 2021; ACG colonic diverticulitis guideline (Peery et al.), 2026</p>
 
 ## Diarrhea
 
@@ -278,9 +278,9 @@ After 30 years of disease | 18% | p. 1309
 
 Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset. Dysplasia or carcinoma prompts consideration of proctocolectomy. A normal exam does not reset the clock; repeat surveillance within 1 to 3 years. No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
 
-> Current practice (not the book): Perform annual or biennial surveillance starting 8 to 10 years after extensive colitis, or 12 to 15 years after proctosigmoiditis. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis. [Harrison 22e, p. 2570]
+> Current practice (not the book): Start colonoscopic surveillance risk assessment 8 years after symptom onset for colonic IBD proximal to the rectum (immediately at diagnosis for primary sclerosing cholangitis, with risk-stratified intervals) — BSG IBD surveillance guideline. Prefer chromoendoscopy in high-risk patients such as primary sclerosing cholangitis. [Harrison 22e, p. 2570]
 
-<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570</p>
+<p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
 
 ## Small bowel ischemia
 
