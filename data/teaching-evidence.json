@@ -96198,6 +96198,1800 @@
       "locator": "PDF p. 10",
       "sha256": "3b8097b4b0fd1a3a1e35761ed1a8ffa968b52f8732bd3e1e1b506ada6f642828",
       "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf"
+    },
+    "question/mcq-016ba95243f25437f3561de9/opening@de3040003f53745408414a939c9f79f74acfaf3f5d775a7fdab7f6e96ef46417": {
+      "firstSix": "Canes should be used in the",
+      "locator": "p. 827",
+      "sha256": "5542aaae03bc26885f7f3bda75f7e240ea1fd0bbd2e4ed2ebb6e3b99574abc47",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-016ba95243f25437f3561de9/opening@fb1613bcc5e02c5e7ac4b02917ec0d3dd68ff3a3f680775c1c1c1edb23db31ef": {
+      "firstSix": "The weight-bearing line is behind the",
+      "locator": "PDF p. 3",
+      "sha256": "89a19ab4fd9ad80b9567690b2d64b812376c79fd75e5d98c380ad0cb982e724a",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-016ba95243f25437f3561de9/option/0@ffe0b5cb4cafde4150198407c61d0a59bbe914281d4701642836aaa669d6b970": {
+      "firstSix": "An offset cane is appropriate for",
+      "locator": "PDF p. 2",
+      "sha256": "5b9673c1fbf474ecb855b82bc05d3afcdab00a82dfac39030c4c0d4c1670ee0d",
+      "source": "guidelines/AFP-2011-Geriatric-assistive-devices-Bradley.pdf"
+    },
+    "question/mcq-016ba95243f25437f3561de9/option/1@74e326eb8025c037ecae7e0e9494996d1df2f7433967bad626f3d0760e15ffb4": {
+      "firstSix": "It also can stand freely on",
+      "locator": "PDF p. 3",
+      "sha256": "4d50ed6378f208c1a4d953c4cdf18743e4777ea8c9c5d9f543265dd50ea27bae",
+      "source": "guidelines/AFP-2011-Geriatric-assistive-devices-Bradley.pdf"
+    },
+    "question/mcq-016ba95243f25437f3561de9/option/2@88c98e6a420d838f261e6465ee629d29c8b6fe9f3b8e1b4bd9e7dc76c18f680d": {
+      "firstSix": "The cane then acts as a",
+      "locator": "p. 827",
+      "sha256": "42e887c6628abdc8a7006c64c5289d66d415fbb8e61b9b49207b5a28c106760b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-016ba95243f25437f3561de9/option/3@b2f963b74c734e745d3ef87e1fcc57c276dca46b6e9ca330a0c40d7713cc62ee": {
+      "firstSix": "The weight-bearing line is behind the",
+      "locator": "PDF p. 3",
+      "sha256": "89a19ab4fd9ad80b9567690b2d64b812376c79fd75e5d98c380ad0cb982e724a",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-016ba95243f25437f3561de9/trap@891afb2c76a108d7a8a0f242f842521768ed5735e4b5f78baea605baef1f1c55": {
+      "firstSix": "The cane then acts as a",
+      "locator": "p. 827",
+      "sha256": "42e887c6628abdc8a7006c64c5289d66d415fbb8e61b9b49207b5a28c106760b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-072b59baab204ab328efd569/opening@8586bf29fe5146dd8e0a5258673844a23ec16206b3f6ad13671117e91bde77fe": {
+      "firstSix": "Individuals with stroke should be screened",
+      "locator": "PDF p. 82",
+      "sha256": "f9932400fb93f7a046c2490a6d2bf2d1ef0e902028e66119f8540a5e5ee0e373",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/opening@e49c960f33648baf016debde150521747e5f2f4e7fe4cbce8143492cc5682ac2": {
+      "firstSix": "Individuals with stroke experiencing persistent constipation",
+      "locator": "PDF p. 83",
+      "sha256": "e521afae667a8b9ef86a26057e2f02e18e09d157980e215b3b0b3dcec61342a2",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/0@3f21bea6b602bdebae0607d247cc90baa44bba14f2ee27f6e550c5dc19fec8bb": {
+      "firstSix": "Routine use of indwelling urinary catheters",
+      "locator": "PDF p. 82",
+      "sha256": "176eb65f7679027538718cd25d287882d9fecac17ade70dfa7db0e8f4d139dc7",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/1@c2801ed444bcd467a5a7277c88c471a963e78b9a92ace28c8a381c9dc069d8c5": {
+      "firstSix": "Post-voiding residual volumes measured with a",
+      "locator": "PDF p. 82",
+      "sha256": "f790d895f26b223261e83103640b0cfb3c282c9312ea972db9a37bc6ab187d81",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/2@7b5e7117bdb5a6803328d4fd96b8c4c03f11ef69677568f5a07ec2b0851db65c": {
+      "firstSix": "Behavioral interventions like timed voiding or",
+      "locator": "PDF p. 83",
+      "sha256": "2f09ac39fc4f63a211940a1a185622312c8148f5940f5728f65022cc7423a4ee",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/3@15c524776577da34bbff754f370aae8d71b721979fec2d58d4570fe44b5a558c": {
+      "firstSix": "Individuals with stroke experiencing persistent constipation",
+      "locator": "PDF p. 83",
+      "sha256": "e521afae667a8b9ef86a26057e2f02e18e09d157980e215b3b0b3dcec61342a2",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/option/3@5815d16b714f4d8d65dca7c57d1274b4c2327362339892f8e8dbef5341268f76": {
+      "firstSix": "In case of urinary retention presence",
+      "locator": "PDF p. 82",
+      "sha256": "cf880700ab1095a1426843b547f702a0c66ecded25942b3fe7d34b3561b5f81d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-072b59baab204ab328efd569/trap@a20ff3c828084d0ddc2bcdfdefd974488a8b4ecda9f650cef7017113c57a8c2c": {
+      "firstSix": "In case of urinary retention presence",
+      "locator": "PDF p. 82",
+      "sha256": "cf880700ab1095a1426843b547f702a0c66ecded25942b3fe7d34b3561b5f81d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/opening@8cf4ddf0eaceb246c89aecd849727080cc9518254d72e75bb28896308015f3a9": {
+      "firstSix": "Continue electrical stimulation therapy if the",
+      "locator": "section: 1.13.16",
+      "sha256": "a742b53d4b3d809c3c9c08df4e538f301e46e62a377ec2c4fa8bfed62c9a5622",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/opening@a5462917fcf828bcd6c2cb6ed48ae6d4f7e5765c9d297df5c54145aef7f34225": {
+      "firstSix": "Continue electrical stimulation therapy if the",
+      "locator": "section: 1.13.16",
+      "sha256": "a742b53d4b3d809c3c9c08df4e538f301e46e62a377ec2c4fa8bfed62c9a5622",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/option/0@30c630b77c6e827f78bc4a8f938c94185ae27ca7ecc8e5dcd6876dbad50b5708": {
+      "firstSix": "Consider a trial of electrical stimulation",
+      "locator": "section: 1.13.15",
+      "sha256": "6a2f8f64595a5db6824d736bd19daefe0a87ed5b09d832e7cd0b2b41d6c5eef1",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/option/1@aea5f2686145a15abddf1762a209b2c1d49c7617ef9538786cbdb5d4e1744ef4": {
+      "firstSix": "Continue electrical stimulation therapy if the",
+      "locator": "section: 1.13.16",
+      "sha256": "a742b53d4b3d809c3c9c08df4e538f301e46e62a377ec2c4fa8bfed62c9a5622",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/option/2@fee042fac70d24d13ccdc422809fc0b8022067f75c89726e9b73446f5ad352b1": {
+      "firstSix": "Functional Electrical Stimulation FES involving electrical",
+      "locator": "PDF p. 13",
+      "sha256": "43b705ede94eb3626ae71b94e51e87c74592aec214277e22e74817d3b2eae4f3",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/option/3@219dea4c372da1aa4e8f9212c4d653dc3cbd77c189440026f8596b8383f41578": {
+      "firstSix": "Continue electrical stimulation therapy if the",
+      "locator": "section: 1.13.16",
+      "sha256": "a742b53d4b3d809c3c9c08df4e538f301e46e62a377ec2c4fa8bfed62c9a5622",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-092b01622f9cfa79a6df814e/trap@415e3b9f33bda562f73a8a84442347bfde992b6eff04713f9e2c5feeb8e19036": {
+      "firstSix": "Continue electrical stimulation therapy if the",
+      "locator": "section: 1.13.16",
+      "sha256": "a742b53d4b3d809c3c9c08df4e538f301e46e62a377ec2c4fa8bfed62c9a5622",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/opening@7e7a54d4593d03bfee90199325122b576a7db371b7f86a58852295038373b6b7": {
+      "firstSix": "For people who have focal spasticity",
+      "locator": "section: 1.15.5",
+      "sha256": "aaec3934813cb9b153cfbbfaddce9b13a4981589860276b032e143b361b7f878",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/opening@7fcc3637ac4b7505e8a90f2bd1070c3bce8d31088684a854fc0f649a007c3190": {
+      "firstSix": "Consider 1 or more of the",
+      "locator": "section: 1.15.4",
+      "sha256": "9c70ad59d80205bedeacc2b417c9b645dd97e02cda186d2d502b174a023101ec",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/option/0@f8e6398edef2ed7d249d7007b06b8bd00e5b3e6e4f7fcfd60c2cd05fb79b183d": {
+      "firstSix": "For people who have focal spasticity",
+      "locator": "section: 1.15.5",
+      "sha256": "aaec3934813cb9b153cfbbfaddce9b13a4981589860276b032e143b361b7f878",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/option/1@1d6316437f6818cb9e2d1cb9fb5c18184b2d075c24e60b8257b854489762d460": {
+      "firstSix": "For people who have focal spasticity",
+      "locator": "section: 1.15.5",
+      "sha256": "aaec3934813cb9b153cfbbfaddce9b13a4981589860276b032e143b361b7f878",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/option/2@b7537b478dbcf099d5be724deb725ae5e740685a1f7b5541f0a0995dd7882c16": {
+      "firstSix": "For people who have focal spasticity",
+      "locator": "section: 1.15.5",
+      "sha256": "aaec3934813cb9b153cfbbfaddce9b13a4981589860276b032e143b361b7f878",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/option/3@f60dcc3a1cdda3acdb51b6908307ec11fb2cf93a12cb4ba68c3ca322d1484d79": {
+      "firstSix": "Oral medications i.e tizanidine and baclofen",
+      "locator": "PDF p. 32",
+      "sha256": "e04cbe2bb876d5a19edf0d931d21e43cb915a29262d1879a4fa302f655ae1c92",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-0c7572bec4ab66d8216e7a24/trap@13026c2a1e71d294aad49fdc89fe91e12deb604e5bd2632e8f927cd4cf026a9c": {
+      "firstSix": "For people who have focal spasticity",
+      "locator": "section: 1.15.5",
+      "sha256": "aaec3934813cb9b153cfbbfaddce9b13a4981589860276b032e143b361b7f878",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/opening@2e3a3ef8611b45fefac5cfc7d1ebef44eddbb7fe326f5805a8c40086f8904359": {
+      "firstSix": "Swelling/Edema Recommendation A To minimize risk",
+      "locator": "section: Recommendations",
+      "sha256": "e664ee7613ce3a56a03778706f8b2c91da8c09cc053f7a1fb2e757931cc7b88f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/opening@6b4cb42b801c33fd3f0ada3ec7e3428999a8f43a558815be8a96343ee12793c3": {
+      "firstSix": "These benefits are generally observed within",
+      "locator": "section: Recommendations",
+      "sha256": "c8e26960b7c4fe681fc29a758c0392a48425631a4ddecbfc56649c1b0dfd4bab",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/option/0@629d5327ff7481a555e30b8ea2105ae7ec79afb9e9d10e29e3f5245321879e97": {
+      "firstSix": "Physiologic effects of heat include increased",
+      "locator": "p. 826",
+      "sha256": "4c6919d79f5034826171205057bf535494ad20cf089fde6f5f515d1fd5a89aa4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/option/1@a549ca38957da14efc33d55e88464d2c516cbb1eac156f09458f8443e8181835": {
+      "firstSix": "Recommendation Strength weak downgraded due to",
+      "locator": "section: Recommendations",
+      "sha256": "e77cc7a72e2a562c0d6aa3daeade576b0f33f0f0f580b461b9251c6cd7723884",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/option/2@d3708f8f7822393ef60065376e11fb255ed421f4943d815b35b2a4f53d767861": {
+      "firstSix": "Recommendation Strength weak downgraded due to",
+      "locator": "section: Recommendations",
+      "sha256": "e77cc7a72e2a562c0d6aa3daeade576b0f33f0f0f580b461b9251c6cd7723884",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/option/3@6bef69989052356a829774e58a604eb23baa5e82d370b9203930a75cedf5044e": {
+      "firstSix": "Swelling/Edema Recommendation A To minimize risk",
+      "locator": "section: Recommendations",
+      "sha256": "e664ee7613ce3a56a03778706f8b2c91da8c09cc053f7a1fb2e757931cc7b88f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-166be3b73db14d0ce72d24ad/trap@6328d1bb0b423f948b5a9bace4cc8d74d291d68c8d522f327164aa6aa9bb85fc": {
+      "firstSix": "Recommendation Strength weak downgraded due to",
+      "locator": "section: Recommendations",
+      "sha256": "e77cc7a72e2a562c0d6aa3daeade576b0f33f0f0f580b461b9251c6cd7723884",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/opening@3bf95fbbd5a31838885a41989e60ce3bd52f1f536183a007c5150cca64a7ab64": {
+      "firstSix": "The 2013 ATS/ERS statement on PR",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "596d4d5da2f25c50d944ee7ff135318ea5e5496f009f5170cdd316272782ac18",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/opening@ccd5eba8cc66eb96557c8bbc7a1b527ee33b80691caf993b86a0e22af0c420ce": {
+      "firstSix": "Likewise the cost of provision of",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "509837780eed7968f6f83b1ab68fed0cc11e7de74e0cdc154e72cac109a5e2b5",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/option/0@6ab3b2a8ea3b2301d9e5f7808de557fc50d97d0615fc0b0ba567e77ff69675ee": {
+      "firstSix": "There is a lack of information",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "bdd895991f04a4de562474ff66ecd3617b0cb44ab1a5691fb5a7265fe94bf7f1",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/option/1@5a9e56b3fc2e5a16994e44d280b40cf964fcae56fd6a34b6360bec94212deb99": {
+      "firstSix": "The delivery mode and components of",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "6f77304cbd3ef90dd167cbcaf580ffee8abc13dedb4870c7b95e1813da5e8225",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/option/2@bd0e3aa755e41b5c027ddadce51be4b65d91cfb0fae744aa30cdff06e9d399df": {
+      "firstSix": "The choice of maintenance PR or",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "59dab3c7927bf60b513e35e604f68c0de5e0d1f3542ad0d06c4c3b0c7e68e8b4",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/option/3@4ae916ee2b1b247ee30025bbf621fa37f943865ce5a065a274147a69e9391852": {
+      "firstSix": "The 2013 ATS/ERS statement on PR",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "596d4d5da2f25c50d944ee7ff135318ea5e5496f009f5170cdd316272782ac18",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-192bd428f710a6512c6e3fe5/trap@3b863f9fdb11c9794f674b9d8f2c22c6fd84ca6308f3f4a14f6f8c83a2f48db6": {
+      "firstSix": "Likewise the cost of provision of",
+      "locator": "section: Question 6: Should Adults with Chronic Respiratory Disease Undertake Maintenance Pulmonary Rehabilitation?",
+      "sha256": "509837780eed7968f6f83b1ab68fed0cc11e7de74e0cdc154e72cac109a5e2b5",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/opening@b0a4673b23530a94417410dd4155d5a86379d7f4f025a41052c075df086b1b92": {
+      "firstSix": "Active oral hygiene interventions e.g brushing",
+      "locator": "PDF p. 60",
+      "sha256": "910c8c480d3fbb4ee252c1cf7b9fcf9c3c581b05c5d2002aea6de74b342ef58f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/opening@beccd30efb64c2f33f94d65b434fc38d64f125a1d2518ed16e9b083d766be9de": {
+      "firstSix": "To reduce the risk of aspiration",
+      "locator": "PDF p. 59",
+      "sha256": "9c60b8f0c4eaea5464c192e52407812ac4fa969a4839b94370a892f596c7af27",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/option/0@a6a15f7cc025c33cd2be4e09c07be11aee6506778cd7fdb0e089eafe2245c785": {
+      "firstSix": "Active oral hygiene interventions e.g brushing",
+      "locator": "PDF p. 60",
+      "sha256": "910c8c480d3fbb4ee252c1cf7b9fcf9c3c581b05c5d2002aea6de74b342ef58f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/option/1@2b655514db2b6fc10a4165864fa195f7a3013d6cf084d68dad4b7e52e9c4e24f": {
+      "firstSix": "To reduce the risk of aspiration",
+      "locator": "PDF p. 59",
+      "sha256": "9c60b8f0c4eaea5464c192e52407812ac4fa969a4839b94370a892f596c7af27",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/option/1@80692cae50a87f90e800ae8dec3b30ec85f034d3d4bc36220e482201e2a914cf": {
+      "firstSix": "Encourage people after stroke to do",
+      "locator": "section: 1.10.2",
+      "sha256": "be8999fe037e5bf07ee216db1a146f7dbfb7558952c43b371d88460f8162969f",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/option/2@40df4eccfa0b33947e268fd65a4b5f5513be28ceea51bc6d985a63244a39398e": {
+      "firstSix": "Ensure that a suitably trained healthcare",
+      "locator": "section: 1.10.3",
+      "sha256": "f1286781fcb3bae98048941d026e75398e0faf1e07f78fff1c9e84d9a6543657",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/option/3@ea1930f58e98a8524581dd464a132870da25bb1fcd32fd316518a690a7938952": {
+      "firstSix": "To reduce the risk of aspiration",
+      "locator": "PDF p. 59",
+      "sha256": "9c60b8f0c4eaea5464c192e52407812ac4fa969a4839b94370a892f596c7af27",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-1fbcb602f560b99a272348c4/trap@8fb4358d4a2b56879890fb04b104d56d230578f62b2827dfcd491b22c3613f88": {
+      "firstSix": "Ensure that a suitably trained healthcare",
+      "locator": "section: 1.10.3",
+      "sha256": "f1286781fcb3bae98048941d026e75398e0faf1e07f78fff1c9e84d9a6543657",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/opening@a5d9e753c8519d8e8f29cbf6a6816b0e90873071ad9591a0c772b4731ff28ae0": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "5a57fa46b044af9ad1383b42d5e3d848b17498064cf7c6eba91ade6f64af542e",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/option/0@68e0666e1e85ee34d830217efaf542366219c02aed4f548baebb4c86228af2ec": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "520ff622eac78804298b9de29199cd6074dbfe4fed1716a70852a261725e1a4a",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/option/1@54f015fd3c28d9d9119ae66b1edb13cf6ad40c4bab4d981a4fc33be2bd7b5d8c": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "cc6c39a5434ce2bd5b8b936f2e21893a5bb620921e45438cf8ec3e0ae9c5cce5",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/option/2@80063171eea2bbbf53c8e7726a35adc564935751dbbeb058f144997ef2d8f8d8": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "5a57fa46b044af9ad1383b42d5e3d848b17498064cf7c6eba91ade6f64af542e",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/option/3@3001b3b3081a17635c60975b880bd49ee43f2ca8178c53e91db32131776154ac": {
+      "firstSix": "Treadmill walking has been shown to",
+      "locator": "p. 830",
+      "sha256": "d738bb751ce51bc6ea71c0958791135f6053be9e59df063add8f1ed433189cac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-26b316cf31246cfdd5bc251a/trap@5e48c8d55426232eeb6a95579c6b125a757f33c97b12438c3ad536d46ce84041": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "520ff622eac78804298b9de29199cd6074dbfe4fed1716a70852a261725e1a4a",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-27d8627caf39680c0159582d/opening@6864a32c0baf28458166ddf0fc303192e066ac27c2893ff223b65472e4e20645": {
+      "firstSix": "For patients who are able to",
+      "locator": "p. 828",
+      "sha256": "113d8031cfabaf75421f66af57b0abc467b91c3f4d417c8e4f7b772cfc1504d6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-27d8627caf39680c0159582d/opening@75eed93bb21742b5bf7c82df11adfe356da322821509a5bce91813e45c8a256b": {
+      "firstSix": "They are appropriate for patients who",
+      "locator": "PDF p. 8",
+      "sha256": "53418390c4e2ccec900a09838651153fc0ed1d6c2b88f6b65c9baaf4dd97366d",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-27d8627caf39680c0159582d/option/0@5215d8b37ae3943abe7fe8118aec65e8f0f9e37bcc9ad67667523179719f9482": {
+      "firstSix": "They are appropriate for patients who",
+      "locator": "PDF p. 8",
+      "sha256": "53418390c4e2ccec900a09838651153fc0ed1d6c2b88f6b65c9baaf4dd97366d",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-27d8627caf39680c0159582d/option/1@b1e4d4308351e082e0d62100dd2979d63124c1c9ec14c79ecfb58431c7a5d1c3": {
+      "firstSix": "Propelling a manual wheelchair takes slightly",
+      "locator": "PDF p. 7",
+      "sha256": "308d63861606c53f09312445d72753e6c2c4eda30e8b368d635fd4eadf8b1ced",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-27d8627caf39680c0159582d/option/2@04c522ec4a2c84da500f26a25babe9a7a70f35105128af942c86927f90e26b75": {
+      "firstSix": "For patients who are able to",
+      "locator": "p. 828",
+      "sha256": "113d8031cfabaf75421f66af57b0abc467b91c3f4d417c8e4f7b772cfc1504d6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-27d8627caf39680c0159582d/option/3@9dc9bd46d1bcc3b44e9d069075111c492837baf6a6b35bdff1ed79fccb3bb550": {
+      "firstSix": "A companion or transport wheelchair has",
+      "locator": "PDF p. 7",
+      "sha256": "3c0bf87606fa58119b1603ef09a4a70cfafbbcd0204c1de3c2e2a7153b543e25",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-27d8627caf39680c0159582d/trap@e8b3e46fd6eb7f31b9a4c28cb4998f976651c9a02cdcdab359bf4f85d7d66d73": {
+      "firstSix": "Propelling a manual wheelchair takes slightly",
+      "locator": "PDF p. 7",
+      "sha256": "308d63861606c53f09312445d72753e6c2c4eda30e8b368d635fd4eadf8b1ced",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/opening@9fcdec155740cae9b95720133ad070a162fe3f7c9a905479c3beda6295e078df": {
+      "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
+      "locator": "PDF p. 4",
+      "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/opening@d3eb6735232c057934a0750f9a130c4914829541c8a41a2a2a17959e29f8a135": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/option/0@3f0515be94073cf593bc4700621a7ef16c8f8e0dd9a20a86fa93d6063ff821d1": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/option/1@1caa04619716587efa81c33f7ff3d2f091929955931e7f2ad440d3cb756411b3": {
+      "firstSix": "JהפנייהJלשיקוםJבאשפוז ולאJבקהילה J-Jהתוויו ת Jמחייבות JכאשרJמטופלJמתאיםJלטיפולJשיקומיJאיןJלהפנותוJללביתוJולמתןJטיפולJבקהילהJכאשרJקיים",
+      "locator": "PDF p. 6",
+      "sha256": "eedd3afb1a34c95b71d2f2e230c1f1742e6bbf7d9b92c86f38c4be085e6d4522",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/option/2@6e99da732ef7eb57ae1bc424f8f54b402c7491cdacccc10a9911506062842f7b": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/option/3@fc2f2893dfe22a0e39dde14f67051013470827a437de02c2a80ddae5dc6fb23b": {
+      "firstSix": "ג.JJ הזנהJאנטראליתJJבאמצעותJזונדהJאוJגסטרוסטוםJאשרJלאJמונעתJאתJביצוע טיפולJשיקומיJאיננהJמהווהJהתוויתJנגדJלהפניהJלמסגרתJשיקומית",
+      "locator": "PDF p. 4",
+      "sha256": "1ab8c5016bfcc8bcebe50d16a89c193f70bb3b5a28d86d6be232c6a64c982673",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d03103be22d550a444387a1/trap@4acb484d5730dc3e68d74c87170d12ce5f00e117782fcaef16698455ac6feaac": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/opening@4a8a98533f99bf0e5c8e6ee2c8a2f12a75d03ee9bdcb954685194786e95ff474": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/opening@d084d63ea84daf93324d276ce9157ea8f2223120ee2b80994f5e139349b167c7": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/option/0@5f1433eb6ab0d5d840931aef2518b232f1f1a7c9bf79e2eeb6d79bf2c542040a": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/option/1@2a5effca2b4b1ebbc2f94478348a4469e103bd57f5e1b54c6feb02e2cd565045": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/option/2@0f3d3719f24d0842fa8b92f68a088d92371f5bd04063604330482f369d2a54a7": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/option/3@c0810e9393c07b7f5a2542ef976086dbe2b9674a375e6748304b29ee21946bf1": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d619e53c8421324d0d3abdb/trap@1b8a3ae7ff330c66777cd1582ccd5779191c42aa0a1120229586e969f0993ad0": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/opening@7261088ea45b8ae54fe456521cd801ab85cb69f459312b8dbb1fc26c0dcf8683": {
+      "firstSix": "It is more functional and easier",
+      "locator": "PDF p. 6",
+      "sha256": "e8e96e2bf9b79d0a91664e625b4cf9dbaf3455fa829e0e6f4fb785355f0004b1",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/opening@c07bc79d4b4c86d30ccc57dafe7e3cff5a4577dbf2ba06e970a94c79173abfb1": {
+      "firstSix": "The back legs provide some friction",
+      "locator": "PDF p. 6",
+      "sha256": "b522fb8e4a22f07848520c5eb60fcc6d70e4d608927768fe6af1b7113d24c9da",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/option/0@a494aa7a6e00e17e4c433f34b4179fec8c8cea9d6c21d662ee631e71419d3b54": {
+      "firstSix": "It is the least sta ble",
+      "locator": "PDF p. 6",
+      "sha256": "98f0a9cd31dad870d6ebd1f83a8e34ae8f1396b119eb5d1ede6dfdc058200924",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/option/1@8ac1fe474630532baad512818e17d19cb71a24a205c9f14cf48efcf7b4188c70": {
+      "firstSix": "The standard four-point or pick-up walker",
+      "locator": "p. 827",
+      "sha256": "f7fbc55815f99f8f5f7fe7d9a5f5b4eef1e479409eee5e51164ef02c50e1e5e0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/option/2@eec9b7499bbe2a07e9dfbea6ef36565545042c07a5077e10dace9355762adff9": {
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "locator": "p. 828",
+      "sha256": "a12c7b14d391ee4a21b374089ff65fc16e314a3c4a1392034b84f6fe5200beda",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/option/3@186267b7b903c44db35974333161f121656cdefdf9399c0eea18341519650060": {
+      "firstSix": "The back legs provide some friction",
+      "locator": "PDF p. 6",
+      "sha256": "b522fb8e4a22f07848520c5eb60fcc6d70e4d608927768fe6af1b7113d24c9da",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-31d18de0c1bfdd53fc7c4ca3/trap@d53eb81537f311503b560bed434066acdbcaaad4fc45b11d4612b4d660ab75af": {
+      "firstSix": "The rollator requires greater skill because",
+      "locator": "p. 827",
+      "sha256": "f34b1939e62b5a7e239ff34a61c4af67c73b847641da6e194d1236a9f60bb4c0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/opening@5331c501968acf9bfbd215c3103fe85b5f7799cc209acd8f7d8c771b44cc27d3": {
+      "firstSix": "Help and enable people with communication",
+      "locator": "section: 1.12.13",
+      "sha256": "5397f4b48b53fe03b02e140618e5f0ac9439e9c084e915fa1dab0fcccda65abf",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/opening@bb8b13c5b31514b9c56591368d8a8f22aee029283abb7c9da8fbcb9d45bc261c": {
+      "firstSix": "When persisting communication difficulties are identified",
+      "locator": "section: 1.12.12",
+      "sha256": "12be81ee61ef70ba888c48da3ca91d8ad9c3d66cbd2608a3a1b164204e764ffb",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/option/0@6b9024a5bce314010f1b7559fa3107daed508c72d5ee806db4e8b6f7466a410a": {
+      "firstSix": "When persisting communication difficulties are identified",
+      "locator": "section: 1.12.12",
+      "sha256": "12be81ee61ef70ba888c48da3ca91d8ad9c3d66cbd2608a3a1b164204e764ffb",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/option/1@decc53a31a7adeca0070e36a5be2f62f70e52fe308f11e3b2629be3f0f8572b4": {
+      "firstSix": "When persisting communication difficulties are identified",
+      "locator": "section: 1.12.12",
+      "sha256": "12be81ee61ef70ba888c48da3ca91d8ad9c3d66cbd2608a3a1b164204e764ffb",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/option/2@b332a01d51fa780fbc70b59df051741e87212256850b8ae9de8ab8aedc727d49": {
+      "firstSix": "Speech and language therapists should assess",
+      "locator": "section: 1.12.7",
+      "sha256": "a528c72b969f8c34c48cb1758dbb2b1855f33ea08a2fed63616f9bc3d8ff0016",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/option/3@49c3cb163dd7be69f4bb2db5119c5a63e060aafa9ec175625b4ea414bce83c3b": {
+      "firstSix": "Help and enable people with communication",
+      "locator": "section: 1.12.13",
+      "sha256": "5397f4b48b53fe03b02e140618e5f0ac9439e9c084e915fa1dab0fcccda65abf",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-323ef1237565dcd7dcf22b46/trap@ed3f10b87a244a4a6889b8c84aaabf52fa3aef39c5c343bee2e34f65ca338345": {
+      "firstSix": "When persisting communication difficulties are identified",
+      "locator": "section: 1.12.12",
+      "sha256": "12be81ee61ef70ba888c48da3ca91d8ad9c3d66cbd2608a3a1b164204e764ffb",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-358204ced562a87cc3b81820/opening@3c22cd927fba2a3f21110a5444159d988379b7f24f4a61da07b2362e66d5e8cf": {
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "locator": "PDF p. 25",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/opening@f3e862be227bc06a3dca93795f1f4aece72090e30258b21cac545b5f89910ca0": {
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "locator": "PDF p. 25",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/option/0@7a6a2360ae980daa14cd0ca7b8028ebfd2293e60a987ac0531ed46d385a901ed": {
+      "firstSix": "For patients with a flaccid upper",
+      "locator": "PDF p. 25",
+      "sha256": "acb730ecdae7f7d3f3f54ae7585d1c521abc37b28d51038377e60bd5e9747991",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/option/1@dfae07a4c8a314d265babb1a8545549976b465740f0ea859601e5e7e7711342a": {
+      "firstSix": "The use of shoulder orthoses may",
+      "locator": "PDF p. 25",
+      "sha256": "8f86e467a29c567a7daf9ebe2cd7cf5debc8b70cd13041752047dac62e665d9f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/option/2@deb5aaa58d089d3cf2e11dc0305ffbe78948d0191555562f6b26de40af8270f9": {
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "locator": "PDF p. 25",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/option/3@93260470c0ae98db73e79c54bd71c4b256e83ea5ba7349a6917c3f94f9a51dca": {
+      "firstSix": "Chemo-denervation botulinum toxin is recommended for",
+      "locator": "PDF p. 25",
+      "sha256": "c10ad3db8e05962693970698c481e08ef47d3a23e8df4335ccf0dd6580a7d9ae",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-358204ced562a87cc3b81820/trap@1f7d1d319461d6c7998006f2d65994ed9d6b2832882b35d306ed3f926eade2b8": {
+      "firstSix": "Chemo-denervation botulinum toxin is recommended for",
+      "locator": "PDF p. 25",
+      "sha256": "c10ad3db8e05962693970698c481e08ef47d3a23e8df4335ccf0dd6580a7d9ae",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/opening@c12dce9a3824e477a39a92780018bffb8887a8bf635b870c2408585ecec8891e": {
+      "firstSix": "The standing patient should have 20",
+      "locator": "PDF p. 3",
+      "sha256": "52c082e4eb44db993c331711fe75a7624e8afbaacc24ea5d79eb62a05c78a7da",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/opening@df8df66827f883f03eb4cb48b0cfc17be6cbfacde6afaa96b11a269353758cb0": {
+      "firstSix": "To achieve a normal gait pattern",
+      "locator": "p. 827",
+      "sha256": "a1df5b7cfd30b6ca83600f423d0279ffc886994a07956660e1ef6450e087ab63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/option/0@b7d1c17405dbe277a8cfc7032e78b7c82c7eec9dbf619bf2a1d41fdb28f57730": {
+      "firstSix": "It is important to keep in",
+      "locator": "PDF p. 5",
+      "sha256": "0b484a4065e4d56e75c08662237b71aa69991415cc77b1f25a5f1f083b26eef6",
+      "source": "guidelines/AFP-2011-Geriatric-assistive-devices-Bradley.pdf"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/option/1@5d8630b89c33eba2dfe4b28e53814a42a70b79d10f740c7cd8e85f8f318447c3": {
+      "firstSix": "To achieve a normal gait pattern",
+      "locator": "p. 827",
+      "sha256": "a1df5b7cfd30b6ca83600f423d0279ffc886994a07956660e1ef6450e087ab63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/option/2@95da30b5f5a282a92ad5144ad1132d42a0ad0904956118a12936f0ffa3e7b4af": {
+      "firstSix": "When adjusted to the proper height",
+      "locator": "p. 827",
+      "sha256": "bf1322309de0d51b5ea74f669b5568c3d5a5fc9a8d1e2eddfe00e6c935985cdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/option/3@1c743d65fc510d48c884f6dfd8e28e26487b5088f0366640a44e4da5d01efb1d": {
+      "firstSix": "The standing patient should have 20",
+      "locator": "PDF p. 3",
+      "sha256": "52c082e4eb44db993c331711fe75a7624e8afbaacc24ea5d79eb62a05c78a7da",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/option/3@5f57d8e7a85faf3824676b132af9eb709a5c9ba5283253cd7f47c18e8311269b": {
+      "firstSix": "To achieve a normal gait pattern",
+      "locator": "p. 827",
+      "sha256": "a1df5b7cfd30b6ca83600f423d0279ffc886994a07956660e1ef6450e087ab63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-36d1ab9f95bb5af2bb837f7a/trap@01b1d26b6b031549a27395229c2e2a2ad996a108c2b4e0f06e06152587229647": {
+      "firstSix": "To achieve a normal gait pattern",
+      "locator": "p. 827",
+      "sha256": "a1df5b7cfd30b6ca83600f423d0279ffc886994a07956660e1ef6450e087ab63",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-436c899e3720649337c99663/opening@4040990d598372de7dfc09fa6fdda395fadfc103ac5bcfcf876816a9c365d48f": {
+      "firstSix": "Early assessment by a physiatrist or",
+      "locator": "PDF p. 26",
+      "sha256": "7a40d59a172437e59d525108c984a0319844e9af00904e5e4bb6f4ab6211b761",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/opening@8204e632a1f21b19cb1e01ecb4e87cb86465298ba9d4bb4cf117bacb24e9de9f": {
+      "firstSix": "Diagnosis of CRPS clinical and is",
+      "locator": "PDF p. 26",
+      "sha256": "de9e45192800248a484b5b06c183532e3e9bca86a8309eac38ec30a324537e52",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/option/0@c9d16eb4d2d21c9ea1f28e953c3884c33019c972f3d862ee7d4add7ec00c1bee": {
+      "firstSix": "Subacromial corticosteroid injections may be used",
+      "locator": "PDF p. 25",
+      "sha256": "367f4b669697881e057b5e7313e5f7aa603681e5723b21a75b7d72c35ce927c1",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/option/1@c1615e7962f3f5eb201e3a45ef33fe433e74d53eb50a45b5bd9370985bc444cc": {
+      "firstSix": "Elevating the arm when at rest",
+      "locator": "PDF p. 25",
+      "sha256": "f7401123c3e34e25378bb6ef3a47469b06e23f13f47d265fdf6e35c5bb79e0a1",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/option/2@8ef883d6855d4f3562dc1f3ff4de160dffc1941f2abb1e404064480ae10fb249": {
+      "firstSix": "The diagnosis of central poststroke pain",
+      "locator": "PDF p. 78",
+      "sha256": "a8b263c05a2827d69b48f593173eea8e903da5f01b2da2a39c63c6d9bc8017ea",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/option/3@8a239aea22cabec7d1b520a7e934740595dc74191ad4019cdac58f4898fa019c": {
+      "firstSix": "Early assessment by a physiatrist or",
+      "locator": "PDF p. 26",
+      "sha256": "7a40d59a172437e59d525108c984a0319844e9af00904e5e4bb6f4ab6211b761",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-436c899e3720649337c99663/trap@9ca881fc125a11bfd7afbe5a598a19d2ef2d09295ef5ac8468a6eb1dcc7c25e1": {
+      "firstSix": "Diagnosis of CRPS clinical and is",
+      "locator": "PDF p. 26",
+      "sha256": "de9e45192800248a484b5b06c183532e3e9bca86a8309eac38ec30a324537e52",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/opening@1e20470ab3c7a5be44d645f354f9d0b26551d097b734e7d3d9b01c60755ba5a6": {
+      "firstSix": "Assessment of spasticity should include identification",
+      "locator": "PDF p. 32",
+      "sha256": "1a198cef6f9e5a0cf8396cffd730db3acac30b14326123fdfa984c4b7bf7e84d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/opening@ef64343509d92f0e6dbd2de0d50f1ad1d3bf3ad05bcaf7ebedc5e13ecede3842": {
+      "firstSix": "While post-stroke spasticity can interfere with",
+      "locator": "PDF p. 33",
+      "sha256": "4946df7394d239d4570a3ea2592bdeef3c92a600ca7611f0bbe8abb30a1ae20f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/option/0@f9e6bf03002c2d3a927c7c53ac30eada41eb0b104d2c72c383bb59a612d1e9db": {
+      "firstSix": "Intrathecal baclofen may be considered for",
+      "locator": "PDF p. 33",
+      "sha256": "b82b646cf0f52950b3d99f5af891c0c235b698b9bfa2c51f9c28c5e87f3331f3",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/option/1@35f023ab8285ce25a810db06ed3df57351cc77472bde7544a2dfba7f25c2a63f": {
+      "firstSix": "Oral medications i.e tizanidine and baclofen",
+      "locator": "PDF p. 32",
+      "sha256": "e04cbe2bb876d5a19edf0d931d21e43cb915a29262d1879a4fa302f655ae1c92",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/option/2@c9db0a14e8b2c6cc53fb0ec789ae7807fe92084b705b1b7e8b27a56219845bef": {
+      "firstSix": "Assessment of spasticity should include identification",
+      "locator": "PDF p. 32",
+      "sha256": "1a198cef6f9e5a0cf8396cffd730db3acac30b14326123fdfa984c4b7bf7e84d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/option/3@fd630b256795a51436da28727b2383cc58493cc1fbd686f0232f2b880673d0e4": {
+      "firstSix": "While post-stroke spasticity can interfere with",
+      "locator": "PDF p. 33",
+      "sha256": "4946df7394d239d4570a3ea2592bdeef3c92a600ca7611f0bbe8abb30a1ae20f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-488332877112c75a8b857221/trap@64015b228a636213e3bdf186ebe028362d482924926a4598d55878c4e8d6f6e5": {
+      "firstSix": "While post-stroke spasticity can interfere with",
+      "locator": "PDF p. 33",
+      "sha256": "4946df7394d239d4570a3ea2592bdeef3c92a600ca7611f0bbe8abb30a1ae20f",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/opening@3e2f45928bb7897c6aaea45a6b21e86a0d243a9033b7921f310de297dd23cc28": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/opening@3fe2286ec68dbfcae2bae13a1efe5e4b9c9d02cba35ca72066596f2b92662e54": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/option/0@9a3a3e44dc8c1005eac0363ac1d7806626567e44435151eded4dc8d70d5a9d4b": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/option/1@5bce7c1691f5ed808a3759578a56fbbe93e6e318f7152aae39c1686caf1437c0": {
+      "firstSix": "For persons poststroke electrical stimulation can",
+      "locator": "p. 826",
+      "sha256": "cc3d27c036776043df0a8efc39b868530312860b1da1c2865f578f4459215580",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/option/2@bbedabecc917bbbf24f1b372643c4fa2d602926494841a0a10fe1c4052b69778": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/option/3@0c8cc9ca41328538c9d2c625cc9503459422755f87d01a825a0ae111804e12c8": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-507d1c9b35a247f0adda4e55/trap@9c0fce75a00883db891dff19e42f91df1f41c5e8d831556c917a66101c6df6cd": {
+      "firstSix": "Physical therapists should apply neuromuscular electrical",
+      "locator": "section: Recommendations",
+      "sha256": "a341468428ca61f2378f42e05397ba2a47369808d26d0d5d0673068b64f7ceb4",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-514731a41fb023c273884238/opening@7a6ac39561f171c5ff00310e18fd400cc869c8d317be35cace9b22028d0c0885": {
+      "firstSix": "If the plan is to conduct",
+      "locator": "PDF p. 41",
+      "sha256": "b0e1426e6abd6fad6f3a604f0e51356f77682457c01d0d56244256f66fe1c18d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/opening@b49257620f9d730ee175680dda6f23bd67f1b702e1dc85e579432f096134ae20": {
+      "firstSix": "Screening aerobic exercise tests should be",
+      "locator": "PDF p. 41",
+      "sha256": "3b35c4b13da47a776275aa6411b734b535635ee79652a383b61dc238c063d813",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/option/0@b1e726191159816e51b86cd164cdee29769fbdc961fcc010ddc85d638f4ce779": {
+      "firstSix": "If the plan is to conduct",
+      "locator": "PDF p. 41",
+      "sha256": "b0e1426e6abd6fad6f3a604f0e51356f77682457c01d0d56244256f66fe1c18d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/option/1@875afff546ef14a9072b75cc67a5d0bbb351de5f7f8c7f547fe1637eb005828b": {
+      "firstSix": "If the plan is to conduct",
+      "locator": "PDF p. 41",
+      "sha256": "b0e1426e6abd6fad6f3a604f0e51356f77682457c01d0d56244256f66fe1c18d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/option/2@b092fd72265b6b052df411abd02c27a975d18c53d2bbc3ecfaa2d4556c7ff557": {
+      "firstSix": "Screening aerobic exercise tests should be",
+      "locator": "PDF p. 41",
+      "sha256": "3b35c4b13da47a776275aa6411b734b535635ee79652a383b61dc238c063d813",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/option/3@df8252890187af5c930cd46aaea17f2084b8dff20f9a22c834834b2527205dbe": {
+      "firstSix": "Screening aerobic exercise tests should be",
+      "locator": "PDF p. 41",
+      "sha256": "3b35c4b13da47a776275aa6411b734b535635ee79652a383b61dc238c063d813",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-514731a41fb023c273884238/trap@562459662adc2a01859f877fa8fc62004767baa6cd1c4ded06a97402b5886dc6": {
+      "firstSix": "If the plan is to conduct",
+      "locator": "PDF p. 41",
+      "sha256": "b0e1426e6abd6fad6f3a604f0e51356f77682457c01d0d56244256f66fe1c18d",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-64db346929919698e69ae1c1/opening@6dd441de4b2e837a78f4689efc90456f02c83dae315eb9ec5e8afe32b0ab1576": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/opening@c958a57039bd804ce0d5c3039c47beb21299156495e64219f0a0b1643b9d4b1a": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/option/0@cd44a2d13d69e7a5652ea03e1b5c1534e5a4261342d817a16403febf50fba82b": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/option/1@d3da0f01eec72bf3872bc86f326549a1ed57edad353b0689163d9d757b9e9067": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/option/2@233eae999f0ca40ee846c172089a7945a0f7c2e93bc21f9f0e2ba751def072d7": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/option/3@38012e3e3c733efbb5268eeb29ac743f00cd16aa26f532b3e2aa3bf175ab3a10": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-64db346929919698e69ae1c1/trap@d0e45548598aaaf467267e4063dfbfcd8da1cb6650e2f377ec123972d47d595b": {
+      "firstSix": "If the person has dysphagia and",
+      "locator": "section: 1.11.3",
+      "sha256": "b4b60640c37aab0cf2e995890fd7f3deb86a6271a194029fc24fbc5760b22966",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/opening@649113f59e083475db28eef11222b02dff21962c4c4b89d3c5bcca3f37ead7e3": {
+      "firstSix": "Supplemental oxygen should be provided as",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "7dc719de8106055aadd490ddb94e52ad47796962eeca1a34f377a3f48651bb5f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/opening@c18b369db4829693966ea83fe8cb6b7f2d716e9fd603e9654e115149b8b6e863": {
+      "firstSix": "Telemetry should be considered for those",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "34f04cbd430990b65edd16ca01dda51c37ad082cb3484b49fe6cfd1d3e1f721f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/option/0@2b9296ea95a7d74907b26e06f0fdfcf7e8abc4773a76fc4f41b0f24ab7a65283": {
+      "firstSix": "Supplemental oxygen should be provided as",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "7dc719de8106055aadd490ddb94e52ad47796962eeca1a34f377a3f48651bb5f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/option/1@4a9da8948fe97530540e7fe455f59452ecc1d8338ca9d184ff2c29442dcb5304": {
+      "firstSix": "Supplemental oxygen should be provided as",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "7dc719de8106055aadd490ddb94e52ad47796962eeca1a34f377a3f48651bb5f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/option/1@aff7e4ac982b8548dc576d5c57c53527d6c7e3eb7b67acb99e04282ad09da3e7": {
+      "firstSix": "Telemetry should be considered for those",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "34f04cbd430990b65edd16ca01dda51c37ad082cb3484b49fe6cfd1d3e1f721f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/option/2@ba5a75c6ddd38cbd32d57b3f77961a4b37774d6688d7ae1adfe8b352a02472c0": {
+      "firstSix": "The 2022 European Society of Cardiology",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "2cafbf48b4771ab9ee269cc99cfed144a55f2886332460005dfed6cbeba88942",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/option/3@6c11be37880b586ead895238cf0aee97a8d34eaeca7ac5ec6d664ee8dc3f1eea": {
+      "firstSix": "Close monitoring during exercise is encouraged",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "05c36cc482da7f0c2cccb7d0b0e03c4ceba38b50d2c7bfa1912fed777c8870fb",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7b34025aaf881ff35e4bd372/trap@f481799ff118dfad57a2c4a2b199312fac1eef5c1d3f8b4debc20796618dd4a0": {
+      "firstSix": "Supplemental oxygen should be provided as",
+      "locator": "section: Question 4: Should Adults with Pulmonary Hypertension Undertake Pulmonary Rehabilitation?",
+      "sha256": "7dc719de8106055aadd490ddb94e52ad47796962eeca1a34f377a3f48651bb5f",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/opening@3acc03bcaa93886af00d9334cbecbfb6888f89aeac4a64bafa0d82baf183c8e8": {
+      "firstSix": "Assess the ability of the person",
+      "locator": "section: 1.13.26",
+      "sha256": "e4abb805bc1ef52dd0732b80eb2ced22e9772443a771256bf30b1adb335dc3d3",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/opening@9d42c3851406b718bf27eaa75291dff51d92539056ecb2093ef33c0f35d8b5ee": {
+      "firstSix": "Consider ankle foot orthoses devices that",
+      "locator": "section: 1.13.25",
+      "sha256": "cf9a289059e517de4e26e0dd81408e971d1976823b42e4cdfd87fc1caa4e6ce7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/option/0@23dad5a185e6373ca043b7ffa6b023e2618370bdb571821716f0bb8bf048b88c": {
+      "firstSix": "Consider ankle foot orthoses devices that",
+      "locator": "section: 1.13.25",
+      "sha256": "cf9a289059e517de4e26e0dd81408e971d1976823b42e4cdfd87fc1caa4e6ce7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/option/1@213f3ae50cd70e410412e3dd7e313be819eb68fe6dfe4668ca5fa7962cb4beb2": {
+      "firstSix": "Assess the effectiveness of the ankle",
+      "locator": "section: 1.13.27",
+      "sha256": "6ab6bfa22292dc4257d433018eff76a79045d22fdb59d7185ab252336fd1aedf",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/option/2@6de4547028d1e17b85e07ba3d826bc9c544c86addc44c6866d1d899e92392e1a": {
+      "firstSix": "Assess the effectiveness of the ankle",
+      "locator": "section: 1.13.27",
+      "sha256": "6ab6bfa22292dc4257d433018eff76a79045d22fdb59d7185ab252336fd1aedf",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/option/3@a9e2fb5de3cc7e9a376d3da6f40f991fadbfabce5cea3aa7934cf19afd06c8b8": {
+      "firstSix": "Assess the ability of the person",
+      "locator": "section: 1.13.26",
+      "sha256": "e4abb805bc1ef52dd0732b80eb2ced22e9772443a771256bf30b1adb335dc3d3",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-7c0c0d3de4d83e9a34879740/trap@d2ee652741acc0e56f88471e284fdb49411464b8d176c3c6a5659cb0ac25914a": {
+      "firstSix": "Consider ankle foot orthoses devices that",
+      "locator": "section: 1.13.25",
+      "sha256": "cf9a289059e517de4e26e0dd81408e971d1976823b42e4cdfd87fc1caa4e6ce7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/opening@a5bfdc919a4ccc9bb282f2cebc2472cf224200c6d7bde82f1284c6fdd3636e27": {
+      "firstSix": "The clinician should immediately explore why",
+      "locator": "section: 3. Exercise Progression Techniques",
+      "sha256": "b466e091a703fc7abf216dbace8f87af969c3fa562b9d2b3980bad69386b84ca",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/option/0@d6bd535561baa6fb3de0908d056c41d0155333b26908ec359fa44e0137353512": {
+      "firstSix": "The clinician should immediately explore why",
+      "locator": "section: 3. Exercise Progression Techniques",
+      "sha256": "b466e091a703fc7abf216dbace8f87af969c3fa562b9d2b3980bad69386b84ca",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/option/1@6b66c63ee566429e60889391e833a5cc4df5f8e16a5dcaa6830cece01452153b": {
+      "firstSix": "Next duration of exercise should be",
+      "locator": "section: 3. Exercise Progression Techniques",
+      "sha256": "382b1b693f479815d8b5cb85634c71ea4e9e08720fa3d1ce1912294d0825c54e",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/option/2@c40397ea1d57a5b4cd5790589929613948052089352c29c11e8f13acfcf01438": {
+      "firstSix": "Without a GXT the first CR",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "ea3a0a03f8dcc175fa6f1e1b87f67232c6bb41f7cab808ccdc22bd9dff675354",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/option/3@58c33d388fb6c46b561445288c5a40512cf2995e8d81c11c1933e0d08c084af6": {
+      "firstSix": "The clinician should immediately explore why",
+      "locator": "section: 3. Exercise Progression Techniques",
+      "sha256": "b466e091a703fc7abf216dbace8f87af969c3fa562b9d2b3980bad69386b84ca",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-81265cda2f8c398c594ff012/trap@1f865288ded59bc2b5170febf99f4a640c112dc1545c477299d886de63d9c145": {
+      "firstSix": "Next duration of exercise should be",
+      "locator": "section: 3. Exercise Progression Techniques",
+      "sha256": "382b1b693f479815d8b5cb85634c71ea4e9e08720fa3d1ce1912294d0825c54e",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/opening@2167225287f76d454d37791795162bb9c66cd76740a30748dada5bd8212fa3aa": {
+      "firstSix": "Consider wrist and hand splints for",
+      "locator": "section: 1.13.11",
+      "sha256": "e1792403146ea89f62388d9a90eb97837ebe01599cfe6e03f8c98798c0a3fd6e",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/opening@6b2aaf067967d9dfbc7313be572253c1c5c1482cdc752d5622564e297a08153b": {
+      "firstSix": "Ensure wrist and hand splints used",
+      "locator": "section: 1.13.12",
+      "sha256": "2eba76465fae2cd4aacf1d675917f4aa893df68f89f3c195d3d22164a963c8af",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/option/0@41758108046ecb02eff793624aef4971b60ca7a362475194734dbab302837867": {
+      "firstSix": "Consider wrist and hand splints for",
+      "locator": "section: 1.13.11",
+      "sha256": "e1792403146ea89f62388d9a90eb97837ebe01599cfe6e03f8c98798c0a3fd6e",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/option/1@6ba9275667e63185bca21615c7a7d4c76813370f481625b9098a868d34747699": {
+      "firstSix": "Routine use of splints alone for",
+      "locator": "PDF p. 32",
+      "sha256": "30e7f7991cc0cdb0d693575f4aa86211342cd8745a9ae40dab8b1e565a120e63",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/option/2@ada2f620b70a70c236ef7f8cba7252a9a21f4b5e13078bd2553f47b8dd728d35": {
+      "firstSix": "Consider wrist and hand splints for",
+      "locator": "section: 1.13.11",
+      "sha256": "e1792403146ea89f62388d9a90eb97837ebe01599cfe6e03f8c98798c0a3fd6e",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/option/3@5f37c0d267c310a910ea199020f96f48b0094f2fc52bbae01f2fee4106b93de5": {
+      "firstSix": "Ensure wrist and hand splints used",
+      "locator": "section: 1.13.12",
+      "sha256": "2eba76465fae2cd4aacf1d675917f4aa893df68f89f3c195d3d22164a963c8af",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-8bf5088e3cff9a4bbf36946f/trap@e4c093c20f18826786537a93024b5a90901bd67b6612d6c0737a74a3f97b3abd": {
+      "firstSix": "Consider wrist and hand splints for",
+      "locator": "section: 1.13.11",
+      "sha256": "e1792403146ea89f62388d9a90eb97837ebe01599cfe6e03f8c98798c0a3fd6e",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/opening@4320357c06c64e7acb67366e6f834492368e1c2c20da017d12d922bd8633f22e": {
+      "firstSix": "If provided start mirror therapy within",
+      "locator": "section: 1.13.30",
+      "sha256": "1ca3d1847b8ccd0d96ec005adb4c9fcaee648c9654c0bf2ad01a5e909efe7e54",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/opening@7a4d730faf8fa343bc01c1c55f02e6f25df1e03f85feb67f2ea136b8e92bb91e": {
+      "firstSix": "Consider mirror therapy for people with",
+      "locator": "section: 1.13.29",
+      "sha256": "7592ad281fd41d5dfa07de0a5501764d60a5f6869e5a9c595ec4d7a34ab519a7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/option/0@2e2ffcff462428cef719de1945fa5b5d1b1b17a1071dc95ba90e7eb23484a716": {
+      "firstSix": "Consider mirror therapy for people with",
+      "locator": "section: 1.13.29",
+      "sha256": "7592ad281fd41d5dfa07de0a5501764d60a5f6869e5a9c595ec4d7a34ab519a7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/option/1@e3826c406d77df40eecdc3cb70c66a612222133a23969af89ef192308549f8c5": {
+      "firstSix": "Consider mirror therapy for people with",
+      "locator": "section: 1.13.29",
+      "sha256": "7592ad281fd41d5dfa07de0a5501764d60a5f6869e5a9c595ec4d7a34ab519a7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/option/2@170afce0dfdb5a3a17c0fbf108a6b0806212a6bc2c39143a134f6b63b659e154": {
+      "firstSix": "If provided start mirror therapy within",
+      "locator": "section: 1.13.30",
+      "sha256": "1ca3d1847b8ccd0d96ec005adb4c9fcaee648c9654c0bf2ad01a5e909efe7e54",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/option/3@b91d28a70fa052d3bfbd1cb84d4927bdc3396370294341cc8f5d1716d490df88": {
+      "firstSix": "If provided start mirror therapy within",
+      "locator": "section: 1.13.30",
+      "sha256": "1ca3d1847b8ccd0d96ec005adb4c9fcaee648c9654c0bf2ad01a5e909efe7e54",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-96c6542f0ceaff50b3d58829/trap@8fe895433e3f0da003b84ebf6dd5593c932002383eccf05334b46910d110a82e": {
+      "firstSix": "Consider mirror therapy for people with",
+      "locator": "section: 1.13.29",
+      "sha256": "7592ad281fd41d5dfa07de0a5501764d60a5f6869e5a9c595ec4d7a34ab519a7",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/opening@4a7c7f46a47a12edae5e9ca93c22179f0a6ebb5a4eb048379268032457c908e0": {
+      "firstSix": "Use standardised assessments and behavioural observation",
+      "locator": "section: 1.5.3",
+      "sha256": "6dfe50df9965c4d9a80019705ffabf6c6e4d6b52c8fa7b5e8d2452fdba7c6193",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/opening@e4008fd648e9dd58587869806d266f5698710458cc3b9367d3778a33c5ec4f96": {
+      "firstSix": "For example interventions to help people",
+      "locator": "section: 1.5.4",
+      "sha256": "d2da326a3d8bb012888a3f32460657e55a6d78c04fce8403eddad0d5ac2d029a",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/option/0@7a54da7e005b782356859ebd4056b332bb3d680546988359f58b7411b51c2b45": {
+      "firstSix": "Consider education on compensatory strategies to",
+      "locator": "PDF p. 73",
+      "sha256": "25ae30e9417a175a8e0fe3f8b0f744e845cc52b3c5c8727a580fd2ece90a3002",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/option/1@6e2de8236bcdcb7ec5fdc27b5deb1ca3b833d8348dff01e94d6859d08e29d362": {
+      "firstSix": "For example interventions to help people",
+      "locator": "section: 1.5.4",
+      "sha256": "d2da326a3d8bb012888a3f32460657e55a6d78c04fce8403eddad0d5ac2d029a",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/option/2@1784ffdddbd776ccadeac2272fe6c076d7904aab11afb986c7afc6b235a81820": {
+      "firstSix": "Interventions could include increasing the person's",
+      "locator": "section: 1.5.6",
+      "sha256": "b5d32f220ebb20e53ef6af6d1d7f977bcda8fad3d7dd267d7fb85bb54e054ce4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/option/3@478e56f909f7223d6049449266085bff4c70a843a969d67634134910501d0d27": {
+      "firstSix": "Offer eye movement therapy to people",
+      "locator": "section: 1.8.2",
+      "sha256": "c0cc0b3d255e52a32322f5f24a469c9c485ec4a0057cbad73e821a97101bb7da",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-a299dfa1a095d02fd7fee969/trap@82b86d9531b36656e952aa142c5c5b0736ebde20fa8a36ae3099ee8a6783426a": {
+      "firstSix": "Offer eye movement therapy to people",
+      "locator": "section: 1.8.2",
+      "sha256": "c0cc0b3d255e52a32322f5f24a469c9c485ec4a0057cbad73e821a97101bb7da",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/opening@30d531a3567c824d48922fe7bce752c19c535a7cd90a641817b7457f647fbf4f": {
+      "firstSix": "If a patient is symptom free",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "f6b92bdc8f85446e2b6d80ce16b907a8759fc4e81c23fffeba51177eeb2ea477",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/opening@7c350bbe1d1510aa3b9229ae4f6385104cbd4d5f280f5625f8f9ad3501a9c17d": {
+      "firstSix": "Without a GXT the first CR",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "ea3a0a03f8dcc175fa6f1e1b87f67232c6bb41f7cab808ccdc22bd9dff675354",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/option/0@fa194484cc26391883ecbf240c2f39c9212abe1302e290c8ee81086af055fc65": {
+      "firstSix": "Although patients on beta-blocker therapy tend",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "eda23815d88547bf3c6efc53b4c1edaefbed23553fa796ad664b903a99a7e0dc",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/option/1@756994dd15130010d3787d70047665f80097301b18c21a0830d28cfa41cedf90": {
+      "firstSix": "Without a GXT the first CR",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "ea3a0a03f8dcc175fa6f1e1b87f67232c6bb41f7cab808ccdc22bd9dff675354",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/option/1@9d6b04f4cae2c18561990c03e414586c2ee713cd2cb7391ebacc4f52d45bb896": {
+      "firstSix": "If a patient is symptom free",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "f6b92bdc8f85446e2b6d80ce16b907a8759fc4e81c23fffeba51177eeb2ea477",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/option/2@b32318b318753543abbfcdb9579d4a8e93f494b262c429f90bb98e90a4221106": {
+      "firstSix": "If a patient is symptom free",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "f6b92bdc8f85446e2b6d80ce16b907a8759fc4e81c23fffeba51177eeb2ea477",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/option/3@3141f23d0bf3897c9a6835e38074f1f1b54f26e22fe8eba6afb5d3aa94a07bfe": {
+      "firstSix": "Without a GXT the first CR",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "ea3a0a03f8dcc175fa6f1e1b87f67232c6bb41f7cab808ccdc22bd9dff675354",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ad66c0b4ca4ba80a8158d150/trap@7052c7dbbc95abfde974cd39c592af237f0f2b3fd6fc7a09df42f87f7123ec4c": {
+      "firstSix": "If a patient is symptom free",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "f6b92bdc8f85446e2b6d80ce16b907a8759fc4e81c23fffeba51177eeb2ea477",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/opening@87d98bff3827f20c4ae80e44d46db5caef3812385b980f01809551e306e2eefe": {
+      "firstSix": "Patients who decline PR in the",
+      "locator": "section: Question 2: Should Adults with COPD Undertake Pulmonary Rehabilitation after Hospitalization for an Exacerbation?",
+      "sha256": "0e29ecf157f64cecc510681fbbb51c8088edcc295cbe8a171a6260899355d981",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/opening@ed2f5db2d01bc2e247b3efae13e76ca072e03ca75e6fa2d44ad6d581aaf16747": {
+      "firstSix": "Vote 18 in favor 0 against",
+      "locator": "section: Question 1: Should Adults with Stable COPD Undertake Pulmonary Rehabilitation?",
+      "sha256": "e4ea5152033cea1e646b19b4890e9c81858b0b43262d102bba8d8ff4a59ca895",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/option/0@56abaa65c4b81be312525a816c7b4acab8fdb551c7666cfb0f932b0c54af3446": {
+      "firstSix": "A systematic review demonstrated that people",
+      "locator": "section: Question 1: Should Adults with Stable COPD Undertake Pulmonary Rehabilitation?",
+      "sha256": "3c01e1b273bb66abbd6f61ef398d6d79c1989825a7cf3555d85c1a81c74fd770",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/option/1@74d0c43737e0cf4b2771a3919f64149a4446d3083481f04749b19ce3195a627b": {
+      "firstSix": "Qualitative studies reveal that these and",
+      "locator": "section: Question 1: Should Adults with Stable COPD Undertake Pulmonary Rehabilitation?",
+      "sha256": "78e21564352bd041e4f67ea2c5fe829ccbcb742628e04749efb086e71b04df18",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/option/2@d9d9e17367d3ecedc4eb0d8f8ba2e7258902a8a175fed6532298ff7682a356dd": {
+      "firstSix": "Patients who decline PR in the",
+      "locator": "section: Question 2: Should Adults with COPD Undertake Pulmonary Rehabilitation after Hospitalization for an Exacerbation?",
+      "sha256": "0e29ecf157f64cecc510681fbbb51c8088edcc295cbe8a171a6260899355d981",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/option/3@673dd7827489bced65fb6122821b8f7f39610df80404998e0753f4701fe9e4a9": {
+      "firstSix": "PICO 2 examined the efficacy of",
+      "locator": "section: Question 2: Should Adults with COPD Undertake Pulmonary Rehabilitation after Hospitalization for an Exacerbation?",
+      "sha256": "f16e3f7d8e698f7e73ccd420c8ff4b3d05f34c36f6f8c2216b74824326985bea",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-b5b99a3479fad89725e0ec1e/trap@ba511cf602753c383a06efc5adc096204f41de8426715e69b687569d1edbab75": {
+      "firstSix": "Vote 18 in favor 0 against",
+      "locator": "section: Question 1: Should Adults with Stable COPD Undertake Pulmonary Rehabilitation?",
+      "sha256": "e4ea5152033cea1e646b19b4890e9c81858b0b43262d102bba8d8ff4a59ca895",
+      "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/opening@4de01f76648050ff4e167ffc75e5c72d133469bd89293e1e26c9986675f6f391": {
+      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
+      "locator": "PDF p. 6",
+      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/opening@741fc91a17733ea4c10ef1975e3de5814599a15f0b24af60f1cc97f876e58780": {
+      "firstSix": "Jכאשר מטופלJהופנהJ עלJפיJרצונוJובהסכמתוJבכתבJ לשיקוםJבקהילהJלמרותJההתוויותJ שלעילJ סעיףJ7",
+      "locator": "PDF p. 8",
+      "sha256": "3de3c64846d9143473ec1a60f392203cb995af43366013f55f152b8459a6b634",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/0@bcf72a22f86e0bf57632ed65774ea541f820448f98cb8ce39ec004b2bd9cdc0f": {
+      "firstSix": "J J ב הגבלהJזמניתJJכגוןJהנחיהJלעיכובJדריכהJלמשלJלאחרJהתערבותJכירורגית JJ JJJJJלא",
+      "locator": "PDF p. 4",
+      "sha256": "c0c6385d16dea0ec6facf2ce7f5823c8cda1857f3cf4723957d16516daa47cc9",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/1@329bf1601ddb3045d6a435c9dab3b6657165f46487ac4b501376e49e3df3eb9a": {
+      "firstSix": "6JחודשיםJלאחרJסיוםJהשיקום J יעריךJרופאJהמשפחהJאתJתפקודוJשלJהמטופ J ל זאתJJJ",
+      "locator": "PDF p. 8",
+      "sha256": "1f22edbf29f7044d39fb8ea51389919332fe832aaed8c96fa4caed2a580a4a16",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/2@26780685b80732607089c5c2306149318dab8ee05fe22f7eb39c448a53e37e36": {
+      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
+      "locator": "PDF p. 6",
+      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/option/3@145d8dd53f14d05b08a10104a4354d3afb3f487136a40e7f5c44d6563585bb11": {
+      "firstSix": "Jכאשר מטופלJהופנהJ עלJפיJרצונוJובהסכמתוJבכתבJ לשיקוםJבקהילהJלמרותJההתוויותJ שלעילJ סעיףJ7",
+      "locator": "PDF p. 8",
+      "sha256": "3de3c64846d9143473ec1a60f392203cb995af43366013f55f152b8459a6b634",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-bfac50d2cb35fd308df41bc7/trap@f17f3cfc062bc6b32bb26021919037fef3ccbc5b72dc48a1c798a00f3f8a76df": {
+      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
+      "locator": "PDF p. 6",
+      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/opening@50875a9cc72bf5a0afa9a13d93767b3d869a897b20add5a0cfe21b64ed7a9465": {
+      "firstSix": "When SET is unavailable a structured",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "fc908270d1c185c08c4975d80626d7a03171b0a4171c622e01a93aab036cb161",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/opening@facfab8af48fad2bc385ad639eef2043ab3debc62d09ff57f65d719b4f1f72d9": {
+      "firstSix": "Studies that have incorporated behavioral change",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "4cd811da1ac29df58cf0c6a4d2054764ae1587faad0b340558b3eebb6313fc9a",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/option/0@fc1b7c6deb9eec3320328de2957c18518a58c1dc17dab87508b8abb8aa84a4db": {
+      "firstSix": "Collectively these studies provide strong support",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "db5c7063a38f8144eacefd6f46bc6a2ef24aa6f70d79c77365fc00e432d11021",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/option/1@988436ee90c3b794a6806ae69d1c793436af531b2491f2bae41b68f78e290a11": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "520ff622eac78804298b9de29199cd6074dbfe4fed1716a70852a261725e1a4a",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/option/2@2b96efc73e2751ff16d4a756ae748e72b21154c78047109f703688eaf0e71316": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "cc6c39a5434ce2bd5b8b936f2e21893a5bb620921e45438cf8ec3e0ae9c5cce5",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/option/3@64e6a685646d99e4ff640556fdb965d0e211c8c5b42b92ee939d32e2ac338e54": {
+      "firstSix": "In patients with chronic symptomatic PAD",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "4410add4fd5b43acbb797b1fcd1128005ec8a6cabecc7a95159e53ced1739b87",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c1454028afa47679d1b90d96/trap@835502d904f9546cb13d2ce8900f6bd77ff1a40e32653bd5f5bd94d7cb9e0f35": {
+      "firstSix": "Studies that have incorporated behavioral change",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "4cd811da1ac29df58cf0c6a4d2054764ae1587faad0b340558b3eebb6313fc9a",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/opening@68b12831d575cb416e48bb409fe6899b2dc0f9e5a9ce242e9442aef12b8bdc9a": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/opening@c24cebfa9e3e7557effab90b317a1583a2aa91c541f230eb670bb7b9c79698d2": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/option/0@268bce305b310157cb59b7a2d35b5d9f498091e2bab2da6a1566a1769490b579": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/option/1@42d4390ad27ed4e30455716eb08933414c6bb7f3f701f349e45b188f89263912": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/option/2@00d24a0383a664db8b529732681235d8952fcdc48155d2c89a15188eeffae3e6": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/option/3@eaed696a91ff41987955ab5034c37a9404bbf01bcdd0acd4aa4069081a4a77a3": {
+      "firstSix": "Protecting and supporting the shoulder in",
+      "locator": "PDF p. 24",
+      "sha256": "8573c764ee78ad5ef539bf03abcd89bb181259912d903fbfaf4ec8959f55505b",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-c677eb8db8473304e099a4d8/trap@69143643daf308608b511fba17994ad876b7537c45d92cfb4d16cb9dbdab327c": {
+      "firstSix": "The upper extremity should not be",
+      "locator": "PDF p. 24",
+      "sha256": "01db63b59521a003ffd0b122bad14a39f49415035b650a452a6047d55b543842",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/opening@471f628515d87698e975b44b83c13f8efcb982d01680cbbdc0fffcd9d6ad7ded": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/opening@c59c635205cac671c8d3cf27d89bfdb4a9008d9bdbe6226704ef36361915c482": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/option/0@b34aece5cf8150db2771757052e82e993a6910aedf73719cea3f160bfd337f80": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/option/1@6b8ffd4f956150c2d867995bebc7d17ef043b888bf74753eed5e054a98115529": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/option/2@5cf8ad27b7aee89f8f5d42449c28029a66aec883bd4950eca44c845951be5e10": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/option/3@040a3c5ee8ee613668b8088131c0785bd505ca12f953d8797299250f530c60f1": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cb121eacb1385fa68b41bf8e/trap@9acd0cb714071b7798d0e70a4b4dcec4bb25c21e35894dbb50bd2650503d52e1": {
+      "firstSix": "If the patient reports mild angina",
+      "locator": "section: 4.3. Coronary Artery Disease",
+      "sha256": "29b522d751621a2086bbe44b1d3aea2e1265c75c0e390c3867fb536a9aad7340",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/opening@c561111b9bf590066b7604675cbc0c4aa4fb54749bcf4e635cd4a93799a390b7": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/opening@f55f649fd9695f0193ca6b8057f5eec5c1f979d4f636c3602d50b0ceee7a9afb": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/option/0@d4498e8c3bc0ad78c6d1132c1e8182feb523e0f6bb6d47a8ce4bd6c3ffcdbea2": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/option/1@f42c5092c54a06f69282c959a83c0ab35fce7155cf2e08d1fcd4eaee1f8dda70": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/option/2@2b731cbf3424ddafa379749a31ec4839e218d1e0b8082bc20f440e256cf43778": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/option/3@0f6e0da02f11369022b33232489fb9c78e8adfd824ae971ef4d980280a142f9d": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cced8de75504ff464b30e5f6/trap@dc72cd5ed5186d15c17647d62c78957c415a757dc6def17659604425c79c5fb3": {
+      "firstSix": "A Percutaneous Endoscopic Gastrostomy PEG tube",
+      "locator": "PDF p. 59",
+      "sha256": "959dbf5736cf687e447b01c40adda578f281eaeaff82209075e1bf8f6f738a45",
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/opening@86057645028dcd778ee51fc1cb00d75ccc2bb63d2deb8367b7f290394696a810": {
+      "firstSix": "However platform crutches have less maneuverability",
+      "locator": "PDF p. 6",
+      "sha256": "49a6c2537712911c6e6de7fe8c74613fd9af59fb3c7b07743df4eddb0bd00692",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/opening@ae8d32fd25094826161b79530e3f202a6c3267696f8eba355622d2eea224a6d9": {
+      "firstSix": "742 American Family Physician www.aafp.org/afp Volume",
+      "locator": "PDF p. 6",
+      "sha256": "18af3cee7e5dd78f981df4871ef4ed89bcb3b57e38732df867992ef4d4895f3f",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/option/0@e304abfb7bb5b3f30ede5a472fb881d957aa8cef402e5c9cc6b1de54799e9dd7": {
+      "firstSix": "If axillary crutches are used incorrectly",
+      "locator": "p. 827",
+      "sha256": "fa7ef9c1d223c4c078eda37558e8a82e183999d1bc3421350212203456d9b35b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/option/1@71003f53b43be906670efdd3643863c7553a76d54228dfd6bb50f402bb56dccc": {
+      "firstSix": "The weight-bearing line is behind the",
+      "locator": "PDF p. 3",
+      "sha256": "89a19ab4fd9ad80b9567690b2d64b812376c79fd75e5d98c380ad0cb982e724a",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/option/2@8d681dc6505ef0192cd0a57220d1e1af1742a58520bebf0989def3dd903167d0": {
+      "firstSix": "However platform crutches have less maneuverability",
+      "locator": "PDF p. 6",
+      "sha256": "49a6c2537712911c6e6de7fe8c74613fd9af59fb3c7b07743df4eddb0bd00692",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/option/3@31f4935cf7051837a088785f572454d1a59f385fc512d897a34915cce8cd3d92": {
+      "firstSix": "These crutches provide more stability than",
+      "locator": "PDF p. 6",
+      "sha256": "094229f2211465a28922c6d8a1c0cf800756731e35b63a0ddf6bacc7a494040a",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-cf33ef540c389efb2677b710/trap@b882d081caf640c1733bc93ca06c9c8f27399f50b24d8493671e7ed505a523bc": {
+      "firstSix": "However platform crutches have less maneuverability",
+      "locator": "PDF p. 6",
+      "sha256": "49a6c2537712911c6e6de7fe8c74613fd9af59fb3c7b07743df4eddb0bd00692",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-d610cab663179720b481290d/opening@0890c1e4201e828f2b60db7629a6322d92d23731cf154358d9af1dbf615ba667": {
+      "firstSix": "Ensure all rehabilitation sessions include activities",
+      "locator": "section: 1.2.18",
+      "sha256": "3deb79846422f2f27f242eddaebf6cc6e8917b7a6903afb2b8a5ea2eb0ff80c3",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/opening@be2d8a5d6107cad8139795bc193e754ca9a259c7ad053836cd2800a674665742": {
+      "firstSix": "Where it is agreed with the",
+      "locator": "section: 1.2.16",
+      "sha256": "d9413840b6463a8aa165dd70f342498132dba0ee97d3752983af70692ab5dad4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/option/0@444fd3870692dcd6678d90f4c395cffe230bca105c796a6b4b350722665bc229": {
+      "firstSix": "Where it is agreed with the",
+      "locator": "section: 1.2.16",
+      "sha256": "d9413840b6463a8aa165dd70f342498132dba0ee97d3752983af70692ab5dad4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/option/1@57f4b2fa3a20ff2ad90f4b4178c49c6787f4608fd4a9c364716f53b9f0ae89bc": {
+      "firstSix": "Where it is agreed with the",
+      "locator": "section: 1.2.16",
+      "sha256": "d9413840b6463a8aa165dd70f342498132dba0ee97d3752983af70692ab5dad4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/option/2@3741e71eb0b2668b3bef03f91d2f2ba4250ec9c81bcb24fd2b28fc2977a39136": {
+      "firstSix": "Where it is agreed with the",
+      "locator": "section: 1.2.16",
+      "sha256": "d9413840b6463a8aa165dd70f342498132dba0ee97d3752983af70692ab5dad4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/option/3@a9fa7aaf80d3a4e002ede092616cc027799c16ef5c38c8590c51f68fcae4b606": {
+      "firstSix": "Ensure all rehabilitation sessions include activities",
+      "locator": "section: 1.2.18",
+      "sha256": "3deb79846422f2f27f242eddaebf6cc6e8917b7a6903afb2b8a5ea2eb0ff80c3",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d610cab663179720b481290d/trap@287252e41c7c298ec7f5af4555eb818e502123d635419135b110ae3718c52f68": {
+      "firstSix": "Where it is agreed with the",
+      "locator": "section: 1.2.16",
+      "sha256": "d9413840b6463a8aa165dd70f342498132dba0ee97d3752983af70692ab5dad4",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/opening@86ed22f7ed57631a8344481b97a948cd2fb8155cdd3a9824b364d932624d1e29": {
+      "firstSix": "Piva et al showed functional improvement",
+      "locator": "section: Recommendations",
+      "sha256": "ade8a5f1e2a2c2acace43516ba17d8219f7c4c557bf48ebec8acffe255ac7bf7",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/opening@9e71cc0c932feca7db136b9ff67f2315ab26022724707bc47a94e7393f2fb04f": {
+      "firstSix": "Similarly Bade et al showed benefit",
+      "locator": "section: Recommendations",
+      "sha256": "b8d75ee419b26c8212cc286333238518768350e9495fa9ca0d97697d53d34b10",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/option/0@6a42f42294fbb04b19a62f257f0bfa4efef47ac479327830222d9b51df27354b": {
+      "firstSix": "Piva et al showed functional improvement",
+      "locator": "section: Recommendations",
+      "sha256": "ade8a5f1e2a2c2acace43516ba17d8219f7c4c557bf48ebec8acffe255ac7bf7",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/option/1@6cf039ac818036e2a343b96bd2ae199312dbb610d4c3a1fc19ddd3883bed5b56": {
+      "firstSix": "Interventions can include dynamic balance training",
+      "locator": "section: Recommendations",
+      "sha256": "51c7fe1daa08d1359f6a40c215aabc45bc82879947207814a1c6ed0e4b98df26",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/option/1@a0f10d75ef8ae4f34aedb6af539da1d8892857417359569ece7bcc95e03a9aaf": {
+      "firstSix": "Piva et al showed functional improvement",
+      "locator": "section: Recommendations",
+      "sha256": "ade8a5f1e2a2c2acace43516ba17d8219f7c4c557bf48ebec8acffe255ac7bf7",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/option/2@e6bca58bb690c9486b2f6e9160f5ac9abb67222d7f94bec0b6a831151d2eb29c": {
+      "firstSix": "Piva et al showed functional improvement",
+      "locator": "section: Recommendations",
+      "sha256": "ade8a5f1e2a2c2acace43516ba17d8219f7c4c557bf48ebec8acffe255ac7bf7",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/option/3@13d3ac5c3a87e971ec51a200a94ed7fb0bd4b72c5ab7235bcf1a8733f3463ef3": {
+      "firstSix": "Physical therapists should design implement and",
+      "locator": "section: Recommendations",
+      "sha256": "0eb3f68437bb39bc8525f06527cb9e0017aab7f22f4d065ec979672cff24e2e5",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-d7854e1f1c675c355ac2cd01/trap@469e7153cae733031f4b04e57c1822317db39e9e3890a358ec8cb62455aeb049": {
+      "firstSix": "Piva et al showed functional improvement",
+      "locator": "section: Recommendations",
+      "sha256": "ade8a5f1e2a2c2acace43516ba17d8219f7c4c557bf48ebec8acffe255ac7bf7",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/opening@0d9f34875d818ea755323b55d9ebe7a41955828f31f5326a83c1512f785ef464": {
+      "firstSix": "Physical therapy including early mobilization should",
+      "locator": "section: Recommendations",
+      "sha256": "6946e362dc2eb43e537d5c0e0f3b8dcae3927319bca443686b3c379b8968116f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/opening@490db74110a8bfacf07517024f2e42b6d1bf2394bd200cba033978783a27fef5": {
+      "firstSix": "Physical therapy including early mobilization should",
+      "locator": "section: Recommendations",
+      "sha256": "6946e362dc2eb43e537d5c0e0f3b8dcae3927319bca443686b3c379b8968116f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/option/0@2f2603e1346f7b212b4675a11ac487086c443dd05506009a61fde71a218ecf1e": {
+      "firstSix": "Physical therapy including early mobilization should",
+      "locator": "section: Recommendations",
+      "sha256": "6946e362dc2eb43e537d5c0e0f3b8dcae3927319bca443686b3c379b8968116f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/option/1@90aac7359dfc3a5b2e972b9776f86ef671ff43c18efeed9f50fc168fdde8529b": {
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "locator": "p. 821",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/option/2@6d78d8cddbd0933afbdbf0d8730f91db59c40429fe543cc36882dc811d0c16f3": {
+      "firstSix": "Physical therapy including early mobilization should",
+      "locator": "section: Recommendations",
+      "sha256": "6946e362dc2eb43e537d5c0e0f3b8dcae3927319bca443686b3c379b8968116f",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/option/3@049accf6444108b838a271cd3fb95642b99de14e22dbadb79b6112bbb484e17c": {
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "locator": "p. 821",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-df952fcab79a2dcbf2140ddb/trap@f689858a94e987840d5202893fcdb5f6f099ffd9410f93dcf402f02bf9ca406e": {
+      "firstSix": "TABLE 55-2 FACTORS FOR WHICH REHABILITATION",
+      "locator": "p. 821",
+      "sha256": "8c5a10a301329f844389e036bc33471c6f074130279f00692167517dbd9ca6c1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/opening@b35cf3a863cc2a766bfb85a34cb0ce97032425c6de5402593d17511e8b730638": {
+      "firstSix": "Mechanisms of improvement in walking performance",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "480e3d85cfaad60b4b51510fdfb488619719461ce2da9ab8a65da4f41871552b",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/opening@c88487a7ec9097a476688906f21b31aebc52f264b6ccd2c287a4fc874e6a9a81": {
+      "firstSix": "In patients who have undergone revascularization",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "b549111ee85a01cc2bf46c9267912b19e4fb706ef4ecd4b7965eb57a6383db48",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/option/0@42a9d7df5e689c3182ddf0bdf92af4607892321662ff53a52dbe5087336cf225": {
+      "firstSix": "In patients who have undergone revascularization",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "b549111ee85a01cc2bf46c9267912b19e4fb706ef4ecd4b7965eb57a6383db48",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/option/1@5de7352bc86ae049f735c43bd1a971c0e47140d3b706c76735ac524adc293599": {
+      "firstSix": "Mechanisms of improvement in walking performance",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "480e3d85cfaad60b4b51510fdfb488619719461ce2da9ab8a65da4f41871552b",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/option/2@71aa3ed70d846764bb0693f8aeedfd980492ed1b02addc28907a66a41332562a": {
+      "firstSix": "Treadmill walking has been shown to",
+      "locator": "p. 830",
+      "sha256": "d738bb751ce51bc6ea71c0958791135f6053be9e59df063add8f1ed433189cac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/option/3@8a56b032d55aa0b1cbd4e00a6f9592b97518976a50786529cd34a18ca614e9b6": {
+      "firstSix": "Evidence does not show an increase",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "79600f52d9963bc17ac6d1e87f29afaaacb89d0ef616af2d1a6cf74ae3f0b110",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-e3aa38fced2626387035ae86/trap@ae36b67677fc2a8be9007e65e6ff45f28c8b84351bac090b57a6239678759d34": {
+      "firstSix": "Evidence does not show an increase",
+      "locator": "section: EXERCISE THERAPY FOR PAD",
+      "sha256": "79600f52d9963bc17ac6d1e87f29afaaacb89d0ef616af2d1a6cf74ae3f0b110",
+      "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/opening@11ceaf5f07c16d3e7b43c152137a26f00259027c0fe2dd1a1e9d8d0e681c34a8": {
+      "firstSix": "Early supported discharge should be part",
+      "locator": "section: 1.1.10",
+      "sha256": "0458508ebe83073869597b917059cd752df4bc0e035d90747e155ac2f56491f9",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/opening@88775afeb306c2a2625b6f1cc0a8dd336b12a5683dd11811034730d5cae35e0a": {
+      "firstSix": "Offer early supported discharge to people",
+      "locator": "section: 1.1.9",
+      "sha256": "65d81533a2140142394ef50a68410bc8270dc0beac0e6c931b591be18e3b9cd5",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/option/0@ba190da75fb5d2a68277595a636da6a4cf47bbc9ce306fbb32950e8bc851c750": {
+      "firstSix": "Early supported discharge should be part",
+      "locator": "section: 1.1.10",
+      "sha256": "0458508ebe83073869597b917059cd752df4bc0e035d90747e155ac2f56491f9",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/option/1@2e1522b2b8b4e7847492d7153d0b3fe6031782a263c08be4cdd561aeffe2c307": {
+      "firstSix": "Before transfer of care from hospital",
+      "locator": "section: 1.1.13",
+      "sha256": "889a1c70752842140d91b7df9ed883a58191c7a519b49ce7ad325268cf25b078",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/option/2@96ec543f7614b90c2e6647e530d5050be8430fb81b93fcf4142e4f5808b56aec": {
+      "firstSix": "Offer early supported discharge to people",
+      "locator": "section: 1.1.9",
+      "sha256": "65d81533a2140142394ef50a68410bc8270dc0beac0e6c931b591be18e3b9cd5",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/option/3@f5d56299b6b97f239daea913341f2705bf8c6057e031dcb684006b04bf4efa1c": {
+      "firstSix": "Early supported discharge should be part",
+      "locator": "section: 1.1.10",
+      "sha256": "0458508ebe83073869597b917059cd752df4bc0e035d90747e155ac2f56491f9",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-ea9ade2bca7270bf429f110d/trap@d312b3db08f4dc4a3c883cfce02a2bd8cf3153ac9841e97bfa71c039da8aeea6": {
+      "firstSix": "Before transfer of care from hospital",
+      "locator": "section: 1.1.13",
+      "sha256": "889a1c70752842140d91b7df9ed883a58191c7a519b49ce7ad325268cf25b078",
+      "source": "guidelines/NICE-NG236-2023-stroke-rehabilitation-in-adults-recommendations.html"
+    },
+    "question/mcq-f8a109b26a7876499628988a/opening@2a70bd025c2ec74b004d5457dc94f22eb9a26f2dd276ce18ed1d73d789108ddb": {
+      "firstSix": "Recommendation Strength moderate Action statement profileAggregate",
+      "locator": "section: Recommendations",
+      "sha256": "7a139340f5d24c3810a626a16693916df23bfad4a67931ecbc4ea84869a62076",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/opening@72ebf171acceefdcff9f0e68d3395f20fff277effcf6c4d7e37ce973804c3f42": {
+      "firstSix": "ROM Recommendation A Physical therapists should",
+      "locator": "section: Recommendations",
+      "sha256": "9ee1695ef64ce0fb48a3df250ae9687cfcff9c6c5ba687d6a8125ec14694eb4c",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/option/0@9e3155a204b98a49c6de88b38ca9d30a8d408208db585c3f357bb7a57588a60e": {
+      "firstSix": "ROM Recommendation A Physical therapists should",
+      "locator": "section: Recommendations",
+      "sha256": "9ee1695ef64ce0fb48a3df250ae9687cfcff9c6c5ba687d6a8125ec14694eb4c",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/option/1@7ce8a6ca3af03e5450a2605503bea876dfc00e9f2f7dd26aa0bebc55f03a1046": {
+      "firstSix": "Four high-quality studies demonstrated no significant",
+      "locator": "section: Recommendations",
+      "sha256": "0f9064df02f1ee3d61cbff1335eba464c17d6026aa0d6fbcb8ec00179a9b2211",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/option/2@20cf7becf41c3fc7f2b52afab185f07df965649fc2925f9407c1feeb88674368": {
+      "firstSix": "Recommendation Strength moderate Action statement profileAggregate",
+      "locator": "section: Recommendations",
+      "sha256": "7a139340f5d24c3810a626a16693916df23bfad4a67931ecbc4ea84869a62076",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/option/3@4752dbe91d09e905b5e189c36f4a7d336eb8db958ba2bf11c22361638fef46bb": {
+      "firstSix": "Recommendation Strength moderate Action statement profileAggregate",
+      "locator": "section: Recommendations",
+      "sha256": "376c0a4d8434a7e205b2127cfc7f3c0c75717b440668c712d70addf8aa2af2fd",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-f8a109b26a7876499628988a/trap@0dcde610e3bc983284a7da76b74c7969476d197c6e4b18da3f29bebb18c150a0": {
+      "firstSix": "ROM Recommendation A Physical therapists should",
+      "locator": "section: Recommendations",
+      "sha256": "9ee1695ef64ce0fb48a3df250ae9687cfcff9c6c5ba687d6a8125ec14694eb4c",
+      "source": "guidelines/PMC13403188-2026-Physical-therapy-knee-arthroplasty-fulltext.xml"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/opening@bbd334c442e9f454edb6e886d5b5c5960c15b4bad46cd2e1569ba65e61c4ffc5": {
+      "firstSix": "Removable arm rests and foot rests",
+      "locator": "p. 827",
+      "sha256": "23b624e177b4473f82414e8ec15b591b7e6f4155534f8283f9a0f1d37998a8ad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/opening@e401de7c5a924b9aa74208d59e8e86d4c0e921e93f812251f44366acf12911a8": {
+      "firstSix": "For example a back height that",
+      "locator": "p. 827",
+      "sha256": "ead78d68cfef25d7cd45bfc0467a2aa7d80a714916131a2872b8e072fd196e37",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/option/0@0383d66c0574b91cc39b208fd3600db7122fc88b03a38a0937a2a1aaf050c7ac": {
+      "firstSix": "For example a back height that",
+      "locator": "p. 827",
+      "sha256": "ead78d68cfef25d7cd45bfc0467a2aa7d80a714916131a2872b8e072fd196e37",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/option/0@d76bdb6ec31a724686c0fff12a01331b3a4273524be38282986b1b434437b41c": {
+      "firstSix": "Removable arm rests and foot rests",
+      "locator": "p. 827",
+      "sha256": "23b624e177b4473f82414e8ec15b591b7e6f4155534f8283f9a0f1d37998a8ad",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/option/1@578c857bc57a78475bbfef35fd2bdedfca69d8f9022420266a5d2cc050cf69b6": {
+      "firstSix": "A companion or transport wheelchair has",
+      "locator": "PDF p. 7",
+      "sha256": "3c0bf87606fa58119b1603ef09a4a70cfafbbcd0204c1de3c2e2a7153b543e25",
+      "source": "guidelines/AFP-2021-Mobility-Assistive-Device-Use.pdf"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/option/2@1b2a14a796266018d2938eeb546d7235932c286f39b638be213d4974f4147283": {
+      "firstSix": "For example a back height that",
+      "locator": "p. 827",
+      "sha256": "ead78d68cfef25d7cd45bfc0467a2aa7d80a714916131a2872b8e072fd196e37",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/option/3@976fd0dad2a581ee09d96163687b584f68388ca68afabdcff69180ddf9327604": {
+      "firstSix": "Fixed foot rests are not recommended",
+      "locator": "p. 827",
+      "sha256": "8086217c2c8f4543e5f1f5b293c7ae988adac0b72d7081e4f8d0eeea4464e478",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff1bb9a8fb50801f49be7e43/trap@4e00e9ef1af8df298fa715ea10904938dd1699b963ec3fad2171946117389eee": {
+      "firstSix": "Fixed foot rests are not recommended",
+      "locator": "p. 827",
+      "sha256": "8086217c2c8f4543e5f1f5b293c7ae988adac0b72d7081e4f8d0eeea4464e478",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/opening@12e10411ceb56286acf64088f2739ea07c886d2ef44f5b8d458844618b007e76": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/opening@e027971a930563536e14ab5ddc1fed01895a8cb17ae9c56c477c54250c845f13": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/option/0@38dfdb667010694fc9ee30a82bb5de586ff07ec69dfc380fe390d4a798e7f675": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/option/1@a650431a38e0439b2c169f638b449482d02fd2738d36816e1acad3f7266c17bc": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/option/2@a302dbc1a44c238e70009833ffdc01b761e97969374524b0d48a92f05d9dd4e6": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/option/3@b4d17504292e00433cabf8364bff88469d9da2485fa10e3216fa673fb0feca93": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-ff580d2ff2cd289c6a718412/trap@4494908f3314e48c132af85c733aad8299dcd93a1c70b0522f4b626e8f5e4f2f": {
+      "firstSix": "Also a decrease in SBP 10",
+      "locator": "section: 2. Exercise Intensity Techniques",
+      "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
+      "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
     }
   },
   "corrections": {
