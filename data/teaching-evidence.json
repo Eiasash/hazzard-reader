@@ -23359,12 +23359,6 @@
       "firstSix": "Acute Spondylytic Myelopathy Of particular concern",
       "sha256": "5347a12307e9dd197b6ad0e24a4ff618819d6682efd29875f739de7ed47e5ba2"
     },
-    "flashcard/ch21-study-15@590f42c9a50fd1548d901692d5ad88c5c7fd303d50360f3dfe8c9da130e89f9a": {
-      "source": "law/shnaton-2025.pdf",
-      "locator": "PDF p. 189",
-      "firstSix": "לפי הסקר החברתי ממוצע לשנים 2024-2022",
-      "sha256": "8df04271ecaa4d48ddf4dde7d560ba299ec3cdd6c2fc70da316b9b6e0b6c5e09"
-    },
     "flashcard/ch21-study-15@aade577c5857cb122d4b6b279b9f1195320d1763730f1025806f12c49b186d46": {
       "source": "law/shnaton-2025.pdf",
       "locator": "PDF p. 189",
@@ -23375,12 +23369,6 @@
       "firstSix": "Supporting patients in maintaining connections and",
       "locator": "p. 299",
       "sha256": "64e1f8cea5a40e3b28764d07a037a804414a39c6981b19ccca1234a6af635f36",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch21-study-16@73c0617708374d9fccd44c76486c1b9f0a6a85a35de5aa5ac03026ebbfd7720a": {
-      "firstSix": "Clinicians can help to encourage and",
-      "locator": "p. 294",
-      "sha256": "5105e74cb6939eb013df5ee97bcdefcbffe2d9fa2f48135e6aabd63fe4f6f8d8",
       "source": "Hazzard 8e"
     },
     "flashcard/ch49-study-recall-10@18a88646ea6ea4dfd01a65570522d200aa44b4f6e6f275cabef98eddcdd3de8a": {
@@ -23473,18 +23461,6 @@
       "sha256": "d1465afc73b3a97c516cdbba7f3e8efe3c058ac7cd6d7d2f83772aae59449ffd",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch51-study-recall-14@2413b8f92848bd4e6c935eb4de615b5f5ed0b9984fa0282e352034b177267ea3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "ONJ is defined as the presence",
-      "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
-    },
-    "flashcard/ch51-study-recall-14@4895c762a4d8ab9076a4eef8482f23fe2cff49b1bf4d2a93f7bd7aa7728a03f9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The risk of AFF increases with",
-      "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d"
-    },
     "flashcard/ch51-study-recall-14@63468be4436fb25c48c9de9e7c973715f060b0887ee4b2db1bab1e5452f97021": {
       "source": "Hazzard 8e",
       "locator": "p. 777",
@@ -23521,30 +23497,6 @@
       "firstSix": "If the 25 OH vitamin D",
       "sha256": "842a8fc497b9d8eeaba97d6a7176a13581153427c2df0b32effee70d8cc4d21f"
     },
-    "flashcard/ch51-study-recall-15@ff303abe40e006624f8e90fa7408bcf384fb92a07d9b87469baa5b1ec84d660e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
-    },
-    "flashcard/ch51-study-recall-1@35f9d32998ccb8b37b31cc7092e02403fdfb7e399a63c0a09da1da4683114484": {
-      "source": "Harrison 22e",
-      "locator": "p. 3297",
-      "firstSix": "Z-scores also SDs compare individual results",
-      "sha256": "7eb8af36a24f90cb76c84b4e25a439d3523bf8b8e9c31bd8cbbba9cb18207389"
-    },
-    "flashcard/ch51-study-recall-1@4f7c27b6ffe97012d282c4830ca8d0aec937b166eb769d15f028eb0b4d0a4a67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
-    },
-    "flashcard/ch51-study-recall-1@5ff12ee68983ea71ba3980754030ab3f856775a80b22b594e4621e2700cbbadb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 759",
-      "firstSix": "In defining BMD criteria for osteoporosis",
-      "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
-    },
     "flashcard/ch51-study-recall-1@e5f9ea699fe85cf796926bba976e7c5e68efe7bb055b978e5fbfd9a4d358c1da": {
       "source": "Hazzard 8e",
       "locator": "p. 759",
@@ -23556,18 +23508,6 @@
       "locator": "p. 764",
       "firstSix": "Mature osteoblasts and osteocytes also produce",
       "sha256": "5ea6b2f708c2068523b8df3ce96fdf522fdfe195a8c94d03bf24c95fbcb6dcad"
-    },
-    "flashcard/ch51-study-recall-2@2cb9f6dc73fd010afdfd4e43d8fc3d520d67662fb04965ecc5d7c9da221e9b08": {
-      "source": "Hazzard 8e",
-      "locator": "p. 763",
-      "firstSix": "The coordinated process of bone resorption",
-      "sha256": "a4866a8ffe293a4c55ac70ebcc3ceaa2315b7b59cbc83e2dc419899c284a3139"
-    },
-    "flashcard/ch51-study-recall-2@6c62c27658e84eb7907e4cf0aea2cd154225f2d1521ec15e425c9ff29eb5aa85": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "In trabecular bone the erosion period",
-      "sha256": "10ecd0390e1e631859f5e3e206f34aa4325cf86f7935ee0207311d05f66ab8bf"
     },
     "flashcard/ch51-study-recall-2@be81f0c1cba956c11268eefa04dd3280783984ebd5c7aa20507c314a7f37fc77": {
       "source": "Hazzard 8e",
@@ -23586,12 +23526,6 @@
       "locator": "p. 768",
       "firstSix": "The overall risk of repeat fracture",
       "sha256": "6afa5e5d0bb515a58200c1d8b72f9a292b9645cab37aa61499541e12adbbd9e0"
-    },
-    "flashcard/ch51-study-recall-5@d93c2a98cfe06fd16ce1df97b70f32b79d7c013fa6fa9ea346cf81c2035d13dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 768",
-      "firstSix": "Fractures that are likely related to",
-      "sha256": "d8a37ef601b4dd1fb970c03c60dbbc08ca8e212cc55a3df8c159ee58d2ecb529"
     },
     "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
       "firstSix": "The rates of any new clinical",
@@ -23743,23 +23677,11 @@
       "firstSix": "Appreciating this point is especially important",
       "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
     },
-    "flashcard/ch65-study-recall-11@0c3a954d28d5af96a4242d2817f85269729b46ac7251c056c25d67aeae604f49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1015",
-      "firstSix": "Patients may not tell you about",
-      "sha256": "2a09e5961569ddba7ef6034b2d59bf8f77bffbc865fa8f27360f3be956494ad1"
-    },
     "flashcard/ch65-study-recall-11@e1d7e02e32d28f8b82f4a6257baaab44caa2d58ec8c4d0e6389c3e08e58e309c": {
       "source": "Hazzard 8e",
       "locator": "p. 1015",
       "firstSix": "More likely the patient receives more",
       "sha256": "5d74bf3dc68714f9fc1e25d8e11ce02e9b8a19b649d28155461e74926a6e440f"
-    },
-    "flashcard/ch65-study-recall-14@210ddd3c98e25a19e85106c7a8f313a94045aa57705734f91ea17f6290446d6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "If patients indicate that they have",
-      "sha256": "20e5319e51f84cd3cca0eadd44c8203151ceda461294a799382ba23df7110d99"
     },
     "flashcard/ch68-study-recall-14@773897091a6f4463a563c28b462c1cbb6b773aac8ebf2b4c06a7e9715af6088c": {
       "source": "Hazzard 8e",
@@ -24061,12 +23983,6 @@
       "firstSix": "Among the findings to date are",
       "sha256": "44778f60df9659b551a3d65a7b72d6c18038f498350f471cf8f12fff7e2c8e0f"
     },
-    "flashcard/ch99-study-recall-7@bc5159fda1073afb5ebc7fa845c9adee49ba39a086a13dbbd34bade10ad30780": {
-      "firstSix": "3 years of active treatment in",
-      "locator": "p. 1566",
-      "sha256": "cb88775512f7fffbfb38a40059fb5dd41026d3bd11f3bb2c5a66ae67c614df3b",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch99-study-recall-7@c61acd5c797ee5b1690c7fc5882680e79c51904f2cb17dcce0d91d28599c0109": {
       "firstSix": "The benefit of lifestyle intervention appears",
       "locator": "p. 1566",
@@ -24084,18 +24000,6 @@
       "locator": "PDF p. 8",
       "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500",
       "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
-    "flashcard/ch99-study-recall-9@3f757bb9d5042aeae66f1ce2207542c33f9ab07b1ea02abc58cc6f9693c91fea": {
-      "firstSix": "However both the 2021 ADA and",
-      "locator": "p. 1572",
-      "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch99-study-recall-9@658dab340a515724b3334358b5db592e1d7af1493e29ae6c5c37b92e2667d409": {
-      "firstSix": "Conversely some high-risk patients eg previous",
-      "locator": "p. 1572",
-      "sha256": "1ccf0d12183d978abebc028e86870750f46af3b687f1f73e5792a4e37123e79d",
-      "source": "Hazzard 8e"
     },
     "flashcard/ch99-study-recall-9@746b5602bf0dfb1e9e56ce20cd59aa0ae06455ad3b0009b3b6e6f974655dbcb9": {
       "firstSix": "While the time frame of trials",
@@ -24138,24 +24042,6 @@
       "locator": "p. 734",
       "sha256": "d374268c4e1957781b5320ad8700d92c511e8fb6a3e52ccb3212c10092c4d0db",
       "source": "Hazzard 8e"
-    },
-    "study/51s/row/1b429a495dd6b598aea3@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Risedronate 35 mg Oral Weekly CrCl",
-      "sha256": "e8f6835bcb7da9cb35f76227118ad18efecb40f20d84ca2582108e04b9829103"
-    },
-    "study/51s/row/1b429a495dd6b598aea3@580fb1cf91c3a17d645af7a3f5da160e8c38feb4fbabb47dcb876ecd16aaf529": {
-      "firstSix": "activity 70 mg weekly orally Men",
-      "locator": "p. 774",
-      "sha256": "9c1c639e7b4ca346510314e654b0ec2eba0ec8273db63055a94c17190ef84fd5",
-      "source": "Hazzard 8e"
-    },
-    "study/51s/row/1b429a495dd6b598aea3@d995c1d3747b78938e3535240a1c0265a94d8a951902436982a6522be4eb4a39": {
-      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Ibandronate 150 mg 3 mg Oral",
-      "sha256": "5dec19cec603b531fd5de39a618a3c9ab471982467853fe07f5a71166eb9654d"
     },
     "study/53s/sentence/2b103e93b897a7943b0f@2b103e93b897a7943b0fbb00e57badde416746448deff5a6b530cc3288ebe1cf": {
       "firstSix": "7.0AnestheticManagement of thePatient ReceivingApixaban 7.1 We",
@@ -24354,6 +24240,12 @@
       "locator": "section: 1.1.8",
       "sha256": "5a41f095205b93334386fec81103a42baca53634bd3dafcef07c02f31126ca07",
       "source": "guidelines/NICE-CG173-neuropathic-pain-recommendations.html"
+    },
+    "study/51s/row/4ad9e27e6bd1c46da146@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
+      "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Risedronate 35 mg Oral Weekly CrCl",
+      "sha256": "e8f6835bcb7da9cb35f76227118ad18efecb40f20d84ca2582108e04b9829103"
     }
   },
   "corrections": {
