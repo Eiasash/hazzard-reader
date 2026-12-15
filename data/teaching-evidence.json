@@ -24704,12 +24704,6 @@
       "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b",
       "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf"
     },
-    "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@640d433847ea21732c57944eebbf2c8afff2f66cc678ed43f543a684710612f4": {
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "locator": "p. 621",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@6d6a256aee18284a46ec8050efb8fd16572e1fd12a373b6717de1ab4e6a4fb03": {
       "firstSix": "There are nine levels of functionality",
       "locator": "p. 123",
@@ -26180,12 +26174,6 @@
       "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-57e9758f76f4b86d937420c0/option/0@9893bf9d53a0e465afb27fe981d911233d4810abba2b2ceb39b778e11950d548": {
-      "firstSix": "Another common complication seen in this",
-      "locator": "p. 1359",
-      "sha256": "8c6a13523bf7c661318c94305c33e8c2ffaccd16ec761b5c3f3f1ac0e631b2b5",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/trap@46466f7ec85f7892ce8b015fc3075aee92d395ef556edfca25cf0cbd9d8e6e69": {
       "firstSix": "Enteral nutrition Constipation is a recognized",
       "locator": "p. 1359",
@@ -26358,12 +26346,6 @@
       "firstSix": "Most cognitive behavioral programs when implemented",
       "locator": "p. 641",
       "sha256": "dd282e99ba0260c841a8775b9efbfd036eedc51ab24cb5f7ee405877aa6823a0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-723d1e36937ce93b26dd50b4/opening@d5ad71bada99314397cb98d1f31f892e978ae3e88c4b3a9996719fda491f38ed": {
-      "firstSix": "However the addition of cognitive behavioral",
-      "locator": "p. 641",
-      "sha256": "2616b0249c97f31a4ab5fb45c9fef4aa3a51dd60ba714c0074b1e3b04afce02e",
       "source": "Hazzard 8e"
     },
     "question/mcq-7444d692ff82667f2d542ca2/option/0@2a74be1b69d8d38e69f18c1dddab4281f584911957ef2633066d2dd4298826ec": {
@@ -27098,12 +27080,6 @@
       "sha256": "481ce626d73709af5eb95363c4d04648c3d4e2ffa4d73f076b789e6ecc28aa5f",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c4febd7011941016300c7113/option/3@f240f86c91fa1e8666e6634e21146822a13d537252cf00d8aedf541ac4af8be2": {
-      "firstSix": "Contrast Agents Iodinated contrast agents used",
-      "locator": "p. 2377",
-      "sha256": "d4234e6ca12b1991631f48dbd9fd32befafece2ed2bd19f3fe26b882bce1219b",
-      "source": "Harrison 22e"
-    },
     "question/mcq-c5a00bbe977c93453b987289/key-note@d06967280005340bceb372f68c7f4885323ff41d841db444eb64154694166863": {
       "conversions": [
         {
@@ -27578,12 +27554,6 @@
       "sha256": "1f731f3128650f9f4f63202fad25bd6d22e1920d46f7f448f52f6c65857e10e8",
       "source": "Hazzard 8e"
     },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@769565db7bbdd87912203da7ebd289332bb651ff990cad0acc6f3b555ff41489": {
-      "firstSix": "Aminoglycosides and amphotericin B both cause",
-      "locator": "p. 2377",
-      "sha256": "7ed3c1310800403d70ab2012d38c7b65b7460076a910f17023669ce812e2ab34",
-      "source": "Harrison 22e"
-    },
     "question/mcq-edb56cc276c9ff8b92f5efb3/opening@7a12b01e7af98cf6e25387afbbfe704a43a1c82375ba4fc37235575436bea6fc": {
       "firstSix": "Vancomycin may be associated with AKI",
       "locator": "p. 2377",
@@ -27696,12 +27666,6 @@
       "firstSix": "It is 69 for persons younger",
       "locator": "p. 1437",
       "sha256": "7b7c8b7bfeb1e2ad31718c702361b3bbc0cee19ddc62c2e39642cabc33b3e0cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/1@264701836459c7bd202784f9f22ebaa3716316a6c7bd621a4ed2889b97ee174c": {
-      "firstSix": "Overall improvements in surgical technique and",
-      "locator": "p. 1442",
-      "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449",
       "source": "Hazzard 8e"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@102bc1ca460ecfe6f36d5743700922bc8c15564aa3e02bbc57d27da940e70081": {
