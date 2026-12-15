@@ -18,9 +18,9 @@ Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Gro
 
 An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
 
-> Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
+> Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a></p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; ASCO geriatric oncology guideline (Mohile et al., JCO 2018; updated Dale et al., JCO 2023); CARG (Hurria et al., JCO 2011); CRASH (Extermann et al., Cancer 2012)</p>
 
 ## Reading the incidence and survival figures
 
@@ -107,17 +107,17 @@ Adults aged 75 or older with resected stage III colon cancer receive adjuvant ch
 
 The International Duration Evaluation of Adjuvant therapy (IDEA) compared 3 versus 6 months of oxaliplatin-based therapy. Five-year overall survival was **82.4%** versus 82.8%. Age-specific results were unavailable, and many clinicians still favor 6 months for T4 or N2 disease.
 
-> Current practice (not the book): the final IDEA report did not formally prove noninferiority overall (5-year survival 82.4% vs 82.8%). However, it supported 3 months of capecitabine with oxaliplatin (CAPOX) for most stage III colon cancers.
+> Current practice (not the book): the final IDEA report did not formally prove noninferiority overall (5-year survival 82.4% vs 82.8%). However, it supported 3 months of capecitabine with oxaliplatin (CAPOX) for most stage III colon cancers — André et al., Lancet Oncol (IDEA).
 
 ### Rectal cancer and post-resection surveillance
 
 Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64). It also raised pathologic complete response to **27.5%** versus 11.7%. In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented.
 
-> Current practice (not the book): treat localized rectal cancer preoperatively. Selected average-risk stage II–III tumors may receive chemotherapy alone; complete clinical responders may avoid surgery. Mismatch-repair-deficient tumors can be cured with programmed death-1 (PD-1) blockade.
+> Current practice (not the book): treat stage II–III rectal cancer preoperatively (surgical resection alone is standard for early-stage/stage I MSS rectal cancer). Selected average-risk stage II–III tumors may receive chemotherapy alone; complete clinical responders may avoid surgery. Mismatch-repair-deficient tumors can be cured with programmed death-1 (PD-1) blockade.
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Add CT every 6 to 12 months for 3 years, though older adults less often receive timely endoscopy.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e p. 658</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1440">Hazzard pp. 1440–1443</a>; Harrison 22e p. 658; André et al., Lancet Oncol 2020 (IDEA)</p>
 
 ## Metastatic colorectal cancer: resectability, fitness and molecular selection
 
@@ -151,9 +151,9 @@ Chemotherapy plus bevacizumab | 7.1% | p. 1444
 Chemotherapy plus bevacizumab with prior thrombosis | 17.9% | p. 1444
 ```
 
-> Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib.
+> Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib — ASCO mCRC guideline; Harrison.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Kanemitsu et al. JCO 2021 (JCOG1007) and Rahbari et al. JCO 2024 (SYNCHRONOUS and CCRe-IV), primary-tumor resection; André et al. NEJM 2020 (KEYNOTE-177)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e p. 658; Morris et al., JCO 2023 (ASCO mCRC guideline); Kanemitsu et al. JCO 2021 (JCOG1007) and Rahbari et al. JCO 2024 (SYNCHRONOUS and CCRe-IV), primary-tumor resection; André et al. NEJM 2020 (KEYNOTE-177)</p>
 
 ## Pancreatic cancer: diagnosis, curative therapy and palliation
 
@@ -175,13 +175,13 @@ POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mut
 
 ```flow
 Suspected pancreatic cancer: obtain pathologic tissue confirmation rather than assuming incurability (p. 1445)
-Offer germline genetic testing regardless of age or family history, integrate early palliative care (p. 1445)
+Offer germline genetic testing regardless of age or family history, integrate early palliative care [pp. 1445–1446]
 Localized and resectable in a carefully selected older adult (p. 1445)?
 yes: Surgical resection for cure, followed by adjuvant gemcitabine plus capecitabine or modified FOLFIRINOX (p. 1445)
 no: Systemic therapy by fitness (FOLFIRINOX, nab-paclitaxel plus gemcitabine, or gemcitabine alone), consider maintenance olaparib if germline BRCA-mutated after platinum (p. 1446)
 ```
 
-> Current practice (not the book): neoadjuvant therapy is standard for borderline resectable or locally advanced pancreatic cancer. NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) adds a first-line metastatic option (11.1 vs 9.2 months overall survival).
+> Current practice (not the book): neoadjuvant therapy is standard for borderline resectable or locally advanced pancreatic cancer. NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) adds a first-line metastatic option (11.1 vs 9.2 months overall survival) — Wainberg et al., Lancet; Harrison.
 
 ### Supportive and palliative care
 
@@ -191,7 +191,7 @@ Match supportive interventions directly to symptoms without delaying for systemi
 - pancreatic enzymes for malabsorption
 - celiac plexus neurolysis for refractory pain
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; Kindler et al. JCO 2022 (POLO final overall survival)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>; Harrison 22e pp. 671, 675–676; Wainberg et al., Lancet 2023 (NAPOLI 3); Kindler et al. JCO 2022 (POLO final overall survival)</p>
 
 ## Gastric cancer: surgery, perioperative therapy and advanced disease
 
@@ -229,9 +229,9 @@ For small HCC (≤3 cm and ≤3 nodules), the randomized SURF trial compared sur
 
 In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line options include regorafenib (RESORCE) and cabozantinib, whose benefit appears similar regardless of age.
 
-> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic variceal screening and band ligation) or durvalumab–tremelimumab first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab.
+> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) or durvalumab–tremelimumab first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab — AASLD HCC guidance; IMbrave050 update, J Hepatol.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e p. 662; Kawaguchi et al. JCO 2025 (SURF)</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e p. 662; Singal et al., Hepatology 2023 (AASLD HCC guidance); Yopp et al., J Hepatol 2026 (IMbrave050 update); Kawaguchi et al. JCO 2025 (SURF)</p>
 
 ## Esophageal, biliary tract and anal cancers
 
@@ -241,7 +241,7 @@ Esophageal cancer has a median diagnosis age of **68**, with 41% aged 75 or olde
 
 One comparison showed higher complications (44% vs 38%) without higher mortality, whereas another showed over **threefold** higher octogenarian mortality. Preoperative chemoradiation (CROSS) benefited fit trial cohorts, and single-agent fluoropyrimidine, taxane, or irinotecan palliates frail metastatic patients. Lower rates of surgical consultation leave curative surgery underused in some older groups.
 
-> Current practice (not the book): perioperative FLOT improved overall survival over chemoradiation in locally advanced esophageal adenocarcinoma (ESOPEC). Chemoradiation remains standard for squamous carcinoma. Adjuvant nivolumab improves disease-free survival when residual tumor remains.
+> Current practice (not the book): perioperative FLOT improved overall survival over chemoradiation in locally advanced esophageal adenocarcinoma (ESOPEC). Chemoradiation remains standard for squamous carcinoma. Adjuvant nivolumab improves disease-free survival when residual tumor remains — ESOPEC; CheckMate 577; Harrison.
 
 ### Biliary tract cancers
 
@@ -265,7 +265,7 @@ Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurr
 
 > Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel. PD-1 checkpoint inhibitors have limited activity.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a></p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Hoeppner et al., NEJM 2025 (ESOPEC); Harrison 22e p. 644 (CheckMate 577)</p>
 
 ## What sequencing can change
 

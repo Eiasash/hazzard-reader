@@ -59,7 +59,7 @@ How to read: the grades are Table 108-1's sensitivity scale in older adults (+/�
 
 ### Antiviral therapy and post-exposure prophylaxis
 
-> Current practice (not the book): Promptly give antivirals to hospitalized patients and those with severe or progressive illness regardless of duration. Treat high-risk outpatients, including adults aged 65 or older.
+> Current practice (not the book): Promptly give antivirals to hospitalized patients and those with severe or progressive illness regardless of duration. Treat high-risk outpatients, including adults aged 65 or older — IDSA seasonal influenza guideline; Harrison.
 
 Six antivirals are approved for influenza across three mechanisms. **Adamantanes (amantadine and rimantadine) are no longer recommended** because circulating influenza A strains are predominantly resistant. Neuraminidase inhibitors include oral oseltamivir, inhaled zanamivir, and intravenous (IV) peramivir. These agents and the polymerase acidic (PA) cap-dependent endonuclease inhibitor baloxavir marboxil act against influenza A and B.
 
@@ -119,7 +119,7 @@ Observational data suggest school-aged children play an important role in househ
 
 Vaccinating **86%** of children in Tecumseh, a town of 7,500 residents, cut adult influenza by one-third. Japan's school program from 1962 to 1994 lowered excess mortality until rates rebounded after cessation. However, randomized trial proof that childhood vaccination prevents older-adult influenza remains limited.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1533, 1546–1550; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; Dunkle et al. <em>N Engl J Med</em> 2017; Ministry of Health immunization guide: influenza vaccines, August 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1736</a>; <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>, <a href="?chapter=105#p1683">p. 1683</a>, <a href="?chapter=105#p1689">p. 1689</a>; Harrison 22e pp. 1488, 1533, 1546–1550; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; Dunkle et al. <em>N Engl J Med</em> 2017; Ministry of Health immunization guide: influenza vaccines, August 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-64640bac662198d1ca08d8b2,mcq-fd87e9c1bd94354816599257">Asked 2x · 2024, 2023</a></p>
 
 ## Respiratory syncytial virus
@@ -249,7 +249,7 @@ Testing is advised during respiratory symptoms or from 5 days after exposure.
 
 Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requiring oxygen or mechanical ventilation. It shows no benefit in patients not needing respiratory support. At Hazzard's writing, antivirals and monoclonal antibodies remained investigational.
 
-> Current practice (not the book): Treat high-risk symptomatic outpatients (often all adults ≥65) with nirmatrelvir–ritonavir within 5 days or 3-day intravenous remdesivir within 7 days. Hospitalized hypoxic patients receive remdesivir plus dexamethasone, adding baricitinib or tocilizumab if escalating.
+> Current practice (not the book): Treat high-risk symptomatic outpatients (often all adults ≥65) with nirmatrelvir–ritonavir within 5 days or 3-day intravenous remdesivir within 7 days. Hospitalized hypoxic patients receive remdesivir plus dexamethasone, adding baricitinib or tocilizumab if escalating — Harrison; Paxlovid and Veklury labels.
 
 **COVID-19 outpatient antiviral regimens, dosing, and precautions**
 
@@ -272,7 +272,7 @@ Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messe
 
 > Current practice (not the book): Israel’s Ministry of Health recommends COVID-19 vaccination from age 65, in geriatric facilities, and in risk groups. Give two doses yearly 6 months apart from age 75 or in institutionalized adults ≥65.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a>; Harrison 22e pp. 1539–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health COVID-19 vaccine guide, November 2026.</p>
+<p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a>; Harrison 22e pp. 1488–1489, 1539–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health COVID-19 vaccine guide, November 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
 
 ## Book quirks

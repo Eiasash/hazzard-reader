@@ -193,7 +193,7 @@ Inspect painful regions for erythema or edema, and palpate tender trigger points
 ```flow
 Start with self-report of past-week pain range (even in mild-to-moderate cognitive impairment) and screen trauma, mood, and sleep (p. 1058)
 Can the patient reliably self-report pain using verbal, numeric, or visual scales (pp. 1058–1059)?
-yes: Use a validated older-adult self-report scale (avoid the VAS): vertical Numeric Rating Scale, Faces Pain Scale–Revised, or — when vision is adequate — Iowa Pain Thermometer or Colored Analog Scale (p. 1059)
+yes: Use a validated older-adult self-report scale (avoid the VAS): vertical Numeric Rating Scale, or — when vision is adequate — Faces Pain Scale–Revised, Iowa Pain Thermometer, or Colored Analog Scale [p. 1059]
 no: Ask simple direct pain questions during movement, gather caregiver input, and use a nonverbal observational pain scale plus a focused physical exam (pp. 1058–1059)
 ```
 
@@ -250,7 +250,7 @@ Match the drug to pain severity, prior opioid exposure, and organ function. Star
 
 **Exam trap:** avoid transdermal fentanyl (and extended-release opioids) in opioid-naive adults, and avoid fixed acetaminophen combinations when already taking acetaminophen. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Per the US fentanyl transdermal label, fentanyl patches require one week or longer of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
 
-> Current practice (not the book): Below creatinine clearance 30 mL/min, extend immediate-release tramadol to every 12 hours. Maximum is 200 mg/day. Avoid extended-release tramadol and monitor sodium for hyponatremia.
+> Current practice (not the book): Below creatinine clearance 30 mL/min, extend immediate-release tramadol to every 12 hours. Maximum is 200 mg/day. Avoid extended-release tramadol and monitor sodium for hyponatremia — FDA tramadol prescribing information; AGS Beers Criteria.
 
 ### Opioid-induced hyperalgesia and perioperative care
 
@@ -284,7 +284,7 @@ yes: Suspect opioid-induced hyperalgesia: taper opioid and add nonopioids (p. 10
 no: Reevaluate benefits above 50 MME/day; avoid >90 MME/day (p. 1060)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a> · fentanyl transdermal system (Mylan) FDA label, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1062</a> · <a href="?chapter=68#book-table-68-5">Table 68-5</a> · <a href="?chapter=68#book-table-68-6">Table 68-6</a> · fentanyl transdermal system (Mylan) FDA label, 2025 · tramadol IR/ER FDA prescribing information · AGS Beers Criteria 2023 (Tables 4 and 6)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-899b765d3570c519f87c4cd6,mcq-d4597da4db93e15793da0f6a,mcq-77c63ac1cd72982a0e62f19f,mcq-e37ba64de1c10f62779e63e7">Asked 4x · 2025, 2023, 2022, 2020</a></p>
 
 ## Nonopioid analgesics and coanalgesic adjuvants
@@ -316,7 +316,7 @@ All systemic NSAIDs carry serious organ and central nervous system risks. Celeco
 
 ![Table 68-7: Commonly prescribed nonsteroidal anti-inflammatory drugs and dosing (p. 1063)](hazzard8e_ch68_table68-7_p1063.webp)
 
-> Current practice (not the book): Avoid systemic NSAIDs in heart failure or creatinine clearance <30 mL/min. This includes COX-2 inhibitors. Favor topical NSAIDs for knee or hand OA.
+> Current practice (not the book): Avoid systemic NSAIDs in heart failure or creatinine clearance <30 mL/min. This includes COX-2 inhibitors. Favor topical NSAIDs for knee or hand OA — STOPP/START, NICE, AGS Beers Criteria, and ACR OA guidelines.
 
 ### Antidepressants (SNRIs and TCAs)
 
@@ -331,13 +331,13 @@ For persistent low back pain failing simple analgesics and physiotherapy, consid
 - Constipation and urinary retention
 - Tachycardia
 
-> Current practice (not the book): Check blood pressure before and during duloxetine. Avoid duloxetine below creatinine clearance 30 mL/min. Avoid antidepressants after falls or fractures unless no safer option exists.
+> Current practice (not the book): Check blood pressure before and during duloxetine. Avoid duloxetine below creatinine clearance 30 mL/min. Avoid antidepressants after falls or fractures unless no safer option exists — FDA duloxetine prescribing information; STOPP/START; AGS Beers Criteria.
 
 ### Gabapentinoids and sodium channel blockers
 
 Gabapentinoids block voltage-gated calcium channels for diabetic neuropathy and postherpetic neuralgia. Sedation, dizziness, and disorientation risk falls and dosing errors. Hazzard lists renal impairment as a contraindication, and opioid co-prescribing adds respiratory depression.
 
-> Current practice (not the book): Reduce gabapentin and pregabalin below creatinine clearance (CrCl) 60 mL/min. Renal impairment is not an absolute contraindication. Avoid opioid co-use unless tapering opioids.
+> Current practice (not the book): Reduce gabapentin and pregabalin below creatinine clearance (CrCl) 60 mL/min. Renal impairment is not an absolute contraindication. Avoid opioid co-use unless tapering opioids — FDA gabapentin and pregabalin prescribing information; AGS Beers Criteria.
 
 Carbamazepine and oxcarbazepine block sodium channels as frontline therapy for trigeminal neuralgia. Because of sedation, **hyponatremia**, and bone marrow toxicity, arrange caregiver supervision when starting. Check these baseline and follow-up labs:
 
@@ -356,7 +356,7 @@ Benzodiazepines enhance gamma-aminobutyric acid (GABA) for select neuropathic sy
 
 Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobenzaprine, methocarbamol, and metaxalone. When oral drugs fail or kidney disease limits options, use **topical lidocaine or capsaicin** 0.075% cream. Capsaicin depletes substance P via transient receptor potential vanilloid 1 (TRPV1) receptors.
 
-> Current practice (not the book): Avoid skeletal muscle relaxants in older adults. Avoid baclofen when estimated glomerular filtration rate (eGFR) is below 60 mL/min due to encephalopathy.
+> Current practice (not the book): Avoid skeletal muscle relaxants in older adults — AGS Beers Criteria. Avoid baclofen when estimated glomerular filtration rate (eGFR) is below 60 mL/min due to encephalopathy.
 
 ![Table 68-8 (part 2): Nonopioid coanalgesic benzodiazepines, muscle relaxants, and topical agents (p. 1064)](hazzard8e_ch68_table68-8_p1064.webp)
 
@@ -385,7 +385,7 @@ Carbamazepine (max daily) | 1,200 | p. 1063
 Naproxen (avoid long-term) | 1,000 | p. 1063
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · AGS Beers Criteria 2023 (Table 6 renal cutoffs) · duloxetine (Cymbalta) FDA label, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1065</a> · <a href="?chapter=68#book-table-68-7">Table 68-7</a> · <a href="?chapter=68#book-table-68-8">Table 68-8</a> · AGS Beers Criteria 2023 (Tables 2, 3, 5, and 6) · STOPP/START v3 2023 (Sections B.19, D.3, E.4, K.8) · NICE NG226 2022 (1.4.2–1.4.3) · ACR OA guideline summary 2026 · duloxetine (Cymbalta) FDA label, 2023 · gabapentin and pregabalin FDA labels</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1a35ec921b0a54fb337bf6ae,mcq-17e66840ae11bd49e4b668cf,mcq-372ee0c239b0866b869ae17a,mcq-c6d5d418c0657e5ffa7923f3,mcq-7e4990226f4077abd0308485,mcq-3e123a9bd8bb77dc77805cf5,mcq-d705e101701ec10430730317">Asked 7x · 2026, 2025, 2024, 2020</a></p>
 
 ## Interventional procedures and behavioral therapies
@@ -417,7 +417,7 @@ Review radiographs, computed tomography (CT), or MRI before an ESI, noting imagi
 
 Percutaneous cement VP and KP risk spinal canal or pulmonary cement leakage. Osteoporosis pharmacotherapy prevents future fractures.
 
-> Current practice (not the book): Routine vertebroplasty and kyphoplasty lack benefit over sham or nonsurgical care. Anti-osteoporotic therapy lowers subsequent vertebral fractures by 40% to 70%.
+> Current practice (not the book): Routine vertebroplasty and kyphoplasty lack benefit over sham or nonsurgical care — ASBMR task force; BHOF clinician's guide. Anti-osteoporotic therapy lowers subsequent vertebral fractures by 40% to 70%.
 
 ### Osteoarthritis injections and orofacial nerve blocks
 
@@ -425,7 +425,7 @@ About 60% of adults aged 65 years or older have arthritis or chronic joint pain.
 
 Intra-articular options include corticosteroids, hyaluronic acid (HA) in one to five injections, and platelet-rich plasma (PRP). PRP showed promising knee results up to 12 months in some studies despite wide technical variability.
 
-> Current practice (not the book): American College of Rheumatology (ACR) strongly supports intra-articular glucocorticoids. Use ultrasound guidance for hip. Guidelines advise against HA and strongly oppose PRP and stem-cell injections.
+> Current practice (not the book): ACR strongly recommends intra-articular glucocorticoids for knee and hip OA (conditionally for hand OA), while NICE advises considering them when other treatments are ineffective or unsuitable or to support exercise for short-term relief (2 to 10 weeks) — ACR and NICE OA guidelines. Use ultrasound guidance for hip. NICE advises against intra-articular hyaluronan, and ACR strongly recommends against PRP and stem-cell injections for knee and hip OA.
 
 Orofacial blocks relieve refractory trigeminal or postherpetic neuralgia when anticonvulsants are poorly tolerated. They help when pain impairs speech, chewing, or swallowing. Refer refractory patients to neurosurgery for microvascular decompression, rhizotomy, or gamma knife radiosurgery.
 
@@ -459,7 +459,7 @@ yes: Vertebroplasty or kyphoplasty may be considered for refractory acute VCF pa
 no: Match procedure to degenerative pain generator: consider lumbar ESI for radicular pain or spinal stenosis (weeks to months of relief); for axial facet or sacroiliac pain, perform diagnostic medial-branch or SIJ block -> radiofrequency denervation if ≥80% relief (pp. 1065–1066)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a></p>
+<p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a> · ASBMR second task force (Ebeling et al., JBMR 2019) · BHOF Clinician's Guide 2022 · ACR OA guideline summary 2026 · NICE NG226 2022 (1.4.9–1.4.10)</p>
 
 ## Book quirks
 
@@ -583,7 +583,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <details class="study-self-check" data-check-key="68s:recall-5"><summary>Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?</summary>
 
-<strong>Avoid Visual Analog Scale; use IPT or CAS</strong> (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (<a href="?chapter=68#p1059">p. 1059</a>)
+<strong>Avoid Visual Analog Scale; use IPT or CAS</strong> (both need vision), or a nonverbal observational scale [<a href="?chapter=68#p1059">p. 1059</a>]. PAINAD is named for severe dementia [<a href="?chapter=67#p1048">p. 1048</a>].
 
 </details>
 
@@ -607,7 +607,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <details class="study-self-check" data-check-key="68s:recall-9"><summary>Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?</summary>
 
-<strong>HLA-B*15:02 and HLA-A*31:01</strong>: HLA-B*15:02 predicts SJS/TEN (East, Southeast, South Asian; also oxcarbazepine), while HLA-A*31:01 predicts broader carbamazepine hypersensitivity across ancestries. (<a href="?chapter=68#p1065">p. 1065</a>)
+Hazzard notes patients with either HLA-B*1502 or HLA-A*3101 (most common in South Asian ancestry) are at risk for severe skin reactions, so genotype screening may be indicated [<a href="?chapter=68#p1065">p. 1065</a>]. Per CPIC, HLA-B*15:02 is strongly associated with greater SJS/TEN risk in patients treated with carbamazepine or oxcarbazepine. HLA-A*31:01 is associated with greater risk of maculopapular exanthema, DRESS, and SJS/TEN with carbamazepine.
 
 </details>
 
@@ -637,7 +637,7 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 <details class="study-self-check" data-check-key="68s:recall-14"><summary>What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?</summary>
 
-<strong>80% diagnostic-block pain relief supports denervation</strong>; vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss, and not routinely supported. (<a href="?chapter=68#p1066">p. 1066</a>)
+<strong>80% diagnostic-block pain relief supports denervation</strong> [<a href="?chapter=68#p1066">p. 1066</a>]. Vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or &gt;66% height loss [<a href="?chapter=68#p1066">p. 1066</a>].
 
 </details>
 
