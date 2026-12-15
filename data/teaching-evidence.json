@@ -1236,12 +1236,6 @@
       "sha256": "0de6cc5cfb3c9a973f65286ba16d1c2f19432be465c60a255cecd65cf66e7a58",
       "source": "Hazzard 8e"
     },
-    "question/mcq-12bd8ee2ecd178423b7bd568/option/3@cacf45e1a36f4fef73be00064d99dc8c06723e2fb5a64e632ee8aa4c70767a66": {
-      "firstSix": "Below the BP threshold for maximal",
-      "locator": "p. 2344",
-      "sha256": "4e153204282e39355b37af7c8166db71bfcd8eaf9974391fa35848da46bb4f22",
-      "source": "Harrison 22e"
-    },
     "question/mcq-132a584ddad9368452ee348c/option/2@13bea3b6907565353381ff361c22c25f2aa0550aad12f302149b07997f9b2a54": {
       "firstSix": "In contrast individuals who are already",
       "locator": "p. 587",
@@ -1841,12 +1835,6 @@
       "locator": "p. 736",
       "sha256": "8b341aee966187823b1c0d8c5989fefe7b972132cc425905572ec7c12fed67db",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-70b366b6090d5c1e6c3f2011/option/3@4d350fb58eaf138fb48f8d6a8eb957bc6d7893a9acc1531f15b2a0df9cc1284c": {
-      "firstSix": "Atrial fibrillation heart failure low Dosage",
-      "locator": "section: TABLE 2",
-      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "question/mcq-72a136f4a9ba1ace859fd966/option/1@e8d7927e37860bdd6efb0afada50fbe062403c21c4be8d39ddc508e60d600521": {
       "firstSix": "The first has the widest evidence",
@@ -3084,12 +3072,6 @@
       "sha256": "6562830d0b2a1958f575a1bb0a2de4e416d4359f3a50c37e0aa931f99be2bf09",
       "source": "Hazzard 8e"
     },
-    "question/mcq-2b0122646f1ab7f55a168090/option/2@e593f2e44a231659a0654546b6112bff5dbee2a1f22b66c6a5aa7ff4fd29aa69": {
-      "firstSix": "As mentioned previously the reason clozapine",
-      "locator": "p. 946",
-      "sha256": "0bea6371e3ebe166c6a8a3201747e45c1492ce3634c365dfa46015224dee298b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-2c2087b8c57fe33b61f9f600/trap@55c1009a7a457a7e8ddd41a3d7c1dade0b3c18df15242840604f8d49b24490da": {
       "firstSix": "Despite their efficacy at low doses",
       "locator": "p. 1064",
@@ -3414,12 +3396,6 @@
       "sha256": "eb16a25250ce0e2cca699b2d0bb4c2e9802ea402322aaee99f65741ca4da6191",
       "source": "Hazzard 8e"
     },
-    "question/mcq-80af17de0530297934e55de3/option/1@9b8ea5c0b159860061b0bcb5b96d53cc134590870e956582e716734537171045": {
-      "firstSix": "This has been called sigmoid ventricular",
-      "locator": "p. 1119",
-      "sha256": "b9d8878c23381c5f8139682d94c04f95fbe9318c0c4c778d19b0db79517cfe9f",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-83997f722dc1b9394be0face/option/0@051367a8e15a4bc5a70274b2e657b4b030ebe6cdf7141ae721b745593d6dab8e": {
       "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
       "locator": "p. 886",
@@ -3514,12 +3490,6 @@
       "firstSix": "Gastrointestinal side effects may be alleviated",
       "locator": "p. 911",
       "sha256": "a058f06bf68be6a7d347c50823c592cb3e77ee06e3414a64e815754791404d9b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/opening@f7b60c2c92d03d5377c60134690efe38099ef7f5d6d03a051910888e9fb8aaa6": {
-      "firstSix": "Sleep disturbances are also common and",
-      "locator": "p. 911",
-      "sha256": "684e90de4bfabcc3fe32c96d103dca03db82c848fd2d91bbbabaf3942c7ff89f",
       "source": "Hazzard 8e"
     },
     "question/mcq-9345f465e67567b17b3cfd29/opening@11bd957f705c82b2776eb467a612886deebaf8341fbf7a80fdedb187371e4758": {
@@ -3670,12 +3640,6 @@
       "firstSix": "Positive screen if one or both",
       "locator": "p. 884",
       "sha256": "30b6d24ffb940d2e6d12e3fb258d04d94d6b985634c0abc499ba2cdb1fdb83f2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aab446babb95527aeafccf25/opening@7518ab44cf29363361aadb0d847e201f0b117d226b8ccf877966e43c7990916c": {
-      "firstSix": "These medications could even be withdrawn",
-      "locator": "p. 946",
-      "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218",
       "source": "Hazzard 8e"
     },
     "question/mcq-aaf72918324cc9c0d0edb406/option/3@0dd51f9f3e3f6cda86a83bea5d7c557282572d26ea132d0426d244c4323358b2": {
@@ -4012,18 +3976,6 @@
       "firstSix": "In case of refractory constipation peripherally",
       "locator": "p. 1378",
       "sha256": "c7c035b5e2786ed2eca8f59e4579e1e2b12a2437a40eb58e0bc3961fefa74fac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d600c9a0d4fecd98b6747ab0/option/0@cd7f68e1b600ff79c3985da81d50a497c4bf319b36bd88089ef0d2bee80936f4": {
-      "firstSix": "PREVENTION There are currently no therapies",
-      "locator": "p. 790",
-      "sha256": "ee10809eca92cb69e1981092557484b4384ab1908fe565c00e30ede2af9b7e28",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d600c9a0d4fecd98b6747ab0/option/0@f0ee78b16569870f47595892c7b6b88315e6418932c83da2d87e1eaec33d38fa": {
-      "firstSix": "Studies of bisphosphonates showed no efficacy",
-      "locator": "p. 788",
-      "sha256": "151f122af816b51cebabc1e43059d616770266b6b78b4bf7c0142f19eb9717d7",
       "source": "Hazzard 8e"
     },
     "question/mcq-d66bfd5e27ea32e240f9635b/option/0@573f6c0f4e32a93f4f5ffc647b539f5d185a8c403dcfc5e0d8b8707b9b188a46": {
@@ -4978,12 +4930,6 @@
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-76e5452e989261d17bc67011/option/1@85ba8a7a2d4847c642f6e7e6d070d1a0a5207416b17ec02927acd6d102945e1f": {
-      "firstSix": "Although the clinical response to glucocorticoids",
-      "locator": "p. 2933",
-      "sha256": "c774777d53cd5d5b149c82c9e0d375aaad70c883ea7a6f58a9f4931d86af9acd",
-      "source": "Harrison 22e"
-    },
     "question/mcq-77ab4a1b1336f63d7d5d7285/option/0@1fa43fb652e4dd4f1807186b6d95310593dfa72073dbf2b7764422bcb2a7e88f": {
       "firstSix": "מצומצמת מן הסמכות הנתונה להם לפי",
       "locator": "PDF p. 74",
@@ -5030,12 +4976,6 @@
       "firstSix": "Despite the huge impact these seemingly",
       "locator": "p. 450",
       "sha256": "266dc9feef4ed5a7b259f77331477d9b19609024c764063c66476c66e913d1cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-8522129fa92613c5c12b561c/option/3@fb962c612736eb6b133376f77ca643afa488c984e5e2345e792021d2bfdb8801": {
-      "firstSix": "Both chin-down posture and thickened liquids",
-      "locator": "p. 450",
-      "sha256": "2e1706f170f25091b79b38e39a09b9a689c3634452146b5abb33e6bacc3eea97",
       "source": "Hazzard 8e"
     },
     "question/mcq-8522129fa92613c5c12b561c/trap@8ac261b56af8e7e0c80c978b5d96667065aed9116c9be3f455bb6bf4a58b5c13": {
@@ -5573,12 +5513,6 @@
       "firstSix": "If clinical presentation not consistent with",
       "locator": "p. 1712",
       "sha256": "56e8b27d079ce4523ed394d4fb9c401e4b882b6783f2902216577a47a6a944c3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-efd26b0a07b940df55af85b1/option/2@c3fb596399b84e96e53f9ad488fb3908164aaf52864ecad340c8997628f9a884": {
-      "firstSix": "Treatment of subclinical hypothyroidism did not",
-      "locator": "p. 1553",
-      "sha256": "a8ab3acdacdf8e5de394c4aa532be20bf7f2d50fc26f728f56912f5804f63a24",
       "source": "Hazzard 8e"
     },
     "question/mcq-f3b482fd71e3f06a9c3e7b2c/option/1@a6010f05e1cbbecc9c57d256f90062dbca49992481fd1ce524e4e7d750304a99": {
@@ -6813,12 +6747,6 @@
       "sha256": "4d8f8346395cccecf42543a7790ee52b19f3d7ae95426f1cee0da6ef474a93f0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-1dfbf73e2dc873a06712d01b/opening@dc8d6a97d2558c60c603ce57478c997856e813d1e2b6e74a47cf4351859db814": {
-      "firstSix": "Polymorphic VT that occurs in the",
-      "locator": "p. 1956",
-      "sha256": "7fb146421fae29095bb7f7baeea580f429b18de5c061de25bbc9e92c145bdea5",
-      "source": "Harrison 22e"
-    },
     "question/mcq-1fc7887b9f88109afaaaf18b/key-note@155f98886007ae0c90129305bf8134a5cd17660bee0207e32ff508d3b5f63e64": {
       "firstSix": "In older adults at risk of",
       "locator": "p. 1690",
@@ -7029,12 +6957,6 @@
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4f755479112a3e00ce0716a7/option/0@a3a02031d20e5242416a37db0eed86130dbfca02b6015a137cb6f44aaebbeecc": {
-      "firstSix": "In high-risk patients careful consideration for",
-      "locator": "p. 777",
-      "sha256": "50cb8f7390d8d63cdd069c29f35e28856f4a30892569fe09b4875054eca2649e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-558754bdd0a7904a5c8cdd50/opening@257faf8341012a76cae2a50ad70628e92f6df4ca7ec3aaaa577c4c9be66e9de0": {
       "firstSix": "אפוטרופוס אפוטרופוס לגוף בעל כשרות מי",
       "locator": "PDF p. 2",
@@ -7081,12 +7003,6 @@
       "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
       "locator": "p. 928",
       "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-663fcbfa80f7875e874f04c2/option/1@eed43c5e6753cecf99797675e4d28741d5da330f0a0403ab4ade28df872e43ef": {
-      "firstSix": "Oral disintegrating tablets 0.25 1 mg",
-      "locator": "p. 928",
-      "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd",
       "source": "Hazzard 8e"
     },
     "question/mcq-663fcbfa80f7875e874f04c2/option/3@f8bd9a9d54c16880ef0da1bf7eef1c575a3a8b235cbe814b3f73d13fa753a71f": {
@@ -7346,12 +7262,6 @@
       "firstSix": "Additionally it is now becoming accepted",
       "locator": "p. 1214",
       "sha256": "7ebf20a1e6c9df48b6727ab43c7f4c4f04e292bdee5c8b3dc7706e6a6b7a0626",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-910c7b9e34f0328d4580d477/trap@bb52e8782d45c9a76dfb4ba4048839e2136f581d120ff4e90649758f1cf502a0": {
-      "firstSix": "In such patients it is important",
-      "locator": "p. 905",
-      "sha256": "e55ee0dd971b6d228e6e8787de7895bf6e2103b97c2667b6c169f606b241b40f",
       "source": "Hazzard 8e"
     },
     "question/mcq-91b98ca785a73e91ef64d8b4/opening@a70c2af83f61e1843a208a8d4804fdecf49eeb6158a30f55815b2585faadd391": {
@@ -7832,12 +7742,6 @@
       "firstSix": "Switch From Intravenous to Oral Antibiotics",
       "locator": "p. 1690",
       "sha256": "0d307ae850e403bd09c9757a258b022fcf6ddebaec2e047124e658d7bfd10b0e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3014e4124339403b1e47209/option/0@b263583ef3d8a1a91c57ec2305d5b92b6e9b09ad95d4b15162cdd19707488f40": {
-      "firstSix": "The criteria that should be met",
-      "locator": "p. 1687",
-      "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612",
       "source": "Hazzard 8e"
     },
     "question/mcq-f3014e4124339403b1e47209/trap@bd6290433a96559956092a5a5e86f668189700649132e382b2b46138cebfcee6": {
