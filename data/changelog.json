@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v802",
+      "date": "2026-12-15",
+      "changes": [
+        "Return to the passage you were reading. Notebook opens the saved note. Saved questions include due reviews, and Topics shows where the questions come from."
+      ]
+    },
+    {
       "version": "v801",
       "date": "2026-12-15",
       "changes": [
