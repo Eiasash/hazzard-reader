@@ -28429,7 +28429,7 @@
     },
     "study/62s": {
       "issue": "r2-pg9#27/29/30/31/32/r3-cram#8",
-      "change": "b68aa8c66cee70c687417ce92990f21c93e175a99f612f4898e25575b1a0bc8c"
+      "change": "d434e193434cf45a699d6631f3f7a7303560fe389ca88e0135463354532326e2"
     },
     "study/65s": {
       "issue": "r2-pg9#34/35/36/37/39/40/41/42/43/r3-cram#2/r3fix#4",
@@ -28473,7 +28473,7 @@
     },
     "study/95s": {
       "issue": "r2-pg6#0/1/2/5/16/17/18/19/r3-cram#4/r3-cram#5",
-      "change": "24c8c195b15059e3e610a6b256eee6e4d5417deb99238b3bfdd86be0fb51d281"
+      "change": "31fd130c235ed83e9784cfa7e4a19209561c3e55a29f8b8988da8fbe669d4a2d"
     },
     "study/98s": {
       "issue": "r2-pg9#56/57/58",
@@ -28813,7 +28813,7 @@
     },
     "study/54s": {
       "issue": "r2-pg4#56/r2-pg4#57/r2-pg4#58/r3-mem#4",
-      "change": "6479a6e0c311edaf446589588957428bbacb89c38c4019950e802568ee5ea0ca"
+      "change": "228148df6f8d8f26315360fb99db2540613542b6f4fdf514361ff6bee872fd77"
     },
     "study/57s": {
       "issue": "r2-pg5#36/37/38/39/40/41/42/43/44/45",
@@ -29961,7 +29961,7 @@
     },
     "study/60s": {
       "issue": "r2-pg6#43/44/45/46/47/48/49/50/51/r3-mem#0",
-      "change": "930ef3506c817ce4a5594008b398c2c37e4ebff8f393ebda41031b0e837a51a6"
+      "change": "31488a3553586b87bc4df3f20c1c113b982a67a9d7d79f118d89acd7e92ea2b1"
     },
     "study/91s": {
       "change": "9efc3771d757cd9339eb25bcf583ffdc68b5a0a6a28c93b1850f24567c2a5398",
