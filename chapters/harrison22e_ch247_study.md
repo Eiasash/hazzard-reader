@@ -36,13 +36,13 @@ ECG voltage criteria for hypertrophy have **low sensitivity in middle-aged and o
 | **LVH** | Precordial **SV1 + (RV5 or RV6) >35 mm** and/or limb **RaVL + SV3 >20 mm (women) / >28 mm (men)**; lateral ST depression + T inversion ("strain") | Uncontrolled hypertension, aortic stenosis; often progresses to incomplete/complete LBBB |
 | **RVH (pressure overload)** | Tall R in V1 (**R ≥ S**) or **qR** in V1/V3R, **RAD**, prominent lateral S waves, right-to-mid precordial ST depression + T inversion ("strain") | Pulmonic stenosis, PAH; **ostium secundum ASD** (volume overload) causes incomplete/complete RBBB + RAD |
 | **Acute cor pulmonale (PE, ARDS)** | May be normal; **sinus tachycardia** most common; rightward shift ± **S1Q3T3**; slow R progression & V1–V4 ST-T inversions (mimics anterior MI); RV conduction delay | Acute pulmonary thromboembolism, severe COVID-19/ARDS |
-| **Chronic cor pulmonale / COPD (emphysema)** | **Low-voltage QRS** (hyperaeration), **diminished r waves in V1–V4 (slow R-wave progression)** from downward heart/diaphragm shift, often **P-pulmonale** and vertical/rightward axis | Usually **lacks classic tall V1 R waves** of pressure-overload RVH |
+| **Chronic cor pulmonale / COPD (emphysema)** | **Low-voltage QRS** (hyperaeration), **diminished r waves in right-to-mid precordial leads (slow R-wave progression)** from downward heart and diaphragm shift | Usually **lacks classic tall right precordial R waves** of pressure-overload RVH |
 | **Complete RBBB / LBBB** | Widest QRS **≥120 ms** (incomplete: **~110–120 ms**). **RBBB:** rSR′ in V1, qRS in V6. **LBBB:** wide QS in V1, monophasic R in V6 (mimicked by RV pacing spike) | RBBB occurs more often without structural disease; **LBBB** marks 4 high-risk states: **CAD (often ↓LVEF), hypertensive heart disease, aortic valve disease (incl. post-TAVR), cardiomyopathy** |
 
 - **Secondary vs primary ST-T changes (p. 1872):** In BBB and ventricular pacing, the T wave is normally **discordant** (opposite to the terminal QRS deflection) due to altered depolarization sequence; **concordant T-wave inversions** (e.g., right precordial in LBBB or left precordial in RBBB) indicate superimposed **primary** repolarization injury such as ischemia.
 - **Extrinsic QRS widening (p. 1872):** Slowed conduction from **hyperkalemia, class 1 antiarrhythmics, TCAs, or phenothiazines**, or ventricular **preexcitation (WPW)** rather than intrinsic bundle block.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In older patients with <strong>COPD/emphysema</strong>, expect <strong>low QRS voltage, slow precordial R-wave progression, vertical/rightward axis, and P-pulmonale</strong> rather than classic tall V1 R waves—and do not confuse asymptomatic hypertensive <strong>LVH with lateral strain</strong> for acute PE or aortic dissection (p. 1871).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> In older patients with <strong>COPD/emphysema</strong>, expect <strong>low QRS voltage and diminished r waves in right-to-mid precordial leads (slow R-wave progression)</strong> rather than classic tall right precordial R waves. <span class="study-source-link">(p. 1871)</span></p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 247, pp. 1870–1872; Figs. 247-8, 247-9, 247-10.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-cfd98ef908bbf2b458fbb15a,mcq-6cdbfa9491aed8865e110cf1">Asked 2x · 2026, 2023</a></p>
@@ -67,14 +67,14 @@ Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage ca
 
 | Condition / Agent | ECG hallmark | Key mechanism & clinical pitfall (pp. 1868, 1870, 1874–1875; Figs. 247-14 to 247-16) |
 | :--- | :--- | :--- |
-| **Hyperkalemia** | Progressive sequence: **(1) narrow peaked ("tented") T waves** → **(2) AV block, flat/absent P waves, QRS widening** → **(3) "sine-wave" pattern → asystole** | Impaired phase 0 Na⁺ influx widens QRS; earliest sign is T-wave tenting; sodium abnormalities rarely alter the ECG |
+| **Hyperkalemia** | Progressive sequence: **narrow peaked ("tented") T waves** → **AV conduction disturbances, diminished/absent P waves, QRS widening** → **"sine-wave" pattern → asystole** | Earliest sign is T-wave tenting, followed by AV block, diminished P waves, and QRS widening |
 | **Hypokalemia** | Prolonged repolarization, ST depression/flattened T waves, **prominent U waves (>1 mm)** | High risk of **torsades de pointes**; check K⁺ (and Mg²⁺) in older patients on thiazides or amiodarone |
 | **Hypocalcemia** | **Prolonged QT interval** specifically by **lengthening the ST segment** (e.g., QT 480 ms / QTc 500 ms) | Prolonged phase 2 plateau; suspect post-thyroid/neck radiation or hypoparathyroidism with paresthesias/carpal spasm |
 | **Hypercalcemia** | **Shortened QT interval** via **abbreviated/absent ST segment** (e.g., QT 260 ms / QTc 350 ms; T wave arises off QRS) | Shortened ventricular repolarization; **hypercalcemia NEVER prolongs QT**; suspect with confusion, nausea, or malignancy |
 | **QT-prolonging drugs** | **Prolonged QT/QTc** (broad T/U waves) → **torsades de pointes** risk | **Class 1A** (quinidine, procainamide), **TCAs** (**sinus tachycardia + wide QRS + long QT** in overdose), **phenothiazines**, **class III** (**amiodarone, dofetilide, sotalol, ibutilide**), and other repolarization-prolonging psychotropics/antibiotics |
 | **Digitalis glycosides** | **Shortened QT interval** with characteristic **"scooping" of ST–T complex** (digitalis effect) | Shortens ventricular repolarization; scooped ST-T mimics ischemia but **shortens** QT |
-| **Systemic hypothermia** | **Sinus bradycardia**, prolonged repolarization/QT (and PR/QRS), **convex J-point "hump" (Osborn wave)** | Altered transmural ventricular action potential |
-| **Intracranial bleed / SAH ("CVA T-wave")** | **Marked QT prolongation** with **deep, wide T-wave inversions** (often precordial) | Classically **subarachnoid hemorrhage** (or cerebellar/intracerebral bleed); acute confusion or rotatory vertigo mandates **urgent head CT** before ACS antithrombotics |
+| **Systemic hypothermia** | **Sinus bradycardia**, prolonged repolarization/QT, **convex J-point "hump" (Osborn wave)** | Altered transmural ventricular action potential |
+| **Intracranial bleed / SAH ("CVA T-wave")** | **Marked QT prolongation** with **deep, wide T-wave inversions** (often precordial) | Occurs with **intracranial bleeds, particularly subarachnoid hemorrhage** |
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Hypercalcemia and digitalis can shorten the QT interval. Hypocalcemia, hypokalemia, hypothermia and many antiarrhythmics, psychotropics and antimicrobials can prolong it. <strong>Citalopram</strong> is one example in older adults (Hazzard 8e, p. 929). Giant inverted precordial T waves with a long QT and abrupt neurologic symptoms should prompt consideration of intracranial hemorrhage, including subarachnoid hemorrhage, alongside cardiac ischemia (Harrison 22e, pp. 1874–1875).</p></div>
 
@@ -153,7 +153,7 @@ Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage ca
 
 <details class="study-self-check" data-check-key="h247:recall-3"><summary>Why does COPD/emphysema rarely show tall V1 R waves, and what ECG pattern does it produce instead?</summary>
 
-Hyperaeration attenuates electrical signals and downward diaphragmatic/cardiac displacement alters lead orientation, producing <strong>low QRS voltage, diminished r waves in right-to-mid precordial leads (slow R-wave progression), and often P-pulmonale (≥2.5 mm)</strong> instead of classic RVH tall V1 R waves. (Harrison 22e, pp. 1870–1871)
+Hyperaeration causes low-voltage complexes and downward displacement of the diaphragm and heart produces <strong>diminished r waves in right-to-mid precordial leads (slow R-wave progression)</strong> instead of classic tall right precordial R waves. <span class="study-source-link">(Harrison 22e, p. 1871)</span>
 
 </details>
 

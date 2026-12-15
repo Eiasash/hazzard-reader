@@ -126,7 +126,7 @@ Frequent RV pacing is associated with ventricular dyssynchrony, left ventricular
 
 For AVB with left ventricular ejection fraction (LVEF) below 50% and expected pacing over 40%, cardiac resynchronization therapy (CRT) is reasonable. Conventional RV pacing suits expected pacing below 40%. Conduction-system alternatives include His-bundle pacing (HBP) and left bundle branch area pacing (LBBAP).
 
-> Current practice (not the book): With AV block and LVEF ≤40% needing ventricular pacing, ESC guidance recommends biventricular CRT rather than RV pacing, whatever the pacing burden; with LVEF >40% and expected pacing >20%, His-bundle or left bundle branch pacing may be considered — ESC/European Heart Rhythm Association conduction-system pacing consensus, 2025.
+> Current practice (not the book): With high-degree AV block and LVEF ≤40% needing ventricular pacing, ESC guidance recommends biventricular CRT rather than RV pacing regardless of NYHA class or QRS duration when frequent (>20%) pacing is anticipated, and the ESC/EHRA conduction-system pacing consensus also considers conduction-system pacing appropriate in lieu of BiV-CRT when LVEF is <40% with >20% expected pacing or when LVEF is >40% with >20% expected pacing. <span class="study-source-link">— ESC/European Heart Rhythm Association conduction-system pacing consensus, 2025</span>
 
 **Algorithm — choosing pacing mode in irreversible bradycardia (pp. 1197–1199)**
 
@@ -262,7 +262,7 @@ Anticoagulate at CHA₂DS₂-VASc **≥2 in men or ≥3 in women** (maximum 9 po
 - 1 point: vascular disease including prior MI, peripheral arterial disease (PAD), or aortic plaque
 - 2 points each: age ≥75 years, or prior stroke, TIA, or thromboembolism
 
-HAS-BLED scores 0 to 2 as low risk and **3 to 9** as high risk. Hypertension counts in both scores, whereas uncomplicated diverticulosis and head trauma without major bleeding do not.
+HAS-BLED scores 0 to 2 as low risk and **3 to 9** as high risk. Hypertension counts in both scores, alongside prior stroke and bleeding history in HAS-BLED.
 
 - 1 point each: hypertension, abnormal liver function, abnormal kidney function, stroke, bleeding history
 - 1 point each: labile international normalized ratio (INR), age >65, alcohol, antiplatelets or nonsteroidal anti-inflammatory drugs (NSAIDs)
@@ -291,7 +291,7 @@ Score 6 | 9.8% | p. 1202
 
 > Current practice (not the book): The 2024 ESC guideline replaces sex with CHA₂DS₂-VA, anticoagulating at ≥2 and considering at 1. Bleeding risk scores should not be used to decide on starting or withdrawing anticoagulation — ESC AF guideline, 2024.
 
-High HAS-BLED scores or falls prompt fixing modifiable risks rather than withholding OAC. In stable CAD over 1 year post-revascularization, give OAC without aspirin. AF during acute illness like pneumonia that reverts to sinus rhythm still needs **long-term OAC** per CHA₂DS₂-VASc.
+High HAS-BLED scores or falls prompt fixing modifiable risks rather than withholding OAC. In stable CAD over 1 year post-revascularization, give OAC without aspirin. After AF during acute medical illness or surgery, outpatient follow-up for thromboembolic risk stratification, OAC decision-making, and AF surveillance is beneficial given high recurrence risk. <span class="study-source-link">(ACC/AHA/ACCP/HRS AF guideline, 2023)</span>
 
 - Fix modifiable bleeding risks: blood pressure, alcohol, and fall hazards
 - Stop NSAIDs and unneeded antiplatelets whenever possible
@@ -337,7 +337,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 
 > Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria avoid rivaroxaban for long-term treatment of nonvalvular AF in favor of safer DOACs, particularly apixaban. The Israeli dabigatran label sets **110 mg twice daily from age 80** and contraindicates treatment at CrCl <30 mL/min. The lower dose some tables list for CrCl 15–30 does not apply in Israel or Europe. Rivaroxaban 15 mg daily covers CrCl 15–49 mL/min, with caution at 15–29. — AGS Beers Criteria, 2023; Pradaxa prescribing information, Ministry of Health, 2022; Xarelto product information, European Medicines Agency, 2026.
 
-> Current practice (not the book): The 2023 ACC guideline lists rivaroxaban 15 mg daily at CrCl <15 or dialysis. It joins apixaban or warfarin, though pivotal trials excluded dialysis — ACC/AHA/ACCP/HRS AF guideline, 2023.
+> Current practice (not the book): The <span class="study-source-link">2023</span> ACC guideline recommends warfarin or an evidence-based dose of apixaban at CrCl <15 mL/min or on dialysis, while its dosing table lists rivaroxaban 15 mg daily from pharmacokinetic data only. However, the European (EMA) label does not recommend rivaroxaban at CrCl <15 mL/min. <span class="study-source-link">— ACC/AHA/ACCP/HRS AF guideline, 2023; Xarelto product information, European Medicines Agency</span>
 
 ### Reversal, occlusion, and occult AF
 
@@ -515,7 +515,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-7"><summary>How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?</summary>
 
-<strong>Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction.</strong> Pace acquired nonreversible II, high-grade, third-degree (asystole risk). (<a href="?chapter=77#p1198">p. 1198</a>)
+<strong>Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction.</strong> Pace acquired nonreversible II, high-grade, third-degree (asystole risk). [pp. <a href="?chapter=77#p1198">1198</a>–<a href="?chapter=77#p1199">1199</a>]
 
 </details>
 
@@ -539,7 +539,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-11"><summary>What CHA₂DS₂-VASc thresholds trigger anticoagulation in men versus women, what is the maximum score, and which valve lesions require warfarin regardless of score?</summary>
 
-<strong>≥2 men, ≥3 women (max 9); warfarin for moderate-to-severe mitral stenosis or mechanical valves</strong> because DOACs carry excess thrombosis risk there. (<a href="?chapter=77#p1202">p. 1202</a>)
+<strong>≥2 men, ≥3 women</strong>; warfarin for moderate-to-severe mitral stenosis or mechanical valves (DOACs should not be used with mechanical valves) [<a href="?chapter=77#p1203">p. 1203</a>]. The maximum CHA₂DS₂-VASc score is 9 [<a href="?chapter=77#p1202">p. 1202</a>].
 
 </details>
 

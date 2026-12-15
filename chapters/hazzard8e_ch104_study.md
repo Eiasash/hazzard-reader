@@ -233,7 +233,7 @@ Special adjustments guide empiric coverage across major syndromes. Cover *Pseudo
 
 Avoid antibiotics in Shiga-toxin diarrhea. Antibiotics risk triggering hemolytic uremic syndrome (HUS) or thrombotic thrombocytopenic purpura (TTP). Neuropathic ulcers without inflammation need no antibiotics. Uncomplicated mild-to-moderate cellulitis can receive single-dose dalbavancin or oritavancin without admission.
 
-> Current practice (not the book): Treat stable nonsevere pneumonia <5 days (minimum 3 days). Treat severe disease ≥5 days, and consider systemic steroids in severe pneumonia not caused by influenza. — ATS community-acquired pneumonia guideline, 2025.
+> Current practice (not the book): For clinically stable immunocompetent adults with nonsevere community-acquired pneumonia (CAP), suggest <5 days of antibiotics (minimum 3 days), weakening for recent hospitalization, long-term care residence, underlying lung disease, or pathogens requiring longer therapy. Treat severe CAP ≥5 days, and consider systemic steroids in severe non-viral CAP (European guidance limits steroids to patients with shock). <span class="study-source-link">— ATS community-acquired pneumonia guideline, 2025; ERS/ESICM/ESCMID/ALAT severe CAP guideline, 2023</span>
 
 > Current practice (not the book): Avoid nitrofurantoin if creatinine clearance is <30 mL/min. Adjust TMP-SMX at 15 to 29 mL/min (avoid <15 mL/min). Fosfomycin and pivmecillinam are further first-line cystitis options; like nitrofurantoin, fosfomycin reaches low renal tissue levels and is not used for pyelonephritis — Harrison 22e, p. 1093, 2025; AGS Beers Criteria, 2023.
 
@@ -296,7 +296,7 @@ Relapse occurs in 15% to 30% of treated patients overall and is **much higher af
 
 Some high-risk patients with recent CDI need subsequent systemic antibiotics without diarrhea. Per Hazzard, **oral vancomycin prophylaxis** cuts recurrence from 26% to 4% in this setting. Hazzard also describes passive antibody given before later antibiotics as protective for up to 6 months.
 
-> Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during antibiotics. Offer microbiota therapy after two recurrences. Bezlotoxumab was given during treatment of an active episode and has since been discontinued. — European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline, 2021; IDSA/SHEA focused update, 2021.
+> Current practice (not the book): Guidelines advise against routine vancomycin or probiotic prophylaxis during systemic antibiotics. Offer microbiota restoration therapy after a second recurrence. Bezlotoxumab was given during treatment of an active episode and has since been discontinued. <span class="study-source-link">— AGA C. difficile clinical practice update, 2026; ESCMID C. difficile guideline, 2021; FDA Drug Shortages, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">p. 1675</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · Harrison 22e, pp. 1084–1086 (recurrence 15–30%) · IDSA/SHEA 2017 (severity cutoffs, doses) · ESCMID 2021 · <a href="https://doi.org/10.1016/j.cmi.2021.09.038">European Society of Clinical Microbiology and Infectious Diseases (ESCMID) C. difficile guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-9314de1137fde9d2d0386670,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-2f8468da786ef8f8b77c15fe">Asked 5x · 2026, 2025, 2023, 2022, 2020</a></p>
@@ -337,7 +337,7 @@ Standard active TB regimens do not change with age. However, adverse reactions i
 
 Fever of unknown origin (FUO) means fever >38.3 °C lasting **at least 3 weeks**. It remains undiagnosed after 1 week of evaluation, and this 3-week rule never shortens with age.
 
-> Current practice (not the book): Modern criteria require fever ≥38.3 °C on at least two occasions over ≥3 weeks, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
+> Current practice (not the book): Modern criteria require fever ≥38.3 °C on at least two occasions over ≥3 weeks in immunocompetent patients, undiagnosed after obligatory baseline tests. A negative positron emission tomography (PET) scan does not exclude giant cell arteritis limited to the temporal arteries, so temporal artery biopsy is still advised from age 55. Threatened vision loss calls for immediate glucocorticoids, conditionally as intravenous pulses — Harrison 22e, pp. 149, 153, 2025; ACR/Vasculitis Foundation GCA guideline, 2021.
 
 Pooled cohorts identify a cause in 87% of older adults, leaving 13% undiagnosed. Autoimmune disease rises sharply after age 60, causing **nearly 1 in 4** FUOs. Systemic lupus erythematosus (SLE), common in young adults, is essentially absent in older cohorts.
 
@@ -353,7 +353,7 @@ Giant cell arteritis (GCA) causes nearly 1 in 6 FUOs at age 60 or older. GCA is 
 | Other causes | 5% | Pulmonary embolism (PE) and drug fever |
 | No diagnosis | 13% | Remains undiagnosed after workup |
 
-> Current practice (not the book): Modern all-age and some older-adult cohorts rank noninfectious inflammatory diseases above infections overall — Harrison 22e, pp. 149–150, 2025; Tal et al., Clin Geriatr Med, 2007.
+> Current practice (not the book): In Western cohorts, noninfectious inflammatory diseases outrank infections as the most common cause of fever of unknown origin, whereas infections remain the leading cause in non-Western cohorts including the Middle East and Asia. <span class="study-source-link">— Harrison 22e, pp. 149–150, 2025</span>
 
 ### Diagnostic evaluation
 
@@ -471,7 +471,7 @@ Older travelers face elevated risks from live vaccines, prophylaxis toxicity, an
 
 <details class="study-self-check" data-check-key="104s:recall-1"><summary>What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?</summary>
 
-<strong>Comorbid disease accumulation</strong> leads; vaccine responses wane by the 3rd–4th decade, DALYs surge near 70, albumin 3.0–3.5 g/dL reflects T-cell senescence or malnutrition. (<a href="?chapter=104#p1667">p. 1667</a>)
+<strong>Comorbid disease accumulation</strong> leads [<a href="?chapter=104#p1667">p. 1667</a>]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable DALYs inflect around age 70 [<a href="?chapter=104#p1668">p. 1668</a>]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [<a href="?chapter=104#p1668">p. 1668</a>].
 
 </details>
 
@@ -515,7 +515,7 @@ Adults ≥65 show <strong>55% fever, 25% leukocytosis</strong> (vs 80%, 60% youn
 
 <details class="study-self-check" data-check-key="104s:recall-5"><summary>What is the empiric regimen for acute bacterial meningitis in older adults, how do IV and oral vancomycin differ in severe post-hospitalization pneumonia, and what principle drives prosthetic joint infection management?</summary>
 
-Meningitis: <strong>ampicillin, ceftriaxone, vancomycin</strong> (+dexamethasone); IV vancomycin covers lungs, oral stays colonic (zero lung activity); PJI: culture first, function (not age) guides therapy. (<a href="?chapter=104#p1672">p. 1672</a>)
+Meningitis: <strong>ampicillin, ceftriaxone, vancomycin</strong> (+dexamethasone) [<a href="?chapter=104#p1672">p. 1672</a>]. IV vancomycin covers serious lung/systemic MRSA infections, whereas oral vancomycin is not absorbed systemically and treats colonic CDI (Harrison [p. 1176]). PJI: empirical therapy is not recommended; culture first, and baseline function and long-term outcome (not age) guide therapy [pp. <a href="?chapter=104#p1673">1673</a>–<a href="?chapter=104#p1674">1674</a>].
 
 </details>
 
