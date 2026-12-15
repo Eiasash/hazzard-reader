@@ -238,7 +238,7 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 
 Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). It also cites routine completion lymph node dissection (CLND).
 
-> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. NCCN recommends SLNB for tumors >1 mm or ulcerated T1 and considers it at 5%–10% nodal risk (such as 0.75–1.0 mm). Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
+> Current practice (not the book): AJCC 8th edition drops mitotic rate; T1b is 0.8–1.0 mm or <0.8 mm ulcerated. ESMO recommends SLNB for clinically node-negative tumors thicker than 1.0 mm, discusses it for pT1b, and omits it routinely in pT1a (NCCN also recommends it for ulcerated pT1) — ESMO cutaneous melanoma guideline. Nodal ultrasound surveillance replaces routine completion lymphadenectomy — AJCC 8th edition, 2017; MSLT-II trial, 2017 (Harrison 22e, p. 603).
 
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
@@ -258,13 +258,13 @@ Dabrafenib plus trametinib preserves efficacy in older adults. However, older pa
 
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
-> Current practice (not the book): Adjuvant PD-1 treats stage IIB–III, and neoadjuvant immunotherapy precedes macroscopic stage III surgery. Metastatic therapy uses combined checkpoint blockade (started first in BRAF-mutant disease) or BRAF-MEK inhibition — Harrison 22e, pp. 603–606, 2025; KEYNOTE-716 trial, 2022; NADINA trial, 2024.
+> Current practice (not the book): Adjuvant checkpoint immunotherapy is considered in stage IIB–IIC and resected stage III except eighth-edition stage IIIA with nodal tumor burden under 1 mm (where it is generally not standard), and neoadjuvant immunotherapy precedes macroscopic stage III surgery — ESMO cutaneous melanoma guideline. Metastatic therapy uses combined checkpoint blockade (started first in BRAF-mutant disease) or BRAF-MEK inhibition — Harrison 22e, pp. 603–606, 2025; KEYNOTE-716 trial, 2022; NADINA trial, 2024.
 
 Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI). In stage II, use symptom-directed imaging.
 
 Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
 
-<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008.</p>
+<p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008; ESMO cutaneous melanoma guideline, 2025.</p>
 
 ## Merkel cell carcinoma
 

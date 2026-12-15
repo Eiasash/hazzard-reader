@@ -33,7 +33,7 @@ Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and
 - Sensation of blockage
 - Manual maneuvers
 
-> Current practice (not the book): Rome IV and V require two or more features over the last 3 months, starting at least 6 months earlier. They use fewer than 3 spontaneous bowel movements weekly.
+> Current practice (not the book): Rome IV and V require two or more features over the last 3 months, starting at least 6 months earlier. They use fewer than 3 spontaneous bowel movements weekly — Rome IV and V criteria.
 
 **Clinical constipation** captures noncommunicative patients. It means a large hard or soft rectal fecal mass on exam, or colonic loading on radiograph.
 
@@ -149,7 +149,7 @@ Most risk factors carry one of three evidence levels, shown in the table. Reduce
 
 In a 6-month study of nursing-home residents with persistent nonmalignant pain, chronic opioid users had no excess constipation, and their function and social engagement improved. Diet and laxative or suppository co-prescription managed their constipation.
 
-> Current practice (not the book): Avoid strongly anticholinergic drugs in older adults. Avoid antipsychotics for dementia behaviors unless nonpharmacologic measures fail and substantial harm threatens.
+> Current practice (not the book): Avoid strongly anticholinergic drugs in older adults. Avoid antipsychotics for dementia behaviors unless nonpharmacologic measures fail and substantial harm threatens — AGS Beers Criteria.
 
 Oral iron salts constipate in proportion to absorbed elemental iron. Slow-release forms bypass duodenal absorption and irritate the colon less. Intravenous (IV) iron avoids constipation entirely.
 
@@ -194,7 +194,7 @@ Stroke rehabilitation patients | 60% | p. 1360
 Hemodialysis patients | 63% | p. 1361
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998</p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1357">Hazzard p. 1357–1361</a>, <a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1375">p. 1375</a>; <a href="?chapter=87#book-table-87-5">Table 87-5</a> · Rao 1998; Rome IV (2016) and Rome V chronic constipation criteria; AGS Beers Criteria, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c35e64bb9f1ba0dc91fc878d,mcq-da57058ee45d9336a52750e4,mcq-e4acb3e9acd387f3ab55774a">Asked 3x · 2025, 2024, 2023</a></p>
 
 ## Complications and acute colonic emergencies
@@ -262,11 +262,11 @@ Second, give neostigmine (1–2 mg intravenously or subcutaneously) after exclud
 
 Third, perform endoscopic decompression if medical therapy fails. Follow decompression with polyethylene glycol (PEG) to prevent recurrence.
 
-> Current practice (not the book): Trial conservative care 48–72 hours. Then give neostigmine 2 mg intravenously over 3–5 minutes with monitoring and atropine. Refer surgically for cecum >12 cm, ischemia, peritonitis, or perforation.
+> Current practice (not the book): Trial conservative care 48–72 hours. Then give neostigmine 2 mg intravenously over 3–5 minutes with monitoring and atropine. Refer surgically for cecum >12 cm, ischemia, peritonitis, or perforation — ASGE guideline.
 
 Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic colon, and hypokalemia. **Stercoral perforation** causes sudden pain from pressure necrosis requiring immediate surgery. In 700 colon ischemia cases, constipating drugs were the leading risk factor. They appeared in one in three cases versus one in nine controls.
 
-> Current practice (not the book): Perform elective sigmoid colectomy during index admission or soon after detorsion. Recurrence reaches 86% with high mortality.
+> Current practice (not the book): Perform elective sigmoid colectomy during index admission or soon after detorsion — ASGE guideline; WSES consensus. Recurrence reaches 86% with high mortality.
 
 ### Exam traps
 
@@ -283,7 +283,7 @@ no: Perform endoscopic decompression if dilatation persists (p. 1362)
 After initial resolution: give PEG to reduce recurrence (p. 1362)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1356">Hazzard p. 1356</a>, <a href="?chapter=87#p1361">p. 1361–1363</a>, <a href="?chapter=87#p1365">p. 1365</a>, <a href="?chapter=87#p1376">p. 1376–1377</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310–1311</a>; <a href="?chapter=87#book-table-87-3">Table 87-3</a>; ASGE guideline on acute colonic pseudo-obstruction and volvulus (Naveed et al., <em>Gastrointest Endosc</em> 2020); WSES sigmoid volvulus consensus (PMC10186802, 2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-811bbe2e4f19b983c1f44c2d,mcq-98debcd301b2d91929e937da,mcq-e4acb3e9acd387f3ab55774a,mcq-4aa2c99dfcccf398fd3aa8c9,mcq-9569f2b9b5070fcbd3eb7175">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
 
 ## Evaluation
@@ -339,7 +339,7 @@ Order a plain abdominal radiograph when findings conflict or therapy fails. It e
 
 Trial fiber with or without laxatives before specialized physiology testing. For refractory outlet delay or post-disimpaction formed-stool incontinence, order **anorectal manometry and balloon expulsion** first. Endoanal ultrasound checks sphincter integrity. Hazzard lists normal balloon expulsion as 1 to 5 minutes; abnormal results indicate a defecatory disorder suited to biofeedback.
 
-> Current practice (not the book): Unaided balloon expulsion normally finishes within 1 minute. Expulsion over 60 seconds plus an abnormal rectoanal pressure difference best identifies an evacuation disorder.
+> Current practice (not the book): Unaided balloon expulsion normally finishes within 1 minute. Expulsion over 60 seconds plus an abnormal rectoanal pressure difference best identifies an evacuation disorder — Harrison's Principles of Internal Medicine.
 
 Order barium, scintigraphic, or magnetic resonance (MR) defecography for inconclusive manometry or suspected structural disease. It detects prolapse, rectocele, intussusception, or solitary rectal ulcer. If manometry is normal, measure transit via 48-hour scintigraphy, wireless capsule, or the **Hinton radiopaque-marker study**. Normal marker transit leaves ≤5 of 24 markers on day 5, and delayed transit never excludes an evacuation disorder.
 
@@ -353,7 +353,7 @@ Age, dementia, stroke, and tricyclics can impair bowel cleansing. Split-dose pre
 
 Never skip a digital rectal examination in dementia with apparent diarrhea. Always remember that an empty rectum never excludes proximal colonic loading.
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1363">Hazzard p. 1363–1368</a>; <a href="?chapter=87#book-table-87-6">Table 87-6</a>; <a href="?chapter=87#book-figure-87-3">Figure 87-3</a>; <a href="?chapter=87#book-figure-87-4">Figure 87-4</a>; <a href="?chapter=87#book-figure-87-5">Figure 87-5</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1363">Hazzard p. 1363–1368</a>; <a href="?chapter=87#book-table-87-6">Table 87-6</a>; <a href="?chapter=87#book-figure-87-3">Figure 87-3</a>; <a href="?chapter=87#book-figure-87-4">Figure 87-4</a>; <a href="?chapter=87#book-figure-87-5">Figure 87-5</a>; Harrison 22e (2025), p. 313</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9569f2b9b5070fcbd3eb7175">Asked 1x · 2020</a></p>
 
 ## Nonpharmacologic management
@@ -366,7 +366,7 @@ Written booklets improved stroke bowel function at 6 months. A community whole-g
 
 Gradually raise **dietary fiber** to 20 to 35 g/day. Start at 3 to 4 g/day across meals to limit bloating. In a review of 6 RCTs (4 of soluble, 2 of insoluble fiber), soluble fiber improved global symptoms. Mixed fiber matched psyllium with less gas.
 
-> Current practice (not the book): Fiber supplementation carries a conditional recommendation. Psyllium is the only clearly effective supplement when taken with adequate fluid.
+> Current practice (not the book): Fiber supplementation carries a conditional recommendation. Psyllium is the only clearly effective supplement when taken with adequate fluid — AGA/ACG chronic idiopathic constipation guideline.
 
 ### Food choices, fluids, and physical stimulation
 
@@ -409,7 +409,7 @@ EMG biofeedback (6–12 months) | 80% | p. 1371
 Laxative control (6–12 months) | 22% | p. 1371
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1366">Hazzard p. 1366–1371</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-8">Table 87-8</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1366">Hazzard p. 1366–1371</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-8">Table 87-8</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656)</p>
 
 ## Pharmacologic management and stepwise regimens
 
@@ -447,7 +447,7 @@ Polyethylene glycol needs no bacterial activation. It resolved impaction in 89% 
 
 Oral mineral oil lubricates stool. However, it risks **lipoid pneumonia** on aspiration and fat-soluble vitamin loss.
 
-> Current practice (not the book): Use polyethylene glycol early with or after fiber. Reserve bisacodyl or sodium picosulfate for rescue under 4 weeks. Avoid oral mineral oil in older adults.
+> Current practice (not the book): Use polyethylene glycol early with or after fiber. Reserve bisacodyl or sodium picosulfate for rescue under 4 weeks — AGA/ACG chronic idiopathic constipation guideline. Avoid oral mineral oil in older adults — AGS Beers Criteria.
 
 ### Rectal disimpaction and enemas
 
@@ -477,7 +477,7 @@ Recommended options include naldemedine (52% vs 35%, RR 1.51), naloxegol (42% vs
 | Naldemedine / naloxegol | PAMORAs for opioid constipation | RR 1.51 (52% vs 35%) / RR 1.43 (42% vs 29%) |
 | Methylnaltrexone | PAMORA for opioid constipation | Option for refractory opioid-induced constipation |
 
-> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone. Reserve alvimopan for postoperative ileus.
+> Current practice (not the book): For laxative-refractory opioid-induced constipation, recommend naldemedine or naloxegol and suggest methylnaltrexone — AGA opioid-induced constipation guideline. Reserve alvimopan for postoperative ileus — FDA alvimopan label.
 
 ### Stepwise treatment regimens
 
@@ -522,7 +522,7 @@ Table 87-9 (pp. 1373–1374): dose, side effects, onset and mechanism of every l
 
 *[sic — Table 87-9 prints 'hyperkalemia' for bisacodyl adverse effects (laxative abuse causes hypokalemia) and lists suppository onset for oral tablets (p. 1373). It calls sorbitol a 'nonabsorbable disaccharide' and files glycerin under 'Stimulant' (p. 1373). Its polyethylene glycol dose and onset are those of a lavage solution.]* [p. 1373]
 
-<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a></p>
+<p class="section-sources">Sources: <a href="?chapter=87#p1372">Hazzard p. 1372–1380</a>, <a href="?chapter=87#p1355">p. 1355</a>, <a href="?chapter=87#p1367">p. 1367–1368</a>; <a href="?chapter=87#book-table-87-7">Table 87-7</a>; <a href="?chapter=87#book-table-87-9">Table 87-9</a>; <a href="?chapter=87#book-table-87-10">Table 87-10</a>; <a href="?chapter=87#book-table-87-11">Table 87-11</a>; <a href="?chapter=87#book-figure-87-6">Figure 87-6</a>; AGA/ACG chronic idiopathic constipation guideline (2023, PMC10542656); AGS Beers Criteria (2023); AGA opioid-induced constipation guideline (2019); FDA alvimopan label</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ae66d685bd288df1e1dae42,mcq-0b3a1e91eb40ee076419243b,mcq-0b0784b75b4373eb612a632d,mcq-a7ce378a3066d828eaecb394">Asked 4x · 2024, 2023, 2021</a></p>
 
 ## Book quirks

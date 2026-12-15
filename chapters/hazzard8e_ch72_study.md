@@ -193,7 +193,7 @@ yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) 
 no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
 ```
 
-> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework titrates sedatives in steps. It uses midazolam (or lorazepam), then levomepromazine (or chlorpromazine), then propofol, sets no life-expectancy cutoff, and decides hydration separately from sedation. — Surges, Brunsch et al., Palliative Medicine, 2024.
+> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework titrates sedatives in steps. It uses midazolam (or lorazepam), then levomepromazine (or chlorpromazine), then propofol, sets no life-expectancy cutoff, and decides hydration separately from sedation; in Israel, Ministry of Health guidance limits palliative sedation to a dying patient under the Dying Patient Act, where hydration follows statutory limits — Surges, Brunsch et al., Palliative Medicine; Ministry of Health Circular.
 
 The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions suggest palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
 
@@ -207,7 +207,7 @@ A patient asking about PAD invites exploring unbearable suffering and fears of d
 
 <div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a></p>
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a>; Surges, Brunsch et al., <em>Palliative Medicine</em>, 2024; Israel Ministry of Health Circular 04/2015 (palliative sedation); Dying Patient Act, 2005, ss. 16(ב), 17</p>
 
 ## Balancing autonomy with safety: driving, firearms, and long-term care
 
