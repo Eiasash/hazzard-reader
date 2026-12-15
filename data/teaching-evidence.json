@@ -27464,12 +27464,6 @@
       "sha256": "66ee7e84dad97ac0d2a1567b5a51e6c4c6d6cba4e95a30d85e097920519d01f4",
       "source": "Harrison 22e"
     },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/trap@02c3894cb3fcc2d79ff89c56b15931187a25e7be260bb1b1e583fa67c0ab2c68": {
-      "firstSix": "As with other forms of AKI",
-      "locator": "p. 2377",
-      "sha256": "1787b798227a8a5a6b3f0dde5f66a1f138a7ce4fe495f712f9eed7ef1f843aec",
-      "source": "Harrison 22e"
-    },
     "question/mcq-f2767b550997768d287f7738/opening@af0ba3f06fc51335de049b34b4318e804cf550c4a06b5b84ce6bca5b031e6f7d": {
       "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
       "locator": "p. 697",
@@ -27691,12 +27685,6 @@
       "locator": "p. 149",
       "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
       "source": "Harrison 22e"
-    },
-    "study/27s/sentence/a27857d643e794976922@a27857d643e794976922f519a45038d2d048517b7df52cef9f1199a8cf63a462": {
-      "firstSix": "Currently it is recommended that renin",
-      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
-      "sha256": "f8b7ac804ebae1c0369242271d27f28a57be71afb557183c95153315f679e422",
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml"
     },
     "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
       "firstSix": "For women with evidence of functional",
