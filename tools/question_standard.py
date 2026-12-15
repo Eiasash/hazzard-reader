@@ -258,6 +258,39 @@ def stem_rules(stem):
     return faults
 
 
+CLAUSE_BREAK = re.compile(
+    r"(?:;|,(?!\d{3}\b))\s*(?:and\s+)?|\s*\+\s*|\s+(?:and|with|plus|despite|alongside|to|for|over)\s+| ו-"
+)
+
+
+def converges(options, key):
+    """Only one option combines the most frequent value in every parallel slot."""
+    rows = [CLAUSE_BREAK.split(" ".join(t.casefold().split()).rstrip(".")) for t in options]
+    if len(rows[key]) < 2 or any(len(row) != len(rows[key]) for row in rows):
+        return False
+    candidates = set(range(len(rows)))
+    varying = 0
+    for column in zip(*rows):
+        # A long repeated phrase may lose a leading modifier in one choice.
+        # Keep short values, negations and numerical cutoffs distinct.
+        values = []
+        for phrase in column:
+            first, _, rest = phrase.partition(" ")
+            if (rest in column and len(rest.split()) >= 4 and first.isalpha()
+                    and first not in {"no", "not", "without", "never", "avoid", "stop"}):
+                phrase = rest
+            values.append(phrase)
+        counts = Counter(values)
+        if len(counts) == 1:
+            continue
+        varying += 1
+        (mode, n), (_, runner_up) = counts.most_common(2)
+        if n == runner_up or values[key] != mode:
+            return False
+        candidates.intersection_update(i for i, v in enumerate(values) if v == mode)
+    return varying >= 2 and candidates == {key}
+
+
 def choice_rules(q):
     stem, opts, key = q["q"], q["o"], q["c"]
     faults = set()
@@ -281,14 +314,8 @@ def choice_rules(q):
     similar = [CONTRAST.sub("#", t.casefold()).strip() for t in opts]
     if any("#" in t and similar.count(t) > 1 for t in similar):
         faults.add("choices.pair")
-    # Parallel clauses that all recur most often can reveal the key by convergence.
-    parts = [{v.strip().lower() for v in re.split(r",|;| and |\+| with | ו-", t)
-              if len(v.strip()) >= 4} for t in opts]
-    if len(parts[key]) > 1 and sum(len(ps) > 1 for ps in parts) >= 3:
-        counts = Counter(v for ps in parts for v in ps)
-        top = max(counts.values())
-        if top > 1 and all(counts[v] == top for v in parts[key]):
-            faults.add("choices.convergence")
+    if converges(opts, key):
+        faults.add("choices.convergence")
     article = re.search(r"\b(a|an)\s*\??$", stem, re.I)
     if article:
         fits = [bool(re.match("[aeiou]", t.strip(), re.I)) == (article[1].lower() == "an") for t in opts]
@@ -643,7 +670,10 @@ def item_rules(q, reference=None, *, revision=True):
         if (language(material) == "he") != (source_language(q, reference) == "he"):
             rules.add("stem.language")
         # Published review items remain in the format check but outside the case rewrite.
-        if not published(q):
+        if published(q):
+            if converges(q["o"], q["c"]):
+                rules.add("choices.convergence")
+        else:
             rules.update(stem_rules(q["q"]))
             rules.update(choice_rules(q))
     return rules
@@ -887,6 +917,8 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
                 issues.append(f"{qid}: official question changed {sorted(protected)}")
         if q.get("retired"):
             continue
+        if q["kind"] == "practice":
+            edited[qid].add("choices.convergence")
         if fields & EXPLANATION:
             edited[qid].add("explanation")
         if q["kind"] == "practice" and (fields & WORDING or former.get("retired")):
@@ -903,7 +935,7 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
                 issues.append(f"{qid}: unsupported practice chapter change")
     for rule, ids in observed.items():
         for qid in set(edited).intersection(ids):
-            if rule.split(".", 1)[0] in edited[qid]:
+            if rule in edited[qid] or rule.split(".", 1)[0] in edited[qid]:
                 issues.append(f"{qid}: revised field still fails {rule}")
     for name, group in [("release", revised), *groups(revised).items()]:
         for rule in sorted(aggregate_rules(group, chapter=False)):
@@ -977,6 +1009,13 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     if previous is None:
         previous = observed if old == bank and old_refs == refs else scan(old, old_refs, previous=old)
     previous = pending_map(previous)
+    # Install the stricter rule from the trusted bank only. Once cleared,
+    # a clean base cannot grant a new or reintroduced item an exception.
+    installing = "choices.convergence" in observed and "choices.convergence" not in previous
+    if installing:
+        previous["choices.convergence"] = sorted(
+            q["id"] for q in old if q["kind"] == "practice" and not q.get("retired")
+            and converges(q["o"], q["c"]))
     issues.extend(difference(observed, previous, "new violation of"))
     if write_pending:
         if not issues:
@@ -984,6 +1023,11 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
                                         encoding="utf-8", newline="\n")
         return issues
     saved = pending_map(read_json(root / PENDING))
+    # The previous checker rejects a new pending rule in the installation
+    # PR. Allow its omission until the first --write-pending materializes it.
+    # The comparison above still rejects every new violation.
+    if installing and "choices.convergence" not in saved:
+        saved["choices.convergence"] = observed["choices.convergence"]
     issues.extend(difference(observed, saved, "unlisted violation of"))
     issues.extend(difference(saved, observed, "remove resolved or unrecognized pending entry for"))
     return issues
