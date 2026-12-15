@@ -10916,7 +10916,7 @@
     "id": "ch44-study-recall-11",
     "chapter": "44",
     "front": "How do NREM parasomnias differ from RBD, and how is bright light timed in circadian phase disorders?",
-    "back": "NREM occurs early-night without recall; morning light advances, evening light delays circadian phase; late-life NREM is rare unless Z-drug–triggered and hard to arouse. (p. 655)",
+    "back": "NREM parasomnias occur early-night without recall and are rare in late life unless Z-drug–triggered, leaving patients hard to arouse [p. 655]. Morning bright light advances, while evening light delays circadian phase [p. 657].",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-11"
@@ -10955,7 +10955,7 @@
     "id": "ch44-study-recall-14",
     "chapter": "44",
     "front": "How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?",
-    "back": "Gradual taper with CBT-I; low-dose doxepin (≤6 mg), orexin antagonists, or ramelteon if CBT-I fails, avoiding abrupt withdrawal and Z-drug/benzodiazepine falls or delirium. (p. 659)",
+    "back": "Gradual taper with CBT-I avoids abrupt withdrawal and Z-drug or benzodiazepine falls and delirium [p. 659]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [p. 660]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [p. 661].",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-14"
@@ -11567,7 +11567,7 @@
     "id": "ch58-study-recall-1",
     "chapter": "58",
     "front": "What are the characteristic EEG finding and neurotransmitter changes in delirium?",
-    "back": "Generalized slowing of cortical background (alpha) activity with elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin from global functional derangement. (p. 880)",
+    "back": "Generalized slowing of cortical background (alpha) activity occurs on EEG [p. 880]. Neurotransmitter abnormalities involve elevated dopamine, reduced acetylcholine (or imbalance), and increased or decreased serotonin [p. 881].",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-1"
@@ -12802,7 +12802,7 @@
     "id": "ch99-study-recall-7",
     "chapter": "99",
     "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
-    "back": "Lifestyle outperformed metformin after 60: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (p. 1565)",
+    "back": "Lifestyle outperformed metformin in older adults: achieving 5%–7% weight loss reduced diabetes progression [p. 1565]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo, boosting insulin sensitivity [p. 1566].",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-7"
@@ -12828,7 +12828,7 @@
     "id": "ch99-study-recall-9",
     "chapter": "99",
     "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
-    "back": "Statins benefit within 1–2 years (2.5y, ADA 2026) unless end-stage; BP target tightened from <140/90 to <130/80 mm Hg when safe, reducing vascular events. (p. 1571)",
+    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. Hazzard targets BP <140/90 mm Hg in most older adults [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-9"
@@ -17410,7 +17410,7 @@
     "id": "ch82-study-recall-1",
     "chapter": "82",
     "front": "How do human kidneys differ from rat kidneys in mass changes with age, and which anatomic region loses the most volume?",
-    "back": "Human kidneys lose cortical mass after the fourth decade; rat kidneys grow lifelong, because volume loss relatively spares the medulla. (p. 1267)",
+    "back": "Rat kidneys gain weight lifelong, while human kidney mass peaks in the fourth decade and declines thereafter [p. 1267]. Most of the human decrease in weight and volume occurs in the cortex, with relative sparing of the medulla [p. 1271].",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-1"
@@ -17449,7 +17449,7 @@
     "id": "ch82-study-recall-4",
     "chapter": "82",
     "front": "What is the main geriatric limitation of the original MDRD formula, and how does current guidance estimate GFR in frail or sarcopenic older adults?",
-    "back": "Original MDRD (ages 18–70) excluded frail older adults; use eGFRcr-cys or measured GFR in sarcopenia because creatinine-only eGFR is inaccurate for dosing. (pp. 1268–1269)",
+    "back": "Original MDRD was derived in volunteers aged 18–70. It has never been validated in very old or frail populations [p. 1268]. Cystatin C circumvents falling creatinine production with age [p. 1269]. A 24-hour urine creatinine clearance gives the most reliable results in older or frail patients [p. 1269]. KDIGO guidance supports combined creatinine–cystatin C eGFR or measured GFR when creatinine-only eGFR is inaccurate for dosing.",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-4"
@@ -17514,7 +17514,7 @@
     "id": "ch82-study-recall-9",
     "chapter": "82",
     "front": "What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?",
-    "back": "K <3.5 mEq/L; weakness, ileus, arrhythmias, flat T, ST depression, U waves, urine K >40 mEq/L; replete magnesium because hypomagnesemia prevents correction. (p. 1270)",
+    "back": "K <3.5 mEq/L defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [p. 1270]. Spot urine K >40 mEq/L suggests excessive renal losses [p. 1270]. Harrison notes ECG changes including broad flat T waves, ST depression, QT prolongation, and prominent U waves [pp. 356, 1874]. Hypomagnesemia frequently accompanies hypokalemia [p. 1270], and Harrison notes hypomagnesemic patients are refractory to K replacement without Mg repletion [p. 356].",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-9"
@@ -17553,7 +17553,7 @@
     "id": "ch82-study-recall-12",
     "chapter": "82",
     "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
-    "back": "Calcium stabilizes myocardium transiently without lowering K; loop diuretics, patiromer, SZC, and dialysis remove it, whereas insulin and β-agonists only shift potassium intracellularly. (p. 1271)",
+    "back": "Calcium stabilizes myocardium transiently without lowering K, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [p. 1271]. Patiromer and sodium zirconium cyclosilicate are potassium binders noted in Ham's.",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-12"
@@ -17566,7 +17566,7 @@
     "id": "ch82-study-recall-13",
     "chapter": "82",
     "front": "What drives age-related glomerulosclerosis microscopically, how do tubules and arterioles adapt, and why are older kidneys prone to emboli?",
-    "back": "Nondividing podocytes detach, causing glomerulosclerosis; tubules hypertrophy with diverticula, shunts preserve medullary flow, and one-fifth of cardiac output brings high embolic exposure. (p. 1272)",
+    "back": "Nondividing podocytes detach, causing glomerulosclerosis, while tubules hypertrophy with diverticula and shunts preserve medullary flow [p. 1272]. Because one-fifth of circulating volume passes through the kidney each minute, embolic exposure is high [p. 1273].",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-13"
@@ -17592,7 +17592,7 @@
     "id": "ch82-study-recall-15",
     "chapter": "82",
     "front": "What mortality and cardiovascular risks accompany dialysis, what are the key pillars of kidney protection, and how do older-donor kidneys compare with staying on dialysis?",
-    "back": "Dialysis carries 4–5× mortality, 10× CV risk; use SBP <120 mm Hg, RAAS, SGLT2i, finerenone to preserve function; older-donor transplants beat dialysis. (p. 1275)",
+    "back": "Dialysis carries four to five times the mortality and 10 times the CV risk [p. 1275]. Preserve kidney function with systolic BP <120 mm Hg [p. 1275]. Add an ACE inhibitor or ARB, and an SGLT2 inhibitor in diabetic kidney disease [p. 1275]. Finerenone also confers renal protection in diabetic kidney disease (KDIGO / Ham's). Older-donor kidney transplants still outperform staying on dialysis [p. 1275].",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-15"
@@ -18880,14 +18880,14 @@
     "id": "ch8-study-15",
     "chapter": "8",
     "front": "In which two settings is the evidence for Comprehensive Geriatric Assessment (CGA) strongest?",
-    "back": "Inpatient geriatric units and preventive home assessments (units: home RR 1.06, nursing-home RR 0.80, 3–12 mo; low-risk exams cut decline, mortality ages 73–78). (p. 130)",
+    "back": "Inpatient geriatric units and preventive home assessments show the best evidence for comprehensive geriatric assessment [p. 118]. Inpatient units improve living at home (RR 1.06) and lower nursing-home admission (RR 0.80) at 3 to 12 months [p. 130]. Home assessments target patients at low rather than high risk of nursing-home admission [p. 131]. Home assessments consistently reduce functional decline (with clinical exam) and overall mortality among younger patients (73–78 years) [p. 131].",
     "questionIds": [],
     "recallKeys": [
       "8s:15"
     ],
     "fromRecall": true,
-    "anchor": "p130",
-    "page": 130
+    "anchor": "p118",
+    "page": 118
   },
   {
     "id": "ch9-study-5",
@@ -25570,7 +25570,7 @@
     "id": "ch7-study-11",
     "chapter": "7",
     "front": "What communication adaptations and six multiethnic barriers affect shared decision making and advance care planning in older adults?",
-    "back": "Quiet, well-lit, unhurried multiple visits; six barriers: financial, doctor behavior, communication chasm, family beliefs, health system, cultural/religious; never assume group identity predicts wishes. (p. 113)",
+    "back": "Quiet, well-lit, unhurried setting across multiple encounters [p. 113]. Multiethnic end-of-life care barriers include finance/health insurance, doctor behaviors, communication chasm, and family beliefs/behaviors [p. 114]. Health system and cultural/religious barriers complete the six multiethnic barriers, and clinicians should never assume group identity predicts individual wishes [p. 115].",
     "questionIds": [],
     "recallKeys": [
       "7s:11"
@@ -28314,7 +28314,7 @@
     "id": "ch56-study-14",
     "chapter": "56",
     "front": "What brain-protective role does the chapter give intellectual and outdoor activities?",
-    "back": "They stimulate neurogenesis, synaptic plasticity, and brain capacity, supporting brain function directly rather than merely relieving loneliness. (pp. 848–849)",
+    "back": "They stimulate neurogenesis, synaptic plasticity, and brain capacity [p. 848].",
     "questionIds": [],
     "recallKeys": [
       "56s:14"
