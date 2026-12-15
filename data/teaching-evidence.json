@@ -16284,12 +16284,6 @@
       "sha256": "cb88775512f7fffbfb38a40059fb5dd41026d3bd11f3bb2c5a66ae67c614df3b",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch99-study-recall-7@c61acd5c797ee5b1690c7fc5882680e79c51904f2cb17dcce0d91d28599c0109": {
-      "firstSix": "The benefit of lifestyle intervention appears",
-      "locator": "p. 1566",
-      "sha256": "db4045b43dd117887aebe2017574b12861763ca3d189df36dc5a1df5af237c0d",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch99-study-recall-7@dbd23bc6e894ce3a56b86a7c98479aee441886f8fbb8cdf1fabbc18a33b5f6e7": {
       "firstSix": "The benefit of lifestyle intervention appears",
       "locator": "p. 1566",
@@ -16373,12 +16367,6 @@
       "locator": "PDF p. 4",
       "sha256": "c34cc2ced67b389d5b633c2893ec556909a5637bf3c75a374dc1c1bb05c033cc",
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf"
-    },
-    "study/99s/sentence/9bbb1b1b97caddee6395@9bbb1b1b97caddee6395c8029a62f6fc88a1561f57dcf3854661dce4e3a8ba64": {
-      "firstSix": "Offer a choice of amitriptyline duloxetine",
-      "locator": "section: 1.1.8",
-      "sha256": "5a41f095205b93334386fec81103a42baca53634bd3dafcef07c02f31126ca07",
-      "source": "guidelines/NICE-CG173-neuropathic-pain-recommendations.html"
     },
     "study/H18s/row/430235678cc0ca01ef2d@430235678cc0ca01ef2ddb5a4a96d4bc4a0df3119a89945e7dc2c9926a85c013": {
       "firstSix": "TABLE 18-4 Red Flag Symptoms and",
@@ -16566,12 +16554,6 @@
       "sha256": "94a6790750ec892fa779fee5eeae6fe277ba82e1548212a319703014baec73d1",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch49-study-recall-3@a858aa4383bb61be5825c19328603ca28046c92b1d00e53bc38faeb272a0fe19": {
-      "firstSix": "The Short Physical Performance Battery SPPB",
-      "locator": "p. 735",
-      "sha256": "f3d0e16a91d01d4f6466f1c645e0d8ae9ff42ea8470e41a8aaa2415cad64590d",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-3@d1cf889f39df341ddf000163074641f900c1d7999bb4d7e552c85d2f0ab3b8c6": {
       "firstSix": "The recommended first parameter to be",
       "locator": "p. 734",
@@ -16620,28 +16602,10 @@
       "sha256": "3afb446f73250ee1ad91874e6a817a95207179835e6d173d161ecd087f373665",
       "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt"
     },
-    "flashcard/ch53-study-recall-11@87fe09f86936ed362a98b262e9075c62e9cf34900e6b1d33bf2ba699d4192eff": {
-      "firstSix": "In this randomized double-blind placebo-controlled trial",
-      "locator": "section: METHODS",
-      "sha256": "345a3e99d4e27780b5cc401455c15817ad450329850fc32c501a2641fc821466",
-      "source": "guidelines/PubMed-17878149-Lyles-2007-NEJM-HORIZON-RFT-zoledronic-acid-after-hip-fracture-abstract.txt"
-    },
     "flashcard/ch53-study-recall-1@515dacc40549e172a48aa361281f095ce4e39f540a0cba54b71a97ef89f72e3c": {
       "firstSix": "the fracture itself is responsible for",
       "locator": "p. 794",
       "sha256": "dd094d2f5cac79c5d115a297733fc02420893cb03bad59af95d5b8120c044fe5",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch53-study-recall-1@a317ee5fa7b05cc62efa0077057388fea4a6863f33061aa1aed301da54cc9f75": {
-      "firstSix": "Epidemiological data from studies of women",
-      "locator": "p. 794",
-      "sha256": "5c13b89566828fd4f9a68fd281c3a1f0760134c5e9f4e8d2186f37248b5b23bf",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch53-study-recall-1@d6b6e53bd5fc7548c001d7e51bb640c73e357dc88ab5836a603f2f4ed8e45765": {
-      "firstSix": "Key Clinical Points Among those who",
-      "locator": "p. 793",
-      "sha256": "549d5953c2b1a95ff3e8f34e82f3a3961c9642caf698c2ff3e4648f3213bf542",
       "source": "Hazzard 8e"
     },
     "flashcard/ch53-study-recall-4@3d11cac6e4dd6ad44cbc84c727f407b349dccdfa87c40b6f1a088785344692aa": {
@@ -18564,12 +18528,6 @@
       "firstSix": "First-line suppository use is with glycerin",
       "sha256": "70b10913996866af168e279ec6b89d086067200074ffe80af2c6cc39d0b696f3"
     },
-    "flashcard/ch87-study-recall-15@badce1c7b9013e00f7a87b95df2a6ee68c8c0d6dad31b7784889c27d369c34eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1378",
-      "firstSix": "Four RCTs demonstrated that naldemedine increased",
-      "sha256": "22deb8a808dfc41bba5957c8c39a2a07a30beeb04e5c6945f946d24879dfb9b3"
-    },
     "flashcard/ch87-study-recall-15@d62197ff6457dcd6d636dd49ca437a9d273d46a3b61b8f1e7ce396d34682aa89": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
@@ -18737,12 +18695,6 @@
       "locator": "p. 1357",
       "firstSix": "This is caused by paradoxical contraction",
       "sha256": "58e3f84e58ced8e0b340c4b08a81bd93754b67f98acf2def26ddf75ab988a734"
-    },
-    "study/87s/sentence/656b843eb817895781a3@656b843eb817895781a36d3d683031cb45c0104939e5469d56bd93979514b603": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
     },
     "study/87s/sentence/eaed3fe50875da402a1b@eaed3fe50875da402a1b06e9d3b0a551960a1e692265d051925212b66c4eda3d": {
       "source": "Hazzard 8e",
@@ -18942,18 +18894,6 @@
       "firstSix": "Vertical orientation preferred over horizontal Visual",
       "sha256": "2c8fa21dcca2f0e56319b450d5b0e08afa78b2344e9a6b5c136bf7929ab40622"
     },
-    "flashcard/ch68-study-recall-5@cdac016fa82526249ae9039ba5e0096759f2a4ca84d74176edf5601bc95dc075": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1048",
-      "firstSix": "The Pain Assessment in Advanced Dementia",
-      "sha256": "fb6d31c9e217d4efac35cccbde8001c5e29939a73c2742a9ac87e48c88e1e27b"
-    },
-    "flashcard/ch68-study-recall-9@4ca6198911fe484982cd35c27bd68010a797d078272be33a5dba10c34400c775": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1065",
-      "firstSix": "In addition patients with either a",
-      "sha256": "98f9714c0b03e944b8ad50e1130ebd0a5a14ad9b58c76dca2631eaffd3c050f9"
-    },
     "flashcard/ch68-study-recall-9@6c8114db58994a2ef6e037715d9af356fd1189726c0ad37d2c6fbec0a229d939": {
       "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
       "locator": "section: Abstract",
@@ -19068,12 +19008,6 @@
       "firstSix": "Requires visual acuity Faces Pain Scale-revised",
       "sha256": "af6270acfe54ad7f6171419cfcc1e5c4132d4039302987337efd3e80a73dc8e4"
     },
-    "study/68s/sentence/1ce53bd5b60eb26d5cf7@1ce53bd5b60eb26d5cf74bec35dc4d8eb9d6a524e2a0f77ad5ac25b9df5a455c": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.4.10",
-      "firstSix": "Explain to the person that these",
-      "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f"
-    },
     "study/68s/sentence/2057266763dd055bebe2@2057266763dd055bebe2bd287df3bd010d028a02e5936cba130aaf7294ebb9ee": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 5",
@@ -19085,12 +19019,6 @@
       "locator": "section: TABLE 4",
       "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
       "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
-    "study/68s/sentence/57cf1ba15852e3926818@57cf1ba15852e3926818ab6d9f874b102cd088e83fda93627e8f2c0f90d10f81": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
     },
     "study/68s/sentence/8dc6d47fad51dd87f6ce@8dc6d47fad51dd87f6cefe64de5e3e830cf93b2c9098f567c04f6a459d508aed": {
       "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
@@ -19356,18 +19284,6 @@
       "firstSix": "For nonambulatory patients assessments should focus",
       "sha256": "d77e4eaa6a9ddf00bfec7f9ee9a1921a43af54a91833172ca1e7112a2374e909"
     },
-    "flashcard/ch55-study-recall-10@1057fbfcd756bb91fc45a1031157a8891acf307b83d98b4fb6698e0778276da5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 827",
-      "firstSix": "Removable arm rests and foot rests",
-      "sha256": "23b624e177b4473f82414e8ec15b591b7e6f4155534f8283f9a0f1d37998a8ad"
-    },
-    "flashcard/ch55-study-recall-10@e0a0148b92cb854ed59ceef43f4667cde0bf04c9e81a1b36e65e026b4c38a03f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
-      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
-    },
     "flashcard/ch55-study-recall-6@5379b38fa4ca20a300912738ca1ff71b6f876dd2b5c2bf58afaaace610e2b21d": {
       "source": "Hazzard 8e",
       "locator": "p. 826",
@@ -19385,12 +19301,6 @@
       "locator": "p. 825",
       "firstSix": "Reaching overhead requires 120 to 150",
       "sha256": "5229fcd23c9118d4ca97c786419f85dc483ed18505a9b21017341d9aaa16a0da"
-    },
-    "flashcard/ch55-study-recall-9@6d063b6235cae4fb9f2130b13993747c8a93fae22f607a1ef74c1f73549c4a56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 828",
-      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
-      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
     },
     "flashcard/ch55-study-recall-9@f0a6686293b24ea10be5c839ab0b4c83d2567b4bfc3f88c60bdd204710d32267": {
       "source": "Hazzard 8e",
@@ -23797,12 +23707,6 @@
       "sha256": "784c83e57fe435e3b773b65cd1c5d38a6f730f6d6072fd143537207f840d1f73",
       "source": "Hazzard 8e"
     },
-    "study/81s/sentence/5b89b3d59daf220b3b2a@5b89b3d59daf220b3b2a5988fde66d18c2574ef33b84ab8996d1fd4ce21beb4f": {
-      "firstSix": "This should not deter practitioners from",
-      "locator": "p. 2259",
-      "sha256": "fd2fa0e93452922a370cc7d09a931742fd337482a81996a7faf411768bc211d0",
-      "source": "Harrison 22e"
-    },
     "study/81s/sentence/9a6f6ba7718584fc9c75@9a6f6ba7718584fc9c75fd20a206edf282134cd56eedf172c2ab74ab624551c2": {
       "firstSix": "Anorexia 67 Dietary counseling food fortification",
       "locator": "p. 1263",
@@ -23911,12 +23815,6 @@
       "firstSix": "Further investigations with a bone scan",
       "sha256": "75b50ba8c9eb2d5f3f7e8164f076fa22f51d69daa2387d92fb7dc43cb5189ed3"
     },
-    "flashcard/ch51-study-recall-2@fe663e5e83689520ad7177d161897e567f47df2f8a7c32ba14b0c785c7e0dcff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 762",
-      "firstSix": "Osteocytes regulate osteoblastogenesis via two major",
-      "sha256": "6ca61c5766a992f35a794eebf411ad4389f9a6b466e19d565c7ef6903d83e676"
-    },
     "flashcard/ch51-study-recall-2@1436b95076b74ea53340fd35f140a5f6c452757daf25a4859e6902911e01f124": {
       "source": "Hazzard 8e",
       "locator": "p. 764",
@@ -23934,12 +23832,6 @@
       "locator": "PDF p. 15",
       "firstSix": "1.4.2 Apraxias Apraxia is a disorder",
       "sha256": "3d80a51f6f6b22497f42908d86d2a3a90d255b82b98d821be53ce5ac055f072c"
-    },
-    "study/55s/row/5b0ac4b1a1e24f54c443@35d7c237c308a70e1569402e7722361e63bd2bb65c465005a42b6b4280363122": {
-      "firstSix": "2026",
-      "locator": "PDF p. 1",
-      "sha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
-      "source": "subspecialty/2026_key.pdf"
     },
     "study/55s/row/5b0ac4b1a1e24f54c443@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
