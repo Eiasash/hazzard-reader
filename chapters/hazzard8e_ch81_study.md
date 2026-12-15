@@ -286,7 +286,7 @@ Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructi
 
 Annual influenza vaccination cuts exacerbations. At age ≥65, the high-dose quadrivalent vaccine was 24.2% more effective than standard dose.
 
-The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart [p. 165]. Skip *Haemophilus influenzae* type b vaccination for COPD alone.
+The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart [p. 165].
 
 > Current practice (not the book): Israel recommends annual influenza vaccine (standard or high-dose at ≥65). Give one 20-valent conjugate (PCV20) dose to everyone ≥65 and to adults ≥18 with chronic airway disease including COPD. Discuss one respiratory syncytial virus (RSV) vaccine dose from age 60 (≥18 high risk, including COPD); adult RSV vaccines are outside the health basket — Ministry of Health influenza vaccines guide, August 2026; pneumococcal vaccines guide, May 2025; RSV vaccines guide, August 2026; winter preparedness circular 9/2026. GOLD favors PCV20 or PCV21 and one respiratory syncytial virus (RSV) vaccine dose for all adults ≥75 and those 50 to 74 with chronic heart or lung disease — GOLD 2027 Report.
 
@@ -432,7 +432,7 @@ Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. R
 
 ### Oxygen, ventilation, discharge, and COVID-19
 
-Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. Do not withhold oxygen from a hypoxemic patient for fear of CO₂ retention. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
+Titrate oxygen to arterial oxygen saturation (SaO₂) >88% while watching for CO₂ retention. A modest rise in arterial carbon dioxide should not deter giving the oxygen needed to correct hypoxemia. Start NPPV for impending hypercapnic failure (less effective with pneumonia), and use high-flow nasal oxygen post-extubation.
 
 Reserve intubation for severe failure aligned with care goals. Before discharge, arrange essential follow-up and transition steps:
 
@@ -494,7 +494,7 @@ Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measur
 | Symptom (prevalence) | Non-drug and core care | Medications and cautions |
 |---|---|---|
 | Dyspnea (94%) | Fan, cool humid air, pursed-lips breathing, PR, O₂ if hypoxemic, NPPV | Bronchodilators, ICS, titrated systemic opioids if refractory |
-| Anorexia (67%), nausea | Exclude constipation or obstruction, fortify diet | Mirtazapine if depressed, haloperidol after ondansetron/metoclopramide fail |
+| Anorexia (67%), nausea/vomiting | Dietary counseling, food fortification; monitor for underlying cause (such as medications). | Mirtazapine (if depressed) for anorexia; haloperidol for nausea/vomiting. |
 | Pain (54%, text 20%–70%) | Treat musculoskeletal or chest discomfort | Acetaminophen, NSAIDs, or opioids (always add laxative) |
 | Fatigue (68%), constipation (44%) | Pacing, hydration, caregiver support | Prophylactic bowel regimen with any daily opioid |
 | Sleep (40%), mood (>90%) | Cognitive-behavioral therapy, CPAP/nocturnal O₂ | Antidepressants; benzodiazepines and hypnotics only for refractory anxiety or insomnia in advanced disease, after non-drug measures, with close monitoring |
@@ -503,7 +503,7 @@ Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measur
 
 Early trials support oral sustained-release **morphine 10 to 30 mg** for refractory dyspnea in opioid-naive patients. Nebulized morphine equals placebo, while intravenous or subcutaneous dosing replaces oral when swallowing fails. Titrate slowly against CO₂ retention and mortality risk, always pairing daily opioids with a laxative.
 
-For refractory nausea, exclude constipation or obstruction first, then use haloperidol after ondansetron and metoclopramide fail. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
+Haloperidol treats nausea and vomiting in advanced COPD. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 *Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. Reserve them and hypnotics (including Z-drugs: eszopiclone, zaleplon, zolpidem) for refractory anxiety or insomnia in advanced disease, with close monitoring. Prefer cognitive-behavioral therapy and relaxation techniques first.
 
@@ -690,7 +690,7 @@ Past-exam questions linked to this chapter (14):
 
 <details class="study-self-check" data-check-key="81s:recall-16"><summary>Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?</summary>
 
-<strong>Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent)</strong>; falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (<a href="?chapter=81#p1251">pp. 1251, 1253–1254</a>)
+<strong>Local: dysphonia, candidiasis; systemic: skin bruising, cataracts, and falls (from bone/vision loss).</strong> Pneumonia increases 1.2–1.6-fold. Doses above 1000 µg/day fluticasone-equivalent accelerate bone loss. [<a href="?chapter=81#p1251">p. 1251</a>, <a href="?chapter=81#p1253">1253–1254</a>]
 
 </details>
 
