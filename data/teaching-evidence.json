@@ -97642,48 +97642,6 @@
       "sha256": "57271b2e8ba125c38cced04737efc3209ed5477ebc35ab0de462fba55b33fbc0",
       "source": "Hazzard 8e"
     },
-    "question/mcq-f9524b46b1a938ac2f210cf3/opening@0728b761c80e9d72c8c32f2d6e8aa225fb7a33ba17483ce21f7c3364a5819661": {
-      "source": "Hazzard 8e",
-      "locator": "p. 707",
-      "firstSix": "PVR values of less than 100",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/opening@9f55740e30db7e8bc8941fa3e490caa657a8070b655ad8eefc176624e06825b8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/option/2@65cf651fdf07d3264e748ad8cbd02cfbd909a6edec942323de3fec843be4373a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/option/0@7495d4b40b06f0e16ea2b9a6f3484c2aef5e3f698cfbd23ee13504fbed5039f4": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Table 4 Indications for Additional Evaluation",
-      "sha256": "34c1b0aa03f4e75889275fac025f1da3dc00b99822186c25adead027a7a72064"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/trap@0940996fb79aef8243173324ba784d2aec392d8f387e522e231a6b293615c0db": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/option/3@ae6c0dd319081e9bf4bf156309697e829cb4dbca25852efa31f4839795122a50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
-    "question/mcq-f9524b46b1a938ac2f210cf3/option/1@28b58c12dcebcb14de74020d020fd1c3fe92900301705e732f0fb80793d22b74": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
     "question/mcq-d6e5b9f87cb177c3b7771d54/option/0@031dd8a07bb9b82ac5f38c36dde4ce6115d8b184ae1c9657402ede8beb529d37": {
       "firstSix": "Patients undergo weekly 30-minute stimulation sessions",
       "locator": "p. 714",
@@ -97863,48 +97821,6 @@
       "locator": "p. 714",
       "sha256": "e4faf396e70defadb569f36f54121acc6418ac5b8d498a83e7b5ebf3649f871b",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/trap@6bd0d1e330aa02a94d82f5e2112f042e33c28e842d2172a9e9aa6e8318784825": {
-      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
-      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
-      "firstSix": "Fifth measure urine volume UV and",
-      "sha256": "009a526ad2f3e2557d5f67bf09274cea6c04e0e0768d9eca318462167cc881da"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/option/3@713395f453723962c0228d86bea20e94bf78f68e60eb187fc303fa516e57d35c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 707",
-      "firstSix": "Noninvasive measurement of urinary flow rate",
-      "sha256": "5a145210dd84f3f0509b164609dcc9077c38199a1d8519cf4830175045196eda"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/option/1@41ee7dcd6379592969a3108f2b0c0e35e1bf52e35f001c80dfeaa2e78b3008df": {
-      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
-      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
-      "firstSix": "Fifth measure urine volume UV and",
-      "sha256": "009a526ad2f3e2557d5f67bf09274cea6c04e0e0768d9eca318462167cc881da"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/option/2@cc78cbf2d0d7d201251013a7a7a4f5b1406caf4e133d11a781d1b6f7e5ba202c": {
-      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
-      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
-      "firstSix": "Eighth check concomitant electrolyte disorders serum",
-      "sha256": "3040bb3645465988b469c83fd9297a26646369c2c23fe3b61c56738ca7113e34"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/opening@393a7f2b3a4ec303f4e7867b99b1a93119d2e504115acaed3e6c5ab5209ed30c": {
-      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
-      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
-      "firstSix": "Eighth check concomitant electrolyte disorders serum",
-      "sha256": "3040bb3645465988b469c83fd9297a26646369c2c23fe3b61c56738ca7113e34"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/opening@fed0a3c117b2fa86493a3724c355f19d8b681ad3706d3a34f834f8ab1ecb27f1": {
-      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
-      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
-      "firstSix": "Fifth measure urine volume UV and",
-      "sha256": "009a526ad2f3e2557d5f67bf09274cea6c04e0e0768d9eca318462167cc881da"
-    },
-    "question/mcq-09722781a8f941ee67fd502b/option/0@4c4d6775f2cf929b406876d0fa9796b70185d8ed786c03b93f03ba50f1d6ab6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 707",
-      "firstSix": "PVR values of less than 100",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
     },
     "question/mcq-ec3e36817a72912dba9ba902/option/2@3964b41f984261b1063c4306dc01d9fa5f917171ba33c8ab67e5df46a16b394d": {
       "firstSix": "Two or more symptomatic episodes in",
@@ -99310,47 +99226,23 @@
       "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b",
       "source": "Hazzard 8e"
     },
-    "question/mcq-9386b060b5facc28a475ae60/option/0@455fb1097684f6d13c228e402ac34fc5cb4e1932b27c9af0a16803cc15c950ff": {
-      "firstSix": "People with the following conditions should",
-      "locator": "section: 1.2.3",
-      "sha256": "d5aef709c06f10ed60581e737b228494a2f977d4d98a0d46c96bf63ba96af83f",
-      "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html"
-    },
-    "question/mcq-9386b060b5facc28a475ae60/option/1@ea0ee080eb89a755ac63d636f776b4c192ce084b5d953ef39e4b300f26f0b474": {
-      "firstSix": "Anorectal manometry and balloon expulsion should",
-      "locator": "p. 1365",
-      "sha256": "6455820b49d8fc728ec97f4e55b245d1574c6a4baeb81d062e49b51e5a804684",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9386b060b5facc28a475ae60/option/2@bd92ad1c278fcb78958a7ec395c6bf3a5f8d75b0698619b43a0695bc689ff626": {
-      "firstSix": "They may be indicated in patients",
-      "locator": "p. 1365",
-      "sha256": "c5bd18fd5bb4a41639f718299800e6b11c17ba0863d3618b6534f31d4e64c380",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-9386b060b5facc28a475ae60/opening@c44ec5fb6a77b40fea6d55da93d136ab9979e6b3e0118a7f27ed922544c8754f": {
-      "firstSix": "Absence of stool on rectal examination",
+      "source": "Hazzard 8e",
       "locator": "p. 1364",
-      "sha256": "ec5503fd2936fe77925f14ec8be8ee8685f61d763b4ac75a28692dc8fb4dd9f4",
-      "source": "Hazzard 8e"
+      "firstSix": "Absence of stool on rectal examination",
+      "sha256": "ec5503fd2936fe77925f14ec8be8ee8685f61d763b4ac75a28692dc8fb4dd9f4"
     },
     "question/mcq-9386b060b5facc28a475ae60/opening@0b6bf40c40d10b62a7f42d750afdc9547dac6f68180dbd6a122ba83d62d31848": {
-      "firstSix": "However a plain abdominal radiograph is",
+      "source": "Hazzard 8e",
       "locator": "p. 1365",
-      "sha256": "ff277e75757d03f9b19753c397dc02e8c06c8c76945cb3771dd991b200ab53a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9386b060b5facc28a475ae60/option/3@3bf4c96a09cdeb623ad1bd9d35fcd698f7af41c41999fee58ae11679b6e5d20a": {
       "firstSix": "However a plain abdominal radiograph is",
-      "locator": "p. 1365",
-      "sha256": "ff277e75757d03f9b19753c397dc02e8c06c8c76945cb3771dd991b200ab53a3",
-      "source": "Hazzard 8e"
+      "sha256": "ff277e75757d03f9b19753c397dc02e8c06c8c76945cb3771dd991b200ab53a3"
     },
     "question/mcq-9386b060b5facc28a475ae60/trap@2532e682e7486b2ecf7a554f11db4f67e288549c8b66504b938a386d018bf868": {
-      "firstSix": "They may be indicated in patients",
+      "source": "Hazzard 8e",
       "locator": "p. 1365",
-      "sha256": "c5bd18fd5bb4a41639f718299800e6b11c17ba0863d3618b6534f31d4e64c380",
-      "source": "Hazzard 8e"
+      "firstSix": "They may be indicated in patients",
+      "sha256": "c5bd18fd5bb4a41639f718299800e6b11c17ba0863d3618b6534f31d4e64c380"
     },
     "question/mcq-8c3c56d50dcd26f5d657a721/trap@c9de1c8a6bf27a26a31f27d69e21b5fd0396d8ce695ca9e0909f4a91ae288edf": {
       "firstSix": "People with limited mobility who continue",
@@ -100575,54 +100467,6 @@
       "locator": "p. 702",
       "sha256": "72e50c2579c3f1bf017dc8bb9da908e50bec0068440b2fc570541d05151292c3",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@c4e47b89d4e8aab6ab97c431e3b1bd1da92fa22947abb3443f77c3d97e1f6676": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
-      "firstSix": "Theoretically antimuscarinics might decrease bladder strength",
-      "sha256": "953bd114a70df4273b029c44a5a75133c4ff0ccd289c17633a57c01191ef9656"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@e41cb9bb38d3d4f5fa3bab4c22e6a51127e1016b07881fb7db8e4a098a619e12": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
-      "firstSix": "Weak Do not prescribe combination treatment",
-      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/1@e06fab123c5e249f416cd209649ebcb1c7f966bac49092fe5907f8cadad91b9c": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
-      "firstSix": "Weak Do not prescribe combination treatment",
-      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@5fcec90c9111371f78bddf21ee5fd40e8ef1142a40fe2154d3729d09c08a23fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 562",
-      "firstSix": "PVR should be considered in men",
-      "sha256": "16af75e2702ac1edebd5c9837efe7e03bcff911bc2c7deff1656a0a79b4fa56f"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@2a84f91cf2330d357c5272abb46fd60a2687a77733b40eb3c30af667c35060e1": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
-      "firstSix": "Weak Do not prescribe combination treatment",
-      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/trap@65558b35e03bea836658855855a310231967d0862338d462d6feae20e06c6e08": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
-      "firstSix": "Weak Do not prescribe combination treatment",
-      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/2@0b973f1c99cf354d1acd27742bcfb0b13ff8df70c2dcc539739175d10e73bf95": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
-      "firstSix": "Weak Do not prescribe combination treatment",
-      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
-    },
-    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@e3e1669870f73da7dca857a5f6dad7b14fa5e3ec3129f8030fdb1fd0ed7e5a1d": {
-      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
-      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
-      "firstSix": "Strong Do not use antimuscarinic overactive",
-      "sha256": "16d9acf14644846196921811c290f978489b7ae8cbce5ac289b361a7b7ce1426"
     },
     "question/mcq-b2e7909ca027f47ca334c142/opening@4040c50ae322b27e5bbfaa1412ef7d9e2c464293200ad7846dec85438ae840b5": {
       "firstSix": "Avoid Moderate Strong Mineral oil given",
@@ -109228,48 +109072,6 @@
       "sha256": "4b50e4dea769f1b06b53d45d1f8b1bac98817673b21278a36153cc48396de342",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-09cca39e41aefaed9c1a48ed/opening@867c20b3d2efe3cb9c036ec827e2259504d5270fe783572fd1b1ed9b8478f52b": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.2",
-      "firstSix": "Think about acute Charcot arthropathy even",
-      "sha256": "150b49782f6e248f3335315ef008a2b6485cd33e2d463a23096ac0f1f03f84c6"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/opening@8a018ddf6fa00f03ca817db106af94290e497afa3f1210113e1ec7dc41e1f284": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "Consider an MRI if the X",
-      "sha256": "1320231f8879cccc8340cc9c657feaf8b7c6476af9753b8bcbee0d0aca04028b"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/option/0@0d6988785a830ed403be855bcf4cb20f37d0fa407c090c9ad617787f6af79f0d": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "Consider an MRI if the X",
-      "sha256": "1320231f8879cccc8340cc9c657feaf8b7c6476af9753b8bcbee0d0aca04028b"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/option/1@db1bcec6d9588fd06716f6dfd3695b748bbbe3bccddac7f371c6b592bfba87fd": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.2",
-      "firstSix": "Think about acute Charcot arthropathy even",
-      "sha256": "150b49782f6e248f3335315ef008a2b6485cd33e2d463a23096ac0f1f03f84c6"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/option/2@b4c334f14de179c4692e30ca961401beed2b8eb97de7374e58f0cacc62c54528": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.3",
-      "firstSix": "Offer non-weight-bearing treatment until definitive treatment",
-      "sha256": "e7780b07a00fae1c9c42a096d311d3c936551107a1846058b0b98656424c5131"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/option/3@21e1631df5ec853f4d5019e86276c7c20cb829ce8e77ee762f8684084fed713e": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.3",
-      "firstSix": "Offer non-weight-bearing treatment until definitive treatment",
-      "sha256": "e7780b07a00fae1c9c42a096d311d3c936551107a1846058b0b98656424c5131"
-    },
-    "question/mcq-09cca39e41aefaed9c1a48ed/trap@9478c2dec1666038f84171b8871674521e825814027b7e0803f896c6b885cedb": {
-      "source": "guidelines/NICE-NG19-diabetic-foot-problems-recommendations.html",
-      "locator": "section: 1.7.4",
-      "firstSix": "Consider an MRI if the X",
-      "sha256": "1320231f8879cccc8340cc9c657feaf8b7c6476af9753b8bcbee0d0aca04028b"
-    },
     "question/mcq-0c3ac7abec26c56196d44d46/opening@3f9fcb63c619e6dafd4dc59e58a1b27e14d9163b6eefd058b88a808e1ea33722": {
       "firstSix": "One option is for clinicians to",
       "locator": "PDF p. 28",
@@ -109732,48 +109534,6 @@
       "sha256": "644a4a8ed970caeae1901ef7a8781635df918262dfe9d52b5292cb5de1009df7",
       "source": "guidelines/ADA-2026-S16-hospital.pdf"
     },
-    "question/mcq-1cb9b7f26f3efa8731170c76/opening@d23bc3cfb06ff48b03a7b57b3afc7331f365edf4c7d11c61b7b8f802d25d62d0": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 2 Diabetes",
-      "firstSix": "People with type 2 diabetes who",
-      "sha256": "f22ae9d82cb1f1dd5795098303f8b2f0a0646e970b6fb985ddb359be44da618f"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/opening@d93b85e3233aa22ed1cef3286bc03ad116fbaa88c4f78b278e664c556f493c8a": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 2 Diabetes",
-      "firstSix": "People with type 2 diabetes who",
-      "sha256": "f22ae9d82cb1f1dd5795098303f8b2f0a0646e970b6fb985ddb359be44da618f"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/option/0@94c76dacaa1e5c412f54d6fa984a03fcfb3c122ca4507bd9b859516f4f745cab": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 2 Diabetes",
-      "firstSix": "People with type 2 diabetes who",
-      "sha256": "f22ae9d82cb1f1dd5795098303f8b2f0a0646e970b6fb985ddb359be44da618f"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/option/1@c9aefad8db0738d34242144fe167e0ff6fdb23ebe008abc0ccc251d73d627a28": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1573",
-      "firstSix": "Diabetic retinopathy Figure 99-8 As close",
-      "sha256": "68740f74bb844f6c2a573c9d7626bcba91d2506f90badf5e647b02af144d2456"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/option/2@95b07112b73791d2baeb66e020c03b5a6ac39bb9fcc4282d94b1c665b9350678": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 1 Diabetes",
-      "firstSix": "Because retinopathy is estimated to take",
-      "sha256": "92876c56ad40fc786635fc9705b68bf276c891a9513a6edd862aa09abf7eead9"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/option/3@764f47fe0d6317839dd5a2f2245f459572ddaa99ad4bf17235a18e48eb295061": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 2 Diabetes",
-      "firstSix": "People with type 2 diabetes who",
-      "sha256": "f22ae9d82cb1f1dd5795098303f8b2f0a0646e970b6fb985ddb359be44da618f"
-    },
-    "question/mcq-1cb9b7f26f3efa8731170c76/trap@d8a01e27a63bf567524a86e3ff27bd0e6bbcd988cb978c02e9f93062c2912f10": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Type 2 Diabetes",
-      "firstSix": "People with type 2 diabetes who",
-      "sha256": "f22ae9d82cb1f1dd5795098303f8b2f0a0646e970b6fb985ddb359be44da618f"
-    },
     "question/mcq-1e92e8bd99f0a4ec2c2b1435/opening@0230d1f22ad4c709ad6fcf2ce6a990184c280b7d08ded7532b15e219d7041cab": {
       "firstSix": "The most effective and safe approach",
       "locator": "p. 825",
@@ -109949,46 +109709,22 @@
       "sha256": "bb7415cfd6c505f2d8516c7f1f1d80faa57633af9211bb7235405c4f6c6d758b"
     },
     "question/mcq-21822b29cb0f292b96aca686/opening@8f6e0b39109ab6788a25bcc44c9d449a71e9cd1a3df554c6f714f603fcc81bbc": {
-      "firstSix": "TABLE 47-7 EXAMPLES OF CRITERIA FOR",
+      "source": "Hazzard 8e",
       "locator": "p. 708",
-      "sha256": "da242d39de99cf577184870bf095b084ce718ca9c308f1ecbb2dea23f1b276b2",
-      "source": "Hazzard 8e"
+      "firstSix": "TABLE 47-7 EXAMPLES OF CRITERIA FOR",
+      "sha256": "da242d39de99cf577184870bf095b084ce718ca9c308f1ecbb2dea23f1b276b2"
     },
     "question/mcq-21822b29cb0f292b96aca686/opening@e3ce080ad66a14a928c9445d3da93e68e53d163433924e2050c55651fe5cb313": {
-      "firstSix": "Two or more symptomatic episodes in",
+      "source": "Hazzard 8e",
       "locator": "p. 708",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-21822b29cb0f292b96aca686/option/0@0144cb98268503e5f0174eab0f40190e2baa9cc1f544e8c819b6233ab52214ac": {
-      "firstSix": "In women with urinary incontinence indications",
-      "locator": "section: 1.3.20",
-      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f",
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "question/mcq-21822b29cb0f292b96aca686/option/1@e856b8fd5fea2018cb0273e26e29a1a1eb635fd3fc71af346fbbbe4b3169c447": {
-      "firstSix": "Table 4 Indications for Additional Evaluation",
-      "locator": "PDF p. 15",
-      "sha256": "34c1b0aa03f4e75889275fac025f1da3dc00b99822186c25adead027a7a72064",
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
-    },
-    "question/mcq-21822b29cb0f292b96aca686/option/2@b622ad5d1d1d50c8f284e3c43e2e8d9fe545dee5c498f1988ed3e1f633495557": {
       "firstSix": "Two or more symptomatic episodes in",
-      "locator": "p. 708",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-21822b29cb0f292b96aca686/option/3@cf6f3e16614e5a2177683101bb502c18721cb17b6a21fa2a746a3e55a0206692": {
-      "firstSix": "Two or more symptomatic episodes in",
-      "locator": "p. 708",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b",
-      "source": "Hazzard 8e"
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
     },
     "question/mcq-21822b29cb0f292b96aca686/trap@7c8c73712f778c0730458070dc9c6da8a740a55582b3764cf01191d4f4352b55": {
-      "firstSix": "PVR values of less than 100",
+      "source": "Hazzard 8e",
       "locator": "p. 707",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328",
-      "source": "Hazzard 8e"
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
     },
     "question/mcq-26b316cf31246cfdd5bc251a/opening@a5d9e753c8519d8e8f29cbf6a6816b0e90873071ad9591a0c772b4731ff28ae0": {
       "firstSix": "In patients with chronic symptomatic PAD",
@@ -110913,48 +110649,6 @@
       "locator": "section: Anti-VEGF Treatment",
       "sha256": "e036a8be15fc11ef0893e136c476e4e0a9018bc7d6ac73db5733687bdd6fe6df",
       "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/opening@650443d2f750fcc6154d3ea0a0929ba8017fb08a001b459acac95220d8e60988": {
-      "source": "Hazzard 8e",
-      "locator": "p. 710",
-      "firstSix": "Such catheters always should be removed",
-      "sha256": "b63b9463f2e5a7258e5b683cad0efe973461bd372363e1e35c59acfb54b7019c"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/opening@868569275787062ed6e45d55cefd91d8cd001516fb23a842bc2a58492516f62e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "before removal is not necessary 2",
-      "sha256": "210e670d606d4a51553c5081ec56864b0e964c90e40f9fbf71bbb0c69049d0d8"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/0@f32c458eb878deebc2a1c6df7aa42b7ecf3f50c89d08d374b766f79497e56191": {
-      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
-      "locator": "section: I. Appropriate Urinary Catheter Use",
-      "firstSix": "Avoid use of urinary catheters in",
-      "sha256": "d9c6cdb1a1f139647b24ee1362b2ffeef9bfc0b55dbc201bc784e7d7cd1329bb"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/1@d4f8f2068e3783b731e4e650142495b02449a9da5e8b03512efaea65a4b7c8e5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 711",
-      "firstSix": "Initiate a toileting schedule",
-      "sha256": "091721200ef3fa3bd64cabfaaa12f3856a51c45192a116c8b25ea85a28e331f2"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/2@78991fe08a80ac406542c2323383ce28eb5d07a758f8e1a4d86d7d360c4ecf0c": {
-      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
-      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
-      "firstSix": "II III.F Unless clinical indications exist",
-      "sha256": "d0dcab06b9bce73b754ffc0067572def9a28d8b490cce493d86d5311445c10ab"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/option/3@da4df692b65c11a23e6118c5dad882dad1ca5c6f7fa45de30612129f56be6830": {
-      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
-      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
-      "firstSix": "II III.K Clamping indwelling catheters prior",
-      "sha256": "2699e2c7ba44b636a58c3c237d973a94fbf4426175a9b47255d80fd517af6b7e"
-    },
-    "question/mcq-453f4446cf8810d40ba4d8dc/trap@b9c24548c4734f06443c30e43a000e55cb668471dc23a2dbc8f54a4ce61a0d19": {
-      "source": "guidelines/CDC-CAUTI-summary-of-recommendations-2024.html",
-      "locator": "section: III. Proper Techniques for Urinary Catheter Maintenance",
-      "firstSix": "II III.K Clamping indwelling catheters prior",
-      "sha256": "2699e2c7ba44b636a58c3c237d973a94fbf4426175a9b47255d80fd517af6b7e"
     },
     "question/mcq-488332877112c75a8b857221/opening@1e20470ab3c7a5be44d645f354f9d0b26551d097b734e7d3d9b01c60755ba5a6": {
       "firstSix": "Assessment of spasticity should include identification",
@@ -113728,54 +113422,6 @@
       "sha256": "e4ea5152033cea1e646b19b4890e9c81858b0b43262d102bba8d8ff4a59ca895",
       "source": "guidelines/PMC10449064-ATS-pulmonary-rehab-IPF-2023-fulltext.xml"
     },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@783958ea7dba5ef560cf2dbaf6ecde45a8a0322965e04c69b9a087654e4d8e36": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Potential issues would include mesh erosion",
-      "sha256": "035643a5ef237628d30d95772601e4cce91f17fbfcdd788735baf64bec57bd71"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@8353664f368b2eb95ffa79fdbd573d76c59e0dd80d1e8affe132fda6bdc9017f": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.3.20",
-      "firstSix": "In women with urinary incontinence indications",
-      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/0@f1394fc884e501f20aed6824064354ec2901eba1bda7f007114b2e4f4df32de0": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 16",
-      "firstSix": "Potential issues would include mesh erosion",
-      "sha256": "035643a5ef237628d30d95772601e4cce91f17fbfcdd788735baf64bec57bd71"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/1@43db740ba864c6b7a37a892d9d5a75cd900dccca197045b294957fa570b15abe": {
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Clinicians may obtain a post-void residual",
-      "sha256": "425c1f867e85b2c9018df6a98ba0794d585933da927169717aef93dc93cb6938"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@8012c2711cbb600e7838ec2638796e656a93e215884d34a4bcdfdfeeafcb842d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Two or more symptomatic episodes in",
-      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@8e89c2c5db81bf9eb68797e747bd603d0c96369611767a24f927593b7f9a5636": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.3.20",
-      "firstSix": "In women with urinary incontinence indications",
-      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/option/3@0f7fc3c377d63c688af4dcc89d3d32d88c5113786f301bd956316a0d3e925faf": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.3.20",
-      "firstSix": "In women with urinary incontinence indications",
-      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
-    },
-    "question/mcq-b929b3d7a73967a0c1a1d05c/trap@94101205d26663b727043ad2098fad18103d4ddc9bfd14668e613a2d993d519b": {
-      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
-      "locator": "section: 1.3.20",
-      "firstSix": "In women with urinary incontinence indications",
-      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
-    },
     "question/mcq-bd1dad6df4ce03a675507437/opening@c445dcf1a04cde620bb36f72e0bb18d6be223b001c7889e6024da280ce74dc15": {
       "firstSix": "מטופלים שאינם מתאימים לאשפוז סיעודי בטבלה",
       "locator": "PDF p. 1",
@@ -115629,6 +115275,390 @@
       "locator": "section: 2. Exercise Intensity Techniques",
       "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
       "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/option/2@1d89e08ed6e3eb541b7d014ed8dc1c44b5b3bbc59d4bb04ca56b3fb1bc48a8c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/option/1@911c09227afa8f21129f20519f462be19f42380675264c4311be3d28594a8a01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/option/3@113bfc98bea84120ac62a6102a13020b5737a5fff2f41eea6e69dc6cfc19b584": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/option/0@d4d1ec4f6eff5aa995ef6d2464e2a3f3105f77f46286230dd340f8080c67455f": {
+      "source": "guidelines/NICE-CG97-male-LUTS-management-recommendations.html",
+      "locator": "section: 1.3.1",
+      "firstSix": "Explain to men with post-micturition dribble",
+      "sha256": "4eb3fa6c9989f97122bd5b51062039328574a8fb9e34f94e4bd357698f1522e0"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/option/0@1f82463daa81c8360fbf34e2667179016dc6e20599f084256fd0b64cf570ca8f": {
+      "source": "guidelines/West-Suffolk-Post-Micturition-Dribble-After-Dribble.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This is caused by the urethra",
+      "sha256": "8cb3f58d6f42abaab8b1f57a704c1e861b4fbf251036846aee4e67afa9e7e416"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/trap@b0df7d415b295cb6159ab42dea4b2cef2746195441287e50a5d4bf48fcb2ff34": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/opening@26bae214345806bce0f3a6b0898fbc5adcbd550bb70c5c2a418a1235094dc1b2": {
+      "source": "guidelines/West-Suffolk-Post-Micturition-Dribble-After-Dribble.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "This is caused by the urethra",
+      "sha256": "8cb3f58d6f42abaab8b1f57a704c1e861b4fbf251036846aee4e67afa9e7e416"
+    },
+    "question/mcq-f9524b46b1a938ac2f210cf3/opening@7accc94c52b479dbd7642640118c4e741914013b5ae3a46e196f7175b60782db": {
+      "source": "guidelines/West-Suffolk-Post-Micturition-Dribble-After-Dribble.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "After-dribble means the loss of a",
+      "sha256": "424feb3e1b2b9e77e634b26a10a3ff3a01cf2a33814162ea3058e25d74340353"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/opening@6879298f79dc1a9cac2343da3e775fafb4e68ed88f5143375f025ac15a4136a5": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Administration of exogenous AVP typically its",
+      "sha256": "7efda3b83005bc2c0fa6b78f5a500600f2311c1ef21bd4244796ed21b23395aa"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/opening@9a0150fdd0db809fa11fe9321ed4356e0965a5e72e2e41e0ac95482e24fc52ea": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Eighth check concomitant electrolyte disorders serum",
+      "sha256": "3040bb3645465988b469c83fd9297a26646369c2c23fe3b61c56738ca7113e34"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/option/2@92012590d3a5f71c35f396bb3269e131b0bdb8ffdbb6d17041d3448551b08eef": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Eighth check concomitant electrolyte disorders serum",
+      "sha256": "3040bb3645465988b469c83fd9297a26646369c2c23fe3b61c56738ca7113e34"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/option/0@bee3c9e0465888f4c71cf41b06d7e01cce35115a07c620d5ce9147d78b7b237d": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "3 Total solute excretion Uosm 24",
+      "sha256": "dd1358676389929eb0a86e2ebdad36baf7a42c2d971b1e925e04306ba756049e"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/option/3@dfcce3fd3d8076e79cb08209a550bc11441e39cee93e3c428a9f6b56b1b99641": {
+      "source": "Hazzard 8e",
+      "locator": "p. 702",
+      "firstSix": "Diuretics especially rapid-acting loop diuretics and",
+      "sha256": "b301b9d3cc80bc6d3b7f5d9708ee83f572a00cb2056e4ae59ef35a19f8f17c45"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/trap@c267152bbf04b61563b25d296b3fec7789a7e82f2f008bd94922ea93ebc354be": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Administration of exogenous AVP typically its",
+      "sha256": "7efda3b83005bc2c0fa6b78f5a500600f2311c1ef21bd4244796ed21b23395aa"
+    },
+    "question/mcq-09722781a8f941ee67fd502b/option/1@258aa2533f5f155d23c74d9db95ae5ca1d7d8b70c573296ca08206dc12f9e411": {
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "firstSix": "Administration of exogenous AVP typically its",
+      "sha256": "7efda3b83005bc2c0fa6b78f5a500600f2311c1ef21bd4244796ed21b23395aa"
+    },
+    "question/mcq-9386b060b5facc28a475ae60/option/2@ea0ee080eb89a755ac63d636f776b4c192ce084b5d953ef39e4b300f26f0b474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Anorectal manometry and balloon expulsion should",
+      "sha256": "6455820b49d8fc728ec97f4e55b245d1574c6a4baeb81d062e49b51e5a804684"
+    },
+    "question/mcq-9386b060b5facc28a475ae60/option/1@455fb1097684f6d13c228e402ac34fc5cb4e1932b27c9af0a16803cc15c950ff": {
+      "source": "guidelines/NICE-CG49-faecal-incontinence-recommendations.html",
+      "locator": "section: 1.2.3",
+      "firstSix": "People with the following conditions should",
+      "sha256": "d5aef709c06f10ed60581e737b228494a2f977d4d98a0d46c96bf63ba96af83f"
+    },
+    "question/mcq-9386b060b5facc28a475ae60/option/3@bd92ad1c278fcb78958a7ec395c6bf3a5f8d75b0698619b43a0695bc689ff626": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "They may be indicated in patients",
+      "sha256": "c5bd18fd5bb4a41639f718299800e6b11c17ba0863d3618b6534f31d4e64c380"
+    },
+    "question/mcq-9386b060b5facc28a475ae60/option/0@3bf4c96a09cdeb623ad1bd9d35fcd698f7af41c41999fee58ae11679b6e5d20a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "However a plain abdominal radiograph is",
+      "sha256": "ff277e75757d03f9b19753c397dc02e8c06c8c76945cb3771dd991b200ab53a3"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@4ae5b260d4ced5fa015d6674a9c3bfac912ed90607b3795f3de2a864694770ef": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/opening@1ffc6e5e4c80e8d0e97e33eb38a4b44738dadf6a8fcf0106ee9e152e6b9bc5e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 714",
+      "firstSix": "Bladder relaxants may rarely precipitate urinary",
+      "sha256": "aa31dd5746b0f2b10dd379ef694f055dca2ff853ead8b336d35b5aaa98cfb0cd"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/2@d65b4a033038c53bc9e5915b26dd391afd6a39ad75f3c432457628494a8f8f36": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Clinical Principle Clinicians should prescribe antimuscarinic",
+      "sha256": "7681bcc93ba374774d5eb65a8d5c1783f01f7e78ca4e6ac1b7c85426e9e6de12"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/trap@c4a2ee1e78edc4e5471b10be0b51fe55e6fa6a1ce373632db784cc8adb3d5158": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/1@1d2b67216cfeeb0d60a1cb6286b0c421eaf8675244e3e7ca0b9436f6e55c6eba": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.4.26",
+      "firstSix": "When offering anticholinergic medicines to treat",
+      "sha256": "160804a99182b76cc981f5497160ca2929e884399853c66e7daa3433e42f3c1a"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/0@c4605143acff71082e8b538622b3ea2aaef4fd2b5b17064a7395e05023370782": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 27",
+      "firstSix": "Use of these medications can affect",
+      "sha256": "2ea20d649d44a912a8f61d773f63c4e9316f254774521533b374c5f960393a2a"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@19ec82e7e9eca3e4f2f77d23ea6992058d8c6c487e48764774bc0a1653e5c9e4": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.7.b. α1-blockers + muscarinic receptor antagonists",
+      "firstSix": "Weak Do not prescribe combination treatment",
+      "sha256": "62b92a393a660badf5ba8415b929998f8145ae145805db685ad14ecda8e989c4"
+    },
+    "question/mcq-8ef998b3c87a0ca6df11d3e1/option/3@39ac22e379793fcd707dce7422bddaffab13fca83fe1ec4281eb0e42780810f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "Values between 100 mL and 200",
+      "sha256": "b8334203358f49e5f960d0e0639b9bf68f6bcff5eefa4215cfd8f32f57270a7e"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/opening@1037cfe5277cb26c4951aa010d121f11c18ae0e3b57648ba72d8e08791ac70a4": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/opening@10a69d13118b4fa8719d61400463b8bf81190c26079f4fd7d5856445b5696df9": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/0@0589dee2921478115d6e947d2565c8ef733a136b9b2e99617336ec631e2fc65e": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "heart rate 90 beats/min",
+      "sha256": "dfd1f942bcb17be057d8f64ff72ef04f2bf8cd1e887dceffec6b95a1c37a60ee"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/0@901468eb0f616f8e6db4b011d9559a92a567288c17cd6b33b7f516d8ed42a97c": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/1@073a7a42176dec5f7235ded96f470ab9a855ad7ff579db96cb2b4b9b329b41a3": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/2@dd1f77844795773c7ae68bbf413d20ef827417a007ceca446d33d754d55b41dd": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "erythema extending 2 cmb from the",
+      "sha256": "fa194e5cb6321415444a16b687455d3737a51ad3e2a1593fb6865cf0558c0c18"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/2@e30c5fc95d3e3893b0d575b8ca0ffd1caa9cf1e639e74e0fb22bcbd4d664da79": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/3@0cb38aeb8ba6d03a8c02d5040f336bb9c5f1d8f18b4bc1abdeb27c39962833dd": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Erythema 0.5 but 2 cmb around",
+      "sha256": "80864bc320ac930e3b827bab93ecec5203c74f25d3fb1233cf9dcb2df592d3e2"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/option/3@2fe93caf88fd3278f5051a51ec65de08dcb89488d872ed19e9196f4748bc9182": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-09cca39e41aefaed9c1a48ed/trap@e51443e592e50370796ea62b3a799989e47d754ee89012896984a0ef77174743": {
+      "source": "guidelines/IWGDF-IDSA-2023-diabetes-related-foot-infection-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "tissue deeper than skin and subcutaneous",
+      "sha256": "ff84ec01b3959eab83bbc5d15b922de874644e8f2a1351cfe2183cde22cf447d"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/opening@604a996560632521e4ce268bac596c98e8655b5d617cae16ca5832c100210323": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.4.2",
+      "firstSix": "Consider seeing them every 6 to",
+      "sha256": "9474c2d1147df33a3bcaaaf6fc454fadd69c9b4a0615d0605b6008a1ae6782ae"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/opening@a18f77662f6708742c5ded0c40aa8487a9d924f0402f5f783a78f76aa9ea0fa2": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "When starting a diabetes treatment that",
+      "sha256": "d01ec3dcf2770eff5fa699149e2046514883d1be49529a10129dbd89de9984cf"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/option/0@f967c062961b7bcc55fe53608c64b429353ecb8a2c98092a72257189c79c5ff8": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.4.2",
+      "firstSix": "Consider seeing them every 6 to",
+      "sha256": "9474c2d1147df33a3bcaaaf6fc454fadd69c9b4a0615d0605b6008a1ae6782ae"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/option/1@7c382305cf621e0e1cb7cc46e92ce8ef7c9e416cd4f9a9926b418ba7db460543": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "When starting a diabetes treatment that",
+      "sha256": "d01ec3dcf2770eff5fa699149e2046514883d1be49529a10129dbd89de9984cf"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/option/1@88ce4f1b49229cfc01cdc34dcc2a89a189e58c0fd85c683fe7ea1fb0694eb093": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.6.11",
+      "firstSix": "Use optical coherence tomography OCT imaging",
+      "sha256": "4044b6c359c6f78d8706e2b03aa4cf3381247e52ef80d5510d3f0fe3c4b6939c"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/option/2@959076a1efabdbed7a5ca83d1e3b5ce395ccf03c6c9ed58f12304a1b4c39fbb3": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.5.2",
+      "firstSix": "Offer panretinal photocoagulation to people when",
+      "sha256": "15d167a302f1ef63f7476b801dd4161fa7b3db471099aa89d1d067d411d2ab07"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/option/3@81da744cbc5cc8f13a2259464da006890ff3316778b1794bc5227f08dced679e": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "When starting a diabetes treatment that",
+      "sha256": "d01ec3dcf2770eff5fa699149e2046514883d1be49529a10129dbd89de9984cf"
+    },
+    "question/mcq-1cb9b7f26f3efa8731170c76/trap@af70d04e597095b2989cbe56760ce4a25c08542f638cdaff9d298751c3c15639": {
+      "source": "guidelines/NICE-NG242-diabetic-retinopathy-recommendations.html",
+      "locator": "section: 1.1.2",
+      "firstSix": "When starting a diabetes treatment that",
+      "sha256": "d01ec3dcf2770eff5fa699149e2046514883d1be49529a10129dbd89de9984cf"
+    },
+    "question/mcq-21822b29cb0f292b96aca686/option/0@cf6f3e16614e5a2177683101bb502c18721cb17b6a21fa2a746a3e55a0206692": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-21822b29cb0f292b96aca686/option/1@0144cb98268503e5f0174eab0f40190e2baa9cc1f544e8c819b6233ab52214ac": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
+    },
+    "question/mcq-21822b29cb0f292b96aca686/option/2@e856b8fd5fea2018cb0273e26e29a1a1eb635fd3fc71af346fbbbe4b3169c447": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Table 4 Indications for Additional Evaluation",
+      "sha256": "34c1b0aa03f4e75889275fac025f1da3dc00b99822186c25adead027a7a72064"
+    },
+    "question/mcq-21822b29cb0f292b96aca686/option/3@b622ad5d1d1d50c8f284e3c43e2e8d9fe545dee5c498f1988ed3e1f633495557": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/opening@5c436121ea7c044a0c79405e4912f385cd85e5eca9721b5c4452231f4fd71f2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 702",
+      "firstSix": "Atrophic vaginitis/urethritis Postprostatectomy incontinence will often",
+      "sha256": "db1dd57bade5ec4530ab9321ec1e4b5ee538abb0b63b969392d93a934332956b"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/opening@6b516e6fad1233ad2f2a42fea1b716d63bd935c9e09ed0da25b26a98b4e291da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/0@cc0d1110e50ee6a99d190bf0e3e307b4e3e0459f763e1f89f53b7394fb360a52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "The pelvic examination in women includes",
+      "sha256": "c5a4638a9054deb29f7c11eed5509d00883e98c67c740c27223d5895d53e7d9f"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/0@da033be96d85ca10fb7cb112e5a68be0f527ff248d0b9f3f0d8ad7b065b86f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/1@c2e7896f0c337db108d2c36f13b23c01cd7b8df4048bfb8290321b6de5f36ac2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
+      "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/2@b7d526e3286794761256ef012c2f1926d4b2df7bf5a4f61b78c33eb64ab5181b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "Functional incontinence results when an older",
+      "sha256": "71a7807fbae8aa2b9f2528aff6acc679ea8429f65dd8afe1a749162497fdd9c3"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/option/3@91f50346d6a655c688f7f9323200d217de92d0c660a7edbcc09376c8cb73de81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 705",
+      "firstSix": "The cough stress test can corroborate",
+      "sha256": "949b6008659ff1d20870c76c10233b9060ca57016a4cff2b008e3a7f89eaeb47"
+    },
+    "question/mcq-453f4446cf8810d40ba4d8dc/trap@87907072e199101575c3ca7f1e2c1e52737605f0c04af7b1b50367be6ee19aad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 716",
+      "firstSix": "Hard stool in a fecal impaction",
+      "sha256": "426e70ef9ae392a1d47b219df4ab251fe0c2ef15aeea18055ccb19e5111bfb6f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@4a1b88954994e771047b110328eca604b581190722c16f68cf0a51d00cb8afbf": {
+      "source": "guidelines/PMC6583748-Update-VVF-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Vesicovaginal fistula VVF is an abnormal",
+      "sha256": "bcee305e88885b97680aca8f91eea273b5c7ed0b41121d9e322d55c8d9688511"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/opening@d7abc9111001ff89855dbbc51b19690254acfdde7a9a76ad83a7ba8e502317c0": {
+      "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html",
+      "locator": "section: 1.3.20",
+      "firstSix": "In women with urinary incontinence indications",
+      "sha256": "9e3f6d2f3adece42c3ddcea01c392eef860448b7d75207b482b17723b9291c7f"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/0@3318b480bbca03c08c9401800b9b95356325d20d2bb8e41a99e1c11811133167": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/1@c8ae6a6527be1fbc22ea62c8195ce9761497afd9442b30340b76c991fec3ac5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 704",
+      "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
+      "sha256": "a3699df35c60cde21882f4e5a23c943413bd36a2e4817fa85aebe568281d83f4"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/2@323b05b441ebea9c089d82850cb3ecb688faf51554e44a5b89bd7ea65e4a54e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 707",
+      "firstSix": "PVR values of less than 100",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/option/3@46af2e5e034e52bafc3fb14d04d94d5eeb1c80692bd8e84a2e745e51b204eee8": {
+      "source": "guidelines/PMC6583748-Update-VVF-fulltext.xml",
+      "locator": "section: Diagnosis",
+      "firstSix": "The physician should become suspicious of",
+      "sha256": "88d628137228d7f52b8e40ade04f677d7dc6a0cb53d23a53306fcc9e50bb5d17"
+    },
+    "question/mcq-b929b3d7a73967a0c1a1d05c/trap@5cafce5696d06cdda55755e899aca09de4e443ff3583398a4113d73c8416a7ea": {
+      "source": "guidelines/PMC6583748-Update-VVF-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "Vesicovaginal fistula VVF is an abnormal",
+      "sha256": "bcee305e88885b97680aca8f91eea273b5c7ed0b41121d9e322d55c8d9688511"
     }
   },
   "corrections": {
@@ -116490,7 +116520,7 @@
     },
     "question/mcq-9386b060b5facc28a475ae60": {
       "issue": "cover-13/clinical-decision-mcq-9386b060b5facc28a475ae60",
-      "change": "5059d936075411ffd867e36b8d25427490fb881c588dce17089331c94208cb6e"
+      "change": "34193ee7ea3a1384f08cbffcd51ee1ae9cff4e50c3310cc3e7390fbfaa799ae8"
     },
     "question/mcq-94fa0f8b0de3312e6d25d7a5": {
       "issue": "cover-14/clinical-decision-mcq-94fa0f8b0de3312e6d25d7a5",
@@ -122898,7 +122928,7 @@
     },
     "question/mcq-f9524b46b1a938ac2f210cf3": {
       "issue": "cover-12/clinical-decision-mcq-f9524b46b1a938ac2f210cf3",
-      "change": "8aa7940cdcf097290f2721b9c3d1def67150d270b3e32036ee8aa67a8b9ff7d0"
+      "change": "069119332138f8e63cc5cc1dd48fc1056d30774c4574ccda834d67f6442ceb35"
     },
     "question/mcq-fd72a920f8d1af02df86fb17": {
       "change": "5ca36d59b6e669c11b0943a95a103217a67b8d2f47976b78ffff3d2b0a0a0644",
@@ -123410,7 +123440,7 @@
     },
     "question/mcq-09722781a8f941ee67fd502b": {
       "issue": "cover-12/clinical-decision-mcq-09722781a8f941ee67fd502b",
-      "change": "c3f4d09f752519005a9c4ab87e9205a2fa1f627025a40fe76257887190f07bfa"
+      "change": "84df25575ed1031623d71513ae90ac2c444379eb0e5aa2a043e9b7d6e63440e7"
     },
     "question/mcq-10a79c37fd7f79258a055ad6": {
       "issue": "cover-15/clinical-decision-mcq-10a79c37fd7f79258a055ad6",
@@ -126514,7 +126544,7 @@
     },
     "question/mcq-8ef998b3c87a0ca6df11d3e1": {
       "issue": "cover-13/clinical-decision-mcq-8ef998b3c87a0ca6df11d3e1",
-      "change": "9cad4f86b7c7aefbadf7c5712a911734ae123eed3b9a82d8373e4e6be7f8c83c"
+      "change": "3baeabbb4a6b16a84bd4c32045db7e0032d7e89deff625553d9ff59729a9477b"
     },
     "question/mcq-b2e7909ca027f47ca334c142": {
       "issue": "cover-13/clinical-decision-mcq-b2e7909ca027f47ca334c142",
