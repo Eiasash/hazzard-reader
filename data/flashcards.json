@@ -11534,7 +11534,7 @@
     "id": "ch55-study-recall-6",
     "chapter": "55",
     "front": "What knee and shoulder range-of-motion thresholds are required for reciprocal stairs and overhead reach, and what are key contraindications to ultrasound, cryotherapy, and TENS?",
-    "back": "Reciprocal stairs need ≥90° knee flexion. Overhead reach needs 120°–150° shoulder flexion/abduction. Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), and TENS (pacemakers/defibrillators/sensory-cognitive loss). [p. 825, 826]",
+    "back": "Reciprocal stairs need ≥90° knee flexion; overhead reach 120°–150° shoulder flexion/abduction. Avoid ultrasound (brain/eyes/gonads/pacemakers/arthroplasties), cryotherapy (ischemia/Raynaud/cold/sensory loss), TENS (pacemakers/defibrillators/sensory-cognitive loss), keeping heat-intolerance pools <32.2°C. (p. 825)",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-6"
@@ -11573,7 +11573,7 @@
     "id": "ch55-study-recall-9",
     "chapter": "55",
     "front": "Match the clinical scenario to the best walker: unilateral amputee before prosthesis, Parkinson disease with freezing, and pulmonary fibrosis with exertional dyspnea.",
-    "back": "Amputee (non-weight-bearing): standard pick-up; Parkinson: two-wheeled rolling. Dyspnea (cardiopulmonary): 4-wheeled rollator—rollators provide a resting seat and need hand-brake coordination, while rolling walkers smooth gait. [p. 827, 828]",
+    "back": "Amputee (non-weight-bearing): 4-point pick-up; Parkinson: 2-wheeled rolling; dyspnea: 4-wheeled rollator—2 wheels smooth gait stably, and rollators provide a resting seat (needing hand-brake coordination). (p. 827)",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-9"
@@ -11586,7 +11586,7 @@
     "id": "ch55-study-recall-10",
     "chapter": "55",
     "front": "Why are fixed wheelchair footrests discouraged, and which patients may benefit from a power wheelchair versus a scooter?",
-    "back": "Fixed footrests risk falls (use removable armrests/footrests). Power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). [p. 827, 828]",
+    "back": "Fixed footrests risk falls (use removable armrests/footrests); power wheelchairs need safe cognition without arm function (SCI/MS/ALS/multiple amputations), whereas scooters need arm control (cardiopulmonary disease). (p. 827)",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-10"
@@ -11638,15 +11638,14 @@
     "id": "ch55-study-recall-14",
     "chapter": "55",
     "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
-    "back": "ACA: contralateral leg weakness more than shoulder, with abulia and incontinence [p. 958]. MCA stem: complete contralateral hemiplegia of face, arm and leg, with aphasia (dominant) or neglect (nondominant) [p. 958]. Lower pons: ipsilateral CN VI (Raymond) or CN VII (Millard-Gubler) palsy with contralateral hemiparesis (Stroke Rehabilitation Clinician Handbook; crossed signs note). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note).",
+    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension. (p. 831)",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p958",
-    "page": 958,
-    "readChapter": "62"
+    "anchor": "p831",
+    "page": 831
   },
   {
     "id": "ch55-study-recall-15",
@@ -12640,7 +12639,7 @@
     "id": "ch87-study-recall-2",
     "chapter": "87",
     "front": "How does self-reported constipation prevalence change with age, and does weekly stool frequency fall with normal aging?",
-    "back": "Constipation prevalence rises in adults ≥65 years [p. 1354]. Community rates reach 26% (women) and 16% (men), rising to 34% and 26% at age 84+ [p. 1354]. Prevalence tends to equalize after age 80 [p. 1355]. Weekly bowel-movement frequency does not change with age, and only 1%–7% report two or fewer bowel movements weekly [p. 1355].",
+    "back": "Prevalence rises with age; stool frequency does not fall (women 26%→34%, men 16%→26%, ≥65→≥84, equalizing >80); straining and hard stools drive complaints (1%–7% ≤2/week). (p. 1354)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-2"
@@ -12653,7 +12652,7 @@
     "id": "ch87-study-recall-3",
     "chapter": "87",
     "front": "Which age-related colonic structural, neural, and hormonal changes predispose older adults to constipation?",
-    "back": "Left-colonic collagen increases and inhibitory nerve input to the circular muscle declines with age [pp. 1356–1357]. Individuals over age 60 have higher beta-endorphin binding in the gut wall, and circular-muscle decline occurs earlier in women [p. 1357].",
+    "back": "Left-colonic collagen, reduced inhibitory innervation, and >60 beta-endorphin binding (with earlier female circular-muscle changes and fewer acetylcholine and nitric oxide neurons) slow propulsion. (p. 1356)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-3"
@@ -12666,7 +12665,7 @@
     "id": "ch87-study-recall-4",
     "chapter": "87",
     "front": "How do rectal dysmotility and pelvic floor dyssynergia differ mechanistically in an older adult who strains without leakage?",
-    "back": "Rectal dysmotility reduces contractions (14% after disimpaction) with higher compliance and blunted urge, while dyssynergia causes paradoxical contraction or failure to relax the pelvic floor and external anal sphincter [p. 1357]. Anorectal manometry shows <20% relaxation of resting anal sphincter pressure [p. 1358].",
+    "back": "Rectal dysmotility reduces contractions (14% post-impaction) with higher compliance/blunted urge; dyssynergia paradoxically contracts pelvic floor/EAS (<20% relaxation) via sacral loss vs discoordinated propulsion. (p. 1357)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-4"
@@ -12705,14 +12704,14 @@
     "id": "ch87-study-recall-7",
     "chapter": "87",
     "front": "What is the first bedside examination for watery leakage in dementia, and what if the rectum is empty?",
-    "back": "Perform a digital rectal exam first to detect rectal impaction [p. 1364]. If the rectum is empty with suspected constipation, obtain a plain abdominal radiograph [p. 1365]. Overflow explained 52% of long-standing nursing-home fecal incontinence [p. 1361]. Adherent enema and lactulose regimens resolved overflow in 94% of residents [p. 1361].",
+    "back": "Do a digital rectal exam first; if empty, obtain a plain abdominal radiograph because proximal loading causes overflow (52% nursing-home cases; enemas/lactulose resolve 94%). (p. 1361)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-7"
     ],
     "fromRecall": true,
-    "anchor": "p1364",
-    "page": 1364
+    "anchor": "p1361",
+    "page": 1361
   },
   {
     "id": "ch87-study-recall-8",
@@ -12783,7 +12782,7 @@
     "id": "ch87-study-recall-13",
     "chapter": "87",
     "front": "Which laxative has the highest evidence grade in Hazzard, and what signature harms match senna, mineral oil, and bisacodyl?",
-    "back": "PEG has Level 1 evidence [p. 1372]. Lactulose and psyllium have Level 2 evidence [p. 1372]. Bisacodyl causes abdominal cramps and suppository rectal burning (electrolyte effect printed as hyperkalemia [sic]) [p. 1373]. Senna causes melanosis coli and mineral oil risks lipid pneumonia (avoid oral mineral oil per AGS Beers Criteria) [p. 1374].",
+    "back": "PEG has Level 1 evidence (lactulose/psyllium Level 2); senna causes melanosis coli, mineral oil lipoid pneumonia (avoid), and bisacodyl cramps, rectal burning, or hypokalemia. (p. 1372)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-13"
@@ -12809,7 +12808,7 @@
     "id": "ch87-study-recall-15",
     "chapter": "87",
     "front": "Which enemas and suppositories are safest or forbidden in older adults, and how is refractory opioid-induced constipation managed?",
-    "back": "Tap-water enemas are safest for regular use; avoid soapsuds enemas, and avoid regular phosphate enemas in CKD [p. 1376]. Glycerin is the first-line suppository, followed by bisacodyl [p. 1377]. Refractory opioid-induced constipation adds PAMORAs (naldemedine, naloxegol, methylnaltrexone; alvimopan is used for postoperative ileus) [p. 1378].",
+    "back": "Tap-water enemas and glycerin (then bisacodyl) suppositories are safest; never soapsuds or CKD phosphate enemas; refractory opioid-induced constipation adds PAMORAs (naldemedine/naloxegol/methylnaltrexone; alvimopan postoperative ileus). (p. 1376)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-15"
@@ -12900,7 +12899,7 @@
     "id": "ch99-study-recall-7",
     "chapter": "99",
     "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
-    "back": "Lifestyle outperformed metformin in older adults: achieving 5%–7% weight loss reduced diabetes progression [p. 1565]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo, boosting insulin sensitivity [p. 1566].",
+    "back": "Lifestyle outperformed metformin after 60: 5%–7% weight loss cut diabetes over 70% (3 years) and delayed onset ~4 years (15 years), boosting insulin sensitivity. (p. 1565)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-7"
@@ -12926,7 +12925,7 @@
     "id": "ch99-study-recall-9",
     "chapter": "99",
     "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
-    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. Hazzard targets BP <140/90 mm Hg in most older adults [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
+    "back": "Statins benefit within 1–2 years (2.5y, ADA 2026) unless end-stage; BP target tightened from <140/90 to <130/80 mm Hg when safe, reducing vascular events. (p. 1571)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-9"
@@ -13213,20 +13212,20 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "WHO DXA T-score categories: normal >−1, osteopenia ≤−1 (table prints ≤1 [sic]) but >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. Young-adult T-scores expose age-related bone loss, yet >50% of hip fractures occur at T-scores better than −2.5 [p. 759].",
+    "back": "Normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5 (severe adds fragility fracture); young-adult T-scores expose age-related loss, yet >50% of hip fractures occur >−2.5. (p. 759)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
     ],
     "fromRecall": true,
-    "anchor": "p760",
-    "page": 760
+    "anchor": "p759",
+    "page": 759
   },
   {
     "id": "ch51-study-recall-2",
     "chapter": "51",
     "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
-    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [p. 764]. Sclerostin inhibits Wnt osteoblast formation [p. 762].",
+    "back": "~30 days cortical, 43 trabecular resorption; 6–9 months remodeling; RANKL drives osteoclasts (blocked by OPG decoy), while sclerostin inhibits Wnt osteoblast formation. (p. 762)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-2"
@@ -13265,7 +13264,7 @@
     "id": "ch51-study-recall-5",
     "chapter": "51",
     "front": "Which fragility fractures trigger osteoporosis pharmacotherapy without requiring a DXA scan first, and what is the first-year repeat fracture risk?",
-    "back": "Wrist, vertebral, or hip fragility fractures warrant therapy without BMD testing [p. 768]. Overall repeat fracture risk within the first year is 20% [p. 768].",
+    "back": "Hip, vertebral, or wrist fragility fractures warrant therapy without DXA (or osteopenic pelvis, proximal humerus) because first-year repeat fracture risk is 20%. (p. 768)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-5"
@@ -13382,20 +13381,20 @@
     "id": "ch51-study-recall-14",
     "chapter": "51",
     "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
-    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [p. 777]. Evaluate thigh or groin pain with an X-ray [p. 776]. A bone scan or MRI may be needed [p. 776].",
+    "back": "ONJ: exposed necrotic jawbone unhealed ≥8 weeks; AFF: lateral transverse subtrochanteric/diaphyseal stress fracture (cortical thickening); evaluate thigh/groin pain with bilateral femur X-rays (then MRI). (p. 776)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p777",
-    "page": 777
+    "anchor": "p776",
+    "page": 776
   },
   {
     "id": "ch51-study-recall-15",
     "chapter": "51",
     "front": "When is a bisphosphonate drug holiday considered, and what are Hazzard's vitamin D repletion thresholds and first-line drugs in nursing homes?",
-    "back": "Consider a bisphosphonate holiday after 3–5 years in low- or moderate-risk patients [p. 777]. Nursing-home residents should receive ≥800 IU/day vitamin D plus 1,200 mg/day calcium [p. 778]. If 25(OH) vitamin D is ≤50 nmol/L, start 2,000 IU/day [p. 778]. If ≤30 nmol/L, give a 50,000 IU loading dose then 3,000–4,000 IU/day [p. 778]. Bisphosphonates are first-line, with IV dosing improving adherence [p. 778].",
+    "back": "Holiday at 3–5 yr (low/moderate risk); nursing homes: ≥800 IU D, 1,200 mg Ca (≤50 nmol/L→2,000; ≤30→50,000 load, 3,000–4,000), bisphosphonates first-line (IV aids adherence). (p. 777)",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-15"
@@ -13837,7 +13836,7 @@
     "id": "ch68-study-recall-5",
     "chapter": "68",
     "front": "Which unidimensional pain scale should be avoided in older adults, and which work in cognitive impairment?",
-    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or a nonverbal observational scale [p. 1059]. PAINAD is named for severe dementia [p. 1048].",
+    "back": "Avoid Visual Analog Scale; use IPT or CAS (both need vision), or PAINAD in severe dementia, because VAS has high failure rates. (p. 1059)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-5"
@@ -13889,7 +13888,7 @@
     "id": "ch68-study-recall-9",
     "chapter": "68",
     "front": "Which two HLA (human leukocyte antigen) alleles should prompt genotype screening before starting carbamazepine, and why?",
-    "back": "Hazzard notes patients with either HLA-B1502 or HLA-A3101 (most common in South Asian ancestry) are at risk for severe skin reactions, so genotype screening may be indicated [p. 1065]. Per CPIC, HLA-B15:02 is strongly associated with greater SJS/TEN risk in patients treated with carbamazepine or oxcarbazepine. HLA-A31:01 is associated with greater risk of maculopapular exanthema, DRESS, and SJS/TEN with carbamazepine.",
+    "back": "HLA-B15:02 and HLA-A31:01: HLA-B15:02 predicts SJS/TEN (East, Southeast, South Asian; also oxcarbazepine), while HLA-A31:01 predicts broader carbamazepine hypersensitivity across ancestries. (p. 1065)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-9"
@@ -13954,7 +13953,7 @@
     "id": "ch68-study-recall-14",
     "chapter": "68",
     "front": "What response threshold supports radiofrequency denervation for facet or sacroiliac pain, and when is vertebral augmentation contraindicated?",
-    "back": "80% diagnostic-block pain relief supports denervation [p. 1066]. Vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or >66% height loss [p. 1066].",
+    "back": "80% diagnostic-block pain relief supports denervation; vertebral augmentation is contraindicated with coagulopathy/anticoagulants, retropulsed burst fractures, or >66% height loss, and not routinely supported. (p. 1066)",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-14"
@@ -14162,7 +14161,7 @@
     "id": "ch81-study-recall-16",
     "chapter": "81",
     "front": "Which local and systemic adverse effects are linked to long-term inhaled corticosteroids, and how do falls and upper gastrointestinal bleeding fit?",
-    "back": "Local: dysphonia, candidiasis; systemic: skin bruising, cataracts, and falls (from bone/vision loss). Pneumonia increases 1.2–1.6-fold. Doses above 1000 µg/day fluticasone-equivalent accelerate bone loss. [p. 1251, 1253–1254]",
+    "back": "Local: dysphonia, candidiasis; systemic: pneumonia (1.2–1.6-fold), bruising, cataracts, bone loss (above 1000 µg/day fluticasone-equivalent); falls rise indirectly (bone/vision); upper GI bleeding is unrelated. (pp. 1251, 1253–1254)",
     "questionIds": [],
     "recallKeys": [
       "81s:recall-16"
@@ -15475,7 +15474,7 @@
     "id": "ch65-study-recall-2",
     "chapter": "65",
     "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
-    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. [pp. 1008–1009]",
+    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (p. 1008)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-2"
@@ -15501,14 +15500,14 @@
     "id": "ch65-study-recall-4",
     "chapter": "65",
     "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
-    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). [pp. 1011–1012]",
+    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). (p. 1010)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p1011",
-    "page": 1011
+    "anchor": "p1010",
+    "page": 1010
   },
   {
     "id": "ch65-study-recall-5",
@@ -15579,7 +15578,7 @@
     "id": "ch65-study-recall-10",
     "chapter": "65",
     "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
-    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [pp. 1012, 1015]",
+    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (p. 1012)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-10"
@@ -15592,7 +15591,7 @@
     "id": "ch65-study-recall-11",
     "chapter": "65",
     "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
-    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. [pp. 1014–1015]",
+    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. (p. 1014)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-11"
@@ -15605,7 +15604,7 @@
     "id": "ch65-study-recall-12",
     "chapter": "65",
     "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
-    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. [pp. 1015–1016]",
+    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (p. 1015)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-12"
@@ -15631,7 +15630,7 @@
     "id": "ch65-study-recall-14",
     "chapter": "65",
     "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
-    "back": "Assess suicidal thoughts, intent, plans, and lethal means; a rehearsed or near-action plan (especially with a firearm) and command hallucinations signal especially high risk, while uncontrolled pain is a suicide risk factor (especially in older men). [pp. 1008, 1018]",
+    "back": "Assess suicidal thoughts, intent, plans, and lethal means; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (p. 1008)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-14"
@@ -15644,7 +15643,7 @@
     "id": "ch65-study-recall-15",
     "chapter": "65",
     "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
-    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. [pp. 1018–1019]",
+    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (p. 1018)",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-15"
@@ -16125,7 +16124,7 @@
     "id": "ch77-study-recall-7",
     "chapter": "77",
     "front": "How do Mobitz type I, Mobitz type II, high-grade, and third-degree AV block differ on ECG, and which acquired blocks warrant permanent pacing?",
-    "back": "Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction. Pace acquired nonreversible II, high-grade, third-degree (asystole risk). [pp. 1198–1199]",
+    "back": "Mobitz I: lengthening PR; II: fixed PR; high-grade: ≥2 consecutive nonconducted Ps; third-degree: no AV conduction. Pace acquired nonreversible II, high-grade, third-degree (asystole risk). (p. 1198)",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-7"
@@ -16177,14 +16176,14 @@
     "id": "ch77-study-recall-11",
     "chapter": "77",
     "front": "What CHA₂DS₂-VASc thresholds trigger anticoagulation in men versus women, what is the maximum score, and which valve lesions require warfarin regardless of score?",
-    "back": "≥2 men, ≥3 women; warfarin for moderate-to-severe mitral stenosis or mechanical valves (DOACs should not be used with mechanical valves) [p. 1203]. The maximum CHA₂DS₂-VASc score is 9 [p. 1202].",
+    "back": "≥2 men, ≥3 women (max 9); warfarin for moderate-to-severe mitral stenosis or mechanical valves because DOACs carry excess thrombosis risk there. (p. 1202)",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1203",
-    "page": 1203
+    "anchor": "p1202",
+    "page": 1202
   },
   {
     "id": "ch77-study-recall-12",
@@ -16515,7 +16514,7 @@
     "id": "ch88-study-recall-7",
     "chapter": "88",
     "front": "Which biological features drive the poorer prognosis of acute myelogenous leukemia (AML) in older adults?",
-    "back": "Poor karyotypes (5q−, 7q−), prior MDS, intrinsic resistance proteins, and reduced cytarabine/daunorubicin blast apoptosis characterize older AML. Worse survival may be driven in part by increased ras, src, and TNF pathway expression. [p. 1385, 1386]",
+    "back": "Poor karyotypes (5q−, 7q−), prior MDS, MDR1, and ras/src/TNF activation cause intrinsic chemoresistance, reduced cytarabine/daunorubicin blast apoptosis, and poor induction tolerance. (p. 1385)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-7"
@@ -16554,7 +16553,7 @@
     "id": "ch88-study-recall-10",
     "chapter": "88",
     "front": "What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?",
-    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10 [p. 1389]. In Mohile's trial, CGA-guided recommendations gave an absolute 20% reduction in toxicity [p. 1388]. In Li's GAIN trial, a multidisciplinary CGA-guided intervention cut chemotherapy toxicity by 10% [p. 1388].",
+    "back": "G8 ≤14/17, GFI ≥4/15, VES-13 ≥3/10; acting cuts toxicity: GAP70+ (51% vs 71%) and GAIN (50.5% vs 60.6%) cut grade ≥3 harm. (p. 1389)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-10"
@@ -16567,14 +16566,14 @@
     "id": "ch88-study-recall-11",
     "chapter": "88",
     "front": "How should renally cleared cytotoxics be dosed in older adults, how much may radiation affect normal tissue, and what cognitive counseling is required before prostate ADT?",
-    "back": "Dose renally cleared drugs by CrCl and counsel on memory decline with ADT, because declining lean mass skews creatinine and memory decline is common. Normal-tissue radiation effects may increase by 10% to 15%. [p. 1389, 1390]",
+    "back": "Dose by CrCl, +10%–15% radiation effect, record baseline ADT cognition, because declining lean mass skews creatinine and ADT causes memory decline. (p. 1390)",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-11"
     ],
     "fromRecall": true,
-    "anchor": "p1389",
-    "page": 1389
+    "anchor": "p1390",
+    "page": 1390
   },
   {
     "id": "ch88-study-recall-12",
@@ -17014,7 +17013,7 @@
     "id": "ch15-study-recall-10",
     "chapter": "15",
     "front": "How do the three mechanisms of fall injury differ, and what cord syndrome results from cervical hyperextension?",
-    "back": "Predisposing risks, impaired protective responses, and injury-severity amplifiers drive fall risk, impact, and harm; Hazzard prints spinal cord contusion (anterior cord syndrome) with cervical stenosis and degenerative disc disease, whereas hyperextension classically causes central cord syndrome. [pp. 215–216]",
+    "back": "Predisposing risks, impaired protective responses, and injury-severity amplifiers drive fall risk, impact, and harm; cervical hyperextension in spondylotic stenosis causes central cord syndrome. (pp. 215–216)",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-10"
@@ -17287,20 +17286,20 @@
     "id": "ch49-study-recall-3",
     "chapter": "49",
     "front": "Which domain is assessed by BIA and DXA, handgrip, and SPPB?",
-    "back": "BIA and DXA estimate muscle mass [p. 735]. Handgrip dynamometry measures muscle strength [p. 734]. The Short Physical Performance Battery (SPPB) measures composite physical performance [p. 735]. Combining these domains separates tissue loss from functional decline [p. 734].",
+    "back": "Muscle mass (BIA/DXA), strength (handgrip), composite physical performance (SPPB); combining domains separates tissue loss from functional decline. (p. 734)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-3"
     ],
     "fromRecall": true,
-    "anchor": "p735",
-    "page": 735
+    "anchor": "p734",
+    "page": 734
   },
   {
     "id": "ch49-study-recall-5",
     "chapter": "49",
     "front": "What cutoff tradeoff does the book describe for SARC-F, and has screening proved cost-effective?",
-    "back": "Low cutoffs (>1) favor sensitivity, whereas high cutoffs (>4) give good specificity [p. 734]. A score ≥4 predicts clinically important sarcopenia [p. 771]. SARC-F has high specificity (~95%) [p. 771]. Screening cost-effectiveness is unproven universally or in defined care settings [p. 734].",
+    "back": "Cutoffs >1 favor sensitivity, ≥4/10 (>4, ~95% specificity) favor specificity; cost-effectiveness is unproven universally or in selected settings. (p. 734)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-5"
@@ -17365,7 +17364,7 @@
     "id": "ch49-study-recall-10",
     "chapter": "49",
     "front": "What is the status of pharmacotherapy for sarcopenia, and what did TRAVERSE find for testosterone?",
-    "back": "No pharmacologic agent is currently approved for sarcopenia [p. 737]. Testosterone may increase muscle mass in men with low serum testosterone (<200–300 ng/dL), without clear functional benefit [p. 737]. Current practice (not Hazzard): in TRAVERSE, testosterone was noninferior to placebo for major cardiac events (Lincoff et al., NEJM). Higher atrial fibrillation, acute kidney injury, and pulmonary embolism occurred with testosterone (Lincoff et al., NEJM).",
+    "back": "No drug is approved; TRAVERSE found testosterone MACE noninferiority (more AF, AKI, PE), and <200–300 ng/dL (6.9–10.4 nmol/L) adds mass without functional benefit. (pp. 737–738)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-10"
@@ -17417,7 +17416,7 @@
     "id": "ch49-study-recall-15",
     "chapter": "49",
     "front": "Which functional changes are clinically relevant when assessing treatment?",
-    "back": "Improvements over 0.1 m/s in gait speed or over 1 point in SPPB are clinically relevant [p. 738]. Small meaningful change in gait speed is 0.05 m/s and substantial change is 0.10 m/s [p. 744]. Muscle mass alone omits mobility, domestic activities, falls, fatigue, and quality of life [p. 738].",
+    "back": "Gait speed ≥0.1 m/s (0.05 small) or SPPB ≥1 point marks substantial benefit; mass alone omits patient-prioritized mobility, domestic activities, falls, fatigue, QoL. (p. 738)",
     "questionIds": [],
     "recallKeys": [
       "49s:recall-15"
@@ -17703,7 +17702,7 @@
     "id": "ch53-study-recall-1",
     "chapter": "53",
     "front": "How does first-year mortality after hip fracture differ by sex, and how long does excess mortality persist?",
-    "back": "Approximately 18% of women and 36% of men die within the first year after hip fracture [p. 793]. The fracture causes nine extra deaths per 100 female patients during the first 4 years [p. 794]. Excess mortality continues rising beyond the first year even in the healthiest women [p. 794].",
+    "back": "~18% women, 36% men die year 1; excess mortality rises past year 1 even in healthiest women (9 extra per 100 over 4 years). (p. 793)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-1"
@@ -17742,7 +17741,7 @@
     "id": "ch53-study-recall-4",
     "chapter": "53",
     "front": "How does fracture pattern guide surgical implant choice across Garden I–II, Garden III–IV, intertrochanteric, and subtrochanteric fractures?",
-    "back": "Nondisplaced femoral-neck fractures (Garden I–II) undergo internal fixation, whereas displaced fractures (Garden III–IV) usually receive arthroplasty (Bhandari & Swiontkowski, NEJM) [p. 794]. AAOS recommends cemented femoral stems for femoral-neck arthroplasty (AAOS). Stable intertrochanteric fractures receive a sliding hip screw or cephalomedullary device (AAOS). Unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures receive a cephalomedullary device (AAOS).",
+    "back": "I–II: in situ fixation; III–IV: cemented arthroplasty (THA if active, else hemiarthroplasty); stable intertrochanteric: sliding hip screw; unstable/subtrochanteric (within 5 cm): cephalomedullary nail. (p. 794)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-4"
@@ -17833,7 +17832,7 @@
     "id": "ch53-study-recall-11",
     "chapter": "53",
     "front": "What laboratory step is mandatory before starting a bisphosphonate after hip fracture, and what did HORIZON-RFT show for zoledronic acid?",
-    "back": "Check and replete serum vitamin D before starting a bisphosphonate [p. 798]. Current practice (not Hazzard): in HORIZON-RFT, yearly intravenous zoledronic acid 5 mg was compared with placebo (Lyles et al., NEJM). Infusions started within 90 days after hip-fracture repair, with vitamin D and calcium supplementation (Lyles et al., NEJM). Zoledronic acid reduced new clinical fractures by 35% (Lyles et al., NEJM). All-cause mortality fell by 28% (Lyles et al., NEJM).",
+    "back": "Check and replete vitamin D first; yearly IV zoledronic acid 5 mg within 90 days cut new fractures 35% and all-cause mortality 28%. (p. 798)",
     "questionIds": [],
     "recallKeys": [
       "53s:recall-11"
@@ -30553,20 +30552,20 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "Living with others does not rule out loneliness: early in the pandemic, 39% of those living with others lacked companionship, versus 50% of those living alone [p. 299]. Support patients in maintaining connections and healthy behaviors [p. 299].",
+    "back": "Cohabitation or frequent contact does not prevent subjective loneliness (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)",
     "questionIds": [],
     "recallKeys": [
       "21s:15"
     ],
     "fromRecall": true,
-    "anchor": "p299",
-    "page": 299
+    "anchor": "p298",
+    "page": 298
   },
   {
     "id": "ch21-study-16",
     "chapter": "21",
     "front": "How do informal advance care planning conversations differ from completed legal documents?",
-    "back": "Informal talks share preferences; legal documents formalize directives and surrogates; encourage and facilitate both discussions and documentation, and remind patients to review plans regularly [pp. 294–295].",
+    "back": "Informal talks share preferences; legal documents formalize directives and surrogates, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)",
     "questionIds": [],
     "recallKeys": [
       "21s:16"
