@@ -11898,7 +11898,7 @@
   {
     "id": "ch59-study-recall-4",
     "chapter": "59",
-    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?",
+    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
     "back": "~Fourfold (≥1 copy), ~12-fold (2). Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [p. 895, 906]",
     "questionIds": [],
     "recallKeys": [
@@ -11911,7 +11911,7 @@
   {
     "id": "ch59-study-recall-5",
     "chapter": "59",
-    "front": "What Alzheimer disease risk estimates are associated with midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
+    "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
     "back": "Midlife obesity (RR 1.60) and physical inactivity (RR 1.82) raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [p. 896, 897]",
     "questionIds": [],
     "recallKeys": [
@@ -11976,7 +11976,7 @@
   {
     "id": "ch59-study-recall-10",
     "chapter": "59",
-    "front": "Which routine laboratory tests and brain imaging are recommended for a patient with documented cognitive impairment?",
+    "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
     "back": "Obtain brain CT or MRI in documented cognitive impairment. Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [p. 903, 906]",
     "questionIds": [],
     "recallKeys": [
@@ -12041,7 +12041,7 @@
   {
     "id": "ch59-study-recall-15",
     "chapter": "59",
-    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are the clinical triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
+    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
     "back": "SBP <120 vs <140 mm Hg cut incident MCI by 19%. Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [p. 915, 916]",
     "questionIds": [],
     "recallKeys": [
@@ -22490,7 +22490,7 @@
     "id": "ch11-study-9",
     "chapter": "11",
     "front": "Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?",
-    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
+    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination (not covered in this Hazzard chapter) is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
     "questionIds": [],
     "recallKeys": [
       "11s:9"
@@ -22502,8 +22502,8 @@
   {
     "id": "ch11-study-10",
     "chapter": "11",
-    "front": "What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?",
-    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval applies in high-risk immunocompromising or CSF-leak conditions [p. 1690]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [p. 165]. Continue Td or Tdap boosters every 10 years [p. 165].",
+    "front": "What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?",
+    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval appears in the pneumonia chapter [p. 1690]. Give one Tdap replacing Td if unboosted, then Td/Tdap every 10 years [p. 165].",
     "questionIds": [],
     "recallKeys": [
       "11s:10"
@@ -24819,7 +24819,7 @@
     "id": "ch91-study-6",
     "chapter": "91",
     "front": "What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?",
-    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; lobectomy is standard over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
+    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; Hazzard prefers lobectomy over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
     "questionIds": [],
     "recallKeys": [
       "91s:6"
@@ -24858,7 +24858,7 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Earlier ADAURA analysis lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
+    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Hazzard notes ADAURA lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
@@ -24884,7 +24884,7 @@
     "id": "ch91-study-11",
     "chapter": "91",
     "front": "Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?",
-    "back": "SCLC causes SIADH, Cushing, and LEMS; squamous cell carcinoma is linked to PTHrP hypercalcemia and adenocarcinoma to hypertrophic osteoarthropathy [p. 1424] (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
+    "back": "SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks) [p. 1424]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
