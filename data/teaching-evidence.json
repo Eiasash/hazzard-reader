@@ -24860,12 +24860,6 @@
       "sha256": "2b5745fe0c240afaae44641cc68551a6d4fade5e81a5ca332d458980d1f54e2d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/option/2@c2d8215bfe9036ee2ec3ea3d4d66c3e6ee688b9703be114910838e36298bb30d": {
-      "firstSix": "When either general or neuraxial anesthesia",
-      "locator": "p. 384",
-      "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/option/3@90c023fbcde274891ac201175f0abafc02d7deed81f8b39d29baa0d5365c2b6b": {
       "firstSix": "Maintenance anesthesia is commonly provided with",
       "locator": "p. 385",
@@ -25658,12 +25652,6 @@
       "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8",
       "source": "Hazzard 8e"
     },
-    "question/mcq-3877d8bf6c827ba155cc74d5/trap@558bb8cd26573012036dcc2a201a76082892a8a22bb2e8e823ccb8557c86670d": {
-      "firstSix": "This microorganism should be suspected in",
-      "locator": "p. 1683",
-      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-3c78cf9dfafcaef9e0c48cf7/opening@ac25c26fe032d47b729d4f53fe7321cd690ba3388f6284a5c51c79763ff94aeb": {
       "firstSix": "Sedative-hypnotic drugs are associated with a",
       "locator": "p. 882",
@@ -26186,12 +26174,6 @@
       "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-57e9758f76f4b86d937420c0/opening@567ac6d60b78df1f06554d75913e666454f31fefa3df6cfd7f6baea722a42592": {
-      "firstSix": "Individuals receiving enteral nutrition via a",
-      "locator": "p. 692",
-      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/option/0@3d1cad7e304ef96bb041bfd6b6f45efe4cb39abcb139cfdd73489892a307e6c5": {
       "firstSix": "Enteral nutrition Constipation is a recognized",
       "locator": "p. 1359",
@@ -26450,12 +26432,6 @@
       "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b",
       "source": "Harrison 22e"
     },
-    "question/mcq-7593edb2a1e3694c0322514e/option/2@905a23e3fd91e8b79f58de59dc72d0d7b205aa5444d34b78744f9e89b3ce19c3": {
-      "firstSix": "Neurogenic claudication which has a sensitivity",
-      "locator": "p. 120",
-      "sha256": "9a3d34fc8c90567e69a779f8ac97cfc489c3a2add5f05842c11cd67598820732",
-      "source": "Harrison 22e"
-    },
     "question/mcq-7a1406b4b7eebfa0139f33f4/opening@ffdd111873d75d099ce19a4318eb0f15a1da3eb36e1c00250202d9fa1f81e74e": {
       "firstSix": "The Short Physical Performance Battery encompasses",
       "locator": "PDF p. 7",
@@ -26538,12 +26514,6 @@
       "firstSix": "In addition the use of anticholinergic",
       "locator": "p. 306",
       "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@8b834e6a90bb3bdd35582f88268b2252db5a1426585fcd765242aae875dba01d": {
-      "firstSix": "Contraindicated in those with renal impairment",
-      "locator": "p. 1063",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
       "source": "Hazzard 8e"
     },
     "question/mcq-816c3f695db455cc07f90814/opening@b96456fac75e576780332fe69de6d515df5004b01ab86baff1fafe7a7b05de60": {
@@ -26893,12 +26863,6 @@
       "locator": "PDF p. 3",
       "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
       "source": "law/ng-0-2-1.pdf"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/key-note@850815e9459413917c4f96110636a40cebd03dae566245559c747e4518e8ae68": {
-      "firstSix": "Other substances associated with DIL include",
-      "locator": "p. 2835",
-      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669",
-      "source": "Harrison 22e"
     },
     "question/mcq-aef3c629ece2ab30b9a741de/opening@d52ce1690de790e656d380711d0dbf26a7e41c1abebb5868abe3b907727f5589": {
       "firstSix": "Key Clinical Points Among those who",
@@ -27541,12 +27505,6 @@
       "locator": "p. 1520",
       "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e745d36d822fbba49f2bc43c/option/3@65cb097d22f6e63b0dc1a520086c3a8c9ba5e3c891d64d1478a149aeae7d6c48": {
-      "firstSix": "Higher bleeding risk surgeries include intra-abdominal",
-      "locator": "section: Periprocedural Management",
-      "sha256": "7ef4d0e29eb8515ea8baa75a0beace270a93c9111cfa88a7802e9bc839d5c243",
-      "source": "guidelines/PMC11095842-Joglar-2023-ACC-AHA-ACCP-HRS-AF-guideline-Circulation-fulltext.xml"
     },
     "question/mcq-e745d36d822fbba49f2bc43c/option/3@e01c31d51bc859af24a645075538dfa740cbb4829548ee52b930f360bfb3d591": {
       "firstSix": "These medications can be discontinued 1",
