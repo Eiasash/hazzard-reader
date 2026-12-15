@@ -11572,12 +11572,6 @@
       "sha256": "7b13c4f9d523a59ad11072a7d21c404d7407ab46d24172959c798a256a64d50f",
       "source": "Hazzard 8e"
     },
-    "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
-      "firstSix": "FUO was originally defined by Petersdorf",
-      "locator": "p. 149",
-      "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
-      "source": "Harrison 22e"
-    },
     "study/104s/sentence/b381e21f35ddd4cc0274@b381e21f35ddd4cc027458683e5070ca120317f1324480b19cf2b2eecb08b390": {
       "firstSix": "For blood culture-pending PVE vancomycin gentamicin",
       "locator": "p. 1045",
@@ -13690,12 +13684,6 @@
       "firstSix": "The resting ABI should be reported",
       "sha256": "a5d26697c26753a6f7a406f0d757a45a8c7aa7715054d9ba97f239425de3e74e"
     },
-    "study/102s/sentence/f7855183ebc6f006c3f1@f7855183ebc6f006c3f120fb77f88eab03d1afdfd7e6130eae0c10c9797f683b": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "Stenosis may be central 10 mm",
-      "sha256": "7fa7494deceaa0e59833cdf3da9ef76e98b1bbe65fb3d18fd34a7c9932498410"
-    },
     "study/105s/row/27c82b651f5c25dec051@848e87b887227726da8042fbcd3db5a9ec5487805d22ed9722da718e6c241051": {
       "source": "Hazzard 8e",
       "locator": "p. 1687",
@@ -13834,12 +13822,6 @@
       "firstSix": "For patients with a new indication",
       "sha256": "4718633b8d5fa87f8c184bc64821f2c3d75abd47d5028b66d0def92dc8942630"
     },
-    "study/27s/sentence/a27857d643e794976922@a27857d643e794976922f519a45038d2d048517b7df52cef9f1199a8cf63a462": {
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
-      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
-      "firstSix": "Currently it is recommended that renin",
-      "sha256": "f8b7ac804ebae1c0369242271d27f28a57be71afb557183c95153315f679e422"
-    },
     "study/27s/sentence/aed2a539a869d84f0c10@aed2a539a869d84f0c10cfeffc5d02ebdf76752f5e31354b5f2ff69c1bc6642c": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
@@ -13911,12 +13893,6 @@
       "locator": "p. 3148",
       "firstSix": "eocccccce Reccccccce Age 60 years Menopause",
       "sha256": "c288138ec618a7e0f1cc2de2230fbbe32a1624b590f479e8a38dda390d303d92"
-    },
-    "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 712",
-      "firstSix": "For women with evidence of functional",
-      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
     },
     "study/42s/row/8d987de33a9096323eda@023a31b98dd02811e125172293054a03a2064911617ed83fce73ef5259a0a5da": {
       "source": "Hazzard 8e",
