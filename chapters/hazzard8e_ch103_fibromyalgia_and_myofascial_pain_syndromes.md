@@ -157,7 +157,7 @@ Nonpharmacologic therapies for fibromyalgia include cognitive-behavioral techniq
 
 ![Table 103-6](hazzard8e_ch103_table-103-6_p1653.webp)
 
-> Current practice (not the book): citalopram is limited to 20 mg/day over 60 years (dose-dependent QT prolongation); fluoxetine to 80 mg/day, lower or less often in the elderly; venlafaxine doses are cut by 25%–50% at creatinine clearance 30–89 mL/min and by 50% or more in severe renal impairment or dialysis — Celexa label, 2023; Prozac label, 2026; Effexor XR label, 2023.
+> Current practice (not the book): citalopram is limited to 20 mg/day above age 65 (dose-dependent QT prolongation; US label: above age 60); fluoxetine generally should not exceed 40 mg/day in older adults with a 60 mg/day maximum (US label: 80 mg/day); venlafaxine requires no routine dose cut at GFR 30–70 mL/min (use caution) and is reduced by 50% at GFR <30 mL/min or hemodialysis (US label: 25%–50% cut at CrCl 30–89 mL/min) — MHRA Drug Safety Update, 2011; Fluoxetine and Efexor XL SmPCs; Celexa label, 2023; Prozac label, 2026; Effexor XR label, 2023.
 
 Most therapists recommend individualizing programs based on patient abilities and symptoms. During pain flares, which may occur after physical exertion, exercise and daily routines should be modified but not ceased. Water aerobics may benefit those who have difficulty with traditional physical therapy. The evidence supporting strength training is not as robust as that for aerobic exercise. Strength training is beneficial for fibromyalgia patients who may be deconditioned and up to 30% weaker than control subjects.
 
@@ -326,7 +326,7 @@ To the extent that psychological stressors such as anxiety and depression are pl
 The second prong of MPS treatment is to directly treat MTrPs. The goal of treating MTrPs is to deactivate them, and this can be accomplished using noninvasive and/or invasive approaches, listed in Table 103-11.
 
 Oral medications are often considered as potential supplements to the aforementioned treatments for MPS, such as nonsteroidal anti-inflammatory drugs (NSAIDs), benzodiazepines, TCAs, and thiocolchicoside, but these generally should be avoided in older adults because of their risk profile. We have had some success with low-dose gabapentin (eg, 300 mg twice a day) for the treatment of neuropathic MPS in patients with cervical spondylosis and MPS in the paracervical musculature. Topical medications such as diclofenac and lidocaine patches as well as capsaicin and EMLA cream also may have limited efficacy. Medications that target perpetuating factors such as anxiety and insomnia should be considered routinely.
-> Current practice (not the book): reduce the gabapentin dose when creatinine clearance is below 60 mL/min (label: 400–1400 mg/day at 30–59 mL/min, 200–700 mg/day at 15–29 mL/min) — AGS Beers Criteria, 2023; Neurontin label, 2022.
+> Current practice (not the book): reduce the gabapentin dose when creatinine clearance is below 80 mL/min (European SmPC: 600–1800 mg/day at 50–79, 300–900 mg/day at 30–49, 150–600 mg/day at 15–29, and 150–300 mg/day at <15 mL/min; US label below 60 mL/min: 400–1400 mg/day at >30–59, 200–700 mg/day at >15–29, and 100–300 mg/day at 15 mL/min) — AGS Beers Criteria, 2023; Neurontin SmPC; Neurontin FDA label, 2022.
 
 ### Home Exercise Program
 

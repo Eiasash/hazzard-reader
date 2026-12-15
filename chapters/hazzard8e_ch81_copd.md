@@ -395,7 +395,7 @@ Pneumococcal vaccination has been shown to reduce COPD exacerbations, community-
 
 > **Historical vaccination schedule.** The PCV13 and PPSV23 paragraph above reflects Hazzard 8e’s historical CDC schedule. The Israeli Ministry of Health now describes the 20-valent conjugate vaccine for adults aged 65 or older and adults with qualifying chronic conditions. [משרד הבריאות, ״למה כדאי להתחסן בחיסון נגד פנאומוקוקוס״](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/#:~:text=למה%20כדאי%20להתחסן)
 
-> Current practice (not the book): In Israel, PCV20 is recommended from age 65 and from age 18 for people with chronic lung disease. For RSV, adults aged 60 or older may receive one dose after discussion with their clinician. COPD also qualifies younger adults aged 18–59 at increased risk. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/mr09-2026/he/files_circulars_mr_mr09-2026.pdf#page=10">MoH vaccination guidance</a>)</span>
+> Current practice (not the book): In Israel, PCV20 is recommended from age 65 and from age 18 for people with chronic lung disease including COPD (<a href="https://www.gov.il/BlobFolder/policy/pneumo/he/files_publications_units_epidemiology_vaccine_guidelines_330_Pneumo.pdf">MoH pneumococcal vaccines guide, May 2025</a>). For RSV, adults aged 60 or older may receive one dose by shared decision, and COPD qualifies younger adults aged 18–59 at increased risk (<a href="https://www.gov.il/BlobFolder/policy/rsv-vaccine/he/files_publications_units_epidemiology_vaccine_guidelines_380_RSV_vaccine.pdf">MoH RSV vaccines guide, Aug 2026</a>).
 
 **Smoking cessation** Abstinence from tobacco smoking is important for all persons with COPD, irrespective of age or disease severity. Smoking cessation, even undertaken in older age, has been associated with better preservation of general daily functioning in older adult years. Smoking status should be addressed at every office visit and during hospitalizations, including number of cigarettes per day, triggers for smoking, time to first cigarette use following morning awakening, details of prior quit attempts, and patient-identified barriers to quitting. Smoking cessation attenuates the rate of decline in lung function, improves the response to inhaled BD therapy, and reduces the risk of COPD exacerbation, cardiovascular disease, cancer, and death.
 
@@ -411,7 +411,7 @@ Several methods are available to assist patients with smoking cessation. The com
 
 - PaO2 ≤ 59 mm Hg or SpO2 ≤ 89%, concurrent with CHF/cor pulmonale, pulmonary hypertension, or erythrocytosis (hematocrit > 55%) at rest, during exertion, +/or sleep
 
-  > Current practice (not the book): GOLD defines LTOT as more than 15 hours per day, but 24 hours per day was not better than 15 hours per day for hospitalization or death at 1 year, so at least 15 hours per day is the target — GOLD 2027 report, 2026.
+  > Current practice (not the book): GOLD still defines LTOT as more than 15 hours per day, yet 24 hours per day did not lower hospitalization or death at 1 year compared with 15 hours per day, and GOLD states the >15 hours per day recommendation is not supported by newer evidence — GOLD 2027 report, 2026.
 
 ##### _Nocturnal use_:
 

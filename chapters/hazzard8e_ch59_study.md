@@ -327,19 +327,19 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <details class="study-self-check" data-check-key="59s:recall-3"><summary>How strongly does the APOE (apolipoprotein E) ε4 allele increase Alzheimer disease risk, and is it necessary or sufficient for diagnosis?</summary>
 
-<strong>~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient</strong>; it modifies risk dose-dependently, whereas ε2 is protective. (<a href="?chapter=59#p895">p. 895</a>)
+<strong>~Fourfold (≥1 copy), 12-fold (2); neither necessary nor sufficient</strong>; APOE ε4 modifies risk dose-dependently. By contrast, the ε2 allele confers protection. [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p898">898</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-4"><summary>How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?</summary>
 
-<strong>~4-fold (≥1 copy), ~12-fold (2); avoid routine testing</strong>; use APOE ε4 for anti-amyloid counseling and specialist PSEN1/PSEN2/APP for familial disease. (<a href="?chapter=59#p895">p. 895</a>)
+<strong>~Fourfold (≥1 copy), ~12-fold (2).</strong> Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [<a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p906">906</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="59s:recall-5"><summary>What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?</summary>
 
-<strong>RR 1.60 midlife obesity, 1.82 inactivity, 1.80 low education; OR 1.65 late-life depression; 2-fold moderate, 4-fold severe TBI (LOC)</strong>; all heighten AD vulnerability. (<a href="?chapter=59#p896">p. 896</a>)
+<strong>Midlife obesity (RR 1.60) and physical inactivity (RR 1.82)</strong> raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [<a href="?chapter=59#p896">p. 896</a>, <a href="?chapter=59#p897">897</a>]
 
 </details>
 
@@ -369,7 +369,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <details class="study-self-check" data-check-key="59s:recall-10"><summary>Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?</summary>
 
-<strong>B12, folate, TSH, 25-OH-D, CBC, BMP, LFTs, and brain CT/MRI</strong>; add HIV/syphilis if atypical/at-risk and thiamine for heavy alcohol to exclude reversible causes. (<a href="?chapter=59#p903">p. 903</a>)
+<strong>Obtain brain CT or MRI in documented cognitive impairment.</strong> Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [<a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p906">906</a>]
 
 </details>
 
@@ -399,7 +399,7 @@ Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of
 
 <details class="study-self-check" data-check-key="59s:recall-15"><summary>What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?</summary>
 
-<strong>SBP &lt;120 vs &lt;140 cut MCI 19%; 24h care if unsafe in emergencies; stop drugs without social/self-care</strong>; avoid feeding tubes (no survival/comfort/infection/aspiration benefit). (<a href="?chapter=59#p915">p. 915</a>)
+<strong>SBP &lt;120 vs &lt;140 mm Hg cut incident MCI by 19%.</strong> Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [<a href="?chapter=59#p915">p. 915</a>, <a href="?chapter=59#p916">916</a>]
 
 </details>
 
@@ -549,7 +549,7 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
 | **Periodic goal and care-plan review** | Community resources for meaningful activity; assess/address caregiver stress; senior centers, adult day programs, or in-home care | Continue community engagement, caregiver stress support, day programs, and in-home care | Personalized music programs; hospice consultation when indicated |
 | **Interprofessional team — care managers and SLP** | Care managers connect to community resources; SLP teaches caregivers supported communication | Care managers assist with symptom management and respite; SLP supports communication and feeding techniques | Care managers assist with symptoms and respite; palliative care or hospice consultation for symptoms and end-of-life care |
 | **Interprofessional team — PT / OT** | PT/OT in-home safety evaluation and activity customization | OT consultation to maximize functional independence | OT sensory stimulation approaches to promote well-being |
-| **Interprofessional team — pharmacy and specialty** | Pharmacy assists with deprescribing and regimen simplification; psychiatry or dementia clinics for BPSD | Continue pharmacy deprescribing support and specialty BPSD referrals | Focus on comfort-oriented medication simplification |
+| **Interprofessional team — pharmacy and specialty** | Pharmacy assists with deprescribing and regimen simplification; psychiatry or dementia clinics for BPSD | Continue pharmacy deprescribing support and specialty BPSD referrals | — |
 | **Specified team leader for continuity** | Primary care clinician or specialty-trained care manager (nurse specialist or social worker) | Primary care clinician or specialty-trained care manager | Primary care clinician or hospice team |
 
 - **Anti-amyloid and symptomatic pharmacotherapy nuances:** In meta-analyses of phase III anti-amyloid antibody trials (**lecanemab**, **donanemab**), *APOE* ε4 carriers—especially homozygotes—carry significantly higher ARIA risk, while optimal treatment duration and redosing remain unknown. A 12–26 week meta-analysis of **donepezil** found small improvements in cognition, function, and clinician global ratings across all stages without significant benefit in behavior, quality of life, or healthcare utilization (titrating 5 → 10 mg added small benefit with more adverse effects). **Memantine** meta-analyses showed small gains in global impression, cognition, function, and behavior in moderate–severe dementia regardless of AChEI use; adverse effects include dizziness, possible hallucinations, and increased agitation. **Galantamine** is contraindicated in severe hepatic impairment (**Child-Pugh >10**) and dose-reduced in mild–moderate impairment (**Child-Pugh 5–9**). Neither AChEIs nor memantine should be used in **FTD** (may worsen symptoms).
