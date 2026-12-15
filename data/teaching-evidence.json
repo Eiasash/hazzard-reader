@@ -12,35 +12,17 @@
       "firstSix": "Influenza and pneumococcal vaccines should be",
       "sha256": "85baa8afc2f4b33ce9c59f9c01a21378376f149426e39375bda93c3d7a6f086c"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/opening@9a3fa621a35b02f80d4825a8fdef354a9cfe232f596628391333f5e0d8f44a22": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "In a 2018 systematic review and",
-      "sha256": "f80bd1c5bbd65ffa8713435aa177504dd8a0e62e046edc6ac7d549e82efb1cb2"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/opening@e2857c6602f77e12bc5e80d91bae4709df88d75b7415c60570cdf34dd02e74f2": {
       "source": "Hazzard 8e",
       "locator": "p. 388",
       "firstSix": "Because many older adults are taking",
       "sha256": "18043e40adbcca9fb718760f4c726e1b56e442cc1d2b6c3fbe74168801ff968b"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/option/1@9b31abf1ccc053a672c5bd4a7d6f50fdab7fc980dc7622372fbac44bdf6b65d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "As RA has been linked to",
-      "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/option/2@c2d8215bfe9036ee2ec3ea3d4d66c3e6ee688b9703be114910838e36298bb30d": {
       "source": "Hazzard 8e",
       "locator": "p. 384",
       "firstSix": "When either general or neuraxial anesthesia",
       "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@fb936cd3c60dde6feeecd87efcf2d7f8ec7b0722d0cae417d71cc3deeffb6872": {
-      "source": "Hazzard 8e",
-      "locator": "p. 389",
-      "firstSix": "Indeed if the patient is not",
-      "sha256": "732418854e7fafc127c14f5d52dd45f097ec9856ab0272282274b5e7a67f0eb9"
     },
     "question/mcq-10163f2b99f5abe875d7d917/trap@bf089558341fce7b93ec19f298262d6d10f5420799987a329ddba8be4d755fdc": {
       "source": "Hazzard 8e",
@@ -78,23 +60,11 @@
       "firstSix": "The median age of onset is",
       "sha256": "f5eb1f62de93d51d5d4846216eff1a989286bade96fb72421b10ce0bcd7be992"
     },
-    "question/mcq-14a74b272deb47e84ad4ed44/option/1@f09357f1ffa834b984927052122ca7846b3eae05428255986cfdbd33211d6960": {
-      "source": "Hazzard 8e",
-      "locator": "p. 994",
-      "firstSix": "Severity of head injury is defined",
-      "sha256": "570642ad96868044225171439a171a15989068cb4b5f9a0774a0dfd10f67840e"
-    },
     "question/mcq-17e66840ae11bd49e4b668cf/option/2@082396c6b8521f3e3bd0c14dccc5a684db77e9d577a3eaa8d3c34eb8f3d80d19": {
       "source": "Hazzard 8e",
       "locator": "p. 929",
       "firstSix": "Duloxetine 30 120 GI distress dry",
       "sha256": "08a9cffc29db5e06c44fc6d2fc573b8a6faf5c780c6cc020cff9c2c99ece65fd"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/2@1fa80e704ab0f4d3cc98f02e4dd639b8693cffd143b20293d6e6f779a570e48b": {
-      "source": "Harrison 22e",
-      "locator": "p. 3604",
-      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
-      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
     },
     "question/mcq-17e66840ae11bd49e4b668cf/option/3@a1c6c9a8af0b870824e4c3e312bbef7aaad5f64c8af6522765c57b01f7baae42": {
       "source": "Hazzard 8e",
@@ -156,12 +126,6 @@
       "firstSix": "הותחל טיפול ב Donepezil שהופסק לאחרונה",
       "sha256": "157565cd067363575d50ec3e1f2ed27e0b61cd6ba30c4e931c6cf126418743d9"
     },
-    "question/mcq-2fdd846e83242323d98210d5/key-note@28e014e907d53a297f9b8187add7aa31db7af1a1f076461bf0c73b8b5b59661c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "However a systematic review involving 25",
-      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
-    },
     "question/mcq-2fdd846e83242323d98210d5/option/0@4c52f8d922ab850129c8dcd6ede0b26a803b25d9a2e14e63448a55f551012e4e": {
       "source": "Hazzard 8e",
       "locator": "p. 637",
@@ -173,12 +137,6 @@
       "locator": "p. 1688",
       "firstSix": "TABLE 105-9 DIRECTED ANTIBIOTIC TREATMENT IN",
       "sha256": "483a242931d83fbe3af6b794b853ed9ee1ab9d53bb1af7f63c87a064d26395f8"
-    },
-    "question/mcq-3877d8bf6c827ba155cc74d5/trap@558bb8cd26573012036dcc2a201a76082892a8a22bb2e8e823ccb8557c86670d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1683",
-      "firstSix": "This microorganism should be suspected in",
-      "sha256": "84b3cfe56e0179dc5f04e9d17302750767fe62786393fadfed66dc4327e80f2d"
     },
     "question/mcq-3e85381471c86c4427c12e34/opening@73441f23bb6849bd4d18b989a423adab54582920c973019cf9e99600a460f0db": {
       "source": "Hazzard 8e",
@@ -294,23 +252,11 @@
       "firstSix": "Individuals receiving enteral nutrition via a",
       "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
     },
-    "question/mcq-57e9758f76f4b86d937420c0/option/0@3d1cad7e304ef96bb041bfd6b6f45efe4cb39abcb139cfdd73489892a307e6c5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/option/0@9893bf9d53a0e465afb27fe981d911233d4810abba2b2ceb39b778e11950d548": {
       "source": "Hazzard 8e",
       "locator": "p. 1359",
       "firstSix": "Another common complication seen in this",
       "sha256": "8c6a13523bf7c661318c94305c33e8c2ffaccd16ec761b5c3f3f1ac0e631b2b5"
-    },
-    "question/mcq-57e9758f76f4b86d937420c0/trap@46466f7ec85f7892ce8b015fc3075aee92d395ef556edfca25cf0cbd9d8e6e69": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
     },
     "question/mcq-5967f5970f29d909cde6fe19/option/0@9967699c2a18d824c5b90f51e07d64eb84e8b36113e67dcd4bcc7aa130ccf0d9": {
       "source": "Harrison 22e",
@@ -396,12 +342,6 @@
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
     },
-    "question/mcq-7444d692ff82667f2d542ca2/option/0@2a74be1b69d8d38e69f18c1dddab4281f584911957ef2633066d2dd4298826ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "In particular the phenotype of frailty",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
     "question/mcq-765f7737231c2578f2a85a38/option/0@3baf2b09f302f6dba8b6e6faf811ff662cb492248092e91484edc50b3d27d5d4": {
       "source": "Hazzard 8e",
       "locator": "p. 1391",
@@ -468,12 +408,6 @@
       "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
       "sha256": "9e2a1b52ed5297c23846f1857996ae3906a5f65a86f25123d192f0dd633a4f64"
     },
-    "question/mcq-92095288eae48f2eb7420b46/option/3@5c40f5150f28df7dfea2c3ef656d59d5475e442d040040a03aa6a03742fd18ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A vascular assessment prior to debridement",
-      "sha256": "3750447a30fa30530b0e509ba228e36ef4b33a4e0cc15ce43fad0a5bde82133c"
-    },
     "question/mcq-92095288eae48f2eb7420b46/option/3@cbab9a08897518dfc4f1658cd8096ccf34da0f2843e4ac405c68aeb8841afe5c": {
       "source": "Harrison 22e",
       "locator": "p. 2181",
@@ -539,12 +473,6 @@
       "locator": "p. 1082",
       "firstSix": "Hospital admission day 1 Difficult to",
       "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
-    },
-    "question/mcq-a71b7ae51235fd1aa80e4961/key-note@850815e9459413917c4f96110636a40cebd03dae566245559c747e4518e8ae68": {
-      "source": "Harrison 22e",
-      "locator": "p. 2835",
-      "firstSix": "Other substances associated with DIL include",
-      "sha256": "c6f60d9e9f479dec2e9eced7d09645aa60674315e652f00d510a53ab01e7c669"
     },
     "question/mcq-a71b7ae51235fd1aa80e4961/opening@357ac9498446a242b33ab46e694eeb560f42dd53010fc6b7dbcedcb0b3bdde5d": {
       "source": "Harrison 22e",
@@ -671,18 +599,6 @@
       "locator": "p. 1437",
       "firstSix": "It is 69 for persons younger",
       "sha256": "7b7c8b7bfeb1e2ad31718c702361b3bbc0cee19ddc62c2e39642cabc33b3e0cc"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/1@264701836459c7bd202784f9f22ebaa3716316a6c7bd621a4ed2889b97ee174c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1442",
-      "firstSix": "Overall improvements in surgical technique and",
-      "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1441",
-      "firstSix": "The primary conclusion of this pooled",
-      "sha256": "474634c8af9667adf86d95ddb510d647d7b55e2d26307fef3e4cb122344e4fac"
     },
     "question/mcq-04af6922b6ce15ee08b5dde4/option/3@9b78f9b5a7f54f1417ee44973cdfe4f24dc26a0d811c75566b2558316614d6cf": {
       "source": "Harrison 22e",
@@ -931,12 +847,6 @@
       "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
     },
     "question/mcq-7593edb2a1e3694c0322514e/opening@a497a07e3a5756c6c4290344d1266e2d78005a2f5d9876c3ba1024c7f5321f4d": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "Persons with a herniated disk typically",
-      "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b"
-    },
-    "question/mcq-7593edb2a1e3694c0322514e/option/1@f9d08d221400a768e74c21d7132aef8306aa46b5872ba59bc967d2f8843fd4eb": {
       "source": "Harrison 22e",
       "locator": "p. 120",
       "firstSix": "Persons with a herniated disk typically",
@@ -3024,12 +2934,6 @@
       "firstSix": "Higher bleeding risk surgeries include intra-abdominal",
       "sha256": "7ef4d0e29eb8515ea8baa75a0beace270a93c9111cfa88a7802e9bc839d5c243"
     },
-    "question/mcq-e745d36d822fbba49f2bc43c/option/3@e01c31d51bc859af24a645075538dfa740cbb4829548ee52b930f360bfb3d591": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "These medications can be discontinued 1",
-      "sha256": "541a47be535e6bac0dd206bc7714c9ad1f89cdbdb879ef9b32e33c9d443ed106"
-    },
     "question/mcq-e98497a1250e0ae6cd89ec5b/option/1@20aa379f800d796132f9d74eda6c7a1f824d2f8bfbdc87a72d435431def3335d": {
       "source": "Hazzard 8e",
       "locator": "p. 582",
@@ -4163,12 +4067,6 @@
       "locator": "p. 882",
       "firstSix": "Physiologic Elevated BUN/creatinine ratio Elevated serum",
       "sha256": "d7765fa0e88d0e29fc2ec872ae1700af393503cc10c1ea67512da16bd9b140e2"
-    },
-    "question/mcq-b4921993973602f5da0644cd/option/3@d974c5335ddedf71b30f6f9ff86fb9028e96c9bf4119b0ac59b850501c299f96": {
-      "source": "Harrison 22e",
-      "locator": "p. 2379",
-      "firstSix": "TABLE 321-2 Major Causes Clinical Features",
-      "sha256": "aa8b633b4d4b9755253d625a567752ffa39caf74c8289183969f502edba4aed0"
     },
     "question/mcq-b4921993973602f5da0644cd/trap@ff6975e7be3f6b55dcf02c812a447e5ac46bc8205c6840ce5e5d2b8466addfdc": {
       "source": "Harrison 22e",
@@ -5500,12 +5398,6 @@
       "firstSix": "הסכמה מדעת לטיפול רפואי המנוי בתוספת",
       "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095"
     },
-    "question/mcq-8ba98206be744a9ddeed0c83/option/1@456fab9606cf400fc8c2cf0113bf9f95b66000312323e53e8f1a21ae4c534303": {
-      "source": "Harrison 22e",
-      "locator": "p. 754",
-      "firstSix": "These agents also carry risks of",
-      "sha256": "0432736401634b6a5e39e7fdb8ce4ea9794dd004153d31944dad76c3e4198f51"
-    },
     "question/mcq-8bbb8e7af6f08db988ce1e38/opening@67ea5a95a123b0ccf501092584d328bc66a7067fe93ce210e50b671df5ac8e83": {
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
       "locator": "PDF p. 8",
@@ -5945,12 +5837,6 @@
       "locator": "p. 1418",
       "firstSix": "Docetaxel is the first chemotherapeutic agent",
       "sha256": "b170df6243701ffca5f60b22d41117cd70083a94d6bb180197d7248faa4883cf"
-    },
-    "question/mcq-df8cad7b04fb2c606cfc60df/option/0@8309da5b37353db0776593893f4ccabfd2c96ffce65da3ce53fbae069360c08f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1520",
-      "firstSix": "Rivaroxaban 15 mg BID for 21",
-      "sha256": "bd100a9d78aea39e47ac36c7981dd4908481e4f72b1eba4500e829df8b399b18"
     },
     "question/mcq-e0bdc251ee2d28c1c47b0686/option/2@8d813af33c54d2dcb6c3dcdc8a297ae1e9225c377fc6b089d6ddd2de9a56db30": {
       "source": "Hazzard 8e",
