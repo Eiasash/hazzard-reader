@@ -293,11 +293,7 @@ After age 60, <strong>prevalence reaches 1%–2%</strong> (incidence 27.2–107.
 
 </details>
 
-<details class="study-self-check" data-check-key="61s:recall-9"><summary>Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?</summary>
-
-<strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders [<a href="?chapter=61#p944">p. 944</a>].
-
-</details>
+<details class="study-self-check" data-check-key="61s:recall-9"><summary>Why is levodopa favored over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?</summary>  <strong>Levodopa is preferred over agonists after age 70</strong> because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders [<a href="?chapter=61#p944">p. 944</a>].  </details>
 
 <details class="study-self-check" data-check-key="61s:recall-10"><summary>How is levodopa wearing-off defined and treated, and how does management differ for peak-dose versus diphasic dyskinesia?</summary>
 

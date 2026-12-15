@@ -309,11 +309,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 </details>
 
-<details class="study-self-check" data-check-key="18s:7"><summary>What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?</summary>
-
-<strong>Pending results, follow-up tests needed, medication rationale, start/stop dates, last dose, and managing-provider contacts</strong>—preventing missed results or dropped chronic therapy. [<a href="?chapter=18#p253">p. 253</a>]
-
-</details>
+<details class="study-self-check" data-check-key="18s:7"><summary>What must accompany pending laboratory results and medication changes on a safe discharge summary?</summary>  <strong>Pending laboratory results, needed follow-up tests, diagnosis and rationale for every medication, start and stop dates, last dose administered, medication withdrawal for side effects, and managing-provider contacts</strong> [<a href="?chapter=18#p252">pp. 252–253</a>].  </details>
 
 <details class="study-self-check" data-check-key="18s:8"><summary>Which three sources and commonly missed product types belong in a preadmission medication history?</summary>
 
@@ -327,11 +323,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 </details>
 
-<details class="study-self-check" data-check-key="18s:10"><summary>What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?</summary>
-
-<strong>Both combine prep, home visits, and coaching, reducing rehospitalizations by about one-third</strong> (Hazzard states both use nurse practitioner home visits [<a href="?chapter=18#p258">p. 258</a>]). TCM uses master's-prepared advanced practice nurses whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker (Ham's [p. 81]).
-
-</details>
+<details class="study-self-check" data-check-key="18s:10"><summary>What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?</summary>  <strong>Both improve care transitions and reduce rehospitalizations by about one-third, using discharge preparation, patient self-management education, and home visits</strong> [<a href="?chapter=18#p258">p. 258</a>]. TCM uses master's-prepared advanced practice nurses for discharge planning, weekly home visits, and phone support, whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker.  </details>
 
 <details class="study-self-check" data-check-key="18s:11"><summary>How long did rehospitalization reductions persist in CTI and TCM, and what limits their reach?</summary>
 

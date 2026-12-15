@@ -141,7 +141,7 @@ Clinicians should **never screen older adults for ASB** or treat it with antibio
 | Implanted urologic devices (use standard surgical prophylaxis) | No |
 | Endoscopic urologic procedure with mucosal trauma | Yes (screen and target) |
 
-![Table 106-2: Summary of recommendations against screening and treating ASB in older adults (p. 1703)](hazzard8e_ch106_table-106-2_p1703.webp)
+![Table 106-2: Summary of recommendations for screening and treatment of ASB in older adults](hazzard8e_ch106_table-106-2_p1703.webp)
 
 ### The single geriatric exception
 
