@@ -175,8 +175,8 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
   const needsQuestions=directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
     query.get('tab')==='chapters'||query.get('tab')==='notebook'||
     query.has('q')||id==='bank'||id==='mock'||query.get('view')==='questions';
-  if(needsQuestions||isHome&&!query.has('panel'))urls.push('data/home-first.json');
   if(needsQuestions)urls.push('data/home-question-summary.json');
+  if(needsQuestions||isHome&&!query.has('panel'))urls.push('data/home-first.json');
   if(needsQuestions)urls.push('data/reader-question-index.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
