@@ -320,7 +320,7 @@ Most ovarian malignancies in older women are epithelial. The paradigm of epithel
 
 Surgery is indicated for most women with ovarian cancer, even in advanced age, both for staging and improved survival with optimal tumor debulking. Treatment outcomes are better on average when the initial surgery is performed by a gynecologic oncologist rather than a general gynecologist, due to more complete staging and debulking. Having one surgery for diagnosis and partial treatment, then a subsequent one to finish the staging and treatment is associated with worse outcomes. This may have implications for referrals from a geriatrics practice.
 
-> Current practice (not the book): germline BRCA1/2 testing is recommended for all epithelial ovarian cancers, and oral PARP inhibitors (niraparib, olaparib, rucaparib) given after platinum-based chemotherapy improve survival outcomes — Harrison 22e, pp710, 712.
+> Current practice (not the book): germline BRCA1/2 testing is recommended for all epithelial ovarian cancers, and in women with evidence of functional homologous DNA repair defects, oral PARP inhibitors (niraparib, olaparib, rucaparib) given as consolidation after platinum-based chemotherapy improve survival outcomes — Harrison 22e, pp710, 712.
 
 ## HORMONES
 

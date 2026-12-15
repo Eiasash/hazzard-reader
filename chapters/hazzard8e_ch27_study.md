@@ -166,7 +166,7 @@ Order **pharmacologic stress imaging**, such as dobutamine echocardiography, whe
 
 > Current practice (not the book): Before intermediate- or high-risk surgery, measure high-sensitivity troponin in patients with cardiovascular disease, cardiovascular risk factors, or **age 65 or older**. Also consider B-type natriuretic peptide (BNP) or N-terminal pro-BNP (NT-proBNP). — European Society of Cardiology (ESC) noncardiac surgery guideline, 2022.
 
-> Current practice (not the book): Continue chronic beta-blockers and statins, and avoid starting beta-blockers on the day of surgery (Harrison [p. 3908]). Start newly indicated beta-blockers more than 7 days before surgery (AHA/ACC perioperative guideline). Hold renin-angiotensin-aldosterone system (RAAS) inhibitors 24 hours before high-risk surgery when blood pressure is controlled (AHA/ACC perioperative guideline). Avoid prophylactic clonidine (Harrison [p. 3908]).
+> Current practice (not the book): Continue chronic beta-blockers and statins, and avoid starting beta-blockers on the day of surgery (Harrison [p. 3908]). Start newly indicated beta-blockers more than 7 days before surgery (AHA/ACC perioperative guideline). Hold renin-angiotensin-aldosterone system (RAAS) inhibitors 24 hours before high-risk surgery for controlled hypertension without heart failure (AHA/ACC perioperative guideline; whereas Harrison advises continuing RAAS inhibitors and ESC considers day-of-surgery omission without heart failure). Avoid prophylactic clonidine (Harrison [p. 3908]).
 
 ### Organ-system aging and perioperative implications
 
