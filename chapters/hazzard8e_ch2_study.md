@@ -283,7 +283,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 | ~20% reduction (2.6 yr) | Major mobility disability risk cut by structured exercise in at-risk older adults (Lifestyle Interventions and Independence for Elders (LIFE) trial) | — |
 | 21.8% (rising) | Labor force participation at 65+ in 2025, rising as income-supplement receipt fell | 2021 |
 
-<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a></p>
+<p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 ## Test yourself

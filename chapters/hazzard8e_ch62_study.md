@@ -575,7 +575,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | --- | --- | --- |
 | ~100 × 10^6/mL | Exam case platelet value (not a cutoff; the books give none): persistent thrombocytopenia with recurrent stroke should prompt testing for antiphospholipid syndrome | <span class="exam-chip">2026</span> |
 | ≥2 non-brainstem lacunes | VasCog-2-WSO vascular imaging threshold (1 if strategic or with extensive white matter hyperintensities) | 2026 |
-| 8.4% vs 2.9% | Acute (<24 h) seizures: hemorrhagic vs ischemic stroke | 2024 |
+| <24 h (acute) | Acute poststroke seizures within the first 24 h are more common after hemorrhagic than ischemic stroke <span class="study-source-link">(Harrison 22e)</span> | <span class="exam-chip">2024</span> |
 | ~50% (age >65) | New-onset epilepsy attributed to cerebrovascular disease (Harrison) | <span class="exam-chip">2024</span> |
 | <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
 | ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |

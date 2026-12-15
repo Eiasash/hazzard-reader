@@ -443,7 +443,7 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 | 12–15 sessions / 6–8 wk | Acupuncture course for chronic musculoskeletal, headache, and osteoarthritis pain | — |
 | ~25% lead; ~50% mercury | Tested Ayurvedic supplements with high heavy-metal contamination | — |
 
-<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a></p>
+<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a>; ACR 2026 Osteoarthritis Guideline Summary (p. 3); European Alliance of Associations for Rheumatology (EULAR, 2018, hand osteoarthritis)</p>
 
 ## Israeli context
 
