@@ -43,6 +43,8 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 
 **Check and read.** About a third should turn on a precise number, cutoff, named criterion or table entry. The screen looks for numerical support or a criterion in the decision and key, excluding age alone. For chapters and changed batches of eight or more, fewer than one in three rounded down triggers review. Contrast the scoring decision in `mcq-9eaebe462ab51346d0b6a674` with the definition in `mcq-cbfe7f3cff9bc361d44a5610`.
 
+**Exemplars.** Every question written or rewritten is an exemplar hard question with an exemplar explanation. The stem gives every number the decision needs. Each wrong option is a near-miss that fails one specific threshold or criterion the stem supplies. The bold opening states the deciding rule, each option block names the exact number or criterion that settles it, and the Trap names the tempting near-miss. Match these before writing: `mcq-cc9eb8794b914be5dafbb5ba` (a duration short of 6 weeks earns nothing), `mcq-3adc42b55ef9e3f0d29e014c` (fever and joint count each just short of their thresholds), `mcq-1b52c8226ecfa5f2da415513` (three factors each just under their cut-off), `mcq-d57ad6b90f7c4c088385983b` (absolute versus relative decline) and `mcq-a9b1a33f97201bc13b79f91e` (a score that still reaches the threshold after the deduction). A draft below this standard is redrafted, and a release reader marks it FIX.
+
 ## Choices and balanced keys
 
 **Read.** Supply one best answer and four or five comparable choices. Every distractor must be a plausible alternative until a specific fact rules it out. Ask a second reader to guess the key from wording alone. Redraft if length, grammar, certainty, numbers or repeated clauses give it away.
