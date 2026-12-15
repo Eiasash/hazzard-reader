@@ -87671,20 +87671,20 @@
     "id": "mcq-f9e9b8fc1da8581521eb0168",
     "sourceIndex": 1095,
     "kind": "practice",
-    "q": "A 79-year-old with Parkinson disease and confirmed rapid eye movement sleep behavior disorder still injures himself during dreams despite bedroom safeguards and supervised withdrawal of a triggering antidepressant. He has recurrent falls and sleep apnea. Which initial bedtime treatment best fits these risks?",
+    "q": "A 79-year-old with Parkinson disease still injures himself while acting out dreams despite bedroom safeguards and review of triggering drugs. He has recurrent falls, obstructive sleep apnea and symptomatic bradycardia. Cognition is intact. Which initial bedtime treatment best balances these risks?",
     "o": [
-      "Prolonged-release melatonin 4 mg",
-      "Immediate-release melatonin 3 mg",
-      "Low-dose clonazepam 0.25 mg",
-      "Ramelteon 8 mg at bedtime"
+      "Low-dose bedtime clonazepam",
+      "Immediate-release melatonin",
+      "Transdermal rivastigmine",
+      "Extended-release levodopa"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Immediate-release melatonin is supported for secondary dream enactment. Recurrent falls make clonazepam less attractive.**\n\n**A. Prolonged-release melatonin 4 mg.** Evidence for prolonged release is insufficient to extend the recommendation from the immediate-release formulation.\n**B. Immediate-release melatonin 3 mg.** The recommended initial dose for this formulation is 3 mg, with subsequent increases guided by response.\n**C. Low-dose clonazepam 0.25 mg.** This is a possible starting dose in Parkinson disease. Even low-dose treatment requires caution because clonazepam can worsen sleep-disordered breathing.\n**D. Ramelteon 8 mg at bedtime.** An effect on melatonin receptors does not establish benefit for this parasomnia, and evidence is insufficient for a recommendation.\n\nTrap: Low-dose clonazepam can help dream enactment, but imbalance and morning sedation matter after recurrent falls.\n\nReference · Hazzard 8e, ch. 61, p. 947, and ch. 44, p. 660, Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder, and Gilat et al., Movement Disorders 2020, Methods.",
-    "ref": "Hazzard 8e, ch. 61, p. 947, and ch. 44, p. 660, Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder, and Gilat et al., Movement Disorders 2020, Methods",
+    "explanation": "**Immediate-release melatonin has a relatively mild sedating effect and can reduce dream enactment in Parkinson disease. Clonazepam can worsen sleep apnea.**\n\n**A. Low-dose bedtime clonazepam.** Clonazepam can cause morning sedation and gait imbalance. It can also exacerbate sleep-disordered breathing.\n**B. Immediate-release melatonin.** This formulation is recommended for dream enactment associated with Parkinson disease. Its relatively mild sedation favors it in a patient with falls.\n**C. Transdermal rivastigmine.** Bradycardia is a concern with this treatment. It is particularly relevant for refractory symptoms with cognitive impairment, which he lacks.\n**D. Extended-release levodopa.** Longer motor coverage can improve nocturnal immobility. Dopamine replacement has little effect on dream enactment.\n\nTrap: Bedtime clonazepam is effective, but its risk of worsening balance weighs heavily after recurrent falls.\n\nReference · Hazzard 8e, ch. 61, p. 947, and Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder.",
+    "ref": "Hazzard 8e, ch. 61, p. 947, and Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder",
     "images": [],
     "topic": 40,
     "law": false,
@@ -87695,43 +87695,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, p. 947, and ch. 44, p. 660, Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder, and Gilat et al., Movement Disorders 2020, Methods",
+      "locator": "Hazzard 8e, ch. 61, p. 947, and Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prolonged-release melatonin 4 mg.** Evidence for prolonged release is insufficient to extend the recommendation from the immediate-release formulation."
+          "body": ". Low-dose bedtime clonazepam.** Clonazepam can cause morning sedation and gait imbalance. It can also exacerbate sleep-disordered breathing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Immediate-release melatonin 3 mg.** The recommended initial dose for this formulation is 3 mg, with subsequent increases guided by response."
+          "body": ". Immediate-release melatonin.** This formulation is recommended for dream enactment associated with Parkinson disease. Its relatively mild sedation favors it in a patient with falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Low-dose clonazepam 0.25 mg.** This is a possible starting dose in Parkinson disease. Even low-dose treatment requires caution because clonazepam can worsen sleep-disordered breathing."
+          "body": ". Transdermal rivastigmine.** Bradycardia is a concern with this treatment. It is particularly relevant for refractory symptoms with cognitive impairment, which he lacks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ramelteon 8 mg at bedtime.** An effect on melatonin receptors does not establish benefit for this parasomnia, and evidence is insufficient for a recommendation."
+          "body": ". Extended-release levodopa.** Longer motor coverage can improve nocturnal immobility. Dopamine replacement has little effect on dream enactment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Immediate-release melatonin is supported for secondary dream enactment. Recurrent falls make clonazepam less attractive.**\n"
+        "text": "**Immediate-release melatonin has a relatively mild sedating effect and can reduce dream enactment in Parkinson disease. Clonazepam can worsen sleep apnea.**\n"
       },
       {
         "options": [
@@ -87754,7 +87754,7 @@
         ]
       },
       {
-        "text": "\nTrap: Low-dose clonazepam can help dream enactment, but imbalance and morning sedation matter after recurrent falls.\n\nReference · Hazzard 8e, ch. 61, p. 947, and ch. 44, p. 660, Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder, and Gilat et al., Movement Disorders 2020, Methods."
+        "text": "\nTrap: Bedtime clonazepam is effective, but its risk of worsening balance weighs heavily after recurrent falls.\n\nReference · Hazzard 8e, ch. 61, p. 947, and Howell et al., Journal of Clinical Sleep Medicine 2023, Secondary rapid eye movement sleep behavior disorder."
       }
     ],
     "content_changed": true
@@ -94383,20 +94383,20 @@
     "id": "mcq-99e871e034eb992ca64c5fff",
     "sourceIndex": 1168,
     "kind": "practice",
-    "q": "An 84-year-old with Parkinson disease receives quetiapine for dangerous agitation during delirium. Cognition and blood pressure improve but she develops frequent small voids. Urinalysis is normal. A bedside scan shows 240 mL, obtained 50 minutes after urination. What should guide the decision about continued treatment?",
+    "q": "An 84-year-old with Parkinson disease remains acutely inattentive and terrified despite treating pneumonia, simplifying medication and repeated reorientation. She repeatedly pulls off essential oxygen. She can swallow safely, her pressure is stable and she has no history of urinary retention. Which short-term oral treatment is most appropriate?",
     "o": [
-      "Scan promptly after voiding",
-      "Accept impaired emptying",
-      "Start a frequency diary",
-      "Schedule formal urodynamics"
+      "Quetiapine",
+      "Clozapine",
+      "Haloperidol",
+      "Lorazepam"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Monitor bladder emptying during quetiapine treatment for delirium in Parkinson disease. A scan 50 minutes after urination cannot establish the postvoid residual.**\n\n**A. Scan promptly after voiding.** Measuring within a few minutes of a spontaneous void provides a valid residual for the treatment review.\n**B. Accept impaired emptying.** A residual above 200 mL is abnormal. The delayed reading of 240 mL cannot be interpreted using that threshold.\n**C. Start a frequency diary.** A diary characterizes the timing and frequency of symptoms but does not measure residual urine.\n**D. Schedule formal urodynamics.** Complex testing is unnecessary as a first step. Portable ultrasound can answer the immediate emptying question.\n\nTrap: Accepting impaired emptying based on 240 mL overlooks the delay between the void and the scan.\n\nReference · Hazzard 8e, ch. 61, pp. 947–948, and ch. 47, pp. 705, 707, and Witt et al., Journal of Neurology 2024, drug therapy of delirium in Parkinson disease.",
-    "ref": "Hazzard 8e, ch. 61, pp. 947–948, and ch. 47, pp. 705, 707, and Witt et al., Journal of Neurology 2024, drug therapy of delirium in Parkinson disease",
+    "explanation": "**Quetiapine can be considered for dangerous delirium in Parkinson disease. Follow cognition, blood pressure and bladder emptying.**\n\n**A. Quetiapine.** Persistent danger despite treatment of the trigger justifies considering this agent. It is less likely to worsen parkinsonism than most antipsychotics.\n**B. Clozapine.** It can help refractory Parkinson psychosis, but its anticholinergic effects can aggravate acute delirium.\n**C. Haloperidol.** Dopamine blockade can markedly worsen motor function, making this familiar delirium treatment unsuitable in Parkinson disease.\n**D. Lorazepam.** A benzodiazepine raises fall and aspiration risks in a patient already requiring oxygen for pneumonia.\n\nTrap: Clozapine is tempting for severe psychosis, but superimposed delirium makes its anticholinergic activity a liability.\n\nReference · Hazzard 8e, ch. 61, pp. 946–948 and Witt et al., Journal of Neurology 2024, Pharmacological therapies for delirium in Parkinson disease.",
+    "ref": "Hazzard 8e, ch. 61, pp. 946–948 and Witt et al., Journal of Neurology 2024, Pharmacological therapies for delirium in Parkinson disease",
     "images": [],
     "topic": 40,
     "law": false,
@@ -94407,43 +94407,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 947–948, and ch. 47, pp. 705, 707, and Witt et al., Journal of Neurology 2024, drug therapy of delirium in Parkinson disease",
+      "locator": "Hazzard 8e, ch. 61, pp. 946–948 and Witt et al., Journal of Neurology 2024, Pharmacological therapies for delirium in Parkinson disease",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scan promptly after voiding.** Measuring within a few minutes of a spontaneous void provides a valid residual for the treatment review."
+          "body": ". Quetiapine.** Persistent danger despite treatment of the trigger justifies considering this agent. It is less likely to worsen parkinsonism than most antipsychotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Accept impaired emptying.** A residual above 200 mL is abnormal. The delayed reading of 240 mL cannot be interpreted using that threshold."
+          "body": ". Clozapine.** It can help refractory Parkinson psychosis, but its anticholinergic effects can aggravate acute delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Start a frequency diary.** A diary characterizes the timing and frequency of symptoms but does not measure residual urine."
+          "body": ". Haloperidol.** Dopamine blockade can markedly worsen motor function, making this familiar delirium treatment unsuitable in Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Schedule formal urodynamics.** Complex testing is unnecessary as a first step. Portable ultrasound can answer the immediate emptying question."
+          "body": ". Lorazepam.** A benzodiazepine raises fall and aspiration risks in a patient already requiring oxygen for pneumonia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Monitor bladder emptying during quetiapine treatment for delirium in Parkinson disease. A scan 50 minutes after urination cannot establish the postvoid residual.**\n"
+        "text": "**Quetiapine can be considered for dangerous delirium in Parkinson disease. Follow cognition, blood pressure and bladder emptying.**\n"
       },
       {
         "options": [
@@ -94466,7 +94466,7 @@
         ]
       },
       {
-        "text": "\nTrap: Accepting impaired emptying based on 240 mL overlooks the delay between the void and the scan.\n\nReference · Hazzard 8e, ch. 61, pp. 947–948, and ch. 47, pp. 705, 707, and Witt et al., Journal of Neurology 2024, drug therapy of delirium in Parkinson disease."
+        "text": "\nTrap: Clozapine is tempting for severe psychosis, but superimposed delirium makes its anticholinergic activity a liability.\n\nReference · Hazzard 8e, ch. 61, pp. 946–948 and Witt et al., Journal of Neurology 2024, Pharmacological therapies for delirium in Parkinson disease."
       }
     ],
     "content_changed": true
@@ -110990,20 +110990,20 @@
     "id": "mcq-fc59e1c845ad86538bd2a048",
     "sourceIndex": 1348,
     "kind": "practice",
-    "q": "An 83-year-old man with Parkinson disease reports brief arrests when turning through a doorway. A straight walk after levodopa is normal. At review he can turn safely with a spotter. Which additional task is most likely to reproduce the reported problem reliably?",
+    "q": "A 72-year-old man with Parkinson disease asks whether deep brain stimulation might restore independent eating and walking. During an optimized levodopa challenge his limb rigidity improves markedly, but the four problems below persist at peak benefit. Which remains a realistic surgical target despite medication resistance?",
     "o": [
-      "Repeated four-metre walks on therapy",
-      "Recreating his personal trouble spot",
-      "Timed rise and walk while counting",
-      "Full turns during serial subtraction"
+      "Freezing during turns",
+      "Impaired swallowing",
+      "Postural instability",
+      "Disabling hand tremor"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Full turns with a competing cognitive task are particularly effective for eliciting freezing. Serial subtraction can supply the second task.**\n\n**A. Repeated four-metre walks on therapy.** Straight walking on medication can consistently miss episodes despite a convincing history.\n**B. Recreating his personal trouble spot.** A familiar trigger can provoke an episode, but reproducibility is lower than for standardized dual-task turns.\n**C. Timed rise and walk while counting.** A dual-task rise and walk can provide reproducible results. Full turns are more provocative for detecting the brief arrests.\n**D. Full turns during serial subtraction.** Combining a 360-degree turn with a mental task offers high sensitivity and repeatability for detecting freezing.\n\nTrap: Recreating the personal trouble spot sounds realistic, but the response may vary substantially between assessments.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 949 and Zoetewei et al., J Parkinsons Dis 2024, PMC11380302, Assessments and Discussion.",
-    "ref": "Hazzard 8e, ch. 61, pp. 947, 949 and Zoetewei et al., J Parkinsons Dis 2024, PMC11380302, Assessments and Discussion",
+    "explanation": "**Tremor is an exception to the usual rule that medication-resistant motor symptoms respond poorly to deep brain stimulation.**\n\n**A. Freezing during turns.** Gait blocks that persist at peak medication benefit generally respond poorly to stimulation.\n**B. Impaired swallowing.** Dysphagia is an axial feature that often resists dopaminergic treatment. That resistance also predicts limited surgical benefit.\n**C. Postural instability.** Imbalance that persists despite a good limb response is unlikely to resolve with stimulation.\n**D. Disabling hand tremor.** A severe tremor interfering with meals can justify consideration of stimulation even when adequate levodopa fails to suppress it.\n\nTrap: Freezing during turns can dominate his disability, but the lack of benefit during the levodopa challenge makes it a poor surgical target.\n\nReference · Hazzard 8e, pp. 939, 949 and Höglinger et al., Neurol Res Pract 2024, Deep brain stimulation.",
+    "ref": "Hazzard 8e, pp. 939, 949 and Höglinger et al., Neurol Res Pract 2024, Deep brain stimulation",
     "images": [],
     "topic": 40,
     "law": false,
@@ -111014,43 +111014,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 947, 949 and Zoetewei et al., J Parkinsons Dis 2024, PMC11380302, Assessments and Discussion",
+      "locator": "Hazzard 8e, pp. 939, 949 and Höglinger et al., Neurol Res Pract 2024, Deep brain stimulation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Repeated four-metre walks on therapy.** Straight walking on medication can consistently miss episodes despite a convincing history."
+          "body": ". Freezing during turns.** Gait blocks that persist at peak medication benefit generally respond poorly to stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Recreating his personal trouble spot.** A familiar trigger can provoke an episode, but reproducibility is lower than for standardized dual-task turns."
+          "body": ". Impaired swallowing.** Dysphagia is an axial feature that often resists dopaminergic treatment. That resistance also predicts limited surgical benefit."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Timed rise and walk while counting.** A dual-task rise and walk can provide reproducible results. Full turns are more provocative for detecting the brief arrests."
+          "body": ". Postural instability.** Imbalance that persists despite a good limb response is unlikely to resolve with stimulation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Full turns during serial subtraction.** Combining a 360-degree turn with a mental task offers high sensitivity and repeatability for detecting freezing."
+          "body": ". Disabling hand tremor.** A severe tremor interfering with meals can justify consideration of stimulation even when adequate levodopa fails to suppress it."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Full turns with a competing cognitive task are particularly effective for eliciting freezing. Serial subtraction can supply the second task.**\n"
+        "text": "**Tremor is an exception to the usual rule that medication-resistant motor symptoms respond poorly to deep brain stimulation.**\n"
       },
       {
         "options": [
@@ -111073,7 +111073,7 @@
         ]
       },
       {
-        "text": "\nTrap: Recreating the personal trouble spot sounds realistic, but the response may vary substantially between assessments.\n\nReference · Hazzard 8e, ch. 61, pp. 947, 949 and Zoetewei et al., J Parkinsons Dis 2024, PMC11380302, Assessments and Discussion."
+        "text": "\nTrap: Freezing during turns can dominate his disability, but the lack of benefit during the levodopa challenge makes it a poor surgical target.\n\nReference · Hazzard 8e, pp. 939, 949 and Höglinger et al., Neurol Res Pract 2024, Deep brain stimulation."
       }
     ],
     "content_changed": true
@@ -117275,20 +117275,20 @@
     "id": "mcq-2cf18541fcb297397971b37a",
     "sourceIndex": 1416,
     "kind": "practice",
-    "q": "An 86-year-old woman with moderate Alzheimer dementia is leaving rehabilitation. She has taken immediate-release memantine 10 mg twice daily for a year. She remains alert, needs help dressing and can take liquids more easily than tablets. After recovery from dehydration, her Cockcroft–Gault creatinine clearance is stable at 29 mL/min, down from 43 mL/min. The pharmacy supplies immediate-release oral solution containing 2 mg/mL. What total volume should her daughter measure over a full day at the new maintenance dose?",
+    "q": "An 86-year-old with moderate Alzheimer dementia has benefited from immediate-release memantine 10 mg twice daily for 18 months. She still feeds herself and participates in family activities. After rehydration, Cockcroft–Gault creatinine clearance remains 29 mL/min. Treatment has been uninterrupted and well tolerated. Which prescription is appropriate at discharge?",
     "o": [
-      "2.5 mL daily",
-      "7.5 mL daily",
-      "5 mL daily",
-      "10 mL daily"
+      "Reduce to 5 mg twice daily",
+      "Continue 10 mg twice daily",
+      "Restart at 5 mg each morning",
+      "Taper off memantine entirely"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**A creatinine clearance of 29 mL/min lowers the target to 5 mg twice daily. She therefore needs 5 mL of solution per day.**\n\n**A. 2.5 mL daily.** This supplies 5 mg once daily, the starting regimen for a new patient.\n**B. 7.5 mL daily.** This supplies the intermediate titration dose of 10 mg in the morning and 5 mg in the evening. Her clearance places the maintenance target below that step.\n**C. 5 mL daily.** At 2 mg/mL, each 5 mg dose occupies 2.5 mL, taken twice daily.\n**D. 10 mL daily.** The previous regimen supplied the usual 20 mg daily. The renal adjustment applies throughout the clearance range of 5 to 29 mL/min, including its upper boundary.\n\nTrap: The 10 mL daily prescription reproduces her old regimen, but a clearance of 29 mL/min already qualifies for dose reduction.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2, Renal Impairment.",
-    "ref": "Hazzard 8e, ch. 59, p. 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2, Renal Impairment",
+    "explanation": "**A creatinine clearance of 5 to 29 mL/min calls for reducing immediate-release memantine to 5 mg twice daily. Renal impairment in this range does not require withdrawal.**\n\n**A. Reduce to 5 mg twice daily.** Her clearance of 29 mL/min is within the renal adjustment range, including its upper boundary.\n**B. Continue 10 mg twice daily.** This is the usual maintenance regimen. Her persistent reduction in clearance now requires a lower dose.\n**C. Restart at 5 mg each morning.** Once-daily 5 mg is the starting dose. Retitration can follow several missed days, but her course was uninterrupted.\n**D. Taper off memantine entirely.** She still participates in self-care and family life. Her sustained benefit and tolerability favor maintaining treatment at the adjusted dose.\n\nTrap: Tapering off memantine entirely mistakes the threshold for dose reduction for a reason to stop an effective treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, 916, Table 59-7. Memantine hydrochloride tablets prescribing information 2026, section 2, and Herrmann et al., Alzheimer’s & Dementia 2022, recommendation 4.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911, 913, 916, Table 59-7. Memantine hydrochloride tablets prescribing information 2026, section 2, and Herrmann et al., Alzheimer’s & Dementia 2022, recommendation 4",
     "images": [],
     "topic": 8,
     "law": false,
@@ -117296,46 +117296,46 @@
     "chapterTitle": "Dementia Including Alzheimer Disease",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-1",
+      "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2, Renal Impairment",
+      "locator": "Hazzard 8e, ch. 59, pp. 911, 913, 916, Table 59-7. Memantine hydrochloride tablets prescribing information 2026, section 2, and Herrmann et al., Alzheimer’s & Dementia 2022, recommendation 4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 2.5 mL daily.** This supplies 5 mg once daily, the starting regimen for a new patient."
+          "body": ". Reduce to 5 mg twice daily.** Her clearance of 29 mL/min is within the renal adjustment range, including its upper boundary."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 7.5 mL daily.** This supplies the intermediate titration dose of 10 mg in the morning and 5 mg in the evening. Her clearance places the maintenance target below that step."
+          "body": ". Continue 10 mg twice daily.** This is the usual maintenance regimen. Her persistent reduction in clearance now requires a lower dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 5 mL daily.** At 2 mg/mL, each 5 mg dose occupies 2.5 mL, taken twice daily."
+          "body": ". Restart at 5 mg each morning.** Once-daily 5 mg is the starting dose. Retitration can follow several missed days, but her course was uninterrupted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 10 mL daily.** The previous regimen supplied the usual 20 mg daily. The renal adjustment applies throughout the clearance range of 5 to 29 mL/min, including its upper boundary."
+          "body": ". Taper off memantine entirely.** She still participates in self-care and family life. Her sustained benefit and tolerability favor maintaining treatment at the adjusted dose."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A creatinine clearance of 29 mL/min lowers the target to 5 mg twice daily. She therefore needs 5 mL of solution per day.**\n"
+        "text": "**A creatinine clearance of 5 to 29 mL/min calls for reducing immediate-release memantine to 5 mg twice daily. Renal impairment in this range does not require withdrawal.**\n"
       },
       {
         "options": [
@@ -117358,7 +117358,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 10 mL daily prescription reproduces her old regimen, but a clearance of 29 mL/min already qualifies for dose reduction.\n\nReference · Hazzard 8e, ch. 59, p. 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2, Renal Impairment."
+        "text": "\nTrap: Tapering off memantine entirely mistakes the threshold for dose reduction for a reason to stop an effective treatment.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, 916, Table 59-7. Memantine hydrochloride tablets prescribing information 2026, section 2, and Herrmann et al., Alzheimer’s & Dementia 2022, recommendation 4."
       }
     ],
     "content_changed": true
@@ -510720,20 +510720,20 @@
     "id": "mcq-03e2215fa553c26b4b516ad9",
     "sourceIndex": 7291,
     "kind": "practice",
-    "q": "A 70-year-old with sporadic progressive gait and limb ataxia has unexplained postvoid residual urine of 180 mL, stridor and dysphagia requiring dietary adaptation after 2 years. Which isolated finding on 3-tesla imaging supports clinically established multiple system atrophy of this motor subtype?",
+    "q": "A 70-year-old with progressive gait ataxia, dysarthria and unexplained urinary retention develops high-pitched inspiratory noise during sleep. Polysomnography confirms obstructive apneas even while she lies on her side. Laryngoscopy excludes a mass. She is stable when awake. Which initial intervention best addresses her nocturnal breathing disorder?",
     "o": [
-      "Isolated cerebellar volume loss",
-      "Raised middle cerebellar peduncle diffusivity",
-      "Increased diffusivity in the putamen",
-      "A bright dorsolateral putaminal rim"
+      "Elective tracheostomy at this stage",
+      "A mandibular advancement appliance",
+      "Continuous positive airway pressure",
+      "Bedtime melatonin for vocalization"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Her cerebellar presentation requires a qualifying imaging marker. Increased putaminal diffusivity meets that criterion even without visible atrophy.**\n\n**A. Isolated cerebellar volume loss.** Other sporadic and genetic ataxias also produce isolated cerebellar atrophy, limiting its diagnostic weight.\n**B. Raised middle cerebellar peduncle diffusivity.** This diffusion change qualifies in the parkinsonian form but lacks specificity for the cerebellar form.\n**C. Increased diffusivity in the putamen.** Diffusion changes in the putamen qualify in the cerebellar form despite the distribution of her motor signs.\n**D. A bright dorsolateral putaminal rim.** The rim can occur in healthy people on a 3-tesla scan and is excluded from the marker list.\n\nTrap: Raised middle cerebellar peduncle diffusivity is tempting because atrophy in that location qualifies, but diffusion change alone does not.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Table 1 and Brain MRI Markers.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Table 1 and Brain MRI Markers",
+    "explanation": "**Nocturnal stridor and obstructive apnea can coexist in multiple system atrophy. Persistent obstruction even while she lies on her side warrants a trial of positive airway pressure.**\n\n**A. Elective tracheostomy at this stage.** Invasive airway management requires careful consideration of goals and burden, particularly before a trial of noninvasive treatment.\n**B. A mandibular advancement appliance.** An oral appliance can reduce obstructive events but generally leaves more residual apnea than positive airway pressure.\n**C. Continuous positive airway pressure.** Positive pressure splints the airway open during sleep and addresses the documented obstruction.\n**D. Bedtime melatonin for vocalization.** Melatonin can help dream enactment, whereas her noise is inspiratory and accompanies obstructive events.\n\nTrap: Elective tracheostomy can control stridor, but its burden matters. Her sleep-related obstruction merits an initial noninvasive trial.\n\nReference · Hazzard 8e, ch. 63, p. 986 and ch. 44, p. 649. Wenning et al., Mov Disord 2022, Table 3, Stridor.",
+    "ref": "Hazzard 8e, ch. 63, p. 986 and ch. 44, p. 649. Wenning et al., Mov Disord 2022, Table 3, Stridor",
     "images": [],
     "topic": 40,
     "law": false,
@@ -510744,43 +510744,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Table 1 and Brain MRI Markers",
+      "locator": "Hazzard 8e, ch. 63, p. 986 and ch. 44, p. 649. Wenning et al., Mov Disord 2022, Table 3, Stridor",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Isolated cerebellar volume loss.** Other sporadic and genetic ataxias also produce isolated cerebellar atrophy, limiting its diagnostic weight."
+          "body": ". Elective tracheostomy at this stage.** Invasive airway management requires careful consideration of goals and burden, particularly before a trial of noninvasive treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Raised middle cerebellar peduncle diffusivity.** This diffusion change qualifies in the parkinsonian form but lacks specificity for the cerebellar form."
+          "body": ". A mandibular advancement appliance.** An oral appliance can reduce obstructive events but generally leaves more residual apnea than positive airway pressure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Increased diffusivity in the putamen.** Diffusion changes in the putamen qualify in the cerebellar form despite the distribution of her motor signs."
+          "body": ". Continuous positive airway pressure.** Positive pressure splints the airway open during sleep and addresses the documented obstruction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A bright dorsolateral putaminal rim.** The rim can occur in healthy people on a 3-tesla scan and is excluded from the marker list."
+          "body": ". Bedtime melatonin for vocalization.** Melatonin can help dream enactment, whereas her noise is inspiratory and accompanies obstructive events."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Her cerebellar presentation requires a qualifying imaging marker. Increased putaminal diffusivity meets that criterion even without visible atrophy.**\n"
+        "text": "**Nocturnal stridor and obstructive apnea can coexist in multiple system atrophy. Persistent obstruction even while she lies on her side warrants a trial of positive airway pressure.**\n"
       },
       {
         "options": [
@@ -510803,7 +510803,7 @@
         ]
       },
       {
-        "text": "\nTrap: Raised middle cerebellar peduncle diffusivity is tempting because atrophy in that location qualifies, but diffusion change alone does not.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Table 1 and Brain MRI Markers."
+        "text": "\nTrap: Elective tracheostomy can control stridor, but its burden matters. Her sleep-related obstruction merits an initial noninvasive trial.\n\nReference · Hazzard 8e, ch. 63, p. 986 and ch. 44, p. 649. Wenning et al., Mov Disord 2022, Table 3, Stridor."
       }
     ],
     "content_changed": true
@@ -510812,20 +510812,20 @@
     "id": "mcq-bb429b587f28624d8687f636",
     "sourceIndex": 7292,
     "kind": "practice",
-    "q": "A 69-year-old with progressive levodopa-resistant parkinsonism, stridor, unexplained Babinski sign and pontine atrophy has normal urinary function. Unconfounded pressure and pulse measure 148/86 mm Hg and 70 supine, 136/80 and 73 after 3 minutes standing, then 122/74 and 76 at minute 7. Which multiple system atrophy classification fits?",
+    "q": "A 69-year-old with multiple system atrophy reports presyncope after meals and walking. Morning standing measurements in clinic are normal. His wife sometimes records systolic pressure of 180 mm Hg while he lies in bed. Which investigation best guides selection and timing of a pressor?",
     "o": [
-      "Possible prodromal disease on autonomic testing",
-      "Clinically established by pontine atrophy",
-      "Clinically established by the pressure fall",
-      "Clinically probable by delayed hypotension"
+      "Continuous recording on standing",
+      "Head-up tilt with autonomic tests",
+      "Ambulatory rhythm monitoring",
+      "Ambulatory pressure monitoring"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**The neurogenic pressure drop qualifies only in the extended 10-minute window. The case therefore meets clinically probable disease despite the imaging marker.**\n\n**A. Possible prodromal disease on autonomic testing.** Overt parkinsonism and qualifying autonomic dysfunction provide both core features for the probable category.\n**B. Clinically established by pontine atrophy.** Imaging cannot replace autonomic failure within the shorter window when urinary criteria are absent.\n**C. Clinically established by the pressure fall.** At minute 3 the systolic drop is only 12 mm Hg, below the 20 mm Hg criterion.\n**D. Clinically probable by delayed hypotension.** The systolic fall reaches 26 mm Hg at minute 7 and pulse rises by just 6, below half the systolic change.\n\nTrap: Pontine atrophy supports the diagnosis but does not move the delayed pressure fall into the first 3 minutes.\n\nKey note: Hazzard describes a systolic threshold of 30 mm Hg. Updated criteria instead use 20 mm Hg with a blunted pulse response and category-specific timing.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3 and Clinically Probable MSA.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3 and Clinically Probable MSA",
+    "explanation": "**Pair ambulatory blood pressure monitoring with an activity diary. This captures intermittent symptomatic falls in pressure and can identify nighttime hypertension.**\n\n**A. Continuous recording on standing.** Beat-to-beat recording is particularly helpful for an immediate pressure fall on standing but cannot characterize his overnight pattern in a single test.\n**B. Head-up tilt with autonomic tests.** Tilt testing helps identify autonomic failure, while the clinical need here is to map pressure during his normal activities.\n**C. Ambulatory rhythm monitoring.** A rhythm recording could link symptoms to arrhythmia, but would not establish whether a pressor worsens hypertension in bed.\n**D. Ambulatory pressure monitoring.** Day and night recordings can show the depth and frequency of hypotension in daily life alongside the extent of resting hypertension.\n\nTrap: Head-up tilt can demonstrate a postural fall but misses the combination of meal-related changes and nighttime hypertension in daily life.\n\nReference · Hazzard 8e, ch. 63, p. 986 and ch. 45, pp. 671–672. Wieling et al., Lancet Neurol 2022, Active bedside standing test.",
+    "ref": "Hazzard 8e, ch. 63, p. 986 and ch. 45, pp. 671–672. Wieling et al., Lancet Neurol 2022, Active bedside standing test",
     "images": [],
     "topic": 40,
     "law": false,
@@ -510836,43 +510836,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3 and Clinically Probable MSA",
+      "locator": "Hazzard 8e, ch. 63, p. 986 and ch. 45, pp. 671–672. Wieling et al., Lancet Neurol 2022, Active bedside standing test",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Possible prodromal disease on autonomic testing.** Overt parkinsonism and qualifying autonomic dysfunction provide both core features for the probable category."
+          "body": ". Continuous recording on standing.** Beat-to-beat recording is particularly helpful for an immediate pressure fall on standing but cannot characterize his overnight pattern in a single test."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Clinically established by pontine atrophy.** Imaging cannot replace autonomic failure within the shorter window when urinary criteria are absent."
+          "body": ". Head-up tilt with autonomic tests.** Tilt testing helps identify autonomic failure, while the clinical need here is to map pressure during his normal activities."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinically established by the pressure fall.** At minute 3 the systolic drop is only 12 mm Hg, below the 20 mm Hg criterion."
+          "body": ". Ambulatory rhythm monitoring.** A rhythm recording could link symptoms to arrhythmia, but would not establish whether a pressor worsens hypertension in bed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Clinically probable by delayed hypotension.** The systolic fall reaches 26 mm Hg at minute 7 and pulse rises by just 6, below half the systolic change."
+          "body": ". Ambulatory pressure monitoring.** Day and night recordings can show the depth and frequency of hypotension in daily life alongside the extent of resting hypertension."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The neurogenic pressure drop qualifies only in the extended 10-minute window. The case therefore meets clinically probable disease despite the imaging marker.**\n"
+        "text": "**Pair ambulatory blood pressure monitoring with an activity diary. This captures intermittent symptomatic falls in pressure and can identify nighttime hypertension.**\n"
       },
       {
         "options": [
@@ -510895,7 +510895,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pontine atrophy supports the diagnosis but does not move the delayed pressure fall into the first 3 minutes.\n\nKey note: Hazzard describes a systolic threshold of 30 mm Hg. Updated criteria instead use 20 mm Hg with a blunted pulse response and category-specific timing.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3 and Clinically Probable MSA."
+        "text": "\nTrap: Head-up tilt can demonstrate a postural fall but misses the combination of meal-related changes and nighttime hypertension in daily life.\n\nReference · Hazzard 8e, ch. 63, p. 986 and ch. 45, pp. 671–672. Wieling et al., Lancet Neurol 2022, Active bedside standing test."
       }
     ],
     "content_changed": true
@@ -510904,20 +510904,20 @@
     "id": "mcq-47262ea4927e5cb26f7a2ffe",
     "sourceIndex": 7293,
     "kind": "practice",
-    "q": "A 73-year-old with sporadic progressive parkinsonism, unexplained urinary retention of 160 mL, iron-sensitive putaminal signal loss with atrophy and stridor improves from 50 to 36 motor points after 6 weeks of maximally tolerated levodopa. Which feature timed from motor onset completes the supportive criteria for clinically established multiple system atrophy?",
+    "q": "A 73-year-old man with poorly responsive parkinsonism, stridor and orthostatic dizziness wakes five times nightly to urinate. Urinalysis is normal and postvoid residual is 35 mL. Before treating presumed overactive bladder, what should the clinician request to distinguish excess nighttime urine production from frequent small voids?",
     "o": [
-      "Slurring requiring repetition at month 32",
-      "Two backward steps unaided at month 18",
-      "Mild dysphagia on liquids at month 24",
-      "Dietary changes for dysphagia at month 38"
+      "Timed records of voided volumes",
+      "Repeat postvoid bladder scanning",
+      "Ultrasonography of the prostate",
+      "Detailed questioning about urgency"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Motor improvement is below 30%. A need to repeat statements because of impaired speech within 3 years supplies a second supportive feature alongside stridor.**\n\n**A. Slurring requiring repetition at month 32.** Slow or slurred speech severe enough to require occasional repetition qualifies within the first 3 years.\n**B. Two backward steps unaided at month 18.** Postural instability requires at least three backward steps or a tendency to fall without support.\n**C. Mild dysphagia on liquids at month 24.** Timing qualifies, but difficulty swallowing must be severe enough to require dietary adaptation.\n**D. Dietary changes for dysphagia at month 38.** The swallowing deficit meets the severity requirement but appeared beyond the 3-year window.\n\nTrap: Dietary changes for dysphagia carry diagnostic weight when needed early, but month 38 is too late.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3",
+    "explanation": "**In suspected multiple system atrophy a 3-day bladder diary distinguishes nocturnal polyuria from frequent low-volume voiding.**\n\n**A. Timed records of voided volumes.** A diary captures the amount passed at night in relation to total output, which frequency alone cannot establish.\n**B. Repeat postvoid bladder scanning.** Residual volume assesses emptying rather than the amount of urine produced overnight.\n**C. Ultrasonography of the prostate.** Prostate imaging can identify enlargement contributing to obstruction but cannot quantify nighttime production.\n**D. Detailed questioning about urgency.** Urgency supports a storage problem, but it does not establish whether excessive urine production contributes to nocturia.\n\nTrap: Repeat postvoid bladder scanning can detect retention but cannot establish the distribution of urine production across the day.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986 and Wenning et al., Mov Disord 2022, Urogenital Failure.",
+    "ref": "Hazzard 8e, ch. 63, pp. 985–986 and Wenning et al., Mov Disord 2022, Urogenital Failure",
     "images": [],
     "topic": 40,
     "law": false,
@@ -510928,43 +510928,43 @@
       "release": "practice-rewrite-7",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3",
+      "locator": "Hazzard 8e, ch. 63, pp. 985–986 and Wenning et al., Mov Disord 2022, Urogenital Failure",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:22:07+00:00"
+      "changedAt": "2026-12-15T22:31:31+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Slurring requiring repetition at month 32.** Slow or slurred speech severe enough to require occasional repetition qualifies within the first 3 years."
+          "body": ". Timed records of voided volumes.** A diary captures the amount passed at night in relation to total output, which frequency alone cannot establish."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Two backward steps unaided at month 18.** Postural instability requires at least three backward steps or a tendency to fall without support."
+          "body": ". Repeat postvoid bladder scanning.** Residual volume assesses emptying rather than the amount of urine produced overnight."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mild dysphagia on liquids at month 24.** Timing qualifies, but difficulty swallowing must be severe enough to require dietary adaptation."
+          "body": ". Ultrasonography of the prostate.** Prostate imaging can identify enlargement contributing to obstruction but cannot quantify nighttime production."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Dietary changes for dysphagia at month 38.** The swallowing deficit meets the severity requirement but appeared beyond the 3-year window."
+          "body": ". Detailed questioning about urgency.** Urgency supports a storage problem, but it does not establish whether excessive urine production contributes to nocturia."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Motor improvement is below 30%. A need to repeat statements because of impaired speech within 3 years supplies a second supportive feature alongside stridor.**\n"
+        "text": "**In suspected multiple system atrophy a 3-day bladder diary distinguishes nocturnal polyuria from frequent low-volume voiding.**\n"
       },
       {
         "options": [
@@ -510987,7 +510987,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dietary changes for dysphagia carry diagnostic weight when needed early, but month 38 is too late.\n\nReference · Hazzard 8e, Ch. 63, pp. 985, 986 and Wenning et al., Mov Disord 2022, PMC9321158, Tables 1 and 3."
+        "text": "\nTrap: Repeat postvoid bladder scanning can detect retention but cannot establish the distribution of urine production across the day.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986 and Wenning et al., Mov Disord 2022, Urogenital Failure."
       }
     ],
     "content_changed": true
@@ -518872,20 +518872,20 @@
     "id": "mcq-072e464ecf2e61d67f8d2df8",
     "sourceIndex": 12017,
     "kind": "practice",
-    "q": "An 86-year-old with advanced Alzheimer dementia returned home from hospital 18 hours ago. She has ongoing palliative needs and a high risk of readmission. Her family received a discharge summary and equipment contact number. What is the latest appropriate timing for clinical follow-up to agree future care?",
+    "q": "An 86-year-old with Alzheimer dementia is medically ready for discharge after pneumonia. She now needs help transferring and cannot summon help reliably. Her caregiver is temporarily hospitalized. Home visits cover 2 morning hours. The family is being asked to decide on permanent placement. What should the team arrange?",
     "o": [
-      "In another 24 hours",
-      "In another 54 hours",
-      "In the next 6 hours",
-      "In another 72 hours"
+      "Permanent residential care",
+      "Home visits with an alert device",
+      "Supervised intermediate care",
+      "Attendance at a day center"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Palliative needs call for clinical follow-up within 24 hours of transfer. With 18 hours elapsed, 6 hours remain.**\n\n**A. In another 24 hours.** The written handoff to primary care is due within 24 hours of discharge. It does not restart the separate follow-up interval.\n**B. In another 54 hours.** This reaches the 72-hour outer limit for routine readmission-risk contact, too late for her palliative needs.\n**C. In the next 6 hours.** This completes the 24-hour interval for an appropriately skilled practitioner to agree future care.\n**D. In another 72 hours.** Even the broader readmission window begins at discharge, so adding 72 hours to those already elapsed overshoots it.\n\nTrap: Another 54 hours would fit readmission surveillance alone. The palliative follow-up deadline comes sooner.\n\nReference · Hazzard 8e, ch. 59, p. 916, and ch. 18, pp. 255–256, and NICE guideline NG27, recommendations 1.5.6, 1.5.37–1.5.38.",
-    "ref": "Hazzard 8e, ch. 59, p. 916, and ch. 18, pp. 255–256, and NICE guideline NG27, recommendations 1.5.6, 1.5.37–1.5.38",
+    "explanation": "**An unreliable emergency response calls for 24-hour supervision. A temporary care crisis need not determine permanent placement.**\n\n**A. Permanent residential care.** Current dependence warrants support, but long-term placement should not be decided during this temporary crisis.\n**B. Home visits with an alert device.** An alert system can improve home safety. It cannot provide continuous supervision when she cannot reliably summon help.\n**C. Supervised intermediate care.** A temporary rehabilitative setting can address lost transfer skills. It must also provide the supervision missing at home.\n**D. Attendance at a day center.** Day care offers respite during attendance but leaves her without assistance overnight while her caregiver is hospitalized.\n\nTrap: Home visits with an alert device assume someone can cover the remaining hours, but her usual caregiver is temporarily unavailable.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and NICE guideline NG27, recommendations 1.5.11, 1.5.31 and 1.6.1.",
+    "ref": "Hazzard 8e, ch. 59, pp. 915–916 and NICE guideline NG27, recommendations 1.5.11, 1.5.31 and 1.6.1",
     "images": [],
     "topic": 6,
     "law": false,
@@ -518897,34 +518897,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". In another 24 hours.** The written handoff to primary care is due within 24 hours of discharge. It does not restart the separate follow-up interval."
+          "body": ". Permanent residential care.** Current dependence warrants support, but long-term placement should not be decided during this temporary crisis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". In another 54 hours.** This reaches the 72-hour outer limit for routine readmission-risk contact, too late for her palliative needs."
+          "body": ". Home visits with an alert device.** An alert system can improve home safety. It cannot provide continuous supervision when she cannot reliably summon help."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". In the next 6 hours.** This completes the 24-hour interval for an appropriately skilled practitioner to agree future care."
+          "body": ". Supervised intermediate care.** A temporary rehabilitative setting can address lost transfer skills. It must also provide the supervision missing at home."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". In another 72 hours.** Even the broader readmission window begins at discharge, so adding 72 hours to those already elapsed overshoots it."
+          "body": ". Attendance at a day center.** Day care offers respite during attendance but leaves her without assistance overnight while her caregiver is hospitalized."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Palliative needs call for clinical follow-up within 24 hours of transfer. With 18 hours elapsed, 6 hours remain.**\n"
+        "text": "**An unreliable emergency response calls for 24-hour supervision. A temporary care crisis need not determine permanent placement.**\n"
       },
       {
         "options": [
@@ -518947,12 +518947,12 @@
         ]
       },
       {
-        "text": "\nTrap: Another 54 hours would fit readmission surveillance alone. The palliative follow-up deadline comes sooner.\n\nReference · Hazzard 8e, ch. 59, p. 916, and ch. 18, pp. 255–256, and NICE guideline NG27, recommendations 1.5.6, 1.5.37–1.5.38."
+        "text": "\nTrap: Home visits with an alert device assume someone can cover the remaining hours, but her usual caregiver is temporarily unavailable.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and NICE guideline NG27, recommendations 1.5.11, 1.5.31 and 1.6.1."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 916, and ch. 18, pp. 255–256, and NICE guideline NG27, recommendations 1.5.6, 1.5.37–1.5.38",
+      "locator": "Hazzard 8e, ch. 59, pp. 915–916 and NICE guideline NG27, recommendations 1.5.11, 1.5.31 and 1.6.1",
       "outcome": "VERIFIED"
     }
   },
@@ -519488,20 +519488,20 @@
     "id": "mcq-edc407042d3982429eec2f82",
     "sourceIndex": 12024,
     "kind": "practice",
-    "q": "A 79-year-old with moderate Alzheimer dementia remains malnourished despite assisted meals and food fortification. She safely consumes two texture-adapted supplements daily, each containing 210 kcal and 14 g protein. At 2 weeks her weight is unchanged. Which statement best describes her supplement regimen?",
+    "q": "A 79-year-old with moderate Alzheimer dementia and malnutrition eats safely with assistance. After 2 weeks of oral supplements her weight is unchanged. Staff record full servings delivered. She finishes meals with prompting but often loses interest in drinks. What should change first?",
     "o": [
-      "Both energy and protein targets are met",
-      "Her drinks provide insufficient protein",
-      "The initial course is now complete",
-      "Review can wait until the third month"
+      "Offer another daily drink",
+      "Measure actual consumption",
+      "End the supplement program",
+      "Begin nasogastric feeding"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Supplements should provide at least 400 kcal and 30 g of protein daily. The current products meet the energy minimum but fall short on protein.**\n\n**A. Both energy and protein targets are met.** Two servings provide 420 kcal daily, but the 28 g of protein falls short of the 30 g minimum.\n**B. Her drinks provide insufficient protein.** Her daily supplements provide 28 g, leaving a gap of 2 g against the minimum.\n**C. The initial course is now complete.** Even with unchanged weight, 2 weeks is shorter than the recommended minimum of one month.\n**D. Review can wait until the third month.** Efficacy and expected benefit should be reviewed monthly, including when supplements are well tolerated.\n\nTrap: Meeting both energy and protein targets seems plausible at 420 kcal daily, but the protein contribution falls short by 2 g.\n\nReference · Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 29–31, PDF pp. 11–12.",
-    "ref": "Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 29–31, PDF pp. 11–12",
+    "explanation": "**The initial course of oral supplements should last at least 1 month. Check actual intake before judging the response.**\n\n**A. Offer another daily drink.** Increasing the prescription does not resolve the gap between the volume offered and what she consumes.\n**B. Measure actual consumption.** Delivery records do not establish consumption. A preparation she can take with her usual meal assistance may improve acceptance.\n**C. End the supplement program.** Two weeks is shorter than the recommended initial month, and actual intake has yet to be verified.\n**D. Begin nasogastric feeding.** Tube feeding requires a sustained inability to meet needs despite oral measures, whereas she is finishing meals with assistance.\n\nTrap: Another daily drink looks useful on the prescription, but actual consumption is the missing measure.\n\nReference · Hazzard 8e, p. 916 and Volkert et al., Clin Nutr 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 30–32, PDF p. 12.",
+    "ref": "Hazzard 8e, p. 916 and Volkert et al., Clin Nutr 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 30–32, PDF p. 12",
     "images": [],
     "topic": 6,
     "law": false,
@@ -519513,34 +519513,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Both energy and protein targets are met.** Two servings provide 420 kcal daily, but the 28 g of protein falls short of the 30 g minimum."
+          "body": ". Offer another daily drink.** Increasing the prescription does not resolve the gap between the volume offered and what she consumes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her drinks provide insufficient protein.** Her daily supplements provide 28 g, leaving a gap of 2 g against the minimum."
+          "body": ". Measure actual consumption.** Delivery records do not establish consumption. A preparation she can take with her usual meal assistance may improve acceptance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The initial course is now complete.** Even with unchanged weight, 2 weeks is shorter than the recommended minimum of one month."
+          "body": ". End the supplement program.** Two weeks is shorter than the recommended initial month, and actual intake has yet to be verified."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review can wait until the third month.** Efficacy and expected benefit should be reviewed monthly, including when supplements are well tolerated."
+          "body": ". Begin nasogastric feeding.** Tube feeding requires a sustained inability to meet needs despite oral measures, whereas she is finishing meals with assistance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Supplements should provide at least 400 kcal and 30 g of protein daily. The current products meet the energy minimum but fall short on protein.**\n"
+        "text": "**The initial course of oral supplements should last at least 1 month. Check actual intake before judging the response.**\n"
       },
       {
         "options": [
@@ -519563,12 +519563,12 @@
         ]
       },
       {
-        "text": "\nTrap: Meeting both energy and protein targets seems plausible at 420 kcal daily, but the protein contribution falls short by 2 g.\n\nReference · Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 29–31, PDF pp. 11–12."
+        "text": "\nTrap: Another daily drink looks useful on the prescription, but actual consumption is the missing measure.\n\nReference · Hazzard 8e, p. 916 and Volkert et al., Clin Nutr 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 30–32, PDF p. 12."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 29–31, PDF pp. 11–12",
+      "locator": "Hazzard 8e, p. 916 and Volkert et al., Clin Nutr 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 30–32, PDF p. 12",
       "outcome": "VERIFIED"
     }
   },
@@ -519664,20 +519664,20 @@
     "id": "mcq-e36416334a1fb52485d3b8a9",
     "sourceIndex": 12026,
     "kind": "practice",
-    "q": "An 80-year-old woman with Alzheimer dementia returned home after pneumonia. Her son learned to assist with transfers before discharge. At her 6-month community review, she is stable, and he feels well prepared. Which statement best describes the minimum review of his training and support needs?",
+    "q": "An 80-year-old with Alzheimer dementia has had 2 episodes of hypoglycemia after breakfast since discharge. Her son correctly demonstrates her insulin schedule and watches each injection. She cannot reliably recall what she eats. Alongside urgent treatment review, what should he document next?",
     "o": [
-      "Review now and at annual visits",
-      "Start at the first annual review",
-      "Wait until a new difficulty arises",
-      "Review again at the next admission"
+      "Actual food intake at the morning meal",
+      "The reconciled prescription list",
+      "Use of the electronic reminders",
+      "Her description of the morning routine"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Caregiver training and support needs should be reviewed at the patient's 6-month and annual reviews, even when care appears stable.**\n\n**A. Review now and at annual visits.** The 6-month review is a scheduled opportunity to assess current needs alongside subsequent annual assessments.\n**B. Start at the first annual review.** This would miss the earlier 6-month checkpoint despite the continued demands of home care.\n**C. Wait until a new difficulty arises.** Care needs can change between visits. A problem-triggered review complements the scheduled assessments.\n**D. Review again at the next admission.** Prior hospital training does not replace regular review by the community team after discharge.\n\nTrap: Starting at the first annual review seems reasonable after successful training, but it skips the 6-month assessment.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916, and ch. 18, pp. 256, 260–261, and NICE guideline NG27, recommendation 1.5.35.",
-    "ref": "Hazzard 8e, ch. 59, pp. 915–916, and ch. 18, pp. 256, 260–261, and NICE guideline NG27, recommendation 1.5.35",
+    "explanation": "**After 2 post-breakfast lows despite supervised insulin administration, the missing information is actual food intake. Observe the meal as well as the injection.**\n\n**A. Actual food intake at the morning meal.** Direct observation can identify inadequate intake after correctly administered insulin despite unreliable recall.\n**B. The reconciled prescription list.** Reconciliation checks what was prescribed, whereas he already demonstrates the correct schedule.\n**C. Use of the electronic reminders.** Reminders support medication administration, but her son already observes each scheduled injection directly.\n**D. Her description of the morning routine.** A verbal account cannot replace observing performance when recall of the relevant activity is unreliable.\n\nTrap: The reconciled prescription list helps identify discrepancies but leaves actual intake after the injection unknown.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and ch. 18, p. 256.",
+    "ref": "Hazzard 8e, ch. 59, pp. 915–916 and ch. 18, p. 256",
     "images": [],
     "topic": 6,
     "law": false,
@@ -519689,34 +519689,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Review now and at annual visits.** The 6-month review is a scheduled opportunity to assess current needs alongside subsequent annual assessments."
+          "body": ". Actual food intake at the morning meal.** Direct observation can identify inadequate intake after correctly administered insulin despite unreliable recall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start at the first annual review.** This would miss the earlier 6-month checkpoint despite the continued demands of home care."
+          "body": ". The reconciled prescription list.** Reconciliation checks what was prescribed, whereas he already demonstrates the correct schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait until a new difficulty arises.** Care needs can change between visits. A problem-triggered review complements the scheduled assessments."
+          "body": ". Use of the electronic reminders.** Reminders support medication administration, but her son already observes each scheduled injection directly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review again at the next admission.** Prior hospital training does not replace regular review by the community team after discharge."
+          "body": ". Her description of the morning routine.** A verbal account cannot replace observing performance when recall of the relevant activity is unreliable."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Caregiver training and support needs should be reviewed at the patient's 6-month and annual reviews, even when care appears stable.**\n"
+        "text": "**After 2 post-breakfast lows despite supervised insulin administration, the missing information is actual food intake. Observe the meal as well as the injection.**\n"
       },
       {
         "options": [
@@ -519739,12 +519739,12 @@
         ]
       },
       {
-        "text": "\nTrap: Starting at the first annual review seems reasonable after successful training, but it skips the 6-month assessment.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916, and ch. 18, pp. 256, 260–261, and NICE guideline NG27, recommendation 1.5.35."
+        "text": "\nTrap: The reconciled prescription list helps identify discrepancies but leaves actual intake after the injection unknown.\n\nReference · Hazzard 8e, ch. 59, pp. 915–916 and ch. 18, p. 256."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 915–916, and ch. 18, pp. 256, 260–261, and NICE guideline NG27, recommendation 1.5.35",
+      "locator": "Hazzard 8e, ch. 59, pp. 915–916 and ch. 18, p. 256",
       "outcome": "VERIFIED"
     }
   }
