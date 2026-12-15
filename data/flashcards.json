@@ -11637,14 +11637,14 @@
     "id": "ch55-study-recall-14",
     "chapter": "55",
     "front": "How do ACA, MCA, and lower-pontine strokes differ clinically, and what defines apraxia?",
-    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note [p. 955]).",
+    "back": "ACA: leg>arm (abulia, incontinence); MCA: face/arm>leg (aphasia/left neglect); lower-pontine: crossed CN VI (Raymond)/VII (Millard-Gubler). [pp. 958–960] Apraxia impairs learned purposeful movement despite intact strength/sensation/coordination/comprehension (Stroke Rehabilitation Clinician Handbook; praxis note).",
     "questionIds": [],
     "recallKeys": [
       "55s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p955",
-    "page": 955,
+    "anchor": "p958",
+    "page": 958,
     "readChapter": "62"
   },
   {
@@ -13225,7 +13225,7 @@
     "id": "ch51-study-recall-2",
     "chapter": "51",
     "front": "How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?",
-    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor), while sclerostin inhibits Wnt osteoblast formation [p. 764].",
+    "back": "Resorption lasts ~30 days in cortical bone [p. 762]. Trabecular resorption lasts ~43 days [p. 762]. The full remodeling cycle lasts 6–9 months [p. 763]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [p. 764]. Sclerostin inhibits Wnt osteoblast formation [p. 762].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-2"
@@ -13381,7 +13381,7 @@
     "id": "ch51-study-recall-14",
     "chapter": "51",
     "front": "How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?",
-    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening; evaluate thigh or groin pain with bilateral femur X-rays and then MRI [pp. 776–777].",
+    "back": "ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [p. 777]. AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [p. 777]. Evaluate thigh or groin pain with an X-ray [p. 776]. A bone scan or MRI may be needed [p. 776].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-14"
@@ -13563,7 +13563,7 @@
     "id": "ch52-study-recall-13",
     "chapter": "52",
     "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?",
-    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted \"inhibitor\"), with less constipation and respiratory depression [p. 788]. Seizures and serotonin syndrome cautions appear in later chapters [p. 1061].",
+    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted \"inhibitor\"), with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"

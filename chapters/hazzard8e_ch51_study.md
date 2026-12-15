@@ -476,7 +476,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-2"><summary>How long do cortical and trabecular resorption and a full bone remodeling cycle last, and how do RANKL, osteoprotegerin, and sclerostin regulate bone cells?</summary>
 
-<strong>Resorption lasts ~30 days in cortical bone [<a href="?chapter=51#p762">p. 762</a>].</strong> Trabecular resorption lasts ~43 days [<a href="?chapter=51#p762">p. 762</a>]. The full remodeling cycle lasts 6–9 months [<a href="?chapter=51#p763">p. 763</a>]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor), while sclerostin inhibits Wnt osteoblast formation [<a href="?chapter=51#p764">p. 764</a>].
+<strong>Resorption lasts ~30 days in cortical bone [<a href="?chapter=51#p762">p. 762</a>].</strong> Trabecular resorption lasts ~43 days [<a href="?chapter=51#p762">p. 762</a>]. The full remodeling cycle lasts 6–9 months [<a href="?chapter=51#p763">p. 763</a>]. RANKL activates osteoclasts (blocked by the osteoprotegerin decoy receptor) [<a href="?chapter=51#p764">p. 764</a>]. Sclerostin inhibits Wnt osteoblast formation [<a href="?chapter=51#p762">p. 762</a>].
 
 </details>
 
@@ -566,7 +566,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-14"><summary>How is osteonecrosis of the jaw defined, and how do you recognize and evaluate a suspected atypical femoral fracture?</summary>
 
-<strong>ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [<a href="?chapter=51#p777">p. 777</a>].</strong> AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening; evaluate thigh or groin pain with bilateral femur X-rays and then MRI [<a href="?chapter=51#p776">pp. 776–777</a>].
+<strong>ONJ is exposed, necrotic maxillofacial bone that does not heal within 8 weeks [<a href="?chapter=51#p777">p. 777</a>].</strong> AFFs are transverse/short oblique lateral subtrochanteric or diaphyseal stress fractures with cortical thickening [<a href="?chapter=51#p777">p. 777</a>]. Evaluate thigh or groin pain with an X-ray [<a href="?chapter=51#p776">p. 776</a>]. A bone scan or MRI may be needed [<a href="?chapter=51#p776">p. 776</a>].
 
 </details>
 
