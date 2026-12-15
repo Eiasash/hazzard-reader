@@ -383,7 +383,7 @@ AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimu
 | ~2/3 for ≥6 months | Achalasia dysphagia response to botulinum toxin | — |
 | Hiatal hernia | Raises perioperative aspiration risk alongside weaker airway reflexes and lower esophageal sphincter tone | 2026 |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3627 (achalasia, myasthenia gravis)</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3628 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>
 
 ## Israeli context

@@ -484,8 +484,6 @@ Always type the amyloid deposit so transthyretin (ATTR) amyloidosis is not misse
 | >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
 | 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
-| Acute blood loss | Postoperative normocytic anemia reflects hemodilution before iron deficiency develops | 2022 |
-| Inflammation anemia | Requires treating underlying infection rather than giving iron | 2020 |
 
 Table 95-1 (p. 1485): points for each IPSS-R variable in myelodysplastic syndromes; read platelets and neutrophils in thousands per microliter.
 
