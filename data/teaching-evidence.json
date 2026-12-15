@@ -65430,114 +65430,6 @@
       "sha256": "ea238cc85b236e46231359a0e10ec30dd06a659aea9ccf2bc099e6bdd1be401e",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-066d55054e0b23318fd3b852/opening@df5f1e3bc3dc39a9128e74477571c3b3786103b3be20456dcf494c8d279f6520": {
-      "firstSix": "An orexin antagonist for four weeks",
-      "locator": "PDF p. 56",
-      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-066d55054e0b23318fd3b852/option/0@6faf901dfcb2d5ec862a54bf4b6c176662f2f6bc340984f62ecf99deb4327503": {
-      "firstSix": "An orexin antagonist for four weeks",
-      "locator": "PDF p. 56",
-      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-066d55054e0b23318fd3b852/option/1@beb39fd9c7a9c767e5d7c0b1ad88019a01b65ff20638485730d23348930b33f4": {
-      "firstSix": "An orexin antagonist for four weeks",
-      "locator": "PDF p. 56",
-      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-066d55054e0b23318fd3b852/option/2@f1099bf7de7fc61666a841a9e19e800d2cfcc6054abaaf7fe99d51e288ade108": {
-      "firstSix": "An orexin antagonist for four weeks",
-      "locator": "PDF p. 56",
-      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-066d55054e0b23318fd3b852/option/3@f3a5d24f4354bd57d8f29910dbe2db4a6d2884c85b283f99c03f766fb6eb8f19": {
-      "firstSix": "One review of nine RCTs rated",
-      "locator": "PDF p. 56",
-      "sha256": "c427b1119f2f4153ecdf912da8f3b0891fb12b32b2025a6830146c0cdd1ec6ab",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-066d55054e0b23318fd3b852/trap@09d8a8aaaf45cf1cce754aaf2b3abcc6dbfc07fe6bc0f46455341495a94e2d68": {
-      "firstSix": "An orexin antagonist for four weeks",
-      "locator": "PDF p. 56",
-      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/opening@15b58d109187754d57bc0750b713e2035692be4ea557f84ae438cb2ff7a7ba7d": {
-      "firstSix": "Of note a longer TTB was",
-      "locator": "section: Discussion",
-      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/option/0@5ac9988c9a86af5c8d104f9f3e78e9c8e6cb69860963ec30b4d10631686ad164": {
-      "firstSix": "Of note a longer TTB was",
-      "locator": "section: Discussion",
-      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/option/1@37a588e8a2f2d9a8a268dab0906580847cc9f31cd1db2c21eaa103c78c4e9cc3": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/option/2@50f622f0e294f41be901676e50b4a67095bfbd443479223c99aa18573301b702": {
-      "firstSix": "Of note a longer TTB was",
-      "locator": "section: Discussion",
-      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/option/3@ff13ba19009fae94633ceb6bdd950e1380a65093b709540a8c5e960adea3cc9f": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-096dbcbc56e225b6e08d0da6/trap@ae4ff79872402a162a80ee61e1c4b01f96de6595ef80aeca9315ec72afafbb18": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/opening@2fecae8e76f76e8cc34ad4c99874351fa9ff89741ca4b7cde98b5de4ec0f3e98": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/option/0@9e3d87ec33c369b09c72e7dab83e5b8ffc89d1d473f95a2d30e85e56e26070ad": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/option/1@e1cda8e4c9cd221a6772246a2be1929fc025bf1c48925314ee7bbd3cdf3809c5": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/option/2@5ae9badbffe5d18f858987d1e8bd17588bcdfa7c1b1d2da042810c7c781d9706": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/option/3@bfd9eced2c2216c896e5abea8aa842086ce8de9ac203326269a1a64061a27f4f": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-1331fd07f1fc13df98d19946/trap@aae4c82cdd15ce422022d2f24be042b6dd6b00d69c994cb19e5c10c0e500a86e": {
-      "firstSix": "The meta-analysis documented a reduction in",
-      "locator": "section: Agitation in the Home with Family Caregivers",
-      "sha256": "9559a0cd9aa726d2a4cbed669bcecbd3e6eaa2a6777f4992c2b111cdd1aaf6e3",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
     "question/mcq-13c700e294916922f63530ca/opening@3dc8519e2bcfcfb9ae8aab3d2871070b612a3adef9dcd0f99dc087d24149b0b2": {
       "firstSix": "Of persons in the United States",
       "locator": "section: HOSPITALIZATION",
@@ -65778,42 +65670,6 @@
       "sha256": "cab7a342538a9d8b57fc062ef47f40d02b1599f0b6524eec230bbf66ea17a2ff",
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
-    "question/mcq-2220f27231743f86d3587344/opening@9d504f46cb7da91218a47973b478a94447dd85e63bd90d237c9f08836599149f": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-2220f27231743f86d3587344/option/0@6574e8704cc70c3b677634bf98dbf629c800ab5649db04af5004147144138537": {
-      "firstSix": "Based on our analysis among populations",
-      "locator": "section: Discussion",
-      "sha256": "9b332ef9d20d6d321c52f005fc9c7091df64f7cffa2c2e505ebfb33c0a0e765b",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-2220f27231743f86d3587344/option/1@ccbacf2009e91257844802c9e2c94579b002c34f0613851c84946aa8cde2bd19": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-2220f27231743f86d3587344/option/2@c2237cd6145afeb05a58b1edc07f1bd5363835a552ffef6675c5de32e18f3703": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-2220f27231743f86d3587344/option/3@38ef8ff45b01e5c7ae43860ba9f38f83827dd213f8d174d3cb128398edd53434": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-2220f27231743f86d3587344/trap@f380a4147aa8e85442557777afeecfe33dfe46e5de54ddaeaac4ed15b53879cb": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
     "question/mcq-232e51e59fb72017078c355d/opening@b6e30ee41bc85699e7ea0cb8380c982ed9986e8dbbf0111a619f2c58a9db1f6c": {
       "firstSix": "Highly penetrant autosomal dominant genetic variations",
       "locator": "PDF p. 3",
@@ -66005,42 +65861,6 @@
       "locator": "PDF p. 1",
       "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/opening@49bb5838d15082c74c3e0bb8ca0aff9a35bf747149a370317c3031164ed06400": {
-      "firstSix": "A systematic review and meta-analysis of",
-      "locator": "PDF p. 37",
-      "sha256": "2e302cacdaa84c171d0a891412a34971417573e2f3d13b9d99a86b32fc43ce08",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/option/0@0bbb9c69742b7584d9bfded7289125546652fb04c807422d8d7d4846b6324165": {
-      "firstSix": "In the Whitehall II study persistent",
-      "locator": "PDF p. 37",
-      "sha256": "392c7c4550d856433b07fd10187b70b4a67c0dea3ce070ca4721a36e199698fa",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/option/1@6d8b7e1d9b010714a473835c171898cbe1463c767c6550317d476841d9987e3f": {
-      "firstSix": "A systematic review and meta-analysis of",
-      "locator": "PDF p. 37",
-      "sha256": "2e302cacdaa84c171d0a891412a34971417573e2f3d13b9d99a86b32fc43ce08",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/option/2@5253b6032a4e31551f608130a2a486b5f695b51a2b912e682a7a9ce4c8f22612": {
-      "firstSix": "305 Long sleep duration and napping",
-      "locator": "PDF p. 37",
-      "sha256": "ec6df4ac8c09bfea8d654ffe0fd6aad01a9856ba2864ad4a237e01511a182700",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/option/3@6c4aee3e3f76a4291402de5f71340dc86cefac9fb8fc0379e76a7f89edc66321": {
-      "firstSix": "It was associated with an increased",
-      "locator": "PDF p. 37",
-      "sha256": "d3c76ae7c63dbc6c1450b9f02479dd120d451314725b92b0ba6f4cb33aaac3c4",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-35ed1e1dae0b5637028efae1/trap@9797414a266f8ffa19ff417c77ef30e0b2fd9e5daf6c68d0d91e6c410be85e25": {
-      "firstSix": "In the Whitehall II study persistent",
-      "locator": "PDF p. 37",
-      "sha256": "392c7c4550d856433b07fd10187b70b4a67c0dea3ce070ca4721a36e199698fa",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
     },
     "question/mcq-382039eaefb2f64413fd88a1/opening@ad6cf0a5f2a778ebee2972573c3feb497b8e64018203cfb89efcf695cdff7f9a": {
       "firstSix": "A systematic review of longitudinal studies",
@@ -66288,42 +66108,6 @@
       "sha256": "588d3b6e7ad0370df50f3bec4929a594b5dc2d108eaab853d0d7dea57e2e7eac",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/opening@8b49451caf45f0f012f1ab1e366e7961f902024294ddee42f9ffb05068c7c641": {
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "locator": "PDF p. 4",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/option/0@0da27cd8cc271d5063f80021183d2e830b9ea7208528bf510373443f7a76d5c7": {
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "locator": "PDF p. 4",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/option/1@6dcfa5524a64df5b6c2bb25ffd87b6f9cacf337db27079a35f745e6ae3fae3e6": {
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "locator": "PDF p. 4",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/option/2@f462880b98aae4011c952cc99dd0c0120600bddd1040ae65b3c9beb8d1a6eb95": {
-      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
-      "locator": "PDF p. 4",
-      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/option/3@8a501d9a3af1987630f93aae1f9549be56301dd18240b6566df60610b3ba4bce": {
-      "firstSix": "Evidence Behind Preventive Measures for Cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
-    "question/mcq-4892f6efb4ed6af0a6b2d356/trap@2d1e037b2b8127d0ec263e21382b90015d3eaa1d4d98ebd8ed9f2f6fe5ec8c7d": {
-      "firstSix": "Evidence Behind Preventive Measures for Cognitive",
-      "locator": "PDF p. 3",
-      "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e",
-      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf"
-    },
     "question/mcq-494eb038903a01561a5e6383/opening@3fbaaf9e0c4eb0fd8f5e0198b1781ef2984bf618f69a0219a0d3983853a61545": {
       "firstSix": "This includes the prodromal mild cognitive",
       "locator": "PDF p. 3",
@@ -66432,42 +66216,6 @@
       "sha256": "3f2772da32be37d90c33eb4f7a07d672d8719dd101b428339078a7016d501a38",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
-    "question/mcq-51b0504c81f09a84645a6645/opening@1afc40f531f2d58fc13e14cc1e88b138b53e095fe062170a1bbd2ec2dc5d3d73": {
-      "firstSix": "22 inconsistent evidence from HICs that",
-      "locator": "PDF p. 22",
-      "sha256": "63cb84984c208218149e5e5e76ba2fff1a02ee970fb48290b5bcec13b14e002e",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-51b0504c81f09a84645a6645/option/0@3f96835936acf82c9c107aeb6e8c6544e0fe0553c070abdd248f8941c728fa9f": {
-      "firstSix": "22 inconsistent evidence from HICs that",
-      "locator": "PDF p. 22",
-      "sha256": "63cb84984c208218149e5e5e76ba2fff1a02ee970fb48290b5bcec13b14e002e",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-51b0504c81f09a84645a6645/option/1@69ae8e1a995da57b2cb3b0917b9cade4ff29faa2283c66ba79638dbd23c2b56d": {
-      "firstSix": "153 A study of 1 189",
-      "locator": "PDF p. 22",
-      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-51b0504c81f09a84645a6645/option/2@45dd20195d72253e7d830dcee9e31ea976dc52c988381c50fc5dcada78fbc955": {
-      "firstSix": "153 A study of 1 189",
-      "locator": "PDF p. 22",
-      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-51b0504c81f09a84645a6645/option/3@a6b7b9ab23cbc2d8a00d16766db4141af30dd2985ec0dfde147c6c969625fab8": {
-      "firstSix": "154 This risk was greater in",
-      "locator": "PDF p. 22",
-      "sha256": "56a13eea3b6da32a44cc8dcb2a44e508313196b87e3137557c6b066443d89239",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
-    "question/mcq-51b0504c81f09a84645a6645/trap@a26d8a53ce89ca7fe60bbd96d1394c77868437edf25d70820c7101526d3a54ef": {
-      "firstSix": "153 A study of 1 189",
-      "locator": "PDF p. 22",
-      "sha256": "2395fbc766f0740e38cb0d7b2b3f854a87ec94cd2ba137bda3ee9a4753ccf824",
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf"
-    },
     "question/mcq-562b37eeebe459e96103ac27/opening@484548dd48cfcd78c65d481ec7aa941c5b10fc6c25a2d393ca0081448c78799a": {
       "firstSix": "When these agents fail or produce",
       "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
@@ -66546,48 +66294,6 @@
       "sha256": "74e26a6b96b2f890b712efea76260dca1847c444c916b81cbfa8b19d1ce2be9a",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
-    "question/mcq-58b6dd03522fd6e50c0981dd/opening@34a9707b2972c926dee1ef23c63c59f05a31bae1f19a113d32829db37d61a82c": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/opening@af8889ff21f00a23eadd315dcbb083ff454dbd6d6f1813bc642a98e6ac9611df": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/option/0@3690ee0eaa251600122854370c4f41567713abf2dfcf5330cb45cbcd313f561d": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/option/1@11f840bf0b5bd4e2135eafaeea510ba29d8047db703e0b8e42f3c5d1be35de3d": {
-      "firstSix": "A meta-analysis showed a higher risk",
-      "locator": "PDF p. 7",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/option/2@4eaf41243698915579a24480d6c3565efb3c9c0dfd62b4f1052258788ae077ac": {
-      "firstSix": "A meta-analysis of 14 randomized trials",
-      "locator": "PDF p. 7",
-      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/option/3@3668da4d1135763be66f4054862648363ee1b89ee27a51e0b2c90d8e03b38e1b": {
-      "firstSix": "A meta-analysis showed a higher risk",
-      "locator": "PDF p. 7",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-58b6dd03522fd6e50c0981dd/trap@f9d74dab6d4646c71a75e898f842c27fa05407bb657d3fbedb7184450a34044d": {
-      "firstSix": "A meta-analysis showed a higher risk",
-      "locator": "PDF p. 7",
-      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
     "question/mcq-5b0997812c099f18e5670317/opening@2fc109faaff7c9ce449df3ee4c96b5aa9eddabb41edb29558ec2f804fe411ba6": {
       "firstSix": "Stage A initial abnormal amyloid PET",
       "locator": "section: Biological staging with amyloid PET and tau PET",
@@ -66630,42 +66336,6 @@
       "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
     },
-    "question/mcq-5c015ff511f043da1fc9ffa2/opening@afdb2bbd839e161812386543bb820c4494c64e71f4aeed1e026c37dab6cac914": {
-      "firstSix": "In this study we found strong",
-      "locator": "section: Discussion",
-      "sha256": "7d88965e426a996d009fdfcd3c22e8f42a9131e83dcbebcd4df207f624cc802c",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/0@750a30a47a9f50c61af76af1bb81881207df8c5d2d5f414fa98a50f78ec9a746": {
-      "firstSix": "Finally harms such as injurious fall",
-      "locator": "section: Limitations",
-      "sha256": "a4facdf2bb84910bc9c806123dddc3843420a1a3d939c660d7b5c3f5ff041a26",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/1@799cbb315ee7c47d1a4f1d5e73f99aa9f8bcf198e517c87323c9265112c5f547": {
-      "firstSix": "In this study we found strong",
-      "locator": "section: Discussion",
-      "sha256": "7d88965e426a996d009fdfcd3c22e8f42a9131e83dcbebcd4df207f624cc802c",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/2@406c9654c5aaea7e677d53d2b91d5f8d7027c02a015a0e17e7a5a2913d7fa1aa": {
-      "firstSix": "Likewise it took 34.4 months to",
-      "locator": "section: Discussion",
-      "sha256": "c99245203575c9f21f9ec695aa24121de0ff7be2cd791d520f5f66c01220986f",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/option/3@77328588449a19f0c691a4cfee1886eb2a2dfa95b29940d3ef17bfb1790366bb": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-5c015ff511f043da1fc9ffa2/trap@96349b0b16ab5da4f6af0ebb13fbe0d2b4301d100ead92979d99d5fdb75deda7": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
     "question/mcq-5c650a3255159a1babc42ccf/opening@79143872e08b505769cd15d674f13f02e41f5ac5137e4e86092f543a07a7efed": {
       "firstSix": "The presence of an autosomal mutation",
       "locator": "PDF p. 5",
@@ -66689,120 +66359,6 @@
       "locator": "PDF p. 5",
       "sha256": "bace0687dea8ccb47cbd11219e8524516f12733a5decf64c817491074d2cdd7e",
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/key-note@898ae9e56028ed5bcb6939faed3f32c0e26e9746d1f89f96433ed588448ddc34": {
-      "firstSix": "A small openlabel study with 16",
-      "locator": "p. 930",
-      "sha256": "01c2c8cb6fcc42a7b79938c0de8dc434545408fad5dc8d8fb948567d9e8560df",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/key-note@b01ebfc2b7bdf81dcada6f5eb36bf3f049b5d756bf094f7ecc82ab7509ad8f3f": {
-      "firstSix": "Evidence regarding the efficacy of mirtazapine",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "be44c87024337b12c6564edd094d62d9ab754b121e8fc2f200b913b5af859915",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/opening@03adc6254d4a2947df304379acb73cc82b56d6038ff28cf8bf16bebc99772515": {
-      "firstSix": "Participants had probable or possible Alzheimer's",
-      "locator": "section: METHODS",
-      "sha256": "7139b7f73bd3d12247b5cb774e0ed41ebc917ffdadf43fbd64730a14a3198e60",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/opening@091ac8ed809adf8193d1c0d14480e1de7cca204cf0c33856be82b760e439bcc1": {
-      "firstSix": "Evidence regarding the efficacy of mirtazapine",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "be44c87024337b12c6564edd094d62d9ab754b121e8fc2f200b913b5af859915",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/option/0@811d01c928410a98b63d0e9bc3150d291afec485866765be3d69a5a4e2e720f4": {
-      "firstSix": "Participants had probable or possible Alzheimer's",
-      "locator": "section: METHODS",
-      "sha256": "7139b7f73bd3d12247b5cb774e0ed41ebc917ffdadf43fbd64730a14a3198e60",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/option/1@6b4ed8b2d4cda9c099a5f5d09d472cd4bd6a0574788284da019aa223c914cb6d": {
-      "firstSix": "The primary outcome was reduction in",
-      "locator": "section: METHODS",
-      "sha256": "d2a67d0ce5e72c3393343d9fdd663e60964e931c642cd1e9d0c3a026d132cfc3",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/option/2@01bf54a9dfb435e03a168fe43bfc22af0a2af715f1ce8edaf64eefaf771ebbf7": {
-      "firstSix": "However there were more deaths in",
-      "locator": "section: FINDINGS",
-      "sha256": "093cb8b8ce788aab97c5f2218f0625947b33fdd8579f574c4c140d25aeb3356b",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/option/2@45ae36898f57d7c54695ff1a721d7da34c5ff9edaaae6e7c570478aa66a50d0d": {
-      "firstSix": "Mean CMAI scores at 12 weeks",
-      "locator": "section: FINDINGS",
-      "sha256": "b7b8186ac5a3aa13aeea4a229a764c5dd8b466b9786d18979b6fde19e3f4f52c",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/option/3@277fa972d1ae6bcd7e7cf849afb4b388871a682f24f7c92b8639f6789ea3c402": {
-      "firstSix": "However there were more deaths in",
-      "locator": "section: FINDINGS",
-      "sha256": "093cb8b8ce788aab97c5f2218f0625947b33fdd8579f574c4c140d25aeb3356b",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5cd7669bba4d4da52aa89d97/trap@3bb8640ba6250d7ca66e1b651de87aa5c8511767f8792a680fc7ff79bb5d1d81": {
-      "firstSix": "Participants had probable or possible Alzheimer's",
-      "locator": "section: METHODS",
-      "sha256": "7139b7f73bd3d12247b5cb774e0ed41ebc917ffdadf43fbd64730a14a3198e60",
-      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/key-note@8a9e7193d7be85eb01841a6c9df326666f70634fe5de45bda564499116deb72f": {
-      "firstSix": "Though study results are not yet",
-      "locator": "p. 931",
-      "sha256": "80ac07a1547526e14d4097f6639550c2a18e549dbe0e6fbbac1a4ce9612f6f71",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/key-note@b6acc6baf1e1db6f75033d7d57e6b8f23d3fbbf7bc3a2b97f942e99f5b2376fc": {
-      "firstSix": "A recent trial of low-dose lithium",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "168c301c698258c5ae0284261e4438abbf75dd2552963538d8c558e67b6a6330",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/opening@870e68597e7307f3b06999e17d6888e583bbcf7ee693b5bcf2df206af1fbefdb": {
-      "firstSix": "Primary efficacy outcome was change in",
-      "locator": "section: METHOD",
-      "sha256": "3543c3bad6493a61e3cf28257902cd356799b3a1ce859515c5afa6ff348f9127",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/opening@c421c8abdad8ccc1c9d93017b2f3ece63146bda4d3b245d90a43e94a0f3ae8da": {
-      "firstSix": "A recent trial of low-dose lithium",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "168c301c698258c5ae0284261e4438abbf75dd2552963538d8c558e67b6a6330",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/option/0@f8831e0206ad04fb377641d69c8847d2cea6ec8e845a619c95f29691ca207fce": {
-      "firstSix": "In a four-site trial patients with",
-      "locator": "section: METHOD",
-      "sha256": "087720d739808f2a86e1154d898679b31c6718496f4b886b9685b33b3950e397",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/option/1@e8841bd75e7e8c407adc72f48f63ca7411c4c00070729619f366093f0cde81b8": {
-      "firstSix": "Primary efficacy outcome was change in",
-      "locator": "section: METHOD",
-      "sha256": "3543c3bad6493a61e3cf28257902cd356799b3a1ce859515c5afa6ff348f9127",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/option/2@c4913c8ddd0802ac8a6573e8175ecdde5fb7525c23885ab97d5740405d0e2c7b": {
-      "firstSix": "Primary efficacy outcome was change in",
-      "locator": "section: METHOD",
-      "sha256": "3543c3bad6493a61e3cf28257902cd356799b3a1ce859515c5afa6ff348f9127",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/option/3@5805d11e21812491e207ef0cfa43714299b9c647da251f6234b805eccb565667": {
-      "firstSix": "Primary efficacy outcome was change in",
-      "locator": "section: METHOD",
-      "sha256": "3543c3bad6493a61e3cf28257902cd356799b3a1ce859515c5afa6ff348f9127",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
-    },
-    "question/mcq-5d8078de425a0519d67246b7/trap@6ad9478b99a4b9605299a5d12413095ef1f1554f19be2ef25803d85f4fb660c1": {
-      "firstSix": "Primary efficacy outcome was change in",
-      "locator": "section: METHOD",
-      "sha256": "3543c3bad6493a61e3cf28257902cd356799b3a1ce859515c5afa6ff348f9127",
-      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt"
     },
     "question/mcq-62349cbe16a19eb0ff21199d/key-note@4cd9a8e5cd60a7a41ccfd77fb5c3ceef64a08c0a06dc5b78e4425088accdde68": {
       "firstSix": "Given the clinically significant cardiovascular and",
@@ -66989,48 +66545,6 @@
       "locator": "section: Infections",
       "sha256": "916ea64ca24c96337a663aec12da6ba48fff5f0e181e04bb49ae16f09539aa0c",
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/opening@4f4b23376d98bda6ea372d28ebc04ca2e3e02329797945e38460fb28a8517204": {
-      "firstSix": "Hemiarthroplasty involves the insertion of a",
-      "locator": "PDF p. 5",
-      "sha256": "70239aae63c55075810b917efd96c6b27e097ea2d50d0490b5135ea3e11acb3b",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/opening@93735b7c79d13da5c13ec6ac8549e60e2398d62022f150edb49028e5f75fb614": {
-      "firstSix": "However the risk of dislocation was",
-      "locator": "PDF p. 7",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/option/0@8844e45143b5b63f169ace56a8b24e6f3216d42ce5404855edd068fc03fbc72b": {
-      "firstSix": "However the risk of dislocation was",
-      "locator": "PDF p. 7",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/option/1@ec50f0bcae9502e0e8148ed415b60455507b60e117ea4a133270031ca7696f78": {
-      "firstSix": "However the risk of dislocation was",
-      "locator": "PDF p. 7",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/option/2@6893d825e918ebeae52af1c154f0db711106ddb376c66121268391a52fdec3c6": {
-      "firstSix": "n engl j med 377 21",
-      "locator": "PDF p. 7",
-      "sha256": "84c530901995889edd334e96cc848cc5fec9a8d2dd300fb54b03f4332db3d65b",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/option/3@9dfba8321a5368a3c04d9abf764164b660ea971a4abb3cec75f6b06986ad70b7": {
-      "firstSix": "However the risk of dislocation was",
-      "locator": "PDF p. 7",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-6aad259318f254e5efab54c9/trap@96f8b65e8db60a9bcef2b7a4eb3c660fb991c53584ca7768ea9c4203d625a784": {
-      "firstSix": "However the risk of dislocation was",
-      "locator": "PDF p. 7",
-      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
     },
     "question/mcq-6cd4a295b4a05f81052e93b3/key-note@21f5d99f4b9bdbad79020e4c0f00d5019773d754c959315bfaf96869f2921173": {
       "firstSix": "However the presence of amyloid alone",
@@ -68598,48 +68112,6 @@
       "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-db4630a3773d76c5e29e1ff8/opening@dcf612e581074d9c1041bd4410540746391b2c8fc899bcae8005022c3227c19e": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/opening@f9b7c9ca9aa76cc70523889d1abed0e9692dd0cce288e84c2acd5786f561e038": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/option/0@57dc3323a59067c8682cd85f079cdb5f38718d71d802265eed256d0a6e23c57d": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/option/1@f54f20aa533263f03d2aef4456bbb5f0b3a00023dd3c8fa6e8cc2ce7bbc67c20": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/option/2@fa7f2b2611b8370b0d0ecbf71bce6335fb23d1d906a7d581c207a94ca026e62e": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/option/3@94dadf3759154204ff5388fe59dcd83ad0c6e58c1b5521ce2534d3a7e0413060": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
-    "question/mcq-db4630a3773d76c5e29e1ff8/trap@5edd0652224b5b46af7991c7caf197d96201f617f5fca7ea43eba04dc3203272": {
-      "firstSix": "In a single-center retrospective study patients",
-      "locator": "PDF p. 5",
-      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda",
-      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
     "question/mcq-e015d220187c01e2ae21cf23/opening@751b2a20417e39d7e04788551c9bd79c5d2032f04dca9222a899ee7461605f5b": {
       "firstSix": "Symptoms and signs accompanying hearing loss",
       "locator": "PDF p. 2",
@@ -69624,293 +69096,11 @@
       "sha256": "09775d0220ef0e772d740233fe79008f19215702f3113df52bda2812f4d0c102",
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml"
     },
-    "question/mcq-f64dabba6322ececa983c15f/option/0@0a278982b7f5703a77a7c028d6229eadbdc1d9e05197d60d55235f31ddc84214": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/1@997b8c2b4916f3bc064ff93d7a8ee9a1b2a3c7aac4e660eeaedbb4c0ec06b320": {
-      "firstSix": "For breast and colorectal cancer 1",
-      "locator": "PDF p. 2",
-      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/2@798ac612ae2781a2d1387d7c44b078fc4c42bc73cea07e2e8fab2168bbd660e7": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/3@4a7eb5794ab632ad5f0c495f11790dff4000332216be4b12d1daf4a4ed999bad": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/option/3@926981ffe079b060e2bc1ab21d5db385a3ce2d7a15958efdfc46e120799dc3b6": {
-      "firstSix": "For breast and colorectal cancer 1",
-      "locator": "PDF p. 2",
-      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/opening@771010574f58a03f5694008a261542c88751d9797926bf1f6165ccd466a83ff5": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/opening@828c40f988dab8eedb25b4fd1bdd18b1ca47df3789cb49322bc734c822bb2381": {
-      "firstSix": "For breast and colorectal cancer 1",
-      "locator": "PDF p. 2",
-      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f64dabba6322ececa983c15f/trap@ed34cc58e567565d2e060273eca560337dc5233fee249db94987705747dddfeb": {
-      "firstSix": "For prostate cancer 1 055 men",
-      "locator": "PDF p. 2",
-      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/0@ca4e1a8aa3f2212b649ff1b691b3e8edfd1cf09c341d61cf751d724b50d3d328": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/1@3ae4e1e012adcc18d0643105702ca56c4f90258b3d682ef9722616c20de93a29": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/2@20259ccac215fc6c769c4a4a8f89aa0a9e9db8eb0cf41ebd2f9226b7a0d42603": {
-      "firstSix": "Use of megestrol acetate results in",
-      "locator": "PDF p. 2",
-      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/option/3@c4d625e35f606b57963669d09b18a74d2da360b283c52f2b78fb3adc9b44916b": {
-      "firstSix": "Mirtazapine is likely to cause weight",
-      "locator": "PDF p. 2",
-      "sha256": "c49e406949f1b35ce253ef5859de2cbfd28448db55b408c878fdcd16e27ff686",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/opening@38045649e9197f0aba2fbce1a6c695903d2cefd261121a62e5b4d0df555d9890": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-f2b2f0b759bc2f35930412a8/trap@d37104d45877ff91aea679799eb7b58c763dd406ab762fcad9f1b305e8c67e15": {
-      "firstSix": "In patients who take megestrol acetate",
-      "locator": "PDF p. 2",
-      "sha256": "8bac35d015b920ed6548bb77cda29f20ec343997626bf0c2a2fffa4ccd9fa988",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@9402d372d0f5665f7d8496ab7623fb30148e5719fece44406052a0ff42bf5e6d": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@412293c7b3723888ccb0265d0797f319a9fbc241550ab2bbad5db0a3379c7bd3": {
-      "firstSix": "Some of these methods use clinical",
-      "locator": "PDF p. 9",
-      "sha256": "e800479560deebca1b8c9bf26e5e136893ca0311fb7473996520851c26a5e956",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@49cfd4c1199ac0dbee6fa3d0bc910a8a2b2fb555cbd1af22089d44f45929d097": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@3e690dfb4b949b2dbb6b9b36e7970b9df2310e779e6ecb7e001e76f6ff205d98": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@4ed431f0b287861a08f0d3039e32b7842dedf66ab5ef927e866ed389b1b283a9": {
-      "firstSix": "This study found a sensitivity of",
-      "locator": "PDF p. 9",
-      "sha256": "eda3b0841a6fba133f52dc4764810128301be51fc58ff62b182abe23285400f9",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@cd2af8eec911bf8540e5fcf2b4ae07554df5577a2650947f42014abc8dfa222b": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@d1daadb62ad66744d52e900fab0c164d6aa9b54c32f2431ca37bc84ec45345be": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@dc54c58209be09264164e5a414cc3113b1c908fd1b1139c433c5f8b5b2840d05": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/opening@4afa5ea522b84d918660c1621033adc94c9084df0adb34169c44691de5e87cc2": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/opening@22eb5e3c1714db01b4698a30bb6ed5e9ccd20c8840c649583f773a0244686144": {
-      "firstSix": "While the WST is the major",
-      "locator": "PDF p. 9",
-      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-1fb3a71cd2f59f040167dcde/trap@2db11960d0bafccbff3e0654b3cf8bc6ae11cfce493e21069b7cf4f382cc5c0b": {
-      "firstSix": "Specifically 10 sequential 5mL teaspoons was",
-      "locator": "PDF p. 9",
-      "sha256": "f82b9cbe7f2781d1168cf9a854b3726a713f01e18a6275609a59e38930386b27",
-      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/0@2cebd3f03156e5ae4115624a212154a097673b2b15fad48777092c366c9f9a7b": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/1@eeaf68ab31268ef98ae1508f64cf1bec836e571752aa1547fa15c330e1f5f837": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/2@7844f71df5777c9ddb833fa5b7bc9dd555c060806909229d3b51a1b568c932d2": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/option/3@095bed2d5d72e2caa9600739f779242326dbf192baef56753f823a7cd4ee3f51": {
-      "firstSix": "Results from the mADCS-CGIC showed 40",
-      "locator": "section: RESULTS",
-      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/opening@97165822b09768463772ce7104aeaeae4b308d5abb944b92f705b172e8595e9a": {
-      "firstSix": "Results from the mADCS-CGIC showed 40",
-      "locator": "section: RESULTS",
-      "sha256": "e980e6df107c1adc82986b7e295086cd1a9599492174d95e65f93fcb16d7f512",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/opening@52fa6973ed5a133306199b655081e5b4ba395d2db84f97b6fbd6736364c4ec22": {
-      "firstSix": "Worsening cognition and QT interval prolongation",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "13bfcc744c7c1a7cdf75a04e26da51b4163fc0ec71dcec120ea4f62bde25a44e",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/trap@5b267a17118f26197f0a6000d273d9adb93cc44b2429dfcaaba5526182e0744a": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
     "question/mcq-ded2cf582b13dbcd1f961240/key-note@a820b0c405965007feca1904e7ccb3947270ab07b7e7a2be7003462add910b4d": {
       "firstSix": "The Citalopram for Agitation in Alzheimer's",
       "locator": "p. 929",
       "sha256": "034febf74ffa99dc6a2bfbb663b7e2f5239d8e66d442c348362e3960c5661361",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-ded2cf582b13dbcd1f961240/key-note@9523866f0f9788144250c317cf0e7bab1740b497eb26f2ed6a29c9b62e3cfeab": {
-      "firstSix": "Participants who received citalopram showed significant",
-      "locator": "section: RESULTS",
-      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b",
-      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/0@d37d690f3ac5ce96f5ca7d3ad393da54090e585f85bc942b807b82c9423e04f4": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/1@74bc53bd04f172292643f1597934c27e50bbff0f3f90503653d5e34b24c39082": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@5752052739b72d812ee547ca1d8689aa1df37dc0f81d39c915d1156c7076788e": {
-      "firstSix": "At week 4 the model-based least",
-      "locator": "section: RESULTS",
-      "sha256": "1b4edd28ca1baea49af3249f5be4a8f1fd44a50a6facde87fa1ce316876219d8",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@4c37d0c3847ab8e46885f61b2b3ef5aed2c4c4267ccfd919bf46bd27edcccc29": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/option/3@4e3205a487aef61c884fc4c6179e43bfe0abc4b022ed675c0a01cd8c91bfc934": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/opening@6a495f9ee07e81122f4b408de55c651f5761c250ffcec0b94fcb39f37f22e7be": {
-      "firstSix": "Dual orexin antagonists are an alternative",
-      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
-      "sha256": "9df0355a6250c08491b5dd308b28ee5571c544511d6fe807637b11dad8eaaed6",
-      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/opening@dfcd46a4193e4a23874d1e9b1cf5204149555966226a73c18f12dbd483c7a1df": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-6a6bf921cbde78a163d8fa73/trap@d395e58e509e2857c0e20a44f497108ae6947d2e017d1f59116cf9a7741b8fc7": {
-      "firstSix": "Somnolence was reported in 4.2 of",
-      "locator": "section: RESULTS",
-      "sha256": "c7b278a97f53769d245c639a3eb6a9ae765d0b2c3b570f562e7a969584b0e956",
-      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-AD-insomnia-abstract.xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/0@ee91c034b7a23eef365c2708fd935a1bd0fe722f086c0bf213207ed54e601b76": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@68a0af4a1ce551331644745547505779962ac9b81450f336a5813eb718e6c9c0": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@42b570f4d38cc26182f8a89db7ef42294606fd60ecbae6f37b60bce4616d69a5": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/3@f3b8859fdb575f142bbac7c65c9b9e56817f778e60efd5bf4c69aac0a79e6d4e": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@4505fea6fb864ee3926125795e7573dd8c50cb098c5d20f2b784f0d9cca384b5": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/trap@e68183ecab2d74a9c9ca5090ff2f7d33f68b7ea6e07908954fa60320b03df942": {
-      "firstSix": "FindingsIn this analysis of 6 randomized",
-      "locator": "section: Key Points",
-      "sha256": "4404beb60e4c5392da8da9b1f38d1555e8a804fcd97f3fdb3048bcde0d7fe564",
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml"
     },
     "question/mcq-ae90f780e91f03da246ffd68/option/0@cd2b4c9c7e4372ccd95305e480a1739f96db3f3c12fe8ed4e0da9fc1e5dac851": {
       "firstSix": "A gait speed of less than",
@@ -70770,60 +69960,6 @@
       "sha256": "fec4b3cc9c2a8a421e64bb07bb2b8736f3864dc7f407e53590d7482519b80f95",
       "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
     },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/opening@a66d650d0c5ce17d4e73acf4a12b6cb21a792c099396a74a0f3fe4e6e7235616": {
-      "firstSix": "Agitation was significantly reduced in the",
-      "locator": "section: RESULTS",
-      "sha256": "28118708bb3399e466d58e53336d6f3569f0707e640499ff727baa8cdd19a30d",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/opening@deee378a1159ac7ca7bb2ccc188aa9ab26369089edf61e150344f9939c9a09c3": {
-      "firstSix": "Treatment of pain was also significantly",
-      "locator": "section: RESULTS",
-      "sha256": "f7e940f44b14ebf7daa3c085c2666239c6fe33b6ea5f8af341de3e5648959421",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/0@d5ad801b2d12e76a3b992a04037faa784ac9775068a82310916104fb4dc96819": {
-      "firstSix": "Agitation was significantly reduced in the",
-      "locator": "section: RESULTS",
-      "sha256": "28118708bb3399e466d58e53336d6f3569f0707e640499ff727baa8cdd19a30d",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/0@d8c8ac9e1276adf73f2fd46e9194372f6d53ad815763cbffbcfa521e1b044e07": {
-      "firstSix": "Primary outcome measure was agitation scores",
-      "locator": "section: MAIN OUTCOME MEASURES",
-      "sha256": "764ceeea47be11f4859819b9c15cde05c07fc703c62d309f7e81626258bd6302",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/1@0d1ecdfdedb7f9a1d82edcb889daf44d5c4c981688b2f44497441ba869564609": {
-      "firstSix": "Agitation was significantly reduced in the",
-      "locator": "section: RESULTS",
-      "sha256": "28118708bb3399e466d58e53336d6f3569f0707e640499ff727baa8cdd19a30d",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/1@22e14f9a020a1d49aeb7f0c5b9a8bc5f4e6a147f2675c510d33db0f3c8b39726": {
-      "firstSix": "Agitation was significantly reduced in the",
-      "locator": "section: RESULTS",
-      "sha256": "28118708bb3399e466d58e53336d6f3569f0707e640499ff727baa8cdd19a30d",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/2@833bb6f840664fa90b66583ec7aa35cf3df3f2a2bb2b0519c585b322e685c4d0": {
-      "firstSix": "Treatment of pain was also significantly",
-      "locator": "section: RESULTS",
-      "sha256": "f7e940f44b14ebf7daa3c085c2666239c6fe33b6ea5f8af341de3e5648959421",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/option/3@596151d31864375da1eca3b4cbbee7ec35c8eeb8ea5a8f3c32dc1b9a5f8aa5d5": {
-      "firstSix": "Treatment of pain was also significantly",
-      "locator": "section: RESULTS",
-      "sha256": "f7e940f44b14ebf7daa3c085c2666239c6fe33b6ea5f8af341de3e5648959421",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
-    "question/mcq-1c9bbdb11dad135a3eb214e4/trap@0c19bea93c41277041be9d9486ecf636842ddfc4c42976412f240d3ea83ae7c1": {
-      "firstSix": "Treatment of pain was also significantly",
-      "locator": "section: RESULTS",
-      "sha256": "f7e940f44b14ebf7daa3c085c2666239c6fe33b6ea5f8af341de3e5648959421",
-      "source": "guidelines/PubMed-21765198-Husebo-2011-BMJ-stepwise-pain-protocol-dementia-agitation-abstract.txt"
-    },
     "question/mcq-1eff23df984fabb21e2a1e36/opening@b026d9cd72a1a8d751362222edff8d8ae9213193067578e5778dcc28a254ab4e": {
       "firstSix": "Extension of the lumbar spine causes",
       "locator": "p. 1632",
@@ -70865,48 +70001,6 @@
       "locator": "p. 1632",
       "sha256": "31f2a4c90dfb2ce6c83c96f1a5c39dcfe5fc0a8a690c2a79c30321a55731743c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/opening@7b7348f0b6dafb03e501f2be6dd293b72af65d22d4a3121232bef2fca64bdd0e": {
-      "firstSix": "Exclusion criteria were 1 individuals experiencing",
-      "locator": "section: Participants",
-      "sha256": "d4b7c974300361376adea1a7dcd7109b8ebb98668e1cadb01075470192a7f5e7",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/opening@b408aed5b53b560efe112e7968cb547eacb0c973ca1b5bb347cd4e0a64db3d8f": {
-      "firstSix": "Exclusion criteria were 1 individuals experiencing",
-      "locator": "section: Participants",
-      "sha256": "d4b7c974300361376adea1a7dcd7109b8ebb98668e1cadb01075470192a7f5e7",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/option/0@1e19c4529f5be4334001c1cb1c87caac297777fe43ae1e2c59b8771d7e60f1cc": {
-      "firstSix": "Inclusion criteria included 1 diagnosis of",
-      "locator": "section: Participants",
-      "sha256": "93ff074496b69c6aacedcb53135049f5a63fbd0c8598ca147f2bd212412fe453",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/option/1@9bb0c176f369d2b4c8212bd2eb24621013e3d4aae0d6ed782a7bf9ee488432ee": {
-      "firstSix": "Exclusion criteria were 1 individuals experiencing",
-      "locator": "section: Participants",
-      "sha256": "d4b7c974300361376adea1a7dcd7109b8ebb98668e1cadb01075470192a7f5e7",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/option/2@fdc56506a2f035689f4635cb084b8f13645e1e1bb1abbf31a46213b078d1d05d": {
-      "firstSix": "Inclusion criteria included 1 diagnosis of",
-      "locator": "section: Participants",
-      "sha256": "93ff074496b69c6aacedcb53135049f5a63fbd0c8598ca147f2bd212412fe453",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/option/3@7198d9447cb90530608d02c82bb06c184d0d17722bf990c55b356378849dd6d2": {
-      "firstSix": "Inclusion criteria included 1 diagnosis of",
-      "locator": "section: Participants",
-      "sha256": "93ff074496b69c6aacedcb53135049f5a63fbd0c8598ca147f2bd212412fe453",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
-    },
-    "question/mcq-1f49ecd6410628065e6851c9/trap@069a32761a2cdef044ef5dbfc66e1395b55f893644c16bd845b0e7f16bd41772": {
-      "firstSix": "Inclusion criteria included 1 diagnosis of",
-      "locator": "section: Participants",
-      "sha256": "93ff074496b69c6aacedcb53135049f5a63fbd0c8598ca147f2bd212412fe453",
-      "source": "guidelines/PMC8477302-ADMET2-fulltext.html"
     },
     "question/mcq-1fdc6994bdb2136bf820d29c/opening@a9df7f6c3862111ed7498ea2538f35e7640ad80dbb70b60865159294ee959aaa": {
       "firstSix": "Ideally for patients with large macroincidentalomas",
@@ -73110,54 +72204,6 @@
       "sha256": "708e0856fcd357acf586b9cc0a3ed9198c29aff543507401a00d9f1de2d99665",
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf"
     },
-    "question/mcq-8d774248eb010d21dd2abaad/opening@1e70dd1fcb8a0d64b2b1ab66d05da165e1059f523c1b1f60526f947214c18b5f": {
-      "firstSix": "To examine clinically relevant relationships of",
-      "locator": "section: Statistical Analysis",
-      "sha256": "cac6becf48c843dd695045e944cd557efc1bd954f8c83eba2557f00852f224d0",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/opening@69383899a513720c5bd9c47a5da1ebe67bd3d4ed64360fd03006ac12aa88055b": {
-      "firstSix": "Auditory hallucinations showed a significant effect",
-      "locator": "section: Baseline NPI domain scores and prediction of relapse",
-      "sha256": "e31875d030bca8ea0249f229f52e1090644efac55c0726fd7fba3c3bd8c32e18",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/option/0@1bdaa24896bf88dee7b439748365f4d2336a41a42524253c512b321ab90eeba0": {
-      "firstSix": "To examine clinically relevant relationships of",
-      "locator": "section: Statistical Analysis",
-      "sha256": "cac6becf48c843dd695045e944cd557efc1bd954f8c83eba2557f00852f224d0",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/option/1@ccb530c532f9b0e7e71bf144ea9c4d42cecea449ddf61bc310bb548702b2460a": {
-      "firstSix": "NPI Domains Symptom Present Total n",
-      "locator": "section: Table 1.",
-      "sha256": "b790cfadcc77041e1a37ccaafcbd30582e630635fa434a92fc69604fd73bfcb2",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/option/2@2cd3c1a7cba1c7ae1cd3c5a762a8b89df777994746db81c87dea1c4d38f75ddb": {
-      "firstSix": "For each domain the domain score",
-      "locator": "section: 2.2. Measures",
-      "sha256": "43fe496d56218dd7bdc399224916a3a6dc9886fedaf9a8ee76dbbdafd02e3750",
-      "source": "guidelines/PMC13664287-NPI-caregiver-distress-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/option/2@68eaa6b7e815f3f6f9e77c50cc8eb79240b31c83217129842585f1eeaa84d30d": {
-      "firstSix": "Auditory hallucinations showed a significant effect",
-      "locator": "section: Baseline NPI domain scores and prediction of relapse",
-      "sha256": "e31875d030bca8ea0249f229f52e1090644efac55c0726fd7fba3c3bd8c32e18",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/option/3@ec3cf8229fbb76e2cd306d9cce471aef81b41835ffa483403087d6b9b239c064": {
-      "firstSix": "Visual hallucinations were not predictive of",
-      "locator": "section: Baseline NPI domain scores and prediction of relapse",
-      "sha256": "7c9a7bf6aa8c7edb48d4d3a95fa7a19456564d8a88153d93ae53d64bc6387c6d",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
-    "question/mcq-8d774248eb010d21dd2abaad/trap@8f7bf19cd97a6a7e0fdbd27da0687055473dd58ce84998c60f67c7bed8403d27": {
-      "firstSix": "Visual hallucinations were not predictive of",
-      "locator": "section: Baseline NPI domain scores and prediction of relapse",
-      "sha256": "7c9a7bf6aa8c7edb48d4d3a95fa7a19456564d8a88153d93ae53d64bc6387c6d",
-      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html"
-    },
     "question/mcq-8fa16be00d53e46011440ae8/opening@a99a575987886fd64b1fbb1be6925e3c38ff41b4f5f6d6e846328a17ecdb508a": {
       "firstSix": "1.8.11 Encourage people living with dementia",
       "locator": "PDF p. 31",
@@ -73493,48 +72539,6 @@
       "locator": "section: A five-step approach to ABG interpretation: The CLEAR path",
       "sha256": "67092248b2e930457ab6f40fa1725a467a73270a080afaf878cbb0a50fbea07a",
       "source": "guidelines/PMC12067511-2025-blood-gas-interpretation-fulltext.xml"
-    },
-    "question/mcq-9c439e8f401916512f613a01/opening@194f2bab1ce2854953beba2413f0fd5102d00e43065b794ebb0c8c12c5a43151": {
-      "firstSix": "Patients were excluded if they had",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "16ad3339dcbca8ea7d28aa8bf1c83c6ff05b940f5a559f3a9f65091edc632afa",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/opening@8263f96133bca15e54b0d9a63900b5731fc7822a47c01506c6405ff2bae9d668": {
-      "firstSix": "In this multicentre randomised trial of",
-      "locator": "section: Conclusion",
-      "sha256": "390724b70e43427d83a7097566deac82e7b39e68264bc76b177ed0d9102f4358",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/option/0@5877e30d5612c9d8e3e68c029205c89cc75f7cd246aa2d92046ba459bb41b3ca": {
-      "firstSix": "In brief eligible patients were 18-80",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "e7d32e844dc1c40772b999066763b17d280729b38123cf964b863c69d9c8a5f4",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/option/1@d2b5b2d2abd614ce888413ce4e19f417f152a846ba0f56f5b2352699d9920cf6": {
-      "firstSix": "We included patients regardless of whether",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "757fbe72af170bff0629b4bbf1e80c971163e7b7289daeebe6ea8d7b32c89d27",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/option/2@cb87e201044787f6b4545a2802fd2a834006b2a93f23fde4ecd46d4639f23157": {
-      "firstSix": "Patients were excluded if they had",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "16ad3339dcbca8ea7d28aa8bf1c83c6ff05b940f5a559f3a9f65091edc632afa",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/option/3@d785aa849946dec979464e52643a7046ddcc42f3d71945edab28c114876e320c": {
-      "firstSix": "Patients were excluded if they had",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "16ad3339dcbca8ea7d28aa8bf1c83c6ff05b940f5a559f3a9f65091edc632afa",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
-    },
-    "question/mcq-9c439e8f401916512f613a01/trap@e4ed78287c13560944e71c4a31699584dc3a36b54ec1aeb96066156c05623636": {
-      "firstSix": "We included patients regardless of whether",
-      "locator": "section: Enrolment and randomisation",
-      "sha256": "757fbe72af170bff0629b4bbf1e80c971163e7b7289daeebe6ea8d7b32c89d27",
-      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json"
     },
     "question/mcq-9ff49b510e620060c05d2d73/opening@70f55704ce81c83d3b76c6dab7e05b4ace10a4671ed9cf5b6d6fb00c1c2d6d6c": {
       "firstSix": "TABLE 1Cognitive behavioral syndromes syndromic diagnosis",
@@ -74651,48 +73655,6 @@
       "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
       "sha256": "7efda3b83005bc2c0fa6b78f5a500600f2311c1ef21bd4244796ed21b23395aa",
       "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/opening@7b96f8f2769629e5f0396b1bacdb2f4af931fa88e4c2d396a3b02c5bcced3753": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/opening@8a7b67a5a66350c0e85fe2f189569295e980410936563f80d980e71a7a3f3d97": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/option/0@b8f7ab08c6bebc32cf1fb11458aebc88b428bef1dcd8646258ffa861665e0ad1": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/option/1@be5f8bdca7887c607fc107085d24383cc599b98329248d4a3b90bb2a7a1d581b": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/option/2@7d5f58141c2796e380ed10fb8f91b8c7a388dce4c4f0f2972be4bce6463322c9": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/option/3@ec52aa0cdfda95e09ffed29e53884a8478c46bd210bf8512c3b55c1bc427447a": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
-    },
-    "question/mcq-dfbf42c5f2f154c08732d34f/trap@9a7a87219385ce957ed9c798bdd493801a86f418a5f83987b123b2b72a5bc55c": {
-      "firstSix": "Current use 90 days after a",
-      "locator": "section: RESULTS",
-      "sha256": "30e7c6a061aaa21d83eff58ef83e67ebe075d66aa6639dd0c19ff6efa2fa034f",
-      "source": "guidelines/PubMed-38631737-Mok-2024-BMJ-antipsychotics-dementia-adverse-outcomes-abstract.txt"
     },
     "question/mcq-e58e609b4c5c37b896499606/key-note@18776fbb29f33f6989f15f96e7938a14f8220dd39361900cdb94170c661fe56a": {
       "firstSix": "However in the ESE guideline growth",
@@ -78822,48 +77784,6 @@
       "firstSix": "Nursing home residents should be reassessed",
       "sha256": "6ebb7951ea6584aabc25e6517fd4d6056b97ba1897c7db0cbe346f0bc2195371"
     },
-    "question/mcq-94d8d083a8c02aada8820fe9/opening@a940158eb310d269c7b4fead6eb740fabf46eb634ec4aa19a26dff09d20128a1": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "Older adults who had a single",
-      "sha256": "dc7be73e53bc1c8bfa42059ef2a8bd07298ace64c3d3ed43f698866797e602d6"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/opening@c874f0b52c8247a417d88b5e9bce778e65a901832d1b16c0191aa0efc897afb4": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "For risk stratification we recommend use",
-      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/option/0@f7a72ed4fe51d93bdca1d4c853bdf0ce0aa50f451135cb74256c735bbe7a2955": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/option/1@38d0535597673da0b759bb5ca9264a94629e1544dbe37201cdbfe3093375917b": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "Finally those at high risk include",
-      "sha256": "16f7a22113e6fc3af9840bc97227c76de6ba6b001d77d4f01ec05a0d72e33c37"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/option/2@e51760c79fc12472941387649393261dcef9dc6bb5200dc19f7e36ff9337fb48": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "The CFS is a semi-quantitative scale",
-      "sha256": "9862a545cb3453621d7949a00ab75001ea31f43c2599694db2eba0c0b077faab"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/option/3@2ecf9dc7e7274e63afb00b266d5cff12828aa8df7c22b07f9d36fe9922e8f2f1": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "For risk stratification we recommend use",
-      "sha256": "05553925e2a16dc2b03b5a2aec2b7735fea7bbefa0a2e8da223e91d08f4f2119"
-    },
-    "question/mcq-94d8d083a8c02aada8820fe9/trap@dc991ebb092c8267bb46ac2cdeadf7910458b45dfe560859adb3efd0e76809d9": {
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
-      "locator": "section: Assessment and algorithm flow",
-      "firstSix": "Resources with simple instructions on how",
-      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
-    },
     "question/mcq-9a12db771d029bd14ccbaea1/opening@7cc656fe653140e474dd278f0b48e480d4eba8d39b428587e4144f192f139ea4": {
       "source": "articles/1_AGS-Beers-2023.pdf",
       "locator": "PDF p. 23",
@@ -79925,54 +78845,6 @@
       "locator": "PDF p. 16",
       "firstSix": "Clarifier Supported by Tier 3B evidence",
       "sha256": "e6b1c66c0e4b886dfc71c3261b68d3489bd6d38da96a397ee5e182a653b6d6be"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/opening@67d9dd3b13d3e5b32bbfdd2b9bbc7424e0f758d9ea3d6acec6c56a53c1739d3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "The severity of SDB is generally",
-      "sha256": "9f9a920d575b43b6eea8d2e85e5e9be2517e847849dc024829aeafaf5257fbc7"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/opening@c75ec32dd944e4ee1a29ae11019f82b673db81a3936fb98e02d610d5cd932540": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "SDB can be diagnosed when the",
-      "sha256": "2d687b15504e93790efc10349c519f8e6946d586d67fcc65f004e8df252efbb9"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/option/0@6ec559b2f5384e8e52ef28e0471b4f3f18c78f87d4a803dc316cb9a5b46a60d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 648",
-      "firstSix": "The advantages of an attended full-channel",
-      "sha256": "21218a2f29d669ca24acab486d8258b212be61d2dd13bf00b409caa8d8cca807"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/option/1@8d6a4155d24ce623da3b91bb432aa79ea44fec2caee90a630ec3b55a86be0ee9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "The severity of SDB is generally",
-      "sha256": "9f9a920d575b43b6eea8d2e85e5e9be2517e847849dc024829aeafaf5257fbc7"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/option/2@33c56d0d4b831ae1ebd4f017602384098b52fc14ef18adb70c42329bb549b43c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "The severity of SDB is generally",
-      "sha256": "9f9a920d575b43b6eea8d2e85e5e9be2517e847849dc024829aeafaf5257fbc7"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/option/2@dc5832396d8cf4af6d4548eeed1eacc3a8e87357ba6352fa33a7859b366cf536": {
-      "source": "Hazzard 8e",
-      "locator": "p. 649",
-      "firstSix": "Management The first-line treatment for SDB",
-      "sha256": "27a36f934b984a84045bf3df771add5caebbc13a272e758830ed2d1975dbe02f"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/option/3@f55ff087badf3a595916a46d4a4fb4b1f403ac20a55100e01d6a76f7bdb11e3e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 645",
-      "firstSix": "The severity of SDB is generally",
-      "sha256": "9f9a920d575b43b6eea8d2e85e5e9be2517e847849dc024829aeafaf5257fbc7"
-    },
-    "question/mcq-d99f7cd7a21e8b1578796752/trap@3022e4029144a4fb03bbd9743d101c553f747733d49454cbdeff703d6501ca44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 648",
-      "firstSix": "The advantages of an attended full-channel",
-      "sha256": "21218a2f29d669ca24acab486d8258b212be61d2dd13bf00b409caa8d8cca807"
     },
     "question/mcq-dacd641e2a783e116bab0679/opening@4940c2262086f7c39355a6bc4921cb524658318ea8544e25ed0ebaaa88edd7f3": {
       "source": "Hazzard 8e",
@@ -81546,6 +80418,42 @@
       "firstSix": "The concept of recovery extends beyond",
       "sha256": "5961bd8e588febdb441b911e2469e44c530dc4910db7ab4346ea2cc884e27630"
     },
+    "question/mcq-066d55054e0b23318fd3b852/opening@8fb07cc655e3cd3ee95deb7de3b8008f7d4001b4182c72814bcbe7b279b92b12": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "An orexin antagonist for four weeks",
+      "sha256": "134ceba905c990821e1dbcec408e77f767ccad245f6520eb994cb84b451e35a2"
+    },
+    "question/mcq-066d55054e0b23318fd3b852/option/0@c2b2896e38192788b4a8b90e45cf7cfb92cfea59adb767783e158b2b51c45d1c": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "One review of nine RCTs rated",
+      "sha256": "c427b1119f2f4153ecdf912da8f3b0891fb12b32b2025a6830146c0cdd1ec6ab"
+    },
+    "question/mcq-066d55054e0b23318fd3b852/option/1@dea60d5c642434539e297cafa0c3da6871b489d9c57c5864e72edde5beefb6dd": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "There was no evidence of melatonin",
+      "sha256": "a4e5b9e503c487eebdf035a49c6e71ce77855602a9963359983324856ef940f5"
+    },
+    "question/mcq-066d55054e0b23318fd3b852/option/2@9e393ed2d97140a8ad0ecca64fe352a57c31ff1768ceb9f2e877080f476976ad": {
+      "source": "guidelines/PubMed-31944580-Herring-2020-suvorexant-Alzheimer-insomnia-abstract.txt",
+      "locator": "section: INTRODUCTION",
+      "firstSix": "We evaluated the clinical profile of",
+      "sha256": "d1080b09b34eff1e0f08d29a88e8201c58de56731a3bca31f71da040771ad57a"
+    },
+    "question/mcq-066d55054e0b23318fd3b852/option/3@79cd431e6748a001203b12528c852fd63d32d4e868befdf04f53d0adbc3dd725": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "However a more recent randomized placebo-controlled",
+      "sha256": "5663b3ad9e59b859b8c639aa55f1550b6ba7157efd30f9ed86f5d54cba5196f5"
+    },
+    "question/mcq-066d55054e0b23318fd3b852/trap@52bbb636e9f748f14bb729b686c58d2dd155c990e83f0931a8d6b9582c155ba8": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 56",
+      "firstSix": "One review of nine RCTs rated",
+      "sha256": "c427b1119f2f4153ecdf912da8f3b0891fb12b32b2025a6830146c0cdd1ec6ab"
+    },
     "question/mcq-06f30c939a733cf53bdaa2b1/opening@23f53ef4d0c69e2ed8acf13f79d07c828d17ebdae1b42e2dc3f8edf596c2926e": {
       "source": "Hazzard 8e",
       "locator": "p. 990",
@@ -81845,6 +80753,48 @@
       "locator": "PDF p. 1",
       "firstSix": "This stage should not be used",
       "sha256": "ad7082695dc106fae73ca3b45c04ddee27378be7f11774b496b8c8d058ca12b9"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/opening@63b1f2c35be414d5d76aa170351b7059c225f97a779f10a8fc6995b73ad01881": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/opening@74f8ea079eb774a90a09958ba7dcb14800e80816c6f98af86315f1f8101e4d96": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/option/0@983289ab9df4a15f12eafe0c998309bc5c9cfbadc2375009b6a87ed4c3711d4b": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/option/1@bc05472acf2c4fee5a04427a089f0d1235d5469e6684626ed6661b122aef044b": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "This was in line with the",
+      "sha256": "06f9eb54bc0c082551bd4431656ff034a6e5b9a067fd12e8183c95ec0c55b08c"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/option/2@9961c5c7bf023328d5589e0dad00b8d7c4af26ed46be6f42bf71ee33e7556071": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Finally harms such as injurious fall",
+      "sha256": "a4facdf2bb84910bc9c806123dddc3843420a1a3d939c660d7b5c3f5ff041a26"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/option/3@9d0a0b34803d55eb58013803e1d0198e4648f8fce8e45d71e58b99055d430b07": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "The summary TTB results of the",
+      "sha256": "c23aae89e373f6465ee3d3e5755d615b595c63d8875d0ab681e4223f940fedbc"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6/trap@72962c6d23f59135fc0f92cfa93bd7b03f09b28fd20dc0ee363d6901ff5a5f7b": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
     },
     "question/mcq-0b727e3e3e3d4ad8ee8fa78d/opening@2050cab8d5280f518d331adad4ad985157a81c581c58fe30912ec391365e343d": {
       "source": "Hazzard 8e",
@@ -82193,6 +81143,42 @@
       "locator": "section: Indicative biomarkers.",
       "firstSix": "Normal DAT uptake may be reported",
       "sha256": "5726d16d03411f221b2dbf55ccde17b82e3e0f150fff200a3ede41989921a87a"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/opening@4faee50f908388f26c6e573c86e45c1c606deaf95de8cf9e927ee74f0062649e": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "Interventions that included multiple components were",
+      "sha256": "737841aba8269a5f3fd23848bec3288ecc070b227d48c57479618da33cf10eda"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/option/0@6e4eeb452216f2642f5b247e87a403d98bd927ff9086755ecd9f176032880f14": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "The study concluded that person-centered care",
+      "sha256": "2b1720e44516cf23b55d7f8ae7be40f640183a49fc78cb39c6156b94877029a5"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/option/1@0a2f9d34c290e5191b82ab4194d20ab0d9ca627ed1a63cd4f62b70918f0b1379": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "Many of the interventions focused on",
+      "sha256": "919d2fec402d6da19e5eafc1b5ce0627ffae7e80e0ea38663b0c6f5fc5f6c87c"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/option/2@3ea23ea5c74d9d5bf9c9e06f9c7f230854abb0b3ffb8a40251bc54d35bb4e757": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "Aerobic activities and structured music therapy",
+      "sha256": "418b9a2ab81326122f1f71918f042564e286b68ac57e67d06151bea8d4373d84"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/option/3@4ef897cfc206b985c794a0c498ecffdafc0efe9936d8ae28939564fba459c07a": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "Community-based programs as well as support",
+      "sha256": "6cdf650a93efa2562cf8ff4b0caf3ebda370fa126554d9bd2407ffaf97133896"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946/trap@e515c82235111fd1073399273e07fd9ff0c4de21db52173a0ba381852f40d076": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Agitation in the Home with Family Caregivers",
+      "firstSix": "Interventions that included multiple components were",
+      "sha256": "737841aba8269a5f3fd23848bec3288ecc070b227d48c57479618da33cf10eda"
     },
     "question/mcq-1366c27da2065fdc22719654/opening@84f03b6c07b9c33f507fd0a20e344ffb697167a2e06d68e41f6cbf247c955bb2": {
       "source": "Hazzard 8e",
@@ -82806,6 +81792,54 @@
       "firstSix": "Use of hydrogels hydrocolloids alginates polymeric",
       "sha256": "c8ddeb781cafea25f7ae8e238bf3419c5df4a47f7afad51ef314bdea32dd2467"
     },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/opening@48e2abb751c23762208aeea1c1499cf40e1789eed6e1b1c461587ed18f8f1a97": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "after any pain management intervention",
+      "sha256": "de8f26f6fa69d9077893f8bfe0fabcdaa907ea4dcbfccc0bc88fa2b07aa04c1e"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/opening@4b7c509c2add90bc4996173b540154a556b5f6d8908c26e854ff8a717d8434be": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "1.8.4 For people living with dementia",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/option/0@2173d218a6d988d6236d20fa5853c9a7d1d8ef3f34b992965b2faa3ccf0e1c55": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "1.8.4 For people living with dementia",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/option/1@45f139e79b048195210c4dcf4f6ab137455a4a1a89c757a37c93f4726ea3d71a": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "after any pain management intervention",
+      "sha256": "de8f26f6fa69d9077893f8bfe0fabcdaa907ea4dcbfccc0bc88fa2b07aa04c1e"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/option/2@defbe1ea6c1a510ae3a4f486845c74b0b1f5644952b10bc85b5a4c7d0acb5fb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 925",
+      "firstSix": "Psychotropics should be used only after",
+      "sha256": "d20c249f03824c7a8f2825e58d2ab5a772eb43bd0a5158065d2c2f0ee635782c"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/option/3@2930c2b50c1a5809d87b555532d0e8f767967bb29ca273c8f96dfd66abe7a1e5": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "alongside standard clinical assessment for people",
+      "sha256": "a3d90fa22b003adc21f11d46c065316e74d2eae81c751689f1307d38eea86c02"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/option/3@8d6264387c17906ea97f5ae63163120799fe38a2b8cd1459a627fee6ba9fc8ee": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "1.8.4 For people living with dementia",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174"
+    },
+    "question/mcq-1c9bbdb11dad135a3eb214e4/trap@080ea7c120db09d40157f1dfd0bc8eecd2c136041498264ac3a4dcbb062b2b29": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 30",
+      "firstSix": "1.8.4 For people living with dementia",
+      "sha256": "7bd5ffaaf112f923a35ee60392ef30477767b7e077b5273b7908e89ec7059174"
+    },
     "question/mcq-1d1ea32a6be6d6098dc8893f/opening@00191ca74e38529263b967f3e72683479df2caf166a39ef22e5fa49cd3d90684": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
       "locator": "section: Guideline 1.8:",
@@ -82985,6 +82019,102 @@
       "locator": "p. 695",
       "firstSix": "Hyperbaric oxygen therapy HBOT delivered within",
       "sha256": "63b6aae74d25e139a7c6c47be2813a9fa0b966ae3f9f344daae3cd6cdf357498"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/opening@35c07d26d7ed1aab4da960b8e58594b21629dad777716abe490964401af7cfd3": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 10.2. Pharmacological Management of Apathy in AD",
+      "firstSix": "Overall as concluded by a previous",
+      "sha256": "c68e334a90aca166032cd9676efd561e691794fe5b4aa61dd15537ff5a188d49"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/opening@b86cb2f831ee0a1aef2cb4315a96f3122802daa30fbdf151b0af46fe62ab69a9": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: Table 1.",
+      "firstSix": "Definition of Apathy in Neuro-Cognitive Disorders",
+      "sha256": "fa2cd7a234354e22474f4185dd1bd3567c954a451337617181c2888698017498"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/option/0@38ebb0faab0e989dd0c4acdcaed28e4d2dc4bb457794b8c1e5e09b473c065f3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "One small randomized controlled trial in",
+      "sha256": "7a30a2820fed1d0d9aa191d0dbda86a90e4a727f6fb1272d42c3dc31d5dc98db"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/option/1@6b2a93bee6d5b4c9c9a5a2ec62e5b2196253ff9221dc097590ff516b93215436": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 10.2. Pharmacological Management of Apathy in AD",
+      "firstSix": "Over 3 months bupropion did not",
+      "sha256": "51ca6568716601412a6431520cdf4b0ec91ded3fd34b84dbbdfa7db0435673d1"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/option/2@046b6289bcb2f6b243607cd4e39d6cc6c0036c0578384da4af4769b797965a0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Though generally well tolerated side effects",
+      "sha256": "90c1fccbec93fb4873651d9ecf26782d5b4c07cd305cbf650d50630c8da95bcf"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/option/2@82f33d3198b7a289e80328394b5e7a0d30ed7157e6e68c3fe3b5330aa580ba71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Methylphenidate has been associated with significant",
+      "sha256": "ac7058c366fc2b2481d09b5fb40077ac657bd0bb9ac5d2433641f1b3e9de8a2f"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/option/3@8c2959cf5549ac12520f59fde8e2b7ca99c49a3229d9098716291d7c911cdee5": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 10.2. Pharmacological Management of Apathy in AD",
+      "firstSix": "In a notable Cochrane review six",
+      "sha256": "cf543322b6c4d3f237f377c87992c5d2de3e2af20b2440d420691073cce65d38"
+    },
+    "question/mcq-1f49ecd6410628065e6851c9/trap@3326c405e0603a8aac6d2eff20ba5a0ec66b51979c6b61c8ed17b06ba4dfd880": {
+      "source": "guidelines/PMC10366907-apathy-update-fulltext.html",
+      "locator": "section: 10.2. Pharmacological Management of Apathy in AD",
+      "firstSix": "Thus whilst both modafinil and bupropion",
+      "sha256": "16034771b4444042b053b462189af3ded648f7c386ae313eaf35792f8dfeff8e"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/opening@9b2bf550a9661f71975ccf5268a234858f38e5bb0bdf2ca24b90e75dff4c0692": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Reliability of clinical assessment can be",
+      "sha256": "d2f0b0f19d86b332dc5bbc29ee84baa2dfee3d8e3f9a759797209b977de786ac"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/opening@a6128fbbd69c8c315126d0f4a184db80f7e9a0c922b047d11ffdeaa4b576680d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "While the WST is the major",
+      "sha256": "529ff2ac42c5b1a00c7b8577c9996b39202e74eaefd2f13cfe1b04c7bbe04506"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/0@aadd5d2d2feb4f033eeca75b729b27843b627a550a9e76c700c24f9b6b74a0dd": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "There is no ideal or defined",
+      "sha256": "a9e794d51cf66ac97296989d59c234ab92392fed514a14a7b4b7070299ab8e65"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@05a9673411cc14d970e209593d8152500ef231485d5ce6d03d749426dcf675cf": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Demonstrates efficacy of compensatory techniques",
+      "sha256": "02ebbdf67322781b02248af781618303bfd8a3a451bd778e186aa8a8580377b7"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/1@ae1049004f0c42b9079cdac4eaa03efc14a64176a56d5d79a40849918b5c2610": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "It allows diagnosis of the degree",
+      "sha256": "8985e35d25b7ce115d41be3ace0717e7ab7604bd8011a134c1ce24c7cdbf7155"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/2@1f5002b86c446afd30ef4384bc951b014aa4c343751d18d6fe872d6e9c15161d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Combination of the Water Swallowing Test",
+      "sha256": "21b87f708c865654aea6cefbdf3a399fc4081f7b94a7834dab085d361dc62b2c"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/option/3@c032886a80a87f74e6e63b4bf99c945741b6628e6e03ac76a70bc54c8b89e6af": {
+      "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "Modified food and/or fluid consistency to",
+      "sha256": "8cb09763fc748d6afe7e875e5ae04339976a6d3cfa39d7fcb9151eec69dde465"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde/trap@ad03df393e8e7d98663f6871e1685659c5d4c674a1a93937d09b594b046d8639": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 6 Medical complications.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Reliability of clinical assessment can be",
+      "sha256": "d2f0b0f19d86b332dc5bbc29ee84baa2dfee3d8e3f9a759797209b977de786ac"
     },
     "question/mcq-1fb84550cc1fe00a7872eae9/opening@10fe85f00d939cac07aab2ff839bd72d931e6101c8460557a40ff9b80126c5b8": {
       "source": "Hazzard 8e",
@@ -83213,6 +82343,48 @@
       "locator": "p. 906",
       "firstSix": "MRI can provide more information if",
       "sha256": "d993e91010192adbd70629131914d70d2016ee1deb353877b3179e823bd1e84a"
+    },
+    "question/mcq-2220f27231743f86d3587344/opening@e45df3f55f5c12500d52d50d6499bd06cfb9ab849bee5fececa10d4026b7067a": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These results reinforce the importance of",
+      "sha256": "49d8996f47e414a555f81ce7cf7c94aafa697ab0452330befb091309b350b873"
+    },
+    "question/mcq-2220f27231743f86d3587344/opening@f01b0f0447e7d6b014581641a7d8ff760cf8e9d718afb0ef4b1795b872eb3173": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These findings suggests that intensive SBP",
+      "sha256": "17cc8f1bc6dce2fd5db0df9727dc25448b8251fdf1dba59480c748945e18509d"
+    },
+    "question/mcq-2220f27231743f86d3587344/option/0@125b685a90bb5586dda16d46b78e747e87e3bacd367a588b25165b2a9a290782": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "The degree to which an individual",
+      "sha256": "dbf4b4866dbd4b89cb62b839d33f044b7812aea3b0c6071db0214a874ea1d007"
+    },
+    "question/mcq-2220f27231743f86d3587344/option/1@c9af2c113ae03816fd7ebab05bcb8189a05c247a18a9185874aebe043d085a8d": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Likewise it took 34.4 months to",
+      "sha256": "c99245203575c9f21f9ec695aa24121de0ff7be2cd791d520f5f66c01220986f"
+    },
+    "question/mcq-2220f27231743f86d3587344/option/2@fa9ce2b7131340420b49f15afe7f63520a4c37b36d3c5850313be2ecb192158e": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "The BP guidelines29 30 31 37",
+      "sha256": "dbbf4df44b4ad1efeffbceb4e0d0c570f7c646fac1ae9d8641720b99407b3067"
+    },
+    "question/mcq-2220f27231743f86d3587344/option/3@45fdc3e1b3858b65fe546e1e1bc1d7f582a87258f973578a69d745a2b56a2deb": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
+    },
+    "question/mcq-2220f27231743f86d3587344/trap@652f18201c650a81409f5d16f3e65555eb5900fcf1a53feac0bb4595a01dba71": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
     },
     "question/mcq-22486e780d7f2a66a6643d66/opening@90bdbd1e06d3a9876274cf77ece4c8dfcb2fff203413b01b26da2d84d4a9d055": {
       "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
@@ -84642,6 +83814,48 @@
       "firstSix": "Stop correction scale when not needed",
       "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
     },
+    "question/mcq-35ed1e1dae0b5637028efae1/opening@5b771a0025e4934265b680d9bbfb271d27331d1210c531e58d55203de8fb27c5": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "People should not curtail their sleep",
+      "sha256": "a99f3c2bd7b69965ee1ea178d13c2f192db5e8ed52e822f51c4c107f469d47c5"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/opening@cde7b5869d49f55d46c7b2c0e96e7ddedde53be17f2ce54c558fd12f628acbfb": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "316-318 Amyloid plaque build-up contributes to",
+      "sha256": "1d561bdba0d6f3b140cd51fb3ef16a3bf051e28609f4fe89e5830571c802bd34"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/option/0@c5637a8022acee1bfcff9d006881b67606dc8e9a277d5bc5055bfb8f6cde86ec": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "316-318 Amyloid plaque build-up contributes to",
+      "sha256": "1d561bdba0d6f3b140cd51fb3ef16a3bf051e28609f4fe89e5830571c802bd34"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/option/1@7b69e327e93c783026debd88d24c9096f3776c2bcae47e2d82455fc72f1891f4": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "305 Long sleep duration and napping",
+      "sha256": "ec6df4ac8c09bfea8d654ffe0fd6aad01a9856ba2864ad4a237e01511a182700"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/option/2@b5a4fe2dde93020649dfeaca3495232588442c1a1e3e03932a8fd093eb11b644": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "It was associated with an increased",
+      "sha256": "d3c76ae7c63dbc6c1450b9f02479dd120d451314725b92b0ba6f4cb33aaac3c4"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/option/3@ebdb2bb66a1735ddec3fd491bfaff6ac36f5d0f398f9e8b5bb2a718b9b0a4cd1": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "305 Long sleep duration and napping",
+      "sha256": "ec6df4ac8c09bfea8d654ffe0fd6aad01a9856ba2864ad4a237e01511a182700"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1/trap@9e257aece0f67c1c4606e75589418dadbff471f7b3ea845f1b60840947266c22": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 38",
+      "firstSix": "People should not curtail their sleep",
+      "sha256": "a99f3c2bd7b69965ee1ea178d13c2f192db5e8ed52e822f51c4c107f469d47c5"
+    },
     "question/mcq-3609539bffbfd93e408ee3af/opening@82f27edf2a4791cebf2e21d7921ed3e3ca3173bc97d75a547dde9239aa648783": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Impulse control disorders",
@@ -85980,6 +85194,48 @@
       "firstSix": "Because copathology is common clinical judgment",
       "sha256": "f9a141aeb7346c87358ee8f24d59b60d3bd7b3c4e0e231cba6ff4946cdd30d27"
     },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/opening@c6e0f0f1a386857e2b5de5093365910e7fb23856dfa801a43c9834b6bdd91b0e": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
+      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/opening@de7a275dfd08e9514d1951894870809782c1b4f505f41877501962dc3e3108c2": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
+      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/option/0@2328def4bbcf2a3ce186b985bad4914a96193f0e59f809884616522e52ada448": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
+      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/option/1@586a3889320587a4a4f04c53cbf8e60e319f757d358305ef6d4775fd43852d5c": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Midlife physical activity has not been",
+      "sha256": "d4770db8d15ad92be94839d67b74de97b80b835b016edd932c23f808d434baf5"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/option/2@1ecca22bfb5b0aae48bf968b85be196d25a5bfcbbd9f629d1cf964fa42aadaee": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Evidence Behind Preventive Measures for Cognitive",
+      "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/option/3@38d350e302b67d6ca1edc96db770a9c9e4897b84651f33ba929717f76a127758": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Retrospective observational data suggestthattreatmentofobstructivesleepapneawithpositiveairway pressurecanreducetheincidenceofdementiaandADspecifically.26 Although",
+      "sha256": "87c53cbdd2c6d3d9e23e75a8e57e10dc4bb8599bd7272e7db05a2176a8efaef8"
+    },
+    "question/mcq-4892f6efb4ed6af0a6b2d356/trap@24964bd83d85ef559e1c90a7b9e5468432a03606ac9ee7c8003b56fe0fe64be6": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Evidence Behind Preventive Measures for Cognitive",
+      "sha256": "6032b0d30b3e9e8e8366661bdcd9a387b25ecc1831f7b20853bd3eea1f2cbe4e"
+    },
     "question/mcq-494eb038903a01561a5e6383/option/0@23cb54b67a4eeea126f8173b8b8e87ff92231415313577633feb13f5aba245b9": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
       "locator": "PDF p. 3",
@@ -86285,6 +85541,48 @@
       "locator": "section: How effective is extended-release levodopa compared to standard-release levodopa in the treatment of PD patients with fluctuations?",
       "firstSix": "However the absorption of extended-release levodopa",
       "sha256": "762b2fcf9e043ee70af1d17bb9568584a9f072617af58b140cda5aa5737a4608"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/opening@12ab6a8210d075d7ad1bbe44aa36f94c8cb0d4cb51bfb16e84cc1919fd442960": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Statins may mitigate this excess risk",
+      "sha256": "a61a85d3bd327ec4a49e49a9b5bd7abaed6cfcbeb30f049ce8dd64b4972b5d04"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/opening@a62a95e4c3a61daa2abe41a0ca0c52565a46d75db8d3f8cf74b3c01770d8521f": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Using data from 6373 participants aged",
+      "sha256": "ac6410c35c409da42c294fd949ba9b56bd113d302b1c5ba0829585c9c911ed71"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/option/0@464b7e7fc8df772b64c85ae7f66d27e93ca18b1ddc190e964ab40ac61c4fdd18": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "162 A Cochrane review of RCTs",
+      "sha256": "1336def50c0a6169b7a82506655ff288539030999f536d3831a2009548be0e55"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/option/1@65a4c4122e29fb2f32b3b9d3e9c0353cfa73e2d24668a88be4bf879aa23b5cdb": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "157 In contrast an individual participant",
+      "sha256": "6385832f97bfee14a348129ee205262acab4254cebd0685473734fc5fd35f4ef"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/option/2@521f1460d59bd73855e60549aab4737e9d76b01af2ae80b016c226a3947ba7a8": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "Using data from 6373 participants aged",
+      "sha256": "ac6410c35c409da42c294fd949ba9b56bd113d302b1c5ba0829585c9c911ed71"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/option/3@a6204420c5d08576449dad75a088a0f2a3b2c1c416b0a11a701e07a7b0e2dd99": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "154 This risk was greater in",
+      "sha256": "56a13eea3b6da32a44cc8dcb2a44e508313196b87e3137557c6b066443d89239"
+    },
+    "question/mcq-51b0504c81f09a84645a6645/trap@8096eb6f0eda81740f3a229844f6d9fecab41e48bea8dab8aa4444538db2cc8c": {
+      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "Statins may mitigate this excess risk",
+      "sha256": "a61a85d3bd327ec4a49e49a9b5bd7abaed6cfcbeb30f049ce8dd64b4972b5d04"
     },
     "question/mcq-51e7c34ecac76b0c5d7b65d4/opening@05fa3e6432f0249c3ae6f3c9064aa589c03abb9917804cfa5edee7fc052d4789": {
       "source": "Hazzard 8e",
@@ -86610,6 +85908,54 @@
       "firstSix": "Once in bacterial balance i.e 105",
       "sha256": "5f39f33a87356804c4c22b3035e62638124d340675ab63f116514d62c2a955f8"
     },
+    "question/mcq-58b6dd03522fd6e50c0981dd/opening@4f506c0a6f10eaf49293874d190d3b2d1bf9490c1b54255b819cfffac5f45518": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/opening@6b796f0753c512c4373b48f97080e3a6a557ba30e6a639c44b24d54360a68f1a": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "n engl j med 377 21",
+      "sha256": "84c530901995889edd334e96cc848cc5fec9a8d2dd300fb54b03f4332db3d65b"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/option/0@c50c39559b31e9a40b73d7f0ebd9e1ad64fafd0f71f632e638f5569797d3acb5": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/option/1@27c3f45b526a49d4709f270e2969d0e2db8a8b73c3c32a34704014f7fa1a9b0a": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "A greater degree of fracture displacement",
+      "sha256": "1c395e659be70c65369b305fac609ea7320036766888b6a4ca280ac1fce69311"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/option/1@59d75b2580dc10a7f0af8733b799262e88099287a5fbb63719b683b09ce0885e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Compromise of blood supply can lead",
+      "sha256": "690ea60f1181281dd1dcd1b97eb70c00ce9ebfd90d14fb498c26483384ef9f05"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/option/2@6d136d1389e54eda6382fa839327ceb8dd28571880123b4dfd999ad4dac302fa": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/option/3@cd1e0836b79ebd640990441fd7660b33a1de4ef149e1bcd1725ccff5a5eb169e": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd/trap@ba1b9c252ff4a49ea52ec9e761c36de7b64d385dd64004fedbe9f0c071484f2a": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
     "question/mcq-59eb38c248c46eabe923b021/opening@a81939be7b55fe53784bf746dd0b87213af0399b9db2a235135f8a6400c8ec90": {
       "source": "Hazzard 8e",
       "locator": "p. 839",
@@ -86826,6 +86172,48 @@
       "firstSix": "Multiple lacunes 2 outside the brainstem",
       "sha256": "0234c4db2a5861d9dfa28db4ba60d0ad3598b36377fd26800bdf1ee4af09251d"
     },
+    "question/mcq-5c015ff511f043da1fc9ffa2/opening@1b49ca1afc68ced0ad7e839af420d9eaf5404d5ad72a55cc7ee82d494d010780": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "For those with a life expectancy",
+      "sha256": "557238556f0218f9872409b5ad742308311ffa0859a35057657c0fa97970ce75"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/opening@8290fd414320895d0534649c699a828d28f57cdbe24b01d730db350292386a82": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Introduction",
+      "firstSix": "Thus clinicians need to individually weigh",
+      "sha256": "dfb37f37b72f1f3239efaa0fe1725cb81ab244d18294f47240dfcfafaa0fd181"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/0@6abc81f3ed2a19079ef72dcbc02e149e6e2ae5de0fb793d870992ec97c003105": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "The degree to which an individual",
+      "sha256": "dbf4b4866dbd4b89cb62b839d33f044b7812aea3b0c6071db0214a874ea1d007"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/1@a1ceb41d3d4779af28324d127eb633a7dc048449eeee3fcda4c5ecba40bd55e3": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Introduction",
+      "firstSix": "Thus clinicians need to individually weigh",
+      "sha256": "dfb37f37b72f1f3239efaa0fe1725cb81ab244d18294f47240dfcfafaa0fd181"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/2@1324e2511046c54976267cd03da4141b6f4b25cc1f69a74b89793978c6351f7c": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Limitations",
+      "firstSix": "Therefore we were not sure whether",
+      "sha256": "64b01e2b8f9ee84695241f6c55cc106cd263271d78b1ac41192e540b19f0418b"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/option/3@3cb4c07c82356ead9eec6b4f787b1983a3d84cbf1fe11d186f7781a94505da7a": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These results reinforce the importance of",
+      "sha256": "49d8996f47e414a555f81ce7cf7c94aafa697ab0452330befb091309b350b873"
+    },
+    "question/mcq-5c015ff511f043da1fc9ffa2/trap@5e56d79d1efca346b7d9d8e132a728014ac2ddf9f5feff391cbf450684dd19db": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Limitations",
+      "firstSix": "Therefore we were not sure whether",
+      "sha256": "64b01e2b8f9ee84695241f6c55cc106cd263271d78b1ac41192e540b19f0418b"
+    },
     "question/mcq-5c650a3255159a1babc42ccf/option/0@61fac5012119576d077597af5e002cb17bae16f519cab317a3aa0abb6e7fa148": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
       "locator": "PDF p. 5",
@@ -86879,6 +86267,60 @@
       "locator": "section: Identifying candidates—the 5-2-1 rule",
       "firstSix": "Any patient meeting one or more",
       "sha256": "91c9ea7eafa144fd2fd05e5488491f27dc5deff7749bc80149fcc33f0175f6e4"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/key-note@401d12c3da01b47872bc0404be22bc013c84c4b00e0d419779def95c3b73eeaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "A small openlabel study with 16",
+      "sha256": "01c2c8cb6fcc42a7b79938c0de8dc434545408fad5dc8d8fb948567d9e8560df"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/key-note@bd946e36b737b6a271aaaacf285405adb0fe01e04ce829fd884e1ef4725e9932": {
+      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "This trial found no benefit of",
+      "sha256": "7f4ad3bb0f1672f3233063ff0c7f9156ffd1c54eb6a989fb93b06eb460c93e5a"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/opening@6288890ecb1966a422e690a9f460c174b2f74a9ba9234f66125b8cd65c430328": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "The group receiving mirtazapine experienced increased",
+      "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/opening@f2b566089288be60b7f8883a8c02602ef257603560fdd14d513e79a6611c9722": {
+      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "The data from this study do",
+      "sha256": "5e712f137526df72163ae4038ce132e2dec9610c999cef2114c416a217e46a4c"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/option/0@932f9f515a10ab2d9810dff231377b25fef6e493d11dc01fb3dda16f45af8274": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "The group receiving mirtazapine experienced increased",
+      "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/option/1@21c78daa2abd9d451d1456db60ab5fb195f92e457e42a6f2107dabb131870ab8": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Best practices for pharmacotherapy with psychotropics",
+      "sha256": "a550fb4ca45054bcc9474b0d1207df14773454b7ac1c75edf86ae461e1b4fc51"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/option/2@10e3f28c83b6502435d17a13cbc7d181c8ce6ab91a582b362bb540230aec2510": {
+      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "This trial found no benefit of",
+      "sha256": "7f4ad3bb0f1672f3233063ff0c7f9156ffd1c54eb6a989fb93b06eb460c93e5a"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/option/3@aac1ba92baf990b9c00b3c11a315f8b7cd6973ee9411442e32079457e7267848": {
+      "source": "guidelines/PubMed-34688369-Banerjee-2021-Lancet-SYMBAD-mirtazapine-agitation-abstract.txt",
+      "locator": "section: INTERPRETATION",
+      "firstSix": "The data from this study do",
+      "sha256": "5e712f137526df72163ae4038ce132e2dec9610c999cef2114c416a217e46a4c"
+    },
+    "question/mcq-5cd7669bba4d4da52aa89d97/trap@4a4b1a064e4746a6f4614a74126b950f30951bea2e8da20d61b1e493c99daa74": {
+      "source": "Hazzard 8e",
+      "locator": "p. 930",
+      "firstSix": "The group receiving mirtazapine experienced increased",
+      "sha256": "08243c7938599449280853d6211ea29ead8460c116edf1a48a685a57b4a1e70d"
     },
     "question/mcq-5d7d63932952dab96628cb99/opening@97878f85a3d0aba88a1803991a092a1de8bf0a2576322e9b6cd6c34ae2c99a57": {
       "source": "guidelines/PMC11561004-PD-motor-guideline-2024-fulltext.xml",
@@ -86963,6 +86405,60 @@
       "locator": "section: 1.9.1",
       "firstSix": "If a person's depression has not",
       "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/key-note@4e9539f9e847edba79dc5107deeb9fbef303b5747b6c1e658f91cc6aba52afbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 931",
+      "firstSix": "Though study results are not yet",
+      "sha256": "80ac07a1547526e14d4097f6639550c2a18e549dbe0e6fbbac1a4ce9612f6f71"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/key-note@c8bbc4acccbbecd2b13faff06f4d4dd6f5b6242eae70fd9c1e3a8ebcf11a9d7c": {
+      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In linear mixed effects model analyses",
+      "sha256": "a683774bb4b3256fda506c439b04a85891438113165e2b0c37b6d346b3838ffe"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/opening@76962e9e64ec6bf1b939d95e0c420abd5e7463514319c55553c40f0986d24b15": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "An alternative to mood stabilizing anticonvulsants",
+      "sha256": "7ae7aba6f85c0d2aed88fbb7658e0b723c964a4e7739b310600a2659ead1b1b7"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/opening@ca93fe1b0b1aa8387474aa4b1a6387af3480ef269010d6b5d8ebc5c1acc46f5b": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "An alternative to mood stabilizing anticonvulsants",
+      "sha256": "7ae7aba6f85c0d2aed88fbb7658e0b723c964a4e7739b310600a2659ead1b1b7"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/option/0@028f65093b717ca05755b47b4342614361e8c5c256f5e191d6315862c91eda7c": {
+      "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In linear mixed effects model analyses",
+      "sha256": "a683774bb4b3256fda506c439b04a85891438113165e2b0c37b6d346b3838ffe"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/option/1@7b2f8167c6152896426c3fcdbfb47667cd4cc002224455b4d4eea464cfb64433": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Valproic acid has been used for",
+      "sha256": "d805b2f6e73d8b003dcb774bb71e1a474e94c373c9f7134c1315c62f76dbb32c"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/option/2@ed84074b55169365f3ce6b4f8193b92d56356b28d79bf18eaad377f8d76dcdec": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "Trazodone is commonly used in nighttime",
+      "sha256": "6456b7a80f63f5dc9d5b24b2af9f885ea6b628bbbf4f70e5163008059dcaac2a"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/option/3@9ca3858fe715ef45ca665778bcf455c343e493a8cc7d8d47ddeb42d0ede0eb95": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "This agent reduced agitation in a",
+      "sha256": "26a348d024b55078ce81f3edb10fc75e5f9189aa0b58d9a5efcbf0e7ae13e6d4"
+    },
+    "question/mcq-5d8078de425a0519d67246b7/trap@a8026331dca0bcc5a08f29bad41c2e3bb6a69d77a680b438ac4126bc25a1fe6e": {
+      "source": "exam-cited/Dementia - Agitation algorithm IPA 2023.xml",
+      "locator": "section: Integrating Pharmacologic Interventions into the Agitation Assessment and Management Algorithm",
+      "firstSix": "A recent trial of low-dose lithium",
+      "sha256": "168c301c698258c5ae0284261e4438abbf75dd2552963538d8c558e67b6a6330"
     },
     "question/mcq-5e6a651aa59f280ac04bcc4e/opening@14be0273644e280f5cec61d180652ceffc5fe89fa9e0995e3cd2ea784315cc9a": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
@@ -87365,6 +86861,90 @@
       "locator": "p. 694",
       "firstSix": "Cooling effect can help relieve wound",
       "sha256": "13c79e32290633fa8c0bed91d3023c2f960d7d827b1a3afb7a03ea62dddf9403"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/opening@19a8278b32ab9ed037673064383711e7090297a3712a238397b351d194ce05f6": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Discontinue BELSOMRA immediately if a patient",
+      "sha256": "fc4dc71ff581f41136651da08974614ffa28c86d3f1d8c76e329976c086f26ce"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/opening@283bce32c3d2d11cd28e94813ff47cf3690befe88426242bf2df8b6a53e0ed4b": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.3 Complex Sleep Behaviors Complex sleep",
+      "sha256": "4f1c216292485f3584d7387e71f77b1110a23e6ac4be417ffe31462c5fa80d58"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/0@7db010cde03e784f03e2c7dcae04158194b366cf63c229342a4e007136864440": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.4 Sleep Paralysis Hypnagogic/Hypnopompic Hallucinations Cataplexy-Like",
+      "sha256": "590055b674face3d3b15da573ac7dd8a934dd6d8a6964a559f62c709876e6f0b"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/1@54c835544f05c70a24de9d9c1b7aa5e9f38171ff555498c47a2e12d9e5248009": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.4 Sleep Paralysis Hypnagogic/Hypnopompic Hallucinations Cataplexy-Like",
+      "sha256": "590055b674face3d3b15da573ac7dd8a934dd6d8a6964a559f62c709876e6f0b"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/2@95fd58f2a670799072895be0b8a83b55e115a364ea4a039ad60dcd70fe25d1c5": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Such symptoms can include periods of",
+      "sha256": "7fb5adea6b85e9b64ff44c5425b4846026864879892801f617ea4168169ace31"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/option/3@29074e99366ec1864925612a6a0fabafe02ed11ea65fd9b07b31a0a6c12980ce": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.3 Complex Sleep Behaviors Complex sleep",
+      "sha256": "4f1c216292485f3584d7387e71f77b1110a23e6ac4be417ffe31462c5fa80d58"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73/trap@6eede5beb54a932e99ed537881f35e09e76fe8f37373d8794a7c0fb5f9061a82": {
+      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "5.4 Sleep Paralysis Hypnagogic/Hypnopompic Hallucinations Cataplexy-Like",
+      "sha256": "590055b674face3d3b15da573ac7dd8a934dd6d8a6964a559f62c709876e6f0b"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/opening@02e3b1fd70cdd1b92eabaecba4c4de0619fed4b393da88489c53b4b40369fd21": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/opening@c72e0f69d4b5c1f3d4cd15842f8e7da5076a7161772a0652d406c639e48f69a1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Hemiarthroplasty involves the insertion of a",
+      "sha256": "70239aae63c55075810b917efd96c6b27e097ea2d50d0490b5135ea3e11acb3b"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/option/0@22e8edd67903cfd433c3c4894127c7d5d096c09d8b1b9d88b87cb14e12b89081": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/option/1@c509004ba5256f5f7860248c40189a4fe48de11b76d6f311206c7078d5530b18": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/option/2@79148980864142bb217649ef1c0023eead8b5638ece2c77772b0b1999cc24be7": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/option/3@4d8f9e7fd71f4f295f4a9be398c123028ec4e63ef9d445826fc656a3a6eb02ad": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis of 14 randomized trials",
+      "sha256": "85764bd2d2037e74069e2b50d2b0641d7de99dc95f0bd7b14166c6b5771032ff"
+    },
+    "question/mcq-6aad259318f254e5efab54c9/trap@279baa35dbf4188bffdb472d44eeedefb724beb9e33f4e460f3ab4090ed58125": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
     },
     "question/mcq-6b0b9b6e4ed6f44799910233/opening@e1004a5f1807e55882368d7b8a54883ffd9cd57b6dcc38ccf565cf55f66a887f": {
       "source": "Hazzard 8e",
@@ -88476,6 +88056,48 @@
       "firstSix": "Stage 2 Transitional decline mild detectable",
       "sha256": "3102699b860422ddc0b351464b8fc07a9df8eefc3a80945619441bcbea4dd6b7"
     },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@347f1e631deece5aa091f07afcd39e0a510614b6329f239da43056b4120759ba": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Introduction",
+      "firstSix": "As such to help clinicians individualize",
+      "sha256": "5b763d42bc523cb3b45210bd65aa20ce070a5bf6471f44cd9c51c84616ecc16e"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/opening@f23a833f6a6f9cb6bc125aa1f243424dcca16962d28d1b7a26d8cb37c77a175a": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These results reinforce the importance of",
+      "sha256": "49d8996f47e414a555f81ce7cf7c94aafa697ab0452330befb091309b350b873"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/0@c8f7ab50ef0c75282964e79951e7fdd80315a987d2c58ed3e43e9e5252f5234b": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "These findings suggests that intensive SBP",
+      "sha256": "17cc8f1bc6dce2fd5db0df9727dc25448b8251fdf1dba59480c748945e18509d"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@61d08083c56ccfc9a09458e486200038131f48b89b6e1be22101856cf6bdcb94": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Finally harms such as injurious fall",
+      "sha256": "a4facdf2bb84910bc9c806123dddc3843420a1a3d939c660d7b5c3f5ff041a26"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@2eea7030b1ac853a22af43c26c81dad462ec58d28d2dee18eee289805383640e": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "The BP guidelines29 30 31 37",
+      "sha256": "dbbf4df44b4ad1efeffbceb4e0d0c570f7c646fac1ae9d8641720b99407b3067"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/3@8da5fb3831240d6a40cea823c55900b31adb30364a2096a050dba9ff72665da3": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Discussion",
+      "firstSix": "Of note a longer TTB was",
+      "sha256": "020d95fa43664efd0e45e3e39a82410e46d3d009b818501aea20ac94f9157614"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/trap@ac0aed7e884ec6b6f37cab80e1c7b31b7964384c0fa4dfc2967c9959f462ff09": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Introduction",
+      "firstSix": "As such to help clinicians individualize",
+      "sha256": "5b763d42bc523cb3b45210bd65aa20ce070a5bf6471f44cd9c51c84616ecc16e"
+    },
     "question/mcq-7d51b68442cb67468a8f5a03/key-note@122a50b3e8527eb8ad94322a4773c3d44694e48b5b2db4b502caedf8f4398d14": {
       "source": "guidelines/PMC11157782-Parkinson-guideline-2024-fulltext.xml",
       "locator": "section: Activating procedures",
@@ -89280,6 +88902,48 @@
       "firstSix": "Deep tissue PI is almost always",
       "sha256": "6dd665a07bf291388e02aed39aa0bace3f5aedc4cfba171a0f7906897d9f4961"
     },
+    "question/mcq-8d774248eb010d21dd2abaad/opening@7f96eb9f6cd6816f67d3e02e3974052e307d1602e662cb0bc00676bcca9f6579": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Auditory hallucinations showed a significant effect",
+      "sha256": "e31875d030bca8ea0249f229f52e1090644efac55c0726fd7fba3c3bd8c32e18"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/opening@9039f18e4e4e00be45d5443b535d47237ad78a36755575b2880d5a31492a480e": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "In Cox regression analysis severe hallucinations",
+      "sha256": "9db46b0bf77ae42a09dbae4773e1bdc156f8451086d2f109c29e8c51242c5a02"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/option/0@f730a03c5fbe2839bb434119569a6f3f27994403e9a4f7247b1ab630b18416dd": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Visual hallucinations were not predictive of",
+      "sha256": "7c9a7bf6aa8c7edb48d4d3a95fa7a19456564d8a88153d93ae53d64bc6387c6d"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/option/1@725cb2f8a321004dc830429b2ce45af6ffefbae0b162ffd4b66b29c49ba0fc5f": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Auditory hallucinations showed a significant effect",
+      "sha256": "e31875d030bca8ea0249f229f52e1090644efac55c0726fd7fba3c3bd8c32e18"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/option/2@a6afaf4264baced2855f7ca4f9b1552d955094378b7c94f672e0d16463f98812": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Adding delusions into the model did",
+      "sha256": "d49552cb1d5c06424b76fe103550bf17e4b5383377491690f20a41c3a691a265"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/option/3@f2076605a282324c762a9563ac35fbb5f2550c5e3c73e9c7f9d3ef496d0cd296": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Using the classification of absent mild/moderate",
+      "sha256": "fab5b4eae66a3c8702cc854eed529044bf996856c32aee62989f088f34693188"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad/trap@b08b1ab380b7985758777c227f35a2b4879cee12e621be2fad7a411edb5da8bf": {
+      "source": "guidelines/PMC5378647-relapse-hallucinations-fulltext.html",
+      "locator": "section: Baseline NPI domain scores and prediction of relapse",
+      "firstSix": "Visual hallucinations were not predictive of",
+      "sha256": "7c9a7bf6aa8c7edb48d4d3a95fa7a19456564d8a88153d93ae53d64bc6387c6d"
+    },
     "question/mcq-8e607b36e41b0f10a3b439f2/opening@5c88a00c7780298fb7adba384ab5f63e55baa1abb0561f7a7f0da54837debc5a": {
       "source": "Hazzard 8e",
       "locator": "p. 449",
@@ -89645,6 +89309,54 @@
       "locator": "p. 1014",
       "firstSix": "It involves coordination between the patient",
       "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/opening@065b9b135fcfd840feb2c3e1a76e85d0ea2570d66aa0d08cce2618fe45425cb3": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "We recommend that the further cardiovascular",
+      "sha256": "8422b967c1fab12be67978953ba9ecf870729bdb4cfb0576573c5f98b3e2536c"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/opening@b701ae119bf6e9d74904ef89448c7c9e855059dd4c1ecefed888a797f5b6ecde": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "Prolonged external or internal ambulatory cardiac",
+      "sha256": "f3a150125485cdf303b35cdeb0172ff628d1ff06666a54c9316da19442900a85"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/option/0@0fc3ee05d18eaadb709fc121cf9495dac454a0f6cc849948c07408a49eb897b3": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "It is also common in older",
+      "sha256": "b8f4166a89599440094c4b5b76e9173b636bced95ef8d1d4c72fcd7032afb494"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/option/1@f96465123915db0613fdc6ae9286113786d2daa9c54a5c75aa14b845efcbcedc": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "Prolonged external or internal ambulatory cardiac",
+      "sha256": "f3a150125485cdf303b35cdeb0172ff628d1ff06666a54c9316da19442900a85"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/option/2@1179747018b881aa1c8544a7aef88936c2496ad4ad13dcea0e7047150323c26f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "Therefore tilt studies should be reserved",
+      "sha256": "9bd5e9a632c5887b262359fe6824239c91ff345c79d6bd96b9089b3506fbf1b7"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/option/3@2e96bfe1bd22ed9cb727c47e0c9ffc6f95c6919058c90004257dd428071b924a": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "In the absence of abnormalities on",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/option/3@e17aa7e7f3aa65a9b44d7e123ce9a40b04a6d21e69da3f5b14c3431fff070502": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Cardiovascular assessment",
+      "firstSix": "In the absence of abnormalities on",
+      "sha256": "43fa431258b97a83afc5b3af34569830fe843046c77402c5f364b3a89bfbc837"
+    },
+    "question/mcq-94d8d083a8c02aada8820fe9/trap@a0024993ab638ad8ebdb89c94839ad86550d48b7ead1ffef0043ca32cfb63159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 672",
+      "firstSix": "1 to 2 in unselected populations",
+      "sha256": "0190b107fe3f29fab2e66ce6c2546274683e2a86770bdd493cf8a6b2ea4a53e5"
     },
     "question/mcq-94e84a40e8ac550ca60e108f/opening@903f7366d2dcdbcae63113b4b3a6d7ded0e43dfe417c80aac6341cd1fc01ffbc": {
       "source": "guidelines/eScholarship-1zd719dv-Postuma-2015-MDS-PD-clinical-diagnostic-criteria-fulltext.pdf",
@@ -90041,6 +89753,48 @@
       "locator": "p. 945",
       "firstSix": "Rytary and Sinemet make use of",
       "sha256": "8db3a2805c35926e7a6f971a1c7ca71a5515a3226679b93556fb5a121604817b"
+    },
+    "question/mcq-9c439e8f401916512f613a01/opening@3bb1737f0349ab5d5f6cd529deedd56f70082af6ba4198e166c5d2c0f45656d0": {
+      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json",
+      "locator": "section: Conclusion",
+      "firstSix": "In this multicentre randomised trial of",
+      "sha256": "390724b70e43427d83a7097566deac82e7b39e68264bc76b177ed0d9102f4358"
+    },
+    "question/mcq-9c439e8f401916512f613a01/opening@78f05fe3f0c277beac06f89cf11cc6e43180394aab417798f55613ba9109454b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Preoperative identification of spinal instability preferably",
+      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
+    },
+    "question/mcq-9c439e8f401916512f613a01/option/0@c92d561a4c128ed956c47253d0cb2d94ad9d6d1fb4f016b7804534f30b195e77": {
+      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json",
+      "locator": "section: Enrolment and randomisation",
+      "firstSix": "In brief eligible patients were 18-80",
+      "sha256": "e7d32e844dc1c40772b999066763b17d280729b38123cf964b863c69d9c8a5f4"
+    },
+    "question/mcq-9c439e8f401916512f613a01/option/1@65c6d2d1d95d531a339b916f4b3927f80de61c3110f7b8e4d351624b2dc91ffa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Prior to surgical intervention a thorough",
+      "sha256": "dc29e17042871ba83faac3b742ac9b462f2bdc42ccaec3920b505056a89a9fe6"
+    },
+    "question/mcq-9c439e8f401916512f613a01/option/2@625ccd1c83a6f2e4d9dfa86ca983a414a5146434857bce781c8a9e40797c22bd": {
+      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json",
+      "locator": "section: Enrolment and randomisation",
+      "firstSix": "In brief eligible patients were 18-80",
+      "sha256": "e7d32e844dc1c40772b999066763b17d280729b38123cf964b863c69d9c8a5f4"
+    },
+    "question/mcq-9c439e8f401916512f613a01/option/3@749fd43ed2da227ef1ccf985293c95edbf55d0a6e173002fc704fa78541a1b41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Preoperative identification of spinal instability preferably",
+      "sha256": "32f8e624e22faa67b6850315f44f3b3cea7e319e70d0d013e0962d324b0999d3"
+    },
+    "question/mcq-9c439e8f401916512f613a01/trap@d5576285124f8f60d837afff96ff55087585eb30507d54b3f7b4f66b84aaff8c": {
+      "source": "guidelines/PMC11304163-2024-Nordsten-DS-fusion-spinal-stenosis-five-years-fulltext.json",
+      "locator": "section: Enrolment and randomisation",
+      "firstSix": "We included patients regardless of whether",
+      "sha256": "757fbe72af170bff0629b4bbf1e80c971163e7b7289daeebe6ea8d7b32c89d27"
     },
     "question/mcq-9ca5cbaa265a3805e0e05017/option/0@9df74f6afc56d0c29df539df8d9ca0ed1a26ab903e15ab881e3b76076db5c31e": {
       "source": "exam-cited/Dementia - Vascular dementia VasCog-2 criteria 2025.pdf",
@@ -94068,6 +93822,48 @@
       "firstSix": "Last the potential for diagnostic error",
       "sha256": "8077ba271018257ec984edb665c661e8231cf7294774d58fa3a3ae6b982a91ac"
     },
+    "question/mcq-d99f7cd7a21e8b1578796752/opening@96196ade752da99a5807880747b86a37c2571e1fd68e978c86c02202830647a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Individual patients however particularly those with",
+      "sha256": "e883e0b1811d464b6858e41b819a32b8e2353ddbef61116cb7b2bc75dfedba87"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/opening@bdb377eb2ade9f707d6de8d3b461138bff56586005fd1a7698a134d567f859a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Individual patients however particularly those with",
+      "sha256": "e883e0b1811d464b6858e41b819a32b8e2353ddbef61116cb7b2bc75dfedba87"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/option/0@fc8c1d481a5f7681a37f2edcd70d67a9016504352b6aecb0009889232305658d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "CPAP delivers a constant positive pressure",
+      "sha256": "c25447bdab1844d2ebcebe684ef28d73cf5eeb5e18e8a2c6e8062d4bde4b73b6"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/option/1@c7cc317906962a86b700e478fcbcca0b43c2ce972726e1cdbb267f437699997d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Factors that may improve CPAP adherence",
+      "sha256": "76c5de8979126fffdb698e761824acab16bb12631cbd6bf344c889d3dedafdea"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/option/2@276b56ab7d1bcff778eeda95d1b9a436fe695fffc5bee4959fdb2c6a0cb53353": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "In general mandibular advancement therapy does",
+      "sha256": "5ee4caa299fba195fb64eec2ea0332a93fe56f437861c0d63f1eb91e127ef233"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/option/3@cb5dd93f6a4b33c7e86e6c25d6c0841c07afaf54f0953f8fdd01d2c7aa5ee7c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Auto-titrating CPAP APAP is now available",
+      "sha256": "4466f6a2561d27f9639f1b969135c8f1391e937c57ffd8c5b7adae70e6034b49"
+    },
+    "question/mcq-d99f7cd7a21e8b1578796752/trap@fc468d1e0ee67552bece8704caad3da99b63d0c618bc4e5cf1ccadb47d94dffe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 649",
+      "firstSix": "Individual patients however particularly those with",
+      "sha256": "e883e0b1811d464b6858e41b819a32b8e2353ddbef61116cb7b2bc75dfedba87"
+    },
     "question/mcq-db1bfc2a975dcb8ad992abcb/opening@1551a47b1a5d310f6d8b81762c216c4ba65be44837d0ce7c5370c091fa986a40": {
       "source": "Hazzard 8e",
       "locator": "p. 945",
@@ -94151,6 +93947,48 @@
       "locator": "p. 1016",
       "firstSix": "In this background the only settings",
       "sha256": "d07aeee204fe20c6f853fc18a3edf57e27a12956fdda91c2894d7641e25b762f"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/opening@5293498efdec3864f39e0c05d3db1f2a4e99b1c660437c14f9908f75b7e1dd01": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Unless the patient's health status is",
+      "sha256": "91917582725f6173924b88d9e95082c2e9a9ed10f671938d9755257259abb952"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/opening@c05471add3c386998ed01842a8468f1c4429cb12a039976a736154ae9dfef929": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/option/0@99a2952e3652c32e8fbda7e9b999f77761784cb3d483de28971d12985f2df570": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/option/1@123c50c2191fca3db7eb83d7419c31f708f111eb34eae2865dadc7b033e1d57c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This recommendation is based on observational",
+      "sha256": "a4ea56e368e3718efba5f5fda84afb32d01b6afdd08f54a4c6f82a671b8bd925"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/option/2@df1ec9ccfe5295e61135934cef88518fba6454fed660fdd034b750e8dcb71a16": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "n engl j med 377 21",
+      "sha256": "84c530901995889edd334e96cc848cc5fec9a8d2dd300fb54b03f4332db3d65b"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/option/3@e58f5dbd93b9efaa97d330fe4e6b1aee01ba8999cabbbb1e50778ea088483644": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "However the risk of dislocation was",
+      "sha256": "f58d0fbba1e51f66f1d80431612dbb7674f552ba8090d6b58ced50b61fed2bf1"
+    },
+    "question/mcq-db4630a3773d76c5e29e1ff8/trap@699761a488c2444651f62cc3b91317721650df9737fbbe7c189f85a88d930549": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In a single-center retrospective study patients",
+      "sha256": "dab79b75dca6258fe7e16457f8c23c51e1e852eaa2c0936ae63f48c149cfadda"
     },
     "question/mcq-dbe0047cdd11e2befe8bc587/key-note@1f32c452e467f62128626032f8da47af63e89dcba0a76a83a8dfb46ec229c912": {
       "source": "Hazzard 8e",
@@ -94386,6 +94224,54 @@
       "firstSix": "Discontinue CELEXA in patients who are",
       "sha256": "535f3b1460a159a2b5a95d627b79931b78c6ebdb4a9069731b9420bf8860dae7"
     },
+    "question/mcq-ded2cf582b13dbcd1f961240/key-note@26a8de9ded744d842d2bfea34bdf58ff12a22d3d72abbf0e23870d9a15bb3262": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Participants who received citalopram showed significant",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/opening@5eb29da2c5bd28134df27055f0e945769ee73f7d3049d3c8bada73d27a24f2a8": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Among patients with probable Alzheimer disease",
+      "sha256": "11496f0dfa615c76fd7c8469e4137293a198309a394cea659ea001b7f5721cfc"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/opening@b4264e7188e793f94494a03c8778637afb69fbecbe7fcb3e55397ad309d161e8": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Among patients with probable Alzheimer disease",
+      "sha256": "11496f0dfa615c76fd7c8469e4137293a198309a394cea659ea001b7f5721cfc"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/0@ed30ee2d724eef749e66d00d5520274f69aeca68b0230b949f58266db78a3165": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Participants who received citalopram showed significant",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/1@6754515379f35277b6064b6f8e9a0599bf14fa0eb70003d464f1e1e3f84232be": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Participants who received citalopram showed significant",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/2@791941738fb4ca78ff8224e24d5e9ce50ae90e0864a037d9dd819ec864b4349a": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Participants who received citalopram showed significant",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/option/3@ce4465f619f1053bd877ecc70745482cfee520d7c328f260cad39bb7a88118c2": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Worsening of cognition 1.05 points 95",
+      "sha256": "6ea4259d455743f61e2bb83b34557af505d3333357223f10680d7f8f35f2e946"
+    },
+    "question/mcq-ded2cf582b13dbcd1f961240/trap@ecad5ddd4ec78776e2e0ab6d6268fcc6da48fff06be01c14709fe76da7e95b38": {
+      "source": "guidelines/PubMed-24549548-Porsteinsson-2014-JAMA-CitAD-citalopram-agitation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Participants who received citalopram showed significant",
+      "sha256": "fbb0d520a5e49d5a18c9927c305849a1bf0f81207e4329ae360fc7cb2e22146b"
+    },
     "question/mcq-def61e8caade30d13b59cd2e/opening@56db19b04e9afaeae1855076b457acdcac77c29d2c2151698ac791043b4b499e": {
       "source": "Hazzard 8e",
       "locator": "p. 991",
@@ -94427,6 +94313,54 @@
       "locator": "p. 991",
       "firstSix": "If delusions are problematic atypical neuroleptics",
       "sha256": "b2768905183c4ed76d6ce42d0cd5e05c28a7fcdcde7e6f1cbdbb26ac371d3743"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/opening@2712cebb9f89d45522fd1d23e70ec4c0967a78c676995e0bbcd2555102f355d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
+      "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/opening@ed057ef4fe73c00c64d32d4bd8c977773dc9211652a75b9980314648a1f7ff83": {
+      "source": "guidelines/FDA-label-Seroquel-quetiapine-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If hypotension occurs during titration to",
+      "sha256": "649ca312ed8baf4439cbbcdad4d10c5762f2932d8bda2d439ff565b7ce555b48"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/option/0@c4825ac82cb72214f737d681d3351706150c6a10c19e8ae9ba9c956c4997453f": {
+      "source": "guidelines/FDA-label-Seroquel-quetiapine-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "If hypotension occurs during titration to",
+      "sha256": "649ca312ed8baf4439cbbcdad4d10c5762f2932d8bda2d439ff565b7ce555b48"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/option/1@6675326103dba9c37103363a5b204957b459c6acd98d9a6b872f62e454b65bfc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Use medications sparingly starting at a",
+      "sha256": "c3454a4625ab58f5e3722120e1d45965f55608444b78c0a8c26638d6382730d4"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/option/2@305b8dfcdab2376c585bec3595f221a7b8d80dca88d36c5d593b7b725744342e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IV 0.5 5 High risk of",
+      "sha256": "8bea7bf8fcebaff016ffefce457c180d878afd84292b21a296f9f4b09eb7cfe6"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/option/2@5f969fcf678747c656ff0f4cdf693e5648bcba368e54b256e85d070701eff88a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to the elevated risk of",
+      "sha256": "2083f1e695780affd442a79ceb4328e98d8d85a41de0ff9aeaf2716d4054380b"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/option/3@b4d064e15a6fa600d218396871bfb97b69c8befd01fa7f3e38229e9f8454f799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f/trap@870b787dfe7d41b3b5ff346fcb684b7df52c45b88f74ec12d7e6b1b58378d9a7": {
+      "source": "guidelines/FDA-label-Seroquel-quetiapine-openFDA.json",
+      "locator": "section: warnings_and_cautions",
+      "firstSix": "Orthostatic hypotension dizziness and syncope may",
+      "sha256": "8d292dc94b4b41e8443102b17f8f2733559d83a5c840ea894633236dd4977a09"
     },
     "question/mcq-e18676d21b0ab30b7a7e2180/opening@0af09774f90fe31c7bccb9773834a0c19753a1d85d088b8d1679c77d50e98bd1": {
       "source": "guidelines/PMC13812215-Parkinsonism-bedside-exam-2026-fulltext.xml",
@@ -95418,6 +95352,48 @@
       "firstSix": "However no support surface can entirely",
       "sha256": "5d2c9830b4b95664bb27124cbd2164f002103e0f3c297aee271672f8690a07a6"
     },
+    "question/mcq-f2b2f0b759bc2f35930412a8/opening@633504db8ea7546e4d1d7343e20622fd34ec539a7be3816cffd0ed6c6f07837d": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/opening@a1d3b3e778f12fd7615e8a1e26c392e077240f500c205acd50baf60f2c78d403": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although high-calorie supplements increase weight in",
+      "sha256": "62af21b5bd9ebadc64e52b52d7fb0d58129fda3bb4e0590efd2ba7d60dc627e9"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/0@48360e62105f95fa8e289470729d1070f33e44096217678f74ed9b87a2bc74fa": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although high-calorie supplements increase weight in",
+      "sha256": "62af21b5bd9ebadc64e52b52d7fb0d58129fda3bb4e0590efd2ba7d60dc627e9"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/1@3630cb1791200e010e0afc5d8e2d3703b18d3cbbe14b77e77d5d1e8d38f5b672": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Use of megestrol acetate results in",
+      "sha256": "9a162d81ae420516b1ecdd6b6bd82bed4ca914f35423ba94613d95a2adfc3d61"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/2@96776759889ebefacab24b5b42419d1b7949c17f1a34422fc9ae80b8697e5d91": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Mirtazapine is likely to cause weight",
+      "sha256": "c49e406949f1b35ce253ef5859de2cbfd28448db55b408c878fdcd16e27ff686"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/option/3@6ae504590280f6c6f81f6b0f2687eac96a1836d602133b8ce52a3c2c902ca5bf": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "sha256": "4e2da6874392a4b0b61b7b1fe9ad394f486a761c05ddd162340b2fd48e706dc8"
+    },
+    "question/mcq-f2b2f0b759bc2f35930412a8/trap@358aa8ccac732585be1793df1a549bbfb19806b55f8828f99072fc5a8bd72fdc": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although high-calorie supplements increase weight in",
+      "sha256": "62af21b5bd9ebadc64e52b52d7fb0d58129fda3bb4e0590efd2ba7d60dc627e9"
+    },
     "question/mcq-f40b5e9cc34157632e3a7428/opening@1ae132a42a0623d79e4e05bbe3c98cb82e4db43c33ee5e75916df39d0d962b06": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
       "locator": "PDF p. 5",
@@ -95495,6 +95471,42 @@
       "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
       "firstSix": "Assess renal function to ensure that",
       "sha256": "e7975fd914cabdcd465176e9d2b4883c7d00d227efeb8d63f1966835fb8f1522"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/opening@bce6ee5392a7a64ddbd169b15b4381b87ba3117e78825f94b57510b393dc9a9a": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For patients with a life expectancy",
+      "sha256": "c34736e13a72ac6d92a18e178013ec4bd288aae04977d8154e6029fbb76be88f"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/0@a5c7f795a156256b4ddb7a132a6cdf6fdd447ea964f845b1c2a2497d921a8f33": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For breast and colorectal cancer 1",
+      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/1@30065d05c67ccf5e583b434db5180843b1616d9feafefe04a12ffdeb8939e65a": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For prostate cancer 1 055 men",
+      "sha256": "d10f95f65e89abc3e4083391ee4edf9d016ec68a81d1355856ffc164a9202e94"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/2@7f035924ca3b3b7d0bd04a3a31a01e766bc6aea5eb0dbdf67b5daf779a08d2cd": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Cancer screening is associated with short-term",
+      "sha256": "32c327e5db8909e4a148bb64a5c85d0b5da381913cdb9c03897feb0f08f260ea"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/option/3@f528d2404a7a0f2f927d1deb6162e5997baebe916ada482c6ad1a62af758e7ae": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Don't recommend screening for breast or",
+      "sha256": "4b5c797234774076990ef8c926bbc598c98ffe3890c9f986a7bda9c9475b25b9"
+    },
+    "question/mcq-f64dabba6322ececa983c15f/trap@5c7121529e2cf33e15109c342ceee91aee23d8e268c5a15fbf7e1deeb2b21a7b": {
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "For breast and colorectal cancer 1",
+      "sha256": "e43d0a98a7b7a5da58256b779cb3fc0e3be3992576578e28279be1b516cdd61c"
     },
     "question/mcq-f6553076861d31c331326ffb/opening@6abbfe0e0af9714cb6bf7cfaf03ec3ad6dab6bf76ef4c25bedd89018bfe867c5": {
       "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
@@ -105981,8 +105993,8 @@
       "change": "00b8533e2554de90975dccd6f041972371d04a1445c568c7b260406deb1c6a88"
     },
     "question/mcq-94d8d083a8c02aada8820fe9": {
-      "issue": "rewrite-3/exercise-fall-risk",
-      "change": "f82bcd44114081cb40be6a59362a306887c1ff54af5004413d39afb752b192ce"
+      "issue": "rewrite-12/safety-after-falls",
+      "change": "42bb2b4b7690ef254b40d4d2229e80340b6e2ac59f7d29601c1ef27d4a0ea85d"
     },
     "question/mcq-9f63cc6cc65463643f15d415": {
       "issue": "rewrite-2/flap-timing-cue",
@@ -106013,8 +106025,8 @@
       "change": "f2ed37c44bf2c42768444455396da0ac635ae25a6723b3bf89a2a03c050b0937"
     },
     "question/mcq-d99f7cd7a21e8b1578796752": {
-      "issue": "rewrite-3/trial-endpoint-recall",
-      "change": "cc51a08a11ac9b4c219f476442eb693e33092cf51a6306a34f533205f640ab0f"
+      "issue": "rewrite-12/variable-airway-obstruction",
+      "change": "724240d127064ded5c0acfa005e844882404e6ceeb98f946a61518fb60de92ce"
     },
     "question/mcq-dacd641e2a783e116bab0679": {
       "issue": "rewrite-3/late-stage-treatment-goals",
@@ -106080,6 +106092,10 @@
       "issue": "rewrite-11/remission-clinical-impact",
       "change": "21704def97de5a89bb27d21fc5fbbc002904f7095dc4556a3459d508044b96e0"
     },
+    "question/mcq-066d55054e0b23318fd3b852": {
+      "issue": "rewrite-12/target-wake-time",
+      "change": "3e5fba6059c48ff0cc53d27c4ad4e4a88fa083f98403cd470921a6234ce04148"
+    },
     "question/mcq-06f30c939a733cf53bdaa2b1": {
       "issue": "rewrite-4/mutation-clause-cue",
       "change": "f0b37f79ef110e4ab5a57816e7691311723404f50ab6f6d184de0d2176d9670d"
@@ -106087,6 +106103,10 @@
     "question/mcq-07e47cfa5ea92afee35500ce": {
       "issue": "rewrite-4/hypoactive-giveaway",
       "change": "3741ecf7e36cfe738f99c01567ac563960808c526fb0c9e8c741a79856d86cf5"
+    },
+    "question/mcq-096dbcbc56e225b6e08d0da6": {
+      "issue": "rewrite-12/target-intensity",
+      "change": "1ccb7fbba32d8b76cc5d0b47655a95d5b5de4b6580f30d42717318e07fcfd10f"
     },
     "question/mcq-0d39df9d30c25db0caf64053": {
       "issue": "rewrite-11/active-monitoring",
@@ -106103,6 +106123,10 @@
     "question/mcq-1274723adbeb0ca0c00911ee": {
       "issue": "rewrite-5/early-hallucination-weak-foils",
       "change": "3da3a6ace4495a3a2a4ddb5120c85d8b3f6b6a14939534c704c69369a26cfb65"
+    },
+    "question/mcq-1331fd07f1fc13df98d19946": {
+      "issue": "rewrite-12/home-coaching",
+      "change": "3100cdf093062b36f36e7411793b8a9ba1b15028d000facc728eaaae6b5d44ac"
     },
     "question/mcq-1366c27da2065fdc22719654": {
       "issue": "rewrite-5/supranuclear-palsy-long-stem",
@@ -106124,13 +106148,29 @@
       "issue": "rewrite-10/pressure-injury-feeding-decision",
       "change": "1c1d4c25f403da6acf2d6015c53792855585a54b53cdd5c75099c1970bc79b2d"
     },
+    "question/mcq-1c9bbdb11dad135a3eb214e4": {
+      "issue": "rewrite-12/analgesia-reassessment",
+      "change": "123473f24fb931d50ad3c834be9bdfa2503790a98d5cffbf74f795197b7c3584"
+    },
     "question/mcq-1e2a01386401e5c12b7b51af": {
       "issue": "rewrite-11/lithium-clinical-toxicity",
       "change": "ed09c8f62be8ef576af7113c816ae1254257ddb7062ba5c9add5e98f7478b2cf"
     },
+    "question/mcq-1f49ecd6410628065e6851c9": {
+      "issue": "rewrite-12/disabling-apathy",
+      "change": "1a9b8a0ad0e2ecad6fddfd4276ea3c6c692f6114e2dbd31e8f6ae060a0d37e4f"
+    },
+    "question/mcq-1fb3a71cd2f59f040167dcde": {
+      "issue": "rewrite-12/discordant-bedside-swallow",
+      "change": "1cd5ae74edf91ea06d8098eb5d4296e0b3f93954d8c2aee0b27de7206ca5b475"
+    },
     "question/mcq-205f2e055b214351f057a5f3": {
       "issue": "rewrite-6/symptom-triggered-imaging",
       "change": "cb87b5029b092c98e7f8befd1165a7d08fc0de0eef9390c02989b61e2d4ecac1"
+    },
+    "question/mcq-2220f27231743f86d3587344": {
+      "issue": "rewrite-12/longer-prognosis",
+      "change": "b0b7035da499ed183f2e2084c0e36d0f22b7e3398b744d9072811ccc3461f8b5"
     },
     "question/mcq-229bda334363647ed0270231": {
       "issue": "rewrite-5/exam-case-focus",
@@ -106171,6 +106211,10 @@
     "question/mcq-3543840e328e2cd5c3b73618": {
       "issue": "rewrite-900/prandial-simplification",
       "change": "fa7936c03b40b812d6cab2b9d905b5f47382f3723f213fad1b9d8bed2f1cb62e"
+    },
+    "question/mcq-35ed1e1dae0b5637028efae1": {
+      "issue": "rewrite-12/prolonged-sleep-counseling",
+      "change": "6b75d060051de050c7b521effc20d82e6ab43360c08edbaa19be1c54ef9a191c"
     },
     "question/mcq-36fa4436b87c178525feedb0": {
       "issue": "rewrite-900/prognosis-with-copathology",
@@ -106224,6 +106268,10 @@
       "issue": "rewrite-6/clinical-attribution",
       "change": "1d27c71092ef4d096db7a80306dca1194e179917b002cf7d6b781a2100488db7"
     },
+    "question/mcq-4892f6efb4ed6af0a6b2d356": {
+      "issue": "rewrite-12/inpatient-cognitive-prevention",
+      "change": "c5ac63b938c2a5a26d5e260d0615360bb8016f492b7205e71c63146cc8bba03d"
+    },
     "question/mcq-494eb038903a01561a5e6383": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "30b7d739e2b70d81c4867bee955685c4f8f34424b7cd3b6003c5db4c590e2dad"
@@ -106236,6 +106284,10 @@
       "issue": "rewrite-900/poststroke-independence",
       "change": "84cbdedeac077fda8bb88b9711bee7a4afa6bb6094fc50f7223246ef5dd59dc5"
     },
+    "question/mcq-51b0504c81f09a84645a6645": {
+      "issue": "rewrite-12/midlife-lipid-counseling",
+      "change": "e7b406b3679bf91ea2f316b0b9556c0f644c8bdb13bc26f4a30e46573165dddc"
+    },
     "question/mcq-5370ea051bdd319b25804b14": {
       "issue": "rewrite-8/acute-feature-cue",
       "change": "8792b1388d628fe06c8609d354927dadd9995f488c3b566124050303c65b4e45"
@@ -106247,6 +106299,10 @@
     "question/mcq-5668992c9f4a4271fe188616": {
       "issue": "rewrite-5/amyloid-distribution-recall",
       "change": "d60271729f01396c43cc569edd0019a9d1183962d3b1241ac7c0c30227bedd67"
+    },
+    "question/mcq-58b6dd03522fd6e50c0981dd": {
+      "issue": "rewrite-12/displaced-fracture-choice",
+      "change": "9446e7abbd458c34f8fd76e96effabb571878e51cbaf324fc5603e6422f9c472"
     },
     "question/mcq-59eb38c248c46eabe923b021": {
       "issue": "rewrite-5/tau-mechanism-length",
@@ -106264,13 +106320,25 @@
       "issue": "rewrite-5/exam-case-focus",
       "change": "5ffb6178b4c4d70945129dbd95a6650a68d90ad961a0e3897c66ab1b1ed86e8f"
     },
+    "question/mcq-5c015ff511f043da1fc9ffa2": {
+      "issue": "rewrite-12/short-prognosis",
+      "change": "59d5407f46afea85531431f58f89f6f24bebf5051aa5aaa8fea5aa4d9afded21"
+    },
     "question/mcq-5c650a3255159a1babc42ccf": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "79d28d8e43c39663455d9cbf75f0e57c66a2b8f7847210b0b6c0d8d6d82727ff"
     },
+    "question/mcq-5cd7669bba4d4da52aa89d97": {
+      "issue": "rewrite-12/behavior-versus-sedation",
+      "change": "070291c760a8f93c6182423ae308b16f22530bbba6d98caff8495290ed67f421"
+    },
     "question/mcq-5d7f4cd38f9754d4cbdb9684": {
       "issue": "rewrite-11/inadequate-exposure",
       "change": "56c210931334d4a4093b860ed2457a6fae6cd1df0d5b5eb22a140b47d6e5477f"
+    },
+    "question/mcq-5d8078de425a0519d67246b7": {
+      "issue": "rewrite-12/persistent-agitation-alternative",
+      "change": "cdf9dcb5b4935155ebdf75a3dce992da1df95ff2962f5f774d1becf76a3b9120"
     },
     "question/mcq-5e6a651aa59f280ac04bcc4e": {
       "issue": "rewrite-11/modifiable-distress",
@@ -106291,6 +106359,14 @@
     "question/mcq-69e4828ad1e3ef71b7476ff0": {
       "issue": "rewrite-11/symptom-impact",
       "change": "63d6f62bc50ea19e71f6fcb93316b6c9e2a286c46860edd3855928628e56ca25"
+    },
+    "question/mcq-6a6bf921cbde78a163d8fa73": {
+      "issue": "rewrite-12/nocturnal-safety",
+      "change": "2ea7332412a507eec63c900a6ad36d06fe18ca7f84cd43d9e3bc2be2e816308e"
+    },
+    "question/mcq-6aad259318f254e5efab54c9": {
+      "issue": "rewrite-12/socket-decision",
+      "change": "6801b977cabe6ad61801f2c0ec45e01a3b50966d3129d0c5e87fe5cb7c1ecb2e"
     },
     "question/mcq-6b29551f166fec779e4a82df": {
       "issue": "rewrite-5/discordant-clinical-screen",
@@ -106340,6 +106416,10 @@
       "issue": "rewrite-5/asymptomatic-amyloid-cue",
       "change": "1da1df3ccc3b8e6a8afb8e129fe914f306f200d9320bddd8da8615b5f24d5089"
     },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555": {
+      "issue": "rewrite-12/established-treatment",
+      "change": "19cfe4f9fe92a3246c75595fb48b2edd40cc9ecab850fb3d674d8f027242dcbf"
+    },
     "question/mcq-7ff5e87e900c75388d3c70d9": {
       "issue": "rewrite-5/biomarker-risk-verbose-options",
       "change": "ad47335e9bf016429e9df6a4118f4213ac2fc81dbae23a8ce3c6a64de573ece9"
@@ -106363,6 +106443,10 @@
     "question/mcq-8a3825f7c6be4db044c87b0f": {
       "issue": "rewrite-6/pneumonia-escalation",
       "change": "49ce18e434d377d650876c53d6c7fe72efce9778c61205faa4f19783b9878e62"
+    },
+    "question/mcq-8d774248eb010d21dd2abaad": {
+      "issue": "rewrite-12/relapse-counseling",
+      "change": "71030566257b53cac4ab4380137aeb29a13e86fbacd969fd81de99868479ee3a"
     },
     "question/mcq-8e93e177a3ab8b595516b175": {
       "issue": "rewrite-900/recurrent-conduction-toxicity",
@@ -106399,6 +106483,10 @@
     "question/mcq-9bac631a9bb0795f3a41ddcd": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "541d72e171850acef120239abeb224f145d307faf430c61dc6b74587953dd6af"
+    },
+    "question/mcq-9c439e8f401916512f613a01": {
+      "issue": "rewrite-12/dynamic-instability",
+      "change": "d05ae103f9db0a61f0a1b0a9e4356dd90de6cf1f6dfce21586ad500184ef7e19"
     },
     "question/mcq-9ca5cbaa265a3805e0e05017": {
       "issue": "rewrite-5/exam-case-focus",
@@ -106520,6 +106608,10 @@
       "issue": "rewrite-11/recurrent-episode-maintenance",
       "change": "ff65b97eca3297b57c923c1ad676fecebf26d7fa9edd69edef7487c27a45cc8b"
     },
+    "question/mcq-db4630a3773d76c5e29e1ff8": {
+      "issue": "rewrite-12/nonoperative-care",
+      "change": "3b4e26daaa1335985bc2b93d85188150f4df7110bee8feae52b4c579b03b0d17"
+    },
     "question/mcq-dc2493ff6fb55cbf9a4036c6": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "0256275499f5d43771b0bcee4e830f8f828fe769f202791e4e8f774b567b425e"
@@ -106528,9 +106620,17 @@
       "issue": "rewrite-6/stroke-biomarker-interpretation",
       "change": "3ed225f20ab13a0f26e5c7b870181da3c4f5e18116a49602c869e8273e795ca9"
     },
+    "question/mcq-ded2cf582b13dbcd1f961240": {
+      "issue": "rewrite-12/counseling-on-agitation-benefit",
+      "change": "5a6f43696f52a0bd880ca5301131b1f3ebc05c0f9fd702b295c7d3bbc93ce229"
+    },
     "question/mcq-def61e8caade30d13b59cd2e": {
       "issue": "rewrite-4/craving-choice-cue",
       "change": "f4df96ced56ddbc44118605a57af94d333e434042cab7ebe5bee06fa3eebd592"
+    },
+    "question/mcq-dfbf42c5f2f154c08732d34f": {
+      "issue": "rewrite-12/treatment-emergent-hypotension",
+      "change": "005efc9caa3ec2d1fe97b1af3d580b9771a65371d1ee75a43890689567ab2403"
     },
     "question/mcq-e3372496d06da5ca31254755": {
       "issue": "rewrite-5/exam-case-focus",
@@ -106564,9 +106664,17 @@
       "issue": "rewrite-4/imaging-recall",
       "change": "62e592df6c4ba6252e7b371bf26621c4d574cf3b585b2282a46da76fa2c64e6c"
     },
+    "question/mcq-f2b2f0b759bc2f35930412a8": {
+      "issue": "rewrite-12/reduced-intake",
+      "change": "fa5d0e34356874eb6d68bd6000aa1bfa700264c9ec21111155ebd5f6e6163531"
+    },
     "question/mcq-f40b5e9cc34157632e3a7428": {
       "issue": "rewrite-5/exam-case-focus",
       "change": "6119d3803fd0f9fe725fa0be6f226c78ee278c2f085981a0d77564a0c4518a31"
+    },
+    "question/mcq-f64dabba6322ececa983c15f": {
+      "issue": "rewrite-12/preventive-care-priorities",
+      "change": "8ee28233e72cb170f7d994f5fdd880a2773f47981948004102d48a68c4d87dad"
     },
     "question/mcq-f8e0859aaeffa8d21512a809": {
       "issue": "rewrite-4/behavioral-stereotype",
