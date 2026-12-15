@@ -76,5 +76,31 @@ window.HazzardControls=(()=>{
     dialog.setAttribute('closedby','closerequest');
     dialog.show();
   }
-  return {sheet,show,reveal,viewer};
+  const kinds = [['past','Past exams'],['practice','Practice']];
+  // The one question-source control: each source is a toggle, one always stays on and both on is 'all'.
+  function sourceToggle(rows,state,onChange){
+    return filterPair(kinds,'kind','Question source',state,onChange,key=>rows.some(q=>q.kind===key));
+  }
+  function filterPair(choices,field,label,state,onChange,available){
+    const group=document.createElement('div');
+    group.className='directory-types '+(field==='kind'?'source-toggles':'track-toggles');
+    group.setAttribute('role','group');group.setAttribute('aria-label',label);
+    for(const [key,name] of choices){
+      const button=document.createElement('button');button.type='button';
+      button.textContent=name;
+      button.disabled=!available(key);button.dataset[field]=key;
+      button.onclick=()=>{
+        if(state[field]===key)return;
+        state[field]=state[field]==='all'?choices.find(([other])=>other!==key)[0]:'all';
+        paint();onChange();
+      };
+      group.append(button);
+    }
+    function paint(){
+      for(const b of group.children)b.setAttribute('aria-pressed',
+        String(!b.disabled&&(state[field]==='all'||state[field]===b.dataset[field])));
+    }
+    paint();return group;
+  }
+  return {sheet,show,reveal,viewer,kinds,sourceToggle,filterPair};
 })();

@@ -349,16 +349,18 @@ window.HazzardStudyPage = (() => {
         }
       }
     }
-    let abbrPromise = null, tipEl = null, activeAbbr = null, tipListenersInstalled = false, tipPinned = false;
-    function loadAbbreviations() {
-      return abbrPromise ||= (() => {
-        const early = window.HazzardEarlyFetch?.get('data/abbreviations.json');
-        window.HazzardEarlyFetch?.delete('data/abbreviations.json');
-        return (early || fetch('data/abbreviations.json')).then(r => {
-          if (!r.ok) throw Error('unavailable');
-          return r.json();
-        });
-      })().catch(err => { abbrPromise = null; throw err; });
+    let tipEl = null, activeAbbr = null, tipListenersInstalled = false, tipPinned = false;
+    const dictionaries = new Map();
+    function loadAbbreviations(path='data/abbreviations.json') {
+      if(!dictionaries.has(path)){
+        const early=window.HazzardEarlyFetch?.get(path);
+        window.HazzardEarlyFetch?.delete(path);
+        dictionaries.set(path,(early||fetch(path)).then(response=>{
+          if(!response.ok)throw Error('Abbreviations unavailable');
+          return response.json();
+        }).catch(error=>{dictionaries.delete(path);throw error;}));
+      }
+      return dictionaries.get(path);
     }
     function hideAbbrTip() {
       tipPinned = false;
@@ -483,8 +485,12 @@ window.HazzardStudyPage = (() => {
       const ch = String(chapter || '').replace(/s$/, '');
       let dict;
       try {
-        dict = !abbrPromise && (ch === 'law' || ch === 'article') && window.HazzardEvidence?.readerIndex
-          ? await HazzardEvidence.readerIndex().catch(loadAbbreviations) : await loadAbbreviations();
+        if(/^\d+$/.test(ch)){
+          const group=Math.floor((Number(ch)-1)/8);
+          dict=await loadAbbreviations('data/reader-abbreviations/'+group+'.json').catch(()=>loadAbbreviations());
+        }else if(window.HazzardEvidence?.readerIndex){
+          dict=await HazzardEvidence.readerIndex().catch(()=>loadAbbreviations());
+        }else dict=await loadAbbreviations();
       } catch { return; }
       const normAbbr = s => s.replace(/[₀-₉]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48));
       // Definitions belong to the chapter that defines them. A bank card without
