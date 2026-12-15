@@ -3376,7 +3376,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Progressive resistance exercise of the upper and lower extremities is the cornerstone treatment for sarcopenia and can rebuild both muscle mass and function after acute immobilization.**\n\n**א. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** Recommended protein intake for older adults was raised from 0.8 g per kg daily to 1 to 1.2 g per kg in health and up to 1.5 g per kg during illness, and nutritional therapy alone carries weak evidence.\n**ב. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** Testosterone increases muscle mass only in men with serum levels below 200 to 300 ng/dL without improving physical function, and other anabolic hormone trials have been negative.\n**ג. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Supervised resistance exercises using weights or elastic bands target upper and lower extremities at least twice weekly. Objective improvement typically takes at least 3 months.\n**ד. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** Recent deconditioning after 1 week in bed leaves modifiable functional targets for physical therapy, aiming for clinically meaningful gains above 0.1 m/s in gait speed or 1 point on the Short Physical Performance Battery.\n\nTrap: A daily protein intake of 0.8 g per kg seems standard, yet targets are 1 to 1.2 g per kg in healthy older adults and up to 1.5 g per kg in disease, and exercise remains primary.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738.",
+    "explanation": "**Progressive resistance exercise of the upper and lower extremities is the cornerstone treatment for sarcopenia and can rebuild both muscle mass and function after acute immobilization.**\n\n**א. לצורך שיפור תפקודי מומלצת תזונה עם 0.8 גרם/ק\"ג חלבון.** Recommended protein intake for older adults was raised from 0.8 g per kg daily to 1 to 1.2 g per kg in health and up to 1.5 g per kg during illness, and nutritional therapy alone carries weak evidence.\n**ב. סטרואידים אנאבולים יכולים לעזור בטיפול בסרקופניה.** Testosterone increases muscle mass only in men with serum levels below 200 to 300 ng/dL without improving physical function, and other anabolic hormone trials have been negative.\n**ג. טיפול פיזיותרפי יכול להעלות את מסת השריר.** Supervised resistance exercises using weights or elastic bands target upper and lower extremities at least twice weekly.\n**ד. מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** Recent deconditioning after 1 week in bed leaves modifiable functional targets for physical therapy.\n\nTrap: A daily protein intake of 0.8 g per kg seems standard, yet targets are 1 to 1.2 g per kg in healthy older adults and up to 1.5 g per kg in disease, and exercise remains primary.\n\nReference · Hazzard 8e, Ch. 49, pp. 737–738.",
     "ref": "Hazzard 7e · p. 1840-1941",
     "images": [],
     "topic": 47,
@@ -3409,14 +3409,14 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". טיפול פיזיותרפי יכול להעלות את מסת השריר.** Supervised resistance exercises using weights or elastic bands target upper and lower extremities at least twice weekly. Objective improvement typically takes at least 3 months."
+          "body": ". טיפול פיזיותרפי יכול להעלות את מסת השריר.** Supervised resistance exercises using weights or elastic bands target upper and lower extremities at least twice weekly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** Recent deconditioning after 1 week in bed leaves modifiable functional targets for physical therapy, aiming for clinically meaningful gains above 0.1 m/s in gait speed or 1 point on the Short Physical Performance Battery."
+          "body": ". מדובר בחולה סיעודי ואין טיפול יעיל למצבו.** Recent deconditioning after 1 week in bed leaves modifiable functional targets for physical therapy."
         }
       ]
     ],
@@ -38316,7 +38316,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Suppressed thyroid-stimulating hormone (TSH) on levothyroxine reflects iatrogenic hyperthyroidism—seen in up to 40% of treated older adults—raising risks of atrial fibrillation and bone loss.**\n\n**A. Sinus bradycardia and pericardial effusion.** Sinus bradycardia (occurring in 12% of older hypothyroid patients) and pericardial effusion are manifestations of thyroid hormone deficiency rather than hormone excess.\n**B. Hyponatremia and hypoactive reflexes.** Hyponatremia and hypoactive reflexes (seen in 24% of older hypothyroid patients) point to overt hypothyroidism or myxedema coma rather than overreplacement.\n**C. Cold intolerance and weight gain.** Cold intolerance affects 35% of older hypothyroid patients. Weight gain affects 24%, the clinical opposite of a persistently suppressed thyroid-stimulating hormone level.\n**D. Atrial fibrillation and loss of bone.** Iatrogenic subclinical or overt hyperthyroidism shares the complications of endogenous disease, notably atrial fibrillation, heart failure, cardiovascular mortality, bone loss, fractures, and dementia.\n\nTrap: Sinus bradycardia and pericardial effusion tempt as recognized thyroid complications, yet they result from too little hormone rather than levothyroxine excess.\n\nReference · Hazzard 8e, ch. 98, pp. 1551–1552, Table 98-4.",
+    "explanation": "**Suppressed thyroid-stimulating hormone (TSH) on levothyroxine reflects iatrogenic hyperthyroidism—seen in up to 40% of treated older adults—raising risks of atrial fibrillation and bone loss.**\n\n**A. Sinus bradycardia and pericardial effusion.** Sinus bradycardia and pericardial effusion are manifestations of thyroid hormone deficiency rather than hormone excess.\n**B. Hyponatremia and hypoactive reflexes.** Hyponatremia and hypoactive reflexes point to overt hypothyroidism or myxedema coma rather than overreplacement.\n**C. Cold intolerance and weight gain.** Cold intolerance affects 35% of older hypothyroid patients. Weight gain affects 24%, the clinical opposite of a persistently suppressed thyroid-stimulating hormone level.\n**D. Atrial fibrillation and loss of bone.** Iatrogenic subclinical or overt hyperthyroidism shares the complications of endogenous disease, notably atrial fibrillation, heart failure, cardiovascular mortality, bone loss, fractures, and dementia.\n\nTrap: Sinus bradycardia and pericardial effusion tempt as recognized thyroid complications, yet they result from too little hormone rather than levothyroxine excess.\n\nReference · Hazzard 8e, ch. 98, pp. 1551–1552, Table 98-4.",
     "ref": "Hazzard 8e, ch. 98, pp. 1551–1552, Table 98-4",
     "images": [],
     "topic": 23,
@@ -38337,14 +38337,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Sinus bradycardia and pericardial effusion.** Sinus bradycardia (occurring in 12% of older hypothyroid patients) and pericardial effusion are manifestations of thyroid hormone deficiency rather than hormone excess."
+          "body": ". Sinus bradycardia and pericardial effusion.** Sinus bradycardia and pericardial effusion are manifestations of thyroid hormone deficiency rather than hormone excess."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hyponatremia and hypoactive reflexes.** Hyponatremia and hypoactive reflexes (seen in 24% of older hypothyroid patients) point to overt hypothyroidism or myxedema coma rather than overreplacement."
+          "body": ". Hyponatremia and hypoactive reflexes.** Hyponatremia and hypoactive reflexes point to overt hypothyroidism or myxedema coma rather than overreplacement."
         }
       ],
       [
@@ -76962,7 +76962,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Both thiazide diuretics and sulfonylureas can cause hyponatremia, so combining them is avoided when sodium falls; stopping the newly added thiazide removes the precipitant.**\n\n**A. Stop metformin and keep hydrochlorothiazide and glipizide.** Metformin does not cause hyponatremia (its primary hazards are gastrointestinal upset and rare lactic acidosis), and stopping it leaves both hydrochlorothiazide and glipizide active.\n**B. Restrict her fluids and keep her current medicines.** Fluid restriction addresses free water without removing the drug combination of hydrochlorothiazide and glipizide that lowered her sodium from 138 to 126 mmol/L.\n**C. Add salt tablets and keep hydrochlorothiazide and glipizide.** Adding salt tablets treats the laboratory value transiently while leaving the newly added thiazide and sulfonylurea combination driving ongoing sodium loss.\n**D. Stop hydrochlorothiazide and use another antihypertensive.** Replacing hydrochlorothiazide with an alternative antihypertensive removes the new precipitant while keeping glipizide and metformin maintaining glucose control at 110 to 160 mg/dL.\n\nTrap: Fluid restriction tempts as a routine first step for hyponatremia, yet removing the newly added thiazide paired with glipizide directly eliminates the cause.\n\nReference · Hazzard 8e, ch. 99, p. 1579.",
+    "explanation": "**Both thiazide diuretics and sulfonylureas can cause hyponatremia, so combining them is avoided when sodium falls; stopping the newly added thiazide removes the precipitant.**\n\n**A. Stop metformin and keep hydrochlorothiazide and glipizide.** Metformin does not cause hyponatremia, and stopping it leaves both hydrochlorothiazide and glipizide active.\n**B. Restrict her fluids and keep her current medicines.** Fluid restriction addresses free water without removing the drug combination of hydrochlorothiazide and glipizide that lowered her sodium from 138 to 126 mmol/L.\n**C. Add salt tablets and keep hydrochlorothiazide and glipizide.** Adding salt tablets treats the laboratory value transiently while leaving the newly added thiazide and sulfonylurea combination driving ongoing sodium loss.\n**D. Stop hydrochlorothiazide and use another antihypertensive.** Replacing hydrochlorothiazide with an alternative antihypertensive removes the new precipitant while keeping glipizide and metformin maintaining glucose control at 110 to 160 mg/dL.\n\nTrap: Fluid restriction tempts as a routine first step for hyponatremia, yet removing the newly added thiazide paired with glipizide directly eliminates the cause.\n\nReference · Hazzard 8e, ch. 99, p. 1579.",
     "ref": "Hazzard 8e, ch. 99, p. 1579",
     "images": [],
     "topic": 22,
@@ -76983,7 +76983,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Stop metformin and keep hydrochlorothiazide and glipizide.** Metformin does not cause hyponatremia (its primary hazards are gastrointestinal upset and rare lactic acidosis), and stopping it leaves both hydrochlorothiazide and glipizide active."
+          "body": ". Stop metformin and keep hydrochlorothiazide and glipizide.** Metformin does not cause hyponatremia, and stopping it leaves both hydrochlorothiazide and glipizide active."
         }
       ],
       [
@@ -89235,7 +89235,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Topical vaginal estrogen is recommended for consideration against recurrent urinary tract infections in postmenopausal long-term care residents without hormone-sensitive cancer.**\n\n**A. Daily oral cranberry extract capsules.** Systematic reviews found no significant prevention of urinary tract infections versus placebo or water, and long-term care consensus concludes current evidence does not support cranberry products.\n**B. Topical vaginal estrogen cream.** Vaginal estrogen restores lactobacilli lost after menopause, and vaginal estriol cream 0.5 mg cut urinary infection risk (risk ratio 0.25; 0.5 against 5.9 episodes per patient-year).\n**C. Daily oral vitamin C tablets.** A structured review in women 45 years or older found insufficient evidence to recommend for or against ascorbic acid (vitamin C) for urinary tract infection prevention.\n**D. Monthly screening urine cultures.** Screening for or treating asymptomatic bacteriuria is not recommended in long-term care, and treating asymptomatic bacteriuria in delirious older inpatients was linked to poorer functional recovery (risk ratio 1.30).\n\nTrap: Cranberry capsules are tempting as a familiar nonantibiotic remedy, yet current consensus concludes evidence does not support them, whereas vaginal estrogen is recommended for consideration.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1713–1714, Table 106-2.",
+    "explanation": "**Topical vaginal estrogen is recommended for consideration against recurrent urinary tract infections in postmenopausal long-term care residents without hormone-sensitive cancer.**\n\n**A. Daily oral cranberry extract capsules.** Systematic reviews found no significant prevention of urinary tract infections versus placebo or water, and current evidence does not support cranberry products.\n**B. Topical vaginal estrogen cream.** Vaginal estrogen restores lactobacilli lost after menopause, and vaginal estriol cream 0.5 mg cut urinary infection risk (risk ratio 0.25; 0.5 against 5.9 episodes per patient-year).\n**C. Daily oral vitamin C tablets.** A structured review in women 45 years or older found insufficient evidence to recommend for or against ascorbic acid (vitamin C) for urinary tract infection prevention.\n**D. Monthly screening urine cultures.** Screening for or treating asymptomatic bacteriuria is not recommended in long-term care.\n\nTrap: Cranberry capsules are tempting as a familiar nonantibiotic remedy, yet evidence does not support them, whereas vaginal estrogen is recommended for consideration.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1713–1714, Table 106-2.",
     "ref": "Hazzard 8e, ch. 106, pp. 1703, 1713–1714, Table 106-2",
     "images": [],
     "topic": 8,
@@ -89256,7 +89256,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Daily oral cranberry extract capsules.** Systematic reviews found no significant prevention of urinary tract infections versus placebo or water, and long-term care consensus concludes current evidence does not support cranberry products."
+          "body": ". Daily oral cranberry extract capsules.** Systematic reviews found no significant prevention of urinary tract infections versus placebo or water, and current evidence does not support cranberry products."
         }
       ],
       [
@@ -89277,7 +89277,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Monthly screening urine cultures.** Screening for or treating asymptomatic bacteriuria is not recommended in long-term care, and treating asymptomatic bacteriuria in delirious older inpatients was linked to poorer functional recovery (risk ratio 1.30)."
+          "body": ". Monthly screening urine cultures.** Screening for or treating asymptomatic bacteriuria is not recommended in long-term care."
         }
       ]
     ],
@@ -89306,7 +89306,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cranberry capsules are tempting as a familiar nonantibiotic remedy, yet current consensus concludes evidence does not support them, whereas vaginal estrogen is recommended for consideration.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1713–1714, Table 106-2."
+        "text": "\nTrap: Cranberry capsules are tempting as a familiar nonantibiotic remedy, yet evidence does not support them, whereas vaginal estrogen is recommended for consideration.\n\nReference · Hazzard 8e, ch. 106, pp. 1703, 1713–1714, Table 106-2."
       }
     ],
     "sourceOptionOrder": true,
@@ -104906,7 +104906,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A basic incontinence evaluation assesses mobility, mental status, and a postvoid residual volume in patients at risk of retention from anticholinergic drugs.**\n\n**A. Multichannel cystometry before any treatment is chosen.** Guidelines do not recommend complex urodynamics such as multichannel cystometry routinely, because most older patients can be treated after a basic evaluation unless referral criteria appear.\n**B. A residual by bladder scan and a look at her toileting.** Her amitriptyline places her at risk for retention missed on abdominal exam below 500 mL, so ultrasound postvoid residual (adequate below 100 mL, abnormal above 200 mL) and toileting mobility must be checked.\n**C. A trial of oxybutynin, judged by her pad count after 2 weeks.** Starting oxybutynin before knowing her postvoid residual risks acute urinary retention on top of amitriptyline's existing anticholinergic burden.\n**D. A repeat cognitive screen and a count of her daily pads.** Repeating a cognitive screen and counting daily pads neither measures bladder emptying nor evaluates whether slow walking with her walker prevents reaching the toilet.\n\nTrap: Multichannel cystometry tempts as the definitive test, yet complex urodynamics are not routine before checking postvoid residual and toileting function.\n\nReference · Hazzard 8e, ch. 47, pp. 703, 705, 707, 714.",
+    "explanation": "**A basic incontinence evaluation assesses mobility, mental status, and a postvoid residual volume in patients at risk of retention from anticholinergic drugs.**\n\n**A. Multichannel cystometry before any treatment is chosen.** Most older patients can be treated after a basic evaluation unless referral criteria appear.\n**B. A residual by bladder scan and a look at her toileting.** Her amitriptyline places her at risk for retention missed on abdominal exam below 500 mL, so ultrasound postvoid residual (adequate below 100 mL, abnormal above 200 mL) and toileting mobility must be checked.\n**C. A trial of oxybutynin, judged by her pad count after 2 weeks.** Starting oxybutynin before knowing her postvoid residual risks acute urinary retention on top of amitriptyline's existing anticholinergic burden.\n**D. A repeat cognitive screen and a count of her daily pads.** Repeating a cognitive screen and counting daily pads neither measures bladder emptying nor evaluates whether slow walking with her walker prevents reaching the toilet.\n\nTrap: Multichannel cystometry tempts as the definitive test, yet complex urodynamics are not routine before checking postvoid residual and toileting function.\n\nReference · Hazzard 8e, ch. 47, pp. 703, 705, 707, 714.",
     "ref": "Hazzard 8e, ch. 47, pp. 703, 705, 707, 714",
     "images": [],
     "topic": 11,
@@ -104928,7 +104928,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Multichannel cystometry before any treatment is chosen.** Guidelines do not recommend complex urodynamics such as multichannel cystometry routinely, because most older patients can be treated after a basic evaluation unless referral criteria appear."
+          "body": ". Multichannel cystometry before any treatment is chosen.** Most older patients can be treated after a basic evaluation unless referral criteria appear."
         }
       ],
       [
@@ -107675,7 +107675,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Trazodone has moderate orthostatic effects and a half-life near 6 hours that is prolonged in older adults, so taking it after food reduces morning sedation and dizziness.**\n\n**A. Taking it after an evening meal.** Administering her 50 mg dose (within the 25 to 150 mg usual range) after an evening meal minimizes both excessive sedation and postural hypotension.\n**B. Taking it on an empty stomach.** Taking trazodone on an empty stomach removes the buffering effect of food, leaving peak orthostatic hypotension and daytime sedation unmitigated.\n**C. Taking it later, around midnight.** Because trazodone's half-life of roughly 6 hours is prolonged in older adults, shifting the dose to midnight leaves higher morning drug concentrations when she wakes and stands.\n**D. Taking half of it during the night.** Splitting half of the dose into the night moves sedative and orthostatic drug exposure closer to morning rising, perpetuating both symptoms.\n\nTrap: Taking half during the night is tempting because each single dose is smaller, yet the delayed portion remains active when she stands in the morning.\n\nReference · Hazzard 8e, ch. 44, p. 660, Table 44-5.",
+    "explanation": "**Trazodone has moderate orthostatic effects and a half-life near 6 hours that is prolonged in older adults, so taking it after food reduces morning sedation and dizziness.**\n\n**A. Taking it after an evening meal.** Administering her 50 mg dose after an evening meal minimizes both excessive sedation and postural hypotension.\n**B. Taking it on an empty stomach.** Taking trazodone on an empty stomach removes the buffering effect of food, leaving peak orthostatic hypotension and daytime sedation unmitigated.\n**C. Taking it later, around midnight.** Because trazodone's half-life of roughly 6 hours is prolonged in older adults, shifting the dose to midnight leaves higher morning drug concentrations when she wakes and stands.\n**D. Taking half of it during the night.** Splitting half of the dose into the night moves sedative and orthostatic drug exposure closer to morning rising, perpetuating both symptoms.\n\nTrap: Taking half during the night is tempting because each single dose is smaller, yet the delayed portion remains active when she stands in the morning.\n\nReference · Hazzard 8e, ch. 44, p. 660, Table 44-5.",
     "ref": "Hazzard 8e, ch. 44, p. 660, Table 44-5",
     "images": [],
     "topic": 8,
@@ -107696,7 +107696,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Taking it after an evening meal.** Administering her 50 mg dose (within the 25 to 150 mg usual range) after an evening meal minimizes both excessive sedation and postural hypotension."
+          "body": ". Taking it after an evening meal.** Administering her 50 mg dose after an evening meal minimizes both excessive sedation and postural hypotension."
         }
       ],
       [
@@ -114144,7 +114144,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Brief syncope triggered by severe coughing while seated is situational reflex (neurally mediated) syncope rather than an arrhythmic or orthostatic event.**\n\n**A. Arrhythmic syncope.** Arrhythmic syncope stems from intrinsic bradyarrhythmias or tachyarrhythmias (representing part of cardiac syncope) rather than being triggered immediately by coughing.\n**B. Postprandial syncope.** Postprandial hypotension is defined as a systolic blood pressure drop of 20 mm Hg or more within 2 hours of starting a meal rather than after coughing.\n**C. Reflex syncope.** Severe coughing raises intrathoracic pressure, sharply impairing venous return and triggering a vagal reflex that produces transient bradycardia, peripheral vasodilation, and cerebral hypoperfusion.\n**D. Orthostatic syncope.** Orthostatic hypotension requires a systolic drop of at least 20 mm Hg or diastolic drop of at least 10 mm Hg on standing, whereas this episode occurred while seated.\n\nTrap: Arrhythmic syncope is tempting as the highest-risk cause in older adults, yet fainting immediately after severe coughing while seated defines cough reflex syncope.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669, Table 45-1; Harrison 22e, p. 158.",
+    "explanation": "**Brief syncope triggered by severe coughing while seated is situational reflex (neurally mediated) syncope rather than an arrhythmic or orthostatic event.**\n\n**A. Arrhythmic syncope.** Arrhythmic syncope stems from intrinsic bradyarrhythmias or tachyarrhythmias rather than being triggered immediately by coughing.\n**B. Postprandial syncope.** Postprandial hypotension is defined as a systolic blood pressure drop of 20 mm Hg or more within 2 hours of starting a meal rather than after coughing.\n**C. Reflex syncope.** Severe coughing raises intrathoracic pressure, sharply impairing venous return and triggering a vagal reflex that produces transient bradycardia, peripheral vasodilation, and cerebral hypoperfusion.\n**D. Orthostatic syncope.** Orthostatic hypotension requires a systolic drop of at least 20 mm Hg or diastolic drop of at least 10 mm Hg on standing, whereas this episode occurred while seated.\n\nTrap: Arrhythmic syncope is tempting as the highest-risk cause in older adults, yet fainting immediately after severe coughing while seated defines cough reflex syncope.\n\nReference · Hazzard 8e, ch. 45, pp. 667–669, Table 45-1; Harrison 22e, p. 158.",
     "ref": "Hazzard 8e, ch. 45, pp. 667–669, Table 45-1; Harrison 22e, p. 158",
     "images": [],
     "topic": 4,
@@ -114168,7 +114168,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arrhythmic syncope.** Arrhythmic syncope stems from intrinsic bradyarrhythmias or tachyarrhythmias (representing part of cardiac syncope) rather than being triggered immediately by coughing."
+          "body": ". Arrhythmic syncope.** Arrhythmic syncope stems from intrinsic bradyarrhythmias or tachyarrhythmias rather than being triggered immediately by coughing."
         }
       ],
       [
@@ -122088,7 +122088,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Living alone in an independent household depends on instrumental activities of daily living, such as managing medications, finances, and meal preparation.**\n\n**A. Medicines, paying bills and making meals.** Managing medicines, paying bills, and making meals—alongside shopping, housework, laundry, telephone use, and transportation—are instrumental activities that test whether she can maintain a household alone.\n**B. Bathing, toileting and getting out of bed.** Bathing, toileting, and transferring out of bed are basic activities of daily living measuring personal self-care rather than independent household management.\n**C. Transferring, continence and grooming.** Transferring, continence, and grooming are basic self-care activities, and her grooming is already intact.\n**D. Feeding, dressing and chair transfers.** Feeding and dressing are basic activities of daily living she already performs independently, whereas chair transfers also reflect personal mobility rather than household tasks.\n\nTrap: Bathing, toileting, and transfers tempt as the key hurdles after hip fracture, yet those are basic self-care tasks whereas living alone hinges on instrumental activities.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
+    "explanation": "**Living alone in an independent household depends on instrumental activities of daily living, such as managing medications, finances, and meal preparation.**\n\n**A. Medicines, paying bills and making meals.** Managing medicines, paying bills, and making mealsare instrumental activities that test whether she can maintain a household alone.\n**B. Bathing, toileting and getting out of bed.** Bathing, toileting, and transferring out of bed are basic activities of daily living measuring personal self-care rather than independent household management.\n**C. Transferring, continence and grooming.** Transferring, continence, and grooming are basic self-care activities, and her grooming is already intact.\n**D. Feeding, dressing and chair transfers.** Feeding and dressing are basic activities of daily living she already performs independently, whereas chair transfers also reflect personal mobility rather than household tasks.\n\nTrap: Bathing, toileting, and transfers tempt as the key hurdles after hip fracture, yet those are basic self-care tasks whereas living alone hinges on instrumental activities.\n\nReference · Hazzard 8e, ch. 8, p. 123.",
     "ref": "Hazzard 8e, ch. 8, p. 123",
     "images": [],
     "topic": 2,
@@ -122109,7 +122109,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Medicines, paying bills and making meals.** Managing medicines, paying bills, and making meals—alongside shopping, housework, laundry, telephone use, and transportation—are instrumental activities that test whether she can maintain a household alone."
+          "body": ". Medicines, paying bills and making meals.** Managing medicines, paying bills, and making mealsare instrumental activities that test whether she can maintain a household alone."
         }
       ],
       [
@@ -125959,7 +125959,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Topical capsaicin at both 0.03% and 0.08% reduces knee osteoarthritis pain by acting on peripheral C-nociceptors, but 0.03% is better tolerated.**\n\n**A. Restart 0.08% capsaicin with longer contact.** Restarting the 0.08% cream with longer contact will reproduce skin burning and stinging, whereas lowering to 0.03% preserves knee pain relief with fewer local side effects.\n**B. Glucosamine sulfate taken daily instead.** Glucosamine sulfate is recommended against for knee or hip osteoarthritis by rheumatology guidelines because low-bias trials show it is no more effective than placebo.\n**C. Capsaicin at the lower 0.03% strength.** Stepping down to 0.03% topical capsaicin keeps a non-anti-inflammatory cream effective for knee osteoarthritis while improving local skin tolerability over 0.08%.\n**D. Rubefacient salicylate as the main therapy.** Salicylate rubefacients have scant supporting evidence and serve only as adjuncts rather than primary therapy, while still risking skin burning and erythema.\n\nTrap: Restarting 0.08% capsaicin is tempting because his pain improved, yet 0.03% retains analgesic efficacy with better tolerability.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788.",
+    "explanation": "**Topical capsaicin at both 0.03% and 0.08% reduces knee osteoarthritis pain by acting on peripheral C-nociceptors, but 0.03% is better tolerated.**\n\n**A. Restart 0.08% capsaicin with longer contact.** Restarting the 0.08% cream with longer contact will reproduce skin burning and stinging, whereas lowering to 0.03% preserves knee pain relief with fewer local side effects.\n**B. Glucosamine sulfate taken daily instead.** Glucosamine sulfate is recommended against for knee or hip osteoarthritis because it is no more effective than placebo.\n**C. Capsaicin at the lower 0.03% strength.** Stepping down to 0.03% topical capsaicin keeps a non-anti-inflammatory cream effective for knee osteoarthritis while improving local skin tolerability over 0.08%.\n**D. Rubefacient salicylate as the main therapy.** Salicylate rubefacients have scant supporting evidence and serve only as adjuncts rather than primary therapy, while still risking skin burning and erythema.\n\nTrap: Restarting 0.08% capsaicin is tempting because his pain improved, yet 0.03% retains analgesic efficacy with better tolerability.\n\nReference · Hazzard 8e, ch. 52, pp. 787–788.",
     "ref": "Hazzard 8e, ch. 52, pp. 787–788",
     "images": [],
     "topic": 14,
@@ -125987,7 +125987,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Glucosamine sulfate taken daily instead.** Glucosamine sulfate is recommended against for knee or hip osteoarthritis by rheumatology guidelines because low-bias trials show it is no more effective than placebo."
+          "body": ". Glucosamine sulfate taken daily instead.** Glucosamine sulfate is recommended against for knee or hip osteoarthritis because it is no more effective than placebo."
         }
       ],
       [
@@ -171821,7 +171821,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Initial anemia evaluation in older adults covers blood count with differential, reticulocytes, ferritin, iron studies, creatinine, vitamin B12, red-cell folate, thyroid, and liver tests.**\n\n**A. Erythropoietin, copper and zinc levels.** Erythropoietin, copper, and zinc levels are second-line tests reserved for rarer causes when the initial panel fails to explain the anemia.\n**B. Serum electrophoresis and haptoglobin.** Serum electrophoresis, haptoglobin, lactate dehydrogenase, and C-reactive protein are pursued as second-line investigations after common deficiencies and kidney disease are excluded.\n**C. Marrow morphology and cytogenetics.** Bone marrow aspiration and biopsy are mandatory when myelodysplastic syndrome (9% to 16% of older anemia) or hematologic malignancy is suspected, not first-line with normal white cells and platelets.\n**D. Reticulocytes, ferritin and creatinine.** Reticulocytes, ferritin, and creatinine belong to the first-line panel screening for iron deficiency (12% to 20%), chronic kidney disease (4% to 8%), and nutritional causes.\n\nTrap: Erythropoietin, copper, and zinc levels tempt as a thorough work-up, yet they are second-line tests reserved until initial panels are unrevealing.\n\nReference · Hazzard 8e, ch. 94, p. 1480.",
+    "explanation": "**Initial anemia evaluation in older adults covers blood count with differential, reticulocytes, ferritin, iron studies, creatinine, vitamin B12, red-cell folate, thyroid, and liver tests.**\n\n**A. Erythropoietin, copper and zinc levels.** Erythropoietin, copper, and zinc levels are second-line tests reserved for rarer causes when the initial panel fails to explain the anemia.\n**B. Serum electrophoresis and haptoglobin.** Serum electrophoresis, haptoglobin, lactate dehydrogenase, and C-reactive protein are pursued as second-line investigations after common deficiencies and kidney disease are excluded.\n**C. Marrow morphology and cytogenetics.** Bone marrow aspiration and biopsy are mandatory when myelodysplastic syndrome or hematologic malignancy is suspected, not first-line with normal white cells and platelets.\n**D. Reticulocytes, ferritin and creatinine.** Reticulocytes, ferritin, and creatinine belong to the first-line panel screening for iron deficiency, chronic kidney disease, and nutritional causes.\n\nTrap: Erythropoietin, copper, and zinc levels tempt as a thorough work-up, yet they are second-line tests reserved until initial panels are unrevealing.\n\nReference · Hazzard 8e, ch. 94, p. 1480.",
     "ref": "Hazzard 8e, ch. 94, p. 1480",
     "images": [],
     "topic": 25,
@@ -171857,14 +171857,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Marrow morphology and cytogenetics.** Bone marrow aspiration and biopsy are mandatory when myelodysplastic syndrome (9% to 16% of older anemia) or hematologic malignancy is suspected, not first-line with normal white cells and platelets."
+          "body": ". Marrow morphology and cytogenetics.** Bone marrow aspiration and biopsy are mandatory when myelodysplastic syndrome or hematologic malignancy is suspected, not first-line with normal white cells and platelets."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reticulocytes, ferritin and creatinine.** Reticulocytes, ferritin, and creatinine belong to the first-line panel screening for iron deficiency (12% to 20%), chronic kidney disease (4% to 8%), and nutritional causes."
+          "body": ". Reticulocytes, ferritin and creatinine.** Reticulocytes, ferritin, and creatinine belong to the first-line panel screening for iron deficiency, chronic kidney disease, and nutritional causes."
         }
       ]
     ],
@@ -178860,7 +178860,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Clostridioides difficile colitis with hypotension is fulminant disease requiring oral or nasogastric vancomycin plus intravenous metronidazole.**\n\n**א. METRONIDAZOLE (FLAGYL) פומי.** Oral metronidazole 500 mg three times daily is inferior to vancomycin and fidaxomicin, is restricted to mild-to-moderate disease when those agents are unavailable, and cannot suffice in fulminant colitis.\n**ב. VANCOMYCIN פומי.** His white blood cell count of 18,700/µL (at least 15,000/µL) and creatinine of 2 mg/dL (at least 1.5 mg/dL) meet severe criteria where oral vancomycin 125 mg four times daily alone works, but hypotension of 82/45 mm Hg makes it fulminant.\n**ג. METRONIDAZOLE (FLAGYL) פומי בשילוב עם LOPERAMIDE (IMODIUM) אחרי כל שלשול.** Oral metronidazole alone is inadequate, and antimotility agents such as loperamide are avoided because slowing transit risks toxic megacolon and bowel perforation.\n**ד. VANCOMYCIN פומי ו- METRONIDAZOLE (FLAGYL) תוך ורידי.** Fulminant disease is treated with vancomycin 500 mg orally or by nasogastric tube plus intravenous metronidazole 500 mg every 8 hours, adding rectal vancomycin if ileus is present and obtaining early surgical consultation.\n\nTrap: Adding loperamide to metronidazole tempts to control five watery stools daily, yet antimotility therapy risks toxic megacolon and metronidazole alone is no longer first-line.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, Table 104-1; Harrison 22e, Ch. 139, p. 1085, Table 139-2.",
+    "explanation": "**Clostridioides difficile colitis with hypotension is fulminant disease requiring oral or nasogastric vancomycin plus intravenous metronidazole.**\n\n**א. METRONIDAZOLE (FLAGYL) פומי.** Oral metronidazole 500 mg three times daily is inferior to vancomycin and fidaxomicin, is restricted to mild-to-moderate disease when those agents are unavailable, and cannot suffice in fulminant colitis.\n**ב. VANCOMYCIN פומי.** His white blood cell count of 18,700/µL (at least 15,000/µL) and creatinine of 2 mg/dL (at least 1.5 mg/dL) meet severe criteria where oral vancomycin 125 mg four times daily alone works, but hypotension of 82/45 mm Hg makes it fulminant.\n**ג. METRONIDAZOLE (FLAGYL) פומי בשילוב עם LOPERAMIDE (IMODIUM) אחרי כל שלשול.** Oral metronidazole alone is inadequate, and antimotility agents such as loperamide are avoided because slowing transit risks toxic megacolon and bowel perforation.\n**ד. VANCOMYCIN פומי ו- METRONIDAZOLE (FLAGYL) תוך ורידי.** Fulminant disease is treated with vancomycin 500 mg orally or by nasogastric tube plus intravenous metronidazole 500 mg every 8 hours.\n\nTrap: Adding loperamide to metronidazole tempts to control five watery stools daily, yet antimotility therapy risks toxic megacolon and metronidazole alone is no longer first-line.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, Table 104-1; Harrison 22e, Ch. 139, p. 1085, Table 139-2.",
     "ref": "Harrison · p. 860",
     "images": [],
     "topic": 27,
@@ -178952,7 +178952,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". VANCOMYCIN פומי ו- METRONIDAZOLE (FLAGYL) תוך ורידי.** Fulminant disease is treated with vancomycin 500 mg orally or by nasogastric tube plus intravenous metronidazole 500 mg every 8 hours, adding rectal vancomycin if ileus is present and obtaining early surgical consultation."
+          "body": ". VANCOMYCIN פומי ו- METRONIDAZOLE (FLAGYL) תוך ורידי.** Fulminant disease is treated with vancomycin 500 mg orally or by nasogastric tube plus intravenous metronidazole 500 mg every 8 hours."
         }
       ]
     ],
@@ -187515,7 +187515,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**New sexual dysfunction and gynecomastia in a man treated for lower urinary tract symptoms identify a 5-alpha-reductase inhibitor, which blocks conversion of testosterone to dihydrotestosterone.**\n\n**א. Tadafil (סיאליס).** Tadalafil 5 mg daily inhibits phosphodiesterase type 5 to enhance nitric oxide-mediated cyclic guanosine monophosphate signaling, causing orthostatic hypotension, flushing, and headache while treating rather than causing erectile dysfunction.\n**ב. Finasteride (פרופסיה).** Finasteride inhibits type II 5-alpha reductase, causing an 8% excess rate of sexual dysfunction over placebo (including 6% decreased libido and 8% impotence) alongside gynecomastia.\n**ג. Mirabegron (בטמיגא).** Mirabegron 25 to 50 mg daily is a beta-3 agonist that inhibits bladder contraction and can raise blood pressure and heart rate rather than causing antiandrogenic breast effects.\n**ד. Oxybutinin (נוביטרופן).** Oxybutynin is an antimuscarinic bladder relaxant that causes dry mouth, blurred vision, constipation, and delirium, and carries a 50% relative increase in dementia odds, without causing gynecomastia.\n\nTrap: Oxybutynin tempts because it is a standard drug for urgency incontinence, yet its adverse effects are anticholinergic rather than endocrine.\n\nReference · Hazzard 8e, Ch. 47, pp. 712–713, Table 47-12, and Ch. 38, p. 567.",
+    "explanation": "**New sexual dysfunction and gynecomastia in a man treated for lower urinary tract symptoms identify a 5-alpha-reductase inhibitor, which blocks conversion of testosterone to dihydrotestosterone.**\n\n**א. Tadafil (סיאליס).** Tadalafil 5 mg daily inhibits phosphodiesterase type 5 to enhance nitric oxide-mediated cyclic guanosine monophosphate signaling, causing orthostatic hypotension, flushing, and headache while treating rather than causing erectile dysfunction.\n**ב. Finasteride (פרופסיה).** Finasteride inhibits type II 5-alpha reductase, causing an 8% excess rate of sexual dysfunction over placebo (including 6% decreased libido and 8% impotence) alongside gynecomastia.\n**ג. Mirabegron (בטמיגא).** Mirabegron 25 to 50 mg daily is a beta-3 agonist that inhibits bladder contraction and can raise blood pressure and heart rate rather than causing antiandrogenic breast effects.\n**ד. Oxybutinin (נוביטרופן).** Oxybutynin is an antimuscarinic bladder relaxant that causes dry mouth, blurred vision, constipation, and delirium without causing gynecomastia.\n\nTrap: Oxybutynin tempts because it is a standard drug for urgency incontinence, yet its adverse effects are anticholinergic rather than endocrine.\n\nReference · Hazzard 8e, Ch. 47, pp. 712–713, Table 47-12, and Ch. 38, p. 567.",
     "ref": "Hazzard 7e · p. 815-816 · Table 53-12",
     "images": [],
     "topic": 50,
@@ -187559,7 +187559,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". Oxybutinin (נוביטרופן).** Oxybutynin is an antimuscarinic bladder relaxant that causes dry mouth, blurred vision, constipation, and delirium, and carries a 50% relative increase in dementia odds, without causing gynecomastia."
+          "body": ". Oxybutinin (נוביטרופן).** Oxybutynin is an antimuscarinic bladder relaxant that causes dry mouth, blurred vision, constipation, and delirium without causing gynecomastia."
         }
       ]
     ],
@@ -192332,7 +192332,7 @@
       2
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Depressive symptoms after hip fracture slow functional rehabilitation even when transient, so clinicians should assess for depression whenever recovery lags.**\n\n**א. הדיכאון נמשך בדרך כלל כשנה אחרי השבר.** Depressive symptoms frequently resolve within 2 months and peak recovery occurs around 4 months, persisting up to 6 months rather than a full year like lower-extremity activities.\n**ב. אין קשר בן קיום דיכאון למצב התפקודי.** Even transient postoperative depressive symptoms significantly impair rehabilitation and worsen functional recovery. Normally, mobility plateaus around 9 months postfracture rather than remaining stalled early.\n**ג. דיכאון הוא אחד הגורמים המאטים את קצב השיקום.** When functional gains stall, depression should be evaluated alongside delirium, polypharmacy, vitamin D or other nutritional deficiencies, and social isolation in a multidisciplinary plan.\n**ד. היות ומדובר בדיכאון תגובתי לא מומלץ לתת טיפול תרופתי.** Treating even mild postfracture depression is often helpful to prevent lingering mood symptoms and anxiety rather than withholding pharmacotherapy.\n\nTrap: Calling postfracture depression reactive makes withholding antidepressants sound reasonable, yet even transient mood symptoms worsen recovery and mild depression benefits from treatment.\n\nReference · Hazzard 8e, pp. 799–801, Figure 53-5. Harrison 22e, p. 3664.",
+    "explanation": "**Depressive symptoms after hip fracture slow functional rehabilitation even when transient, so clinicians should assess for depression whenever recovery lags.**\n\n**א. הדיכאון נמשך בדרך כלל כשנה אחרי השבר.** Depressive symptoms frequently resolve within 2 months and peak recovery occurs around 4 months, persisting up to 6 months rather than a full year like lower-extremity activities.\n**ב. אין קשר בן קיום דיכאון למצב התפקודי.** Even transient postoperative depressive symptoms significantly impair rehabilitation and worsen functional recovery.\n**ג. דיכאון הוא אחד הגורמים המאטים את קצב השיקום.** When functional gains stall, depression should be evaluated alongside delirium, polypharmacy, vitamin D or other nutritional deficiencies, and social isolation in a multidisciplinary plan.\n**ד. היות ומדובר בדיכאון תגובתי לא מומלץ לתת טיפול תרופתי.** Treating even mild postfracture depression is often helpful to prevent lingering mood symptoms and anxiety rather than withholding pharmacotherapy.\n\nTrap: Calling postfracture depression reactive makes withholding antidepressants sound reasonable, yet even transient mood symptoms worsen recovery and mild depression benefits from treatment.\n\nReference · Hazzard 8e, pp. 799–801, Figure 53-5. Harrison 22e, p. 3664.",
     "ref": "Hazzard 7e · p. 1831-1832",
     "images": [],
     "topic": 48,
@@ -192361,7 +192361,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". אין קשר בן קיום דיכאון למצב התפקודי.** Even transient postoperative depressive symptoms significantly impair rehabilitation and worsen functional recovery. Normally, mobility plateaus around 9 months postfracture rather than remaining stalled early."
+          "body": ". אין קשר בן קיום דיכאון למצב התפקודי.** Even transient postoperative depressive symptoms significantly impair rehabilitation and worsen functional recovery."
         }
       ],
       [
@@ -193677,7 +193677,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Bullous pemphigoid primarily causes tense cutaneous blisters, yet mucosal involvement occurs in a notable minority, most often in the oral cavity and rarely in the eyes.**\n\n**א. פגיעה במערכת ההולכה של הלב עם סיכון ל- AV BLOCK.** Autoimmune separation targets epithelial basement membranes in skin and mucous membranes rather than cardiac conduction tissue, so atrioventricular block is not a feature of the disease.\n**ב. פגיעה בריריות של הפה והעיניים.** Mucosal lesions affect 17.1% of patients. The oral mucosa is the most frequently affected mucosal site (13.7%, mostly buccal mucosa and soft palate), whereas ocular involvement is rare and usually subtle.\n**ג. פגיעה בעצמות דמויית מחלת פאג'ט.** Bone remodeling driven by focal osteoclastic and osteoblastic activity characterizes Paget disease rather than subepidermal autoimmune blistering.\n**ד. פגיעה כלייתית טובולרית הגורמת להיפוקלמיה והיפומגנזמיה.** Renal tubular electrolyte wasting causing hypokalemia and hypomagnesemia is a kidney tubulopathy rather than an extracutaneous target of bullous pemphigoid.\n\nTrap: Eye involvement can suggest mucous membrane pemphigoid, yet bullous pemphigoid itself involves oral mucosa in over one-tenth of patients and occasionally causes cicatrizing conjunctivitis.\n\nReference · Hazzard 8e, p. 460. Kridin and Bergman, JAMA Dermatol 2019;155:166–171. Frontiers in Immunology 2024, 1363032, PDF pp. 2, 4. Kate A, Shanbhag S, Donthineni PR, Basu S, F1000Res 2021;10:1201.",
+    "explanation": "**Bullous pemphigoid primarily causes tense cutaneous blisters, yet mucosal involvement occurs in a notable minority, most often in the oral cavity and rarely in the eyes.**\n\n**א. פגיעה במערכת ההולכה של הלב עם סיכון ל- AV BLOCK.** Autoimmune separation targets epithelial basement membranes in skin and mucous membranes rather than cardiac conduction tissue, so atrioventricular block is not a feature of the disease.\n**ב. פגיעה בריריות של הפה והעיניים.** The oral mucosa is the most frequently affected mucosal site (13.7%, mostly buccal mucosa and soft palate), whereas ocular involvement is rare and usually subtle.\n**ג. פגיעה בעצמות דמויית מחלת פאג'ט.** Bone remodeling driven by focal osteoclastic and osteoblastic activity characterizes Paget disease rather than subepidermal autoimmune blistering.\n**ד. פגיעה כלייתית טובולרית הגורמת להיפוקלמיה והיפומגנזמיה.** Renal tubular electrolyte wasting causing hypokalemia and hypomagnesemia is a kidney tubulopathy rather than an extracutaneous target of bullous pemphigoid.\n\nTrap: Eye involvement can suggest mucous membrane pemphigoid, yet bullous pemphigoid itself involves oral mucosa in over one-tenth of patients and occasionally causes cicatrizing conjunctivitis.\n\nReference · Hazzard 8e, p. 460. Kridin and Bergman, JAMA Dermatol 2019;155:166–171. Frontiers in Immunology 2024, 1363032, PDF pp. 2, 4. Kate A, Shanbhag S, Donthineni PR, Basu S, F1000Res 2021;10:1201.",
     "ref": "GRS — Dermatology",
     "images": [],
     "topic": 74,
@@ -193701,7 +193701,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". פגיעה בריריות של הפה והעיניים.** Mucosal lesions affect 17.1% of patients. The oral mucosa is the most frequently affected mucosal site (13.7%, mostly buccal mucosa and soft palate), whereas ocular involvement is rare and usually subtle."
+          "body": ". פגיעה בריריות של הפה והעיניים.** The oral mucosa is the most frequently affected mucosal site (13.7%, mostly buccal mucosa and soft palate), whereas ocular involvement is rare and usually subtle."
         }
       ],
       [
@@ -198765,7 +198765,7 @@
       3
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Late-onset systemic lupus erythematosus (SLE) runs a milder course than younger-onset disease, yet patients are more prone to hematologic cytopenias, serositis, and interstitial pneumonitis.**\n\n**א. השכיחות בגברים קשישים דומה לשכיחות בנשים.** The female to male ratio in late-onset disease is about 4:1, lower than the 9:1 ratio in younger adults, so women still predominate.\n**ב. ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer antinuclear antibodies appear in up to one-third of older adults, giving titers at or above 1:80 high sensitivity but poor specificity compared with antibodies to double-stranded deoxyribonucleic acid.\n**ג. התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder, with lower rates of alopecia, malar rash, photosensitivity, oral or nasal ulcers, glomerulonephritis, and lymphadenopathy, and diagnosis takes 2 to 3 years on average.\n**ד. השכיחות של מעורבות המטולוגית גבוהה יותר בקשישים.** Cytopenias occur in 45% of late-onset patients alongside interstitial pneumonitis in 41%. Serositis occurs in 32%, making hematologic involvement a prominent feature.\n\nTrap: Equal sexes is tempting because the female predominance narrows with age, but the ratio remains about 4:1.\n\nReference · Hazzard 8e, ch. 101, pp. 1620–1621.",
+    "explanation": "**Late-onset systemic lupus erythematosus (SLE) runs a milder course than younger-onset disease, yet patients are more prone to hematologic cytopenias, serositis, and interstitial pneumonitis.**\n\n**א. השכיחות בגברים קשישים דומה לשכיחות בנשים.** The female to male ratio in late-onset disease is about 4:1, lower than the 9:1 ratio in younger adults, so women still predominate.\n**ב. ל- ANA בטיטר גבוה סגוליות (SPECIFICITY) גבוהה יותר בקשישים לעומת צעירים.** Low-titer antinuclear antibodies appear in up to one-third of older adults, giving titers at or above 1:80 high sensitivity but poor specificity compared with antibodies to double-stranded deoxyribonucleic acid.\n**ג. התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder, with lower rates of alopecia, malar rash, photosensitivity, oral or nasal ulcers, glomerulonephritis, and lymphadenopathy.\n**ד. השכיחות של מעורבות המטולוגית גבוהה יותר בקשישים.** Cytopenias occur in 45% of late-onset patients alongside interstitial pneumonitis in 41%. Serositis occurs in 32%, making hematologic involvement a prominent feature.\n\nTrap: Equal sexes is tempting because the female predominance narrows with age, but the ratio remains about 4:1.\n\nReference · Hazzard 8e, ch. 101, pp. 1620–1621.",
     "ref": "Hazzard 8e · p. 1621",
     "images": [],
     "topic": 54,
@@ -198798,7 +198798,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder, with lower rates of alopecia, malar rash, photosensitivity, oral or nasal ulcers, glomerulonephritis, and lymphadenopathy, and diagnosis takes 2 to 3 years on average."
+          "body": ". התמונה הקלינית בקשישים סוערת יותר.** Late-onset disease tends to be milder, with lower rates of alopecia, malar rash, photosensitivity, oral or nasal ulcers, glomerulonephritis, and lymphadenopathy."
         }
       ],
       [
@@ -225416,7 +225416,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Pneumococcal vaccination carries risks much lower than its benefits, so adults aged 65 or older—and younger adults with diabetes—should be vaccinated.**\n\n**A. Minor local reactions are common; serious effects are rare.** Pain or erythema at the injection site is common with both sequential pneumococcal conjugate and polysaccharide vaccines given 6 to 12 months apart, whereas serious side effects are rare.\n**B. Minor local reactions are rare; serious effects are common.** This reverses the frequencies, because mild local soreness and redness are common with both pneumococcal vaccines while serious adverse reactions are rare.\n**C. Both minor and serious reactions are common.** Serious side effects from pneumococcal vaccination are rare, so describing them as common overstates the risk and reinforces his unfounded fear of hospitalization.\n**D. Both minor and serious reactions are rare.** Local injection-site pain or erythema is common with both vaccines, so telling him local reactions are rare would leave him unprepared for a sore arm like his tetanus booster.\n\nTrap: Both minor and serious reactions being rare tempts as reassurance, yet local pain and redness are common and should be expected.\n\nReference · Hazzard 8e, ch. 11, pp. 164–165.",
+    "explanation": "**Pneumococcal vaccination carries risks much lower than its benefits, so adults aged 65 or older—and younger adults with diabetes—should be vaccinated.**\n\n**A. Minor local reactions are common; serious effects are rare.** Pain or erythema at the injection site is common with both sequential pneumococcal conjugate and polysaccharide vaccines, whereas serious side effects are rare.\n**B. Minor local reactions are rare; serious effects are common.** This reverses the frequencies, because mild local soreness and redness are common with both pneumococcal vaccines while serious adverse reactions are rare.\n**C. Both minor and serious reactions are common.** Serious side effects from pneumococcal vaccination are rare, so describing them as common overstates the risk and reinforces his unfounded fear of hospitalization.\n**D. Both minor and serious reactions are rare.** Local injection-site pain or erythema is common with both vaccines, so telling him local reactions are rare would leave him unprepared for a sore arm like his tetanus booster.\n\nTrap: Both minor and serious reactions being rare tempts as reassurance, yet local pain and redness are common and should be expected.\n\nReference · Hazzard 8e, ch. 11, pp. 164–165.",
     "ref": "Hazzard 8e, ch. 11, pp. 164–165",
     "images": [],
     "topic": 44,
@@ -225437,7 +225437,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Minor local reactions are common; serious effects are rare.** Pain or erythema at the injection site is common with both sequential pneumococcal conjugate and polysaccharide vaccines given 6 to 12 months apart, whereas serious side effects are rare."
+          "body": ". Minor local reactions are common; serious effects are rare.** Pain or erythema at the injection site is common with both sequential pneumococcal conjugate and polysaccharide vaccines, whereas serious side effects are rare."
         }
       ],
       [
@@ -235701,7 +235701,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The 4-item Abbreviated Mental Test (AMT4) asks age, date of birth, place, and current year, serving as a delirium subtest, an emergency dementia screen, and the first step of an abuse screen.**\n\n**א. סקר דליריום כחלק מה- 4AT.** It forms item 2 of the 4-Assessment Test for delirium, adding 1 point for 1 mistake and 2 points for 2 or more mistakes or untestability toward the delirium threshold of 4 or above.\n**ב. סקר התעמרות כחלק מה- Senior Aid Tool.** The Senior Aid Tool begins with the 4-item mental test as its initial cognitive assessment to judge whether the patient can reliably report abuse before the abuse questions.\n**ג. סקר דמנציה בחדר מיון.** In emergency departments where about 31% of older patients without delirium have cognitive concerns, any error on this brief screen marks high risk for dementia.\n**ד. סקר דיכאון ואובדנות באשפוז.** Its 4 questions assess basic orientation rather than mood, anhedonia, hopelessness, or suicidal ideation, so it does not screen for depression or suicide risk.\n\nTrap: The Senior Aid Tool is tempting as unrelated to cognition, but it opens with this 4-item cognitive check before asking about mistreatment.\n\nReference · Hazzard 8e, ch. 15, pp. 211–214, Figures 15-2, 15-3 and 15-4.",
+    "explanation": "**The 4-item Abbreviated Mental Test (AMT4) asks age, date of birth, place, and current year, serving as a delirium subtest, an emergency dementia screen, and the first step of an abuse screen.**\n\n**א. סקר דליריום כחלק מה- 4AT.** It forms item 2 of the 4-Assessment Test for delirium, adding 1 point for 1 mistake and 2 points for 2 or more mistakes or untestability toward the delirium threshold of 4 or above.\n**ב. סקר התעמרות כחלק מה- Senior Aid Tool.** The Senior Aid Tool begins with the 4-item mental test as its initial cognitive assessment to judge whether the patient can reliably report abuse before the abuse questions.\n**ג. סקר דמנציה בחדר מיון.** In emergency departments, any error on this brief screen marks high risk for dementia.\n**ד. סקר דיכאון ואובדנות באשפוז.** Its 4 questions assess basic orientation rather than mood, anhedonia, hopelessness, or suicidal ideation, so it does not screen for depression or suicide risk.\n\nTrap: The Senior Aid Tool is tempting as unrelated to cognition, but it opens with this 4-item cognitive check before asking about mistreatment.\n\nReference · Hazzard 8e, ch. 15, pp. 211–214, Figures 15-2, 15-3 and 15-4.",
     "ref": "Hazzard 8e · p. 211-214",
     "images": [],
     "topic": 75,
@@ -235733,7 +235733,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". סקר דמנציה בחדר מיון.** In emergency departments where about 31% of older patients without delirium have cognitive concerns, any error on this brief screen marks high risk for dementia."
+          "body": ". סקר דמנציה בחדר מיון.** In emergency departments, any error on this brief screen marks high risk for dementia."
         }
       ],
       [
@@ -249971,7 +249971,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Adults with diabetes need at least 150 minutes weekly of moderate aerobic activity spread over 3 or more days—never over 2 consecutive days off—plus twice-weekly resistance training.**\n\n**A. Nothing; 150 minutes a week already meets the goal.** Although her total reaches 150 minutes, resting across all weekdays leaves more than 2 consecutive days without exercise and omits resistance training.\n**B. Add a third long walk, keeping the weekend pattern.** Adding a third long walk without breaking up the weekday gap still exceeds 2 consecutive inactive days and leaves resistance exercise missing.\n**C. Spread it over more days; add resistance work.** Spreading brisk walking over at least 3 days (with at most 2 consecutive days off) and adding twice-weekly resistance training meets every guideline component.\n**D. Replace walking with daily balance exercise alone.** Flexibility and balance exercises help older adults with diabetes maintain mobility and strength, but they complement rather than replace aerobic and resistance training.\n\nTrap: Doing nothing tempts because 150 minutes matches the weekly total, yet activity must be spread across at least 3 days alongside twice-weekly resistance training.\n\nReference · Hazzard 8e, ch. 99, p. 1574.",
+    "explanation": "**Adults with diabetes need at least 150 minutes weekly of moderate aerobic activity spread over 3 or more days—never over 2 consecutive days off—plus twice-weekly resistance training.**\n\n**A. Nothing; 150 minutes a week already meets the goal.** Although her total reaches 150 minutes, resting across all weekdays leaves more than 2 consecutive days without exercise and omits resistance training.\n**B. Add a third long walk, keeping the weekend pattern.** Adding a third long walk without breaking up the weekday gap still exceeds 2 consecutive inactive days and leaves resistance exercise missing.\n**C. Spread it over more days; add resistance work.** Spreading brisk walking over at least 3 days (with at most 2 consecutive days off) and adding twice-weekly resistance training meets every component.\n**D. Replace walking with daily balance exercise alone.** Flexibility and balance exercises help older adults with diabetes maintain mobility and strength, but they complement rather than replace aerobic and resistance training.\n\nTrap: Doing nothing tempts because 150 minutes matches the weekly total, yet activity must be spread across at least 3 days alongside twice-weekly resistance training.\n\nReference · Hazzard 8e, ch. 99, p. 1574.",
     "ref": "Hazzard 8e, ch. 99, p. 1574",
     "images": [],
     "topic": 22,
@@ -250000,7 +250000,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Spread it over more days; add resistance work.** Spreading brisk walking over at least 3 days (with at most 2 consecutive days off) and adding twice-weekly resistance training meets every guideline component."
+          "body": ". Spread it over more days; add resistance work.** Spreading brisk walking over at least 3 days (with at most 2 consecutive days off) and adding twice-weekly resistance training meets every component."
         }
       ],
       [
