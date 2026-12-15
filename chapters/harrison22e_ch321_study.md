@@ -65,8 +65,8 @@ The three dominant drivers of intrinsic AKI are **sepsis, ischemia, and endogeno
 
 | Nephrotoxin / etiology | Mechanism & timing | Key clinical / electrolyte signature (pp. 2377–2379; Table 321-2) |
 | :--- | :--- | :--- |
-| **Iodinated contrast (CI-AKI)** | Vasoconstriction/medullary hypoxia, direct ROS tubular injury, transient tubular obstruction; SCr rises **24–48 h**, peaks **3–5 d**, resolves within **1 week** | Negligible risk with normal baseline function; highest with **CKD (especially diabetic), CHF, multiple myeloma**; bland sediment; FeNa often **<1%** |
-| **Aminoglycosides** | Freely filtered, accumulate in **renal cortex** → tubular necrosis; presents after **5–7 days** or **even after stopping therapy** | **Nonoliguric** (>400 mL/d) in **10–30%** of courses **even with therapeutic plasma levels**; **hypomagnesemia** (and refractory hypokalemia); granular/RTE casts |
+| **Iodinated contrast (CI-AKI)** | Vasoconstriction <span class="study-source-link">(p. 2360)</span>; SCr rises **24–48 h**, peaks **3–5 d**, resolves within **1 week**. | Negligible risk with normal baseline function; highest with **CKD (especially diabetic), CHF, multiple myeloma**; FeNa often **<1%** |
+| **Aminoglycosides** | Freely filtered, accumulate in **renal cortex** → tubular necrosis; presents after **5–7 days** or **even after stopping therapy**. | **Nonoliguric** (>400 mL/d) in **10–30%** of courses **even with therapeutic plasma levels**; **hypomagnesemia** [p. 2377] (and hypokalemia / treatment-resistant hypokalemia <span class="study-source-link">Ch. 56, pp. 354–355</span>); granular/RTE casts |
 | **Vancomycin** | Direct tubular toxicity (high troughs or combined nephrotoxins) **AND** intratubular **crystal precipitation/obstruction** | Typically reverses rapidly once stopped |
 | **Amphotericin B** | Dose/duration-dependent; TGF vasoconstriction + ROS toxicity + tubular membrane cholesterol pores | Polyuria, **hypomagnesemia, hypocalcemia, nongap metabolic acidosis** |
 | **Acyclovir / chemo / ICIs** | Acyclovir: intratubular crystals (high-dose IV bolus, hypovolemia). Cisplatin/carboplatin: proximal ATN (delayed 3–5 days to 2 weeks after first exposure) [p. 2381]. Ifosfamide: **Fanconi/type II RTA**. Bevacizumab, gemcitabine, mitomycin C: **TMA**. Checkpoint inhibitors: **AIN** | ICI-AIN risks: lower GFR, **PPI use**, extrarenal irAEs |
@@ -179,7 +179,7 @@ AKI disrupts volume, electrolyte, acid-base, hematologic, immune, and cardiac ho
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-db49675f63d33eb4"><span>Harrison Review</span> Clinical course, risk factors, FeNa, and bland sediment in contrast-associated AKI</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d344dd992a486fb2"><span>Harrison Review</span> Bilateral hydronephrosis from pelvic malignancy causing postrenal AKI</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5b2c1bcb21389ee8"><span>Harrison Review</span> Lack of proven specific pharmacologic therapy in established ischemic/septic ATN</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a42ac982e83380e4b9345aeb"><span>Practice</span> Refractory hypokalemia from aminoglycoside-induced hypomagnesemia (p. 2377)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a42ac982e83380e4b9345aeb"><span>Practice</span> Refractory hypokalemia from aminoglycoside-induced hypomagnesemia (pp. 354–355, 2377)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8dd7daeecd60ac34d5fbcede"><span>Practice</span> Falsely elevated FeNa and blunted urine osmolality from diuretics and CKD in prerenal AKI (pp. 2379–2381)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1d9d2757aa767e1e3c5e13dd"><span>Practice</span> Immediate withdrawal of PPI in insidious acute interstitial nephritis without fever or rash (pp. 2379–2381, 2384)</a></p>
 
@@ -197,7 +197,7 @@ AKI disrupts volume, electrolyte, acid-base, hematologic, immune, and cardiac ho
 
 <details class="study-self-check" data-check-key="h321:recall-3"><summary>How do aminoglycoside nephrotoxicity and contrast-associated AKI differ in timeline, urine output, and sediment?</summary>
 
-<strong>Contrast AKI</strong> rises in 24–48 h, peaks at 3–5 d, resolves within 1 week, and has bland sediment (often FeNa &lt;1%). <strong>Aminoglycoside AKI</strong> appears after 5–7 d (or even after stopping), is classically <strong>nonoliguric (&gt;400 mL/d)</strong> with <strong>hypomagnesemia</strong> despite therapeutic levels, and produces muddy brown granular/RTE casts with FeNa &gt;1%. (Harrison 22e, pp. 2377, 2379, 2381)
+<strong>Contrast AKI</strong> rises in 24–48 h, peaks at 3–5 d, and resolves within 1 week; FeNa may be low (&lt;1%). <span class="study-source-link">(Harrison 22e, pp. 2377, 2379)</span> <strong>Aminoglycoside AKI</strong> appears after 5–7 d (or even after stopping) with <strong>hypomagnesemia</strong>. <span class="study-source-link">(p. 2377)</span> It is classically <strong>nonoliguric (&gt;400 mL/d)</strong> even at therapeutic levels and causes muddy brown granular/RTE casts with FeNa &gt;1%. <span class="study-source-link">(Harrison 22e, pp. 2377, 2379, 2381)</span>
 
 </details>
 

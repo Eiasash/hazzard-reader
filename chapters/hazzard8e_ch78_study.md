@@ -351,7 +351,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-1"><summary>How does neurogenic claudication from spinal stenosis differ from vascular claudication?</summary>
 
-<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; 15 min–hours); fixed vascular (150–300 m) resolves standing ≤10 min. (<a href="?chapter=78#p1210">p. 1210</a>)
+<strong>Neurogenic claudication varies in distance and eases sitting or leaning forward</strong> (relieves stenosis; takes 15 min to hours to resolve) [<a href="?chapter=78#p1210">p. 1210</a>]. Vascular claudication starts after a fixed distance of two to three blocks [<a href="?chapter=78#p1210">p. 1210</a>]. Pain resolves within 10 min of ceasing activity [<a href="?chapter=78#p1209">p. 1209</a>].
 
 </details>
 
@@ -429,13 +429,13 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 <details class="study-self-check" data-check-key="78s:recall-13"><summary>How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?</summary>
 
-<strong>Elective mortality ~1%–2% vs 45%–50% ruptured; EVAR (>90% suitable) cuts 30-day mortality, gains 6–8-wk recovery</strong> (similar long-term survival and quality of life); Hazzard prefers duplex follow-up whenever feasible. (<a href="?chapter=78#p1215">p. 1215</a>; Harrison 22e, p. 2169 for the rupture figure)
+<strong>Elective AAA repair mortality is ~1%–2% [<a href="?chapter=78#p1215">p. 1215</a>].</strong> <strong>Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]).</strong> Endovascular repair lowers 30-day mortality [<a href="?chapter=78#p1215">p. 1215</a>]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [<a href="?chapter=78#p1216">p. 1216</a>]; Hazzard prefers duplex follow-up whenever feasible [<a href="?chapter=78#p1215">p. 1215</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="78s:recall-14"><summary>What is the most common site of superficial venous reflux, and when is CT venography indicated?</summary>
 
-<strong>The saphenofemoral junction is most common; obtain CT venography for suspected proximal obstruction</strong> (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression). (<a href="?chapter=78#p1216">p. 1216</a>)
+<strong>The saphenofemoral junction is the most common site of superficial valvular incompetence [<a href="?chapter=78#p1216">p. 1216</a>]; obtain CT venography for suspected proximal obstruction</strong> (May–Thurner syndrome or, more often in older adults, extrinsic tumor compression) [<a href="?chapter=78#p1217">p. 1217</a>].
 
 </details>
 
