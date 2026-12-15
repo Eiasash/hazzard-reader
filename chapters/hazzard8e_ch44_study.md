@@ -80,7 +80,7 @@ Attended in-laboratory **polysomnography (PSG)** is the gold standard to measure
 - Airflow and respiratory effort belts
 - Oximetry
 
-> Current practice (not the book): Adult OSA requires AHI ≥15 events/hour, or ≥5 with symptoms or comorbidities. Severity is mild (5–14), moderate (15–29), or severe (≥30).
+> Current practice (not the book): Adult OSA requires AHI ≥15 events/hour, or ≥5 with symptoms or comorbidities<span class="study-source-link"> (ICSD-3 and Harrison 22e, p. 2277)</span>. Severity is mild (5–14), moderate (15–29), or severe (≥30)<span class="study-source-link"> (Harrison 22e, p. 2280, Table 308-2)</span>.
 
 **Home sleep apnea testing (HSAT)** fits only high pretest OSA probability without significant cardiopulmonary disease. It rarely measures sleep directly, risks sensor placement error, and misses central apnea. A negative test never excludes OSA. Avoid peripheral arterial tone home devices in atrial fibrillation or alpha-adrenergic blocker users.
 
@@ -113,7 +113,7 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 | Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
 | Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
 
-> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy, and FDA approval raised the BMI warning limit from ≤32 to ≤40. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m².
+> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy, and FDA approval raised the BMI warning limit from ≤32 to ≤40<span class="study-source-link"> (FDA Inspire approval P130008/S090, 2023)</span>. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m²<span class="study-source-link"> (Harrison 22e, p. 2282)</span>.
 
 > Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with a reduced-calorie diet and increased physical activity — Zepbound prescribing information; Malhotra et al., SURMOUNT-OSA. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
 
@@ -527,7 +527,7 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 
 <details class="study-self-check" data-check-key="44s:recall-3"><summary>How can OSA present atypically in older adults, what exam cut-offs predict SDB, and why does a negative home sleep apnea test not rule out OSA?</summary>
 
-<strong>Nocturia, insomnia, confusion, headaches; neck &gt;43 cm (men)/&gt;41 cm (women), Friedman III–IV</strong>; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. (<a href="?chapter=44#p646">p. 646</a>)
+<strong>Nocturia, insomnia, confusion, headaches; neck &gt;43 cm (men)/&gt;41 cm (women), Friedman III–IV</strong>; negative HSAT doesn't measure sleep directly, so confirm via polysomnography. [<a href="?chapter=44#p646">pp. 646–649</a>]
 
 </details>
 

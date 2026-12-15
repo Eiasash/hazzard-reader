@@ -182,7 +182,7 @@ A BNP below 100 pg/mL in a nonobese patient makes HF unlikely. Levels **rise wit
 
 ![Figure 76-6: B-type natriuretic peptide levels by age and sex in healthy volunteers (p. 1174)](hazzard8e_ch76_figure76-6.webp)
 
-> Current practice (not the book): The European Society of Cardiology (ESC) 2026 guideline sets age-adjusted outpatient NT-proBNP thresholds (≥125, ≥250, ≥500 pg/mL) and acute rule-out (<300 or BNP <100 pg/mL). Add baseline urine albumin-to-creatinine ratio (UACR), iron studies, glycated hemoglobin, liver function tests, thyroid function, ECG, echocardiography, and chest X-ray <span class="study-source-link">(ESC 2026)</span>.
+> Current practice (not the book): Outpatient NT-proBNP thresholds suggesting heart failure are ≥125 pg/mL below age 50, ≥250 pg/mL at ages 50–74 and ≥500 pg/mL from age 75 <span class="study-source-link">(European Society of Cardiology, 2026, Figure 4)</span>. In acute presentations, NT-proBNP below 300 pg/mL or BNP below 100 pg/mL makes heart failure unlikely. Add baseline urine albumin-to-creatinine ratio (UACR), iron studies, glycated hemoglobin, liver function tests, thyroid function, ECG, echocardiography, and chest X-ray <span class="study-source-link">(ESC 2026)</span>.
 
 ### Reduced versus preserved ejection fraction
 

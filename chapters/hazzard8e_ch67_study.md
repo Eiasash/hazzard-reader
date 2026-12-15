@@ -387,7 +387,7 @@ Noisy respiratory secretions near death ("death rattle") can distress families b
 
 <details class="study-self-check" data-check-key="67s:recall-8"><summary>What five behaviors does PAINAD score, and how do percutaneous feeding tubes affect outcomes in advanced dementia (plus how does Israeli law compare)?</summary>
 
-<strong>Breathing, negative vocalization, facial expression, body language, consolability</strong>; tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. (<a href="?chapter=67#p1048">p. 1048</a>)
+<strong>Breathing, negative vocalization, facial expression, body language, consolability</strong> (<a href="https://pubmed.ncbi.nlm.nih.gov/18580131/">PAINAD indicators, Horgas and Miller, AJN</a>); tubes add ulcers without survival benefit; Israeli law prefers oral feeding, barring acute or final-stage PEG. [<a href="?chapter=67#p1048">p. 1048</a>]
 
 </details>
 

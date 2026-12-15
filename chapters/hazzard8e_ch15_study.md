@@ -329,7 +329,7 @@ Improving emergency care for older adults does not require building a dedicated 
 ## Book quirks
 
 - Hazzard omits the Emergency Nurses Association (ENA) from the list of Geriatric Emergency Department Guidelines endorsing societies (p. 207).
-- Hazzard calls delirium "a transient symptom" (p. 208), while its own Chapter 58 says symptoms generally persist for a month or more and as few as 20% resolve fully by 6 months (Ch 58, p. 884).
+- Delirium is described as “a transient symptom”<span class="study-source-link"> (Hazzard p. 209)</span>, yet symptoms generally persist for a month or more and as few as 20% resolve fully by 6 months<span class="study-source-link"> (Ch. 58, p. 884)</span>.
 - Table 15-3 misprints "systemic" acute delirium precipitants as "Systematic" (p. 210).
 - Figure 15-2's bCAM diagram conflates the Delirium Triage Screen with Step II, misprints Step III's "If 0" arrow as "No Delirium", duplicates months backward in Box IV, and reverses "float on water" and "one pound > two pounds" (p. 210).
 - Figure 15-2 prints "4 Assessment Test" for 4AT and omits the word "severe" from the score-0 interpretation (p. 211).

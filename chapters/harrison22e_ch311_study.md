@@ -28,7 +28,7 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 * **Exam trap:** respiratory rate is a quick SOFA item, not a SOFA item; SOFA rates breathing by oxygenation.
 * **Memory hook:** SOFA's six are the six organs that fail: "**Brain, Breath, Blood pressure, Blood (platelets), Bile (bilirubin), Bladder (kidney)**".
 
-- **APACHE II and GCS (Table 311-2, Fig. 311-1, pp. 2292–2293):** Combines **age** (<45 = 0; 45–54 = 2; 55–64 = 3; 65–74 = 5; **≥75 = 6**), **chronic health points** (elective postoperative = 2; emergency surgical or nonsurgical = 5), and the **worst values of 12 physiologic variables in the first 24 h** of ICU admission (serum creatinine points are **doubled for acute renal failure**; GCS contribution = **15 − GCS**).
+- **APACHE II and GCS**<span class="study-source-link"> (Table 311-2, Fig. 311-1, pp. 2292–2293)</span>: use the worst values of 12 physiologic variables in the first 24 h of ICU admission. **Age points:** below 45 = 0, 45–54 = 2, 55–64 = 3, 65–74 = 5, above 74 = 6. **Chronic health points** apply only with severe chronic organ insufficiency or immunocompromise. With no qualifying condition score 0, otherwise add 2 after elective surgery or 5 after emergency surgery or nonsurgical admission. Double creatinine points for acute renal failure. The coma score contributes 15 minus GCS.
 - **Glasgow Coma Scale (range 3–15, Table 311-2, p. 2292):** Sums exactly three domains:
   - **Eye opening (1–4):** 4 spontaneous, 3 verbal stimuli, 2 painful stimuli, 1 none.
   - **Verbal (1–5):** 5 oriented and talks, 4 disoriented and talks, 3 inappropriate words, 2 incomprehensible sounds, 1 none (intubated: 5 seems able to talk, 3 questionable, 1 generally unresponsive).
