@@ -25076,12 +25076,6 @@
       "sha256": "c3fc35418913e1f8ecacc9fecf1d24e853030fb9233f01b33f443f05ab6e094a",
       "source": "Harrison 22e"
     },
-    "question/mcq-1a600327d37cdbbd4ebcf0e4/option/0@3c501e194f1d14a3181d8a6426e5de62f9e2647be4e5c692711298cfee2fb20e": {
-      "firstSix": "Neuropsychological assessment Neuropsychological assessment of cognitive",
-      "locator": "p. 867",
-      "sha256": "99b61ac7896bdbb071cf3efaf032ec356a91352d052f11e7d0734e72d81634fb",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-1d41070f456b3c0fbf7f70a1/opening@82b299a3a53a23337575b69440934da56a41613b0b9a4101ec2cc049f47aec2e": {
       "firstSix": "Radiation of the head and neck",
       "locator": "p. 554",
@@ -26390,12 +26384,6 @@
       "sha256": "098025cc872e8c9eafbad382708bbd4a18ccbefc529f7db222a2e786a1817fbf",
       "source": "Hazzard 8e"
     },
-    "question/mcq-63bf3798074f1dec36283b45/option/1@afe0567e3e331b2f6c42c8696f8db43bbb0793c167e061e402f1fe45228c1bda": {
-      "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
-      "locator": "PDF p. 17",
-      "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84",
-      "source": "articles/1_AGS-Beers-2023.pdf"
-    },
     "question/mcq-63bf3798074f1dec36283b45/option/1@e90bb57e1faef87c7ec1efd5fb0770ca9c73a685a02b54912b2be6b86e89ba75": {
       "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
       "locator": "p. 929",
@@ -26486,12 +26474,6 @@
       "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b",
       "source": "Harrison 22e"
     },
-    "question/mcq-7593edb2a1e3694c0322514e/option/2@59848d4ad665f076ca5c20b63114b63d126ba19a1fd51f0197cf5af147d7ddf3": {
-      "firstSix": "Symptoms of neurogenic claudication include back",
-      "locator": "p. 120",
-      "sha256": "9d40635015a7e27be3d4040a6387a2c61a58a3fcecd8d5e9b78fd43efbd55f27",
-      "source": "Harrison 22e"
-    },
     "question/mcq-7593edb2a1e3694c0322514e/option/2@905a23e3fd91e8b79f58de59dc72d0d7b205aa5444d34b78744f9e89b3ce19c3": {
       "firstSix": "Neurogenic claudication which has a sensitivity",
       "locator": "p. 120",
@@ -26538,12 +26520,6 @@
       "firstSix": "TABLE 9-12 GAIT ABNORMALITIES IN THE",
       "locator": "p. 148",
       "sha256": "138c029a4711c9552913ace86ca12e2f00cf8b1c64583584fc7c5bd79fc601c4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-7b26cdc007e22b5187d35b3b/option/3@05dffcfc42488ec242ec9404f4eb795d249eb2d2c7814d0eb8bb0c41ad206c82": {
-      "firstSix": "A weight loss of 5 or",
-      "locator": "p. 422",
-      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809",
       "source": "Hazzard 8e"
     },
     "question/mcq-7c25c0757476e6acc8be7d57/opening@ed3486d1035bc71046cc48f6358367158ab0dfba21443d880948d8804c920505": {
@@ -27320,12 +27296,6 @@
       "sha256": "182f10f33d6d42756ea5edcf23ee8313c5ac5dcab1acf1fd130af1961dd9f08a",
       "source": "Hazzard 8e"
     },
-    "question/mcq-cf95a85269819d934bae8808/key-note@d882d49d67c1fe2760cea8bfbd86cd388986bc3f1799fc131044cb059ce2dd88": {
-      "firstSix": "The current evidence base suggests that",
-      "locator": "p. 1376",
-      "sha256": "3bc284872a64bcedffeb637140d2d975e9f00805d7f1233375665e7efccb8702",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-d06967371079047bbb34729f/opening@c9abbb7ae7168f53cc521f273478200f44b019e7fa553d45318818823cf36ad4": {
       "firstSix": "With appropriate dosage modification and monitoring",
       "locator": "p. 1581",
@@ -27751,12 +27721,6 @@
       "locator": "p. 697",
       "sha256": "192177332d80d3bd3e6db96ea906f0b2c11ee6e085ce7131a9a906ae32e2f11c",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-f32d9fb1734647649c885c9b/key-note@3f556bad2d297ce317f07ebdd09312e4de3fefb619f49128556b50e4eb7cb523": {
-      "firstSix": "Clubbing of the digits is not",
-      "locator": "p. 2254",
-      "sha256": "679596662146d3738b39373a8bc98edff438010463200536bf06326e5552ae84",
-      "source": "Harrison 22e"
     },
     "question/mcq-f32d9fb1734647649c885c9b/key-note@74ae00e0de65d9827572ad21e4421e66f9b18d6dffebe825ad252c54216763bd": {
       "firstSix": "In the latter situation secondary polycythemia",
