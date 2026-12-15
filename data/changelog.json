@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v800",
+      "date": "2026-12-15",
+      "changes": [
+        "150 new practice questions on the 15 required and exam-cited articles, each checked against its article"
+      ]
+    },
+    {
+      "version": "v799",
+      "date": "2026-12-15",
+      "changes": [
+        "Required articles are together, with Test yourself at the end. Review answers explains skipped questions. Back from a saved table returns to the Notebook. FIM bladder scoring and source labels are clearer."
+      ]
+    },
+    {
       "version": "v798",
       "date": "2026-12-15",
       "changes": [

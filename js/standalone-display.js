@@ -20,9 +20,12 @@
     const sheet=HazzardControls.sheet('Sections');
     sheet.id='guideSections';
     list.replaceWith(sheet);sheet.append(list);list.hidden=false;
+    const steps=[...document.querySelectorAll('main > section[id^="step-"]')];
+    const activeStep=()=>scrollY+innerHeight>=document.documentElement.scrollHeight-1?
+      steps.at(-1):steps.findLast(section=>section.getBoundingClientRect().top<=100)||steps[0];
     const button=document.getElementById('guideSectionsButton');
     button.onclick=()=>{
-      const active=steps.findLast(section=>section.getBoundingClientRect().top<=100)||steps[0];
+      const active=activeStep();
       for(const link of list.querySelectorAll('a')){
         if(link.hash==='#'+active.id)link.setAttribute('aria-current','location');
         else link.removeAttribute('aria-current');
@@ -35,15 +38,18 @@
       sheet.close();
       document.getElementById(link.hash.slice(1))?.focus({preventScroll:true});
     });
-    const steps=[...document.querySelectorAll('main > section[id^="step-"]')];
-    let frame=0;
-    addEventListener('scroll',()=>{
-      if(frame)return;
-      frame=requestAnimationFrame(()=>{
-        frame=0;
-        const step=steps.findLast(section=>section.getBoundingClientRect().top<=100);
-        if(step&&location.hash!=='#'+step.id)HazzardScreenResume.keep({},'#'+step.id);
-      });
-    },{passive:true});
+    const saved=HazzardScreenResume.get('guide');
+    const target=steps.find(section=>section.id===(location.hash?location.hash.slice(1):saved));
+    if(target&&!location.hash)target.scrollIntoView({block:'start',behavior:'instant'});
+    let frame=0,last=saved;
+    function remember(){
+      frame=0;
+      const step=activeStep();
+      if(!step)return;
+      if(step.id!==last){HazzardScreenResume.set('guide',step.id);last=step.id;}
+      if(location.hash!=='#'+step.id)HazzardScreenResume.keep({},'#'+step.id);
+    }
+    addEventListener('scroll',()=>{if(!frame)frame=requestAnimationFrame(remember);},{passive:true});
+    addEventListener('pagehide',remember);
   });
 })();

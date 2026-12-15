@@ -174,7 +174,7 @@ Immediate LP without CT/MRI is safe only if the patient is <strong>immunocompete
 
 <details class="study-self-check" data-check-key="h143:recall-4"><summary>Who needs meningococcal chemoprophylaxis, and what are the three adult regimens?</summary>
 
-<strong>The index case and close contacts with oropharyngeal secretion exposure</strong> (household members, kissing, sharing toys, beverages, or cigarettes). Adult regimens: <strong>rifampin 600 mg q12h × 2 days</strong> (avoid in pregnancy), single-dose <strong>azithromycin 500 mg PO</strong>, or single-dose <strong>ceftriaxone 250 mg IM</strong>. [<a href="?chapter=H143#p1122">p. 1122</a>]
+<strong>The index case and close contacts with oropharyngeal secretion exposure</strong> (household members, kissing, sharing toys, beverages, or cigarettes). Adult regimens: <strong>rifampin 600 mg q12h × 2 days</strong> (avoid in pregnancy), single-dose <strong>azithromycin 500 mg PO</strong>, or single-dose <strong>ceftriaxone 250 mg IM</strong>. [p. 1122]
 
 </details>
 

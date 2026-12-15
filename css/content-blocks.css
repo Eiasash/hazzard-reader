@@ -1,5 +1,9 @@
 /* Reading content shared by chapters, explanations, references and the guide. */
-:root {--reading-inset:5px}
+:root {
+  --reading-inset:5px;
+  --citation-size:max(10.5px,calc(var(--type-body) * .65));
+  --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
+}
 :is(#reader #copy, #cramBody, #revisionCards, .mcq-explanation, #syllabusContent, .guide-content) {
   --content-text:400 var(--type-body)/1.5 var(--reading);
   --content-caption:400 max(13px,var(--type-small))/1.5 var(--reading);
@@ -25,9 +29,28 @@
   box-sizing:border-box;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;text-align:start;
 }
 
-/* Printed captions, diagram captions, and citations have the same reading size. */
+/* Inline references have one size, including their punctuation, marks and bidi spans.
+   The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
+html body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer,
+  #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.hams-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
+    font-size:var(--citation-size)!important;vertical-align:baseline;
+    & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
+  }
+  & .inline-cite-group {line-height:inherit}
+  & .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]) {
+    white-space:normal!important;
+    &:not(:has(a[href*="#p"])) {font-size:var(--figure-citation-size)!important}
+  }
+  & :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4,.inline-cite-group)
+    a:is([href*="#book-table-"],[href*="#book-figure-"]):not([data-standalone-link],[role=button],:has(img),
+      :is(nav,.rows,.clinical-sources,.study-question-row,.reference-backlinks,.memory-aid-source,cite) a) {
+    font-size:var(--figure-citation-size)!important;white-space:normal!important;
+  }
+}
+/* Shared captions and source lists. */
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
-  :is(figcaption,.continuous-caption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.hams-cite,.memory-aid-source,.mcq-source-row,
+  :is(figcaption,.continuous-caption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
       .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);

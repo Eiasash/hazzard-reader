@@ -236,9 +236,9 @@ Although older adults visit physicians frequently, they are **less likely to dis
 
 ## Abuse, neglect, cognitive impairment, mental health, and substance misuse
 
-### Elder abuse and neglect
+### Elder abuse and neglect (Hazzard and the Yon meta-analysis, 2017)
 
-Elder mistreatment frequently comes to light in healthcare settings. Studies suggest that as many as 10% of community-dwelling older adults are mistreated each year (<a href="?chapter=48#p720">Chapter 48, p. 720</a>). A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
+Elder mistreatment frequently comes to light in healthcare settings. Hazzard reports mistreatment in up to **10%** of community-dwelling older adults each year. [<a href="?chapter=48#p720">p. 720</a>] A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
 
 **Elder abuse and neglect categories with warning signs**
 

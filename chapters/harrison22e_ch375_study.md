@@ -132,7 +132,7 @@ Check <strong>TPMT enzyme activity</strong> before <strong>azathioprine</strong>
 
 <details class="study-self-check" data-check-key="h375:recall-3"><summary>How do diagnostic biopsy yield, ANCA specificity, and induction/maintenance choices differ between GPA and MPA?</summary>
 
-<strong>GPA</strong> is ~90% <strong>anti-PR3</strong> with upper airway/nodular lung disease and <strong>surgical lung biopsy</strong> gives highest yield [<a href="?chapter=H375#p2897">p. 2897</a>]. <strong>MPA</strong> is 75% ANCA+ (mainly <strong>anti-MPO</strong>) without upper airway or nodular lung disease and is diagnosed by histologic vasculitis or pauci-immune glomerulonephritis on involved-tissue biopsy [<a href="?chapter=H375#p2900">p. 2900</a>]. Both share severe induction with rituximab or cyclophosphamide plus glucocorticoids or avacopan, with rituximab superior for relapse and maintenance [<a href="?chapter=H375#p2899">p. 2899</a>].
+<strong>GPA</strong> is ~90% <strong>anti-PR3</strong> with upper airway/nodular lung disease and <strong>surgical lung biopsy</strong> gives highest yield [p. 2897]. <strong>MPA</strong> is 75% ANCA+ (mainly <strong>anti-MPO</strong>) without upper airway or nodular lung disease and is diagnosed by histologic vasculitis or pauci-immune glomerulonephritis on involved-tissue biopsy [p. 2900]. Both share severe induction with rituximab or cyclophosphamide plus glucocorticoids or avacopan, with rituximab superior for relapse and maintenance [p. 2899].
 
 </details>
 
