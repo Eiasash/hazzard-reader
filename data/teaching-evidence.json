@@ -16457,6 +16457,210 @@
       "locator": "PDF p. 13",
       "firstSix": "Decrease dose by 50 and add",
       "sha256": "0092093d527d68a5073ce305b556ee058e928998e810c293115cc357b7fa3148"
+    },
+    "question/pq-0e363d9d637d0d73/option/4@969ccbb5ec9bf8d55b93505042eba430528d9b595ca2878a03072c2ae396584b": {
+      "firstSix": "HSV-1 causes a primary infection at",
+      "locator": "p. 1482",
+      "sha256": "7d9a6e76ccd85d4651b6d4ee90af873dfcaf52bfc3fff5e5499ca5bbec47e986",
+      "source": "Harrison 22e"
+    },
+    "question/pq-0e363d9d637d0d73/trap@c546c934bf0c7b7df602868ea16dd380cd7825f46ecba4e1fff7478a15010c33": {
+      "firstSix": "Most evidence indicates that reactivation of",
+      "locator": "p. 1526",
+      "sha256": "87f04868837eb02520b8c0905d0a1386c7b18172aa082fef5de569e0c4b7fb2c",
+      "source": "Harrison 22e"
+    },
+    "question/pq-15b983129bede0b9/opening@3e73b85e51953f820f3cfe6817720bbdec7c0acfbc37bc012b0a3af622ab15e2": {
+      "firstSix": "When scleroderma esophagus occurs as a",
+      "locator": "p. 2514",
+      "sha256": "f48bc460bf7488a946c47a70c574c740fff5bcdc171bf747f33423cc8d782c77",
+      "source": "Harrison 22e"
+    },
+    "question/pq-15b983129bede0b9/option/1@c852c7039eb92c13e50496219cf575dcf7ececfe8f7cea63029b2b4ae9294a40": {
+      "firstSix": "When scleroderma esophagus occurs as a",
+      "locator": "p. 2514",
+      "sha256": "f48bc460bf7488a946c47a70c574c740fff5bcdc171bf747f33423cc8d782c77",
+      "source": "Harrison 22e"
+    },
+    "question/pq-15b983129bede0b9/option/1@ec6e3660062cdd1b4653932d1da9b6a71cd2ab4b55cb3ee44f07773592ba5670": {
+      "firstSix": "The pathogenesis of absent peristalsis and",
+      "locator": "p. 2514",
+      "sha256": "4b1f7fb10eb17c73734da44f9ef187bde14a2ba9a4827f6e97c7d6bdecd06083",
+      "source": "Harrison 22e"
+    },
+    "question/pq-5e2da7ad1108bd73/option/4@3079cdcdaad905f7d5755cbf47f6a2d7d8d2ae664555039746d4e2bc8892cb28": {
+      "firstSix": "However viruses are involved in the",
+      "locator": "p. 844",
+      "sha256": "cb728fd8483e21682a40ec9834c497437eb2e69b4274e95f503ecb897c41bd1e",
+      "source": "Harrison 22e"
+    },
+    "question/pq-5e2da7ad1108bd73/option/4@68ce30df1e6760dd0a3cb68b0210ebc2d279f5a031f7d74f0df3785f90e69412": {
+      "firstSix": "E INFECTIOUS AGENTS No direct evidence",
+      "locator": "p. 844",
+      "sha256": "54530fda2f476b32c9cc7c63b91ce74c3e0252a1a2122e5dace76787513a3143",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6951990e50b5c772/opening@f139cfa6d33b21a96a70340d73fd4773c5a0c2eb1b4f232557e9ba6efa13a5de": {
+      "firstSix": "The age at treatment is an",
+      "locator": "p. 756",
+      "sha256": "8de88c89c99da985c49f488313feee5b26cfb7d3be671b83e9411f915f83710b",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6951990e50b5c772/option/4@5c51c8d55191fb7111bfe684031a3a52794e8fae967a15f9676b4a6cd658c886": {
+      "firstSix": "Testicles and ovaries in prepubertal patients",
+      "locator": "p. 755",
+      "sha256": "943dec9a9f19c96be487ede3c3083c4fd1f614926d6082f425ce6a45341e2f43",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6951990e50b5c772/option/4@a5f737256b559305cab9ed08bcc950b578cfb4054464cb0de0745df7703b7c75": {
+      "firstSix": "The age at treatment is an",
+      "locator": "p. 756",
+      "sha256": "8de88c89c99da985c49f488313feee5b26cfb7d3be671b83e9411f915f83710b",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6951990e50b5c772/trap@ac87e6c8c96517a23c7ee4b8ddac847c0dc294418b679f9c0869868f50da7daf": {
+      "firstSix": "Testicles and ovaries in prepubertal patients",
+      "locator": "p. 755",
+      "sha256": "943dec9a9f19c96be487ede3c3083c4fd1f614926d6082f425ce6a45341e2f43",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6d7159982027fa45/opening@71309b2050829e2efdf54d135180f76c69807e97dab22a6a088dfab69ee28cab": {
+      "firstSix": "The left atrium of the recipient",
+      "locator": "p. 2029",
+      "sha256": "d882650df3dda2e47f769a0f8c1438abe9127660f55d968e2d81e1628d0937a0",
+      "source": "Harrison 22e"
+    },
+    "question/pq-6d7159982027fa45/option/1@d20c7ed026c27046e35389eadaa83aecea7ffdfc90e57e3e53a20a968c53d473": {
+      "firstSix": "The left atrium of the recipient",
+      "locator": "p. 2029",
+      "sha256": "d882650df3dda2e47f769a0f8c1438abe9127660f55d968e2d81e1628d0937a0",
+      "source": "Harrison 22e"
+    },
+    "question/pq-81a2a3990aada93f/opening@6a4851595daeb754a9f2af0a2aae45bb3a3b957a5aef8770937800d8fcc9f8ff": {
+      "firstSix": "Consequently combination therapy with TMP-SMX plus",
+      "locator": "p. 1314",
+      "sha256": "2b8980c3c47291522dd85cb75b8058be7188636e46300de87e28cd3e2b58497a",
+      "source": "Harrison 22e"
+    },
+    "question/pq-81a2a3990aada93f/option/3@9f89c456db54db3bc1a5fdc2a282db2affb219adc6a15e0b757ee6a45802668d": {
+      "firstSix": "Suggested Approach Cefiderocol as monotherapy is",
+      "locator": "PDF p. 32",
+      "sha256": "52e5fad0c6efdc224f0c246bc4f907be7d541073e7847856c067fb14c8cd622b",
+      "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf"
+    },
+    "question/pq-81a2a3990aada93f/option/3@e0386cc5d92e57183a840ecd64bb10d789630e19d1f21e9d0ead92aa4553a069": {
+      "firstSix": "Consequently combination therapy with TMP-SMX plus",
+      "locator": "p. 1314",
+      "sha256": "2b8980c3c47291522dd85cb75b8058be7188636e46300de87e28cd3e2b58497a",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/opening@2a0969b1d6b31b0c87689ff852c747d1fdb5a1f6fa2b0c8bb579f464d516d4c5": {
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "locator": "p. 153",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/opening@871f6d11a23e5e9e43427409975d9740e3efbdff572f26fe661089c9381cfc7e": {
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "locator": "p. 153",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/option/2@27e75747db76e9d5e3888be099eb085cdf1454f9745da02cb7dd84f8ad6d7494": {
+      "firstSix": "Biopsies for pathology and/or microbiology evaluation",
+      "locator": "p. 154",
+      "sha256": "12723884620c7f0ee6f0ef9033a2e4014cba59a02bb1316b3bf37edeb6538a18",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/option/2@756faf56d496527cfb8a55de7ce229fbe07067f62edfe0b9b3d391651acd88d8": {
+      "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
+      "locator": "p. 154",
+      "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/option/3@841ee42f23b74d6b2f3f5251e07ff48fd449c4a3f0e64ec9891ba1a07c27e5c7": {
+      "firstSix": "High calcium levels are due to",
+      "locator": "p. 2928",
+      "sha256": "f68fdb5ccacf0bcaa51ff75016389d9de3a09930c58ca0cab6c270b603f8e39b",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/option/3@c520daf251e23874b08a36aafc4af6f899848eac3c346215970505ebea46f6b9": {
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "locator": "p. 153",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf",
+      "source": "Harrison 22e"
+    },
+    "question/pq-88a1db7643ee42ab/trap@8354d08c1fd07370cd470c816e326bffe094d500a000c72e184edc6daf09455a": {
+      "firstSix": "LATER-STAGE DIAGNOSTIC TESTS Later-stage diagnostic testing",
+      "locator": "p. 154",
+      "sha256": "305e9c71ff96999ea66736a2074deeaa8b277de1032cfa2e71ce2360e597f219",
+      "source": "Harrison 22e"
+    },
+    "question/pq-9a60010a20386af1/option/1@1b083c78e2a7d588e0ff566bab02b68487a1d29042ac027e3e697a28992a7bc0": {
+      "firstSix": "Hypotonia failure to thrive in infancy",
+      "locator": "p. 3184",
+      "sha256": "ab497ec33ef27c1626b772132335340ef71ce3e6f6dc31f399349c499dfa96e3",
+      "source": "Harrison 22e"
+    },
+    "question/pq-9a60010a20386af1/option/1@e66fc6fa2c4bec9debacf2aded83b4758dae5df618c0cb294e59caf9f3befe84": {
+      "firstSix": "Prader-Willi syndrome PWS is the most",
+      "locator": "p. 3184",
+      "sha256": "ea24ec6574bb0181576a1a0ebb9b8ed7c06c64cdaa9efa706847ecf01e4ad615",
+      "source": "Harrison 22e"
+    },
+    "question/pq-cfae4d2ecc264566/option/1@d32070e9d9c291e7f827d863f2d4a3859d061f08c6fa8dd63d51459ecf01aa53": {
+      "firstSix": "HTIG is the preparation of choice",
+      "locator": "p. 1231",
+      "sha256": "e90520702edd1494cf01704d7f7201a57422896259383b836362ee0a44a52f68",
+      "source": "Harrison 22e"
+    },
+    "question/pq-d1c1f4e1db87c27e/opening@0cc3a896dc5a5c0f3b996a0c2cd97decd5996fc8bb4b58c5bb5adfd64cf5681c": {
+      "firstSix": "Fewer studies than in the past",
+      "locator": "p. 1098",
+      "sha256": "99b4bda5534726951170abc0b8f45615a8b1e30942455436ce758910b80258e2",
+      "source": "Harrison 22e"
+    },
+    "question/pq-d1c1f4e1db87c27e/opening@33ac4bc0ae047af050c7e405da37c3213ab9f2dd34957516abdfb50a29707a95": {
+      "firstSix": "Recently multiple studies have consistently impli",
+      "locator": "p. 1098",
+      "sha256": "1d74f9cf24787d420b6af0a63a65b59160c13f3b2480494eeeff45e9160d366d",
+      "source": "Harrison 22e"
+    },
+    "question/pq-d1c1f4e1db87c27e/option/4@39bd4552d89e6f33783bbf43b0603ad6bf386aca10ef7b508d0e0adc2f43e53f": {
+      "firstSix": "Fewer studies than in the past",
+      "locator": "p. 1098",
+      "sha256": "99b4bda5534726951170abc0b8f45615a8b1e30942455436ce758910b80258e2",
+      "source": "Harrison 22e"
+    },
+    "question/pq-d1c1f4e1db87c27e/option/4@9ae17aebdab788dfdee102635f9faff26334aaf3e0bd659b9b0cecea7aac2629": {
+      "firstSix": "Fewer studies than in the past",
+      "locator": "p. 1098",
+      "sha256": "99b4bda5534726951170abc0b8f45615a8b1e30942455436ce758910b80258e2",
+      "source": "Harrison 22e"
+    },
+    "question/pq-f4482513e87446de/trap@c1b89803e44bf32a07831b082d8b0cda989e583772eacb3d50b2b5ff310eebb9": {
+      "firstSix": "Herpetic lesions in the genital area",
+      "locator": "p. 1133",
+      "sha256": "f1588d76473a4d8939a18ecf64d510d59836c8b2614c0058ecfc9dd3ee4c1dd7",
+      "source": "Harrison 22e"
+    },
+    "question/pq-f8d4663afac18ade/option/4@376cc1a2bd441b6d96dbac8293a29048d3c6e0acd3ed788c1bbd78af44eb049a": {
+      "firstSix": "The Infectious Diseases Society of America",
+      "locator": "p. 580",
+      "sha256": "6095c158453a97404334ec310832f4a6538641082227787630173365c8c08943",
+      "source": "Harrison 22e"
+    },
+    "question/pq-faf42fdd04b9871a/opening@68528ff6f2038de418c7bef09b57b1d4b5cde01a54218c13ab922a46a1961616": {
+      "firstSix": "Invasive electrophysiologic studies are indicated in",
+      "locator": "p. 161",
+      "sha256": "332fa784f1e5fcc0165bb959e1877973ee3074dea4b42a1f28e03a9a9ee98813",
+      "source": "Harrison 22e"
+    },
+    "question/pq-faf42fdd04b9871a/option/3@a9bb34866822a7ea331a78f82a01c6796e3cdd8763b18ec3fffb8e80ef46e423": {
+      "firstSix": "Invasive electrophysiologic studies are indicated in",
+      "locator": "p. 161",
+      "sha256": "332fa784f1e5fcc0165bb959e1877973ee3074dea4b42a1f28e03a9a9ee98813",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -21587,6 +21791,82 @@
     "flashcard/ch99-small-prandial-doses": {
       "issue": "r2-fc#23",
       "change": "ae13f6dd82ffae4b2e8941b1588c77011276037fe85a35fb2183da88f5f7fb5f"
+    },
+    "question/pq-0e363d9d637d0d73": {
+      "issue": "r2-hr#2",
+      "change": "af2fa32c47c8be1118a99cf12bed04387df53e69b0c48d201ffd85de57cc36c5"
+    },
+    "question/pq-15b983129bede0b9": {
+      "issue": "r2-hr#11",
+      "change": "ed8864300aaf3b15493389e2ddc5ea9e715dfca4444724583cfd8fedbb95d059"
+    },
+    "question/pq-23759d81c9f297a2": {
+      "issue": "r2-hr#6",
+      "change": "3a45fee5b2cb85cd7f906c2a532f894631c98c72f53b171f40dcca4a2eef960c"
+    },
+    "question/pq-320e9ea519d460fe": {
+      "issue": "r2-hr#7",
+      "change": "4d13e140d7f1124f272333ef40fbf46151acb9388a5bfed5d84a703988b6e5d9"
+    },
+    "question/pq-479fc214cd27fb80": {
+      "issue": "r2-hr#9",
+      "change": "e2372775cda19fa2bfaea5736636c0aefc69b1da3cf3255829e81d56d006f2e6"
+    },
+    "question/pq-566997d2c02709ba": {
+      "issue": "r2-hr#4",
+      "change": "3db0c04eb9357fa7c919a51edcfdae3eb4848c871dbc4a8e005daa7c0aecb36d"
+    },
+    "question/pq-5e2da7ad1108bd73": {
+      "issue": "r2-hr#12",
+      "change": "d26b3a1f8fe266d5c5bfe300a4ddfd948d69ca84a5f543e2948cce9b7b581f4a"
+    },
+    "question/pq-6951990e50b5c772": {
+      "issue": "r2-hr#1",
+      "change": "d70deb49dc2e332f972a4c3f6079950d47d2547f917e1d843c3070f14678bf37"
+    },
+    "question/pq-6d7159982027fa45": {
+      "issue": "r2-hr#8",
+      "change": "a6f0f3275a9a7cb67cae38ad424b2a40b15fb1fed81f58b6ee0ea3ac298c978a"
+    },
+    "question/pq-81a2a3990aada93f": {
+      "issue": "r2-hr#15",
+      "change": "73df3440ff0ad965e9677ba14b380b47b0e8a6ff40dff3bfddbcdebe25ac91fb"
+    },
+    "question/pq-88a1db7643ee42ab": {
+      "issue": "r2-hr#0",
+      "change": "c87246271045e0eab4ef757d02dd754b1777da54f96a61c268965adc7dddf96d"
+    },
+    "question/pq-9a60010a20386af1": {
+      "issue": "r2-hr#10",
+      "change": "2591bf15660b82889b50d6bf86834ebac58b149f72195ba68c84f32cce4e56f2"
+    },
+    "question/pq-cfae4d2ecc264566": {
+      "issue": "r2-hr#16",
+      "change": "99ae5581c0e12004a132f5be786de380c9521f5c168a4fb9b7ce74f42697ec1d"
+    },
+    "question/pq-d1c1f4e1db87c27e": {
+      "issue": "r2-hr#14",
+      "change": "129f3f312ab3d3f4621f807932f3451db8cf4a1a145a560d03494077a4a8ddb2"
+    },
+    "question/pq-f3b22c5b527cc9ee": {
+      "issue": "r2-hr#13",
+      "change": "d1b8797b7c0f7ae741cbd0eeac4999a4dde50daf827fa992f04c2e64914e7846"
+    },
+    "question/pq-f4482513e87446de": {
+      "issue": "r2-hr#17",
+      "change": "09bdcf94bb2b05b816bb08e5241fc0b8f0a23d7a56ed12b4158b7bb2753c1895"
+    },
+    "question/pq-f44b87f6e60284aa": {
+      "issue": "r2-hr#3",
+      "change": "7e4de51c54b903e78eae03cf20d71110211ae98e6dd4cc06829c383a616c41ce"
+    },
+    "question/pq-f8d4663afac18ade": {
+      "issue": "r2-hr#18",
+      "change": "acf5908123819c32a6d91cefcaee42722c57228c2093a1029c5ac100ea8779f1"
+    },
+    "question/pq-faf42fdd04b9871a": {
+      "issue": "r2-hr#5",
+      "change": "3264f35746fe63d7516cdb64b4eb5d89d456c316bb755617149f6b681f25bd60"
     }
   }
 }
