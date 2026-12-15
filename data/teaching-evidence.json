@@ -42,23 +42,11 @@
       "firstSix": "As RA has been linked to",
       "sha256": "04b99090dad6545964591dfb4f71e2057406fc27273f43c0701bc7821ae9ac35"
     },
-    "question/mcq-10163f2b99f5abe875d7d917/option/2@8fc5b69da6c519f1cbd646159a867fa1108d7793372e4576c2ac6a214b8b404b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 388",
-      "firstSix": "The American Society of Regional Anesthesia",
-      "sha256": "2b5745fe0c240afaae44641cc68551a6d4fade5e81a5ca332d458980d1f54e2d"
-    },
     "question/mcq-10163f2b99f5abe875d7d917/option/2@c2d8215bfe9036ee2ec3ea3d4d66c3e6ee688b9703be114910838e36298bb30d": {
       "source": "Hazzard 8e",
       "locator": "p. 384",
       "firstSix": "When either general or neuraxial anesthesia",
       "sha256": "b6af06bc4355ddad3e4c539d0f944f56d33d96429822fb29d6d7079ce1780ecb"
-    },
-    "question/mcq-10163f2b99f5abe875d7d917/option/3@90c023fbcde274891ac201175f0abafc02d7deed81f8b39d29baa0d5365c2b6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 385",
-      "firstSix": "Maintenance anesthesia is commonly provided with",
-      "sha256": "13fa0e69e67b2a2f62e6df3b081c9467f2b38f9b7dd1b674a04555a9653fa60b"
     },
     "question/mcq-10163f2b99f5abe875d7d917/option/3@fb936cd3c60dde6feeecd87efcf2d7f8ec7b0722d0cae417d71cc3deeffb6872": {
       "source": "Hazzard 8e",
@@ -102,12 +90,6 @@
       "firstSix": "The median age of onset is",
       "sha256": "f5eb1f62de93d51d5d4846216eff1a989286bade96fb72421b10ce0bcd7be992"
     },
-    "question/mcq-14a74b272deb47e84ad4ed44/key-note@a02255f38cad575cc2e9e92a67977adfad79cae49c0e663a1fa716baf9fc6816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 995",
-      "firstSix": "The prevalence of postconcussive syndrome following",
-      "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d"
-    },
     "question/mcq-14a74b272deb47e84ad4ed44/option/1@66fcfa48a7e9ddaaaac7e22e44bc9441a8ba14a9d1d297e973fb27c39f5595ac": {
       "source": "Hazzard 8e",
       "locator": "p. 995",
@@ -125,12 +107,6 @@
       "locator": "p. 929",
       "firstSix": "Venlafaxine IR 37.5 25 50 225",
       "sha256": "0a63a90a8691c696a2c0be982f61586aee64cacd9c18696c3f3d8d6855a08331"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/1@9ddc0bce6ac7171813e527808e6bd6b36841135580fa7eb13f17b40f4df3418d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3604",
-      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
-      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c"
     },
     "question/mcq-17e66840ae11bd49e4b668cf/option/2@082396c6b8521f3e3bd0c14dccc5a684db77e9d577a3eaa8d3c34eb8f3d80d19": {
       "source": "Hazzard 8e",
@@ -354,12 +330,6 @@
       "firstSix": "Enteral nutrition Constipation is a recognized",
       "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
     },
-    "question/mcq-57e9758f76f4b86d937420c0/opening@3df3ff3add90330ad52c471619818c0864bcdaf5dfc77bdf0890723272177635": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "Enteral nutrition Constipation is a recognized",
-      "sha256": "1ff1a6af2e72877dc02a4fbf089814637cf1a52cf81bc88f037aa7139a382af3"
-    },
     "question/mcq-57e9758f76f4b86d937420c0/opening@567ac6d60b78df1f06554d75913e666454f31fefa3df6cfd7f6baea722a42592": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -432,12 +402,6 @@
       "firstSix": "Antidepressants selected Mirtazipine SNRIs SSRIs TCAs",
       "sha256": "48a814e2be17f0dc9dd587a68d049b6ee1d4fac856978ada03e502ba4e3d9e84"
     },
-    "question/mcq-63bf3798074f1dec36283b45/option/1@e90bb57e1faef87c7ec1efd5fb0770ca9c73a685a02b54912b2be6b86e89ba75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "Mirtazapine 7.5 30 45 Dry mouth",
-      "sha256": "30946aee750f03033f2c5f89323a133d26d60d0d32f9bcd1c78531f7d21fcefb"
-    },
     "question/mcq-65f1b2348078e99a77093d23/opening@68943e92d1273e7a59c0c2465055a42b70e688eec0daba8b931630cb3259e528": {
       "source": "Hazzard 8e",
       "locator": "p. 1180",
@@ -485,12 +449,6 @@
       "locator": "p. 1391",
       "firstSix": "Corticosteroids are a useful adjunct to",
       "sha256": "032b131b20ed19f8a039af6cc43c80254ca8106c6e1d80f4c02dc66b61115cf6"
-    },
-    "question/mcq-7b26cdc007e22b5187d35b3b/option/3@05dffcfc42488ec242ec9404f4eb795d249eb2d2c7814d0eb8bb0c41ad206c82": {
-      "source": "Hazzard 8e",
-      "locator": "p. 422",
-      "firstSix": "A weight loss of 5 or",
-      "sha256": "4833dcfc0cb92030375c406be3935a945143b8db96e7710662edc2921af73809"
     },
     "question/mcq-7b26cdc007e22b5187d35b3b/option/3@dd07a9c739fd6943832812e3910e38a5a88c16de67057b7be5e449a41acbb495": {
       "source": "Hazzard 8e",
@@ -696,12 +654,6 @@
       "firstSix": "Therefore in a right hemisphere middle",
       "sha256": "9d1d80ecf8a95f9294e8975babe25fc57f08b9b9fb7d4f9996572ea75194045c"
     },
-    "question/mcq-db9b505b636e803c1bb580ce/opening@0ea9bb3d7e49844d50b5d0384031d95ea4071151bfe07cdbfc8323b07aeed114": {
-      "source": "Hazzard 8e",
-      "locator": "p. 489",
-      "firstSix": "Men develop ARHL earlier than women",
-      "sha256": "a3bf2e05a36a2a2380470a60913a44df11ee8a1a43a873432eca7e125045cf46"
-    },
     "question/mcq-db9b505b636e803c1bb580ce/opening@22b8298782ab313569d1f1ee848c4441be132b64019b711b34b113c4dcf97a72": {
       "source": "Hazzard 8e",
       "locator": "p. 489",
@@ -773,12 +725,6 @@
       "locator": "p. 1442",
       "firstSix": "Overall improvements in surgical technique and",
       "sha256": "f12bc1c5fefa6d60df06b09970d0a7342963ee6412da42ba9eb27f1b75986449"
-    },
-    "question/mcq-f9ddad4ce7003ed68fcf7bd8/option/2@102bc1ca460ecfe6f36d5743700922bc8c15564aa3e02bbc57d27da940e70081": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1437",
-      "firstSix": "In randomized studies older adults are",
-      "sha256": "4d6c703e0cf7d2a63c648656ea16b294677011f2c3aa5c75b91d8ac900018e55"
     },
     "question/mcq-f9ddad4ce7003ed68fcf7bd8/trap@1e551dbe428dee5f0878fdef5cee3982fdefb948d1d855325a35339c5a75ee80": {
       "source": "Hazzard 8e",
@@ -1062,12 +1008,6 @@
       "firstSix": "Persons with a herniated disk typically",
       "sha256": "a5eaf09f99d1e2f8243cfee53a6e70bea7bf61c4cd7c690b143b7772af2b298b"
     },
-    "question/mcq-7593edb2a1e3694c0322514e/option/2@59848d4ad665f076ca5c20b63114b63d126ba19a1fd51f0197cf5af147d7ddf3": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "Symptoms of neurogenic claudication include back",
-      "sha256": "9d40635015a7e27be3d4040a6387a2c61a58a3fcecd8d5e9b78fd43efbd55f27"
-    },
     "question/mcq-7593edb2a1e3694c0322514e/option/2@905a23e3fd91e8b79f58de59dc72d0d7b205aa5444d34b78744f9e89b3ce19c3": {
       "source": "Harrison 22e",
       "locator": "p. 120",
@@ -1314,18 +1254,6 @@
       "firstSix": "Aminoglycosides and amphotericin B both cause",
       "sha256": "7ed3c1310800403d70ab2012d38c7b65b7460076a910f17023669ce812e2ab34"
     },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/opening@7a12b01e7af98cf6e25387afbbfe704a43a1c82375ba4fc37235575436bea6fc": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "Vancomycin may be associated with AKI",
-      "sha256": "66ee7e84dad97ac0d2a1567b5a51e6c4c6d6cba4e95a30d85e097920519d01f4"
-    },
-    "question/mcq-edb56cc276c9ff8b92f5efb3/trap@02c3894cb3fcc2d79ff89c56b15931187a25e7be260bb1b1e583fa67c0ab2c68": {
-      "source": "Harrison 22e",
-      "locator": "p. 2377",
-      "firstSix": "As with other forms of AKI",
-      "sha256": "1787b798227a8a5a6b3f0dde5f66a1f138a7ce4fe495f712f9eed7ef1f843aec"
-    },
     "question/mcq-f32d9fb1734647649c885c9b/key-note@3f556bad2d297ce317f07ebdd09312e4de3fefb619f49128556b50e4eb7cb523": {
       "source": "Harrison 22e",
       "locator": "p. 2254",
@@ -1452,23 +1380,11 @@
       "firstSix": "Laboratory blood tests of serum proteins",
       "sha256": "901a23e944f538f4c79de43388cd554b9fe26370ced7097e2fab3f583e040560"
     },
-    "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@33f41e9e95ad69d51c842ad09917df639a03153fe2760f53afdc92e4c154ca8f": {
-      "source": "guidelines/Dalhousie-CFS-Top-Tips-2020-EN-with-9-level-scale-v1.2.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "It's all about the baseline If",
-      "sha256": "19e158999a4a50ae93a61f392990abb415a983210bd5ea4a96abc99092f2ec0b"
-    },
     "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@640d433847ea21732c57944eebbf2c8afff2f66cc678ed43f543a684710612f4": {
       "source": "Hazzard 8e",
       "locator": "p. 621",
       "firstSix": "Rolfson et al Age Ageing 2006",
       "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@6d6a256aee18284a46ec8050efb8fd16572e1fd12a373b6717de1ab4e6a4fb03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 123",
-      "firstSix": "There are nine levels of functionality",
-      "sha256": "f10c5a83d60c806b6810a514763039266eea1937fc7780b5a13684cf1cf23109"
     },
     "question/mcq-06d89f211c3e755b5cfbf2ae/option/1@4299a4b1f3e67c51b86e79770170e28cb507e67c92f47ad67f356750435d182d": {
       "source": "Hazzard 8e",
@@ -3516,12 +3432,6 @@
       "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
       "sha256": "d9ffefa4817792919a0e7d2e01b58dd93ad6995cce5eeb208c0efad1cf831699"
     },
-    "question/mcq-1a600327d37cdbbd4ebcf0e4/option/0@3c501e194f1d14a3181d8a6426e5de62f9e2647be4e5c692711298cfee2fb20e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 867",
-      "firstSix": "Neuropsychological assessment Neuropsychological assessment of cognitive",
-      "sha256": "99b61ac7896bdbb071cf3efaf032ec356a91352d052f11e7d0734e72d81634fb"
-    },
     "question/mcq-228cc867c0ebfb1bbd219b20/option/0@3ec9cf6236b46b37c896d4547e07165cdae1fdda33d8bca5f33d74407c24df1e": {
       "source": "guidelines/PubMed-34059401-Devanand-2022-Lit-AD-lithium-agitation-abstract.txt",
       "locator": "section: RESULTS",
@@ -3774,12 +3684,6 @@
       "firstSix": "However these side effects are quite",
       "sha256": "6ee96ca201bf96b40c0c726e9266109d641ee24f827bcedea5637a86539f1a14"
     },
-    "question/mcq-4f5d5e1faeb9ad4a1e952c6c/option/3@dc4b87c1702bd22b5b74419609ea152f1cc787af28d5456c8181bb89624944d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 789",
-      "firstSix": "Benefits may be short-lived however and",
-      "sha256": "5262db54498bfb877ae3011e5a646345093badc40e9b6e9452e1bcc4beb996d4"
-    },
     "question/mcq-4f5d5e1faeb9ad4a1e952c6c/option/3@f62838f6328a751bf00d0fd5363fe53731f440fd6684e12273417d01f83ff8fb": {
       "source": "Hazzard 8e",
       "locator": "p. 788",
@@ -3966,12 +3870,6 @@
       "firstSix": "AChEIs have not been shown to",
       "sha256": "3e55c08f04c9300592da150b579b310f8e7ed99c576b2ab58168b1460124e0f5"
     },
-    "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@8b834e6a90bb3bdd35582f88268b2252db5a1426585fcd765242aae875dba01d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Contraindicated in those with renal impairment",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
-    },
     "question/mcq-804f87a8a5d6935aa84f7f8f/key-note@bfb2764fd1ba8da4311808fe579aaba13744ff1ca4bcf5de5155affecaceb1c7": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 6",
@@ -4031,12 +3929,6 @@
       "locator": "p. 888",
       "firstSix": "TABLE 58-5 DELIRIUM RISK FACTORS AND",
       "sha256": "6b22893bea28739139ad4a9c40a396532f91ba14eb9935787b4754fc42c8e369"
-    },
-    "question/mcq-89aeb9862614a5d1971d95fa/opening@28f08c321fb368a151b98222c34a5c27a88a50adc8f83fd555a636e3298d0197": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "This protocol was demonstrated to be",
-      "sha256": "77ce828a5322a8215e36132c4e675ff31a5cda2c81c1855d703d84261f7da3cd"
     },
     "question/mcq-89aeb9862614a5d1971d95fa/option/0@272b7f9f946679bf73da004fe26e5dd302abb46034a1a5a39f65c9a0419afa9d": {
       "source": "Hazzard 8e",
@@ -4505,18 +4397,6 @@
       "locator": "p. 787",
       "firstSix": "The FDA has reduced the maximum",
       "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95"
-    },
-    "question/mcq-c5a00bbe977c93453b987289/key-note@d06967280005340bceb372f68c7f4885323ff41d841db444eb64154694166863": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1062",
-      "firstSix": "The maximum total daily dose of",
-      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
-      "conversions": [
-        {
-          "from": "4000 mg",
-          "to": "4 g"
-        }
-      ]
     },
     "question/mcq-c89cbd99f0f30325b1a3514f/option/2@0f4ad414e67b9b4edbaeb18c2e2635246043c723bc92ac9830680a5ee67ca534": {
       "source": "Hazzard 8e",
