@@ -516970,7 +516970,7 @@
     "kind": "practice",
     "q": "A thoracic radiologist reviews high-resolution scans of four asymptomatic adults aged 68 to 83 with normal lung function, no familial risk and no specific pattern of lung disease. The percentages describe the most involved lung zone. Which finding qualifies for follow-up as an interstitial lung abnormality?",
     "o": [
-      "Bilateral reticulation at 4% plus 3% isolated cysts",
+      "Bilateral reticulation at 4% plus 0.5% isolated cysts",
       "Bilateral reticulation at 5% persisting prone",
       "Unilateral reticulation at 9% persisting prone",
       "Bilateral dependent haze at 8% clearing prone"
@@ -516980,7 +516980,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Bilateral reticulation that persists when prone qualifies once it occupies at least 5% of a lung zone. The threshold uses a zone rather than the whole lung.**\n\n**A. Bilateral reticulation at 4% plus 3% isolated cysts.** Isolated nonemphysematous cysts cannot be added to the qualifying extent, leaving reticulation below 5%.\n**B. Bilateral reticulation at 5% persisting prone.** Persistence when prone excludes a purely dependent change, and exactly 5% meets the zonal threshold.\n**C. Unilateral reticulation at 9% persisting prone.** Even at 9%, this lacks bilateral involvement in a person without a high-risk family history.\n**D. Bilateral dependent haze at 8% clearing prone.** Disappearance with repositioning favors dependent atelectasis despite the extent on the initial scan.\n\nTrap: Adding the isolated cysts to the reticulation gives an apparent 7%, but the cysts do not count toward the zonal threshold.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2.",
+    "explanation": "**Bilateral reticulation that persists when prone qualifies once it occupies at least 5% of a lung zone. The threshold uses a zone rather than the whole lung.**\n\n**A. Bilateral reticulation at 4% plus 0.5% isolated cysts.** Nonemphysematous cysts do not count toward the 5% threshold. Even including them would leave the combined extent at 4.5%.\n**B. Bilateral reticulation at 5% persisting prone.** Persistence when prone excludes a purely dependent change, and exactly 5% meets the zonal threshold.\n**C. Unilateral reticulation at 9% persisting prone.** Even at 9%, this lacks bilateral involvement in a person without a high-risk family history.\n**D. Bilateral dependent haze at 8% clearing prone.** Disappearance with repositioning favors dependent atelectasis despite the extent on the initial scan.\n\nTrap: The 4% reticulation plus isolated cysts falls short even before excluding the cysts from the estimate.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2.",
     "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2",
     "images": [],
     "topic": 86,
@@ -516998,7 +516998,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bilateral reticulation at 4% plus 3% isolated cysts.** Isolated nonemphysematous cysts cannot be added to the qualifying extent, leaving reticulation below 5%."
+          "body": ". Bilateral reticulation at 4% plus 0.5% isolated cysts.** Nonemphysematous cysts do not count toward the 5% threshold. Even including them would leave the combined extent at 4.5%."
         }
       ],
       [
@@ -517048,7 +517048,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding the isolated cysts to the reticulation gives an apparent 7%, but the cysts do not count toward the zonal threshold.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2."
+        "text": "\nTrap: The 4% reticulation plus isolated cysts falls short even before excluding the cysts from the estimate.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Podolanczuk et al., Am J Respir Crit Care Med 2025, PMC12264694, Tables 1 and 2."
       }
     ]
   },
@@ -518024,20 +518024,20 @@
     "id": "mcq-780d7e4c73eba425ef38a1cb",
     "sourceIndex": 7377,
     "kind": "practice",
-    "q": "A 69-year-old man asks how directly the randomized nintedanib evidence in systemic sclerosis applies to him. Raynaud symptoms started 11 years ago and skin thickening 6 years ago was the first other manifestation. His scan 10 months ago showed 10% lung fibrosis. Forced vital capacity is 41% of predicted and diffusion capacity is 29%. Which feature places him outside the population studied?",
+    "q": "A 72-year-old woman with rheumatoid arthritis has increasing breathlessness and persistent synovitis of both hands. High-resolution tomography shows an organizing pneumonia pattern with little established fibrosis. Infection has been excluded. She is stable at rest and the multidisciplinary team considers the lung disease inflammatory and slowly evolving. Which initial steroid-sparing agent best addresses both active sites in the absence of contraindications?",
     "o": [
-      "Spirometric volume result",
-      "Visible parenchymal burden",
-      "Gas transfer measurement",
-      "Duration of systemic illness"
+      "Abatacept",
+      "Azathioprine",
+      "Rituximab",
+      "Mycophenolate"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The diffusion threshold was 30% of predicted. The disease clock starts with the first manifestation other than Raynaud symptoms, so he remains within the duration limit.**\n\n**A. Spirometric volume result.** The forced vital capacity floor was 40% of predicted and his measurement is 41%.\n**B. Visible parenchymal burden.** A scan within 12 months showing at least 10% fibrosis qualified, including a value exactly at 10%.\n**C. Gas transfer measurement.** His value of 29% falls below the lower boundary of the 30% to 89% diffusion range.\n**D. Duration of systemic illness.** The interval since his first non-Raynaud manifestation is 6 years, within the requirement of less than 7 years.\n\nTrap: The apparent duration of systemic illness is 11 years, but the relevant interval of 6 years still falls below 7.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease",
+    "explanation": "**Active arthritis changes the choice of immunosuppression for inflammatory rheumatoid lung disease. Rituximab can address the synovitis and the interstitial process together.**\n\n**A. Abatacept.** This is an alternative when rituximab is contraindicated or lung disease progresses despite optimized immunosuppression.\n**B. Azathioprine.** Its proposed role is an alternative when joint disease is controlled and mycophenolate cannot be used.\n**C. Rituximab.** A predominantly inflammatory lung pattern with ongoing synovitis favors a drug recommended for both manifestations.\n**D. Mycophenolate.** This lung-directed option is favored when the arthritis is otherwise controlled, whereas her hands remain inflamed.\n\nTrap: Mycophenolate is a plausible initial drug for inflammatory lung involvement, but persistent synovitis changes the preferred choice.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and recommendations for predominantly inflammatory rheumatoid arthritis-associated interstitial lung disease.",
+    "ref": "Hazzard 8e, Ch. 80, pp. 1231, 1232 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and recommendations for predominantly inflammatory rheumatoid arthritis-associated interstitial lung disease",
     "images": [],
     "topic": 86,
     "law": false,
@@ -518045,8 +518045,8 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Ofev prescribing information",
-      "locator": "Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease",
+      "source": "Hazzard 8e and Rodziewicz et al.",
+      "locator": "Ch. 80, pp. 1231, 1232 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and recommendations for predominantly inflammatory rheumatoid arthritis-associated interstitial lung disease",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -518054,34 +518054,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Spirometric volume result.** The forced vital capacity floor was 40% of predicted and his measurement is 41%."
+          "body": ". Abatacept.** This is an alternative when rituximab is contraindicated or lung disease progresses despite optimized immunosuppression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Visible parenchymal burden.** A scan within 12 months showing at least 10% fibrosis qualified, including a value exactly at 10%."
+          "body": ". Azathioprine.** Its proposed role is an alternative when joint disease is controlled and mycophenolate cannot be used."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Gas transfer measurement.** His value of 29% falls below the lower boundary of the 30% to 89% diffusion range."
+          "body": ". Rituximab.** A predominantly inflammatory lung pattern with ongoing synovitis favors a drug recommended for both manifestations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Duration of systemic illness.** The interval since his first non-Raynaud manifestation is 6 years, within the requirement of less than 7 years."
+          "body": ". Mycophenolate.** This lung-directed option is favored when the arthritis is otherwise controlled, whereas her hands remain inflamed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The diffusion threshold was 30% of predicted. The disease clock starts with the first manifestation other than Raynaud symptoms, so he remains within the duration limit.**\n"
+        "text": "**Active arthritis changes the choice of immunosuppression for inflammatory rheumatoid lung disease. Rituximab can address the synovitis and the interstitial process together.**\n"
       },
       {
         "options": [
@@ -518104,7 +518104,7 @@
         ]
       },
       {
-        "text": "\nTrap: The apparent duration of systemic illness is 11 years, but the relevant interval of 6 years still falls below 7.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Ofev prescribing information, November 2025, section 14.3, systemic sclerosis-associated interstitial lung disease."
+        "text": "\nTrap: Mycophenolate is a plausible initial drug for inflammatory lung involvement, but persistent synovitis changes the preferred choice.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231, 1232 and Rodziewicz et al., Rheumatology 2026, PMC13773556, Table 1 and recommendations for predominantly inflammatory rheumatoid arthritis-associated interstitial lung disease."
       }
     ]
   },
@@ -518552,20 +518552,20 @@
     "id": "mcq-4582b05c2ea274a2e53ed846",
     "sourceIndex": 7383,
     "kind": "practice",
-    "q": "A pulmonary clinic reviews four patients aged 72 to 80 with idiopathic pulmonary fibrosis and persistent intolerance of nerandomilast 18 mg twice daily. Each wants a dose reduction while keeping the listed background therapy. There are no other interacting medications. Estimated filtration rates are in mL/min/1.73 m². Which profile permits a trial of 9 mg twice daily?",
+    "q": "A 76-year-old man with idiopathic pulmonary fibrosis has documented acid reflux. Standard acid suppression has relieved his retrosternal burning and regurgitation but cough persists and lung volumes continue to decline despite antifibrotic treatment. His daughter asks whether this means the reflux treatment has failed and should be intensified. Which approach best separates the treatment goals?",
     "o": [
-      "Pirfenidone and filtration of 29",
-      "Nintedanib and filtration of 16",
-      "Nintedanib and filtration of 14",
-      "Pirfenidone and filtration of 61"
+      "Stop acid suppression for falling lung volumes",
+      "Maintain acid suppression for heartburn",
+      "Arrange fundoplication to prevent flares",
+      "Increase acid suppression to slow scarring"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A filtration rate of 16 permits treatment without renal adjustment. With nintedanib in the background, intolerance allows reduction to 9 mg twice daily.**\n\n**A. Pirfenidone and filtration of 29.** The filtration rate of 29 exceeds the lower boundary of 15. With pirfenidone, the recommended dose remains 18 mg twice daily.\n**B. Nintedanib and filtration of 16.** A rate of 16 remains above the lower boundary of 15. With nintedanib, intolerance permits reduction to 9 mg twice daily.\n**C. Nintedanib and filtration of 14.** The rate of 14 is below 15, where nerandomilast use is discouraged even at a lower dose.\n**D. Pirfenidone and filtration of 61.** Pirfenidone lowers nerandomilast exposure and efficacy was not observed with 9 mg twice daily in this combination.\n\nTrap: Pirfenidone with filtration of 61 appears reassuring on renal grounds, but the drug combination precludes the proposed reduction.\n\nKey note: Hazzard lists nintedanib and pirfenidone as the principal antifibrotics. The newer prescribing information also describes nerandomilast for idiopathic pulmonary fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1",
+    "explanation": "**Reflux symptoms have responded. Neither increasing acid suppression nor antireflux surgery is recommended solely to improve pulmonary outcomes in idiopathic fibrosis.**\n\n**A. Stop acid suppression for falling lung volumes.** Declining lung function does not negate the observed relief of reflux symptoms, which is a separate treatment goal.\n**B. Maintain acid suppression for heartburn.** Relief of heartburn and regurgitation supports a gastrointestinal indication even when respiratory symptoms persist.\n**C. Arrange fundoplication to prevent flares.** Surgery is not recommended to improve respiratory outcomes and reflux treatment has not shown prevention of exacerbations.\n**D. Increase acid suppression to slow scarring.** Documented reflux does not establish a pulmonary benefit from escalating acid suppression.\n\nTrap: Increasing acid suppression to slow scarring confuses control of symptomatic reflux with a demonstrated effect on fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, antacid medication and antireflux surgery recommendations and Choi et al., Tuberc Respir Dis 2026, PMC13646841, Gastroesophageal reflux and Acute Exacerbation.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, antacid medication and antireflux surgery recommendations and Choi et al., Tuberc Respir Dis 2026, PMC13646841, Gastroesophageal reflux and Acute Exacerbation",
     "images": [],
     "topic": 86,
     "law": false,
@@ -518573,8 +518573,8 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Jascayd prescribing information",
-      "locator": "Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1",
+      "source": "Hazzard 8e and Raghu et al.",
+      "locator": "Ch. 80, p. 1231 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, antacid medication and antireflux surgery recommendations and Choi et al., Tuberc Respir Dis 2026, PMC13646841, Gastroesophageal reflux and Acute Exacerbation",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -518582,34 +518582,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Pirfenidone and filtration of 29.** The filtration rate of 29 exceeds the lower boundary of 15. With pirfenidone, the recommended dose remains 18 mg twice daily."
+          "body": ". Stop acid suppression for falling lung volumes.** Declining lung function does not negate the observed relief of reflux symptoms, which is a separate treatment goal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nintedanib and filtration of 16.** A rate of 16 remains above the lower boundary of 15. With nintedanib, intolerance permits reduction to 9 mg twice daily."
+          "body": ". Maintain acid suppression for heartburn.** Relief of heartburn and regurgitation supports a gastrointestinal indication even when respiratory symptoms persist."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nintedanib and filtration of 14.** The rate of 14 is below 15, where nerandomilast use is discouraged even at a lower dose."
+          "body": ". Arrange fundoplication to prevent flares.** Surgery is not recommended to improve respiratory outcomes and reflux treatment has not shown prevention of exacerbations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pirfenidone and filtration of 61.** Pirfenidone lowers nerandomilast exposure and efficacy was not observed with 9 mg twice daily in this combination."
+          "body": ". Increase acid suppression to slow scarring.** Documented reflux does not establish a pulmonary benefit from escalating acid suppression."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A filtration rate of 16 permits treatment without renal adjustment. With nintedanib in the background, intolerance allows reduction to 9 mg twice daily.**\n"
+        "text": "**Reflux symptoms have responded. Neither increasing acid suppression nor antireflux surgery is recommended solely to improve pulmonary outcomes in idiopathic fibrosis.**\n"
       },
       {
         "options": [
@@ -518632,7 +518632,7 @@
         ]
       },
       {
-        "text": "\nTrap: Pirfenidone with filtration of 61 appears reassuring on renal grounds, but the drug combination precludes the proposed reduction.\n\nKey note: Hazzard lists nintedanib and pirfenidone as the principal antifibrotics. The newer prescribing information also describes nerandomilast for idiopathic pulmonary fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, sections 2.1, 7.1, 8.6 and 14.1."
+        "text": "\nTrap: Increasing acid suppression to slow scarring confuses control of symptomatic reflux with a demonstrated effect on fibrosis.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Raghu et al., Am J Respir Crit Care Med 2022, PMC9851481, antacid medication and antireflux surgery recommendations and Choi et al., Tuberc Respir Dis 2026, PMC13646841, Gastroesophageal reflux and Acute Exacerbation."
       }
     ]
   },
@@ -518640,20 +518640,20 @@
     "id": "mcq-1668e79b464e07969a73ba7b",
     "sourceIndex": 7384,
     "kind": "practice",
-    "q": "A 75-year-old man with idiopathic pulmonary fibrosis has taken an unchanged nintedanib dose for 16 weeks. His forced vital capacity is 49% of predicted and hemoglobin-corrected diffusion capacity is 28%. He meets the other eligibility criteria and asks about adding nerandomilast 18 mg twice daily. He considers an average preservation of at least 60 mL of forced vital capacity at 52 weeks worthwhile even without fewer acute respiratory events. Which conclusion best fits the enrollment criteria and the adjusted point estimates from both analyses of the phase 3 comparison?",
+    "q": "A 79-year-old man with stable idiopathic pulmonary fibrosis wants to walk to the neighborhood shops again. He has intact cognition and manages video calls well. Saturation is 95% at rest but falls to 84% during a six-minute walk. He requires oxygen while training, has impaired balance and lives alone. He can travel to a rehabilitation center. Which initial arrangement best fits his functional and respiratory risks?",
     "o": [
-      "Eligible profile with benefit above his target",
-      "Eligible profile with benefit below his target",
-      "Too little time at a stable background dose",
-      "Outside the range for baseline gas transfer"
+      "Supervised training with oxygen available",
+      "Home walking with oxygen and weekly calls",
+      "Defer training until resting hypoxemia develops",
+      "Video training at home after remote intake"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Both lung measurements and the duration of background therapy meet entry criteria. At 18 mg, both estimates of preserved volume exceed his 60 mL target.**\n\n**A. Eligible profile with benefit above his target.** One analysis estimated 68.8 mL of benefit, with a 95% confidence interval of 30.3 to 107.4 mL. The mortality-adjusted comparison estimated 64 mL, with a 95% interval of 25 to 102 mL.\n**B. Eligible profile with benefit below his target.** The 9 mg dose gave a difference of 44.9 mL in one analysis. The parallel estimate of 48 mL also concerns the lower dose.\n**C. Too little time at a stable background dose.** Unchanged treatment for at least 12 weeks was required and his dose has been stable for 16 weeks.\n**D. Outside the range for baseline gas transfer.** The corrected diffusion floor was 25% and forced vital capacity had to reach 45%, both below his measurements.\n\nTrap: The estimates below his target come from the lower dose. At 18 mg the composite of exacerbation, respiratory admission or death showed no significant benefit, with a hazard ratio of 1.17.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results.",
-    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results",
+    "explanation": "**Marked exertional desaturation warrants training where supplemental oxygen can be given. Poor balance and limited home support favor supervised rehabilitation at a center.**\n\n**A. Supervised training with oxygen available.** His 84% nadir meets the severe exertional threshold of 88% or lower. The center can provide oxygen and closely supervised exercise.\n**B. Home walking with oxygen and weekly calls.** Oxygen addresses desaturation but intermittent calls leave his balance and monitoring needs unmet while alone.\n**C. Defer training until resting hypoxemia develops.** Pulmonary rehabilitation improves exercise capacity in interstitial disease and does not require hypoxemia at rest.\n**D. Video training at home after remote intake.** Remote programs can improve access but should include a comprehensive in-person assessment before training begins.\n\nTrap: Home walking with oxygen addresses one barrier, but his balance impairment and lack of supervision continue during the exercise itself.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Question 5 and Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease, Am J Respir Crit Care Med 2023, PMC10449064, Questions 3 and 5.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Question 5 and Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease, Am J Respir Crit Care Med 2023, PMC10449064, Questions 3 and 5",
     "images": [],
     "topic": 86,
     "law": false,
@@ -518661,8 +518661,8 @@
     "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and Jascayd prescribing information",
-      "locator": "Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results",
+      "source": "Hazzard 8e and Jacobs et al.",
+      "locator": "Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Question 5 and Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease, Am J Respir Crit Care Med 2023, PMC10449064, Questions 3 and 5",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -518670,34 +518670,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Eligible profile with benefit above his target.** One analysis estimated 68.8 mL of benefit, with a 95% confidence interval of 30.3 to 107.4 mL. The mortality-adjusted comparison estimated 64 mL, with a 95% interval of 25 to 102 mL."
+          "body": ". Supervised training with oxygen available.** His 84% nadir meets the severe exertional threshold of 88% or lower. The center can provide oxygen and closely supervised exercise."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Eligible profile with benefit below his target.** The 9 mg dose gave a difference of 44.9 mL in one analysis. The parallel estimate of 48 mL also concerns the lower dose."
+          "body": ". Home walking with oxygen and weekly calls.** Oxygen addresses desaturation but intermittent calls leave his balance and monitoring needs unmet while alone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Too little time at a stable background dose.** Unchanged treatment for at least 12 weeks was required and his dose has been stable for 16 weeks."
+          "body": ". Defer training until resting hypoxemia develops.** Pulmonary rehabilitation improves exercise capacity in interstitial disease and does not require hypoxemia at rest."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Outside the range for baseline gas transfer.** The corrected diffusion floor was 25% and forced vital capacity had to reach 45%, both below his measurements."
+          "body": ". Video training at home after remote intake.** Remote programs can improve access but should include a comprehensive in-person assessment before training begins."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both lung measurements and the duration of background therapy meet entry criteria. At 18 mg, both estimates of preserved volume exceed his 60 mL target.**\n"
+        "text": "**Marked exertional desaturation warrants training where supplemental oxygen can be given. Poor balance and limited home support favor supervised rehabilitation at a center.**\n"
       },
       {
         "options": [
@@ -518720,7 +518720,7 @@
         ]
       },
       {
-        "text": "\nTrap: The estimates below his target come from the lower dose. At 18 mg the composite of exacerbation, respiratory admission or death showed no significant benefit, with a hazard ratio of 1.17.\n\nKey note: Hazzard describes nintedanib and pirfenidone. More recent trial evidence supports an additional option for slowing loss of lung volume.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jascayd prescribing information, August 2026, section 14.1, FIBRONEER-IPF and Richeldi et al., N Engl J Med 2025, PMID 40387033, Results."
+        "text": "\nTrap: Home walking with oxygen addresses one barrier, but his balance impairment and lack of supervision continue during the exercise itself.\n\nReference · Hazzard 8e, Ch. 80, p. 1231 and Jacobs et al., Am J Respir Crit Care Med 2020, PMC7667898, Question 5 and Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease, Am J Respir Crit Care Med 2023, PMC10449064, Questions 3 and 5."
       }
     ]
   },
@@ -519872,20 +519872,20 @@
     "id": "mcq-f1317eb8b3a57ddd6f5cb3a1",
     "sourceIndex": 7398,
     "kind": "practice",
-    "q": "A healthy 68-year-old candidate for living kidney donation has an acceptable measured filtration rate. The right kidney measures 10.6 cm and the left 11.6 cm. Their volumes are 141 and 153 mL, respectively. A radionuclide study attributes 44% of total function to the right side and 56% to the left. Both kidneys are surgically suitable. Which finding crosses the usual asymmetry threshold and favors the stated choice of kidney for donation?",
+    "q": "A 79-year-old woman with type 2 diabetes and chronic kidney disease started empagliflozin for kidney protection when her filtration rate was 24 mL/min/1.73 m². Four months later it is stable at 19 on repeated testing. Her urine albumin to creatinine ratio is 140 mg/g. She tolerates treatment well and remains on conservative medical therapy. A planned abdominal operation will require prolonged fasting. Which plan best distinguishes the long-term decision from the perioperative one?",
     "o": [
-      "The functional split favors right donation",
-      "The length difference favors right donation",
-      "The functional split favors left donation",
-      "The volume difference favors right donation"
+      "Pause for surgery and reassess for resumption",
+      "Continue uninterrupted until dialysis begins",
+      "Discontinue permanently because filtration fell",
+      "Defer restarting until albuminuria is 200 mg/g"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The 12 percentage point functional difference exceeds the usual 10-point criterion. Donating the right kidney would preserve the better functioning organ for the donor.**\n\n**A. The functional split favors right donation.** The right contribution is below 45% and the left exceeds 55%, favoring removal of the less functional kidney.\n**B. The length difference favors right donation.** The difference of 1.0 cm falls short of the usual size asymmetry criterion of more than 1.1 cm.\n**C. The functional split favors left donation.** The left contributes 56%, so choosing it would deprive the donor of the better functioning organ.\n**D. The volume difference favors right donation.** The 12 mL difference is below the illustrative threshold of more than 15 mL for volume asymmetry.\n\nTrap: The volume difference points in the same direction as the function study, but the 12 mL gap falls below 15 mL.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR.",
-    "ref": "Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR",
+    "explanation": "**Falling below 20 mL/min/1.73 m² after starting treatment does not by itself require withdrawal. Surgery and prolonged fasting justify a temporary interruption because of ketosis risk.**\n\n**A. Pause for surgery and reassess for resumption.** A rate of 19 permits continued therapy if tolerated before kidney replacement. The fasting period creates a separate temporary risk.\n**B. Continue uninterrupted until dialysis begins.** The long-term continuation rule does not remove the need to consider holding treatment during surgery and prolonged fasting.\n**C. Discontinue permanently because filtration fell.** The 20 mL/min/1.73 m² threshold concerns initiation and need not be maintained to continue tolerated treatment.\n**D. Defer restarting until albuminuria is 200 mg/g.** The 200 mg/g threshold is not required for the diabetes indication, which applied at her starting rate of 24.\n\nTrap: Discontinuing permanently because filtration fell treats an initiation threshold as a stopping rule and overlooks the temporary reason to interrupt therapy.\n\nReference · Hazzard 8e, Ch. 82, p. 1275 and KDIGO 2024 Chronic Kidney Disease guideline, recommendations 3.7.1 and 3.7.2, Practice Points 3.7.1 to 3.7.3.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1275 and KDIGO 2024 Chronic Kidney Disease guideline, recommendations 3.7.1 and 3.7.2, Practice Points 3.7.1 to 3.7.3",
     "images": [],
     "topic": 73,
     "law": false,
@@ -519893,8 +519893,8 @@
     "chapterTitle": "Aging of the Kidney",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017",
-      "locator": "Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR",
+      "source": "Hazzard 8e and KDIGO 2024 Chronic Kidney Disease guideline",
+      "locator": "Ch. 82, p. 1275 and KDIGO 2024 Chronic Kidney Disease guideline, recommendations 3.7.1 and 3.7.2, Practice Points 3.7.1 to 3.7.3",
       "outcome": "VERIFIED"
     },
     "optionRationales": [
@@ -519902,34 +519902,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The functional split favors right donation.** The right contribution is below 45% and the left exceeds 55%, favoring removal of the less functional kidney."
+          "body": ". Pause for surgery and reassess for resumption.** A rate of 19 permits continued therapy if tolerated before kidney replacement. The fasting period creates a separate temporary risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The length difference favors right donation.** The difference of 1.0 cm falls short of the usual size asymmetry criterion of more than 1.1 cm."
+          "body": ". Continue uninterrupted until dialysis begins.** The long-term continuation rule does not remove the need to consider holding treatment during surgery and prolonged fasting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The functional split favors left donation.** The left contributes 56%, so choosing it would deprive the donor of the better functioning organ."
+          "body": ". Discontinue permanently because filtration fell.** The 20 mL/min/1.73 m² threshold concerns initiation and need not be maintained to continue tolerated treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The volume difference favors right donation.** The 12 mL difference is below the illustrative threshold of more than 15 mL for volume asymmetry."
+          "body": ". Defer restarting until albuminuria is 200 mg/g.** The 200 mg/g threshold is not required for the diabetes indication, which applied at her starting rate of 24."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The 12 percentage point functional difference exceeds the usual 10-point criterion. Donating the right kidney would preserve the better functioning organ for the donor.**\n"
+        "text": "**Falling below 20 mL/min/1.73 m² after starting treatment does not by itself require withdrawal. Surgery and prolonged fasting justify a temporary interruption because of ketosis risk.**\n"
       },
       {
         "options": [
@@ -519952,7 +519952,7 @@
         ]
       },
       {
-        "text": "\nTrap: The volume difference points in the same direction as the function study, but the 12 mL gap falls below 15 mL.\n\nReference · Hazzard 8e, Ch. 82, pp. 1268, 1275 and KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors 2017, Single Kidney GFR."
+        "text": "\nTrap: Discontinuing permanently because filtration fell treats an initiation threshold as a stopping rule and overlooks the temporary reason to interrupt therapy.\n\nReference · Hazzard 8e, Ch. 82, p. 1275 and KDIGO 2024 Chronic Kidney Disease guideline, recommendations 3.7.1 and 3.7.2, Practice Points 3.7.1 to 3.7.3."
       }
     ]
   },
