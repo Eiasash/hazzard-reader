@@ -5109,7 +5109,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither.\n**B. Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal.\n**D. Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical.\n\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3.",
+    "explanation": "**Parkinsonism with no levodopa response, pronounced orthostatic hypotension, urinary symptoms and cerebellar incoordination, with cognition preserved, points to multiple system atrophy.**\n\n**A. מחלת פרקינסון.** Parkinson disease almost always responds to levodopa and often starts with asymmetric rest tremor, whereas he had neither.\n**B. Lewy Body Disease.** Dementia with Lewy bodies requires a progressive dementia with features such as hallucinations, whereas his cognitive score is 29 of 30.\n**C. Progressive supranuclear palsy.** Progressive supranuclear palsy causes early falls with loss of downward eye movements, whereas his eye movements are normal.\n**D. Multisystem Atrophy.** His blood pressure falls from 156/84 to 104/73 mm Hg on standing, a drop of 52 mm Hg systolic and 11 mm Hg diastolic beyond the 20/10 mm Hg orthostatic hypotension cutoff. Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical.\n\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 45, p. 667; ch. 61, pp. 939, 943, Table 61-3.",
     "ref": "Hazzard 7e · p. 1035,1021",
     "images": [],
     "topic": 40,
@@ -5148,7 +5148,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Multisystem Atrophy.** Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical."
+          "body": ". Multisystem Atrophy.** His blood pressure falls from 156/84 to 104/73 mm Hg on standing, a drop of 52 mm Hg systolic and 11 mm Hg diastolic beyond the 20/10 mm Hg orthostatic hypotension cutoff. Severe autonomic failure, cerebellar signs and a poor levodopa response fit this disorder, in which cognitive impairment is not typical."
         }
       ]
     ],
@@ -5177,7 +5177,7 @@
         ]
       },
       {
-        "text": "\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 61, pp. 939, 943, Table 61-3."
+        "text": "\nTrap: Early falls suggest progressive supranuclear palsy, but his eye movements are normal, whereas autonomic and cerebellar signs point to multiple system atrophy.\n\nReference · Hazzard 8e, ch. 45, p. 667; ch. 61, pp. 939, 943, Table 61-3."
       }
     ]
   },
@@ -15085,7 +15085,7 @@
       3
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**הזנה בזונדה ופצע לחץ שאינם מונעים טיפול שיקומי אינם התוויית נגד להפניה, ולכן מטופל יציב רפואית יתקבל לשיקום בתנאי שהוא מסכים ומשתף פעולה.** רק בעיה חריפה וחמורה, כמו זיהום חריף, דוחה שיקום, ובתום האירוע החריף נעשית הערכה מחודשת.\n\n**א. בשל פצע לחץ דרגה 3 מתאים למחלקה לסיעוד מורכב בלבד.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית, ולכן אינו מגביל את המטופל לסיעוד מורכב.\n**ב. לצורך קבלתו למחלקת שיקום יש לגמול אותו קודם מזונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את הטיפול השיקומי אינה התוויית נגד, ולכן אין צורך בגמילה לפני הקבלה.\n**ג. יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** זיהום חריף וחמור הוא התוויית נגד זמנית שבתומה נעשית הערכה מחודשת, ולכן המתנה עד לחלוף הזיהום היא גישה סבירה, אף שהחוזר אינו דורש ערכי מעבדה תקינים.\n**ד. ניתן לקבלו למחלקה שיקומית בתנאי שמסכים ומשתף פעולה בטיפול.** הטיפול השיקומי ניתן רק לאחר הסכמה מדעת ובתנאי שהמטופל משתף פעולה ברמה המאפשרת שיקום, והזונדה ופצע הלחץ אינם מונעים אותו כל עוד הוא יציב.\n\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. אפשר להתחיל שיקום כשהמטופל יציב, מסכים ומסוגל להשתתף. זיהום חריף שמונע השתתפות מצדיק דחייה והערכה חוזרת, אך אין חובה להמתין לנרמול כל מדדי הדלקת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3.",
+    "explanation": "**הזנה בזונדה ופצע לחץ שאינם מונעים טיפול שיקומי אינם התוויית נגד להפניה, ולכן מטופל יציב רפואית יתקבל לשיקום בתנאי שהוא מסכים ומשתף פעולה.** רק בעיה חריפה וחמורה, כמו זיהום חריף, דוחה שיקום, ובתום האירוע החריף נעשית הערכה מחודשת.\n\n**א. בשל פצע לחץ דרגה 3 מתאים למחלקה לסיעוד מורכב בלבד.** פצע לחץ שאינו מונע את ביצוע הטיפול השיקומי אינו התוויית נגד להפניה למסגרת שיקומית, ולכן אינו מגביל את המטופל לסיעוד מורכב.\n**ב. לצורך קבלתו למחלקת שיקום יש לגמול אותו קודם מזונדה.** הזנה אנטרלית בזונדה או בגסטרוסטום שאינה מונעת את הטיפול השיקומי אינה התוויית נגד, ולכן אין צורך בגמילה לפני הקבלה.\n**ג. יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** בעיות חריפות חמורות המונעות מאמצים שיקומיים, כמו זיהום אקוטי חריף, הן התוויית נגד זמנית, ובתום האירוע החריף נעשית הערכה מחודשת לקבלה לשיקום.\n**ד. ניתן לקבלו למחלקה שיקומית בתנאי שמסכים ומשתף פעולה בטיפול.** הטיפול השיקומי ניתן רק לאחר הסכמה מדעת ובתנאי שהמטופל משתף פעולה ברמה המאפשרת שיקום, והזונדה ופצע הלחץ אינם מונעים אותו כל עוד הוא יציב.\n\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. זיהום אקוטי חריף המונע מאמצים שיקומיים מהווה התוויית נגד זמנית עד חלוף האירוע החריף והערכה מחודשת, וכשמייחסים לו את מדדי הדלקת הגבוהים ממתינים לפני הקבלה. לעומת זאת, מטופל יציב המסכים מדעת ומשתף פעולה כשיר לשיקום אף עם זונדה ופצע לחץ שאינם מונעים את הטיפול.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3.",
     "ref": "משרד הבריאות — אמות מידה למתן טיפול שיקומי לקשישים",
     "images": [],
     "topic": 36,
@@ -15128,7 +15128,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** זיהום חריף וחמור הוא התוויית נגד זמנית שבתומה נעשית הערכה מחודשת, ולכן המתנה עד לחלוף הזיהום היא גישה סבירה, אף שהחוזר אינו דורש ערכי מעבדה תקינים."
+          "body": ". יש להמתין עד להתנרמלות מדדי דלקת ואז לקבלו לשיקום.** בעיות חריפות חמורות המונעות מאמצים שיקומיים, כמו זיהום אקוטי חריף, הן התוויית נגד זמנית, ובתום האירוע החריף נעשית הערכה מחודשת לקבלה לשיקום."
         }
       ],
       [
@@ -15164,7 +15164,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. אפשר להתחיל שיקום כשהמטופל יציב, מסכים ומסוגל להשתתף. זיהום חריף שמונע השתתפות מצדיק דחייה והערכה חוזרת, אך אין חובה להמתין לנרמול כל מדדי הדלקת.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3."
+        "text": "\nמלכודת: גמילה מזונדה כתנאי מוקדם מפתה כי הזנה בצינור נראית כסימן לחולי, אך הזנה אנטרלית שאינה מונעת את הטיפול אינה התוויית נגד להפניה לשיקום.\n\nהערת מפתח: המפתח מקבל ג, ד. במפתח שפורסם התקבלו כמה תשובות. זיהום אקוטי חריף המונע מאמצים שיקומיים מהווה התוויית נגד זמנית עד חלוף האירוע החריף והערכה מחודשת, וכשמייחסים לו את מדדי הדלקת הגבוהים ממתינים לפני הקבלה. לעומת זאת, מטופל יציב המסכים מדעת ומשתף פעולה כשיר לשיקום אף עם זונדה ופצע לחץ שאינם מונעים את הטיפול.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2009 (אמות מידה למתן טיפול שיקומי לקשישים), סעיפים 4.3 ו־5.2–5.3."
       }
     ]
   },
@@ -56639,7 +56639,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Alpha-blockers relieve symptoms but do not prevent urinary retention, whereas a 5-alpha-reductase inhibitor lowers the risk of retention and surgery, most in large glands.** With an alpha-blocker plus a 5-alpha-reductase inhibitor, retention or surgery at 4 years occurred in 4.2% against 12% with the alpha-blocker alone.\n\n**A. Raise tamsulosin to 0.8 mg daily.** A higher alpha-blocker dose may ease symptoms further, but alpha-blockers do not prevent urinary retention.\n**B. Keep tamsulosin at the same dose.** Continuing tamsulosin alone keeps his symptom relief, whereas his prior retention and large gland leave the retention risk untreated.\n**C. Add finasteride 5 mg daily.** Finasteride shrinks the prostate by up to 30% and reduced acute retention and prostatectomy, with the greatest benefit in glands above 58 mL.\n**D. Add tadalafil 5 mg daily.** Adding a phosphodiesterase-5 inhibitor to an alpha-blocker gives no clear benefit and can cause dangerous hypotension.\n\nTrap: Raising tamsulosin to 0.8 mg tempts because his symptoms responded, but alpha-blockers do not prevent urinary retention, whereas 5-alpha-reductase inhibitors reduce it.\n\nReference · Hazzard 8e, Ch. 38, pp. 556, 566–568.",
+    "explanation": "**Alpha-blockers relieve symptoms but do not prevent urinary retention, whereas a 5-alpha-reductase inhibitor lowers the risk of retention and surgery, most in large glands.** With an alpha-blocker plus a 5-alpha-reductase inhibitor, retention or surgery at 4 years occurred in 4.2% against 12% with the alpha-blocker alone.\n\n**A. Raise tamsulosin to 0.8 mg daily.** A higher alpha-blocker dose may ease symptoms further, but alpha-blockers do not prevent urinary retention.\n**B. Keep tamsulosin at the same dose.** Continuing tamsulosin alone keeps his symptom relief, whereas his prior retention and large gland leave the retention risk untreated.\n**C. Add finasteride 5 mg daily.** Finasteride shrinks the prostate by up to 30% and reduced acute retention and prostatectomy, with the greatest benefit in glands above 58 mL. His 60 mL gland exceeds 58 mL and his prostate-specific antigen of 3.0 ng/mL is at least 1.4 ng/mL, placing him in the highest-benefit group.\n**D. Add tadalafil 5 mg daily.** Adding a phosphodiesterase-5 inhibitor to an alpha-blocker gives no clear benefit and can cause dangerous hypotension.\n\nTrap: Raising tamsulosin to 0.8 mg tempts because his symptoms responded, but alpha-blockers do not prevent urinary retention, whereas 5-alpha-reductase inhibitors reduce it.\n\nReference · Hazzard 8e, Ch. 38, pp. 556, 566–568.",
     "ref": "Hazzard 8e, Ch. 38, pp. 556, 566–568",
     "images": [],
     "topic": 50,
@@ -56675,7 +56675,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add finasteride 5 mg daily.** Finasteride shrinks the prostate by up to 30% and reduced acute retention and prostatectomy, with the greatest benefit in glands above 58 mL."
+          "body": ". Add finasteride 5 mg daily.** Finasteride shrinks the prostate by up to 30% and reduced acute retention and prostatectomy, with the greatest benefit in glands above 58 mL. His 60 mL gland exceeds 58 mL and his prostate-specific antigen of 3.0 ng/mL is at least 1.4 ng/mL, placing him in the highest-benefit group."
         }
       ],
       [
@@ -72996,7 +72996,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**After total knee arthroplasty, a drug regimen such as apixaban, more effective than mechanical devices, is combined with intermittent pneumatic compression.** Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily, is treatment dosing for established venous thromboembolism.\n\n**A. Low-dose apixaban plus intermittent pneumatic compression.** Knee arthroplasty is a high-risk indication in which mechanical devices are added to an approved drug regimen such as apixaban.\n**B. Intermittent pneumatic compression alone, without a drug.** Mechanical devices alone are for patients whose bleeding risk precludes drugs, and her secure hemostasis and normal platelet count allow the more effective drug.\n**C. Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily.** Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily, is the treatment schedule for established venous thromboembolism rather than prophylaxis.\n**D. Graduated compression stockings alone until she walks.** Stockings alone are a mechanical method, less effective than drugs and kept as stand-alone prophylaxis for patients with high bleeding risk.\n\nTrap: Apixaban 10 mg twice daily for 7 days tempts because apixaban is the right drug, but that schedule treats an existing clot; prophylaxis is a different regimen.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7.",
+    "explanation": "**After total knee arthroplasty, a drug regimen such as apixaban, more effective than mechanical devices, is combined with intermittent pneumatic compression.** Her secure hemostasis, normal platelet count, and age 80 permit pharmacologic prophylaxis.\n\n**A. Low-dose apixaban plus intermittent pneumatic compression.** Knee arthroplasty is a high-risk indication in which mechanical devices are added to an approved drug regimen such as apixaban.\n**B. Intermittent pneumatic compression alone, without a drug.** Mechanical devices alone are for patients whose bleeding risk precludes drugs, and her secure hemostasis and normal platelet count allow the more effective drug.\n**C. Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily.** Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily, is the treatment schedule for established venous thromboembolism rather than prophylaxis.\n**D. Graduated compression stockings alone until she walks.** Stockings alone are a mechanical method, less effective than drugs and kept as stand-alone prophylaxis for patients with high bleeding risk.\n\nTrap: Apixaban 10 mg twice daily for 7 days tempts because apixaban is the right drug, but that schedule treats an existing clot; prophylaxis is a different regimen.\n\nReference · Hazzard 8e, pp. 1520, 1522, Table 96-7.",
     "ref": "Hazzard 8e, pp. 1520, 1522, Table 96-7",
     "images": [],
     "topic": 20,
@@ -73045,7 +73045,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**After total knee arthroplasty, a drug regimen such as apixaban, more effective than mechanical devices, is combined with intermittent pneumatic compression.** Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily, is treatment dosing for established venous thromboembolism.\n"
+        "text": "**After total knee arthroplasty, a drug regimen such as apixaban, more effective than mechanical devices, is combined with intermittent pneumatic compression.** Her secure hemostasis, normal platelet count, and age 80 permit pharmacologic prophylaxis.\n"
       },
       {
         "options": [
@@ -110725,7 +110725,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Adding cognitive behavioral principles to exercise may reduce fall risk more than exercise alone in people with fear of falling. Most cognitive behavioral programs used as the sole intervention have not prevented falls.** Her score of 7 of 12 and unsteady stance show the balance deficit that the exercise must target.\n\n**A. Balance exercise combined with cognitive behavioral methods.** Adding cognitive behavioral principles to exercise may reduce fall risk more than exercise alone in people with fear of falling, and the exercise also treats her poor balance.\n**B. Cognitive behavioral therapy delivered as the sole treatment.** Most cognitive behavioral programs used as the sole intervention have not prevented falls in people with fear of falling.\n**C. Vitamin D supplements guided by her blood level.** Vitamin D supplementation does not prevent falls in community-dwelling older adults, even in those with vitamin D deficiency.\n**D. A nightly hypnotic to ease her anxiety and sleep.** Psychoactive drugs raise falls 2- to 3-fold, and hypnotics for older people are to be avoided unless there is addiction or a failed withdrawal.\n\nTrap: Cognitive behavioral therapy as the sole treatment tempts because her problem is fear, but such programs alone have not prevented falls, while combined with exercise they may work better.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 636–637, 639, 641.",
+    "explanation": "**Balance training targets her physical instability, and combining it with cognitive behavioral methods addresses fear of falling.** Her score of 7 of 12 and unsteady stance reflect poor balance that standalone psychological therapy cannot correct.\n\n**A. Balance exercise combined with cognitive behavioral methods.** Adding cognitive behavioral principles to exercise may reduce fall risk more than exercise alone in people with fear of falling, and the exercise also treats her poor balance.\n**B. Cognitive behavioral therapy delivered as the sole treatment.** Most cognitive behavioral programs used as the sole intervention have not prevented falls in people with fear of falling.\n**C. Vitamin D supplements guided by her blood level.** Vitamin D supplementation does not prevent falls in community-dwelling older adults, even in those with vitamin D deficiency.\n**D. A nightly hypnotic to ease her anxiety and sleep.** Psychoactive drugs raise falls 2- to 3-fold, and hypnotics for older people are to be avoided unless there is addiction or a failed withdrawal.\n\nTrap: Cognitive behavioral therapy as the sole treatment tempts because her problem is fear, but such programs alone have not prevented falls, while combined with exercise they may work better.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 636–637, 639, 641.",
     "ref": "Hazzard 8e, Ch. 43, pp. 634, 636–637, 639, 641",
     "images": [],
     "topic": 4,
@@ -110773,7 +110773,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Adding cognitive behavioral principles to exercise may reduce fall risk more than exercise alone in people with fear of falling. Most cognitive behavioral programs used as the sole intervention have not prevented falls.** Her score of 7 of 12 and unsteady stance show the balance deficit that the exercise must target.\n"
+        "text": "**Balance training targets her physical instability, and combining it with cognitive behavioral methods addresses fear of falling.** Her score of 7 of 12 and unsteady stance reflect poor balance that standalone psychological therapy cannot correct.\n"
       },
       {
         "options": [
@@ -117747,7 +117747,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**In postoperative delirium complicated by chronic kidney disease (creatinine clearance below 50 mL/min), both strongly anticholinergic first-generation antihistamines (diphenhydramine, hydroxyzine) and H2-receptor antagonists (famotidine, cimetidine, nizatidine) must be discontinued because both classes induce or worsen mental status changes.** When high-risk gastroprotection is clinically required after recent peptic ulcer bleeding, resuming a proton pump inhibitor provides mucosal protection without H2-blocker neurotoxicity.\n\n**A. Discontinue diphenhydramine and famotidine, resume once-daily omeprazole for ulcer protection, and apply topical emollients.** Stopping both deliriogenic drugs removes anticholinergic and renally accumulated H2-antagonist neurotoxicity. Omeprazole is justified soon after a treated bleeding ulcer, because the criteria limit only scheduled use beyond 8 weeks and do not name ulcer bleeding among their exceptions.\n**B. Discontinue diphenhydramine, continue famotidine 20 mg twice daily for ulcer protection, and withhold proton pump inhibitors.** H2-receptor antagonists are avoided in delirium and accumulate when creatinine clearance falls below 50 mL/min, causing central nervous system toxicity and mental status deterioration.\n**C. Substitute oral hydroxyzine for diphenhydramine, reduce famotidine to 20 mg once daily for renal clearance, and hold omeprazole.** Hydroxyzine is another strongly anticholinergic first-generation antihistamine, and even dose-reduced famotidine remains contraindicated during active delirium when a proton pump inhibitor is appropriate.\n**D. Substitute bedtime zolpidem for diphenhydramine, discontinue famotidine, and restart once-daily omeprazole for gastroprotection.** Nonbenzodiazepine benzodiazepine-receptor agonist hypnotics such as zolpidem independently induce or worsen delirium and increase postoperative fall and fracture risk.\n\nTrap: Substituting oral hydroxyzine or keeping renally reduced famotidine while avoiding proton pump inhibitors tempts clinicians over-applying the general eight-week proton pump inhibitor limit, yet recent ulcer bleeding justifies omeprazole whereas famotidine is avoided in delirium and causes mental status changes below 50 mL/min.\n\nReference · AGS Beers Criteria 2023, Table 2; Table 3, p. 2066; Table 6, p. 2073; Table 7, p. 2074.",
+    "explanation": "**In postoperative delirium complicated by chronic kidney disease (creatinine clearance below 50 mL/min), both strongly anticholinergic first-generation antihistamines (diphenhydramine, hydroxyzine) and H2-receptor antagonists (famotidine, cimetidine, nizatidine) must be discontinued because both classes induce or worsen mental status changes.** When high-risk gastroprotection is clinically required after recent peptic ulcer bleeding, resuming a proton pump inhibitor provides mucosal protection without H2-blocker neurotoxicity.\n\n**A. Discontinue diphenhydramine and famotidine, resume once-daily omeprazole for ulcer protection, and apply topical emollients.** Stopping both deliriogenic drugs removes anticholinergic and renally accumulated H2-antagonist neurotoxicity. At 3 weeks after endoscopic ulcer hemostasis, her omeprazole remains within the 8-week short-term window rather than unindicated chronic scheduled use beyond 8 weeks.\n**B. Discontinue diphenhydramine, continue famotidine 20 mg twice daily for ulcer protection, and withhold proton pump inhibitors.** At her creatinine clearance of 26 mL/min, below the 50 mL/min threshold, famotidine accumulates and causes central nervous system toxicity. H2-receptor antagonists are also avoided in delirium because they induce or worsen mental status changes.\n**C. Substitute oral hydroxyzine for diphenhydramine, reduce famotidine to 20 mg once daily for renal clearance, and hold omeprazole.** Hydroxyzine is another strongly anticholinergic first-generation antihistamine, and even dose-reduced famotidine remains contraindicated during active delirium when a proton pump inhibitor is appropriate.\n**D. Substitute bedtime zolpidem for diphenhydramine, discontinue famotidine, and restart once-daily omeprazole for gastroprotection.** Nonbenzodiazepine benzodiazepine-receptor agonist hypnotics such as zolpidem independently induce or worsen delirium and increase postoperative fall and fracture risk.\n\nTrap: Substituting oral hydroxyzine or keeping renally reduced famotidine while avoiding proton pump inhibitors tempts clinicians over-applying the general eight-week proton pump inhibitor limit, yet recent ulcer bleeding justifies omeprazole whereas famotidine is avoided in delirium and causes mental status changes below 50 mL/min.\n\nReference · AGS Beers Criteria 2023, Table 2; Table 3, p. 2066; Table 6, p. 2073; Table 7, p. 2074.",
     "ref": "AGS Beers Criteria 2023, Table 2; Table 3, p. 2066; Table 6, p. 2073; Table 7, p. 2074",
     "images": [],
     "topic": 5,
@@ -117768,14 +117768,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Discontinue diphenhydramine and famotidine, resume once-daily omeprazole for ulcer protection, and apply topical emollients.** Stopping both deliriogenic drugs removes anticholinergic and renally accumulated H2-antagonist neurotoxicity. Omeprazole is justified soon after a treated bleeding ulcer, because the criteria limit only scheduled use beyond 8 weeks and do not name ulcer bleeding among their exceptions."
+          "body": ". Discontinue diphenhydramine and famotidine, resume once-daily omeprazole for ulcer protection, and apply topical emollients.** Stopping both deliriogenic drugs removes anticholinergic and renally accumulated H2-antagonist neurotoxicity. At 3 weeks after endoscopic ulcer hemostasis, her omeprazole remains within the 8-week short-term window rather than unindicated chronic scheduled use beyond 8 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Discontinue diphenhydramine, continue famotidine 20 mg twice daily for ulcer protection, and withhold proton pump inhibitors.** H2-receptor antagonists are avoided in delirium and accumulate when creatinine clearance falls below 50 mL/min, causing central nervous system toxicity and mental status deterioration."
+          "body": ". Discontinue diphenhydramine, continue famotidine 20 mg twice daily for ulcer protection, and withhold proton pump inhibitors.** At her creatinine clearance of 26 mL/min, below the 50 mL/min threshold, famotidine accumulates and causes central nervous system toxicity. H2-receptor antagonists are also avoided in delirium because they induce or worsen mental status changes."
         }
       ],
       [
@@ -141367,7 +141367,7 @@
       3
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Gabapentin is dose-reduced below a creatinine clearance of 60 mL/min for nervous system effects, whereas duloxetine is avoided below 30 because of nausea and diarrhea.**\n\n**A. Stop gabapentin and start duloxetine.** Gabapentin is reduced rather than stopped, and duloxetine is avoided below 30.\n**B. Keep both at standard doses.** At 22 mL/min gabapentin needs a lower dose, and duloxetine is avoided.\n**C. Start duloxetine at half dose.** Duloxetine is avoided below 30, rather than started at a lower dose.\n**D. Lower gabapentin and skip duloxetine.** Lowering gabapentin and avoiding duloxetine fits both kidney recommendations at 22 mL/min.\n\nTrap: A half dose of duloxetine is tempting as kidney dosing, but it is avoided below 30.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
+    "explanation": "**Gabapentin is dose-reduced below a creatinine clearance of 60 mL/min for nervous system effects, whereas duloxetine is avoided below 30 because of nausea and diarrhea.**\n\n**A. Stop gabapentin and start duloxetine.** Gabapentin is reduced rather than stopped, and duloxetine is avoided below 30.\n**B. Keep both at standard doses.** At 22 mL/min gabapentin needs a lower dose, and duloxetine is avoided.\n**C. Start duloxetine at half dose.** Duloxetine is avoided below 30, rather than started at a lower dose.\n**D. Lower gabapentin and skip duloxetine.** His creatinine clearance of 22 mL/min falls below the 60 mL/min threshold for reducing gabapentin and below the 30 mL/min threshold for avoiding duloxetine.\n\nTrap: A half dose of duloxetine is tempting as kidney dosing, but it is avoided below 30.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Table 6",
     "images": [],
     "topic": 8,
@@ -141409,7 +141409,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower gabapentin and skip duloxetine.** Lowering gabapentin and avoiding duloxetine fits both kidney recommendations at 22 mL/min."
+          "body": ". Lower gabapentin and skip duloxetine.** His creatinine clearance of 22 mL/min falls below the 60 mL/min threshold for reducing gabapentin and below the 30 mL/min threshold for avoiding duloxetine."
         }
       ]
     ],
@@ -168678,7 +168678,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Increased albuminuria is confirmed when two of three samples over 3 to 6 months are elevated, and normal is below 30 mg/g.**\n\n**A. Diagnose kidney disease now and start lisinopril.** One sample is not enough, because two of three samples over 3 to 6 months are needed to confirm albuminuria.\n**B. Refer to nephrology for a kidney biopsy.** Referral may be warranted for other causes, but confirmation of the albuminuria comes first.\n**C. Repeat it; two of three samples confirm.** Albuminuria is confirmed when two of three samples are elevated over 3 to 6 months.\n**D. Disregard it, as 85 mg/g is within the normal range.** Normal is below 30 mg/g, so 85 mg/g is elevated and needs confirming.\n\nTrap: Starting lisinopril now is tempting because it slows nephropathy, but a single elevated sample must be confirmed first.\n\nReference · Hazzard 8e, ch. 99, p. 1567.",
+    "explanation": "**Increased albuminuria is confirmed when two of three samples over 3 to 6 months are elevated, and normal is below 30 mg/g.**\n\n**A. Diagnose kidney disease now and start lisinopril.** One sample is not enough, because two of three samples over 3 to 6 months are needed to confirm albuminuria.\n**B. Refer to nephrology for a kidney biopsy.** Referral may be warranted for other causes, but confirmation of the albuminuria comes first.\n**C. Repeat it; two of three samples confirm.** Albuminuria is often the first clinical sign of diabetic kidney disease, and repeat testing confirms persistence across two of three specimens over 3 to 6 months.\n**D. Disregard it, as 85 mg/g is within the normal range.** Normal is below 30 mg/g, so 85 mg/g is elevated and needs confirming.\n\nTrap: Starting lisinopril now is tempting because it slows nephropathy, but a single elevated sample must be confirmed first.\n\nReference · Hazzard 8e, ch. 99, p. 1567.",
     "ref": "Hazzard 8e, ch. 99, p. 1567",
     "images": [],
     "topic": 38,
@@ -168713,7 +168713,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Repeat it; two of three samples confirm.** Albuminuria is confirmed when two of three samples are elevated over 3 to 6 months."
+          "body": ". Repeat it; two of three samples confirm.** Albuminuria is often the first clinical sign of diabetic kidney disease, and repeat testing confirms persistence across two of three specimens over 3 to 6 months."
         }
       ],
       [
@@ -186942,7 +186942,7 @@
       0
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The Fried phenotype counts five criteria, and spending most of the day sitting reflects the low-activity criterion, added to his 7-kg unintentional weight loss.** Cognition, admissions and cardiac measures are not among the criteria.\n\n**A. המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year.\n**B. למטופל ציון מינימנטל (MMSE) של 23/30.** A cognitive screening score of 23 is not a criterion, because the physical phenotype lacks any cognitive dimension.\n**C. המטופל אושפז פעמיים בשנה האחרונה.** Hospital admissions are outcomes that frailty predicts rather than criteria that define it.\n**D. באקו לב מקטע הפליטה של חדר שמאל 35%.** An ejection fraction of 35% describes heart disease, which is linked to frailty but is not one of the five criteria.\n\nTrap: The ejection fraction of 35% tempts because heart failure limits activity, but only the measured low activity counts toward the phenotype, not its cardiac cause.\n\nReference · Hazzard 8e, pp. 619–620, 626, 628, Table 42-2.",
+    "explanation": "**The Fried phenotype counts five criteria, and spending most of the day sitting reflects the low-activity criterion, added to his 7-kg unintentional weight loss.** Cognition, admissions and cardiac measures are not among the criteria.\n\n**A. המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year. Those meeting one or two of five criteria are prefrail, whereas at least three of five define frailty, so low activity advances him toward diagnosis.\n**B. למטופל ציון מינימנטל (MMSE) של 23/30.** A cognitive screening score of 23 is not a criterion, because the physical phenotype lacks any cognitive dimension.\n**C. המטופל אושפז פעמיים בשנה האחרונה.** Hospital admissions are outcomes that frailty predicts rather than criteria that define it.\n**D. באקו לב מקטע הפליטה של חדר שמאל 35%.** An ejection fraction of 35% describes heart disease, which is linked to frailty but is not one of the five criteria.\n\nTrap: The ejection fraction of 35% tempts because heart failure limits activity, but only the measured low activity counts toward the phenotype, not its cardiac cause.\n\nReference · Hazzard 8e, pp. 619–620, 626, 628, Table 42-2.",
     "ref": "Hazzard 7e · p. 695-696",
     "images": [],
     "topic": 3,
@@ -186960,7 +186960,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year."
+          "body": ". המטופל יושב רוב היום על הספה, וממעט לקום.** Little movement indicates low weekly energy expenditure, the low-activity criterion, which adds to his weight loss of more than 4.5 kg in a year. Those meeting one or two of five criteria are prefrail, whereas at least three of five define frailty, so low activity advances him toward diagnosis."
         }
       ],
       [
@@ -208313,7 +208313,7 @@
       1
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Traumatic brain injury of any severity is a risk factor for later dementia and has long been regarded as a risk factor for Alzheimer disease.** Years after a single moderate-to-severe injury, amyloid plaques are denser than in controls.\n\n**A. ALZHEIMER’S DISEASE.** Mild-to-severe traumatic brain injury is listed as a risk factor for Alzheimer disease, and a single moderate-to-severe injury leaves denser amyloid plaques than in controls.\n**B. NORMAL PRESSURE HYDROCEPHALUS.** Head trauma, like previous meningitis or subarachnoid hemorrhage, can cause meningeal scarring that blocks cerebrospinal fluid resorption and underlies normal pressure hydrocephalus.\n**C. AMYOTROPHIC LATERAL SCLEROSIS.** An illness resembling it has been described only in some people with chronic traumatic encephalopathy from repetitive impacts, rather than as a consequence of brain injury.\n**D. MENINGIOMA.** Meningiomas are linked to female sex, neurofibromatosis type 2 and previous cranial irradiation, rather than to brain injury.\n\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Head trauma can precede secondary normal pressure hydrocephalus. It is also associated with later dementia, although the evidence linking it specifically to Alzheimer disease is inconsistent.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523.",
+    "explanation": "**Traumatic brain injury of any severity is a risk factor for later dementia and has long been regarded as a risk factor for Alzheimer disease.** Years after a single moderate-to-severe injury, amyloid plaques are denser than in controls.\n\n**A. ALZHEIMER’S DISEASE.** Mild-to-severe traumatic brain injury is listed as a risk factor for Alzheimer disease, and a single moderate-to-severe injury leaves denser amyloid plaques than in controls.\n**B. NORMAL PRESSURE HYDROCEPHALUS.** Head trauma, like previous meningitis or subarachnoid hemorrhage, can cause meningeal scarring that blocks cerebrospinal fluid resorption and underlies normal pressure hydrocephalus.\n**C. AMYOTROPHIC LATERAL SCLEROSIS.** An illness resembling it has been described only in some people with chronic traumatic encephalopathy from repetitive impacts, rather than as a consequence of brain injury.\n**D. MENINGIOMA.** Meningiomas are linked to female sex, neurofibromatosis type 2 and previous cranial irradiation, rather than to brain injury.\n\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Head trauma increases the risk of later dementia including Alzheimer disease with denser amyloid plaques, and trauma-induced meningeal scarring can also block cerebrospinal fluid resorption to cause normal pressure hydrocephalus.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523.",
     "ref": "Hazzard 8e · p. 997",
     "images": [],
     "topic": 6,
@@ -208392,7 +208392,7 @@
         ]
       },
       {
-        "text": "\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Head trauma can precede secondary normal pressure hydrocephalus. It is also associated with later dementia, although the evidence linking it specifically to Alzheimer disease is inconsistent.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523."
+        "text": "\nTrap: Amyotrophic lateral sclerosis tempts because motor neuron disease is sought in people with repeated head impacts, but only an illness resembling it appears in some cases of chronic traumatic encephalopathy.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Head trauma increases the risk of later dementia including Alzheimer disease with denser amyloid plaques, and trauma-induced meningeal scarring can also block cerebrospinal fluid resorption to cause normal pressure hydrocephalus.\n\nReference · Hazzard 8e, ch. 64, pp. 997–998, 1000; Harrison 22e, ch. 95, p. 721, ch. 442, pp. 3478, 3483, and ch. 448, p. 3523."
       }
     ]
   },
@@ -213987,7 +213987,7 @@
       0
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Age 65 to 74, female sex, diabetes and hypertension give her 4 points, which carries an adjusted stroke risk of about 4% a year, rising to 15.2% at the maximum score.**\n\n**A. 4% לשנה.** Four points correspond to an adjusted stroke rate of about 4% a year.\n**B. 15% לשנה.** About 15% a year belongs to the top score of 9, rather than 4 points.\n**C. 25% לשנה.** No score reaches 25% a year, because the maximum is 15.2%.\n**D. 40% לשנה.** No score reaches 40% a year, so this is about 10 times her risk.\n\nTrap: About 15% is tempting as a high figure, but it belongs to the maximum score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
+    "explanation": "**Age 65 to 74, female sex, diabetes and hypertension give her 4 points, which carries an adjusted stroke risk of about 4% a year, rising to 15.2% at the maximum score.**\n\n**A. 4% לשנה.** Age 65 to 74 scores 1 point, whereas 75 or older scores 2, so with female sex (1 point), diabetes (1 point), and hypertension (1 point) her total is 4 points, corresponding to an adjusted stroke risk of 4.0% per year.\n**B. 15% לשנה.** About 15% a year belongs to the top score of 9, rather than 4 points.\n**C. 25% לשנה.** No score reaches 25% a year, because the maximum is 15.2%.\n**D. 40% לשנה.** No score reaches 40% a year, so this is about 10 times her risk.\n\nTrap: About 15% is tempting as a high figure, but it belongs to the maximum score.\n\nReference · Hazzard 8e, ch. 77, p. 1202, Table 77-7.",
     "ref": "Hazzard 8e · p. 1202 · Table 77-7",
     "images": [],
     "topic": 41,
@@ -214013,7 +214013,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 4% לשנה.** Four points correspond to an adjusted stroke rate of about 4% a year."
+          "body": ". 4% לשנה.** Age 65 to 74 scores 1 point, whereas 75 or older scores 2, so with female sex (1 point), diabetes (1 point), and hypertension (1 point) her total is 4 points, corresponding to an adjusted stroke risk of 4.0% per year."
         }
       ],
       [
@@ -242976,7 +242976,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Tricyclics such as amitriptyline have potent anticholinergic activity even at low doses, which produces confusion, dry mouth, blurred vision and constipation together.**\n\n**A. AMITRIPTYLINE ( ELATROL).** Its anticholinergic activity explains the new confusion, dry mouth, blurred vision and constipation together.\n**B. VENLAFAXINE ( VIEPAX).** Venlafaxine can cause constipation, dry mouth, blurred vision, dizziness, and somnolence. It also carries mild anticholinergic effects.\n**C. DULOXETINE ( CYMBALTA).** Duloxetine can cause cognitive changes, sedation, dry eyes, and constipation. It can also cause dry mouth, fatigue, and urinary hesitancy.\n**D. GABAPENTIN.** Gabapentinoids carry a high risk of central nervous system depression, fatigue, dizziness, and disorientation. In placebo-controlled postherpetic neuralgia trials, gabapentin also caused abnormal thinking, dry mouth, constipation, and blurred vision more often than placebo.\n\nTrap: Assuming a low dose of a tricyclic antidepressant is safe in an older adult is a common clinical error, because tricyclics still carry potent anticholinergic activity that causes adverse effects even at low doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Amitriptyline best explains the combination of confusion, dry mouth, blurred vision and constipation through its strong anticholinergic effects.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022.",
+    "explanation": "**Tricyclics such as amitriptyline have potent anticholinergic activity even at low doses, which produces confusion, dry mouth, blurred vision and constipation together.**\n\n**A. AMITRIPTYLINE ( ELATROL).** Its anticholinergic activity explains the new confusion, dry mouth, blurred vision and constipation together.\n**B. VENLAFAXINE ( VIEPAX).** Credited when the question was cancelled; venlafaxine carries only mild anticholinergic effects. Nevertheless, constipation, dry mouth, blurred vision, and somnolence are reported adverse effects.\n**C. DULOXETINE ( CYMBALTA).** Credited when the question was cancelled; duloxetine has much less anticholinergic activity than tricyclic antidepressants. It can still cause cognitive changes, sedation, dry mouth, and constipation.\n**D. GABAPENTIN.** Credited when the question was cancelled; gabapentin causes central nervous system depression and disorientation rather than strong anticholinergic blockade. In placebo-controlled postherpetic neuralgia trials, abnormal thinking, dry mouth, constipation, and blurred vision occurred more often than with placebo.\n\nTrap: Assuming a low dose of a tricyclic antidepressant is safe in an older adult is a common clinical error, because tricyclics still carry potent anticholinergic activity that causes adverse effects even at low doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Amitriptyline classically explains the full anticholinergic syndrome even at low doses, while the other pain agents lack strong anticholinergic potency yet carry overlapping side effects.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022.",
     "ref": "Hazzard 8e · p. 1063-1065 · Table 68-8",
     "images": [],
     "topic": 8,
@@ -243004,21 +243004,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". VENLAFAXINE ( VIEPAX).** Venlafaxine can cause constipation, dry mouth, blurred vision, dizziness, and somnolence. It also carries mild anticholinergic effects."
+          "body": ". VENLAFAXINE ( VIEPAX).** Credited when the question was cancelled; venlafaxine carries only mild anticholinergic effects. Nevertheless, constipation, dry mouth, blurred vision, and somnolence are reported adverse effects."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". DULOXETINE ( CYMBALTA).** Duloxetine can cause cognitive changes, sedation, dry eyes, and constipation. It can also cause dry mouth, fatigue, and urinary hesitancy."
+          "body": ". DULOXETINE ( CYMBALTA).** Credited when the question was cancelled; duloxetine has much less anticholinergic activity than tricyclic antidepressants. It can still cause cognitive changes, sedation, dry mouth, and constipation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". GABAPENTIN.** Gabapentinoids carry a high risk of central nervous system depression, fatigue, dizziness, and disorientation. In placebo-controlled postherpetic neuralgia trials, gabapentin also caused abnormal thinking, dry mouth, constipation, and blurred vision more often than placebo."
+          "body": ". GABAPENTIN.** Credited when the question was cancelled; gabapentin causes central nervous system depression and disorientation rather than strong anticholinergic blockade. In placebo-controlled postherpetic neuralgia trials, abnormal thinking, dry mouth, constipation, and blurred vision occurred more often than with placebo."
         }
       ]
     ],
@@ -243047,7 +243047,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming a low dose of a tricyclic antidepressant is safe in an older adult is a common clinical error, because tricyclics still carry potent anticholinergic activity that causes adverse effects even at low doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Amitriptyline best explains the combination of confusion, dry mouth, blurred vision and constipation through its strong anticholinergic effects.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022."
+        "text": "\nTrap: Assuming a low dose of a tricyclic antidepressant is safe in an older adult is a common clinical error, because tricyclics still carry potent anticholinergic activity that causes adverse effects even at low doses.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Amitriptyline classically explains the full anticholinergic syndrome even at low doses, while the other pain agents lack strong anticholinergic potency yet carry overlapping side effects.\n\nReference · Hazzard 8e, ch. 60, p. 929, Table 60-9, and ch. 68, pp. 1063–1064, Table 68-8; Harrison 22e, ch. 457, p. 3604, Table 457-6; Neurontin (gabapentin) FDA prescribing information, 2022."
       }
     ]
   },
@@ -244127,7 +244127,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Weight loss of 7 kg in a year, constant exhaustion and very slow walking are three of the five Fried criteria, and three or more define frailty.** Falls, fear of falling and dementia are not criteria, and the phenotype has no grade beyond frail.\n\n**A. PREFRAIL.** Prefrailty means one or two criteria, whereas his weight loss, exhaustion and slowness make three, which crosses the threshold for frailty.\n**B. FRAIL.** His 7 kg loss exceeds the threshold of about 4.5 kg in the prior year, and with exhaustion and slowness he meets three criteria, which defines frailty.\n**C. VERY FRAIL.** The phenotype scores 0 to 5 and has only three states, robust, prefrail and frail, so it has no very frail category.\n**D. COGNITIVE FRAIL.** Cognitive frailty requires physical frailty with mild cognitive impairment and excludes Alzheimer disease and other dementias, so suspected moderate Alzheimer disease rules it out.\n\nTrap: Cognitive frailty tempts because he is both frail and cognitively impaired, but the definition requires mild cognitive impairment and excludes Alzheimer disease and other dementias.\n\nReference · Hazzard 8e, pp. 619–621, 626–627, Tables 42-2 and 42-3.",
+    "explanation": "**Weight loss of 7 kg in a year, constant exhaustion and very slow walking are three of the five Fried criteria, and three or more define frailty.** Falls, fear of falling and dementia are not criteria, and the phenotype has no grade beyond frail.\n\n**A. PREFRAIL.** Prefrailty means one or two criteria, whereas his weight loss, exhaustion and slowness make three, which crosses the threshold for frailty.\n**B. FRAIL.** His 7 kg loss exceeds the threshold of about 4.5 kg in the prior year, and with exhaustion and slowness he meets three criteria, which defines frailty.\n**C. VERY FRAIL.** The phenotype scores 0 to 5 and has only three states, robust, prefrail and frail, so it has no very frail category.\n**D. COGNITIVE FRAIL.** Cognitive frailty requires physical frailty with mild cognitive impairment and excludes Alzheimer disease and other dementias, so suspected moderate Alzheimer disease rules it out.\n\nTrap: Cognitive frailty tempts because he has both physical frailty and cognitive decline, yet that entity requires mild cognitive impairment without overt dementia.\n\nReference · Hazzard 8e, pp. 619–621, 626–627, Tables 42-2 and 42-3.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -244195,7 +244195,7 @@
         ]
       },
       {
-        "text": "\nTrap: Cognitive frailty tempts because he is both frail and cognitively impaired, but the definition requires mild cognitive impairment and excludes Alzheimer disease and other dementias.\n\nReference · Hazzard 8e, pp. 619–621, 626–627, Tables 42-2 and 42-3."
+        "text": "\nTrap: Cognitive frailty tempts because he has both physical frailty and cognitive decline, yet that entity requires mild cognitive impairment without overt dementia.\n\nReference · Hazzard 8e, pp. 619–621, 626–627, Tables 42-2 and 42-3."
       }
     ]
   },
@@ -244484,7 +244484,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Tube feeding in pressure-injury patients brings complications such as weight loss, aspiration pneumonia, tube displacement and death.** Constipation is also a recognized problem in patients receiving enteral nutrition.\n\n**A. עצירות.** Constipation is a recognized problem in patients receiving enteral nutrition. Diarrhea is another common complication, although in a study of home enteral nutrition it was less frequent than constipation.\n**B. תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet.\n**C. דלקת ריאות.** Aspiration pneumonia is a listed major complication, because a tube does not protect against aspiration.\n**D. ירידה במשקל.** Weight loss is a listed major complication, even though tube feeding is meant to prevent it.\n\nTrap: Assuming that liquid formula can cause only diarrhea tempts, but constipation is a recognized problem in patients receiving enteral nutrition.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Constipation is also a recognized problem of enteral nutrition, so every choice is a known complication. Aspiration pneumonia, weight loss and death have all been reported in this setting.\n\nReference · Hazzard 8e, ch. 46, p. 692; ch. 87, p. 1359.",
+    "explanation": "**Tube feeding carries complications including weight loss, aspiration pneumonia, tube displacement, death, diarrhea, and constipation.** Because every listed choice is a recognized complication, none answers which is unrecognized.\n\n**A. עצירות.** Credited when the question was cancelled; constipation is actually a recognized problem during enteral nutrition rather than an exception. In a longitudinal home enteral feeding study, it occurred even more frequently than diarrhea.\n**B. תמותה.** Credited when the question was cancelled; death is among the major complications seen more often with tube feeding than with an oral diet.\n**C. דלקת ריאות.** Credited when the question was cancelled; aspiration pneumonia is a listed major complication because a feeding tube does not prevent aspiration.\n**D. ירידה במשקל.** Credited when the question was cancelled; weight loss occurs more frequently in tube-fed pressure-injury patients than those eating orally despite its nutritional goal.\n\nTrap: Assuming liquid formula causes only diarrhea tempts clinicians to pick constipation as unrecognized, yet constipation, pneumonia, weight loss, and death are all documented enteral-feeding complications.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Enteral tube feeding is associated with aspiration pneumonia, weight loss, and higher mortality, and home enteral nutrition data also establish constipation, leaving no unrecognized complication among the options.\n\nReference · Hazzard 8e, ch. 46, p. 692; ch. 87, p. 1359.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 9,
@@ -244505,34 +244505,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עצירות.** Constipation is a recognized problem in patients receiving enteral nutrition. Diarrhea is another common complication, although in a study of home enteral nutrition it was less frequent than constipation."
+          "body": ". עצירות.** Credited when the question was cancelled; constipation is actually a recognized problem during enteral nutrition rather than an exception. In a longitudinal home enteral feeding study, it occurred even more frequently than diarrhea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". תמותה.** Death is among the major complications seen more often with tube feeding than with an oral diet."
+          "body": ". תמותה.** Credited when the question was cancelled; death is among the major complications seen more often with tube feeding than with an oral diet."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". דלקת ריאות.** Aspiration pneumonia is a listed major complication, because a tube does not protect against aspiration."
+          "body": ". דלקת ריאות.** Credited when the question was cancelled; aspiration pneumonia is a listed major complication because a feeding tube does not prevent aspiration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ירידה במשקל.** Weight loss is a listed major complication, even though tube feeding is meant to prevent it."
+          "body": ". ירידה במשקל.** Credited when the question was cancelled; weight loss occurs more frequently in tube-fed pressure-injury patients than those eating orally despite its nutritional goal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Tube feeding in pressure-injury patients brings complications such as weight loss, aspiration pneumonia, tube displacement and death.** Constipation is also a recognized problem in patients receiving enteral nutrition.\n"
+        "text": "**Tube feeding carries complications including weight loss, aspiration pneumonia, tube displacement, death, diarrhea, and constipation.** Because every listed choice is a recognized complication, none answers which is unrecognized.\n"
       },
       {
         "options": [
@@ -244555,7 +244555,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming that liquid formula can cause only diarrhea tempts, but constipation is a recognized problem in patients receiving enteral nutrition.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Constipation is also a recognized problem of enteral nutrition, so every choice is a known complication. Aspiration pneumonia, weight loss and death have all been reported in this setting.\n\nReference · Hazzard 8e, ch. 46, p. 692; ch. 87, p. 1359."
+        "text": "\nTrap: Assuming liquid formula causes only diarrhea tempts clinicians to pick constipation as unrecognized, yet constipation, pneumonia, weight loss, and death are all documented enteral-feeding complications.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Enteral tube feeding is associated with aspiration pneumonia, weight loss, and higher mortality, and home enteral nutrition data also establish constipation, leaving no unrecognized complication among the options.\n\nReference · Hazzard 8e, ch. 46, p. 692; ch. 87, p. 1359."
       }
     ]
   },
@@ -274294,13 +274294,13 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Glucocorticoids such as prednisone decrease the pituitary secretion of thyroid-stimulating hormone (TSH), and lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion.**\n\n**A. LITHIUM.** Lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion, and it may accelerate hypothyroidism in a gland with underlying Hashimoto thyroiditis.\n**B. PREDNISONE.** Prednisone is a glucocorticoid, and glucocorticoids decrease TSH secretion. High doses may lower TSH in hospitalized patients without affecting thyroid function.\n**C. SERTRALINE.** Sertraline increases the hepatic metabolism of T4 and T3 rather than lowering TSH secretion.\n**D. TAMOXIFEN.** Tamoxifen increases thyroxine-binding globulin, which may change total T4 while free hormone stays stable.\n\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Prednisone can suppress pituitary release of thyroid-stimulating hormone. Lithium acts mainly on thyroid hormone release from the gland, a different step in the pathway.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1552, Table 98-1.",
+    "explanation": "**Glucocorticoids such as prednisone decrease the pituitary secretion of thyroid-stimulating hormone (TSH), and lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion.**\n\n**A. LITHIUM.** Lithium alters hormone release directly at the thyroid gland and may accelerate hypothyroidism when underlying Hashimoto thyroiditis is present.\n**B. PREDNISONE.** Prednisone is a glucocorticoid, and glucocorticoids decrease TSH secretion. High doses may lower TSH in hospitalized patients without affecting thyroid function.\n**C. SERTRALINE.** Sertraline increases the hepatic metabolism of T4 and T3 rather than lowering TSH secretion.\n**D. TAMOXIFEN.** Tamoxifen increases thyroxine-binding globulin, which may change total T4 while free hormone stays stable.\n\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Prednisone can suppress pituitary release of thyroid-stimulating hormone. Lithium acts mainly on thyroid hormone release from the gland, a different step in the pathway.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1552, Table 98-1.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". LITHIUM.** Lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion, and it may accelerate hypothyroidism in a gland with underlying Hashimoto thyroiditis."
+          "body": ". LITHIUM.** Lithium alters hormone release directly at the thyroid gland and may accelerate hypothyroidism when underlying Hashimoto thyroiditis is present."
         }
       ],
       [
@@ -275202,41 +275202,41 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Milrinone is the listed drug that directly strengthens contraction. Nitroglycerin, furosemide and enalapril help the failing heart pump better by lowering its load or relieving ischemia.** Milrinone inhibits phosphodiesterase-3, which raises contractility and also widens peripheral and pulmonary vessels.\n\n**A. NITROGLYCERIN.** Nitroglycerin is first-line treatment for cardiogenic pulmonary edema. It widens veins and coronary arteries, and relief of ischemia can help underperfused muscle contract.\n**B. FUROSAMIDE.** Furosemide widens veins and lowers preload even before diuresis begins. A less distended ventricle works under a lower load.\n**C. ENALAPRIL.** Enalapril, an angiotensin-converting enzyme inhibitor, lowers both afterload and preload. Lower afterload makes it easier for the ventricle to eject blood.\n**D. MILIRONE.** Milrinone stimulates contractility directly while widening peripheral and pulmonary vessels. It is reserved for selected patients with pulmonary edema and severe left ventricular dysfunction.\n\nTrap: Rejecting nitroglycerin, furosemide or enalapril because none is an inotrope is the tempting error here, since each can improve ventricular performance indirectly through load or ischemia.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Milrinone directly increases myocardial contractility. The other drugs can improve hemodynamics by relieving congestion or reducing cardiac workload without directly strengthening contraction.\n\nReference · Harrison 22e, Ch. 316, p. 2331.",
+    "explanation": "**Milrinone is the only listed agent that directly stimulates myocardial contractility.** Nitroglycerin, furosemide, and enalapril treat cardiogenic pulmonary edema by reducing preload or afterload without direct inotropic action.\n\n**A. NITROGLYCERIN.** Credited when the question was cancelled; nitroglycerin is not a direct inotrope and acts predominantly as a venodilator and coronary vasodilator. Sublingual nitroglycerin is first-line therapy for acute cardiogenic pulmonary edema because it lowers preload and eases myocardial ischemia.\n**B. FUROSAMIDE.** Credited when the question was cancelled; furosemide lacks direct contractility stimulation and acts as a loop diuretic and rapid venodilator. It reduces preload even before diuresis begins.\n**C. ENALAPRIL.** Credited when the question was cancelled; enalapril is an angiotensin-converting enzyme inhibitor without direct inotropic activity. It reduces both afterload and preload, particularly in hypertensive pulmonary edema.\n**D. MILIRONE.** Milrinone is a phosphodiesterase-3 inhibitor that directly stimulates myocardial contractility while promoting peripheral and pulmonary vasodilation. It is reserved for selected patients with cardiogenic pulmonary edema and severe left ventricular dysfunction.\n\nTrap: Confusing indirect unloading with direct inotropy tempts clinicians reading quickly, because nitroglycerin, furosemide, and enalapril improve hemodynamics through preload, afterload, or coronary flow rather than directly strengthening contraction.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only milrinone directly increases myocardial contractility, whereas nitroglycerin, furosemide, and enalapril lower ventricular workload without direct inotropic action.\n\nReference · Harrison 22e, Ch. 316, p. 2331.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". NITROGLYCERIN.** Nitroglycerin is first-line treatment for cardiogenic pulmonary edema. It widens veins and coronary arteries, and relief of ischemia can help underperfused muscle contract."
+          "body": ". NITROGLYCERIN.** Credited when the question was cancelled; nitroglycerin is not a direct inotrope and acts predominantly as a venodilator and coronary vasodilator. Sublingual nitroglycerin is first-line therapy for acute cardiogenic pulmonary edema because it lowers preload and eases myocardial ischemia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". FUROSAMIDE.** Furosemide widens veins and lowers preload even before diuresis begins. A less distended ventricle works under a lower load."
+          "body": ". FUROSAMIDE.** Credited when the question was cancelled; furosemide lacks direct contractility stimulation and acts as a loop diuretic and rapid venodilator. It reduces preload even before diuresis begins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ENALAPRIL.** Enalapril, an angiotensin-converting enzyme inhibitor, lowers both afterload and preload. Lower afterload makes it easier for the ventricle to eject blood."
+          "body": ". ENALAPRIL.** Credited when the question was cancelled; enalapril is an angiotensin-converting enzyme inhibitor without direct inotropic activity. It reduces both afterload and preload, particularly in hypertensive pulmonary edema."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". MILIRONE.** Milrinone stimulates contractility directly while widening peripheral and pulmonary vessels. It is reserved for selected patients with pulmonary edema and severe left ventricular dysfunction."
+          "body": ". MILIRONE.** Milrinone is a phosphodiesterase-3 inhibitor that directly stimulates myocardial contractility while promoting peripheral and pulmonary vasodilation. It is reserved for selected patients with cardiogenic pulmonary edema and severe left ventricular dysfunction."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Milrinone is the listed drug that directly strengthens contraction. Nitroglycerin, furosemide and enalapril help the failing heart pump better by lowering its load or relieving ischemia.** Milrinone inhibits phosphodiesterase-3, which raises contractility and also widens peripheral and pulmonary vessels.\n"
+        "text": "**Milrinone is the only listed agent that directly stimulates myocardial contractility.** Nitroglycerin, furosemide, and enalapril treat cardiogenic pulmonary edema by reducing preload or afterload without direct inotropic action.\n"
       },
       {
         "options": [
@@ -275259,7 +275259,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rejecting nitroglycerin, furosemide or enalapril because none is an inotrope is the tempting error here, since each can improve ventricular performance indirectly through load or ischemia.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Milrinone directly increases myocardial contractility. The other drugs can improve hemodynamics by relieving congestion or reducing cardiac workload without directly strengthening contraction.\n\nReference · Harrison 22e, Ch. 316, p. 2331."
+        "text": "\nTrap: Confusing indirect unloading with direct inotropy tempts clinicians reading quickly, because nitroglycerin, furosemide, and enalapril improve hemodynamics through preload, afterload, or coronary flow rather than directly strengthening contraction.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only milrinone directly increases myocardial contractility, whereas nitroglycerin, furosemide, and enalapril lower ventricular workload without direct inotropic action.\n\nReference · Harrison 22e, Ch. 316, p. 2331."
       }
     ]
   },
@@ -276000,7 +276000,7 @@
     "images": [
       "data/mcq/images/geri_2025_basic_q136.webp"
     ],
-    "explanation": "**The red, swollen joint at the base of his big toe is a classic podagra, the typical first attack of gout, and can be treated on the clinical picture. Colchicine works best when it is started early.** Gout flares involve this joint in 70 to 90% of cases. His kidney function is normal, so low-dose colchicine is suitable.\n\n**A. התחלת טיפול אנטיביוטי ב- CEFAMEZIN.** Cefazolin treats a likely staphylococcal joint infection, but joint fluid and blood should be sampled before antibiotics are given. Starting it blindly would obscure the diagnosis.\n**B. הפניה לצילום רנטגן.** Plain films show erosions with overhanging edges in advanced gout, not in an early attack. They cannot show crystals or exclude infection.\n**C. התחלת טיפול ב- COLCHICINE.** Colchicine is a mainstay for acute gout, and low doses work as well as the older high doses with fewer side effects. Starting early helps to abort the flare, and with normal kidney function the dose need not be cut.\n**D. ניקור של המפרק.** Aspiration is the ideal way to confirm gout, by showing needle-shaped urate crystals, but in a classic podagra treatment need not wait for it. It is done when infection remains a real concern, and the fluid is then also stained and cultured, because bacteria can coexist with crystals.\n\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. The painful red great toe suggests gout, but fever and leukocytosis raise concern for septic arthritis. Urgent joint aspiration is important. Colchicine treats gout and does not treat infection.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria.",
+    "explanation": "**The red, swollen joint at the base of his big toe is a classic podagra, the typical first attack of gout, and can be treated on the clinical picture. Colchicine works best when it is started early.** Gout flares involve this joint in 70 to 90% of cases. His kidney function is normal, so low-dose colchicine is suitable.\n\n**A. התחלת טיפול אנטיביוטי ב- CEFAMEZIN.** Cefazolin treats a likely staphylococcal joint infection, but joint fluid and blood should be sampled before antibiotics are given. Starting it blindly would obscure the diagnosis.\n**B. הפניה לצילום רנטגן.** Plain films show erosions with overhanging edges in advanced gout, not in an early attack. They cannot show crystals or exclude infection.\n**C. התחלת טיפול ב- COLCHICINE.** Colchicine is a mainstay for acute gout, and low doses work as well as the older high doses with fewer side effects. Starting early helps to abort the flare, and with normal kidney function the dose need not be cut.\n**D. ניקור של המפרק.** Presumptive gout should ideally be confirmed by needle aspiration showing intracellular and extracellular needle-shaped monosodium urate crystals. Synovial fluid should be examined for crystals and infection, because septic arthritis can mimic gout and coexist with crystal-induced disease.\n\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Classic podagra responds to early low-dose colchicine, while fever and leukocytosis make joint aspiration important to confirm urate crystals and exclude coexisting septic arthritis.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria.",
     "optionRationales": [
       [
         {
@@ -276027,7 +276027,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ניקור של המפרק.** Aspiration is the ideal way to confirm gout, by showing needle-shaped urate crystals, but in a classic podagra treatment need not wait for it. It is done when infection remains a real concern, and the fluid is then also stained and cultured, because bacteria can coexist with crystals."
+          "body": ". ניקור של המפרק.** Presumptive gout should ideally be confirmed by needle aspiration showing intracellular and extracellular needle-shaped monosodium urate crystals. Synovial fluid should be examined for crystals and infection, because septic arthritis can mimic gout and coexist with crystal-induced disease."
         }
       ]
     ],
@@ -276056,7 +276056,7 @@
         ]
       },
       {
-        "text": "\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. The painful red great toe suggests gout, but fever and leukocytosis raise concern for septic arthritis. Urgent joint aspiration is important. Colchicine treats gout and does not treat infection.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria."
+        "text": "\nTrap: Starting cefazolin is tempting because he has fever and a raised white cell count, but a gout flare can look like cellulitis, and samples must come before antibiotics.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Classic podagra responds to early low-dose colchicine, while fever and leukocytosis make joint aspiration important to confirm urate crystals and exclude coexisting septic arthritis.\n\nReference · Harrison 22e, Ch. 384, pp. 2958–2959; Harrison 22e, Ch. 135, pp. 1056–1057; American College of Rheumatology 2012 gout guidelines, part 2, acute gouty arthritis; American College of Rheumatology and European League Against Rheumatism 2015 gout classification criteria."
       }
     ]
   },
@@ -282814,7 +282814,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In chronic loose stools without blood, lactase deficiency and irritable bowel syndrome are both reasonable explanations, so a dairy-free trial and empirical treatment for irritable bowel are both acceptable.** Because his symptoms began at about age 70 and he has never had an endoscopy, colonoscopy with biopsies still belongs in the workup.\n\n**A. חסר לקטז (LACTASE DEFICIENCY) היא סיבה שכיחה לכן יש להמליץ על ניסיון הימנעות ממוצרי חלב.** Lactase deficiency is one of the most common causes of chronic diarrhea in adults. It can be confirmed by a lactose breath test or by improvement when dairy products are stopped.\n**B. INFLAMMATORY BOWEL DISEASE היא הסיבה הסבירה ולכן יש להתחיל טיפול במינון נמוך של SULFASALAZINE ולתאם תור לבירור אנדוסקופי.** Inflammatory bowel disease usually brings pain, fever or bleeding, and none is reported here. Endoscopy with biopsies comes before treatment with sulfasalazine, not after it.\n**C. IRRITABLE BOWEL SYNDROME היא הסיבה הסבירה ולכן יש להתחיל טיפול ב- SEROTONIN REUPTAKE INHIBITORS.** Irritable bowel syndrome is suspected when chronic diarrhea comes with abdominal pain that is related to bowel movements. Once the basic tests are normal, antidiarrheals, antispasmodics and antidepressants can be tried empirically.\n**D. זיהום ממושך ב- SALMONELLA הוא הסיבה הסבירה ולכן יש להתחיל טיפול ב- CIPROXIN.** Most causes of chronic diarrhea, lasting more than 4 weeks, are noninfectious. Salmonella typically causes an acute illness, so ciprofloxacin without a stool culture is not justified after several months.\n\nTrap: Persistent Salmonella infection tempts with a quick antibiotic cure, but diarrhea that lasts for months is mostly noninfectious, unlike acute diarrhea.\n\nKey note: The key accepts א, ג. An answer was added on appeal. A lactose restriction trial can help identify lactase deficiency. New diarrhea at age 70 warrants colonoscopy. Without recurrent abdominal pain, the history does not establish IBS or justify an empirical SSRI.\n\nReference · Harrison 22e, Ch. 49, pp. 306–307, 309–311; Harrison 22e, Ch. 338, pp. 2571, 2574–2575.",
+    "explanation": "**In chronic loose stools without blood, lactase deficiency and irritable bowel syndrome are both reasonable explanations, so a dairy-free trial and empirical treatment for irritable bowel are both acceptable.** Because his symptoms began at about age 70 and he has never had an endoscopy, colonoscopy with biopsies still belongs in the workup.\n\n**A. חסר לקטז (LACTASE DEFICIENCY) היא סיבה שכיחה לכן יש להמליץ על ניסיון הימנעות ממוצרי חלב.** Lactase deficiency is one of the most common causes of chronic diarrhea in adults. It can be confirmed by a lactose breath test or by improvement when dairy products are stopped.\n**B. INFLAMMATORY BOWEL DISEASE היא הסיבה הסבירה ולכן יש להתחיל טיפול במינון נמוך של SULFASALAZINE ולתאם תור לבירור אנדוסקופי.** Inflammatory bowel disease usually brings pain, fever or bleeding, and none is reported here. Endoscopy with biopsies comes before treatment with sulfasalazine, not after it.\n**C. IRRITABLE BOWEL SYNDROME היא הסיבה הסבירה ולכן יש להתחיל טיפול ב- SEROTONIN REUPTAKE INHIBITORS.** Irritable bowel syndrome is suspected when chronic diarrhea comes with abdominal pain that is related to bowel movements. Once the basic tests are normal, antidiarrheals, antispasmodics and antidepressants can be tried empirically.\n**D. זיהום ממושך ב- SALMONELLA הוא הסיבה הסבירה ולכן יש להתחיל טיפול ב- CIPROXIN.** Most causes of chronic diarrhea, lasting more than 4 weeks, are noninfectious. Salmonella typically causes an acute illness, so ciprofloxacin without a stool culture is not justified after several months.\n\nTrap: Persistent Salmonella infection tempts with a quick antibiotic cure, but diarrhea that lasts for months is mostly noninfectious, unlike acute diarrhea.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Both a lactose-free trial for lactase deficiency and empirical therapy for diarrhea-predominant irritable bowel syndrome arise in chronic nonbloody diarrhea, though new onset at age 70 still warrants colonoscopy.\n\nReference · Harrison 22e, Ch. 49, pp. 306–307, 309–311; Harrison 22e, Ch. 338, pp. 2571, 2574–2575.",
     "optionRationales": [
       [
         {
@@ -282870,7 +282870,7 @@
         ]
       },
       {
-        "text": "\nTrap: Persistent Salmonella infection tempts with a quick antibiotic cure, but diarrhea that lasts for months is mostly noninfectious, unlike acute diarrhea.\n\nKey note: The key accepts א, ג. An answer was added on appeal. A lactose restriction trial can help identify lactase deficiency. New diarrhea at age 70 warrants colonoscopy. Without recurrent abdominal pain, the history does not establish IBS or justify an empirical SSRI.\n\nReference · Harrison 22e, Ch. 49, pp. 306–307, 309–311; Harrison 22e, Ch. 338, pp. 2571, 2574–2575."
+        "text": "\nTrap: Persistent Salmonella infection tempts with a quick antibiotic cure, but diarrhea that lasts for months is mostly noninfectious, unlike acute diarrhea.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Both a lactose-free trial for lactase deficiency and empirical therapy for diarrhea-predominant irritable bowel syndrome arise in chronic nonbloody diarrhea, though new onset at age 70 still warrants colonoscopy.\n\nReference · Harrison 22e, Ch. 49, pp. 306–307, 309–311; Harrison 22e, Ch. 338, pp. 2571, 2574–2575."
       }
     ]
   },
@@ -286036,7 +286036,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water. Gram stain is positive in more than 60 percent of cases and culture in more than 80 percent.\n\n**A. GLUCOSE מתחת ל- 80mg/dL.** Glucose is low because of the infection. The characteristic value is below 40 mg/dL, or below 0.4 of the blood glucose, so such patients are also below 80 mg/dL.\n**B. RED BLOOD CELLS מעל ל- 50 μL.** Red cells are absent when the puncture is not traumatic. Their presence suggests bleeding caused by the needle, not bacterial meningitis.\n**C. לחץ פתיחה מתחת ל- 50 mmH₂O.** Pressure is raised, not low, and typically exceeds 180 mm of water. A value below 50 mm is the opposite of what is expected.\n**D. חלבון מעל 45 mg/dL.** Protein above 45 mg/dL is characteristic. It reflects inflammation of the meninges and a leaking blood-brain barrier.\n\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Protein above 45 mg/dL is typical. A CSF glucose below 80 mg/dL can be normal. The characteristic thresholds are below 40 mg/dL or a CSF-to-serum glucose ratio below 0.4.\n\nReference · Harrison 22e, Ch. 143, p. 1121.",
+    "explanation": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water. Gram stain is positive in more than 60 percent of cases and culture in more than 80 percent.\n\n**A. GLUCOSE מתחת ל- 80mg/dL.** Glucose is low because of the infection. The characteristic value is below 40 mg/dL, or below 0.4 of the blood glucose, so such patients are also below 80 mg/dL.\n**B. RED BLOOD CELLS מעל ל- 50 μL.** Red cells are absent when the puncture is not traumatic. Their presence suggests bleeding caused by the needle, not bacterial meningitis.\n**C. לחץ פתיחה מתחת ל- 50 mmH₂O.** Pressure is raised, not low, and typically exceeds 180 mm of water. A value below 50 mm is the opposite of what is expected.\n**D. חלבון מעל 45 mg/dL.** Protein above 45 mg/dL is characteristic. It reflects inflammation of the meninges and a leaking blood-brain barrier.\n\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Elevated protein above 45 mg/dL and hypoglycorrhachia below 40 mg/dL or a fluid-to-serum glucose ratio below 0.4 are characteristic, so bacterial meningitis glucose levels also fall below 80 mg/dL.\n\nReference · Harrison 22e, Ch. 143, p. 1121.",
     "optionRationales": [
       [
         {
@@ -286092,7 +286092,7 @@
         ]
       },
       {
-        "text": "\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Protein above 45 mg/dL is typical. A CSF glucose below 80 mg/dL can be normal. The characteristic thresholds are below 40 mg/dL or a CSF-to-serum glucose ratio below 0.4.\n\nReference · Harrison 22e, Ch. 143, p. 1121."
+        "text": "\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Elevated protein above 45 mg/dL and hypoglycorrhachia below 40 mg/dL or a fluid-to-serum glucose ratio below 0.4 are characteristic, so bacterial meningitis glucose levels also fall below 80 mg/dL.\n\nReference · Harrison 22e, Ch. 143, p. 1121."
       }
     ]
   },
@@ -296904,7 +296904,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Well-formed visual hallucinations of children or furry animals early in a dementing illness are a prominent sign of dementia with Lewy bodies, which also brings fluctuating cognition.** In Alzheimer disease less well-formed hallucinations appear in the moderate to severe stages.\n\n**A. Mild-stage Alzheimer disease.** Alzheimer disease produces less well-formed hallucinations, and in its moderate to severe stages rather than early.\n**B. Dementia with Lewy bodies.** Early well-formed hallucinations of children and animals with fluctuating cognition are typical of dementia with Lewy bodies.\n**C. Frontotemporal dementia.** Frontotemporal dementia begins with changes in behavior and personality rather than early visual hallucinations.\n**D. Charles Bonnet syndrome.** Charles Bonnet hallucinations accompany ocular disease, whereas his corrected vision is good and his cognition fluctuates.\n\nTrap: Mild-stage Alzheimer disease tempts as the common cause of forgetfulness, but its hallucinations are less well formed and come in moderate to severe stages; early vivid ones point to Lewy bodies.\n\nReference · Hazzard 8e, pp. 141, 148.",
+    "explanation": "**Well-formed visual hallucinations of children or furry animals early in a dementing illness are a prominent sign of dementia with Lewy bodies, which also brings fluctuating cognition.** Early Alzheimer disease impairs memory, language, and visuospatial skills with limited insight rather than causing vivid hallucinations.\n\n**A. Mild-stage Alzheimer disease.** Alzheimer disease produces less well-formed hallucinations, and in its moderate to severe stages rather than early.\n**B. Dementia with Lewy bodies.** Early well-formed hallucinations of children and animals with fluctuating cognition are typical of dementia with Lewy bodies.\n**C. Frontotemporal dementia.** Frontotemporal dementia begins with changes in behavior and personality rather than early visual hallucinations.\n**D. Charles Bonnet syndrome.** Charles Bonnet hallucinations accompany ocular disease, whereas his corrected vision is good and his cognition fluctuates.\n\nTrap: Mild-stage Alzheimer disease tempts as the common cause of forgetfulness, but its hallucinations are less well formed and come in moderate to severe stages; early vivid ones point to Lewy bodies.\n\nReference · Hazzard 8e, pp. 141, 148.",
     "ref": "Hazzard 8e, pp. 141, 148",
     "images": [],
     "topic": 2,
@@ -296952,7 +296952,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Well-formed visual hallucinations of children or furry animals early in a dementing illness are a prominent sign of dementia with Lewy bodies, which also brings fluctuating cognition.** In Alzheimer disease less well-formed hallucinations appear in the moderate to severe stages.\n"
+        "text": "**Well-formed visual hallucinations of children or furry animals early in a dementing illness are a prominent sign of dementia with Lewy bodies, which also brings fluctuating cognition.** Early Alzheimer disease impairs memory, language, and visuospatial skills with limited insight rather than causing vivid hallucinations.\n"
       },
       {
         "options": [
@@ -386904,7 +386904,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 347, Approach to the Patient with Liver Disease",
     "ref": "Harrison 22e review question · Harrison ch. 347, Approach to the Patient with Liver Disease",
-    "explanation": "**Raised aminotransferases with near-normal alkaline phosphatase and bilirubin is the hepatocellular pattern: liver cells are injured but bile flow is not blocked.** Viral hepatitis and alcohol-associated liver disease are typical causes. The normal international normalized ratio shows that synthetic function is preserved.\n\n**A. Cholestatic.** A cholestatic pattern is led by alkaline phosphatase, often more than 4 times normal, with or without raised bilirubin, as in gallstones or primary biliary cholangitis. Hers is 125 IU/L.\n**B. Cirrhotic.** Cirrhosis is a stage of disease rather than a pattern of enzyme elevation. It is suggested by low albumin, prolonged prothrombin time and an aspartate to alanine aminotransferase ratio above 1; hers is below 1.\n**C. Hepatocellular.** Aminotransferases leak from damaged liver cells, and hers are the clear abnormality. Alanine aminotransferase at or above aspartate aminotransferase is usual in most acute hepatocellular disorders.\n**D. Mixed.** A mixed pattern needs features of both cell injury and cholestasis, as in many drug injuries. She has no meaningful rise in alkaline phosphatase or bilirubin.\n**E. Peritonitic.** Peritonitis is an abdominal infection or inflammation, not a pattern of liver tests. The recognized patterns are hepatocellular, cholestatic and mixed.\n\nTrap: A mixed pattern tempts because alkaline phosphatase is slightly high, but a rise below 3 times normal occurs in almost any liver disease and does not make the pattern cholestatic.\n\nReference · Harrison 22e, Ch. 347, p. 2627; Harrison 22e, Ch. 348, p. 2635.",
+    "explanation": "**Raised aminotransferases with near-normal alkaline phosphatase and bilirubin is the hepatocellular pattern: liver cells are injured but bile flow is not blocked.** Viral hepatitis and alcohol-associated liver disease are typical causes. The normal international normalized ratio shows that synthetic function is preserved.\n\n**A. Cholestatic.** A cholestatic pattern is led by alkaline phosphatase, often more than 4 times normal, with or without raised bilirubin, as in gallstones or primary biliary cholangitis. Hers is 125 IU/L.\n**B. Cirrhotic.** Cirrhosis is a stage of disease rather than a pattern of enzyme elevation. It is suggested by low albumin, prolonged prothrombin time and an aspartate to alanine aminotransferase ratio above 1, whereas hers is 150 divided by 165, or 0.91.\n**C. Hepatocellular.** Her aminotransferases exceed the normal 10 to 40 IU/L range (alanine aminotransferase 165 and aspartate aminotransferase 150 IU/L), while bilirubin is 1.2 mg/dL and alkaline phosphatase is 125 IU/L without cholestasis. Alanine aminotransferase at or above aspartate aminotransferase is usual in most acute hepatocellular disorders.\n**D. Mixed.** A mixed pattern needs features of both cell injury and cholestasis, as in many drug injuries. She has no meaningful rise in alkaline phosphatase or bilirubin.\n**E. Peritonitic.** Peritonitis is an abdominal infection or inflammation, not a pattern of liver tests. The recognized patterns are hepatocellular, cholestatic and mixed.\n\nTrap: A mixed pattern tempts because alkaline phosphatase is slightly high, but a rise below 3 times normal occurs in almost any liver disease and does not make the pattern cholestatic.\n\nReference · Harrison 22e, Ch. 347, p. 2627; Harrison 22e, Ch. 348, p. 2635.",
     "images": [],
     "topic": 62,
     "law": false,
@@ -386928,14 +386928,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cirrhotic.** Cirrhosis is a stage of disease rather than a pattern of enzyme elevation. It is suggested by low albumin, prolonged prothrombin time and an aspartate to alanine aminotransferase ratio above 1; hers is below 1."
+          "body": ". Cirrhotic.** Cirrhosis is a stage of disease rather than a pattern of enzyme elevation. It is suggested by low albumin, prolonged prothrombin time and an aspartate to alanine aminotransferase ratio above 1, whereas hers is 150 divided by 165, or 0.91."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hepatocellular.** Aminotransferases leak from damaged liver cells, and hers are the clear abnormality. Alanine aminotransferase at or above aspartate aminotransferase is usual in most acute hepatocellular disorders."
+          "body": ". Hepatocellular.** Her aminotransferases exceed the normal 10 to 40 IU/L range (alanine aminotransferase 165 and aspartate aminotransferase 150 IU/L), while bilirubin is 1.2 mg/dL and alkaline phosphatase is 125 IU/L without cholestasis. Alanine aminotransferase at or above aspartate aminotransferase is usual in most acute hepatocellular disorders."
         }
       ],
       [
@@ -422123,7 +422123,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
     "ref": "Harrison 22e review question · Harrison ch. 208, Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
-    "explanation": "**Worsening of a known, partly treated infection within weeks of starting antiretroviral therapy is immune reconstitution inflammatory syndrome.** It is most common when treatment starts at a CD4 count below 50/μL and the viral load then falls sharply.\n\n**A. HIV treatment failure.** Failure is judged by viral load, with less than a 1-log fall by 4 weeks as one criterion. Inflammation flaring at the site of a known infection two weeks after starting drugs suggests returning immunity instead.\n**B. Immune reconstitution syndrome to *M. avium*.** Signs can appear from 2 weeks after starting treatment and include localized lymphadenitis, prolonged fever and hepatitis, as here. Antimicrobial therapy continues, and glucocorticoids may be needed in severe cases.\n**C. Kaposi sarcoma.** This tumor appears as reddish to purple vascular nodules in skin, mucosa or nodes. It does not produce draining pus with acid-fast bacilli.\n**D. *M. avium* treatment failure due to drug resistance.** Resistance would not explain an abrupt inflammatory flare timed to the start of antiretroviral drugs. Paradoxical worsening of a partly treated infection in this window is typical of immune recovery.\n**E. *Mycobacterium tuberculosis* infection.** Blood cultures have already identified Mycobacterium avium, which is found in the blood in at least 85% of infected patients. Blood cultures are positive in only 15% of patients with tuberculosis, and an acid-fast stain alone does not separate the two.\n\nTrap: Drug resistance with failure of treatment tempts because the nodes enlarged while he was on antibiotics, but the timing after antiretroviral therapy and the very low CD4 count point to immune recovery.\n\nReference · Harrison 22e, Ch. 208, pp. 1597, 1604, 1611–1612, 1624, Table 208-12.",
+    "explanation": "**Worsening of a known, partly treated infection within weeks of starting antiretroviral therapy is immune reconstitution inflammatory syndrome.** It is most common when treatment starts at a CD4 count below 50/μL, as with his 30/μL, and the viral load then falls sharply.\n\n**A. HIV treatment failure.** Failure is judged by viral load, with less than a 1-log fall by 4 weeks as one criterion. Inflammation flaring at the site of a known infection two weeks after starting drugs suggests returning immunity instead.\n**B. Immune reconstitution syndrome to *M. avium*.** Signs can appear from 2 weeks after starting treatment and include localized lymphadenitis, prolonged fever and hepatitis, as here. Antimicrobial therapy continues, and glucocorticoids may be needed in severe cases.\n**C. Kaposi sarcoma.** This tumor appears as reddish to purple vascular nodules in skin, mucosa or nodes. It does not produce draining pus with acid-fast bacilli.\n**D. *M. avium* treatment failure due to drug resistance.** Resistance would not explain an abrupt inflammatory flare timed to the start of antiretroviral drugs. Paradoxical worsening of a partly treated infection in this window is typical of immune recovery.\n**E. *Mycobacterium tuberculosis* infection.** Blood cultures have already identified Mycobacterium avium, which is found in the blood in at least 85% of infected patients. Blood cultures are positive in only 15% of patients with tuberculosis, and an acid-fast stain alone does not separate the two.\n\nTrap: Drug resistance with failure of treatment tempts because the nodes enlarged while he was on antibiotics, but the timing after antiretroviral therapy and the very low CD4 count point to immune recovery.\n\nReference · Harrison 22e, Ch. 208, pp. 1597, 1604, 1611–1612, 1624, Table 208-12.",
     "images": [],
     "topic": 27,
     "law": false,
@@ -422175,7 +422175,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Worsening of a known, partly treated infection within weeks of starting antiretroviral therapy is immune reconstitution inflammatory syndrome.** It is most common when treatment starts at a CD4 count below 50/μL and the viral load then falls sharply.\n"
+        "text": "**Worsening of a known, partly treated infection within weeks of starting antiretroviral therapy is immune reconstitution inflammatory syndrome.** It is most common when treatment starts at a CD4 count below 50/μL, as with his 30/μL, and the viral load then falls sharply.\n"
       },
       {
         "options": [
