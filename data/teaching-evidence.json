@@ -16266,18 +16266,6 @@
       "sha256": "637f08a050b8299e4d64f9306f9f7653dc5e8bd13f6780617935a9716b06695d",
       "source": "Harrison 22e"
     },
-    "flashcard/ch99-study-recall-7@bc5159fda1073afb5ebc7fa845c9adee49ba39a086a13dbbd34bade10ad30780": {
-      "firstSix": "3 years of active treatment in",
-      "locator": "p. 1566",
-      "sha256": "cb88775512f7fffbfb38a40059fb5dd41026d3bd11f3bb2c5a66ae67c614df3b",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch99-study-recall-7@dbd23bc6e894ce3a56b86a7c98479aee441886f8fbb8cdf1fabbc18a33b5f6e7": {
-      "firstSix": "The benefit of lifestyle intervention appears",
-      "locator": "p. 1566",
-      "sha256": "db4045b43dd117887aebe2017574b12861763ca3d189df36dc5a1df5af237c0d",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch99-study-recall-9@124f8a4e9af0f834cf201f3e98367b5c6204cbc21550e50aeffcb5c04d65d8e0": {
       "firstSix": "Table 13.2 Framework for considering treatment",
       "locator": "PDF p. 8",
@@ -16295,12 +16283,6 @@
       "locator": "PDF p. 9",
       "sha256": "b9a5cffeb52a83b0cc5dc8edd6a65e5a4dda0a5ee44ed5776d571c5feee12644",
       "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
-    "flashcard/ch99-study-recall-9@8ba7cbc51f0db862c5ee2f47542f4ec6ceefbc0e784012be207e8ba2e7c4a22f": {
-      "firstSix": "As CVD prevention with statins especially",
-      "locator": "p. 1571",
-      "sha256": "4d5ec4a55877f9ae236e5f67e45ce3aa3434f835f63f0438513657e685ad3921",
-      "source": "Hazzard 8e"
     },
     "study/44s/sentence/950d5a9f3db81dd63077@950d5a9f3db81dd630771d5d589146e3664f9c4bbc4d70d3f43021536ac879fb": {
       "firstSix": "The use of adaptive servo-ventilation ASV",
@@ -16500,12 +16482,6 @@
       "sha256": "bfa2b46070c9bcf8776fe8d4a5b4780909d95da62cf21cca0bd924aa911a2a24",
       "source": "guidelines/PubMed-37326322-Lincoff-2023-TRAVERSE-testosterone-cardiovascular-safety-abstract.txt"
     },
-    "flashcard/ch49-study-recall-3@148cbfb7aeac7329c4186a8710fbf782145ee5784021992c08967b822f1c14f7": {
-      "firstSix": "Aging modifies the balance between muscle",
-      "locator": "p. 734",
-      "sha256": "05bc95e1ea77934cb5fb3162de476301bdb3e3a03ea00105b41598f07b8d1520",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch49-study-recall-3@81a21b8e6c338f075daab1cbf7f0f1fd106a6fa6009c25bff947dee519dab2f3": {
       "firstSix": "The most widely used methods to",
       "locator": "p. 735",
@@ -16516,18 +16492,6 @@
       "firstSix": "The recommended first parameter to be",
       "locator": "p. 734",
       "sha256": "b7b081161d0bcfbd77cbf917ed0e4f8d17fafe5cd8c269e717595359d2a8c1ee",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch49-study-recall-5@6fad84fb736e7db5fdd051a3dd4f5d8292b1e89bf21c7b42e9467e2e70513650": {
-      "firstSix": "Screening At this time screening for",
-      "locator": "p. 734",
-      "sha256": "76b40b36edf3315464ffe39e3bbac415a50adc493ad86d2f099d03324f1e3600",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch49-study-recall-5@ec194206e74b2295aaa407d8d0278c90885d532d5e798c60ab42783a59c3db33": {
-      "firstSix": "A score of 4 or greater",
-      "locator": "p. 771",
-      "sha256": "956318d9e39ff7887922a0e58c00fb566ac45d64d37192078aa05f8f34daee91",
       "source": "Hazzard 8e"
     },
     "flashcard/ch53-study-recall-11@01a89dc23ae6de0079bba84e3bd28f829093b4abcc7cdf25d359022aadcac3fd": {
@@ -16548,12 +16512,6 @@
       "sha256": "dd094d2f5cac79c5d115a297733fc02420893cb03bad59af95d5b8120c044fe5",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch53-study-recall-4@3d11cac6e4dd6ad44cbc84c727f407b349dccdfa87c40b6f1a088785344692aa": {
-      "firstSix": "Surgical decision making must account for",
-      "locator": "PDF p. 5",
-      "sha256": "bfcd4d5d46cd63ff87e42ef9c7b864a3f6432d6afe1f5ba0fb9530e830aaa1c2",
-      "source": "required-reading/exam-cited/Hip fracture - Management NEJM 2017.pdf"
-    },
     "flashcard/ch53-study-recall-4@6b6ecd5a09158f957991f4c3d51fc34ded31a82756f6ec1c4c83cf1228570451": {
       "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
       "locator": "PDF p. 8",
@@ -16564,12 +16522,6 @@
       "firstSix": "8 View background material via the",
       "locator": "PDF p. 8",
       "sha256": "71fcd2aa6f2db0c5795f52e5bdbd918a89792bb8ca266142f4daa97d902881a6",
-      "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
-    },
-    "flashcard/ch53-study-recall-4@c1e981243ee09a2a3719a3b5d5e4c833e67b53cf4b69f87556f1a7c7f3922d0a": {
-      "firstSix": "CEPHALOMEDULLARY DEVICE STABLE INTERTROCHANTERIC FRACTURES In",
-      "locator": "PDF p. 8",
-      "sha256": "691e38accbedbc1b0c226f96ad71e019f10a97c993de76b6182379da318ed030",
       "source": "guidelines/AAOS-2021-Management-of-Hip-Fractures-in-Older-Adults-CPG.pdf"
     },
     "flashcard/ch54-study-5@1a2d2612a5d4746c529a24c39f62bd553e287148089216cf85aff40b30eaf39a": {
@@ -16848,12 +16800,6 @@
       "sha256": "f186605a6ffd03f5130bfa2c29c4b4fd8f5aac124cf7a5aa1935e08011afa6be",
       "source": "Hazzard 8e"
     },
-    "study/49s/row/765d6c77954481a1e758@765d6c77954481a1e7584a5b2f675a932ce026483f6024f8a851fdb458d52ecd": {
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "locator": "p. 736",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
-      "source": "Hazzard 8e"
-    },
     "study/49s/sentence/a00ee29449015076fab5@a00ee29449015076fab57cdf33815f2bc23569c72924c7bfbfcea488d6645b55": {
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
       "locator": "p. 736",
@@ -16870,12 +16816,6 @@
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
       "locator": "p. 736",
       "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
-      "source": "Hazzard 8e"
-    },
-    "study/49s/sentence/f462f4268fb063fda392@f462f4268fb063fda3926016f2a9e98817e5936f3691d666faa4cc16083f6387": {
-      "firstSix": "A screening instrument the SARC-F questionnaire",
-      "locator": "p. 734",
-      "sha256": "d374268c4e1957781b5320ad8700d92c511e8fb6a3e52ccb3212c10092c4d0db",
       "source": "Hazzard 8e"
     },
     "study/53s/sentence/cdac80e0177bf3a2cd53@cdac80e0177bf3a2cd53b39e30bfee30dcc0e73e430a63a105fda98a9a79f863": {
@@ -18300,23 +18240,11 @@
       "firstSix": "All should be treated with a",
       "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
     },
-    "flashcard/ch51-study-recall-15@7b7f6a65f0ae2ee5fd579cd520736ff5481ce5d240adcfc8f1ed1173861e098b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Bisphosphonates are the first-line choice and",
-      "sha256": "a005d138afb7403073222f1f785a68b8c5c480868a776787f9cab499ba5389ae"
-    },
     "flashcard/ch51-study-recall-15@9b986e8e62fce3edad245cdf4f14b5ef6e5851196121a41b8857747a0ad643a3": {
       "source": "Hazzard 8e",
       "locator": "p. 778",
       "firstSix": "If the 25 OH vitamin D",
       "sha256": "842a8fc497b9d8eeaba97d6a7176a13581153427c2df0b32effee70d8cc4d21f"
-    },
-    "flashcard/ch51-study-recall-15@ff303abe40e006624f8e90fa7408bcf384fb92a07d9b87469baa5b1ec84d660e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "A drug holiday may be considered",
-      "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
     "flashcard/ch51-study-recall-2@6c62c27658e84eb7907e4cf0aea2cd154225f2d1521ec15e425c9ff29eb5aa85": {
       "source": "Hazzard 8e",
@@ -18390,12 +18318,6 @@
       "firstSix": "be amenable to treatment with cholinesterase",
       "sha256": "9669c195516b6514d23aa7140e3b329fff511ec5518e9d17636693df6bfd2494"
     },
-    "flashcard/ch87-study-recall-13@f6a61556ed741671fd6cf2d56f27c2c145bcf19b0b99febdff14bd451ea84454": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1374",
-      "firstSix": "oil 15 30 mL once daily",
-      "sha256": "bd7a8eb98d8fbaf6cef744df31cfa124784a56a76e40279a166e2c1882d19e68"
-    },
     "flashcard/ch87-study-recall-15@d62197ff6457dcd6d636dd49ca437a9d273d46a3b61b8f1e7ce396d34682aa89": {
       "source": "Hazzard 8e",
       "locator": "p. 1376",
@@ -18408,12 +18330,6 @@
       "firstSix": "Self-Reported Constipation One older community-based study",
       "sha256": "ec7eb2cb62027e8708a50ef26d335c21eae651c1fef2da5408ced266f1d0bf53"
     },
-    "flashcard/ch87-study-recall-3@d6a424fd4f60c9fe0313cf335cba79ab9ce2dccf47ee40f9d41ef0772df40625": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "Individuals older than age 60 have",
-      "sha256": "e21efd1d74dab9f2c9352c8de9f4044f1833984d2960801beede02fcf6e265c1"
-    },
     "flashcard/ch87-study-recall-4@e736a440065a33097deffd740e928e482789baca4a8e012b9eda60205ca85c42": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
@@ -18425,12 +18341,6 @@
       "locator": "p. 1365",
       "firstSix": "An examination for posterior vaginal prolapse",
       "sha256": "6d01066d8af4ad9087f3c077721d1947e0361d3ef4d36206e1aefaf69dd8ed28"
-    },
-    "flashcard/ch87-study-recall-7@20dc987af6a12d2504709afb558652e1050a6199ab545e940fb7768d0aab0caf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1361",
-      "firstSix": "A therapeutic intervention consisting of enemas",
-      "sha256": "dc224e7a97dd3c0335833d8501105ae03b639403922a2aacda096f6d9d3582a9"
     },
     "study/106s/sentence/17e1d8fdeccf1231142d@17e1d8fdeccf1231142d2d0ff94467f687621c3716cc723ca06446fa74cf1a23": {
       "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
@@ -18521,12 +18431,6 @@
       "locator": "PDF p. 7",
       "firstSix": "Low-dose PEG 17 g/day increases stool",
       "sha256": "8871e1535ddf08506e00da876f748bdc539fa36ba00ce2f0d99bd0d0e5af451c"
-    },
-    "study/87s/sentence/2b5d72461eb8d1acf25a@2b5d72461eb8d1acf25a8f86b6ba614641bb5d203e371c155bcf1a60a598ce03": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1357",
-      "firstSix": "This is caused by paradoxical contraction",
-      "sha256": "58e3f84e58ced8e0b340c4b08a81bd93754b67f98acf2def26ddf75ab988a734"
     },
     "study/H102s/sentence/36a875cf450b0b20308d@36a875cf450b0b20308df3951ea39b2df72a209feb488fae6ec833799da7bc29": {
       "source": "Harrison 22e",
@@ -18707,12 +18611,6 @@
       "locator": "p. 1066",
       "firstSix": "Contraindications to VP and KP include",
       "sha256": "248d8b91288f878c83231dfbb8ae602a535f623ac13696127b73ac145ad1e1a0"
-    },
-    "flashcard/ch68-study-recall-9@85fad18069823be447c8f50f4658aede035580ef2a9a9091008234420f9cb531": {
-      "source": "guidelines/PMC5847474-CPIC-2017-HLA-carbamazepine-oxcarbazepine-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "The variant allele HLA-A 31 01",
-      "sha256": "992f4bc5ef1939ecb9a7b776b8910a918a194f1d1c08ad30d6611e8be90e6005"
     },
     "flashcard/ch83-study-recall-4@23a89a2583d5e69735f0349a0c51f8bcf60409e94241e5f896fe7b84f66c79a1": {
       "source": "Hazzard 8e",
@@ -23503,12 +23401,6 @@
       "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8",
       "source": "Hazzard 8e"
     },
-    "study/55s/row/5b0ac4b1a1e24f54c443@1a017f83c8180effcd9a2e09a1e3d59e17fb73998a90aadc0ee89162fad7f2f4": {
-      "source": "exam-cited/Stroke rehab handbook 2020 - 2 Recovery and organized care.pdf",
-      "locator": "PDF p. 12",
-      "firstSix": "Functional Independence Measure FIM FIM is",
-      "sha256": "a9ab913a9633a8afa593c858aae4893add8e008a19d1689d7e2b3861f5fcdd44"
-    },
     "study/55s/row/5b0ac4b1a1e24f54c443@1bea20e1df19b12013976de2b5e0e3d1fb4ba088b59fe53642c324298b21ffd9": {
       "firstSix": "2021",
       "locator": "PDF p. 1",
@@ -23568,12 +23460,6 @@
       "locator": "p. 1388",
       "firstSix": "In the 620 patients randomized a",
       "sha256": "dbf400430fabb53c15dcfa90deeb7c0ec6c15196ad328205de3d59e99da055a7"
-    },
-    "flashcard/ch88-study-recall-10@f0bfc2c56b3ab80e6e9a9e62ae58f2c4ec45cd5f27eddd55e63149819ede0184": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "Findings revealed that the intervention arm",
-      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
     },
     "flashcard/ch89-study-recall-8@db56db243cf6f668c85da3ecfde2d3071d5d2eec10d2e22c5394a10881d1decc": {
       "source": "Hazzard 8e",
