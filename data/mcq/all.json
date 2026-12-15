@@ -20434,20 +20434,20 @@
     "id": "mcq-6b29551f166fec779e4a82df",
     "sourceIndex": 251,
     "kind": "practice",
-    "q": "An 80-year-old with limited schooling and a dominant wrist fracture reports forgetting appointments. She can read clearly. The clinician has 5 minutes to assess delayed verbal retrieval after controlled category learning using oral responses. Which instrument best fits?",
+    "q": "An 80-year-old retired surveyor scores normally on a verbal memory screen. For a year she has misjudged distances and become lost inside familiar buildings. Her son now accompanies her on errands. Vision and neurological examination are normal. Which assessment should guide the next decision?",
     "o": [
-      "Memory Impairment Screen",
-      "Montreal Cognitive Assessment",
-      "Mini-Cog with clock drawing",
-      "Mini-Mental State Examination"
+      "Formal testing across cognitive domains",
+      "Extended testing of delayed recall alone",
+      "A second informant inventory of function",
+      "Amyloid imaging to identify the cause"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The Memory Impairment Screen takes 4 minutes and requires no drawing. The examiner verifies learning by asking the patient to match words to categories.**\n\n**A. Memory Impairment Screen.** The four-minute verbal test fits the time available. It checks identification by category before testing delayed recall.\n**B. Montreal Cognitive Assessment.** The standard version samples several domains but takes 10 to 15 minutes.\n**C. Mini-Cog with clock drawing.** The short administration time fits, but its standard clock task requires drawing despite her wrist injury.\n**D. Mini-Mental State Examination.** The usual administration time of 7 to 10 minutes exceeds the available 5 minutes.\n\nTrap: The Mini-Cog fits the time limit, but the clock task requires drawing with an injured wrist.\n\nReference · Hazzard 8e, ch. 8, pp. 121–122, Table 8-4 and Memory Impairment Screen, Alzheimer’s Association scoring sheet, PDF p. 1.",
-    "ref": "Hazzard 8e, ch. 8, pp. 121–122, Table 8-4 and Memory Impairment Screen, Alzheimer’s Association scoring sheet, PDF p. 1",
+    "explanation": "**A normal verbal memory screen can miss spatial and executive deficits. Loss of independent navigation despite reassuring screening warrants comprehensive neuropsychological assessment.**\n\n**A. Formal testing across cognitive domains.** A broader assessment includes spatial processing and executive function, the abilities a narrow memory test can miss.\n**B. Extended testing of delayed recall alone.** Delayed retrieval testing clarifies memory storage but leaves her real-world navigation problem insufficiently assessed.\n**C. A second informant inventory of function.** Such an interview can document dependence, but her son already provides that evidence and the affected abilities remain undefined.\n**D. Amyloid imaging to identify the cause.** Molecular imaging addresses etiology after assessment of the clinical syndrome, which has yet to be characterized here.\n\nTrap: Extended testing of delayed recall concentrates on memory despite a history suggesting a deficit outside that domain.\n\nReference · Hazzard 8e, ch. 8, pp. 121–122, Table 8-4, ch. 57, p. 867 and ch. 59, p. 906. Alzheimer’s Association specialty evaluation guideline, Alzheimers Dement 2024, recommendations 14 and 18.",
+    "ref": "Hazzard 8e, ch. 8, pp. 121–122, Table 8-4, ch. 57, p. 867 and ch. 59, p. 906. Alzheimer’s Association specialty evaluation guideline, Alzheimers Dement 2024, recommendations 14 and 18",
     "images": [],
     "topic": 6,
     "law": false,
@@ -20458,43 +20458,43 @@
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
-      "locator": "Hazzard 8e, ch. 8, pp. 121–122, Table 8-4 and Memory Impairment Screen, Alzheimer’s Association scoring sheet, PDF p. 1",
+      "locator": "Hazzard 8e, ch. 8, pp. 121–122, Table 8-4, ch. 57, p. 867 and ch. 59, p. 906. Alzheimer’s Association specialty evaluation guideline, Alzheimers Dement 2024, recommendations 14 and 18",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Memory Impairment Screen.** The four-minute verbal test fits the time available. It checks identification by category before testing delayed recall."
+          "body": ". Formal testing across cognitive domains.** A broader assessment includes spatial processing and executive function, the abilities a narrow memory test can miss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Montreal Cognitive Assessment.** The standard version samples several domains but takes 10 to 15 minutes."
+          "body": ". Extended testing of delayed recall alone.** Delayed retrieval testing clarifies memory storage but leaves her real-world navigation problem insufficiently assessed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mini-Cog with clock drawing.** The short administration time fits, but its standard clock task requires drawing despite her wrist injury."
+          "body": ". A second informant inventory of function.** Such an interview can document dependence, but her son already provides that evidence and the affected abilities remain undefined."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Mini-Mental State Examination.** The usual administration time of 7 to 10 minutes exceeds the available 5 minutes."
+          "body": ". Amyloid imaging to identify the cause.** Molecular imaging addresses etiology after assessment of the clinical syndrome, which has yet to be characterized here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Memory Impairment Screen takes 4 minutes and requires no drawing. The examiner verifies learning by asking the patient to match words to categories.**\n"
+        "text": "**A normal verbal memory screen can miss spatial and executive deficits. Loss of independent navigation despite reassuring screening warrants comprehensive neuropsychological assessment.**\n"
       },
       {
         "options": [
@@ -20517,7 +20517,7 @@
         ]
       },
       {
-        "text": "\nTrap: The Mini-Cog fits the time limit, but the clock task requires drawing with an injured wrist.\n\nReference · Hazzard 8e, ch. 8, pp. 121–122, Table 8-4 and Memory Impairment Screen, Alzheimer’s Association scoring sheet, PDF p. 1."
+        "text": "\nTrap: Extended testing of delayed recall concentrates on memory despite a history suggesting a deficit outside that domain.\n\nReference · Hazzard 8e, ch. 8, pp. 121–122, Table 8-4, ch. 57, p. 867 and ch. 59, p. 906. Alzheimer’s Association specialty evaluation guideline, Alzheimers Dement 2024, recommendations 14 and 18."
       }
     ],
     "content_changed": true
@@ -73076,20 +73076,20 @@
     "id": "mcq-4d65090c76e08c93f66e2753",
     "sourceIndex": 936,
     "kind": "practice",
-    "q": "A 79-year-old man with Parkinson disease is increasingly disoriented on familiar routes but manages independently. His detailed cognitive battery includes two tests each for executive control, attention with working memory, episodic memory and language. He completed complex figure copying. Which additional test meets the domain coverage criterion?",
+    "q": "A 79-year-old with Parkinson disease dementia loses track of household tasks. He learns a shopping list but recalls little spontaneously after a delay. He correctly recognizes the items among alternatives, explains their uses and follows a familiar routine. Which mechanism best explains his forgetfulness?",
     "o": [
-      "Story retention",
-      "Line orientation",
-      "Phonemic fluency",
-      "Picture naming"
+      "Rapid loss of stored items",
+      "A memory retrieval deficit",
+      "Loss of semantic knowledge",
+      "Poor procedural learning"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Detailed assessment requires two tests per domain. Spatial matching complements figure copying as the missing second visuocognitive measure.**\n\n**A. Story retention.** Delayed story recall tests memory, where two measures are already available.\n**B. Line orientation.** Judging the orientation of lines assesses spatial matching, a different visual skill from copying.\n**C. Phonemic fluency.** Generating words by initial letter probes executive retrieval rather than visuocognition.\n**D. Picture naming.** Presenting a picture does not turn confrontation naming into a test of spatial analysis.\n\nTrap: Picture naming looks like a visual test, but successful naming depends on word retrieval rather than spatial matching.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870–871, Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment, and McKeith et al., Neurology 2017, Clinical features.",
-    "ref": "Hazzard 8e, ch. 57, pp. 867, 870–871, Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment, and McKeith et al., Neurology 2017, Clinical features",
+    "explanation": "**Preserved recognition despite poor spontaneous recall favors a retrieval deficit in Parkinson disease dementia.**\n\n**A. Rapid loss of stored items.** A major storage deficit would also compromise delayed recognition, which remains accurate.\n**B. A memory retrieval deficit.** He can identify previously learned material when presented with choices despite difficulty recalling it unaided.\n**C. Loss of semantic knowledge.** Degraded conceptual knowledge would impair his understanding of familiar objects, yet he explains their uses.\n**D. Poor procedural learning.** Learning skills can be impaired in Parkinson disease dementia, but the observed difficulty involves recalling specific items.\n\nTrap: Rapid loss of stored items would explain poor free recall but fits less well with accurate delayed recognition.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870, 873 and Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment.",
+    "ref": "Hazzard 8e, ch. 57, pp. 867, 870, 873 and Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment",
     "images": [],
     "topic": 6,
     "law": false,
@@ -73100,43 +73100,43 @@
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
-      "locator": "Hazzard 8e, ch. 57, pp. 867, 870–871, Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment, and McKeith et al., Neurology 2017, Clinical features",
+      "locator": "Hazzard 8e, ch. 57, pp. 867, 870, 873 and Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Story retention.** Delayed story recall tests memory, where two measures are already available."
+          "body": ". Rapid loss of stored items.** A major storage deficit would also compromise delayed recognition, which remains accurate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Line orientation.** Judging the orientation of lines assesses spatial matching, a different visual skill from copying."
+          "body": ". A memory retrieval deficit.** He can identify previously learned material when presented with choices despite difficulty recalling it unaided."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Phonemic fluency.** Generating words by initial letter probes executive retrieval rather than visuocognition."
+          "body": ". Loss of semantic knowledge.** Degraded conceptual knowledge would impair his understanding of familiar objects, yet he explains their uses."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Picture naming.** Presenting a picture does not turn confrontation naming into a test of spatial analysis."
+          "body": ". Poor procedural learning.** Learning skills can be impaired in Parkinson disease dementia, but the observed difficulty involves recalling specific items."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Detailed assessment requires two tests per domain. Spatial matching complements figure copying as the missing second visuocognitive measure.**\n"
+        "text": "**Preserved recognition despite poor spontaneous recall favors a retrieval deficit in Parkinson disease dementia.**\n"
       },
       {
         "options": [
@@ -73159,7 +73159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Picture naming looks like a visual test, but successful naming depends on word retrieval rather than spatial matching.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870–871, Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment, and McKeith et al., Neurology 2017, Clinical features."
+        "text": "\nTrap: Rapid loss of stored items would explain poor free recall but fits less well with accurate delayed recognition.\n\nReference · Hazzard 8e, ch. 57, pp. 867, 870, 873 and Kalbe et al., Journal of Neurology 2024, Assessment of cognitive impairment."
       }
     ],
     "content_changed": true
@@ -127423,20 +127423,20 @@
     "id": "mcq-75197ece65eb85212a855619",
     "sourceIndex": 1526,
     "kind": "practice",
-    "q": "A 76-year-old man with Lewy body dementia and Duffy-null associated neutrophil counts takes clozapine for refractory psychosis. In month 4 his absolute neutrophil count falls from 1,260 to 920 per microliter, confirmed at 960 within 24 hours. He is afebrile. While seeking hematology advice, how often should counts be checked?",
+    "q": "A 76-year-old with moderate dementia with Lewy bodies has declining attention and recurrent visions. Haloperidol caused profound rigidity. Donepezil and later transdermal rivastigmine each caused syncope with documented bradycardia. Which alternative is appropriate to discuss for his cognitive symptoms?",
     "o": [
-      "Once every day",
-      "Once each week",
-      "Three times weekly",
-      "Once per fortnight"
+      "Galantamine",
+      "Clozapine",
+      "Memantine",
+      "Risperidone"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**With documented Duffy-null status, a confirmed count of 500 to 999 per microliter calls for three checks weekly. The count alone does not require interruption in this band.**\n\n**A. Once every day.** Daily testing at this count applies to patients without the Duffy-null exception, for whom the drug would be interrupted.\n**B. Once each week.** Weekly surveillance during the first 6 months assumes a count of at least 1000 per microliter in this population.\n**C. Three times weekly.** Both results fall in the Duffy-null monitoring band that requires intensified testing while treatment continues.\n**D. Once per fortnight.** This interval applies from month 7 through month 12 when counts remain at least 1000 per microliter.\n\nTrap: Testing once every day follows the conventional response to a count below 1000, but his documented baseline phenotype changes the monitoring band.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8 and clozapine prescribing information, 2025, sections 2.3–2.4, Tables 1 and 2.",
-    "ref": "Hazzard 8e, ch. 60, p. 928, Table 60-8 and clozapine prescribing information, 2025, sections 2.3–2.4, Tables 1 and 2",
+    "explanation": "**Memantine is an option when cholinesterase inhibitors are contraindicated in Lewy body dementia. Syncope associated with bradycardia makes another drug from that class unsuitable.**\n\n**A. Galantamine.** Intolerance to both usual agents can justify considering galantamine. Bradycardic syncope argues against the entire class here.\n**B. Clozapine.** This agent can cause sedation and orthostatic hypotension. Its role in parkinsonism is treatment of psychosis rather than cognitive decline.\n**C. Memantine.** Recurrent intolerance across the cholinesterase inhibitor class supports considering this alternative for cognition.\n**D. Risperidone.** Antipsychotic sensitivity can provoke severe motor deterioration in this disorder, as his prior rigidity illustrates.\n\nTrap: Galantamine is tempting after intolerance to the usual agents, but the association with bradycardic syncope applies to this drug too.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 928, and ch. 61, p. 947, NICE dementia guideline NG97, recommendations 1.5.10–1.5.13 and 1.7.4, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 14.",
+    "ref": "Hazzard 8e, ch. 60, pp. 924, 928, and ch. 61, p. 947, NICE dementia guideline NG97, recommendations 1.5.10–1.5.13 and 1.7.4, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 14",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127447,43 +127447,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, p. 928, Table 60-8 and clozapine prescribing information, 2025, sections 2.3–2.4, Tables 1 and 2",
+      "locator": "Hazzard 8e, ch. 60, pp. 924, 928, and ch. 61, p. 947, NICE dementia guideline NG97, recommendations 1.5.10–1.5.13 and 1.7.4, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 14",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Once every day.** Daily testing at this count applies to patients without the Duffy-null exception, for whom the drug would be interrupted."
+          "body": ". Galantamine.** Intolerance to both usual agents can justify considering galantamine. Bradycardic syncope argues against the entire class here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Once each week.** Weekly surveillance during the first 6 months assumes a count of at least 1000 per microliter in this population."
+          "body": ". Clozapine.** This agent can cause sedation and orthostatic hypotension. Its role in parkinsonism is treatment of psychosis rather than cognitive decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three times weekly.** Both results fall in the Duffy-null monitoring band that requires intensified testing while treatment continues."
+          "body": ". Memantine.** Recurrent intolerance across the cholinesterase inhibitor class supports considering this alternative for cognition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Once per fortnight.** This interval applies from month 7 through month 12 when counts remain at least 1000 per microliter."
+          "body": ". Risperidone.** Antipsychotic sensitivity can provoke severe motor deterioration in this disorder, as his prior rigidity illustrates."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**With documented Duffy-null status, a confirmed count of 500 to 999 per microliter calls for three checks weekly. The count alone does not require interruption in this band.**\n"
+        "text": "**Memantine is an option when cholinesterase inhibitors are contraindicated in Lewy body dementia. Syncope associated with bradycardia makes another drug from that class unsuitable.**\n"
       },
       {
         "options": [
@@ -127506,7 +127506,7 @@
         ]
       },
       {
-        "text": "\nTrap: Testing once every day follows the conventional response to a count below 1000, but his documented baseline phenotype changes the monitoring band.\n\nReference · Hazzard 8e, ch. 60, p. 928, Table 60-8 and clozapine prescribing information, 2025, sections 2.3–2.4, Tables 1 and 2."
+        "text": "\nTrap: Galantamine is tempting after intolerance to the usual agents, but the association with bradycardic syncope applies to this drug too.\n\nReference · Hazzard 8e, ch. 60, pp. 924, 928, and ch. 61, p. 947, NICE dementia guideline NG97, recommendations 1.5.10–1.5.13 and 1.7.4, and American Geriatrics Society Beers Criteria 2023, Table 3, PDF p. 14."
       }
     ],
     "content_changed": true
@@ -127607,20 +127607,20 @@
     "id": "mcq-030a6db9af9bf3af2b41a762",
     "sourceIndex": 1528,
     "kind": "practice",
-    "q": "A 79-year-old woman with Alzheimer dementia has completed 4 weeks of structured activities for pacing. Her husband completed the brief Neuropsychiatric Inventory Questionnaire at baseline. A trained interviewer now administers the full inventory. Which comparison is valid using the available data?",
+    "q": "A 79-year-old former seamstress with Alzheimer dementia paces during unstructured afternoons. She matches colors readily but stops when asked to complete a pattern. Health and attention are stable. Her daughter wants to preserve engagement without provoking frustration. Which activity should she schedule?",
     "o": [
-      "Total symptom scores are interchangeable",
-      "Affected domain counts are comparable",
-      "Daily pacing rates can be compared",
-      "General burden scores are available"
+      "Following a sewing pattern",
+      "Sorting scraps by shade",
+      "Finishing a set daily quota",
+      "Labeling the sewing drawers"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Both assessments identify which symptom domains are present. The full score also needs frequency ratings that the brief questionnaire lacks.**\n\n**A. Total symptom scores are interchangeable.** The full inventory multiplies frequency by severity within domains, and the initial form supplies just one of these inputs.\n**B. Affected domain counts are comparable.** Baseline entries identify each affected domain. Counting positive domains again gives a comparison independent of frequency.\n**C. Daily pacing rates can be compared.** The interview can identify daily symptoms, whereas presence on the original questionnaire does not establish how often pacing occurred.\n**D. General burden scores are available.** Symptom-specific distress does not supply the separate caregiver burden interview required to compare that broader outcome.\n\nTrap: Change in total symptom burden score is tempting because both forms capture severity, but frequency is also needed to reconstruct the full total.\n\nReference · Hazzard 8e, ch. 60, pp. 920–922, 924–926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2.",
-    "ref": "Hazzard 8e, ch. 60, pp. 920–922, 924–926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+    "explanation": "**Restlessness during idle periods can respond to familiar repetitive work. Emphasize participation rather than completion.**\n\n**A. Following a sewing pattern.** A familiar occupation can still overwhelm her when it requires a sequence she can no longer manage.\n**B. Sorting scraps by shade.** Repeated sorting uses a preserved skill and gives structure to the afternoon when pacing occurs.\n**C. Finishing a set daily quota.** A quota makes the result the goal, whereas the useful target here is sustained participation.\n**D. Labeling the sewing drawers.** Labels help with identifying objects but do not supply a meaningful activity during idle periods.\n\nTrap: Following a sewing pattern fits her old interests, but the activity also needs to fit her present abilities.\n\nReference · Hazzard 8e, ch. 60, pp. 925–926, Table 60-6 and ch. 59, p. 915, and NICE dementia guideline NG97, recommendation 1.4.1.",
+    "ref": "Hazzard 8e, ch. 60, pp. 925–926, Table 60-6 and ch. 59, p. 915, and NICE dementia guideline NG97, recommendation 1.4.1",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127634,43 +127634,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 920–922, 924–926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+      "locator": "Hazzard 8e, ch. 60, pp. 925–926, Table 60-6 and ch. 59, p. 915, and NICE dementia guideline NG97, recommendation 1.4.1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Total symptom scores are interchangeable.** The full inventory multiplies frequency by severity within domains, and the initial form supplies just one of these inputs."
+          "body": ". Following a sewing pattern.** A familiar occupation can still overwhelm her when it requires a sequence she can no longer manage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Affected domain counts are comparable.** Baseline entries identify each affected domain. Counting positive domains again gives a comparison independent of frequency."
+          "body": ". Sorting scraps by shade.** Repeated sorting uses a preserved skill and gives structure to the afternoon when pacing occurs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily pacing rates can be compared.** The interview can identify daily symptoms, whereas presence on the original questionnaire does not establish how often pacing occurred."
+          "body": ". Finishing a set daily quota.** A quota makes the result the goal, whereas the useful target here is sustained participation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". General burden scores are available.** Symptom-specific distress does not supply the separate caregiver burden interview required to compare that broader outcome."
+          "body": ". Labeling the sewing drawers.** Labels help with identifying objects but do not supply a meaningful activity during idle periods."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both assessments identify which symptom domains are present. The full score also needs frequency ratings that the brief questionnaire lacks.**\n"
+        "text": "**Restlessness during idle periods can respond to familiar repetitive work. Emphasize participation rather than completion.**\n"
       },
       {
         "options": [
@@ -127693,7 +127693,7 @@
         ]
       },
       {
-        "text": "\nTrap: Change in total symptom burden score is tempting because both forms capture severity, but frequency is also needed to reconstruct the full total.\n\nReference · Hazzard 8e, ch. 60, pp. 920–922, 924–926, Tables 60-1 and 60-6 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2."
+        "text": "\nTrap: Following a sewing pattern fits her old interests, but the activity also needs to fit her present abilities.\n\nReference · Hazzard 8e, ch. 60, pp. 925–926, Table 60-6 and ch. 59, p. 915, and NICE dementia guideline NG97, recommendation 1.4.1."
       }
     ],
     "content_changed": true
@@ -129826,20 +129826,20 @@
     "id": "mcq-b37cd44d5a9680a5e37464e5",
     "sourceIndex": 1552,
     "kind": "practice",
-    "q": "A 76-year-old man with dementia receives respite care. His wife initially scored 61 on the 22-item Zarit Burden Interview. One item has fallen from 1 to zero, with other ratings unchanged. Her symptom-specific distress fell 5 points. Which statement describes her overall burden?",
+    "q": "A 76-year-old with dementia needs continuous supervision. His wife now manages his delusions using strategies rehearsed with a nurse. She attends an online peer group but has missed three medical appointments because he cannot accompany her. Both want to continue living together. Which referral addresses the remaining barrier?",
     "o": [
-      "It fell from severe to moderate",
-      "She still reports severe burden",
-      "It was moderate at both visits",
-      "The total fell by six points"
+      "Scheduled respite care",
+      "A local support group",
+      "Communication coaching",
+      "Supportive counseling"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The severe burden band begins at 61. A one-point fall from 61 to 60 moves her into the moderate band.**\n\n**A. It fell from severe to moderate.** The initial ratings total 61 points and the follow-up total of 60 is the upper boundary of moderate burden.\n**B. She still reports severe burden.** The highest category begins at 61, so retaining it at 60 misplaces the boundary by one point.\n**C. It was moderate at both visits.** Ignoring the single low rating would put both totals at 60, but that response counted on the initial interview.\n**D. The total fell by six points.** Symptom-specific distress is separate, so its 5-point drop does not add to the 1-point change on this interview.\n\nTrap: Classifying both visits as moderate overlooks the original score of 61, the lower boundary for severe burden.\n\nReference · Hazzard 8e, ch. 60, pp. 924–925 and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures.",
-    "ref": "Hazzard 8e, ch. 60, pp. 924–925 and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures",
+    "explanation": "**Respite provides temporary substitute care so a caregiver can attend to her own health without leaving a dependent person unsupervised.**\n\n**A. Scheduled respite care.** A day center or substitute caregiver can cover the periods when she must attend appointments.\n**B. A local support group.** Peer discussion can reduce isolation but does not itself provide supervision during her visits.\n**C. Communication coaching.** Skills training targets difficult interactions, which she already manages with her current approach.\n**D. Supportive counseling.** Counseling can address emotional strain but does not fill the practical gap in supervision.\n\nTrap: A local support group offers the same kind of peer contact she already receives, leaving the hours of care uncovered.\n\nReference · Hazzard 8e, ch. 60, p. 925, and ch. 59, pp. 915–916, and NICE dementia guideline NG97, recommendation 1.11.4.",
+    "ref": "Hazzard 8e, ch. 60, p. 925, and ch. 59, pp. 915–916, and NICE dementia guideline NG97, recommendation 1.11.4",
     "images": [],
     "topic": 6,
     "law": false,
@@ -129853,43 +129853,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 924–925 and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures",
+      "locator": "Hazzard 8e, ch. 60, p. 925, and ch. 59, pp. 915–916, and NICE dementia guideline NG97, recommendation 1.11.4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It fell from severe to moderate.** The initial ratings total 61 points and the follow-up total of 60 is the upper boundary of moderate burden."
+          "body": ". Scheduled respite care.** A day center or substitute caregiver can cover the periods when she must attend appointments."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". She still reports severe burden.** The highest category begins at 61, so retaining it at 60 misplaces the boundary by one point."
+          "body": ". A local support group.** Peer discussion can reduce isolation but does not itself provide supervision during her visits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It was moderate at both visits.** Ignoring the single low rating would put both totals at 60, but that response counted on the initial interview."
+          "body": ". Communication coaching.** Skills training targets difficult interactions, which she already manages with her current approach."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The total fell by six points.** Symptom-specific distress is separate, so its 5-point drop does not add to the 1-point change on this interview."
+          "body": ". Supportive counseling.** Counseling can address emotional strain but does not fill the practical gap in supervision."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The severe burden band begins at 61. A one-point fall from 61 to 60 moves her into the moderate band.**\n"
+        "text": "**Respite provides temporary substitute care so a caregiver can attend to her own health without leaving a dependent person unsupervised.**\n"
       },
       {
         "options": [
@@ -129912,7 +129912,7 @@
         ]
       },
       {
-        "text": "\nTrap: Classifying both visits as moderate overlooks the original score of 61, the lower boundary for severe burden.\n\nReference · Hazzard 8e, ch. 60, pp. 924–925 and Yang et al., Frontiers in Psychiatry 2026, section 2.2, Measures."
+        "text": "\nTrap: A local support group offers the same kind of peer contact she already receives, leaving the hours of care uncovered.\n\nReference · Hazzard 8e, ch. 60, p. 925, and ch. 59, pp. 915–916, and NICE dementia guideline NG97, recommendation 1.11.4."
       }
     ],
     "content_changed": true
@@ -135458,20 +135458,20 @@
     "id": "mcq-a8403df7df9a19dbc977135a",
     "sourceIndex": 1613,
     "kind": "practice",
-    "q": "An 88-year-old man with Alzheimer dementia receives methylphenidate for disabling apathy. Weight fell from 82 kg on admission to 80 kg before treatment. Subsequent monthly weights were 76, 74.6, 74.4 and 74 kg. When was the weight-loss adverse event threshold used for this treatment first reached?",
+    "q": "An 88-year-old with Alzheimer dementia starts methylphenidate for persistent apathy despite individualized activities. Six weeks later he initiates conversations again but eats little, lies awake for hours and has lost 3 kg. He enjoys visits and his attention is unchanged. Which treatment change best addresses these new symptoms?",
     "o": [
-      "Month 1",
-      "Month 2",
-      "Month 4",
-      "Month 3"
+      "Switch to modafinil",
+      "Add bedtime mirtazapine",
+      "Use a benzodiazepine",
+      "Review stimulant dosing"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**For apathy treatment monitoring, a loss of at least 7% of pretreatment weight counted as an adverse event. From 80 kg, the threshold is reached at 74.4 kg in month 3.**\n\n**A. Month 1.** Using the admission history would overstate treatment-related loss. The fall from 80 to 76 kg is 5%.\n**B. Month 2.** A weight of 74.6 kg is still above the threshold weight of 74.4 kg.\n**C. Month 4.** At 74.0 kg the loss exceeds 7%, but the criterion already applied at equality.\n**D. Month 3.** He has lost 5.6 kg from treatment baseline, exactly 7%, which meets the inclusive threshold.\n\nTrap: Month 4 seems right if the loss must exceed 7%, but a loss of exactly 7% qualifies.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 925–926, 931 and Mintzer et al., JAMA Neurol 2021, Adverse Events and Safety Monitoring, PMC8477302.",
-    "ref": "Hazzard 8e, ch. 60, pp. 921, 925–926, 931 and Mintzer et al., JAMA Neurol 2021, Adverse Events and Safety Monitoring, PMC8477302",
+    "explanation": "**Improved initiative can coexist with stimulant toxicity. New insomnia and appetite loss warrant reassessing methylphenidate.**\n\n**A. Switch to modafinil.** Another wakefulness agent lacks demonstrated benefit for apathy in mild to moderate Alzheimer disease.\n**B. Add bedtime mirtazapine.** Sedation does not establish a benefit for sleep duration in dementia. Daytime sleepiness can worsen.\n**C. Use a benzodiazepine.** These drugs can aggravate confusion and increase falls without addressing the new appetite loss.\n**D. Review stimulant dosing.** Both appetite suppression and insomnia are recognized adverse effects that began during this treatment.\n\nTrap: Bedtime mirtazapine looks attractive for insomnia, but evidence in dementia does not establish better sleep duration.\n\nReference · Hazzard 8e, ch. 60, pp. 930–931, and Mintzer et al., JAMA Neurology 2021, Adverse Events and Safety Monitoring.",
+    "ref": "Hazzard 8e, ch. 60, pp. 930–931, and Mintzer et al., JAMA Neurology 2021, Adverse Events and Safety Monitoring",
     "images": [],
     "topic": 6,
     "law": false,
@@ -135482,43 +135482,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 921, 925–926, 931 and Mintzer et al., JAMA Neurol 2021, Adverse Events and Safety Monitoring, PMC8477302",
+      "locator": "Hazzard 8e, ch. 60, pp. 930–931, and Mintzer et al., JAMA Neurology 2021, Adverse Events and Safety Monitoring",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Month 1.** Using the admission history would overstate treatment-related loss. The fall from 80 to 76 kg is 5%."
+          "body": ". Switch to modafinil.** Another wakefulness agent lacks demonstrated benefit for apathy in mild to moderate Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Month 2.** A weight of 74.6 kg is still above the threshold weight of 74.4 kg."
+          "body": ". Add bedtime mirtazapine.** Sedation does not establish a benefit for sleep duration in dementia. Daytime sleepiness can worsen."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Month 4.** At 74.0 kg the loss exceeds 7%, but the criterion already applied at equality."
+          "body": ". Use a benzodiazepine.** These drugs can aggravate confusion and increase falls without addressing the new appetite loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Month 3.** He has lost 5.6 kg from treatment baseline, exactly 7%, which meets the inclusive threshold."
+          "body": ". Review stimulant dosing.** Both appetite suppression and insomnia are recognized adverse effects that began during this treatment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**For apathy treatment monitoring, a loss of at least 7% of pretreatment weight counted as an adverse event. From 80 kg, the threshold is reached at 74.4 kg in month 3.**\n"
+        "text": "**Improved initiative can coexist with stimulant toxicity. New insomnia and appetite loss warrant reassessing methylphenidate.**\n"
       },
       {
         "options": [
@@ -135541,7 +135541,7 @@
         ]
       },
       {
-        "text": "\nTrap: Month 4 seems right if the loss must exceed 7%, but a loss of exactly 7% qualifies.\n\nReference · Hazzard 8e, ch. 60, pp. 921, 925–926, 931 and Mintzer et al., JAMA Neurol 2021, Adverse Events and Safety Monitoring, PMC8477302."
+        "text": "\nTrap: Bedtime mirtazapine looks attractive for insomnia, but evidence in dementia does not establish better sleep duration.\n\nReference · Hazzard 8e, ch. 60, pp. 930–931, and Mintzer et al., JAMA Neurology 2021, Adverse Events and Safety Monitoring."
       }
     ],
     "content_changed": true
@@ -246144,20 +246144,20 @@
     "id": "mcq-0fab0a62ed2d40cd490ed1da",
     "sourceIndex": 4661,
     "kind": "practice",
-    "q": "A 74-year-old with mild Alzheimer dementia wanders at night. His wife reports disproportionate distress. The clinic needs her to rate symptom severity and her distress separately within 10 minutes. Staff lack interview training. Which instrument fits best?",
+    "q": "A 74-year-old with Alzheimer dementia had dangerous aggression despite individualized care. After starting risperidone, aggression and distress resolved within 3 weeks. At week 6 she is calm and tolerating treatment. Her daughter requests another prescription. What should the clinician do at this visit?",
     "o": [
-      "Structured Neuropsychiatric Inventory interview",
-      "Mild Behavioral Impairment Checklist",
-      "Neuropsychiatric Inventory Questionnaire",
-      "Zarit caregiver burden interview"
+      "Withdraw for a failed 4-week trial",
+      "Set the first review at 4 months",
+      "Review the need for continued use",
+      "Begin monthly post-treatment calls"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The abbreviated Neuropsychiatric Inventory Questionnaire separates patient severity from caregiver distress. It can be completed within 5 to 10 minutes.**\n\n**A. Structured Neuropsychiatric Inventory interview.** The full instrument covers similar domains but requires proficiency in conducting a structured informant interview.\n**B. Mild Behavioral Impairment Checklist.** The 34 items cover five behavioral domains. Its main role is detecting a syndrome before established dementia.\n**C. Neuropsychiatric Inventory Questionnaire.** The informant rates symptoms across 12 domains on a 3-point severity scale when present. Distress is recorded separately from 0 to 5.\n**D. Zarit caregiver burden interview.** Its 22 items assess overall burden. The team also needs a separate severity rating for each patient symptom.\n\nTrap: The structured Neuropsychiatric Inventory interview measures the relevant domains, but its interview requires skills unavailable in this clinic.\n\nReference · Hazzard 8e, ch. 60, pp. 919–922, Atri et al., Alzheimers Dement, PMC11772712, Table 2 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2.",
-    "ref": "Hazzard 8e, ch. 60, pp. 919–922, Atri et al., Alzheimers Dement, PMC11772712, Table 2 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+    "explanation": "**Review ongoing need at least every 6 weeks. A response warrants planning withdrawal within 4 months of starting, unless prior reduction caused recurrence.**\n\n**A. Withdraw for a failed 4-week trial.** The withdrawal rule for nonresponse does not apply because her dangerous aggression resolved within 3 weeks.\n**B. Set the first review at 4 months.** The 4-month deadline concerns attempting withdrawal after a response, not the first review of ongoing need.\n**C. Review the need for continued use.** She has reached the 6-week reassessment point, even though she is tolerating treatment.\n**D. Begin monthly post-treatment calls.** Monthly recurrence checks accompany tapering and follow discontinuation, whereas treatment is still unchanged.\n\nTrap: Setting the first review at 4 months would leave the current indication unchecked beyond the 6-week interval.\n\nReference · Hazzard 8e, ch. 60, p. 927, NICE dementia guideline NG97, recommendations 1.7.6–1.7.7, and Reus et al., American Journal of Psychiatry 2016, statements 10, 12 and 13.",
+    "ref": "Hazzard 8e, ch. 60, p. 927, NICE dementia guideline NG97, recommendations 1.7.6–1.7.7, and Reus et al., American Journal of Psychiatry 2016, statements 10, 12 and 13",
     "images": [],
     "topic": 6,
     "law": false,
@@ -246170,43 +246170,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 919–922, Atri et al., Alzheimers Dement, PMC11772712, Table 2 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2",
+      "locator": "Hazzard 8e, ch. 60, p. 927, NICE dementia guideline NG97, recommendations 1.7.6–1.7.7, and Reus et al., American Journal of Psychiatry 2016, statements 10, 12 and 13",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Structured Neuropsychiatric Inventory interview.** The full instrument covers similar domains but requires proficiency in conducting a structured informant interview."
+          "body": ". Withdraw for a failed 4-week trial.** The withdrawal rule for nonresponse does not apply because her dangerous aggression resolved within 3 weeks."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Mild Behavioral Impairment Checklist.** The 34 items cover five behavioral domains. Its main role is detecting a syndrome before established dementia."
+          "body": ". Set the first review at 4 months.** The 4-month deadline concerns attempting withdrawal after a response, not the first review of ongoing need."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Neuropsychiatric Inventory Questionnaire.** The informant rates symptoms across 12 domains on a 3-point severity scale when present. Distress is recorded separately from 0 to 5."
+          "body": ". Review the need for continued use.** She has reached the 6-week reassessment point, even though she is tolerating treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Zarit caregiver burden interview.** Its 22 items assess overall burden. The team also needs a separate severity rating for each patient symptom."
+          "body": ". Begin monthly post-treatment calls.** Monthly recurrence checks accompany tapering and follow discontinuation, whereas treatment is still unchanged."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The abbreviated Neuropsychiatric Inventory Questionnaire separates patient severity from caregiver distress. It can be completed within 5 to 10 minutes.**\n"
+        "text": "**Review ongoing need at least every 6 weeks. A response warrants planning withdrawal within 4 months of starting, unless prior reduction caused recurrence.**\n"
       },
       {
         "options": [
@@ -246229,7 +246229,7 @@
         ]
       },
       {
-        "text": "\nTrap: The structured Neuropsychiatric Inventory interview measures the relevant domains, but its interview requires skills unavailable in this clinic.\n\nReference · Hazzard 8e, ch. 60, pp. 919–922, Atri et al., Alzheimers Dement, PMC11772712, Table 2 and Yang et al., Front Psychiatry 2026, PMC13664287, section 2.2."
+        "text": "\nTrap: Setting the first review at 4 months would leave the current indication unchecked beyond the 6-week interval.\n\nReference · Hazzard 8e, ch. 60, p. 927, NICE dementia guideline NG97, recommendations 1.7.6–1.7.7, and Reus et al., American Journal of Psychiatry 2016, statements 10, 12 and 13."
       }
     ],
     "content_changed": true
@@ -246802,20 +246802,20 @@
     "id": "mcq-36258ead3f0abd7bfd8d5f68",
     "sourceIndex": 4668,
     "kind": "practice",
-    "q": "A 72-year-old has bradykinesia and rigidity without red flags or exclusions. Testing confirms finger rest tremor, anosmia and cardiac sympathetic denervation. With levodopa his Unified Parkinson Disease Rating Scale motor score falls from 40 to 28 without a striking subjective change. How many supportive Parkinson disease criteria are documented?",
+    "q": "A 72-year-old man with asymmetric bradykinesia and rigidity has examiner-confirmed finger rest tremor. Initial levodopa restores near-normal function. He falls twice from impaired balance during his second year of symptoms. The remaining specialist evaluation is unremarkable. Which classification meets the clinical criteria?",
     "o": [
-      "Two criteria",
-      "Three criteria",
-      "Four criteria",
-      "One criterion"
+      "Clinically probable Parkinson disease",
+      "Clinically established Parkinson disease",
+      "Parkinson disease excluded by falls",
+      "Parkinsonism awaiting further support"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Rest tremor and the combined olfactory or cardiac criterion provide two supports. A 30% motor improvement falls short of the requirement to exceed 30%.**\n\n**A. Two criteria.** Examination confirms limb rest tremor. Anosmia and cardiac denervation count together as one additional criterion.\n**B. Three criteria.** Counting the two abnormal nonmotor tests separately would inflate the total by one.\n**C. Four criteria.** The fall from 40 to 28 is exactly 30%, insufficient for the objective response criterion even before correcting the double count.\n**D. One criterion.** The documented tremor is one criterion, but anosmia supplies further support because it qualifies as olfactory loss.\n\nTrap: Three criteria double-count the olfactory and cardiac findings, which occupy a single category.\n\nReference · Hazzard 8e, ch. 61, p. 940 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF pp. 6–7.",
-    "ref": "Hazzard 8e, ch. 61, p. 940 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF pp. 6–7",
+    "explanation": "**Recurrent early falls are a red flag. His treatment response and rest tremor provide enough support for clinically probable Parkinson disease.**\n\n**A. Clinically probable Parkinson disease.** Near-normal function on initial treatment is a marked response. Documented limb rest tremor adds independent support.\n**B. Clinically established Parkinson disease.** This category requires freedom from red flags even when the positive findings are convincing.\n**C. Parkinson disease excluded by falls.** More than one balance-related fall per year within 3 years is a warning feature rather than an absolute exclusion.\n**D. Parkinsonism awaiting further support.** One supportive criterion can offset one red flag for probable disease, so further corroboration is unnecessary for that classification.\n\nTrap: Clinically established Parkinson disease requires two supporting features, but the early falls still prevent that level of certainty.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF p. 6.",
+    "ref": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF p. 6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -246828,43 +246828,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, p. 940 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF pp. 6–7",
+      "locator": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF p. 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two criteria.** Examination confirms limb rest tremor. Anosmia and cardiac denervation count together as one additional criterion."
+          "body": ". Clinically probable Parkinson disease.** Near-normal function on initial treatment is a marked response. Documented limb rest tremor adds independent support."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Three criteria.** Counting the two abnormal nonmotor tests separately would inflate the total by one."
+          "body": ". Clinically established Parkinson disease.** This category requires freedom from red flags even when the positive findings are convincing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Four criteria.** The fall from 40 to 28 is exactly 30%, insufficient for the objective response criterion even before correcting the double count."
+          "body": ". Parkinson disease excluded by falls.** More than one balance-related fall per year within 3 years is a warning feature rather than an absolute exclusion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". One criterion.** The documented tremor is one criterion, but anosmia supplies further support because it qualifies as olfactory loss."
+          "body": ". Parkinsonism awaiting further support.** One supportive criterion can offset one red flag for probable disease, so further corroboration is unnecessary for that classification."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rest tremor and the combined olfactory or cardiac criterion provide two supports. A 30% motor improvement falls short of the requirement to exceed 30%.**\n"
+        "text": "**Recurrent early falls are a red flag. His treatment response and rest tremor provide enough support for clinically probable Parkinson disease.**\n"
       },
       {
         "options": [
@@ -246887,7 +246887,7 @@
         ]
       },
       {
-        "text": "\nTrap: Three criteria double-count the olfactory and cardiac findings, which occupy a single category.\n\nReference · Hazzard 8e, ch. 61, p. 940 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF pp. 6–7."
+        "text": "\nTrap: Clinically established Parkinson disease requires two supporting features, but the early falls still prevent that level of certainty.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, clinical diagnostic criteria, Table 1, PDF p. 6."
       }
     ],
     "content_changed": true
@@ -256722,19 +256722,19 @@
     "id": "mcq-79ebe6600cedbb9346542170",
     "sourceIndex": 4774,
     "kind": "practice",
-    "q": "A 66-year-old man has progressive ataxia, dysarthria and urinary urgency. After 3 minutes upright, pressure falls from 144/88 to 122/77 mm Hg and pulse rises from 64 to 75 per minute. Secondary causes and rate-limiting drugs are excluded. Which interpretation applies when assessing for multiple system atrophy?",
+    "q": "A 66-year-old man with progressive ataxia and dysarthria takes a beta blocker. After 3 minutes standing, pressure falls from 144/88 to 120/76 mm Hg and pulse rises from 64 to 67 per minute. Which conclusion should guide the evaluation for multiple system atrophy?",
     "o": [
-      "The heart rate rise is excessive",
+      "Drug effects need clarification",
       "The systolic fall is insufficient",
-      "The diastolic fall is insufficient",
-      "A reading after 10 minutes is needed"
+      "The pulse change confirms dysautonomia",
+      "The test requires 10 minutes upright"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Both pressure drops qualify, but the pulse rise divided by the systolic fall equals 0.5. The neurogenic criterion requires a ratio below 0.5.**\n\n**A. The heart rate rise is excessive.** The pulse rises by 11 for a systolic fall of 22, placing the ratio exactly at the excluded boundary.\n**B. The systolic fall is insufficient.** A fall of 22 mm Hg exceeds the current minimum of 20 mm Hg despite missing the earlier threshold of 30.\n**C. The diastolic fall is insufficient.** The fall of 11 mm Hg exceeds the accompanying diastolic criterion of 10 mm Hg.\n**D. A reading after 10 minutes is needed.** Findings within 3 minutes can qualify, while a later response within 10 minutes can support clinically probable disease.\n\nTrap: The systolic fall looks insufficient under the previous 30 mm Hg rule, but the current threshold is 20 mm Hg.\n\nKey note: Hazzard specifies a 30 mm Hg systolic fall for diagnosis while recognizing smaller falls in practice. Current criteria instead require at least 20 mm Hg with a blunted pulse response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure.",
+    "explanation": "**Pressure falls sufficiently within 3 minutes, but beta blockade can blunt the pulse response. Review that confounder before attributing the fall to autonomic failure.**\n\n**A. Drug effects need clarification.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause.\n**B. The systolic fall is insufficient.** A fall of 24 mm Hg exceeds the current minimum of 20 despite missing the older threshold of 30.\n**C. The pulse change confirms dysautonomia.** A small increase supports autonomic failure only after alternative explanations for blunted compensation are excluded.\n**D. The test requires 10 minutes upright.** A qualifying fall can occur within 3 minutes. Extended observation can detect delayed hypotension within 10 minutes.\n\nTrap: The pulse change appears to confirm dysautonomia, but beta blockade can produce the same pattern.\n\nKey note: Hazzard gives a diagnostic systolic threshold of 30 mm Hg while recognizing smaller changes clinically. Updated criteria instead use at least 20 mm Hg with a blunted heart rate response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure.",
     "ref": "Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure",
     "images": [],
     "topic": 6,
@@ -256749,34 +256749,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The heart rate rise is excessive.** The pulse rises by 11 for a systolic fall of 22, placing the ratio exactly at the excluded boundary."
+          "body": ". Drug effects need clarification.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The systolic fall is insufficient.** A fall of 22 mm Hg exceeds the current minimum of 20 mm Hg despite missing the earlier threshold of 30."
+          "body": ". The systolic fall is insufficient.** A fall of 24 mm Hg exceeds the current minimum of 20 despite missing the older threshold of 30."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The diastolic fall is insufficient.** The fall of 11 mm Hg exceeds the accompanying diastolic criterion of 10 mm Hg."
+          "body": ". The pulse change confirms dysautonomia.** A small increase supports autonomic failure only after alternative explanations for blunted compensation are excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A reading after 10 minutes is needed.** Findings within 3 minutes can qualify, while a later response within 10 minutes can support clinically probable disease."
+          "body": ". The test requires 10 minutes upright.** A qualifying fall can occur within 3 minutes. Extended observation can detect delayed hypotension within 10 minutes."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Both pressure drops qualify, but the pulse rise divided by the systolic fall equals 0.5. The neurogenic criterion requires a ratio below 0.5.**\n"
+        "text": "**Pressure falls sufficiently within 3 minutes, but beta blockade can blunt the pulse response. Review that confounder before attributing the fall to autonomic failure.**\n"
       },
       {
         "options": [
@@ -256799,7 +256799,7 @@
         ]
       },
       {
-        "text": "\nTrap: The systolic fall looks insufficient under the previous 30 mm Hg rule, but the current threshold is 20 mm Hg.\n\nKey note: Hazzard specifies a 30 mm Hg systolic fall for diagnosis while recognizing smaller falls in practice. Current criteria instead require at least 20 mm Hg with a blunted pulse response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure."
+        "text": "\nTrap: The pulse change appears to confirm dysautonomia, but beta blockade can produce the same pattern.\n\nKey note: Hazzard gives a diagnostic systolic threshold of 30 mm Hg while recognizing smaller changes clinically. Updated criteria instead use at least 20 mm Hg with a blunted heart rate response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure."
       }
     ],
     "sourceChecked": {
@@ -256808,7 +256808,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "content_changed": true
   },
@@ -257387,19 +257387,19 @@
     "id": "mcq-974196f3bcdd34eefee5e9fb",
     "sourceIndex": 4781,
     "kind": "practice",
-    "q": "A 71-year-old with early backward falls and axial rigidity has full vertical gaze range but appears slow when following a moving finger. Which bedside maneuver should the examiner use to assess vertical saccadic velocity for the suspected syndrome?",
+    "q": "A 71-year-old with 18 months of backward falls and axial rigidity has full vertical range and brisk horizontal saccades. His eyes follow a moving finger slowly. Which additional bedside observation would establish the slow vertical saccade criterion for progressive supranuclear palsy?",
     "o": [
-      "Command a 15-degree downward gaze shift",
-      "Track a finger moving through 30 degrees",
-      "Elicit eye movement by flexing the neck",
-      "Command a 25-degree upward gaze shift"
+      "Delayed initiation of rapid shifts",
+      "Slow tracking of a moving target",
+      "Full eye excursion with head movement",
+      "Visibly slow commanded gaze shifts"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Testing for progressive supranuclear palsy requires commanded saccades to a target more than 20 degrees from primary gaze. Smooth pursuit tests a different movement.**\n\n**A. Command a 15-degree downward gaze shift.** Downgaze is informative, but the target is too close to primary gaze for this maneuver.\n**B. Track a finger moving through 30 degrees.** The excursion is large enough, but following a moving finger elicits pursuit rather than a commanded saccade.\n**C. Elicit eye movement by flexing the neck.** The vestibulo-ocular reflex helps localize a limitation of voluntary gaze range rather than testing saccadic velocity.\n**D. Command a 25-degree upward gaze shift.** The stationary target lies beyond 20 degrees and allows direct observation of the speed of eye rotation.\n\nTrap: Tracking a finger through 30 degrees seems adequate from the angle, but the examiner needs a movement on command.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction.",
+    "explanation": "**Assess the speed of eye rotation on command. Slow pursuit and a delay before movement begins do not establish saccadic slowing.**\n\n**A. Delayed initiation of rapid shifts.** A pause before a normally fast movement reflects latency rather than reduced velocity.\n**B. Slow tracking of a moving target.** Tracking tests smooth pursuit, whereas the criterion requires saccades elicited on command.\n**C. Full eye excursion with head movement.** Reflex movement helps identify supranuclear restriction of voluntary gaze but does not establish slow saccades.\n**D. Visibly slow commanded gaze shifts.** With vertical targets beyond 20 degrees, the examiner can see the eyes rotate slowly rather than just their starting and final positions.\n\nTrap: Delayed initiation can make the response look slow, but the decisive feature is the velocity once movement begins.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction.",
     "ref": "Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction",
     "images": [],
     "topic": 6,
@@ -257415,41 +257415,41 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Command a 15-degree downward gaze shift.** Downgaze is informative, but the target is too close to primary gaze for this maneuver."
+          "body": ". Delayed initiation of rapid shifts.** A pause before a normally fast movement reflects latency rather than reduced velocity."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Track a finger moving through 30 degrees.** The excursion is large enough, but following a moving finger elicits pursuit rather than a commanded saccade."
+          "body": ". Slow tracking of a moving target.** Tracking tests smooth pursuit, whereas the criterion requires saccades elicited on command."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Elicit eye movement by flexing the neck.** The vestibulo-ocular reflex helps localize a limitation of voluntary gaze range rather than testing saccadic velocity."
+          "body": ". Full eye excursion with head movement.** Reflex movement helps identify supranuclear restriction of voluntary gaze but does not establish slow saccades."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Command a 25-degree upward gaze shift.** The stationary target lies beyond 20 degrees and allows direct observation of the speed of eye rotation."
+          "body": ". Visibly slow commanded gaze shifts.** With vertical targets beyond 20 degrees, the examiner can see the eyes rotate slowly rather than just their starting and final positions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Testing for progressive supranuclear palsy requires commanded saccades to a target more than 20 degrees from primary gaze. Smooth pursuit tests a different movement.**\n"
+        "text": "**Assess the speed of eye rotation on command. Slow pursuit and a delay before movement begins do not establish saccadic slowing.**\n"
       },
       {
         "options": [
@@ -257472,7 +257472,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tracking a finger through 30 degrees seems adequate from the angle, but the examiner needs a movement on command.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction."
+        "text": "\nTrap: Delayed initiation can make the response look slow, but the decisive feature is the velocity once movement begins.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, ocular motor dysfunction."
       }
     ],
     "content_changed": true
@@ -470328,20 +470328,20 @@
     "id": "mcq-e4b0d8550c98df03a4de5b37",
     "sourceIndex": 6840,
     "kind": "practice",
-    "q": "A 68-year-old with mild cognitive impairment attends a brain health visit. Her hearing was normal 14 months ago. Three weeks ago she developed substantial unilateral hearing loss over 4 days. Examination excludes external and middle ear causes. Which referral deadline applies?",
+    "q": "A 68-year-old with mild cognitive impairment often misses conversation in crowded rooms. Audiology confirms aidable sensorineural loss in both ears. Her single left hearing aid fits well and works in quiet, but she still cannot tell where speakers are seated. Which change best addresses both difficulties?",
     "o": [
-      "Assessment within 24 hours",
-      "Assessment in 6 to 12 weeks",
-      "Assessment in 10 months",
-      "Assessment within 2 weeks"
+      "Move the hearing aid to the right",
+      "Keep the current quiet-room settings",
+      "Activate noise reduction on the left",
+      "Offer a second hearing aid"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hearing loss worsening over 4 to 90 days warrants urgent specialist assessment within 2 weeks. Her four-day decline just meets that category.**\n\n**A. Assessment within 24 hours.** The immediate pathway requires onset over 3 days or less within the past 30 days, so the duration misses that definition.\n**B. Assessment in 6 to 12 weeks.** This interval applies to follow-up after hearing aid fitting, whereas she needs investigation of a new deficit.\n**C. Assessment in 10 months.** A 2-year screening interval can be considered for cognitive impairment without diagnosed hearing loss, but new rapid deterioration takes priority.\n**D. Assessment within 2 weeks.** Her loss evolved over 4 days, meeting the rapid deterioration criterion despite recent onset.\n\nTrap: Assessment within 24 hours is tempting because onset was recent, but the change took longer than 3 days.\n\nReference · Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.1.2, 1.1.9 and 1.7.1.",
-    "ref": "Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.1.2, 1.1.9 and 1.7.1",
+    "explanation": "**Bilateral amplification can improve localization and speech understanding in background noise when both ears have aidable loss.**\n\n**A. Move the hearing aid to the right.** Changing sides still leaves unilateral amplification and sacrifices the localization advantage of a pair.\n**B. Keep the current quiet-room settings.** Performance in quiet can miss clinically important difficulty understanding speech in noisy surroundings.\n**C. Activate noise reduction on the left.** Noise reduction addresses speech in busy settings. Bilateral amplification also targets localization, which remains difficult for her.\n**D. Offer a second hearing aid.** Both ears are suitable for amplification, and the remaining difficulties are specific reasons to offer a pair.\n\nTrap: Moving the hearing aid to the right changes the amplified side but still leaves her relying on one device.\n\nReference · Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.5.2, 1.6.1–1.6.2 and 1.6.5.",
+    "ref": "Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.5.2, 1.6.1–1.6.2 and 1.6.5",
     "images": [],
     "topic": 6,
     "law": false,
@@ -470352,43 +470352,43 @@
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 21",
-      "locator": "Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.1.2, 1.1.9 and 1.7.1",
+      "locator": "Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.5.2, 1.6.1–1.6.2 and 1.6.5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Assessment within 24 hours.** The immediate pathway requires onset over 3 days or less within the past 30 days, so the duration misses that definition."
+          "body": ". Move the hearing aid to the right.** Changing sides still leaves unilateral amplification and sacrifices the localization advantage of a pair."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Assessment in 6 to 12 weeks.** This interval applies to follow-up after hearing aid fitting, whereas she needs investigation of a new deficit."
+          "body": ". Keep the current quiet-room settings.** Performance in quiet can miss clinically important difficulty understanding speech in noisy surroundings."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assessment in 10 months.** A 2-year screening interval can be considered for cognitive impairment without diagnosed hearing loss, but new rapid deterioration takes priority."
+          "body": ". Activate noise reduction on the left.** Noise reduction addresses speech in busy settings. Bilateral amplification also targets localization, which remains difficult for her."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Assessment within 2 weeks.** Her loss evolved over 4 days, meeting the rapid deterioration criterion despite recent onset."
+          "body": ". Offer a second hearing aid.** Both ears are suitable for amplification, and the remaining difficulties are specific reasons to offer a pair."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Hearing loss worsening over 4 to 90 days warrants urgent specialist assessment within 2 weeks. Her four-day decline just meets that category.**\n"
+        "text": "**Bilateral amplification can improve localization and speech understanding in background noise when both ears have aidable loss.**\n"
       },
       {
         "options": [
@@ -470411,7 +470411,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assessment within 24 hours is tempting because onset was recent, but the change took longer than 3 days.\n\nReference · Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.1.2, 1.1.9 and 1.7.1."
+        "text": "\nTrap: Moving the hearing aid to the right changes the amplified side but still leaves her relying on one device.\n\nReference · Hazzard 8e, ch. 21, pp. 287–288 and NICE NG98, Hearing loss in adults, recommendations 1.5.2, 1.6.1–1.6.2 and 1.6.5."
       }
     ],
     "content_changed": true
@@ -488198,20 +488198,20 @@
     "id": "mcq-5afc5713bd6ed39ad202af7a",
     "sourceIndex": 7041,
     "kind": "practice",
-    "q": "A 74-year-old woman develops slow planning and impaired divided attention. She remains independent. Imaging shows periventricular and deep white matter changes each graded 2 on regional Fazekas scales, one nonstrategic pontine lacune and 5 lobar microbleeds. Which finding independently meets the vascular imaging criterion?",
+    "q": "A 74-year-old woman gradually develops executive slowing and impaired divided attention. Her stroke history is negative. Testing confirms substantial decline over 2 years. Her daughter takes over finances after repeated errors. Imaging shows extensive confluent ischemic white matter disease and no territorial infarct. Which diagnosis fits best?",
     "o": [
-      "The lobar microbleed count",
-      "The deep lesion rating",
-      "The deep pontine cavity",
-      "The periventricular rating"
+      "Possible vascular dementia",
+      "Probable vascular dementia",
+      "Mild vascular impairment",
+      "Predominant Alzheimer disease"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "VasCog-2-WSO criteria, JAMA Neurology 2025",
-    "explanation": "**The regional thresholds start at grade 2 for deep white matter and grade 3 for periventricular lesions, so the deep changes qualify.**\n\n**A. The lobar microbleed count.** All 5 microbleeds support vascular injury, but their number does not convert them into a qualifying white matter or infarct pattern.\n**B. The deep lesion rating.** Her deep score of 2 reaches the lower of the qualifying grades, 2 and 3.\n**C. The deep pontine cavity.** The usual count requires at least 2 lacunes outside the brainstem, and this cavity is in the pons.\n**D. The periventricular rating.** The periventricular scale requires grade 3, even when the same numerical score qualifies in another region.\n\nTrap: The periventricular rating of 2 falls short of the required 3, but 2 suffices in deep white matter.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 2, PDF p. 5.",
-    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 2, PDF p. 5",
+    "explanation": "**Gradual executive slowing can reflect subcortical ischemic disease even without a recognized stroke. Compatible imaging supports probable vascular attribution.**\n\n**A. Possible vascular dementia.** This lesser certainty fits a clinically vascular presentation lacking corroboration, whereas her imaging supports the diagnosis.\n**B. Probable vascular dementia.** The extensive confluent abnormalities support small vessel injury despite the absence of a territorial infarct. Financial dependence reflects cognitive loss.\n**C. Mild vascular impairment.** Slower independent payment would fit mild impairment, but she now needs another person to manage the accounts.\n**D. Predominant Alzheimer disease.** An insidious course can suggest Alzheimer disease, but the matching subcortical pattern argues against dismissing the vascular lesions.\n\nTrap: Possible vascular dementia underweights the concordance between the executive syndrome and the structural evidence of small vessel disease.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6.",
+    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -488224,43 +488224,43 @@
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
       "source": "VasCog-2-WSO criteria",
-      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 2, PDF p. 5",
+      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The lobar microbleed count.** All 5 microbleeds support vascular injury, but their number does not convert them into a qualifying white matter or infarct pattern."
+          "body": ". Possible vascular dementia.** This lesser certainty fits a clinically vascular presentation lacking corroboration, whereas her imaging supports the diagnosis."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The deep lesion rating.** Her deep score of 2 reaches the lower of the qualifying grades, 2 and 3."
+          "body": ". Probable vascular dementia.** The extensive confluent abnormalities support small vessel injury despite the absence of a territorial infarct. Financial dependence reflects cognitive loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The deep pontine cavity.** The usual count requires at least 2 lacunes outside the brainstem, and this cavity is in the pons."
+          "body": ". Mild vascular impairment.** Slower independent payment would fit mild impairment, but she now needs another person to manage the accounts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The periventricular rating.** The periventricular scale requires grade 3, even when the same numerical score qualifies in another region."
+          "body": ". Predominant Alzheimer disease.** An insidious course can suggest Alzheimer disease, but the matching subcortical pattern argues against dismissing the vascular lesions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The regional thresholds start at grade 2 for deep white matter and grade 3 for periventricular lesions, so the deep changes qualify.**\n"
+        "text": "**Gradual executive slowing can reflect subcortical ischemic disease even without a recognized stroke. Compatible imaging supports probable vascular attribution.**\n"
       },
       {
         "options": [
@@ -488283,7 +488283,7 @@
         ]
       },
       {
-        "text": "\nTrap: The periventricular rating of 2 falls short of the required 3, but 2 suffices in deep white matter.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 2, PDF p. 5."
+        "text": "\nTrap: Possible vascular dementia underweights the concordance between the executive syndrome and the structural evidence of small vessel disease.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Boxes 1–3, PDF pp. 4–6."
       }
     ],
     "content_changed": true
@@ -489044,20 +489044,20 @@
     "id": "mcq-752de967e3f2e04e4bc03c12",
     "sourceIndex": 7050,
     "kind": "practice",
-    "q": "A 72-year-old architect remains independent 7 months after stroke. Previously average percentile ranks now measure 7 for timed category generation, 18 for adapting to feedback, 19 for divided attention and 23 for recognizing emotions. Which area lies in the typical mild impairment band?",
+    "q": "A 72-year-old architect remains independent 7 months after a cerebral infarct. His wife reports new word-finding pauses. Naming and category fluency have fallen from average to the 7th percentile. Processing speed, set shifting and memory remain average. Which interpretation best guides cognitive follow-up?",
     "o": [
-      "The language domain",
-      "Social cognition",
-      "Executive function",
-      "Attention and speed"
+      "Mild language impairment",
+      "Mild executive deficits",
+      "Reduced processing speed",
+      "Dementia after stroke"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "VasCog-2-WSO criteria, JAMA Neurology 2025",
-    "explanation": "**Verbal fluency belongs to language. Its 7th percentile lies inside the typical 3rd to 16th percentile band for mild impairment.**\n\n**A. The language domain.** Rapid generation of category members tests fluency, so the score of 7 belongs here even though the task is timed.\n**B. Social cognition.** Recognizing emotions belongs to this domain, but its result at the 23rd percentile lies above the usual range for mild impairment.\n**C. Executive function.** Changing strategy in response to feedback is an executive task, but its percentile of 18 lies above the specified band.\n**D. Attention and speed.** The divided attention result is at the 19th percentile, whereas the low timed result measures word generation.\n\nTrap: Executive function is tempting for rapid word generation, but fluency belongs to language in this classification.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and Table, PDF p. 4.",
-    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and Table, PDF p. 4",
+    "explanation": "**Naming and verbal fluency both test language. Their decline with preserved independence supports mild impairment in a single domain.**\n\n**A. Mild language impairment.** The 7th percentile fits the typical range from the 3rd through 16th percentiles. Both abnormal tasks sample language.\n**B. Mild executive deficits.** An executive deficit would involve functions such as impaired flexibility, whereas his set shifting remains average.\n**C. Reduced processing speed.** A timed task can be affected by slowing, but direct assessment of speed is normal here.\n**D. Dementia after stroke.** Dementia requires cognitive loss severe enough to interfere with independent functioning, which he retains.\n\nTrap: Executive deficits are tempting for timed word generation, but category fluency and naming belong to the same language domain.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and cognitive domains table, PDF p. 4.",
+    "ref": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and cognitive domains table, PDF p. 4",
     "images": [],
     "topic": 6,
     "law": false,
@@ -489070,43 +489070,43 @@
       "release": "practice-rewrite-5",
       "route": "practice-rewrite",
       "source": "VasCog-2-WSO criteria",
-      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and Table, PDF p. 4",
+      "locator": "VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and cognitive domains table, PDF p. 4",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:03:55+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The language domain.** Rapid generation of category members tests fluency, so the score of 7 belongs here even though the task is timed."
+          "body": ". Mild language impairment.** The 7th percentile fits the typical range from the 3rd through 16th percentiles. Both abnormal tasks sample language."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Social cognition.** Recognizing emotions belongs to this domain, but its result at the 23rd percentile lies above the usual range for mild impairment."
+          "body": ". Mild executive deficits.** An executive deficit would involve functions such as impaired flexibility, whereas his set shifting remains average."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Executive function.** Changing strategy in response to feedback is an executive task, but its percentile of 18 lies above the specified band."
+          "body": ". Reduced processing speed.** A timed task can be affected by slowing, but direct assessment of speed is normal here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Attention and speed.** The divided attention result is at the 19th percentile, whereas the low timed result measures word generation."
+          "body": ". Dementia after stroke.** Dementia requires cognitive loss severe enough to interfere with independent functioning, which he retains."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Verbal fluency belongs to language. Its 7th percentile lies inside the typical 3rd to 16th percentile band for mild impairment.**\n"
+        "text": "**Naming and verbal fluency both test language. Their decline with preserved independence supports mild impairment in a single domain.**\n"
       },
       {
         "options": [
@@ -489129,7 +489129,7 @@
         ]
       },
       {
-        "text": "\nTrap: Executive function is tempting for rapid word generation, but fluency belongs to language in this classification.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and Table, PDF p. 4."
+        "text": "\nTrap: Executive deficits are tempting for timed word generation, but category fluency and naming belong to the same language domain.\n\nReference · VasCog-2-WSO criteria, JAMA Neurology 2025, Box 1 and cognitive domains table, PDF p. 4."
       }
     ],
     "content_changed": true
@@ -490360,20 +490360,20 @@
     "id": "mcq-485617b0a424bb59845ece93",
     "sourceIndex": 7064,
     "kind": "practice",
-    "q": "A 78-year-old woman at a memory service learns 5 of 12 words and recalls one after a delay. Four plasma phosphorylated tau assays were validated against amyloid imaging. Which validation result satisfies the minimum overall accuracy criterion for a stand-alone diagnostic assay in comparable patients?",
+    "q": "A 78-year-old woman has progressive visuospatial impairment, recurrent visions of strangers and spontaneous rigidity. A plasma phosphorylated tau assay validated against amyloid imaging in comparable symptomatic patients is clearly positive. Both sensitivity and specificity exceed 90%. Which conclusion should guide counseling under a biological definition?",
     "o": [
-      "194 correct among 200 healthy volunteers",
-      "180 correct among 200 clinic referrals",
-      "178 correct among 200 similar referrals",
-      "190 of 200 positive scans identified"
+      "Assign the symptoms chiefly to Alzheimer disease",
+      "Investigate a coexisting Lewy body process",
+      "Reject the result because rigidity is present",
+      "Require a second test to establish amyloid"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024",
-    "explanation": "**A diagnostic assay needs at least 90% accuracy in the population in which it will be used.**\n\n**A. 194 correct among 200 healthy volunteers.** The 194 correct classifications come from a lower-risk population, where predictive values differ from those among symptomatic referrals.\n**B. 180 correct among 200 clinic referrals.** The assay correctly classifies 90% of symptomatic referrals against amyloid imaging, exactly meeting the required threshold.\n**C. 178 correct among 200 similar referrals.** The 178 correct classifications give 89% accuracy in the appropriate population, below the required 90%.\n**D. 190 of 200 positive scans identified.** Identifying 190 positive cases measures sensitivity and omits correctly classified negative scans from the accuracy calculation.\n\nTrap: Identifying 190 positive scans looks impressive, but the accuracy calculation also needs correct and incorrect results in those with negative scans.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Box 2 and Section 3.2, pp. 5143–5169.",
-    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Box 2 and Section 3.2, pp. 5143–5169",
+    "explanation": "**A validated positive plasma assay supports Alzheimer pathology. Rigidity and visual hallucinations still warrant assessing how much Lewy body disease contributes.**\n\n**A. Assign the symptoms chiefly to Alzheimer disease.** A positive result establishes pathology more readily than it establishes which disease drives the symptoms.\n**B. Investigate a coexisting Lewy body process.** Parkinsonism with formed hallucinations suggests a second process that could account for much of her disability.\n**C. Reject the result because rigidity is present.** Clinical evidence of another process does not cancel biochemical evidence of Alzheimer pathology.\n**D. Require a second test to establish amyloid.** The assay clears the accuracy threshold of 90% in the intended population and can provide independent diagnostic evidence.\n\nTrap: Attributing the symptoms chiefly to Alzheimer disease confuses detection of pathology with assessment of its clinical contribution.\n\nKey note: Hazzard describes plasma markers as unready for clinical use. The revised criteria accept sufficiently accurate assays for diagnosis.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.2 and 3.6, Boxes 2 and 4, and Hazzard 8e, p. 910.",
+    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.2 and 3.6, Boxes 2 and 4, and Hazzard 8e, p. 910",
     "images": [],
     "topic": 6,
     "law": false,
@@ -490386,43 +490386,43 @@
       "release": "practice-rewrite-6",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
-      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Box 2 and Section 3.2, pp. 5143–5169",
+      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.2 and 3.6, Boxes 2 and 4, and Hazzard 8e, p. 910",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 194 correct among 200 healthy volunteers.** The 194 correct classifications come from a lower-risk population, where predictive values differ from those among symptomatic referrals."
+          "body": ". Assign the symptoms chiefly to Alzheimer disease.** A positive result establishes pathology more readily than it establishes which disease drives the symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 180 correct among 200 clinic referrals.** The assay correctly classifies 90% of symptomatic referrals against amyloid imaging, exactly meeting the required threshold."
+          "body": ". Investigate a coexisting Lewy body process.** Parkinsonism with formed hallucinations suggests a second process that could account for much of her disability."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 178 correct among 200 similar referrals.** The 178 correct classifications give 89% accuracy in the appropriate population, below the required 90%."
+          "body": ". Reject the result because rigidity is present.** Clinical evidence of another process does not cancel biochemical evidence of Alzheimer pathology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 190 of 200 positive scans identified.** Identifying 190 positive cases measures sensitivity and omits correctly classified negative scans from the accuracy calculation."
+          "body": ". Require a second test to establish amyloid.** The assay clears the accuracy threshold of 90% in the intended population and can provide independent diagnostic evidence."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A diagnostic assay needs at least 90% accuracy in the population in which it will be used.**\n"
+        "text": "**A validated positive plasma assay supports Alzheimer pathology. Rigidity and visual hallucinations still warrant assessing how much Lewy body disease contributes.**\n"
       },
       {
         "options": [
@@ -490445,7 +490445,7 @@
         ]
       },
       {
-        "text": "\nTrap: Identifying 190 positive scans looks impressive, but the accuracy calculation also needs correct and incorrect results in those with negative scans.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Box 2 and Section 3.2, pp. 5143–5169."
+        "text": "\nTrap: Attributing the symptoms chiefly to Alzheimer disease confuses detection of pathology with assessment of its clinical contribution.\n\nKey note: Hazzard describes plasma markers as unready for clinical use. The revised criteria accept sufficiently accurate assays for diagnosis.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, sections 3.2 and 3.6, Boxes 2 and 4, and Hazzard 8e, p. 910."
       }
     ],
     "content_changed": true
@@ -490924,20 +490924,20 @@
     "id": "mcq-de98b5852454cfa92dc30d29",
     "sourceIndex": 7070,
     "kind": "practice",
-    "q": "A 70-year-old man has higher cerebrospinal fluid total tau and neurofilament light chain after a cerebral infarct. Amyloid imaging remains normal. Which statement best classifies the fluid results under the revised biological framework?",
+    "q": "A 70-year-old man had progressive memory loss for 2 years before a cerebral infarct. During his admission cerebrospinal fluid total tau and neurofilament light chain are elevated. Which investigation can confirm coexisting Alzheimer pathology rather than simply documenting tissue injury?",
     "o": [
-      "Classify light chain as axonal injury",
-      "Light chain specifies vascular injury",
-      "Classify both as neuronal injury markers",
-      "Total tau establishes Alzheimer disease"
+      "Obtain amyloid imaging of the brain",
+      "Rely on total tau for diagnosis",
+      "Track neurofilament levels over time",
+      "Use isolated spinal fluid phospho-tau"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024",
-    "explanation": "**Neurofilament light chain marks axonal injury. Isolated total tau no longer has an agreed category in this system.**\n\n**A. Classify light chain as axonal injury.** The neurofilament result signals axonal injury. The revised injury category omits total tau, even though both rose after the infarct.\n**B. Light chain specifies vascular injury.** Neurofilament light chain rises with axonal injury in several disorders, including head trauma and multiple sclerosis.\n**C. Classify both as neuronal injury markers.** Total tau can rise sharply after infarction, yet that response does not settle its classification across diseases.\n**D. Total tau establishes Alzheimer disease.** The diagnostic use of total tau in spinal fluid involves a ratio with amyloid beta 42, rather than an isolated concentration.\n\nTrap: Assigning both proteins to the category of neuronal injury overlooks how early total tau can rise alongside phosphorylated tau during Alzheimer disease.\n\nKey note: Hazzard lists total tau under neurodegeneration. The revised scheme instead omits it from that fluid biomarker category.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 7.1 and Tables 1–2, pp. 5143–5169 and Hazzard 8e, p. 909.",
-    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 7.1 and Tables 1–2, pp. 5143–5169 and Hazzard 8e, p. 909",
+    "explanation": "**Cerebral infarction can markedly raise total tau. Amyloid imaging can establish whether Alzheimer pathology coexists.**\n\n**A. Obtain amyloid imaging of the brain.** A positive scan can establish Alzheimer pathology even when the recent stroke complicates interpretation of fluid injury markers.\n**B. Rely on total tau for diagnosis.** Total tau can rise sharply after cerebral infarction, so this result cannot identify the cause of his earlier decline.\n**C. Track neurofilament levels over time.** This protein signals axonal injury in several disorders, so its course cannot specifically establish Alzheimer pathology.\n**D. Use isolated spinal fluid phospho-tau.** Spinal fluid phosphorylated tau is used in a validated ratio with amyloid beta 42 for diagnosis, not as an isolated result.\n\nTrap: Relying on total tau for diagnosis ignores the potentially large contribution of his recent cerebral infarct.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Diagnosis, section 7.1 and Table 2.",
+    "ref": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Diagnosis, section 7.1 and Table 2",
     "images": [],
     "topic": 6,
     "law": false,
@@ -490950,43 +490950,43 @@
       "release": "practice-rewrite-6",
       "route": "practice-rewrite",
       "source": "Alzheimer’s Association",
-      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 7.1 and Tables 1–2, pp. 5143–5169 and Hazzard 8e, p. 909",
+      "locator": "Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Diagnosis, section 7.1 and Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Classify light chain as axonal injury.** The neurofilament result signals axonal injury. The revised injury category omits total tau, even though both rose after the infarct."
+          "body": ". Obtain amyloid imaging of the brain.** A positive scan can establish Alzheimer pathology even when the recent stroke complicates interpretation of fluid injury markers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Light chain specifies vascular injury.** Neurofilament light chain rises with axonal injury in several disorders, including head trauma and multiple sclerosis."
+          "body": ". Rely on total tau for diagnosis.** Total tau can rise sharply after cerebral infarction, so this result cannot identify the cause of his earlier decline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Classify both as neuronal injury markers.** Total tau can rise sharply after infarction, yet that response does not settle its classification across diseases."
+          "body": ". Track neurofilament levels over time.** This protein signals axonal injury in several disorders, so its course cannot specifically establish Alzheimer pathology."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Total tau establishes Alzheimer disease.** The diagnostic use of total tau in spinal fluid involves a ratio with amyloid beta 42, rather than an isolated concentration."
+          "body": ". Use isolated spinal fluid phospho-tau.** Spinal fluid phosphorylated tau is used in a validated ratio with amyloid beta 42 for diagnosis, not as an isolated result."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Neurofilament light chain marks axonal injury. Isolated total tau no longer has an agreed category in this system.**\n"
+        "text": "**Cerebral infarction can markedly raise total tau. Amyloid imaging can establish whether Alzheimer pathology coexists.**\n"
       },
       {
         "options": [
@@ -491009,7 +491009,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assigning both proteins to the category of neuronal injury overlooks how early total tau can rise alongside phosphorylated tau during Alzheimer disease.\n\nKey note: Hazzard lists total tau under neurodegeneration. The revised scheme instead omits it from that fluid biomarker category.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Section 7.1 and Tables 1–2, pp. 5143–5169 and Hazzard 8e, p. 909."
+        "text": "\nTrap: Relying on total tau for diagnosis ignores the potentially large contribution of his recent cerebral infarct.\n\nReference · Alzheimer’s Association, Revised criteria for diagnosis and staging of Alzheimer’s disease, Alzheimer’s & Dementia 2024, Diagnosis, section 7.1 and Table 2."
       }
     ],
     "content_changed": true
@@ -494998,20 +494998,20 @@
     "id": "mcq-8a3825f7c6be4db044c87b0f",
     "sourceIndex": 7115,
     "kind": "practice",
-    "q": "An 83-year-old nursing home resident with advanced dementia develops a productive cough, temperature 38.4 °C and respiratory rate 27 per minute. Oxygenation and circulation remain stable. She can take oral antibiotics under close observation. She requested full life-prolonging care, including ventilation. Which escalation plan best fits?",
+    "q": "An 83-year-old nursing home resident with advanced dementia has a new productive cough, temperature 38.3 °C and respiratory rate of 28 breaths per minute. Oxygenation and circulation remain stable. She can take oral antibiotics under close observation. She requested full life-prolonging care, including ventilation. Which escalation plan best fits?",
     "o": [
       "Transfer now to begin intravenous treatment",
       "Provide palliation without antimicrobial therapy",
       "Treat locally with transfer for deterioration",
-      "Observe until the fever reaches 38.8 °C"
+      "Reserve antibiotics for worsening oxygenation"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Mitchell, Advanced Dementia, New England Journal of Medicine 2015",
-    "explanation": "**When full life-prolonging treatment is desired, start antibiotics in the nursing home and arrange hospital transfer if the resident deteriorates.**\n\n**A. Transfer now to begin intravenous treatment.** A less invasive route is available and treatment can begin without the additional burden of immediate transfer.\n**B. Provide palliation without antimicrobial therapy.** Symptom relief alone fits a comfort-only goal, whereas she wishes to receive life-prolonging care.\n**C. Treat locally with transfer for deterioration.** Her current stability permits treatment on site, while the escalation plan preserves access to ventilation if needed.\n**D. Observe until the fever reaches 38.8 °C.** Below 38.8 °C, new productive cough and a respiratory rate above 25 already meet the clinical threshold for treatment.\n\nTrap: Immediate intravenous treatment is tempting because she accepts ventilation, but a plan for full escalation still allows treatment on site while stable.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, Infections and Conclusions and Recommendations, pp. 2533–2540.",
-    "ref": "Mitchell, Advanced Dementia, N Engl J Med 2015, Infections and Conclusions and Recommendations, pp. 2533–2540",
+    "explanation": "**When full life-prolonging treatment is desired, start antibiotics in the nursing home and arrange hospital transfer if the resident deteriorates.**\n\n**A. Transfer now to begin intravenous treatment.** A less invasive route is available and treatment can begin without the additional burden of immediate transfer.\n**B. Provide palliation without antimicrobial therapy.** Symptom relief alone fits a comfort-only goal, whereas she wishes to receive life-prolonging care.\n**C. Treat locally with transfer for deterioration.** Her current stability permits treatment on site, while the escalation plan preserves access to ventilation if needed.\n**D. Reserve antibiotics for worsening oxygenation.** She has a temperature of 38.3 °C, a new productive cough and a respiratory rate of 28 per minute. These findings already meet the minimum clinical indication for antibiotics.\n\nTrap: Immediate intravenous treatment is tempting because she accepts ventilation, but a plan for full escalation still allows treatment on site while stable.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, opening case, Infections and Conclusions and Recommendations, pp. 2533–2540.",
+    "ref": "Mitchell, Advanced Dementia, N Engl J Med 2015, opening case, Infections and Conclusions and Recommendations, pp. 2533–2540",
     "images": [],
     "topic": 6,
     "law": false,
@@ -495024,9 +495024,9 @@
       "release": "practice-rewrite-6",
       "route": "practice-rewrite",
       "source": "Mitchell",
-      "locator": "Mitchell, Advanced Dementia, N Engl J Med 2015, Infections and Conclusions and Recommendations, pp. 2533–2540",
+      "locator": "Mitchell, Advanced Dementia, N Engl J Med 2015, opening case, Infections and Conclusions and Recommendations, pp. 2533–2540",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
@@ -495054,7 +495054,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Observe until the fever reaches 38.8 °C.** Below 38.8 °C, new productive cough and a respiratory rate above 25 already meet the clinical threshold for treatment."
+          "body": ". Reserve antibiotics for worsening oxygenation.** She has a temperature of 38.3 °C, a new productive cough and a respiratory rate of 28 per minute. These findings already meet the minimum clinical indication for antibiotics."
         }
       ]
     ],
@@ -495083,7 +495083,7 @@
         ]
       },
       {
-        "text": "\nTrap: Immediate intravenous treatment is tempting because she accepts ventilation, but a plan for full escalation still allows treatment on site while stable.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, Infections and Conclusions and Recommendations, pp. 2533–2540."
+        "text": "\nTrap: Immediate intravenous treatment is tempting because she accepts ventilation, but a plan for full escalation still allows treatment on site while stable.\n\nReference · Mitchell, Advanced Dementia, N Engl J Med 2015, opening case, Infections and Conclusions and Recommendations, pp. 2533–2540."
       }
     ],
     "content_changed": true
@@ -498696,20 +498696,20 @@
     "id": "mcq-b46dee1b712ef7233b180dfd",
     "sourceIndex": 7156,
     "kind": "practice",
-    "q": "A 76-year-old on lecanemab has a stable global Clinical Dementia Rating of 0.5. His six domain ratings change from 1, 0.5, 0.5, 0.5, 0.5, 0 to 1, 1, 1, 0.5, 0.5, 0. His daughter reports more trouble with finances. Which observation best describes the trajectory?",
+    "q": "A 76-year-old editor requests lecanemab after positive amyloid and tau scans. She has progressive word-finding pauses and impaired sentence repetition, preserved grammar and normal delayed story recall. Her husband handles correspondence. She takes donepezil and low-dose aspirin. Which issue most limits counseling her about expected benefit?",
     "o": [
-      "A single domain worsened",
-      "Overall function is unchanged",
-      "The total exceeds the early range",
-      "Two domains deteriorated"
+      "Use of a symptomatic drug",
+      "Concurrent aspirin therapy",
+      "Help with correspondence",
+      "Her language-led syndrome"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**The sum of boxes rose from 3 to 4, indicating worsening despite the unchanged global rating. Both totals remain within the range typical of early disease.**\n\n**A. A single domain worsened.** The rise of 1 point is distributed across two domains, each of which changed from 0.5 to 1.\n**B. Overall function is unchanged.** An unchanged global category can conceal worsening within individual areas of function, including the reported financial difficulties.\n**C. The total exceeds the early range.** The new sum of 4 remains within the range of 0.5 to 6 typical of early Alzheimer disease.\n**D. Two domains deteriorated.** Two half-point increases add a full point, and higher scores indicate more impairment.\n\nTrap: Unchanged overall function may seem consistent with the global category, but the more detailed ratings capture deterioration.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points and p. 15, End-Point Results.",
-    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points and p. 15, End-Point Results",
+    "explanation": "**Impaired repetition with word-finding pauses suggests logopenic aphasia. Lecanemab efficacy remains uncertain in Alzheimer presentations dominated by language rather than memory loss.**\n\n**A. Use of a symptomatic drug.** Patients could receive cholinesterase inhibitors alongside the antibody, so continuing donepezil does not create this gap in evidence.\n**B. Concurrent aspirin therapy.** Aspirin is permitted during treatment, unlike ongoing anticoagulation at initiation.\n**C. Help with correspondence.** Loss of independence in a complex activity can occur in mild dementia, which is within the indicated stage.\n**D. Her language-led syndrome.** Efficacy is unestablished for this atypical presentation. The treatment evidence comes from patients with objective episodic memory impairment.\n\nTrap: Concurrent aspirin therapy warrants a medication review but is permitted. Her language-led impairment poses the specific uncertainty about benefit.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 10, Methods. European product information for Leqembi 2026, sections 4.1, 4.3–4.4 and 5.1, pp. 2, 4, 6, 13. Hazzard 8e, pp. 987–988.",
+    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 10, Methods. European product information for Leqembi 2026, sections 4.1, 4.3–4.4 and 5.1, pp. 2, 4, 6, 13. Hazzard 8e, pp. 987–988",
     "images": [],
     "topic": 6,
     "law": false,
@@ -498722,43 +498722,43 @@
       "release": "practice-rewrite-6",
       "route": "practice-rewrite",
       "source": "Van Dyck et al.",
-      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points and p. 15, End-Point Results",
+      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 10, Methods. European product information for Leqembi 2026, sections 4.1, 4.3–4.4 and 5.1, pp. 2, 4, 6, 13. Hazzard 8e, pp. 987–988",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A single domain worsened.** The rise of 1 point is distributed across two domains, each of which changed from 0.5 to 1."
+          "body": ". Use of a symptomatic drug.** Patients could receive cholinesterase inhibitors alongside the antibody, so continuing donepezil does not create this gap in evidence."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Overall function is unchanged.** An unchanged global category can conceal worsening within individual areas of function, including the reported financial difficulties."
+          "body": ". Concurrent aspirin therapy.** Aspirin is permitted during treatment, unlike ongoing anticoagulation at initiation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The total exceeds the early range.** The new sum of 4 remains within the range of 0.5 to 6 typical of early Alzheimer disease."
+          "body": ". Help with correspondence.** Loss of independence in a complex activity can occur in mild dementia, which is within the indicated stage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Two domains deteriorated.** Two half-point increases add a full point, and higher scores indicate more impairment."
+          "body": ". Her language-led syndrome.** Efficacy is unestablished for this atypical presentation. The treatment evidence comes from patients with objective episodic memory impairment."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The sum of boxes rose from 3 to 4, indicating worsening despite the unchanged global rating. Both totals remain within the range typical of early disease.**\n"
+        "text": "**Impaired repetition with word-finding pauses suggests logopenic aphasia. Lecanemab efficacy remains uncertain in Alzheimer presentations dominated by language rather than memory loss.**\n"
       },
       {
         "options": [
@@ -498781,7 +498781,7 @@
         ]
       },
       {
-        "text": "\nTrap: Unchanged overall function may seem consistent with the global category, but the more detailed ratings capture deterioration.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points and p. 15, End-Point Results."
+        "text": "\nTrap: Concurrent aspirin therapy warrants a medication review but is permitted. Her language-led impairment poses the specific uncertainty about benefit.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 10, Methods. European product information for Leqembi 2026, sections 4.1, 4.3–4.4 and 5.1, pp. 2, 4, 6, 13. Hazzard 8e, pp. 987–988."
       }
     ],
     "content_changed": true
@@ -499072,20 +499072,20 @@
     "id": "mcq-eec1bed6f3ff84098e32d95e",
     "sourceIndex": 7160,
     "kind": "practice",
-    "q": "A 74-year-old receiving lecanemab needs new help shopping. Her 53-point daily activity score falls from 41 to 37. Her 14-item Alzheimer cognitive subscale falls from 24 to 21. The Clinical Dementia Rating sum of boxes remains 4. Which interpretation best fits her review?",
+    "q": "A 74-year-old receiving lecanemab in Europe had treatment suspended after six new microhemorrhages and mild dizziness. Three months later her symptoms have resolved. Magnetic resonance imaging shows the same six spots as the sole abnormality. Which plan best fits her recovery?",
     "o": [
-      "Both findings indicate deterioration",
-      "The measures show divergent changes",
-      "Both measures show improved performance",
-      "Stable staging rules out functional loss"
+      "Wait until every spot disappears",
+      "Reassess for possible resumption",
+      "End treatment for severe bleeding",
+      "Apply the four-lesion entry limit"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "van Dyck et al., Lecanemab in Early Alzheimer’s Disease, New England Journal of Medicine 2023",
-    "explanation": "**Lower scores denote worse function on the daily activity scale but better performance on the cognitive subscale. The two measures moved in opposite clinical directions.**\n\n**A. Both findings indicate deterioration.** That interpretation correctly reads the daily activity scale but reverses the cognitive scale, where higher scores indicate more impairment.\n**B. The measures show divergent changes.** Her 3-point cognitive decrease favors improvement, while the 4-point functional decrease agrees with her new shopping difficulty.\n**C. Both measures show improved performance.** The 53-point scale assigns lower scores to greater disability, so a fall to 37 represents loss of function.\n**D. Stable staging rules out functional loss.** The sum of boxes combines cognitive and functional information. Its stability cannot negate a decline on a separate daily activity measure.\n\nTrap: Calling both changes deterioration is tempting because both scores fell, but the cognitive subscale runs in the opposite direction.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points.",
-    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points",
+    "explanation": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n\n**A. Wait until every spot disappears.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize.\n**B. Reassess for possible resumption.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting.\n**C. End treatment for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six.\n**D. Apply the four-lesion entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy.\n\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1.",
+    "ref": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
     "images": [],
     "topic": 6,
     "law": false,
@@ -499098,43 +499098,43 @@
       "release": "practice-rewrite-6",
       "route": "practice-rewrite",
       "source": "Van Dyck et al.",
-      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points",
+      "locator": "Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:11:46+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Both findings indicate deterioration.** That interpretation correctly reads the daily activity scale but reverses the cognitive scale, where higher scores indicate more impairment."
+          "body": ". Wait until every spot disappears.** Complete radiographic resolution is required for edema, whereas hemorrhagic abnormalities need to stabilize."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The measures show divergent changes.** Her 3-point cognitive decrease favors improvement, while the 4-point functional decrease agrees with her new shopping difficulty."
+          "body": ". Reassess for possible resumption.** The symptoms have cleared and bleeding has stabilized, meeting the conditions for a clinical decision about restarting."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Both measures show improved performance.** The 53-point scale assigns lower scores to greater disability, so a fall to 37 represents loss of function."
+          "body": ". End treatment for severe bleeding.** Severe involvement by microhemorrhage count requires at least 10 new lesions, and the repeat scan shows the original six."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Stable staging rules out functional loss.** The sum of boxes combines cognitive and functional information. Its stability cannot negate a decline on a separate daily activity measure."
+          "body": ". Apply the four-lesion entry limit.** More than four microhemorrhages before treatment prevent initiation, a different decision from managing new lesions during therapy."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lower scores denote worse function on the daily activity scale but better performance on the cognitive subscale. The two measures moved in opposite clinical directions.**\n"
+        "text": "**Six new microhemorrhages represent moderate hemorrhagic imaging abnormalities. Clinical recovery and stability on repeat imaging allow individualized consideration of restarting treatment.**\n"
       },
       {
         "options": [
@@ -499157,7 +499157,7 @@
         ]
       },
       {
-        "text": "\nTrap: Calling both changes deterioration is tempting because both scores fell, but the cognitive subscale runs in the opposite direction.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, p. 11, End Points."
+        "text": "\nTrap: Waiting until the spots disappear applies the edema rule to a hemorrhagic event for which imaging stability is sufficient to reconsider dosing.\n\nReference · Van Dyck et al., Lecanemab in Early Alzheimer’s Disease, N Engl J Med 2023, pp. 17–19, Safety. European product information for Leqembi 2026, sections 4.2–4.4, pp. 3–4 and 6, Table 1."
       }
     ],
     "content_changed": true
@@ -510536,20 +510536,20 @@
     "id": "mcq-c6c1e434afdb641736f42f77",
     "sourceIndex": 7289,
     "kind": "practice",
-    "q": "A 74-year-old man has progressive imbalance and visibly slow vertical saccades on command. At month 22 he regained balance independently after four backward steps on the pull test. His first unprovoked falls came at months 37 and 38. Which statement fits the Richardson presentation of progressive supranuclear palsy?",
+    "q": "A 74-year-old man with 18 months of progressive disequilibrium falls backward repeatedly while standing. He pivots on turns. Vertical saccades are visibly slow despite full excursion. Limb tone, movement speed and praxis are normal. Which presentation of progressive supranuclear palsy best fits?",
     "o": [
-      "His pull response supports probable disease",
-      "Unaided correction supports possible disease",
-      "Ocular slowing is his sole qualifying feature",
-      "Repeated falls give him probable Richardson syndrome"
+      "Progressive gait freezing",
+      "Richardson syndrome",
+      "Akinetic-rigid parkinsonism",
+      "Isolated ocular dysfunction"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Slow vertical saccades plus more than two recovery steps within 3 years meet possible Richardson criteria. The spontaneous falls came too late for probable disease.**\n\n**A. His pull response supports probable disease.** The stronger pull-test criterion requires the examiner to prevent a fall, whereas he recovered independently.\n**B. Unaided correction supports possible disease.** He took four steps and regained balance independently within the qualifying period, meeting the lower postural threshold.\n**C. Ocular slowing is his sole qualifying feature.** The early pull test adds a postural sign and raises the classification above isolated ocular slowing.\n**D. Repeated falls give him probable Richardson syndrome.** Both unprovoked falls occurred beyond 3 years, missing the window for repeated early falls.\n\nTrap: Repeated falls can establish the stronger postural criterion, but the first fall came after the 3-year window.\n\nReference · Hazzard 8e, Ch. 63, pp. 982, 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5 and Picillo et al. 2025, PMC12003616, Table 2.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 982, 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5 and Picillo et al. 2025, PMC12003616, Table 2",
+    "explanation": "**Slow vertical saccades and repeated early unprovoked falls support probable Richardson syndrome. The falls began within the first 3 years.**\n\n**A. Progressive gait freezing.** This presentation requires predominant start hesitation or transient motor blocks, whereas he loses balance while already standing.\n**B. Richardson syndrome.** Early postural instability together with slow vertical saccades is sufficient even before a fixed gaze palsy develops.\n**C. Akinetic-rigid parkinsonism.** Bradykinesia and rigidity would support this pattern, but his limb movements remain brisk and tone is normal.\n**D. Isolated ocular dysfunction.** The ocular abnormality is accompanied by recurrent early falls, allowing a more specific postural diagnosis.\n\nTrap: Progressive gait freezing can also cause early falls, but his problem is spontaneous backward instability rather than interrupted stepping.\n\nReference · Hazzard 8e, ch. 63, p. 992. Höglinger et al., Mov Disord 2017, Tables 4–5 and Picillo et al. 2025, Table 2.",
+    "ref": "Hazzard 8e, ch. 63, p. 992. Höglinger et al., Mov Disord 2017, Tables 4–5 and Picillo et al. 2025, Table 2",
     "images": [],
     "topic": 6,
     "law": false,
@@ -510560,43 +510560,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, pp. 982, 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5 and Picillo et al. 2025, PMC12003616, Table 2",
+      "locator": "Hazzard 8e, ch. 63, p. 992. Höglinger et al., Mov Disord 2017, Tables 4–5 and Picillo et al. 2025, Table 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His pull response supports probable disease.** The stronger pull-test criterion requires the examiner to prevent a fall, whereas he recovered independently."
+          "body": ". Progressive gait freezing.** This presentation requires predominant start hesitation or transient motor blocks, whereas he loses balance while already standing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Unaided correction supports possible disease.** He took four steps and regained balance independently within the qualifying period, meeting the lower postural threshold."
+          "body": ". Richardson syndrome.** Early postural instability together with slow vertical saccades is sufficient even before a fixed gaze palsy develops."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ocular slowing is his sole qualifying feature.** The early pull test adds a postural sign and raises the classification above isolated ocular slowing."
+          "body": ". Akinetic-rigid parkinsonism.** Bradykinesia and rigidity would support this pattern, but his limb movements remain brisk and tone is normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Repeated falls give him probable Richardson syndrome.** Both unprovoked falls occurred beyond 3 years, missing the window for repeated early falls."
+          "body": ". Isolated ocular dysfunction.** The ocular abnormality is accompanied by recurrent early falls, allowing a more specific postural diagnosis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Slow vertical saccades plus more than two recovery steps within 3 years meet possible Richardson criteria. The spontaneous falls came too late for probable disease.**\n"
+        "text": "**Slow vertical saccades and repeated early unprovoked falls support probable Richardson syndrome. The falls began within the first 3 years.**\n"
       },
       {
         "options": [
@@ -510619,7 +510619,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeated falls can establish the stronger postural criterion, but the first fall came after the 3-year window.\n\nReference · Hazzard 8e, Ch. 63, pp. 982, 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5 and Picillo et al. 2025, PMC12003616, Table 2."
+        "text": "\nTrap: Progressive gait freezing can also cause early falls, but his problem is spontaneous backward instability rather than interrupted stepping.\n\nReference · Hazzard 8e, ch. 63, p. 992. Höglinger et al., Mov Disord 2017, Tables 4–5 and Picillo et al. 2025, Table 2."
       }
     ],
     "content_changed": true
@@ -510628,20 +510628,20 @@
     "id": "mcq-e996e9c780915e57fd5153f7",
     "sourceIndex": 7290,
     "kind": "practice",
-    "q": "A 72-year-old with supranuclear vertical gaze palsy has persistent apathy, slowed thinking and dysphagia requiring purées. Backward span and letter fluency remain respectively 1.4 and 1.6 standard deviations below adjusted norms. Disinhibition occurred during delirium alone. Which finding completes the frontal criterion for progressive supranuclear palsy?",
+    "q": "A 72-year-old woman with progressive supranuclear palsy repeatedly stands before her assistant arrives. She accurately recalls yesterday's fall and the agreed precautions, yet insists she walks safely. Testing shows slow thinking and poor set shifting. Which problem should the rehabilitation team address to reduce further falls?",
     "o": [
-      "The episode of social impulsivity",
-      "Word generation by initial sound",
-      "Reverse digit recall performance",
-      "The need to adapt meal textures"
+      "Failure to retain new information",
+      "Impaired behavioral control",
+      "Loss of spontaneous initiative",
+      "Slow processing of instructions"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The frontal presentation requires three persistent features. Reduced phonemic fluency crosses the threshold of 1.5 standard deviations and joins apathy and slowed thinking.**\n\n**A. The episode of social impulsivity.** Disinhibition is a qualifying feature when persistent, whereas this change was confined to delirium.\n**B. Word generation by initial sound.** His performance lies 1.6 standard deviations below the adjusted mean, meeting the phonemic criterion.\n**C. Reverse digit recall performance.** The deficit of 1.4 standard deviations falls short of the executive threshold of 1.5.\n**D. The need to adapt meal textures.** Dysphagia requiring dietary adaptation supports the underlying disorder but lies outside the frontal criteria.\n\nTrap: Reverse digit recall performance is close to the executive threshold, but 1.4 standard deviations is insufficient.\n\nReference · Hazzard 8e, Ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5.",
-    "ref": "Hazzard 8e, Ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5",
+    "explanation": "**Impulsivity and impaired insight can defeat fall prevention in progressive supranuclear palsy despite intact recall of safety instructions.**\n\n**A. Failure to retain new information.** She accurately recounts the fall and precautions, consistent with relative preservation of memory despite executive deficits.\n**B. Impaired behavioral control.** Getting up before help arrives despite remembering the plan illustrates motor recklessness, a frontal behavioral symptom.\n**C. Loss of spontaneous initiative.** Apathy reduces spontaneous activity, whereas she initiates the risky movement before assistance arrives.\n**D. Slow processing of instructions.** Slowed thinking is present, but her confident dismissal of danger despite recalling the plan points to poor insight.\n\nTrap: Slow processing may explain delayed answers, but it misses the lack of insight that makes her act before help arrives.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, frontal cognitive and behavioral presentation.",
+    "ref": "Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, frontal cognitive and behavioral presentation",
     "images": [],
     "topic": 6,
     "law": false,
@@ -510652,43 +510652,43 @@
       "release": "practice-rewrite-4",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5",
+      "locator": "Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, frontal cognitive and behavioral presentation",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
+      "changedAt": "2026-12-15T22:18:09+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The episode of social impulsivity.** Disinhibition is a qualifying feature when persistent, whereas this change was confined to delirium."
+          "body": ". Failure to retain new information.** She accurately recounts the fall and precautions, consistent with relative preservation of memory despite executive deficits."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Word generation by initial sound.** His performance lies 1.6 standard deviations below the adjusted mean, meeting the phonemic criterion."
+          "body": ". Impaired behavioral control.** Getting up before help arrives despite remembering the plan illustrates motor recklessness, a frontal behavioral symptom."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reverse digit recall performance.** The deficit of 1.4 standard deviations falls short of the executive threshold of 1.5."
+          "body": ". Loss of spontaneous initiative.** Apathy reduces spontaneous activity, whereas she initiates the risky movement before assistance arrives."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The need to adapt meal textures.** Dysphagia requiring dietary adaptation supports the underlying disorder but lies outside the frontal criteria."
+          "body": ". Slow processing of instructions.** Slowed thinking is present, but her confident dismissal of danger despite recalling the plan points to poor insight."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The frontal presentation requires three persistent features. Reduced phonemic fluency crosses the threshold of 1.5 standard deviations and joins apathy and slowed thinking.**\n"
+        "text": "**Impulsivity and impaired insight can defeat fall prevention in progressive supranuclear palsy despite intact recall of safety instructions.**\n"
       },
       {
         "options": [
@@ -510711,7 +510711,7 @@
         ]
       },
       {
-        "text": "\nTrap: Reverse digit recall performance is close to the executive threshold, but 1.4 standard deviations is insufficient.\n\nReference · Hazzard 8e, Ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, PMC5516529, Tables 4 and 5."
+        "text": "\nTrap: Slow processing may explain delayed answers, but it misses the lack of insight that makes her act before help arrives.\n\nReference · Hazzard 8e, ch. 63, p. 992 and Höglinger et al., Mov Disord 2017, Table 4, frontal cognitive and behavioral presentation."
       }
     ],
     "content_changed": true
@@ -517892,20 +517892,20 @@
     "id": "mcq-e4d60dd4edbfc1b7a048a41c",
     "sourceIndex": 12006,
     "kind": "practice",
-    "q": "An 84-year-old woman with advanced dementia needs gradually increasing assistance with dressing and meals. Her son already handles shopping and finances. Which questionnaire can track degrees of help on individual basic and instrumental tasks as dependence progresses, using four response levels per item?",
+    "q": "An 84-year-old with mild Alzheimer dementia ate independently before a stroke. Swallowing assessment now finds oral feeding unsafe for an estimated 3 weeks. Her gastrointestinal tract works normally, recovery is expected and her goal is rehabilitation. Which nutritional approach is appropriate now?",
     "o": [
-      "Functional Activities Questionnaire",
-      "Bristol daily living questionnaire",
-      "Disability Assessment for Dementia",
-      "Lawton and Brody activity scale"
+      "Gastrostomy placement",
+      "Nasogastric feeding",
+      "Assisted oral feeding",
+      "Comfort feeding alone"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The Bristol questionnaire grades basic and instrumental activities across four levels per item. It supports serial assessment through advanced dementia.**\n\n**A. Functional Activities Questionnaire.** This also uses four response levels but focuses on instrumental tasks. It becomes less useful for tracking advanced disease.\n**B. Bristol daily living questionnaire.** Its 20 items cover both kinds of activity, with ratings from 0 to 3 that capture graduated dependence.\n**C. Disability Assessment for Dementia.** Both basic and instrumental activities are included, but applicable items receive a binary rating.\n**D. Lawton and Brody activity scale.** This measures instrumental activity. Its eight categories do not track increasing help with basic dressing.\n\nTrap: The Functional Activities Questionnaire offers four response levels, but it misses the basic tasks now changing.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 916 and Atri et al., Alzheimers Dement, PMC11772712, Table 3.",
-    "ref": "Hazzard 8e, ch. 59, pp. 907, 916 and Atri et al., Alzheimers Dement, PMC11772712, Table 3",
+    "explanation": "**A reversible inability to eat for more than 3 days warrants enteral support when prognosis is favorable. Nasogastric feeding suits the expected 3-week course.**\n\n**A. Gastrostomy placement.** A more invasive access procedure is disproportionate for this anticipated short recovery period.\n**B. Nasogastric feeding.** The expected need is shorter than 4 weeks, favoring temporary nasogastric access.\n**C. Assisted oral feeding.** Assistance and altered textures can support intake when swallowing permits. Oral feeding is currently unsafe for longer than 3 days.\n**D. Comfort feeding alone.** Comfort feeding fits terminal illness, whereas she has mild dementia and a potentially reversible swallowing problem.\n\nTrap: Gastrostomy placement may seem appropriate after stroke, but recovery is expected within the 4-week window for temporary access.\n\nReference · Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 32–36, PDF pp. 12–13.",
+    "ref": "Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 32–36, PDF pp. 12–13",
     "images": [],
     "topic": 6,
     "law": false,
@@ -517917,34 +517917,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Functional Activities Questionnaire.** This also uses four response levels but focuses on instrumental tasks. It becomes less useful for tracking advanced disease."
+          "body": ". Gastrostomy placement.** A more invasive access procedure is disproportionate for this anticipated short recovery period."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Bristol daily living questionnaire.** Its 20 items cover both kinds of activity, with ratings from 0 to 3 that capture graduated dependence."
+          "body": ". Nasogastric feeding.** The expected need is shorter than 4 weeks, favoring temporary nasogastric access."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Disability Assessment for Dementia.** Both basic and instrumental activities are included, but applicable items receive a binary rating."
+          "body": ". Assisted oral feeding.** Assistance and altered textures can support intake when swallowing permits. Oral feeding is currently unsafe for longer than 3 days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lawton and Brody activity scale.** This measures instrumental activity. Its eight categories do not track increasing help with basic dressing."
+          "body": ". Comfort feeding alone.** Comfort feeding fits terminal illness, whereas she has mild dementia and a potentially reversible swallowing problem."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The Bristol questionnaire grades basic and instrumental activities across four levels per item. It supports serial assessment through advanced dementia.**\n"
+        "text": "**A reversible inability to eat for more than 3 days warrants enteral support when prognosis is favorable. Nasogastric feeding suits the expected 3-week course.**\n"
       },
       {
         "options": [
@@ -517967,12 +517967,12 @@
         ]
       },
       {
-        "text": "\nTrap: The Functional Activities Questionnaire offers four response levels, but it misses the basic tasks now changing.\n\nReference · Hazzard 8e, ch. 59, pp. 907, 916 and Atri et al., Alzheimers Dement, PMC11772712, Table 3."
+        "text": "\nTrap: Gastrostomy placement may seem appropriate after stroke, but recovery is expected within the 4-week window for temporary access.\n\nReference · Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 32–36, PDF pp. 12–13."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 907, 916 and Atri et al., Alzheimers Dement, PMC11772712, Table 3",
+      "locator": "Hazzard 8e, ch. 59, p. 916, and Volkert et al., Clinical Nutrition 2022, Practical guideline on clinical nutrition and hydration in geriatrics, recommendations 32–36, PDF pp. 12–13",
       "outcome": "VERIFIED"
     }
   },
@@ -517980,20 +517980,20 @@
     "id": "mcq-f66aaf2eca8cf506cc5f0163",
     "sourceIndex": 12007,
     "kind": "practice",
-    "q": "A memory clinic reviews four patients aged 72 to 81 with gradually worsening recall. Informants have completed the 21-item Alzheimer’s Questionnaire. Each report gives the total positive responses and how many of those are weighted items. Which report reaches the dementia screening band?",
+    "q": "A 73-year-old has progressive memory and language loss interfering with work. Structural imaging and a fluorodeoxyglucose brain scan leave the subtype uncertain. Alzheimer disease remains plausible and confirmation would change treatment. Which investigation should the memory specialist consider next?",
     "o": [
-      "12 positive, 2 weighted",
-      "8 positive, 6 weighted",
-      "10 positive, 5 weighted",
-      "13 positive, 1 weighted"
+      "Apolipoprotein E genetic testing",
+      "An awake electroencephalogram",
+      "Spinal fluid amyloid and total tau",
+      "Total and phosphorylated tau alone"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A weighted response contributes an extra point beyond its initial point. The dementia screening band starts at 15.**\n\n**A. 12 positive, 2 weighted.** Two extra points yield 14 despite the larger number of positive answers.\n**B. 8 positive, 6 weighted.** All six weighted items are positive, but the total is still 14.\n**C. 10 positive, 5 weighted.** Five additional points raise the total from 10 to 15. That result reaches the dementia screening band.\n**D. 13 positive, 1 weighted.** The score is 14, at the upper boundary of the mild impairment band.\n\nTrap: The 13 positive responses look decisive, but the single weighted item adds just one extra point.\n\nReference · Hazzard 8e, ch. 59, pp. 905–906 and Atri et al., Alzheimers Dement, PMC11772712, Table 1.",
-    "ref": "Hazzard 8e, ch. 59, pp. 905–906 and Atri et al., Alzheimers Dement, PMC11772712, Table 1",
+    "explanation": "**An inconclusive metabolic scan can be followed by cerebrospinal fluid testing. Include both amyloid and tau measures.**\n\n**A. Apolipoprotein E genetic testing.** A susceptibility genotype cannot establish Alzheimer disease as the cause of his impairment.\n**B. An awake electroencephalogram.** This can help when seizures or Creutzfeldt–Jakob disease are suspected. It is not a diagnostic test for Alzheimer disease.\n**C. Spinal fluid amyloid and total tau.** The combination addresses both required biomarker groups and can clarify an uncertain Alzheimer presentation.\n**D. Total and phosphorylated tau alone.** These measures can be used together, but the proposed fluid assessment also requires an amyloid measurement.\n\nTrap: Total and phosphorylated tau alone cover different tau measures while leaving the amyloid component untested.\n\nReference · Hazzard 8e, ch. 59, pp. 906, 909, and NICE dementia guideline NG97, recommendations 1.2.14–1.2.18, PDF pp. 16–17.",
+    "ref": "Hazzard 8e, ch. 59, pp. 906, 909, and NICE dementia guideline NG97, recommendations 1.2.14–1.2.18, PDF pp. 16–17",
     "images": [],
     "topic": 6,
     "law": false,
@@ -518005,34 +518005,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 12 positive, 2 weighted.** Two extra points yield 14 despite the larger number of positive answers."
+          "body": ". Apolipoprotein E genetic testing.** A susceptibility genotype cannot establish Alzheimer disease as the cause of his impairment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 8 positive, 6 weighted.** All six weighted items are positive, but the total is still 14."
+          "body": ". An awake electroencephalogram.** This can help when seizures or Creutzfeldt–Jakob disease are suspected. It is not a diagnostic test for Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 10 positive, 5 weighted.** Five additional points raise the total from 10 to 15. That result reaches the dementia screening band."
+          "body": ". Spinal fluid amyloid and total tau.** The combination addresses both required biomarker groups and can clarify an uncertain Alzheimer presentation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 13 positive, 1 weighted.** The score is 14, at the upper boundary of the mild impairment band."
+          "body": ". Total and phosphorylated tau alone.** These measures can be used together, but the proposed fluid assessment also requires an amyloid measurement."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A weighted response contributes an extra point beyond its initial point. The dementia screening band starts at 15.**\n"
+        "text": "**An inconclusive metabolic scan can be followed by cerebrospinal fluid testing. Include both amyloid and tau measures.**\n"
       },
       {
         "options": [
@@ -518055,12 +518055,12 @@
         ]
       },
       {
-        "text": "\nTrap: The 13 positive responses look decisive, but the single weighted item adds just one extra point.\n\nReference · Hazzard 8e, ch. 59, pp. 905–906 and Atri et al., Alzheimers Dement, PMC11772712, Table 1."
+        "text": "\nTrap: Total and phosphorylated tau alone cover different tau measures while leaving the amyloid component untested.\n\nReference · Hazzard 8e, ch. 59, pp. 906, 909, and NICE dementia guideline NG97, recommendations 1.2.14–1.2.18, PDF pp. 16–17."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 905–906 and Atri et al., Alzheimers Dement, PMC11772712, Table 1",
+      "locator": "Hazzard 8e, ch. 59, pp. 906, 909, and NICE dementia guideline NG97, recommendations 1.2.14–1.2.18, PDF pp. 16–17",
       "outcome": "VERIFIED"
     }
   },
