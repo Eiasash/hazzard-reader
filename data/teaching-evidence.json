@@ -16272,12 +16272,6 @@
       "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500",
       "source": "guidelines/ADA-2026-S13-older-adults.pdf"
     },
-    "flashcard/ch99-study-recall-9@3f757bb9d5042aeae66f1ce2207542c33f9ab07b1ea02abc58cc6f9693c91fea": {
-      "firstSix": "However both the 2021 ADA and",
-      "locator": "p. 1572",
-      "sha256": "e5472e232984a7ccbfdd509c4d43c741c1a0758741ceaa6e028335b42608b0ef",
-      "source": "Hazzard 8e"
-    },
     "study/44s/sentence/950d5a9f3db81dd63077@950d5a9f3db81dd630771d5d589146e3664f9c4bbc4d70d3f43021536ac879fb": {
       "firstSix": "The use of adaptive servo-ventilation ASV",
       "locator": "PDF p. 68",
@@ -16456,18 +16450,6 @@
       "firstSix": "Avoid using medications other than metformin",
       "locator": "p. 264",
       "sha256": "55cace6a7937e04472075e13fff995c55bf9b1cf34177039768dab131a331db9",
-      "source": "Hazzard 8e"
-    },
-    "flashcard/ch49-study-recall-10@0d60d718385eadba08908bd213d2ea5e04b149a6f7967b9308d5a5291baddc8c": {
-      "firstSix": "In men with hypogonadism and preexisting",
-      "locator": "section: CONCLUSIONS",
-      "sha256": "986dba6b38d6751fe2c69dfa36d9376ff4f15f5b16125ca7e5c759bc8f8dc8c3",
-      "source": "guidelines/PubMed-37326322-Lincoff-2023-TRAVERSE-testosterone-cardiovascular-safety-abstract.txt"
-    },
-    "flashcard/ch49-study-recall-10@18a88646ea6ea4dfd01a65570522d200aa44b4f6e6f275cabef98eddcdd3de8a": {
-      "firstSix": "Pharmacologic Treatments At this time there",
-      "locator": "p. 737",
-      "sha256": "00831d644aed7e8be1e00db142b0f9cea54b44b7a8173403cf7416ed07ed8212",
       "source": "Hazzard 8e"
     },
     "flashcard/ch49-study-recall-10@2d38db1a39ba5f7e6db5e3582370e6cb2b2f66a98d3a4256479370e0a4428579": {
@@ -16774,12 +16756,6 @@
       "firstSix": "In general the changes detected with",
       "locator": "p. 458",
       "sha256": "f186605a6ffd03f5130bfa2c29c4b4fd8f5aac124cf7a5aa1935e08011afa6be",
-      "source": "Hazzard 8e"
-    },
-    "study/49s/sentence/a00ee29449015076fab5@a00ee29449015076fab57cdf33815f2bc23569c72924c7bfbfcea488d6645b55": {
-      "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
-      "locator": "p. 736",
-      "sha256": "c584b5a6cd411213e4859b8e94944d1355a02f9539823db29432d6b961c4e087",
       "source": "Hazzard 8e"
     },
     "study/49s/sentence/b71039d036613dfd649f@b71039d036613dfd649f73a0370c7b5c958d1ba8b9b9d08835505b299429fd7a": {
@@ -17297,12 +17273,6 @@
       "locator": "section: Abstract",
       "firstSix": "Progression of the neuropathologic burden leads",
       "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
-    },
-    "study/77s/sentence/b8e8c38cf315b2161c41@b8e8c38cf315b2161c418c66cc55c24c1c95d7438ab5cd1424133069b3cde49e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
     },
     "study/85s/sentence/c402b7157e8be1cce9b0@c402b7157e8be1cce9b0d300908c6beb2bfef29a8810805bbf2b67a6011d38a9": {
       "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html",
@@ -18180,23 +18150,11 @@
       "firstSix": "ONJ is defined as the presence",
       "sha256": "4fc17c38c4e66bf3df0a6239b2140c66976305c738f26f1d4bc47aa24c2a3e8b"
     },
-    "flashcard/ch51-study-recall-15@22998516ffa659b67d5c7085db63df90a6969019283a74aef38d25833f4c74f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Individuals with levels 30 nmol/L should",
-      "sha256": "8370338f776cd6991a38f9f74c372094bacf86d281fc7cf561b759178c858bd9"
-    },
     "flashcard/ch51-study-recall-15@4d6b153cb838720358d6d7fb8bdb3ed2bdf3221839dd0942bd1252439ff04fec": {
       "source": "Hazzard 8e",
       "locator": "p. 778",
       "firstSix": "All should be treated with a",
       "sha256": "4ab2401322023dde4cae7e7763837947745e0eb71e79122a3000013fb5879a1d"
-    },
-    "flashcard/ch51-study-recall-15@9b986e8e62fce3edad245cdf4f14b5ef6e5851196121a41b8857747a0ad643a3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "If the 25 OH vitamin D",
-      "sha256": "842a8fc497b9d8eeaba97d6a7176a13581153427c2df0b32effee70d8cc4d21f"
     },
     "flashcard/ch51-study-recall-2@6c62c27658e84eb7907e4cf0aea2cd154225f2d1521ec15e425c9ff29eb5aa85": {
       "source": "Hazzard 8e",
@@ -18275,12 +18233,6 @@
       "locator": "p. 1357",
       "firstSix": "One study showed that rectal contractions",
       "sha256": "06f50bab0eaf38dd0db91c2fa81a9c1fb69bbd8503664c523289c0f15b5b5bc7"
-    },
-    "flashcard/ch87-study-recall-7@1eae326744cdb350a5e939c3ebcb4232de17bc54b50bc14a88793e69ad0ead55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1365",
-      "firstSix": "An examination for posterior vaginal prolapse",
-      "sha256": "6d01066d8af4ad9087f3c077721d1947e0361d3ef4d36206e1aefaf69dd8ed28"
     },
     "study/106s/sentence/17e1d8fdeccf1231142d@17e1d8fdeccf1231142d2d0ff94467f687621c3716cc723ca06446fa74cf1a23": {
       "source": "guidelines/IDSA-2026-AMR-gram-negative-guidance-Tamma-CID.pdf",
@@ -18858,12 +18810,6 @@
       "firstSix": "Ultrasound should not be administered close",
       "sha256": "0a339e994c3728440ad9abee488aca31691302d40304994d58b784749a177047"
     },
-    "flashcard/ch55-study-recall-6@bf3015c72a0c6f790cfb08b763437962cdef894013d8d2add0eb413c59ed3c5c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "For example going up and down",
-      "sha256": "a34b8886b6c59856f6ebf29797302963183a90b397b0b22e94a8499f9d9fa2ce"
-    },
     "flashcard/ch59-study-recall-10@07170ff2318d0989573e101d80639b83029c661379b23f12f8c4e9691f160ed7": {
       "source": "Hazzard 8e",
       "locator": "p. 906",
@@ -18977,24 +18923,6 @@
       "locator": "p. 1253",
       "firstSix": "Significant localized deposition of ICSs occurs",
       "sha256": "c02adad8d3ba4addc21c9e0aa1a8694236d1a22d52653697d654c5ed58ae3aa7"
-    },
-    "flashcard/ch88-study-recall-11@72d4e205ae1f7df3f5b6bc1978b02b6901c9801cfa01176a4ea2cecf5064a27b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1390",
-      "firstSix": "Also there is a decrease in",
-      "sha256": "3510fc2d71e5a712705d9569c50634047177ba6225eaa94e486e8646ecb5eb91"
-    },
-    "flashcard/ch88-study-recall-11@7f64f4de2a70c06a949cb919e1bb9d35b4899781c15e5772a4354f18fb5fa85a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1389",
-      "firstSix": "It is crucial to monitor older",
-      "sha256": "c5df07209cac3d1872d3ae76d64109e450290021407dcd8bc6af57f5af51d58c"
-    },
-    "flashcard/ch88-study-recall-7@c822983a7381e40928a6b09f9f856565f1f0ddac0eba0ef925874e7e43ff3387": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1386",
-      "firstSix": "Gene-expression studies have demonstrated that older",
-      "sha256": "3242cc17dd10a5715817ad209b89ef92f6d93308ce724f026505c137e6f4926d"
     },
     "flashcard/ch88-study-recall-7@ccb8b0ecdf102cb97d4fd784c274a195cdfe9b5b5f18b3ba091f2e1b88272bcb": {
       "source": "Hazzard 8e",
@@ -19397,18 +19325,6 @@
       "locator": "PDF p. 59",
       "firstSix": "aInherited or acquired hypercoagulable state LV",
       "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8"
-    },
-    "study/81s/row/9202e92ed1b594855711@19b75a118427c30a5a2c567734300a9ef6846cdcc2181dc63f773a8714b8fe20": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1263",
-      "firstSix": "Anorexia 67 Dietary counseling food fortification",
-      "sha256": "da93392bd96e3348f12f7215d0a541dc58600effd84391db49ad3389048328d6"
-    },
-    "study/88s/row/532e75c0945806af1e3e@455493c3b13e448a96dc14d5bb0197929b042c267909b6f818bd6599253698ad": {
-      "source": "Harrison 22e",
-      "locator": "p. 642",
-      "firstSix": "Risk factors for adenocarcinoma include chronic",
-      "sha256": "d50157d5f5f210f80327b28ce6a5368578469219735c597b8a0cc02287c44d64"
     },
     "study/88s/sentence/50d6aec8361ae0f4f505@50d6aec8361ae0f4f505efe9a3a158c427ff7bc7c2fc811434179b4203579690": {
       "source": "Hazzard 8e",
@@ -23335,23 +23251,11 @@
       "firstSix": "The patient should be told not",
       "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
     },
-    "flashcard/ch55-study-recall-14@008ecdce2fd362c86e267a46ca97037b614cfb86cb264fa088d34590b0cb71d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 958",
-      "firstSix": "ACA infarcts result predominantly in contralateral",
-      "sha256": "0ae8e23768346becf03ba51910420167ce3f1a597ad5acaf283c6fff7e4ec4b6"
-    },
     "flashcard/ch87-study-recall-3@6fd4b1e8ece3f449baed0a6d07d10ea8b1d5dfc34267c2e25923cdf7f8c0c02d": {
       "source": "Hazzard 8e",
       "locator": "p. 1357",
       "firstSix": "Such a decrease in inhibitory nerve",
       "sha256": "6b072c17dba4dd71cdc576837e9ccaf7ac53ed6fa2c0afd4132914ecd6fb0f8c"
-    },
-    "flashcard/ch88-study-recall-10@a0bc249f0d77194e4c35ed0b27aa1e6f8f322aea86d7083dc94de234e86d6c12": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "In the 620 patients randomized a",
-      "sha256": "dbf400430fabb53c15dcfa90deeb7c0ec6c15196ad328205de3d59e99da055a7"
     },
     "flashcard/ch89-study-recall-8@db56db243cf6f668c85da3ecfde2d3071d5d2eec10d2e22c5394a10881d1decc": {
       "source": "Hazzard 8e",
