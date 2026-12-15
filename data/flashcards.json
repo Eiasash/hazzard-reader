@@ -15473,7 +15473,7 @@
     "id": "ch65-study-recall-2",
     "chapter": "65",
     "front": "Which two core features distinguish geriatric depression when unmet basic needs dominate the presentation?",
-    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. (p. 1008)",
+    "back": "Anhedonia (lost interest/pleasure) and hopelessness erode motivation, though urgent safety or physiological deficits (food, shelter, critical medicines) usually outweigh treating depression alone. [pp. 1008–1009]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-2"
@@ -15499,14 +15499,14 @@
     "id": "ch65-study-recall-4",
     "chapter": "65",
     "front": "How do Patient Health Questionnaire-9 (PHQ-9) severity bands and diagnostic counting rules differ, and what defines probable dysthymia?",
-    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). (p. 1010)",
+    "back": "0–4, 5–9, ≥10 grade severity; diagnosis counts items 1–8 ≥2, item 9 ≥1, item 10 impairment; dysthymia needs 3–4 symptoms including item 2 (2 years). [pp. 1011–1012]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-4"
     ],
     "fromRecall": true,
-    "anchor": "p1010",
-    "page": 1010
+    "anchor": "p1011",
+    "page": 1011
   },
   {
     "id": "ch65-study-recall-5",
@@ -15577,7 +15577,7 @@
     "id": "ch65-study-recall-10",
     "chapter": "65",
     "front": "Why does Hazzard advise against antidepressants for minor/subsyndromal depression or routinely in dementia?",
-    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. (p. 1012)",
+    "back": "Evidence shows no benefit in minor depression and questionable efficacy generally in dementia; favor nonpharmacologic care, watchful waiting, and caregiver support, reserving trials for comorbid major depression and discontinuing if no measurable benefit. [pp. 1012, 1015]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-10"
@@ -15590,7 +15590,7 @@
     "id": "ch65-study-recall-11",
     "chapter": "65",
     "front": "How long do most antidepressants take for measurable effect, why does slow up-titration help, and which side effect do patients most often withhold?",
-    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. (p. 1014)",
+    "back": "Effect takes 6–8 weeks; slow titration boosts adherence; sexual dysfunction is withheld because personalized attention and fewer side effects prevent unannounced stopping. [pp. 1014–1015]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-11"
@@ -15603,7 +15603,7 @@
     "id": "ch65-study-recall-12",
     "chapter": "65",
     "front": "What are the typical SSRI/SNRI discontinuation symptoms, and why is distinguishing them from relapse critical?",
-    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. (p. 1015)",
+    "back": "Flu-like/GI symptoms, dizziness/vertigo, sweating, chills, insomnia, vivid dreams, depressed mood, numbness, shock-like sensations; misreading them as relapse causes unnecessary tests, ineffective therapy, and higher costs. [pp. 1015–1016]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-12"
@@ -15629,7 +15629,7 @@
     "id": "ch65-study-recall-14",
     "chapter": "65",
     "front": "What four elements are the minimum suicide risk assessment in depressed older adults, and which findings signal especially high immediate risk?",
-    "back": "Assess suicidal thoughts, intent, plans, and lethal means; rehearsed plans, firearms, uncontrolled pain (older men), or command hallucinations signal urgent risk (means removal/hospitalization). (p. 1008)",
+    "back": "Assess suicidal thoughts, intent, plans, and lethal means; a rehearsed or near-action plan (especially with a firearm) and command hallucinations signal especially high risk, while uncontrolled pain is a suicide risk factor (especially in older men). [pp. 1008, 1018]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-14"
@@ -15642,7 +15642,7 @@
     "id": "ch65-study-recall-15",
     "chapter": "65",
     "front": "When should older adults be referred to general versus geriatric psychiatry, and what nonpharmacologic care helps in long-term care?",
-    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. (p. 1018)",
+    "back": "General: non-response, worsening, ECT, augmentation; geriatric: medical complexity, cognitive impairment, bipolar, psychosis. In long-term care, use choices, quiet, socialization, caregiver support, and reminiscence therapy first. [pp. 1018–1019]",
     "questionIds": [],
     "recallKeys": [
       "65s:recall-15"
@@ -17012,7 +17012,7 @@
     "id": "ch15-study-recall-10",
     "chapter": "15",
     "front": "How do the three mechanisms of fall injury differ, and what cord syndrome results from cervical hyperextension?",
-    "back": "Predisposing risks, impaired protective responses, and injury-severity amplifiers drive fall risk, impact, and harm; cervical hyperextension in spondylotic stenosis causes central cord syndrome. (pp. 215–216)",
+    "back": "Predisposing risks, impaired protective responses, and injury-severity amplifiers drive fall risk, impact, and harm; Hazzard prints spinal cord contusion (anterior cord syndrome) with cervical stenosis and degenerative disc disease, whereas hyperextension classically causes central cord syndrome. [pp. 215–216]",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-10"
@@ -19041,7 +19041,7 @@
     "id": "ch9-study-18",
     "chapter": "9",
     "front": "Which findings point to Charles Bonnet syndrome rather than dementia with Lewy bodies?",
-    "back": "Visual loss, preserved insight, and clear sensorium point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. (p. 141)",
+    "back": "Visual loss, preserved insight, and clear sensorium point to Charles Bonnet syndrome, because progressive dementia, fluctuations, parkinsonism, and REM sleep behavior disorder are absent. [pp. 141, 148], [p. 942]",
     "questionIds": [],
     "recallKeys": [
       "9s:18"
@@ -19158,7 +19158,7 @@
     "id": "ch9-study-5b",
     "chapter": "9",
     "front": "What is the clinical significance of an isolated sixth cranial nerve (abducens) palsy and of tongue deviation on protrusion?",
-    "back": "CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion, pushed by unopposed contralateral genioglossus. (p. 143)",
+    "back": "CN VI palsy may signal raised intracranial pressure; tongue deviates toward an ipsilateral CN XII lesion, pushed by unopposed contralateral genioglossus. [pp. 143, 146]",
     "questionIds": [],
     "recallKeys": [
       "9s:5b"
@@ -23140,7 +23140,7 @@
     "id": "ch62-study-clinical-dwi",
     "chapter": "62",
     "front": "Symptoms resolved and the early CT is normal. Which imaging finding still establishes infarction?",
-    "back": "An acute diffusion-weighted lesion establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. (p. 953)",
+    "back": "An acute diffusion-weighted lesion establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. [pp. 953, 957]",
     "questionIds": [],
     "recallKeys": [
       "62s:clinical-dwi"
@@ -23166,7 +23166,7 @@
     "id": "ch62-study-recall-3",
     "chapter": "62",
     "front": "What are the five ischemic stroke etiologic subtypes and their approximate shares?",
-    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. (p. 954, p. 961)",
+    "back": "Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%); the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. [pp. 954, 961–962]",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-3"
@@ -23192,7 +23192,7 @@
     "id": "ch62-study-recall-5",
     "chapter": "62",
     "front": "What do crossed cranial-nerve and limb deficits localize to, and what characterizes lateral medullary (Wallenberg) ischemia?",
-    "back": "Crossed signs localize to brainstem (CN VI lower pons; CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. (pp. 959–960)",
+    "back": "Crossed signs localize to brainstem (CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. [pp. 959–960]",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-5"
@@ -23309,14 +23309,14 @@
     "id": "ch62-study-recall-14",
     "chapter": "62",
     "front": "Why does the chapter recommend against routine empiric platelet transfusion in spontaneous intracerebral hemorrhage and against routine fluoxetine for post-stroke motor recovery?",
-    "back": "Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. (p. 977)",
+    "back": "Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. [pp. 975, 977]",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-14"
     ],
     "fromRecall": true,
-    "anchor": "p977",
-    "page": 977
+    "anchor": "p975",
+    "page": 975
   },
   {
     "id": "ch62-study-recall-15",
@@ -25001,7 +25001,7 @@
     "id": "ch66-study-5",
     "chapter": "66",
     "front": "What response is appropriate to high acute suicide risk?",
-    "back": "Arrange emergent psychiatric evaluation, supervision, means removal, and collaborative safety planning, engaging supports to secure immediate safety. (p. 1030)",
+    "back": "Arrange emergent psychiatric evaluation, supervision, and lethal-means removal, engaging family and friends to secure immediate safety. [pp. 1030–1031]",
     "questionIds": [],
     "recallKeys": [
       "66s:5"
@@ -25092,7 +25092,7 @@
     "id": "ch66-study-12",
     "chapter": "66",
     "front": "Why be cautious with benzodiazepines in late-life anxiety?",
-    "back": "Benzodiazepines impair cognition and driving and increase delirium, falls, and fractures, while causing dependence and respiratory-depression overdose risk with opioids. (p. 1034)",
+    "back": "Benzodiazepines impair cognition and driving and increase falls, while also causing physiologic dependence. [p. 1034]",
     "questionIds": [],
     "recallKeys": [
       "66s:12"

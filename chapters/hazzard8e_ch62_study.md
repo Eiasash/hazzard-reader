@@ -221,7 +221,7 @@ MRI diffusion imaging is more sensitive for acute infarction. CT angiography (CT
 
 Normal cerebral blood flow is about **50 mL/100 g/min**. At 20 to 30 mL/100 g/min, neurons lose electrical function while remaining viable (ischemic penumbra). Below 10 to 20 mL/100 g/min, irreversible core infarction occurs. The Alberta Stroke Program Early CT Score (ASPECTS) rates 10 MCA regions; scores below 6 predict worse prognosis.
 
-In unexplained recurrent arterial stroke, persistent thrombocytopenia should prompt testing for **antiphospholipid syndrome**. Palpitations prompt rhythm monitoring, whereas fever and systemic signs prompt endocarditis evaluation. Less common stroke causes (<a href="?chapter=96#book-table-96-3">Table 96-3</a>) are guided by accompanying symptoms and vessel imaging.
+Antiphospholipid antibody testing can be part of the investigation of cryptogenic stroke in older patients, whereas routine screening is not recommended. Palpitations prompt rhythm monitoring, whereas fever and systemic signs prompt endocarditis evaluation. Less common stroke causes [[pp. 962–964](?chapter=62#p962)] are guided by accompanying symptoms and vessel imaging.
 
 **Algorithm — hyperacute stroke imaging and reperfusion triage (p. 964)**
 
@@ -600,7 +600,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 <details class="study-self-check" data-check-key="62s:clinical-dwi"><summary>Symptoms resolved and the early CT is normal. Which imaging finding still establishes infarction?</summary>
 
-An <strong>acute diffusion-weighted lesion</strong> establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. (<a href="?chapter=62#p953">p. 953</a>)
+An <strong>acute diffusion-weighted lesion</strong> establishes infarction under the tissue-based definition, because rapid noncontrast CT excludes hemorrhage yet can miss early ischemia. [[pp. 953, 957](?chapter=62#p953)]
 
 </details>
 
@@ -648,7 +648,7 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 <details class="study-self-check" data-check-key="62s:recall-3"><summary>What are the five ischemic stroke etiologic subtypes and their approximate shares?</summary>
 
-<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. (<a href="?chapter=62#p954">p. 954</a>, <a href="?chapter=62#p961">p. 961</a>)
+<strong>Large-artery atherosclerosis (25%), small-vessel lacunar (25%), cardioembolic (20%), cryptogenic (25%–30%), other (5%)</strong>; the share of ischemic strokes attributable to atrial fibrillation can reach 40% in the oldest old, guiding prevention. [[pp. 954, 961–962](?chapter=62#p954)]
 
 </details>
 
@@ -660,7 +660,7 @@ An <strong>acute diffusion-weighted lesion</strong> establishes infarction under
 
 <details class="study-self-check" data-check-key="62s:recall-5"><summary>What do crossed cranial-nerve and limb deficits localize to, and what characterizes lateral medullary (Wallenberg) ischemia?</summary>
 
-Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. (<a href="?chapter=62#p959">pp. 959–960</a>)
+Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenberg: vertigo, dysphagia, hoarseness, ipsilateral face/contralateral body pain-temp loss, Horner, ataxia. [[pp. 959–960](?chapter=62#p959)]
 
 </details>
 
@@ -714,7 +714,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN VI lower pons; CN III m
 
 <details class="study-self-check" data-check-key="62s:recall-14"><summary>Why does the chapter recommend against routine empiric platelet transfusion in spontaneous intracerebral hemorrhage and against routine fluoxetine for post-stroke motor recovery?</summary>
 
-<strong>Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain</strong>—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. (<a href="?chapter=62#p977">p. 977</a>)
+<strong>Platelets raise 3-month death/dependence; fluoxetine adds fractures without functional gain</strong>—reserve platelets for planned neurosurgery and oral fluoxetine for mood disorders. [[pp. 975, 977](?chapter=62#p975)]
 
 </details>
 

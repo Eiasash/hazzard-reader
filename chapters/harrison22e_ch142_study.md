@@ -140,7 +140,7 @@ CSF HSV PCR can be falsely negative during the <strong>first ≤72 hours</strong
 
 <details class="study-self-check" data-check-key="h142:recall-3"><summary>How is IV acyclovir dosed and infused in adults with HSV encephalitis, and what should you suspect if neurological symptoms worsen weeks after recovery?</summary>
 
-Give <strong>10 mg/kg IV every 8 h (30 mg/kg/d) for 21 days</strong>, diluted to <strong>≤7 mg/mL</strong> and infused slowly <strong>over 1 h</strong> with renal dose adjustment (avoid oral valacyclovir as primary therapy). New or worsening neurological/behavioral symptoms weeks after recovery suggest <strong>post-HSV anti-NMDA receptor encephalitis</strong> (occurs in up to 25% of recovering patients; treat with immunosuppression) rather than acyclovir resistance. (Harrison 22e, pp. 1114–1115)
+Give <strong>10 mg/kg IV every 8 h (30 mg/kg/d) for 21 days</strong>, diluted to <strong>≤7 mg/mL</strong> and infused slowly <strong>over 1 h</strong> with renal dose adjustment (avoid oral valacyclovir as primary therapy). New or worsening neurological/behavioral symptoms weeks after recovery suggest <strong>post-HSV anti-NMDA receptor encephalitis</strong> (NMDA receptor antibodies are reported in up to 25% of recovering patients, and some patients with worsening symptoms develop NMDA receptor encephalitis requiring immunosuppression) rather than acyclovir resistance. (Harrison 22e, pp. 1114–1115)
 
 </details>
 
