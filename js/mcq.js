@@ -163,7 +163,7 @@ window.HazzardMCQ = (() => {
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
     const header=page.querySelector('.mcq-topic-label,.sim-tools');
     if(!header||(!mark&&!note))return;
-    const group=document.createElement('span');group.className='mcq-question-tools';
+    const group=document.createElement('span');group.className='mcq-question-tools action-bar';
     if(mark){mark.insertAdjacentHTML('afterbegin',HazzardIcon('bookmark'));group.append(mark);}
     if(note)group.append(note);
     header.append(group);
@@ -1193,17 +1193,15 @@ window.HazzardMCQ = (() => {
       return !answered(q,grades instanceof Map?grades.get(id):grades[id]);
     });
   }
-  // A view filter, independent of the source chips and of any running attempt. The Questions panel's
-  // Saved and Weak spots filters use the same pill on their own field.
-  function unansweredToggle(state,onChange,{field='unansweredOnly',label='Not answered yet'}={}){
+  const noMatches='No questions match these filters.';
+  // Standalone yes/no filter for question menus without a directory.
+  function unansweredToggle(state,onChange){
     const button=document.createElement('button');
-    button.type='button';
-    if(field==='unansweredOnly')button.dataset.filterUnanswered='';else button.dataset.filterList=field;
-    button.innerHTML=HazzardIcon('check');
-    button.append(label);
-    const paint=()=>button.setAttribute('aria-pressed',String(!!state[field]));
+    button.type='button';button.dataset.filterUnanswered='';
+    button.textContent='Not answered';
+    const paint=()=>button.setAttribute('aria-pressed',String(!!state.unansweredOnly));
     button.onclick=()=>{
-      state[field]=!state[field];
+      state.unansweredOnly=!state.unansweredOnly;
       paint();onChange();
     };
     paint();
@@ -1227,7 +1225,7 @@ window.HazzardMCQ = (() => {
     count.className='meta';count.setAttribute('role','status');
     function update(){
       const shown=pick('menu',{rows,questionOf,unansweredOnly:state.unansweredOnly});
-      count.textContent=!state.unansweredOnly?'':shown.length?shown.length+(shown.length===1?' question':' questions'):'No unanswered questions.';
+      count.textContent=!state.unansweredOnly?'':shown.length?shown.length+(shown.length===1?' question':' questions'):noMatches;
       paint(shown);
     }
     bar.append(unansweredToggle(state,update),count);
@@ -1523,7 +1521,7 @@ window.HazzardMCQ = (() => {
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;},
     get initialReloadURL(){return initialReloadURL;},set initialReloadURL(value){initialReloadURL=value;}
   };
-  return {answerLabels,answered,measure,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {answerLabels,answered,measure,standing,firstAttempt,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded,standoutHidden,EXCLUDED_NOTE,rich,stemHTML,questionImagesHTML,membership,studyChapter,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

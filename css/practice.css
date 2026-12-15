@@ -15,34 +15,11 @@
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 .practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
-.practice-directory {--filter-type:calc(14px * var(--fs,1));--control-hit-width:44px}
+.practice-directory {--filter-type:calc(14px * var(--fs,1))}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--filter-type,var(--type-control))/1.4 var(--ui)}
-/* A compact visible pill inside a full-height touch target. Keep all
-   question filters in the same flow, including the optional track pair. */
-.question-filter-row,.directory-types {display:flex;flex-wrap:wrap;align-items:center;gap:0 3px}
-.directory-types[hidden],body button[data-filter-unanswered][hidden] {display:none!important}
-.directory-types button:disabled {opacity:.55}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list]) {
-  box-sizing:border-box;position:relative;isolation:isolate;display:inline-flex;justify-content:center;align-items:center;
-  --control-hit-width:44px;gap:.18em;flex:0 0 auto;min-inline-size:var(--control-hit-width);min-block-size:var(--tap-min);margin:0;padding:0 .40em;
-  border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);
-  font:500 calc(13px * var(--fs,1))/1.2 var(--ui);white-space:nowrap;
-}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])::before {
-  content:'';position:absolute;inset:max(0px,calc((var(--tap-min) - 2.95em)/2)) 0;
-  border:1px solid var(--control);border-radius:999px;z-index:-1;
-}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=true] {font-weight:600}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=true]::before {background:var(--accent-soft);border-color:var(--accent)}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list]) .ic {
-  inline-size:1em;block-size:1em;fill:none;stroke:var(--accent);stroke-width:2.8
-}
-body :is(.directory-types button,button[data-filter-unanswered],button[data-filter-list])[aria-pressed=false] .ic {display:none}
-body button[data-filter-unanswered] {justify-self:start;align-self:center;inline-size:max-content}
 .question-menu-filters {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-block:var(--s2);direction:ltr}
 .question-menu-filters>.meta:empty {display:none}
 .question-search .question-search-heading {flex-wrap:wrap;gap:var(--s2)}
-#mcqViewport .question-navigator [data-filter-unanswered] {margin-block:var(--s2)}
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
 .directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.practice-empty a,.directory-more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font:600 var(--type-control)/1.35 var(--ui)}
@@ -129,7 +106,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   padding:.75em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);
 }
 #statsViewport .stats-page>#questions {margin-block:var(--s2)}
-#statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin-block-end:var(--s2)}
+#statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1)}
 #statsViewport .question-tests a {display:flex;justify-content:center;text-align:center}
 #statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
@@ -146,8 +123,6 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   min-block-size:var(--tap-min);color:var(--accent);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;
 }
 #mcqViewport .test-config-link .ic {width:1.15em;height:1.15em}
-#statsViewport .weak-empty p {margin:0}
-#statsViewport .weak-empty a {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--accent)}
 /* Give question navigation its own strip outside the scrollport. */
 #mcqViewport:has(:is(.mcq-actions,.sim-actions)) {
   --question-actions-height:calc(49px + 2 * var(--s1));
@@ -208,7 +183,7 @@ body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important
   #chapterRows .chapter-name {align-content:center}
 }
 
-body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked):not(:has(img)),
+body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#notebookChapterList,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
@@ -265,33 +240,12 @@ body #copy .tested-repeat {display:none}
 }
 
 /* The exam question list scrolls independently of its filters and Close button. */
-.sim-navigator {
-  margin: calc(8px * var(--fs, 1)) 0 calc(12px * var(--fs, 1));
-  padding: calc(10px * var(--fs, 1));
-  border: 1px solid var(--rule);
-  border-radius: calc(8px * var(--fs, 1));
-  background: var(--surface);
-}
-.sim-nav-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-}
-.sim-nav-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-}
-.sim-nav-filters button,
-.sim-nav-header button,
 .sim-tools > button {
   min-height:44px;
   min-inline-size:44px;
   padding:4px 8px;
   font:600 max(13px,var(--type-label))/1.25 var(--ui);
 }
-.sim-nav-heading {margin:0;font:600 var(--type-control)/1.3 var(--ui)}
 .sim-nav-legend {
   display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0 8px;
   color:var(--muted);font:400 max(13px,var(--type-small))/1.4 var(--ui);
@@ -301,7 +255,7 @@ body #copy .tested-repeat {display:none}
 .sim-nav-legend .ic,.sim-grid .ic {width:13px;height:13px;color:currentColor}
 .sim-grid {
   display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:5px;
-  max-height:min(50dvh,380px);overflow-y:auto;overscroll-behavior:contain;padding:3px;
+  padding:3px;
 }
 #mcqViewport .sim-grid button {
   position:relative;display:grid;place-items:center;aspect-ratio:1;

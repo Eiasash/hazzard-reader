@@ -179,14 +179,6 @@ window.HazzardSimulation = (() => {
       }
       return '';
     }
-    function scrollGridToCurrent(){
-      requestAnimationFrame(()=>{
-        const current=host.querySelector('.sim-grid [aria-current="step"], .sim-grid [aria-current="true"]');
-        if(!current)return;
-        const grid=current.parentElement,tile=current.getBoundingClientRect(),bounds=grid.getBoundingClientRect();
-        if(tile.top<bounds.top||tile.bottom>bounds.bottom)grid.scrollTop+=tile.top-bounds.top;
-      });
-    }
     function closeGrid(){
       const y=host.scrollTop;
       gridOpen=false;
@@ -409,7 +401,7 @@ window.HazzardSimulation = (() => {
             (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+
              (done?'<button type="button" data-sim="result">Back to results</button>':'')+nextFlagged+nextWrong+(gridOpen?'':'<button type="button" class="question-counter" data-sim="grid">'+HazzardIcon('list')+'List</button>')+
              (done?'':'<button type="button" data-sim="submit">Finish exam</button><button type="button" data-sim="flag" aria-label="'+(flaggedSet.has(id)?'Unmark question':'Mark question')+'" aria-pressed="'+flaggedSet.has(id)+'">⚑</button><button type="button" data-sim="exit" aria-expanded="'+(exitAttempt===s.id)+'" hidden>Exit exam</button>')+'</div></div><p data-sim-warning role="alert" hidden></p>'+
-            (gridOpen?'<section id="sim-question-list" class="sim-navigator" aria-labelledby="sim-nav-heading"><div class="sim-nav-header"><h2 id="sim-nav-heading" class="sim-nav-heading">Questions</h2><button type="button" data-sim="grid-close">Close</button></div><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter questions">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div><p class="sim-nav-legend">'+legend+'</p>'+(visibleSlots.length?'<div class="sim-grid">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">No questions match this filter.</p>')+'</section>':'')+
+            (gridOpen?'<dialog id="sim-question-list"><div class="sim-nav-filters choice-chips" role="group" aria-label="Filter questions">'+filters.map(([key,name,n])=>'<button type="button" data-sim-grid-filter="'+key+'" aria-pressed="'+(gridFilter===key)+'">'+name+' ('+n+')</button>').join('')+'</div><p class="sim-nav-legend">'+legend+'</p>'+(visibleSlots.length?'<div class="sim-grid sheet-list">'+visibleSlots.map(slotHTML).join('')+'</div>':'<p class="meta">'+HazzardMCQ.noMatches+'</p>')+'</dialog>':'')+
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback?'<p class="meta">'+(isScored?'Scored question':'Not scored')+(q.label?' · '+esc(HazzardMCQ.sourceTitle(q.label)):'')+'</p>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+HazzardMCQ.questionImagesHTML(q)+
             HazzardMCQ.optionRowsHTML({q,accepted,pick:choice,shown:feedback,locked:done,crossed:i=>displayedCrossouts[q.id]?.[i],attr:'choice'})+
@@ -420,11 +412,15 @@ window.HazzardSimulation = (() => {
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
         const grid=host.querySelector('.sim-nav-filters');
-        if(grid)grid.append(HazzardMCQ.unansweredToggle(gridHistory,()=>{
+        if(grid){
+          const dialog=HazzardControls.sheet('Questions','sim-navigator',grid.closest('dialog'));
+          dialog.onclose=()=>{if(dialog.isConnected&&gridOpen)closeGrid();};
+          HazzardControls.show(dialog);
+          grid.append(HazzardMCQ.unansweredToggle(gridHistory,()=>{
           const top=host.scrollTop;render();host.scrollTop=top;
           host.querySelector('.sim-nav-filters [data-filter-unanswered]')?.focus({preventScroll:true});
-        }));
-        else gridHistory.unansweredOnly=false;
+          }));
+        }else gridHistory.unansweredOnly=false;
         const result=host.querySelector('.sim-result-breakdown');
         if(result){
           if(resultHistory.paper!==s.id){resultHistory.paper=s.id;resultHistory.unansweredOnly=false;}
@@ -508,7 +504,7 @@ window.HazzardSimulation = (() => {
         }catch(e){error=HazzardHealth.plain(e,'Crossed-out option could not be saved.');render();}
         return;
       }
-       if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});scrollGridToCurrent();return;}
+       if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});return;}
       if(b.hasAttribute('data-result-slot')){
         enterReview(Number(b.dataset.resultSlot));render();host.scrollTop=0;return;
       }
@@ -557,7 +553,6 @@ window.HazzardSimulation = (() => {
           HazzardRouter.commitUI(location.href,{...history.state,hazzardExamReview:null},true);
           reviewing=false;
         }
-         else if(action==='grid-close'){closeGrid();return;}
          else if(action==='grid')gridOpen=true;
         else if(action==='submit'){confirmAttempt=read().session?.id;exitAttempt=null;}
         else if(action==='exit'){const id=read().session?.id;exitAttempt=exitAttempt===id?null:id;confirmAttempt=null;}
@@ -585,7 +580,7 @@ window.HazzardSimulation = (() => {
         else if(action==='next'||action==='prev'){edit(s=>{s.position=Math.max(0,Math.min(s.ids.length-1,s.position+(action==='next'?1:-1)));},true);gridOpen=false;}
          render();host.scrollTop=b.dataset.choice!==undefined||['flag','grid','submit','cancel'].includes(action)?y:0;
          if(action==='result')restoreResults();
-         if(action==='grid'&&gridOpen){host.querySelector('[data-sim="grid-close"]')?.focus();scrollGridToCurrent();}
+         if(action==='grid'&&gridOpen)host.querySelector('.sim-navigator .sheet-close')?.focus({preventScroll:true});
          if(targetSlot!==undefined){
            const stem=host.querySelector('.mcq-stem');
            if(stem){stem.tabIndex=-1;stem.focus({preventScroll:true});}
