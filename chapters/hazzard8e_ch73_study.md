@@ -166,7 +166,7 @@ In the right ventricle, myocyte loss lowers mass, while stiffer pulmonary arteri
 | :--- | :--- | :--- |
 | Resting LV systolic function | Preserved global LVEF, asynchronous relaxation | Regional wall-motion abnormalities |
 | Diastolic transmitral pattern | Delayed relaxation, S4 past age 75 | Pseudonormalized or restrictive filling |
-| Right ventricle | Lower mass and TAPSE, preserved EF | — (Hazzard notes RV size and EF stay preserved) |
+| Right ventricle | Lower mass and TAPSE, preserved EF | — |
 | Ectopy on testing | Benign APBs (88%) and exercise PVCs (>50%) | Sustained or ischemic arrhythmias |
 
 **Algorithm — separating normal cardiac aging from pathology on echo and stress testing (p. 1120–1124, 1127)**

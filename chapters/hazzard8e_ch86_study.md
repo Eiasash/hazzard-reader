@@ -319,7 +319,7 @@ Pancreatic adenocarcinoma carries a dismal prognosis, with little progress in mo
 
 Only **~15% lack vascular invasion or distant metastases** at diagnosis and qualify for resection, achieving ~20% 5-year survival. Staging with CT and EUS is therefore essential. Evaluate pancreatic neuroendocrine tumors with EUS and FNA, resecting appropriate lesions. Multiple endocrine neoplasia type 1 (MEN-1) is the exception, because its pancreatic lesions are often multifocal.
 
-> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts. <span class="study-source-link">— Harrison 22e, p. 671; CAPS pancreatic cancer surveillance consensus, 2020</span>
+> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts. <span class="study-source-link">— Harrison 22e, pp. 671–672; CAPS pancreatic cancer surveillance consensus, 2020</span>
 
 ### Pancreatic cysts
 
