@@ -28253,7 +28253,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Difficulty understanding speech in noise or rapid speech despite a normal audiogram points to a central processing deficit, which speech-in-noise testing such as QuickSIN defines.** Hearing loss starts at thresholds of 25 dB, so her 20-dB thresholds are normal.\n\n**A. Otoacoustic emissions to test outer hair cells.** They passively test outer hair cells and suit infants or incapacitated patients, not a complaint of following speech in noise.\n**B. A speech-in-noise test such as QuickSIN.** Speech perception in noise testing identifies difficulty understanding speech in noise independent of the degree of hearing loss.\n**C. Auditory brain stem response recording.** It passively tests the integrity of the auditory pathway and suits infants or incapacitated patients, not speech decoding.\n**D. Acoustic reflex testing of the middle ear.** It checks middle-ear integrity, which her normal tympanometry already supports, and does not test speech processing.\n\nTrap: Acoustic reflex testing of the middle ear tempts as routine assessment, but her normal tympanometry already clears the middle ear, and her problem is decoding speech in noise.\n\nReference · Hazzard 8e, pp. 493, 497.",
+    "explanation": "**Difficulty understanding speech in noise or rapid speech despite a normal audiogram points to a central processing deficit, which speech-in-noise testing such as QuickSIN defines.** Hearing loss starts at thresholds of 25 dB, so her 20-dB thresholds are normal.\n\n**A. Otoacoustic emissions to test outer hair cells.** They passively test outer hair cells and suit infants or incapacitated patients, not a complaint of following speech in noise.\n**B. A speech-in-noise test such as QuickSIN.** Her thresholds of 20 dB across 250 to 8000 Hz sit below the 25 dB hearing-loss threshold, so speech-in-noise testing defines difficulty understanding speech in noise.\n**C. Auditory brain stem response recording.** It passively tests the integrity of the auditory pathway and suits infants or incapacitated patients, not speech decoding.\n**D. Acoustic reflex testing of the middle ear.** It checks middle-ear integrity, which her normal tympanometry already supports, and does not test speech processing.\n\nTrap: Acoustic reflex testing of the middle ear tempts as routine assessment, but her normal tympanometry already clears the middle ear, and her problem is decoding speech in noise.\n\nReference · Hazzard 8e, pp. 493, 497.",
     "ref": "Hazzard 8e, pp. 493, 497",
     "images": [],
     "topic": 37,
@@ -28274,7 +28274,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A speech-in-noise test such as QuickSIN.** Speech perception in noise testing identifies difficulty understanding speech in noise independent of the degree of hearing loss."
+          "body": ". A speech-in-noise test such as QuickSIN.** Her thresholds of 20 dB across 250 to 8000 Hz sit below the 25 dB hearing-loss threshold, so speech-in-noise testing defines difficulty understanding speech in noise."
         }
       ],
       [
@@ -32694,7 +32694,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Age raises the risk of thrombolysis-related hemorrhage, but this does not outweigh the benefit in older persons.\n\n**A. Start intravenous alteplase without further delay.** At 2.5 hours with a disabling deficit and a clear scan he meets the treatment criteria, and every delay costs benefit because earlier treatment does better.\n**B. Withhold alteplase given his age above 75 years.** Age may raise the risk of thrombolysis-related hemorrhage, but that risk did not outweigh the benefit of treatment in older persons.\n**C. Obtain brain magnetic resonance imaging before alteplase.** Magnetic resonance imaging helps select patients with unknown onset or beyond 4.5 hours, so with a known onset at 2.5 hours waiting for it delays thrombolysis.\n**D. Give aspirin now and defer reperfusion treatment.** Aspirin does not restore blood flow, rapid reperfusion is the cornerstone of acute treatment, and antithrombotic agents are avoided for 24 hours after thrombolysis.\n\nTrap: Withholding alteplase for age above 75 tempts because age raises bleeding risk, but that risk did not outweigh the benefit of thrombolysis in older persons.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3.",
+    "explanation": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Decisions rely on an individual assessment of benefits and risks rather than an upper age limit.\n\n**A. Start intravenous alteplase without further delay.** At 2.5 hours (within the 4.5-hour window) with a disabling National Institutes of Health Stroke Scale (NIHSS) score of 12 and a clear scan, earlier thrombolysis gives better outcomes.\n**B. Withhold alteplase given his age above 75 years.** Age may raise the risk of thrombolysis-related hemorrhage, but that risk did not outweigh the benefit of treatment in older persons.\n**C. Obtain brain magnetic resonance imaging before alteplase.** Magnetic resonance imaging helps select patients with unknown onset or beyond 4.5 hours, so with a known onset at 2.5 hours waiting for it delays thrombolysis.\n**D. Give aspirin now and defer reperfusion treatment.** Aspirin does not restore blood flow, rapid reperfusion is the cornerstone of acute treatment, and antithrombotic agents are avoided for 24 hours after thrombolysis.\n\nTrap: Withholding alteplase for age above 75 tempts out of fear of intracranial bleeding, yet older adults still derive net clinical benefit from early reperfusion.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3.",
     "ref": "Hazzard 8e, pp. 966–969, Figure 62-3",
     "images": [],
     "topic": 20,
@@ -32707,7 +32707,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start intravenous alteplase without further delay.** At 2.5 hours with a disabling deficit and a clear scan he meets the treatment criteria, and every delay costs benefit because earlier treatment does better."
+          "body": ". Start intravenous alteplase without further delay.** At 2.5 hours (within the 4.5-hour window) with a disabling National Institutes of Health Stroke Scale (NIHSS) score of 12 and a clear scan, earlier thrombolysis gives better outcomes."
         }
       ],
       [
@@ -32734,7 +32734,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Age raises the risk of thrombolysis-related hemorrhage, but this does not outweigh the benefit in older persons.\n"
+        "text": "**Within 4.5 hours of a known onset, a disabling deficit with a clear noncontrast computed tomography scan calls for intravenous thrombolysis as soon as possible, because earlier treatment gives better outcomes.** Decisions rely on an individual assessment of benefits and risks rather than an upper age limit.\n"
       },
       {
         "options": [
@@ -32757,7 +32757,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding alteplase for age above 75 tempts because age raises bleeding risk, but that risk did not outweigh the benefit of thrombolysis in older persons.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3."
+        "text": "\nTrap: Withholding alteplase for age above 75 tempts out of fear of intracranial bleeding, yet older adults still derive net clinical benefit from early reperfusion.\n\nReference · Hazzard 8e, pp. 966–969, Figure 62-3."
       }
     ],
     "sourceOptionOrder": true,
@@ -57195,7 +57195,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Transurethral resection relieves symptoms well, but efficacy declines over time, from an 87% fall in symptoms at 3 months to 75% at 7 years, and reoperation averages 1% to 2% a year.**\n\n**A. A new prostate cancer is the likeliest explanation.** Hematuria or pelvic pain would point toward cancer, whereas a slow rise in score with a normal urinalysis fits the expected decline in surgical benefit.\n**B. The first resection was incomplete and needs an early redo.** His score fell from 24 to 5 and stayed low for years, so the first operation worked, and returning symptoms call for reassessment before any repeat surgery.\n**C. A urethral stricture is likely and needs dilation.** Stricture is a known complication of resection, but a catheter that passes freely argues against one, and dilation would treat a narrowing that has not been shown.\n**D. Relief fades with time, and repeat surgery is an option.** Efficacy declines over the years and reoperation runs at 1% to 2% a year, so returning symptoms prompt reassessment for further treatment.\n\nTrap: A urethral stricture needing dilation tempts because it is a recognized complication of resection, but his catheter passed freely, and slow return of symptoms is the expected course.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 568.",
+    "explanation": "**Transurethral resection relieves symptoms well, but efficacy declines over time, from an 87% fall in symptoms at 3 months to 75% at 7 years, and reoperation averages 1% to 2% a year.**\n\n**A. A new prostate cancer is the likeliest explanation.** Hematuria or pelvic pain would point toward cancer, whereas a slow rise in score with a normal urinalysis fits the expected decline in surgical benefit.\n**B. The first resection was incomplete and needs an early redo.** His score fell from 24 to 5 and stayed low for years, so the first operation worked, and returning symptoms call for reassessment before any repeat surgery.\n**C. A urethral stricture is likely and needs dilation.** Stricture is a known complication of resection, but a catheter that passes freely argues against one, and dilation would treat a narrowing that has not been shown.\n**D. Relief fades with time, and repeat surgery is an option.** Nine years after surgery (with his score rising from 5 to 18), declining efficacy from 87% at 3 months to 75% at 7 years and a 1% to 2% annual reoperation rate prompt reassessment.\n\nTrap: A urethral stricture needing dilation tempts because it is a recognized complication of resection, but his catheter passed freely, and slow return of symptoms is the expected course.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 568.",
     "ref": "Hazzard 8e, Ch. 38, pp. 559, 568",
     "images": [],
     "topic": 11,
@@ -57237,7 +57237,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Relief fades with time, and repeat surgery is an option.** Efficacy declines over the years and reoperation runs at 1% to 2% a year, so returning symptoms prompt reassessment for further treatment."
+          "body": ". Relief fades with time, and repeat surgery is an option.** Nine years after surgery (with his score rising from 5 to 18), declining efficacy from 87% at 3 months to 75% at 7 years and a 1% to 2% annual reoperation rate prompt reassessment."
         }
       ]
     ],
@@ -71983,7 +71983,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.**\n\n**A. Switch to diazepam at bedtime.** Diazepam is another benzodiazepine, long-acting and cleared slowly by older adults, so it adds risk.\n**B. Add memantine and keep the temazepam.** Adding memantine leaves an avoided benzodiazepine in place, whereas cognitive impairment is a reason to remove it.\n**C. Assess dependence and taper slowly.** Tapering after assessing dependence removes the drug while limiting withdrawal after a year of use.\n**D. Stop it abruptly on admission.** Abrupt stopping after a year of nightly use risks withdrawal, because dependence is likely.\n\nTrap: Stopping abruptly is tempting to remove the fall risk at once, but it risks withdrawal.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065.",
+    "explanation": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.** Taking daily benzodiazepines for more than 30 days can cause physiologic dependence and requires a gradual taper.\n\n**A. Switch to diazepam at bedtime.** Diazepam is another benzodiazepine, long-acting and cleared slowly by older adults, so it adds risk.\n**B. Add memantine and keep the temazepam.** Adding memantine leaves an avoided benzodiazepine in place, whereas cognitive impairment is a reason to remove it.\n**C. Assess dependence and taper slowly.** Nightly use for a year exceeds the 30-day threshold for physiologic dependence on benzodiazepines. Assessing dependence and tapering slowly removes the drug while limiting withdrawal.\n**D. Stop it abruptly on admission.** Abrupt stopping after a year of nightly use risks withdrawal, because dependence is likely.\n\nTrap: Stopping abruptly is tempting to remove the fall risk at once, but it risks withdrawal.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 3; Hazzard 8e, p. 1065",
     "images": [],
     "topic": 8,
@@ -72018,7 +72018,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Assess dependence and taper slowly.** Tapering after assessing dependence removes the drug while limiting withdrawal after a year of use."
+          "body": ". Assess dependence and taper slowly.** Nightly use for a year exceeds the 30-day threshold for physiologic dependence on benzodiazepines. Assessing dependence and tapering slowly removes the drug while limiting withdrawal."
         }
       ],
       [
@@ -72031,7 +72031,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.**\n"
+        "text": "**Benzodiazepines are avoided in cognitive impairment and after falls, and continued use may lead to clinically significant physical dependence, so a slow taper follows assessment.** Taking daily benzodiazepines for more than 30 days can cause physiologic dependence and requires a gradual taper.\n"
       },
       {
         "options": [
@@ -79812,7 +79812,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Below a creatinine clearance of 30 mL/min, duloxetine and extended-release tramadol are avoided, while gabapentin and pregabalin are given at reduced doses.**\n\n**A. Gabapentin 100 mg at bedtime.** The lowest starting dose leaves room for a slow rise within the 600 mg daily ceiling for her clearance, while she is watched for drowsiness.\n**B. Pregabalin 150 mg twice daily.** This gives 300 mg a day, twice the 150 mg ceiling for her clearance, which raises the risk of sedation and disorientation.\n**C. Duloxetine 60 mg once daily.** Duloxetine is avoided below a clearance of 30 because of increased nausea and diarrhea, and hers is 24.\n**D. Tramadol extended-release 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: Hazzard's drug table calls gabapentinoids contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel.",
+    "explanation": "**Below a creatinine clearance of 30 mL/min, duloxetine and extended-release tramadol are avoided, while gabapentin and pregabalin are given at reduced doses.**\n\n**A. Gabapentin 100 mg at bedtime.** The lowest starting dose leaves room for a slow rise within the 600 mg daily ceiling for her clearance, while she is watched for drowsiness.\n**B. Pregabalin 150 mg twice daily.** This gives 300 mg a day, twice the 150 mg ceiling for her clearance, which raises the risk of sedation and disorientation.\n**C. Duloxetine 60 mg once daily.** Duloxetine is avoided below a clearance of 30 because of increased nausea and diarrhea, and hers is 24.\n**D. Tramadol extended-release 100 mg daily.** Extended-release tramadol is avoided below a clearance of 30 because of its central nervous system effects.\n\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: In Hazzard, gabapentinoids are listed as contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel.",
     "ref": "American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel",
     "images": [],
     "topic": 14,
@@ -79883,7 +79883,7 @@
         ]
       },
       {
-        "text": "\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: Hazzard's drug table calls gabapentinoids contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel."
+        "text": "\nTrap: Duloxetine is tempting as a standard drug for diabetic neuropathic pain, but it is avoided below a clearance of 30.\n\nKey note: In Hazzard, gabapentinoids are listed as contraindicated in renal impairment. In contrast, the Beers criteria reduce the dose of both gabapentin and pregabalin below a creatinine clearance of 60 mL/min, as done here.\n\nReference · American Geriatrics Society Beers Criteria 2023, Table 6; Hazzard 8e, ch. 68, pp. 1063–1065, Table 68-8; Israeli Medical Association, position paper on pain treatment in older adults, June 2025, pp. 14, 16; Neurontin (October 2026), Lyrica (December 2024) and Duloxetine S.K. (March 2025) physician leaflets, Israel."
       }
     ],
     "content_changed": true
@@ -84653,7 +84653,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Resistance exercise improves strength and power, starting under an expert or physical therapist and later continued unsupervised, at least twice a week. The minimum time to an objective improvement seems to be close to 3 months.**\n\n**A. A graded aerobic walking program with gradual distance increases.** Walking does not have an impact on sarcopenia, unlike resistance exercise.\n**B. Progressive resistance exercise with initial therapist guidance.** A therapist teaches correct technique and avoids injury, and she can then continue unsupervised.\n**C. A daily stretching and joint range-of-motion exercise program.** Stretching may join a multifaceted program but does not build strength, unlike resistance exercise.\n**D. Brief counseling to increase unscheduled daily physical activity.** More daily activity has not been tested as treatment and should not replace a formal program.\n\nTrap: Graded walking is tempting as safe at home, but it does not rebuild strength.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
+    "explanation": "**Resistance exercise improves strength and power, starting under an expert or physical therapist and later continued unsupervised, at least twice a week. The minimum time to an objective improvement seems to be close to 3 months.**\n\n**A. A graded aerobic walking program with gradual distance increases.** Walking does not have an impact on sarcopenia, unlike resistance exercise.\n**B. Progressive resistance exercise with initial therapist guidance.** For her 14 kg grip strength, progressive resistance exercise at least twice a week (needing close to 3 months for objective gain) starts under a therapist before unsupervised continuation.\n**C. A daily stretching and joint range-of-motion exercise program.** Stretching may join a multifaceted program but does not build strength, unlike resistance exercise.\n**D. Brief counseling to increase unscheduled daily physical activity.** More daily activity has not been tested as treatment and should not replace a formal program.\n\nTrap: Graded walking is tempting as safe at home, but it does not rebuild strength.\n\nReference · Hazzard 8e, ch. 49, p. 737.",
     "ref": "Hazzard 8e, ch. 49, p. 737",
     "images": [],
     "topic": 3,
@@ -84684,7 +84684,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Progressive resistance exercise with initial therapist guidance.** A therapist teaches correct technique and avoids injury, and she can then continue unsupervised."
+          "body": ". Progressive resistance exercise with initial therapist guidance.** For her 14 kg grip strength, progressive resistance exercise at least twice a week (needing close to 3 months for objective gain) starts under a therapist before unsupervised continuation."
         }
       ],
       [
@@ -121996,7 +121996,7 @@
       0
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**Tramadol can cause inappropriate release of antidiuretic hormone, which lowers sodium. This can happen whatever the kidney function, so new confusion with a low sodium calls for rethinking the drug.**\n\n**A. Reassess it as a cause of hyponatremia.** Tramadol can lower sodium, and his sodium of 124 with confusion and falls fits that effect, so the drug is reassessed.\n**B. Keep it, since his clearance is above 30.** Kidney function decides the tramadol dose, whereas the drug can lower sodium at any clearance.\n**C. Change to extended-release tramadol.** Extended-release tramadol is the same drug, so the risk of hyponatremia stays.\n**D. Switch to carbamazepine for pain.** Carbamazepine can also cause hyponatremia, so the switch keeps the risk.\n\nTrap: A clearance above 30 is tempting as reassurance, but it guides the dose and does not protect him from a low sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
+    "explanation": "**Tramadol can cause inappropriate release of antidiuretic hormone, which lowers sodium. This can happen whatever the kidney function, so new confusion with a low sodium calls for rethinking the drug.**\n\n**A. Reassess it as a cause of hyponatremia.** Tramadol can lower sodium, and his sodium of 124 with confusion and falls fits that effect, so the drug is reassessed.\n**B. Keep it, since his clearance is above 30.** His creatinine clearance of 55 mL/min exceeds the 30 mL/min dosing cutoff, which guides the tramadol dose rather than protecting against hyponatremia at any clearance.\n**C. Change to extended-release tramadol.** Extended-release tramadol is the same drug, so the risk of hyponatremia stays.\n**D. Switch to carbamazepine for pain.** Carbamazepine can also cause hyponatremia, so the switch keeps the risk.\n\nTrap: A clearance above 30 is tempting as reassurance, but it guides the dose and does not protect him from a low sodium.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 4 and 6",
     "images": [],
     "topic": 8,
@@ -122024,7 +122024,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Keep it, since his clearance is above 30.** Kidney function decides the tramadol dose, whereas the drug can lower sodium at any clearance."
+          "body": ". Keep it, since his clearance is above 30.** His creatinine clearance of 55 mL/min exceeds the 30 mL/min dosing cutoff, which guides the tramadol dose rather than protecting against hyponatremia at any clearance."
         }
       ],
       [
@@ -139709,7 +139709,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Intra-articular glucocorticoids relieve knee osteoarthritis pain for up to 2 months, whereas guidelines do not recommend hyaluronic acid and plasma or stem cell therapy remains experimental.**\n\n**A. Hyaluronic acid, repeating her course.** Hyaluronic acid showed no clear benefit once bias was addressed, despite her brief response.\n**B. Platelet-rich plasma into the knee.** Platelet-rich plasma is experimental and not approved outside an approved clinical trial.\n**C. Mesenchymal stem cells into the knee.** Stem cell therapy is experimental and should be given only within an approved trial.\n**D. A glucocorticoid into the knee.** A glucocorticoid injection gives relief for up to 2 months. Her heart failure raises the cardiovascular risk of oral anti-inflammatory drugs, so an injection into the knee suits her.\n\nTrap: Repeating hyaluronic acid is tempting because it helped, but guidelines do not recommend it.\n\nReference · Hazzard 8e, ch. 52, p. 789.",
+    "explanation": "**Intra-articular glucocorticoids relieve knee osteoarthritis pain for up to 2 months, whereas guidelines do not recommend hyaluronic acid and plasma or stem cell therapy remains experimental.**\n\n**A. Hyaluronic acid, repeating her course.** Hyaluronic acid showed no clear benefit once bias was addressed, despite her brief response.\n**B. Platelet-rich plasma into the knee.** Platelet-rich plasma is experimental and not approved outside an approved clinical trial.\n**C. Mesenchymal stem cells into the knee.** Stem cell therapy is experimental and should be given only within an approved trial.\n**D. A glucocorticoid into the knee.** An intra-articular glucocorticoid relieves pain for up to 2 months, avoiding oral anti-inflammatory drugs that threaten her 35% ejection fraction and 35 mL/min creatinine clearance.\n\nTrap: Repeating hyaluronic acid is tempting because it helped, but guidelines do not recommend it.\n\nReference · Hazzard 8e, ch. 52, p. 789.",
     "ref": "Hazzard 8e, ch. 52, p. 789",
     "images": [],
     "topic": 16,
@@ -139751,7 +139751,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A glucocorticoid into the knee.** A glucocorticoid injection gives relief for up to 2 months. Her heart failure raises the cardiovascular risk of oral anti-inflammatory drugs, so an injection into the knee suits her."
+          "body": ". A glucocorticoid into the knee.** An intra-articular glucocorticoid relieves pain for up to 2 months, avoiding oral anti-inflammatory drugs that threaten her 35% ejection fraction and 35 mL/min creatinine clearance."
         }
       ]
     ],
@@ -150682,7 +150682,7 @@
       2
     ],
     "t": "AGS Beers 2023",
-    "explanation": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min.\n\n**A. Stop gabapentin and switch to baclofen.** Baclofen is avoided when the estimated glomerular filtration rate is below 60 mL/min because of encephalopathy requiring hospitalization, and gabapentin at this clearance needs a lower dose rather than withdrawal.\n**B. Keep the dose until clearance is below 30 mL/min.** The gabapentin threshold for dose reduction is a creatinine clearance below 60 mL/min, so at 40 mL/min her drowsiness reflects a dose too high for her kidneys.\n**C. Lower the gabapentin dose for this clearance.** Gabapentin needs a reduced dose once creatinine clearance is below 60 mL/min because of central nervous system adverse effects, which fit her drowsiness and unsteadiness.\n**D. Switch to pregabalin at the usual full dose.** Pregabalin carries the same rule, a reduced dose below a creatinine clearance of 60 mL/min for central nervous system adverse effects, so a full dose repeats the problem.\n\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6.",
+    "explanation": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min. For creatinine clearance above 30 to 59 mL/min, the gabapentin daily dose range is 400 to 1400 mg given twice daily.\n\n**A. Stop gabapentin and switch to baclofen.** Baclofen is avoided when the estimated glomerular filtration rate is below 60 mL/min because of encephalopathy requiring hospitalization, and gabapentin at this clearance needs a lower dose rather than withdrawal.\n**B. Keep the dose until clearance is below 30 mL/min.** The gabapentin threshold for dose reduction is a creatinine clearance below 60 mL/min, so at 40 mL/min her drowsiness reflects a dose too high for her kidneys.\n**C. Lower the gabapentin dose for this clearance.** At 600 mg three times daily, her total is 1800 mg daily, which exceeds the 400 to 1400 mg daily range for her creatinine clearance of 40 mL/min (above 30 to 59 mL/min). Reducing the dose addresses the central nervous system adverse effects causing her drowsiness and unsteadiness.\n**D. Switch to pregabalin at the usual full dose.** Pregabalin carries the same rule, a reduced dose below a creatinine clearance of 60 mL/min for central nervous system adverse effects, so a full dose repeats the problem.\n\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6; Neurontin (gabapentin) prescribing information, Dosage and Administration.",
     "ref": "AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6",
     "images": [],
     "topic": 4,
@@ -150717,7 +150717,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Lower the gabapentin dose for this clearance.** Gabapentin needs a reduced dose once creatinine clearance is below 60 mL/min because of central nervous system adverse effects, which fit her drowsiness and unsteadiness."
+          "body": ". Lower the gabapentin dose for this clearance.** At 600 mg three times daily, her total is 1800 mg daily, which exceeds the 400 to 1400 mg daily range for her creatinine clearance of 40 mL/min (above 30 to 59 mL/min). Reducing the dose addresses the central nervous system adverse effects causing her drowsiness and unsteadiness."
         }
       ],
       [
@@ -150730,7 +150730,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min.\n"
+        "text": "**At a creatinine clearance of 40 mL/min, below the threshold of 60, gabapentin continues at a reduced dose because of its central nervous system adverse effects.** Pregabalin follows the same rule, while baclofen is avoided when the estimated filtration rate is below 60 mL/min. For creatinine clearance above 30 to 59 mL/min, the gabapentin daily dose range is 400 to 1400 mg given twice daily.\n"
       },
       {
         "options": [
@@ -150753,7 +150753,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6."
+        "text": "\nTrap: Keeping the dose until clearance is below 30 tempts because that threshold applies to tramadol and duloxetine, but gabapentin needs a lower dose once clearance is below 60 mL/min.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71:2052–2081, Table 6; Neurontin (gabapentin) prescribing information, Dosage and Administration."
       }
     ],
     "content_changed": true
@@ -153917,7 +153917,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For an older woman with diabetic albuminuria and prior thiazide hyponatremia, an angiotensin-converting enzyme inhibitor fits: it lacks central nervous system and metabolic effects and decreases proteinuria.** Her potassium of 4.3 mmol/L and creatinine of 0.9 mg/dL allow it, with potassium and renal function followed because hyperkalemia and renal insufficiency call for monitoring.\n\n**A. Clonidine, a centrally acting alpha-agonist.** Centrally acting drugs are best avoided in older patients because of central nervous system sedation, and dementia is a comorbidity that shapes drug selection.\n**B. Lisinopril, an angiotensin-converting enzyme inhibitor.** It lacks central nervous system and metabolic effects, decreases proteinuria and is favored with type 2 diabetes, and her potassium and creatinine permit it.\n**C. Amlodipine, a dihydropyridine calcium channel antagonist.** Calcium channel antagonists also lack central and metabolic effects, but they cause constipation and lack the antiproteinuric benefit her albuminuria calls for.\n**D. Metoprolol, a cardioselective beta-blocker.** Beta-blockers are not first-line after 60 without a compelling indication, and type 2 diabetes calls against them or for monitoring.\n**E. Hydralazine, a direct arterial vasodilator.** Direct vasodilators are best avoided in older patients because of their association with marked postural hypotension.\n\nTrap: Amlodipine tempts because it too lacks central and metabolic effects, but it worsens constipation, and her diabetic albuminuria favors a drug that decreases proteinuria.\n\nReference · Hazzard 8e, pp. 1223, 1225–1226, Table 79-4.",
+    "explanation": "**For an older woman with diabetic albuminuria and prior thiazide hyponatremia, an angiotensin-converting enzyme inhibitor fits: it lacks central nervous system and metabolic effects and decreases proteinuria.** Her potassium of 4.3 mmol/L and creatinine of 0.9 mg/dL allow it, with potassium and renal function followed because hyperkalemia and renal insufficiency call for monitoring. With home readings averaging 154/80 mm Hg, her systolic blood pressure is above the 130 mm Hg goal.\n\n**A. Clonidine, a centrally acting alpha-agonist.** Centrally acting drugs are best avoided in older patients because of central nervous system sedation, and dementia is a comorbidity that shapes drug selection.\n**B. Lisinopril, an angiotensin-converting enzyme inhibitor.** It lacks central nervous system and metabolic effects, lowers her systolic pressure of 154 mm Hg, and decreases proteinuria for her 90 mg/g albuminuria, while potassium 4.3 mmol/L and creatinine 0.9 mg/dL allow it.\n**C. Amlodipine, a dihydropyridine calcium channel antagonist.** Calcium channel antagonists also lack central and metabolic effects, but they cause constipation and lack the antiproteinuric benefit her albuminuria calls for.\n**D. Metoprolol, a cardioselective beta-blocker.** Beta-blockers are not first-line after 60 without a compelling indication, and type 2 diabetes calls against them or for monitoring.\n**E. Hydralazine, a direct arterial vasodilator.** Direct vasodilators are best avoided in older patients because of their association with marked postural hypotension.\n\nTrap: Amlodipine tempts because it too lacks central and metabolic effects, but it worsens constipation, and her diabetic albuminuria favors a drug that decreases proteinuria.\n\nReference · Hazzard 8e, pp. 1223, 1225–1226, Table 79-4.",
     "ref": "Hazzard 8e, pp. 1223, 1225–1226, Table 79-4",
     "images": [],
     "topic": 19,
@@ -153945,7 +153945,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lisinopril, an angiotensin-converting enzyme inhibitor.** It lacks central nervous system and metabolic effects, decreases proteinuria and is favored with type 2 diabetes, and her potassium and creatinine permit it."
+          "body": ". Lisinopril, an angiotensin-converting enzyme inhibitor.** It lacks central nervous system and metabolic effects, lowers her systolic pressure of 154 mm Hg, and decreases proteinuria for her 90 mg/g albuminuria, while potassium 4.3 mmol/L and creatinine 0.9 mg/dL allow it."
         }
       ],
       [
@@ -153972,7 +153972,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For an older woman with diabetic albuminuria and prior thiazide hyponatremia, an angiotensin-converting enzyme inhibitor fits: it lacks central nervous system and metabolic effects and decreases proteinuria.** Her potassium of 4.3 mmol/L and creatinine of 0.9 mg/dL allow it, with potassium and renal function followed because hyperkalemia and renal insufficiency call for monitoring.\n"
+        "text": "**For an older woman with diabetic albuminuria and prior thiazide hyponatremia, an angiotensin-converting enzyme inhibitor fits: it lacks central nervous system and metabolic effects and decreases proteinuria.** Her potassium of 4.3 mmol/L and creatinine of 0.9 mg/dL allow it, with potassium and renal function followed because hyperkalemia and renal insufficiency call for monitoring. With home readings averaging 154/80 mm Hg, her systolic blood pressure is above the 130 mm Hg goal.\n"
       },
       {
         "options": [
@@ -154480,7 +154480,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show the opposite problem.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
+    "explanation": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n\n**A. Keep the furosemide and restrict fluids, as heart failure itself may cause confusion.** Fluid restriction deepens the dehydration that is driving her delirium, as clear lungs and no edema show she is not overloaded.\n**B. Give haloperidol for the confusion and recheck her volume after the delirium settles.** An antipsychotic leaves the dehydration untreated, and she is drowsy rather than dangerously agitated, so there is no indication.\n**C. Hold or reduce the furosemide and replete fluids, checking weight and chest.** Her blood urea nitrogen to creatinine ratio of 31 exceeds the 20 cutoff and her systolic pressure drops by 24 mm Hg (128 minus 104 mm Hg), meeting the 20 mm Hg postural hypotension threshold. Holding the diuretic and restoring volume treats the dehydration while weights and chest checks guard against overcorrection.\n**D. Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present with delirium, but clear lungs, no edema, a blood urea nitrogen to creatinine ratio of 31 (above 20) and a 24 mm Hg systolic postural drop (at least 20 mm Hg) show overdiuresis.\n\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2.",
     "ref": "Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2",
     "images": [],
     "topic": 5,
@@ -154515,20 +154515,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hold or reduce the furosemide and replete fluids, checking weight and chest.** Holding the diuretic and restoring volume treats the precipitant, while weights and chest checks guard against overcorrection."
+          "body": ". Hold or reduce the furosemide and replete fluids, checking weight and chest.** Her blood urea nitrogen to creatinine ratio of 31 exceeds the 20 cutoff and her systolic pressure drops by 24 mm Hg (128 minus 104 mm Hg), meeting the 20 mm Hg postural hypotension threshold. Holding the diuretic and restoring volume treats the dehydration while weights and chest checks guard against overcorrection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present as delirium, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show the opposite problem."
+          "body": ". Raise the furosemide further, since a failing heart often presents as confusion.** Heart failure can present with delirium, but clear lungs, no edema, a blood urea nitrogen to creatinine ratio of 31 (above 20) and a 24 mm Hg systolic postural drop (at least 20 mm Hg) show overdiuresis."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis.\n"
+        "text": "**Dehydration is a precipitant of delirium, flagged by an elevated ratio of blood urea nitrogen to creatinine. The tested response is early recognition and volume repletion.** Heart failure can present with delirium, but clear lungs, no edema and orthostatic hypotension point to overdiuresis. Prerenal azotemia typically shows a blood urea nitrogen to creatinine ratio above 20. Postural hypotension is defined by a systolic blood pressure decrease of 20 mm Hg or more on standing.\n"
       },
       {
         "options": [
@@ -154551,7 +154551,7 @@
         ]
       },
       {
-        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5; Harrison 22e, ch. 321, p. 2379, Table 321-2."
+        "text": "\nTrap: A further rise in furosemide tempts because a failing heart often presents as confusion, but clear lungs, no edema, a high ratio of blood urea nitrogen to creatinine and a postural drop show overdiuresis.\n\nReference · Hazzard 8e, ch. 58, pp. 882, 888–889, Tables 58-1 and 58-5, and p. 1222; Harrison 22e, ch. 321, p. 2379, Table 321-2."
       }
     ],
     "content_changed": true
@@ -160749,7 +160749,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the regular laxative for high-risk people whose constipation resists milder and cheaper alternatives.**\n\n**A. Polyethylene glycol for refractory constipation.** Polyethylene glycol is more potent than lactulose and avoids the magnesium load that kidney disease makes dangerous. Senna and lactulose have not controlled her constipation, so polyethylene glycol is the next step in the stepwise approach.\n**B. Magnesium hydroxide for long-term maintenance.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur.\n**C. Magnesium citrate for regular maintenance.** Magnesium citrate is not recommended in older people, because it can promote colonic pseudo-obstruction.\n**D. Docusate, proven for constipation and outlet delay.** Current evidence suggests docusate is not effective for constipation or rectal outlet delay in older people.\n\nTrap: Magnesium hydroxide is tempting as a cheap osmotic, but long-term use is contraindicated in kidney disease, whereas polyethylene glycol suits her.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, 1379, Table 87-11, Figure 87-6.",
+    "explanation": "**Polyethylene glycol, half a sachet to 2 sachets daily, is the regular laxative for high-risk people whose constipation resists milder and cheaper alternatives.**\n\n**A. Polyethylene glycol for refractory constipation.** At half a sachet to 2 sachets daily, polyethylene glycol is more potent than lactulose 30 mL daily after senna failed. It also avoids magnesium accumulation at her creatinine clearance of 35 mL/min.\n**B. Magnesium hydroxide for long-term maintenance.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, and her creatinine clearance of 35 mL/min risks hypermagnesemia.\n**C. Magnesium citrate for regular maintenance.** Magnesium citrate is not recommended in older people, because it can promote colonic pseudo-obstruction.\n**D. Docusate, proven for constipation and outlet delay.** Current evidence suggests docusate is not effective for constipation or rectal outlet delay in older people.\n\nTrap: Magnesium hydroxide is tempting as a cheap osmotic, but long-term use is contraindicated in kidney disease, whereas polyethylene glycol suits her.\n\nReference · Hazzard 8e, ch. 87, pp. 1376, 1378, 1379, Table 87-11, Figure 87-6.",
     "ref": "Hazzard 8e, ch. 87, pp. 1376, 1378, 1379, Table 87-11, Figure 87-6",
     "images": [],
     "topic": 12,
@@ -160770,14 +160770,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Polyethylene glycol for refractory constipation.** Polyethylene glycol is more potent than lactulose and avoids the magnesium load that kidney disease makes dangerous. Senna and lactulose have not controlled her constipation, so polyethylene glycol is the next step in the stepwise approach."
+          "body": ". Polyethylene glycol for refractory constipation.** At half a sachet to 2 sachets daily, polyethylene glycol is more potent than lactulose 30 mL daily after senna failed. It also avoids magnesium accumulation at her creatinine clearance of 35 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Magnesium hydroxide for long-term maintenance.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, because hypermagnesemia can occur."
+          "body": ". Magnesium hydroxide for long-term maintenance.** Long-term magnesium hydroxide is contraindicated in chronic kidney disease, and her creatinine clearance of 35 mL/min risks hypermagnesemia."
         }
       ],
       [
@@ -164443,7 +164443,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Asymptomatic primary hyperparathyroidism is managed with euvolemia, avoidance of thiazides and immobilization, and adequate calcium and vitamin D, and her calcium is less than 1 mg/dL above normal.**\n\n**A. Switch the thiazide; keep fluids up.** Thiazides can worsen hypercalcemia, and adequate fluid intake keeps her euvolemic.\n**B. Keep the thiazide; restrict fluid intake.** Fluid restriction works against euvolemia, whereas adequate fluid and solute intake is advised.\n**C. Restrict dietary calcium and vitamin D.** Too little calcium and vitamin D causes deficiency and secondary hyperparathyroidism.\n**D. Plan surgery for the raised calcium.** Her calcium is less than 1 mg/dL above the limit, her T-score is above −2.5 and her clearance is above 60.\n\nTrap: Restricting fluid while keeping the thiazide is tempting as tidy care, but thiazides can worsen hypercalcemia.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1538–1539, Table 97-10.",
+    "explanation": "**Asymptomatic primary hyperparathyroidism is managed with euvolemia, avoidance of thiazides and immobilization, and adequate calcium and vitamin D, and her calcium is less than 1 mg/dL above normal.** A calcium more than 1 mg/dL above the upper limit of normal or a T-score below −2.5 warrants surgery.\n\n**A. Switch the thiazide; keep fluids up.** Thiazides can worsen hypercalcemia, and adequate fluid intake keeps her euvolemic.\n**B. Keep the thiazide; restrict fluid intake.** Fluid restriction works against euvolemia, whereas adequate fluid and solute intake is advised.\n**C. Restrict dietary calcium and vitamin D.** Too little calcium and vitamin D causes deficiency and secondary hyperparathyroidism.\n**D. Plan surgery for the raised calcium.** Her calcium of 10.9 mg/dL minus the 10.2 mg/dL upper limit is 0.7 mg/dL above normal (below 1 mg/dL), and her T-score of −1.8 is above −2.5. Her creatinine clearance of 72 mL/min is also above the 60 mL/min surgical cutoff.\n\nTrap: Restricting fluid while keeping the thiazide is tempting as tidy care, but thiazides can worsen hypercalcemia.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1538–1539, Table 97-10.",
     "ref": "Hazzard 8e, ch. 97, pp. 1526, 1538–1539, Table 97-10",
     "images": [],
     "topic": 26,
@@ -164485,13 +164485,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Plan surgery for the raised calcium.** Her calcium is less than 1 mg/dL above the limit, her T-score is above −2.5 and her clearance is above 60."
+          "body": ". Plan surgery for the raised calcium.** Her calcium of 10.9 mg/dL minus the 10.2 mg/dL upper limit is 0.7 mg/dL above normal (below 1 mg/dL), and her T-score of −1.8 is above −2.5. Her creatinine clearance of 72 mL/min is also above the 60 mL/min surgical cutoff."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Asymptomatic primary hyperparathyroidism is managed with euvolemia, avoidance of thiazides and immobilization, and adequate calcium and vitamin D, and her calcium is less than 1 mg/dL above normal.**\n"
+        "text": "**Asymptomatic primary hyperparathyroidism is managed with euvolemia, avoidance of thiazides and immobilization, and adequate calcium and vitamin D, and her calcium is less than 1 mg/dL above normal.** A calcium more than 1 mg/dL above the upper limit of normal or a T-score below −2.5 warrants surgery.\n"
       },
       {
         "options": [
@@ -164535,7 +164535,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In opioid-induced hyperalgesia the opioid itself heightens pain sensitivity, so pain climbs with each increase and spreads; the opioid is reduced gradually and nonopioid analgesics are added.**\n\n**A. Raise the oxycodone to 60 mg twice daily for two weeks.** Each earlier increase was followed by worse pain although the cancer has not progressed. More oxycodone would add to the sensitization.\n**B. Keep the oxycodone and add pregabalin 75 mg twice daily.** Pregabalin leaves in place the oxycodone that drives the pain. It also adds sedation to an opioid in a woman with reduced kidney function.\n**C. Taper the oxycodone and add acetaminophen every 6 hours.** Pain that rises with the dose, touch pain far from the hip and stable metastases point to the opioid as the cause. Gradual reduction with a nonopioid analgesic treats it.\n**D. Stop the oxycodone today and add ibuprofen every 8 hours.** Stopping abruptly after weeks of regular oxycodone can cause serious withdrawal symptoms, so the reduction is gradual. Ibuprofen also threatens kidneys that already clear 38 mL/min.\n\nTrap: A raise to 60 mg twice daily is tempting because tolerance also weakens relief, but in tolerance a higher dose does not bring more pain, whereas hers climbed after each increase.\n\nReference · Hazzard 8e, ch. 68, pp. 1061–1063, 1065, Tables 68-7 and 68-8; OxyContin (oxycodone extended-release), prescribing information, 2026, section 2.9.",
+    "explanation": "**In opioid-induced hyperalgesia the opioid itself heightens pain sensitivity, so pain climbs with each increase and spreads; the opioid is reduced gradually and nonopioid analgesics are added.**\n\n**A. Raise the oxycodone to 60 mg twice daily for two weeks.** Raising oxycodone from 10 to 20 and 40 mg twice daily pushed her pain from 4 to 7 and 9 of 10 without cancer progression. Giving 60 mg twice daily would worsen sensitization.\n**B. Keep the oxycodone and add pregabalin 75 mg twice daily.** Pregabalin leaves in place the oxycodone that drives the pain. It also adds sedation to an opioid in a woman with reduced kidney function.\n**C. Taper the oxycodone and add acetaminophen every 6 hours.** Pain climbing from 4 to 7 to 9 of 10 as oxycodone rose from 10 to 20 to 40 mg twice daily, with touch pain beyond the hip and stable metastases, points to opioid-induced hyperalgesia. Gradual reduction with a nonopioid analgesic treats it.\n**D. Stop the oxycodone today and add ibuprofen every 8 hours.** Stopping abruptly after weeks of regular oxycodone can cause serious withdrawal symptoms, so the reduction is gradual. Ibuprofen also threatens kidneys that already clear 38 mL/min.\n\nTrap: A raise to 60 mg twice daily is tempting because tolerance also weakens relief, but in tolerance a higher dose does not bring more pain, whereas hers climbed after each increase.\n\nReference · Hazzard 8e, ch. 68, pp. 1061–1063, 1065, Tables 68-7 and 68-8; OxyContin (oxycodone extended-release), prescribing information, 2026, section 2.9.",
     "ref": "Hazzard 8e, ch. 68, pp. 1061–1063, 1065, Tables 68-7 and 68-8; OxyContin (oxycodone extended-release), prescribing information, 2026, section 2.9",
     "images": [],
     "topic": 14,
@@ -164556,7 +164556,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Raise the oxycodone to 60 mg twice daily for two weeks.** Each earlier increase was followed by worse pain although the cancer has not progressed. More oxycodone would add to the sensitization."
+          "body": ". Raise the oxycodone to 60 mg twice daily for two weeks.** Raising oxycodone from 10 to 20 and 40 mg twice daily pushed her pain from 4 to 7 and 9 of 10 without cancer progression. Giving 60 mg twice daily would worsen sensitization."
         }
       ],
       [
@@ -164570,7 +164570,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Taper the oxycodone and add acetaminophen every 6 hours.** Pain that rises with the dose, touch pain far from the hip and stable metastases point to the opioid as the cause. Gradual reduction with a nonopioid analgesic treats it."
+          "body": ". Taper the oxycodone and add acetaminophen every 6 hours.** Pain climbing from 4 to 7 to 9 of 10 as oxycodone rose from 10 to 20 to 40 mg twice daily, with touch pain beyond the hip and stable metastases, points to opioid-induced hyperalgesia. Gradual reduction with a nonopioid analgesic treats it."
         }
       ],
       [
@@ -171541,7 +171541,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Full initial antibiotic dosing is critical in older adults, especially for concentration-dependent drugs such as fluoroquinolones, with later doses adjusted for kidney or liver function.**\n\n**A. Start low and titrate up as she tolerates each dose.** Start low, go slow is not appropriate for antibiotics, because early therapeutic levels matter.\n**B. Give full first and maintenance doses alike.** Maintenance doses are still adjusted for her reduced kidney function, unlike the first dose.\n**C. Give a full first dose, adjusting later doses.** A full first dose reaches therapeutic levels quickly, whereas later doses follow her clearance.\n**D. Avoid a loading dose because of her age.** Loading doses are appropriate in serious infection, particularly with concentration-dependent drugs such as fluoroquinolones.\n\nTrap: Starting low is tempting as geriatric habit, but antibiotics need early therapeutic levels.\n\nReference · Hazzard 8e, ch. 104, pp. 1667, 1670.",
+    "explanation": "**Full initial antibiotic dosing is critical in older adults, especially for concentration-dependent drugs such as fluoroquinolones, with later doses adjusted for kidney or liver function.**\n\n**A. Start low and titrate up as she tolerates each dose.** Start low, go slow is not appropriate for antibiotics, because early therapeutic levels matter.\n**B. Give full first and maintenance doses alike.** At her creatinine clearance of 45 mL/min, maintenance doses must still be adjusted for reduced kidney function, unlike the full first dose.\n**C. Give a full first dose, adjusting later doses.** A full first dose reaches therapeutic levels quickly in severe pneumonia, whereas subsequent doses are adjusted for her creatinine clearance of 45 mL/min.\n**D. Avoid a loading dose because of her age.** Loading doses are appropriate in serious infection, particularly with concentration-dependent drugs such as fluoroquinolones.\n\nTrap: Starting low is tempting as geriatric habit, but antibiotics need early therapeutic levels.\n\nReference · Hazzard 8e, ch. 104, pp. 1667, 1670.",
     "ref": "Hazzard 8e, ch. 104, pp. 1667, 1670",
     "images": [],
     "topic": 27,
@@ -171570,14 +171570,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Give full first and maintenance doses alike.** Maintenance doses are still adjusted for her reduced kidney function, unlike the first dose."
+          "body": ". Give full first and maintenance doses alike.** At her creatinine clearance of 45 mL/min, maintenance doses must still be adjusted for reduced kidney function, unlike the full first dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Give a full first dose, adjusting later doses.** A full first dose reaches therapeutic levels quickly, whereas later doses follow her clearance."
+          "body": ". Give a full first dose, adjusting later doses.** A full first dose reaches therapeutic levels quickly in severe pneumonia, whereas subsequent doses are adjusted for her creatinine clearance of 45 mL/min."
         }
       ],
       [
@@ -202132,7 +202132,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score.\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Oral tolerance is one discharge criterion among several; stability also needs a heart rate below 100, a respiratory rate below 24 and a systolic pressure above 90 mm Hg, and usually takes until the third or fourth hospital day.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care.\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Confusion, respiratory rate, hypotension and age already give 4 points, well above the admission threshold of 2, so a missing urea value cannot change the decision.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** The only alternative to conventional hospitalization offered for this scale is a short stay unit for a score of 2; at a score of 4 the scale advises admission with consideration of intensive care.\n\nTrap: Treatment at home tempts because his fever fell and he improved after fluids, but stability has not been reached and his score of 4 places him in the group with mortality above 40%.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
+    "explanation": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score. A respiratory rate of 30 breaths per minute or more adds a point. Systolic pressure below 90 or diastolic pressure 60 mm Hg or below and age 65 or older each add a point.\n\n**A. במידה ויכול לשתות מספיק ולבלוע אנטיביוטיקה יכול להמשיך בטיפול בביתו.** Oral tolerance is one discharge criterion among several; stability also needs a heart rate below 100, a respiratory rate below 24 and a systolic pressure above 90 mm Hg, and usually takes until the third or fourth hospital day.\n**B. מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** Confusion, respiratory rate 32 (at least 30), blood pressure 80/40 and age 80 already give 4 points. A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care.\n**C. חסר נתון של BUN בקבלה ולכן לא ניתן להעריך אם מתאים לטיפול באשפוז או בבית.** Confusion, respiratory rate, hypotension and age already give 4 points, well above the admission threshold of 2, so a missing urea value cannot change the decision.\n**D. צריך לקבל אנטיביוטיקה IV, אך יכול לקבלה במסגרת אשפוז בית.** The only alternative to conventional hospitalization offered for this scale is a short stay unit for a score of 2; at a score of 4 the scale advises admission with consideration of intensive care.\n\nTrap: Treatment at home tempts because his fever fell and he improved after fluids, but stability has not been reached and his score of 4 places him in the group with mortality above 40%.\n\nReference · Hazzard 8e, Ch. 105, pp. 1686–1687, Table 105-4.",
     "ref": "Hazzard 8e · p. 1686 · Table 105-4",
     "images": [],
     "topic": 27,
@@ -202157,7 +202157,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care."
+          "body": ". מדובר במחלה עם סיכון גבוה לתמותה והטיפול הנכון הוא באשפוז.** Confusion, respiratory rate 32 (at least 30), blood pressure 80/40 and age 80 already give 4 points. A score of 4 to 5 predicts mortality above 40%, for which the scale advises admission and consideration of intensive care."
         }
       ],
       [
@@ -202177,7 +202177,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score.\n"
+        "text": "**Confusion, a respiratory rate of 32, a blood pressure of 80/40 mm Hg and age 80 already score 4 points, so mortality exceeds 40% and he needs admission.** The confusion, urea, respiratory rate, blood pressure and age 65 or older (CURB-65) scale gives one point per item, including blood urea nitrogen (BUN) above 20 mg/dL, so the missing urea can only raise the score. A respiratory rate of 30 breaths per minute or more adds a point. Systolic pressure below 90 or diastolic pressure 60 mm Hg or below and age 65 or older each add a point.\n"
       },
       {
         "options": [
@@ -204175,7 +204175,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Mood recovers early after a hip fracture: recovery from depression peaks by about 4 months, and depressive symptoms may be reported for up to 6 months.**\n\n**A. הפרעות קוגניטיביות צפויות להשתפר תוך 9-10 חודשים.** Cognition reaches its peak by about 4 months, whereas 9 months belongs to balance and gait.\n**B. שיווי משקל צפוי להשתפר תוך 3-4 חודשים.** Balance and gait plateau at about 9 months rather than 3 to 4.\n**C. דיכאון צפוי להשתפר תוך כחצי שנה.** Recovery from depression peaks by about 4 months and symptoms may be reported for up to 6 months, so improvement within about half a year is expected.\n**D. קשיים בתפקודי הגפיים התחתונות צפויים להשתפר תוך כשנה.** Lower extremity activities are among the slowest to recover, at about a year, because they are more complex than balance and gait.\n\nTrap: Balance at 3 to 4 months is tempting as early, but balance and gait plateau at about 9 months.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Mood often improves within six months, with peak recovery around four months. Lower-limb activities may take about a year to recover.\n\nReference · Hazzard 8e, ch. 53, pp. 799–800, Figure 53-5.",
+    "explanation": "**Functional recovery after a hip fracture follows a predictable sequence: psychological and upper-limb gains precede mobility and complex tasks.** Mood and cognition improve first, whereas balance, gait and lower-limb activities recover months later.\n\n**A. הפרעות קוגניטיביות צפויות להשתפר תוך 9-10 חודשים.** Cognition reaches its peak by about 4 months, whereas 9 months belongs to balance and gait.\n**B. שיווי משקל צפוי להשתפר תוך 3-4 חודשים.** Balance and gait plateau at about 9 months rather than 3 to 4.\n**C. דיכאון צפוי להשתפר תוך כחצי שנה.** Recovery from depression peaks by about 4 months and symptoms may be reported for up to 6 months, so improvement within about half a year is expected.\n**D. קשיים בתפקודי הגפיים התחתונות צפויים להשתפר תוך כשנה.** Lower extremity activities are among the slowest to recover, at about a year, because they are more complex than balance and gait.\n\nTrap: Balance at 3 to 4 months is tempting as early, but balance and gait plateau at about 9 months.\n\nKey note: The key accepts ג, ד. The original key already credited multiple answers. Mood often improves within six months, with peak recovery around four months. Lower-limb activities may take about a year to recover.\n\nReference · Hazzard 8e, ch. 53, pp. 799–800, Figure 53-5.",
     "ref": "Hazzard 8e · p. 800 · Figure 53-5",
     "images": [],
     "topic": 36,
@@ -204234,7 +204234,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Mood recovers early after a hip fracture: recovery from depression peaks by about 4 months, and depressive symptoms may be reported for up to 6 months.**\n"
+        "text": "**Functional recovery after a hip fracture follows a predictable sequence: psychological and upper-limb gains precede mobility and complex tasks.** Mood and cognition improve first, whereas balance, gait and lower-limb activities recover months later.\n"
       },
       {
         "options": [
@@ -211512,7 +211512,7 @@
       3
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold and cause hoarseness from deposition in the throat. Upper gastrointestinal bleeding is not one of their effects, and falls are at most an indirect result of bone loss and cataract.**\n\n**A. עליה בשכיחות דלקות ריאה.** Inhaled steroids raise pneumonia risk 1.2- to 1.6-fold, most with high doses, older age, frailty and a low eosinophil count.\n**B. צרידות.** Between 60% and 90% of the dose settles in the oropharynx, where it causes hoarseness and candidiasis.\n**C. דימום מערכת עיכול עליונה.** Most of the swallowed dose is inactivated by first-pass metabolism, and the harms that matter are in the throat, lungs, bone, eyes and skin.\n**D. נפילות.** Inhaled steroids do not cause falls directly. Bone loss and cataract can raise the risk of injurious falls, so the link is an indirect one.\n\nTrap: Pneumonia is tempting as too serious an effect for an inhaler, but inhaled steroids raise its risk, whereas they do not cause upper gastrointestinal bleeding.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Pneumonia and hoarseness are recognized adverse effects. Falls are a possible indirect consequence of cataracts and bone loss. Upper gastrointestinal bleeding is not a typical direct effect of inhaled treatment.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254.",
+    "explanation": "**Inhaled corticosteroids affect the lungs, throat, eyes, bone and skin rather than directly causing upper gastrointestinal bleeding or falls.** Pneumonia and oropharyngeal hoarseness are recognized direct effects, whereas fall risk rises only indirectly via bone loss and cataracts.\n\n**A. עליה בשכיחות דלקות ריאה.** Inhaled steroids raise pneumonia risk 1.2- to 1.6-fold, most with high doses, older age, frailty and a low eosinophil count.\n**B. צרידות.** Between 60% and 90% of the dose settles in the oropharynx, where it causes hoarseness and candidiasis.\n**C. דימום מערכת עיכול עליונה.** Most of the swallowed dose is inactivated by first-pass metabolism, and the harms that matter are in the throat, lungs, bone, eyes and skin.\n**D. נפילות.** Inhaled steroids do not cause falls directly. Bone loss and cataract can raise the risk of injurious falls, so the link is an indirect one.\n\nTrap: Pneumonia is tempting as too serious an effect for an inhaler, but inhaled steroids raise its risk, whereas they do not cause upper gastrointestinal bleeding.\n\nKey note: The key accepts ג, ד. An answer was added on appeal. Pneumonia and hoarseness are recognized adverse effects. Falls are a possible indirect consequence of cataracts and bone loss. Upper gastrointestinal bleeding is not a typical direct effect of inhaled treatment.\n\nReference · Hazzard 8e, ch. 81, pp. 1253–1254.",
     "ref": "Hazzard 8e · p. 1253-1254",
     "images": [],
     "topic": 21,
@@ -211562,7 +211562,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Inhaled corticosteroids raise pneumonia risk 1.2- to 1.6-fold and cause hoarseness from deposition in the throat. Upper gastrointestinal bleeding is not one of their effects, and falls are at most an indirect result of bone loss and cataract.**\n"
+        "text": "**Inhaled corticosteroids affect the lungs, throat, eyes, bone and skin rather than directly causing upper gastrointestinal bleeding or falls.** Pneumonia and oropharyngeal hoarseness are recognized direct effects, whereas fall risk rises only indirectly via bone loss and cataracts.\n"
       },
       {
         "options": [
@@ -213440,7 +213440,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**On the Clinical Frailty Scale, level 7, severe frailty, means complete dependence on others for personal care, from whatever cause. This is the level of a wheelchair-bound patient who depends on others for care.**\n\n**A. ציון 1.** Level 1 is very fit, robust and exercising regularly, which a person confined to a wheelchair is not.\n**B. ציון 3.** Level 3 is for people whose medical problems are well controlled and who manage without help, far from a wheelchair-bound patient who depends on others for care.\n**C. ציון 4.** Level 4 is for people slowed by symptoms who do not depend on others for daily help, whereas a dependent wheelchair-bound patient needs that help every day.\n**D. ציון 7.** Complete dependence on others for personal care, from whatever cause, defines level 7, severe frailty.\n\nTrap: Level 4 tempts because it suggests limited activity, but people at level 4 do not depend on others for daily help.\n\nKey note: The scale grades dependence rather than the wheelchair itself, and its 2020 scoring tips state it is not validated in stable single-system disabilities, so a wheelchair user who is independent in personal care would not score 7.\n\nReference · Hazzard 8e, ch. 42, pp. 621, 623, Table 42-3; Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020.",
+    "explanation": "**On the Clinical Frailty Scale, level 7, severe frailty, means complete dependence on others for personal care, from whatever cause. This is the level of a wheelchair-bound patient who depends on others for care.**\n\n**A. ציון 1.** Level 1 is very fit, robust and exercising regularly, which a person confined to a wheelchair is not.\n**B. ציון 3.** Level 3 is for people whose medical problems are well controlled and who manage without help, far from a wheelchair-bound patient who depends on others for care.\n**C. ציון 4.** Level 4 is for people slowed by symptoms who do not depend on others for daily help, whereas a dependent wheelchair-bound patient needs that help every day.\n**D. ציון 7.** A wheelchair-bound patient who requires full assistance for activities of daily living fits severe frailty at level 7.\n\nTrap: Level 4 tempts because it suggests limited activity, but people at level 4 do not depend on others for daily help.\n\nKey note: The scale grades dependence rather than the wheelchair itself, and its 2020 scoring tips state it is not validated in stable single-system disabilities, so a wheelchair user who is independent in personal care would not score 7.\n\nReference · Hazzard 8e, ch. 42, pp. 621, 623, Table 42-3; Rockwood et al., Clinical Frailty Scale v2.0, Dalhousie University 2020.",
     "ref": "Hazzard 8e · p. 621 · Table 42-3",
     "images": [],
     "topic": 3,
@@ -213489,7 +213489,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". ציון 7.** Complete dependence on others for personal care, from whatever cause, defines level 7, severe frailty."
+          "body": ". ציון 7.** A wheelchair-bound patient who requires full assistance for activities of daily living fits severe frailty at level 7."
         }
       ]
     ],
@@ -214269,7 +214269,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is correct.** Diabetes and cardiovascular disease promote hearing loss and cochlear pathology. Men develop age-related hearing loss earlier than women.\n\n**A. היא לא מושפעת ממחלות רקע כגון סוכרת ומחלות כלי דם.** Diabetes and cardiovascular disease are well-supported risk factors that promote hearing loss and cochlear pathology.\n**B. במעל 50% מהמקרים יש מרכיב תורשתי רלוונטי.** Family studies attribute about 55% of age-related hearing loss in older adults to heritability, although the condition is highly polygenic.\n**C. אין הבדל בין גברים לנשים בשכיחות האבחנה.** Men develop age-related hearing loss earlier than women, from their late 30s to early 40s, and women catch up only in later decades.\n**D. ניתן לבסס את האבחנה על בדיקת סקירה במרפאה גריאטרית.** A clinic can screen at the bedside with simple tests such as the whispered voice and the finger rub. Some degree of age-related hearing loss can also be inferred from age, symptoms of hearing loss and the absence of findings that suggest another cause.\n\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Heritability of about 55 percent describes variation across a population. A bedside screen can suggest hearing loss, but formal audiometry confirms and grades it.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507.",
+    "explanation": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is supported.** Comorbid vascular and metabolic conditions alongside male sex also influence onset.\n\n**A. היא לא מושפעת ממחלות רקע כגון סוכרת ומחלות כלי דם.** Diabetes and cardiovascular disease are well-supported risk factors that promote hearing loss and cochlear pathology.\n**B. במעל 50% מהמקרים יש מרכיב תורשתי רלוונטי.** Family studies attribute about 55% of age-related hearing loss in older adults to heritability, although the condition is highly polygenic.\n**C. אין הבדל בין גברים לנשים בשכיחות האבחנה.** Men develop age-related hearing loss earlier than women, from their late 30s to early 40s, and women catch up only in later decades.\n**D. ניתן לבסס את האבחנה על בדיקת סקירה במרפאה גריאטרית.** A clinic can screen at the bedside with simple tests such as the whispered voice and the finger rub. Some degree of age-related hearing loss can also be inferred from age, symptoms of hearing loss and the absence of findings that suggest another cause.\n\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Polygenic heritability contributes alongside vascular comorbidities, and bedside screening suggests impairment while pure tone audiometry formally confirms auditory thresholds.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507.",
     "ref": "Hazzard 8e",
     "images": [],
     "topic": 37,
@@ -214325,7 +214325,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is correct.** Diabetes and cardiovascular disease promote hearing loss and cochlear pathology. Men develop age-related hearing loss earlier than women.\n"
+        "text": "**About 55% of age-related hearing loss in older adults is attributable to heritability, so a relevant hereditary component in over half of cases is supported.** Comorbid vascular and metabolic conditions alongside male sex also influence onset.\n"
       },
       {
         "options": [
@@ -214348,7 +214348,7 @@
         ]
       },
       {
-        "text": "\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Heritability of about 55 percent describes variation across a population. A bedside screen can suggest hearing loss, but formal audiometry confirms and grades it.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507."
+        "text": "\nTrap: No difference between men and women tempts because women catch up in later decades, but men develop age-related hearing loss earlier.\n\nKey note: The key accepts ב, ד. The original key already credited multiple answers. Polygenic heritability contributes alongside vascular comorbidities, and bedside screening suggests impairment while pure tone audiometry formally confirms auditory thresholds.\n\nReference · Hazzard 8e, pp. 489–491, 493; Lin, Age-Related Hearing Loss, N Engl J Med 2024, p. 1507."
       }
     ],
     "sourceOptionOrder": true
@@ -220073,7 +220073,7 @@
       3
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Serotonin syndrome, with myoclonus, agitation and hyperpyrexia, is a recognized risk of SSRIs such as citalopram when serotonergic drugs are combined, and that answer was also accepted.\n\n**A. דליריום משני לטיפול ב- Paroxetine.** Paroxetine's anticholinergic effects may increase the risk of delirium, which is why it is avoided in older adults while other SSRIs are not.\n**B. הארכת QT ו- Torsades de Pointes משנית ל- Venlafaxine.** Venlafaxine's listed effects are dose-dependent hypertension and withdrawal symptoms, not QT prolongation and torsades.\n**C. Orthostatic Hypotension משני לטיפול ב- Bupropion.** Postural hypotension is listed for trazodone, while bupropion's effects are jitteriness, tachycardia and seizures in at-risk patients.\n**D. Serotonin Syndrome משני לטיפול ב- Citalopram.** Citalopram can cause serotonin syndrome, mainly when combined with other serotonergic drugs, so this choice was accepted as well.\n\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine can precipitate delirium through its anticholinergic effects. Citalopram can cause serotonin syndrome, especially when combined with another serotonergic drug.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1.",
+    "explanation": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Combined serotonergic therapy with SSRIs such as citalopram can also trigger serotonin syndrome.\n\n**A. דליריום משני לטיפול ב- Paroxetine.** Paroxetine's anticholinergic effects may increase the risk of delirium, which is why it is avoided in older adults while other SSRIs are not.\n**B. הארכת QT ו- Torsades de Pointes משנית ל- Venlafaxine.** Venlafaxine's listed effects are dose-dependent hypertension and withdrawal symptoms, not QT prolongation and torsades.\n**C. Orthostatic Hypotension משני לטיפול ב- Bupropion.** Postural hypotension is listed for trazodone, while bupropion's effects are jitteriness, tachycardia and seizures in at-risk patients.\n**D. Serotonin Syndrome משני לטיפול ב- Citalopram.** Hyperstimulation of brainstem serotonin receptors by selective serotonin reuptake inhibitors such as citalopram can cause myoclonus, agitation and hyperpyrexia, especially with concurrent serotonergic agents.\n\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine carries anticholinergic delirium risk, whereas citalopram can precipitate serotonin syndrome when paired with another serotonergic agent.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1.",
     "ref": "Beers Criteria; Hazzard 8e · p. 929 · Table 60-9",
     "images": [],
     "topic": 7,
@@ -220124,13 +220124,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Serotonin Syndrome משני לטיפול ב- Citalopram.** Citalopram can cause serotonin syndrome, mainly when combined with other serotonergic drugs, so this choice was accepted as well."
+          "body": ". Serotonin Syndrome משני לטיפול ב- Citalopram.** Hyperstimulation of brainstem serotonin receptors by selective serotonin reuptake inhibitors such as citalopram can cause myoclonus, agitation and hyperpyrexia, especially with concurrent serotonergic agents."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Serotonin syndrome, with myoclonus, agitation and hyperpyrexia, is a recognized risk of SSRIs such as citalopram when serotonergic drugs are combined, and that answer was also accepted.\n"
+        "text": "**Paroxetine, unlike other selective serotonin reuptake inhibitors (SSRIs), has anticholinergic effects that may increase the risk of delirium, so it is avoided in older adults.** Combined serotonergic therapy with SSRIs such as citalopram can also trigger serotonin syndrome.\n"
       },
       {
         "options": [
@@ -220153,7 +220153,7 @@
         ]
       },
       {
-        "text": "\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine can precipitate delirium through its anticholinergic effects. Citalopram can cause serotonin syndrome, especially when combined with another serotonergic drug.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1."
+        "text": "\nTrap: Venlafaxine with torsades de pointes tempts because QT prolongation is a familiar antidepressant warning, but venlafaxine's listed risks are dose-dependent hypertension and withdrawal symptoms.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Paroxetine carries anticholinergic delirium risk, whereas citalopram can precipitate serotonin syndrome when paired with another serotonergic agent.\n\nReference · Hazzard 8e, pp. 929–930, Table 60-9. Harrison 22e, pp. 3659–3660, 3666–3667, Table 463-1."
       }
     ]
   },
@@ -223104,7 +223104,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Estrogen is not recommended for osteoporosis in older women, particularly at least 5 to 10 years after menopause, because better options exist, such as zoledronic acid, which also lowers hip fractures.**\n\n**A. Low-dose estrogen with a progestin.** Low doses reduce bone loss, but at 28 years past menopause estrogen is not recommended, and with progestin its overall risks outweighed the benefits.\n**B. Raloxifene tablets taken once daily.** Raloxifene reduces vertebral fractures but has no proven benefit at the hip, and because of clot and stroke risks it is not usually recommended above age 70.\n**C. Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug.\n**D. Yearly infusion of zoledronic acid.** Yearly zoledronic acid reduced hip fractures by 41% over 3 years, and her normal kidney function allows a bisphosphonate.\n\nTrap: Low-dose estrogen is tempting because it reduces bone loss and she asks for it, but it is not recommended this long after menopause.\n\nReference · Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303.",
+    "explanation": "**Estrogen is not recommended for osteoporosis in older women, particularly at least 5 to 10 years after menopause, because better options exist, such as zoledronic acid, which also lowers hip fractures.**\n\n**A. Low-dose estrogen with a progestin.** Low doses reduce bone loss, but at 28 years past menopause estrogen is not recommended, and with progestin its overall risks outweighed the benefits.\n**B. Raloxifene tablets taken once daily.** Raloxifene reduces vertebral fractures but has no proven benefit at the hip, and because of clot and stroke risks it is not usually recommended above age 70.\n**C. Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug. Drug therapy for osteoporosis is established for a bone mineral density T-score of −2.5 or below, such as with zoledronic acid.\n**D. Yearly infusion of zoledronic acid.** Yearly zoledronic acid reduced hip fractures by 41% over 3 years, and her normal kidney function allows a bisphosphonate.\n\nTrap: Low-dose estrogen is tempting because it reduces bone loss and she asks for it, but it is not recommended this long after menopause.\n\nReference · Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303.",
     "ref": "Hazzard 8e, ch. 51, pp. 772–775, Table 51-5; Harrison 22e, p. 3303",
     "images": [],
     "topic": 15,
@@ -223140,7 +223140,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug."
+          "body": ". Daily calcium and vitamin D tablets.** Supplements support treatment, but alone they are not enough for a T-score of −2.9, which needs an osteoporosis drug. Drug therapy for osteoporosis is established for a bone mineral density T-score of −2.5 or below, such as with zoledronic acid."
         }
       ],
       [
@@ -233455,7 +233455,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities.\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Stage 2 is transitional decline with performance in the expected range and full independence, which fits if his score is judged normal for him.\n**C. שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits if his score is judged abnormal.\n**D. שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering.\n\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table.",
+    "explanation": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities. On the Montreal Cognitive Assessment (MoCA), normal cognitive performance is 26 and above, and 18 to 25 marks mild impairment.\n\n**A. שלב 1.** Stage 1 is asymptomatic with biomarker evidence only and no recent decline, whereas he reports 3 years of memory loss.\n**B. שלב 2.** Stage 2 is transitional decline with performance in the expected range and full independence, which fits if his score is judged normal for him.\n**C. שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits because his Montreal Cognitive Assessment (MoCA) score of 23 falls in the 18 to 25 mild impairment band below the 26 normal cutoff.\n**D. שלב 4.** Stage 4 is dementia with mild impairment of instrumental activities, whereas he still manages medications, driving and volunteering.\n\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ.",
     "ref": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)",
     "images": [],
     "topic": 6,
@@ -233497,7 +233497,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits if his score is judged abnormal."
+          "body": ". שלב 3.** Stage 3 is cognitive impairment with early functional impact and impaired objective tests, which fits because his Montreal Cognitive Assessment (MoCA) score of 23 falls in the 18 to 25 mild impairment band below the 26 normal cutoff."
         }
       ],
       [
@@ -233510,7 +233510,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities.\n"
+        "text": "**The revised staging separates stage 2 from stage 3 by whether objective cognitive tests are in the expected or impaired range, with independence preserved in both.** Stage 4 adds impaired instrumental activities. On the Montreal Cognitive Assessment (MoCA), normal cognitive performance is 26 and above, and 18 to 25 marks mild impairment.\n"
       },
       {
         "options": [
@@ -233533,7 +233533,7 @@
         ]
       },
       {
-        "text": "\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table."
+        "text": "\nTrap: Memory loss with a score of 23 suggests mild dementia, but stage 4 needs impaired instrumental activities, which he does not have.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. Stage 3 fits if the cognitive score is impaired for this patient. Stage 2 requires performance within the expected range. Independence alone does not distinguish the two.\n\nReference · Jack et al., Alzheimers Dement 2024;20, pp. 5143–5169, clinical staging table; MoCA Cognition, MoCA Test FAQ."
       }
     ]
   },
@@ -243596,7 +243596,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival declines after age 65, so colorectal cancer carries a worse outlook in older adults once it is diagnosed.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Tumor-related symptoms are equally common in older and younger adults, although older adults tend to lose more weight from the disease.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer.\n\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
+    "explanation": "**This question was cancelled; older adults with colon cancer have more right-sided (proximal) tumors, obstruction, perforation and perioperative mortality.** At diagnosis, stage distribution, performance status and tumor-related symptoms match younger adults, except for more disease-related weight loss.\n\n**A. בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Credited when the question was cancelled; older adults present at diagnosis with the same probability of localized, regionalized or advanced colon cancer as younger adults.\n**B. התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Credited when the question was cancelled; more acute presentations with obstruction and perforation lead to a higher perioperative mortality rate in older adults.\n**C. התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Credited when the question was cancelled; older adults have the same performance status and tumor-related symptom incidence at presentation, yet tend to have more disease-related weight loss.\n**D. בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Proximal colonic lesions are more common in older adults and carry elevated rates of obstruction and perforation.\n\nTrap: Overlooking right-sided colon cancer when typical distal symptoms are absent is tempting, yet proximal tumors with acute obstruction or perforation occur more often in older adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only right-sided lesions with obstruction or perforation match older adults, whereas stage distribution is unchanged, perioperative mortality rises and weight loss is more common.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442.",
     "ref": "Hazzard 8e · p. 1437",
     "images": [],
     "topic": 26,
@@ -243617,34 +243617,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Relative survival declines after age 65, so colorectal cancer carries a worse outlook in older adults once it is diagnosed."
+          "body": ". בקשישים הסיכוי לאבחון ממאירות בשלב מתקדם וגרורתי גבוהה יותר.** Credited when the question was cancelled; older adults present at diagnosis with the same probability of localized, regionalized or advanced colon cancer as younger adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Better surgical technique and postoperative care have lowered operative mortality particularly in older adults, whose operative survival now approaches that reported for younger adults a decade ago."
+          "body": ". התמותה הפרי-ניתוחית בקשישים דומה לזו שבצעירים.** Credited when the question was cancelled; more acute presentations with obstruction and perforation lead to a higher perioperative mortality rate in older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Tumor-related symptoms are equally common in older and younger adults, although older adults tend to lose more weight from the disease."
+          "body": ". התסמינים הקשורים לממאירות בקשישים ובצעירים זהים כולל ירידה במשקל.** Credited when the question was cancelled; older adults have the same performance status and tumor-related symptom incidence at presentation, yet tend to have more disease-related weight loss."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Right-sided (proximal) tumors and higher rates of obstruction and perforation are more frequent in older adults with colon cancer."
+          "body": ". בקשישים יש יותר גידולים בצד הימני של המעי עם סיכון לפרפורציה.** Proximal colonic lesions are more common in older adults and carry elevated rates of obstruction and perforation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Older adults with colon cancer have more right-sided (proximal) tumors and more obstruction and perforation, so they present acutely more often and have a higher perioperative mortality.** Their stage at diagnosis, performance status and tumor-related symptoms match those of younger adults, apart from more disease-related weight loss.\n"
+        "text": "**This question was cancelled; older adults with colon cancer have more right-sided (proximal) tumors, obstruction, perforation and perioperative mortality.** At diagnosis, stage distribution, performance status and tumor-related symptoms match younger adults, except for more disease-related weight loss.\n"
       },
       {
         "options": [
@@ -243667,7 +243667,7 @@
         ]
       },
       {
-        "text": "\nTrap: Withholding postoperative chemotherapy for colon cancer because of age alone tempts, but older adults derive the same clinical benefit from it as younger adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. The finding that best fits older adults is a higher frequency of right-sided colon cancer with obstruction or perforation. Perioperative mortality also rises. The book reports the same stage distribution at diagnosis in older and younger adults, so it does not support a higher chance of metastatic disease.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
+        "text": "\nTrap: Overlooking right-sided colon cancer when typical distal symptoms are absent is tempting, yet proximal tumors with acute obstruction or perforation occur more often in older adults.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Only right-sided lesions with obstruction or perforation match older adults, whereas stage distribution is unchanged, perioperative mortality rises and weight loss is more common.\n\nReference · Hazzard 8e, pp. 1437, 1441–1442."
       }
     ]
   },
@@ -267313,7 +267313,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.**\n\n**A. Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line, and 7 days is adequate with a prompt response.\n**B. Intravenous ceftriaxone for 7 days.** Parenteral treatment is for infection extending beyond the bladder, and he has no fever, rigors, nausea or flank pain.\n**C. Oral ciprofloxacin for 4 weeks.** Longer treatment is for prostatitis, suspected with fever or with pelvic or perineal pain, and he has neither.\n**D. Oral amoxicillin–clavulanate for 14 days.** Courses of 10 to 14 days with this drug are for complicated infection, and in simple cystitis it is second-line because of resistance.\n\nTrap: Four weeks of ciprofloxacin is tempting because prostatitis is feared in any man, but he has no fever or perineal pain.\n\nReference · Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7.",
+    "explanation": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.** Nitrofurantoin remains a good option for acute simple cystitis in older adults when creatinine clearance is at least 30 mL/min.\n\n**A. Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line for 7 days and is appropriate at his creatinine clearance of 68 mL/min, well above the 30 mL/min cutoff.\n**B. Intravenous ceftriaxone for 7 days.** Parenteral treatment is for infection extending beyond the bladder, and he has no fever, rigors, nausea or flank pain.\n**C. Oral ciprofloxacin for 4 weeks.** Longer treatment is for prostatitis, suspected with fever or with pelvic or perineal pain, and he has neither.\n**D. Oral amoxicillin–clavulanate for 14 days.** Courses of 10 to 14 days with this drug are for complicated infection, and in simple cystitis it is second-line because of resistance.\n\nTrap: Four weeks of ciprofloxacin is tempting because prostatitis is feared in any man, but he has no fever or perineal pain.\n\nReference · Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7.",
     "ref": "Hazzard 8e, ch. 106, pp. 1700–1701, 1708–1711, Tables 106-1, 106-6 and 106-7",
     "images": [],
     "topic": 27,
@@ -267328,7 +267328,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line, and 7 days is adequate with a prompt response."
+          "body": ". Oral nitrofurantoin for 7 days.** Dysuria, frequency and urgency without fever, flank pain or perineal pain are confined to the bladder. Nitrofurantoin is first-line for 7 days and is appropriate at his creatinine clearance of 68 mL/min, well above the 30 mL/min cutoff."
         }
       ],
       [
@@ -267355,7 +267355,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.**\n"
+        "text": "**Male sex does not make a urinary infection complicated. Symptoms confined to the bladder are acute simple cystitis, treated in men with the same first-line drugs as in women.** Nitrofurantoin remains a good option for acute simple cystitis in older adults when creatinine clearance is at least 30 mL/min.\n"
       },
       {
         "options": [
@@ -279823,7 +279823,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Vitamin B12 deficiency causes ineffective red cell production: precursors die in the marrow, so the reticulocyte index stays low and lactate dehydrogenase rises.** The blood film shows oval macrocytes and neutrophils with more than five nuclear lobes.\n\n**A. Reticulocyte index = 1.1.** An index of 1.1 is low for a hemoglobin of 8.1 g/dL. It shows that the marrow is failing to produce red cells, rather than that they are being lost or destroyed in the circulation.\n**B. MCV=90.** The mean cell volume is usually above 100 fL in vitamin B12 deficiency. A value of 90 would need a second cause that makes cells small, such as iron deficiency or thalassemia trait.\n**C. LDH מוגבר.** Nucleated red cells that die in the marrow release lactate dehydrogenase and raise unconjugated bilirubin, while haptoglobin falls.\n**D. תאי מטרה במשטח דם.** Target cells are typical of thalassemia and cholestatic liver disease, and can be seen in iron deficiency. The film in vitamin B12 deficiency shows oval macrocytes instead.\n\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. In vitamin B12 deficiency, precursors die in the marrow. This raises lactate dehydrogenase while the reticulocyte response remains inappropriately low for the severity of anemia.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785.",
+    "explanation": "**Vitamin B12 deficiency causes ineffective red cell production: precursors die in the marrow, so the reticulocyte index stays low and lactate dehydrogenase rises.** The blood film shows oval macrocytes and neutrophils with more than five nuclear lobes.\n\n**A. Reticulocyte index = 1.1.** An index of 1.1 is low for a hemoglobin of 8.1 g/dL. It shows that the marrow is failing to produce red cells, rather than that they are being lost or destroyed in the circulation.\n**B. MCV=90.** The mean cell volume is usually above 100 fL in vitamin B12 deficiency. A value of 90 would need a second cause that makes cells small, such as iron deficiency or thalassemia trait.\n**C. LDH מוגבר.** Nucleated red cells that die in the marrow release lactate dehydrogenase and raise unconjugated bilirubin, while haptoglobin falls.\n**D. תאי מטרה במשטח דם.** Target cells are typical of thalassemia and cholestatic liver disease, and can be seen in iron deficiency. The film in vitamin B12 deficiency shows oval macrocytes instead.\n\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Ineffective erythropoiesis from selective apoptosis raises lactate dehydrogenase while blunting the reticulocyte response.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785.",
     "optionRationales": [
       [
         {
@@ -279879,7 +279879,7 @@
         ]
       },
       {
-        "text": "\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. In vitamin B12 deficiency, precursors die in the marrow. This raises lactate dehydrogenase while the reticulocyte response remains inappropriately low for the severity of anemia.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785."
+        "text": "\nTrap: A normal mean cell volume of 90 is tempting because iron deficiency can mask macrocytosis in old age, but the expected finding in vitamin B12 deficiency itself is a value above 100.\n\nKey note: The key accepts א, ג. An answer was added on appeal. Ineffective erythropoiesis from selective apoptosis raises lactate dehydrogenase while blunting the reticulocyte response.\n\nReference · Harrison 22e, Ch. 65, p. 437; Harrison 22e, Ch. 66, pp. 447, 449; Harrison 22e, Ch. 104, pp. 784–785."
       }
     ]
   },
@@ -291429,7 +291429,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Aminoglycosides such as amikacin cause tubular necrosis. Vancomycin may also cause tubular injury, particularly when levels are high and it is used with other nephrotoxic antibiotics.** Ibuprofen and fluid loss add to the injury in kidneys with narrowed arteries. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others. All should be stopped or corrected.\n\n**A. VANCOMYCIN.** Vancomycin in the blood can injure the tubules, mainly at high levels and together with another nephrotoxic antibiotic such as amikacin.\n**B. AMIKACIN.** Aminoglycosides build up in the renal cortex and cause tubular necrosis. Injury usually appears after 5 to 7 days, but older age and low perfusion raise the risk.\n**C. IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and reduced volume, filtration falls.\n**D. דהידרציה.** A week of colitis with diarrhea can leave him short of volume, and low volume is one of the most common causes of prerenal injury. It also makes the drugs more toxic.\n\nTrap: Blaming a single drug is the error: older age and prerenal azotemia raise the risk of injury from nephrotoxic drugs, so every insult must be looked for and corrected.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection.",
+    "explanation": "**This question was cancelled; ibuprofen blocks renal prostaglandins in bilateral renal artery stenosis, impairing afferent arteriolar dilation and lowering filtration.** Oral vancomycin is minimally absorbed, whereas volume loss and nephrotoxic antibiotics further worsen kidney injury. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others.\n\n**A. VANCOMYCIN.** Credited when the question was cancelled; oral vancomycin is not absorbed systemically and is reserved for Clostridioides difficile infection. Systemic vancomycin may injure tubules, particularly when trough levels are high and when combined with other nephrotoxic antibiotics.\n**B. AMIKACIN.** Credited when the question was cancelled; aminoglycosides accumulate in the renal cortex and typically cause tubular necrosis after 5 to 7 days of therapy. Older age and prerenal azotemia still increase nephrotoxin susceptibility.\n**C. IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and lower perfusion pressure, filtration falls.\n**D. דהידרציה.** Credited when the question was cancelled; prior diarrhea can cause volume depletion and prerenal azotemia, although his diarrhea has resolved and he receives fluids.\n\nTrap: Blaming amikacin or oral vancomycin alone is tempting because both carry nephrotoxic warnings, yet ibuprofen impairs renal autoregulation directly when both renal arteries are narrowed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection.",
     "labTable": {
       "header": [
         "מדד ויחידות",
@@ -291459,34 +291459,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". VANCOMYCIN.** Vancomycin in the blood can injure the tubules, mainly at high levels and together with another nephrotoxic antibiotic such as amikacin."
+          "body": ". VANCOMYCIN.** Credited when the question was cancelled; oral vancomycin is not absorbed systemically and is reserved for Clostridioides difficile infection. Systemic vancomycin may injure tubules, particularly when trough levels are high and when combined with other nephrotoxic antibiotics."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". AMIKACIN.** Aminoglycosides build up in the renal cortex and cause tubular necrosis. Injury usually appears after 5 to 7 days, but older age and low perfusion raise the risk."
+          "body": ". AMIKACIN.** Credited when the question was cancelled; aminoglycosides accumulate in the renal cortex and typically cause tubular necrosis after 5 to 7 days of therapy. Older age and prerenal azotemia still increase nephrotoxin susceptibility."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and reduced volume, filtration falls."
+          "body": ". IBUPROFEN.** Ibuprofen blocks renal prostaglandins, so the afferent arteriole cannot dilate. With narrowed renal arteries and lower perfusion pressure, filtration falls."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". דהידרציה.** A week of colitis with diarrhea can leave him short of volume, and low volume is one of the most common causes of prerenal injury. It also makes the drugs more toxic."
+          "body": ". דהידרציה.** Credited when the question was cancelled; prior diarrhea can cause volume depletion and prerenal azotemia, although his diarrhea has resolved and he receives fluids."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aminoglycosides such as amikacin cause tubular necrosis. Vancomycin may also cause tubular injury, particularly when levels are high and it is used with other nephrotoxic antibiotics.** Ibuprofen and fluid loss add to the injury in kidneys with narrowed arteries. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others. All should be stopped or corrected.\n"
+        "text": "**This question was cancelled; ibuprofen blocks renal prostaglandins in bilateral renal artery stenosis, impairing afferent arteriolar dilation and lowering filtration.** Oral vancomycin is minimally absorbed, whereas volume loss and nephrotoxic antibiotics further worsen kidney injury. Together these insults can raise creatinine from 0.7 to 1.5 mg/dL, and each is more harmful when combined with the others.\n"
       },
       {
         "options": [
@@ -291509,7 +291509,7 @@
         ]
       },
       {
-        "text": "\nTrap: Blaming a single drug is the error: older age and prerenal azotemia raise the risk of injury from nephrotoxic drugs, so every insult must be looked for and corrected.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection."
+        "text": "\nTrap: Blaming amikacin or oral vancomycin alone is tempting because both carry nephrotoxic warnings, yet ibuprofen impairs renal autoregulation directly when both renal arteries are narrowed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Ibuprofen can reduce filtration when both renal arteries are narrowed. Oral vancomycin usually has little systemic absorption. Amikacin injury typically appears after five to seven days, later than this two-day exposure.\n\nReference · Harrison 22e, Ch. 321, pp. 2373–2374, 2377; Harrison 22e, Ch. 149, p. 1176; Infectious Diseases Society of America and Society for Healthcare Epidemiology of America 2017 guideline on Clostridium difficile infection, treatment of fulminant infection."
       }
     ]
   },
@@ -294356,7 +294356,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**All four choices were credited; by the strict Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and aspirin use before the event earn a point.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Diabetes is one of the coronary risk factors that the score counts. That marker earns its point once at least three such factors are present.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** ST deviation on the presenting electrocardiogram is a marker, and ST depression is one form of such deviation. The scoring threshold is 0.5 mm.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
+    "explanation": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
@@ -294364,7 +294364,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". רקע של סוכרת ללא גורמי סיכון אחרים.** Diabetes is one of the coronary risk factors that the score counts. That marker earns its point once at least three such factors are present."
+          "body": ". רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors."
         }
       ],
       [
@@ -294385,13 +294385,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** ST deviation on the presenting electrocardiogram is a marker, and ST depression is one form of such deviation. The scoring threshold is 0.5 mm."
+          "body": ". צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**All four choices were credited; by the strict Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and aspirin use before the event earn a point.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n"
+        "text": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n"
       },
       {
         "options": [
@@ -295028,7 +295028,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In myelodysplastic syndrome drugs mainly improve blood counts: decitabine does so in 30 to 50% of patients, for close to a year.** Lenalidomide and immunosuppression help selected groups of patients.\n\n**A. Decitabine משפר ספירות דם אך לא הוכח שמשפר פרוגנוזה.** Decitabine produces blood count responses in 30 to 50% of patients. A survival gain over supportive care is described for the related drug azacitidine, not for decitabine.\n**B. טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** The anti-CD52 antibody alemtuzumab is an effective immunosuppressive option that can bring lasting independence from transfusion and longer survival.\n**C. טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Decitabine improves blood counts, and lenalidomide reverses anemia and can normalize the karyotype in patients with the 5q deletion.\n**D. Lenalidomide גורם לקרישיות יתר.** Lenalidomide increases the risk of deep vein thrombosis and pulmonary embolism. It also suppresses the marrow, so blood counts must be monitored.\n\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine can improve blood counts. Alemtuzumab responses are strongest in selected patients under 60, and lenalidomide carries a thrombosis risk. Stem cell transplantation offers a chance of cure. The proposed drug combination has no established cure rate.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818.",
+    "explanation": "**This question was cancelled; in myelodysplastic syndrome decitabine improves blood counts in 30 to 50% of patients.** Lenalidomide and immunosuppression help selected groups of patients.\n\n**A. Decitabine משפר ספירות דם אך לא הוכח שמשפר פרוגנוזה.** Decitabine produces blood count responses in 30 to 50% of patients. A survival gain over supportive care is described for the related drug azacitidine, not for decitabine.\n**B. טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** Credited when the question was cancelled; alemtuzumab is especially effective in younger patients below 60 years old with more favorable prognostic scores, rather than older adults.\n**C. טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Credited when the question was cancelled; only hematopoietic stem cell transplantation offers cure of myelodysplastic syndrome, and drug combinations of decitabine with lenalidomide have no established cure rate.\n**D. Lenalidomide גורם לקרישיות יתר.** Lenalidomide increases the risk of deep vein thrombosis and pulmonary embolism. It also suppresses the marrow, so blood counts must be monitored.\n\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine and lenalidomide have genuine hematologic and thrombotic effects, whereas neither alemtuzumab superiority in older adults nor a drug-combination cure rate is supported.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
@@ -295043,14 +295043,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** The anti-CD52 antibody alemtuzumab is an effective immunosuppressive option that can bring lasting independence from transfusion and longer survival."
+          "body": ". טיפול אימונוסופרסיבי ב- anti-CD52 monoclonal antibody alemtuzumab מוכח כיעיל יותר באוכלוסייה קשישה.** Credited when the question was cancelled; alemtuzumab is especially effective in younger patients below 60 years old with more favorable prognostic scores, rather than older adults."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Decitabine improves blood counts, and lenalidomide reverses anemia and can normalize the karyotype in patients with the 5q deletion."
+          "body": ". טיפול משולב ב-Decitabine ו-Lenalidomide יכול להביא להחלמה ב- 10% מהחולים.** Credited when the question was cancelled; only hematopoietic stem cell transplantation offers cure of myelodysplastic syndrome, and drug combinations of decitabine with lenalidomide have no established cure rate."
         }
       ],
       [
@@ -295063,7 +295063,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In myelodysplastic syndrome drugs mainly improve blood counts: decitabine does so in 30 to 50% of patients, for close to a year.** Lenalidomide and immunosuppression help selected groups of patients.\n"
+        "text": "**This question was cancelled; in myelodysplastic syndrome decitabine improves blood counts in 30 to 50% of patients.** Lenalidomide and immunosuppression help selected groups of patients.\n"
       },
       {
         "options": [
@@ -295086,7 +295086,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine can improve blood counts. Alemtuzumab responses are strongest in selected patients under 60, and lenalidomide carries a thrombosis risk. Stem cell transplantation offers a chance of cure. The proposed drug combination has no established cure rate.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818."
+        "text": "\nTrap: Rejecting the thrombosis statement is tempting because lenalidomide lowers platelets, but the drug still raises the risk of venous clots.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Decitabine and lenalidomide have genuine hematologic and thrombotic effects, whereas neither alemtuzumab superiority in older adults nor a drug-combination cure rate is supported.\n\nReference · Harrison 22e, Ch. 107, pp. 817–818."
       }
     ]
   },
@@ -297823,7 +297823,7 @@
       2
     ],
     "t": "Harrison 22e",
-    "explanation": "**In suspected bacterial meningitis, take blood cultures and give dexamethasone and antibiotics at once; imaging and lumbar puncture must not delay them.** His depressed consciousness is the reason to image before the puncture. Antibiotics given a few hours earlier do not significantly change the cell count or glucose, and the organism can usually still be identified.\n\n**A. Head CT, then lumbar puncture, then dexamethasone and antibiotics once spinal fluid has been obtained.** This sequence holds back treatment until after imaging and lumbar puncture. When the puncture is delayed for imaging, antibiotics are started right after the blood cultures.\n**B. Immediate lumbar puncture, then dexamethasone and antibiotics, keeping CT for unrevealing spinal fluid.** Puncture without prior imaging is considered safe only with normal consciousness and no papilledema, focal deficit, recent head trauma or immune compromise. He is stuporous.\n**C. Blood cultures, then dexamethasone and empirical antibiotics, then head CT before lumbar puncture.** Cultures are drawn first, and dexamethasone goes in before or with the first antibiotic dose. Brain imaging then comes before the lumbar puncture.\n**D. Blood cultures and empirical antibiotics now, adding dexamethasone if a spinal fluid stain shows pneumococci.** Dexamethasone should ideally start 20 minutes before the first antibiotic dose, and no later than together with it. Waiting for a stain result misses that window.\n\nTrap: Holding dexamethasone and antibiotics until spinal fluid has been obtained is tempting because it protects the culture result, but it delays antibiotics in a rapidly fatal disease, and blood cultures already secure a sample.\n\nReference · Harrison 22e, Ch. 143, pp. 1120, 1122.",
+    "explanation": "**In suspected bacterial meningitis, take blood cultures and give dexamethasone and antibiotics at once; imaging and lumbar puncture must not delay them.** His depressed consciousness is the reason to image before the puncture. Antibiotics given a few hours earlier do not significantly change the cell count or glucose, and the organism can usually still be identified.\n\n**A. Head CT, then lumbar puncture, then dexamethasone and antibiotics once spinal fluid has been obtained.** This sequence holds back treatment until after imaging and lumbar puncture. When the puncture is delayed for imaging, antibiotics are started right after the blood cultures.\n**B. Immediate lumbar puncture, then dexamethasone and antibiotics, keeping CT for unrevealing spinal fluid.** Puncture without prior imaging is considered safe only with normal consciousness and no papilledema, focal deficit, recent head trauma or immune compromise. His Glasgow Coma Scale score of 9 shows stupor, requiring head imaging first.\n**C. Blood cultures, then dexamethasone and empirical antibiotics, then head CT before lumbar puncture.** Blood cultures are drawn first, and dexamethasone starts ideally 20 minutes before or with the first antibiotic dose. Empirical antibiotics aim to begin within 60 minutes of arrival, with brain imaging before lumbar puncture.\n**D. Blood cultures and empirical antibiotics now, adding dexamethasone if a spinal fluid stain shows pneumococci.** Dexamethasone should ideally start 20 minutes before the first antibiotic dose, and no later than together with it. Waiting for a stain result misses that window.\n\nTrap: Holding dexamethasone and antibiotics until spinal fluid has been obtained is tempting because it protects the culture result, but it delays antibiotics in a rapidly fatal disease, and blood cultures already secure a sample.\n\nReference · Harrison 22e, Ch. 143, pp. 1120, 1122.",
     "ref": "Harrison 22e, Ch. 143, pp. 1120, 1122",
     "images": [],
     "topic": 27,
@@ -297851,14 +297851,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Immediate lumbar puncture, then dexamethasone and antibiotics, keeping CT for unrevealing spinal fluid.** Puncture without prior imaging is considered safe only with normal consciousness and no papilledema, focal deficit, recent head trauma or immune compromise. He is stuporous."
+          "body": ". Immediate lumbar puncture, then dexamethasone and antibiotics, keeping CT for unrevealing spinal fluid.** Puncture without prior imaging is considered safe only with normal consciousness and no papilledema, focal deficit, recent head trauma or immune compromise. His Glasgow Coma Scale score of 9 shows stupor, requiring head imaging first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Blood cultures, then dexamethasone and empirical antibiotics, then head CT before lumbar puncture.** Cultures are drawn first, and dexamethasone goes in before or with the first antibiotic dose. Brain imaging then comes before the lumbar puncture."
+          "body": ". Blood cultures, then dexamethasone and empirical antibiotics, then head CT before lumbar puncture.** Blood cultures are drawn first, and dexamethasone starts ideally 20 minutes before or with the first antibiotic dose. Empirical antibiotics aim to begin within 60 minutes of arrival, with brain imaging before lumbar puncture."
         }
       ],
       [
@@ -303240,7 +303240,7 @@
       0
     ],
     "t": "Harrison 22e",
-    "explanation": "**Pulmonary embolism with right ventricular dysfunction but normal blood pressure is treated first with anticoagulation and close monitoring.** This is submassive, or intermediate-risk, embolism. A failing right ventricle with raised troponin predicts possible deterioration, so she needs observation in a monitored bed.\n\n**A. Heparin anticoagulation with close monitoring.** Heparin prevents further thrombus formation, and monitoring detects a fall in pressure early. Reperfusion is considered if she worsens, fails to improve or develops signs of low cardiac output.\n**B. Systemic alteplase 100 mg over 2 hours, then heparin.** Alteplase 100 mg over 2 hours is approved for massive embolism, which causes hypotension. In normotensive patients with right ventricular dysfunction its use is controversial, and major bleeding is the main danger at 81.\n**C. A retrievable inferior vena cava filter with heparin.** A filter is for active bleeding that precludes anticoagulation or for recurrent thrombosis despite intensive anticoagulation. She has neither.\n**D. Surgical pulmonary embolectomy followed by heparin.** Embolectomy is considered for clinical deterioration, clot in transit or severe or persistent right ventricular strain. She is stable, and no thrombus is seen in the right heart.\n\nTrap: Systemic alteplase is tempting because troponin is raised and the right ventricle is hypokinetic. Her blood pressure and lactate are normal, so the bleeding risk is not justified at the start.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162–2164.",
+    "explanation": "**Pulmonary embolism with right ventricular dysfunction but normal blood pressure is treated first with anticoagulation and close monitoring.** This is submassive, or intermediate-risk, embolism. A failing right ventricle with raised troponin predicts possible deterioration, so she needs observation in a monitored bed.\n\n**A. Heparin anticoagulation with close monitoring.** With a normal blood pressure of 128/74 mmHg and normal lactate despite a right-to-left ventricular ratio of 1.3 and elevated troponin, heparin prevents further thrombus formation while monitoring watches for pressure drops. Reperfusion is reserved for clinical deterioration.\n**B. Systemic alteplase 100 mg over 2 hours, then heparin.** Alteplase 100 mg over 2 hours is approved for massive embolism, which causes hypotension. In normotensive patients with right ventricular dysfunction its use is controversial, and major bleeding is the main danger at 81.\n**C. A retrievable inferior vena cava filter with heparin.** A filter is for active bleeding that precludes anticoagulation or for recurrent thrombosis despite intensive anticoagulation. She has neither.\n**D. Surgical pulmonary embolectomy followed by heparin.** Embolectomy is considered for clinical deterioration, clot in transit or severe or persistent right ventricular strain. She is stable, and no thrombus is seen in the right heart.\n\nTrap: Systemic alteplase is tempting because troponin is raised and the right ventricle is hypokinetic. Her blood pressure and lactate are normal, so the bleeding risk is not justified at the start.\n\nReference · Harrison 22e, Ch. 290, pp. 2158, 2162–2164.",
     "ref": "Harrison 22e, Ch. 290, pp. 2158, 2162–2164",
     "images": [],
     "topic": 58,
@@ -303261,7 +303261,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Heparin anticoagulation with close monitoring.** Heparin prevents further thrombus formation, and monitoring detects a fall in pressure early. Reperfusion is considered if she worsens, fails to improve or develops signs of low cardiac output."
+          "body": ". Heparin anticoagulation with close monitoring.** With a normal blood pressure of 128/74 mmHg and normal lactate despite a right-to-left ventricular ratio of 1.3 and elevated troponin, heparin prevents further thrombus formation while monitoring watches for pressure drops. Reperfusion is reserved for clinical deterioration."
         }
       ],
       [
@@ -340433,7 +340433,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 243, Approach to the Patient with Possible Cardiovascular Disease",
     "ref": "Harrison 22e review question · Harrison ch. 243, Approach to the Patient with Possible Cardiovascular Disease",
-    "explanation": "**A diastolic murmur signals structural heart disease, so echocardiography is the next step even when the patient feels well and the rest of the examination is normal.** Echocardiography is also indicated for continuous murmurs, for systolic murmurs of grade 3 or louder, and for holosystolic or late systolic murmurs.\n\n**A. Cardiac computed tomography.** This test usually needs iodinated contrast and exposes him to radiation. Echocardiography is the usual first test for a suspected valve lesion and needs neither.\n**B. Cardiac magnetic resonance imaging.** Magnetic resonance is a second-line test for valve disease. It helps when echocardiographic views are poor or when the amount of regurgitation must be measured more exactly.\n**C. Carotid ultrasound.** Carotid ultrasound looks for narrowed neck arteries. His carotid pulses are normal, and a diastolic murmur over the heart points to a valve.\n**D. Echocardiogram.** It shows the valves, the chamber sizes and the direction of blood flow. It can therefore identify the cause, such as aortic regurgitation or mitral stenosis, and show how severe it is.\n**E. No further workup required.** Stopping here is right for a soft midsystolic murmur of grade 1 or 2 in a person with no symptoms and no other findings. His murmur is diastolic, so this rule does not apply.\n\nTrap: No further workup tempts because he is well and the murmur is only grade 2, but the timing in diastole matters more than the loudness.\n\nReference · Harrison 22e, Ch. 243, pp. 1842, 1843, Figure 243-1; Ch. 246, p. 1866; Ch. 248, pp. 1880, 1883, 1890.",
+    "explanation": "**A diastolic murmur signals structural heart disease, so echocardiography is the next step even when the patient feels well and the rest of the examination is normal.** Echocardiography is also indicated for continuous murmurs, for systolic murmurs of grade 3 or louder, and for holosystolic or late systolic murmurs.\n\n**A. Cardiac computed tomography.** This test usually needs iodinated contrast and exposes him to radiation. Echocardiography is the usual first test for a suspected valve lesion and needs neither.\n**B. Cardiac magnetic resonance imaging.** Magnetic resonance is a second-line test for valve disease. It helps when echocardiographic views are poor or when the amount of regurgitation must be measured more exactly.\n**C. Carotid ultrasound.** Carotid ultrasound looks for narrowed neck arteries. His carotid pulses are normal, and a diastolic murmur over the heart points to a valve.\n**D. Echocardiogram.** Any diastolic murmur, even grade II without symptoms, signals structural heart disease requiring echocardiography. It shows the valves, chamber sizes and flow direction to identify the cause and severity.\n**E. No further workup required.** Stopping here is right for a soft midsystolic murmur of grade 1 or 2 in a person with no symptoms and no other findings. His murmur is diastolic, so this rule does not apply.\n\nTrap: No further workup tempts because he is well and the murmur is only grade 2, but the timing in diastole matters more than the loudness.\n\nReference · Harrison 22e, Ch. 243, pp. 1842, 1843, Figure 243-1; Ch. 246, p. 1866; Ch. 248, pp. 1880, 1883, 1890.",
     "images": [
       "data/mcq/images/dad91d449ca3e740406d.jpg"
     ],
@@ -340473,7 +340473,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Echocardiogram.** It shows the valves, the chamber sizes and the direction of blood flow. It can therefore identify the cause, such as aortic regurgitation or mitral stenosis, and show how severe it is."
+          "body": ". Echocardiogram.** Any diastolic murmur, even grade II without symptoms, signals structural heart disease requiring echocardiography. It shows the valves, chamber sizes and flow direction to identify the cause and severity."
         }
       ],
       [
@@ -464654,7 +464654,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 302, Cystic Fibrosis",
     "ref": "Harrison 22e review question · Harrison ch. 302, Cystic Fibrosis",
-    "explanation": "**A severe cystic fibrosis exacerbation in a patient who carries Pseudomonas aeruginosa is treated in hospital with intravenous combination therapy, an aminoglycoside plus a beta-lactam, for about 14 days.** His lung function has fallen from 85% to 65% of predicted, and the best recovery is often reached by 8 to 10 days.\n\n**A. Dual-antipseudomonal therapy with intravenous ceftazidime and tobramycin.** Ceftazidime is the third-generation cephalosporin that is active against Pseudomonas aeruginosa, and tobramycin is the aminoglycoside partner. Together they cover the organism he is known to grow.\n**B. Inhaled tobramycin and oral levofloxacin.** Inhaled and oral antibiotics are maintenance treatment for patients with chronic Pseudomonas aeruginosa. A severe exacerbation needs intravenous drugs.\n**C. Intravenous vancomycin monotherapy.** Vancomycin treats methicillin-resistant Staphylococcus aureus but is not active against gram-negative organisms. It would leave his Pseudomonas aeruginosa untreated.\n**D. Oral azithromycin, ethambutol, and rifampin to cover likely atypical mycobacterial infection.** This regimen treats Mycobacterium avium complex. It needs proof first, usually at least two positive sputum cultures with matching symptoms and imaging.\n**E. Oral prednisone and voriconazole to cover probable allergic bronchopulmonary aspergillosis (ABPA).** Allergic bronchopulmonary aspergillosis occurs in about 5% of patients. It is suspected when a patient does not improve on aggressive inpatient antibiotics, which he has not yet received.\n\nTrap: Inhaled tobramycin with oral levofloxacin tempts because inhaled tobramycin is a familiar treatment for chronic Pseudomonas aeruginosa, but these routes are for long-term suppression and not for a severe exacerbation.\n\nReference · Harrison 22e, Chs. 149, 301 and 302, pp. 1175–1176, 2243, 2248.",
+    "explanation": "**A severe cystic fibrosis exacerbation in a patient who carries Pseudomonas aeruginosa is treated in hospital with intravenous combination therapy, an aminoglycoside plus a beta-lactam, for about 14 days.** His lung function has fallen from 85% to 65% of predicted, and the best recovery is often reached by 8 to 10 days.\n\n**A. Dual-antipseudomonal therapy with intravenous ceftazidime and tobramycin.** With a 20 percentage-point drop in forced expiratory volume in 1 second (from 85% to 65% predicted), about 14 days of intravenous ceftazidime plus tobramycin cover his Pseudomonas aeruginosa.\n**B. Inhaled tobramycin and oral levofloxacin.** Inhaled and oral antibiotics are maintenance treatment for patients with chronic Pseudomonas aeruginosa. A severe exacerbation needs intravenous drugs.\n**C. Intravenous vancomycin monotherapy.** Vancomycin treats methicillin-resistant Staphylococcus aureus but is not active against gram-negative organisms. It would leave his Pseudomonas aeruginosa untreated.\n**D. Oral azithromycin, ethambutol, and rifampin to cover likely atypical mycobacterial infection.** This regimen treats Mycobacterium avium complex. It needs proof first, usually at least two positive sputum cultures with matching symptoms and imaging.\n**E. Oral prednisone and voriconazole to cover probable allergic bronchopulmonary aspergillosis (ABPA).** Allergic bronchopulmonary aspergillosis occurs in about 5% of patients. It is suspected when a patient does not improve on aggressive inpatient antibiotics, which he has not yet received.\n\nTrap: Inhaled tobramycin with oral levofloxacin tempts because inhaled tobramycin is a familiar treatment for chronic Pseudomonas aeruginosa, but these routes are for long-term suppression and not for a severe exacerbation.\n\nReference · Harrison 22e, Chs. 149, 301 and 302, pp. 1175–1176, 2243, 2248.",
     "images": [],
     "topic": 63,
     "law": false,
@@ -464671,7 +464671,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dual-antipseudomonal therapy with intravenous ceftazidime and tobramycin.** Ceftazidime is the third-generation cephalosporin that is active against Pseudomonas aeruginosa, and tobramycin is the aminoglycoside partner. Together they cover the organism he is known to grow."
+          "body": ". Dual-antipseudomonal therapy with intravenous ceftazidime and tobramycin.** With a 20 percentage-point drop in forced expiratory volume in 1 second (from 85% to 65% predicted), about 14 days of intravenous ceftazidime plus tobramycin cover his Pseudomonas aeruginosa."
         }
       ],
       [
@@ -471995,7 +471995,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In self-management support for people with multiple chronic conditions, clinical outcomes and health care use do not change, while mental health improves when depression is among the conditions, the one effect held with high confidence.** His low mood, loss of interest and questionnaire score place depression among his conditions.\n\n**A. Better mood and fewer depressive symptoms.** Mental health outcomes improved when depression was one of the included conditions, the only result rated with high confidence.\n**B. Lower glycated hemoglobin and blood pressure.** Clinical outcomes showed no effect in programs for multiple chronic conditions, unlike single-disease nurse-led programs, where these markers improved most often.\n**C. Fewer hospital admissions over the next year.** Health care use, including hospital admissions and emergency visits, did not change with self-management programs for multiple chronic conditions.\n**D. Fewer daily medicines and lower costs.** Effects on medication use were mixed and health care use did not change, so fewer medicines and lower costs are not an expected result.\n\nTrap: Fewer hospital admissions tempt as the expected payoff of self-management, but health care use did not change; mood improved when depression was included.\n\nReference · Hazzard 8e, pp. 353–354.",
+    "explanation": "**In self-management support for people with multiple chronic conditions, clinical outcomes and health care use do not change, while mental health improves when depression is among the conditions, the one effect held with high confidence.** His low mood, loss of interest and questionnaire score place depression among his conditions.\n\n**A. Better mood and fewer depressive symptoms.** His score of 15 reflects depression, and mental health outcomes improved when depression was one of the included conditions, the only result rated with high confidence.\n**B. Lower glycated hemoglobin and blood pressure.** Clinical outcomes showed no effect in programs for multiple chronic conditions, unlike single-disease nurse-led programs, where these markers improved most often.\n**C. Fewer hospital admissions over the next year.** Health care use, including hospital admissions and emergency visits, did not change with self-management programs for multiple chronic conditions.\n**D. Fewer daily medicines and lower costs.** Effects on medication use were mixed and health care use did not change, so fewer medicines and lower costs are not an expected result.\n\nTrap: Fewer hospital admissions tempt as the expected payoff of self-management, but health care use did not change; mood improved when depression was included.\n\nReference · Hazzard 8e, pp. 353–354.",
     "ref": "Hazzard 8e, pp. 353–354",
     "images": [],
     "topic": 2,
@@ -472016,7 +472016,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Better mood and fewer depressive symptoms.** Mental health outcomes improved when depression was one of the included conditions, the only result rated with high confidence."
+          "body": ". Better mood and fewer depressive symptoms.** His score of 15 reflects depression, and mental health outcomes improved when depression was one of the included conditions, the only result rated with high confidence."
         }
       ],
       [
