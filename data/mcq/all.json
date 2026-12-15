@@ -10610,7 +10610,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range. Prediabetes also includes a fasting plasma glucose of 100 to 125 mg/dL or a 2-hour oral glucose tolerance value of 140 to 199 mg/dL.\n**B. למטופלת אבחנה של סוכרת.** Her glycated hemoglobin of 6.2% is below the 6.5% threshold, and a nonfasting glucose of 184 mg/dL is below the 200 mg/dL random criterion. The 126 mg/dL cutoff applies only to fasting plasma samples.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Glycated hemoglobin of 6.2 percent falls in the prediabetes range even without fasting. A random glucose of 184 mg/dL does not establish diabetes, so follow-up testing is appropriate.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1.",
+    "explanation": "**A nonfasting sample can still reveal impaired glucose regulation through glycated hemoglobin. These results point to prediabetes and warrant follow-up.**\n\n**A. למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range.\n**B. למטופלת אבחנה של סוכרת.** Her glycated hemoglobin of 6.2% is below the 6.5% threshold. Her glucose of 184 mg/dL was nonfasting, so it can be read against neither the fasting cutoff of 126 mg/dL nor the 2-hour oral glucose tolerance cutoff of 200 mg/dL.\n**C. לא ניתן לאבחן לפי בדיקה זו. יש צורך בבדיקות נוספות.** Follow-up testing can clarify glucose status. The available values do not confirm overt diabetes.\n**D. מדובר בשינוי פיזיולוגי. מומלצת בדיקה חוזרת בעוד שנה.** Age does not raise the threshold for prediabetes.\n\nTrap: A glucose of 184 mg/dL would be significant fasting, but this sample was taken without fasting.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Glycated hemoglobin of 6.2 percent falls in the prediabetes range even without fasting. A random glucose of 184 mg/dL does not establish diabetes, so follow-up testing is appropriate.\n\nReference · Hazzard 8e, Ch. 99, pp. 1560–1561, Table 99-1.",
     "ref": "Hazzard 7e · p. 1640 · Table 110-1",
     "images": [],
     "topic": 22,
@@ -10636,14 +10636,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range. Prediabetes also includes a fasting plasma glucose of 100 to 125 mg/dL or a 2-hour oral glucose tolerance value of 140 to 199 mg/dL."
+          "body": ". למטופלת אבחנה של טרום סוכרת.** A glycated hemoglobin of 6.2% is within the 5.7%–6.4% range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". למטופלת אבחנה של סוכרת.** Her glycated hemoglobin of 6.2% is below the 6.5% threshold, and a nonfasting glucose of 184 mg/dL is below the 200 mg/dL random criterion. The 126 mg/dL cutoff applies only to fasting plasma samples."
+          "body": ". למטופלת אבחנה של סוכרת.** Her glycated hemoglobin of 6.2% is below the 6.5% threshold. Her glucose of 184 mg/dL was nonfasting, so it can be read against neither the fasting cutoff of 126 mg/dL nor the 2-hour oral glucose tolerance cutoff of 200 mg/dL."
         }
       ],
       [
@@ -11425,7 +11425,7 @@
       0
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Normal weight is a body mass index (BMI) between 19 and 25, overweight is 25 to below 30, and obesity is 30 or more.** Obesity can contribute to disability and urinary incontinence in older adults.\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** His body mass index of 30 meets the obesity threshold while that comparison value lies in the normal 19 to 25 range. Consistent higher mortality appears only below 19, and these values do not establish a large survival difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4.",
+    "explanation": "**Normal weight is a body mass index (BMI) between 19 and 25, overweight is 25 to below 30, and obesity is 30 or more.** Obesity can contribute to disability and urinary incontinence in older adults.\n\n**A. סיכון מוגבר לאי שליטה על שתן.** Excess body weight can cause or aggravate leakage.\n**B. הסיכון לתמותה שלו גבוה משמעותית מאדם בגילו עם BMI-22.** His body mass index of 30 meets the obesity threshold while that comparison value lies in the normal 19 to 25 range. Consistent higher mortality appears only below 19, and these values do not establish a large survival difference.\n**C. סיכון מוגבר לאוסטאופורוזיס.** Greater weight can accompany higher bone density. Low bone density cannot be inferred from this measurement.\n**D. סיכון מוגבר לסרקופניה.** Low muscle mass can coexist with obesity, but it requires separate assessment.\n\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 411–413, Table 30-4.",
     "ref": "Hazzard 7e · p. 493-495",
     "images": [],
     "topic": 9,
@@ -11500,7 +11500,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 412–413, Table 30-4."
+        "text": "\nTrap: Sarcopenic obesity is a real phenotype, which can tempt a diagnosis based on weight alone.\n\nReference · Hazzard 8e, Ch. 30, pp. 411–413, Table 30-4."
       }
     ]
   },
@@ -18877,7 +18877,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In albuminuric kidney disease, a sodium–glucose cotransporter (SGLT-2) inhibitor slows progression and is started at an estimated glomerular filtration rate (eGFR) of 20 or more, whereas metformin is contraindicated below 30.**\n\n**A. Empagliflozin, which blocks renal glucose reabsorption.** With albuminuric kidney disease (albumin-to-creatinine ratio 420 mg/g, above 200 mg/g) and an eGFR of 26, above the 20 threshold, an SGLT-2 inhibitor slows the progression of his kidney disease.\n**B. Pioglitazone, which spares the kidney and causes no lows.** Thiazolidinediones cause fluid retention and fractures and do not slow kidney disease, so they do not meet his need.\n**C. Metformin at a renally reduced dose of 500 mg daily.** Metformin is contraindicated below an eGFR of 30 whatever the dose, so his eGFR of 26 bars even a reduced 500 mg daily dose.\n**D. Glipizide, which is cleared mainly by the liver.** Glipizide is cleared mainly by the liver and can be used in chronic kidney disease, so renal function does not rule it out. It is wrong here because it does not slow kidney disease and adds hypoglycemia risk on top of his insulin.\n\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 405, p. 3213, and Ch. 489, p. 3882, Table 489-4.",
+    "explanation": "**In albuminuric kidney disease, a sodium–glucose cotransporter (SGLT-2) inhibitor slows progression and is started at an estimated glomerular filtration rate (eGFR) of 20 or more, whereas metformin is contraindicated below 30.**\n\n**A. Empagliflozin, which blocks renal glucose reabsorption.** With albuminuric kidney disease (albumin-to-creatinine ratio 420 mg/g, above 200 mg/g) and an eGFR of 26, above the 20 threshold, an SGLT-2 inhibitor slows the progression of his kidney disease.\n**B. Pioglitazone, which spares the kidney and causes no lows.** Thiazolidinediones cause fluid retention and fractures and do not slow kidney disease, so they do not meet his need.\n**C. Metformin at a renally reduced dose of 500 mg daily.** Metformin is contraindicated below an eGFR of 30 whatever the dose, so his eGFR of 26 bars even a reduced 500 mg daily dose.\n**D. Glipizide, which is cleared mainly by the liver.** Sulfonylureas such as glipizide should not be used in renal insufficiency, because they depend on the liver for metabolism and the kidney for excretion. Glipizide also does not slow kidney disease and adds hypoglycemia risk on top of his insulin.\n\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 416, p. 3213, and Ch. 489, p. 3882, Table 489-4.",
     "ref": "Hazzard 8e, ch. 99, pp. 1576, 1579–1580; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2",
     "images": [],
     "topic": 22,
@@ -18919,7 +18919,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Glipizide, which is cleared mainly by the liver.** Glipizide is cleared mainly by the liver and can be used in chronic kidney disease, so renal function does not rule it out. It is wrong here because it does not slow kidney disease and adds hypoglycemia risk on top of his insulin."
+          "body": ". Glipizide, which is cleared mainly by the liver.** Sulfonylureas such as glipizide should not be used in renal insufficiency, because they depend on the liver for metabolism and the kidney for excretion. Glipizide also does not slow kidney disease and adds hypoglycemia risk on top of his insulin."
         }
       ]
     ],
@@ -18948,7 +18948,7 @@
         ]
       },
       {
-        "text": "\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 405, p. 3213, and Ch. 489, p. 3882, Table 489-4."
+        "text": "\nTrap: Metformin at a renally reduced dose is tempting as the usual first drug, but it is contraindicated below an eGFR of 30, whereas empagliflozin protects the kidney.\n\nKey note: In Hazzard, these agents are contraindicated below an estimated glomerular filtration rate (eGFR) of 30. Their use at an eGFR of 30 to 60 is described as best avoided until more data exist. Current Israeli nephrology guidance instead starts them at an eGFR of 20 or more.\n\nReference · Hazzard 8e, ch. 99, pp. 1576, 1579–1580; KDIGO 2024 Clinical Practice Guideline for CKD, Recommendations 3.7.1–3.7.2; Israeli Society of Nephrology and Hypertension, chronic kidney disease position paper, 2024, p. 25, section 4.4.2; Jardiance physician leaflet, Israel, July 2026, section 5.2; Harrison 22e, Ch. 416, p. 3213, and Ch. 489, p. 3882, Table 489-4."
       }
     ],
     "content_changed": true
@@ -57287,7 +57287,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Adding it to an alpha-blocker gives no clear benefit over either drug alone, with a pooled symptom-score difference of -1.66 points below the minimum clinically significant difference of 3 or more.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. His International Prostate Symptom Score of 15 falls in the moderate band of 8 to 19, whereas 0 to 7 is mild and 20 to 35 is severe.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk. Nitrates and guanylate cyclase stimulators, rather than alpha-blockers, are the contraindicated drugs.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 566–568, and Ch. 47, p. 713, Table 47-12; Harrison 22e, Ch. 409, p. 3159; DailyMed Cialis prescribing information 2026, sections 4 and 5.6.",
+    "explanation": "**Daily tadalafil 5 mg is the phosphodiesterase-5 inhibitor approved as a single agent for both lower urinary tract symptoms and erectile dysfunction.** Adding it to an alpha-blocker gives no clear benefit over either drug alone, with a pooled symptom-score difference of -1.66 points below the minimum clinically significant difference of 3 or more.\n\n**A. Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet.\n**B. Sildenafil 25 mg daily.** Sildenafil 25 mg daily was studied for urinary symptoms, but daily tadalafil is the agent approved for them.\n**C. Vardenafil 10 mg daily.** Vardenafil 10 mg daily was studied only in men younger than 65, so the evidence does not extend to him.\n**D. Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk.\n\nTrap: Sildenafil 25 mg daily tempts as the best-known erectile drug, but daily tadalafil is the agent approved for male urinary symptoms.\n\nReference · Hazzard 8e, Ch. 38, pp. 559, 564, 566–568, and Ch. 47, p. 713, Table 47-12; Harrison 22e, Ch. 409, p. 3159; DailyMed Cialis prescribing information 2026, sections 4 and 5.6.",
     "ref": "Hazzard 8e, Ch. 38, pp. 564, 567–568, and Ch. 47, p. 713, Table 47-12",
     "images": [],
     "topic": 50,
@@ -57309,7 +57309,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet. His International Prostate Symptom Score of 15 falls in the moderate band of 8 to 19, whereas 0 to 7 is mild and 20 to 35 is severe."
+          "body": ". Tadalafil 5 mg daily.** Tadalafil 5 mg once daily is approved for male lower urinary tract symptoms and treats his erectile dysfunction with the same tablet."
         }
       ],
       [
@@ -57330,7 +57330,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk. Nitrates and guanylate cyclase stimulators, rather than alpha-blockers, are the contraindicated drugs."
+          "body": ". Doxazosin 4 mg daily.** Doxazosin eases voiding symptoms without treating erectile dysfunction, and combining tadalafil with an alpha-blocker for benign prostatic hyperplasia is not recommended because of hypotension risk."
         }
       ]
     ],
@@ -58394,7 +58394,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Active surveillance monitors low-risk disease closely, with prostate-specific antigen (PSA) testing every 3 months, examination every 6 months and repeat biopsies, expecting delayed but potentially curative therapy at progression.** Watchful waiting instead defers treatment until symptoms.\n\n**A. Radical prostatectomy now, then PSA follow-up.** Prostatectomy suits confined disease with a life expectancy above 10 years, but it is immediate treatment with incontinence as its primary side effect, which he wants to avoid for now.\n**B. Active surveillance with serial PSA and biopsies.** His level of 6.2 ng/mL (below 10 ng/mL), T1c stage and 2 positive cores out of 12 fit low-risk disease suited to serial testing and repeat biopsies for progression such as a doubling time under 3 years. His Gleason score of 3 plus 3 equals 6 on the 2 to 10 Gleason scale corresponds to grade group 1 on the 1 to 5 grade-group scale, keeping curative intent available.\n**C. External beam radiation with androgen deprivation.** Androgen deprivation is added to radiation for intermediate- and high-risk disease, not for his low-risk tumor, and radiation is immediate treatment.\n**D. Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure. Guidelines consider watchful waiting in low- or intermediate-risk disease with life expectancy of at least 5 years, or asymptomatic high-risk disease with 5 years or less.\n\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1412–1415.",
+    "explanation": "**Active surveillance monitors low-risk disease closely, with prostate-specific antigen (PSA) testing every 3 months, examination every 6 months and repeat biopsies, expecting delayed but potentially curative therapy at progression.** Watchful waiting instead defers treatment until symptoms.\n\n**A. Radical prostatectomy now, then PSA follow-up.** Prostatectomy suits confined disease with a life expectancy above 10 years, but it is immediate treatment with incontinence as its primary side effect, which he wants to avoid for now.\n**B. Active surveillance with serial PSA and biopsies.** His level of 6.2 ng/mL (below 10 ng/mL), T1c stage and 2 positive cores out of 12 fit low-risk disease suited to serial testing and repeat biopsies for progression such as a doubling time under 3 years. His Gleason score of 3 plus 3 equals 6 on the 2 to 10 Gleason scale corresponds to grade group 1 on the 1 to 5 grade-group scale, keeping curative intent available.\n**C. External beam radiation with androgen deprivation.** Androgen deprivation is added to radiation for intermediate- and high-risk disease, not for his low-risk tumor, and radiation is immediate treatment.\n**D. Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure.\n\nTrap: Watchful waiting tempts because it also avoids immediate treatment, but it waits for symptoms without curative intent; active surveillance keeps cure available.\n\nReference · Hazzard 8e, pp. 1412–1415.",
     "ref": "Hazzard 8e, pp. 1413–1415",
     "images": [],
     "topic": 26,
@@ -58436,7 +58436,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure. Guidelines consider watchful waiting in low- or intermediate-risk disease with life expectancy of at least 5 years, or asymptomatic high-risk disease with 5 years or less."
+          "body": ". Watchful waiting until symptoms develop.** Watchful waiting defers treatment until symptomatic disease, with palliative rather than curative intent, which conflicts with his wish for cure."
         }
       ]
     ],
@@ -117379,7 +117379,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** Rescheduling night-time care and reducing noise and light are separate measures.\n\n**A. Reschedule overnight checks and diuretics, quiet the ward, and provide warm milk or tea, relaxation music, and back massage.** Regrouping diuretic and vital-sign timing with noise reduction allows an uninterrupted period of sleep. The warm-drink, music and massage protocol cut hypnotic use from 54% to 31%.\n**B. Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, and the 2025 psychiatric guideline suggests it not be used, while four-hourly night checks keep breaking her sleep.\n**C. Prescribe low-dose bedtime oral trazodone to consolidate slow-wave sleep while retaining midnight loop-diuretic dosing.** Adding a sedative trades a nondrug fix for psychoactive drug exposure, and the midnight diuretic that wakes her stays in place.\n**D. Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** The 2025 psychiatric guideline suggests melatonin not be used for delirium, and zolpidem induces or worsens it.\n\nTrap: Ramelteon is tempting as a hypnotic without anticholinergic activity, but its trials in delirium are mixed, and no drug removes the midnight diuretic and vital-sign awakenings.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements.",
+    "explanation": "**Protecting sleep starts with the ward routine: move night-time checks and drugs, cut light and noise, and offer warm milk or herbal tea, relaxation music and a back massage.** Rescheduling night-time care and reducing noise and light are separate measures.\n\n**A. Reschedule overnight checks and diuretics, quiet the ward, and provide warm milk or tea, relaxation music, and back massage.** Regrouping diuretic and vital-sign timing with noise reduction allows an uninterrupted period of sleep. The warm-drink, music and massage protocol cut hypnotic use from 54% to 31%.\n**B. Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, while four-hourly night checks keep breaking her sleep.\n**C. Prescribe low-dose bedtime oral trazodone to consolidate slow-wave sleep while retaining midnight loop-diuretic dosing.** Adding a sedative trades a nondrug fix for psychoactive drug exposure, and the midnight diuretic that wakes her stays in place.\n**D. Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** Overall the data do not support drug management of delirium, and zolpidem is among the hypnotics that can cause it.\n\nTrap: Ramelteon is tempting as a hypnotic without anticholinergic activity, but its trials in delirium are mixed, and no drug removes the midnight diuretic and vital-sign awakenings.\n\nReference · Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements.",
     "ref": "Hazzard 8e, ch. 58, pp. 883, 888–889, Table 58-5; American Psychiatric Association, delirium practice guideline, 2025, guideline statements",
     "images": [],
     "topic": 5,
@@ -117407,7 +117407,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, and the 2025 psychiatric guideline suggests it not be used, while four-hourly night checks keep breaking her sleep."
+          "body": ". Prescribe bedtime oral ramelteon to synchronize circadian receptors while keeping four-hour overnight vital-sign checks.** Ramelteon trials in delirium have given mixed results, while four-hourly night checks keep breaking her sleep."
         }
       ],
       [
@@ -117421,7 +117421,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** The 2025 psychiatric guideline suggests melatonin not be used for delirium, and zolpidem induces or worsens it."
+          "body": ". Prescribe bedtime oral melatonin with low-dose zolpidem rescue whenever hallway paging interrupts overnight sleep continuity.** Overall the data do not support drug management of delirium, and zolpidem is among the hypnotics that can cause it."
         }
       ]
     ],
@@ -122365,7 +122365,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Denosumab, 60 mg subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas bisphosphonates are contraindicated below an eGFR of 35.** Her hip T-score of -2.9 falls below the -2.5 threshold defining osteoporosis.\n\n**A. Yearly intravenous zoledronic acid infusion.** Bisphosphonates are contraindicated below an eGFR of 35, and hers is 32.\n**B. Daily subcutaneous teriparatide.** Daily injections need intact cognition and motivation, whereas she forgets daily medication.\n**C. Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%. Unlike bisphosphonates, denosumab is not eliminated by the kidneys, making it suitable at her estimated glomerular filtration rate of 32 mL/min.\n**D. Weekly oral alendronate tablets.** Alendronate is also a bisphosphonate, so her eGFR of 32 rules it out.\n\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below the bisphosphonate limit.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 774, 776, Table 51-5.",
+    "explanation": "**Denosumab, given subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas both bisphosphonate choices are contraindicated at her kidney function.** Her hip T-score of -2.9 falls below the -2.5 threshold defining osteoporosis.\n\n**A. Yearly intravenous zoledronic acid infusion.** Zoledronic acid is contraindicated when creatinine clearance is below 35 mL/min, and her kidney function, an eGFR of 32, falls below that limit.\n**B. Daily subcutaneous teriparatide.** Daily injections need intact cognition and motivation, whereas she forgets daily medication.\n**C. Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%.\n**D. Weekly oral alendronate tablets.** Alendronate is contraindicated below an eGFR of 35 mL/min, so her eGFR of 32 rules it out.\n\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below its limit of 35.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 774, 776, Table 51-5; Bone Health and Osteoporosis Foundation, clinician's guide to prevention and treatment of osteoporosis, 2022, p. 2069.",
     "ref": "Hazzard 8e, ch. 51, pp. 774, 776, Table 51-5",
     "images": [],
     "topic": 15,
@@ -122386,7 +122386,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Yearly intravenous zoledronic acid infusion.** Bisphosphonates are contraindicated below an eGFR of 35, and hers is 32."
+          "body": ". Yearly intravenous zoledronic acid infusion.** Zoledronic acid is contraindicated when creatinine clearance is below 35 mL/min, and her kidney function, an eGFR of 32, falls below that limit."
         }
       ],
       [
@@ -122400,20 +122400,20 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%. Unlike bisphosphonates, denosumab is not eliminated by the kidneys, making it suitable at her estimated glomerular filtration rate of 32 mL/min."
+          "body": ". Six-monthly subcutaneous denosumab.** A 6-monthly injection suits her kidney function and her memory, and it reduced hip fracture by 40%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Weekly oral alendronate tablets.** Alendronate is also a bisphosphonate, so her eGFR of 32 rules it out."
+          "body": ". Weekly oral alendronate tablets.** Alendronate is contraindicated below an eGFR of 35 mL/min, so her eGFR of 32 rules it out."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Denosumab, 60 mg subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas bisphosphonates are contraindicated below an eGFR of 35.** Her hip T-score of -2.9 falls below the -2.5 threshold defining osteoporosis.\n"
+        "text": "**Denosumab, given subcutaneously every 6 months, binds the ligand that activates osteoclasts and suits older adults, whereas both bisphosphonate choices are contraindicated at her kidney function.** Her hip T-score of -2.9 falls below the -2.5 threshold defining osteoporosis.\n"
       },
       {
         "options": [
@@ -122436,7 +122436,7 @@
         ]
       },
       {
-        "text": "\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below the bisphosphonate limit.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 774, 776, Table 51-5."
+        "text": "\nTrap: Alendronate is tempting as familiar, but her eGFR of 32 is below its limit of 35.\n\nReference · Hazzard 8e, ch. 51, pp. 759, 774, 776, Table 51-5; Bone Health and Osteoporosis Foundation, clinician's guide to prevention and treatment of osteoporosis, 2022, p. 2069."
       }
     ],
     "content_changed": true
@@ -135562,7 +135562,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**For agitation in dementia, selective serotonin reuptake inhibitors have growing evidence: citalopram improved agitation in a randomized placebo-controlled trial, while mood stabilizers have little evidence and more harm.** Citalopram is kept at 20 mg daily or less because the QTc lengthens above that dose.\n\n**A. Lithium at a low dose, with blood levels checked.** Its narrow therapeutic window has led to toxicity, increased falls, and confusion. In a randomized placebo-controlled trial, low-dose lithium was no better than placebo for agitation in Alzheimer disease, and she has already fallen twice.\n**B. Citalopram at a low dose, with QT monitoring.** In a randomized placebo-controlled trial, citalopram improved agitation on both primary measures. It also improved caregiver distress, so it is a reasonable trial with its QT effect watched.\n**C. Valproate at a low dose, with platelets checked.** Recent trials and a meta-analysis suggested that valproate is ineffective for agitation in dementia. It is poorly tolerated, with sedation, ataxia, and thrombocytopenia.\n**D. Carbamazepine at a low dose, with sodium checked.** It is a potent hepatic enzyme inducer with high potential for interactions across her eight medications, and it causes hyponatremia and bone-marrow toxicity.\n\nTrap: Lithium tempts because it treats agitation in bipolar disorder, but its narrow therapeutic window brings toxicity, falls, and confusion, and no randomized trial supports it in dementia.\n\nReference · Hazzard 8e, pp. 929–931, Table 60-9.",
+    "explanation": "**For agitation in dementia, selective serotonin reuptake inhibitors have growing evidence: citalopram improved agitation in a randomized placebo-controlled trial, while mood stabilizers have little evidence and more harm.** Citalopram is kept at 20 mg daily or less because the QTc lengthens above that dose.\n\n**A. Lithium at a low dose, with blood levels checked.** Its narrow therapeutic window has led to toxicity, increased falls, and confusion. In a randomized placebo-controlled trial, low-dose lithium was no better than placebo for agitation in Alzheimer disease, and she has already fallen twice.\n**B. Citalopram at a low dose, with QT monitoring.** In a randomized placebo-controlled trial, citalopram improved agitation on both primary measures. It also improved caregiver distress, so it is a reasonable trial with its QT effect watched.\n**C. Valproate at a low dose, with platelets checked.** Recent trials and a meta-analysis suggested that valproate is ineffective for agitation in dementia. It is poorly tolerated, with sedation, ataxia, and thrombocytopenia.\n**D. Carbamazepine at a low dose, with sodium checked.** It is a potent hepatic enzyme inducer with high potential for interactions across her eight medications, and it causes hyponatremia and bone-marrow toxicity.\n\nTrap: Lithium tempts because it treats agitation in bipolar disorder, but its narrow therapeutic window brings toxicity, falls, and confusion, and no randomized trial supports it in dementia.\n\nReference · Hazzard 8e, pp. 929–931, Table 60-9; Porsteinsson et al., JAMA, 2014 (CitAD trial); Devanand et al., American Journal of Geriatric Psychiatry, 2022 (Lit-AD trial).",
     "ref": "Hazzard 8e, pp. 929–931, Table 60-9",
     "images": [],
     "topic": 8,
@@ -135633,7 +135633,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lithium tempts because it treats agitation in bipolar disorder, but its narrow therapeutic window brings toxicity, falls, and confusion, and no randomized trial supports it in dementia.\n\nReference · Hazzard 8e, pp. 929–931, Table 60-9."
+        "text": "\nTrap: Lithium tempts because it treats agitation in bipolar disorder, but its narrow therapeutic window brings toxicity, falls, and confusion, and no randomized trial supports it in dementia.\n\nReference · Hazzard 8e, pp. 929–931, Table 60-9; Porsteinsson et al., JAMA, 2014 (CitAD trial); Devanand et al., American Journal of Geriatric Psychiatry, 2022 (Lit-AD trial)."
       }
     ],
     "content_changed": true
@@ -157434,7 +157434,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Valvular fibrillation, with moderate to severe mitral stenosis or a mechanical valve, takes warfarin regardless of the stroke score, with a target ratio of 2 to 3 in mitral stenosis. A mechanical mitral valve needs 2.5 to 3.5.**\n\n**A. Use warfarin for stroke prevention.** Moderate mitral stenosis makes this valvular fibrillation, for which warfarin is used.\n**B. Use apixaban for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his.\n**C. Use rivaroxaban for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his.\n**D. Use dabigatran for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his.\n\nTrap: Apixaban is tempting as the preferred older-adult agent, but mitral stenosis makes this valvular.\n\nReference · Hazzard 8e, ch. 77, p. 1203, Table 77-8, and ch. 75, p. 1161.",
+    "explanation": "**Valvular fibrillation, with moderate to severe mitral stenosis or a mechanical valve, takes warfarin regardless of the stroke score, with a target ratio of 2 to 3 in mitral stenosis. A mechanical mitral valve needs 2.5 to 3.5.**\n\n**A. Use warfarin for stroke prevention.** Moderate mitral stenosis makes this valvular fibrillation, for which warfarin is used.\n**B. Use apixaban for stroke prevention.** Apixaban is the direct oral anticoagulant allowed even when creatinine clearance is below 15 mL/min, yet only in nonvalvular fibrillation, which his moderate mitral stenosis excludes.\n**C. Use rivaroxaban for stroke prevention.** Direct oral anticoagulants such as rivaroxaban are preferred over warfarin only in nonvalvular fibrillation, defined by the absence of moderate to severe mitral stenosis and of a mechanical valve.\n**D. Use dabigatran for stroke prevention.** His creatinine of 1.0 mg/dL does not bar dabigatran, which is withheld in end-stage kidney disease or dialysis; his mitral stenosis is what excludes it.\n\nTrap: Apixaban is tempting as the preferred older-adult agent, but mitral stenosis makes this valvular.\n\nReference · Hazzard 8e, ch. 77, p. 1203, Table 77-8, and ch. 75, p. 1161.",
     "ref": "Hazzard 8e, ch. 77, p. 1203, Table 77-8, and ch. 75, p. 1161",
     "images": [],
     "topic": 41,
@@ -157462,21 +157462,21 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Use apixaban for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his."
+          "body": ". Use apixaban for stroke prevention.** Apixaban is the direct oral anticoagulant allowed even when creatinine clearance is below 15 mL/min, yet only in nonvalvular fibrillation, which his moderate mitral stenosis excludes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Use rivaroxaban for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his."
+          "body": ". Use rivaroxaban for stroke prevention.** Direct oral anticoagulants such as rivaroxaban are preferred over warfarin only in nonvalvular fibrillation, defined by the absence of moderate to severe mitral stenosis and of a mechanical valve."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use dabigatran for stroke prevention.** Direct oral anticoagulants are preferred only in nonvalvular fibrillation, unlike his."
+          "body": ". Use dabigatran for stroke prevention.** His creatinine of 1.0 mg/dL does not bar dabigatran, which is withheld in end-stage kidney disease or dialysis; his mitral stenosis is what excludes it."
         }
       ]
     ],
@@ -161209,7 +161209,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.** Oxybutynin 5 mg twice daily, a drug for detrusor hyperactivity, adds an anticholinergic risk factor.\n\n**A. Manual evacuation before any other agent.** Manual evacuation comes before enemas or suppositories, using local anesthetic gel if needed.\n**B. Phosphate enemas before manual evacuation.** Enemas follow manual evacuation, and regular phosphate enemas risk hyperphosphatemia in renal impairment.\n**C. Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, oral polyethylene glycol resolved impaction in most patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here.\n**D. Bisacodyl suppositories before manual removal.** Suppositories, like enemas, are inserted after manual evacuation of a firm, large impaction.\n\nTrap: Phosphate enemas are tempting as the standard rectal treatment, but manual evacuation comes first, whereas phosphate risks hyperphosphatemia.\n\nReference · Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5.",
+    "explanation": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n\n**A. Manual evacuation before any other agent.** Manual evacuation comes before enemas or suppositories, using local anesthetic gel if needed.\n**B. Phosphate enemas before manual evacuation.** Enemas follow manual evacuation, and regular phosphate enemas risk hyperphosphatemia in renal impairment.\n**C. Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, 3 days of oral polyethylene glycol resolved impaction in 89% of patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here.\n**D. Bisacodyl suppositories before manual removal.** Suppositories, like enemas, are inserted after manual evacuation of a firm, large impaction.\n\nTrap: Phosphate enemas are tempting as the standard rectal treatment, but manual evacuation comes first, whereas phosphate risks hyperphosphatemia.\n\nReference · Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5.",
     "ref": "Hazzard 8e, ch. 87, pp. 1359, 1376, Table 87-5",
     "images": [],
     "topic": 12,
@@ -161244,7 +161244,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, oral polyethylene glycol resolved impaction in most patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here."
+          "body": ". Three days of oral polyethylene glycol first.** In a trial of adults with fecal loading, 3 days of oral polyethylene glycol resolved impaction in 89% of patients. Even so, a firm, large rectal impaction is evacuated manually before enemas or suppositories, so manual evacuation, not the oral course, is the initial step here."
         }
       ],
       [
@@ -161257,7 +161257,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.** Oxybutynin 5 mg twice daily, a drug for detrusor hyperactivity, adds an anticholinergic risk factor.\n"
+        "text": "**A firm, large rectal impaction is evacuated manually before enemas or suppositories.**\n"
       },
       {
         "options": [
@@ -202689,7 +202689,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting at least three of the five criteria defines frailty, while meeting one or two of the five criteria defines prefrailty.\n\n**A. ירידה לא מתוכננת במשקל.** Unintentional loss of more than 4.5 kg in the prior year is the weight-loss criterion.\n**B. הליכה איטית.** Slowness is defined by a timed walk of about 4.6 metres in the slowest fifth, adjusted for sex and height.\n**C. יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype. Low activity is the lowest 20%, below 383 kcal/wk in men or 270 kcal/wk in women.\n**D. תשישות סובייקטיבית (EXHAUSTION).** Exhaustion is a self-reported criterion of poor endurance, so a subjective complaint does count.\n\nTrap: Subjective exhaustion tempts as the softest item, but self-reported exhaustion is one of the five criteria, whereas falls are not.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
+    "explanation": "**Recurrent falls are not a Fried criterion; the five criteria are unintentional weight loss, weak grip, exhaustion, slow walking and low activity.** Meeting at least three of the five criteria defines frailty, while meeting one or two of the five criteria defines prefrailty.\n\n**A. ירידה לא מתוכננת במשקל.** Unintentional loss of more than 4.5 kg in the prior year is the weight-loss criterion.\n**B. הליכה איטית.** Slowness is defined by a timed walk of about 4.6 metres in the slowest fifth, adjusted for sex and height.\n**C. יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype.\n**D. תשישות סובייקטיבית (EXHAUSTION).** Exhaustion is a self-reported criterion of poor endurance, so a subjective complaint does count.\n\nTrap: Subjective exhaustion tempts as the softest item, but self-reported exhaustion is one of the five criteria, whereas falls are not.\n\nReference · Hazzard 8e, pp. 619–620, Table 42-2.",
     "ref": "Hazzard 8e · p. 620 · Table 42-2",
     "images": [],
     "topic": 3,
@@ -202729,7 +202729,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype. Low activity is the lowest 20%, below 383 kcal/wk in men or 270 kcal/wk in women."
+          "body": ". יותר משתי נפילות בחצי שנה.** Falls are not among the five measures, so more than two falls in 6 months does not count toward the phenotype."
         }
       ],
       [
@@ -207768,7 +207768,7 @@
       2
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995.",
+    "explanation": "**Postconcussive syndrome after mild traumatic brain injury brings ongoing headache, vertigo and insomnia plus behavioral symptoms such as irritability, anxiety, depression and subtle personality change.**\n\n**A. בחילות והקאות ממושכות.** The syndrome is characterized by ongoing headaches, dizziness (especially vertigo) and insomnia, and prolonged nausea and vomiting are not part of that description.\n**B. חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Credited in the original key; postconcussive symptoms generally resolve over time, sometimes over many months, but may persist indefinitely.\n**C. דיכאון, חרדה ושינוים באישיות.** Irritability, anxiety, depression and subtle personality changes are the behavioral symptoms of postconcussive syndrome, alongside impaired memory, fatigue and reduced cognitive stamina.\n**D. תופעה לא שכיחה בקשישים.** Mild traumatic brain injury is frequently encountered in older people after falls, and postconcussive syndrome follows brain injury in 30% to 80% of cases.\n\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and subtle personality change are behavioral symptoms of postconcussive syndrome, while the severity of injury does not directly correlate with the development of the syndrome.\n\nReference · Hazzard 8e, p. 995.",
     "ref": "Hazzard 8e · p. 994-995",
     "images": [],
     "topic": 82,
@@ -207805,7 +207805,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** The impact of brain injury on neurological function depends on factors that include injury severity. Head injury severity is graded by the Glasgow Coma Scale, with 13 to 15 indicating mild injury, 9 to 12 moderate injury and below 9 severe traumatic brain injury."
+          "body": ". חומרת התסמינים קשורה לחומרת הפגיעה הראשונית.** Credited in the original key; postconcussive symptoms generally resolve over time, sometimes over many months, but may persist indefinitely."
         }
       ],
       [
@@ -207848,7 +207848,7 @@
         ]
       },
       {
-        "text": "\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and personality change can follow concussion. Injury severity does not directly correlate with developing postconcussive syndrome, rather than linking symptom severity to initial injury severity.\n\nReference · Hazzard 8e, pp. 994–995."
+        "text": "\nTrap: Rarity in older adults tempts because concussion is linked with sport, but mild traumatic brain injury is frequently encountered in older people after falls.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Anxiety, depression and subtle personality change are behavioral symptoms of postconcussive syndrome, while the severity of injury does not directly correlate with the development of the syndrome.\n\nReference · Hazzard 8e, p. 995."
       }
     ]
   },
@@ -227078,7 +227078,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time flags her for a full assessment of balance and gait, which is the reason guidelines recommend the test as a simple screen.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2.",
+    "explanation": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.**\n\n**A. זמן ביצוע גבוה מעיד באופן חד משמעי על סיכון גבוה לנפילות, שכן למבחן TUG יש ערך ניבוי גבוה.** A slow time flags her for a full assessment of balance and gait, which is the reason guidelines recommend the test as a simple screen.\n**B. מבחן TUG אינו מתאים להערכת סיכון לנפילות בקהילה ולכן אין להשתמש בו במקרה זה.** Best practice guidelines recommend the test for community dwellers as a simple screen for who needs a balance and gait assessment.\n**C. מבחן TUG בודק בעיקר כוח שרירי ירך ולכן אינו רלוונטי להערכת סיכון לנפילות.** The test times rising from a chair, walking 3 meters, turning, returning and sitting, and the quality of the walk and transfers is recorded, so it tests mobility and balance rather than thigh strength alone.\n**D. מבחן TUG מתאים כסקר ראשוני פשוט, אך ערכו הניבויי מוגבל ואין לו נקודת סף מוסכמת.** It is recommended as a simple screen, yet a review of 25 studies found limited predictive value in community dwellers and no cut-point that could be recommended.\n\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637.",
     "ref": "Hazzard 8e · p. 637",
     "images": [],
     "topic": 4,
@@ -227134,7 +227134,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.** Simple alternatives with good predictive accuracy include the Alternate Step Test, the Sit to Stand Test and the Short Physical Performance Battery.\n"
+        "text": "**The Timed Up and Go (TUG) is recommended as a simple screen for who needs a balance and gait assessment, but its predictive value for falls in community dwellers is limited and no cut-point can be recommended.**\n"
       },
       {
         "options": [
@@ -227157,7 +227157,7 @@
         ]
       },
       {
-        "text": "\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637, Table 43-2."
+        "text": "\nTrap: Discarding the test because its predictive value is limited tempts, but guidelines still recommend it as a simple screen for who needs a balance and gait assessment.\n\nKey note: The key accepts א, ד. An answer was added on appeal. The Timed Up and Go test helps identify patients who need a gait and balance assessment. A long time alone does not reliably predict a fall, because its predictive value for falls in community dwellers is limited.\n\nReference · Hazzard 8e, Ch. 43, p. 637."
       }
     ]
   },
@@ -234282,7 +234282,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Abstract thinking is tested on the MoCA by asking the patient to identify similarities—the shared overarching category—linking two concrete objects or concepts.** Examples are apple and orange, train and bicycle, or watch and ruler. Bedside mental status assessment and the Montreal Cognitive Assessment (MoCA) divide higher cortical function into distinct cognitive domains including attention, memory, language, executive function, and abstract thought. Abstraction can also be probed by asking for items sharing a common attribute (such as four-legged animals), while interpretation must consider educational level and cultural background.\n\nAsking the patient to name the shared category between two items directly tests conceptual abstraction.\n\n**A. זיכרון מילים באמצעות רמז.** Providing a category or multiple-choice cue during delayed recall distinguishes memory retrieval failure from encoding/storage failure rather than testing patient-generated abstraction.\n**B. קטגוריה משותפת.** Recognizing the superordinate category linking two distinct objects directly evaluates abstract thought and conceptual reasoning.\n**C. חזרה על מספרים הפוך.** Backward digit span assesses complex attention and working memory rather than abstract conceptual thinking.\n**D. אמירת מילים באות מסוימת.** Generating words beginning with a specified letter measures phonemic language fluency and executive lexical search rather than abstraction.\n\nTrap: Confusing examiner-supplied category cues during memory recall with patient-generated shared-category similarities misidentifies the MoCA abstraction task.\n\nReference · Harrison 22e, Ch. 433, pp. 3379–3380",
+    "explanation": "**Abstract thought is tested by asking the patient to describe the similarity, the shared category, between objects or concepts.** Examples are apple and orange, desk and chair, or poetry and sculpture; listing items with the same attribute, such as four-legged animals, also tests it.\n\n**A. זיכרון מילים באמצעות רמז.** Providing a category or multiple-choice cue during delayed recall distinguishes memory retrieval failure from encoding/storage failure rather than testing patient-generated abstraction.\n**B. קטגוריה משותפת.** Recognizing the superordinate category linking two distinct objects directly evaluates abstract thought and conceptual reasoning.\n**C. חזרה על מספרים הפוך.** Backward digit span assesses complex attention and working memory rather than abstract conceptual thinking.\n**D. אמירת מילים באות מסוימת.** Generating words beginning with a specified letter measures phonemic language fluency and executive lexical search rather than abstraction.\n\nTrap: Confusing examiner-supplied category cues during memory recall with patient-generated shared-category similarities misidentifies the MoCA abstraction task.\n\nReference · Harrison 22e, Ch. 433, p. 3380.",
     "ref": "Harrison · ch. 433 · p. 3380",
     "images": [],
     "topic": 75,
@@ -234326,7 +234326,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Abstract thinking is tested on the MoCA by asking the patient to identify similarities—the shared overarching category—linking two concrete objects or concepts.** Examples are apple and orange, train and bicycle, or watch and ruler. Bedside mental status assessment and the Montreal Cognitive Assessment (MoCA) divide higher cortical function into distinct cognitive domains including attention, memory, language, executive function, and abstract thought. Abstraction can also be probed by asking for items sharing a common attribute (such as four-legged animals), while interpretation must consider educational level and cultural background.\n\nAsking the patient to name the shared category between two items directly tests conceptual abstraction.\n"
+        "text": "**Abstract thought is tested by asking the patient to describe the similarity, the shared category, between objects or concepts.** Examples are apple and orange, desk and chair, or poetry and sculpture; listing items with the same attribute, such as four-legged animals, also tests it.\n"
       },
       {
         "options": [
@@ -234349,7 +234349,7 @@
         ]
       },
       {
-        "text": "\nTrap: Confusing examiner-supplied category cues during memory recall with patient-generated shared-category similarities misidentifies the MoCA abstraction task.\n\nReference · Harrison 22e, Ch. 433, pp. 3379–3380"
+        "text": "\nTrap: Confusing examiner-supplied category cues during memory recall with patient-generated shared-category similarities misidentifies the MoCA abstraction task.\n\nReference · Harrison 22e, Ch. 433, p. 3380."
       }
     ]
   },
@@ -274294,13 +274294,13 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**Glucocorticoids such as prednisone decrease the pituitary secretion of thyroid-stimulating hormone (TSH), and lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion.**\n\n**A. LITHIUM.** Lithium alters hormone release directly at the thyroid gland and may accelerate hypothyroidism when underlying Hashimoto thyroiditis is present.\n**B. PREDNISONE.** Prednisone is a glucocorticoid, and glucocorticoids decrease TSH secretion. High doses may lower TSH in hospitalized patients without affecting thyroid function.\n**C. SERTRALINE.** Sertraline increases the hepatic metabolism of T4 and T3 rather than lowering TSH secretion.\n**D. TAMOXIFEN.** Tamoxifen increases thyroxine-binding globulin, which may change total T4 while free hormone stays stable.\n\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Prednisone can suppress pituitary release of thyroid-stimulating hormone. Lithium acts mainly on thyroid hormone release from the gland, a different step in the pathway.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1552, Table 98-1.",
+    "explanation": "**Glucocorticoids such as prednisone decrease the pituitary secretion of thyroid-stimulating hormone (TSH), and lithium acts on the thyroid gland, where it can increase or decrease thyroid hormone secretion.**\n\n**A. LITHIUM.** Credited on appeal; lithium acts on the thyroid gland itself, where it can either increase or decrease thyroid hormone secretion.\n**B. PREDNISONE.** Prednisone is a glucocorticoid, and glucocorticoids decrease TSH secretion. High doses may lower TSH in hospitalized patients without affecting thyroid function.\n**C. SERTRALINE.** Sertraline increases the hepatic metabolism of T4 and T3 rather than lowering TSH secretion.\n**D. TAMOXIFEN.** Tamoxifen increases thyroxine-binding globulin, which may change total T4 while free hormone stays stable.\n\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Glucocorticoids such as prednisone are the drugs listed as decreasing TSH secretion, whereas lithium is listed under increased and decreased thyroid hormone secretion.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, Table 98-1.",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". LITHIUM.** Lithium alters hormone release directly at the thyroid gland and may accelerate hypothyroidism when underlying Hashimoto thyroiditis is present."
+          "body": ". LITHIUM.** Credited on appeal; lithium acts on the thyroid gland itself, where it can either increase or decrease thyroid hormone secretion."
         }
       ],
       [
@@ -274350,7 +274350,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Prednisone can suppress pituitary release of thyroid-stimulating hormone. Lithium acts mainly on thyroid hormone release from the gland, a different step in the pathway.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, 1552, Table 98-1."
+        "text": "\nTrap: Tamoxifen is tempting because it alters thyroid tests, but it does so by raising thyroxine-binding globulin rather than by lowering TSH secretion.\n\nKey note: The key accepts א, ב. An answer was added on appeal. Glucocorticoids such as prednisone are the drugs listed as decreasing TSH secretion, whereas lithium is listed under increased and decreased thyroid hormone secretion.\n\nReference · Hazzard 8e, ch. 98, pp. 1547–1548, Table 98-1."
       }
     ]
   },
@@ -275816,7 +275816,7 @@
     "explanationIncomplete": false,
     "images": [],
     "edition": 8,
-    "explanation": "**For penicillin allergy before a dental procedure, the prophylaxis table gives clindamycin 600 mg or cephalexin 2 g by mouth an hour before.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n\n**A. VANCOMYCIN במינון 750 מ\"ג.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin.\n**B. CLINDAMYCIN במינון 600 מ\"ג.** Clindamycin 600 mg by mouth an hour before the procedure is a penicillin-allergy regimen.\n**C. AZITHROMYCIN במינון 500 מ\"ג.** Azithromycin 500 mg by mouth an hour before is also a penicillin-allergy regimen.\n**D. CIPROFLOXACIN במינון 500 גרם.** Ciprofloxacin is not an endocarditis prophylaxis drug, and a dose of 500 grams is impossible.\n\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. If dental prophylaxis is indicated and penicillin cannot be used, oral azithromycin 500 mg is an option. Clindamycin 600 mg was an older regimen that is no longer recommended.\n\nReference · Hazzard 8e, ch. 75, p. 1161, Table 75-14; Harrison 22e, Ch. 133, p. 1048, Table 133-8.",
+    "explanation": "**For penicillin allergy before a dental procedure, a single oral dose an hour before can be clindamycin 600 mg, cephalexin 2 g or azithromycin 500 mg.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n\n**A. VANCOMYCIN במינון 750 מ\"ג.** Vancomycin is not in the regimen; the IV option for penicillin allergy is clindamycin or cefazolin.\n**B. CLINDAMYCIN במינון 600 מ\"ג.** Clindamycin 600 mg by mouth an hour before the procedure is a penicillin-allergy regimen.\n**C. AZITHROMYCIN במינון 500 מ\"ג.** Azithromycin 500 mg by mouth an hour before is also a penicillin-allergy regimen.\n**D. CIPROFLOXACIN במינון 500 גרם.** Ciprofloxacin is not an endocarditis prophylaxis drug, and a dose of 500 grams is impossible.\n\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Clindamycin 600 mg is a long-standing penicillin-allergy regimen, but current advice recommends against clindamycin prophylaxis because of Clostridioides difficile infection and lists azithromycin 500 mg among its alternatives.\n\nReference · Hazzard 8e, ch. 75, p. 1161, Table 75-14; Harrison 22e, Ch. 133, p. 1048, Table 133-8.",
     "optionRationales": [
       [
         {
@@ -275849,7 +275849,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**For penicillin allergy before a dental procedure, the prophylaxis table gives clindamycin 600 mg or cephalexin 2 g by mouth an hour before.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n"
+        "text": "**For penicillin allergy before a dental procedure, a single oral dose an hour before can be clindamycin 600 mg, cephalexin 2 g or azithromycin 500 mg.** Prophylaxis is a single dose before the procedure; patients who cannot take oral drugs receive clindamycin 600 mg or cefazolin 1 g IV.\n"
       },
       {
         "options": [
@@ -275872,7 +275872,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. If dental prophylaxis is indicated and penicillin cannot be used, oral azithromycin 500 mg is an option. Clindamycin 600 mg was an older regimen that is no longer recommended.\n\nReference · Hazzard 8e, ch. 75, p. 1161, Table 75-14; Harrison 22e, Ch. 133, p. 1048, Table 133-8."
+        "text": "\nTrap: Vancomycin is the usual penicillin-allergy fallback, but it is not part of dental endocarditis prophylaxis.\n\nKey note: The key accepts ב, ג. The original key already credited multiple answers. Clindamycin 600 mg is a long-standing penicillin-allergy regimen, but current advice recommends against clindamycin prophylaxis because of Clostridioides difficile infection and lists azithromycin 500 mg among its alternatives.\n\nReference · Hazzard 8e, ch. 75, p. 1161, Table 75-14; Harrison 22e, Ch. 133, p. 1048, Table 133-8."
       }
     ],
     "sourceOptionOrder": true
@@ -280461,14 +280461,14 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**All four choices were credited, because a fractional excretion of sodium (FeNa) below 1% can occur in rhabdomyolysis, early sepsis, contrast nephropathy and prerenal azotemia.** It shows that the tubules are still retaining sodium, so on its own it does not separate reduced kidney perfusion from these intrinsic injuries. In ischemic injury and with other tubular toxins it is typically above 1%.\n\n**A. Rhabdomyolysis.** In rhabdomyolysis FeNa may be below 1% even though myoglobin is injuring the tubules. High creatine kinase and urine positive for heme with few red cells give the diagnosis.\n**B. Sepsis.** In sepsis FeNa may be below 1%, particularly early in the course. Later it is usually above 1%.\n**C. Contrast Nephropathy.** Contrast nephropathy may also keep FeNa below 1%. Creatinine rises within 1 to 2 days, peaks at 3 to 5 days and recovers within a week.\n**D. Pre-Renal Azotemia.** In prerenal azotemia the tubules are intact and hold on to sodium, so FeNa is below 1% with concentrated urine. Diuretics or chronic kidney disease can hide this pattern.\n\nTrap: The common error is to accept only prerenal azotemia and assume that a low FeNa excludes intrinsic injury; sepsis, rhabdomyolysis and contrast can all give the same low value.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. A fractional excretion of sodium below 1 percent is typical of prerenal azotemia. It can also occur with early sepsis, rhabdomyolysis or contrast-associated kidney injury.\n\nReference · Harrison 22e, Ch. 321, p. 2379.",
+    "explanation": "**All four choices were credited, because a fractional excretion of sodium (FeNa) below 1% can occur in rhabdomyolysis, early sepsis, contrast nephropathy and prerenal azotemia.** It shows that the tubules are still retaining sodium, so on its own it does not separate reduced kidney perfusion from these intrinsic injuries. In ischemic injury and with other tubular toxins it is typically above 1%.\n\n**A. Rhabdomyolysis.** In rhabdomyolysis FeNa may be below 1% even though myoglobin is injuring the tubules.\n**B. Sepsis.** In sepsis FeNa may be below 1%, particularly early in the course. Later it is usually above 1%.\n**C. Contrast Nephropathy.** Contrast nephropathy may also keep FeNa below 1%.\n**D. Pre-Renal Azotemia.** In prerenal azotemia the tubules are intact and hold on to sodium, so FeNa is below 1% with concentrated urine. Diuretics or chronic kidney disease can hide this pattern.\n\nTrap: The common error is to accept only prerenal azotemia and assume that a low FeNa excludes intrinsic injury; sepsis, rhabdomyolysis and contrast can all give the same low value.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. A fractional excretion of sodium below 1 percent is typical of prerenal azotemia. It can also occur with early sepsis, rhabdomyolysis or contrast-associated kidney injury.\n\nReference · Harrison 22e, Ch. 321, p. 2379.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rhabdomyolysis.** In rhabdomyolysis FeNa may be below 1% even though myoglobin is injuring the tubules. High creatine kinase and urine positive for heme with few red cells give the diagnosis."
+          "body": ". Rhabdomyolysis.** In rhabdomyolysis FeNa may be below 1% even though myoglobin is injuring the tubules."
         }
       ],
       [
@@ -280482,7 +280482,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Contrast Nephropathy.** Contrast nephropathy may also keep FeNa below 1%. Creatinine rises within 1 to 2 days, peaks at 3 to 5 days and recovers within a week."
+          "body": ". Contrast Nephropathy.** Contrast nephropathy may also keep FeNa below 1%."
         }
       ],
       [
@@ -286036,7 +286036,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water. Gram stain is positive in more than 60 percent of cases and culture in more than 80 percent.\n\n**A. GLUCOSE מתחת ל- 80mg/dL.** Glucose is low because of the infection. The characteristic value is below 40 mg/dL, or below 0.4 of the blood glucose, so such patients are also below 80 mg/dL.\n**B. RED BLOOD CELLS מעל ל- 50 μL.** Red cells are absent when the puncture is not traumatic. Their presence suggests bleeding caused by the needle, not bacterial meningitis.\n**C. לחץ פתיחה מתחת ל- 50 mmH₂O.** Pressure is raised, not low, and typically exceeds 180 mm of water. A value below 50 mm is the opposite of what is expected.\n**D. חלבון מעל 45 mg/dL.** Protein above 45 mg/dL is characteristic. It reflects inflammation of the meninges and a leaking blood-brain barrier.\n\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Elevated protein above 45 mg/dL and hypoglycorrhachia below 40 mg/dL or a fluid-to-serum glucose ratio below 0.4 are characteristic, so bacterial meningitis glucose levels also fall below 80 mg/dL.\n\nReference · Harrison 22e, Ch. 143, p. 1121.",
+    "explanation": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water.\n\n**A. GLUCOSE מתחת ל- 80mg/dL.** Glucose is low because of the infection. The characteristic value is below 40 mg/dL, or below 0.4 of the blood glucose, so such patients are also below 80 mg/dL.\n**B. RED BLOOD CELLS מעל ל- 50 μL.** Red cells are absent when the puncture is not traumatic. Their presence suggests bleeding caused by the needle, not bacterial meningitis.\n**C. לחץ פתיחה מתחת ל- 50 mmH₂O.** Pressure is raised, not low, and typically exceeds 180 mm of water. A value below 50 mm is the opposite of what is expected.\n**D. חלבון מעל 45 mg/dL.** Protein above 45 mg/dL is characteristic. It reflects inflammation of the meninges and a leaking blood-brain barrier.\n\nTrap: Red blood cells are tempting because inflamed meninges might be expected to bleed, but a clean puncture in bacterial meningitis contains none.\n\nKey note: The key accepts א, ד. An answer was added on appeal. Elevated protein above 45 mg/dL and hypoglycorrhachia below 40 mg/dL or a fluid-to-serum glucose ratio below 0.4 are characteristic, so bacterial meningitis glucose levels also fall below 80 mg/dL.\n\nReference · Harrison 22e, Ch. 143, p. 1121.",
     "optionRationales": [
       [
         {
@@ -286069,7 +286069,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water. Gram stain is positive in more than 60 percent of cases and culture in more than 80 percent.\n"
+        "text": "**In bacterial meningitis the cerebrospinal fluid shows low glucose and high protein, above 45 mg/dL, with many white cells, mostly neutrophils.** The opening pressure is usually above 180 mm of water.\n"
       },
       {
         "options": [
@@ -289232,21 +289232,21 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Older patients presenting with primarily diastolic hypertension merit evaluation focused on a renovascular cause, especially with abrupt onset, so new readings near 150/110 mm Hg at 85 call for renal artery duplex imaging.** More than 90% of older hypertensive patients have essential, mostly systolic hypertension, and isolated diastolic hypertension is uncommon in later life, which is why this pattern prompts a search for a secondary cause.\n\n**A. דופלקס עורקי הכליה.** A renal artery duplex study looks for the renovascular cause that new, predominantly diastolic hypertension in an older patient points to.\n**B. איסוף שתן לקטכולאמינים.** Pheochromocytoma is rare, though an autopsy study suggests that its incidence increases with age.\n**C. בדיקת שינה.** Sleep apnea is highly prevalent among older patients with hypertension and may be an important explanation for their raised blood pressure.\n**D. DEXAMETASONE SUPPRESION TEST.** The dexamethasone suppression test is used to diagnose glucocorticoid (cortisol) excess. More than 75% of patients with Cushing's syndrome have hypertension.\n\nTrap: Stopping the work-up at essential hypertension is the error: a diagnostic evaluation for secondary and potentially reversible causes of hypertension should be completed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Marked diastolic hypertension in an older adult warrants a search for renovascular disease. Renal artery duplex addresses that possibility. Testing for sleep apnea or endocrine causes depends on additional clues.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, Ch. 288, p. 2140; Ch. 398, p. 3050.",
+    "explanation": "**This question was cancelled and every test was credited, because each looks for a secondary cause of hypertension that deserves attention in an older patient.**\n\n**A. דופלקס עורקי הכליה.** Renal artery duplex looks for a renovascular cause, the focus when an older patient presents with primarily diastolic hypertension, especially of abrupt onset.\n**B. איסוף שתן לקטכולאמינים.** Urine catecholamines test for pheochromocytoma, a rare cause that is still listed for attention in older patients.\n**C. בדיקת שינה.** Sleep apnea is highly prevalent among older patients with hypertension and may be an important explanation for their raised blood pressure.\n**D. DEXAMETASONE SUPPRESION TEST.** The dexamethasone suppression test is used to diagnose glucocorticoid (cortisol) excess. More than 75% of patients with Cushing's syndrome have hypertension.\n\nTrap: Stopping the work-up at essential hypertension is the error: a diagnostic evaluation for secondary and potentially reversible causes of hypertension should be completed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Renovascular disease, sleep apnea and pheochromocytoma are each singled out in older hypertensive patients, and cortisol excess is a further endocrine cause, so the test chosen rests on the clinical clues.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, Ch. 288, p. 2140; Ch. 398, p. 3050.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". דופלקס עורקי הכליה.** A renal artery duplex study looks for the renovascular cause that new, predominantly diastolic hypertension in an older patient points to."
+          "body": ". דופלקס עורקי הכליה.** Renal artery duplex looks for a renovascular cause, the focus when an older patient presents with primarily diastolic hypertension, especially of abrupt onset."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". איסוף שתן לקטכולאמינים.** Pheochromocytoma is rare, though an autopsy study suggests that its incidence increases with age."
+          "body": ". איסוף שתן לקטכולאמינים.** Urine catecholamines test for pheochromocytoma, a rare cause that is still listed for attention in older patients."
         }
       ],
       [
@@ -289266,7 +289266,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Older patients presenting with primarily diastolic hypertension merit evaluation focused on a renovascular cause, especially with abrupt onset, so new readings near 150/110 mm Hg at 85 call for renal artery duplex imaging.** More than 90% of older hypertensive patients have essential, mostly systolic hypertension, and isolated diastolic hypertension is uncommon in later life, which is why this pattern prompts a search for a secondary cause.\n"
+        "text": "**This question was cancelled and every test was credited, because each looks for a secondary cause of hypertension that deserves attention in an older patient.**\n"
       },
       {
         "options": [
@@ -289289,7 +289289,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stopping the work-up at essential hypertension is the error: a diagnostic evaluation for secondary and potentially reversible causes of hypertension should be completed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Marked diastolic hypertension in an older adult warrants a search for renovascular disease. Renal artery duplex addresses that possibility. Testing for sleep apnea or endocrine causes depends on additional clues.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, Ch. 288, p. 2140; Ch. 398, p. 3050."
+        "text": "\nTrap: Stopping the work-up at essential hypertension is the error: a diagnostic evaluation for secondary and potentially reversible causes of hypertension should be completed.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. Renovascular disease, sleep apnea and pheochromocytoma are each singled out in older hypertensive patients, and cortisol excess is a further endocrine cause, so the test chosen rests on the clinical clues.\n\nReference · Hazzard 8e, Ch. 79, pp. 1221–1222; Harrison 22e, Ch. 288, p. 2140; Ch. 398, p. 3050."
       }
     ]
   },
@@ -294356,7 +294356,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
+    "explanation": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers.\n\n**A. רקע של סוכרת ללא גורמי סיכון אחרים.** Credited when the question was cancelled; diabetes is one of the coronary risk factors counted, and that marker requires at least three risk factors.\n**B. היצרות קורונרית ידועה של מעל 50%.** Known coronary artery disease with stenosis of at least 50% is a marker in its own right, so a stenosis above 50% scores one point.\n**C. שימוש באספירין במשך חודש לפחות לפני האירוע.** Aspirin use in the 7 days before the event is a marker, and a month of daily aspirin up to the event satisfies it.\n**D. צניחות ST של מעל 0.2 מ\"מ בשלושה חיבורי אק\"ג לפחות.** Credited when the question was cancelled; ST deviation on the presenting electrocardiogram counts as a risk marker only above the 0.5 mm threshold.\n\nTrap: Rejecting aspirin use is tempting because aspirin protects the coronary arteries, but in this score an event despite recent aspirin adds a point.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled. TIMI counts known coronary stenosis of at least 50% and aspirin use within seven days. Diabetes alone falls short of three risk factors. The ST deviation threshold is 0.5 mm, so a value just above 0.2 mm may fall short.\n\nReference · Harrison 22e, Ch. 285, p. 2107; American College of Cardiology 2025 guideline on acute coronary syndromes, Table 5.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "label": "All answers accepted after appeal",
     "optionRationales": [
@@ -294391,7 +294391,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers. Risk rises from 5% with zero or one point to 41% with six or seven.\n"
+        "text": "**This question was cancelled; by the Thrombolysis in Myocardial Infarction (TIMI) score only known coronary stenosis above 50% and prior aspirin qualify here.** The score estimates 14-day risk in acute coronary syndrome without ST elevation. Its other five points come from age of at least 65, three or more coronary risk factors, at least two anginal episodes within 24 hours, ST deviation of at least 0.5 mm and raised cardiac markers.\n"
       },
       {
         "options": [
@@ -324564,7 +324564,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 31, Dementia",
     "ref": "Harrison 22e review question · Harrison ch. 31, Dementia",
-    "explanation": "**Slow memory loss with poor category fluency (naming animals in 1 minute) points to Alzheimer disease, and hippocampal atrophy on imaging supports that diagnosis.** Normal scores on bedside tests do not exclude it, because short screens are not sensitive to early dementia. In the top left pictures, the medial temporal lobes are smaller in the patient with Alzheimer disease than in the healthy control.\n\n**A. Insular or temporal atrophy.** Focal frontal, insular or anterior temporal atrophy suggests frontotemporal dementia. That disease begins with changes in personality, behavior or language, and memory loss is not typically the presenting feature.\n**B. Hippocampal atrophy.** Alzheimer disease starts in the entorhinal cortex and spreads to the hippocampus, which explains the early loss of episodic memory. Cortical atrophy that is worse posteriorly adds support.\n**C. Multifocal white matter abnormalities.** Extensive white matter changes suggest a vascular cause, and his atrial fibrillation raises that thought, but vascular dementia usually adds slowed movement and focal signs. His motor examination is normal.\n**D. Restricted diffusion within the cortical ribbon.** Restricted diffusion along the cortical ribbon is the sign of Creutzfeldt-Jakob disease. That illness causes death in under 1 year with rigidity and myoclonus, whereas he has declined slowly for 5 years.\n**E. Gaping Sylvian fissures with minimal cortical atrophy.** Wide Sylvian fissures with little cortical atrophy suggest normal pressure hydrocephalus. Its early and prominent sign is a gait disturbance, often with urinary urgency or incontinence, and he has no motor deficit.\n\nTrap: Multifocal white matter abnormalities tempts because atrial fibrillation raises thoughts of vascular dementia, but five years of slow, memory-led decline with a normal motor examination fits Alzheimer disease.\n\nReference · Harrison 22e, Ch. 31, pp. 193, 196, 197, 198, Table 31-4; Harrison 22e, Ch. 442, pp. 3482, 3483.",
+    "explanation": "**Slow memory loss with poor category fluency (naming animals in 1 minute) points to Alzheimer disease, and hippocampal atrophy on imaging supports that diagnosis.** Normal scores on bedside tests do not exclude it, because short screens are not sensitive to early dementia.\n\n**A. Insular or temporal atrophy.** Focal frontal, insular or anterior temporal atrophy suggests frontotemporal dementia. That disease begins with changes in personality, behavior or language, and memory loss is not typically the presenting feature.\n**B. Hippocampal atrophy.** Alzheimer disease starts in the entorhinal cortex and spreads to the hippocampus, which explains the early loss of episodic memory. Cortical atrophy that is worse posteriorly adds support.\n**C. Multifocal white matter abnormalities.** Extensive white matter changes suggest a vascular cause, and his atrial fibrillation raises that thought, but vascular dementia usually adds slowed movement and focal signs. His motor examination is normal.\n**D. Restricted diffusion within the cortical ribbon.** Restricted diffusion along the cortical ribbon is the sign of Creutzfeldt-Jakob disease. That illness causes death in under 1 year with rigidity and myoclonus, whereas he has declined slowly for 5 years.\n**E. Gaping Sylvian fissures with minimal cortical atrophy.** Wide Sylvian fissures with little cortical atrophy suggest normal pressure hydrocephalus. Its early and prominent sign is a gait disturbance, often with urinary urgency or incontinence, and he has no motor deficit.\n\nTrap: Multifocal white matter abnormalities tempts because atrial fibrillation raises thoughts of vascular dementia, but five years of slow, memory-led decline with a normal motor examination fits Alzheimer disease.\n\nReference · Harrison 22e, Ch. 31, pp. 193, 196, 197, 198, Table 31-4; Harrison 22e, Ch. 442, pp. 3482, 3483.",
     "images": [
       "data/mcq/images/5dfd93ace80af5d376a0.jpg"
     ],
@@ -324617,7 +324617,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Slow memory loss with poor category fluency (naming animals in 1 minute) points to Alzheimer disease, and hippocampal atrophy on imaging supports that diagnosis.** Normal scores on bedside tests do not exclude it, because short screens are not sensitive to early dementia. In the top left pictures, the medial temporal lobes are smaller in the patient with Alzheimer disease than in the healthy control.\n"
+        "text": "**Slow memory loss with poor category fluency (naming animals in 1 minute) points to Alzheimer disease, and hippocampal atrophy on imaging supports that diagnosis.** Normal scores on bedside tests do not exclude it, because short screens are not sensitive to early dementia.\n"
       },
       {
         "options": [
@@ -421913,7 +421913,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 179, Nocardiosis",
     "ref": "Harrison 22e review question · Harrison ch. 179, Nocardiosis",
-    "explanation": "**Pulmonary nocardiosis spreads to distant sites in up to one-third of patients, and the brain is the classic target, so every such patient needs brain imaging.** The scan shown has a typical ring-enhancing abscess at the back of the brain.\n\n**A. Computed tomography of the abdomen.** Nocardia can reach almost any organ, but the central nervous system and the skin with its subcutaneous tissue are the usual sites, not the abdomen.\n**B. Culture of peripheral blood.** The organism does travel through the blood, yet blood cultures are frequently negative, so a negative result excludes nothing.\n**C. Brain magnetic resonance imaging.** The central nervous system is involved in up to two-thirds of disseminated cases, usually as one or more abscesses, and one-third of those patients have no neurologic symptoms. Magnetic resonance imaging is the preferred test.\n**D. Culture of a urine specimen.** The urinary tract is not a common site of spread, and this man has no urinary symptoms. Sputum has already shown the organism.\n\nTrap: Blood cultures tempt because spread is through the bloodstream, but in nocardiosis they often stay negative even when the brain is already involved.\n\nReference · Harrison 22e, Ch. 179, pp. 1359-1361.",
+    "explanation": "**Pulmonary nocardiosis spreads to distant sites in up to one-third of patients, and the brain is the classic target, so every such patient needs brain imaging.**\n\n**A. Computed tomography of the abdomen.** Nocardia can reach almost any organ, but the central nervous system and the skin with its subcutaneous tissue are the usual sites, not the abdomen.\n**B. Culture of peripheral blood.** The organism does travel through the blood, yet blood cultures are frequently negative, so a negative result excludes nothing.\n**C. Brain magnetic resonance imaging.** The central nervous system is involved in up to two-thirds of disseminated cases, usually as one or more abscesses, and one-third of those patients have no neurologic symptoms. Magnetic resonance imaging is the preferred test.\n**D. Culture of a urine specimen.** The urinary tract is not a common site of spread, and this man has no urinary symptoms. Sputum has already shown the organism.\n\nTrap: Blood cultures tempt because spread is through the bloodstream, but in nocardiosis they often stay negative even when the brain is already involved.\n\nReference · Harrison 22e, Ch. 179, pp. 1359-1361.",
     "images": [
       "data/mcq/images/290faff3dadd1eb7e58f.jpg"
     ],
@@ -421968,7 +421968,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Pulmonary nocardiosis spreads to distant sites in up to one-third of patients, and the brain is the classic target, so every such patient needs brain imaging.** The scan shown has a typical ring-enhancing abscess at the back of the brain.\n"
+        "text": "**Pulmonary nocardiosis spreads to distant sites in up to one-third of patients, and the brain is the classic target, so every such patient needs brain imaging.**\n"
       },
       {
         "options": [
