@@ -24698,12 +24698,6 @@
       "sha256": "80f44dbfec0142e6c65f15ac67f7574f9615e44c36681dd9f13b8812359702da",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0455ddd0fbd88a1d8794fc36/key-note@6d6a256aee18284a46ec8050efb8fd16572e1fd12a373b6717de1ab4e6a4fb03": {
-      "firstSix": "There are nine levels of functionality",
-      "locator": "p. 123",
-      "sha256": "f10c5a83d60c806b6810a514763039266eea1937fc7780b5a13684cf1cf23109",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a/opening@887d2655267d5cf32f7366519c4f4c2e22ee716eda614bd30cc684fe2ea6d6f2": {
       "firstSix": "TABLE 81-11 INDICATIONS FOR LONG-TERM OXYGEN",
       "locator": "p. 1256",
@@ -24924,18 +24918,6 @@
       "firstSix": "Duloxetine 30 120 GI distress dry",
       "locator": "p. 929",
       "sha256": "08a9cffc29db5e06c44fc6d2fc573b8a6faf5c780c6cc020cff9c2c99ece65fd",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/2@1fa80e704ab0f4d3cc98f02e4dd639b8693cffd143b20293d6e6f779a570e48b": {
-      "firstSix": "Skin irritation Tricyclic antidepressants e.g PO",
-      "locator": "p. 3604",
-      "sha256": "8851b182046629630938fe33b55efce96e88d7e8e6140b8d0b24dc1815dda93c",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-17e66840ae11bd49e4b668cf/option/3@a1c6c9a8af0b870824e4c3e312bbef7aaad5f64c8af6522765c57b01f7baae42": {
-      "firstSix": "These medications have a high risk",
-      "locator": "p. 1064",
-      "sha256": "ad311aceae276329f304c0e142b2f78f4e87b06ab7ec3318fa8dce3f9a7efead",
       "source": "Hazzard 8e"
     },
     "question/mcq-180ae8517c7788df09cb3019/opening@c4b8d5002a3ab96607e9cd4aeb9e665f3891f39c6aed6c6ecc208d59cb52fc92": {
@@ -25314,12 +25296,6 @@
       "firstSix": "However a systematic review involving 25",
       "locator": "p. 637",
       "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2fdd846e83242323d98210d5/option/0@4c52f8d922ab850129c8dcd6ede0b26a803b25d9a2e14e63448a55f551012e4e": {
-      "firstSix": "Best practice guidelines recommend the Timed",
-      "locator": "p. 637",
-      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef",
       "source": "Hazzard 8e"
     },
     "question/mcq-30f0309dc8329f9569c19e59/opening@18ab638951d139a19f157098f7ec920bb08f6b500b5a639af10b572d6204eea3": {
