@@ -7137,18 +7137,6 @@
       "firstSix": "Its dopaminergic actions make it a",
       "sha256": "091edfdc89510cd2cd363b2b80a39fe639d29b01a564f9c0f308116ff3f4c823"
     },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@41cdeb0290b53fef6059e32fe592c9e64b0d09df9477c79e5e55fc2d0feb60eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Other problems more likely to occur",
-      "sha256": "4a50946672ab400877ec48b07ceb906079ee77585fdd9fce0ccb25574b09d027"
-    },
-    "question/mcq-3ed537d091c4ac13b638e895/option/3@a49539c204f3d51d52ead6871f985733c60cb94ccc5a22fe233bc40eb43d5302": {
-      "source": "Hazzard 8e",
-      "locator": "p. 944",
-      "firstSix": "Monoamine oxidase type B MAO-B inhibitors",
-      "sha256": "778ffc0af0165d6896e9ade9f5705d193dee5071ab3186cefedd9d4f234655b4"
-    },
     "question/mcq-4022e7f03af5b3eaeb7ba769/opening@e5753f516ab2ee5f949aaded2828635adb507109bef373f94bcac1a4026b0e09": {
       "source": "guidelines/CDC-2025-Adult-Immunization-Schedule-Notes-page.html",
       "locator": "section: Administer recommended vaccines",
@@ -18205,30 +18193,6 @@
       "sha256": "78c876e45a3aa9e4d10602f21cd780025181fde92469ec777366927de6332ae4",
       "source": "Harrison 22e"
     },
-    "study/65s/row/ac2e2f8aecc523951ae3@1e354b60821dc38c6dd5a3fa6b16d6851ad5ac169051389251319a7753a526cf": {
-      "firstSix": "plus question 2 mood with symptoms",
-      "locator": "p. 1011",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/ac2e2f8aecc523951ae3@4a317a70c588e7beba1e3a2b74a0eaac54b344ce688063c64887a216a8a08be5": {
-      "firstSix": "Scores of 5 to 9 indicate",
-      "locator": "p. 1012",
-      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/ac2e2f8aecc523951ae3@9c864d659e370bc3c71e2d0b4dbe4f77ff69b6c5b8a277bc1ea06ef4c6c8e749": {
-      "firstSix": "plus question 2 mood with symptoms",
-      "locator": "p. 1011",
-      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
-      "source": "Hazzard 8e"
-    },
-    "study/65s/row/ac2e2f8aecc523951ae3@cb19a3bea226f07bca6a435d06c76a1919dcc4aba1c427c1d78d40aeb2f1e29d": {
-      "firstSix": "PHQ-9 Scores and Proposed Treatment Actions",
-      "locator": "PDF p. 7",
-      "sha256": "e5cb4b6d09ebe319e856e4acd2b7e5da1d878eab2f426287ead7690d084499c2",
-      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
-    },
     "study/94s/row/0638eb37b1af02bd547f@4b3438a6719953c63b6762166ed2b93f3da3d5997a4c5708a3880af217823587": {
       "firstSix": "The laboratory diagnosis is usually simple",
       "locator": "p. 765",
@@ -18294,6 +18258,48 @@
       "locator": "PDF p. 13",
       "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f",
       "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-3ed537d091c4ac13b638e895/option/3@a9665357995adba6ac64e16f7134811a5749cb5dc8c196aa8968339b65fd502a": {
+      "firstSix": "MAO-B inhibitors are generally safe and",
+      "locator": "p. 3503",
+      "sha256": "8ed87cddd2cd3657e3dad9d7d529b52a41b705654dba451432f9e5ee0411ce2f",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-e37ba64de1c10f62779e63e7/option/3@0e9ecc5fbfce62832e8356e5603495d8cad1d75792496dd3fee3f9ef19d0dd51": {
+      "firstSix": "Physical dependence is indicated by symptoms",
+      "locator": "p. 81",
+      "sha256": "a31aa34f9a8418576d69714bb3ac874533b9d6e3a70f2ecd4a3dae5ad1580140",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-f487d5826d3f57bd7350d653/key-note@df6279222eae5f60b8bf0bd410335683db36976f881cbe773ce4042c51376733": {
+      "firstSix": "HAP occurs after more than 48",
+      "locator": "p. 1681",
+      "sha256": "77aa9d03ddfbde60f70423ee5487c4683a020dc3a68a522fbab30228fffb0bd2",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/72fd76cca3847a6a3a35@6186db8a3e9798bf2152d3e0760ab21d524778241ae97256e2387d7dbae9374c": {
+      "firstSix": "Scores of 5 to 9 indicate",
+      "locator": "p. 1012",
+      "sha256": "88f24a11dccca4583108df5722065ec2f0b88cc4c862a8a93894478b731075cb",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/72fd76cca3847a6a3a35@1e354b60821dc38c6dd5a3fa6b16d6851ad5ac169051389251319a7753a526cf": {
+      "firstSix": "plus question 2 mood with symptoms",
+      "locator": "p. 1011",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/72fd76cca3847a6a3a35@9c864d659e370bc3c71e2d0b4dbe4f77ff69b6c5b8a277bc1ea06ef4c6c8e749": {
+      "firstSix": "plus question 2 mood with symptoms",
+      "locator": "p. 1011",
+      "sha256": "8ef180d9b576c076f072b878aaf1687fa623b3f016fa6f1433d9b739eef560ab",
+      "source": "Hazzard 8e"
+    },
+    "study/65s/row/72fd76cca3847a6a3a35@cb19a3bea226f07bca6a435d06c76a1919dcc4aba1c427c1d78d40aeb2f1e29d": {
+      "firstSix": "PHQ-9 Scores and Proposed Treatment Actions",
+      "locator": "PDF p. 7",
+      "sha256": "e5cb4b6d09ebe319e856e4acd2b7e5da1d878eab2f426287ead7690d084499c2",
+      "source": "guidelines/PHQ-instruction-manual-Pfizer-phqscreeners.pdf"
     }
   },
   "corrections": {
@@ -18670,8 +18676,8 @@
       "change": "be13f850c6c630a3584c9a3fdddb5bbfc8a53c6f4a359e3fafe36929adde1bf3"
     },
     "question/mcq-f487d5826d3f57bd7350d653": {
-      "issue": "explain-x5#23",
-      "change": "31886617b89926631077d9359548bbf080f02984b4d5f6f38badd95da7ddd7ff"
+      "issue": "explain-x5#23/r3fix#3",
+      "change": "72f3de54d923171fe52b8853d4bb14f711b882ad341aab78591554d9de0ac2d0"
     },
     "question/mcq-f7153b9addb77b1c5fd37ae0": {
       "issue": "explain-x6#33",
@@ -21430,8 +21436,8 @@
       "change": "5e4c24e72fa55d6e1e115bd21a178f18329acdcfff50fc1e646ea68517e90f2e"
     },
     "question/mcq-3ed537d091c4ac13b638e895": {
-      "issue": "explain-x2#53/explain-x2#54/explain-x2#55",
-      "change": "f587a2053b27a0172afd1fc951e0b3df94c1eee69b128297082d2f07d34e278b"
+      "issue": "explain-x2#53/explain-x2#54/explain-x2#55/r3fix#2",
+      "change": "9a215653e799da7abfcabf1c1d7b37320408f1929c779d04da6cfed7f5cab31d"
     },
     "question/mcq-4022e7f03af5b3eaeb7ba769": {
       "issue": "explain-x1#10/explain-x1#11",
@@ -21682,8 +21688,8 @@
       "change": "1d9b94ee17a58a93bffbf1972a2111ffdbd2bab5709c3b504e3707a28433876a"
     },
     "question/mcq-e37ba64de1c10f62779e63e7": {
-      "issue": "explain-x1#3",
-      "change": "aef84650db2061170746bea66872df8390ee5195228e1f0a7fe0d3eece202279"
+      "issue": "explain-x1#3/r3fix#1",
+      "change": "77db71deb09b74c1a6e986e76e98e52f0587c904b9cde901796858973749c213"
     },
     "question/mcq-e3c3ec0e57070e39c010d2fe": {
       "issue": "explain-x2#49",
@@ -22318,8 +22324,8 @@
       "change": "b68aa8c66cee70c687417ce92990f21c93e175a99f612f4898e25575b1a0bc8c"
     },
     "study/65s": {
-      "issue": "r3-cram#2",
-      "change": "fc2c6527cf3701bde242ba0114dfabbb470fa1b27991693ec7a273199b1c1180"
+      "issue": "r3-cram#2/r3fix#4",
+      "change": "222b13008ecbee5ebd26e8b062ac3bc4daf20fc635a2a14817f88b5702bd352c"
     },
     "study/68s": {
       "change": "82dfe5d3d161fd98be4cff3b22c2765ee9acb80ab5e4e8b7da40b64e799cbc25",

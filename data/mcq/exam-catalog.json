@@ -27801,6 +27801,7 @@
       "referenceNote": "The IMA bibliography prints Hazzard pp. 434–435 (misprint for Harrison 21e ch. 63 pp. 434–435; Hazzard 8e pp. 434–435 are in Chapter 30 Nutrition). Uremic burr cells (echinocytes) are taught in Harrison 22e ch. 65, p. 440, Figure 65-16, and ch. 66, pp. 445–446.",
       "readerMapping": {
         "harrisonChapters": [
+          "65",
           "66"
         ],
         "bankChapter": "ima-harrison-22e-ch65",
@@ -27809,7 +27810,7 @@
           {
             "chapter": "83",
             "anchor": "ch83-harrison-burr",
-            "label": "Harrison 22e, ch. 65, p. 440, Figure 65-16 (uremic burr cells)"
+            "label": "Harrison 22e, ch. 66, pp. 445–446, Figure 66-10 (uremic burr cells)"
           }
         ]
       }

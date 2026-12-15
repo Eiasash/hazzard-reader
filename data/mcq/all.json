@@ -1532,7 +1532,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**Regular opioid treatment causes physical dependence, shown by withdrawal symptoms when the opioid is stopped abruptly, which is distinct from addiction.** Constipation is expected and treated preemptively.\n\n**A. עצירות היא תופעת לוואי שמתפתחת לה סבילות ( TOLERANCE ) עם הזמן.** Nearly all patients on opioids develop constipation, so it is anticipated and prevented with laxatives throughout treatment.\n**B. עקב תופעות הלוואי אסור לעבור מינון מקסימלי של אופיואידים (CEILING EFFECT).** Full opioid agonists have no ceiling effect, whereas the partial agonist buprenorphine does.\n**C. PSEUDOADDICTION היא תופעת לוואי המתבטאת בצריכה מופרזת של תרופה משנית לגורמים לא אורגניים.** Pseudoaddiction is an iatrogenic syndrome of abnormal behavior developing as a direct consequence of inadequate pain management, rather than overuse from non-organic causes. Treatment includes establishing trust and providing appropriate, timely analgesics to control pain.\n**D. בהפסקה פתאומית של הטיפול יכולים להיות סימני גמילה.** Abrupt withdrawal of opioids produces symptoms that indicate physical dependence, so treatment is tapered.\n\nTrap: Tolerance to constipation is tempting because tolerance develops to sedation, but nearly all patients on opioids stay constipated, whereas abrupt stopping causes withdrawal.\n\nReference · Hazzard 8e, pp. 1060, 1065; Harrison 22e, p. 81; Weissman DE, Haddox JD, Pain 1989;36(3):363–366.",
+    "explanation": "**Regular opioid treatment causes physical dependence, shown by withdrawal symptoms when the opioid is stopped abruptly, which is distinct from addiction.** Constipation is expected and treated preemptively.\n\n**A. עצירות היא תופעת לוואי שמתפתחת לה סבילות ( TOLERANCE ) עם הזמן.** Nearly all patients on opioids develop constipation, so it is anticipated and prevented with laxatives throughout treatment.\n**B. עקב תופעות הלוואי אסור לעבור מינון מקסימלי של אופיואידים (CEILING EFFECT).** Full opioid agonists have no ceiling effect, whereas the partial agonist buprenorphine does.\n**C. PSEUDOADDICTION היא תופעת לוואי המתבטאת בצריכה מופרזת של תרופה משנית לגורמים לא אורגניים.** Pseudoaddiction is an iatrogenic syndrome of abnormal behavior developing as a direct consequence of inadequate pain management, rather than overuse from non-organic causes. Treatment includes establishing trust and providing appropriate, timely analgesics to control pain.\n**D. בהפסקה פתאומית של הטיפול יכולים להיות סימני גמילה.** Abrupt withdrawal of opioids produces symptoms that indicate physical dependence.\n\nTrap: Tolerance to constipation is tempting because tolerance develops to sedation, but nearly all patients on opioids stay constipated, whereas abrupt stopping causes withdrawal.\n\nReference · Hazzard 8e, p. 1060; Harrison 22e, p. 81; Weissman DE, Haddox JD, Pain 1989;36(3):363–366.",
     "ref": "Hazzard 7e · p. 852-853",
     "images": [],
     "topic": 14,
@@ -1581,7 +1581,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". בהפסקה פתאומית של הטיפול יכולים להיות סימני גמילה.** Abrupt withdrawal of opioids produces symptoms that indicate physical dependence, so treatment is tapered."
+          "body": ". בהפסקה פתאומית של הטיפול יכולים להיות סימני גמילה.** Abrupt withdrawal of opioids produces symptoms that indicate physical dependence."
         }
       ]
     ],
@@ -1610,7 +1610,7 @@
         ]
       },
       {
-        "text": "\nTrap: Tolerance to constipation is tempting because tolerance develops to sedation, but nearly all patients on opioids stay constipated, whereas abrupt stopping causes withdrawal.\n\nReference · Hazzard 8e, pp. 1060, 1065; Harrison 22e, p. 81; Weissman DE, Haddox JD, Pain 1989;36(3):363–366."
+        "text": "\nTrap: Tolerance to constipation is tempting because tolerance develops to sedation, but nearly all patients on opioids stay constipated, whereas abrupt stopping causes withdrawal.\n\nReference · Hazzard 8e, p. 1060; Harrison 22e, p. 81; Weissman DE, Haddox JD, Pain 1989;36(3):363–366."
       }
     ]
   },
@@ -192519,7 +192519,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Sudden sleep attacks, including falling asleep while driving, and new impulse control problems such as gambling and compulsive shopping are more typical of dopamine agonists than of levodopa.**\n\n**A. Dopicar.** Sleep attacks and impulse control disorders can occur with levodopa, but they are much less common and less severe.\n**B. Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonists such as ropinirole cause sleep attacks and impulse control disorders, which usually need a dose reduction or stopping.\n**C. Amantadine (PK- merz).** Amantadine can induce livedo reticularis, ankle edema, visual hallucinations and confusion. Sleep attacks and impulse control disorders are characteristically associated with dopamine agonist medications.\n**D. Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors offer mildly effective symptomatic benefit without significant hypertensive diet-linked side effects. Sudden sleep attacks and impulse control problems such as compulsive gambling and shopping are more likely with dopamine agonists than with levodopa.\n\nTrap: Dopicar is tempting because levodopa is the usual first drug, but sleep attacks with gambling and shopping point to a dopamine agonist.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946; Harrison 22e, Ch. 446, p. 3503.",
+    "explanation": "**Sudden sleep attacks, including falling asleep while driving, and new impulse control problems such as gambling and compulsive shopping are more typical of dopamine agonists than of levodopa.**\n\n**A. Dopicar.** Sleep attacks and impulse control disorders can occur with levodopa, but they are much less common and less severe.\n**B. Ropinirole (רופינידול)-דופמין אגוניסט.** Dopamine agonists such as ropinirole cause sleep attacks and impulse control disorders, which usually need a dose reduction or stopping.\n**C. Amantadine (PK- merz).** Amantadine can induce livedo reticularis, ankle edema, visual hallucinations and confusion. Sleep attacks and impulse control disorders are characteristically associated with dopamine agonist medications.\n**D. Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors such as rasagiline are generally safe and well tolerated; sleep attacks with new gambling and shopping mark a dopamine agonist instead.\n\nTrap: Dopicar is tempting because levodopa is the usual first drug, but sleep attacks with gambling and shopping point to a dopamine agonist.\n\nReference · Hazzard 8e, ch. 61, pp. 944, 946; Harrison 22e, Ch. 446, p. 3503.",
     "ref": "Harrison · pp. 3127-3128",
     "images": [],
     "topic": 40,
@@ -192557,7 +192557,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors offer mildly effective symptomatic benefit without significant hypertensive diet-linked side effects. Sudden sleep attacks and impulse control problems such as compulsive gambling and shopping are more likely with dopamine agonists than with levodopa."
+          "body": ". Rasageline (אזילקט) - מעכב MAO-B.** Monoamine oxidase B inhibitors such as rasagiline are generally safe and well tolerated; sleep attacks with new gambling and shopping mark a dopamine agonist instead."
         }
       ]
     ],
@@ -288083,7 +288083,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Severe pneumonia soon after a long hospital stay needs intravenous vancomycin with piperacillin-tazobactam. Recent Clostridioides difficile colitis is a reason to consider adding oral vancomycin, which lowers the risk of recurrence.**\n\n**A. PO METRONIDAZOLE + IV CEFTRIAXONE.** Metronidazole is no longer first-line for C. difficile, and ceftriaxone does not cover the resistant bacteria expected after a month in hospital.\n**B. PO VANCOMYCIN + IV VANCOMYCIN + IV TAZOCIN.** The intravenous drugs cover severe hospital-acquired pneumonia. Oral vancomycin cut recurrence to 4% from 26% in patients who needed antibiotics after recent colitis.\n**C. IV VANCOMYCIN + IV TAZOCIN.** These intravenous drugs are the regimen for severe hospital-acquired pneumonia. Oral vancomycin may be added to lower the risk of recurrence in a patient with recent colitis who needs antibiotics.\n**D. PO VANCOMYCIN + IV CEFTRIAXONE.** Oral vancomycin protects the bowel but does not treat pneumonia, and ceftriaxone alone is too narrow for severe hospital-acquired pneumonia.\n\nTrap: Oral vancomycin with ceftriaxone is tempting, but severe hospital-acquired pneumonia needs intravenous vancomycin with piperacillin-tazobactam.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. The intravenous drugs target pneumonia. Oral vancomycin may be considered to prevent recurrent C. difficile infection during systemic antibiotic treatment in a high-risk patient. Recent hospitalization alone does not establish hospital-acquired pneumonia.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, 1675, Table 104-1.",
+    "explanation": "**Severe pneumonia soon after a long hospital stay needs intravenous vancomycin with piperacillin-tazobactam. Recent Clostridioides difficile colitis is a reason to consider adding oral vancomycin, which lowers the risk of recurrence.**\n\n**A. PO METRONIDAZOLE + IV CEFTRIAXONE.** Metronidazole is no longer first-line for C. difficile, and ceftriaxone does not cover the resistant bacteria expected after a month in hospital.\n**B. PO VANCOMYCIN + IV VANCOMYCIN + IV TAZOCIN.** The intravenous drugs cover severe hospital-acquired pneumonia. Oral vancomycin cut recurrence to 4% from 26% in patients who needed antibiotics after recent colitis.\n**C. IV VANCOMYCIN + IV TAZOCIN.** These intravenous drugs are the regimen for severe hospital-acquired pneumonia. Oral vancomycin may be added to lower the risk of recurrence in a patient with recent colitis who needs antibiotics.\n**D. PO VANCOMYCIN + IV CEFTRIAXONE.** Oral vancomycin protects the bowel but does not treat pneumonia, and ceftriaxone alone is too narrow for severe hospital-acquired pneumonia.\n\nTrap: Oral vancomycin with ceftriaxone is tempting, but severe hospital-acquired pneumonia needs intravenous vancomycin with piperacillin-tazobactam.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. The intravenous drugs target pneumonia. Oral vancomycin may be considered to prevent recurrent C. difficile infection during systemic antibiotic treatment in a high-risk patient. Hospital-acquired pneumonia includes pneumonia arising within 10 to 14 days after a hospital discharge.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, 1675, Table 104-1; ch. 105, p. 1681.",
     "optionRationales": [
       [
         {
@@ -288139,7 +288139,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oral vancomycin with ceftriaxone is tempting, but severe hospital-acquired pneumonia needs intravenous vancomycin with piperacillin-tazobactam.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. The intravenous drugs target pneumonia. Oral vancomycin may be considered to prevent recurrent C. difficile infection during systemic antibiotic treatment in a high-risk patient. Recent hospitalization alone does not establish hospital-acquired pneumonia.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, 1675, Table 104-1."
+        "text": "\nTrap: Oral vancomycin with ceftriaxone is tempting, but severe hospital-acquired pneumonia needs intravenous vancomycin with piperacillin-tazobactam.\n\nKey note: The key accepts ב, ג. An answer was added on appeal. The intravenous drugs target pneumonia. Oral vancomycin may be considered to prevent recurrent C. difficile infection during systemic antibiotic treatment in a high-risk patient. Hospital-acquired pneumonia includes pneumonia arising within 10 to 14 days after a hospital discharge.\n\nReference · Hazzard 8e, ch. 104, pp. 1672–1673, 1675, Table 104-1; ch. 105, p. 1681."
       }
     ]
   },
