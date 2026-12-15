@@ -23432,12 +23432,6 @@
       "firstSix": "www.kidney-international.org summary of recommendation statements and",
       "sha256": "cb47e295da4192b6e1dc490a38fe7de5ed042f90048f68e9b7eb3fdab0710ec1"
     },
-    "flashcard/ch91-study-9@b8ea4decf395306f7c1e73ce25c9249e77d57e07ef9341b893d26e2aee924879": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1427",
-      "firstSix": "Although adapting the results of this",
-      "sha256": "653d5b84e3f9eec14762370b84661ea2b876d4f9c05956a8bd5bcc2a766f4222"
-    },
     "flashcard/ch93-study-9@4f9ad601ca777042f964af59f92187f2eeb1caea2c9ac24302f575039831eb5b": {
       "source": "guidelines/FDA-label-fluorouracil-topical-openFDA.json",
       "locator": "section: results[0].dosage_and_administration",
