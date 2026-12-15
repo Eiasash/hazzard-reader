@@ -430,13 +430,13 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-<strong>Cohabitation or frequent contact does not prevent subjective loneliness</strong> (26.6% of Israelis aged 65+ feel lonely, Brookdale 2025); ask if relationships feel meaningful and address hearing or mobility barriers. (pp. 298–300)
+<strong>Living alone or raw contact frequency does not prevent subjective loneliness</strong>: in Israel, 86.8% of adults aged 65+ have friends to meet or talk with by phone (2020–2022 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [<a href="?chapter=21#p299">p. 299</a>].
 
 </details>
 
 <details class="study-self-check" data-check-key="21s:16"><summary>How do informal advance care planning conversations differ from completed legal documents?</summary>
 
-<strong>Informal talks share preferences; legal documents formalize directives and surrogates</strong>, so facilitate both because barriers stall completion and surrogates must locate documents. (pp. 294–295)
+<strong>Informal talks share preferences; legal documents formalize directives and surrogates</strong>; encourage and facilitate both discussions and documentation, and remind patients to review plans regularly [<a href="?chapter=21#p294">pp. 294–295</a>].
 
 </details>
 
