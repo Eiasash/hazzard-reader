@@ -297,7 +297,7 @@ Any of three indicative biomarkers can replace a second core feature. These biom
 - Polysomnography confirming REM sleep behavior disorder
 - Sympathetic denervation on myocardial scintigraphy
 
-> Current practice (not the book): Charles Bonnet syndrome affects 10.2% of ophthalmic patients. Exclude delirium, neurodegeneration, drugs, and focal lesions first. Care uses explanation, vision treatment, and rehabilitation, without established pharmacotherapy.
+> Current practice (not the book): Charles Bonnet syndrome affects 10.2% of ophthalmic patients — Christoph et al., Brain Res Bull. Exclude delirium, neurodegeneration, drugs, and focal lesions first. Care uses explanation, vision treatment, and rehabilitation, without established pharmacotherapy — Dinarvand et al., Diseases.
 
 ### Insight and personality
 
@@ -305,7 +305,7 @@ Patients with Alzheimer disease typically lack insight into their deficits. By c
 
 Personality changes include egocentricity, rigidity, apathy, and poor emotional control. No brief personality rating scale exists, but the **Neuroticism-Extroversion-Openness Five-Factor Inventory (NEO-FFI)** can be used in the proper setting. Assess behavioral symptoms (irritability, depression, anxiety, hallucinations, delusions) with the long or short Neuropsychiatric Inventory (NPI).
 
-<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Christoph et al., Brain Res Bull 2025 (meta-analysis)</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148–149</a>; <a href="?chapter=61#p942">Ch. 61 p. 942</a>; Christoph et al., Brain Res Bull 2025 (meta-analysis); Dinarvand et al., Diseases 2026</p>
 
 ## Cranial nerves
 

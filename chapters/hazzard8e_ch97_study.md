@@ -496,7 +496,7 @@ Asymptomatic patients with mild low-risk disease require no therapy. Treatment i
 
 Ensure adequate calcium and vitamin D beforehand to prevent post-infusion hypocalcemia. Acetaminophen before and for a few days after the infusion may reduce transient flu-like reactions, and osteonecrosis of the jaw is rare. Pair pharmacotherapy with physical therapy, gait aids, audiology or dental assessment, and avoiding postoperative immobilization.
 
-> Current practice (not the book): Treat Paget bone pain with a bisphosphonate (zoledronic acid most likely to relieve pain), aiming at symptoms rather than normalizing alkaline phosphatase — Ralston, J Bone Miner Res, 2019. The prescribing label also contraindicates zoledronic acid in acute renal impairment and advises 1,500 mg elemental calcium and 800 IU vitamin D daily, particularly in the 2 weeks after the infusion — Reclast label (US Food and Drug Administration), 2026.
+> Current practice (not the book): Treat Paget bone pain with a bisphosphonate (zoledronic acid most likely to relieve pain), aiming at symptoms rather than normalizing alkaline phosphatase — Ralston, J Bone Miner Res, 2019. The European Medicines Agency Aclasta SmPC advises at least 500 mg elemental calcium twice daily for at least 10 days after infusion in Paget disease alongside adequate vitamin D and contraindicates severe renal impairment.
 
 ```chart
 type: bar
@@ -507,7 +507,7 @@ Skull (approx.) | 40% | p. 1541
 Proximal tibia and humerus (approx.) | 30% | p. 1541
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1540">Hazzard p. 1540–1542</a>; <a href="?chapter=97#book-figure-97-2">Figure 97-2</a>; <a href="?chapter=97#book-figure-97-3">Figure 97-3</a>; <a href="?chapter=97#book-table-97-12">Table 97-12</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1540">Hazzard p. 1540–1542</a>; <a href="?chapter=97#book-figure-97-2">Figure 97-2</a>; <a href="?chapter=97#book-figure-97-3">Figure 97-3</a>; <a href="?chapter=97#book-table-97-12">Table 97-12</a>; European Medicines Agency Aclasta (zoledronic acid) SmPC</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f37f1403dad31e7fe082843a">Asked 1x · 2024</a></p>
 
 ## Book quirks

@@ -249,7 +249,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system. Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
 
-> Current practice (not the book): When over-the-counter options fail for bothersome GSM, prescription options are recommended. Use low-dose vaginal estrogen first, vaginal prasterone (DHEA 6.5 mg daily) if it fails, or oral ospemifene if local treatment is impractical — National Institute for Health and Care Excellence (NICE) guideline NG23, 2024.
+> Current practice (not the book): When over-the-counter options fail for bothersome GSM, prescription options are recommended. Offer vaginal estrogen first, or consider vaginal prasterone if vaginal estrogen or nonhormonal moisturizers are ineffective or not tolerated, or ospemifene if locally applied treatments are impractical — National Institute for Health and Care Excellence guideline.
 
 Symptoms persisting despite local therapy warrant prompt re-evaluation. Especially when focal, bleeding, or paired with architectural loss, assess for an underlying vulvar dermatosis or neoplasia.
 
@@ -264,7 +264,7 @@ SCC is the predominant primary type, preceded by vaginal intraepithelial neoplas
 
 Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, though induration may be palpable. Presenting symptoms include bleeding, discharge, pain, or urinary and rectal complaints. Survival drops sharply beyond stage II.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a>; NICE guideline NG23 (2024, recs 1.5.5, 1.5.10, 1.5.11); NAMS 2022 GSM position statement</p>
 
 ## The cervix
 
@@ -334,7 +334,7 @@ Type II cancers, including clear cell and papillary serous, behave far more aggr
 
 Autosomal dominant Lynch syndrome, from germline mismatch-repair mutations, causes 2% to 5% of endometrial cancers. Endometrial disease is often the first presentation. Every woman with endometrial cancer should have systematic clinical screening for Lynch syndrome (personal and family history) and/or molecular screening, molecular being preferred where resources allow (Society of Gynecologic Oncology, 2014).
 
-> Current practice (not the book): International Federation of Gynecology and Obstetrics (FIGO) 2023 staging adds molecular classification and mismatch-repair testing. Sentinel node mapping replaces lymphadenectomy, which does not improve outcomes — FIGO staging (Berek et al.), 2023.
+> Current practice (not the book): International Federation of Gynecology and Obstetrics (FIGO) 2023 staging adds molecular classification and mismatch-repair testing. Sentinel lymph node mapping is an alternative to systematic lymphadenectomy, while lymph node resection does not improve outcome — FIGO staging; Harrison's Principles of Internal Medicine.
 
 Hysterectomy with bilateral salpingo-oophorectomy is the mainstay of treatment. Radiation or chemotherapy is reserved for adjunctive care or frail patients. Overall 5-year survival reaches **82%** because bleeding appears early. Older age worsens prognosis due to aggressive histologies, comorbidities, and delayed care.
 
@@ -368,7 +368,7 @@ Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) al
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
-<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 527, 537–539</a>; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 527, 537–539</a>; Berek et al., FIGO staging of endometrial cancer, <em>Int J Gynaecol Obstet</em> 2023; Harrison 22e, p. 714; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
 
 ## Adnexal masses and ovarian cancer
 
@@ -537,7 +537,7 @@ Base management on symptom bother, overall health, and patient goals (<a href="?
 
 **Preventive vaginal estrogen cream once or twice weekly** reduces mucosal irritation and ulceration. Pair it with barrier ointments or supportive underwear. In older women preferring conservative care, start with pelvic floor muscle exercises, medications, and support devices. Pelvic floor exercises work best before prolapse extends past the introitus.
 
-> Current practice (not the book): National Institute for Health and Care Excellence (NICE) advises 16 weeks of supervised pelvic floor training. Use it first for symptomatic POP-Q stage 1–2 prolapse, adding vaginal estrogen if needed — NICE guideline NG123, 2019.
+> Current practice (not the book): National Institute for Health and Care Excellence (NICE) suggests considering supervised pelvic floor muscle training for at least 16 weeks as a first option for symptomatic POP-Q stage 1 or 2 prolapse. Consider vaginal estrogen for prolapse with menopausal genitourinary symptoms and signs — NICE guideline.
 
 ### Pessaries
 
@@ -566,7 +566,7 @@ Surgery is tailored to the prolapsing compartment and sexual goals. Reconstructi
 
 Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe bowel regimens to prevent constipation and straining after every POP repair. Counsel patients that reducing prolapse can unmask stress urinary incontinence.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a> · Bump et al., Am J Obstet Gynecol 1996 (credited under Hazzard Figure 36-7; not read here; the 1 cm and 2 cm stage limits above are not in the book text)</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a>; NICE guideline NG123 (2019, recs 1.7.3, 1.7.5) · Bump et al., Am J Obstet Gynecol 1996 (credited under Hazzard Figure 36-7; not read here; the 1 cm and 2 cm stage limits above are not in the book text)</p>
 
 ## Book quirks
 

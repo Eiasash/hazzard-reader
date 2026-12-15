@@ -295,7 +295,7 @@ Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes sub
 
 **Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
 
-> Current practice (not the book): Measure left ventricular ejection fraction before trastuzumab, every 3 months during therapy, and at completion. Withhold the drug for a significant decline — Herceptin (trastuzumab) prescribing information.
+> Current practice (not the book): Measure left ventricular ejection fraction at baseline, every 3 months during trastuzumab therapy, and every 6 months for 24 months after discontinuation. Withhold the drug for a significant decline — European Medicines Agency Herceptin SmPC.
 
 Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:
 
@@ -328,7 +328,7 @@ Chapter 88 adds the bone plan at aromatase inhibitor start: assess fracture risk
 
 [June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
 
-<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison 22e, p. 563 (cyclophosphamide acrolein cystitis and hydration); Herceptin (trastuzumab) prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison 22e, p. 563 (cyclophosphamide acrolein cystitis and hydration); European Medicines Agency Herceptin (trastuzumab) SmPC; Herceptin (trastuzumab) prescribing information.</p>
 
 ## Prevention
 
