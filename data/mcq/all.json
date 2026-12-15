@@ -18497,7 +18497,7 @@
     "id": "mcq-cffe10956485d34b0b9134a4",
     "sourceIndex": 230,
     "kind": "practice",
-    "q": "A 74-year-old woman attends rehabilitation 7 weeks after an ischemic stroke. She has mild residual aphasia and right arm weakness. Her family asks about fluoxetine to speed recovery. She scores 10 of 30 on a binary self-report and 9 of 27 on a nine-item questionnaire. Staff record 15 of 30 on a 10-item behavioral checklist and 10 of 32 on a nine-item scale combining interview and observation. Which result crosses its screening threshold and warrants assessment for a separate indication for treatment?",
+    "q": "A 74-year-old woman attends rehabilitation 7 weeks after an ischemic stroke. She has mild residual aphasia and right arm weakness. Her family asks about fluoxetine to speed recovery. She scores 9 of 30 on a binary self-report and 9 of 27 on a nine-item questionnaire. Staff record 15 of 30 on a 10-item behavioral checklist and 10 of 32 on a nine-item scale combining interview and observation. Which result crosses its screening threshold and warrants assessment for a separate indication for treatment?",
     "o": [
       "Aphasic Depression Rating Scale",
       "Stroke Aphasic Depression Questionnaire",
@@ -18509,7 +18509,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**The Aphasic Depression Rating Scale is positive above 9. Fluoxetine has no established functional benefit when prescribed for stroke recovery alone.**\n\n**A. Aphasic Depression Rating Scale.** The nine-item observer scale has a maximum of 32, and her 10 exceeds the cutoff of 9. It calls for clinical assessment before diagnosing depression.\n**B. Stroke Aphasic Depression Questionnaire.** On the 10-item checklist the threshold is above 15, so a score of exactly 15 falls short.\n**C. Patient Health Questionnaire.** At 6 to 8 weeks after stroke the threshold is above 10, and she scores 9.\n**D. Geriatric Depression Scale.** A score of 10 lies at the upper end of the normal range on the 30-item version.\n\nTrap: The Stroke Aphasic Depression Questionnaire has the largest raw score, but it must exceed 15 to flag depression.\n\nReference · Hazzard 8e, ch. 62, p. 975 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 7, p. 15.",
+    "explanation": "**The Aphasic Depression Rating Scale is positive above 9. Fluoxetine has no established functional benefit when prescribed for stroke recovery alone.**\n\n**A. Aphasic Depression Rating Scale.** The nine-item observer scale has a maximum of 32, and her 10 exceeds the cutoff of 9. It calls for clinical assessment before diagnosing depression.\n**B. Stroke Aphasic Depression Questionnaire.** On the 10-item checklist the threshold is above 15, so a score of exactly 15 falls short.\n**C. Patient Health Questionnaire.** At 6 to 8 weeks after stroke the threshold is above 10, and she scores 9.\n**D. Geriatric Depression Scale.** Her score of 9 remains within the normal range on the 30-item version.\n\nTrap: The Stroke Aphasic Depression Questionnaire has the largest raw score, but it must exceed 15 to flag depression.\n\nReference · Hazzard 8e, ch. 62, p. 975 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 7, p. 15.",
     "ref": "Hazzard 8e, ch. 62, p. 975 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 7, p. 15",
     "images": [],
     "topic": 7,
@@ -18523,7 +18523,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 62",
       "locator": "Hazzard 8e, ch. 62, p. 975 and Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, ch. 7, p. 15",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
@@ -18551,7 +18551,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Geriatric Depression Scale.** A score of 10 lies at the upper end of the normal range on the 30-item version."
+          "body": ". Geriatric Depression Scale.** Her score of 9 remains within the normal range on the 30-item version."
         }
       ]
     ],
@@ -107847,20 +107847,20 @@
     "id": "mcq-8fb2b1e6b28950aa111c4fbe",
     "sourceIndex": 1314,
     "kind": "practice",
-    "q": "An 82-year-old man with moderate Alzheimer dementia returns to the memory clinic after 24 weeks on donepezil 23 mg daily. He previously took 10 mg daily for a year. His weight fell unintentionally from 70 kg to 64 kg at an interim visit and is now 66 kg. His pulse is 66 per minute. When discussing dose reduction, the family asks about the measured weight-loss outcome he met in the 24-week dose comparison. What absolute excess risk over continuing 10 mg best describes that outcome?",
+    "q": "An 82-year-old man with moderate Alzheimer dementia developed recurrent fainting with documented sinus rates of 40 per minute on donepezil. After withdrawal his pulse returned to 70 per minute. He took immediate-release memantine 5 mg at breakfast for 7 days. He has tolerated an additional 5 mg with supper for the last 4 days. His creatinine clearance is 32 mL/min. During reconciliation the rehabilitation team finds conflicting orders. Which memantine regimen should he receive tomorrow?",
     "o": [
-      "3.5 percentage points",
-      "3.9 percentage points",
-      "2.2 percentage points",
-      "11.3 percentage points"
+      "5 mg every morning",
+      "5 mg twice daily",
+      "15 mg in divided doses",
+      "10 mg twice daily"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**His loss reached 7% of baseline weight during follow-up but was below that threshold by week 24. The excess risk of reaching the threshold at any visit was 3.9 percentage points.**\n\n**A. 3.5 percentage points.** The final visit rates were 8.4% and 4.9%, but his remaining loss of 4 kg was below 7% of baseline.\n**B. 3.9 percentage points.** At least 7% loss at any time occurred in 11.3% on 23 mg and 7.4% on 10 mg.\n**C. 2.2 percentage points.** Weight loss recorded as an adverse event occurred in 4.7% and 2.5%, a different outcome from measured change.\n**D. 11.3 percentage points.** This is the frequency in the higher-dose group before subtracting the 7.4% risk on 10 mg.\n\nTrap: Using 11.3 percentage points counts events that would also occur at 10 mg instead of isolating the excess with 23 mg.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, Table 59-7, and Farlow et al., Clinical Therapeutics 2010, Results, Tolerability, 24-week comparison of donepezil 23 and 10 mg.",
-    "ref": "Hazzard 8e, ch. 59, pp. 911–912, Table 59-7, and Farlow et al., Clinical Therapeutics 2010, Results, Tolerability, 24-week comparison of donepezil 23 and 10 mg",
+    "explanation": "**Memantine is an alternative after cholinesterase inhibitor intolerance from bradycardia. Each titration step requires at least 1 week, so continue 5 mg twice daily.**\n\n**A. 5 mg every morning.** This is the initial regimen, which he has completed. His clearance also lies above the 5 to 29 mL/min renal adjustment range.\n**B. 5 mg twice daily.** Tomorrow will be day 5 at the current dose, still within the second week of titration.\n**C. 15 mg in divided doses.** This is the next daily total. He must first complete a week at the preceding dose.\n**D. 10 mg twice daily.** This is the usual maintenance dose after a further week at 10 mg in the morning and 5 mg in the evening.\n\nTrap: Advancing to 15 mg in divided doses counts the week at the starting dose toward the required week at the current dose.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2.",
+    "ref": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2",
     "images": [],
     "topic": 8,
     "law": false,
@@ -107871,43 +107871,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 911–912, Table 59-7, and Farlow et al., Clinical Therapeutics 2010, Results, Tolerability, 24-week comparison of donepezil 23 and 10 mg",
+      "locator": "Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 3.5 percentage points.** The final visit rates were 8.4% and 4.9%, but his remaining loss of 4 kg was below 7% of baseline."
+          "body": ". 5 mg every morning.** This is the initial regimen, which he has completed. His clearance also lies above the 5 to 29 mL/min renal adjustment range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 3.9 percentage points.** At least 7% loss at any time occurred in 11.3% on 23 mg and 7.4% on 10 mg."
+          "body": ". 5 mg twice daily.** Tomorrow will be day 5 at the current dose, still within the second week of titration."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 2.2 percentage points.** Weight loss recorded as an adverse event occurred in 4.7% and 2.5%, a different outcome from measured change."
+          "body": ". 15 mg in divided doses.** This is the next daily total. He must first complete a week at the preceding dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 11.3 percentage points.** This is the frequency in the higher-dose group before subtracting the 7.4% risk on 10 mg."
+          "body": ". 10 mg twice daily.** This is the usual maintenance dose after a further week at 10 mg in the morning and 5 mg in the evening."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**His loss reached 7% of baseline weight during follow-up but was below that threshold by week 24. The excess risk of reaching the threshold at any visit was 3.9 percentage points.**\n"
+        "text": "**Memantine is an alternative after cholinesterase inhibitor intolerance from bradycardia. Each titration step requires at least 1 week, so continue 5 mg twice daily.**\n"
       },
       {
         "options": [
@@ -107930,7 +107930,7 @@
         ]
       },
       {
-        "text": "\nTrap: Using 11.3 percentage points counts events that would also occur at 10 mg instead of isolating the excess with 23 mg.\n\nReference · Hazzard 8e, ch. 59, pp. 911–912, Table 59-7, and Farlow et al., Clinical Therapeutics 2010, Results, Tolerability, 24-week comparison of donepezil 23 and 10 mg."
+        "text": "\nTrap: Advancing to 15 mg in divided doses counts the week at the starting dose toward the required week at the current dose.\n\nReference · Hazzard 8e, ch. 59, pp. 911, 913, Table 59-7, and memantine hydrochloride tablets prescribing information, 2026, section 2."
       }
     ],
     "content_changed": true
@@ -127239,20 +127239,20 @@
     "id": "mcq-ac463d5cca925f4ddacb4509",
     "sourceIndex": 1524,
     "kind": "practice",
-    "q": "A 78-year-old man with Alzheimer disease still wakes his wife at night despite written sleep advice. Examination and a medication review reveal no new trigger. She receives individual coaching in sleep routines and behavior management, and he starts daily walks and daytime light exposure. At 2 months a wrist recorder shows 3 awakenings averaging 20 minutes instead of 6 averaging 20 minutes. Which outcome showed an additional significant benefit at the 6-month assessment beyond the early effects of this program?",
+    "q": "A 78-year-old man with mild Alzheimer dementia and chronic insomnia follows a supervised sleep restriction program with his wife's help. At the weekly visit he is alert but still feels short of sleep. His wife confirms a consistent bedtime of 23:30 and rising time of 06:30. The diary shows an average of 345 minutes asleep during 420 minutes in bed, with no daytime naps. Using the older-adult protocol that initially adds 15 minutes to actual sleep time, which bedtime should be set for the next week if rising time stays fixed?",
     "o": [
-      "Mean length of each awakening",
-      "Total minutes awake overnight",
-      "Severity of depressive symptoms",
-      "Total time spent in bed at night"
+      "At 23:15",
+      "At 23:30",
+      "At 00:30",
+      "At 23:00"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Individual awakenings can shorten later in a caregiver-led sleep program. A significant benefit in their duration emerged at 6 months.**\n\n**A. Mean length of each awakening.** Each episode still lasts 20 minutes, the measure for which an additional benefit appeared at 6 months.\n**B. Total minutes awake overnight.** The total has already halved as the episode count fell, consistent with an early reduction in total time awake.\n**C. Severity of depressive symptoms.** Improvement in patient depression was already evident at the early assessment, alongside fewer awakenings.\n**D. Total time spent in bed at night.** Longer time in bed among controls was a trend at 6 months, short of a demonstrated treatment effect.\n\nTrap: Total minutes awake can fall even while individual episodes last just as long, leaving episode duration as the later target.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 60, p. 926, Table 60-6. McCurry et al., J Am Geriatr Soc 2005, pp. 793–802, abstract, Intervention, Measurements and Results.",
-    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 60, p. 926, Table 60-6. McCurry et al., J Am Geriatr Soc 2005, pp. 793–802, abstract, Intervention, Measurements and Results",
+    "explanation": "**Sleep efficiency is time asleep divided by time in bed. His ratio of 345 to 420 falls within the 80% to 85% range for advancing bedtime by 15 minutes to 23:15.**\n\n**A. At 23:15.** Adding 15 minutes to his current sleep opportunity means starting at 23:15 while keeping the morning schedule fixed.\n**B. At 23:30.** Keeping the same bedtime overlooks that his sleep efficiency has already reached the range for expansion.\n**C. At 00:30.** Adding 15 minutes to the 345 minutes actually slept gives 6 hours in bed, but that calculation sets the initial schedule.\n**D. At 23:00.** This extends the current opportunity by 30 minutes, twice the increment used after consolidation.\n\nTrap: A bedtime of 00:30 repeats the initial scheduling calculation instead of adjusting an established schedule after sleep consolidates.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29.",
+    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
     "images": [],
     "topic": 6,
     "law": false,
@@ -127263,43 +127263,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 60, p. 926, Table 60-6. McCurry et al., J Am Geriatr Soc 2005, pp. 793–802, abstract, Intervention, Measurements and Results",
+      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mean length of each awakening.** Each episode still lasts 20 minutes, the measure for which an additional benefit appeared at 6 months."
+          "body": ". At 23:15.** Adding 15 minutes to his current sleep opportunity means starting at 23:15 while keeping the morning schedule fixed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Total minutes awake overnight.** The total has already halved as the episode count fell, consistent with an early reduction in total time awake."
+          "body": ". At 23:30.** Keeping the same bedtime overlooks that his sleep efficiency has already reached the range for expansion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Severity of depressive symptoms.** Improvement in patient depression was already evident at the early assessment, alongside fewer awakenings."
+          "body": ". At 00:30.** Adding 15 minutes to the 345 minutes actually slept gives 6 hours in bed, but that calculation sets the initial schedule."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Total time spent in bed at night.** Longer time in bed among controls was a trend at 6 months, short of a demonstrated treatment effect."
+          "body": ". At 23:00.** This extends the current opportunity by 30 minutes, twice the increment used after consolidation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Individual awakenings can shorten later in a caregiver-led sleep program. A significant benefit in their duration emerged at 6 months.**\n"
+        "text": "**Sleep efficiency is time asleep divided by time in bed. His ratio of 345 to 420 falls within the 80% to 85% range for advancing bedtime by 15 minutes to 23:15.**\n"
       },
       {
         "options": [
@@ -127322,7 +127322,7 @@
         ]
       },
       {
-        "text": "\nTrap: Total minutes awake can fall even while individual episodes last just as long, leaving episode duration as the later target.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 60, p. 926, Table 60-6. McCurry et al., J Am Geriatr Soc 2005, pp. 793–802, abstract, Intervention, Measurements and Results."
+        "text": "\nTrap: A bedtime of 00:30 repeats the initial scheduling calculation instead of adjusting an established schedule after sleep consolidates.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 44, pp. 643, 658, 662–663, Table 44-8. NICE guideline NG97, recommendation 1.7.14, p. 29."
       }
     ],
     "content_changed": true
@@ -129734,20 +129734,20 @@
     "id": "mcq-4394b21f800c800b96ce6ab1",
     "sourceIndex": 1551,
     "kind": "practice",
-    "q": "A 79-year-old woman has progressive forgetfulness, impaired delayed recall on formal testing and independent daily function with reminders. She joins a 9-month clinic program adding resistance exercise and nutrition counseling to cognitive training. The comparison group receives cognitive training alone. Her geriatrician wants a realistic group benchmark for global cognition on a scale with a standard deviation of 10 points. Which mean advantage most closely matches the pooled result in patients at her stage?",
+    "q": "A 79-year-old woman with mild cognitive impairment attends a prevention clinic after a fall. She remains independent and is cleared to exercise. Her diary shows 30 minutes of brisk walking on five days each week. On Mondays and Thursdays she also completes moderate-intensity sessions combining resistance work and balance practice. On Saturday she repeats both at light intensity. Which change would meet the remaining weekly recommendation for preserving function and preventing falls?",
     "o": [
-      "A 0.3-point advantage",
-      "A 1.4-point advantage",
-      "A 4.1-point advantage",
-      "A 2.3-point advantage"
+      "Extend each brisk walk to 40 minutes",
+      "Add a second combined session on Monday",
+      "Match weekend effort to the weekday classes",
+      "Extend the light weekend session by 20 minutes"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "JAMA Intern Med 2024",
-    "explanation": "**In mild cognitive impairment, multidomain programs outperformed a single active intervention by 0.41 standard deviations on global cognition, equivalent here to 4.1 points.**\n\n**A. A 0.3-point advantage.** The smaller effect of 0.03 standard deviations came from broader prevention trials lasting 18 to 36 months.\n**B. A 1.4-point advantage.** A benefit of 0.14 standard deviations was reported for personalized coaching over 2 years against health education.\n**C. A 4.1-point advantage.** Patients with mild cognitive impairment received multidomain interventions for up to a year. The pooled advantage of 0.41 times 10 is 4.1 points.\n**D. A 2.3-point advantage.** The value of 0.23 standard deviations is the lower confidence limit for the pooled effect in mild cognitive impairment.\n\nTrap: A 1.4-point advantage fits coaching compared with health education, but both groups here receive active cognitive training.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 916. Reuben et al., JAMA Intern Med 2024, Physical Activity/Exercise, PDF p. 4. Livingston et al., Lancet 2024, Multicomponent Interventions in Mild Cognitive Impairment, PDF pp. 32–33.",
-    "ref": "Hazzard 8e, ch. 59, pp. 896, 907, 916. Reuben et al., JAMA Intern Med 2024, Physical Activity/Exercise, PDF p. 4. Livingston et al., Lancet 2024, Multicomponent Interventions in Mild Cognitive Impairment, PDF pp. 32–33",
+    "explanation": "**Older adults should perform varied multicomponent exercise at moderate or greater intensity on at least 3 days weekly. Raising Saturday's intensity supplies the missing day.**\n\n**A. Extend each brisk walk to 40 minutes.** The current walks already supply 150 moderate aerobic minutes, and extra walking leaves the mixed sessions unchanged.\n**B. Add a second combined session on Monday.** Two sessions on one day still count as a single day toward the required 3.\n**C. Match weekend effort to the weekday classes.** Both components are already present on Saturday, but light effort leaves just 2 qualifying days.\n**D. Extend the light weekend session by 20 minutes.** Longer practice at light intensity still falls short of the minimum intensity for a qualifying day.\n\nTrap: A second combined session on Monday increases total practice but leaves the weekly count at two qualifying days.\n\nReference · Hazzard 8e, ch. 59, p. 915 and Bull et al., Br J Sports Med 2020, physical activity recommendations for adults and older adults.",
+    "ref": "Hazzard 8e, ch. 59, p. 915 and Bull et al., Br J Sports Med 2020, physical activity recommendations for adults and older adults",
     "images": [],
     "topic": 6,
     "law": false,
@@ -129758,43 +129758,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 896, 907, 916. Reuben et al., JAMA Intern Med 2024, Physical Activity/Exercise, PDF p. 4. Livingston et al., Lancet 2024, Multicomponent Interventions in Mild Cognitive Impairment, PDF pp. 32–33",
+      "locator": "Hazzard 8e, ch. 59, p. 915 and Bull et al., Br J Sports Med 2020, physical activity recommendations for adults and older adults",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A 0.3-point advantage.** The smaller effect of 0.03 standard deviations came from broader prevention trials lasting 18 to 36 months."
+          "body": ". Extend each brisk walk to 40 minutes.** The current walks already supply 150 moderate aerobic minutes, and extra walking leaves the mixed sessions unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 1.4-point advantage.** A benefit of 0.14 standard deviations was reported for personalized coaching over 2 years against health education."
+          "body": ". Add a second combined session on Monday.** Two sessions on one day still count as a single day toward the required 3."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A 4.1-point advantage.** Patients with mild cognitive impairment received multidomain interventions for up to a year. The pooled advantage of 0.41 times 10 is 4.1 points."
+          "body": ". Match weekend effort to the weekday classes.** Both components are already present on Saturday, but light effort leaves just 2 qualifying days."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A 2.3-point advantage.** The value of 0.23 standard deviations is the lower confidence limit for the pooled effect in mild cognitive impairment."
+          "body": ". Extend the light weekend session by 20 minutes.** Longer practice at light intensity still falls short of the minimum intensity for a qualifying day."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**In mild cognitive impairment, multidomain programs outperformed a single active intervention by 0.41 standard deviations on global cognition, equivalent here to 4.1 points.**\n"
+        "text": "**Older adults should perform varied multicomponent exercise at moderate or greater intensity on at least 3 days weekly. Raising Saturday's intensity supplies the missing day.**\n"
       },
       {
         "options": [
@@ -129817,7 +129817,7 @@
         ]
       },
       {
-        "text": "\nTrap: A 1.4-point advantage fits coaching compared with health education, but both groups here receive active cognitive training.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 907, 916. Reuben et al., JAMA Intern Med 2024, Physical Activity/Exercise, PDF p. 4. Livingston et al., Lancet 2024, Multicomponent Interventions in Mild Cognitive Impairment, PDF pp. 32–33."
+        "text": "\nTrap: A second combined session on Monday increases total practice but leaves the weekly count at two qualifying days.\n\nReference · Hazzard 8e, ch. 59, p. 915 and Bull et al., Br J Sports Med 2020, physical activity recommendations for adults and older adults."
       }
     ],
     "content_changed": true
@@ -245392,20 +245392,20 @@
     "id": "mcq-6e1e1d47ac6a085842c8d600",
     "sourceIndex": 4653,
     "kind": "practice",
-    "q": "Two 72-year-old men attend a prevention clinic. Each carries one apolipoprotein E epsilon 4 allele, scores 28 of 30 on cognitive screening and remains independent. Their present blood pressure and glycemic control are similar. The first man has had type 2 diabetes for 19 years and the second for 9 years. Assuming a constant multiplicative effect for each 5 years of earlier onset, which dementia hazard ratio best compares the first man with the second?",
+    "q": "A 72-year-old man with type 2 diabetes attends a memory clinic for a vascular risk review. Objective testing confirms mild cognitive impairment, but he still manages medications independently with reminders. He tolerates antihypertensive treatment without dizziness or falls and has no advanced organ disease. His glycated hemoglobin is 7.8%, fasting glucose averages 146 mg/dL and bedtime glucose averages 176 mg/dL. Repeated seated pressure averages 132/76 mm Hg. Which measurement lies outside the usual treatment goal for his health category?",
     "o": [
-      "A ratio of 1.24",
-      "A ratio of 1.54",
-      "A ratio of 1.46",
-      "A ratio of 1.48"
+      "Hemoglobin A1c level",
+      "Systolic blood pressure",
+      "Fasting glucose average",
+      "Bedtime glucose average"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Onset of diabetes 10 years earlier spans two 5-year intervals. The estimated hazard ratio is 1.24 multiplied by 1.24, or about 1.54.**\n\n**A. A ratio of 1.24.** This point estimate covers a single 5-year difference, only half the gap in age at onset.\n**B. A ratio of 1.54.** Diabetes began at ages 53 and 63, both below 70, so the observed factor of 1.24 applies twice.\n**C. A ratio of 1.46.** This is the upper confidence limit for one 5-year interval, rather than the estimated effect across both intervals.\n**D. A ratio of 1.48.** Adding two increments of 24% misses the multiplication of hazard ratios across successive intervals.\n\nTrap: A ratio of 1.24 is the reported point estimate, but it covers just 5 years of earlier onset.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896 and Livingston et al., Lancet 2024, Diabetes, PDF pp. 23–24.",
-    "ref": "Hazzard 8e, ch. 59, pp. 894–896 and Livingston et al., Lancet 2024, Diabetes, PDF pp. 23–24",
+    "explanation": "**Mild cognitive impairment places him in the intermediate group despite independence. Systolic pressure exceeds the usual goal below 130 mm Hg.**\n\n**A. Hemoglobin A1c level.** His 7.8% remains below the intermediate group's goal of 8.0%.\n**B. Systolic blood pressure.** A systolic average of 132 mm Hg exceeds the target despite a diastolic value below 80 mm Hg.\n**C. Fasting glucose average.** His 146 mg/dL falls within the fasting range of 90 to 150 mg/dL.\n**D. Bedtime glucose average.** At 176 mg/dL he remains inside the bedtime range of 100 to 180 mg/dL.\n\nTrap: The fasting glucose average exceeds the ceiling of 130 mg/dL for healthy older adults, but that category requires intact cognition.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8",
     "images": [],
     "topic": 6,
     "law": false,
@@ -245418,43 +245418,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, pp. 894–896 and Livingston et al., Lancet 2024, Diabetes, PDF pp. 23–24",
+      "locator": "Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A ratio of 1.24.** This point estimate covers a single 5-year difference, only half the gap in age at onset."
+          "body": ". Hemoglobin A1c level.** His 7.8% remains below the intermediate group's goal of 8.0%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A ratio of 1.54.** Diabetes began at ages 53 and 63, both below 70, so the observed factor of 1.24 applies twice."
+          "body": ". Systolic blood pressure.** A systolic average of 132 mm Hg exceeds the target despite a diastolic value below 80 mm Hg."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A ratio of 1.46.** This is the upper confidence limit for one 5-year interval, rather than the estimated effect across both intervals."
+          "body": ". Fasting glucose average.** His 146 mg/dL falls within the fasting range of 90 to 150 mg/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A ratio of 1.48.** Adding two increments of 24% misses the multiplication of hazard ratios across successive intervals."
+          "body": ". Bedtime glucose average.** At 176 mg/dL he remains inside the bedtime range of 100 to 180 mg/dL."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Onset of diabetes 10 years earlier spans two 5-year intervals. The estimated hazard ratio is 1.24 multiplied by 1.24, or about 1.54.**\n"
+        "text": "**Mild cognitive impairment places him in the intermediate group despite independence. Systolic pressure exceeds the usual goal below 130 mm Hg.**\n"
       },
       {
         "options": [
@@ -245477,7 +245477,7 @@
         ]
       },
       {
-        "text": "\nTrap: A ratio of 1.24 is the reported point estimate, but it covers just 5 years of earlier onset.\n\nReference · Hazzard 8e, ch. 59, pp. 894–896 and Livingston et al., Lancet 2024, Diabetes, PDF pp. 23–24."
+        "text": "\nTrap: The fasting glucose average exceeds the ceiling of 130 mg/dL for healthy older adults, but that category requires intact cognition.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.9 and Table 13.2, PDF pp. 6, 8."
       }
     ],
     "content_changed": true
@@ -245486,20 +245486,20 @@
     "id": "mcq-5e4d7a03b9fecb19946ba0df",
     "sourceIndex": 4654,
     "kind": "practice",
-    "q": "A 66-year-old man attends a prevention clinic. His cognitive examination remains normal. At 56 his body mass index was 34 kg/m² and he was sedentary. It is now 33 kg/m², but he has reached his individually estimated optimal weekly activity level. His brother has remained inactive. Which estimate best describes the association between the patient's change in activity across these two assessments and subsequent dementia compared with persistent inactivity?",
+    "q": "A 69-year-old man with type 2 diabetes and obesity comes for dementia risk counseling. He is cognitively intact and walks independently. Grip strength is preserved and nutrition screening is reassuring. His weight was 100 kg when he started dietary changes and supervised resistance and aerobic exercise. He now weighs 97 kg. Which additional loss would place him within the suggested initial range for a nonfrail older adult undertaking this program?",
     "o": [
-      "A 25% lower hazard",
-      "A 20% lower risk",
-      "A 35% reduction in odds",
-      "A 17% lower hazard"
+      "A further 1 kg",
+      "A further 5 kg",
+      "A further 7 kg",
+      "A further 3 kg"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Inactivity and obesity can contribute independently to late-life Alzheimer risk. Reaching an optimal activity level from inactivity was associated with a dementia hazard ratio of 0.83.**\n\n**A. A 25% lower hazard.** The ratio of 0.75 applies to people already at their optimal activity level who maintained it at reassessment.\n**B. A 20% lower risk.** The pooled relative risk of 0.80 combined different intensities of activity rather than isolating a change to the optimal level.\n**C. A 35% reduction in odds.** The odds ratio of 0.65 was for mild cognitive impairment in men assigned exercise, a different endpoint and comparison.\n**D. A 17% lower hazard.** The hazard ratio was 0.83 among those who increased activity to the optimal level between assessments 10 years apart.\n\nTrap: A 25% lower hazard applies to sustained optimal activity, but he began the decade sedentary.\n\nReference · Hazzard 8e, ch. 59, p. 896 and Livingston et al., Lancet 2024, Physical inactivity, exercise, and fitness, PDF p. 23.",
-    "ref": "Hazzard 8e, ch. 59, p. 896 and Livingston et al., Lancet 2024, Physical inactivity, exercise, and fitness, PDF p. 23",
+    "explanation": "**For an older adult with diabetes and obesity who can exercise safely, an initial loss of 5% to 7% is reasonable. Another 3 kg brings his total to 6%.**\n\n**A. A further 1 kg.** The resulting total loss of 4 kg would still be below 5% of baseline.\n**B. A further 5 kg.** Adding 5 kg to the 3 kg already lost gives 8% of baseline, above the upper end of the initial range.\n**C. A further 7 kg.** This would bring him to 90 kg, a 10% loss rather than the suggested initial range.\n**D. A further 3 kg.** At 94 kg he would have lost 6 kg from his 100 kg starting weight, within the suggested range.\n\nTrap: A further 5 kg looks like the lower target if the prior loss is ignored, but the percentage applies to starting weight.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915–916 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.12, PDF p. 9.",
+    "ref": "Hazzard 8e, ch. 59, pp. 896, 915–916 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.12, PDF p. 9",
     "images": [],
     "topic": 6,
     "law": false,
@@ -245512,43 +245512,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 896 and Livingston et al., Lancet 2024, Physical inactivity, exercise, and fitness, PDF p. 23",
+      "locator": "Hazzard 8e, ch. 59, pp. 896, 915–916 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.12, PDF p. 9",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A 25% lower hazard.** The ratio of 0.75 applies to people already at their optimal activity level who maintained it at reassessment."
+          "body": ". A further 1 kg.** The resulting total loss of 4 kg would still be below 5% of baseline."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A 20% lower risk.** The pooled relative risk of 0.80 combined different intensities of activity rather than isolating a change to the optimal level."
+          "body": ". A further 5 kg.** Adding 5 kg to the 3 kg already lost gives 8% of baseline, above the upper end of the initial range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A 35% reduction in odds.** The odds ratio of 0.65 was for mild cognitive impairment in men assigned exercise, a different endpoint and comparison."
+          "body": ". A further 7 kg.** This would bring him to 90 kg, a 10% loss rather than the suggested initial range."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A 17% lower hazard.** The hazard ratio was 0.83 among those who increased activity to the optimal level between assessments 10 years apart."
+          "body": ". A further 3 kg.** At 94 kg he would have lost 6 kg from his 100 kg starting weight, within the suggested range."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Inactivity and obesity can contribute independently to late-life Alzheimer risk. Reaching an optimal activity level from inactivity was associated with a dementia hazard ratio of 0.83.**\n"
+        "text": "**For an older adult with diabetes and obesity who can exercise safely, an initial loss of 5% to 7% is reasonable. Another 3 kg brings his total to 6%.**\n"
       },
       {
         "options": [
@@ -245571,7 +245571,7 @@
         ]
       },
       {
-        "text": "\nTrap: A 25% lower hazard applies to sustained optimal activity, but he began the decade sedentary.\n\nReference · Hazzard 8e, ch. 59, p. 896 and Livingston et al., Lancet 2024, Physical inactivity, exercise, and fitness, PDF p. 23."
+        "text": "\nTrap: A further 5 kg looks like the lower target if the prior loss is ignored, but the percentage applies to starting weight.\n\nReference · Hazzard 8e, ch. 59, pp. 896, 915–916 and American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.12, PDF p. 9."
       }
     ],
     "content_changed": true
@@ -245686,7 +245686,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Combined epsilon 4 homozygosity and loss of SORL1 function support a presymptomatic designation in a cognitively normal person. The epsilon 4 genotype alone confers susceptibility.**\n\n**A. The man aged 65.** Tau confined to medial temporal regions with amyloid positivity fits an at-risk profile. He lacks the additional variant required for this genetic combination.\n**B. The woman aged 63.** She carries the loss-of-function variant but has just one epsilon 4 allele, short of the homozygosity requirement.\n**C. The man aged 61.** He has two epsilon 4 alleles plus a loss-of-function variant in SORL1 and remains cognitively intact.\n**D. The woman aged 68.** Her objective memory impairment with preserved independence places him in the prodromal group rather than a presymptomatic category.\n\nTrap: The woman aged 63 carries the same additional variant, but the high-risk combination requires two epsilon 4 alleles.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3.",
+    "explanation": "**Combined epsilon 4 homozygosity and loss of SORL1 function support a presymptomatic designation in a cognitively normal person. The epsilon 4 genotype alone confers susceptibility.**\n\n**A. The man aged 65.** Tau confined to medial temporal regions with amyloid positivity fits an at-risk profile. He lacks the additional variant required for this genetic combination.\n**B. The woman aged 63.** She carries the loss-of-function variant but has just one epsilon 4 allele, short of the homozygosity requirement.\n**C. The man aged 61.** He has two epsilon 4 alleles plus a loss-of-function variant in SORL1 and remains cognitively intact.\n**D. The woman aged 68.** Her objective memory impairment with preserved independence places her in the prodromal group rather than a presymptomatic category.\n\nTrap: The woman aged 63 carries the same additional variant, but the high-risk combination requires two epsilon 4 alleles.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3.",
     "ref": "Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3",
     "images": [],
     "topic": 6,
@@ -245722,7 +245722,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The woman aged 68.** Her objective memory impairment with preserved independence places him in the prodromal group rather than a presymptomatic category."
+          "body": ". The woman aged 68.** Her objective memory impairment with preserved independence places her in the prodromal group rather than a presymptomatic category."
         }
       ]
     ],
@@ -245760,7 +245760,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 895, 897–898 and Dubois et al., JAMA Neurol 2024, International Working Group lexicon, Box, PDF p. 3",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "content_changed": true
   },
@@ -246062,7 +246062,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Progressive amnestic dementia with a distinct stroke-related decline supports possible Alzheimer dementia of mixed etiology. A single strategically placed infarct can contribute.**\n\n**A. Probable Alzheimer dementia with progression.** A stroke linked to worsening cognition precludes this level of clinical certainty even with limited white matter change.\n**B. Combined Alzheimer and vascular dementia.** The earlier amnestic syndrome is complicated by a new deficit temporally linked to a thalamic infarct. Persistence at 5 months exceeds the 3-month interval for the vascular deficit.\n**C. Possible Alzheimer dementia of abrupt onset.** This category fits sudden onset of the cognitive syndrome. Her progressive learning and planning problems were already evident for 2 years before the abrupt step.\n**D. Dementia attributable to the infarct alone.** The infarct fails to explain the gradual decline that preceded it. Dependence for finances already established functional interference before the stroke.\n\nTrap: Probable Alzheimer dementia with progression overlooks the timing of the step down, which matters even with a single infarct.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5.",
+    "explanation": "**Combined Alzheimer and vascular dementia best explains progressive amnesia followed by a persistent stroke-related decline. A single strategically placed infarct can contribute.**\n\n**A. Probable Alzheimer dementia with progression.** A stroke linked to worsening cognition precludes this level of clinical certainty even with limited white matter change.\n**B. Combined Alzheimer and vascular dementia.** The earlier amnestic syndrome is complicated by a new deficit temporally linked to a thalamic infarct. Persistence at 5 months exceeds the 3-month interval for the vascular deficit.\n**C. Possible Alzheimer dementia of abrupt onset.** This category fits sudden onset of the cognitive syndrome. Her progressive learning and planning problems were already evident for 2 years before the abrupt step.\n**D. Dementia attributable to the infarct alone.** The infarct fails to explain the gradual decline that preceded it. Dependence for finances already established functional interference before the stroke.\n\nTrap: Probable Alzheimer dementia with progression overlooks the timing of the step down, which matters even with a single infarct.\n\nReference · Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5.",
     "ref": "Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5",
     "images": [],
     "topic": 6,
@@ -246078,7 +246078,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
       "locator": "Hazzard 8e, ch. 59, pp. 895, 904, 908, Table 59-1 and Figure 59-3. McKhann et al., Alzheimers Dement 2011, sections 4–5 and VasCog-2-WSO criteria, JAMA Neurol 2025, Box 2, PDF p. 5",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
@@ -246112,7 +246112,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Progressive amnestic dementia with a distinct stroke-related decline supports possible Alzheimer dementia of mixed etiology. A single strategically placed infarct can contribute.**\n"
+        "text": "**Combined Alzheimer and vascular dementia best explains progressive amnesia followed by a persistent stroke-related decline. A single strategically placed infarct can contribute.**\n"
       },
       {
         "options": [
@@ -503592,20 +503592,20 @@
     "id": "mcq-02df4347afa815f96ffd12a0",
     "sourceIndex": 7213,
     "kind": "practice",
-    "q": "A 78-year-old man has a constant nocturnal ache and bowing of the right thigh. Radiographs show expansion, coarse trabeculae, cortical thickening and mixed lytic and sclerotic areas. Scintigraphy shows intense uptake confined to that femur. Liver tests and total alkaline phosphatase are normal. He has had no treatment for 8 months. His clinician wants a marker of bone formation for follow-up and prefers one elevated in more than 90% of patients in the 51-patient comparison. Which assay fits both requirements?",
+    "q": "A 78-year-old man has constant nocturnal thigh pain attributed to an expanded femur with cortical thickening, coarse trabeculae and mixed lytic and sclerotic areas. Scintigraphy shows intense uptake confined to that bone. Total alkaline phosphatase is normal. Calcium and vitamin D are adequate. He is well hydrated and renal function is stable. Creatinine clearance calculated using actual weight is stable at 35 mL/min. Which initial treatment plan best fits his symptoms and renal function?",
     "o": [
-      "Serum bone-specific alkaline phosphatase",
-      "Urinary cross-linked N-terminal telopeptide",
-      "Urinary deoxypyridinoline excretion",
-      "Type I procollagen N-terminal propeptide"
+      "Reduce the dose at a clearance of 35 mL/min",
+      "Wait for the enzyme to reach twice normal",
+      "Schedule yearly zoledronic acid infusions",
+      "Give one 5 mg zoledronic acid infusion"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Single-bone Paget disease can leave total alkaline phosphatase normal. The N-terminal propeptide of type I procollagen was elevated in 94% of patients.**\n\n**A. Serum bone-specific alkaline phosphatase.** This is a valid formation marker but was elevated in 82% of that series, short of the requested yield.\n**B. Urinary cross-linked N-terminal telopeptide.** Its 96% elevation rate clears the numerical threshold. This telopeptide measures bone resorption.\n**C. Urinary deoxypyridinoline excretion.** Only 71% had an elevated value, well below the requested threshold.\n**D. Type I procollagen N-terminal propeptide.** This measures osteoblast activity despite the normal total enzyme result. Its 94% elevation rate was the highest among formation markers.\n\nTrap: Urinary cross-linked N-terminal telopeptide is tempting for its high yield, but it tracks resorption when the goal is to monitor formation.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and Ralston et al., J Bone Miner Res 2019, Biochemical markers, Alvarez series of 51 patients, and Predicting the response of bone lesions.",
-    "ref": "Hazzard 8e, ch. 97, pp. 1541–1542 and Ralston et al., J Bone Miner Res 2019, Biochemical markers, Alvarez series of 51 patients, and Predicting the response of bone lesions",
+    "explanation": "**Pain attributable to active Paget disease warrants treatment even with normal total alkaline phosphatase. At a stable clearance of 35 mL/min, the full 5 mg dose of zoledronic acid is appropriate.**\n\n**A. Reduce the dose at a clearance of 35 mL/min.** The restriction applies below 35 mL/min, and no dose reduction is required at the boundary.\n**B. Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment.\n**C. Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer.\n**D. Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease.\n\nTrap: Waiting for the enzyme to reach twice normal overlooks the normal results possible in single-bone disease. His bone pain is sufficient to justify therapy.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
     "images": [],
     "topic": 71,
     "law": false,
@@ -503616,43 +503616,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 97",
-      "locator": "Hazzard 8e, ch. 97, pp. 1541–1542 and Ralston et al., J Bone Miner Res 2019, Biochemical markers, Alvarez series of 51 patients, and Predicting the response of bone lesions",
+      "locator": "Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:27:05+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Serum bone-specific alkaline phosphatase.** This is a valid formation marker but was elevated in 82% of that series, short of the requested yield."
+          "body": ". Reduce the dose at a clearance of 35 mL/min.** The restriction applies below 35 mL/min, and no dose reduction is required at the boundary."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Urinary cross-linked N-terminal telopeptide.** Its 96% elevation rate clears the numerical threshold. This telopeptide measures bone resorption."
+          "body": ". Wait for the enzyme to reach twice normal.** Twice the upper limit is a biochemical indication, but symptoms independently justify treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Urinary deoxypyridinoline excretion.** Only 71% had an elevated value, well below the requested threshold."
+          "body": ". Schedule yearly zoledronic acid infusions.** A single treatment can induce prolonged remission in Paget disease. Many patients remain in remission for 5 to 6 years or longer."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Type I procollagen N-terminal propeptide.** This measures osteoblast activity despite the normal total enzyme result. Its 94% elevation rate was the highest among formation markers."
+          "body": ". Give one 5 mg zoledronic acid infusion.** The standard dose is 5 mg intravenously over 15 to 20 minutes for painful disease."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Single-bone Paget disease can leave total alkaline phosphatase normal. The N-terminal propeptide of type I procollagen was elevated in 94% of patients.**\n"
+        "text": "**Pain attributable to active Paget disease warrants treatment even with normal total alkaline phosphatase. At a stable clearance of 35 mL/min, the full 5 mg dose of zoledronic acid is appropriate.**\n"
       },
       {
         "options": [
@@ -503675,7 +503675,7 @@
         ]
       },
       {
-        "text": "\nTrap: Urinary cross-linked N-terminal telopeptide is tempting for its high yield, but it tracks resorption when the goal is to monitor formation.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and Ralston et al., J Bone Miner Res 2019, Biochemical markers, Alvarez series of 51 patients, and Predicting the response of bone lesions."
+        "text": "\nTrap: Waiting for the enzyme to reach twice normal overlooks the normal results possible in single-bone disease. His bone pain is sufficient to justify therapy.\n\nReference · Hazzard 8e, ch. 97, pp. 1541–1542 and zoledronic acid prescribing information 2026, sections 1.5 and 2.4–2.8."
       }
     ],
     "content_changed": true
@@ -513924,20 +513924,20 @@
     "id": "mcq-3f443ce1b1615ff04b99701a",
     "sourceIndex": 7330,
     "kind": "practice",
-    "q": "A 77-year-old woman with mild Alzheimer dementia switched from galantamine tablets 8 mg twice daily to an extended-release capsule 5 weeks ago. She took the last tablet on Friday evening and began 16 mg with breakfast on Saturday. Her daughter reports modest improvement. Examination shows a regular pulse of 72 per minute and stable weight. Her Child–Pugh score is 6 and creatinine clearance is 59 mL/min. Which detail prevents the planned escalation to 24 mg daily?",
+    "q": "A 77-year-old woman with Alzheimer dementia and cirrhosis is reviewed in the memory clinic. She needs daily guidance through washing and dressing because she forgets the sequence, but still feeds herself. She has tolerated extended-release galantamine 8 mg with breakfast for 5 weeks. Her weight remains stable and pulse is 72 per minute. New results show a Child–Pugh score of 10 and creatinine clearance of 9 mL/min. Which finding calls for avoiding further galantamine treatment rather than proceeding with routine titration?",
     "o": [
-      "The hepatic severity score",
-      "The timing of the conversion",
-      "The current renal estimate",
-      "The time on the new regimen"
+      "The renal assessment",
+      "The need for dressing help",
+      "The hepatic assessment",
+      "Time at the starting dose"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The renal dose ceiling of 16 mg daily applies through a creatinine clearance of 59 mL/min, even after a well-tolerated switch.**\n\n**A. The hepatic severity score.** The hepatic ceiling of 16 mg applies at Child–Pugh scores of 7 to 9, above her score of 6.\n**B. The timing of the conversion.** The morning after the last evening tablet is the correct time to switch, retaining the full daily dose.\n**C. The current renal estimate.** Her clearance sits at the upper boundary of the 9 to 59 mL/min range in which the dose should stay at or below 16 mg daily.\n**D. The time on the new regimen.** Her 5 weeks at 16 mg exceed the minimum 4 weeks before an increase can be considered.\n\nTrap: The hepatic severity score is close to the boundary, but the restriction begins at 7 and her score is 6.\n\nReference · Hazzard 8e, ch. 59, p. 912, Table 59-7 and galantamine hydrobromide extended-release prescribing information 2025, sections 2.1–2.3 and 2.5.",
-    "ref": "Hazzard 8e, ch. 59, p. 912, Table 59-7 and galantamine hydrobromide extended-release prescribing information 2025, sections 2.1–2.3 and 2.5",
+    "explanation": "**A Child–Pugh score of 10 places her in the severe hepatic impairment range in which extended-release galantamine is not recommended.**\n\n**A. The renal assessment.** The renal threshold for avoiding galantamine is a creatinine clearance below 9 mL/min, whereas hers is exactly 9 mL/min.\n**B. The need for dressing help.** Assistance with basic self-care indicates moderate dementia. This remains within the indication for galantamine.\n**C. The hepatic assessment.** Scores of 10 to 15 warrant avoiding this formulation despite tolerance of the initial dose.\n**D. Time at the starting dose.** Five weeks at 8 mg exceeds the 4-week minimum for an increase in otherwise suitable patients.\n\nTrap: The renal assessment looks prohibitive, but avoidance begins below 9 mL/min. It is the liver score of 10 that warrants avoidance.\n\nReference · Hazzard 8e, ch. 59, p. 912, Table 59-7, galantamine hydrobromide extended-release prescribing information 2025, sections 1 and 2.1–2.3, and Jack et al., Alzheimer's & Dementia 2024, Table 6.",
+    "ref": "Hazzard 8e, ch. 59, p. 912, Table 59-7, galantamine hydrobromide extended-release prescribing information 2025, sections 1 and 2.1–2.3, and Jack et al., Alzheimer's & Dementia 2024, Table 6",
     "images": [],
     "topic": 6,
     "law": false,
@@ -513948,43 +513948,43 @@
       "release": "practice-rewrite-1",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 912, Table 59-7 and galantamine hydrobromide extended-release prescribing information 2025, sections 2.1–2.3 and 2.5",
+      "locator": "Hazzard 8e, ch. 59, p. 912, Table 59-7, galantamine hydrobromide extended-release prescribing information 2025, sections 1 and 2.1–2.3, and Jack et al., Alzheimer's & Dementia 2024, Table 6",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
+      "changedAt": "2026-12-15T21:40:42+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The hepatic severity score.** The hepatic ceiling of 16 mg applies at Child–Pugh scores of 7 to 9, above her score of 6."
+          "body": ". The renal assessment.** The renal threshold for avoiding galantamine is a creatinine clearance below 9 mL/min, whereas hers is exactly 9 mL/min."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The timing of the conversion.** The morning after the last evening tablet is the correct time to switch, retaining the full daily dose."
+          "body": ". The need for dressing help.** Assistance with basic self-care indicates moderate dementia. This remains within the indication for galantamine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The current renal estimate.** Her clearance sits at the upper boundary of the 9 to 59 mL/min range in which the dose should stay at or below 16 mg daily."
+          "body": ". The hepatic assessment.** Scores of 10 to 15 warrant avoiding this formulation despite tolerance of the initial dose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The time on the new regimen.** Her 5 weeks at 16 mg exceed the minimum 4 weeks before an increase can be considered."
+          "body": ". Time at the starting dose.** Five weeks at 8 mg exceeds the 4-week minimum for an increase in otherwise suitable patients."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The renal dose ceiling of 16 mg daily applies through a creatinine clearance of 59 mL/min, even after a well-tolerated switch.**\n"
+        "text": "**A Child–Pugh score of 10 places her in the severe hepatic impairment range in which extended-release galantamine is not recommended.**\n"
       },
       {
         "options": [
@@ -514007,7 +514007,7 @@
         ]
       },
       {
-        "text": "\nTrap: The hepatic severity score is close to the boundary, but the restriction begins at 7 and her score is 6.\n\nReference · Hazzard 8e, ch. 59, p. 912, Table 59-7 and galantamine hydrobromide extended-release prescribing information 2025, sections 2.1–2.3 and 2.5."
+        "text": "\nTrap: The renal assessment looks prohibitive, but avoidance begins below 9 mL/min. It is the liver score of 10 that warrants avoidance.\n\nReference · Hazzard 8e, ch. 59, p. 912, Table 59-7, galantamine hydrobromide extended-release prescribing information 2025, sections 1 and 2.1–2.3, and Jack et al., Alzheimer's & Dementia 2024, Table 6."
       }
     ],
     "content_changed": true

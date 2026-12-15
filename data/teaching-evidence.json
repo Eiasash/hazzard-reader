@@ -81181,59 +81181,59 @@
       "sha256": "2d7f2356f1199aa580255b704f3a94441f2b9b5efa3d6c35bc36045e03518429",
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml"
     },
-    "question/mcq-02df4347afa815f96ffd12a0/opening@1e6b30c959787566486a3871495220d906c6c4f78cc8be529b7bdf3db31d73f9": {
+    "question/mcq-02df4347afa815f96ffd12a0/opening@1701b07c1ff94ea082c733a698e902a50f659fc00d22895763ed65b80bf19763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "Indications for treatment include symptoms of",
+      "sha256": "05877694d2104fcab8310a76137084d3c15e6f7a46b672a7750614c2b42ad1db"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/opening@ca1c65b264c8feded210914ba9bdd954d0b2e34087c9f2ae40ebdfad90fba93a": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "A 5 mg dose of Reclast",
+      "sha256": "41125752fe7bd74633df9b7979ae30dc4f73db77da925bce01837c3f737e3349"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/0@1a7e598aceb342c1cf2004def937c335dabb6b4d32993bcf9635bca9e6ac0b70": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Therefore no dose adjustment is required",
+      "sha256": "663df88afb7093db96f26ac9658d9a8bd0a3129269a383c0346e0c0045a8c2ec"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/1@b57d8bfc419e4b74740ddc72cb1f2931ea972a758d4d63e200356d96d3fa37dc": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Treatment is indicated in patients with",
+      "sha256": "f7799d4f1829302f7f1f4919a4f3023c7ca24b7dcc627b201d03a50cb9f334e6"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/2@12675d719859184cc8283601e7b1ef12509be44b148c0d055c4b5e0ec175bfcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "In most patients clinical remission following",
+      "sha256": "e3fedd1410385d540a5e38d08db3134ea983c91f26d639ea35a5526f42572905"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/2@c3793ef03d95bbe06380d65936d2e558ab93c2f6a8526ed8e3d20ee550356c3a": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Re-treatment of Paget's Disease After a",
+      "sha256": "59dc7ee88fd2635f443ad3c59a6f18627e9c3c5fb0083dd0670ceca209136574"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/option/3@668418f64fe65b22c9679c94fe4d1e8dbd54d2419c9f7fee313f0ee1fa049a1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1542",
+      "firstSix": "The bisphosphonate zoledronic acid 5 mg",
+      "sha256": "f318504083bc421437397d19c79e4a9955e51d99554254311d8a11fc14ff06d5"
+    },
+    "question/mcq-02df4347afa815f96ffd12a0/trap@9c835cd2a754d258812827eece25941bf612b964180dfe539c08683bd58753a9": {
       "source": "Hazzard 8e",
       "locator": "p. 1542",
       "firstSix": "Alkaline phosphatase may be normal or",
       "sha256": "87de2eb0946785a6b92b0a9c7535024bec9a9c2803f629cffdde3d7f98415873"
     },
-    "question/mcq-02df4347afa815f96ffd12a0/opening@71b3168097e4d7c9f85a509d57ec9650cf84f605e7e629388caddc990b4a7909": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Biochemical markers",
-      "firstSix": "This showed that of the markers",
-      "sha256": "5166424106696ec369fabe39b14257496a94a677be7e72c3a551a28290dd11a6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/0@f533a43534db5658281782b9106524c8abe5de60bf25a1d4dfa8d8caa9892014": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Biochemical markers",
-      "firstSix": "This showed that of the markers",
-      "sha256": "5166424106696ec369fabe39b14257496a94a677be7e72c3a551a28290dd11a6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/1@c3df9eca9c9b0152803a4ca215fa489f249ce6d3ffbb1ae609c83d439b01f9bc": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Biochemical markers",
-      "firstSix": "This showed that of the markers",
-      "sha256": "5166424106696ec369fabe39b14257496a94a677be7e72c3a551a28290dd11a6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/1@ccb33ef4c8d23aa6f9d1962e23b94eabfafa0bb0303d180718ae6e11cc671777": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Predicting the response of bone lesions",
-      "firstSix": "The bone resorption markers uβCTX sβCTX",
-      "sha256": "2742187718739a40d0341a953ea41d0beac47addf8bea17e2d4bd974cd492d1a"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/2@41ddfb188891819f917d512022201910b663fc6a16123ce9880078637c490e2e": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Biochemical markers",
-      "firstSix": "This showed that of the markers",
-      "sha256": "5166424106696ec369fabe39b14257496a94a677be7e72c3a551a28290dd11a6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/3@a7fa8a2e0c331634b6c42c945bc6397ff13a7402551daa875df90a71a36a0f53": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1542",
-      "firstSix": "In patients with normal alkaline phosphatase",
-      "sha256": "e71f455cfc45177ae3a5d83f7a6a676fcdada27d8780b7e53c17659a0330a4d5"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/option/3@eb57a8f68675a3f106ad718ddb41f075599cb6c5633c8106f1d8d97bc00a1ab9": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Biochemical markers",
-      "firstSix": "This showed that of the markers",
-      "sha256": "5166424106696ec369fabe39b14257496a94a677be7e72c3a551a28290dd11a6"
-    },
-    "question/mcq-02df4347afa815f96ffd12a0/trap@cdb2a012db1a3eb5fde3f9be7f5e51566eb47c294ca17e0a0a8a8619fbdb9bdd": {
-      "source": "guidelines/PMC6522384-Ralston-2019-Paget-disease-guideline-fulltext.xml",
-      "locator": "section: Predicting the response of bone lesions",
-      "firstSix": "The bone resorption markers uβCTX sβCTX",
-      "sha256": "2742187718739a40d0341a953ea41d0beac47addf8bea17e2d4bd974cd492d1a"
+    "question/mcq-02df4347afa815f96ffd12a0/trap@baaa4f0c0ae384d78adeaed98840817f28c2f2c77161955fe963b528fd769a3e": {
+      "source": "guidelines/FDA-label-Reclast-zoledronic-acid-2026-openFDA.json",
+      "locator": "section: indications_and_usage",
+      "firstSix": "Treatment is indicated in patients with",
+      "sha256": "f7799d4f1829302f7f1f4919a4f3023c7ca24b7dcc627b201d03a50cb9f334e6"
     },
     "question/mcq-03a616b77bce4eefed0cfdba/opening@d552b91fa8b999a2160132c55c5c52ee108d774ba400d0b8a8079bc1ad1ccf34": {
       "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
@@ -82399,7 +82399,7 @@
       "firstSix": "Patients with suspected chronic symptomatic PAD",
       "sha256": "8f07c16b843ab3ce5221a2a5335aa2071bac40ed075bdcbdba9fdaa898c25276"
     },
-    "question/mcq-33556e3a482db3d663e9bde5/opening@4943ec1fbcf109ba1a9f41d1ea4b139c0a26dd359179b74410853caea76584e7": {
+    "question/mcq-33556e3a482db3d663e9bde5/opening@b379582b43947f49eecf6dab3bba1febabdb6df5cb02e2859ba490c558b505b2": {
       "source": "guidelines/PMC3312024-McKhann-2011-NIA-AA-dementia-due-to-AD-criteria-fulltext.xml",
       "locator": "section: 5.2. Etiologically mixed presentation",
       "firstSix": "Etiologically mixed presentation meets all core",
@@ -82459,41 +82459,53 @@
       "firstSix": "Substantial concomitant cerebrovascular disease defined by",
       "sha256": "2ce6f205e9fa7b078e457f8e075955567d9dabf72f41c70cabec2bf05aac104c"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/opening@4e7acb5bf4f946a2bb5637db7b11956185f91859830c056944dccd75b5bbfca1": {
+    "question/mcq-3f443ce1b1615ff04b99701a/opening@89708c6010c552893336a9c23af22eda7ef3df68b2da8a3cfb07666277a49be9": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
-      "firstSix": "2.3 Dosage in Patients with Renal",
-      "sha256": "b015ef3d29d658ee6a9864e010584659ab9d9ab93a45f4c826d18d04087751ec"
+      "firstSix": "The use of galantamine hydrobromide extended-release",
+      "sha256": "cb8baed35a363b500b50e7eb86e118ee701fd109995c22b0c76b9cd9941888db"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/option/0@895cc4520463d53bd692e8226ec493391c76b46c133fc86bcdcefb5b2f2e9b21": {
+    "question/mcq-3f443ce1b1615ff04b99701a/option/0@f236f24c4207545a8db5803141f9feb1de4ce075abcdb8796355c32c01517be8": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 Dosage in Patients with Hepatic",
-      "sha256": "340bd9f057625a6b7b45daa97b5d56dfbc449855809003e188dd765d9b7c500e"
+      "firstSix": "In patients with creatinine clearance less",
+      "sha256": "35b6142828ea79f8ff8125613c6b5098a8c5a50fd9bc2973aa3fc3a94cae62cc"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/option/1@d75a539f93d69fe08346148afd6540e9e5ad76564adfaeaf58d9ddf8e51c21fe": {
+    "question/mcq-3f443ce1b1615ff04b99701a/option/1@715d72a6ab9171fc0151a372145b3db495bbb9d87c847d64bbc5cf53d0c2e243": {
       "source": "Hazzard 8e",
       "locator": "p. 912",
-      "firstSix": "Conversion from tablets or oral solution",
-      "sha256": "b5a3b2ad352b2e0748fb7defacaeb5ada848d8ccb362d72af1cf0fd7361c2720"
+      "firstSix": "Bradycardia or heart block nausea diarrhea",
+      "sha256": "ed94900a1ebe8f9058d58e75192edfaebb9dbc73878471bea3379902d133dea2"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/option/2@c8b5e010fbb54da18a37d955594a6284aaca7564aedb5f2362c1f38f11948305": {
-      "source": "Hazzard 8e",
-      "locator": "p. 912",
-      "firstSix": "For patients with moderate hepatic or",
-      "sha256": "98470326837a2f2d4cf477c45c1fe6c136f50c3a751d329200a133d3ca2b5c58"
+    "question/mcq-3f443ce1b1615ff04b99701a/option/1@e0f663918ce8716030f089ab966f32ef08b3c6e39390424152837722ce4d48ea": {
+      "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
+      "locator": "section: Numeric clinical staging",
+      "firstSix": "Stage 5 Dementia with moderate functional",
+      "sha256": "54cf0489eafbeb4bb1cc52b7931d79a0b4ee03f76c022cd2d66a2d5b8a8b5c36"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/option/3@8055fb950c5434755bd39d7048aba7131e0a876929eb56fc1325589d757bbfbb": {
+    "question/mcq-3f443ce1b1615ff04b99701a/option/2@95c0ab49ff0d8df62e6d597b070db7023c793f38cc8999821e078e3668c45a9c": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
-      "firstSix": "A further increase to 24 mg/day",
-      "sha256": "76a84b29366a4212d868b901c8f9aae609045f38b000034ece7f333a8ea92600"
+      "firstSix": "The use of galantamine hydrobromide extended-release",
+      "sha256": "cb8baed35a363b500b50e7eb86e118ee701fd109995c22b0c76b9cd9941888db"
     },
-    "question/mcq-3f443ce1b1615ff04b99701a/trap@f6acf23a5a70655acf27219aa8d8341b2e8df6e31b59bca76559e330e08b998e": {
+    "question/mcq-3f443ce1b1615ff04b99701a/option/3@63fdeab1f628bc69795b4960213ca5360e3c74bb589960267d8b4b28112d86ff": {
       "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
       "locator": "section: dosage_and_administration",
-      "firstSix": "2.2 Dosage in Patients with Hepatic",
-      "sha256": "340bd9f057625a6b7b45daa97b5d56dfbc449855809003e188dd765d9b7c500e"
+      "firstSix": "Increase to the initial maintenance dosage",
+      "sha256": "74403e0996778d38e9a9fb9331c21e9707447049f80040ad1e23c9d89b491d81"
+    },
+    "question/mcq-3f443ce1b1615ff04b99701a/trap@7f3f89f39b2374636001dfc4d784604f54b13109e6248bb3d87927ea0d712741": {
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The use of galantamine hydrobromide extended-release",
+      "sha256": "cb8baed35a363b500b50e7eb86e118ee701fd109995c22b0c76b9cd9941888db"
+    },
+    "question/mcq-3f443ce1b1615ff04b99701a/trap@f14e91448aa855fe4a8742d9f55dc762c1d99b1ce20ab0548785af2c0b1181dc": {
+      "source": "guidelines/FDA-label-galantamine-ER-capsules-BryantRanch-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "In patients with creatinine clearance less",
+      "sha256": "35b6142828ea79f8ff8125613c6b5098a8c5a50fd9bc2973aa3fc3a94cae62cc"
     },
     "question/mcq-3f5e94cfb742e5dbffbcb894/opening@3da80207665ba9bc9fbc555e46ca3498e5e4d708d5869f0cf921577a8ec3d371": {
       "source": "Hazzard 8e",
@@ -82591,47 +82603,47 @@
       "firstSix": "Stage 4 Dementia with mild functional",
       "sha256": "ff89a49b3f8a9ebc5b22a5f012a9705677dcff51f98e820b5373bb0fffd19dc3"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/opening@b71a1afd0a183aab83b850966ddd01520aa2776d66d9dbe73d5f6142679e3bb7": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "267 Multicomponent Interventions in MCI A",
-      "sha256": "32170920c90896bd01f139fefda4d7b2961dae799b7e02fc1c5c3308484fc72f"
+    "question/mcq-4394b21f800c800b96ce6ab1/opening@eed19a0a48bf001d68876e031f1162c0bc19518e24a19db40232ebf0dc899a18": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/option/0@ae1d6e19413f8a8740878ed755564b4224330813348283f281c3605db212856f": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "The existing evidence is preliminary as",
-      "sha256": "fe6e6b2231eda49a49a03e8be29e2d5e51047414b510332ab3a74f82b8c67892"
+    "question/mcq-4394b21f800c800b96ce6ab1/opening@fdd11dd2725f26e0563cdfee1259b8e0663853319646b9d306dd3e9188863211": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/option/1@52ef9cc3694d518a21b6fe9e94a3b1a252101fc0a41689e3f9921195bccbbc01": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "The SMARRT trial ran for two",
-      "sha256": "662a05fb6bfd2aeb6522b1a99f7216b50b5760c131e4f682e008e3a30254ea11"
+    "question/mcq-4394b21f800c800b96ce6ab1/option/0@4c792cc31cabffdd9d5b2dc65687a35907136fc43d152227f2aeea6573778a93": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for adults (18–64 years)",
+      "firstSix": "Many of the benefits of physical",
+      "sha256": "af51c70c4798db33f00ade7ffe96b7f4638b6e1f8e5355e6dd96b813cb804ee3"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/option/2@b5fd127af05160e176ae90bcbf44b5a06f93c56e8f91339fb7b11b648ce2c8fb": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "267 Multicomponent Interventions in MCI A",
-      "sha256": "32170920c90896bd01f139fefda4d7b2961dae799b7e02fc1c5c3308484fc72f"
+    "question/mcq-4394b21f800c800b96ce6ab1/option/1@d7797d54288f0725bbc3b69f32b1a9f59c4538a1f101834b98831efc9427d5ab": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/option/2@bf8d33ff86561f90b2adca0ebff51ddaafb0f06da307102a0f9aa2083aa47f67": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "267 Multicomponent Interventions in MCI A",
-      "sha256": "32170920c90896bd01f139fefda4d7b2961dae799b7e02fc1c5c3308484fc72f"
+    "question/mcq-4394b21f800c800b96ce6ab1/option/2@9e0c5887f8a90743c9361fc93edb00988d534a9f1e790688ab9ade084de19484": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/option/3@fd2fb175fc94c5a96446e042ebe0c50964f88a57465f0939d29837a1b4eeae26": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "267 Multicomponent Interventions in MCI A",
-      "sha256": "32170920c90896bd01f139fefda4d7b2961dae799b7e02fc1c5c3308484fc72f"
+    "question/mcq-4394b21f800c800b96ce6ab1/option/3@87b820ca0de3da0dacb4dcf05f47c88a0d2ce0db18e0ca4e475b1c24cd9cf5cb": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
-    "question/mcq-4394b21f800c800b96ce6ab1/trap@74950c6c88d01934118a485132d0ec3f950f39269ff84a2225cba9c7dd6ae157": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "The SMARRT trial ran for two",
-      "sha256": "662a05fb6bfd2aeb6522b1a99f7216b50b5760c131e4f682e008e3a30254ea11"
+    "question/mcq-4394b21f800c800b96ce6ab1/trap@6369ddfdc675e9a36a205ef01182d1c61ed1e05cd23acf09ac03e201cfab2d32": {
+      "source": "guidelines/PMC7719906-Bull-2020-WHO-physical-activity-sedentary-behaviour-guidelines-fulltext.xml",
+      "locator": "section: Recommendations for older adults (65 years and above)",
+      "firstSix": "As such it is recommended that",
+      "sha256": "5bc1be9644f422198377a5506239ace4941c3515e1e8e58ab1629a6ead992103"
     },
     "question/mcq-49e04701128c9e324744461e/opening@0acbd7a357958ae54362d1ee690a95553173d87a6d8694f8519885c7b6c62ada": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -82771,47 +82783,47 @@
       "firstSix": "STAT Guideline 3.6 Obtain bacterial balance",
       "sha256": "ef73ed0b7fea7b5dee72aa185f0ac119bf0d5ac40a080b0538f703992b5a1ddf"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/opening@642202971d733eb57f6bbdfcfb26a6a91d86616643d8a6158af9b029f8e5b1fa": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Reduction in risk was greatest when",
-      "sha256": "3c4bf17c6a617d11cbf5ed9812661ee3ae2f6d2cf24144b53915f0d8ca5dd64f"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/opening@da52b98ac4aac2adf60ee7a75abb3b38540d288f6406fe0d07371208c1eb5216": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/opening@88900762212d519be8c836e49b3e731f84a4f1b9ca6c59a26e0eefd97469fed6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "Midlife obesity RR 1.60 95 CI",
-      "sha256": "e4404560980646e85bb3b493baabbc9acf91e71c36759d398ac7b17e66dde03e"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/opening@db8a171a9a26b07ca95bd0a6aa02b8e2b7394f222ae7d27185c2c5248863e8a6": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/option/0@841498b63ff97afa1ed2e102804b437b2717ba14c99fb4f0360e4539a3c7baab": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Reduction in risk was greatest when",
-      "sha256": "3c4bf17c6a617d11cbf5ed9812661ee3ae2f6d2cf24144b53915f0d8ca5dd64f"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/option/0@5b5216958313eef1ae302b64464804584731af23d77ceea3927f8aa33eeb2724": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/option/1@dd594b87271a7c4dd9f53ffdf2dcf5874ac9ba8ff17c9d049e00c378cc9c988c": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Since the 2020 commission A systematic",
-      "sha256": "fa73c919a6976dfcc887296fe6082687771fb744bf38487429cb3db1f8cc0050"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/option/1@f05bac033d716da1bfc6d544f7d796856c5d8a6ab14ab825bd97bacd5d51ac62": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/option/2@b04f0d7a355d783574506dc3c3f66ec370cdf95e504ea939b376b90822a2eb95": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Men in the exercise group had",
-      "sha256": "c19d2d8d5d6c0798a772e4bbaca6f08239b4ef6fcab2b609854258dff7222d12"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/option/2@cfa3ce35ea127010b230975d15351ba1e3c006657c83204da3327332bf2f653d": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/option/3@edfd233e9afc5c72c58b3531ee59b44ace9ae47d2b229e6fd943b094f2b316f4": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Reduction in risk was greatest when",
-      "sha256": "3c4bf17c6a617d11cbf5ed9812661ee3ae2f6d2cf24144b53915f0d8ca5dd64f"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/option/3@c06f36d111a5e7b170dfe96501ebb8de05b8e5bcd1a162174b809ad40c1e5ec4": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
-    "question/mcq-5e4d7a03b9fecb19946ba0df/trap@a829948c44d819dbbb2e32557ff764e12b78347579c816fed437b2048879b11d": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "Reduction in risk was greatest when",
-      "sha256": "3c4bf17c6a617d11cbf5ed9812661ee3ae2f6d2cf24144b53915f0d8ca5dd64f"
+    "question/mcq-5e4d7a03b9fecb19946ba0df/trap@1bd84569321aaf488983745c2225cb3f4b8d60ba575aea58c17ac7e5946d1fe5": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "B 13.12 For older adults with",
+      "sha256": "f285b9b06ab7ef3f7d78dcc4dd897669d3b29caf97f6c680b9ea2ab01f735cac"
     },
     "question/mcq-5f2781ab59d96166467022de/key-note@f7be72071464a8c800482e5a966f601b8c907c6259acd47630bf499e74bc2add": {
       "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
@@ -83113,47 +83125,47 @@
       "firstSix": "Odorous drainage should be treated with",
       "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/opening@35996e9893210b5325a9354fcd15e12713780cde21b00cbedbfbf770ea2c30b6": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/opening@129be6c2ee12e760558509674c15827daf9bdc2ada6c20d73cace073b77ae8eb": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/opening@3c4057b60b80a653215d3ede50e0baf78b8eee1dc02f6856f89e6d0de3fc2543": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/opening@e2f2476ef9c8c11ebd816da68652313040242a96181679c2fa12bec9a193ca8c": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/option/0@1c02408f0cfaf7ad2f1bafefd9babafe19743b6beca006ea1cf59228598c7b5b": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/0@10fe4adbcf617b58b5c49ea6a3df70d4577f5a83c9ac197b5fd864c2709abcab": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/option/1@410e4ffa1c937c34c2950b36e8e32db61cf3f47e88503eaab8f24317db828f82": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/1@7c1ce6ba1c590bd50903b313c4003836eba09c8b00e170781d47f6d17fbcced9": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/option/2@7c65711dbbac27e48f2c4c482eddfc4945bfc6ecf23c5f433ca4438236eb5c73": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/2@f60f89d63346cfa3f1638d1e92c8229744ee8f03bf47f25717c84dc200489935": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/option/3@13cd9ac007ef56c5e8138f28f5aa6d74d18531d11b9ce6f0d7d674eb11edfabc": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/option/3@3e9825a375b82dad44a7b38d4ba7d6302fc38d6a7f513d02c3884f6e90df8e40": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Individual preference 8.0 64 mmol/mol TIR",
+      "sha256": "5a180f01596a07f5b3de883f309b8a6457ee46756393602b43fc0ebcc323be9b"
     },
-    "question/mcq-6e1e1d47ac6a085842c8d600/trap@7a4c1cee86ea073c2b500a021e9e6331c9eb2122742bad71d5dcd89f4ce7b6c6": {
-      "source": "exam-cited/Dementia - Lancet Commission 2024 (NEWEST).pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "In a prospective cohort study of",
-      "sha256": "026c50476d50f13ef96df88cf1e18313e06bd34a6ee6f17b07d57e1509559237"
+    "question/mcq-6e1e1d47ac6a085842c8d600/trap@155c2609f1a36e92f1d98e5b53c8804d817ad85836468df03c3bb1ac2fa0d514": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "sha256": "9fa2c3b755926517a2f9ce331f1c5a0120e1e6c3b9af357e28028d9b28bf5500"
     },
     "question/mcq-717f7c02f5ae5ffcf92f0b9e/opening@2e9b09f69b43e8f431176888a84f043e93fc5e9b6ffa2dac5f4b71bf1ad8f05f": {
       "source": "Hazzard 8e",
@@ -83479,47 +83491,59 @@
       "firstSix": "If pressure is relieved before a",
       "sha256": "9debdeb175cfdf7d2ae33eadd3c348dbf6d284281321ab1a84a90524666e4665"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/opening@33221510097d5ee38dbf8684d3e76331c12b31c1a93351bb183653dca7c5ab02": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/opening@1a1e05006b934f8f621366f45d0d5c418c7380ec75b81c8fd2a486462b31f233": {
+      "source": "guidelines/FDA-label-memantine-tablets-AvPAK-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "A minimum of 1 week of",
+      "sha256": "c0db90cd25dbe7318b3c5a988f9044bc104dd332bca796470917505ef24147bb"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/opening@4d4632d52df5801482533aadea45042f7fe3208353c6a2f1e595ac551b151ef1": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/opening@7ab50a6b58111f69c196c97be6119b256080b6a841a45624be15e6297bc6daf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients who do not tolerate",
+      "sha256": "7e4d76957726f332b05b5f642de02897fab4f239b3fcb64825e8ba6cb2a1716a"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/0@a6c1ccfee3c9cc4fa985b00b6b70554eb7c6e82667853b3decde1fbc769ec934": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/0@738895d68cb75bd78da33b62b86fdf34d6ac57dbe5827bcdc7622366dd77eaf5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "5d61df4c2bee86608523fb921551ea8f64edea0e1fe9f4b4a7ebd772a7cb1b9c"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/1@082ee7612ca3888fa6ac23746892e0a392bb46c97485026e4f241d5f0fc4da8e": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/0@b4c1bbc56696820520f50964845357488066bb26d32ea9cf2cbdf83d09acf340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "In patients with severe renal impairment",
+      "sha256": "a6a7643315eff11c014e0456da8a4e5e418e1c80679acca291132d9bff549e26"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/2@09f964017106737ac53c0f4ba714e9e0ef7869eee64412ca0c96a739433d0daa": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Although no notable changes in mean",
-      "sha256": "607dc0499101dd7fd4f00d2998527b7c47509ac1670a784d43d11ae6c9317202"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/1@4ff3d7bf869ba2d7e7214780a5bd55860b54499900013fd727d3e7f42cc7c272": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "5d61df4c2bee86608523fb921551ea8f64edea0e1fe9f4b4a7ebd772a7cb1b9c"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/3@c795742e49c88da0dbafdd23f01569eeff66ea631eb53c8f76adf3f0d21f76bb": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/2@0b86ee11028d93442aa5d14838eb5a1fd27d7699c57ac46f61dde03079cd51ae": {
+      "source": "guidelines/FDA-label-memantine-tablets-AvPAK-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "A minimum of 1 week of",
+      "sha256": "c0db90cd25dbe7318b3c5a988f9044bc104dd332bca796470917505ef24147bb"
     },
-    "question/mcq-8fb2b1e6b28950aa111c4fbe/trap@5afeb038c0f8490001a698abb79ae1099bf308bd4c33349468583da29d4ebb08": {
-      "source": "guidelines/PMC3068609-Farlow-donepezil-23mg-2010-fulltext.xml",
-      "locator": "section: Tolerability",
-      "firstSix": "Compared with baseline weight 11.3 of",
-      "sha256": "912bf75d1014596f775e8ffdcddbaba31ce895cd1ff9559337450719c27ed520"
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/2@a073cd3c9c36ffcd340316fb8e355e955c7d06c544711b2f01873fae73f518cb": {
+      "source": "guidelines/FDA-label-memantine-tablets-AvPAK-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The dose should be increased in",
+      "sha256": "c1f32d8195349a91a6e37916bc28c4c4de4500b66dd388a772d42135425a2841"
+    },
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/option/3@516cb43903e2ead0e8593655bdcf833ca97f284a5978eb75962e48b189594668": {
+      "source": "Hazzard 8e",
+      "locator": "p. 913",
+      "firstSix": "Begin at 5 mg once daily",
+      "sha256": "5d61df4c2bee86608523fb921551ea8f64edea0e1fe9f4b4a7ebd772a7cb1b9c"
+    },
+    "question/mcq-8fb2b1e6b28950aa111c4fbe/trap@36870acca26a8d12574cdadc0c2df2f1719c5349b7c91e3c738c15a5bf5b7a05": {
+      "source": "guidelines/FDA-label-memantine-tablets-AvPAK-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "A minimum of 1 week of",
+      "sha256": "c0db90cd25dbe7318b3c5a988f9044bc104dd332bca796470917505ef24147bb"
     },
     "question/mcq-930fd8feda972c6b392004de/opening@9f140e5645eb1d5b68df09609a90d21df5865bd95bb61489154e3c108b5b6441": {
       "source": "Hazzard 8e",
@@ -83707,47 +83731,47 @@
       "firstSix": "Stop correction scale when not needed",
       "sha256": "9157facc61552bfdb1f847c502c6db680ebb1038c460c284d29640724abe327f"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/opening@27ccdb13723b8164fa1aca23595b8d2ee6664373b2b66e1cac2ca091662fcff4": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "At 6-month follow-up treatment gains were",
-      "sha256": "5471d63b6d4b999047ecf87f494427236460682405358db1c6560c1fa38286fa"
+    "question/mcq-ac463d5cca925f4ddacb4509/opening@28d6c3df5776d8a9e4b8e42500ba6222d47827559b1c1e318d86be4e25db6ffc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 643",
+      "firstSix": "As people age there is a",
+      "sha256": "ee3143d5d5bba5c77cf365a6836111b4ecd7333e2fa119e52c6b9f2013059742"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/opening@e1e47913524f10e59ca919bb42be27ad69e89c76d3352304f7c3cbeb06aa9933": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "At 6-month follow-up treatment gains were",
-      "sha256": "5471d63b6d4b999047ecf87f494427236460682405358db1c6560c1fa38286fa"
+    "question/mcq-ac463d5cca925f4ddacb4509/opening@8d70781967ea7776b852646d942d1b47cc7d748649d4ad65931f5ca0ee2ad3c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/0@a77d652898c1de0ab81440c3e55a624c654702ee3d966f5cf2830bc84ac6932e": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "At 6-month follow-up treatment gains were",
-      "sha256": "5471d63b6d4b999047ecf87f494427236460682405358db1c6560c1fa38286fa"
+    "question/mcq-ac463d5cca925f4ddacb4509/option/0@99c9e6754311b14efbb59abc588a5bc4c2090c8e0c4a8af3f146aab15a64d9b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/1@f273d5b6fe2e6d6e6c87ba00826714dfba514b831414c01e7e6e65a1e8433984": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Patients participating in NITE-AD showed significantly",
-      "sha256": "013f2c693b542134526688aadebeb813b622b4ccbb4ec4a98aeabfd101556133"
+    "question/mcq-ac463d5cca925f4ddacb4509/option/1@a3345e0259f47985c243e814da9bf7ab688a0c4a4279ef0b2288ddd37c88bfd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/2@981f260de25c7ee5f60390ac8c54462e8cbce8c137efe3f228d329994274da27": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Patients participating in NITE-AD showed significantly",
-      "sha256": "013f2c693b542134526688aadebeb813b622b4ccbb4ec4a98aeabfd101556133"
+    "question/mcq-ac463d5cca925f4ddacb4509/option/2@da00fcc010cbdbfc0a5837dee9fc1dd412f5f81e059a7d9b7a8fc813f545a42a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "The amount of time the patient",
+      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/option/3@ca74078a051b999093c9da7c85a8b8a368d6bb7fd34f2189bc1b4950552091e5": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "There was a trend for control",
-      "sha256": "9d76d6246424a21539d0b4525a9f43beea0883f7da9e0f68cfd244e2e9938649"
+    "question/mcq-ac463d5cca925f4ddacb4509/option/3@cb51dd31e4c989baf03f62faad15f54b7fcb2163fe96c38055e2b1976912d91b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "When sleep efficiency has reached 80",
+      "sha256": "85eeea474b04e60f8ff9eff77662e61600ac4066250c316014446ef58ecc9164"
     },
-    "question/mcq-ac463d5cca925f4ddacb4509/trap@c990fcb72107dd51ca3931158e000308a564c988f3e2b21e0b18ff06a589b642": {
-      "source": "guidelines/PubMed-15877554-McCurry-2005-NITE-AD-caregiver-sleep-program-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "At 6-month follow-up treatment gains were",
-      "sha256": "5471d63b6d4b999047ecf87f494427236460682405358db1c6560c1fa38286fa"
+    "question/mcq-ac463d5cca925f4ddacb4509/trap@33fd5a650fbdbf30258c0baca338706e7a4ce95ac0dfbb39dd980fe84e141a79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 662",
+      "firstSix": "The amount of time the patient",
+      "sha256": "cf1f08356c5cb6f34da49310be97baf9c372d3500a43d6f4e23e26ad9baf0955"
     },
     "question/mcq-b2c8bbe2c49a7ecb853a5fb3/opening@5ac669d3e521fcc3bc7108672d36d0b498f624ebc1c6b14690103963ddb86692": {
       "source": "Hazzard 8e",
@@ -84121,7 +84145,7 @@
       "firstSix": "2-6 mins No PHQ-9 9 Multiple",
       "sha256": "61c20db00bd19418079a4a6daf6105fdd61174e8ce2d24eacb90d118b36fba9c"
     },
-    "question/mcq-cffe10956485d34b0b9134a4/option/3@f9cdf3d37a78a1268785fe3514db57db4f6a2ab97ec318d9e31c1a487ef00ad1": {
+    "question/mcq-cffe10956485d34b0b9134a4/option/3@d814b93c71238f7dbab37c116126b0b670252ef0aa11a076fb3778dc94f33081": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf",
       "locator": "PDF p. 15",
       "firstSix": "Aphasic Depression Rating Scale ADRS Summary",
@@ -84271,7 +84295,7 @@
       "firstSix": "Persons homozygous for the APOE e4",
       "sha256": "96e0973f7fd1c87868e0ee7168a4344cdb11f6939ffff8f259da577589e8b914"
     },
-    "question/mcq-d82e28869794045b5f18c177/option/3@3a3e24af7fe07e39c9b58d1a8073a20154849e657178a45392ab057939558e14": {
+    "question/mcq-d82e28869794045b5f18c177/option/3@9f84d473aa69c4ce5393cc951f19c57b6f6d82e147972efa2beaaad0307b09fc": {
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
       "locator": "PDF p. 3",
       "firstSix": "This includes the prodromal mild cognitive",
@@ -86389,7 +86413,7 @@
     },
     "question/mcq-33556e3a482db3d663e9bde5": {
       "issue": "rewrite-1/amnestic-stereotypes",
-      "change": "3792c38fa140e17b8c5053e0dadc686d0e217131443da4130ff96b8ba989f56f"
+      "change": "cc71ea6d1df7e649968d505dce5a730a6eb63e43491675bb90fae8120bda3e51"
     },
     "question/mcq-33c5824b3569616327dc2ce6": {
       "change": "b35fef0ff39f6107f245077ba4bb51e90cc651b2d41bb4046d0157f6a492fe29",
@@ -86660,8 +86684,8 @@
       "issue": "explain-q4#19"
     },
     "question/mcq-8fb2b1e6b28950aa111c4fbe": {
-      "issue": "rewrite-1/donepezil-adverse-effect-cue",
-      "change": "0d4083858bd7b027a6fc30e3e18f81ffd99d65336b1121796a4048c7a7b47d17"
+      "issue": "rewrite-1/clinical-switch-after-bradycardia",
+      "change": "a272088ba54527687999b96bd12e40c25bf2729e49123b5545acc36f1f59a7ee"
     },
     "question/mcq-907c10f93ee7a50e89d9071c": {
       "change": "8a408f69568d97999d1c501f26e8a19300c7d3e286d05173d79994c34bb74899",
@@ -86752,8 +86776,8 @@
       "issue": "depth-w17#38"
     },
     "question/mcq-ac463d5cca925f4ddacb4509": {
-      "issue": "rewrite-1/caregiver-sleep-outcome",
-      "change": "7df9db0f1e1e6be99fa7d6aae32314a6420a7d8a5614a92ba4c394cb3b3c0234"
+      "issue": "rewrite-1/caregiver-sleep-titration",
+      "change": "c34adbfbfc7ce9f29677b20e612029fe3d19c8df66bcce871b015e101184ed10"
     },
     "question/mcq-ac73d9abee3cf7cd64d43860": {
       "change": "aa2533e72a45d423176c40a869706bd2b00345959f579bc90fa0d53fb8827157",
@@ -91644,8 +91668,8 @@
       "issue": "depth-w1#32"
     },
     "question/mcq-5e4d7a03b9fecb19946ba0df": {
-      "issue": "rewrite-1/lifestyle-generalities",
-      "change": "b4956667142be208e2fbee996fdf97a4671f5c3b3fbe51bc34546ef412edc2c1"
+      "issue": "rewrite-1/weight-goal",
+      "change": "b14990b9835afb55ed5638111dc6e99a6d26997bfc2ffbbaf105a53b352d71e7"
     },
     "question/mcq-6109da3d3d42107aafeb13c6": {
       "change": "49dca7ac8f22c528b072cb007f9eca07b985c6180415daab0402f0befe5f549f",
@@ -93884,8 +93908,8 @@
       "issue": "depth-w15#3"
     },
     "question/mcq-4394b21f800c800b96ce6ab1": {
-      "issue": "rewrite-1/exercise-evidence-recall",
-      "change": "a737f75a82f696a33cfa64343e772bcca2d6ebb394ef46d00f0eadbd41de5200"
+      "issue": "rewrite-1/exercise-plan",
+      "change": "a4450679f201790edfa7af8f1081072b75ab3e7010bd515c3a2cee90c998f368"
     },
     "question/mcq-5147a78085d0ebd52ab07d45": {
       "change": "ab225268d14996e0748ecea5af146df708e1e10664c1c9c68569c841a7617099",
@@ -94620,8 +94644,8 @@
       "issue": "depth-w20#15"
     },
     "question/mcq-6e1e1d47ac6a085842c8d600": {
-      "issue": "rewrite-1/age-recall",
-      "change": "3d34d20ec032dd2a4743b2900256c37666607613c2d6813c70dd19e077e42417"
+      "issue": "rewrite-1/vascular-targets",
+      "change": "ba72286190285193ed540926eb726e977d0ef732d93ce64d3e35f5df1054fbe6"
     },
     "question/mcq-6fa5fe39695bf3cf7881ce0f": {
       "change": "1ed48461432316fac97aeaebb47c0c705b386387ac6e462a9c901bd8f3fa5ce6",
@@ -94988,8 +95012,8 @@
       "change": "4035f703e89d6d43963b96e2eb6e3c99ef927671bcac0cb6ae2bf9d7b4855e8c"
     },
     "question/mcq-02df4347afa815f96ffd12a0": {
-      "issue": "rewrite-1/clause-convergence",
-      "change": "499619991292a737a52288dfc287568f447f4cd5ad495d5553aee00440149dbd"
+      "issue": "rewrite-1/paget-treatment-threshold",
+      "change": "81e13ccb5feaf15f0d007c98a5c2395d08d7ef317d3e78b4488c223f00067a32"
     },
     "question/mcq-03a616b77bce4eefed0cfdba": {
       "issue": "rewrite-1/functional-goal",
@@ -95024,8 +95048,8 @@
       "change": "8ec90dac9253ea48cc2961131b76767643eb9a4f9aa409160afe8e83d98dd49a"
     },
     "question/mcq-3f443ce1b1615ff04b99701a": {
-      "issue": "rewrite-1/clause-convergence",
-      "change": "aa18ffdd930bca2027562ed6867e10a1590be8b4b9816576a16a1098c067f38c"
+      "issue": "rewrite-1/duplicated-renal-ceiling",
+      "change": "741e7e8db584a8a24afa7fc50d4543adf8d7302c14c4c3819acdec4dc2a88af0"
     },
     "question/mcq-5aeaddbf5094f41e25dc455f": {
       "issue": "rewrite-2/closure-criterion-recall",
@@ -95057,11 +95081,11 @@
     },
     "question/mcq-cffe10956485d34b0b9134a4": {
       "issue": "rewrite-1/fluoxetine-preloaded-harm",
-      "change": "a985ec9b94de15d1767ae63bf4313e94fdb92af33446ff57444ac360f3063f7e"
+      "change": "044c18849d88567bd5a44d8577c794582e29f0b133d3cc6ee50c9c4c5f0ec6c2"
     },
     "question/mcq-d82e28869794045b5f18c177": {
       "issue": "rewrite-1/susceptibility-giveaway",
-      "change": "afd6b03bcc0aeb608fe85f5418e55b9b38cd70c30051ee38832896223ede0964"
+      "change": "91c519d11149f25ed0c6e5d2685d1127418ef2cd4c11be6dde6d5c204c58a13a"
     },
     "question/mcq-d865fdc7f549950c6ed3297b": {
       "issue": "rewrite-2/surface-mechanism-cue",
