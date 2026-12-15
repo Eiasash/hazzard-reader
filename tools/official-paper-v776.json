@@ -590,16 +590,14 @@
   },
   "mcq-0f379d4cc1e8545a79a292fb": {
     "stored": {
-      "topic": 0,
-      "chapter": "1",
-      "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY"
+      "ref": "Hazzard 7e · p. 1087"
     },
     "paper": {
-      "topic": 76,
-      "chapter": "97",
-      "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders"
+      "ref": "Hazzard 7e · Table 108-7"
     },
-    "basis": "The item asks about physiologic reserve and age-related regulation of body systems. The existing verified reader assignment already identifies this chapter."
+    "basis": "Eias 15.12.2026: 2020_refs.pdf p. 3 Q76 prints 'HAZZARD טבלה 108-7' (Table 108-7); the stored 'p. 1087' was a misread.",
+    "paperFile": "2020_refs.pdf",
+    "page": 3
   },
   "mcq-7b2b812163373e9d00543031": {
     "stored": {
@@ -1464,8 +1462,8 @@
   "mcq-541d754d4b0be259fbc19247": {
     "stored": {
       "topic": 28,
-      "chapter": "67",
-      "chapterTitle": "PALLIATIVE CARE AND SPECIAL MANAGEMENT ISSUES"
+      "chapter": "80",
+      "chapterTitle": "Respiratory System and Selected Pulmonary Disorders"
     },
     "paper": {
       "topic": 86,
