@@ -1878,18 +1878,6 @@
       "sha256": "13cb5344fa3c3622108dab95fb423ea60e98db7081cebdbed72051859b5bd07c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b34ae0744831be41342214bd/opening@24031439e73dcdca6b4c9c1138ef942766eece8f6bc12da722216be99d8e2190": {
-      "firstSix": "If the hypernatremic person has polyuria",
-      "locator": "p. 588",
-      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b34ae0744831be41342214bd/option/1@3258dd2a3e0b9fc9103d8fbf0ba77d92dd3d1d5c8498763117a5e7528a8a52e9": {
-      "firstSix": "If the hypernatremic person has polyuria",
-      "locator": "p. 588",
-      "sha256": "b9feb790410d151b65e7d5726dc69673f77977a1d3dde163924cda034481b3e9",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-b420f541fcf8df03d6e05293/option/1@4350315bc02a8c88a8a4949cab674280907a93c7d183bcb4b26100c92964159f": {
       "firstSix": "A 2018 meta-analysis of 12 RCTs",
       "locator": "p. 334",
@@ -3754,12 +3742,6 @@
       "sha256": "dcd3c2444956cb6ca11c5f338456c762945c85f2e8c846a9a1239796d0988027",
       "source": "guidelines/Israel-Penal-Law-1977-consolidated-nevo-version-2026-07-02.htm"
     },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/trap@bcef59719279cfb1f51e35f394517ef2522bd7d03f79cec64d4f99626be433e2": {
-      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
-      "locator": "p. 1577",
-      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-53d9297e0bb9b1b9ac69cfb1/opening@810b78ff28c5fee84ae6eaa41b16ba2def14a0e982c02f3621b3e50bf97cb61f": {
       "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
       "locator": "PDF p. 10",
@@ -3862,18 +3844,6 @@
       "sha256": "b63e261e2a371782b529052d3666f2d9027626455582cc9486046c9f246ecf98",
       "source": "Hazzard 8e"
     },
-    "question/mcq-671aed99682676c96cff487a/key-note@6667681a96aa84a20a5c075f8ff1998a47f37bec29a07ffc29a2b9bfa3c63d31": {
-      "firstSix": "Therefore both the ADA and Endocrine",
-      "locator": "p. 1568",
-      "sha256": "155d4fb2bb41641f884799920ceed0dc393df1788a66e9a7a97885c95ece86a4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-671aed99682676c96cff487a/key-note@987c3f935747cb89704d949ce4c355657ef7cfe743892ece33b94a95e6c36614": {
-      "firstSix": "NEUROCOGNITIVE FUNCTION Recommendation 13.3 Screening for",
-      "locator": "PDF p. 2",
-      "sha256": "1b25807d7fbe72a3f77742e2b599bc6c6c1cd2db54bf9d3daa30f21714d5b63d",
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
-    },
     "question/mcq-6b2752984a45fd5b6744c52e/opening@45a65ed0beeeea25071b166486911da45b7792037ea6b9a789073ca8c08a43a4": {
       "firstSix": "א8 הנוטה למות אם נוכח כי",
       "locator": "PDF p. 6",
@@ -3915,12 +3885,6 @@
       "locator": "PDF p. 44",
       "sha256": "1c9a267f9f9ae8518bd65340eae748ba719f34deb41ec3c9a3db004ecf594189",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-7a88ba37423c018d21a742c5/option/2@03d168f27e0f94c93b14957f7b7c56096579cb5bd039d356b62af716fcffa7f2": {
-      "firstSix": "אבל אם ה 120/70ככלל אין להוריד",
-      "locator": "PDF p. 8",
-      "sha256": "d39f21bf1fc0c66ab3c9bd9616e1ac95d086766b44c08981f044ab405a435c69",
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf"
     },
     "question/mcq-7aec9718360e589f97e6c458/option/0@2cf113a8e8b2c63da96026c89c149d9d19e186160ee229342d8442c80cf29ddc": {
       "firstSix": "HIT can occur after exposure to",
@@ -4162,18 +4126,6 @@
       "locator": "PDF p. 21",
       "sha256": "3eaf83c7f7e2017c7160efba35ed23ffac72e480a7dfaa8994fcf66a9d38d2b7",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@2b9d88d59e8207213816bb5c5abf7b17229b45213e7823fdca3b147f40b86659": {
-      "firstSix": "On the other hand the A1C",
-      "locator": "p. 1561",
-      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@b4a15eddab68b29b8d0387f719c40f80ad742bcf647ce20811730bc6a65c55e1": {
-      "firstSix": "aAny of these criteria should be",
-      "locator": "p. 1560",
-      "sha256": "40d637a542b2f10e76104a8928cfff21ba0b29ee041d00fd7a3135a67e0b8f18",
-      "source": "Hazzard 8e"
     },
     "question/mcq-b5b4c869758c63dd0712bd5a/opening@612469154baada273be0fefc173d9963dd6cf495afeaba353ecc539697396c80": {
       "firstSix": "However stage II cancers with high-risk",
@@ -19543,36 +19495,6 @@
       "firstSix": "Age 70 y 1",
       "sha256": "894cc0e52ec141e05b6c2fe865ba52071b2d35b477ca90454fa922be2a579296"
     },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@c5707bf104fc817d8e2abe2fc204ad8804e143f5f4cff573ad770595e701b496": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "However they are contraindicated if the",
-      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@ce6bb3955bc3a841effaf0d8c1fba066a5fee1e1969f53df191981c5f8e4e33a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "Use when the eGFR is 30",
-      "sha256": "aa4dbd56d143eeaad97e9ead2a6b7b04f3da3c2e3627f0cd05fc56110c78fa09"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@e3145df7eb36451bbbb89b098d36fa34056fc4046c069e0055f9da11e71a369c": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
-      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/option/0@9a26018462ce80f1376ea05e728cacdbfa1f657ee24a6c55b12d08c1c8e76a31": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 44",
-      "firstSix": "Recommendation 3.7.2 We recommend treating adults",
-      "sha256": "c259f1496ec930fdd91e20d4f8f9b39ac8cecdb42779df649dde160b36a5ce81"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/option/2@6973769638e5bef2d049061eaac64c2109b630499f3f61e8b6de635fb91c112f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1580",
-      "firstSix": "However they are contraindicated if the",
-      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74"
-    },
     "question/mcq-2375b0f8bb50a6874cdcb40d/option/0@a58502aa7f71393b1668c851bdd14041755d8b39e1ce2b729827b1a8c2540195": {
       "source": "Hazzard 8e",
       "locator": "p. 1012",
@@ -20119,18 +20041,6 @@
       "firstSix": "Pleural fluid pH 7.20 3",
       "sha256": "d1992743ed33db0cb7ba74026a8d2990364fe133e1fa304f6e131825e91d54e1"
     },
-    "question/mcq-d84fad091b9595eb8a034c32/option/1@f11d453ae5f383b930d15c54272091bb8e508a992dcc29dcc09f2c4182bd8a4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "question/mcq-d84fad091b9595eb8a034c32/option/3@532afee9cbf2b432c2e94a6ab86641bace2c3d62f32672f99d034afe925bb44d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1576",
-      "firstSix": "Metformin is contraindicated in patients with",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26"
-    },
     "question/mcq-df7971704247f167ddb8fe7d/option/1@505a3905692dbc9dac73a1065b13be98275eedd711d3db77085b6d3548b2e398": {
       "source": "Hazzard 8e",
       "locator": "p. 153",
@@ -20555,18 +20465,6 @@
       "firstSix": "The prevalence of postconcussive syndrome following",
       "locator": "p. 995",
       "sha256": "a6bd9a64707263fbd9d8c0e472745214a7a66d06534c8a5b551ecf021ca57a8d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/option/3@39ed272234a2ca6fa907b02f81c5e3571f089c12e5efebd3fb6e856b847d09e9": {
-      "firstSix": "Glipizide may be safer to use",
-      "locator": "p. 1579",
-      "sha256": "2af4e8cb037017946447db2d856b1cf7a5169f2c68bf43a3d809e47a2303307b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-1dddbf5cbecf18ddb2743abe/option/3@fbfb5d49e9a3d77ab8481062b7e3b4b658af600a858a4cbd4c944f178387e5c9": {
-      "firstSix": "These drugs should not be used",
-      "locator": "p. 1579",
-      "sha256": "e314637500fed8fade05f0bc5e0b1a1a01c0d8822dc7736356cb5354eee1ca24",
       "source": "Hazzard 8e"
     },
     "question/mcq-5c4353506d173329433ddcfd/key-note@a4c5544ba8e9dd5454f31b734579e12cd526b206226dcc6ff1c869cf905b4f80": {
@@ -24564,54 +24462,6 @@
       "firstSix": "Based on current recommendations DVT prophylaxis",
       "locator": "p. 801",
       "sha256": "a33e090ba7b3d6de690b6c3183caddd6aaaac3813e2b7ac19aec82a6b7a868dc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/opening@c9abbb7ae7168f53cc521f273478200f44b019e7fa553d45318818823cf36ad4": {
-      "firstSix": "With appropriate dosage modification and monitoring",
-      "locator": "p. 1581",
-      "sha256": "9a49f5740b3618697d7e7c0262d40608a3d9f7ed5982e41aaebed2a54e213b08",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/0@36eedc2350ef34c58f9c8517c477e12c26bbc0261157ea04bbe8e0fc105e7bb1": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/1@676a5d76e83338f00af10ef4ea8b1ce418b95f1d88f41ef9b5928d1ed7074415": {
-      "firstSix": "Note that among the 12 classes",
-      "locator": "p. 1576",
-      "sha256": "b7d50e5043b7dfe6ee49294e1ee1c1330fdc71757c10a14d5e58a03398ec90ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/1@87c5062512c9585e384d0f1b90a273770ab48991130d7c06e222750ec5c9a247": {
-      "firstSix": "These drugs should not be used",
-      "locator": "p. 1579",
-      "sha256": "e314637500fed8fade05f0bc5e0b1a1a01c0d8822dc7736356cb5354eee1ca24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/2@32dba7d7e4fe57cb78ccbbaa85c6c0f6568d8ea0644c429f1d6f7a5f13e0df02": {
-      "firstSix": "With appropriate dosage modification and monitoring",
-      "locator": "p. 1581",
-      "sha256": "9a49f5740b3618697d7e7c0262d40608a3d9f7ed5982e41aaebed2a54e213b08",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/2@9d68f817fb17af537bbec241f04f3df0ac9ea8807b3f65820f5ad92094cbfcb8": {
-      "firstSix": "The potential risks associated with these",
-      "locator": "p. 1576",
-      "sha256": "e67b59b24cbcafbf7304232053f6f4e4e0f2442cc02fe65a72975a7f468696fb",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/option/3@7432e68735e8c25f0b7c306aafcdff07b7b9d84c0c5b36be4fa9c578000bcefa": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d06967371079047bbb34729f/trap@208a6199622ea69c215ebe0f81151cb76a1cbd7a2f0122d6fde6fff2cc024d2e": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
       "source": "Hazzard 8e"
     },
     "question/mcq-d1250479506c48ee2bf3b920/opening@230c17db7a22e6fe4d9599b0efdeca698abb90ac579a35af0cc690c15265ebc0": {
@@ -28761,36 +28611,6 @@
       "sha256": "17bbf5c268ba6cbbdfdb114fa7910c66e03139f9f6b6f2fd83a6acedec49daba",
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
-    "question/mcq-763d706646a57e21583ac6eb/option/0@4b248fe2d6d043f6001495d7c82f91179e89345da003b4ced5dca6dfafb3757f": {
-      "firstSix": "In fact as volume status is",
-      "locator": "p. 1585",
-      "sha256": "36c62216884bcdf1c6d7de8a9086e8e24167a3c2f6128c9d4f8b4f34c6fd3681",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-763d706646a57e21583ac6eb/option/1@75184d5b9f993055e0104468715b43c8eba301ec9bed4ece135324c5d116185a": {
-      "firstSix": "Metabolic acidosis is notably absent or",
-      "locator": "p. 1585",
-      "sha256": "4a7108494b53b326200f1ab4ea3c7beefd8e3d6ed87582cd3030bc4bdf495b3b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-763d706646a57e21583ac6eb/option/2@1d804b3a50172658e116e60da7c8d0a7480f04fc797f282707809e1672a74137": {
-      "firstSix": "Hyperosmolar coma which occurs primarily in",
-      "locator": "p. 1585",
-      "sha256": "57feb48579bff3d72f25d95a2a5a86894a1c579a942aa44536dab8f07b6c4967",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-763d706646a57e21583ac6eb/option/3@20a80a9230e90105fd1687660d46db5de9c72f5c59fec5d8403501f8aa3c2da2": {
-      "firstSix": "In fact as volume status is",
-      "locator": "p. 1585",
-      "sha256": "36c62216884bcdf1c6d7de8a9086e8e24167a3c2f6128c9d4f8b4f34c6fd3681",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-763d706646a57e21583ac6eb/option/3@b756edaa0f72d863da6885c2fef87f37b996ef34ebdf065bc10caf627046eac7": {
-      "firstSix": "While insulin should be provided as",
-      "locator": "p. 1585",
-      "sha256": "1a0436a50466d9c2a936a56ccac81e5c8f1473b043cb5d6c7f07da3cea62223c",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-797161cb21a29097baed64f9/option/0@4bc2ac941f5b09c7581f03ac75ad0e678c57ed64a393cc15153a8ea0d39977f9": {
       "firstSix": "TABLE 47-5 BASIC TYPES AND CAUSES",
       "locator": "p. 704",
@@ -28993,36 +28813,6 @@
       "firstSix": "Thus it is safer to utilize",
       "locator": "p. 944",
       "sha256": "37accc3808c808ea0da4a1fa67ab2a910dfbdf92ebf6f8cd401af76cb7928100",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/0@0c91702288f09e9568db1053cec6f9755bbee0193f9b656ff18fe6661e8ce0a6": {
-      "firstSix": "Aspirin see Table 99-8 As diabetes",
-      "locator": "p. 1572",
-      "sha256": "2c2b80a6faa39b2c5cdf8f457451725038ae6dc3efaa2c6b04fd9d73f823fa36",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/1@a12988cdf8f184f40618cbd8ef942eb4526a559da4c6f4105d6fe03303a92d64": {
-      "firstSix": "Use of aspirin Low-dosage aspirin 75",
-      "locator": "p. 1572",
-      "sha256": "79d855e7c41a95d9bfc49f58b02cedadbdbe7c348729e1fd8b9ba9cdab02e05b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/2@89c8518e9628f8eff8cdc8115e0ea6b08c2734c52447be2f8cb781a625e4ddc5": {
-      "firstSix": "However aspirin use remains controversial for",
-      "locator": "p. 1572",
-      "sha256": "ef448dd164e040f17dee18a4de754f1c2700d9dae7a3e4b5b952ab4637428762",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/3@43fc86ec549a6b1fc656d97821c5056b3b413c85bb07b003037e2fff8460c4ba": {
-      "firstSix": "Use of aspirin Low-dosage aspirin 75",
-      "locator": "p. 1572",
-      "sha256": "79d855e7c41a95d9bfc49f58b02cedadbdbe7c348729e1fd8b9ba9cdab02e05b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/3@e9994755341cd7737d219753835ba6619dee104ce55ed3c1dd272b79ac210df5": {
-      "firstSix": "However aspirin use remains controversial for",
-      "locator": "p. 1572",
-      "sha256": "ef448dd164e040f17dee18a4de754f1c2700d9dae7a3e4b5b952ab4637428762",
       "source": "Hazzard 8e"
     },
     "question/mcq-ad6d93ff97243c6f35df10b3/option/0@e21e7f0ececaa5397a4b77b6a712f0191afd3b6b79aeb01705501121de723713": {
@@ -31959,30 +31749,6 @@
       "sha256": "952e4b53dfd566177cf4fb9560ebfe21eae4fd8c46f8f3e6c2d26125d6836e57",
       "source": "Hazzard 8e"
     },
-    "question/mcq-75cc056eb693745914ad3cbc/option/0@6972e22da29b816aab19da13f624f0178f0e3e0f1b564a5cd6646182624ffd56": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75cc056eb693745914ad3cbc/option/1@debc5115fc09d1bf36488b8e09ec6a268306761af7cc3d23b70e0a1d093c6f4a": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75cc056eb693745914ad3cbc/option/2@d7ffdf8e5d8382d01eea4543c4b36eb15bf2f69448eaaa70e9a485ce99db57e3": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-75cc056eb693745914ad3cbc/option/3@f00ccb561ea51452c7158d9472949eca8a54d5b0ff6c6b4095bfa968d0ca7e1e": {
-      "firstSix": "The doses of oral hypoglycemic agents",
-      "locator": "p. 315",
-      "sha256": "2115f83f04c6c168c3cde7beb2e344c13801b2329769d34a412af2904edf330e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-7832ea8595c92180939ddf80/option/0@92667ec78938eb1f15092dca579aa8487d271ec2d2815a27c0d5c9633e1fea53": {
       "firstSix": "Other medications that are often misused",
       "locator": "p. 169",
@@ -32167,30 +31933,6 @@
       "firstSix": "Secondary hypoadrenalism due to iatrogenic suppression",
       "locator": "p. 1531",
       "sha256": "96398290b5a47ba8277e754177735e371ce200439be6edc0d2075afaa366c352",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9de46a38d6118487095e423f/option/0@448cea066ec99c5d1a8c091a01575a4026d5cc2bcbc37cfc12ce4a479fcad99f": {
-      "firstSix": "In patients with fasting triglycerides 500",
-      "locator": "p. 1572",
-      "sha256": "ed020ca98b3a51888e4bb13db261658fdaa5ab5a182b323db6c1966e6950d955",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9de46a38d6118487095e423f/option/1@9a953955971b8fdd20fb2b5f952f68da8525e5f0057f340d065c31f94778bac9": {
-      "firstSix": "If statin therapy is inadequate for",
-      "locator": "p. 1572",
-      "sha256": "13005dc5a9cab2b59bdc135b47dfb9240e7ee3cdfa7bda6357fab87f3e5c96a0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9de46a38d6118487095e423f/option/2@1d93852280f607a944df7dae1a0e92d493c959f9f5b3de170e8d5712808665ef": {
-      "firstSix": "In patients with fasting triglycerides 500",
-      "locator": "p. 1572",
-      "sha256": "ed020ca98b3a51888e4bb13db261658fdaa5ab5a182b323db6c1966e6950d955",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9de46a38d6118487095e423f/option/3@4698e735c73a848f49bd542c7e306b2085fb095be30ed6dfebebeda294ac8f6f": {
-      "firstSix": "In patients with fasting triglycerides 500",
-      "locator": "p. 1572",
-      "sha256": "ed020ca98b3a51888e4bb13db261658fdaa5ab5a182b323db6c1966e6950d955",
       "source": "Hazzard 8e"
     },
     "question/mcq-a5d2c920f5d5cc17b96e37ab/option/0@65c0c8f0b6589cd91310803d4a305f2f0478cd9ce869fb094bb7aa176d6566e9": {
@@ -32684,42 +32426,6 @@
       "firstSix": "TABLE 39-7 APPROACH TO DIFFERENTIAL DIAGNOSIS",
       "locator": "p. 587",
       "sha256": "6fcef90ba1bb86d0fe660e37907be62a31ca0861ffdb603a9412027918e0700f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/opening@d31ca5c36a2afeed8d5b90e272fab4548d2d662dcc921337234e553919b727be": {
-      "firstSix": "Because of similar risk with use",
-      "locator": "p. 1579",
-      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/0@b5fe38b3b22b22832b78afd41b4e9f1cf88f5304983899978cfd13f67eddf354": {
-      "firstSix": "Hyponatremia has also been observed as",
-      "locator": "p. 1579",
-      "sha256": "d754949c14beeb798c6bb8bd3388113fbfa6a36953bd11460317d38a143a4b65",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/1@12096a3d7223364b8a8b7b259f51fa3374d0066aa6da8fd58b6479f54709c3ff": {
-      "firstSix": "Because of similar risk with use",
-      "locator": "p. 1579",
-      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/2@33d89ce820d87bfc545fe2da9ed1214985b1d194a6730198f6e96c91cf1cf783": {
-      "firstSix": "Because of similar risk with use",
-      "locator": "p. 1579",
-      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/3@310c94dfac0496c1c43b08d1d70fb9cf34181f476160c0393aafdbe85c2c407a": {
-      "firstSix": "Glipizide may be safer to use",
-      "locator": "p. 1579",
-      "sha256": "2af4e8cb037017946447db2d856b1cf7a5169f2c68bf43a3d809e47a2303307b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-17ca199d22bdf14a9a5ea1e2/trap@e4a4ed8ae696deea9822fe6b653cadb13e916b00e4cc07c9a671e158559938ab": {
-      "firstSix": "Because of similar risk with use",
-      "locator": "p. 1579",
-      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
       "source": "Hazzard 8e"
     },
     "question/mcq-2f108a771e027a49d0986f2e/opening@7e106dc8b3d5a0a0c44a8eba289ef6cd0fef28e572409c94ecb6e22aee752648": {
@@ -34025,42 +33731,6 @@
       "sha256": "eb7b202be75777febb8564bb14b0373bcb1e3cbc491f84ef5165580e52524c00",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c688f804dc6b0b39087df26a/opening@082c3f52a0cb938633789ddfd9bde60efe9354463a8d9fe7daae21498202e6a5": {
-      "firstSix": "The ADA recommends that all adults",
-      "locator": "p. 1574",
-      "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c688f804dc6b0b39087df26a/option/0@528ca43885225c74801cbf517afe835bf1e05dc25d3a52e4c489dfc41cd83562": {
-      "firstSix": "The ADA recommends that all adults",
-      "locator": "p. 1574",
-      "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c688f804dc6b0b39087df26a/option/1@faafe3821e9955325cc2f9740dea82262c552fddaf3ace046398ad110507f68b": {
-      "firstSix": "The ADA recommends that all adults",
-      "locator": "p. 1574",
-      "sha256": "f74693e74a3e8a141049fd081d0e19206422ec680c306150aa9eb4cf6d3ecd24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c688f804dc6b0b39087df26a/option/2@b2df1b835ca870b369505fd3ac24f41803dadfef2449ded2a4c85d7da81bc84f": {
-      "firstSix": "As part of the exercise routine",
-      "locator": "p. 1574",
-      "sha256": "e0f80fb099e5dd7aea2cf867e1640f5374b098131acef8a75e9ab5a29eeb5505",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c688f804dc6b0b39087df26a/option/3@dea7bf57eff28fffddd059143fb631a7896ae1b74170cfb590cc2be6661aec1c": {
-      "firstSix": "Flexibility and balance exercises are also",
-      "locator": "p. 1574",
-      "sha256": "fdc14d26858dc716d21985ea131240909d944c9889292f425ae80747da30aac6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-c688f804dc6b0b39087df26a/trap@4ec1866c398799ef6713d54645701c656b0b48b1c2a93ab62f73d55faf4ce034": {
-      "firstSix": "As part of the exercise routine",
-      "locator": "p. 1574",
-      "sha256": "e0f80fb099e5dd7aea2cf867e1640f5374b098131acef8a75e9ab5a29eeb5505",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c8b71dab412201b1d909fee3/opening@db8ea79a7ae96d992cf57672b3d278303d9c1e83430491d7920a20c023e1a7f4": {
       "firstSix": "TABLE 87-11 PHARMACOLOGIC TREATMENT OF CONSTIPATION",
       "locator": "p. 1378",
@@ -34776,30 +34446,6 @@
       "sha256": "697bb09318808a02779a781b21097ad873d1c1d7bbf64dd09e3fadf1c7e071f7",
       "source": "Hazzard 8e"
     },
-    "question/mcq-597d54ec6ba3081d6aa9a32a/option/0@9f30dcaa6478bbbbadf22fce321a909e846262666a464b17db5291fd93c28d72": {
-      "firstSix": "For example β-adrenergic blocking drugs can",
-      "locator": "p. 1584",
-      "sha256": "95e5213ec5b0078ff74da0562cfd40278df14fa19151e01f3d3a9908b12aa1e6",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-597d54ec6ba3081d6aa9a32a/option/1@4e48b36718671aeccb3acc7936751ffb177744fba3b29b93a5aae20ca7f63a79": {
-      "firstSix": "Conversely the brain appears to adapt",
-      "locator": "p. 1583",
-      "sha256": "a91ef870b9016b93f21460ffd78f686b2d04a3647128ca4708e2aa9257ab3fb7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-597d54ec6ba3081d6aa9a32a/option/2@cefa87517258587c3516b0185b3e0b2716d11a3e1ca43a0e2a9220d145fc733a": {
-      "firstSix": "Conversely the brain appears to adapt",
-      "locator": "p. 1583",
-      "sha256": "a91ef870b9016b93f21460ffd78f686b2d04a3647128ca4708e2aa9257ab3fb7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-597d54ec6ba3081d6aa9a32a/option/3@0d25540d02f13829a95192ca4fa4de527e8da7e382d1e38d43cca9ff32315af3": {
-      "firstSix": "A key issue seems to be",
-      "locator": "p. 1584",
-      "sha256": "41dc107aaab2d17636980f5d5a1d5418797e199fb39d2ca959ff5d90fbbab666",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-5edf09276d366849ee179944/option/0@8344ed0e3aac84fb2a0a65bc38672f621457cb02e045c9cb6be758ccc12c4fbc": {
       "firstSix": "Aggressive measures should be taken to",
       "locator": "p. 1275",
@@ -35394,30 +35040,6 @@
       "firstSix": "The criteria that should be met",
       "locator": "p. 1687",
       "sha256": "fd3f33a5bd2312a17fdcbeee6f92fcb86fd4e88dcaa158b71ce7bf537f1e9612",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/0@4793b6c72f4594078af47c53b1f9764b34c9a8277dc6c76ca35feff88120115c": {
-      "firstSix": "Older patients with type 2 diabetes",
-      "locator": "p. 1566",
-      "sha256": "89f04ee7565fab3d2851b1c6615f928f7c53d0012c5c08f78f2080d195d2e877",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/1@fbda6d5d9c6f48b034d08f8659ba79c18115aa7d7bbcdf125eae5e2a542d60d2": {
-      "firstSix": "Usually patients with type 1 diabetes",
-      "locator": "p. 1563",
-      "sha256": "95e94a84500d93e7520d88fa5e39cb6d2fa9d14bbf420296f753a02176702375",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/2@9cb95f881c0ffaa0987eb2304a72b9966ce057f322da0a77439fa7b80d01cbf5": {
-      "firstSix": "Insulin Therapy Use of insulin is",
-      "locator": "p. 1581",
-      "sha256": "1fc3b743e5fef8540cd92256a8fa453faaade4f04baa31c26dd5be5a5200153d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/3@5f537077c2a5186f49a2dbd1efe6ac8b6613e7c459521029c8ac36711df0a9c5": {
-      "firstSix": "Usually patients with type 1 diabetes",
-      "locator": "p. 1563",
-      "sha256": "95e94a84500d93e7520d88fa5e39cb6d2fa9d14bbf420296f753a02176702375",
       "source": "Hazzard 8e"
     },
     "question/mcq-f6ef6ea91e391566fe18e81f/option/0@037ae10623a893cf148003dc41a5be43a27f2342868222c52a8ba5c89b770b8c": {
@@ -36663,42 +36285,6 @@
       "sha256": "b82564a6d1b6b5da5ed32292e1da8d24109e118af990f5c2988c271e7b841ab3",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/0@aff8f495fc0fd34159f3aff6c2a575cc8135130df554d19ed4f9d85d06254ede": {
-      "firstSix": "For example a 2-hour value during",
-      "locator": "p. 1560",
-      "sha256": "8e8240f3d7ea9f278b5b5c32de1d163ac70d6663516feb25960003c84b364fc7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/0@e5c2a30f805ee97692b40eb307138accaeb832258fea7e73edea34b9a36835e7": {
-      "firstSix": "Furthermore the discordance among these tests",
-      "locator": "p. 1561",
-      "sha256": "2933b45252f0a8d52bbf34d19a703a6ef31ca05c94344cf5dd416b89d27a61d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/1@74669096e16dcb68facc65e439bd201945f5f6f1b343e503b7c88fd92702c6d8": {
-      "firstSix": "For example a 2-hour value during",
-      "locator": "p. 1560",
-      "sha256": "8e8240f3d7ea9f278b5b5c32de1d163ac70d6663516feb25960003c84b364fc7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/1@9aedf61601eca013dde8d0b8b479ec9f23b310e9b310b41cb702ecf9f324698b": {
-      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
-      "locator": "p. 1560",
-      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/2@f889e77c4e7a80f0ec3157766f90df55b2d9ec695dd841ef1a342f77904653d1": {
-      "firstSix": "There is no age adjustment in",
-      "locator": "p. 1561",
-      "sha256": "ac2fd4ad65803af87b86e277971c9366dd7c387be9344ab4a5cdde324cfb743e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b0390db8b84586e64e5e1b79/option/3@54c0de2eb2bd64754614665d33ba9f06999504b9d52fc5f47a34a1a2bf566f0e": {
-      "firstSix": "For example a 2-hour value during",
-      "locator": "p. 1560",
-      "sha256": "8e8240f3d7ea9f278b5b5c32de1d163ac70d6663516feb25960003c84b364fc7",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-c90912c13aec4aa0e70bf2b9/option/0@113ad20767302b6a670f25bda5a12bc6aea1e8587dfe6e3e013bce9b5b76e3d2": {
       "firstSix": "Contraindications to ICI include autoimmune diseases",
       "locator": "p. 1429",
@@ -37725,42 +37311,6 @@
       "sha256": "53b2b1686b602575ca6c5ed07959d82f5eb1c7c539eef71fba32b202ef102d41",
       "source": "Hazzard 8e"
     },
-    "question/mcq-37ef91fd69035d54488aac20/option/0@6fa7159d7f77122f78d3ffde0b954860f32611ef157c916ad4af862ff1cdfbbb": {
-      "firstSix": "The A1C test does not require",
-      "locator": "p. 1561",
-      "sha256": "52fe98b43b0141119d3bceba0e094c28ee84d7d5f94c685c87d6e81fcdf52ef3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-37ef91fd69035d54488aac20/option/0@c209bb7a1c6eb552912fe4d71da4c90ab3bb65d756f76a75f35c5c5d91135519": {
-      "firstSix": "HDL cholesterol level 35 mg/dL 0.90",
-      "locator": "p. 1561",
-      "sha256": "b75cb40382a013be146c6f54d192a627d9bc5f9e4876dcf5d11c8d78251c06e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-37ef91fd69035d54488aac20/option/1@1a0df58a67f68c574d75b649bc8312332f4eb021ad1ea0d2cd052d9651ef7e42": {
-      "firstSix": "HDL cholesterol level 35 mg/dL 0.90",
-      "locator": "p. 1561",
-      "sha256": "b75cb40382a013be146c6f54d192a627d9bc5f9e4876dcf5d11c8d78251c06e9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-37ef91fd69035d54488aac20/option/2@0ed5e8fb272e04b2663c51811e4c1ba102a2446239a67234c712237e376c6725": {
-      "firstSix": "The rationale for such screening includes",
-      "locator": "p. 1561",
-      "sha256": "2d1873c487d63a6a3a75989391b3b6b24b13171b47454d101d5c175b92c4aec9",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-37ef91fd69035d54488aac20/option/2@1c2443a40fb912c1a0128a7f04c991bdb9456e9b4921f42d85d924ed44d13e0b": {
-      "firstSix": "The ADA standards and the Endocrine",
-      "locator": "p. 1561",
-      "sha256": "91daada191101034ad8cc0fabd7a5215a2c0cf492b37bb7a62a624a8f77e5977",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-37ef91fd69035d54488aac20/option/3@da53e60fcc26c80b668d854fb43300a24f8ec16e9ef191cf44b9e10bb38e0255": {
-      "firstSix": "However yearly follow-up testing of people",
-      "locator": "p. 1561",
-      "sha256": "7f830aba9fe170adce39eed9b1c33e76f8b0b56fb12ac370253e19ba3029dd87",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-42b7b6d600c73435d4b0f2bb/option/0@398eead4654c9597e4d92d1d0889333624a6e426b28e29a79dbf12c4c67c42c1": {
       "firstSix": "DIFFERENTIAL DIAGNOSIS WITH CACHEXIA MALNUTRITION AND",
       "locator": "p. 736",
@@ -38563,30 +38113,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "locator": "p. 744",
       "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e40c3f4c851834c19e96ae49/option/0@ec1d0e4c9b6193f4d418168dc0ba52196c0c82244acd03e1603cf80e95dd8276": {
-      "firstSix": "Given the metabolic stability of most",
-      "locator": "p. 1582",
-      "sha256": "a718730b209ab4f3017b90818b8f668181013a001666c7306cec8ab1bf15f2d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e40c3f4c851834c19e96ae49/option/1@8c82429bd361854af3974772ee4fbf983593bb4c9eea148dd3cf71f5edfb7706": {
-      "firstSix": "Doses can be adjusted in 2",
-      "locator": "p. 1582",
-      "sha256": "b8cab6840a148abfd1edf2fcec4045faaff89fa2462ed4bed9f8eb5dee73e7c7",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e40c3f4c851834c19e96ae49/option/2@e95531703a15c59f490c83dfd5fda6cb7cff8aafad2eaabd0207e5111303f9a9": {
-      "firstSix": "Long-acting agents are modified to slow",
-      "locator": "p. 1581",
-      "sha256": "33ccedfe0be128ab2013e28027f91d26c5fb36dea0bca577af92bc32e0436a45",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e40c3f4c851834c19e96ae49/option/3@c67811db0433a5c22a92f7d2c135cb171e940fe5d34a9b12c763a1f87bae1080": {
-      "firstSix": "The total daily insulin dose required",
-      "locator": "p. 1581",
-      "sha256": "b459d18c876aa7a6e6a64af01ae2af4a68b506e43112199670c550abeb3a6683",
       "source": "Hazzard 8e"
     },
     "question/mcq-f0cf190da9e686f97d19c9b9/option/0@68d746cc4e12a03f3c0dc3b9dbfd0ab03934510cb84f2810a618c61db6a0483a": {
@@ -39519,54 +39045,6 @@
       "sha256": "715ca9b25e04c76063af07ab9873ecbeaed469391174dd0b26b6ee0bf9cf5f3c",
       "source": "Hazzard 8e"
     },
-    "question/mcq-68fbd246fe9af04028418e22/opening@8e4115ed2a39206aabd326541942154252c05bf710616b2b5caf943840eeb1ec": {
-      "firstSix": "A self-reported history of severe hypoglycemia",
-      "locator": "p. 1584",
-      "sha256": "d5b79c2bc82110495fc715f86fd4e646858358a19e6cecf9a3f5c24ccf42b3c0",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/0@460f6cb322f134a6bd20304e1cfad8c2b831b28e66bfb1633e1fe27134714cfb": {
-      "firstSix": "Thus a patient may have a",
-      "locator": "p. 1584",
-      "sha256": "97dde4c5c3e08ae76f008d3f462e8dd390ecd3ef313e40b48e022112d3547082",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/0@adfcca53990af3a7f41d4224dcc74be2397cd99700e80c1cfdc7c6efc69f2954": {
-      "firstSix": "Thus a patient may have a",
-      "locator": "p. 1584",
-      "sha256": "97dde4c5c3e08ae76f008d3f462e8dd390ecd3ef313e40b48e022112d3547082",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/1@3e30b88205bfd6ec7d1660a9c1a02f5a9aab2ade90f4283b57548d063302f993": {
-      "firstSix": "An older adult on insulin therapy",
-      "locator": "p. 1583",
-      "sha256": "aa5273f6314ad9a9ac4276ae007370f386ef2b601e41a1dff1186c3a3ed4a3a3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/1@8c86e6a0c695980925ab15ad4836178a67bba78aa338552b7aa4e44b5d22f47e": {
-      "firstSix": "Their primary mechanism of action is",
-      "locator": "p. 1579",
-      "sha256": "b17efe1614fb715cbf808745f74106976206c0edd0657b323c64a1ca1eebe4b1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/2@305cd8419acabcb2e9ba9735fb34f1e487a7e8eaf6e889770ef38bce109824f0": {
-      "firstSix": "4 12 h",
-      "locator": "p. 1579",
-      "sha256": "638df161e0210e5d074106e2300fc4e26861b4f374d4677980036cc326c86efe",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/2@c372eec84d0e30bb54f992e68e6a320144fd6488bf337a6bc45f1a49a2b47c29": {
-      "firstSix": "These long-acting insulin analogs can improve",
-      "locator": "p. 1581",
-      "sha256": "ce679191e7442ccb97aa23036fc00705933938f61b9270b6c08e42e31254ae9b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-68fbd246fe9af04028418e22/option/3@d595b167355051aae98744312e02aabc1e35f472f80fe4377b592515e4ea8b19": {
-      "firstSix": "SPECIAL ISSUES Hypoglycemia Hypoglycemia is the",
-      "locator": "p. 1583",
-      "sha256": "d201e7d9f8916ce57715c060542aceead1c951537197480f8c98d48f4711e336",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-6983d574baa602f3d7b1fc45/option/3@483e4c75db4aba712407b456e9b8e33a81d3ad7a0add22f18b8ddfb9aea02591": {
       "firstSix": "However unlike genetic mutations associated with",
       "locator": "p. 898",
@@ -40153,42 +39631,6 @@
       "firstSix": "TABLE 47-4 MEDICATIONS THAT CAN POTENTIALLY",
       "locator": "p. 703",
       "sha256": "ebb6fbef1d137e1f3e335dbbf5dc8e428712bb87c53bbebbad8af3f6e14bfcaa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/0@481c5ef0311ad41adebd5aad68b442ab6e09b04539b9a0a11a5f60b6925381b8": {
-      "firstSix": "Furthermore the discordance among these tests",
-      "locator": "p. 1561",
-      "sha256": "2933b45252f0a8d52bbf34d19a703a6ef31ca05c94344cf5dd416b89d27a61d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/0@6d582ac1e058f237b4264c81d56067981bffb7300d8d704de81561d34645ae51": {
-      "firstSix": "Furthermore the discordance among these tests",
-      "locator": "p. 1561",
-      "sha256": "2933b45252f0a8d52bbf34d19a703a6ef31ca05c94344cf5dd416b89d27a61d4",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/1@7c765ca1f9e1122ce9265439243b9f84b7d06acc004073befbbe70de4a9aadbb": {
-      "firstSix": "At this time unless there are",
-      "locator": "p. 1561",
-      "sha256": "699f58d59a85fc474504658fd9cc722dd482882a0cda55c320c43ac0e43c1b24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/2@256bcf61bfbd0ef556794381bd6395bf060b7f3cf095198d1fd92dfe5fcd93e6": {
-      "firstSix": "If a patient has discordant results",
-      "locator": "p. 1561",
-      "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/3@67707e63298c301e3cecd6c66a9e36448d1235ef36949d746691b3cce867d05e": {
-      "firstSix": "An A1C of 6.5 or higher",
-      "locator": "p. 1561",
-      "sha256": "1c1fe402b0dcb4e31eaf5e6e6abb2d1911633cd10685c42524c083265326eac2",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d2ff2135c62f41937b32cc70/option/3@8aeb827649954699b62a802a23cf8812a9906cce571807d511c0d69433cdb154": {
-      "firstSix": "There is no age adjustment in",
-      "locator": "p. 1561",
-      "sha256": "ac2fd4ad65803af87b86e277971c9366dd7c387be9344ab4a5cdde324cfb743e",
       "source": "Hazzard 8e"
     },
     "question/mcq-dd417a7bb5968ba747380bb0/opening@045ad5a0c92ef7c3c66901cf5ac312235577161a10095f23a89d444abfdc3ef2": {
@@ -42489,48 +41931,6 @@
       "sha256": "4728b193c56dc9307dd9e5bf7d117002b643af19aeddc424b3b0917b1ee26f3e",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e5796e903430627e64a3bf16/option/0@364b0a130f0c4b3ad416e4eaa9f1a3b173b0d6e243c97543ac3aa0c9d13a15f3": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/0@c1d804b6a44c188bd10e0c5e73df23fd58bc7a8ed6ddf406dffc6bf1d8c6055b": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/1@576520427931759586990f1a274a08ac32dce5c232133fe9c4c981a2e81fea27": {
-      "firstSix": "Note also that the lower HbA1C",
-      "locator": "p. 1571",
-      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/1@b49e270cb9874d80a250561d5a2eee39dd0047c1c4435be9bba2a675fd87ada0": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/2@35938f9c3f643688a7071c679fc84d15507991e1e5b475163801d1a10005a830": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/2@464bf65e5bbc94c48cecc80b1b10d47823bd021ebef3f97e4d5236dd9dc31e90": {
-      "firstSix": "Note also that the lower HbA1C",
-      "locator": "p. 1571",
-      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e5796e903430627e64a3bf16/option/3@5830da860a855264a2076a26d932fa027885cff281598fe24c5b4c17f61706e9": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-eaa88420df0f2fcfcc539e79/option/0@8269d216332b9bb6a0f13885f694f55816e31734dd4fa13e37a4a611668f825e": {
       "firstSix": "Also because older age and age-associated",
       "locator": "p. 1534",
@@ -44562,54 +43962,6 @@
       "sha256": "70ed2e5dc5cd1f88be777aba09e5a5e9a81550cf314e6a2cd751d1ecc7b8ee99",
       "source": "Hazzard 8e"
     },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/0@313906eb8c838a73aa02369c31e57068664ac95c1ddff71a8d5cfba77a725893": {
-      "firstSix": "Note also that the lower HbA1C",
-      "locator": "p. 1571",
-      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/0@fc725235274645a418ace87ae66fc7bbad5cfe1d47a019ca3c329d333516e15a": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/1@50b6735acfb2ba9681ac4f642778121eefa40a3210f3a95dfd6989b1fac22db0": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/1@dd89c6f125e9560954628a29ed2de990a7c3f1eb3e115858c0d4e6b0403ef62d": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/2@2104036a8e7bfe26617f679e5948698073b14538671e4c741f1f0fbc627d4041": {
-      "firstSix": "Clinical complexity and mortality in middle-aged",
-      "locator": "p. 1571",
-      "sha256": "8349c69c0606adf9eef76a54c64d016f3c660df898f97b99c8e93e724077a8a5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/2@222869883d83d322cc83ec116a4a0384b3d49496fe7f3715f614a00ca80a1431": {
-      "firstSix": "Clinical complexity and mortality in middle-aged",
-      "locator": "p. 1571",
-      "sha256": "8349c69c0606adf9eef76a54c64d016f3c660df898f97b99c8e93e724077a8a5",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/3@25bcdd88cb07bb299cb0b188096986959c837672711fe40bf154006e607830b1": {
-      "firstSix": "and 1 IADL impairment 3 or",
-      "locator": "p. 1571",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e76705078ad7c7d2b4ee2abd/option/3@5b0fbb4e821c3c926a9e457898ea7e49ba0989f5d8b47b2524f62db8c89b454b": {
-      "firstSix": "Higher targets than this may result",
-      "locator": "p. 1571",
-      "sha256": "d8648930b287cb6b1a752e3546f5e2b9f936cd9e940e051a48d47421b65f5724",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-f112528238099ce7ce5e3a44/option/0@29ecc69d9a785c2a6332caff05f44be073f62e0cc0b8cad43fde897309dfe0c3": {
       "firstSix": "It is estimated that with every",
       "locator": "p. 938",
@@ -45480,48 +44832,6 @@
       "firstSix": "Therefore Rockwood and collaborators developed a",
       "locator": "p. 623",
       "sha256": "f7fa6986a9fd54cf15ea3b61a795bc3fe1459130e1e26777051fee92b833b6f1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/opening@6a173b521d6babf6850c9fbeeff4a7d9b8be923e043c4e4aac7211cded2edfb2": {
-      "firstSix": "Although this complication appears to be",
-      "locator": "p. 1576",
-      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/option/0@de24ea387d2f6e84845730540671f79a7b726ae458b02f3a75afd946fbf3cee3": {
-      "firstSix": "Metformin is contraindicated in patients with",
-      "locator": "p. 1576",
-      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/option/1@760896c61688a07734cdac2ec19a57401a2ee794f44d7ed102f87ddf2668a2b4": {
-      "firstSix": "Although this complication appears to be",
-      "locator": "p. 1576",
-      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/option/1@a682abfe18e4ce505a43d6f6ad5d14a100da0aad720d7bf4201190434171b514": {
-      "firstSix": "Insulin Therapy Use of insulin is",
-      "locator": "p. 1581",
-      "sha256": "1fc3b743e5fef8540cd92256a8fa453faaade4f04baa31c26dd5be5a5200153d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/option/2@475b932297c9153a7aac824177460e2eae30bf6f0fb8059220aa637a182b12f4": {
-      "firstSix": "Although this complication appears to be",
-      "locator": "p. 1576",
-      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/option/3@b6d4c1eb14a3d5bef4ec44a6128df4ab72312d07d09917e08c0834d8f8ca1cfe": {
-      "firstSix": "There are virtually no known pharmacokinetic",
-      "locator": "p. 1581",
-      "sha256": "18d65879c9150f5d1d51a4d503f1c82882bdd279541cd3a60cd1f26bf050f6e3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-4b1276eba5678945977c3e19/trap@5a4104ecb590581e687fc936737c18ec9116fb12dc3dc28666c952e09b205873": {
-      "firstSix": "Although this complication appears to be",
-      "locator": "p. 1576",
-      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
       "source": "Hazzard 8e"
     },
     "question/mcq-4c87a69fb6cfbb1ec43212e4/opening@fbd167d2e1e834379c049b52c8480eda90d7d7b8b22bcdcfc8e06d14b9aefc29": {
@@ -47612,42 +46922,6 @@
       "sha256": "615296571f89c72baedafe7c2c9e74bf094b3f9b5ebe494a9608d873036b24fd",
       "source": "Hazzard 8e"
     },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/0@1f2eb5d5fdf52b60a59fd8667469455a6bd2e3a1913c4c788337aa6dd09ee6cb": {
-      "firstSix": "Some common causes of weight loss",
-      "locator": "p. 1585",
-      "sha256": "d243e9178fa7b99b8144daa7c3171ad421be7e28093182de6977ad290212cfab",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/0@6da767f891fcd70ff6ac7b4702eeaa99287ce6dbdce60ecad5893ac6a3f1664f": {
-      "firstSix": "In fact based on several observational",
-      "locator": "p. 1585",
-      "sha256": "f83fed7202788fc98e982700777f4dc9edd0a94adb67fedc78dcec569716398a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/1@f5c3f9e98d7941bec9076ecf5fddb706b995ddb9ddcb5cf4a42fd1024e581509": {
-      "firstSix": "Consistency of caloric intake is important",
-      "locator": "p. 1585",
-      "sha256": "889eb6d75da2a94d3b847371618544f750451d8c0403d6e7729cc5d7b709282f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/2@f4662f2261156e4f76bf998338abea4a4f2c7943858a7b3cf82af0fd79eac46b": {
-      "firstSix": "Glyburide has been associated with a",
-      "locator": "p. 1579",
-      "sha256": "798e87ab546051d830653338073e382a2382851d9c5d2875d58efbf250e7572a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/3@102e2e0db8ef37161f1e1f6b8c5544712de0e70960df1c5241e5766d570a7d5f": {
-      "firstSix": "In fact based on several observational",
-      "locator": "p. 1585",
-      "sha256": "f83fed7202788fc98e982700777f4dc9edd0a94adb67fedc78dcec569716398a",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-62bbbd5fdcb02ef58384ada4/option/3@ae7e0649907b215df2f1b324db11d64bcac1478e96331026f05e0ed3cf2a1312": {
-      "firstSix": "Glipizide may be safer to use",
-      "locator": "p. 1579",
-      "sha256": "2af4e8cb037017946447db2d856b1cf7a5169f2c68bf43a3d809e47a2303307b",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-6593d3a8fd894eded1a95488/option/0@11f880ff4b008db072b5aaf9657731f7dd3969c2e5de6877657870d6b82479e7": {
       "firstSix": "The main consideration is detecting the",
       "locator": "p. 1555",
@@ -49518,36 +48792,6 @@
       "firstSix": "Third while not directly related to",
       "locator": "p. 1222",
       "sha256": "27649da6756749045f64f961018abc39b2963713c47d0eb3921cdb048a5c48f1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9f0f15a011392bd47e967318/option/0@a21478a81602f59ee2e1465a748499314b90141ce32b1b7b1074c9f91e8f0bc3": {
-      "firstSix": "The staff may also have limited",
-      "locator": "p. 1585",
-      "sha256": "19867828e3875dd91854c3a19bce817b3ed6fa303e48f2e6e07ac6323e0d396e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9f0f15a011392bd47e967318/option/1@a96bb1d2f453346448d9466f6eb7ad9700166980d31c842186a6da67c915f0ae": {
-      "firstSix": "For example short-acting insulin can be",
-      "locator": "p. 1585",
-      "sha256": "000dde8d8fe9d6a31ae16e1d84ae3304bd49b37a00c51e40243df85034890e44",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9f0f15a011392bd47e967318/option/2@3214ab7228d2dd5d342f2dbda0fd63e3548b458a90dc800e8668c0d0308eac26": {
-      "firstSix": "Consistency of caloric intake is important",
-      "locator": "p. 1585",
-      "sha256": "889eb6d75da2a94d3b847371618544f750451d8c0403d6e7729cc5d7b709282f",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9f0f15a011392bd47e967318/option/2@b4b7d64c73966c69de1dd1d78ac85a61aec6a5907f9dc13b730f25d878bc9545": {
-      "firstSix": "When prescribing medications particularly hypoglycemic and",
-      "locator": "p. 1585",
-      "sha256": "c778e7f3ef8f9cca982c351313fe4d9d1e22a97bf941daae2d7a78aa91e7f741",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9f0f15a011392bd47e967318/option/3@7db39ea00a3d1880e014295b677b8309af9513ed017e92a9a7ae21d772380cdd": {
-      "firstSix": "When prescribing medications particularly hypoglycemic and",
-      "locator": "p. 1585",
-      "sha256": "c778e7f3ef8f9cca982c351313fe4d9d1e22a97bf941daae2d7a78aa91e7f741",
       "source": "Hazzard 8e"
     },
     "question/mcq-a0d3ff23f69690ed51088758/option/0@4a24c323a7d746d84280837fb7404f24ad5a6730eb3da0a0ea99ecdb6a3cb062": {
@@ -52504,48 +51748,6 @@
       "sha256": "ecf029f1e9d3dabf590da8f46c5c6199756fcb957efd123716cadb45ce1fcd1a",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b91bdd3afab2e48870e8982f/opening@a399408d34bbcd4484b27ae493af984750635c4968fb9f548d5373716b0063b7": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/option/0@2fbfa31231d94ce2066ee04999f706c4a95ca519ba6c573074245ef1941b8061": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/option/1@2ed346dd06429f8228029edfb8cd001e5ea17722888fbc9211f64a59f0cc4382": {
-      "firstSix": "The AGS suggests that reasonable glycemic",
-      "locator": "p. 315",
-      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/option/2@ab07447d23bacd45448d29e39b6704e4488d591f1afab0ff9426b2201ebcca59": {
-      "firstSix": "There are additional considerations that are",
-      "locator": "p. 315",
-      "sha256": "911401eb3e1ca32d10b49eda08f821cd250ffb8dcd640503a7bc844f1fe4107d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/option/3@be7a829a1cca29ecb7eca96d27c2ee335a050e9a7e4326f7933cd8ee26abae5e": {
-      "firstSix": "Realizing this point the American Geriatrics",
-      "locator": "p. 315",
-      "sha256": "69c80a6495d83eab49ead589f02bf1c2e6302a06d5614e73daf9f13eb352b6dc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/option/3@c1370795ac10fb006b144e305854ab4a41007047f902979016ccdcf8e09bfb66": {
-      "firstSix": "Tight glycemic control has been consistently",
-      "locator": "p. 315",
-      "sha256": "0de195380a647c2aa7c6e7f3f38e9191384a571c6fc973b7d6c0fcfc6f821732",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b91bdd3afab2e48870e8982f/trap@2e7ead2ea7e1f9e5d3afbd18ab63e4b5216a00cfd7da598519aeb2ffe79402f7": {
-      "firstSix": "Tight glycemic control has been consistently",
-      "locator": "p. 315",
-      "sha256": "0de195380a647c2aa7c6e7f3f38e9191384a571c6fc973b7d6c0fcfc6f821732",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-bdc90ebe3c1c31ceaf06284d/opening@3bf0e79b578767f60ad1f350b99d955ae8f47d848af8c7dc12c0fc8fc06f0dea": {
       "firstSix": "The neuropathologic basis for nearly one-half",
       "locator": "p. 987",
@@ -54101,30 +53303,6 @@
       "sha256": "a8e695427aa807ee2572c68daefcafc6a7fe1f427f3c5b262156f37c10556d82",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b476cea9057460b2d0c4589d/option/0@13692989b00a637b01be90e4d085a65cd8904dfeac10e09b9c79b18fa60703b7": {
-      "firstSix": "Thus a patient with diabetes may",
-      "locator": "p. 1583",
-      "sha256": "ace7e3699f5e245e01a82f81bd8a1015f6199420e8791f64dda37015743ce537",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b476cea9057460b2d0c4589d/option/1@6d5eb1dcd9d4c95c360f2233b9c890c30493350a72d275d8252d47ca577593de": {
-      "firstSix": "For example there appears to be",
-      "locator": "p. 1583",
-      "sha256": "6fa7edd6e72c05562a7178bb1ccf2475f0ae9d19ff9777ed7ebe6af1b578eeb3",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b476cea9057460b2d0c4589d/option/2@e2fac55920174d688a75132bd6d3fb126ab4185f8502ba8c2a1aa7cb707d20ec": {
-      "firstSix": "Thus a patient with diabetes may",
-      "locator": "p. 1583",
-      "sha256": "ace7e3699f5e245e01a82f81bd8a1015f6199420e8791f64dda37015743ce537",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-b476cea9057460b2d0c4589d/option/3@9e2406459f78aa03b130c75295818391a3c38a158f13cf66a196cf97d6d94b23": {
-      "firstSix": "The initial symptoms are caused by",
-      "locator": "p. 1583",
-      "sha256": "f966937acf9c62ef62ceb0abe101e61d7dcce1b5d137f70852eb79e09527eb11",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-bab3f8613fd50257cd211d2c/opening@28561e2b7489777c6a1b0e60370d56ca1d093843470c0078c03683c876175228": {
       "firstSix": "The loss of central visual field",
       "locator": "p. 473",
@@ -55516,42 +54694,6 @@
       "locator": "p. 1515",
       "sha256": "7188bb13da781bbb575816f42e37f58e8df42c7b450cf5ed9845459dee58d326",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/opening@7f81000ea53864fe69be870ae8f496d9fdfa51edcc02de7fad45c9d31726a77c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1576",
-      "firstSix": "The most common side effect of",
-      "sha256": "709104c8923a93e17bce2264b80b8724c6b129c35d684e2b49bcc13f26161cc0"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/0@8fe69c981fa633ba1febd8619005c13e5236fa497972e22bb5348bc9741e9b7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1577",
-      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
-      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@96b54a22e6e8913ba72573842beaf41aea95c9ccf5106736f3c5ff9a832ec044": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1576",
-      "firstSix": "The most common side effect of",
-      "sha256": "709104c8923a93e17bce2264b80b8724c6b129c35d684e2b49bcc13f26161cc0"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@f50269f8ff71e3bd7842226e7ec1d6e649bf953ce8c5d915631a78ec31f40e4b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1577",
-      "firstSix": "Gastrointestinal side effects diarrhea and abdominal",
-      "sha256": "bac973bcd89cb156673676d2e662353a17869d3cf9af2bb3b492078ffe400f8d"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/2@c9b040c370f9ec04abd8bbec4978b25bc137bae0e78b7cc52c9cc1d600bc283a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/3@2a6deba395ddc74e2a3e99731be0b3bbbe107e93af84f6b51874ab060585768d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1576",
-      "firstSix": "The most common side effect of",
-      "sha256": "709104c8923a93e17bce2264b80b8724c6b129c35d684e2b49bcc13f26161cc0"
     },
     "question/mcq-55d98e1abb077dfd339eaee2/option/0@1b285be55cdeb28706bc9a6f6be19877f6250a3e6f0c1090144dc442b3a20ce0": {
       "source": "Harrison 22e",
@@ -98088,6 +97230,1854 @@
       "locator": "section: 2. Exercise Intensity Techniques",
       "sha256": "450ebb095ecd620300affb0ded83ae5c1ec04f59739ba1d19a8a9607c9c0d85d",
       "source": "guidelines/PMC7344739-2020-exercise-prescription-rehab-fulltext.xml"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/trap@fb3d3a9a5d66f4c76b21d9d8f9dd8dcf1ededf6d2b5a5fe7f0deef37bc3f1a08": {
+      "firstSix": "The goal of palliative medicine is",
+      "locator": "PDF p. 16",
+      "sha256": "df82a05f7a212bb3e50359c96c98b4b3aee78952bc203171916ed45743200b5d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/key-note@ce90b229b3c1512625aa86a0b2e0358d0d5d51392861d64ba755e8e75a13066d": {
+      "firstSix": "The AGS suggests that reasonable glycemic",
+      "locator": "p. 315",
+      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/key-note@1cb4c0b4d1f22dae5d0ddece41dfeb7d63f393619af30c40db74a4b8b81f96a6": {
+      "firstSix": "Weight loss an orexia short-term cognitive",
+      "locator": "PDF p. 14",
+      "sha256": "255363b04ae62e2a48491d8921c7ac6025c3f3c50a078a88919a9677f6968039",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/opening@35a64be1fe61c09497611319c1b532a9162e72a79511562bdacb336d385ed95a": {
+      "firstSix": "Weight loss an orexia short-term cognitive",
+      "locator": "PDF p. 14",
+      "sha256": "255363b04ae62e2a48491d8921c7ac6025c3f3c50a078a88919a9677f6968039",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/opening@307425bcad8b5a84af434f77b2bb0bff2f89197538776015fcd7b41c471e66b2": {
+      "firstSix": "The goal of palliative medicine is",
+      "locator": "PDF p. 16",
+      "sha256": "df82a05f7a212bb3e50359c96c98b4b3aee78952bc203171916ed45743200b5d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/1@cd13951e3ead9e270f362df9709ae17a247f8b2b2c9f34daa8ec165ce79cd0f1": {
+      "firstSix": "Glycemic goals should aim to prevent",
+      "locator": "PDF p. 16",
+      "sha256": "d2767dd43b126bf6b9a1bfa7a4c9eb0d58f287da1ff480eb94df36c743c1b1e3",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/1@d4a5df9b0da5d0194c64045787d5623e850dbc3df28e29a5714f2712bc87da61": {
+      "firstSix": "Pharmacologic therapy for type 2 diabetes",
+      "locator": "PDF p. 16",
+      "sha256": "5d674c9d4b3eba665df1f615e8ffbf914107bec7422390eafcecc6d362109d5a",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/2@341396dc9ef2d342c58344903f126fc52c8ca89de75d260096becd1f80f88a01": {
+      "firstSix": "A dying individual For people with",
+      "locator": "PDF p. 16",
+      "sha256": "57b0ca18530473e2666b35795cfa3df84ff24304bfe13c6ef19143114dc9f411",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/2@c8d0ba5b0c2177f07166d427bd0fba1c48d5b7a69a880143f2fb23038e6018e2": {
+      "firstSix": "A stable individual Continue with the",
+      "locator": "PDF p. 16",
+      "sha256": "74e6bc82f037bd60d4d6b910eda0651277f2befce1c65bc541edb52038d7e333",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/3@8ce852a83a21fa1eca6ef18868ab35b691b5a22544777de9cf20766f53590261": {
+      "firstSix": "The AGS suggests that reasonable glycemic",
+      "locator": "p. 315",
+      "sha256": "69d9083abee0edd0a1077d50bae7e3e01548e4d37584d4bf5e4506df86cd56ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/0@441e467a77fde154bab3a07790e4ea8fedeea19c4b0057904fa3e368ba130444": {
+      "firstSix": "The goal of palliative medicine is",
+      "locator": "PDF p. 16",
+      "sha256": "df82a05f7a212bb3e50359c96c98b4b3aee78952bc203171916ed45743200b5d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b91bdd3afab2e48870e8982f/option/0@2e36fbc54aba5e64490e19318556f08414876886a3a66615179941ed8fd8007c": {
+      "firstSix": "Tight glycemic control has been consistently",
+      "locator": "p. 315",
+      "sha256": "0de195380a647c2aa7c6e7f3f38e9191384a571c6fc973b7d6c0fcfc6f821732",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@273d9bba3b92a10c168d2af80c8481ff467c51700689f247f074918c3e02b05f": {
+      "firstSix": "SGLT2 inhibitors should be initiated in",
+      "locator": "PDF p. 7",
+      "sha256": "9af71ef415288c1d01dfb9015e00711dfc18716c61ad1c263ef3a26327e45f01",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/key-note@e812edf188930b1743dd2efe2d31dbc13724e809e2c87bb45aceb78146a9daf6": {
+      "firstSix": "However they are contraindicated if the",
+      "locator": "p. 1580",
+      "sha256": "bb515910bf5baf72b0b6469acab0ab9007171715aa34996b6c6abf7c268a5f74",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/2@9c69e9d22c34b6d88244f2bac1a92764a94e49127569ae95766183fd97f10785": {
+      "firstSix": "SGLT2 inhibitors should be initiated in",
+      "locator": "PDF p. 7",
+      "sha256": "9af71ef415288c1d01dfb9015e00711dfc18716c61ad1c263ef3a26327e45f01",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/trap@09fc67b0f5a2816f25e17ee286a79d9394ff2a49536ab65272d271aa245d20b1": {
+      "firstSix": "SGLT2 inhibitors should be initiated in",
+      "locator": "PDF p. 7",
+      "sha256": "9af71ef415288c1d01dfb9015e00711dfc18716c61ad1c263ef3a26327e45f01",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/1@f4e7dcaacb8d959f7684f493aff1c716de2b7f64a5827978d85895ab113e833f": {
+      "firstSix": "Of note while the glucose-lowering ef",
+      "locator": "PDF p. 9",
+      "sha256": "87fa6b6d64dd7587b49c62a9e54cb0f72a5694fb894ec25359d6ed8702cd8c79",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/1@6358c4c1f13f8a7321b8766432025b5195f5ea5f22a1bf7ba4b3d9f8e32c7dd6": {
+      "firstSix": "SGLT2 inhibitors should be initiated in",
+      "locator": "PDF p. 7",
+      "sha256": "9af71ef415288c1d01dfb9015e00711dfc18716c61ad1c263ef3a26327e45f01",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/0@70ed6ed3f8c4481b227784c78e1b1bfda65f8218b1dedac01e9119809bb2a941": {
+      "firstSix": "Of note while the glucose-lowering ef",
+      "locator": "PDF p. 9",
+      "sha256": "87fa6b6d64dd7587b49c62a9e54cb0f72a5694fb894ec25359d6ed8702cd8c79",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/0@0f79dcfa2435f8b2d3e605061cf66ea6d1134b613369d67795366bfdc2de0522": {
+      "firstSix": "Of note while the glucose-lowering ef",
+      "locator": "PDF p. 9",
+      "sha256": "87fa6b6d64dd7587b49c62a9e54cb0f72a5694fb894ec25359d6ed8702cd8c79",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/option/3@6b6cad599c42419802bb346d58c6f73f8709603ff441e18db3b28424e0ca0f2b": {
+      "firstSix": "SGLT2 inhibitors are recommended for people",
+      "locator": "PDF p. 8",
+      "sha256": "9d842d85d76be0316b30855938d91bfbd22deeda1f848a3b398c8578e1637f6d",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/opening@b50c204d7da63bec4365f42d59eddbc6b6b12fb3685adc85893faa39e4e65873": {
+      "firstSix": "SGLT2 inhibitors are recommended for people",
+      "locator": "PDF p. 8",
+      "sha256": "9d842d85d76be0316b30855938d91bfbd22deeda1f848a3b398c8578e1637f6d",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-1dddbf5cbecf18ddb2743abe/opening@4d27fa80d8d0667af685127eaa105f6ae5b21643203684b258450e09bfff23f8": {
+      "firstSix": "Of note while the glucose-lowering ef",
+      "locator": "PDF p. 9",
+      "sha256": "87fa6b6d64dd7587b49c62a9e54cb0f72a5694fb894ec25359d6ed8702cd8c79",
+      "source": "guidelines/ADA-2026-S11-CKD.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/1@f8ec2302f3ce4ea58854151e656c3cc415c4b43c96f2164c9b91f6a004ad3919": {
+      "firstSix": "An admission A1C value 6.5 48",
+      "locator": "PDF p. 2",
+      "sha256": "a7f1ecdcc9f031885b42febdfc311ae4e9db6a48276817f142c19fa91fc4d949",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/1@350b428484f9e5c2763137e0cb2ded4f06479deefeb82c76fd3f8bf6f4eddfc7": {
+      "firstSix": "For hospitalized individuals without critical illness",
+      "locator": "PDF p. 3",
+      "sha256": "ad0106b80134906c8132b9beee4d88383519c5939403be219067da232606b521",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/3@52e71df15539f5edc0cf39eac3d30daad6caefc284de3bcefccdebd95e3fac7f": {
+      "firstSix": "An outpatient follow-up visit with primary",
+      "locator": "PDF p. 12",
+      "sha256": "e8176e309a58de3acf4147bd72c1775b6587d3dd01f16f00d51a1ab0e2897812",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/3@581db00102b68c444a1721ad1c1bcc90cfc5ad692bd8eb089d568ffba2575ff7": {
+      "firstSix": "An admission A1C value 6.5 48",
+      "locator": "PDF p. 2",
+      "sha256": "a7f1ecdcc9f031885b42febdfc311ae4e9db6a48276817f142c19fa91fc4d949",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/2@d87de70c533ec0b480f75e9f8afcf6077dd0387c466d4821b09b1b0a34ea5734": {
+      "firstSix": "For hospitalized individuals without critical illness",
+      "locator": "PDF p. 3",
+      "sha256": "ad0106b80134906c8132b9beee4d88383519c5939403be219067da232606b521",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/2@c842474491e58551c8b0768ccec3aa703a942887d461541b73ea7ccc8b09627c": {
+      "firstSix": "For hospitalized individuals without critical illness",
+      "locator": "PDF p. 3",
+      "sha256": "ad0106b80134906c8132b9beee4d88383519c5939403be219067da232606b521",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/opening@60b5a0df403474a317332ef896c8027c1bf314454f018fd8b899fc8791e49dd4": {
+      "firstSix": "An outpatient follow-up visit with primary",
+      "locator": "PDF p. 12",
+      "sha256": "e8176e309a58de3acf4147bd72c1775b6587d3dd01f16f00d51a1ab0e2897812",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/opening@92898342eae004d041e9f10a2ee67f56d1a8d3c120d9177f0088a6400a6d62a7": {
+      "firstSix": "Furthermore any acute illness can precipitate",
+      "locator": "p. 1565",
+      "sha256": "1928de631e285a2af7c0dcd809cbdb2afb590d8c6dec0868aaa25e37ac19af10",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/trap@54b8f35cf451be85fa494def6cb81ce2c8f6304d4d9ed068fdd7d94b1e0aa5f1": {
+      "firstSix": "An outpatient follow-up visit with primary",
+      "locator": "PDF p. 12",
+      "sha256": "e8176e309a58de3acf4147bd72c1775b6587d3dd01f16f00d51a1ab0e2897812",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/0@b1f9457e97d9f459c4251c6f28da6aa81099e1842a6d5b3db3b4628b848021ae": {
+      "firstSix": "Furthermore any acute illness can precipitate",
+      "locator": "p. 1565",
+      "sha256": "1928de631e285a2af7c0dcd809cbdb2afb590d8c6dec0868aaa25e37ac19af10",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6/option/0@45c90d9eabf1088e5019819120e97c9d9e84a2bab47496f95637d43abf561589": {
+      "firstSix": "An outpatient follow-up visit with primary",
+      "locator": "PDF p. 12",
+      "sha256": "e8176e309a58de3acf4147bd72c1775b6587d3dd01f16f00d51a1ab0e2897812",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/option/1@68e4ec23505590f2d3873c44765ccfcea0294e1c0816bd5802293539dc9773c2": {
+      "firstSix": "Although the severity of hyperglycemia has",
+      "locator": "p. 550",
+      "sha256": "1a52910c673728b69a4ab9b8dbf41d8f5802e4d3940163d6c057baf24c2979c8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/option/2@ba6e81c9518feb59e85c88488d93819f15d9ceb262ee0911787493be8977f1e5": {
+      "firstSix": "In its early stages CAN may",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "sha256": "b60711241e01c2b5d31eb3b4b043db93698068080fe8a18a13274267ce724219",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/option/3@10f3650b269675c13cbccdda54bb37d1a27f44cb751cae5c9e53e0f0eaa615ca": {
+      "firstSix": "In its early stages CAN may",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "sha256": "b60711241e01c2b5d31eb3b4b043db93698068080fe8a18a13274267ce724219",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/option/3@bc0327f439320fbd1676fdca7de5875870cb0f451c36430e4d55e49e0886f1b6": {
+      "firstSix": "Although the severity of hyperglycemia has",
+      "locator": "p. 550",
+      "sha256": "1a52910c673728b69a4ab9b8dbf41d8f5802e4d3940163d6c057baf24c2979c8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/option/0@245fc14658176094c9221187050e601e12be504a3e613d3de76bee0512bfacf2": {
+      "firstSix": "Advanced disease may be associated with",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "sha256": "e659aad96004ff6c000606c1f62c6c4fdbd113d768c3eaea31e0e01dfe52d26d",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/opening@81a17a2d85b50cba014f51c8cc375b0a8a3f10e3f9898e73b0d6c7328a456a4a": {
+      "firstSix": "Major clinical manifestations of diabetic autonomic",
+      "locator": "section: Diabetic Autonomic Neuropathy",
+      "sha256": "aa9af39881ca95276e2fc0d15a2bdeeeeec45c4bb9efe2560553b9dfe0e6786d",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/opening@b488aef36720ddeb32eaaee3450a1af659fd425c072117b2e85205f463edfc98": {
+      "firstSix": "Advanced disease may be associated with",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "sha256": "e659aad96004ff6c000606c1f62c6c4fdbd113d768c3eaea31e0e01dfe52d26d",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f/trap@dfd0dfa41a937382fc5c813d4495e3ad176ba6a6d36cd2945c6ead24bc8e766c": {
+      "firstSix": "In its early stages CAN may",
+      "locator": "section: Cardiovascular Autonomic Neuropathy",
+      "sha256": "b60711241e01c2b5d31eb3b4b043db93698068080fe8a18a13274267ce724219",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/trap@874e4c667e7d4d3658e78b83247d668421a227a4bafe8c27583472faf2f5548c": {
+      "firstSix": "On the other hand the A1C",
+      "locator": "p. 1561",
+      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@b21054fe48fcd8be686ffeafc3b149818c20bb3d1c815a3411debf7213007c5d": {
+      "firstSix": "B 2.4 In conditions associated with",
+      "locator": "PDF p. 3",
+      "sha256": "13f471d5a593a41a738c162bf3ca80cfb6469b44b55df7dc31e05f5df733109a",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/0@0c48efc103e60b1adc5dc91568601d48aa844428b15886b8965c59bd6f654a76": {
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "locator": "p. 1560",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/1@d4fa9f4e118ffa095d8ebd574ac00136524c9f8255b50332fcc1a6328d725966": {
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "locator": "p. 1560",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/1@cbbfa436e39b5c321bf1addb57b1bb9ea117f590c0d9818d704890bb989081f6": {
+      "firstSix": "This can be accomplished by two",
+      "locator": "PDF p. 4",
+      "sha256": "a27197ae414e295b2d4da4f88fecca602b145f54cd2ce2a6f737e76a3c3a180c",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/2@c56c27cdb59bdd637c97ad8849373c243b86e21cad0e0b2d8d7552f32f520eef": {
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "locator": "p. 1560",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/3@5df89900767d304dbabffd1199b83e3123952343bee920fce7ef7375668a24d0": {
+      "firstSix": "TABLE 99-2 DRUGS THAT MAY INCREASE",
+      "locator": "p. 1560",
+      "sha256": "ed542c19c71c553a961e06099140dafd017ed87e6426dc0d2732e332866a4e87",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/option/3@0052071709fc866f205257b49ec86feb3533ecdb962405f4bd1308076d29c6be": {
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "locator": "p. 1560",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/opening@1a19a037846279d22074f94034845512e5a9978c9ada9de3bde2f30a6e5d9082": {
+      "firstSix": "On the other hand the A1C",
+      "locator": "p. 1561",
+      "sha256": "d6696df5e213e992972cbef16f5be80c0385695c25eaaed528672fe233e48e22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2ef7c80a13e0d976cc232e2/opening@a8059dc92c7ef506381e381afdec8b5dd31640d6fb3142e64b35ca2894d4efe7": {
+      "firstSix": "TABLE 99-1 THREE METHODS TO DETERMINE",
+      "locator": "p. 1560",
+      "sha256": "6af80b983b70b4b1db440ba7da44b23f604db1e6b09d40f50b990150d6bbbd4d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/2@b401bbde882d90a97681b95dfbba15e28a43a6a6eeb8cda645569d789f499a98": {
+      "firstSix": "Older adults with DKA or HHS",
+      "locator": "section: Fluid Therapy",
+      "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/2@f14d338dd617a58839a6a4a355735b5e22d98f3cd08fb8f09269f87c798d2ddc": {
+      "firstSix": "In such patients the use of",
+      "locator": "section: Fluid Therapy",
+      "sha256": "a3b6e4974c9bdfdcbc99ccd8e1796d6586d7bf1994e6d937b0787772db58a124",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/trap@cc9246acbac77f2db87bf557e73d0cc7dfafa3455d87665a8c94152d50de58b0": {
+      "firstSix": "The initial rise in serum sodium",
+      "locator": "section: Fluid Therapy",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/3@da97a5c2e656aa0dbcb992c8208b7ebe94fbe35d160f367e7bd50b5bd479b382": {
+      "firstSix": "Initial intravenous fluid resuscitation restores the",
+      "locator": "section: Fluid Therapy",
+      "sha256": "c791771012ab21617c1f42b8364e3a1c27d0c4494ef426e539170c7153a82d69",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/3@f1cef0792d44f14f4d18dd0ff2126d66dcb845f6bec6db6b937f9fd6b011ef7c": {
+      "firstSix": "Initial fluid replacement will lower the",
+      "locator": "section: Fluid Therapy",
+      "sha256": "1b1c185400e50eff3873359a4d5abe37f981b8e4f9fb2856f471ad2a8e4af1d3",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/opening@7b22ce31a1428363a39826d6e41b44d6088bc9b9c892d39227c2f456ecc08c0b": {
+      "firstSix": "Initial fluid replacement will lower the",
+      "locator": "section: Fluid Therapy",
+      "sha256": "1b1c185400e50eff3873359a4d5abe37f981b8e4f9fb2856f471ad2a8e4af1d3",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/opening@8ae3621ea97b08dc6a2f2e53ba93c73b2fada099637f13f1a323c1f7bfd9935e": {
+      "firstSix": "Older adults with DKA or HHS",
+      "locator": "section: Fluid Therapy",
+      "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/1@7778a9d2c0b1027e23cb5413c3e1f033ee4b4ce3118f37df328e77014a51520d": {
+      "firstSix": "The initial rise in serum sodium",
+      "locator": "section: Fluid Therapy",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/1@40603c140ac7107b0de7b368bf835381d1290c1c2c32efa358336f2e23e16c3b": {
+      "firstSix": "The initial rise in serum sodium",
+      "locator": "section: Fluid Therapy",
+      "sha256": "553a4c68b43e75950375b42a2fbd3ab29e4b0bbddea716196593a2bf6f9dac99",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/0@f0a456ab9c3b622e2c571a8368064fb0aea9007236a75fec1935c903c9516ad8": {
+      "firstSix": "Older adults with DKA or HHS",
+      "locator": "section: Fluid Therapy",
+      "sha256": "3ec64462f410c8167a4dc021eeda8edc8579e3d156a168ebd3ebbb8a19e4364d",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-763d706646a57e21583ac6eb/option/0@7324475f0698049febbc4a724fa3a5c2693c7523462132d6f5dc64d62290d7b7": {
+      "firstSix": "Initial intravenous fluid resuscitation restores the",
+      "locator": "section: Fluid Therapy",
+      "sha256": "c791771012ab21617c1f42b8364e3a1c27d0c4494ef426e539170c7153a82d69",
+      "source": "guidelines/PMC11272983-Umpierrez-2024-hyperglycemic-crises-DKA-HHS-consensus-fulltext.html"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/1@56fea111556c6ad86e21fa98431bbc6fb388dbb5a6d1b47e8bb9c971f6507eab": {
+      "firstSix": "Because of similar risk with use",
+      "locator": "p. 1579",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/3@f98f43db94a964ab49fcf7dcf8d461de4e0e324d867ba512cd1b73ca7f3128ca": {
+      "firstSix": "Because of similar risk with use",
+      "locator": "p. 1579",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/opening@d68c875c9bc1b6a88c428e3442fb461110c7df32a4253f32fb3207f919306d1e": {
+      "firstSix": "Management includes discontinuation of medications associated",
+      "locator": "section: Design of therapy for patients with chronic or uncertain duration of hyponatremia",
+      "sha256": "93509b55201d012cab4887f8b057f0ef89228f6450fc4916aaf9b9426bd7b252",
+      "source": "guidelines/PMC13627832-2026-managing-hyponatremia-fulltext.xml"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/opening@b887c655df68be9dc825f996a48164c82d54001d1567984d9ba931045d5bf60c": {
+      "firstSix": "Because of similar risk with use",
+      "locator": "p. 1579",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/trap@8fbffccca704bcc9f6f611ed6c594c3f4febaf9d82ec31e7030f8af25045d5f9": {
+      "firstSix": "Because of similar risk with use",
+      "locator": "p. 1579",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/2@5c4a005345f54760584bece9af7d26c69993f720a76523f33f268e1510cda891": {
+      "firstSix": "Because of similar risk with use",
+      "locator": "p. 1579",
+      "sha256": "bedd2baf679baa5e253b63b813ad0d48f17f07b81313e15a657198f05b963496",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/2@cc7820e95a7751f99922408957f53c9e0e51ede4843a3ddbada62db9413b1f16": {
+      "firstSix": "Management includes discontinuation of medications associated",
+      "locator": "section: Design of therapy for patients with chronic or uncertain duration of hyponatremia",
+      "sha256": "93509b55201d012cab4887f8b057f0ef89228f6450fc4916aaf9b9426bd7b252",
+      "source": "guidelines/PMC13627832-2026-managing-hyponatremia-fulltext.xml"
+    },
+    "question/mcq-17ca199d22bdf14a9a5ea1e2/option/0@9eab48e89a28a3fb1776a4b7557ef4f7b2bc1038d62c67482a6fbc2c3b36e33b": {
+      "firstSix": "Management includes discontinuation of medications associated",
+      "locator": "section: Design of therapy for patients with chronic or uncertain duration of hyponatremia",
+      "sha256": "93509b55201d012cab4887f8b057f0ef89228f6450fc4916aaf9b9426bd7b252",
+      "source": "guidelines/PMC13627832-2026-managing-hyponatremia-fulltext.xml"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/opening@3b8abeceecfccffc21cd210b5c2da8596cd4eda869895205dc5ffd51e288bc12": {
+      "firstSix": "Conversely the brain appears to adapt",
+      "locator": "p. 1583",
+      "sha256": "a91ef870b9016b93f21460ffd78f686b2d04a3647128ca4708e2aa9257ab3fb7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/opening@686fcedb2967d69921b96c7aced05e1a2fdf26db0ed4bb1671907c4f45dc9c0f": {
+      "firstSix": "In addition several weeks of avoid",
+      "locator": "PDF p. 11",
+      "sha256": "d110323b9a4ed570cc37886947f932bc36016ad28e64d2daf3f555853e773952",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/0@05e224a76645f148b96184648989f106bafcb40db4a79c3a7a92cb4a3b149077": {
+      "firstSix": "In addition several weeks of avoid",
+      "locator": "PDF p. 11",
+      "sha256": "d110323b9a4ed570cc37886947f932bc36016ad28e64d2daf3f555853e773952",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/0@fdb4af5eba69ca580620595e88aac3b63b2574307c7fa31112de4fe6db92637e": {
+      "firstSix": "In addition several weeks of avoid",
+      "locator": "PDF p. 11",
+      "sha256": "d110323b9a4ed570cc37886947f932bc36016ad28e64d2daf3f555853e773952",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/trap@2a2c2ee99f136a8884a0153662879beb933de9af3c02c34a34ffc627b92faf93": {
+      "firstSix": "In addition several weeks of avoid",
+      "locator": "PDF p. 11",
+      "sha256": "d110323b9a4ed570cc37886947f932bc36016ad28e64d2daf3f555853e773952",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/3@8d121858f7869964cd505a99dcb3ced6a636e8186aa9b67ff783de18737aa38f": {
+      "firstSix": "In addition several weeks of avoid",
+      "locator": "PDF p. 11",
+      "sha256": "d110323b9a4ed570cc37886947f932bc36016ad28e64d2daf3f555853e773952",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/1@8066776c23db5f00718985f95079f9fc7c167f7aad06d53e8812d75c2fc3141f": {
+      "firstSix": "This so-called hypoglycemia unawareness syndrome is",
+      "locator": "p. 1584",
+      "sha256": "d2353a838529be81be1d4f269d7006e52db0badea0bb1146d28bcbe61445c584",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/1@2c7489bbd330651d41d8957d08d5203eb94103d6c62c082bf959a3e9824f0139": {
+      "firstSix": "However as glucose levels fall lower",
+      "locator": "p. 1583",
+      "sha256": "80e6195137ba9c8f3c1bc91a83a19fe223c222025fd86386a19820ba748e5389",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-597d54ec6ba3081d6aa9a32a/option/2@765b80eb9b184b49dc6bab79377fbba2783b44c226d8cc715a45f756d6deb727": {
+      "firstSix": "SPECIAL ISSUES Hypoglycemia Hypoglycemia is the",
+      "locator": "p. 1583",
+      "sha256": "d201e7d9f8916ce57715c060542aceead1c951537197480f8c98d48f4711e336",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/trap@88282567c5bdd1cab7245f98732028612cb05f33d2c368cb605eb2f958ded498": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/opening@ca0069085bc431b859cbbf561b7bbbe50a8daec0007b0da37a990eebff2543e9": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/opening@d779855e0d7e5a199ebcffab0b29822a8854d8eec41541bcb2de602940704fd0": {
+      "firstSix": "Cognitive impairment is associated with poorer",
+      "locator": "p. 1568",
+      "sha256": "a791f238aab22f7778d212d00877bed00adda89f8e2551f81bf1d187de02df09",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/3@fecca22f30d29c7019720237e78dd7fcf4c8e175adcfedc6be9712c63ff218d6": {
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "locator": "PDF p. 9",
+      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/3@a2050d5a20fd667e9c7b21da53446c4a6931cbf59024d9aeb0e52830290623d7": {
+      "firstSix": "Cognitive impairment is associated with poorer",
+      "locator": "p. 1568",
+      "sha256": "a791f238aab22f7778d212d00877bed00adda89f8e2551f81bf1d187de02df09",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/1@f8f76192b67474104e9d45b508a7d5b4b903671b70dc07f7233e4bd5fcbbfce6": {
+      "firstSix": "Insulin Therapy The use of insulin",
+      "locator": "PDF p. 12",
+      "sha256": "992599e1683c062847ed7680b43ccb02cc91e455c844a66ecec6257af5e79a3f",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/1@c5b79cffaa26c91463584a4991809bfb1f6e07c3338b5fa90c76b498c61afe30": {
+      "firstSix": "Multiple daily injections of insulin may",
+      "locator": "PDF p. 12",
+      "sha256": "802a23f50a018dd43749df7e31a2cdfdaf6e123b5a767d7e79d82bbf76494036",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/0@b2d7a49e3a1c08ec0253dc6e7386b0f6ef9329b4f2c85216d75d62a189ba434e": {
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "locator": "p. 1576",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/0@134531bb1e1a08f7c99db475816265652da961faa916fdd7bbfbba288c366e3a": {
+      "firstSix": "Glyburide has been associated with a",
+      "locator": "p. 1579",
+      "sha256": "798e87ab546051d830653338073e382a2382851d9c5d2875d58efbf250e7572a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/2@4705fe9bc8c9725276d9cc5addf510ed8066c418b18be28475a3a49f5711eb72": {
+      "firstSix": "PHARMACOLOGIC THERAPY Recommendations 13.13 Select medications",
+      "locator": "PDF p. 9",
+      "sha256": "8f5df2130242a065cff82fd1392310130539fb9d8289f572bb2a340f44dbd569",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/2@db226b8e532b3d5796bd3a73ccfbdb9694303a70d01738532b382466e9d97111": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/1@63ba34de9e1bb5c53404f3c08b5400f5687a525aee62ea4cbd5a9a99292e60e7": {
+      "firstSix": "Also as doses are increased it",
+      "locator": "p. 1582",
+      "sha256": "2c378874927337bd8f2c6150dbb0d3b2d180b937cc7c8a56d69c73b0c7292704",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/1@5c5336403404ee8f68281ca1fd7f77015a0647d1c327ad6a4744a67e274cbc13": {
+      "firstSix": "Long-acting agents are modified to slow",
+      "locator": "p. 1581",
+      "sha256": "33ccedfe0be128ab2013e28027f91d26c5fb36dea0bca577af92bc32e0436a45",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/2@cc6ecf23ef1dc3e51b3605fc1a97f8ce1f9e197b43ed318fbc8ab9334be321f0": {
+      "firstSix": "These insulins are used for injection",
+      "locator": "p. 1581",
+      "sha256": "0049b7f248ae2bb7b3876a95fb22df44ae9c5ee0f0c45f40056e8d3fa5b9b8f0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/2@319df2a0ba6dfbda8db8eeac2776f0aa0282c0f016b74129bbc6258f14314c1f": {
+      "firstSix": "One option is use of an",
+      "locator": "p. 1582",
+      "sha256": "e63fa81443b5d007586784db8e56f5edeb4ef8f222bd1872096537bb05a0d05e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/0@aaf078ba29bb5db11f4519144460bad8dfff6aa9d3de978e5d2c856ab20274e4": {
+      "firstSix": "Also as doses are increased it",
+      "locator": "p. 1582",
+      "sha256": "2c378874927337bd8f2c6150dbb0d3b2d180b937cc7c8a56d69c73b0c7292704",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/opening@69dd8dae9aa541005ddc7c777e77883856441f86592a6b6eef790a538586a500": {
+      "firstSix": "One option is use of an",
+      "locator": "p. 1582",
+      "sha256": "e63fa81443b5d007586784db8e56f5edeb4ef8f222bd1872096537bb05a0d05e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/opening@dbd1d5ccc73ebe6dbc28a8186f3d8beea46574c935b6f2df7f7dd97d6dffe399": {
+      "firstSix": "Also as doses are increased it",
+      "locator": "p. 1582",
+      "sha256": "2c378874927337bd8f2c6150dbb0d3b2d180b937cc7c8a56d69c73b0c7292704",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/trap@724fd67f976902469fc469a2de6c8f1c33a34f01db22ec5a30b609cbe50c73fe": {
+      "firstSix": "One option is use of an",
+      "locator": "p. 1582",
+      "sha256": "e63fa81443b5d007586784db8e56f5edeb4ef8f222bd1872096537bb05a0d05e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/3@7954f072e7c6ece0094927eefa4cd0d0aec4c43ae5c890d0d81243e6231b5837": {
+      "firstSix": "Also as doses are increased it",
+      "locator": "p. 1582",
+      "sha256": "2c378874927337bd8f2c6150dbb0d3b2d180b937cc7c8a56d69c73b0c7292704",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e40c3f4c851834c19e96ae49/option/3@32248bfdbde7a86802ba2381071cdd5eed864dff9948312c3723de8e490e9ffa": {
+      "firstSix": "Thus a combination of once-daily long-acting",
+      "locator": "p. 1581",
+      "sha256": "648b7c2b5e95cdda42e7c1db668d219c86bb44582ca53a9531a90e11adbb8a12",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/2@03c3676b4bca87874268cc61ea079410be20961e680bc2c3035d8ffb3f3cb831": {
+      "firstSix": "Level 2 hypoglycemia defined as a",
+      "locator": "PDF p. 8",
+      "sha256": "1e15a97706e7ef6ebcc26c1a8fb1bd7205aef7edcc10d9a43a19e1ad9587f2fc",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/2@6f30cd714ac40d17669fc547dbe7b18f0721ebe1f7a13839b5a583a020bc67a4": {
+      "firstSix": "Severe or recurrent hypoglycemia on in",
+      "locator": "PDF p. 14",
+      "sha256": "67b6ac2d94a99529cc6c582e05e803011f79cc14bc8c7424195e0fa9d8debf52",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/trap@9b0d109ffa4398d9d61d225e5806143d8a839ebd28a5f6b6caa2018e5fe45a20": {
+      "firstSix": "Level 2 hypoglycemia defined as a",
+      "locator": "PDF p. 8",
+      "sha256": "1e15a97706e7ef6ebcc26c1a8fb1bd7205aef7edcc10d9a43a19e1ad9587f2fc",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/opening@f5e366e69fe39c530f12c307d9e035599a0c8847b22bf68842a8b919ff23cd35": {
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "locator": "PDF p. 9",
+      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/opening@32a2beeb828e55968b6faad2ad4b1f31505a90d2c88310c3224c84d5f064b8c2": {
+      "firstSix": "Level 2 hypoglycemia defined as a",
+      "locator": "PDF p. 8",
+      "sha256": "1e15a97706e7ef6ebcc26c1a8fb1bd7205aef7edcc10d9a43a19e1ad9587f2fc",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/1@dd0270c8d2b8626306b920062cbfcb56201d21493fbefaafa0d263311a3d9628": {
+      "firstSix": "Severe or recurrent hypoglycemia on in",
+      "locator": "PDF p. 14",
+      "sha256": "67b6ac2d94a99529cc6c582e05e803011f79cc14bc8c7424195e0fa9d8debf52",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/3@c73ddf36581b20fe96ebf9ea0aa383024ecffe3472f1a8101e5c547a2225343e": {
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "locator": "p. 1576",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/3@b2d7a49e3a1c08ec0253dc6e7386b0f6ef9329b4f2c85216d75d62a189ba434e": {
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "locator": "p. 1576",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-75cc056eb693745914ad3cbc/option/0@555a826643e6da568808f213d16678f9c258c1bea4567c7fdd8e85cbbabf5378": {
+      "firstSix": "Level 2 hypoglycemia defined as a",
+      "locator": "PDF p. 8",
+      "sha256": "1e15a97706e7ef6ebcc26c1a8fb1bd7205aef7edcc10d9a43a19e1ad9587f2fc",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/opening@6b13385c08f9f0b2e0c6527220506459e9ba614299afbf7d3f4cef16a5181d0f": {
+      "firstSix": "Glucagon The use of glucagon is",
+      "locator": "PDF p. 10",
+      "sha256": "b67ac37dedda560d5a3f3cbf6ec837a2f9ead8c84db7956d1a8bab99faadf1ea",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/opening@8ae5dc31f990e23032368b2762d39a64dbb7a129e04f50d09f3b3b292dccfedb": {
+      "firstSix": "An older adult on insulin therapy",
+      "locator": "p. 1583",
+      "sha256": "aa5273f6314ad9a9ac4276ae007370f386ef2b601e41a1dff1186c3a3ed4a3a3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/1@41b03d062ce524402d35fa24f2ed813aeb9763e87fb3b05e621d417fb78951f0": {
+      "firstSix": "Glucagon The use of glucagon is",
+      "locator": "PDF p. 10",
+      "sha256": "b67ac37dedda560d5a3f3cbf6ec837a2f9ead8c84db7956d1a8bab99faadf1ea",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/1@a7ce1dde85acff06d8e54d08ec6f52a1cb2e588b8717def0dda213fb594c3aa1": {
+      "firstSix": "Glucagon The use of glucagon is",
+      "locator": "PDF p. 10",
+      "sha256": "b67ac37dedda560d5a3f3cbf6ec837a2f9ead8c84db7956d1a8bab99faadf1ea",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/trap@9dadc1e1e5032df705e6d1f7db66393b7f6b1ec0f1c3e179f6e8a3c23f10e34a": {
+      "firstSix": "In structions provided with these products",
+      "locator": "PDF p. 10",
+      "sha256": "f91948d8e97fbcc464c3ab5dc5deda45dbb162e0e86850e54108c342ecd935cf",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/0@d6b2fe3038463fec085903f8b7a4732a9c14ec72ea90145cf46806cb05c2a712": {
+      "firstSix": "However intranasal and ready-to-inject glu cagon",
+      "locator": "PDF p. 10",
+      "sha256": "03ee0b9b01771932093e6e7bb5a27ccc30d11d1e9042f446d6c5d6c9f97b951e",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/0@424dcb20d552e94360023cf5d3407f4c65d44e1c8d50b9783c9fe4b44f9287a4": {
+      "firstSix": "An individual does not need to",
+      "locator": "PDF p. 10",
+      "sha256": "0288e03459365a27f544c6a49d22c67942032e0da6bed8a10e9eb20591cace26",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/2@0f6aa9d2ed2b6a42f825deafa2d1ae559d86844dfe706f6c79d7e96a7846d8e8": {
+      "firstSix": "Those in close contact with or",
+      "locator": "PDF p. 10",
+      "sha256": "c743b220fa7fbf4f5d928532b09cfc53b229f2cb3e167d23b3c89122f029c84d",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/2@ba348c07f070c37a0ea46c9eb27f4d14b5bad21f99da8776a608250e714bf60a": {
+      "firstSix": "An individual does not need to",
+      "locator": "PDF p. 10",
+      "sha256": "0288e03459365a27f544c6a49d22c67942032e0da6bed8a10e9eb20591cace26",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/3@eaf0dbc04af64be0e6196f8a7059d50a688bc95c7ee8d875fc3b6476e627a437": {
+      "firstSix": "Glucagon The use of glucagon is",
+      "locator": "PDF p. 10",
+      "sha256": "b67ac37dedda560d5a3f3cbf6ec837a2f9ead8c84db7956d1a8bab99faadf1ea",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-68fbd246fe9af04028418e22/option/3@05c72271b3bcc81f4a30f4771ab3f2770f2389da248c46f31d0818a67f02ba6d": {
+      "firstSix": "In structions provided with these products",
+      "locator": "PDF p. 10",
+      "sha256": "f91948d8e97fbcc464c3ab5dc5deda45dbb162e0e86850e54108c342ecd935cf",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/opening@734abe801171b66cae1277864c1302fd0ae6b14b8ad1e5d2cdf206206bd523e2": {
+      "firstSix": "Hand tremor may be severe enough",
+      "locator": "p. 479",
+      "sha256": "94ad90e96a3473c25bfb9eb3e7943c7f7df017ed20c773ad1808c3ba16c56b6a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/opening@07f77afec26d0ed706e99520c5e4a6f9c9bcaedf857238a1e940a2dad7a94340": {
+      "firstSix": "TABLE 33-6 LOW-VISION AND SPEECH-OUTPUT DEVICES",
+      "locator": "p. 480",
+      "sha256": "25c5c432aeae1dd3061e302830744f8004567d57797fa0b55a36b205db2ef575",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/trap@52b612ca7f45cb7b47d18e5db55342e1003a53da6dd833ee71179a6ddce7043f": {
+      "firstSix": "Hand tremor may be severe enough",
+      "locator": "p. 479",
+      "sha256": "94ad90e96a3473c25bfb9eb3e7943c7f7df017ed20c773ad1808c3ba16c56b6a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/3@bb92501efd7de62d0ca5757725165794bd90ec6448c09a0aac86c5056ca071ff": {
+      "firstSix": "Hemianopic mirrors Field expansion for ambulating",
+      "locator": "p. 480",
+      "sha256": "71e4dd932a6addf57047793db21152996022ff6e57b64246b2e1ac3d6972d59d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/3@433f7d16f2a18240e9bb3dc97691be597c3eb1785a47dec31edbd0e6d5bf4213": {
+      "firstSix": "Hemianopic mirrors Field expansion for ambulating",
+      "locator": "p. 480",
+      "sha256": "71e4dd932a6addf57047793db21152996022ff6e57b64246b2e1ac3d6972d59d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/2@d6bb73ef3fbe70195faec35bb6ea7288142ce7c2591db219b9562633b78f02e0": {
+      "firstSix": "Hand tremor may be severe enough",
+      "locator": "p. 479",
+      "sha256": "94ad90e96a3473c25bfb9eb3e7943c7f7df017ed20c773ad1808c3ba16c56b6a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/1@3bd8f9a3aff5d324dbfd5e20c77b86ba3ef5490fbf775a6c5dfb286f6775faeb": {
+      "firstSix": "TABLE 33-6 LOW-VISION AND SPEECH-OUTPUT DEVICES",
+      "locator": "p. 480",
+      "sha256": "25c5c432aeae1dd3061e302830744f8004567d57797fa0b55a36b205db2ef575",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/1@ab1a18f221c1b9b6c4ac3e2b825c921102542cd5f64b4f379e746fa59a36854b": {
+      "firstSix": "Instruction in the use of visual",
+      "locator": "p. 482",
+      "sha256": "47f34eba252c874d869e2a85ab9f4cddd558d22741b26c29932062b61dfb639b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/0@6af7c527c9125a4e8362d067315037f3fefbdd5d1abb170a608f73a5259212ac": {
+      "firstSix": "TABLE 33-6 LOW-VISION AND SPEECH-OUTPUT DEVICES",
+      "locator": "p. 480",
+      "sha256": "25c5c432aeae1dd3061e302830744f8004567d57797fa0b55a36b205db2ef575",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-23473602d9d9c912b573e2cb/option/0@e8d6acd7f29de653b13cd9b86c3ab69c931947dd24657226bc2bf0bd21624378": {
+      "firstSix": "TABLE 33-6 LOW-VISION AND SPEECH-OUTPUT DEVICES",
+      "locator": "p. 480",
+      "sha256": "25c5c432aeae1dd3061e302830744f8004567d57797fa0b55a36b205db2ef575",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/3@70c0d8c380f32b4b936d2602ad302f581d7c7192b549724c424fee9ebc836479": {
+      "firstSix": "Therefore each patient's exercise prescription needs",
+      "locator": "p. 1575",
+      "sha256": "ff45b9dd4bc7d19eb7de5e5895ebb25cb98ac882b7a51b002bc03c0a2be21d0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/3@440f42e137ec9ea7430a283c95155ebc5ff9a8cae5545646d543dfd0a4fcc693": {
+      "firstSix": "Additional issues to consider in an",
+      "locator": "p. 1575",
+      "sha256": "f10f0357276e9f7feff52a8d39efd7a0c97626d64ff5b4cf767f4163818feb46",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/2@fa8fb0249a8c1c396ac9dbd4e84039331e00644cf05c7532308b5011726441ac": {
+      "firstSix": "Among nondiabetic severely obese adults aged",
+      "locator": "p. 1575",
+      "sha256": "8302ecae654827f758226328a3d09fe5c3adbe98636c88bd43f83bebda527df7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/trap@8a74b9f235c70274064ceacdfede91be75e618cf04babdf8ff9252c2ead3f4b6": {
+      "firstSix": "Among nondiabetic severely obese adults aged",
+      "locator": "p. 1575",
+      "sha256": "8302ecae654827f758226328a3d09fe5c3adbe98636c88bd43f83bebda527df7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/0@c1616dce2d8893ebcab995776e906fb6da3b8fa5d0c18715e4324020057eda1a": {
+      "firstSix": "Among nondiabetic severely obese adults aged",
+      "locator": "p. 1575",
+      "sha256": "8302ecae654827f758226328a3d09fe5c3adbe98636c88bd43f83bebda527df7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/0@b90ef2d4b90ce67171b6f3f4f9c1974fd82c8dbe9a4b9851bb8244cff2ca1ee1": {
+      "firstSix": "Therefore each patient's exercise prescription needs",
+      "locator": "p. 1575",
+      "sha256": "ff45b9dd4bc7d19eb7de5e5895ebb25cb98ac882b7a51b002bc03c0a2be21d0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/1@41a492795088f167c08c1c17a8e870bb72942d6bcfcefea7ee5e9bdbd7380fde": {
+      "firstSix": "Among nondiabetic severely obese adults aged",
+      "locator": "p. 1575",
+      "sha256": "8302ecae654827f758226328a3d09fe5c3adbe98636c88bd43f83bebda527df7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/option/1@d161b1160552190cbbcdd50d480386ba8935294322555621910b71cebe97e9f3": {
+      "firstSix": "Metformin was also used in the",
+      "locator": "p. 1566",
+      "sha256": "81b70ad74c17e45f403ba36b27c55264f1194ccb8d60c2bbf5f5f51bcfdc25c4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/opening@97fcc29f3b358c631e6c20c6cb005802aca55348a34ab0ccc23747d81902ce84": {
+      "firstSix": "Intensive lifestyle interventions which include weight",
+      "locator": "p. 1565",
+      "sha256": "072c62b8ec33e26dc06131c6b099e7d4418c1782ad6cb88e1d82749f313a2a1f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141/opening@6b167205f5b8e99dc4832531b0af3d38f7e440f3a14ef9700de595b9f8ad844a": {
+      "firstSix": "Therefore each patient's exercise prescription needs",
+      "locator": "p. 1575",
+      "sha256": "ff45b9dd4bc7d19eb7de5e5895ebb25cb98ac882b7a51b002bc03c0a2be21d0a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/2@b9ea136e7bab4f0204931e628feae9ec731a21766127b49e5d33578114ed3678": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/2@f750d0977eeb49601a08840d5fd6e84b2b11a98c7ca5fc214a8dda7a7ba26467": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/trap@636154427c13cdb4bed5de2aefd9fe28726bdebd5af1b155f04688cc7e319db6": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/opening@e65e67e557258e8f502dbdde176283aa388e0c5c0e7a31c8045921eb13e9b469": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/opening@b518785f1ec0b19c6427fd85f6fa77cd3df61356513c98b0b5b4be2463efd2a3": {
+      "firstSix": "How ever postprandial insulin administration needs",
+      "locator": "PDF p. 15",
+      "sha256": "b5882ac2606f6e0f97d89d57e25db668c8f9cfaa94e053d6a0c67685533434c5",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/1@f4bcbff1f6f02ab661aefc4ec9ad9dbb38ba114ca004a5956601046e90ea6174": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/1@4578d976632a41fa25b84ec741413698b80fda5a8f49bd28b859c9ecc15d79ab": {
+      "firstSix": "Long-acting agents are modified to slow",
+      "locator": "p. 1581",
+      "sha256": "33ccedfe0be128ab2013e28027f91d26c5fb36dea0bca577af92bc32e0436a45",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/3@fa19f8818a2b3111cb3da234423ae5430c643f1375a0801c910f57967e4fc024": {
+      "firstSix": "How ever postprandial insulin administration needs",
+      "locator": "PDF p. 15",
+      "sha256": "b5882ac2606f6e0f97d89d57e25db668c8f9cfaa94e053d6a0c67685533434c5",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/3@9c86ac88113429639339f0bc84ce873ce98490f642046c3d6e0eb656a0454864": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/key-note@cd642a06d0696400c8f379dd175202ba4c240e8abbd49f9b1501e18a8bfb683d": {
+      "firstSix": "How ever postprandial insulin administration needs",
+      "locator": "PDF p. 15",
+      "sha256": "b5882ac2606f6e0f97d89d57e25db668c8f9cfaa94e053d6a0c67685533434c5",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/key-note@d9d185b3a0bed74a231eb800545453fde5e318d71cd161942fc6e149519b10e2": {
+      "firstSix": "For example short-acting insulin can be",
+      "locator": "p. 1585",
+      "sha256": "000dde8d8fe9d6a31ae16e1d84ae3304bd49b37a00c51e40243df85034890e44",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/0@c2ec334023fc166f078f7936ee84545303146def696ee83c4bbfc9e2fa1a145b": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-9f0f15a011392bd47e967318/option/0@e684243f4e8a1f5fb0967e5fd08a431e65d492683964d9cdf5fc19fbb28a4ce9": {
+      "firstSix": "It may be helpful to give",
+      "locator": "PDF p. 15",
+      "sha256": "ceda683c037363fef19a52c6b6c6efc12c0f67606e996cd58d813b9e55d00485",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/trap@204003cd91d5a577783eec36663b1d1b974630b52c12f765307df8f46f0ed067": {
+      "firstSix": "Insulin is a potent agent and",
+      "locator": "p. 1581",
+      "sha256": "73ab80a89b9e42ed0e8096dbd5f0f5679f5f9096fb94806817422436f0bc0571",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/0@ce8f317789cfc44970091805c6a3702d7f96b78983508b94b15b949991541300": {
+      "firstSix": "Accidental overdose is also a risk",
+      "locator": "p. 1581",
+      "sha256": "db2010ea3927ede858b7c025878f300aae9604836f9e7aa63a11c4f47d316ba8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/2@81a58c61bfa888ddad3c71aa2218c067e104d4daa7697a0ca5a0ae21449e553a": {
+      "firstSix": "Insulin Therapy The use of insulin",
+      "locator": "PDF p. 12",
+      "sha256": "992599e1683c062847ed7680b43ccb02cc91e455c844a66ecec6257af5e79a3f",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/3@93b10f29c3d00bf2374a23a6ea22b8b748aea264a6f8bf57d8bf2830a21745f8": {
+      "firstSix": "Insulin Therapy The use of insulin",
+      "locator": "PDF p. 12",
+      "sha256": "992599e1683c062847ed7680b43ccb02cc91e455c844a66ecec6257af5e79a3f",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/3@cf8b21868fdeec9991d05949b2af645482fd8c219974b53409e5fe63c68a111e": {
+      "firstSix": "Insulin Therapy The use of insulin",
+      "locator": "PDF p. 12",
+      "sha256": "992599e1683c062847ed7680b43ccb02cc91e455c844a66ecec6257af5e79a3f",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/1@c0249a607bdbdf8109ecff27ca585575e2f56b19a13101305b015a39e03b1ca4": {
+      "firstSix": "For others insulin injections may not",
+      "locator": "p. 1581",
+      "sha256": "7ac5801f0978feddd5d3f4ea81820d8bfd61b57f5f5140bb05ebfcc209dd15fa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/option/1@5e09e20ea0b3625bfc107607edac44cb1abb63a42a9c953aa6a385c137b25f8c": {
+      "firstSix": "For others insulin injections may not",
+      "locator": "p. 1581",
+      "sha256": "7ac5801f0978feddd5d3f4ea81820d8bfd61b57f5f5140bb05ebfcc209dd15fa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/opening@c30f5723e5232589d3a0054d94b23e8e461d28d35fd89d21452f9043106f17e1": {
+      "firstSix": "For others insulin injections may not",
+      "locator": "p. 1581",
+      "sha256": "7ac5801f0978feddd5d3f4ea81820d8bfd61b57f5f5140bb05ebfcc209dd15fa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9/opening@46be5d2490508f9fec31e509fa968edbef2c2ca73823d6f1a6b688f66d912202": {
+      "firstSix": "Insulin is a potent agent and",
+      "locator": "p. 1581",
+      "sha256": "73ab80a89b9e42ed0e8096dbd5f0f5679f5f9096fb94806817422436f0bc0571",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/2@65defe30a6aa657917121582adad61d498dc396d6399234cceb570a35854a50f": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@1cba7bce498c3aa16170e7257b1ea8e285090ad00dd340313733aeec88c841fe": {
+      "firstSix": "B 13.14b In older adults with",
+      "locator": "PDF p. 9",
+      "sha256": "11d12eb41a90293906929698bd09a2b4fd3d48e91c8d1a25bb296d04d626174c",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/1@63baf33d2bb160d4cc71fd3d1a535ed17d42949f48ce6258f841d4adaa638e68": {
+      "firstSix": "The most common side effect of",
+      "locator": "p. 1576",
+      "sha256": "709104c8923a93e17bce2264b80b8724c6b129c35d684e2b49bcc13f26161cc0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/opening@21913ca7e10ad4ae7ddf5fbd026ecf1d90abceed2c948519975c4bfdad91ed69": {
+      "firstSix": "B 13.14b In older adults with",
+      "locator": "PDF p. 9",
+      "sha256": "11d12eb41a90293906929698bd09a2b4fd3d48e91c8d1a25bb296d04d626174c",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/opening@7d5b6165941d3e4c6bdc9b0c9f1f8954d8f369dc811467e560bd51a514443b5d": {
+      "firstSix": "Additionally metformin can cause gastrointestinal side",
+      "locator": "PDF p. 10",
+      "sha256": "e240ef43f88009ab8793b45bd1b851cb3fcbe98c992c2f0ed5f4102204d49962",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/0@91f1afdac2d79270b45f117b08e52945fb8d785cd78269cdefc615f9870a2ed1": {
+      "firstSix": "B 13.14b In older adults with",
+      "locator": "PDF p. 9",
+      "sha256": "11d12eb41a90293906929698bd09a2b4fd3d48e91c8d1a25bb296d04d626174c",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/3@9f63b8f6f3218a36f194e2c13dbadcf3d406f5d9b9dd2d7affccc1c2fc2cd2c7": {
+      "firstSix": "Additionally metformin can cause gastrointestinal side",
+      "locator": "PDF p. 10",
+      "sha256": "e240ef43f88009ab8793b45bd1b851cb3fcbe98c992c2f0ed5f4102204d49962",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/option/3@990916cd82f378e8597f1f30da5d6416ba72a12a4479ebd89bde07d95cf95de1": {
+      "firstSix": "Metformin may be used safely in",
+      "locator": "PDF p. 10",
+      "sha256": "f244017bb630ed1145d459bf61a8fca37d62e7cda9ce534cb4d4a2d258c449ea",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/trap@fcaeef50efa1b161ef69e43be8d85252218308cd639d100a453c4a91ef58643f": {
+      "firstSix": "Additionally metformin can cause gastrointestinal side",
+      "locator": "PDF p. 10",
+      "sha256": "e240ef43f88009ab8793b45bd1b851cb3fcbe98c992c2f0ed5f4102204d49962",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-53d73bf4c0a4e3dc615c8cd4/trap@b8f85613422552276b4b980c6a1f374a40b52b4fb9f68167637e568923a0c6e0": {
+      "firstSix": "Metformin may be used safely in",
+      "locator": "PDF p. 10",
+      "sha256": "f244017bb630ed1145d459bf61a8fca37d62e7cda9ce534cb4d4a2d258c449ea",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/trap@c794a49ce4a621ca01958040b2cdccceccd89d0386f462b1b519827c4036d361": {
+      "firstSix": "Level 1 hypoglycemia is defined as",
+      "locator": "PDF p. 8",
+      "sha256": "6f19f24248fbc7c24531b1d81c69c6668d7bd908db111472b961de6e9baaf67f",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/option/1@76ea17efbfffc64d583ac0c190ed8947188ce1ed28ed111c013680ec37f77f0d": {
+      "firstSix": "Lastly level 3 hy poglycemia is",
+      "locator": "PDF p. 8",
+      "sha256": "d68289127cb13fb41859e0dddd9a6fe533fdab22a9aa5751c9577ec9f7bc851f",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/option/0@c44fc4db9324eb38b7a932e0af85bee0d409245a90cb23dfb8cf6cc4abaa5298": {
+      "firstSix": "Thus a patient with diabetes may",
+      "locator": "p. 1583",
+      "sha256": "ace7e3699f5e245e01a82f81bd8a1015f6199420e8791f64dda37015743ce537",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/opening@33bc8714e6b74e6833d557e429b3952bbd2e7ec87f1f42200aae05fe86d1bef6": {
+      "firstSix": "For example there appears to be",
+      "locator": "p. 1583",
+      "sha256": "6fa7edd6e72c05562a7178bb1ccf2475f0ae9d19ff9777ed7ebe6af1b578eeb3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/opening@493fe9b6195a919324f7257c21e604c93062e08ad0951ff6e32c5a2cc720777b": {
+      "firstSix": "Thus a patient with diabetes may",
+      "locator": "p. 1583",
+      "sha256": "ace7e3699f5e245e01a82f81bd8a1015f6199420e8791f64dda37015743ce537",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/option/2@116c9de4086f5c627940a85f101b5e7b5f23f48cf319faa7950b482f82e39222": {
+      "firstSix": "Level 1 hypoglycemia is defined as",
+      "locator": "PDF p. 8",
+      "sha256": "6f19f24248fbc7c24531b1d81c69c6668d7bd908db111472b961de6e9baaf67f",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-b476cea9057460b2d0c4589d/option/3@42a608aad2834bab5e68a9ddba5b1489d0ee38fc541b0948518c3012e57f4e0e": {
+      "firstSix": "If an individual has level 2",
+      "locator": "PDF p. 8",
+      "sha256": "8cb8b7e02dddadf13f492bfb872aa7c2f375aa23ce4a67b77af6b391828eb643",
+      "source": "guidelines/ADA-2026-S6-glycemic-goals-hypoglycemia-crises.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/option/3@e130cf81623d891d1244d394406ebd51ef5d2297b0979a5716d852f6732439b5": {
+      "firstSix": "A 16.4b Insulin and/or other glucose",
+      "locator": "PDF p. 2",
+      "sha256": "1ada4f58151fe0f8741c348383a1ab043e23c27a7626be0e51b5ae26b5ee1465",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/opening@e16c7d6e8fcdbc74bc03b62b581c9bf7be549e585544139f42bebd8e300ab6f0": {
+      "firstSix": "A 16.8b Basal insulin or a",
+      "locator": "PDF p. 4",
+      "sha256": "e6763470dc3887ac25bf5670e577cf00832354a71ea2e8a126878a40ae23c5ef",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/opening@272d6c0457f89baaece3067992a6e07c9e90c76a73863a469967465499f3561f": {
+      "firstSix": "A 16.4b Insulin and/or other glucose",
+      "locator": "PDF p. 2",
+      "sha256": "1ada4f58151fe0f8741c348383a1ab043e23c27a7626be0e51b5ae26b5ee1465",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/option/1@85d5b6cd4048eaef19c59355b83885639b6792206540a08def3d989c4cd7e8df": {
+      "firstSix": "Metformin is contraindicated in patients with",
+      "locator": "p. 1576",
+      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d06967371079047bbb34729f/option/2@18cf1b0deb305cd322637f9d0df4520a9e65546c3736877190d54cf5d3e0069f": {
+      "firstSix": "A 16.8b Basal insulin or a",
+      "locator": "PDF p. 4",
+      "sha256": "e6763470dc3887ac25bf5670e577cf00832354a71ea2e8a126878a40ae23c5ef",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/trap@b74342c545a3fade1a7898aa015767dc50c5f101b29cca5ba6aab85431f94073": {
+      "firstSix": "Metformin may be used safely in",
+      "locator": "PDF p. 10",
+      "sha256": "f244017bb630ed1145d459bf61a8fca37d62e7cda9ce534cb4d4a2d258c449ea",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d06967371079047bbb34729f/option/0@87b0ed28fdf4ec92e1c9d5a3d60a795bf66b3384f0d695c7387fc9a6aefdb8ee": {
+      "firstSix": "Consistent and adequate eating patterns are",
+      "locator": "PDF p. 10",
+      "sha256": "8e2b2f3bc9e42bb3e1bd3201f33fc68d184a2a2a526b2c299b41e128cbae1bf5",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/1@156671acea596d555a1d117946b47b66f9ddd944e863bd7feb954a2a7480d15f": {
+      "firstSix": "A 10.36 Aspirin therapy 75 162",
+      "locator": "PDF p. 14",
+      "sha256": "a4f200b70f0afa9846acea264fa2fde4dc71b9fa8fc7ca5c197a8d04e7abf8ee",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/2@d1246c29bfd6a24c24b598153ee04627b17737418f8bd8e6c38108358eac4e2e": {
+      "firstSix": "A 10.34a For individuals with ASCVD",
+      "locator": "PDF p. 14",
+      "sha256": "b2b9105aa92b437427d980e9ce197f7f52de1d8ac4e145556d6afa50e6efbd3d",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/0@087e9128405cd92638722589351cbd0db0dcf45424517e20f45ef088bde2f3e0": {
+      "firstSix": "For people 70 years of age",
+      "locator": "PDF p. 14",
+      "sha256": "8dcc9f8c13906a8a58dede983a89eda5ce82d8045f20f7195a8b997060625b03",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/opening@1d4432551040cfd35e0d2409c7b43f1055683dbdcd30620beab14a7665ce7d28": {
+      "firstSix": "For people 70 years of age",
+      "locator": "PDF p. 14",
+      "sha256": "8dcc9f8c13906a8a58dede983a89eda5ce82d8045f20f7195a8b997060625b03",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/opening@cea9a2b6d2f59f6943c8ea64fbb62c79557139fe5c21bebd34f089d026d48827": {
+      "firstSix": "In contrast major bleeding was significantly",
+      "locator": "PDF p. 14",
+      "sha256": "1b66b99cf54f63af7f9b5f00bd016fc9388d824271a6590220b8ed8cd30af089",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/trap@1df64b20dde584e3d1f10d7517c54da3ee9300921fb05e2f338eca4b9e2dd5bc": {
+      "firstSix": "Use of aspirin Low-dosage aspirin 75",
+      "locator": "p. 1572",
+      "sha256": "79d855e7c41a95d9bfc49f58b02cedadbdbe7c348729e1fd8b9ba9cdab02e05b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ab0a6a05e5bd42256ebbb5c8/option/3@4735bf493a237c83bdfd65f7ff80aef6d2e909d9fb1e2351626b3b5a5eb8cb23": {
+      "firstSix": "E 10.35 Combination therapy with 81",
+      "locator": "PDF p. 14",
+      "sha256": "b11c3c02a9810fe6fc1701d5c6ddc400dfede223ffb635ee8b9952c1b3f74271",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/option/2@e05c66214e21cee185934de9cd5fd6d83bf913515bd373155e9f6e8c6a53a035": {
+      "firstSix": "Severe hypertrigly ceridemia fasting triglycerides 500",
+      "locator": "PDF p. 13",
+      "sha256": "cb6f46ecf10735e32a75d99e3cb84c92ed2275303a77f0436768fa88d4bbaa59",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/trap@6162c3f1f5ad90ed2792858364bd89b5b60418ee77a717b145c11d5acb5e53ff": {
+      "firstSix": "Severe hypertrigly ceridemia fasting triglycerides 500",
+      "locator": "PDF p. 13",
+      "sha256": "cb6f46ecf10735e32a75d99e3cb84c92ed2275303a77f0436768fa88d4bbaa59",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/option/0@91802e795ba904a2341943e690b810485d75fd75121996daa98ed7c083f38dee": {
+      "firstSix": "The risk of rhabdomyoly sis is",
+      "locator": "PDF p. 13",
+      "sha256": "e670ea5e85643e12f62325e18090cc409f9d26087253c0322a72c6151ee34d00",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/opening@5f13cf16a28f38d66df086f77fa1af459b8d139f73c79410b2615079ae5f1de7": {
+      "firstSix": "Severe hypertrigly ceridemia fasting triglycerides 500",
+      "locator": "PDF p. 13",
+      "sha256": "cb6f46ecf10735e32a75d99e3cb84c92ed2275303a77f0436768fa88d4bbaa59",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/opening@82975674ee79de2f4cff37c6f3734c786ac90cc32a25b034eb961ce6b3a5c5a0": {
+      "firstSix": "Severe hypertrigly ceridemia fasting triglycerides 500",
+      "locator": "PDF p. 13",
+      "sha256": "cb6f46ecf10735e32a75d99e3cb84c92ed2275303a77f0436768fa88d4bbaa59",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/option/1@f8052dbaef197b58f6bcce828b29fe368b881761af73d4161f4a5c3932e7e436": {
+      "firstSix": "Therefore combination ther apy with statin",
+      "locator": "PDF p. 13",
+      "sha256": "79f7303b1c157d2ee543ad7f1b959d06c4ebb7747f8a805e1bac464ba9892a6e",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-9de46a38d6118487095e423f/option/3@ab276ffcdcd4c4e9db347c126235202613053e93a37bbd9d8f1d70202d0322a0": {
+      "firstSix": "Severe hypertrigly ceridemia fasting triglycerides 500",
+      "locator": "PDF p. 13",
+      "sha256": "cb6f46ecf10735e32a75d99e3cb84c92ed2275303a77f0436768fa88d4bbaa59",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/option/3@73cdaffc71acee4d75925c22fcf9619cb74331967d5a0d3e261cf4d012613067": {
+      "firstSix": "If not then the deficit will",
+      "locator": "p. 588",
+      "sha256": "eb5761741eaaf9ecee0384699f164f0cfa3ff4e773b3706f4ff7561bfd9ba4bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/opening@2b76355a10e1875df1007d32260b39d557c2aec1ce23761440333b6412272495": {
+      "firstSix": "If not then the deficit will",
+      "locator": "p. 588",
+      "sha256": "eb5761741eaaf9ecee0384699f164f0cfa3ff4e773b3706f4ff7561bfd9ba4bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/opening@1c7d003a820c0a6212c4a9804f663056d83c49cc0318bbaf205911ca1326c7de": {
+      "firstSix": "Serum sodium should be carefully monitored",
+      "locator": "p. 588",
+      "sha256": "636db344412d5447f7feaed9b8e0373fb9b02fb709ac23949c9f033003206d0e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/option/2@579a38d95908e04c4775dedbf24617a14b4c09f2cd039b5d8cb5b38fea52316d": {
+      "firstSix": "If the degree of volume depletion",
+      "locator": "p. 588",
+      "sha256": "bc3d101ac94ee810810befb25bdfd3817a8e519f3cdc0b4b113555b91aa613e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/option/1@ee9a835dd1072a459e4bdca2fa5d16e3fa7ffa53fbd0d875f12a587742238eed": {
+      "firstSix": "If the cardiovascular status is in",
+      "locator": "p. 588",
+      "sha256": "a5c81d7856de6c8483e32c88b246e84e5ba931fbd64da002f439fd6b4284af2f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/option/0@bfae12cd031d4d29dd83198d2a291bccb1cdb709c125867f7e992d5b5a35abe2": {
+      "firstSix": "The water deficit can be estimated",
+      "locator": "p. 588",
+      "sha256": "73c58fbe7ff5256c6d4a2d4af87c633dde126fe218b0ed4fc161ae878e9b680e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7042dfc087b90de510b5baee/trap@08b60ad49ff33f0ae365e29685254765822eb28c93da2393d401700dbf4de677": {
+      "firstSix": "If the degree of volume depletion",
+      "locator": "p. 588",
+      "sha256": "bc3d101ac94ee810810befb25bdfd3817a8e519f3cdc0b4b113555b91aa613e4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b34ae0744831be41342214bd/option/1@ffefd5ace57b76ea79e1022d9790c0b57c9651cfb6931a2299b20d30d93c82bd": {
+      "firstSix": "In contrast to true hypo-osmolar hyponatremia",
+      "locator": "p. 586",
+      "sha256": "fcc17c6dc671d9570f9ba117ff97f1b2e10da6cee08535bcaa454ab86eabe5c0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b34ae0744831be41342214bd/option/2@928659d4346a0f8f5e7bbc07b860e7d1eef01dcbf9e826282e2055b88b19316c": {
+      "firstSix": "The appropriate response to hypernatremia and",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "sha256": "a2cd3f1f0937bfeeb78e42a8a184d9622aaedfeab8129e4fdb5e38d996fb5183",
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
+    },
+    "question/mcq-b34ae0744831be41342214bd/opening@65c4bd41a1d7ebeb1b811d5a2dde7994e39f40df12cd51fd93cc2090adae0ec1": {
+      "firstSix": "If Uosm is between 300 and",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "sha256": "5b08349cda2ad3c32f09605285924d6ce9a5599b9cb56909e169ed6da5258693",
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
+    },
+    "question/mcq-b34ae0744831be41342214bd/opening@4f3accc359505ef500941879b7a2b28a9ebe5f2235ee3a47d61efbec93c7f58a": {
+      "firstSix": "Common causes of renal water loss",
+      "locator": "section: CLASSIFICATION AND ETIOLOGY OF HYPERNATREMIA",
+      "sha256": "54945483d727483ca9cba5e1ff7c32e1c0cd1b3b547237d0518ca754334ab22d",
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
+    },
+    "question/mcq-b34ae0744831be41342214bd/option/0@98db5c4898977d40ca7ffa31c27bacc273e6f67a5e11e0b0ea229f21f27b01da": {
+      "firstSix": "If Uosm is between 300 and",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "sha256": "5b08349cda2ad3c32f09605285924d6ce9a5599b9cb56909e169ed6da5258693",
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
+    },
+    "question/mcq-b34ae0744831be41342214bd/trap@731ef78912ba56b092bf803be58c308c175de80de2392e5a9f181d0f34202271": {
+      "firstSix": "In contrast to true hypo-osmolar hyponatremia",
+      "locator": "p. 586",
+      "sha256": "fcc17c6dc671d9570f9ba117ff97f1b2e10da6cee08535bcaa454ab86eabe5c0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b34ae0744831be41342214bd/option/3@e2d70756a077758c8f6dfd278bc7647b62092af978c89b406d8e98f5a60dcdbe": {
+      "firstSix": "Fifth measure urine volume UV and",
+      "locator": "section: EIGHT DIAGNOSTIC STEPS OF HYPERNATREMIA",
+      "sha256": "009a526ad2f3e2557d5f67bf09274cea6c04e0e0768d9eca318462167cc881da",
+      "source": "guidelines/PMC10175862-Yun-2023-hypernatremia-fulltext.xml"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/option/3@eb81225fb4c5bf77b216ea2afff0b0ec10ed51e3bd2848d53903664e6e8dc527": {
+      "firstSix": "Anyone with a foot injury or",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "682979b8a0e68cf751e9673d694d4b5e443b38bded8518ad571832d067653cde",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/option/2@cc693c6076895c3dbf59888d066942371c2fdc8d33c1933daedc178179ea790b": {
+      "firstSix": "Anyone with a foot injury or",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "682979b8a0e68cf751e9673d694d4b5e443b38bded8518ad571832d067653cde",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/option/1@94b558bc0614e3fa8ef7686988854299aabc66939d111e1bad3fe58c8d1262ef": {
+      "firstSix": "Moderate-intensity walking may not lead to",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "3e13f30d09275ed4e857cda87b68a75214b4644a8d542cbdd75046a74c54436e",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/trap@ababfe0ae89c716f5996dd90c0c6e4293fb5a7794063f4de6d701f704eeed95b": {
+      "firstSix": "Anyone with a foot injury or",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "682979b8a0e68cf751e9673d694d4b5e443b38bded8518ad571832d067653cde",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/opening@aa677ab28e4c04c8a3e511eb291e8bc847cd6df5adc2a00d24443fe44e4f689f": {
+      "firstSix": "Anyone with a foot injury or",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "682979b8a0e68cf751e9673d694d4b5e443b38bded8518ad571832d067653cde",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/opening@b1a8df1826247155144962c58963b09591902744287c6f6b6a5deef63a1836d9": {
+      "firstSix": "All individuals with peripheral neuropathy should",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "8c74e17f932dca1522e39764dfbda676d236ab30c8c784b9ce7eb04d46d654c1",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-c688f804dc6b0b39087df26a/option/0@969a34b87f64e7e2d1d3800804c9ecb48d56227195d1e46c5c08b54593fb1601": {
+      "firstSix": "Anyone with a foot injury or",
+      "locator": "section: Peripheral Neuropathy",
+      "sha256": "682979b8a0e68cf751e9673d694d4b5e443b38bded8518ad571832d067653cde",
+      "source": "guidelines/PMC12690188-ADA-2026-Standards-section5-health-behaviors-fulltext.html"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/3@d77b93d8414703cbce571a32a7f9c679e3dce76427fcd09552b3f7cd34db232e": {
+      "firstSix": "Usually patients with type 1 diabetes",
+      "locator": "p. 1563",
+      "sha256": "95e94a84500d93e7520d88fa5e39cb6d2fa9d14bbf420296f753a02176702375",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/1@5e21443ed3b893d1efacd551a3e961bbdc75b4b824e7c78309fab5b66e2d1b90": {
+      "firstSix": "Although type 1 diabetes usually occurs",
+      "locator": "p. 1566",
+      "sha256": "22d3f90caa6f8be1174b86378815d87bcc86dd26d0c517981d094dfd2c39b642",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/trap@91dd40135f99349a81622afb4eef850d0bc17c018afd8f4c3f03dc96c21807c1": {
+      "firstSix": "Use of the term LADA is",
+      "locator": "PDF p. 6",
+      "sha256": "4e83c22cdcd1561ef10a859938d81bc2e5ac9e24bf14b5eb7c7969c678bdbe8f",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/opening@02ebabeac12bbf40095d57ea062bdacd6684261bd4fde7265cc0aa27bac7a7ce": {
+      "firstSix": "Although type 1 diabetes usually occurs",
+      "locator": "p. 1566",
+      "sha256": "22d3f90caa6f8be1174b86378815d87bcc86dd26d0c517981d094dfd2c39b642",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/opening@c9aaf497912c87736cda0e8f711c02d35619c4880c953a9686ddaac94a7f55e8": {
+      "firstSix": "Insulin Therapy Use of insulin is",
+      "locator": "p. 1581",
+      "sha256": "1fc3b743e5fef8540cd92256a8fa453faaade4f04baa31c26dd5be5a5200153d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/2@291ae386253f4acd9e339d4ac8830e32f13653c599a72ef31c2d9014c96111d5": {
+      "firstSix": "Development of DKA is the classic",
+      "locator": "p. 1566",
+      "sha256": "f0e5670ee2ad18ef71069cafed5731fa4b8b516e34bb20d82b2b77274192eb1f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-f3532fa6576e0b1eb10fc8f2/option/0@6dd371df178399206dddd33fe3adbed9e4f81e9448ae854ddc004ca470ef0fbb": {
+      "firstSix": "An older person with type 1",
+      "locator": "p. 1566",
+      "sha256": "21aee3dede0fb3732e2fae32cd98d63f06ea23cdcb7b7a15987a897cf4db106d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/option/2@9288ff282b598ba73c9b2d143451c2ff76a76e704970fb4253d7401d650335a2": {
+      "firstSix": "The following clinical tests may be",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/option/0@c76cb50f7dea0ad69567b782253a7aceda94dfa50f263721751456a8030da829": {
+      "firstSix": "The following clinical tests may be",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/opening@e874032b8ad72dbbc7b941c05e0a025cd3ad2fe310cc5415402c803061ad2e56": {
+      "firstSix": "Assessment for distal symmetric polyneuropathy should",
+      "locator": "p. 1567",
+      "sha256": "39fe7f51f4323fc4c54e6f6120b0439a7c4e32f5b2ae8d1fa2b98216f3a0dd61",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/opening@43e30114c0fd9e8d20cbeae454525361fdf0f4da6821c09c2d9874ab35301799": {
+      "firstSix": "The most common early symptoms are",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "6af379a13eb1ef3e3696f282ace83183617f94f4e19f9ef7fd146b6429ae2527",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/option/1@4c0688f82b397c94f29d2e3fd1abe94bea648101539c24220496afa4eda7919c": {
+      "firstSix": "The following clinical tests may be",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/trap@2bb19d832758e8422a6f93139bfdae4ca5c993a3205901e9744cfa747f5bcce6": {
+      "firstSix": "The following clinical tests may be",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-b0390db8b84586e64e5e1b79/option/3@a351bb5446ff67bd2797672fbf47006a11fad1a81519af66cf9ee19386927755": {
+      "firstSix": "The following clinical tests may be",
+      "locator": "section: Diabetic Peripheral Neuropathy",
+      "sha256": "0d94cfbd0bd84766491f1e9861018ce4dfd98a38aa0983af839ccc0d89eaec13",
+      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/option/0@7c7311701b356252fb3d65a29630863cd58f3fa100c6d536aca2531bd9703898": {
+      "firstSix": "People treated with second-generation antipsy chotic",
+      "locator": "PDF p. 11",
+      "sha256": "7b7565db8981531b9d797bb66a1af1ef69a252c706e91461a9a202395444f58a",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/opening@69add4762f729674b5fb448cb128f0d0a1c0b971ee2f6c901698784ee486f334": {
+      "firstSix": "C 2.16b In people who are",
+      "locator": "PDF p. 9",
+      "sha256": "0b5223f96c94f4f5f3b37c6b4ee687727859a0235b7e9f3c817a37b380866309",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/opening@0e84f2b80203fceb66b4821c004f557a14e06ad489f09d2a41987c79ee3a0e6c": {
+      "firstSix": "C 2.16b In people who are",
+      "locator": "PDF p. 9",
+      "sha256": "0b5223f96c94f4f5f3b37c6b4ee687727859a0235b7e9f3c817a37b380866309",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/trap@6fa33b89d9cd9e750003126982d78b9ffa9d1b0d7466e1732528e119c5550c93": {
+      "firstSix": "People treated with these agents should",
+      "locator": "PDF p. 11",
+      "sha256": "0cc8b7851d14a2be0bf22adfdbcbf489bb3e6f2707347c89301e67ad0f702ca8",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/option/3@d181743f98bec4a3c2d13db7f379ce750375949405b748d080fccd9727f6e9f9": {
+      "firstSix": "C 2.16b In people who are",
+      "locator": "PDF p. 9",
+      "sha256": "0b5223f96c94f4f5f3b37c6b4ee687727859a0235b7e9f3c817a37b380866309",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/option/1@64993736c36f6e9e816e68f1a92d36f5bb8c41f9b004a538a216a13ef7e90edb": {
+      "firstSix": "C 2.16b In people who are",
+      "locator": "PDF p. 9",
+      "sha256": "0b5223f96c94f4f5f3b37c6b4ee687727859a0235b7e9f3c817a37b380866309",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-37ef91fd69035d54488aac20/option/2@4b0d0d0061c246a9cee663f792fa47b9c4f3866f2f06eb8c90f894b2fc87293d": {
+      "firstSix": "B 2.12c In people without prediabetes",
+      "locator": "PDF p. 9",
+      "sha256": "381d042785c9cc547c734d0243a7acde9674e50e779d132ee58481340cb9abcc",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/option/2@895b802a0254d3110a8ef769ed5ba0e1f1e9c50b809960b69428ac27af927fda": {
+      "firstSix": "For example if FPG is less",
+      "locator": "p. 1561",
+      "sha256": "67b149c7d71311de4b35d2dfd0d48d59eb9cfb9d65feca80aa68b98737b33eac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/trap@aa503f1f216aee5250bf427116c04ef299673c963274a7ab577ca37f18d90009": {
+      "firstSix": "If a patient has discordant results",
+      "locator": "p. 1561",
+      "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/option/3@784e8b579d77e3dbc62b8aa59e3f83a1c66507f0cc315154f344275e3b8a26e6": {
+      "firstSix": "For example if FPG is less",
+      "locator": "p. 1561",
+      "sha256": "67b149c7d71311de4b35d2dfd0d48d59eb9cfb9d65feca80aa68b98737b33eac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/option/0@d48a7c61421955cea870d0014feff3ffbc8366855a1cfe3bf152a276eaed9d09": {
+      "firstSix": "For example if FPG is less",
+      "locator": "p. 1561",
+      "sha256": "67b149c7d71311de4b35d2dfd0d48d59eb9cfb9d65feca80aa68b98737b33eac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/opening@2ffdefe06068e0d0b44949f7cf2b4480f9dde2efd2274c2463f19ff728c084ee": {
+      "firstSix": "If a patient has discordant results",
+      "locator": "p. 1561",
+      "sha256": "d4b7fbb3f75f84c169235ca46cc5d8fe3a6f9101874ba9c6c86bb645a00a5803",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/opening@4c69177297c68c7cf83002a441ce3fef0499f6f9a7b74be8223faa277ebe2ab3": {
+      "firstSix": "For example if FPG is less",
+      "locator": "p. 1561",
+      "sha256": "67b149c7d71311de4b35d2dfd0d48d59eb9cfb9d65feca80aa68b98737b33eac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d2ff2135c62f41937b32cc70/option/1@8b75adb0dc523f57e9075975eed6d1ba58e7fe88cf327d2ceb9ff1b35d83524d": {
+      "firstSix": "This can be accomplished by two",
+      "locator": "PDF p. 4",
+      "sha256": "a27197ae414e295b2d4da4f88fecca602b145f54cd2ce2a6f737e76a3c3a180c",
+      "source": "guidelines/ADA-2026-S2-diagnosis-classification.pdf"
+    },
+    "question/mcq-671aed99682676c96cff487a/option/0@0e0f1af0c44f1d0a5a1ef5c8f9622480584766b1633cf4d00e492db8edf5775f": {
+      "firstSix": "Cognitive dysfunction may make it difficult",
+      "locator": "PDF p. 5",
+      "sha256": "fdae155fca3502f14876695d638dd5eb49f7b85237f8a8ce11a6fd599faaae5e",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-671aed99682676c96cff487a/trap@44c530e1f3df33ea176f00b7c8c52cce3f6384b3be07a478414d288b79dd9895": {
+      "firstSix": "They also frequently have abnormalities in",
+      "locator": "p. 1568",
+      "sha256": "5737519aa5ceec209421257c71d88f80d1d0e8865fc06cbaabc72b97c8d9c3ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-671aed99682676c96cff487a/opening@b9632986d3a591a2efc8d11ec73d3c11925aabeeb764e98bb28764cf53ff3143": {
+      "firstSix": "Such complex cognitive functions are necessary",
+      "locator": "p. 1568",
+      "sha256": "584a98cb0682730c42f0c510e0e35380b86c25f5ac485993598508f6f7c61e7d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-671aed99682676c96cff487a/opening@66c47b39d1463dfec99f19736c44deb6ddbb12ac28c1a5c5002f6823eb048d2c": {
+      "firstSix": "They also frequently have abnormalities in",
+      "locator": "p. 1568",
+      "sha256": "5737519aa5ceec209421257c71d88f80d1d0e8865fc06cbaabc72b97c8d9c3ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-671aed99682676c96cff487a/option/3@2e2a515977b72c19220616b272e2af8a017265ee8721ddee65fab95bc822042b": {
+      "firstSix": "Such complex cognitive functions are necessary",
+      "locator": "p. 1568",
+      "sha256": "584a98cb0682730c42f0c510e0e35380b86c25f5ac485993598508f6f7c61e7d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-671aed99682676c96cff487a/option/2@d39b214ab097d689384a9102df423884e4f5f1e7ddad636172e39d652c613801": {
+      "firstSix": "Formal neuropsychological testing demonstrates that patients",
+      "locator": "p. 1568",
+      "sha256": "ac0ddc338a842307cbdcc4d39bab9e7f88f3414365be51310e235a7756c1e6b3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-671aed99682676c96cff487a/option/1@1abd402eb633b51af356cb6b5687489c824533013bd3047b8c39cbf96937410e": {
+      "firstSix": "They also frequently have abnormalities in",
+      "locator": "p. 1568",
+      "sha256": "5737519aa5ceec209421257c71d88f80d1d0e8865fc06cbaabc72b97c8d9c3ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/opening@4a93abc268ea5008a2fce3c39ee131c77a83c33e7c67eeb92687778c12b1e3bc": {
+      "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+      "locator": "PDF p. 6",
+      "sha256": "f861cffb9aaabddd16819e75fbdc19be66689bc59911cb362759b62943c9eb5e",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/opening@d320df1d7da03f7286c5f1ddf4c8eb3162753bc26e15d8cfd4cfa9cc75de25e6": {
+      "firstSix": "Metformin rarely causes hypoglycemia when used",
+      "locator": "p. 1576",
+      "sha256": "f2768e05fc6110208d5f84ea712172da5fbf749b475f87819067e8e6119f613e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/option/1@c46e54369e68e95cea1dadf21247ca7477f78edf8e132e8bc52ff4f94c8f2acd": {
+      "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+      "locator": "PDF p. 6",
+      "sha256": "f861cffb9aaabddd16819e75fbdc19be66689bc59911cb362759b62943c9eb5e",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/trap@f963bb605bbd0641f33f7c3eac269e814a0d3f470e4262f07e853a1cb36736f5": {
+      "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+      "locator": "PDF p. 6",
+      "sha256": "f861cffb9aaabddd16819e75fbdc19be66689bc59911cb362759b62943c9eb5e",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/option/0@3f397f6d877b46560281703f41ffc1e581bf49154a0b6ee8ce26340f285fa420": {
+      "firstSix": "Note that among the 12 classes",
+      "locator": "p. 1576",
+      "sha256": "b7d50e5043b7dfe6ee49294e1ee1c1330fdc71757c10a14d5e58a03398ec90ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/option/3@3cf4435203189007ebbe8fdf4ad081232d83aaaadfe367d487ee4efd7db7cb4c": {
+      "firstSix": "and 1 IADL impairment 3 or",
+      "locator": "p. 1571",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e5796e903430627e64a3bf16/option/2@07b51c3747bfc41ceee7cfa6770e92a94564b5648587f7827a051b437a15df4c": {
+      "firstSix": "Selection of glycemic goals should be",
+      "locator": "PDF p. 6",
+      "sha256": "387de9195762c83b8e3f65f92d8cc027a13a9c5b42282521c8ec5bcf5705d8c6",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/opening@a821118bfb50a83807225a01b1a951f8b23c01ae3e484dad81f6cb96f675955e": {
+      "firstSix": "They do not cause weight loss",
+      "locator": "p. 1579",
+      "sha256": "20389224f1a6053b5eb72ad35168273225a06b1343ac8fbd53fdec40364287b2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/opening@ed303e4efcb90987385de8524ad564f4774e081490a3aa1d560f244f1047a733": {
+      "firstSix": "They do not cause weight loss",
+      "locator": "p. 1579",
+      "sha256": "20389224f1a6053b5eb72ad35168273225a06b1343ac8fbd53fdec40364287b2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/2@0f3eadee3f00e0d3cf5911e1971fe1a8e9f8e37377a2ebf6cbe2fc3bccec779b": {
+      "firstSix": "Consistent and adequate eating patterns are",
+      "locator": "PDF p. 10",
+      "sha256": "8e2b2f3bc9e42bb3e1bd3201f33fc68d184a2a2a526b2c299b41e128cbae1bf5",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/0@3f70ea4d23dae2e53cfcdd630b7cb2c6d2c0d319d4f0e1b4366e5081d765e86f": {
+      "firstSix": "They also suppress glucagon secretion slow",
+      "locator": "p. 1580",
+      "sha256": "61220a97730f37a356405670c7d7fb510403ef4fc7fce859071f514f66fd978b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/trap@a6eb8e47ed2015e1937760210a64fdd472f255f06e48f827c18d70372d371f87": {
+      "firstSix": "GLP-1 RAs are therefore not preferred",
+      "locator": "PDF p. 11",
+      "sha256": "0ec89ef1ceb5343a4afd7d27a76fe5574c2d52ab2e4f92395db58ca7109b3165",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/1@c1e68e27329e92a118ff2ac464477242b1c3858801c4c0697f348205bc84ec3a": {
+      "firstSix": "Pioglitazone Pioglitazone has low risk for",
+      "locator": "PDF p. 10",
+      "sha256": "acfb1c9646f409e9cdaceb431854d6f76c60c881918a5dcbf5323a86a449a1f7",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e76705078ad7c7d2b4ee2abd/option/3@eb645dc847f54a8da227016a2fb6bde1c5d4b8f7a4d4cc07e6cf374584f41fa2": {
+      "firstSix": "Used alone they rarely cause hypoglycemia",
+      "locator": "p. 1579",
+      "sha256": "a59e78f5f0750c6255195972a44eb43f82d4d9a4b36187d508fd717e72d60f97",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/option/3@3734d2e4588f11b528e1d60b300cce2110e1049b2f28a5ca5c33c5d07ad92bc7": {
+      "firstSix": "Although this complication appears to be",
+      "locator": "p. 1576",
+      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/option/0@2e4d78f949a8f7612f057b37bcad50a5e4f4b7cccab869cdbe21356523e2f42e": {
+      "firstSix": "Metformin is contraindicated in patients with",
+      "locator": "p. 1576",
+      "sha256": "61ee25f6c1f7f7146491ff62d8739fedb39a2f57a7cddb6485ce09bbdc8c8c26",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/opening@eac67319fc5c1b6924e015d6380ae8d10f9f92f1eb6fb2100caa111efee80923": {
+      "firstSix": "Although this complication appears to be",
+      "locator": "p. 1576",
+      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/opening@507d918ec1f13fe5505ba53aecab8878c23325aaadd9fd8bb9c815e57405f241": {
+      "firstSix": "Although this complication appears to be",
+      "locator": "p. 1576",
+      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/option/1@9cc40cd7e17706932edcfeec5f2b86f6bd2fa62b81cb16ba65f5bc070e6b23b0": {
+      "firstSix": "However metformin is contraindicated in those",
+      "locator": "PDF p. 10",
+      "sha256": "cdc240aaccb60ac8011cf738331fdff1536df656401ced856c06fbd5035f4a0d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/option/2@e712c55f55f062d919b6c4b14d352a98430a3dbc67afa755981997bb7d774567": {
+      "firstSix": "Although this complication appears to be",
+      "locator": "p. 1576",
+      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4b1276eba5678945977c3e19/trap@8e5837c7b5149117ba24464d6f304f79463eede16f592845e98ea8e0e692ea07": {
+      "firstSix": "Although this complication appears to be",
+      "locator": "p. 1576",
+      "sha256": "abadbf2e093546b4bd9f1e77709b8b90d6ebfc7f4670a13f36ed5ef36b716c24",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/option/0@1fcd4fe0595042af04a45d27071125856bf00fa49c4aff5218432bff69aae23e": {
+      "firstSix": "8 טיפול ביתר לחץ דם באוכלוסייה",
+      "locator": "PDF p. 8",
+      "sha256": "7c29ae8cca4ceb6e8a8f87f5d50799019f9c614502aa8e799d277ff16784e54e",
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/option/2@35d6d798dd89849c0cd9504e5c991f64e53af9a4184cb7b01b0c23e781733e8a": {
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "locator": "PDF p. 6",
+      "sha256": "c9106d8fe17c8cdd6da5592b39ef93a85992292a6841b6c3351b85d9c9241389",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/opening@913dc7c25ea669b893023cdc7c164dfdf25225c60be83124a70ae8db69e2fcde": {
+      "firstSix": "B 10.4 If it can be",
+      "locator": "PDF p. 3",
+      "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/opening@8ac254d88f76d35c87cc55bf4cc1fa3ef582cf2c4e9f9ca8ffdccd8bfd402b03": {
+      "firstSix": "8 טיפול ביתר לחץ דם באוכלוסייה",
+      "locator": "PDF p. 8",
+      "sha256": "7c29ae8cca4ceb6e8a8f87f5d50799019f9c614502aa8e799d277ff16784e54e",
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/trap@792405f0e5684f0b95229134b23ca77eb6c380271a627b475fe4af2e4b29bc59": {
+      "firstSix": "Treatment Goals Recommendations 10.3 For people",
+      "locator": "PDF p. 3",
+      "sha256": "30b6e309634772b473ff756ecbbaee183bfb47d876d27c8c7e3a41e7e12c3154",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/option/1@b70dff12f6c15ac06c374e3d5c1cb16a548f3e1913f5ec12cc3337d75556703d": {
+      "firstSix": "B 10.4 If it can be",
+      "locator": "PDF p. 3",
+      "sha256": "2ebd748842b75569ff3c86b533aee60620705d5c4e4e2f4b953892d83e8cb5f1",
+      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
+    },
+    "question/mcq-7a88ba37423c018d21a742c5/option/3@ce78f980525ba03fc4f4b4214b3d0eb2a625b45990be1f9911cd46316d3e315f": {
+      "firstSix": "Blood pressure should be assessed both",
+      "locator": "p. 1567",
+      "sha256": "d7ff5a5fe37803ce3d6a44d69a0af09854be6040b9c84917d85c9ea8c4108f92",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/option/0@e96ec33caa0addfb5e7838cb754aa1f5bc0bc2443a340a289bfcd6e58f57edc4": {
+      "firstSix": "Some common causes of weight loss",
+      "locator": "p. 1585",
+      "sha256": "d243e9178fa7b99b8144daa7c3171ad421be7e28093182de6977ad290212cfab",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/option/2@a8e8090eca102bdc1a8de85ad014410726625e429b9132aa57bcd9e33d9cb1a0": {
+      "firstSix": "Meals tailored to a person's culture",
+      "locator": "PDF p. 15",
+      "sha256": "e91a054cc4465916f4a54b9c742c8fc572ec5f38b1538ab9e4b7b3d52034c013",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/option/3@34c1b989b82bb7b3b0b2ca02d5c8af80deb9d88cb25fc65b84225b441ae7375b": {
+      "firstSix": "As undernutrition may be a much",
+      "locator": "p. 1585",
+      "sha256": "98055df2af2d21b40139ee065c8f721d76040ae99a4cd3f06ee24522aff83c68",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/opening@ff2cc6b777f73b46d88836f4ad4aed9b8763b49fa2a7ee2448cddcb26f4e0934": {
+      "firstSix": "As undernutrition may be a much",
+      "locator": "p. 1585",
+      "sha256": "98055df2af2d21b40139ee065c8f721d76040ae99a4cd3f06ee24522aff83c68",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/opening@f798c132479bcfca3bfbd8b66dbf8476fe3bd1b9c209ea82432f76bdfcf7acf1": {
+      "firstSix": "Meals tailored to a person's culture",
+      "locator": "PDF p. 15",
+      "sha256": "e91a054cc4465916f4a54b9c742c8fc572ec5f38b1538ab9e4b7b3d52034c013",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/option/1@0db3c19d0d7300bc2c0e9b3d5f0928c90d95a781804022bac11df308b9877ffc": {
+      "firstSix": "Fur thermore therapeutic nutrition plans or",
+      "locator": "PDF p. 15",
+      "sha256": "ab2da524a01d5800087f7fa3c373698766752220e214ec7a29bcb77a3c9e9724",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-62bbbd5fdcb02ef58384ada4/trap@0f6b53a4dffb1db0d5fe2ccce63a9e998cadf81dba859088b8767e954082a65e": {
+      "firstSix": "Fur thermore therapeutic nutrition plans or",
+      "locator": "PDF p. 15",
+      "sha256": "ab2da524a01d5800087f7fa3c373698766752220e214ec7a29bcb77a3c9e9724",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/opening@7eb009406c308e17676f9667984922b53592780d1169006bba95b9d717f10667": {
+      "firstSix": "A 16.4b Insulin and/or other glucose",
+      "locator": "PDF p. 2",
+      "sha256": "1ada4f58151fe0f8741c348383a1ab043e23c27a7626be0e51b5ae26b5ee1465",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/opening@c58753326f8689ceecd9622c2917c4b5398ed401707aa85445497fdd2c5a8b13": {
+      "firstSix": "A 16.9 An insulin plan with",
+      "locator": "PDF p. 4",
+      "sha256": "da5e9607c4bba476e82e049fd1627cf14ce5b636b6af38a8ebf84df118fbde4b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/option/0@c16a101fe67bc99d78bf79bd0d0e8ef129a22c98a0fc60122ca4dd424d666f0e": {
+      "firstSix": "Prolonged use of cor rection or",
+      "locator": "PDF p. 5",
+      "sha256": "aaa1ec7dc2f17483e3b06d02b891e45b284f26e23e046a3b502b978c63fbb7a6",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/option/1@3fa04139533db8b0a7dade2e6e488adee6e9de8044aa948da9eca3135c3a3e33": {
+      "firstSix": "A 16.9 An insulin plan with",
+      "locator": "PDF p. 4",
+      "sha256": "da5e9607c4bba476e82e049fd1627cf14ce5b636b6af38a8ebf84df118fbde4b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/option/1@d6f4b3e29de0c3af9f1593817d219f27c683e1e4da96d526789fbff78be5bfbe": {
+      "firstSix": "A 16.9 An insulin plan with",
+      "locator": "PDF p. 4",
+      "sha256": "da5e9607c4bba476e82e049fd1627cf14ce5b636b6af38a8ebf84df118fbde4b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/option/2@87650d582855dfeb76ea1d3ed8f0ba399869eb8679308ebc4ebf415b46a4eb29": {
+      "firstSix": "A prospective randomized inpatient study of",
+      "locator": "PDF p. 5",
+      "sha256": "6f01e716a46116cf75abf02d44a91b37641913f2364f3ad7d66af9929acf8bc0",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/option/3@d4b5794b68ee19d6caeee5f42e86d7d08a6e8da386a511b9b9ab55d4522bf6df": {
+      "firstSix": "A 16.8b Basal insulin or a",
+      "locator": "PDF p. 4",
+      "sha256": "e6763470dc3887ac25bf5670e577cf00832354a71ea2e8a126878a40ae23c5ef",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-5c5dea75221d04019a566401/trap@a717a75b0dbe94b99ec9fa7581dcd8e92325ea8493f0eac3ec209ae6aa8083e5": {
+      "firstSix": "A 16.9 An insulin plan with",
+      "locator": "PDF p. 4",
+      "sha256": "da5e9607c4bba476e82e049fd1627cf14ce5b636b6af38a8ebf84df118fbde4b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/opening@47a49274a64456fc85f26140b05a4632703edba179250c65941a8e18a7ee079b": {
+      "firstSix": "Several other studies have demonstrated that",
+      "locator": "PDF p. 3",
+      "sha256": "dc946f1ed4bf70c98405036f3b9cb1533abeb7d4dba700afcc17cce2d565b091",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/opening@d6698589b9d973e13716711a3c9f701a5bbba3c44a13738a68e1cffdddcf60a2": {
+      "firstSix": "Continuous Glucose Monitoring Recommendations 16.6 In",
+      "locator": "PDF p. 3",
+      "sha256": "10c24cf8d2edaee2fdae3d3386679a9e05e2584e7911c3c6878f81ba7ddb69a3",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/option/0@63748a17b5cb746ba4188a064ff67f43d915996370665d51a997bacffc812a1b": {
+      "firstSix": "The use of subcutaneous rapid or",
+      "locator": "PDF p. 5",
+      "sha256": "feb487c1e8a18f1869e9da40e4dec84032d0248ead443ea3d743f75fc98cfe89",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/option/1@98d58cce46993280effb80cdad6bc6e7b2228923ed14c94eaf7ff8132dae8130": {
+      "firstSix": "Continuous Glucose Monitoring Recommendations 16.6 In",
+      "locator": "PDF p. 3",
+      "sha256": "10c24cf8d2edaee2fdae3d3386679a9e05e2584e7911c3c6878f81ba7ddb69a3",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/option/2@877d29d33d9cf4ec85dce90395dfd13112dce9c72655473218ee327e7e0f07b7": {
+      "firstSix": "B While supporting individuals who wish",
+      "locator": "PDF p. 3",
+      "sha256": "3d7f250108784b6fdce38a1db8faa97c8a93d27bff1bf6e0912c891b37b8b89b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/option/3@2d65ce6279076dfd41b5f3f8354012064379d4c21f2514a7958deb7fdcfb3c4c": {
+      "firstSix": "Since AID systems cannot function without",
+      "locator": "PDF p. 4",
+      "sha256": "45ee2cc2f0baae74013807f499eeafa38c3649ceafb8ce78e42b6d11c989785c",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/option/3@4a5dd890b46a36fc952c23c910d9b5e037c52d945e1c94febd944b0996967888": {
+      "firstSix": "B While supporting individuals who wish",
+      "locator": "PDF p. 3",
+      "sha256": "3d7f250108784b6fdce38a1db8faa97c8a93d27bff1bf6e0912c891b37b8b89b",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
+    },
+    "question/mcq-e4be88bdcd40802bd26db445/trap@1b919f24dd7e35ef91ffe47b0eeac931684e203c7f5a7d3eaddd35ae351e60e7": {
+      "firstSix": "Continuous Glucose Monitoring Recommendations 16.6 In",
+      "locator": "PDF p. 3",
+      "sha256": "10c24cf8d2edaee2fdae3d3386679a9e05e2584e7911c3c6878f81ba7ddb69a3",
+      "source": "guidelines/ADA-2026-S16-hospital.pdf"
     }
   },
   "corrections": {
@@ -98992,8 +99982,8 @@
       "issue": "explain-q2#42"
     },
     "question/mcq-b34ae0744831be41342214bd": {
-      "change": "52aa6a8948560814b34f8668eeeee79028b36af8724dbad53f824f7866665644",
-      "issue": "explain-q2#61"
+      "issue": "cover-10/clinical-decision-mcq-b34ae0744831be41342214bd",
+      "change": "af04a70fd129feb353db2657743eda5ffc2ed8866c057d4bab88776d9bb2e563"
     },
     "question/mcq-b420f541fcf8df03d6e05293": {
       "change": "362a49335fcf3e2d7f98b9de9bbf5d7f913785996a535b03ea3d74f49a6e8296",
@@ -100312,8 +101302,8 @@
       "issue": "depth-w16#53"
     },
     "question/mcq-4b1276eba5678945977c3e19": {
-      "change": "faba793136c1b2e5c041e39e50ecd8bebce429339831755c01ec6b1916ff0d3f",
-      "issue": "depth-w15#58"
+      "issue": "cover-10/clinical-decision-mcq-4b1276eba5678945977c3e19",
+      "change": "e45669cb02b76698a1cd88f667d7a9b8ca528120d8fe0bd532df829cbf5eed2b"
     },
     "question/mcq-4be5e3d7aa22af8252cd7e38": {
       "change": "18fe0b12fc2e026ce0a5f53c7ab66258f6877f6ff2ed0e49c246a599fef0e656",
@@ -100344,8 +101334,8 @@
       "issue": "explain-q6#103"
     },
     "question/mcq-53d73bf4c0a4e3dc615c8cd4": {
-      "issue": "r5-held/FINDINGS.md#L44",
-      "change": "333539dc508f71a39f7fd18c95cd5b725cc4a3b8780e3c585343b340d430ac8c"
+      "issue": "cover-10/clinical-decision-mcq-53d73bf4c0a4e3dc615c8cd4",
+      "change": "7052187459b2f53c3798e43348bc036d83b4cbbc4cbcfc0ee66a98731f0f7652"
     },
     "question/mcq-53d8e9c74afab391f607cfe9": {
       "change": "ed04ca626ec02b2fd1c8e003cccf6c6b108c3d2b3344f10eaec70d6b1757014e",
@@ -100412,20 +101402,20 @@
       "issue": "explain-q5#40"
     },
     "question/mcq-62bbbd5fdcb02ef58384ada4": {
-      "change": "4d30e279ca929a3bf263ab0b62d1a2e81954bc4827aef6cb277a2751e9c2532f",
-      "issue": "depth-w16#58"
+      "issue": "cover-10/clinical-decision-mcq-62bbbd5fdcb02ef58384ada4",
+      "change": "030334b20145e3c77ec80b68c65765a8de1f8b2f9df1264e51eb04e7fe81d732"
     },
     "question/mcq-667f0175b23376efb315e0f9": {
       "change": "ba07f27ce51efee24b0960c268965eb1d8a2ee23b0f86f49299c4d09e334c234",
       "issue": "explain-q5#31"
     },
     "question/mcq-671aed99682676c96cff487a": {
-      "change": "bce13bda7f9f7dac0ea018bb990513250e97dc9472533781ee4a3cde228fe1cb",
-      "issue": "explain-q5#14"
+      "issue": "cover-10/clinical-decision-mcq-671aed99682676c96cff487a",
+      "change": "0cb9aad5326933435f7274b940535d12cf2002325080afecc1f31065c010616d"
     },
     "question/mcq-68fbd246fe9af04028418e22": {
-      "change": "8616f78d22715e393d6a6a9b0b2b8c522c292c426ce4128c113f11e1da3effd4",
-      "issue": "depth-w11#57"
+      "issue": "cover-10/clinical-decision-mcq-68fbd246fe9af04028418e22",
+      "change": "70621de6510fd954e1d8e02324ee0f4e6461b4a12d0ed7c2f3d51280dbd5f621"
     },
     "question/mcq-6b2752984a45fd5b6744c52e": {
       "change": "ef9e98861a303060ac011e001a0efe3bb019f7d86d08ffa9fa4cdab1cb3992f5",
@@ -100468,8 +101458,8 @@
       "issue": "explain-q6#106"
     },
     "question/mcq-7a88ba37423c018d21a742c5": {
-      "change": "e18cca5bec337518e4287d6ad4e09cdfed7c1e634d063f3561e6a973330aaac5",
-      "issue": "explain-q5#3"
+      "issue": "cover-10/clinical-decision-mcq-7a88ba37423c018d21a742c5",
+      "change": "88e24e15b7c61a01c5121893f011a2972e5854ab1fc663e1646a5f15e149aa32"
     },
     "question/mcq-7ab2b927b0771df59d27a303": {
       "change": "661cda2d665b3ff477b4260a5e088718df672f209fc48f21fb7297b5b6644370",
@@ -100636,8 +101626,8 @@
       "issue": "explain-q6#79"
     },
     "question/mcq-b2ef7c80a13e0d976cc232e2": {
-      "change": "2138dd2db44b055dc04d3840c3f62522a6f4d61f8e8880b2987230683524c20d",
-      "issue": "explain-q5#70"
+      "issue": "cover-10/clinical-decision-mcq-b2ef7c80a13e0d976cc232e2",
+      "change": "4618894f28ff120505e512fee3edf51c671a71707dd1d1ea92f161bab2f90994"
     },
     "question/mcq-b3ba89790b296567866f662d": {
       "change": "4f22c3d996e00d27b64cc66b2a48af14eb02f60c9196e27c962211712b90f5a5",
@@ -100756,8 +101746,8 @@
       "issue": "depth-w19#50"
     },
     "question/mcq-d84fad091b9595eb8a034c32": {
-      "issue": "depth-d7#44",
-      "change": "557737f41bb6105a4b27311fa0ef2ae2b19027b6bab25d5eaf3d696b697daa7f"
+      "issue": "cover-10/clinical-decision-mcq-d84fad091b9595eb8a034c32",
+      "change": "17f10d4e0a8ecca0e1faf2dc7e660e94865bc67c36d2470610bf7e4cfdc06a98"
     },
     "question/mcq-d9918949f3e9ed39a2c71970": {
       "change": "1aac0d509658339773977d9f63a1971ab2fda7f962c03c412c64bb39d52bd3fe",
@@ -104116,8 +105106,8 @@
       "change": "f4d5dda8e6d4a36eb893ef675618a149c1e1369e733ece285f86010e4172e856"
     },
     "question/mcq-23473602d9d9c912b573e2cb": {
-      "issue": "depth-d4#23",
-      "change": "e7c42db4efa68f676fdc45e2d0a8a380bce6ac1c0982caea74f3d8eff4a4d760"
+      "issue": "cover-10/clinical-decision-mcq-23473602d9d9c912b573e2cb",
+      "change": "04ff359f7b6641b0790b4e1e81f6139eb9985ec7836759b3608ace6d04672f0b"
     },
     "question/mcq-7a0f4866704cdf1687ea11e7": {
       "issue": "depth-d4#35",
@@ -104216,8 +105206,8 @@
       "change": "ef7cc95b4839b158f5e16b7bfbd029ff3b2a79454e630ca7d98237c06e991431"
     },
     "question/mcq-1dddbf5cbecf18ddb2743abe": {
-      "issue": "depfix#10",
-      "change": "67f012a007fe74d768af4e173e97f20724cd402fe514f645ab17807586b97b8c"
+      "issue": "cover-10/clinical-decision-mcq-1dddbf5cbecf18ddb2743abe",
+      "change": "02629a6ffd2192b3a1f6d60f102906ea12058874de200fdd98cde674cb4d751b"
     },
     "question/mcq-39050283680c77548f117011": {
       "issue": "r5-held/A4-29",
@@ -104696,8 +105686,8 @@
       "issue": "depth-w1#40"
     },
     "question/mcq-d06967371079047bbb34729f": {
-      "change": "d44b35c1c5d5ed674875900d0029ba8bd84c4ec207cc664a032ad71093addd52",
-      "issue": "depth-w1#58"
+      "issue": "cover-10/clinical-decision-mcq-d06967371079047bbb34729f",
+      "change": "f6797d7451e3c05eedeb40c3b99cf0c19886c07081a06b71e8997dc8539c9eb9"
     },
     "question/mcq-d1250479506c48ee2bf3b920": {
       "change": "6503e1521fa45a8c72ee44ca7b3834ca82f9e3fdd1c9edf946045103d3d35150",
@@ -105096,8 +106086,8 @@
       "issue": "depth-w4#31"
     },
     "question/mcq-763d706646a57e21583ac6eb": {
-      "change": "9caea1374a95b0c4199997a9e5730a23724f9d0bfe8137d2c7c8c4bc5f92746c",
-      "issue": "depth-w4#57"
+      "issue": "cover-10/clinical-decision-mcq-763d706646a57e21583ac6eb",
+      "change": "3b4b142a219337b64ddb352ec1bfead533a781b2dec2811da988caa0f30a6ed5"
     },
     "question/mcq-794282c10b77e5fd9c7d1b79": {
       "issue": "cover-5/clinical-decision-mcq-794282c10b77e5fd9c7d1b79",
@@ -105124,8 +106114,8 @@
       "issue": "depth-w4#45"
     },
     "question/mcq-ab0a6a05e5bd42256ebbb5c8": {
-      "change": "1d4b2bd6d23db8fe403bd2efbafa2391707653626410b646bf2be5844b42b9ca",
-      "issue": "depth-w4#58"
+      "issue": "cover-10/clinical-decision-mcq-ab0a6a05e5bd42256ebbb5c8",
+      "change": "56f3aff0bdfeee516e60898c0d49976a72a8a366727cbc4e438cf7f1bdbbf656"
     },
     "question/mcq-ad6d93ff97243c6f35df10b3": {
       "change": "807b4a60d24d904b13317b6e9106f1ce44dc0319c3840b0424656b4ad88a0332",
@@ -105448,8 +106438,8 @@
       "change": "580642dcb1f777a33aa0cb98b51553e6ea05260e21913d49536f74ef25324c52"
     },
     "question/mcq-75cc056eb693745914ad3cbc": {
-      "change": "12d6abe48f24c9042d7563566123d86ef4c09b81269007d60a4f91a4c73034e8",
-      "issue": "depth-w6#27"
+      "issue": "cover-10/clinical-decision-mcq-75cc056eb693745914ad3cbc",
+      "change": "9f7e5520add57e076858454623d2ca1ab294dca8ca852aa70745cd2b0a7793d1"
     },
     "question/mcq-7832ea8595c92180939ddf80": {
       "change": "a572419028576b4d9fb01a1f1eb26c93a4381fa2b5037de9d45a76a1be980427",
@@ -105476,8 +106466,8 @@
       "issue": "depth-w6#55"
     },
     "question/mcq-9de46a38d6118487095e423f": {
-      "change": "ac073a4de3e7daff6f6ca11ee057e4dbdf33aba7b793c109006bf9e34b57c399",
-      "issue": "depth-w6#58"
+      "issue": "cover-10/clinical-decision-mcq-9de46a38d6118487095e423f",
+      "change": "b832c06b8cdefa8b46edee60517065d5e5f68af59d0a7441c7c1dfa854410141"
     },
     "question/mcq-bdd5fcf0889facd18a58bee9": {
       "change": "883c4a0ca1e5d0f59d83aa98fdf14493b61026e8d3634618c2fc66fd55284085",
@@ -105532,8 +106522,8 @@
       "issue": "depth-w7#29"
     },
     "question/mcq-17ca199d22bdf14a9a5ea1e2": {
-      "change": "43bc55e22b72d257a234eabcda32cb705903409bb211a1e0c6d5cb0f765f89ce",
-      "issue": "depth-w7#57"
+      "issue": "cover-10/clinical-decision-mcq-17ca199d22bdf14a9a5ea1e2",
+      "change": "c5b973ae818190c50237d13460a2336f16ff1d3088ac812436431667e7000f06"
     },
     "question/mcq-2f108a771e027a49d0986f2e": {
       "change": "6e675b5f5207891b6a274bc00738d97cd39eb63059157f806c7b1a26d97322ee",
@@ -105664,8 +106654,8 @@
       "issue": "depth-w7#5"
     },
     "question/mcq-c688f804dc6b0b39087df26a": {
-      "change": "5747b212b1d0a5dd37e6b469c88207afbab0ff360afbf37c83d243c8d8159714",
-      "issue": "depth-w7#58"
+      "issue": "cover-10/clinical-decision-mcq-c688f804dc6b0b39087df26a",
+      "change": "0810cc9f6d66e6d45779c7bd6cef842f21f723df5891d3fed7bc1848bf31e6f3"
     },
     "question/mcq-d868c8eb293a3566de7be635": {
       "issue": "r5-held/FINDINGS.md#L43",
@@ -105756,8 +106746,8 @@
       "issue": "depth-w8#11"
     },
     "question/mcq-597d54ec6ba3081d6aa9a32a": {
-      "change": "551e89dc526ec00282228d57a9bb0a348f14b490656e2ab32144550094db299b",
-      "issue": "depth-w8#57"
+      "issue": "cover-10/clinical-decision-mcq-597d54ec6ba3081d6aa9a32a",
+      "change": "cc57aa71e6567e9f90cfb8f9a269afdeb9daf3a3af94a2483b9a89c775734ade"
     },
     "question/mcq-5edf09276d366849ee179944": {
       "change": "ee5001a9bc87250e20f7a9957b10d4c1ccb448111bb139c5cb9555e7ce03352b",
@@ -105832,8 +106822,8 @@
       "issue": "depth-w8#15"
     },
     "question/mcq-f3532fa6576e0b1eb10fc8f2": {
-      "change": "a7096e92bd44984ad158ce2f6e8b97d5207f88167f3da5f088e803f783c667e5",
-      "issue": "depth-w8#58"
+      "issue": "cover-10/clinical-decision-mcq-f3532fa6576e0b1eb10fc8f2",
+      "change": "64f78cbe9bb7529c953e5c8ee2a37e64ca9707c441b23731aeaef4db1f0c41c9"
     },
     "question/mcq-f6ef6ea91e391566fe18e81f": {
       "change": "341fc5bba1dd9911939fb3f33c2349ca3e884a762fd068794c26384402ae78b5",
@@ -105960,8 +106950,8 @@
       "issue": "depth-w9#12"
     },
     "question/mcq-b0390db8b84586e64e5e1b79": {
-      "change": "07e9daacec636cb6345817d5524badcd9292b88dccf12844e96dacee0f66ff71",
-      "issue": "depth-w9#58"
+      "issue": "cover-10/clinical-decision-mcq-b0390db8b84586e64e5e1b79",
+      "change": "660f03ad6dba29e1be12ebe1c2ee481db50210e7f3c773522c440badb3d6d3df"
     },
     "question/mcq-cbe5a4a09d9470ced453b3c3": {
       "change": "127018a61325be76d6c61da1110614b1e49ac1393f7077f943aa55d99763bbc3",
@@ -106088,8 +107078,8 @@
       "issue": "depth-w10#55"
     },
     "question/mcq-37ef91fd69035d54488aac20": {
-      "change": "56cdd973f8ded31fda06ca3d113b96739c5259fca0f050ada25b31bdebd8773e",
-      "issue": "depth-w10#58"
+      "issue": "cover-10/clinical-decision-mcq-37ef91fd69035d54488aac20",
+      "change": "7a275f823a644eaa560124e7b1fee7f7647606b0606b21378c2d166aabed84dd"
     },
     "question/mcq-42b7b6d600c73435d4b0f2bb": {
       "change": "d0fd366ca54bc0046621a9dd75ae19ddbebf1f13f9f0dc66133d3a4ae7382761",
@@ -106192,8 +107182,8 @@
       "issue": "depth-w10#14"
     },
     "question/mcq-e40c3f4c851834c19e96ae49": {
-      "change": "1005059ea815466f1f806617d8ec56af993f763e067397152caeb03716aa7d9b",
-      "issue": "depth-w10#57"
+      "issue": "cover-10/clinical-decision-mcq-e40c3f4c851834c19e96ae49",
+      "change": "f3fab4c12d56643aea58c041880a3bec6753d3c05aa02cc3fb8e23f60ccf27e8"
     },
     "question/mcq-f687b1966c9dfa3e49f7f07a": {
       "change": "a891a8500837cadc051afcf74c00e99b94d5535bdbbbab850989ffc6d9a8e0aa",
@@ -106320,8 +107310,8 @@
       "issue": "depth-w11#35"
     },
     "question/mcq-d2ff2135c62f41937b32cc70": {
-      "change": "9c61b9a87f62d989045b79022262f2153756c7b0c3d1188fe7ac93e48e5d8259",
-      "issue": "depth-w11#58"
+      "issue": "cover-10/clinical-decision-mcq-d2ff2135c62f41937b32cc70",
+      "change": "8c49cff0969b6df3626a20b9aa77c8a5cd0246216535a9001138ea0af807dbda"
     },
     "question/mcq-dd417a7bb5968ba747380bb0": {
       "change": "eb9b18927f12a172ae17ac4b3c75963b3011687c9803bce72c2a1b04bc2f1f9b",
@@ -106604,8 +107594,8 @@
       "issue": "depth-w13#7"
     },
     "question/mcq-e5796e903430627e64a3bf16": {
-      "change": "da02ab3be2e568ffa9cf0df79adf22cb96a753d28c25295519215be6e66a38a8",
-      "issue": "depth-w13#58"
+      "issue": "cover-10/clinical-decision-mcq-e5796e903430627e64a3bf16",
+      "change": "91b926314b232e5ed49b56dc7630dc038944c22003ae7e747dc944a611bea4d5"
     },
     "question/mcq-eaa88420df0f2fcfcc539e79": {
       "change": "7ca6249aeb1db28981bed5c2118627fb6d58ed065f852b42624a1ac3c662103f",
@@ -106788,8 +107778,8 @@
       "issue": "depth-w14#56"
     },
     "question/mcq-e76705078ad7c7d2b4ee2abd": {
-      "change": "4c0e7caccf39fc63beee4e113d6890997e9c587a3cf4ebc87033166097a82bb9",
-      "issue": "depth-w14#58"
+      "issue": "cover-10/clinical-decision-mcq-e76705078ad7c7d2b4ee2abd",
+      "change": "d50949b13e29fec78b068c2266fd2e88fc3300920d34702a831904004d37a2b2"
     },
     "question/mcq-f112528238099ce7ce5e3a44": {
       "change": "0e36002052628376a0387d27d6ad4d5ae319d05cdfca95e381c4ee6b9354578f",
@@ -107224,8 +108214,8 @@
       "change": "4d0763ed61748682f074a4df10ac1401ceaa0d1d364b5b3a377e21aeb8e41b2a"
     },
     "question/mcq-9f0f15a011392bd47e967318": {
-      "change": "21455976cac71a88f0ae8c130b8d50c476cb2115bb5373691d6e63326d4b397a",
-      "issue": "depth-w17#57"
+      "issue": "cover-10/clinical-decision-mcq-9f0f15a011392bd47e967318",
+      "change": "3d4ef1f513f2604713a6905ebe9b74719d806c3b30cc076c02331ed4d066fb8c"
     },
     "question/mcq-a7c71b4b566ac1e8a148bc5e": {
       "change": "795055c908e408f8813037aaf2facf4c0e0246b1e461ea5c58bda67cd8410c26",
@@ -107496,8 +108486,8 @@
       "issue": "depth-w19#14"
     },
     "question/mcq-b91bdd3afab2e48870e8982f": {
-      "change": "9063f2cd8b5be768190144c3e1ae80ca441630edbaccd5b280ea8f1c829feff8",
-      "issue": "depth-w19#26"
+      "issue": "cover-10/clinical-decision-mcq-b91bdd3afab2e48870e8982f",
+      "change": "bd9e3bc32157592c5ea87d9f0947196b00035da6c20ac6129879c2c6bf97b5a4"
     },
     "question/mcq-bdc90ebe3c1c31ceaf06284d": {
       "change": "1a35853f158bac09b26af0bc82e0dc0340c59767fe2d95d925fcc0d2ee941d28",
@@ -107668,8 +108658,8 @@
       "change": "7742885b92b09f9557948bf744a8d1207e29d617e9e9a78c806eca5412de524f"
     },
     "question/mcq-b476cea9057460b2d0c4589d": {
-      "change": "53f7ad06c7472dafb9df9c7048007de2d64b7985a77a305a650e8c9382633512",
-      "issue": "depth-w20#57"
+      "issue": "cover-10/clinical-decision-mcq-b476cea9057460b2d0c4589d",
+      "change": "688e8d8894dadea4a6228e88c03909996b3bf9d920bab70e9be09a486e89b2c7"
     },
     "question/mcq-bab3f8613fd50257cd211d2c": {
       "change": "d459946c8220585a21bc563b18956fbfeafeed16b06a38b107d6a5ff3c2450c3",
@@ -108470,6 +109460,26 @@
     "question/mcq-8dc74638def55747d6e44c4a": {
       "issue": "cover-8/clinical-decision-mcq-8dc74638def55747d6e44c4a",
       "change": "caa579765c4f6c12b7d206bb1a54fa1c9b80648a25bffc84daa448ea38811714"
+    },
+    "question/mcq-cab17152e55e1a2ecdb3bdb6": {
+      "issue": "cover-10/clinical-decision-mcq-cab17152e55e1a2ecdb3bdb6",
+      "change": "adab27a5385a48ee97da2f6ee8604990c67d295ef7a1c779a50016d5b4cea441"
+    },
+    "question/mcq-5e8fdc7b0a711207cdfdfb0f": {
+      "issue": "cover-10/clinical-decision-mcq-5e8fdc7b0a711207cdfdfb0f",
+      "change": "7c00fd4a0e4100f88dd19dea6cee8a8d8dfe77022408bb128ef32a8b6a29f1cc"
+    },
+    "question/mcq-8fc5cd5a3c33775082ac9141": {
+      "issue": "cover-10/clinical-decision-mcq-8fc5cd5a3c33775082ac9141",
+      "change": "f2129c5756c33bcd38431338ab1c40bb2161cfa86e12975828f464e0dda04819"
+    },
+    "question/mcq-5c872bf476c30d9b0cd38ec9": {
+      "issue": "cover-10/clinical-decision-mcq-5c872bf476c30d9b0cd38ec9",
+      "change": "80aace87c4dc43a3b42454b055282c0575a6e68c425f6b5559cad643a9faf426"
+    },
+    "question/mcq-7042dfc087b90de510b5baee": {
+      "issue": "cover-10/clinical-decision-mcq-7042dfc087b90de510b5baee",
+      "change": "bdc00c06d389139c07685242917bb2aabf729fa7dca5942512d1ecbf963e32d1"
     }
   }
 }
