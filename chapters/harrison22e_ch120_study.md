@@ -29,9 +29,9 @@ In older adults, platelet and vascular disorders center on **drug-induced thromb
   3. **Image for thrombosis:** Perform at least **lower-extremity duplex Doppler ultrasound**. Anticoagulate for **3–6 months** if thrombosis is present, or at least until **platelet recovery** if isolated HIT (elevated thrombotic risk persists **≥1 month**).
   4. **Avoid warfarin monotherapy in acute HIT/HITT:** Starting warfarin alone depletes **proteins C and S** and precipitates **venous gangrene**; if used, start warfarin only **after platelet recovery** and overlap with a DTI, fondaparinux, or DOAC (pp. 923–924).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Do <strong>not</strong> rule out HIT because platelets are 88,000/μL (nadir is rarely &lt;20,000/μL), do <strong>not</strong> withhold nonheparin anticoagulation while awaiting ELISA/SRA results, and <strong>never switch UFH to LMWH or start warfarin alone</strong>. In suspected HIT with renal failure or acute illness, stop all heparin and start <strong>IV argatroban</strong> immediately (pp. 923–924).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Do <strong>not</strong> rule out HIT because platelets are 88,000/μL (nadir is rarely &lt;20,000/μL), do <strong>not</strong> withhold nonheparin anticoagulation while awaiting ELISA/SRA results, and <strong>never switch UFH to LMWH or start warfarin alone</strong>. In suspected HIT with renal failure or acute illness, stop all heparin and start <strong>IV argatroban</strong> immediately [pp. 923, 950].</p></div>
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 922–924; Table 120-1; Figure 120-3.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 922–924; Ch. 123, p. 950 (argatroban in kidney disease); Table 120-1; Figure 120-3.</p>
 
 ## Immune thrombocytopenic purpura (ITP)
 
@@ -65,7 +65,7 @@ In older adults, platelet and vascular disorders center on **drug-induced thromb
 
 - **Thrombocytosis (pp. 925–926):** Almost always due to (1) **iron deficiency**, (2) **reactive thrombocytosis** (inflammation, cancer, infection—**no clearly increased thrombotic risk**), or (3) a **myeloproliferative neoplasm** (essential thrombocythemia, polycythemia vera) or rare **5q− MDS**. Paradoxically, extreme platelet counts (**>1.5 million/μL**, typically MPN) increase **bleeding risk** via **acquired VWD** (platelet binding and clearance of VWF) (p. 926).
 
-<p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 924–926; Figure 120-4.</p>
+<p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 924–926; Ch. 121, p. 934 (DIC management); Figure 120-4.</p>
 
 ## Qualitative platelet defects, von Willebrand disease, and vessel wall disorders
 
@@ -126,7 +126,7 @@ In older adults, platelet and vascular disorders center on **drug-induced thromb
 
 <details class="study-self-check" data-check-key="h120:recall-1"><summary>How do you manage suspected HIT in an acutely ill patient with renal failure before antibody testing returns?</summary>
 
-<strong>Stop all heparin immediately</strong> (never switch to LMWH) and start an alternative nonheparin anticoagulant—specifically <strong>IV argatroban</strong> (hepatically cleared, no renal dose adjustment)—while ordering lower-extremity duplex ultrasound. Avoid warfarin monotherapy during acute thrombocytopenia because protein C/S depletion precipitates <strong>venous gangrene</strong>. (Harrison 22e, pp. 923–924)
+<strong>Stop all heparin immediately</strong> (never switch to LMWH) and start an alternative nonheparin anticoagulant while ordering lower-extremity duplex ultrasound [p. 923]. In patients with severe kidney disease, <strong>IV argatroban</strong> is most useful because it is metabolized in the liver rather than cleared through the kidneys [p. 950]. Avoid warfarin monotherapy during acute thrombocytopenia because protein C/S depletion precipitates <strong>venous gangrene</strong> [p. 923].
 
 </details>
 

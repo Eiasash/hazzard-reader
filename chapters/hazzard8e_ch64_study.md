@@ -24,7 +24,7 @@ Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large
 
 Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
 
-> Current practice (not the book): TBI is among 14 modifiable factors accounting for about 45% of dementia. Relative risk is 1.66. Guidelines advise helmets in sports and cycling, fewer high-impact collisions, and no immediate return to play.
+> Current practice (not the book): TBI is among 14 modifiable factors accounting for about 45% of dementia. A meta-analysis cited by the Lancet Commission estimated a dementia relative risk of 1.66 after TBI. The Lancet Commission panel advises head protection in contact sports and cycling, limiting high-impact collisions, and avoiding immediate return to play.
 
 ### Neuropathology after remote moderate or severe injury
 
@@ -40,7 +40,7 @@ Axonal injury is among the most common neuropathologies after TBI of any severit
 
 These selected tissue findings do not predict clinical probability after concussion. However, animal models confirm chronic axonal, myelin, and neuronal loss.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e, pp. 3571, 3576</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e, pp. 3571, 3576; Livingston et al., Lancet Commission on dementia prevention, 2024</p>
 
 ## Traumatic brain injury and Parkinson disease
 
@@ -114,7 +114,7 @@ Families often ask whether remote head trauma explains dementia and whether a sc
 
 No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3477, 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
 
 ## CTE neuropathology: the diagnostic lesion
 
@@ -251,7 +251,7 @@ Acute subdural hemorrhage can follow minor trauma or acceleration without direct
 
 > Current practice (not the book): Consider head CT for any injured patient taking anticoagulants or non-aspirin antiplatelets. Even without other indications, NICE advises scanning within 8 hours, or 1 hour if delayed.
 
-> Current practice (not the book): Andexanet alfa was withdrawn in December 2025 for excess thrombosis in the ANNEXA-I trial. Thrombosis hit 14.6% vs 6.9% at day 30; use four-factor PCC instead.
+> Current practice (not the book): US commercial sales of andexanet alfa ended on December 22, 2025 after the FDA judged risks to outweigh benefits and AstraZeneca requested US BLA withdrawal for commercial reasons, though Ondexxya remains authorised in the European Union. Thrombosis hit 14.6% vs 6.9% at day 30; use four-factor PCC instead.
 
 ### Chronic subdural hematoma
 

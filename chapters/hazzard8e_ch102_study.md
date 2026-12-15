@@ -10,7 +10,7 @@ Never label low back pain nonspecific until serious causes are excluded. First e
 
 Low back pain (LBP) is common in older adults and ranks second among physician visit reasons. Diagnostic and therapeutic procedure spending rose over the past decade without improving outcomes. Older-adult prevalence ranges from 27% to 86% across studies. An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds.
 
-> Current practice (not the book): In 2020, back pain affected roughly 1 in 13 people globally (about 619 million). It is the leading cause of disability worldwide, especially in women and older adults.
+> Current practice (not the book): In 2020, back pain affected roughly 1 in 13 people globally (about 619 million). It is the leading cause of disability worldwide, especially in women and older adults (WHO Chronic Primary Low Back Pain Guideline).
 
 Back pain is associated with mobility impairment, dependence in **activities of daily living (ADLs)**, and poor self-rated health, and back symptoms account for much functional limitation, especially in women. Months of activity-restricting pain correlate with frailty markers. Affected patients show slower gait, worse chair stands, and slower foot tapping.
 
@@ -47,7 +47,7 @@ yes: Treat duration >6 weeks as an American College of Radiology (ACR) red flag 
 no: Recovery on expected benign timeline; focus on episodic recurrence and secondary osteoporotic fracture prevention (pp. 1630–1631)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a></p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1630</a>; WHO Chronic Primary Low Back Pain Guideline, 2023</p>
 
 ## Etiology and clinical presentation
 
@@ -65,7 +65,7 @@ Vertebral osteomyelitis and septic discitis mimic disc disease with abrupt, posi
 
 Once diagnosed, order magnetic resonance imaging (MRI) with and without contrast of the entire neural axis. Imaging all spinal segments excludes tandem noncontiguous infection.
 
-> Current practice (not the book): Draw two blood culture sets and spine MRI for suspected osteomyelitis. Check erythrocyte sedimentation rate and C-reactive protein. Withhold empiric antibiotics unless septic or neurologically compromised.
+> Current practice (not the book): Draw two blood culture sets and spine MRI for suspected osteomyelitis. Check erythrocyte sedimentation rate and C-reactive protein. Withhold empiric antibiotics unless septic or neurologically compromised (IDSA Native Vertebral Osteomyelitis Guideline, endorsed by ESCMID).
 
 ### Vertebral compression fractures
 
@@ -112,7 +112,7 @@ Imaging stenosis matters clinically only when the classic postural history is pr
 - **Extension worsens:** Standing, walking, walking downhill or downstairs, prone lying, and back extension. Walking uphill slightly flexes and eases pain; extension bulges discs, infolds yellow ligaments, and thickens relaxed roots.
 - **Exclusion clue:** LSS should not hurt moving from lying to sitting or during heavy bending or lifting. Those movements indicate mechanical back pain.
 
-> Current practice (not the book): Anatomic stenosis means a central canal under 10 mm or lateral recess under 3 mm (Harrison [p. 120]). Vascular claudication shows an ankle-brachial index (ABI) of 0.90 or lower (ACC/AHA PAD guideline).
+> Current practice (not the book): Anatomic stenosis means a central canal anteroposterior diameter under 10 mm or lateral recess under 3 mm (Harrison [p. 120]). Vascular claudication shows an ankle-brachial index (ABI) of 0.90 or lower (ACC/AHA PAD guideline).
 
 Exertional calf and buttock pain may also stem from peripheral arterial disease (PAD), and both disorders can coexist. Bedside history and exercise testing distinguish neurogenic from vascular claudication.
 
@@ -130,7 +130,7 @@ Exertional calf and buttock pain may also stem from peripheral arterial disease 
 
 Most older adults have mechanical back pain of uncertain cause rather than systemic disease, fracture, or stenosis. Disc herniation becomes less common after age 55 because the nucleus pulposus loses water. Discogenic pain arises from posterior longitudinal ligament and dural indentation via the sinuvertebral nerve, triggering paravertebral spasm.
 
-> Current practice (not the book): Healthy discs contain nociceptive nerve fibers in the outer annulus fibrosus. Degenerated discs develop nerve ingrowth into the inner annulus and nucleus pulposus.
+> Current practice (not the book): Healthy discs contain nociceptive nerve fibers in the outer annulus fibrosus. Degenerated discs develop nerve ingrowth into the inner annulus and nucleus pulposus (Harrison [p. 119]).
 
 Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pain** that fades fast yet recurs. Moving supine to sitting or bending triggers pain, with asymmetric range of motion (ROM) loss and paraspinal spasm. Exam shows subtle L4–S1 weakness, and radiographs often show one narrowed sclerotic disc with anterior slippage (spondylolisthesis). Always distinguish movement-triggered mechanical pain from extension-triggered stenosis before major interventions.
 
@@ -138,7 +138,7 @@ Mechanical pain ("unstable lumbar spine") causes **intermittent sharp lumbar pai
 
 Most studies show no link to back pain, though stiffness and spinal immobility can occur. Cervical dysphagia is rare, and no disease-modifying therapy is needed.
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a>; Harrison 22e, p. 120 (anatomic stenosis cutoffs); 2024 ACC/AHA PAD guideline (Gornik et al., 2024; ABI ≤0.90)</p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1636</a>; <a href="?chapter=102#p1638">p. 1638</a>; <a href="?chapter=102#p1639">p. 1639</a>; <a href="?chapter=78#p1210">Hazzard Ch. 78 p. 1210</a>; IDSA Native Vertebral Osteomyelitis Guideline, 2015 (endorsed by ESCMID); Harrison 22e, pp. 119–120; 2024 ACC/AHA PAD guideline (Gornik et al., 2024; ABI ≤0.90); 2024 ESC PAAD guideline</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-9512d5398ddbd032e93d9aa1">Asked 6x · 2026, 2025, 2023, 2022, 2020</a></p>
 
 ## Clinical evaluation, red flags, and imaging
@@ -207,9 +207,9 @@ When history or exam suggests tumor or infection, obtain initial blood screening
 
 ![Table 102-7: Nine red flags suggesting back pain from systemic disease (p. 1636)](hazzard8e_ch102_table102-7_p1636.webp)
 
-> Current practice (not the book): Updated red flags set age over 50 for cancer, fracture, or aneurysm. Cauda equina adds saddle anesthesia, incontinence, and reduced rectal tone.
+> Current practice (not the book): Updated red flags set age over 50 for cancer, fracture, or aneurysm. Cauda equina adds saddle anesthesia, incontinence, and reduced rectal tone (Harrison [p. 126]).
 
-Never diagnose back pain from imaging alone because degenerative findings are ubiquitous in pain-free adults. In one asymptomatic MRI study, only 36% of scans were normal. In another, among those over age 60, **93% had degenerative disc disease**, 36% had herniated nucleus pulposus (HNP), and 21% had spinal stenosis. Conversely, negative MRI and technetium bone scans make an occult osteoporotic fracture unlikely when films miss it.
+Never diagnose back pain from imaging alone because degenerative findings are ubiquitous in pain-free adults. In one asymptomatic MRI study, only 36% of scans were normal. In another, among those over age 60, **93% had degenerative disc disease**, 36% had herniated nucleus pulposus (HNP), and 21% had spinal stenosis. When plain radiographs are negative for a suspected sacral fracture, pelvic MRI or CT can clarify the diagnosis if clinical suspicion remains high.
 
 **Lumbar spine imaging modalities, roles, and limitations**
 
@@ -251,7 +251,7 @@ Table 102-6 (p. 1634): which cause of back pain each examination finding points 
 | Asymmetric loss of range of motion of lumbar spine | mechanical low back pain |
 | Weakness of great toe extensor and hip abductor (L4, L5) and hip extensors (L5, S1) | mechanical low back pain, lumbar spinal stenosis |
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a></p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1631">Hazzard p. 1631</a>; <a href="?chapter=102#p1633">pp. 1633–1637</a>; Harrison 22e, p. 126 (Table 18-4)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7">Asked 4x · 2024, 2022, 2021</a></p>
 
 ## Management, prevention, and therapeutic alliance
@@ -291,7 +291,7 @@ Begin stenosis management with PT targeting **abdominal stabilization** and post
 
 Consider **surgical decompression** for moderate-to-severe neurogenic claudication failing maximal conservative care. In the Spine Patient Outcomes Research Trial (SPORT), surgery beat nonoperative care from 3 months to 2 years. However, 52% crossed over by 8 years, and Maine Lumbar Spine study gains faded after 10 years. Cochrane spondylosis evidence is insufficient, and one multicenter randomized trial found an interspinous process decompression device improved neurogenic claudication versus controls.
 
-> Current practice (not the book): In SPORT, randomized surgical and nonoperative stenosis outcomes converged by years 6 to 8. Adding fusion without instability raises complications without extra benefit.
+> Current practice (not the book): In SPORT, randomized surgical and nonoperative stenosis outcomes converged by years 6 to 8 (Lurie et al., Spine). Adding fusion without instability raises complications without extra benefit (Harrison [p. 128]).
 
 Good preoperative self-reported health and **low cardiovascular comorbidity** were the strongest predictors of surgical success in one observational study. Obtain static and flexion-extension radiographs, MRI, and CT before surgery to exclude instability. Procedures include decompressive laminectomy with or without fusion, laminotomy, or interspinous devices, mostly done as outpatient surgery. Reported surgical complication rates range from 1.8% to 18%.
 
@@ -304,7 +304,7 @@ Treat mechanical pain with isometric abdominal strengthening, knee-bent straight
 
 NSAIDs offer little proof of superiority over simple analgesics despite high geriatric toxicity. Traditional regimens cautiously used low-dose tricyclic antidepressants (TCAs: nortriptyline, desipramine) or anticonvulsants alongside monitored opioids.
 
-> Current practice (not the book): World Health Organization (WHO) 2023 guidelines prioritize biopsychosocial care and exercise. They advise against routine opioids, gabapentinoids, antidepressants, muscle relaxants, systemic glucocorticoids, or braces. They make no recommendation on acetaminophen because no trials were found.
+> Current practice (not the book): World Health Organization (WHO) 2023 guidelines prioritize biopsychosocial care and exercise. For chronic primary low back pain (not acute or secondary LBP), they conditionally advise against routine opioids, SNRI and tricyclic antidepressants, anticonvulsants (including gabapentinoids), muscle relaxants, systemic glucocorticoids, or braces. They make no recommendation on acetaminophen because no trials were found.
 
 **Older-adult intervention roles and key safety cautions**
 
@@ -339,7 +339,7 @@ yes: Use cautious analgesics, optional 2- to 4-week calcitonin, and secondary an
 no: For lumbar spinal stenosis or mechanical back pain, continue PT, cautious analgesics, trigger modification, mood care, and a 5-element therapeutic alliance (epidural steroid trials show inconsistent results) -> if moderate-to-severe neurogenic claudication fails maximal conservative care, consider surgical decompression (best outcomes with good baseline health and low cardiovascular comorbidity) (pp. 1639–1640)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a></p>
+<p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; Lurie et al., Spine 2015 (SPORT 8-year); Harrison 22e, p. 128; Försth et al., NEJM 2016; WHO Chronic Primary Low Back Pain Guideline, 2023</p>
 
 ## Book quirks
 
@@ -412,13 +412,13 @@ Past-exam questions linked to this chapter (10):
 - <a href="?chapter=bank&amp;q=mcq-a41da8d2368fbd84594bf843">June 2022 Q15</a> — Systemic back-pain red flag: chronic glucocorticoid therapy (<a href="?chapter=102#p1636">p1636</a>)
 - <a href="?chapter=bank&amp;q=mcq-084128e675755a60218e946b">September 2024 Q98</a> — Red flags: two weeks of back pain alone is not a red flag (<a href="?chapter=102#p1636">p1636</a>)
 
-<details class="study-self-check" data-check-key="102s:recall-1"><summary>What is the prevalence range of low back pain in older adults (including the Israeli cohort), and how is duration classified?</summary><div><strong>Prevalence is 27%–86%</strong> (Israeli: 44% at 70, 58% at 77); acute <4 wk, subacute 4–12 wk, chronic >3 mo (>6 mo), usually episodic. (<a href="?chapter=102#p1629">p. 1629</a>)</div></details>
+<details class="study-self-check" data-check-key="102s:recall-1"><summary>What is the prevalence range of low back pain in older adults (including the Israeli cohort), and how is duration classified?</summary><div><strong>Prevalence ranges from 27% to 86%</strong> [<a href="?chapter=102#p1629">p. 1629</a>]. An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds [<a href="?chapter=102#p1629">p. 1629</a>]. Back pain is categorized as acute (<4 weeks), subacute (4–12 weeks), or chronic (>3 months, or >6 months in some definitions) [<a href="?chapter=102#p1630">p. 1630</a>]. It is usually recurrent or episodic rather than constant [<a href="?chapter=102#p1630">p. 1630</a>].</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-2"><summary>How do spinal tumors and vertebral osteomyelitis/discitis typically present, and what imaging is mandatory once spinal infection is found?</summary><div><strong>Tumors: progressive nocturnal pain >4 wk; infection: unremitting rest-unrelieved pain</strong> (fever may be absent); obtain contrast neural-axis MRI to exclude tandem noncontiguous infection. (<a href="?chapter=102#p1630">pp. 1630–1631</a>)</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-3"><summary>What historical clue helps differentiate an osteoporotic sacral insufficiency fracture, and how often is there a preceding fall?</summary><div><strong>Low back, groin, or buttock pain (~50% after a fall)</strong> plus marked direct sacral tenderness; pain usually resolves spontaneously in 4–6 weeks. (<a href="?chapter=102#p1631">p. 1631</a>)</div></details>
 
-<details class="study-self-check" data-check-key="102s:recall-4"><summary>What proportion of vertebral compression fractures are symptomatic, what is the 5-year repeat fracture risk, and what finding triggers urgent MRI/CT and surgical consultation?</summary><div><strong>~30%–40% symptomatic; >20% 5-yr refracture; new neurologic deficits</strong> with abrupt pain trigger urgent MRI/CT and surgical consult for retropulsed fragments. (<a href="?chapter=102#p1631">p. 1631</a>)</div></details>
+<details class="study-self-check" data-check-key="102s:recall-4"><summary>What proportion of vertebral compression fractures are symptomatic, what is the 5-year repeat fracture risk, and what finding triggers urgent MRI/CT and surgical consultation?</summary><div><strong>Only 30% to 40% of vertebral compression fractures are symptomatic</strong> [<a href="?chapter=102#p1631">p. 1631</a>]. Studies suggest >20% sustain another fracture within 5 years [<a href="?chapter=102#p1631">p. 1631</a>]. New neurologic deficits with abrupt back pain may indicate retropulsed bone fragments requiring urgent MRI or CT and urgent spine-surgeon consultation [<a href="?chapter=102#p1635">p. 1635</a>].</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-5"><summary>What is the most common spinal level for lumbar spinal stenosis, and which nerve root is most often affected?</summary><div><strong>L4–L5 level and L5 nerve root</strong> (then L3–L4, L5–S1), because L4–L5 lateral recess stenosis compresses L5, causing L5 radiculopathy. (<a href="?chapter=102#p1632">p. 1632</a>)</div></details>
 
@@ -436,7 +436,7 @@ Past-exam questions linked to this chapter (10):
 
 <details class="study-self-check" data-check-key="102s:recall-12"><summary>How frequent are lumbar MRI abnormalities in pain-free older adults, and when is CT myelography indicated?</summary><div><strong>All asymptomatic adults: only 36% have a normal lumbar MRI.</strong> Over age 60: 36% have HNP, 21% spinal stenosis, and 93% degenerative disc disease. Over age 65: 100% have disc degeneration and desiccation and 83% have a disc bulge. CT myelography is useful for scoliosis or MRI intolerance, though invasive with radiation [<a href="?chapter=102#p1636">p. 1636</a>].</div></details>
 
-<details class="study-self-check" data-check-key="102s:recall-13"><summary>Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?</summary><div><strong>Avoided for immobility, weakness, disuse osteoporosis; calcitonin 2–4 wk;</strong> ASBMR 2019 opposes routine augmentation (no vertebroplasty benefit; insufficient kyphoplasty data). (<a href="?chapter=102#p1638">p. 1638</a>)</div></details>
+<details class="study-self-check" data-check-key="102s:recall-13"><summary>Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?</summary><div><strong>Avoid complete bed rest and prolonged bracing because they cause immobility, weakness, and disuse osteoporosis</strong> [<a href="?chapter=102#p1638">p. 1638</a>]. Calcitonin for 2 to 4 weeks may add acute analgesia [<a href="?chapter=102#p1638">p. 1638</a>]. Hazzard notes that vertebral augmentation indications and timing remain controversial [<a href="?chapter=102#p1638">p. 1638</a>]. Current practice (not Hazzard): an ASBMR Task Force (Ebeling and colleagues) reported little benefit of vertebroplasty for pain control in acute or subacute fracture and insufficient evidence to recommend kyphoplasty over nonsurgical treatment.</div></details>
 
 <details class="study-self-check" data-check-key="102s:recall-14"><summary>What did the 400-patient epidural steroid trial and SPORT show in lumbar spinal stenosis, and what best predicts favorable surgical outcomes?</summary><div><strong>In the 400-older-adult trial, epidural steroid plus lidocaine showed minimal or no short-term benefit over lidocaine alone.</strong> SPORT favored surgery from 3 months to 2 years. By 8 years, 52% of nonoperative patients had undergone surgery. Good baseline health and low cardiovascular comorbidity predict surgical success [<a href="?chapter=102#p1639">p. 1639</a>].</div></details>
 
