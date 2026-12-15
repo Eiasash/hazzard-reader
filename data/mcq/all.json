@@ -520017,20 +520017,20 @@
     "id": "mcq-c101e21709bfcd156a3906d1",
     "sourceIndex": 12030,
     "kind": "practice",
-    "q": "A 76-year-old developed asymmetric bradykinesia and rigidity 3 years ago. Levodopa restored near-normal function and limb rest tremor was documented. He walked independently until a pelvic fracture prompted wheelchair use under non-weight-bearing orders. Other findings are typical. Which interpretation fits the diagnostic criteria for Parkinson disease?",
+    "q": "A 73-year-old with Parkinson disease has disabling fluctuations despite optimized oral therapy. Pramipexole caused severe gambling that resolved on withdrawal. He wants continuous treatment, declines gastrostomy and wishes to avoid the offending drug class. Which available regimen best meets his goals?",
     "o": [
-      "The wheelchair lowers clinical certainty",
-      "Prior tremor no longer supports diagnosis",
-      "Clinically established disease still fits",
-      "Diagnosis requires presynaptic imaging"
+      "Continuous apomorphine infusion",
+      "Intestinal levodopa–carbidopa gel",
+      "Foslevodopa–foscarbidopa infusion",
+      "Transdermal rotigotine patch"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Wheelchair dependence explained by a fracture does not indicate rapid parkinsonian progression. The motor response and documented rest tremor support clinically established Parkinson disease.**\n\n**A. The wheelchair lowers clinical certainty.** Use within 5 years matters when parkinsonian gait impairment is responsible, whereas his restriction follows injury.\n**B. Prior tremor no longer supports diagnosis.** A limb rest tremor documented on an earlier examination remains supportive even when absent on treatment.\n**C. Clinically established disease still fits.** An independently sufficient orthopedic cause prevents attributing wheelchair use to rapid neurological deterioration.\n**D. Diagnosis requires presynaptic imaging.** The clinical diagnosis can be made without functional dopamine imaging when the necessary clinical features are documented.\n\nTrap: Reduced clinical certainty from wheelchair use would misattribute an orthopedic restriction to the neurological disease.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8.",
-    "ref": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8",
+    "explanation": "**Subcutaneous foslevodopa with foscarbidopa provides continuous levodopa therapy without a gastrointestinal tube or a dopamine agonist.**\n\n**A. Continuous apomorphine infusion.** Subcutaneous delivery fits his procedural preference, but apomorphine belongs to the dopamine agonist class implicated in his gambling.\n**B. Intestinal levodopa–carbidopa gel.** This provides continuous dopaminergic treatment but requires a gastrostomy with a jejunal extension for ongoing delivery.\n**C. Foslevodopa–foscarbidopa infusion.** The pump delivers levodopa and carbidopa prodrugs through the skin over 24 hours.\n**D. Transdermal rotigotine patch.** The patch avoids gastrointestinal access but provides another dopamine agonist despite his previous behavioral complication.\n\nTrap: Apomorphine infusion avoids gastrostomy but retains the drug class associated with compulsive gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies",
     "images": [],
     "topic": 40,
     "law": false,
@@ -520042,34 +520042,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The wheelchair lowers clinical certainty.** Use within 5 years matters when parkinsonian gait impairment is responsible, whereas his restriction follows injury."
+          "body": ". Continuous apomorphine infusion.** Subcutaneous delivery fits his procedural preference, but apomorphine belongs to the dopamine agonist class implicated in his gambling."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prior tremor no longer supports diagnosis.** A limb rest tremor documented on an earlier examination remains supportive even when absent on treatment."
+          "body": ". Intestinal levodopa–carbidopa gel.** This provides continuous dopaminergic treatment but requires a gastrostomy with a jejunal extension for ongoing delivery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Clinically established disease still fits.** An independently sufficient orthopedic cause prevents attributing wheelchair use to rapid neurological deterioration."
+          "body": ". Foslevodopa–foscarbidopa infusion.** The pump delivers levodopa and carbidopa prodrugs through the skin over 24 hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Diagnosis requires presynaptic imaging.** The clinical diagnosis can be made without functional dopamine imaging when the necessary clinical features are documented."
+          "body": ". Transdermal rotigotine patch.** The patch avoids gastrointestinal access but provides another dopamine agonist despite his previous behavioral complication."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Wheelchair dependence explained by a fracture does not indicate rapid parkinsonian progression. The motor response and documented rest tremor support clinically established Parkinson disease.**\n"
+        "text": "**Subcutaneous foslevodopa with foscarbidopa provides continuous levodopa therapy without a gastrointestinal tube or a dopamine agonist.**\n"
       },
       {
         "options": [
@@ -520092,12 +520092,12 @@
         ]
       },
       {
-        "text": "\nTrap: Reduced clinical certainty from wheelchair use would misattribute an orthopedic restriction to the neurological disease.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8."
+        "text": "\nTrap: Apomorphine infusion avoids gastrostomy but retains the drug class associated with compulsive gambling.\n\nReference · Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 939–941 and Postuma et al., Mov Disord 2015, Table 1 and confounding conditions, PDF pp. 4, 6–8",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–945 and Höglinger et al., Neurol Res Pract 2024, Pump therapies",
       "outcome": "VERIFIED"
     }
   },
@@ -520457,20 +520457,20 @@
     "id": "mcq-f0667686cfb0ca76d89a2b4b",
     "sourceIndex": 12035,
     "kind": "practice",
-    "q": "An otherwise typical 71-year-old with asymmetric parkinsonism has fallen three times during his second year of symptoms. One fall followed documented syncope, another occurred on sheet ice, and one was an unexplained backward fall while turning indoors. Which conclusion should guide reassessment?",
+    "q": "A 78-year-old with Parkinson disease has severe neurogenic orthostatic hypotension despite treatment. He tolerates moderate exertion sitting but becomes presyncopal on standing, particularly after exercise or in the heat. Which supervised aerobic plan best limits this risk during exercise and recovery?",
     "o": [
-      "Both nonsyncopal falls meet the definition",
-      "Balance-related recurrence is unconfirmed",
-      "The blackout confirms postural instability",
-      "Falls become informative after year three"
+      "Swimming in a heated therapy pool",
+      "Recumbent cycling with a seated rest",
+      "Upright cycling with coasting breaks",
+      "Walking with poles on level ground"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**The early warning sign requires more than one fall per year from impaired balance within 3 years. Syncope and an exceptional environmental hazard do not establish recurrent imbalance.**\n\n**A. Both nonsyncopal falls meet the definition.** Slipping on ice is excluded when a person with normal balance would also be likely to fall.\n**B. Balance-related recurrence is unconfirmed.** The indoor fall is concerning, but one such event in a year falls short of the recurrence criterion.\n**C. The blackout confirms postural instability.** A fall due to loss of consciousness should be investigated separately from falls caused by impaired balance.\n**D. Falls become informative after year three.** The early years are precisely when recurrent falls from impaired balance raise concern for an alternative diagnosis.\n\nTrap: Counting both nonsyncopal falls overlooks the circumstances on the ice, where a person with intact balance could also fall.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9.",
-    "ref": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9",
+    "explanation": "**Recumbent cycling minimizes orthostatic stress. Maintain support during recovery because blood pressure may fall after exercise.**\n\n**A. Swimming in a heated therapy pool.** Immersion can be well tolerated, but leaving warm water may provoke the symptoms he already experiences.\n**B. Recumbent cycling with a seated rest.** This permits aerobic training with little gravitational stress and avoids standing immediately after exertion.\n**C. Upright cycling with coasting breaks.** Freewheeling can provoke orthostatic symptoms despite reducing the effort needed to pedal.\n**D. Walking with poles on level ground.** Poles allow a forward lean that can improve tolerance, but he becomes presyncopal even on standing.\n\nTrap: Swimming may seem protective during immersion, but exiting a heated pool adds a hazard during recovery.\n\nReference · Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning.",
+    "ref": "Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning",
     "images": [],
     "topic": 40,
     "law": false,
@@ -520482,34 +520482,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Both nonsyncopal falls meet the definition.** Slipping on ice is excluded when a person with normal balance would also be likely to fall."
+          "body": ". Swimming in a heated therapy pool.** Immersion can be well tolerated, but leaving warm water may provoke the symptoms he already experiences."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Balance-related recurrence is unconfirmed.** The indoor fall is concerning, but one such event in a year falls short of the recurrence criterion."
+          "body": ". Recumbent cycling with a seated rest.** This permits aerobic training with little gravitational stress and avoids standing immediately after exertion."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The blackout confirms postural instability.** A fall due to loss of consciousness should be investigated separately from falls caused by impaired balance."
+          "body": ". Upright cycling with coasting breaks.** Freewheeling can provoke orthostatic symptoms despite reducing the effort needed to pedal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Falls become informative after year three.** The early years are precisely when recurrent falls from impaired balance raise concern for an alternative diagnosis."
+          "body": ". Walking with poles on level ground.** Poles allow a forward lean that can improve tolerance, but he becomes presyncopal even on standing."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**The early warning sign requires more than one fall per year from impaired balance within 3 years. Syncope and an exceptional environmental hazard do not establish recurrent imbalance.**\n"
+        "text": "**Recumbent cycling minimizes orthostatic stress. Maintain support during recovery because blood pressure may fall after exercise.**\n"
       },
       {
         "options": [
@@ -520532,12 +520532,12 @@
         ]
       },
       {
-        "text": "\nTrap: Counting both nonsyncopal falls overlooks the circumstances on the ice, where a person with intact balance could also fall.\n\nReference · Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9."
+        "text": "\nTrap: Swimming may seem protective during immersion, but exiting a heated pool adds a hazard during recovery.\n\nReference · Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 940–941 and Postuma et al., Mov Disord 2015, Recurrent falls, PDF pp. 8–9",
+      "locator": "Hazzard 8e, ch. 61, p. 948 and Wieling et al., Lancet Neurol 2022, Avoidance of physical deconditioning",
       "outcome": "VERIFIED"
     }
   },
@@ -520545,20 +520545,20 @@
     "id": "mcq-23225100d7af2663de6c634f",
     "sourceIndex": 12036,
     "kind": "practice",
-    "q": "A 73-year-old taking levodopa reports unchanged hand slowness over 6 years. His prescription has increased several times since diagnosis. He brings a symptom diary from his first year. Which step best determines whether the apparent stability warrants reconsidering the diagnosis?",
+    "q": "A 77-year-old man with Parkinson disease has daytime urge leakage despite bladder training. Testing shows detrusor overactivity with unobstructed flow and a residual of 30 mL. Two antimuscarinics caused intolerable constipation. Blood pressure is 128/72 mm Hg. Which oral agent fits best?",
     "o": [
-      "Accept his unchanged symptom report",
-      "Get prior serial motor examinations",
-      "Arrange an acute levodopa challenge",
-      "Compare the two most recent visits"
+      "Tamsulosin",
+      "Mirabegron",
+      "Desmopressin",
+      "Solifenacin"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Lack of motor progression is concerning only when documented over at least 5 years and unexplained by treatment. Review longitudinal examinations and the treatment course together.**\n\n**A. Accept his unchanged symptom report.** Escalating treatment could preserve apparent function despite progression, so the report alone is insufficient.\n**B. Get prior serial motor examinations.** A retrospective symptom account cannot establish continuous absence of progression on clinical examination.\n**C. Arrange an acute levodopa challenge.** A substantial acute response can support the diagnosis but cannot establish the course over previous years.\n**D. Compare the two most recent visits.** A recent plateau is insufficient unless the record establishes continuous stability across at least 5 years.\n\nTrap: An unchanged symptom report after dose increases can reflect successful compensation for progression.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4.",
-    "ref": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4",
+    "explanation": "**Mirabegron treats detrusor overactivity after antimuscarinic intolerance. Check blood pressure during treatment.**\n\n**A. Tamsulosin.** Relaxing urethral and prostatic smooth muscle targets outlet resistance, whereas his flow is unobstructed.\n**B. Mirabegron.** This bladder relaxant targets his urgency through a different mechanism after repeated intolerance.\n**C. Desmopressin.** This targets nocturnal polyuria, whereas his documented problem is daytime leakage from involuntary bladder contractions.\n**D. Solifenacin.** This treats detrusor overactivity but belongs to the class that repeatedly caused intolerable constipation.\n\nTrap: Solifenacin matches the bladder disorder, but constipation is a recognized systemic adverse effect of this class.\n\nReference · Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4.",
+    "ref": "Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4",
     "images": [],
     "topic": 40,
     "law": false,
@@ -520570,34 +520570,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Accept his unchanged symptom report.** Escalating treatment could preserve apparent function despite progression, so the report alone is insufficient."
+          "body": ". Tamsulosin.** Relaxing urethral and prostatic smooth muscle targets outlet resistance, whereas his flow is unobstructed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Get prior serial motor examinations.** A retrospective symptom account cannot establish continuous absence of progression on clinical examination."
+          "body": ". Mirabegron.** This bladder relaxant targets his urgency through a different mechanism after repeated intolerance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrange an acute levodopa challenge.** A substantial acute response can support the diagnosis but cannot establish the course over previous years."
+          "body": ". Desmopressin.** This targets nocturnal polyuria, whereas his documented problem is daytime leakage from involuntary bladder contractions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Compare the two most recent visits.** A recent plateau is insufficient unless the record establishes continuous stability across at least 5 years."
+          "body": ". Solifenacin.** This treats detrusor overactivity but belongs to the class that repeatedly caused intolerable constipation."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Lack of motor progression is concerning only when documented over at least 5 years and unexplained by treatment. Review longitudinal examinations and the treatment course together.**\n"
+        "text": "**Mirabegron treats detrusor overactivity after antimuscarinic intolerance. Check blood pressure during treatment.**\n"
       },
       {
         "options": [
@@ -520620,12 +520620,12 @@
         ]
       },
       {
-        "text": "\nTrap: An unchanged symptom report after dose increases can reflect successful compensation for progression.\n\nReference · Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4."
+        "text": "\nTrap: Solifenacin matches the bladder disorder, but constipation is a recognized systemic adverse effect of this class.\n\nReference · Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 939–941. Postuma et al., Mov Disord 2015, PDF p. 8 and Hopfner et al., J Neurol 2024, question 4",
+      "locator": "Hazzard 8e, ch. 61, p. 947 and ch. 47, pp. 712–713. Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction and European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.2.4",
       "outcome": "VERIFIED"
     }
   },
@@ -521073,20 +521073,20 @@
     "id": "mcq-1369d752a8d6eb710ba7456a",
     "sourceIndex": 12042,
     "kind": "practice",
-    "q": "A 73-year-old man with Parkinson disease and nightly awakenings to void records 36 mL/kg of urine daily across 3 days. Overnight output is 39% of the daily total. He passes large volumes at night, empties well and has little daytime urgency. Which interpretation should guide further evaluation?",
+    "q": "A 73-year-old man with Parkinson disease awakens to pass large volumes despite limiting evening drinks. A 3-day diary shows normal daily output, 43% overnight. He voids comfortably by day and empties well. Venous insufficiency causes ankle swelling that disappears by morning. Which measure best targets the cause?",
     "o": [
-      "Nocturnal polyuria is present",
-      "Global polyuria is present",
-      "Reduced capacity is primary",
-      "The diary is too short to use"
+      "Elevate his legs during the day",
+      "Start trospium in the evening",
+      "Extend overnight levodopa cover",
+      "Arrange timed assisted voiding"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Nighttime urine production exceeds the 33% threshold for older adults despite a total daily volume below the global polyuria threshold.**\n\n**A. Nocturnal polyuria is present.** At age 73 an overnight fraction of 39% exceeds the threshold of 33%.\n**B. Global polyuria is present.** His 36 mL/kg falls short of the daily requirement of more than 40 mL/kg.\n**C. Reduced capacity is primary.** Large nighttime voids and the high overnight fraction favor excess production over a storage limitation.\n**D. The diary is too short to use.** A validated diary recorded for 3 days provides the required duration for assessment.\n\nTrap: Global polyuria would require excessive total production, whereas the abnormality lies in its nighttime distribution.\n\nReference · Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction.",
-    "ref": "Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
+    "explanation": "**Fluid accumulated in dependent legs can drive nocturnal polyuria. Elevating the legs during the day addresses this contributor.**\n\n**A. Elevate his legs during the day.** Leg elevation addresses the venous edema that resolves overnight. At age 73 his overnight fraction of 43% exceeds the 33% threshold for nocturnal polyuria.\n**B. Start trospium in the evening.** Trospium targets reduced bladder capacity, whereas he passes large volumes and stores urine comfortably by day.\n**C. Extend overnight levodopa cover.** Loss of levodopa effect causes awakenings with worsening bradykinesia, which would not explain the nighttime excess of urine.\n**D. Arrange timed assisted voiding.** Assistance addresses difficulty reaching a toilet, whereas the diary identifies a shift in urine production.\n\nTrap: Trospium targets a common bladder problem in Parkinson disease, but the large voids point away from reduced capacity.\n\nReference · Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction.",
+    "ref": "Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
     "images": [],
     "topic": 40,
     "law": false,
@@ -521098,34 +521098,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nocturnal polyuria is present.** At age 73 an overnight fraction of 39% exceeds the threshold of 33%."
+          "body": ". Elevate his legs during the day.** Leg elevation addresses the venous edema that resolves overnight. At age 73 his overnight fraction of 43% exceeds the 33% threshold for nocturnal polyuria."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Global polyuria is present.** His 36 mL/kg falls short of the daily requirement of more than 40 mL/kg."
+          "body": ". Start trospium in the evening.** Trospium targets reduced bladder capacity, whereas he passes large volumes and stores urine comfortably by day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced capacity is primary.** Large nighttime voids and the high overnight fraction favor excess production over a storage limitation."
+          "body": ". Extend overnight levodopa cover.** Loss of levodopa effect causes awakenings with worsening bradykinesia, which would not explain the nighttime excess of urine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The diary is too short to use.** A validated diary recorded for 3 days provides the required duration for assessment."
+          "body": ". Arrange timed assisted voiding.** Assistance addresses difficulty reaching a toilet, whereas the diary identifies a shift in urine production."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Nighttime urine production exceeds the 33% threshold for older adults despite a total daily volume below the global polyuria threshold.**\n"
+        "text": "**Fluid accumulated in dependent legs can drive nocturnal polyuria. Elevating the legs during the day addresses this contributor.**\n"
       },
       {
         "options": [
@@ -521148,12 +521148,12 @@
         ]
       },
       {
-        "text": "\nTrap: Global polyuria would require excessive total production, whereas the abnormality lies in its nighttime distribution.\n\nReference · Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction."
+        "text": "\nTrap: Trospium targets a common bladder problem in Parkinson disease, but the large voids point away from reduced capacity.\n\nReference · Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 701–703, 715, 947 and European Association of Urology male lower urinary tract symptoms guideline 2026, sections 5.5.1–5.5.2, Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
+      "locator": "Hazzard 8e, pp. 702, 947, European Association of Urology male lower urinary tract symptoms guideline 2026, section 5.5.2 and Höglinger et al., Neurol Res Pract 2024, Bladder dysfunction",
       "outcome": "VERIFIED"
     }
   },
@@ -521337,20 +521337,20 @@
     "id": "mcq-2ae48a5cfa3e3bd8c750803a",
     "sourceIndex": 12045,
     "kind": "practice",
-    "q": "A 75-year-old man with stable Parkinson disease reports an evening urge to move his legs at rest, relieved by walking. Symptoms disrupt sleep despite removal of triggers. Morning ferritin is 86 ng/mL, transferrin saturation 17% and hemoglobin normal. Which management best fits these findings?",
+    "q": "A 75-year-old with Parkinson disease and diabetic neuropathy reports an evening urge to move his calves while sitting. Walking brings prompt relief. His wife notices kicking in sleep. Symptoms persist despite removing triggers. Motor control is stable and hemoglobin normal. What should guide treatment first?",
     "o": [
-      "A trial of oral iron tablets",
-      "Intravenous iron replacement",
-      "Observation pending anemia",
-      "Extra evening levodopa"
+      "Order polysomnography to assess leg kicking",
+      "Measure ferritin and transferrin saturation",
+      "Reassess peripheral nerve conduction",
+      "Assess overnight levodopa wearing off"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Transferrin saturation below 20% supports iron replacement for restless legs syndrome. At ferritin 86 ng/mL the recommended route is intravenous.**\n\n**A. A trial of oral iron tablets.** Oral treatment is an option at lower ferritin concentrations, whereas his value is already above 75 ng/mL.\n**B. Intravenous iron replacement.** Ferritin between 75 and 100 ng/mL places him in the intravenous treatment range despite normal hemoglobin.\n**C. Observation pending anemia.** The transferrin saturation of 17% meets the iron treatment criterion without requiring anemia.\n**D. Extra evening levodopa.** Levodopa can relieve symptoms transiently but carries an augmentation risk and does not correct low iron availability.\n\nTrap: A trial of oral iron seems reasonable with low saturation, but the ferritin range directs the route of replacement.\n\nKey note: Hazzard describes intravenous iron as usually reserved for malabsorption. The newer sleep guideline specifies intravenous treatment at ferritin levels between 75 and 100 ng/mL when supplementation is indicated.\n\nReference · Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11.",
-    "ref": "Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11",
+    "explanation": "**Relief with movement and evening onset at rest favor restless legs syndrome. Check iron status even with normal hemoglobin.**\n\n**A. Order polysomnography to assess leg kicking.** Kicking supports the history, but measuring movements in sleep neither confirms nor excludes the syndrome causing his waking symptoms.\n**B. Measure ferritin and transferrin saturation.** Both tests guide replacement. Adults with ferritin at or below 75 ng/mL or transferrin saturation below 20% qualify for iron supplementation.\n**C. Reassess peripheral nerve conduction.** Neuropathy complicates interpretation, but prompt relief with walking and evening onset favor a second condition.\n**D. Assess overnight levodopa wearing off.** Loss of motor benefit can interrupt sleep, whereas his movement remains stable and discomfort starts while awake.\n\nTrap: Polysomnography is needed for periodic limb movement disorder, but his symptoms while awake already suggest a different cause.\n\nReference · Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement.",
+    "ref": "Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement",
     "images": [],
     "topic": 40,
     "law": false,
@@ -521362,34 +521362,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A trial of oral iron tablets.** Oral treatment is an option at lower ferritin concentrations, whereas his value is already above 75 ng/mL."
+          "body": ". Order polysomnography to assess leg kicking.** Kicking supports the history, but measuring movements in sleep neither confirms nor excludes the syndrome causing his waking symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous iron replacement.** Ferritin between 75 and 100 ng/mL places him in the intravenous treatment range despite normal hemoglobin."
+          "body": ". Measure ferritin and transferrin saturation.** Both tests guide replacement. Adults with ferritin at or below 75 ng/mL or transferrin saturation below 20% qualify for iron supplementation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Observation pending anemia.** The transferrin saturation of 17% meets the iron treatment criterion without requiring anemia."
+          "body": ". Reassess peripheral nerve conduction.** Neuropathy complicates interpretation, but prompt relief with walking and evening onset favor a second condition."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Extra evening levodopa.** Levodopa can relieve symptoms transiently but carries an augmentation risk and does not correct low iron availability."
+          "body": ". Assess overnight levodopa wearing off.** Loss of motor benefit can interrupt sleep, whereas his movement remains stable and discomfort starts while awake."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Transferrin saturation below 20% supports iron replacement for restless legs syndrome. At ferritin 86 ng/mL the recommended route is intravenous.**\n"
+        "text": "**Relief with movement and evening onset at rest favor restless legs syndrome. Check iron status even with normal hemoglobin.**\n"
       },
       {
         "options": [
@@ -521412,12 +521412,12 @@
         ]
       },
       {
-        "text": "\nTrap: A trial of oral iron seems reasonable with low saturation, but the ferritin range directs the route of replacement.\n\nKey note: Hazzard describes intravenous iron as usually reserved for malabsorption. The newer sleep guideline specifies intravenous treatment at ferritin levels between 75 and 100 ng/mL when supplementation is indicated.\n\nReference · Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11."
+        "text": "\nTrap: Polysomnography is needed for periodic limb movement disorder, but his symptoms while awake already suggest a different cause.\n\nReference · Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 652, 948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement and recommendation 11",
+      "locator": "Hazzard 8e, pp. 651–652, 947–948 and Winkelman et al., J Clin Sleep Med 2025, Good practice statement",
       "outcome": "VERIFIED"
     }
   },
@@ -523889,20 +523889,20 @@
     "id": "mcq-dd1332efa9d3953d5ae7851a",
     "sourceIndex": 12074,
     "kind": "practice",
-    "q": "A 61-year-old with progressive imbalance and emerging bradykinesia has retinal degeneration, dysarthria and limb ataxia. His mother developed a similar combination of visual and walking difficulty. Autonomic testing is normal. Which diagnosis should guide genetic counseling?",
+    "q": "A 74-year-old with corticobasal syndrome has a rigid right arm and difficulty using utensils. While dressing, her right hand sometimes grabs her sleeve. She also drops objects abruptly when touched. Tapping her fingertips reproduces a single shock-like movement. Which movement causes the sudden loss of grip?",
     "o": [
-      "Spinocerebellar ataxia type 17",
-      "Cerebellar multiple system atrophy",
-      "Spinocerebellar ataxia type 7",
-      "Progressive supranuclear palsy"
+      "Alien limb behavior",
+      "Focal hand dystonia",
+      "Reflex myoclonus",
+      "Parkinsonian tremor"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Retinal degeneration accompanying familial progressive cerebellar dysfunction particularly suggests spinocerebellar ataxia type 7.**\n\n**A. Spinocerebellar ataxia type 17.** Cognitive deterioration and seizures are more characteristic accompanying clues than retinal degeneration.\n**B. Cerebellar multiple system atrophy.** Cerebellar and parkinsonian findings fit, but this is a sporadic disorder and the family shares a distinctive retinal phenotype.\n**C. Spinocerebellar ataxia type 7.** The retinal finding distinguishes this inherited syndrome from other ataxias with extrapyramidal features.\n**D. Progressive supranuclear palsy.** The characteristic visual impairment is an ocular motor disorder rather than inherited retinal degeneration with limb ataxia.\n\nTrap: Cerebellar multiple system atrophy can resemble this motor presentation, but the affected parent and matching retinal disorder favor inheritance.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986, 992–993 and Wenning et al., Mov Disord 2022, Exclusion Features.",
-    "ref": "Hazzard 8e, ch. 63, pp. 985–986, 992–993 and Wenning et al., Mov Disord 2022, Exclusion Features",
+    "explanation": "**Focal reflex myoclonus explains the abrupt movement reproduced by tapping the fingers. The sleeve grabbing represents a separate phenomenon.**\n\n**A. Alien limb behavior.** This explains the involuntary grasp on clothing but fits the discrete touch-triggered jerk poorly.\n**B. Focal hand dystonia.** Dystonia can produce sustained wrist and finger flexion, whereas tapping elicits a single abrupt movement.\n**C. Reflex myoclonus.** A brief jerk consistently evoked by distal percussion identifies the movement interrupting her grip.\n**D. Parkinsonian tremor.** The typical tremor occurs at rest, whereas she drops objects during grasp in response to touch.\n\nTrap: Alien limb behavior is evident when she grabs her sleeve, but a reproducible jerk explains the separate dropping episodes.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism and Atypical Neurodegenerative Parkinsonisms.",
+    "ref": "Hazzard 8e, ch. 63, pp. 991–992 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism and Atypical Neurodegenerative Parkinsonisms",
     "images": [],
     "topic": 40,
     "law": false,
@@ -523914,34 +523914,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Spinocerebellar ataxia type 17.** Cognitive deterioration and seizures are more characteristic accompanying clues than retinal degeneration."
+          "body": ". Alien limb behavior.** This explains the involuntary grasp on clothing but fits the discrete touch-triggered jerk poorly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cerebellar multiple system atrophy.** Cerebellar and parkinsonian findings fit, but this is a sporadic disorder and the family shares a distinctive retinal phenotype."
+          "body": ". Focal hand dystonia.** Dystonia can produce sustained wrist and finger flexion, whereas tapping elicits a single abrupt movement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Spinocerebellar ataxia type 7.** The retinal finding distinguishes this inherited syndrome from other ataxias with extrapyramidal features."
+          "body": ". Reflex myoclonus.** A brief jerk consistently evoked by distal percussion identifies the movement interrupting her grip."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Progressive supranuclear palsy.** The characteristic visual impairment is an ocular motor disorder rather than inherited retinal degeneration with limb ataxia."
+          "body": ". Parkinsonian tremor.** The typical tremor occurs at rest, whereas she drops objects during grasp in response to touch."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Retinal degeneration accompanying familial progressive cerebellar dysfunction particularly suggests spinocerebellar ataxia type 7.**\n"
+        "text": "**Focal reflex myoclonus explains the abrupt movement reproduced by tapping the fingers. The sleeve grabbing represents a separate phenomenon.**\n"
       },
       {
         "options": [
@@ -523964,12 +523964,12 @@
         ]
       },
       {
-        "text": "\nTrap: Cerebellar multiple system atrophy can resemble this motor presentation, but the affected parent and matching retinal disorder favor inheritance.\n\nReference · Hazzard 8e, ch. 63, pp. 985–986, 992–993 and Wenning et al., Mov Disord 2022, Exclusion Features."
+        "text": "\nTrap: Alien limb behavior is evident when she grabs her sleeve, but a reproducible jerk explains the separate dropping episodes.\n\nReference · Hazzard 8e, ch. 63, pp. 991–992 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism and Atypical Neurodegenerative Parkinsonisms."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, ch. 63, pp. 985–986, 992–993 and Wenning et al., Mov Disord 2022, Exclusion Features",
+      "locator": "Hazzard 8e, ch. 63, pp. 991–992 and Gelyana et al., Curr Neurol Neurosci Rep 2026, Overview of Parkinsonism and Atypical Neurodegenerative Parkinsonisms",
       "outcome": "VERIFIED"
     }
   },
@@ -524153,20 +524153,20 @@
     "id": "mcq-214447d92b5fd3a1ce1f161c",
     "sourceIndex": 12077,
     "kind": "practice",
-    "q": "A 73-year-old with Parkinson disease stopped pramipexole gradually for harmful gambling. Gambling ceased and levodopa provides adequate motor control. A specialist confirms severe withdrawal symptoms persisting for weeks despite supportive care. Which adjustment merits discussion?",
+    "q": "A 73-year-old with Parkinson disease spends hours dismantling and reassembling the same radio after a levodopa increase, missing meals. He uses tools deliberately and collects discarded radios. His wife gives each prescribed dose and keeps the supply locked. Which complication should guide medication review?",
     "o": [
-      "Return to the full prewithdrawal regimen",
-      "Increase levodopa at every administration",
-      "Reintroduce a low dose of the agonist",
-      "Treat the gambling with psychotherapy"
+      "Dopamine dysregulation syndrome",
+      "Compulsive buying behavior",
+      "Medication-related punding",
+      "Levodopa-induced dyskinesia"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Severe prolonged withdrawal can justify restarting the agonist. Aim for the lowest tolerated dose because of the previous behavioral harm.**\n\n**A. Return to the full prewithdrawal regimen.** The original regimen was associated with harmful gambling, which improved after agonist reduction.\n**B. Increase levodopa at every administration.** Additional levodopa can help motor wearing-off, but current movement control is satisfactory.\n**C. Reintroduce a low dose of the agonist.** Persistent severe withdrawal is the reason to consider resumption. Subsequent reduction should respect the lowest dose he can tolerate.\n**D. Treat the gambling with psychotherapy.** Behavioral therapy can help persistent impulse symptoms, whereas gambling has resolved and withdrawal now dominates.\n\nTrap: Returning to the full prewithdrawal regimen overlooks the aim of minimizing agonist exposure after harmful gambling.\n\nReference · Hazzard 8e, pp. 945–946, Höglinger et al., Neurol Res Pract 2024, Impulse control disorders and Withdrawal syndromes, Witt et al., J Neurol 2024, Dopamine agonist reduction.",
-    "ref": "Hazzard 8e, pp. 945–946, Höglinger et al., Neurol Res Pract 2024, Impulse control disorders and Withdrawal syndromes, Witt et al., J Neurol 2024, Dopamine agonist reduction",
+    "explanation": "**Repetitive, unproductive routines suggest punding. Review dopaminergic treatment when this behavior emerges after a dose increase.**\n\n**A. Dopamine dysregulation syndrome.** This involves taking dopaminergic drugs beyond motor needs, whereas supervised dosing remains exactly as prescribed.\n**B. Compulsive buying behavior.** The defining activity is disproportionate or unnecessary purchasing, whereas he collects discarded objects and repeatedly handles one.\n**C. Medication-related punding.** His hands follow a purposeful sequence, yet hours of repetition accomplish nothing and displace meals.\n**D. Levodopa-induced dyskinesia.** Dyskinesias are involuntary movements, whereas he selects and uses tools to perform a sequence of actions.\n\nTrap: Dopamine dysregulation syndrome involves excess drug use, so a prescribed dose increase alone does not establish it.\n\nReference · Hazzard 8e, pp. 945–946 and Witt et al., J Neurol 2024, Impulse control disorders.",
+    "ref": "Hazzard 8e, pp. 945–946 and Witt et al., J Neurol 2024, Impulse control disorders",
     "images": [],
     "topic": 40,
     "law": false,
@@ -524178,34 +524178,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Return to the full prewithdrawal regimen.** The original regimen was associated with harmful gambling, which improved after agonist reduction."
+          "body": ". Dopamine dysregulation syndrome.** This involves taking dopaminergic drugs beyond motor needs, whereas supervised dosing remains exactly as prescribed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Increase levodopa at every administration.** Additional levodopa can help motor wearing-off, but current movement control is satisfactory."
+          "body": ". Compulsive buying behavior.** The defining activity is disproportionate or unnecessary purchasing, whereas he collects discarded objects and repeatedly handles one."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reintroduce a low dose of the agonist.** Persistent severe withdrawal is the reason to consider resumption. Subsequent reduction should respect the lowest dose he can tolerate."
+          "body": ". Medication-related punding.** His hands follow a purposeful sequence, yet hours of repetition accomplish nothing and displace meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Treat the gambling with psychotherapy.** Behavioral therapy can help persistent impulse symptoms, whereas gambling has resolved and withdrawal now dominates."
+          "body": ". Levodopa-induced dyskinesia.** Dyskinesias are involuntary movements, whereas he selects and uses tools to perform a sequence of actions."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Severe prolonged withdrawal can justify restarting the agonist. Aim for the lowest tolerated dose because of the previous behavioral harm.**\n"
+        "text": "**Repetitive, unproductive routines suggest punding. Review dopaminergic treatment when this behavior emerges after a dose increase.**\n"
       },
       {
         "options": [
@@ -524228,12 +524228,12 @@
         ]
       },
       {
-        "text": "\nTrap: Returning to the full prewithdrawal regimen overlooks the aim of minimizing agonist exposure after harmful gambling.\n\nReference · Hazzard 8e, pp. 945–946, Höglinger et al., Neurol Res Pract 2024, Impulse control disorders and Withdrawal syndromes, Witt et al., J Neurol 2024, Dopamine agonist reduction."
+        "text": "\nTrap: Dopamine dysregulation syndrome involves excess drug use, so a prescribed dose increase alone does not establish it.\n\nReference · Hazzard 8e, pp. 945–946 and Witt et al., J Neurol 2024, Impulse control disorders."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, pp. 945–946, Höglinger et al., Neurol Res Pract 2024, Impulse control disorders and Withdrawal syndromes, Witt et al., J Neurol 2024, Dopamine agonist reduction",
+      "locator": "Hazzard 8e, pp. 945–946 and Witt et al., J Neurol 2024, Impulse control disorders",
       "outcome": "VERIFIED"
     }
   },
@@ -524329,20 +524329,20 @@
     "id": "mcq-6b0b9b6e4ed6f44799910233",
     "sourceIndex": 12079,
     "kind": "practice",
-    "q": "A 72-year-old with Parkinson disease reports worsening attention. Formal testing confirms decline, but he manages independently. He tolerates moderate aerobic work and already stretches daily. Which exercise prescription best supports cognition at his stage?",
+    "q": "A 72-year-old with Parkinson disease for 9 years has progressive executive and spatial impairment. Repeated dosing errors now require supervision even when his motor symptoms are controlled. He wants a nondrug approach that supports cognition and conversation. Which option should the team discuss?",
     "o": [
-      "Brisk walks of 30 minutes 3 days weekly",
-      "Cycle for 60 minutes once weekly",
-      "Stretch for 45 minutes 3 days weekly",
-      "Cycle for 50 minutes twice weekly"
+      "Structured executive training",
+      "Task-specific cognitive rehabilitation",
+      "Coenzyme Q10 supplementation",
+      "Guided reminiscence sessions"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Objective decline with preserved independence fits mild cognitive impairment in Parkinson disease. Prescribe aerobic exercise for 45 to 60 minutes two or three times weekly.**\n\n**A. Brisk walks of 30 minutes 3 days weekly.** Three sessions fit the frequency goal, but 30 minutes falls below the suggested session duration.\n**B. Cycle for 60 minutes once weekly.** An hour reaches the duration goal, but a single weekly session misses the recommended frequency.\n**C. Stretch for 45 minutes 3 days weekly.** Stretching targets range of motion. Matching the schedule does not provide the intended aerobic stimulus.\n**D. Cycle for 50 minutes twice weekly.** Both the 50-minute session and twice-weekly frequency fall within the recommended ranges.\n\nTrap: Brisk walking three times weekly sounds appropriate, but the proposed 30-minute sessions fall short.\n\nReference · Hazzard 8e, ch. 57, pp. 869–870 and ch. 61, p. 948 and Kalbe et al., J Neurol 2024, PMC11561078, Physical training for mild cognitive impairment.",
-    "ref": "Hazzard 8e, ch. 57, pp. 869–870 and ch. 61, p. 948 and Kalbe et al., J Neurol 2024, PMC11561078, Physical training for mild cognitive impairment",
+    "explanation": "**Cognitive loss now interferes with independence, supporting Parkinson disease dementia. Reminiscence therapy is an option at this stage.**\n\n**A. Structured executive training.** Training can be offered for mild cognitive impairment in Parkinson disease. Its recommendation does not extend to established dementia.\n**B. Task-specific cognitive rehabilitation.** Compensating for disability in a particular task is a different aim from broader cognitive and conversational engagement.\n**C. Coenzyme Q10 supplementation.** Evidence is insufficient to recommend supplements for cognitive impairment at either stage of Parkinson disease.\n**D. Guided reminiscence sessions.** Reminiscence has shown benefits for communication and cognition across dementia populations. Direct evidence in Parkinson disease dementia remains limited.\n\nTrap: Executive training matches the affected domain, but loss of independence changes the treatment options.\n\nReference · Hazzard 8e, ch. 57, p. 870 and ch. 60, p. 925. Kalbe et al., J Neurol 2024, Cognitive training in mild cognitive impairment, Cognitive interventions for Parkinson’s disease dementia and Food supplements and diet. NICE NG97, Terms used in this guideline, p. 37.",
+    "ref": "Hazzard 8e, ch. 57, p. 870 and ch. 60, p. 925. Kalbe et al., J Neurol 2024, Cognitive training in mild cognitive impairment, Cognitive interventions for Parkinson’s disease dementia and Food supplements and diet. NICE NG97, Terms used in this guideline, p. 37",
     "images": [],
     "topic": 40,
     "law": false,
@@ -524354,34 +524354,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Brisk walks of 30 minutes 3 days weekly.** Three sessions fit the frequency goal, but 30 minutes falls below the suggested session duration."
+          "body": ". Structured executive training.** Training can be offered for mild cognitive impairment in Parkinson disease. Its recommendation does not extend to established dementia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Cycle for 60 minutes once weekly.** An hour reaches the duration goal, but a single weekly session misses the recommended frequency."
+          "body": ". Task-specific cognitive rehabilitation.** Compensating for disability in a particular task is a different aim from broader cognitive and conversational engagement."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stretch for 45 minutes 3 days weekly.** Stretching targets range of motion. Matching the schedule does not provide the intended aerobic stimulus."
+          "body": ". Coenzyme Q10 supplementation.** Evidence is insufficient to recommend supplements for cognitive impairment at either stage of Parkinson disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cycle for 50 minutes twice weekly.** Both the 50-minute session and twice-weekly frequency fall within the recommended ranges."
+          "body": ". Guided reminiscence sessions.** Reminiscence has shown benefits for communication and cognition across dementia populations. Direct evidence in Parkinson disease dementia remains limited."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Objective decline with preserved independence fits mild cognitive impairment in Parkinson disease. Prescribe aerobic exercise for 45 to 60 minutes two or three times weekly.**\n"
+        "text": "**Cognitive loss now interferes with independence, supporting Parkinson disease dementia. Reminiscence therapy is an option at this stage.**\n"
       },
       {
         "options": [
@@ -524404,12 +524404,12 @@
         ]
       },
       {
-        "text": "\nTrap: Brisk walking three times weekly sounds appropriate, but the proposed 30-minute sessions fall short.\n\nReference · Hazzard 8e, ch. 57, pp. 869–870 and ch. 61, p. 948 and Kalbe et al., J Neurol 2024, PMC11561078, Physical training for mild cognitive impairment."
+        "text": "\nTrap: Executive training matches the affected domain, but loss of independence changes the treatment options.\n\nReference · Hazzard 8e, ch. 57, p. 870 and ch. 60, p. 925. Kalbe et al., J Neurol 2024, Cognitive training in mild cognitive impairment, Cognitive interventions for Parkinson’s disease dementia and Food supplements and diet. NICE NG97, Terms used in this guideline, p. 37."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 57",
-      "locator": "Hazzard 8e, ch. 57, pp. 869–870 and ch. 61, p. 948 and Kalbe et al., J Neurol 2024, PMC11561078, Physical training for mild cognitive impairment",
+      "locator": "Hazzard 8e, ch. 57, p. 870 and ch. 60, p. 925. Kalbe et al., J Neurol 2024, Cognitive training in mild cognitive impairment, Cognitive interventions for Parkinson’s disease dementia and Food supplements and diet. NICE NG97, Terms used in this guideline, p. 37",
       "outcome": "VERIFIED"
     }
   },
@@ -525649,10 +525649,10 @@
     "id": "mcq-c3b956f6f3a70dd997486623",
     "sourceIndex": 12094,
     "kind": "practice",
-    "q": "A 74-year-old with Parkinson disease has predictable wearing off and moderately disabling chorea at peak levodopa effect. Reducing each dose leaves him rigid. Amantadine caused hallucinations. Which adjunct could reasonably be tried for the involuntary movements as well as the fluctuations?",
+    "q": "A 69-year-old with Parkinson disease spills drinks because irregular movements flow between his shoulder and hand during periods of good mobility. Smaller, more frequent levodopa doses left him unable to transfer. Cognition and renal function are normal. Which adjunct directly targets the disabling movements?",
     "o": [
       "Entacapone",
-      "Safinamide",
+      "Amantadine",
       "Ropinirole",
       "Rasagiline"
     ],
@@ -525661,8 +525661,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Safinamide treats fluctuations alongside levodopa. It may also help moderate to severe dyskinesia, although that benefit remains uncertain.**\n\n**A. Entacapone.** Prolonging each levodopa response can reduce off time. Evidence is insufficient to recommend it to suppress dyskinesia.\n**B. Safinamide.** His disabling peak movements make a trial reasonable after amantadine intolerance, with no assurance of improvement in chorea.\n**C. Ropinirole.** An agonist may lessen the severity of off periods. Direct benefit against established dyskinesia is uncertain and does not support recommending it for that goal.\n**D. Rasagiline.** It can reduce wearing off. The option to treat moderate to severe dyskinesia with an inhibitor of monoamine oxidase type B is specific to safinamide.\n\nTrap: Entacapone is tempting for the end-of-dose stiffness, but enhancing levodopa exposure can intensify the peak movements.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, adjuncts for dyskinesias.",
-    "ref": "Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, adjuncts for dyskinesias",
+    "explanation": "**The flowing movements suggest levodopa-induced chorea. Amantadine can suppress dyskinesia when lowering levodopa compromises function.**\n\n**A. Entacapone.** This prolongs levodopa benefit during wearing off. Enhanced levodopa exposure can intensify the movements already disrupting his meals.\n**B. Amantadine.** It treats established levodopa-induced dyskinesia while preserving the effective levodopa dose. Monitor for confusion and hallucinations.\n**C. Ropinirole.** Starting an agonist carries less risk of dyskinesia than starting levodopa. That difference does not establish that adding it treats existing chorea.\n**D. Rasagiline.** It can reduce end-of-dose deterioration, whereas his problem occurs during effective motor relief.\n\nTrap: Ropinirole is tempting because of its lower initial dyskinesia risk. Prevention and suppression of established movements are different treatment goals.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, dopamine agonists in advanced disease with dyskinesias.",
+    "ref": "Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, dopamine agonists in advanced disease with dyskinesias",
     "images": [],
     "topic": 40,
     "law": false,
@@ -525674,34 +525674,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Entacapone.** Prolonging each levodopa response can reduce off time. Evidence is insufficient to recommend it to suppress dyskinesia."
+          "body": ". Entacapone.** This prolongs levodopa benefit during wearing off. Enhanced levodopa exposure can intensify the movements already disrupting his meals."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Safinamide.** His disabling peak movements make a trial reasonable after amantadine intolerance, with no assurance of improvement in chorea."
+          "body": ". Amantadine.** It treats established levodopa-induced dyskinesia while preserving the effective levodopa dose. Monitor for confusion and hallucinations."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Ropinirole.** An agonist may lessen the severity of off periods. Direct benefit against established dyskinesia is uncertain and does not support recommending it for that goal."
+          "body": ". Ropinirole.** Starting an agonist carries less risk of dyskinesia than starting levodopa. That difference does not establish that adding it treats existing chorea."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rasagiline.** It can reduce wearing off. The option to treat moderate to severe dyskinesia with an inhibitor of monoamine oxidase type B is specific to safinamide."
+          "body": ". Rasagiline.** It can reduce end-of-dose deterioration, whereas his problem occurs during effective motor relief."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Safinamide treats fluctuations alongside levodopa. It may also help moderate to severe dyskinesia, although that benefit remains uncertain.**\n"
+        "text": "**The flowing movements suggest levodopa-induced chorea. Amantadine can suppress dyskinesia when lowering levodopa compromises function.**\n"
       },
       {
         "options": [
@@ -525724,12 +525724,12 @@
         ]
       },
       {
-        "text": "\nTrap: Entacapone is tempting for the end-of-dose stiffness, but enhancing levodopa exposure can intensify the peak movements.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, adjuncts for dyskinesias."
+        "text": "\nTrap: Ropinirole is tempting because of its lower initial dyskinesia risk. Prevention and suppression of established movements are different treatment goals.\n\nReference · Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, dopamine agonists in advanced disease with dyskinesias."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 61",
-      "locator": "Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, adjuncts for dyskinesias",
+      "locator": "Hazzard 8e, ch. 61, pp. 943–946, Höglinger et al., Neurological Research and Practice 2024, Therapy of dyskinesias, and Höllerhage et al., Journal of Neurology 2024, dopamine agonists in advanced disease with dyskinesias",
       "outcome": "VERIFIED"
     }
   },
