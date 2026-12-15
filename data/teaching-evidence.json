@@ -18102,6 +18102,18 @@
       "locator": "p. 1048",
       "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f",
       "source": "Harrison 22e"
+    },
+    "study/articles/row/7fd90c02f02119cc6384@7fd90c02f02119cc6384e59ebc76102cea6f5e412bddefa86afed5140a70d76e": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Avoid High Strong Antiparkinsonian agents with",
+      "sha256": "aa1ed6d268270a30960884d136c24cac58eec298240241236c0d6a5cc441a68f"
+    },
+    "study/articles/row/7fd90c02f02119cc6384~2@7fd90c02f02119cc6384e59ebc76102cea6f5e412bddefa86afed5140a70d76e": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Avoid High Strong Antiparkinsonian agents with",
+      "sha256": "aa1ed6d268270a30960884d136c24cac58eec298240241236c0d6a5cc441a68f"
     }
   },
   "corrections": {
@@ -23218,8 +23230,8 @@
       "change": "0a910edb95d1660e4bc3f7c174a03d58a7ec851102b4ea25a6b35fdba2ca9360"
     },
     "study/articles": {
-      "issue": "r3-law#0/1/2/3/4/5/6/7/8/9/10",
-      "change": "b804b0d41832cb902330b796e2dc2e7854ef960e8f819fe699d634c76bc3736e"
+      "issue": "r3-law#0/1/2/3/4/5/6/7/8/9/10/r3-art#0/r3-art#1",
+      "change": "270f58c5157ad1d154d158993ab34048457fc0e4489e84318f3ec2d5bb7138eb"
     }
   }
 }
