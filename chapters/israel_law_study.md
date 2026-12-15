@@ -76,7 +76,7 @@
 | סיווג | קריטריון עיקרי | סמכות ומימון |
 |---|---|---|
 | תשוש | עזרה חלקית בפעולות היום־יום (ADL) | משרד הרווחה |
-| סיעודי / תשוש־נפש | **סיעודי:** ירידה עקב מחלה כרונית או ליקוי קבוע המצריכים מעקב רפואי מיומן ממושך, ובנוסף ריתוק למיטה או לכיסא גלגלים, אי־שליטה בסוגרים או הליכה בקושי עקב מחלה או סיבוכיה. **תשוש־נפש:** מתהלך עם ירידה קוגניטיבית משמעותית וצורך בהשגחה 24 שעות | גריאטר (״קוד״: ועדת סיווג וגריאטר מחוזי) |
+| סיעודי / תשוש־נפש | **סיעודי:** ירידה עקב מחלה כרונית או ליקוי קבוע המצריכים מעקב רפואי מיומן ממושך, ובנוסף ריתוק למיטה או לכיסא גלגלים, אי־שליטה בסוגרים או הליכה בקושי עקב מחלה או סיבוכיה. **תשוש־נפש:** מתהלך עם ירידה קוגניטיבית משמעותית הזקוק לעזרה מלאה בפעולות היום־יום (רחצה, הלבשה, אכילה, שירותים והכוונה בניידות) ולהשגחה על בטיחותו בכל שעות היממה | גריאטר (״קוד״: ועדת סיווג וגריאטר מחוזי) |
 | סיעודי־מורכב | סיעודי/תשוש־נפש קבוע + **לפחות 1 מ־7**: חוסר יציבות, **פצע לחץ 3–4**, עירוי תוך־ורידי (IV) ממושך, דיאליזה קבועה, ממאירות המחייבת טיפול פעיל, עירויי דם מעל 1/חודש, נשימתי — טרכאוסטומיה, הנשמה בלחץ חיובי דו־רמתי (BiPAP) או סקשן | גריאטר; קופ״ח + השתתפות עצמית |
 | שיקומי / תת־אקוטי | פוטנציאל שיפור ושיתוף פעולה / ניטור רפואי קצר | גריאטר או שיקום / כל רופא; קופ״ח |
 | מונשם ממושך / נכה נפש | מונשם ממושך: טרכאוסטומיה, לפחות חודש אשפוז ולפחות 3 גמילות כושלות. נכה נפש: מוגבלות בתפקוד היומיומי על רקע מחלת נפש | **טיפול נמרץ נשימתי/ריאות** / סל שיקום (לפי זכאות משרד הבריאות) |
@@ -218,13 +218,13 @@
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-34851c7f12c60ea021445215"><span>יוני 2022 Q5</span> בחירת המסמך המשפטי להפעלה לטרכאוסטומיה בטיפול נמרץ</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח מתמשך, סעיף 32ב">סעיף 32ב</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-2420c29631c2ef60e0dcfac5"><span>מאי 2024 Q15</span> הפעלה דחופה של ייפוי כוח מתמשך לניקוז דימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-2420c29631c2ef60e0dcfac5"><span>מאי 2024 Q15</span> הפעלה דחופה של ייפוי כוח מתמשך לניקוז דימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-urgent-poa" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-e72e8a76b8db84bd613defc5"><span>ספטמבר 2024 Q38</span> ייפוי כוח מתמשך שטרם הופעל מול הנחיות מקדימות לכריתת גפה</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="סעיף 14ב(ה)">סעיף 14ב(ה)</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-7425037b62dd263eb00a7790"><span>יוני 2025 Q91</span> אפשרויות עריכת ייפוי כוח רפואי לבגיר כשיר</a> <a class="study-source-link" href="?chapter=law#law-capacity-32v" aria-label="ייפוי כוח רפואי, סעיף 32טו">סעיף 32טו</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ecd64ab60c729ac9474151bc"><span>יוני 2026 Q46</span> הפעלת ייפוי כוח מתמשך בניתוח דחוף לדימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-patient-14b" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ecd64ab60c729ac9474151bc"><span>יוני 2026 Q46</span> הפעלת ייפוי כוח מתמשך בניתוח דחוף לדימום סובדורלי</a> <a class="study-source-link" href="?chapter=law#law-urgent-poa" aria-label="הפעלה דחופה, הנחיית 2023">הנחיית 2023</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-9356163afe4cd0cf36ad01a6"><span>2020 Q21</span> חולה נוטה למות עם ייפוי כוח וסינקופה עקב חסם הולכתי</a> <a class="study-source-link" href="?chapter=law#law-dying-15" aria-label="חוק הנוטה למות">חוק הנוטה למות</a></p>
 

@@ -227,7 +227,7 @@ Partnering with **NPs and PAs** appears cost-effective, and physician–NP teams
 
 Recurring adverse events stem from flawed processes rather than individual carelessness. **Quality assessment and assurance (`QAA`)** committees and Quality Assurance and Performance Improvement (`QAPI`) programs address these gaps. Both apply continuous quality improvement (`CQI`) and rapid-cycle performance improvement projects (`PIPs`).
 
-Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They inspect handoff failures such as delayed medication reconciliation. Administrators and clinical leaders provide dedicated support to verify harm reduction.
+Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They also identify work processes that can be modified to continuously improve those outcomes. Administrators, directors of nursing, and medical directors create incentives for ongoing quality activities to maintain these programs.
 
 <p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Harrison 22e, p. 1403 (excluding active tuberculosis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
@@ -274,7 +274,7 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 
 > Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection. In long-term care, fever means a single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — European Centre for Disease Prevention and Control long-term care survey protocol, 2016.
 
-When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the face sheet and acute summary, then reconcile all changes upon return.
+When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the clinical face sheet to the receiving facility.
 
 **Algorithm — INTERACT lower respiratory infection care path (p. 233)**
 
@@ -285,7 +285,7 @@ yes: Notify MD, NP, or PA immediately for urgent onsite evaluation or transfer d
 no: Consider clinician orders for chest X-ray, CBC, or BMP and notify immediately if WBC > 14,000, neutrophils > 90%, critical lab, or pneumonia (p. 233)
 Safe and consistent with goals to manage onsite (p. 232–233)?
 yes: Monitor vitals every 4 to 8 hours, give fluids, oxygen, nebulizers, or antibiotics, and update directives (p. 233)
-no: Transfer with updated clinical face sheet and acute summary, then reconcile orders on return (p. 228, 233)
+no: Transfer with the clinical face sheet [p. 228]
 ```
 
 ### Israeli hospital-to-facility transfer criteria
@@ -318,8 +318,8 @@ Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must 
 - Unstable nursing status requiring continuous monitoring.
 - Grade 3 to 4 or unstageable full-thickness pressure ulcer (grade 2 or lower stays in regular nursing).
 - Prolonged IV fluids or medications.
-- Respiratory burden: permanent tracheostomy (even weaned without suction) or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
-- Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed. Nasal cannula oxygen alone does not qualify.
+- Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
+- Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
 - Permanent peritoneal dialysis or hemodialysis.
 - Active malignancy treatment or blood transfusions more than once monthly.
 
@@ -470,7 +470,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 סיווג המצב התפקודי ("סטטוס") קובע לאיזו מסגרת המשכית זכאי המטופל ומי הגורם המממן, ולכן נדרש שימוש מדויק בהגדרות המחייבות של האגף לגריאטריה:
 
-- **מטופל תשוש (הגדרה 4, עמ׳ 2).** אדם אשר מפאת תפקודו הירוד זקוק **לעזרה חלקית** בפעולות היום־יום (מתהלך, מתמצא ושולט בסוגריו, ונזקק לעזרה קלה למשל ברחצה, בהלבשת פלג גוף תחתון ובפעולות IADL — פעולות יום־יום אינסטרומנטליות). עצם קיום כיבים ורידיים ברגליים או טיפול קבוע בדיאליזה אינו הופך מטופל עצמאי־חלקית לסיעודי או לסיעודי מורכב כל עוד אינו עומד בתנאי הסף של מטופל סיעודי.
+- **מטופל תשוש (הגדרה 4, עמ׳ 2).** אדם אשר מפאת תפקודו הירוד זקוק **לעזרה חלקית** בפעולות היום־יום. עצם קיום כיבים ורידיים ברגליים או טיפול קבוע בדיאליזה אינו הופך מטופל עצמאי־חלקית לסיעודי או לסיעודי מורכב כל עוד אינו עומד בתנאי הסף של מטופל סיעודי.
 - **מטופל סיעודי (הגדרה 5, עמ׳ 2).** ההגדרה דורשת התקיימות **שני תנאים מצטברים**: (**א**) מצב בריאותו ותפקודו ירודים עקב מחלה כרונית או ליקוי קבוע גופני או מנטלי, והוא סובל מבעיות רפואיות הדורשות מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת; **ובנוסף** (**ב**) מתקיים בו **אחד או יותר** משלושה מצבים — (**1**) מרותק למיטה או לעגלת נכים, (**2**) אין לו שליטה על הסוגרים, או (**3**) מתהלך בקושי רק עקב פתולוגיה או סיבוכי מחלות.
 - **מטופל תשוש נפש — לצורך השמה במחלקת תשושי נפש בלבד (הגדרה 6, עמ׳ 2).** מטופל **מתהלך** הסובל מירידה משמעותית בתפקוד המוח (זיכרון, התמצאות ואינטלקט) במידה כזאת שהוא זקוק **לעזרה מלאה** בפעולות היום־יום (רחצה, הלבשה, אכילה ושימוש בשירותים עקב אי־שליטה על הסוגרים), להכוונה בניידות **ולהשגחה על בטיחותו בכל שעות היממה** (כגון סכנת שוטטות והיעלמות, השארת כיריים דולקות או הזנחה עצמית קשה). הסיווג אינו נקבע לפי ציון סף יחיד של MMSE (Mini-Mental State Examination), אינו חל על מטופל המרותק למיטה או לכיסא גלגלים, ואינו נקבע עקב דליריום חריף חולף.
 - **מטופל נכה נפש (הגדרה 11, עמ׳ 4).** אדם עם מוגבלות בתפקוד היום־יומי על רקע מחלת נפש כרונית (למשל סכיזופרניה ממושכת עם שמירה על פעולות בסיסיות ותמיכה ב־IADL ובתעסוקה מוגנת) שייך למסגרות בריאות הנפש וסל השיקום, ולא למחלקה גריאטרית לתשושי נפש.
@@ -510,7 +510,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 1. **מטופל סיעודי במצב בלתי יציב** הסובל מבעיות רפואיות שאינן דורשות אשפוז בבית חולים כללי, אך מחייבות טיפול וניטור רפואי רצוף (למעט החריגים שבסעיף 5).
 2. **פצע לחץ בדרגה 3–4 בעור** (החוזר אינו מזכיר פצע שאינו ניתן לדירוג; פצע כזה הוא אובדן רקמה בעובי מלא שעומקו מוסתר, ובהסרת הנמק או הגלד מתגלה דרגה 3 או 4 — Hazzard עמ׳ 688): דרגה **3** היא כיב שטחי עם אובדן העור וחלק מהרקמה התת־עורית, ודרגה **4** היא כיב עמוק המגיע עד לרקמת השריר או העצם. פצע בדרגה **2** ומטה כשלעצמו מטופל במחלקה סיעודית רגילה.
 3. **צורך במתן עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך**.
-4. **בעיות נשימתיות הדורשות**: (**א**) טיפול סיעודי ורפואי קבוע כגון **טרכאוסטומיה** (גם לאחר גמילה מהנשמה ובלי סקשן תכוף); (**ב**) **הנשמה לא־פולשנית ללא טרכאוסטומיה באמצעות מכשיר BiPAP (Bilevel Positive Airway Pressure)**; או (**ג**) **טיפול צמוד עם עומס טיפולי רב**, כגון אינהלציות או סקשן **יותר מפעם ביום**, או ניטור מצב החמצון בדם מדי משמרת.
+4. **בעיות נשימתיות הדורשות**: (**א**) טיפול סיעודי ורפואי קבוע כגון **טרכאוסטומיה**; (**ב**) **הנשמה לא־פולשנית ללא טרכאוסטומיה באמצעות מכשיר BiPAP (Bilevel Positive Airway Pressure)**; או (**ג**) **טיפול צמוד עם עומס טיפולי רב**, כגון אינהלציות או סקשן **יותר מפעם ביום**, או ניטור מצב החמצון בדם מדי משמרת.
 5. **מטופל סיעודי הזקוק באופן קבוע לדיאליזה פריטונאלית או להמודיאליזה**.
 6. **מחלות ממאירות הדורשות טיפול אקטיבי**, לרבות עירויי דם, ניקוזים פלאורליים, **איזון כאב** (לתקופת הטיפול האקטיבי עד לייצוב החולה, שלאחריו יוכל לשהות במחלקה סיעודית — הערת שוליים עמ׳ 2), מתן תרופות דרך הווריד, כימותרפיה או רדיותרפיה.
 7. **מחלות שבגינן נדרשים עירויי דם חוזרים למשך תקופה ממושכת בתדירות העולה על פעם בחודש**, לאחר הבירור האבחנתי.
@@ -641,7 +641,7 @@ Past-exam questions linked to this chapter (1): [June 2025 Q87](?chapter=bank&q=
 
 <details class="study-self-check" data-check-key="16s:13"><summary>Should chronic catheter use itself trigger continuous antibiotic prophylaxis?</summary>
 
-<strong>No; avoid continuous antimicrobial prophylaxis</strong> in chronically catheterized residents, along with routine monthly surveillance cultures and arbitrary monthly catheter changes. (<a href="?chapter=47#p715">Ch. 47, pp. 715–716</a>)
+<strong>No; chronically catheterized residents should not receive continuous antimicrobial prophylaxis [<a href="?chapter=16#p232">p. 232</a>].</strong> Routine or fixed-interval catheter changes are not warranted [<a href="?chapter=47#p715">pp. 715–716</a>].
 
 </details>
 
