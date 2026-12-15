@@ -226,7 +226,9 @@ Decisions regarding older adults’ driving ability can lead to ethical dilemmas
 
 ![Table 72-5](hazzard8e_ch72_table-72-5_p1107.webp)
 
-*TABLE 72-5 ■ STRATEGIES TO EMPLOY WHEN WORKING WITH OLDER ADULTS REGARDING DRIVING CESSATION* Careful documentation of a patient’s risks regarding driving and counseling provided, as well as additional referrals made to social workers, driving rehabilitation or other professionals, may reduce clinician liability. In addition, physicians must make sure they are in compliance with their own state reporting laws for physicians, available from each state’s Department of Motor Vehicles (DMV). Six states have mandatory reporting requirements (California, Delaware, Nevada, New Jersey, Oregon, and Pennsylvania). In states without mandatory reporting laws, providers need to obtain release of information to report patients to the DMV, or they could be held liable for breach of confidentiality. Some states provide civil immunity if health care professionals report in good faith.
+*TABLE 72-5 ■ STRATEGIES TO EMPLOY WHEN WORKING WITH OLDER ADULTS REGARDING DRIVING CESSATION*
+
+Careful documentation of a patient’s risks regarding driving and counseling provided, as well as additional referrals made to social workers, driving rehabilitation or other professionals, may reduce clinician liability. In addition, physicians must make sure they are in compliance with their own state reporting laws for physicians, available from each state’s Department of Motor Vehicles (DMV). Six states have mandatory reporting requirements (California, Delaware, Nevada, New Jersey, Oregon, and Pennsylvania). In states without mandatory reporting laws, providers need to obtain release of information to report patients to the DMV, or they could be held liable for breach of confidentiality. Some states provide civil immunity if health care professionals report in good faith.
 
 ## FIREARMS
 

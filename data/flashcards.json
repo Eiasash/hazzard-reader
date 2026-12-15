@@ -1555,7 +1555,7 @@
     "id": "ch58-proactive-consultation",
     "chapter": "58",
     "front": "What did the randomized hip-fracture prevention trial measure?",
-    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. The chapter summary states this as a 40% risk reduction; benefit reflects multicomponent care, not a single component.",
+    "back": "Proactive geriatric consultation lowered delirium from 50% to 32% (relative risk 0.64) versus usual care. In hip-fracture prevention, this corresponds to an approximate 40% risk reduction; benefit reflects multicomponent care rather than a single component.",
     "page": 887,
     "anchor": "ch58-consultation",
     "questionIds": [
@@ -1730,8 +1730,8 @@
   {
     "id": "ch99-poor-health",
     "chapter": "99",
-    "front": "What A1C ceiling and fasting range does Table 99-6 give a nursing-home resident with advanced dementia who takes a glucose-lowering drug with low hypoglycemia risk?",
-    "back": "A1C below 8.5% and fasting glucose 100–180 mg/dL. Current practice (ADA, not the book): avoid reliance on A1C in very poor health and focus on preventing hypoglycemia and symptomatic hyperglycemia.",
+    "front": "What A1C ceiling and fasting glucose range apply to a nursing-home resident with advanced dementia taking a glucose-lowering drug with low hypoglycemia risk?",
+    "back": "A1C below 8.5% and fasting glucose 100–180 mg/dL. Current ADA guidance avoids relying on A1C in very poor health and focuses on preventing hypoglycemia and symptomatic hyperglycemia.",
     "page": 1571,
     "anchor": "diabetes-targets",
     "questionIds": [
@@ -2572,8 +2572,8 @@
   {
     "id": "ch76-vaccine",
     "chapter": "76",
-    "front": "What does the chapter actually claim about influenza vaccination and mortality in HF?",
-    "back": "Vaccination is recommended and associated with fewer deaths. Current practice (IVVE trial, outside the chapter): fewer deaths during peak influenza circulation, with no significant overall mortality difference.",
+    "front": "How does influenza vaccination affect mortality in heart failure overall versus during peak influenza circulation?",
+    "back": "Vaccination is recommended and associated with fewer deaths. In the IVVE randomized trial, deaths fell during peak influenza circulation without a significant overall mortality difference.",
     "page": 1176,
     "anchor": "exam-p1176-mcq-d034cd9715f2f2dd845cca98",
     "questionIds": [
@@ -2630,7 +2630,7 @@
     "id": "ch76-mra-discharge",
     "chapter": "76",
     "front": "After an HFrEF admission, what must be checked before starting spironolactone, and does the drug require a fixed 960-mL (four-cup) daily fluid limit?",
-    "back": "Check renal function and potassium; no fixed fluid limit. Book criterion excludes creatinine at least 2.5 mg/dL or preexisting hyperkalemia. Current practice (AHA/ACC) requires eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L, tailored to congestion and sodium.",
+    "back": "Check renal function and potassium; no fixed fluid limit. Traditional trial criteria exclude serum creatinine at least 2.5 mg/dL or preexisting hyperkalemia. Current AHA/ACC guidance requires eGFR above 30 mL/min/1.73 m² and potassium below 5.0 mEq/L, with fluids tailored to congestion and sodium.",
     "page": 1181,
     "anchor": "exam-p1181-mcq-777d91eb7840ca302219d066",
     "questionIds": [
@@ -3822,7 +3822,7 @@
     "id": "ch27-doac-bridge",
     "chapter": "27",
     "front": "A patient taking rivaroxaban is scheduled for surgery. What determines the interruption, and is an enoxaparin bridge needed?",
-    "back": "Bleeding risk, thrombosis risk, and renal function; no routine bridge. Hold 1 to 4 days per book guidance, or 1–2 days (longer in renal impairment) in current practice.",
+    "back": "Bleeding risk, thrombosis risk, and renal function; no routine bridge. Traditional perioperative guidance holds rivaroxaban 1 to 4 days preoperatively. Current CHEST guidance holds rivaroxaban 1–2 days preoperatively, or longer in renal impairment.",
     "page": 380,
     "anchor": "exam-p380-mcq-14024c36301bd94117cfdcb6",
     "questionIds": [
@@ -4282,7 +4282,7 @@
   {
     "id": "ch81-vaccines",
     "chapter": "81",
-    "front": "What pneumococcal schedule was examined for an 80-year-old with COPD in June 2023?",
+    "front": "How did sequential pneumococcal vaccination for an adult aged 65 or older with COPD differ from current Israeli guidance?",
     "back": "One dose each of PCV13 and PPSV23 in sequence. Current Israeli guidance now uses the 20-valent conjugate vaccine instead of that older regimen.",
     "page": 1256,
     "anchor": "exam-p1256-mcq-6a3a4989b7a53b19593f44a7",
@@ -4546,7 +4546,7 @@
     "id": "ch51-teriparatide-duration",
     "chapter": "51",
     "front": "Why did the traditional teriparatide course stop at two years, and when may longer treatment be considered?",
-    "back": "Animal osteosarcoma concerns set a 2-year limit in the book. Current practice (prescribing label): consider extending past 2 years only if high fracture risk persists or returns, then follow with an antiresorptive.",
+    "back": "Animal osteosarcoma concerns originally set a 2-year treatment limit. Current prescribing labels allow extending past 2 years only if high fracture risk persists or returns, followed by an antiresorptive.",
     "page": 776,
     "anchor": "exam-p776-mcq-8d483913bdc5a9afe5b428bb",
     "questionIds": [
@@ -4569,7 +4569,7 @@
     "id": "ch51-prednisone-bone",
     "chapter": "51",
     "front": "Does 5 mg/day of prednisone for eight months exclude the need for bone-protective therapy?",
-    "back": "No. Book risk rises sharply within 6 months at 7.5 mg/day or more for over 3 months; current practice (ACR guideline) assesses fracture risk from 2.5 mg/day or more for over 3 months.",
+    "back": "No. Bone loss typically occurs in the first 6 months at prednisone 7.5 mg/day or more for over 3 months. Current ACR guidelines assess fracture risk starting at 2.5 mg daily or more for over 3 months.",
     "page": 769,
     "anchor": "exam-p769-mcq-0dd3353be9d7e981544cb1cf",
     "questionIds": [
@@ -6068,8 +6068,8 @@
     "chapter": "47",
     "page": 712,
     "anchor": "p712",
-    "front": "An independent woman has daytime and nighttime urgency. Which listed bladder relaxant stimulates beta-3 receptors?",
-    "back": "Mirabegron, which promotes bladder storage without antimuscarinic blockade. Combine with behavioral therapy and review blood pressure, residual risk, and patient preferences.",
+    "front": "An independent woman has daytime and nighttime urgency. Which bladder relaxants stimulate beta-3 receptors to promote urine storage?",
+    "back": "Mirabegron and vibegron, beta-3 agonists that promote bladder storage without antimuscarinic blockade. Combine with behavioral therapy and review blood pressure, post-void residual risk, and patient preferences.",
     "questionIds": [
       "mcq-f9e01c5c473afd5df4957617"
     ]
@@ -7143,7 +7143,7 @@
     "chapter": "60",
     "page": 931,
     "anchor": "p931",
-    "front": "Escitalopram and donepezil were both accepted for a person with Alzheimer disease and new depressive symptoms. What is the target of each?",
+    "front": "When escitalopram and donepezil are both considered for a person with Alzheimer disease and new depressive symptoms, what is the target of each?",
     "back": "Escitalopram treats clinically significant depression; donepezil treats symptomatic Alzheimer disease. Assess mood separately because antidepressant benefit specifically in dementia is variable.",
     "questionIds": [
       "mcq-45b29368078d5d087a1a0b91"
@@ -7303,7 +7303,7 @@
     "id": "ch15-cam-baseline",
     "chapter": "15",
     "front": "After a hip fracture a nursing-home resident is drowsy, disoriented, and fails months backward. Why can neither CAM nor UB-2 alone diagnose delirium yet?",
-    "back": "Both lack collateral acute-fluctuation history (CAM Feature 1); UB-2 only triggers 3D-CAM. 4AT subtotal 3 (1–3) needs <10 s alertness and collateral history.",
+    "back": "Both CAM and 4AT require collateral history for acute onset or fluctuating course (CAM Feature 1). UB-2 is only a two-item screen that triggers 3D-CAM. On the 4AT, a score of 4 or higher suggests possible delirium and 1–3 suggests possible cognitive impairment, so collateral acute-change assessment determines final classification.",
     "page": 211,
     "anchor": "exam-p211-mcq-8c8695c6e0e9292f086c2501",
     "questionIds": [
@@ -7326,7 +7326,7 @@
     "id": "ch15-yearbook",
     "chapter": "15",
     "front": "מהו היחס בין שיעורי הביקורים במיון של בני 85 ומעלה ובני 65–74 בישראל, מהו המכנה, ומה לגבי שיעורי האשפוז הכללי?",
-    "back": "כפי 2.5: 1,046.8 מול 419.0 ל־1,000 נפש (כל ביקור נספר; 22.2% בחודש). בשנתון הקודם עלה שיעור האשפוז עם הגיל (מ־282 ל־660 ל־1,000 נפש). בשנתון העוקב עלה השיעור מ־283 ל־588 ל־1,000 נפש. האשפוז במחלקה הפנימית הוא השכיח ביותר ומהווה 41.2% מכלל האשפוזים בשנתון הקודם. בשנה העוקבת עלה שיעור הפנימית ל־44.0%, ולא גריאטריה.",
+    "back": "כפי 2.5: 1,046.8 (בני 85 ומעלה) מול 419.0 (בני 65–74) ביקורים לאלף נפש (כל ביקור נספר). בקרב בני 65 ומעלה, 22.2% מהביקורים היו ביקורים חוזרים בתוך חודש. במהדורת 2024 של שנתון ברוקדייל הוצגו נתוני האשפוז הקודמים. בשנת 2022 היו בני 65 ומעלה 38.2% מכלל האשפוזים. עליית שיעור האשפוז הכללי מגילי 65–74 לגיל 85 ומעלה הייתה מ־282 ל־660 ל־1,000 נפש. המחלקה הפנימית (ולא גריאטריה חריפה) הייתה השכיחה ביותר והיוותה 41.2% מאשפוזי בני 65 ומעלה. בשנתון 2025 (נתוני 2023) היו בני 65 ומעלה 38.8% מכלל האשפוזים. במהדורה זו עלה שיעור האשפוז הכללי מגילי 65–74 לגיל 85 ומעלה מ־283 ל־588 ל־1,000 נפש. המחלקה הפנימית הייתה השכיחה ביותר והיוותה 44.0% מאשפוזי בני 65 ומעלה, ולא גריאטריה חריפה.",
     "page": 135,
     "anchor": "ch15-il-yearbook",
     "questionIds": [
@@ -7383,7 +7383,7 @@
     "id": "ch15-equipped",
     "chapter": "15",
     "front": "What are the three components of EQUiPPED, and what outcome did it achieve?",
-    "back": "Clinician education, individual feedback, and electronic clinical decision support; produced sustained 1-year reduction in potentially inappropriate prescribing. Notify the usual clinician.",
+    "back": "Clinician education, individual feedback, and electronic clinical decision support; produced a sustained 1-year reduction in potentially inappropriate prescribing, with emergency clinicians communicating deprescribing recommendations to the primary physician.",
     "page": 218,
     "anchor": "ch15-equipped",
     "questionIds": [
@@ -7915,7 +7915,7 @@
     "page": 1539,
     "anchor": "exam-p1539-mcq-474c586de9e8dcfbda4ad496",
     "front": "Which measurement supports parathyroidectomy: coronary calcium or urinary calcium above 400 mg over 24 hours?",
-    "back": "Urinary calcium above 400 mg/24 h indicates nephrolithiasis risk for surgery in the book. Stones or creatinine clearance below 60 mL/min also qualify. Current practice uses lower thresholds (above 300 mg/day in men, above 250 mg/day in women).",
+    "back": "Urinary calcium above 400 mg/24 h indicates nephrolithiasis risk for surgery. Stones or creatinine clearance below 60 mL/min also qualify. Current guidelines use lower thresholds (above 300 mg/day in men, above 250 mg/day in women).",
     "questionIds": [
       "mcq-474c586de9e8dcfbda4ad496"
     ],
@@ -8220,7 +8220,7 @@
     "page": 667,
     "anchor": "p667",
     "front": "On standing, only diastolic blood pressure falls substantially (130/80 to 125/65 mm Hg). Does that satisfy orthostatic hypotension, and what is the caution with head-up sleeping?",
-    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. Steep head-up bed tilt of at least 12° is not practical, tolerable, or safe. The book itself suggests 30 to 45 degrees head-up sleeping.",
+    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. Whole-bed head-up tilt of at least 12° is not practical, tolerable, or safe. Head-up sleeping at 30 to 45 degrees is also suggested, though nighttime transfer and fall safety must be weighed.",
     "questionIds": [
       "mcq-b83da14732e3306ed9970cce",
       "mcq-e90ba9f3a5ff4e26159342cb"
@@ -8269,7 +8269,7 @@
     "page": 670,
     "anchor": "ch45-vertigo-pattern",
     "front": "How do BPPV, Ménière disease, acoustic neuroma, and recurrent vestibulopathy differ in timing and hearing loss?",
-    "back": "BPPV causes positional vertigo under 1 minute with normal hearing. Ménière disease causes episodes lasting more than 120 minutes to 2 days with low-frequency hearing loss, whereas acoustic neuroma causes gradual high-frequency loss; recurrent vestibulopathy shares Ménière-like episodes.",
+    "back": "BPPV causes positional vertigo under 1 minute with normal hearing. Ménière disease causes episodes lasting more than 120 minutes to 2 days with fluctuating low-frequency sensorineural hearing loss, whereas acoustic neuroma causes gradual unilateral high-frequency sensorineural loss; recurrent vestibulopathy causes Ménière-like episodes with normal hearing.",
     "questionIds": [
       "mcq-96ca17572f1dc65de0f78ebe"
     ],
@@ -8570,8 +8570,8 @@
     "chapter": "80",
     "front": "Which changes accompany weaker lung recoil and impaired airway clearance?",
     "back": "Less matrix elastin, more collagen, and diminished airway ciliary movement; memory T-cell pool expands while naive pool shrinks, and DLCO generally declines.",
-    "page": 1231,
-    "anchor": "p1231",
+    "page": 1230,
+    "anchor": "p1230",
     "questionIds": [
       "mcq-b51ad3fe1826ffb8741047b1"
     ]
@@ -8738,7 +8738,7 @@
     "page": 1480,
     "anchor": "exam-p1480-mcq-5967f5970f29d909cde6fe19",
     "front": "A 92-year-old woman with native aortic stenosis and pneumonia has Hb 8.3 g/dL, normal LDH (275 U/L), ferritin 648 ng/mL, low transferrin, and creatinine 1.9 mg/dL. Why is renal anemia favored over valve hemolysis, and what must be verified before starting an erythropoiesis-stimulating agent (ESA)?",
-    "back": "eGFR below about 35 mL/min favors renal anemia. A native valve and normal LDH argue against hemolysis. High ferritin with low iron reflects inflammation. Confirm chronic CKD, resolve pneumonia before ESA.",
+    "back": "eGFR below about 35 mL/min favors renal anemia. A native valve and normal LDH argue against hemolysis. High ferritin with low transferrin reflects inflammation. Confirm chronic CKD and resolve pneumonia before starting an ESA.",
     "questionIds": [
       "mcq-5967f5970f29d909cde6fe19"
     ],
@@ -8898,7 +8898,7 @@
     "chapter": "94",
     "page": 1474,
     "front": "What are the three hallmarks of hematopoietic aging, how many self-renewal divisions can HSCs undergo, and how common is baseline lymphopenia?",
-    "back": "(1) HSC decline (4 self-renewal divisions, 5th fails), (2) clonal hematopoiesis (10-fold malignancy RR), (3) myeloid skewing and lymphopenia (~25% older adults; mortality risk).",
+    "back": "HSC decline limits self-renewal to four divisions, failing on the fifth. Clonal hematopoiesis carries a 10-fold relative risk of myeloid malignancies. Myeloid skewing and lymphopenia occur at baseline in about a quarter of older adults and are associated with mortality risk.",
     "questionIds": [],
     "anchor": "p1474"
   },
@@ -9112,7 +9112,7 @@
     "id": "ch55-fim-mobility-and-supervision",
     "chapter": "55",
     "front": "A patient reaches FIM level 6 for walking and transfers, while problem-solving remains at level 2. What should the discharge plan account for?",
-    "back": "Plan supervision and dressing or bathing help; FIM 6 means modified motor independence, yet memory and level 2 problem-solving require oversight.",
+    "back": "FIM level 6 indicates modified motor independence requiring no helper for walking and transfers. However, level 2 problem-solving requires maximal assistance (complete dependence), so discharge planning must arrange supervision.",
     "page": null,
     "anchor": "ch55-fim-safety",
     "sourceLabel": "IRF-PAI manual & Cournan · FIM levels",
@@ -9671,7 +9671,7 @@
   {
     "id": "ch106-cauti-definition",
     "chapter": "106",
-    "front": "What defines CAUTI (Catheter-associated UTI) in the chapter?",
+    "front": "What defines catheter-associated urinary tract infection (CAUTI)?",
     "back": "Catheter (or removed within 48 hours), unexplained compatible symptoms, and at least 10³ cfu/mL define CAUTI per IDSA. AMDA and SHEA require at least 10⁵ cfu/mL; both prevent misdiagnosing asymptomatic bacteriuria as CAUTI.",
     "page": 1707,
     "anchor": "p1707",
@@ -9930,7 +9930,7 @@
     "id": "ch73-valves-sclerosis-regurg-septum",
     "chapter": "73",
     "front": "What separates normal aging from disease in valvular regurgitation, aortic sclerosis, and the atrial septum?",
-    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. Disease: aortic sclerosis (<2.5 m/s, 1.5× mortality), MAC (40% women >90), hypermobile septum (PFO/ASD).",
+    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. Disease: aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a hypermobile septum is linked to PFO or ASD.",
     "questionIds": [
       "mcq-e5cc2cb095584f3c6b127a3d",
       "mcq-383b8e2c7d2822050725e688",
@@ -10352,7 +10352,7 @@
     "id": "ch93-study-9",
     "chapter": "93",
     "front": "How do mechanisms and FDA 5% dosing schedules compare for topical 5-fluorouracil and imiquimod?",
-    "back": "5-FU inhibits thymidylate synthetase (BID 2–4 wk AK, 3–6 wk sBCC); imiquimod activates TLR-7 (2×/wk 16 wk AK, 5×/wk 6 wk sBCC ≤2 cm).",
+    "back": "5-FU inhibits thymidylate synthetase and imiquimod activates TLR-7. In actinic keratosis, 5-FU is applied once daily for up to 4 weeks and imiquimod twice weekly for 16 weeks. Per label, topical fluorouracil usually continues for 2 to 4 weeks in actinic keratosis. For superficial basal cell carcinoma, fluorouracil continues for at least 3 to 6 weeks. Imiquimod is applied 5 times weekly for 6 weeks to superficial basal cell carcinoma up to 2 cm.",
     "questionIds": [],
     "recallKeys": [
       "93s:9"
@@ -11052,7 +11052,7 @@
     "id": "ch44-study-recall-14",
     "chapter": "44",
     "front": "How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?",
-    "back": "Gradual taper with CBT-I avoids abrupt withdrawal and Z-drug or benzodiazepine falls and delirium [p. 659]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [p. 660]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [p. 661].",
+    "back": "Combine cognitive behavioral therapy for insomnia (CBT-I) with discontinuation of sedative-hypnotics, because benzodiazepines and nonbenzodiazepine receptor agonists risk falls, confusion, rebound insomnia, tolerance, and withdrawal symptoms [p. 659]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [p. 660]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [p. 661].",
     "questionIds": [],
     "recallKeys": [
       "44s:recall-14"
@@ -11897,7 +11897,7 @@
   {
     "id": "ch59-study-recall-4",
     "chapter": "59",
-    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk in Hazzard, and when is genetic testing recommended?",
+    "front": "How much does Apolipoprotein E (APOE) ε4 raise Alzheimer disease risk, and when is genetic testing recommended?",
     "back": "~Fourfold (≥1 copy), ~12-fold (2). Avoid routine APOE ε4 testing; reserve PSEN1, PSEN2, and APP testing for specialists evaluating suspected familial AD. Current practice: APOE ε4 status guides anti-amyloid eligibility and counseling. [p. 895, 906]",
     "questionIds": [],
     "recallKeys": [
@@ -11910,7 +11910,7 @@
   {
     "id": "ch59-study-recall-5",
     "chapter": "59",
-    "front": "What Alzheimer disease risk estimates does Hazzard report for midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
+    "front": "What Alzheimer disease risk estimates are associated with midlife obesity, physical inactivity, traumatic brain injury, late-life depression, and low education?",
     "back": "Midlife obesity (RR 1.60) and physical inactivity (RR 1.82) raise AD risk. Late-life depression carries pooled OR 1.65. Moderate TBI raises risk twofold and severe TBI with LOC fourfold. Low education carries pooled RR 1.80. [p. 896, 897]",
     "questionIds": [],
     "recallKeys": [
@@ -11975,7 +11975,7 @@
   {
     "id": "ch59-study-recall-10",
     "chapter": "59",
-    "front": "Which routine laboratory tests and brain imaging does Hazzard recommend for a patient with documented cognitive impairment?",
+    "front": "Which routine laboratory tests and brain imaging are recommended for a patient with documented cognitive impairment?",
     "back": "Obtain brain CT or MRI in documented cognitive impairment. Recommended labs include vitamin B12, folate, TSH, electrolytes, CBC, LFTs, and 25-OH vitamin D (plus HIV or syphilis if atypical or at-risk). Check thiamine (vitamin B1) for assumed heavy alcohol use. [p. 903, 906]",
     "questionIds": [],
     "recallKeys": [
@@ -12040,7 +12040,7 @@
   {
     "id": "ch59-study-recall-15",
     "chapter": "59",
-    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are Hazzard's triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
+    "front": "What did SPRINT-MIND show for intensive blood pressure control, and what are the clinical triggers for 24-hour supervision, stopping dementia drugs, and avoiding feeding tubes?",
     "back": "SBP <120 vs <140 mm Hg cut incident MCI by 19%. Arrange 24-hour supervision once patients cannot recognize what to do in emergencies. Consider stopping AChEIs or memantine when patients lose meaningful social interaction or self-care. Avoid feeding tubes (no survival, comfort, ulcer, infection, or aspiration benefit). [p. 915, 916]",
     "questionIds": [],
     "recallKeys": [
@@ -12352,7 +12352,7 @@
   {
     "id": "ch61-study-recall-9",
     "chapter": "61",
-    "front": "Why does Hazzard favor levodopa over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?",
+    "front": "Why is levodopa favored over dopamine agonists after age 70, and which adverse effects are more common with dopamine agonists?",
     "back": "Levodopa is preferred over agonists after age 70 because agonists cause more hallucinations, confusion, psychosis, sleep attacks, somnolence, ankle edema, and impulse control disorders [p. 944].",
     "questionIds": [],
     "recallKeys": [
@@ -13562,8 +13562,8 @@
   {
     "id": "ch52-study-recall-13",
     "chapter": "52",
-    "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms (and mechanism misprint) does Hazzard list for tramadol?",
-    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol causes nausea, dizziness, somnolence, vomiting, dependence, and mortality (weak μ-opioid agonist/SNRI, misprinted \"inhibitor\"), with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
+    "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?",
+    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that causes nausea, dizziness, somnolence, vomiting, dependence, and mortality, with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"
@@ -13666,7 +13666,7 @@
   {
     "id": "ch57-study-recall-5",
     "chapter": "57",
-    "front": "Across the dementias compared in Chapter 57, which two consistently impair recognition memory, and which one also impairs remote memory?",
+    "front": "Across the major dementias, which disorders consistently impair recognition memory, and which one also impairs remote memory?",
     "back": "Alzheimer and Wernicke–Korsakoff impair recognition; only Wernicke–Korsakoff impairs remote memory consistently, distinguishing them from dementias with preserved recognition. [pp. 863, 865]",
     "questionIds": [],
     "recallKeys": [
@@ -14863,7 +14863,7 @@
     "id": "ch102-study-recall-13",
     "chapter": "102",
     "front": "Why are complete bed rest and long-term bracing avoided in acute osteoporotic VCF, what is calcitonin's duration, and how does the American Society for Bone and Mineral Research (ASBMR) 2019 view vertebral augmentation?",
-    "back": "Avoid complete bed rest and prolonged bracing because they cause immobility, weakness, and disuse osteoporosis [p. 1638]. Calcitonin for 2 to 4 weeks may add acute analgesia [p. 1638]. Hazzard notes that vertebral augmentation indications and timing remain controversial [p. 1638]. Current practice (not Hazzard): an ASBMR Task Force (Ebeling and colleagues) reported little benefit of vertebroplasty for pain control in acute or subacute fracture and insufficient evidence to recommend kyphoplasty over nonsurgical treatment.",
+    "back": "Avoid complete bed rest and prolonged bracing because they cause immobility, weakness, and disuse osteoporosis [p. 1638]. Calcitonin for 2 to 4 weeks may add acute analgesia [p. 1638]. Indications and timing for vertebral augmentation remain controversial [p. 1638]. Current practice: an ASBMR Task Force (Ebeling et al., 2019) reported little benefit of vertebroplasty for pain control in acute or subacute fracture and insufficient evidence to recommend kyphoplasty over nonsurgical treatment.",
     "questionIds": [],
     "recallKeys": [
       "102s:recall-13"
@@ -14901,8 +14901,8 @@
   {
     "id": "ch104-study-recall-1",
     "chapter": "104",
-    "front": "What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable DALYs change, and what albumin level marks reduced outpatient vaccine response in Hazzard?",
-    "back": "Comorbid disease accumulation leads [p. 1667]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable DALYs inflect around age 70 [p. 1668]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [p. 1668].",
+    "front": "What is the single most important risk factor for infection with age, when do vaccine responses and vaccine-preventable disability-adjusted life-years (DALYs) change, and what albumin level marks reduced outpatient vaccine response?",
+    "back": "Comorbid disease accumulation leads [p. 1667]. Vaccine responses wane as early as the third or fourth decade, and vaccine-preventable disability-adjusted life-years (DALYs) inflect around age 70 [p. 1668]. In outpatients, serum albumin 3.0–3.5 g/dL marks mild protein-energy malnutrition associated with reduced vaccine responses [p. 1668].",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-1"
@@ -15708,7 +15708,7 @@
     "id": "ch75-study-recall-5",
     "chapter": "75",
     "front": "How do TAVR and SAVR complications differ, and which patient factors favor SAVR, TAVR, or palliative care?",
-    "back": "TAVR lowers stroke/bleeding/AF, raises pacemaker/PVL/vascular risk; longer survival/concomitant surgery favors SAVR, organ comorbidity/chest radiation favors TAVR. Survival <1 year or severe frailty/dementia favors palliation. [p. 1151, 1153]",
+    "back": "TAVR lowers stroke, bleeding, and atrial fibrillation, while raising pacemaker, paravalvular leak (PVL), and vascular risk; longer survival or concomitant surgery favors SAVR, whereas organ comorbidity or prior chest radiation favors TAVR. Survival <1 year or severe frailty/dementia favors palliation. [p. 1151, 1153]",
     "questionIds": [],
     "recallKeys": [
       "75s:recall-5"
@@ -16279,8 +16279,8 @@
   {
     "id": "ch83-study-recall-4",
     "chapter": "83",
-    "front": "How does dietary protein restriction differ by CKD stage in Hazzard vs KDIGO 2024, and how is pre-dialysis hyperphosphatemia managed?",
-    "back": "Hazzard notes low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [p. 1280]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [p. 1280]. Regular monitoring is required to prevent malnourishment [p. 1280]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [p. 1280]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [p. 1280].",
+    "front": "How does dietary protein restriction differ by CKD stage versus KDIGO 2024 guidance, and how is pre-dialysis hyperphosphatemia managed?",
+    "back": "Low-protein diets do not appear to reduce ESKD progression in nondiabetic CKD stage 3 or lower [p. 1280]. In CKD stages 4–5, low-protein (0.5–0.6 g/kg/day) or very low-protein (0.3–0.4 g/kg/day) diets may reduce ESKD progression [p. 1280]. Regular monitoring is required to prevent malnourishment [p. 1280]. KDIGO suggests maintaining protein intake at 0.8 g/kg/day in adults with CKD G3–G5. Hyperphosphatemia is managed with a low-phosphate diet, adding oral phosphate binders if diet fails [p. 1280]. Active vitamin D analogs such as calcitriol are reserved with great care for elevated PTH unresponsive to vitamin D due to hypercalcemia and hyperphosphatemia risk [p. 1280].",
     "questionIds": [],
     "recallKeys": [
       "83s:recall-4"
@@ -17429,7 +17429,7 @@
     "id": "ch73-study-recall-1",
     "chapter": "73",
     "front": "Which cardiac node suffers the largest age-related pacemaker-cell loss, and why must the quoted percentage be qualified?",
-    "back": "Sinoatrial (SA) node: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [p. 1116]. Narrative text states SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [p. 1117].",
+    "back": "Sinoatrial (SA) node: 75% pacemaker-cell loss with fibrosis of the atrioventricular node and left anterior fascicle [p. 1116]. SA pacemaker cells fall 90% by age 70 (replaced by fat), with more modest losses at the AV node [p. 1117].",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-1"
@@ -17611,7 +17611,7 @@
     "id": "ch82-study-recall-9",
     "chapter": "82",
     "front": "What defines hypokalemia, what clinical and ECG findings does it produce, and what spot urine potassium suggests renal wasting?",
-    "back": "K <3.5 mEq/L defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [p. 1270]. Spot urine K >40 mEq/L suggests excessive renal losses [p. 1270]. Harrison notes ECG changes including broad flat T waves, ST depression, QT prolongation, and prominent U waves [pp. 356, 1874]. Hypomagnesemia frequently accompanies hypokalemia [p. 1270], and Harrison notes hypomagnesemic patients are refractory to K replacement without Mg repletion [p. 356].",
+    "back": "K <3.5 mEq/L defines hypokalemia, which causes muscle weakness, intestinal ileus, arrhythmias, polyuria, and fatigue [p. 1270]. Spot urine K >40 mEq/L suggests excessive renal losses [p. 1270]. ECG changes include broad flat T waves, ST depression, QT prolongation, and prominent U waves (Harrison [pp. 356, 1874]). Hypomagnesemia frequently accompanies hypokalemia [p. 1270], and hypomagnesemic patients are refractory to K replacement without Mg repletion (Harrison [p. 356]).",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-9"
@@ -17650,7 +17650,7 @@
     "id": "ch82-study-recall-12",
     "chapter": "82",
     "front": "What does calcium accomplish in severe hyperkalemia, and which treatment removes potassium rather than merely shifting it?",
-    "back": "Calcium stabilizes myocardium transiently without lowering K, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [p. 1271]. Patiromer and sodium zirconium cyclosilicate are potassium binders noted in Ham's.",
+    "back": "Calcium stabilizes myocardium transiently without lowering K, insulin and β-agonists shift K intracellularly, and loop diuretics, exchange resins such as sodium polystyrene sulfonate, or dialysis remove it [p. 1271]. Patiromer and sodium zirconium cyclosilicate are newer potassium binders.",
     "questionIds": [],
     "recallKeys": [
       "82s:recall-12"
@@ -21318,7 +21318,7 @@
     "id": "ch80-study-11",
     "chapter": "80",
     "front": "What are the main side effects of antifibrotic drugs for idiopathic pulmonary fibrosis?",
-    "back": "Antifibrotics frequently cause nausea, diarrhea, and discontinuation, requiring individualized therapy [p. 1231]. Per prescribing labels (not Hazzard), diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.",
+    "back": "Antifibrotics frequently cause nausea, diarrhea, and discontinuation, requiring individualized therapy [p. 1231]. Diarrhea is prominent with nintedanib and nausea/photosensitivity rash with pirfenidone.",
     "questionIds": [],
     "recallKeys": [
       "80s:11"
@@ -21643,7 +21643,7 @@
     "id": "ch78-study-recall-13",
     "chapter": "78",
     "front": "How do elective versus ruptured AAA operative mortality and EVAR versus open repair compare?",
-    "back": "Elective AAA repair mortality is ~1%–2% [p. 1215]. Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]). Endovascular repair lowers 30-day mortality [p. 1215]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [p. 1216]; Hazzard prefers duplex follow-up whenever feasible [p. 1215].",
+    "back": "Elective AAA repair mortality is ~1%–2% [p. 1215]. Ruptured AAA mortality is 45%–50% (Harrison [p. 2169]). Endovascular repair lowers 30-day mortality [p. 1215]. Over 90% of patients are anatomically suitable and gain 6–8 weeks of pain-free recovery with similar long-term morbidity, mortality, and quality of life [p. 1216]; duplex ultrasound follow-up is preferred whenever feasible [p. 1215].",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-13"
@@ -22489,7 +22489,7 @@
     "id": "ch11-study-9",
     "chapter": "11",
     "front": "Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?",
-    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination (not covered in this Hazzard chapter) is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
+    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
     "questionIds": [],
     "recallKeys": [
       "11s:9"
@@ -22501,8 +22501,8 @@
   {
     "id": "ch11-study-10",
     "chapter": "11",
-    "front": "What pneumococcal interval does Hazzard Chapter 11 print, and what is the Td/Tdap schedule for adults older than 65?",
-    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval appears in the pneumonia chapter [p. 1690]. Give one Tdap replacing Td if unboosted, then Td/Tdap every 10 years [p. 165].",
+    "front": "What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?",
+    "back": "PCV13 then PPSV23 in 6–12 months [p. 165]. A minimum 8-week interval applies in high-risk immunocompromising or CSF-leak conditions [p. 1690]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [p. 165]. Continue Td or Tdap boosters every 10 years [p. 165].",
     "questionIds": [],
     "recallKeys": [
       "11s:10"
@@ -24077,7 +24077,7 @@
     "id": "ch79-study-9",
     "chapter": "79",
     "front": "How should drug treatment be started in stage 2 hypertension?",
-    "back": "Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront [p. 1225]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [p. 1225]. Current practice (not Hazzard): AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona & Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).",
+    "back": "Patients with stage 2 hypertension will almost certainly need at least two drugs, so initiate two antihypertensives at reduced doses upfront [p. 1225]. Most often one is a thiazide-type diuretic, with the second chosen for compelling indications or synergy [p. 1225]. Current practice: AHA/ACC prefers a fixed-dose single-pill combination of two first-line agents (Giacona & Vongpatanasin). Israeli guidance recommends starting with monotherapy and cautious titration with sitting and standing blood pressure monitoring in frailty (IMA position paper).",
     "questionIds": [],
     "recallKeys": [
       "79s:9"
@@ -24090,7 +24090,7 @@
     "id": "ch79-study-10",
     "chapter": "79",
     "front": "When are beta-blockers appropriate for an older patient with hypertension?",
-    "back": "Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension [p. 1226]. Current practice (not Hazzard): after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).",
+    "back": "Reserve β-blockers for compelling indications such as prior myocardial infarction, coronary disease, or selected systolic dysfunction, not uncomplicated hypertension [p. 1226]. Current practice: after myocardial infarction with LVEF ≥50%, long-term β-blockers did not lower death or new myocardial infarction (REDUCE-AMI). In mildly reduced LVEF (40%–49%) after myocardial infarction, β-blockers improved outcomes (Rossello et al.).",
     "questionIds": [],
     "recallKeys": [
       "79s:10"
@@ -24337,7 +24337,7 @@
     "id": "ch94-study-recall-14",
     "chapter": "94",
     "front": "When should intravenous iron be avoided despite documented iron deficiency?",
-    "back": "Avoid intravenous iron during active infection, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Hazzard discusses intravenous iron when oral iron fails or is not tolerated [p. 1480].",
+    "back": "Avoid intravenous iron during active infection, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Intravenous iron is used when oral iron fails or is not tolerated [p. 1480].",
     "questionIds": [],
     "recallKeys": [
       "94s:recall-14"
@@ -24818,7 +24818,7 @@
     "id": "ch91-study-6",
     "chapter": "91",
     "front": "What curative local option suits medically inoperable early NSCLC, and how did CALGB 140503 update surgery for small peripheral tumors?",
-    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; Hazzard prefers lobectomy over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
+    "back": "SBRT achieves >92% local control, 56%–60% 3-yr OS; lobectomy is standard over limited resection [p. 1425]. In current practice (NEJM), sublobar resection was noninferior to lobectomy for peripheral node-negative NSCLC ≤2 cm. Disease-free survival HR was 1.01.",
     "questionIds": [],
     "recallKeys": [
       "91s:6"
@@ -24857,7 +24857,7 @@
     "id": "ch91-study-9",
     "chapter": "91",
     "front": "Why is broad NGS molecular testing mandatory before starting therapy in NSCLC, and what are osimertinib's key trials and toxicities?",
-    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Hazzard notes ADAURA lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
+    "back": "Matched targeted therapy gives better control, quality of life and PFS than chemotherapy; monitor pneumonitis, cardiomyopathy, and QTc [pp. 1427–1428]. FLAURA osimertinib improved OS (38.6 vs 31.8 mo) [p. 1428]. Earlier ADAURA analysis lacked OS benefit [p. 1427]. In current practice (ADAURA, NEJM), 5-year stage II–IIIA OS was 85% vs 73%.",
     "questionIds": [],
     "recallKeys": [
       "91s:9"
@@ -24883,7 +24883,7 @@
     "id": "ch91-study-11",
     "chapter": "91",
     "front": "Which paraneoplastic syndromes distinguish SCLC from squamous cell carcinoma and adenocarcinoma, and how is LEMS distinguished from myasthenia gravis?",
-    "back": "SCLC causes SIADH, Cushing, and LEMS; Hazzard links osteoarthropathy and hypercalcemia in squamous cancer (see Book quirks) [p. 1424]. Squamous cancer causes PTHrP hypercalcemia and adenocarcinoma causes hypertrophic osteoarthropathy (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
+    "back": "SCLC causes SIADH, Cushing, and LEMS; squamous cell carcinoma is linked to PTHrP hypercalcemia and adenocarcinoma to hypertrophic osteoarthropathy [p. 1424] (Harrison). LEMS shows 20–50 Hz CMAP increment (vs anti-AChR MG) and P/Q-type calcium channel antibodies with hyporeflexia and dry mouth (Harrison).",
     "questionIds": [],
     "recallKeys": [
       "91s:11"
@@ -28498,7 +28498,7 @@
     "id": "ch1-study-6",
     "chapter": "1",
     "front": "What can clinicians tell an older patient who asks whether dietary restriction prolongs human life?",
-    "back": "Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [p. 6]. Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (not in the book; Harrison [p. 3874]).",
+    "back": "Dietary restriction improves blood pressure and lipids in humans, though lifespan extension remains unknown [p. 6]. Prolonged calorie reduction may impair wound healing, reduce infection defense, and lead to osteoporosis (Harrison [p. 3874]).",
     "questionIds": [],
     "recallKeys": [
       "1s:6"
@@ -28900,15 +28900,15 @@
   {
     "id": "ch18-study-7",
     "chapter": "18",
-    "front": "What must accompany a pending laboratory test or held chronic medication on a safe discharge summary?",
-    "back": "Pending results, follow-up tests needed, medication rationale, start/stop dates, last dose, and managing-provider contacts—preventing missed results or dropped chronic therapy. [p. 253]",
+    "front": "What must accompany pending laboratory results and medication changes on a safe discharge summary?",
+    "back": "Pending laboratory results, needed follow-up tests, diagnosis and rationale for every medication, start and stop dates, last dose administered, medication withdrawal for side effects, and managing-provider contacts [pp. 252–253].",
     "questionIds": [],
     "recallKeys": [
       "18s:7"
     ],
     "fromRecall": true,
-    "anchor": "p253",
-    "page": 253
+    "anchor": "p252",
+    "page": 252
   },
   {
     "id": "ch18-study-8",
@@ -28940,7 +28940,7 @@
     "id": "ch18-study-10",
     "chapter": "18",
     "front": "What do Coleman's CTI and Naylor's TCM share, and how do their delivery clinicians differ?",
-    "back": "Both combine prep, home visits, and coaching, reducing rehospitalizations by about one-third (Hazzard states both use nurse practitioner home visits [p. 258]). TCM uses master's-prepared advanced practice nurses whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker (Ham's [p. 81]).",
+    "back": "Both improve care transitions and reduce rehospitalizations by about one-third, using discharge preparation, patient self-management education, and home visits [p. 258]. TCM uses master's-prepared advanced practice nurses for discharge planning, weekly home visits, and phone support, whereas CTI uses a transition coach, usually a nurse, social worker, or community health worker.",
     "questionIds": [],
     "recallKeys": [
       "18s:10"
@@ -30071,7 +30071,7 @@
     "id": "ch19-study-16",
     "chapter": "19",
     "front": "Which low-value practices in older adults are highlighted by the American Geriatrics Society Choosing Wisely list?",
-    "back": "Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c <7.5% [p. 264]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [p. 264]. Also avoid unreviewed drugs, prescription appetite stimulants, cholinesterase inhibitors without reassessment, unconsidered cancer screening, and physical restraints in delirium [p. 264].",
+    "back": "Do not recommend percutaneous feeding tubes in advanced dementia, and avoid non-metformin drugs to reach HbA1c <7.5% in most older adults [p. 264]. Avoid benzodiazepines or other sedative-hypnotics as first choice for insomnia, agitation, or delirium, and avoid antimicrobials for asymptomatic bacteriuria [p. 264]. Also avoid prescribing without a drug regimen review, prescription appetite stimulants, cholinesterase inhibitors without periodic reassessment, breast/colorectal/prostate/lung cancer screening without considering life expectancy and testing/overdiagnosis/overtreatment risks, and physical restraints in delirium [p. 264].",
     "questionIds": [],
     "recallKeys": [
       "19s:16"

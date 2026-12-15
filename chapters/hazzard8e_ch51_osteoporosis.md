@@ -35,7 +35,6 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 ![Table 51-1](hazzard8e_ch51_table51-1_p760.webp)
 
-> *[sic — The osteopenia cell prints “≤1 but >−2.5”, with a missing minus sign in the upper boundary. Low bone mass has a T-score below −1.0 and above −2.5.]* [DXA practice guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11732917/).
 
 <p data-content-block="how-to-read"><strong>How to read the WHO criteria for osteoporosis</strong></p>
 

@@ -384,11 +384,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 </details>
 
-<details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>
-
-Avoid intravenous iron <strong>during active infection</strong>, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Hazzard discusses intravenous iron when oral iron fails or is not tolerated [<a href="?chapter=94#p1480">p. 1480</a>].
-
-</details>
+<details class="study-self-check" data-check-key="94s:recall-14"><summary>When should intravenous iron be avoided despite documented iron deficiency?</summary>  Avoid intravenous iron <strong>during active infection</strong>, as the Israeli Medical Association guideline notes ongoing debate over infection risk with intravenous iron. Intravenous iron is used when oral iron fails or is not tolerated [<a href="?chapter=94#p1480">p. 1480</a>].  </details>
 
 <details class="study-self-check" data-check-key="94s:recall-15"><summary>What serum ferritin thresholds diagnose iron deficiency in uncomplicated older adults versus inflammatory states, heart failure, or CKD?</summary>
 

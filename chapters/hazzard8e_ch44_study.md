@@ -591,11 +591,7 @@ Avoid routine ASV at <strong>LVEF &lt;45% (≤45%)</strong> for central sleep ap
 
 </details>
 
-<details class="study-self-check" data-check-key="44s:recall-14"><summary>How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?</summary>
-
-<strong>Gradual taper with CBT-I</strong> avoids abrupt withdrawal and Z-drug or benzodiazepine falls and delirium [<a href="?chapter=44#p659">p. 659</a>]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [<a href="?chapter=44#p660">p. 660</a>]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [<a href="?chapter=44#p661">p. 661</a>].
-
-</details>
+<details class="study-self-check" data-check-key="44s:recall-14"><summary>How should long-term hypnotic use with falls be managed, and which short-term medications are potentially safer if CBT-I fails?</summary>  <strong>Combine cognitive behavioral therapy for insomnia (CBT-I) with discontinuation of sedative-hypnotics</strong>, because benzodiazepines and nonbenzodiazepine receptor agonists risk falls, confusion, rebound insomnia, tolerance, and withdrawal symptoms [<a href="?chapter=44#p659">p. 659</a>]. Ramelteon or dual orexin receptor antagonists are options if CBT-I fails [<a href="?chapter=44#p660">p. 660</a>]. Low-dose doxepin (3–6 mg) can also be used for sleep maintenance [<a href="?chapter=44#p661">p. 661</a>].  </details>
 
 <details class="study-self-check" data-check-key="44s:recall-15"><summary>What are the most promising approaches and key sleep-hygiene rules for disturbed sleep in nursing-home residents with dementia?</summary>
 
