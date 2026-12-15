@@ -37,15 +37,15 @@ window.HazzardMistakeCards = (() => {
     empty.textContent = HazzardMCQ.noMatches;
     const state = {unansweredOnly: rows.length > 1 && history.state?.unansweredConcept === card.id};
     function draw() {
-      const visible = HazzardMCQ.pick('menu', {rows, unansweredOnly:state.unansweredOnly});
+      const visible = HazzardMCQ.pick('menu', {rows, questionOf:q=>bank.get(normId(q.id))||q, unansweredOnly:state.unansweredOnly});
       const ids = visible.map(q => normId(q.id));
       links.innerHTML = visible.map((q, i) =>
         '<a data-standalone-link href="?chapter=bank&amp;q=' + encodeURIComponent(ids[i]) + '">' + escape(q.label || q.id) + '</a>'
       ).join('');
       links.hidden = !ids.length;
       if (ids.length) {
-        const ready = HazzardMCQ.pick('ready', {rows:ids.map(id=>bank.get(id)).filter(Boolean),allowDue:false}).map(q => q.id);
-        action.href = HazzardMCQ.sessionURL(ready.length?ready:ids)+'&retry=1&weakConcept='+encodeURIComponent(card.title)+(ready.length?'':'&redoSet=1');
+        const ready = HazzardMCQ.pick('ready', {rows:ids.map(id=>bank.get(id)).filter(Boolean),allowDue:false,unansweredOnly:state.unansweredOnly}).map(q => q.id);
+        action.href = HazzardMCQ.sessionURL(ready.length?ready:ids)+(state.unansweredOnly?'&unanswered=1':'')+'&retry=1&weakConcept='+encodeURIComponent(card.title)+(ready.length?'':'&redoSet=1');
         action.textContent = (ready.length?'Practice ':'Redo ') + questionCountLabel(ready.length||ids.length);
         empty.replaceWith(action);
       } else {

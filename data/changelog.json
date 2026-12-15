@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v804",
+      "date": "2026-12-16",
+      "changes": [
+        "Next questions and Not answered offer revised practice questions once. Earlier results still count. Return to the same question when switching chapter tabs."
+      ]
+    },
+    {
       "version": "v803",
       "date": "2026-12-16",
       "changes": [
