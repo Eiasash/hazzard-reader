@@ -154,40 +154,58 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
       loaded.set(src,p);return p;
     };
   }
-  if(id==='bank'||id==='mock'||query.get('view')==='questions'||query.has('q')){
+  const directory=query.has('stats')||id==='bank'&&query.has('browse');
+  if(!directory&&(id==='bank'||id==='mock'||query.get('view')==='questions'||query.has('q'))){
     window.HazzardLoadScript('js/question-search.js').catch(()=>{});
     try{if(localStorage.getItem('hazzard-answer-highlights-v1'))window.HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{});}catch{}
   }
   if(window.HazzardEarlyFetch)return;
-  const urls=['manifest.json'];
+  const routeIndex='data/reader-manifest.json';
+  const urls=[routeIndex];
   if(!isHome)urls.push('data/mcq/id-aliases.json');
   if(id==='drugs')urls.push('data/drug-lookup.json');
-  if(isHome||query.has('stats')||query.get('tab')==='chapters'||query.get('tab')==='notebook'||query.get('review')==='1'||id==='bank'||id==='mock'||query.get('view')==='questions')urls.push('data/home-question-summary.json');
+  if(query.get('panel')==='whatsNew')urls.push('data/changelog.json');
+  // The same-day hint is only for the first paint. The Practice card
+  // always recomputes the actual count with the stored answers.
+  if(query.get('practice')==='1'&&!query.has('panel'))try{
+    const line=JSON.parse(localStorage.getItem('hazzard-today-line-v1')||'null');
+    const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+    if(line?.day===today&&/^\d+ of \d+ left$/.test(line.label))window.HazzardTodayHint=line;
+  }catch{}
+  const needsQuestions=directory||query.get('practice')==='1'&&!query.has('panel')&&!window.HazzardTodayHint||
+    query.get('tab')==='chapters'||query.get('tab')==='notebook'||
+    query.has('q')||id==='bank'||id==='mock'||query.get('view')==='questions';
+  if(needsQuestions||isHome&&!query.has('panel'))urls.push('data/home-question-summary.json');
+  if(needsQuestions)urls.push('data/reader-question-index.json');
   if((id==='bank'&&!query.has('practiceResume')&&!query.has('review')&&!query.has('redo')&&!query.has('q')&&!query.has('concepts')&&!query.has('concept'))||query.get('view')==='questions')urls.push('data/mcq/directory-start.json');
   if(query.get('panel')==='revision'||query.get('panel')==='cram'){
     urls.push('data/cram-key-numbers.json');
   }
   const readingRoute=/^(?:\d+s?|laws?|articles)$/.test(id||'')&&!query.has('tab')&&query.get('view')!=='questions';
-  if(readingRoute||id==='bank'||id==='mock'||query.get('view')==='questions')window.HazzardLoadScript('js/image-dimensions.js').catch(()=>{});
+  if(!directory&&(readingRoute||id==='bank'||id==='mock'||query.get('view')==='questions'))window.HazzardLoadScript('js/image-dimensions.js').catch(()=>{});
   const early=window.HazzardEarlyFetch=new Map(),rawEarlyGet=early.get.bind(early);
   early.get=key=>rawEarlyGet(key)?.then(r=>r.clone());
   function start(url){
     if(!url||early.has(url))return;
     // On Home, let the controls load before the score. A question route
     // needs the summary to open, so fetch it alongside that route's code.
-    const summary=url==='data/home-question-summary.json';
+    const summary=url==='data/home-question-summary.json'||url==='data/reader-question-index.json';
     const get=()=>fetch(url,{priority:summary?'low':'auto'});
     const job=isHome&&summary&&document.readyState!=='complete'
       ?new Promise(resolve=>addEventListener('load',resolve,{once:true})).then(get):get();
     job.catch(()=>{});early.set(url,job);
   }
-  if(query.has('stats')||query.has('browse'))urls.push('data/mcq/directory-start.json');
+  if(directory&&(location.hash==='#weak-spots'||query.get('onlyWeak')==='1'))urls.push('data/mistake-cards.json');
+  if(directory||query.has('browse'))urls.push('data/mcq/directory-start.json');
   if(query.has('q')||query.has('review')||query.has('session')||id==='mock'){
     urls.push('data/mcq/reader-chapters.json');
     const key=query.get('q')?.match(/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/)?.[0];
     if(key)urls.push('data/mcq/chunks/'+key.slice(4,6)+'.json');
   }
-  const requiredReading=!query.has('tab')&&/^(?:laws?|articles)$/.test(id);
+  const requiredReading=readingRoute&&/^(?:laws?|articles)$/.test(id);
+  if(query.get('view')==='questions'&&/^(?:\d+s?|laws?|articles)$/.test(id)){
+    start('data/reader-references/'+id.replace(/^(\d+|law)s$/, '$1')+'.json');
+  }
   if(requiredReading){
     if(readingRoute&&id!=='articles'&&document.documentElement.dataset.font!=='inter'){
       // Avoid relaying out long Hebrew paragraphs after restoring the saved line.
@@ -199,16 +217,18 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
     }
     window.HazzardLoadScript('js/law-cards.js').catch(()=>{});
     if(id!=='law'&&!query.has('lawCard'))start('data/reader-cards/'+id+'.json');
-    if(query.get('view')==='questions')start('data/reader-references/'+(id==='articles'?id:'law')+'.json');
-    else start('data/reader-index.json');
+    start('data/reader-index.json');
   }
   urls.forEach(start);
-  window.HazzardManifest=early.get('manifest.json').then(response=>{
+  window.HazzardManifest=early.get(routeIndex).then(response=>{
     if(!response.ok)throw Error('Chapter list unavailable');
     return response.json();
-  });
+  }).catch(()=>fetch('manifest.json',{cache:'no-store'}).then(response=>{
+    if(!response.ok)throw Error('Chapter list unavailable');
+    return response.json();
+  }));
   window.HazzardManifest.catch(()=>{});
-  if(readingRoute||requiredReading){
+  if(readingRoute){
     window.HazzardManifest.then(manifest=>{
       const chapter=manifest.chapters.find(row=>String(row.number)===id);
       if(!chapter)return;
@@ -230,7 +250,7 @@ window.HazzardTip = (id, label, text) => '<button type="button" class="tip" popo
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v797" integrity="sha256-WxVHGJq/vp7cYESh5hxmw/02fEJ4Qp3eZlukGKCIxdQ="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v798" integrity="sha256-pp1gXfwoR/ZDTvkz7cf4EKs2ODJ6Q9R6T/N+3N4Aygo="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -286,7 +306,8 @@ if(!new URLSearchParams(location.search).has('readerRetry')){
 <script>
 const readerModuleNames=Array.from(document.querySelector('#readerModules').content.querySelectorAll('script[defer]'),script=>script.getAttribute('src').slice(3,-3));
 const readerContentNames=['chapter-content','exam-evidence','reader-sections','reader-input'];
-const readerBookNames=['reader-chapter','marked.min','reader-markdown','study-page','reading-layout'];
+const readerAnswerNames=['marked.min','reader-markdown','reading-layout'];
+const readerBookNames=['reader-chapter',...readerAnswerNames,'study-page'];
 const readerQuestionNames=['question-data','question-explanation','answer-highlight-view','search-terms','question-search','practice-directory','mistake-cards','set-complete'];
 const readerParams=new URLSearchParams(location.search);
 if(!location.search&&!location.hash){
@@ -305,16 +326,17 @@ const readerOpensQuestions=!readerDirectory&&['bank','mock'].includes(readerChap
 const readerOpensBook=/^(?:\d+s?|laws?|articles|H\d+s)$/.test(readerChapter)&&!readerTab;
 const readerOpensNotebook=readerTab==='notebook'||readerParams.get('panel')==='notebook';
 const readerRouteNames=readerOpensQuestions?
-  [...readerContentNames,...readerQuestionNames,...readerBookNames.filter(name=>name!=='reader-chapter'),'flashcard-reading','changed-questions',readerParams.get('simulation')==='1'?'exam-simulation':'mcq-view']:
-  readerOpensBook||readerOpensNotebook?[...readerContentNames,...readerBookNames,'flashcard-reading','changed-questions',
-    ...(readerOpensNotebook?['reader-notebook','search-terms','answer-highlight-view','question-explanation','question-data','changed-questions']:[]),
-    ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)||readerOpensNotebook?['memory-aids','cram']:[])]:
+  [...readerContentNames,...readerQuestionNames,...readerAnswerNames,'flashcard-reading','changed-questions',readerParams.get('simulation')==='1'?'exam-simulation':'mcq-view']:
+  readerOpensBook?[...readerContentNames,...readerBookNames,'flashcard-reading','changed-questions',
+    ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)?['memory-aids','cram']:[])]:
+  readerOpensNotebook?['reader-notebook','exam-evidence','search-terms','changed-questions']:
     readerChapter==='drugs'?['chapter-content','exam-evidence','search-terms','drug-index']:[];
-const readerNeedsStats=readerDirectory||readerParams.has('today')||['chapters','flashcards'].includes(readerTab);
+const readerNeedsStats=readerDirectory||readerParams.has('today')||readerTab==='chapters';
 const startup=new Set([...readerModuleNames,...readerRouteNames]);
 if(readerNeedsStats)for(const name of ['stats','changed-questions'])startup.add(name);
-if(readerDirectory)for(const name of ['question-data','practice-directory','search-terms','mistake-cards','chapter-content','exam-evidence'])startup.add(name);
-if(readerTab==='settings')for(const name of ['reader-backup','chapter-content','exam-evidence','question-data','flashcard-reading'])startup.add(name);
+if(readerDirectory)for(const name of ['question-data','chapter-content','search-terms','practice-directory','exam-evidence','mistake-cards'])startup.add(name);
+if(readerTab==='settings')for(const name of ['reader-backup','chapter-content'])startup.add(name);
+if(readerTab==='flashcards')for(const name of ['chapter-content','flashcard-reading','set-complete','flashcards'])startup.add(name);
 for(const name of startup){
   const preload=document.createElement('link');
   preload.rel='preload';preload.as='script';preload.href='js/'+name+'.js';
@@ -508,12 +530,6 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 #imageZoom .zoom-bar{position:absolute;inset-inline:0;inset-block-start:0;display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding:max(var(--s2),env(safe-area-inset-top)) var(--s3) var(--s2);background:rgb(0 0 0 / .55)}
 #imageZoom .zoom-bar .meta{color:#ccc}
 #imageZoom .zoom-bar button{background:#222;color:#eee;border-color:#666}
-.nb-highlight>button:first-child{min-inline-size:0;overflow-wrap:anywhere}
-#panel .rows .nb-highlight-remove{flex:none;inline-size:auto;min-inline-size:44px;min-block-size:44px;padding:4px 8px;color:var(--muted)}
-.nb-item{display:flex;align-items:stretch}
-.nb-item>button:first-child{flex:1}
-.nb-group{margin-block-start:var(--s4)}
-.nb-group h3{font-size:var(--subhead);margin:var(--s4) 0 var(--s1)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 :root{--mute:var(--muted);--stop:#a54a35;--brand:var(--accent)} :root[data-theme="dark"]{--stop:#e2a18e} .fig figcaption{font:400 var(--small)/1.5 var(--ui);color:var(--muted)} .fig svg{display:block;inline-size:100%}
 
@@ -627,14 +643,13 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 ::highlight(page-find){background:var(--hl-yellow);color:var(--hl-ink)}
 ::highlight(page-find-current){background:var(--action-fill,var(--accent));color:var(--on-accent)}
 #markBar{position:fixed;z-index:8;left:0;right:0;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height));display:flex;gap:4px;padding:2px 6px;background:var(--surface);border-top:1px solid var(--rule);font:var(--type-label) var(--ui)}
-#bookmark[aria-pressed="true"]{color:var(--accent);background:var(--accent-soft)}
 
 /* Floating #markBar never shrinks #readerViewport. */
 #savedTick{position:fixed;z-index:25;left:50%;transform:translateX(-50%);top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px);padding:7px 14px;border-radius:18px;background:var(--action-fill,var(--accent));color:var(--on-accent);font:600 var(--type-label) var(--ui);box-shadow:0 2px 6px #0002}
 #reader{padding-right:max(44px,var(--gutter))}
 [data-pane="contents"] .rows button{padding:10px 0;min-height:44px}
 .dialog-head{position:relative}
-.reading-copy summary,.nb-group summary{min-height:44px;cursor:pointer}
+.reading-copy summary{min-height:44px;cursor:pointer}
 #imageZoom .zoom-bar button{min-width:44px;white-space:nowrap;flex:none}
 /* v38: compact controls retain 44px touch targets independently of reading size. */
 :root{--tap:44px;--label:var(--type-control);--small:var(--type-label);--title:var(--type-title);--heading:var(--type-heading);--subhead:var(--type-subhead);--s4:12px;--s6:18px;--s8:24px}
@@ -716,7 +731,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel:not([data-current-pane="tools"]) .rows button,#panel:not([data-current-pane="tools"]) .rows a.sim-entry{min-height:calc(44px * var(--fs,1));min-block-size:44px;padding:calc(4px * var(--fs,1)) 0;font-size:var(--type-control);line-height:1.2}
 #panel:not([data-current-pane="tools"]) .rows small{font-size:var(--type-label);line-height:1.25;margin-top:0}
 #panel:not([data-current-pane="tools"]) .meta{font-size:var(--type-label);margin:calc(4px * var(--fs,1)) 0}
-#panel .nb-group h3{font:600 var(--type-control)/1.3 var(--ui);margin:calc(6px * var(--fs,1)) 0 calc(2px * var(--fs,1))}
 #panel .notebook-backup{margin-top:calc(6px * var(--fs,1));padding-top:calc(6px * var(--fs,1))}
 
 
@@ -787,6 +801,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/content-blocks.css">
 <link rel="stylesheet" href="css/reader-controls.css">
+<link rel="stylesheet" data-screen-href="css/notebook.css">
 <script>
 {
   const styles=new Map();
@@ -806,27 +821,26 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   if(reading&&!readerChapter.endsWith('s'))document.documentElement.dataset.initialChapter='1';
   const initial=[];
   if(reading||readerParams.get('panel')==='contents')initial.push('reader-sections');
-  if(/^(?:laws?|articles)$/.test(readerChapter))initial.push('law-cards');
-  if(/s$/.test(readerChapter)||readerParams.get('panel')==='revision')initial.push('memory-aids');
-  if(readerTab==='flashcards')initial.push('flashcards','memory-aids');
+  if(reading&&/^(?:laws?|articles)$/.test(readerChapter))initial.push('law-cards');
+  if(reading&&/s$/.test(readerChapter)||readerParams.get('panel')==='revision')initial.push('memory-aids');
+  if(readerTab==='flashcards')initial.push('flashcards');
   if(readerChapter==='drugs')initial.push('drug-index');
   if(readerOpensQuestions||readerDirectory||readerParams.has('practice')||readerParams.has('stats')||readerTab==='settings')initial.push('mcq');
   if(readerOpensQuestions)initial.push('law-cards');
   if(readerOpensNotebook||readerOpensQuestions||readerParams.has('practice')||readerTab==='settings')initial.push('study-plan');
+  if(readerOpensNotebook)initial.push('notebook');
   HazzardLoadScreenStyles(initial);
 }
 </script>
 <noscript><link rel="stylesheet" href="css/mcq.css"><link rel="stylesheet" href="css/reader-sections.css"><link rel="stylesheet" href="css/law-cards.css"><link rel="stylesheet" href="css/memory-aids.css"><link rel="stylesheet" href="css/flashcards.css"><link rel="stylesheet" href="css/drug-index.css"><link rel="stylesheet" href="css/study-plan.css"></noscript>
 <style>
-#panel #notebookChapterList .nb-highlight-remove{min-width:44px;min-height:44px}
 .settings-exam-date input#examDateInput{min-height:44px}
-#panel #notebookChapterList .nb-error-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;padding:0 0 2px 1px}
 </style>
 </head>
 <body>
 <main>
 <div id="readerViewport"><p id="readerNotice" role="status" aria-live="polite" hidden></p><div id="readerRecovery" hidden></div><div id="readerScroll">
-<div id="reader" class="page">
+<div id="reader" class="page" hidden>
   <div class="opening-actions"><button class="quiet" data-view="desk">Study desk</button><button class="quiet" data-panel="tools" aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">Reading tools</button></div>
   <section id="readPane" aria-label="Read"><article id="copy" class="reading-copy" data-chapter-id="home"><h1 hidden>Home</h1></article></section>
 <section id="studyPane" aria-label="Study" hidden></section>
@@ -915,7 +929,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Sets your daily study pace.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v797</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v798</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
@@ -930,9 +944,12 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   homeToday.querySelector('[data-practice-due]').remove();
   document.getElementById('homeScore').before(homeToday);
 }
-// The last Today line on this device (hazzard-today-line-v1), shown at once on a cold start until the real count replaces it; another day's line is never shown.
-try{const line=JSON.parse(localStorage.getItem('hazzard-today-line-v1')||'null'),today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-  if(line&&line.day===today&&/^\d+ of \d+ left$/.test(line.label))for(const link of document.querySelectorAll('.practice-today [data-review-link]')){link.querySelector('[data-practice-due]').textContent=line.label;link.classList.toggle('nothing-due',line.done===true);}}catch{}
+if(window.HazzardTodayHint){
+  const link=document.querySelector('.practice-today [data-review-link]');
+  link.querySelector('[data-practice-due]').textContent=HazzardTodayHint.label;
+  link.classList.toggle('nothing-due',HazzardTodayHint.done===true);
+  delete window.HazzardTodayHint;
+}
 </script>
 <div class="practice-grid">
 <a class="practice-due" id="openStatistics" href="?stats=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></svg>Questions &amp; progress</strong></a>
@@ -940,7 +957,22 @@ try{const line=JSON.parse(localStorage.getItem('hazzard-today-line-v1')||'null')
 <a class="practice-due" href="?chapter=drugs&amp;via=practice"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="8.5" width="16" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg>Medicines</strong></a>
 <a id="practiceSyllabus" class="practice-due" href="?practice=1&amp;panel=syllabus"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Required syllabus</strong></a>
 </div>
-</section><section tabindex="0" data-pane="syllabus" data-title="Required syllabus" hidden><article class="reading-copy" id="syllabusContent" aria-live="polite"></article></section><section data-pane="revision" data-title="Summary" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Key numbers" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Practice exam" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section><section data-pane="notebook" data-title="Notebook" hidden><div class="notebook-actions"><button id="bookmark" type="button" aria-pressed="false" hidden>Bookmark this spot</button></div><div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div><div class="nb-search" id="notebookSearchWrap" hidden><input id="notebookSearch" type="search" aria-label="Search highlights, notes and saved places" placeholder="Search notebook" autocomplete="off" dir="auto"><p id="notebookSearchStatus" class="meta" role="status" hidden></p></div><div id="notebookSearchResults" hidden></div><div id="notebookUndo" class="nb-undo-toast" hidden><span role="status">Highlight removed</span><button type="button">Undo</button></div><p id="notebookLoadNotice" role="status" hidden></p><section id="notebookEmpty" class="notebook-empty" hidden><p>Highlight a passage while reading to find it here.</p></section><div id="notebookChapters"><div id="notebookOrder" class="choice-chips" role="group" aria-label="Notebook chapter order" hidden><button type="button" data-notebook-order="latest" aria-pressed="true">Latest first</button><button type="button" data-notebook-order="book" aria-pressed="false">Book order</button></div><div id="notebookChapterList"></div></div></section><section data-pane="backup" data-title="Backup" hidden>
+</section><section tabindex="0" data-pane="syllabus" data-title="Required syllabus" hidden><article class="reading-copy" id="syllabusContent" aria-live="polite"></article></section><section data-pane="revision" data-title="Summary" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Key numbers" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Practice exam" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section>
+<section data-pane="notebook" data-title="Notebook" hidden>
+  <div id="notebookFilters" class="choice-chips" role="group" aria-label="Show notebook entries"></div>
+  <div class="nb-search" id="notebookSearchWrap">
+    <input id="notebookSearch" type="search" aria-label="Search notebook" placeholder="Search notebook" autocomplete="off" dir="auto">
+    <select id="notebookColour" aria-label="Highlight colour"><option value="">All colours</option></select>
+  </div>
+  <p id="notebookSearchStatus" class="meta" role="status" hidden></p>
+  <div class="notebook-actions" hidden><button id="bookmark" type="button" hidden>Bookmark last reading spot</button></div>
+  <div id="notebookBackupWarning" hidden><span></span> <button type="button" data-panel="backup">Open backup settings</button></div>
+  <div id="notebookUndo" class="nb-undo-toast" hidden><span role="status">Highlight removed</span><button type="button">Undo</button></div>
+  <p id="notebookLoadNotice" role="status" hidden></p>
+  <section id="notebookEmpty" class="notebook-empty" hidden><p>Highlight a passage while reading to find it here.</p></section>
+  <div id="notebookChapterList"></div>
+</section>
+<section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <p class="meta backup-explainer">Your progress is saved on this phone. Save a backup file now and then.</p><div id="backupRecovery"></div>
 <button id="keepOnPhone" type="button" class="settings-row" hidden>Keep offline files on this phone</button><p id="storageProtectionHelp" class="meta" role="status" hidden></p>

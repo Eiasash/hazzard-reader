@@ -2,7 +2,6 @@
 window.HazzardPracticeDirectory = (() => {
   const PAGE = 20;
   const NO_TOPICS = 'none';
-  const kinds = [['past','Past exams'],['practice','Practice']];
   const tracks = [['Subspec','Subspecialty'],['Basic','Basic']];
   const trackOf = q => q.t.endsWith('-Basic') ? 'Basic' : 'Subspec';
   // Rows and their search text are plain text. Keep lab comparisons such as "<100 ... >40".
@@ -66,18 +65,18 @@ window.HazzardPracticeDirectory = (() => {
     if(stems)for(const row of rows){if(stems[row.id]!=null)row.q=stems[row.id];}
   }
   async function fullStems(rows){
-    const missing=rows.filter(q=>q.q==null);if(!missing.length)return;
+    let missing=rows.filter(q=>q.q==null);if(!missing.length)return;
     const data=HazzardQuestionData;
-    if(missing.length<=PAGE&&missing.every(q=>q.kind==='past'&&data.sittingKey(q.t)===data.sittingKey(missing[0].t))){
-      const group=await data.sittingRows(missing[0].t);
-      if(missing.every(q=>group.has(q.id))){
-        for(const q of missing)q.q=group.get(q.id).q;
-        return;
-      }
-    }
-    // Mixed lists can cross sittings. Use the existing chapter previews for
-    // one page of rows, then fetch just the missing bodies for unfiled items.
+    // A short list can span several papers. Use the paper previews and
+    // existing chapter previews, then fetch just the missing bodies.
     if(missing.length<=PAGE&&window.HazzardHomeSummary){
+      const papers=new Set(missing.filter(q=>q.kind==='past').map(q=>data.sittingKey(q.t)));
+      if(papers.size){
+        const previews=await Promise.all([...papers].map(data.sittingStems));
+        for(const stems of previews)addStems(missing,stems);
+        missing=missing.filter(q=>q.q==null);
+        if(!missing.length)return;
+      }
       const chapters=new Set(missing.map(q=>String(HazzardMCQ.studyChapter(q))));
       const refs=await Promise.all([...chapters].filter(ch=>/^(?:\d+|law|articles)$/.test(ch))
         .map(ch=>HazzardEvidence.forChapter(ch)));
@@ -151,7 +150,8 @@ window.HazzardPracticeDirectory = (() => {
     const groups=[...map].sort(([a],[b])=>date(b)-date(a)||b.localeCompare(a));
     const initial=[];
     host.classList.add('question-sittings');
-    host.replaceChildren(...groups.map(([key,items],index)=>{
+    const pending=document.createDocumentFragment();
+    pending.append(...groups.map(([key,items],index)=>{
       const details=element('details','question-sitting'),label=key==='practice'?'Practice':sittingName(key);
       const standalone=plainPractice&&key==='practice';
       const list=element('ul','directory-list'),more=element('button','directory-more');
@@ -168,7 +168,7 @@ window.HazzardPracticeDirectory = (() => {
         try{
           const batch=items.slice(rendered,limit);
           if(prepare)await prepare(batch);
-          if(!group.isConnected)return;
+          if(!group.isConnected&&group.parentNode!==pending)return;
           const rows=batch.map(renderRow);
           list.append(...rows);rendered+=rows.length;
           more.hidden=rendered>=items.length;
@@ -193,7 +193,10 @@ window.HazzardPracticeDirectory = (() => {
       return group;
     }));
     // Saved and Search restore scroll only after all previously open groups have rows.
-    return Promise.all(initial.map(load=>load()));
+    const turn=host._groupTurn=Symbol();
+    return Promise.all(initial.map(load=>load())).then(()=>{
+      if(host._groupTurn===turn&&host.isConnected)host.replaceChildren(pending);
+    });
   }
   // Exactly one view. Old history entries may still carry several booleans.
   const modes=[['all','All'],['unanswered','Not answered'],['saved','Saved'],['weak','Weak spots']];
@@ -223,7 +226,7 @@ window.HazzardPracticeDirectory = (() => {
     const track=params.get('track')||prior.track||'all';
     return {
       track:tracks.some(([key])=>key===track)?track:'all',
-      kind:kinds.some(([key])=>key===input)?input:'all',
+      kind:HazzardControls.kinds.some(([key])=>key===input)?input:'all',
       topics:params.has('topics')?params.get('topics').split(',').filter(Boolean):
         legacyTopic&&legacyTopic!=='all'?[legacyTopic]:prior.topics||defaults.topics||[],
       sitting:params.get('examSitting')??params.get('year')??prior.sitting??prior.year??'',
@@ -266,30 +269,6 @@ window.HazzardPracticeDirectory = (() => {
       ...toc.map(c=>[String(c.chapter),'Chapter '+c.chapter+' · '+c.title]),
       ['law','Israeli law'],['articles','Required articles']
     ].map(([id,name])=>['ch:'+id,name,[...(members?.get(id)||[])].filter(q=>ids.has(q)).length]);
-  }
-  // The one question-source control: each source is a toggle, one always stays on and both on is 'all'.
-  function sourceToggle(rows,state,onChange){
-    return filterPair(kinds,'kind','Question source',state,onChange,key=>rows.some(q=>q.kind===key));
-  }
-  function filterPair(choices,field,label,state,onChange,available){
-    const group=element('div','directory-types '+(field==='kind'?'source-toggles':'track-toggles'));
-    group.setAttribute('role','group');group.setAttribute('aria-label',label);
-    for(const [key,name] of choices){
-      const button=element('button','');button.type='button';
-      button.textContent=name;
-      button.disabled=!available(key);button.dataset[field]=key;
-      button.onclick=()=>{
-        if(state[field]===key)return;
-        state[field]=state[field]==='all'?choices.find(([other])=>other!==key)[0]:'all';
-        paint();onChange();
-      };
-      group.append(button);
-    }
-    function paint(){
-      for(const b of group.children)b.setAttribute('aria-pressed',
-        String(!b.disabled&&(state[field]==='all'||state[field]===b.dataset[field])));
-    }
-    paint();return group;
   }
   function topicPicker(topics,state,onChange,members){
     const picker=element('div','directory-topics');
@@ -372,9 +351,9 @@ window.HazzardPracticeDirectory = (() => {
     const form=element('div','question-filters');
     const topicList=topics.length?topicPicker(topics,state,onChange,members):null;
     const exam=sittings?element('label','directory-sitting','Exam sitting'):null;
-    const track=sittings?filterPair(tracks,'track','Exam track',state,onChange,
+    const track=sittings?HazzardControls.filterPair(tracks,'track','Exam track',state,onChange,
       key=>rows.some(q=>q.kind==='past'&&trackOf(q)===key)):null;
-    const sources=sourceToggle(rows,state,()=>{
+    const sources=HazzardControls.sourceToggle(rows,state,()=>{
       if(exam)track.hidden=exam.hidden=state.kind==='practice';
       topicList?.refresh();
       onChange();
@@ -501,13 +480,15 @@ window.HazzardPracticeDirectory = (() => {
     let drawTurn=0,searchTimer;
     async function draw(refreshPlace){
       const ticket=++drawTurn;
+      delete results._groupTurn;
       start.hidden=true;
-      status.hidden=false;status.textContent='Searching…';
+      status.textContent='Searching…';
+      status.hidden=selection.mode==='weak'&&!selection.term;
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
       try{if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers);}
-      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Weak spots could not load. Try again.';return;}
+      catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent='Weak spots could not load. Try again.';}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
       const matches=selected(rows,selection,members,filters.showPool,answers,weak?.ids);
@@ -525,6 +506,7 @@ window.HazzardPracticeDirectory = (() => {
       }else weakTopics.replaceChildren();
       if(ticket!==drawTurn||signal.aborted)return;
       weakTopics.hidden=!weak?.rows.length;
+      status.hidden=false;
       status.classList.toggle('weak-empty',selection.mode==='weak'&&!matches.length);
       shown=matches;
       if(timed)timed.href=writeFilters(new URL('?chapter=mock&n=20',location.href),selection).href;
@@ -597,5 +579,5 @@ window.HazzardPracticeDirectory = (() => {
       members,answers,saved:m.readSaved(),signal,scroller:host,timed:bank.querySelector('[data-timed-test]'),lists:true
     }).ready;
   }
-  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,sourceToggle,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
 })();

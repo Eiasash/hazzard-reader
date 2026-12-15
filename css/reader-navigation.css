@@ -144,17 +144,6 @@ body #panel[open][data-primary=true] .settings-controls {
   body #panel[open][data-primary=true] .settings-controls {grid-template-columns:minmax(0,1fr);gap:3px}
   #panel .settings-controls .settings-label:not(:first-child) {margin-block-start:4px}
 }
-body #panel #notebookChapterList .nb-chapter-summary {display:flex;gap:10px;align-items:center}
-body #panel #notebookChapterList .nb-chapter-summary .nb-counts {margin-inline-start:auto;text-align:end}
-.nb-chapter-summary>strong {flex:1}
-#notebookChapterList .nb-chapter-summary>.ic {color:var(--accent)}
-body #panel :is(#notebookChapterList,#notebookSearchResults) :is(.nb-highlight,.nb-place-row) > .nb-quote {
-  position:relative;box-sizing:border-box;min-inline-size:0;padding-inline-start:1.3em;text-align:start;
-}
-body #panel [data-pane=notebook] :is(.nb-highlight,.nb-place-row) > .nb-quote::before {
-  content:'';position:absolute;inset-inline-start:1px;inset-block-start:.8em;width:.65em;height:.65em;border-radius:50%;
-  background:var(--quote-colour,var(--accent));border:1px solid var(--control);
-}
 body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
 body #panel [data-pane=whatsNew][hidden] {display:none}
 #whatsNewList {width:100%}
@@ -167,7 +156,7 @@ body #panel [data-pane=whatsNew][hidden] {display:none}
  #imageZoom .zoom-title:not([hidden]) {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
  #imageZoom.printed-table-viewer .zoom-bar {display:flex;flex-wrap:wrap;align-items:center;gap:4px}
  #imageZoom.printed-table-viewer .zoom-caption {display:none}
- body #reader #copy table :is(td,th),body #tableViewer table :is(td,th) {
+ body #reader #copy table:not(.phone-records) :is(td,th),body #tableViewer table:not(.phone-records) :is(td,th) {
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
  }
  @media(width < 700px){
@@ -211,7 +200,7 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
   display:block;inline-size:100%;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;
 }
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records :is(thead,.phone-record-head,.phone-record-empty,colgroup) {display:none!important}
-body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records tr {margin:0 0 8px;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records tr {margin:0 0 8px;padding:8px var(--reading-inset);border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records tr>:is(td,th) {
   position:static!important;white-space:normal!important;box-shadow:none;
   border:0;padding:2px 0;background:transparent;font-size:max(14px,1em);

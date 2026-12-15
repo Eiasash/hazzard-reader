@@ -18,10 +18,18 @@ window.HazzardQuestionData = (() => {
     return assignment?{...q,chapter:assignment[0],chapterTitle:assignment[1]}:q;
   });}
   function readerRows(path){return Promise.all([json(path),assignments()]).then(([rows,chapters])=>placed(rows,chapters));}
-  // A saved sitting needs only its own stems. Reuse the same dated file
-  // for both tracks and for opening the full paper later.
-  const sittings=new Map();
+  // The two tracks share a date. Reuse any paper already opened in full.
+  const sittings=new Map(),stems=new Map();
   const sittingKey=name=>name.replace(/-(?:Subspec|Basic)$/,'');
+  function sittingStems(key){
+    if(!stems.has(key)){
+      const paper=sittings.get(key);
+      const request=paper?paper.then(rows=>Object.fromEntries([...rows].map(([id,q])=>[id,q.q]))):
+        json('data/reader-stems/'+encodeURIComponent(key)+'.json');
+      stems.set(key,request.catch(()=>{stems.delete(key);return null;}));
+    }
+    return stems.get(key);
+  }
   function sittingRows(name){
     const key=sittingKey(name);
     if(!sittings.has(key))sittings.set(key,readerRows('data/mcq/sittings/'+encodeURIComponent(key)+'.json')
@@ -50,14 +58,25 @@ window.HazzardQuestionData = (() => {
     await loadBodies(items);
     for(const row of items)row.q=bodies.get(row.id).q;
   }
+  const otherReferences=new Map();
+  function referencesFor(item){
+    const chapter=window.HazzardMCQ?.studyChapter(item);
+    if(/^\d+$/.test(chapter))return HazzardEvidence.forChapter(chapter);
+    // The Law and Articles directories carry only sitting and number.
+    // Use the complete records for this ID group in the shared reader.
+    if(!window.HazzardHomeSummary||!/^mcq-[a-f0-9]/.test(item.id))return HazzardEvidence.preload();
+    const key=parseInt(item.id[4],16)>>2;
+    if(!otherReferences.has(key)){
+      const request=json('data/reader-references/other-'+key+'.json')
+        .catch(()=>{otherReferences.delete(key);return HazzardEvidence.preload();});
+      otherReferences.set(key,request);
+    }
+    return otherReferences.get(key);
+  }
   async function hydrate(items){
-    // A single question normally has its complete bibliography in the
-    // chapter's existing index. Load it in parallel with the body. Fall back
-    // to the full bibliography for shared, unfiled or multi-question requests.
+    // Start the exact reference in parallel with the question body.
     const past=items.filter(q=>q.kind==='past');
-    const chapter=past.length===1&&window.HazzardMCQ?.studyChapter(past[0]);
-    // The Law and Articles indexes only carry sitting/number pairs.
-    const refs=!past.length?null:/^\d+$/.test(chapter)?HazzardEvidence.forChapter(chapter):HazzardEvidence.preload();
+    const refs=!past.length?null:past.length===1?referencesFor(past[0]):HazzardEvidence.preload();
     const [,source]=await Promise.all([loadBodies(items),refs]);
     const official=past.length===1&&!Array.isArray(source?.questions?.[past[0].id]?.chapters)
       ?(await HazzardEvidence.preload()).questions:source?.questions||{};
@@ -97,5 +116,5 @@ window.HazzardQuestionData = (() => {
     }).catch(e=>{searchTextPromise=null;throw e;});
   }
   async function full(){return hydrate(await catalog());}
-  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows};
+  return {catalog,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems};
 })();

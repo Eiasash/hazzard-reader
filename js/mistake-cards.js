@@ -65,8 +65,10 @@ window.HazzardMistakeCards = (() => {
     const aliasesReady = window.HazzardMCQ?.loadAliases
       ? window.HazzardMCQ.loadAliases().catch(() => {})
       : Promise.resolve();
+    const path='data/mistake-cards.json',early=window.HazzardEarlyFetch?.get(path);
+    window.HazzardEarlyFetch?.delete(path);
     promise = Promise.all([
-      fetch('data/mistake-cards.json').then(response => {
+      (early||fetch(path)).then(response => {
         if (!response.ok) throw Error('Mistake cards unavailable. Reconnect and try again.');
         return response.json();
       }),

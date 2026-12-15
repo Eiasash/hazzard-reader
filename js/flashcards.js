@@ -30,7 +30,7 @@ window.HazzardFlashcards = (() => {
   }
   async function dailyHook(){
     const plan=dailyState();
-    await Promise.all([HazzardLoadScript('js/reading-layout.js'),HazzardLoadScript('js/memory-aids.js')]);
+    await Promise.all([HazzardLoadScript('js/reading-layout.js'),HazzardLoadScript('js/memory-aids.js'),HazzardLoadScript('js/exam-evidence.js')]);
     const [library,items]=await Promise.all([HazzardMemoryAids.load(),HazzardStudyHome.catalog()]);
     const aids=library.chapters,chapters=Object.keys(aids).filter(ch=>aids[ch]?.length);
     let key=plan.hook;

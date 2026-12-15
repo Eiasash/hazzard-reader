@@ -31,7 +31,9 @@
     if (loading) return;
     loading = true; list.textContent = 'Loading release notes…';
     try {
-      const response = await fetch('data/changelog.json');
+      const path='data/changelog.json',early=window.HazzardEarlyFetch?.get(path);
+      window.HazzardEarlyFetch?.delete(path);
+      const response=await (early||fetch(path));
       if (!response.ok) throw Error('Release notes unavailable');
       const data = await response.json();
       if (data.schema !== 1 || !Array.isArray(data.releases) || !data.releases.length || data.releases[0].version !== version()) throw Error('Release notes unavailable');
