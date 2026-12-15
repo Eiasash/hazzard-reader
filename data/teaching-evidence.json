@@ -23137,48 +23137,6 @@
       "firstSix": "Estimating life expectancy in cases of",
       "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
     },
-    "question/mcq-2fdd846e83242323d98210d5/option/0@4c52f8d922ab850129c8dcd6ede0b26a803b25d9a2e14e63448a55f551012e4e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 637",
-      "firstSix": "Best practice guidelines recommend the Timed",
-      "sha256": "227e13924a999fe8541d31f9479f5252fa1f081e0a35e31188c9504b77eb16ef"
-    },
-    "question/mcq-8ca6469d156b9958785fd27a/opening@d4698d0e04fb2f1a516bad87d59c9caabcd4e5aeab89cf31bf6e257785127a81": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1161",
-      "firstSix": "Patients with mechanical mitral valves should",
-      "sha256": "892b3d0bf518b3fb6afed626515920bac9b90ea8648c781f91e9a5f0d2ed97de"
-    },
-    "study/H316s/sentence/db09b2597a5d2efd5685@db09b2597a5d2efd5685224b7219dd5d6cf28889ce85db76b91a1f5f5de4f6b5": {
-      "source": "Harrison 22e",
-      "locator": "p. 2324",
-      "firstSix": "The in hospital mortality rates range",
-      "sha256": "6b253e26bb66acf078df791750fd2ba36724bfdd31eb84d8b36202d0f58164be"
-    },
-    "study/104s/sentence/10473fb0da7a045b498b@10473fb0da7a045b498b182ec41b98ea6f040fe592a23c7e6648e55a89cc7dce": {
-      "firstSix": "FUO was originally defined by Petersdorf",
-      "locator": "p. 149",
-      "sha256": "2e8e49db9d37daf018f15212e789b32f57407ed1c4c04778441401ba6d8ea17d",
-      "source": "Harrison 22e"
-    },
-    "study/102s/sentence/f7855183ebc6f006c3f1@f7855183ebc6f006c3f120fb77f88eab03d1afdfd7e6130eae0c10c9797f683b": {
-      "source": "Harrison 22e",
-      "locator": "p. 120",
-      "firstSix": "Stenosis may be central 10 mm",
-      "sha256": "7fa7494deceaa0e59833cdf3da9ef76e98b1bbe65fb3d18fd34a7c9932498410"
-    },
-    "study/27s/sentence/a27857d643e794976922@a27857d643e794976922f519a45038d2d048517b7df52cef9f1199a8cf63a462": {
-      "source": "guidelines/PMC13411747-2026-JCDD-perioperative-ischemic-workup-2024-AHA-ACC-review-fulltext.xml",
-      "locator": "section: 4.3. Beta-Blockers & ACE Inhibitors",
-      "firstSix": "Currently it is recommended that renin",
-      "sha256": "f8b7ac804ebae1c0369242271d27f28a57be71afb557183c95153315f679e422"
-    },
-    "study/36s/sentence/cef1427dbb6e3feaae11@cef1427dbb6e3feaae11d7e228bc4a89db5f0850c9e14b1f942af504280800aa": {
-      "source": "Harrison 22e",
-      "locator": "p. 712",
-      "firstSix": "For women with evidence of functional",
-      "sha256": "b91f344a86b365bf6bb1bcfe7a48c28581d9bff8270feac0543c1b4fb0062494"
-    },
     "study/51s/row/4ad9e27e6bd1c46da146@34586d6bc694a1e7cfb610113e1643dd720fa6ef64637397a8dc0e10ac0d4f57": {
       "source": "hams/Hams8e-ch52-Osteoporosis.pdf",
       "locator": "PDF p. 7",
@@ -23196,30 +23154,6 @@
       "locator": "PDF p. 7",
       "firstSix": "Ibandronate 150 mg 3 mg Oral",
       "sha256": "5dec19cec603b531fd5de39a618a3c9ab471982467853fe07f5a71166eb9654d"
-    },
-    "study/75s/sentence/0ffe11732e900636a0ba@0ffe11732e900636a0badb0195f898230aa37d88ec47581f62abeb2f72542bb0": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 60",
-      "firstSix": "Table 11 Peri-operative management of antithrombotic",
-      "sha256": "e1a24a8f0cec0d8f2bf000bf2c4093aba7693e2a7fb9b64e2a61431cc93b34ae"
-    },
-    "study/84s/sentence/1c58e31af7998db96997@1c58e31af7998db96997f52150e6f53197d9f6f60208931b1bcfd2fe1b55726c": {
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
-      "locator": "section: BEST PRACTICE ADVICE 3:",
-      "firstSix": "Based on this evidence colonoscopy is",
-      "sha256": "1d18f308df987263d390e785e4aec9a9c1f194d0916d5aa654a92bb31afef108"
-    },
-    "study/84s/sentence/3345439ca4fc4ff3288e@77919c2ccf0cca6f91cc91caf35271286dc1268314d7f1385426212444fb72d6": {
-      "source": "guidelines/PMC7878331-Peery-2021-AGA-CPU-diverticulitis-fulltext.json",
-      "locator": "section: BEST PRACTICE ADVICE 7:",
-      "firstSix": "Antibiotic treatment is advised in patients",
-      "sha256": "062a1f917bf3f29e6530a8e95eab5da6bd159155403b9680b1a21d3aa0a256f0"
-    },
-    "study/84s/sentence/bff591d5002522abe3e4@bff591d5002522abe3e431c3c74a0baae93ecbcd07b0c108513af2d706103a39": {
-      "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "For patients with ACPO who are",
-      "sha256": "cd909af369523602dbe05866590df0c413e372bc01d1a95dcd9f4c0f91d50b58"
     },
     "study/articles/row/7fd90c02f02119cc6384@7fd90c02f02119cc6384e59ebc76102cea6f5e412bddefa86afed5140a70d76e": {
       "source": "articles/1_AGS-Beers-2023.pdf",
