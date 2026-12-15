@@ -109,8 +109,8 @@ window.HazzardPracticeDirectory = (() => {
   }
   // A row's tick, cross, saved mark or empty circle.
   function statusMark(q,{answer,saved,timed=false}){
-    // Answered by the one rule (HazzardMCQ.answered); one from before a rewording shows done without its right or wrong.
-    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer)?saved?['bookmark','Saved']:['','Unanswered']:
+    // A grade from an earlier wording counts in Progress. The present choices are blank.
+    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer,true)?saved?['bookmark','Saved']:['','Unanswered']:
       answer.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:['done','Answered'];
     const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
     mark.title=status[1];
@@ -207,7 +207,7 @@ window.HazzardPracticeDirectory = (() => {
   // The directory count, the initial draw and later reconciliation use
   // the same review policy. Only Saved includes scheduled reviews.
   function openWork(mode){
-    return {retry:mode==='saved'||mode==='weak',allowDue:mode==='saved'};
+    return {retry:mode==='saved'||mode==='weak',allowDue:mode==='saved',unansweredOnly:mode==='unanswered'};
   }
   function modeControl(state,onChange,full){
     const group=element('div','choice-chips question-modes');
@@ -485,7 +485,10 @@ window.HazzardPracticeDirectory = (() => {
     const groups=HazzardScreenResume.get('saved-questions')?.groups||{};
     const rememberGroups=()=>HazzardScreenResume.set('saved-questions',{groups});
     function remember(){
-      if(signal.aborted||!interacted)return;
+      if(signal.aborted)return;
+      // A directory can scroll without a tap, including mouse wheels and accessible scrolling.
+      if(scroller===host&&scroller.scrollTop!==(prior.scroll||0))interacted=true;
+      if(!interacted)return;
       const place={scroll:scroller.scrollTop,limit:results.querySelector('.directory-list')?.childElementCount||PAGE};
       // Restore the mode only on Back, never as the default for a new visit.
       const {mode,...defaults}=selection;

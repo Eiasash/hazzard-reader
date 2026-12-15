@@ -113,11 +113,7 @@ window.HazzardStats=(()=>{
         const unsure=rawEvents.some((e,i)=>!e[5]&&e[4]==='unsure'&&(next<0||i<next));
         return first[1]==='c'&&!unsure;
       }
-      if(!rightNow(q,a))return false;
-      if(!r?.unsure&&!r?.active&&!(r?.step>0)||changed&&!(r?.at>=changed))return true;
-      const events=rawEvents.filter(e=>!e[5]&&(!changed||(e[0]+1)*60000>changed));
-      return !!(!r?.unsure&&Number.isFinite(a.at)&&r?.at>a.at+60000&&events.length&&
-        events.every(e=>e[2]===0&&e[0]*60000>=a.at));
+      return M().legacyCredit(q,a,r,rawEvents,changed)==='c';
     };
     const live=new Set(questions.map(q=>q.id));
     // The shared count for Chapters, Progress, Weak spots and exam tracks: total is every question in
@@ -131,7 +127,8 @@ window.HazzardStats=(()=>{
       if(!answered(q))return false;
       const first=M().firstAttempt(s.log.value?.[q.id]);
       if(first)return first[1]==='w';
-      return !rightNow(q,standing(q));
+      const a=standing(q);
+      return a.legacyFirst?a.legacyFirst==='w':!rightNow(q,a);
     };
     return {s,all,questions,live,changes,ready,eligible,answered,standing,rightNow,clean,measure,missedFirst};
   }
