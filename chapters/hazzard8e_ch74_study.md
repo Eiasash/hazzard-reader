@@ -381,7 +381,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 <details class="study-self-check" data-check-key="74s:recall-5"><summary>What does the ESC 2023 acute coronary syndrome guideline recommend on access, revascularization, and lipids for older adults?</summary>
 
-<strong>Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered</strong>; LDL-C &lt;1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. (ESC 2023; <a href="?chapter=74#p1145">p. 1145</a>)
+<strong>Radial access preferred; complete revascularization in STEMI with multivessel disease (culprit only in shock); intravascular imaging should be considered</strong>; LDL-C &lt;1.4 mmol/L (55 mg/dL) with ≥50% fall, adding ezetimibe then a PCSK9 inhibitor; routine balloon pump not recommended in shock; shorter DAPT or clopidogrel de-escalation cuts bleeding. [<a href="?chapter=74#p1146">pp. 1146–1147</a>] (ESC 2023)
 
 </details>
 

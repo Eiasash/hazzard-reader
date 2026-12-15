@@ -254,7 +254,7 @@ Earlier alteplase yields greater functional recovery. Hazzard's printed intraven
 | **WAKE-UP** | MRI diffusion-weighted imaging–fluid-attenuated inversion recovery (DWI–FLAIR) mismatch (>4.5 h; median National Institutes of Health Stroke Scale [NIHSS] 6) | **53.3%** vs 41.8% excellent outcome (*p* = 0.02) |
 | **EXTEND** | 4.5 to 9 hours perfusion mismatch | **35.4%** vs 29.5% excellent 90-day outcome (*p* = 0.04); 6.2% vs 0.9% symptomatic ICH |
 
-> Current practice (not the book): Tenecteplase 0.25 mg/kg as an intravenous bolus over 5 s (max 25 mg) is an alternative to alteplase 0.9 mg/kg (max 90 mg; 10% as a bolus, the rest over 1 h) and is being adopted by many centers — Harrison 22e, p. 3441, Table 438-1.
+> Current practice (not the book): Within 4.5 h of ischemic stroke onset in patients eligible for thrombolysis, tenecteplase 0.25 mg/kg as an intravenous bolus over 5 s (maximum 25 mg) is an alternative to alteplase 0.9 mg/kg (maximum 90 mg, 10% as a bolus and the rest over 1 h), with tenecteplase preferred for large-vessel occlusion — ESO tenecteplase guideline.
 
 Some thrombectomy-ineligible patients show salvageable tissue on automated perfusion imaging. They still benefit from IV thrombolysis within 9 hours of sleep midpoint or 4.5 to 9 hours after onset. After thrombolysis, keep blood pressure below **180/105 mm Hg** for at least 24 hours.
 
@@ -283,11 +283,11 @@ DEFUSE 3 6 to 16 h mismatch (thrombectomy) | 41% | p. 969
 DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
 ```
 
-> Current practice (not the book): Thrombectomy now includes selected large-core and basilar artery occlusions. Late-window selection works with noncontrast CT (with or without CTA) or perfusion imaging, though evidence over age 80 remains limited.
+> Current practice (not the book): For basilar artery occlusion without extensive established infarction, ESO/ESMINT suggests thrombectomy plus best medical treatment for severe deficits (NIHSS 10 or more) and best medical treatment alone below 10. Late-window assessment of suspected large-vessel occlusion requires prompt brain and vascular imaging with CT plus CTA or MRI plus MRA, with perfusion imaging as an adjunct if immediately available<span class="study-source-link"> — Gonzalez et al., 2026, recommendations 3.2 #8–9</span>.
 
 In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy treats cerebellar infarcts >2 to 3 cm causing deterioration, brainstem compression, or hydrocephalus.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; Harrison 22e, p. 3441</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; Harrison 22e, p. 3441, Table 438-1; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583)</p>
 
 ## Preventing another stroke
 
@@ -366,9 +366,9 @@ Stop antithrombotics immediately and avoid empiric platelet transfusion unless n
 
 Above 220 mm Hg, infuse therapy targeting 140 to 160 mm Hg while avoiding abrupt drops below 140 mm Hg. Evacuate cerebellar hematomas **larger than 3 cm** with neurologic worsening, brainstem compression, or hydrocephalus. The Surgical Trial for Intracerebral Hemorrhage (STICH) showed no overall benefit from routine supratentorial surgery.
 
-> Current practice (not the book): Idarucizumab reverses dabigatran. For life-threatening apixaban or rivaroxaban bleeding, use local emergency reversal protocols or four-factor PCC. Andexanet alfa was withdrawn in December 2025 due to thrombotic risk.
+> Current practice (not the book): Idarucizumab reverses dabigatran — ESO anticoagulant reversal guideline. Andexanet alfa is authorized in the EU for adults needing reversal of apixaban or rivaroxaban because of life-threatening or uncontrolled bleeding — EMA Ondexxya product information. Commercial sales of Andexxa in the FDA-regulated market ended in December 2025<span class="study-source-link"> — FDA safety communication</span>. For intracerebral hemorrhage on either drug when andexanet is unavailable, ESO gives a weak recommendation for high-dose prothrombin complex concentrate (PCC).
 
-> Current practice (not the book): For warfarin ICH with INR ≥2.0 (or 1.3–1.9), give four-factor PCC over fresh frozen plasma plus prompt IV vitamin K. Cryoprecipitate alone lacks vitamin K–dependent factors.
+> Current practice (not the book): For warfarin-associated intracerebral hemorrhage (ICH), use four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K in preference to fresh frozen plasma at INR ≥2.0. For INR 1.3–1.9, four-factor PCC (10 IU/kg) with intravenous vitamin K is recommended by ESO/EANS<span class="study-source-link"> — ESO 2019, ESO/EANS 2025 Table 2 and AHA/ASA 2022 ICH guideline, section 5.2.1</span>.
 
 ### Seizures after stroke
 
@@ -380,7 +380,7 @@ Neurodegenerative diseases such as Alzheimer disease (AD) are another late-life 
 
 A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffness, or reduced consciousness. Multiple aneurysms occur in 15% to 20%; up to one-third have prodromal warnings. The classic warning is retro-orbital pain with or without CN III palsy from a posterior communicating artery aneurysm. Noncontrast CT is ~**90%** sensitive; Hazzard says negative CT with high suspicion requires lumbar puncture (LP).
 
-> Current practice (not the book): NICE advises against routine LP after a negative CT within 6 hours of onset. After a later negative CT, consider LP ≥12 hours post-onset for cerebrospinal fluid (CSF) bilirubin spectrophotometry.
+> Current practice (not the book): NICE advises against routine LP after a negative CT within 6 hours of onset — NICE subarachnoid hemorrhage guideline. After a later negative CT, consider LP ≥12 hours post-onset for cerebrospinal fluid (CSF) bilirubin spectrophotometry — NICE subarachnoid hemorrhage guideline.
 
 **Subarachnoid hemorrhage complications, timing, and management**
 
@@ -394,9 +394,9 @@ A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffnes
 
 In normal pressure hydrocephalus, patients present with gait or balance disturbance, urinary incontinence, and cognitive deficits. Radiographic evidence and intraventricular pressure measurement aid in the diagnosis.
 
-> Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain.
+> Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain — NICE subarachnoid hemorrhage guideline.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); EMA Ondexxya product information, section 4.1; FDA Andexxa safety communication, December 2025; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH clinical update, 2022, slide 13; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
 
 ## Recovery and goals of care
 
@@ -404,7 +404,7 @@ Clarify the patient's pre-stroke function, goals, and acceptable outcomes when d
 
 Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation.
 
-> Current practice (not the book): High-dose mobilization within 24 hours of ischemic stroke can worsen outcomes. For immobile patients, use intermittent pneumatic compression or prophylactic heparin instead of elastic stockings, which harm skin.
+> Current practice (not the book): Avoid high-intensity mobilization in the first 24 hours after stroke onset if the patient needs help to sit, stand or walk — NICE stroke guideline. For immobile patients admitted with acute stroke, consider intermittent pneumatic compression and avoid anti-embolism stockings — NICE VTE guideline.
 
 ### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al. 2020; not from Hazzard)
 
@@ -559,7 +559,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 **Probable VCID** pairs clinical criteria with neuroimaging or genetic cerebrovascular disease (such as CADASIL or COL4A1-related disorders). Possible VCID lacks imaging or genetic confirmation. Preclinical or At-Risk VCID captures covert Criterion B lesions without cognitive concern, mild cognitive impairment, or dementia to guide prevention.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a></p>
+<p class="section-sources">Sources: <a href="?chapter=62#p970">Hazzard p. 970</a>, <a href="?chapter=62#p974">pp. 974–979</a>; NICE guideline NG128 (stroke, 2019, rec 1.7.3); NICE guideline NG89 (VTE prophylaxis, 2018, recs 1.4.2–1.4.3)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975">Asked 10x · 2026, 2025, 2024, 2023, 2022</a></p>
 
 ## Book quirks
@@ -585,7 +585,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
 | ≤2 wk | Carotid endarterectomy timing after a small stroke with symptomatic stenosis (defer after extensive stroke; for 50%–69%, withhold if life expectancy <5 y) | — |
-| Delayed post-SAH hydrocephalus | Warrants lumbar puncture (after CT excludes rebleed) or cerebrospinal fluid drainage/shunt (ventricular drain if acute) | 2023 |
+| Delayed post-SAH hydrocephalus | May require a ventriculoperitoneal shunt [<a href="?chapter=62#p978">p. 978</a>]. Acute hydrocephalus requires ventricular drainage. | <a class="exam-chip" href="?chapter=bank&amp;q=mcq-452a5972839367e2dbab3541">2023</a> |
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–979</a>; Harrison 22e, p. 3414; Teasell et al., <em>Stroke Rehabilitation Clinician Handbook</em> (2020), Ch. 1, p. 6; Johnston et al., Lancet, 2007</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-ce5e6c2fec8b48bc7e0444b6,mcq-e093e5a4b6fbeef11a52e246,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-452a5972839367e2dbab3541,mcq-1c216c76c7ca78a420618afe,mcq-c659381a9b8442881efcb5a1,mcq-76c3fe4d0034388d48825975,mcq-b46cd8ffb128f21dac24b95e,mcq-0ed5d2ae800de06734a63b64,mcq-e6b1e9f6cadbead54a532673,mcq-fd265aa00a76f0d393b73d2a">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

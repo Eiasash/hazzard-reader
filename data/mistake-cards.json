@@ -1129,8 +1129,7 @@
       "ruleType": "list",
       "ruleItems": [
         "Start broad-spectrum systemic antibiotics covering gram-positive cocci, aerobic gram-negative bacilli, and anaerobes.",
-        "Do not tailor systemic therapy strictly to a superficial wound swab, which shows only surface contamination.",
-        "Negative-pressure therapy is intended for wounds free of necrotic tissue. It begins after debridement."
+        "Do not tailor systemic therapy strictly to a superficial wound swab, which shows only surface contamination."
       ],
       "trap": "Local wound care alone fails once surrounding cellulitis develops, and narrowing antibiotics to a surface swab misses uncultured deep anaerobes and cocci.",
       "passages": [

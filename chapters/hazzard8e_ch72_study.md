@@ -143,7 +143,7 @@ Instead, ask **what Matters** to the patient, using the Age-Friendly Health Syst
 
 ### Israeli Dying Patient Act (2005)
 
-In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition with life expectancy up to 6 months. A "final stage" patient has multi-organ failure and life expectancy up to 2 weeks. The responsible physician determines this status (in hospital, the department or unit director).
+In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition and a life expectancy of at most 6 months even with medical treatment. A "final stage" patient has failure of several vital systems and a life expectancy of at most 2 weeks even with medical treatment. The responsible physician determines this status (in hospital, the department or unit director).
 
 Competence under the Act begins at **age 17 years**. For an incapacitated dying patient, clinicians determine wishes using this hierarchy:
 

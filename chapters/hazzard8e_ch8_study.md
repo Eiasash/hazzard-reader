@@ -277,10 +277,10 @@ Unable to reach | 8.1 | p. 121
 
 **A Vulnerable Elders Survey-13 (VES-13) score of 3 or more signals vulnerability.** Scored up to 10 points; in the original study, 3 or more carried 4.2 times the 2-year risk of death or functional decline.
 
-**VES-13 points come from age, health, physical tasks, and daily activities.** Points accumulate across three groups:
+**VES-13 points come from age, health, physical tasks, and daily activities.** For each physical task, score 1 point only for “a lot of difficulty” or “unable to do”, up to 2 points in total.
 
 - Age 75–84 scores 1, age ≥ 85 scores 3, and fair or poor health scores 1.
-- Six physical tasks give up to 2 points: stooping, lifting 4.5 kg, reaching, small objects, 400-meter walk, heavy housework.
+- Physical tasks include stooping or kneeling, lifting or carrying 4.5 kg, reaching overhead, handling small objects, walking 400 m and heavy housework.
 - Health-related difficulty with shopping, money, walking across a room, light housework, or bathing scores 4 points.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/11844005/">Saliba et al. 2001</a></p>
@@ -496,7 +496,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:12"><summary>How is the physical frailty phenotype scored, and what distinguishes Clinical Frailty Scale levels 6, 7, and 9?</summary>
 
-<strong>Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail;</strong> CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (&lt;6 mo, not severely frail). (<a href="?chapter=8#p125">p. 125</a>)
+<strong>Phenotype (5): 0 robust, 1–2 prefrail, ≥3 frail;</strong> CFS 6 needs outside/housekeeping/bathing help; 7 care-dependent, stable; 9 terminal (&lt;6 mo, not severely frail). [<a href="?chapter=8#p124">pp. 124–125</a>]
 
 </details>
 

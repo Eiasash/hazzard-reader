@@ -378,7 +378,7 @@ Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage
 
 ## Book quirks
 
-- On p. 1395, the text prints peak invasive incidence as 'aged 64 to 74', whereas Figure 89-1 (p. 1396) plots '65–74', and Figure 89-2 (p. 1396) shows breast cancer mortality rather than survival.
+- The printed text gives the peak invasive breast cancer incidence at ages 64 to 74 [<a href="?chapter=89#p1395">p. 1395</a>]. Figure 89-1 compares breast cancer incidence and mortality by age group and shows peak incidence at ages 65–74. [<a href="?chapter=89#p1396">p. 1396</a>] Figure 89-2 shows how age-adjusted breast cancer mortality changed from 2000 to 2018. [<a href="?chapter=89#p1397">p. 1397</a>]
 - On p. 1396, the text misclassifies exogenous postmenopausal estrogen replacement therapy under 'high endogenous hormone levels'.
 - On p. 1396–1397, the text states that trials show screening 'in women aged 50 through 75 improves survival', whereas Table 89-1 (p. 1398) calls screening after 75 unproven.
 - On p. 1397 and Table 89-1 (p. 1398), the screening life-expectancy threshold is phrased as 'at least 10 years', whereas Chapter 11 (p. 161) and the cited review specify more than 10 years.

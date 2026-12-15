@@ -201,7 +201,7 @@ Hazzard recommends annual clinical exams with TTE every 2 to 3 years for mild AR
 
 Valve-sparing root replacement (David procedure) is used judiciously in older adults because simple replacement is more predictable. Hazzard does not recommend TAVR for AI.
 
-> Current practice (not the book): Guidelines also trigger surgery at LVEF ≤55% or indexed LVESD >25 mm/m². Echo runs every 3–5 years (mild), 1–2 years (moderate), or 6–12 months (severe).
+> Current practice (not the book): For asymptomatic severe aortic regurgitation (AR), ESC/EACTS recommends surgery at LVEF ≤50%, LVESD >50 mm or indexed LVESD >25 mm/m² (Class I). If surgical risk is low, consider earlier surgery at LVEF ≤55%, indexed LVESD >22 mm/m² or indexed end-systolic volume >45 mL/m² (Class IIb). Repeat echo every 2 years in moderate AR. Follow asymptomatic severe AR yearly, or every 3–6 months near a surgical threshold. ACC/AHA treats LVEF ≤55% as a Class I indication if no other cause explains the dysfunction. With normal LV function, ACC/AHA suggests echo every 3–5 years for mild AR, 1–2 years for moderate AR and 6–12 months for severe AR.
 
 > Current practice (not the book): ESC/EACTS (Class IIb) allows TAVI as an option for symptomatic severe AR in inoperable patients with suitable anatomy. ACC/AHA advises against TAVI as harmful in surgical candidates with isolated severe AR.
 
@@ -211,7 +211,7 @@ Asymptomatic chronic AI with normal LV carries 0.2% sudden death and about 3.5% 
 
 Once LV dysfunction begins, >25% per year develop symptoms, and adults >75 years deteriorate earlier. Without surgery, symptomatic mortality exceeds 10% yearly with angina and 20% yearly with heart failure. Annual mortality reaches 25% in NYHA III–IV versus 6% in NYHA II. Severe LV dysfunction carries ≥10% operative mortality and persistent postoperative dysfunction, favoring earlier referral.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2025 ESC/EACTS valvular heart disease guideline; 2020 ACC/AHA valvular heart disease guideline.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard p. 1153–1155</a>, <a href="?chapter=75#p1149">p. 1149</a> (<a href="?chapter=75#book-table-75-4">Table 75-4</a>, <a href="?chapter=75#book-table-75-5">Table 75-5</a>, <a href="?chapter=75#book-table-75-6">Table 75-6</a>); 2025 ESC/EACTS valvular heart disease guideline, Figure 5 and section 7.5; 2020 ACC/AHA valvular heart disease guideline, Table 5 and section 4.3.3.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b25bc06ab666f9e2b1a5628,mcq-1ca54bc9605d926030d7d932">Asked 2x · 2024, 2021</a></p>
 
 ## Mitral stenosis
@@ -387,7 +387,7 @@ All valve-surgery candidates need preoperative dental clearance with extraction 
 
 Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies.
 
-> Current practice (not the book): Prophylaxis covers prosthetic valves (including TAVR and homografts), repair material, prior IE, specific CHD, and transplant valvulopathy. Bicuspid valves and MVP no longer qualify.
+> Current practice (not the book): AHA dental prophylaxis covers prosthetic valves (including transcatheter valves and homografts), prosthetic valve repair material, prior IE, specified high-risk CHD, and heart transplant recipients with regurgitation from a structurally abnormal valve. ESC recommends prophylaxis for ventricular assist devices (Class I), advises considering it for transcatheter mitral or tricuspid repair (Class IIa) and allows consideration after heart transplant (Class IIb).
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
@@ -422,7 +422,7 @@ Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembol
 | Mechanical mitral | 2.5–3.5 | Aspirin 75–325 mg lifelong. | ESC/EACTS targets INR 3.0 (2.5–3.5) without risk factors or 3.5 (3.0–4.0) with pro-thrombotic factors, without routine aspirin. ACC/AHA targets INR 3.0 |
 | Bioprosthesis | 2.0–3.0 (for 3 mo) | Aspirin 75–100 mg daily. | ESC/EACTS: aspirin 75–100 mg/day or VKA for 3 months (aortic) and VKA for 3 months (mitral/tricuspid). ACC/AHA: VKA (INR 2.5) for 3–6 months if low bleeding risk |
 
-> Current practice (not the book): Target INR 2.5 (low-risk aortic) or 3.0 (mitral) without routine aspirin. After low-bleeding-risk surgical bioprosthesis, target INR 2.5 with a vitamin K antagonist (VKA) for 3–6 months.
+
 
 > Current practice (not the book): After TAVI without an oral anticoagulation (OAC) indication, ESC/EACTS recommends aspirin 75–100 mg/day for 12 months. Consider lifelong low-dose aspirin afterward; give OAC alone if indicated.
 
@@ -474,7 +474,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 > Current practice (not the book): No native valve disease qualifies, including bicuspid valve and MVP with or without regurgitation; after valve repair, prophylaxis is given only when prosthetic material was used — ESC endocarditis guideline, 2023.
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; 2026 AHA prevention of infective endocarditis statement; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>; 2017 FRAILTY-AVR cohort.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; 2026 AHA prevention of infective endocarditis wallet card, pp. 1–2; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>, Recommendation Table 1 and Table 6 (PDF p. 14); 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
 
 ## Book quirks
@@ -517,7 +517,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 | AI surgery triggers | Symptomatic severe; asymptomatic LVEF <50%; consider LVESD >50 mm; possible dilatation >65 mm (×2 echoes); TAVR not advised | [p. 1155](?chapter=75#p1155) |
 | MS area & severity | Normal 4.0–5.0 cm² (usually symptomatic ~2.5–1.5); severe <1.0 cm², mean gradient >10, pulmonary artery pressure >50 mm Hg (mod 1.0–1.5, 5–10, 30–50) | [p. 1156](?chapter=75#p1156) |
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>).</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); AHA prevention of infective endocarditis wallet card, pp. 1–2 (Wilson et al., 2021 statement); ESC infective endocarditis guideline, 2023, Recommendation Table 1 and Table 6 (PDF p. 14).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>
 
 ## Israeli context
