@@ -45,7 +45,7 @@ window.HazzardQuestionSearch = (() => {
           matches=ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
         }
         matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
-        status.textContent=matches.length+(matches.length===1?' matching question':' matching questions');
+        status.textContent=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
         await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();

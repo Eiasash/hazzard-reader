@@ -82,16 +82,14 @@ window.HazzardReading = (() => {
             const popup=meta('div','reading-page-choice');popup.popover='auto';popup.id='reading-page-choice-'+(++nextSourcePopup);
             button.type='button';button.setAttribute('popovertarget',popup.id);button.setAttribute('aria-haspopup','dialog');
             const title=(he?'בחירת עמוד':'Choose a printed page');
-            popup.setAttribute('role','dialog');popup.setAttribute('aria-label',title);
-            popup.append(meta('p','reading-page-choice-title',title));
-            const choices=meta('ul','reading-page-choices');
+            popup.setAttribute('role','dialog');popup.lang=he?'he':'en';
+            HazzardControls.sheet(title,'',popup);
+            const choices=meta('ul','reading-page-choices sheet-list');
             for(const page of run){
               const row=meta('li','');
-              row.append(makeLink(String(page.page),page.href,'source-page-choice'));choices.append(row);
+              row.append(makeLink(String(page.page),page.href,'source-page-choice sheet-row'));choices.append(row);
             }
             popup.append(choices);
-            const close=meta('button','reading-page-close',he?'סגירה':'Close');close.type='button';
-            close.setAttribute('popovertarget',popup.id);close.setAttribute('popovertargetaction','hide');popup.append(close);
             button.setAttribute('aria-label',title+' '+first.page+'–'+last.page);book.append(button);footer.append(popup);
           }
         });

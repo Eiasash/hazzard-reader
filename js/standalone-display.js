@@ -16,10 +16,19 @@
   system.addEventListener('change', apply);
   addEventListener('storage', e => { if (!e.key || e.key === 'stage-a-display-v4') apply(); });
   addEventListener('DOMContentLoaded', () => {
-    const sheet=document.getElementById('guideSections');
+    const list=document.getElementById('guideSectionsList');
+    const sheet=HazzardControls.sheet('Sections');
+    sheet.id='guideSections';
+    list.replaceWith(sheet);sheet.append(list);list.hidden=false;
     const button=document.getElementById('guideSectionsButton');
-    if(!sheet||!button)return;
-    button.onclick=()=>sheet.showModal();
+    button.onclick=()=>{
+      const active=steps.findLast(section=>section.getBoundingClientRect().top<=100)||steps[0];
+      for(const link of list.querySelectorAll('a')){
+        if(link.hash==='#'+active.id)link.setAttribute('aria-current','location');
+        else link.removeAttribute('aria-current');
+      }
+      HazzardControls.show(sheet);
+    };
     sheet.addEventListener('click',event=>{
       const link=event.target.closest('a[href^="#"]');
       if(!link)return;

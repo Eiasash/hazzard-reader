@@ -20,13 +20,6 @@ window.HazzardFlashcardReading=(()=>{
     return saved;
   }
   const withCardLock=write=>navigator.locks?.request?navigator.locks.request(KEY,write):Promise.resolve().then(write);
-  function addHighlight(id,passage){return withCardLock(()=>{
-    const saved=writable();
-    if(hasHighlight(id,saved.cards))return;
-    saved.cards[id]={passage,grade:'new',at:Math.max(Date.now(),(saved.cards[id]?.at||0)+1)};
-    HazzardStorage.setItem(KEY,JSON.stringify(saved));
-    dispatchEvent(new Event('hazzard-flashcards-change'));
-  });}
   function removeHighlights(ids){return withCardLock(()=>{
     const saved=writable();
     for(const id of ids)if(hasHighlight(id,saved.cards)){
@@ -117,5 +110,5 @@ window.HazzardFlashcardReading=(()=>{
       }
     }
   }
-  return {KEY,progress,highlightId,index,personalCards,hasHighlight,addHighlight,askKeep,recallBlocks,foldRecall,buttonFor,prepare};
+  return {KEY,progress,highlightId,index,personalCards,hasHighlight,askKeep,recallBlocks,foldRecall,buttonFor,prepare};
 })();

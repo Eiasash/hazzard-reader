@@ -16,31 +16,8 @@
 }
 .reader-section-link bdi { min-width: 0; text-align: start; overflow-wrap: normal; }
 .section-picker-list { list-style: none; padding: 0; margin: 0; }
-.section-picker-list li { margin: 0; border-block-end: 1px solid var(--rule); }
-.section-picker-list .reader-section-link {
-  min-block-size: 44px;
-  color: var(--ink);
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  padding: 9px 6px;
-  font:600 var(--type-control)/1.4 var(--ui);
-}
-.section-picker-list .reader-section-link:focus-visible { outline-offset: -2px; }
-[data-pane="contents"] .section-picker-list .section-nested { padding-inline-start: 56px; }
-#panel[data-current-pane="contents"]:not([data-expanded="true"]) {
-  height: min(38vh, 320px);
-  max-block-size: min(calc(var(--vv-height, 100dvh) * .38), 320px);
-}
-#panel[data-current-pane="contents"] .dialog-head {
-  touch-action: none;
-}
-#panel[data-current-pane="contents"] #panelExpand span {
-  width: 38px;
-  height: 4px;
-  border-radius: 999px;
-  background: var(--control);
-}
+#panel[data-current-pane="contents"] .dialog-head {touch-action:none}
+.section-picker-list .reader-section-link:focus-visible {outline-offset:-2px}
 .sections-chapter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -135,7 +112,7 @@
     color: var(--ink);
     font:600 var(--type-label)/1.4 var(--ui);
   }
-  #readerSectionOutline .section-nested button { padding-inline-start: 12px; font-weight: 400; }
+  #readerSectionOutline .section-nested button { font-weight: 400; }
   #readerSectionOutline .reader-section-link { flex-wrap:wrap; column-gap:8px; row-gap:2px; }
   #readerSectionOutline .reader-section-link bdi { flex:1 1 auto; min-inline-size:0; overflow-wrap:normal; word-break:normal; }
   /* Only the section being read is filled; hover underlines, so two items never look current. */
@@ -176,11 +153,7 @@
 .section-group-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .section-group-children { list-style: none; margin: 0; padding: 0; }
 .section-group-children[hidden] { display: none; }
-.section-picker-list .section-group-children > li { border-block-start: 1px solid var(--rule); border-block-end: 0; }
-.section-picker-list > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start:50px; }
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
   #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }
-  #readerSectionOutline .section-nested button { padding-inline-start: 56px; }
-  #readerSectionOutline > ul > li:not(.section-group,.section-nested) > .reader-section-link { padding-inline-start: 36px; }
 }

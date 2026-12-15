@@ -53,7 +53,7 @@ body #chapterHeader #findToggle {right:48px}
 }
 body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page .sitting-row,
   #panel .weak-card-list a,#statsViewport .weak-card-list a,#reader #drugResults summary,
-  #panel .settings-group>summary,#panel #notebookChapterList .nb-chapter-summary,.section-picker-list .reader-section-link) {
+  #panel .settings-group>summary,#panel #notebookChapterList .nb-chapter-summary) {
   box-sizing:border-box;gap:var(--list-row-gap,8px);
   min-block-size:var(--list-row-height,44px);padding-block:var(--list-row-pad,6px);
 }
@@ -147,17 +147,6 @@ body #reader .chapter-nav.reading-finished {
    display:flex;align-items:center;flex-wrap:wrap;gap:5px;
   margin-block:14px 8px;padding-block:8px 2px;
 }
-body #reader .chapter-nav.reading-finished > .reading-toggle {
-  display:inline-flex;align-items:center;justify-content:center;gap:5px;width:auto;min-height:44px;
-   min-width:0;flex:0 0 auto;margin:0;padding:4px 6px;border-radius:6px;font:600 var(--type-small)/1.25 var(--ui);white-space:nowrap;
-}
-@media(max-width:380px) {
-  body #reader .chapter-nav.reading-finished > .reading-toggle {
-    font-size:var(--type-label);padding-inline:var(--s1);
-  }
-}
-body #reader .chapter-nav.reading-finished .reading-toggle {color:var(--muted);cursor:pointer;padding-inline:2px}
-body #reader .reading-finished .reading-toggle input {flex:none;margin:0;width:16px;height:16px;accent-color:var(--accent)}
  body #flashcardView [data-flash-grade] {white-space:nowrap;font-size:var(--type-label)}
  #flashcardView:has(#flashcardAnswer[hidden]) .flash-schedule-cue {display:none}
 
