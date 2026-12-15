@@ -918,18 +918,6 @@
       "sha256": "901a23e944f538f4c79de43388cd554b9fe26370ced7097e2fab3f583e040560",
       "source": "Hazzard 8e"
     },
-    "question/mcq-06d89f211c3e755b5cfbf2ae/option/1@4299a4b1f3e67c51b86e79770170e28cb507e67c92f47ad67f356750435d182d": {
-      "firstSix": "Transfer to an acute care hospital",
-      "locator": "p. 230",
-      "sha256": "9f2cbb303032f0346dcc6d073cb8ed68c38c62823ebd8b555c880d3d833b49f8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-06d89f211c3e755b5cfbf2ae/option/1@98be7cbc250bbe470ac3996e6b9f592887d19c741f084a2230bddd3b20418550": {
-      "firstSix": "Many NHs do not have ready",
-      "locator": "p. 225",
-      "sha256": "4a88fc9da9cc5bd529d9889fde72d03d4c6e7a0432927fb2cd3a0a74bcc84b28",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0711696008f91800aabf06e8/option/3@984aa5d6064b6ddf1c126110c805536f682feb98cbead89cebd776ffb91b912d": {
       "firstSix": "Therefore if medications are needed these",
       "locator": "p. 675",
@@ -988,18 +976,6 @@
       "firstSix": "Cataract Reduced visual acuity Light scatter",
       "locator": "p. 473",
       "sha256": "2fc27bcb67a0748505b0799601094a9ce2db54651dce416bd40a58a0db7a1a85",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/option/0@a1cf464d53d6d9b0d9e323567eafb7050493d759ce90ce3c0d808c5bdfd92cf5": {
-      "firstSix": "However residence in skilled nursing facilities",
-      "locator": "p. 73",
-      "sha256": "60f4fc39339edc3e6cf17d0e52b369efc992c82c6f228059582f8710a85ab056",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-0f26d680a9e547202e974f06/trap@ed750d1f84312580a0b0af446919e8cf5aeea43afc0a9753884dc39eb7754d75": {
-      "firstSix": "However residence in skilled nursing facilities",
-      "locator": "p. 73",
-      "sha256": "60f4fc39339edc3e6cf17d0e52b369efc992c82c6f228059582f8710a85ab056",
       "source": "Hazzard 8e"
     },
     "question/mcq-10df7b76df38a9f088ca263b/option/2@7ad98f279cc056ae32e804fd454884799656350616544503ef5d7b0900c299a0": {
@@ -1192,24 +1168,6 @@
       "firstSix": "While initial trials found withdrawing centrally",
       "locator": "p. 639",
       "sha256": "96aa68c7fe5756cb8fb63c275974bd4b23f59316bda4ec67ad6acaeae8e590cc",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-39091ccb6e82bf72c540f1d0/option/0@0c168c2229572fa0b9174f326f196b9abdd04df9c1fe20ef6b67ba703c92cdec": {
-      "firstSix": "Strategies to reduce injuries and develop",
-      "locator": "p. 202",
-      "sha256": "a2c2bfe9241f6b77bf83983a316fd7d8636ff9efdd217e234bb84d118e92261b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-39091ccb6e82bf72c540f1d0/option/0@77138cc2cd27b23f117581ae419ea0c0619fe83b039b852eeb9d828e97f7badf": {
-      "firstSix": "This intervention assesses risk factors for",
-      "locator": "p. 202",
-      "sha256": "5beea658a76700162eacd9bde42a35f369dc5abba82d71bb8672d723f19d397c",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-39091ccb6e82bf72c540f1d0/trap@dfaa357c8cb610c69f983b2eb30d7ed6e7998196bed5b2f561aaef357c33d116": {
-      "firstSix": "Strategies to reduce injuries and develop",
-      "locator": "p. 202",
-      "sha256": "a2c2bfe9241f6b77bf83983a316fd7d8636ff9efdd217e234bb84d118e92261b",
       "source": "Hazzard 8e"
     },
     "question/mcq-3e7c62d9b62210466487aeee/option/3@2dc3900cab461795b2b9da2cf380773228ba77f991fdc3909c9bcd4cc02171bb": {
@@ -1522,12 +1480,6 @@
       "firstSix": "Substance and Alcohol Misuse Substance and",
       "locator": "p. 285",
       "sha256": "a8a24eca5cf537a772ef06b52834ab2bca1b3c6705889e8f733bd51ac126206b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-9fe77e49a385c46100001f2a/option/0@44a93ec902331564410dc6b0df89ca117837bc5db1a3e8b156631930bb5aa9ff": {
-      "firstSix": "Includes medication administration and basic monitoring",
-      "locator": "p. 240",
-      "sha256": "2befe1d1880ac629590dc1172abd9d63600f2abf331e95cb98d38559467752ed",
       "source": "Hazzard 8e"
     },
     "question/mcq-a56686e39215eda3af462696/option/2@068b2ea482f24b7ebc3def81f65692b6aaffff4d4ecfc581ad67f64b9097be4f": {
@@ -1847,24 +1799,6 @@
       "locator": "PDF p. 2",
       "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006",
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
-    },
-    "question/mcq-da2f67091323f5850f403af4/option/2@29938edf822b2e28cade5d82f885ad8675ba61a8a27a02c7cf42855b52e9bb3b": {
-      "firstSix": "The protocols target common geriatric conditions",
-      "locator": "p. 201",
-      "sha256": "06c163cf1a2ca298cbc04101028ccadc393722bdd05edf9287e9b08b41b0d6aa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-da2f67091323f5850f403af4/option/2@3bd4c1a80512c6f67775a8365fd278d471da8e44be8b29407ed737f6655ba50f": {
-      "firstSix": "The CAPABLE interdisciplinary team focuses on",
-      "locator": "p. 203",
-      "sha256": "812f4861742d72550577086cb0291be47778da4181784839f63074c2faec4db8",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-da2f67091323f5850f403af4/trap@b8eee0f36665b3c223d6ffbd4249d20de8ab5a4d064335613125aa2644d25e13": {
-      "firstSix": "The protocols target common geriatric conditions",
-      "locator": "p. 201",
-      "sha256": "06c163cf1a2ca298cbc04101028ccadc393722bdd05edf9287e9b08b41b0d6aa",
-      "source": "Hazzard 8e"
     },
     "question/mcq-db9b1331baf343ee2354792c/opening@f36bf79b83408c5afede603eeb2f656d732c900c1d9f7feb32d43005d85ffad6": {
       "firstSix": "Testing directly whether an agent that",
@@ -2838,18 +2772,6 @@
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
-    "question/mcq-0e015d5218bea2dce9d6f10e/opening@841e948603578c84fd6cad8971dd54ab9935df7740c7bcd1f14d035fc58663f9": {
-      "firstSix": "4 בעיות נשימתיות הדורשות א טיפול",
-      "locator": "PDF p. 3",
-      "sha256": "80b17d88d1b2146fc9b4c1d5f63783d37a37591cd9a9d019c48d52aa643d66a6",
-      "source": "required-reading/1GeriatricsDivisionBroad.pdf"
-    },
-    "question/mcq-0e015d5218bea2dce9d6f10e/opening@977664174744a8a6d390981dae39921af4ae26c2e2e12a0c0bb539a8f0ed0b6b": {
-      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
-      "locator": "PDF p. 3",
-      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
-      "source": "required-reading/1GeriatricsDivisionBroad.pdf"
-    },
     "question/mcq-11e4b9245efb818043821053/option/1@faecae9030d14389529c3c0834c6375ca6a7c8adafdeb876964aadc8c00d33cc": {
       "firstSix": "Most patients with one or more",
       "locator": "p. 3420",
@@ -2867,12 +2789,6 @@
       "locator": "PDF p. 9",
       "sha256": "84d200ac24b870fe93ba6f33e3b22d9b0788759faabda5d62c619a497dad9095",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
-    "question/mcq-13629dd86cb32118a04a6dad/option/2@bea61343c2fed2dc6d46e60b4fb2dbd33255b32fb6907614355679c19b622de9": {
-      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
-      "locator": "PDF p. 2",
-      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
-      "source": "required-reading/8LicensingandOperating.pdf"
     },
     "question/mcq-15662ea47a3077f0548b2025/opening@1c815b76dea05b4b59261f53c6aced6a34f3d458cd0ca457583cac22f2ddbc88": {
       "firstSix": "Cure rates with MMS for highrisk",
@@ -3435,12 +3351,6 @@
       "sha256": "3107436f8fd36c64f3eca86598b5e484c0e777ce9faaac9853ebb4cd5c5c9ad0",
       "source": "Harrison 22e"
     },
-    "question/mcq-7c91e769b4cc7ec153925566/opening@6f0ff16684042f200f3b7e3edb8516c69541dde6dfa674a4ca999aca28fa2156": {
-      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
-      "locator": "PDF p. 2",
-      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
-      "source": "required-reading/1GeriatricsDivisionBroad.pdf"
-    },
     "question/mcq-810b537bd47675b83dbe1776/option/0@7d9ee7b3ed3b82cd57dfa7ff8f48d03ce150292c759c954c7f8fb47cb1bdd38f": {
       "firstSix": "Angiotensin II receptor antagonists are less",
       "locator": "p. 2446",
@@ -3532,23 +3442,11 @@
       "sha256": "7a42d6a67423b8571f2f83c0f0a963935981445c74433eeff4df92240999b9ed",
       "source": "required-reading/10Redefiningtheobligation.pdf"
     },
-    "question/mcq-9304694d5f66a0ee77caa3e5/option/1@30b803154d673f5f53b677ed54fd2e5790c86081d53ffaedef67481e18a445fc": {
-      "firstSix": "זה J JJ J J4.7 J",
-      "locator": "PDF p. 3",
-      "sha256": "caa11004c9fa7f2690846ca093fb5059d86523cf7c6241d0e27bca44500bb677",
-      "source": "required-reading/2MedicalDirectorCircular.pdf"
-    },
     "question/mcq-944856ded0c76511b507a98f/option/0@a48af8c65a6364bdf9d3e9929bc2ded6a36d8f10cc403a1596dfeba63f9cdb72": {
       "firstSix": "A patient with a score of",
       "locator": "p. 1608",
       "sha256": "d1721f24e96afb65d64fd5ea8218bcb4b915ab250f7c766214187a1f5b5d2784",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-9dd01eb43b92c48747fd4409/option/0@ecde043bfc945b23c6e801d83df4495f3202133dbe503bf8adb24c578b69c6fc": {
-      "firstSix": "3 הוא מתהלך בקושי רק עקב",
-      "locator": "PDF p. 2",
-      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
-      "source": "required-reading/1GeriatricsDivisionBroad.pdf"
     },
     "question/mcq-a15ae14bc110c0be99260e45/opening@bfabb963bec8469d6f145231fbf7e3c30b6ab68f215b9fbb3f5b67cc0adef16e": {
       "firstSix": "א67 אפוטרופסו ישתפו בכל עניין והחלטה",
@@ -3851,18 +3749,6 @@
       "locator": "p. 905",
       "sha256": "d2b84bdd72bc7747ecdfaa6f069077fa468fcef092f59d8a4f3b778dc2dca009",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@12857782e4e75f145e97e38870977ad5dcce57690282895055d6f60037b7ee58": {
-      "firstSix": "החל ב-1 ביולי2004 הגיל עלה בהדרגה",
-      "locator": "PDF p. 275",
-      "sha256": "5aafb8372c0f02459e273b6a1d8058f3b59ecfffa534d2b24cfbaf6b22c22531",
-      "source": "law/shnaton-2024.pdf"
-    },
-    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@abaa70c897089486e0e481ef8f5103aa087ef6ac283504d27df952e5e8b37d69": {
-      "firstSix": "אפשר לקבל את הגמלה בשירותים ו/או",
-      "locator": "PDF p. 275",
-      "sha256": "65e94b70ccb1f12b4407853eb2c7995b5a37a8e026e2c587fae7aaf44b87ebbe",
-      "source": "law/shnaton-2024.pdf"
     },
     "question/mcq-ed4d4d852ff7e9ad76b212f7/option/1@b0076ad8bcab3c6f6249df53e75f4c476c3ac4104b75745f3e8c331747f7bb84": {
       "firstSix": "The Infectious Diseases Society of America",
@@ -39659,30 +39545,6 @@
       "firstSix": "It is considered a more favorable",
       "locator": "p. 1486",
       "sha256": "d2f02fbefb3b0a466eeb240bb01de238e7d5d26dcba77bc712ec2fbee3624045",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa6c57fcd2fef9ded318785f/option/1@189226886da4c75d511ca4d8784f488b47adabc0bce8e0f65fa6b751eccb562d": {
-      "firstSix": "Persons with dementia have expressed a",
-      "locator": "p. 259",
-      "sha256": "f4e3100917da586268b0fbde8befb1bb4221bf505f3edfe66704f3f57fbc6dfa",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa6c57fcd2fef9ded318785f/option/1@7525b959f91d84fb232fad99fae2a5961189e6b9418641ed63b8ba5d6ef6b918": {
-      "firstSix": "Research suggests that dementia may increase",
-      "locator": "p. 259",
-      "sha256": "9a34848e4d51142deabc66d8081b8f2f67c89405df1c65b214b07cac59a7a79b",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa6c57fcd2fef9ded318785f/option/2@209f4c7ac9497a8a71abe84a189564d73ddd68ed7a95481228136c7f9b0a5199": {
-      "firstSix": "They generally benefit from consistency in",
-      "locator": "p. 259",
-      "sha256": "979424e7de866d083e99f96e35b8c97e26f34aa6aeb2f9a66d93e6eb20e42e14",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-aa6c57fcd2fef9ded318785f/option/2@8a60549b4b529824c25df0fdfb1184adb67b60f28624433e36d1cacf8ace0a2d": {
-      "firstSix": "Considerable changes in surroundings eg transitioning",
-      "locator": "p. 259",
-      "sha256": "1587985542f88ea1980080caa08b1866ca1825a2df7f9ba1e1ca2db5a7e022f1",
       "source": "Hazzard 8e"
     },
     "question/mcq-aa76722ef29e68d90a45b2aa/option/0@ebdb0d022031fac5ddd7a00307c59e96c10dfff7717302ce8de7bb4015c3a722": {
@@ -109006,6 +108868,1632 @@
       "locator": "PDF p. 7",
       "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/opening@3118ea3cc06901b7bca6acc2a765e246f386a09f32541e4a655be2c00ba1de4e": {
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "locator": "PDF p. 2",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/opening@c23ebfcec8af7dc18e6e44d8c1cb3e18d9b0f3c06c120145e2d3fdaf227af54d": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/1@da77ab298c1e36f6069bb7f36e8f66b849f0f02fdd14264fbbf0e7f24fb90bbd": {
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "locator": "PDF p. 2",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/2@89272328b072deec6fd98287facb8e676efc4ec39cd2deb5aae2156edcca49ed": {
+      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
+      "locator": "PDF p. 3",
+      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/3@9a6e5c22d05d7b8fdf826df026994988e48d43c1c3063e8843bf969bb2f0305f": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/trap@7e1ced6f1edc3e5ad56bc650464f77417537fbaa1f9bac2b39c816441a221453": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/0@5632d5036953a93504b6daf53807d9bbb2a394c9e5d93f2b76c642f645121d4a": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/option/0@9ebe7b1ecb967c47cc498b7b4cedd73d0eec909c1c35884395da6ae839b96b42": {
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "locator": "PDF p. 2",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/trap@3dae8b8062ef180d824ed758f6609f83598fe787f834c243d3a1ab8d2496a664": {
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "locator": "PDF p. 2",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/option/3@f99aa77aa00849b6ccbb790847403c55bf720180a2bb9409a1ecf39f0ca3c3fc": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/option/1@1bc7081d991e17414e15e269e200897f4533f347ef7dbf7356b56f4c2b4a4518": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/opening@1a4b85a3cd84ccf05ace5e190b3cc574102374c6b5680d1cf90cdc8c5c0bffe6": {
+      "firstSix": "טיפול צמוד עם עומס טיפולי רב",
+      "locator": "PDF p. 3",
+      "sha256": "46357a8068fd3e700294f418ba8ef33dbee8ff06da17fdd738eebbeb67e40119",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-13629dd86cb32118a04a6dad/option/2@e505adc88dcfc858903fd8f988417005fbe75c5c00f3bd0331e19550336298f6": {
+      "firstSix": "JכלJמטופלJעםJפוטנציאלJשיקום J כפיJשנקבעJבחוזריJמינהלJרפואה",
+      "locator": "PDF p. 3",
+      "sha256": "a98b8fc00750e09463db7687a041cb3f73323703bc979824d9787809a1257633",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/option/3@bebead596e64a9228c13b7a23dd3b253e589a1f76bb73595e7507f54af72650a": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/option/0@b740a8ca843b48da257249ba47c02829ceab300edb5083f284d15177ae9bcdbe": {
+      "firstSix": "2 אין לו שליטה על הסוגרים",
+      "locator": "PDF p. 2",
+      "sha256": "0833f986acdc672fda1eeb3dd8c00a08997462fcc551f41f1a4314957dcd66ba",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/option/2@2cf7cdf6101aa62c5b27af1f709836b75b325ac7c535367abd9f1dbea21446c5": {
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "locator": "PDF p. 2",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/trap@727b1a33be30134da324423c10eb58dcd86e579017f809826404695e04228bb5": {
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "locator": "PDF p. 2",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/option/1@9573f82a0a7cf9955d15fa4b5ba62083298940daec76259b4ea2e8e280c7dcbd": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/opening@0667090422e1b69b6d1fa2cc91a2c6abb92bd76bf245fe10abc7e0b3ccc9d2aa": {
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "locator": "PDF p. 2",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-7c91e769b4cc7ec153925566/opening@2a735d1f6d38aece2877d7ea0c77b91f2cc6e001b33ce79798f434a042ba89f7": {
+      "firstSix": "ב מתקיים בו אחד או יותר",
+      "locator": "PDF p. 2",
+      "sha256": "6c28ab7d0c3c0ad6d84d82b7dae701d2d3a4e5531646ff13522f503b4264da83",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@7b73baafbe8eb26831460754afab3b346a3cb08908bc3c3b7ab807674ea7cc13": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/opening@a63592028c9f6551b9f1508183ac87da4d82803291d5e20e520a89416514455a": {
+      "firstSix": "גיל הפרישה לגברים הוא 67 שנים",
+      "locator": "section: גיל הפרישה",
+      "sha256": "da34ee28bca3946604dbafa96395d6d59f3553efdb5cafecdf22071ab3cfa8d9",
+      "source": "law/btl-gil-prisha-retirement-age-20261208.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/trap@d2356b474bc8d14cc7c01b97971ad7afa46f945729baafffc78bbba6e9d0d710": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/option/0@9f64ae59e3bf8090adab139a462838fb7eedfb6ea2f7141aa849a477519def66": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/option/2@8555ca726b0d8843cc51ccb3bbf48693418db49308dcd9a21dc88c73862e895c": {
+      "firstSix": "גיל הפרישה לגברים הוא 67 שנים",
+      "locator": "section: גיל הפרישה",
+      "sha256": "da34ee28bca3946604dbafa96395d6d59f3553efdb5cafecdf22071ab3cfa8d9",
+      "source": "law/btl-gil-prisha-retirement-age-20261208.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/option/2@7bb7d23ce70ab24a9951d21b2e25294542f48b177bffe0ffbba38b67da604cb4": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/option/1@290eeda3442d2158a122fcebad036afc6331fd0d10ca1be09dbab53bd91efb77": {
+      "firstSix": "לא ת היה זכאי לגמלת סיעוד",
+      "locator": "section: מגורים במוסד סיעודי",
+      "sha256": "31b16b422cf24a23c18297c9bec0ccd7cc5b3c2178afaa81ea9f4af8b10998aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e9f50d9717ad6d26c4585dcc/option/3@299f5be28766f1ee15f2ecdb55de45c77632363c3a3a1e0999e2f78b2a87c0f7": {
+      "firstSix": "גיל הפרישה לגברים הוא 67 שנים",
+      "locator": "section: גיל הפרישה",
+      "sha256": "da34ee28bca3946604dbafa96395d6d59f3553efdb5cafecdf22071ab3cfa8d9",
+      "source": "law/btl-gil-prisha-retirement-age-20261208.html"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/option/1@e41f45834907ab41d1c3f60eced3a656757209ceae63df924c01f27b3e4584cd": {
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "locator": "PDF p. 2",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/opening@125c0b4f16196d5f341dd982091c974fda9365aa3c04278b8c4828d1198b8d24": {
+      "firstSix": "6 מחלות ממאירות הדורשות טיפול אקטיבי",
+      "locator": "PDF p. 3",
+      "sha256": "e6261ba24edb0e278c73ec194aece0c339223cd3b61db206b6b1a33382d589fc",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/option/2@afb87b2f18046d303f3e6d5715faca7d4557e70f69db62941886da7624b4f89b": {
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "locator": "PDF p. 2",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/option/3@85686a86b214b4769ebadbec10a9e85cf63210498da317f0fbf5921dcec823c1": {
+      "firstSix": "מטופלJהיכולJלהיותJמטופלJבביתו JJ J 6",
+      "locator": "PDF p. 3",
+      "sha256": "8f922f91d29e3845e57e770504ba8392da55b48b304c64d9acc028c3a140f7a6",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/trap@ec8bb43529476961435c141a3c5adaa868138c97084b21ad50ee55894ead0b1d": {
+      "firstSix": "6 מחלות ממאירות הדורשות טיפול אקטיבי",
+      "locator": "PDF p. 3",
+      "sha256": "e6261ba24edb0e278c73ec194aece0c339223cd3b61db206b6b1a33382d589fc",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-0e015d5218bea2dce9d6f10e/option/0@de47563da77e49a2e0cbc4a46d59067272b619d8d0bff4e135ff8962c309bc8f": {
+      "firstSix": "6 מחלות ממאירות הדורשות טיפול אקטיבי",
+      "locator": "PDF p. 3",
+      "sha256": "e6261ba24edb0e278c73ec194aece0c339223cd3b61db206b6b1a33382d589fc",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/option/3@0b2f09516e5b2e5a990ee856545283aa2c74a93f7c62f82a1e27162e407f0dbc": {
+      "firstSix": "11 מטופל נכה נפש אדם עם",
+      "locator": "PDF p. 4",
+      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/option/0@97bc2071e1ea7acc31fb00447fc598db86a4202cf1d9b85081a64a13cacf64e8": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/option/1@ed2a784c9610fdc0fff6cc6fd141b8d97e99a114bc3f307e9ec405151dade37e": {
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "locator": "PDF p. 2",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/opening@06d73480205a5cc2cf39e6f7616c629bd19c3d6b3273ec929bacd96a4197fa39": {
+      "firstSix": "11 מטופל נכה נפש אדם עם",
+      "locator": "PDF p. 4",
+      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/opening@e431aa960f6e5fca272e0f3a056f2f939eb2a018d89f375d97900ea1c8825b8d": {
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "locator": "PDF p. 2",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/trap@44e3eea88e45131b80cb45faeb92b517053ae9bddff7671dc544c799dd1552c3": {
+      "firstSix": "11 מטופל נכה נפש אדם עם",
+      "locator": "PDF p. 4",
+      "sha256": "2d650d8f994cb870e69e3dbe50734e5ea49d484c5a2f57d11f78d6e22cb99d0d",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9dd01eb43b92c48747fd4409/option/2@ee0391bc10badd830768263caf8674cfaae81311db636d5ded6b9900d4d58433": {
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "locator": "PDF p. 2",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/option/3@c0a4101eb4d9850e7cf695e212c29848e6ec38ad580875d7ea531119907042c2": {
+      "firstSix": "3 הוא מתהלך בקושי רק עקב",
+      "locator": "PDF p. 2",
+      "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/option/2@89b3d2e6c3a006870a11850ee534d8a83effae983fa6f7c95ec0f4d3643ff190": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/opening@711bce1cef83c2e1a2b135a76ce023d8fc2cb5c70c634caa94c86e11f2b1b96b": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/opening@201fa5bbdb3f9d55b9bc634773d87c75725495e820c0d81900b86c495126fd3b": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/option/0@6caffd5f8567b01292d944424525c289349d4910f8279284226fc0d1ad549efc": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/trap@7adbee567775dee31fb3567abad3f967a31a02b5779860a3bad367730424a077": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995/option/1@b341be35e35955f2ae6edbf51a8f655dd2c60217a708a3e48cc1196c5d10b53d": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 3",
+      "sha256": "353f358db13a45e80b5489540ea4aea24f3191d56383313b1b36446bd802afc3",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/option/0@9207e89144c6483cf86fe8b6d8ce607f80adadffed1e17224db37f39e542ace8": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/option/3@95d310a5346e4fba20a94b189952854a192dcf175092e1d3590a0022fe5fdf13": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/opening@3aa9ad85257d876ef80c3d1e8475bcf6b6c4f72dfdcaedef5be4e610eb70efbf": {
+      "firstSix": "משרד הבריאות האגף לגריאטריה נהלי בתי",
+      "locator": "PDF p. 4",
+      "sha256": "7eb0ef3264ae11f42f7cae4386b9e210cf1129ce7c4a3bf1b8ccbbc1a5801bca",
+      "source": "law/ng-0-2-1.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/opening@6ba0b23d4296f6ed86341e79f8ceef774d9666b0f7979bc50f3bcc13ace471e6": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/option/1@ac358ed6b65b1172fbbbaf98677b03ccf4dbb58b3ec32e146a7b4e5869d337b8": {
+      "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
+      "locator": "PDF p. 4",
+      "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/trap@8a601091fa5342f4aec6bedc738c5bfbf0f7c3fdcc7108f92a5b517f7a2f4365": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-9304694d5f66a0ee77caa3e5/option/2@3f6845683a0a433e0ae87769271219a089009ffb362718397cf96f1a34a66201": {
+      "firstSix": "J Jסמכויות J JJ ה סמכוי",
+      "locator": "PDF p. 2",
+      "sha256": "13783a86e92b0b4db6433b5ffd49e9637ff322651d6e7ee2149ddfb9005af226",
+      "source": "guidelines/MoH-MR-26-2010-Hebrew-transfer-status.pdf"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/option/1@75d9c7f3dffe38ba01e88ae7649728a2c200194512f2dafb3dbb0d90cf41989b": {
+      "firstSix": "בדיקת תפקוד על ידי גריאטר למי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/option/0@4394fdd19a9be69f261d9e4af3a262ed590027a2fa4752c7f53c8c0cb1db4b19": {
+      "firstSix": "שימו לב הרופא הגריאטר אינו רשאי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/option/2@172914cc24f50c9789ed057a930ee78929378aaecdd9c9a866f0a5d12eceb894": {
+      "firstSix": "שימו לב הרופא הגריאטר אינו רשאי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/opening@3a5e9c9a2d1e3ca9633d93dc9d9ab70806e3c02fe7d5b48dbda94afbf6c8a865": {
+      "firstSix": "שימו לב הרופא הגריאטר אינו רשאי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/opening@ae3d60eacc71479aec34751ee75afb2c130390b9e326a865ca69f7ba010f6209": {
+      "firstSix": "בדיקת תפקוד על ידי גריאטר למי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/trap@5cd380de2c065748caec9969a5d76218863cffe57552afd854da3bdc7770061f": {
+      "firstSix": "שימו לב הרופא הגריאטר אינו רשאי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d6f20224815ffbeabaad43010995fe1059a3bbecc59c35c1d3a30ba41869cd1f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74/option/3@e13b30e8792b3a4c778c2c09215e86840f73b6088cc6dc3123d0894c404a1eda": {
+      "firstSix": "את הבדיקה יכול לבצע רק רופא",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "362a018f99d2b4ca33f8a9d21dd688ce2690ee98a07ba52e5067cdabd1201852",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/option/0@0f0b2997868b9f5d83806a97bd58d8bdf91b11562ab8748adf990ebf36b06ef1": {
+      "firstSix": "Home-based primary care in which physicians",
+      "locator": "p. 238",
+      "sha256": "7dbb8acf6cfb33b695b941df51565a8715230412326e0b048d06b07170707618",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/option/3@6679d45622889426e61889bcace9c1354f5e64328a59b8bfac92c9729aecd103": {
+      "firstSix": "Limited to social interaction Private pay",
+      "locator": "p. 240",
+      "sha256": "1adc851674abe9ecd7b36a5b3d1d8c0ba711dd9d031549945f59296a36ebf037",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/option/2@5341a08ab03a42cb37f442f3c5e8a2eb06de6d5cdfd883ed219fd6a767f664fd": {
+      "firstSix": "Skilled home health care refers to",
+      "locator": "p. 238",
+      "sha256": "4c046c91097c401154dd6dc6e6432f3d0cd84bc13ce0b61054ae8144dc2fa7d8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/opening@a0532c2545c4ecc4100b6b92b435784fdfa97e0480aabe86ff48fbfadcd6adf2": {
+      "firstSix": "Includes medication administration and basic monitoring",
+      "locator": "p. 240",
+      "sha256": "2befe1d1880ac629590dc1172abd9d63600f2abf331e95cb98d38559467752ed",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/opening@888780074031b19a2fe50e3ef8c0a530ce794bf2fd6bcd4bd4495d90a4f61289": {
+      "firstSix": "Social Supervised congregate activities 1 7d/wk",
+      "locator": "p. 240",
+      "sha256": "e46b68baab14a84cbe85955df097f182ecf4ada2a38c34a6bfd8b0d50b0be3fd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/option/1@850e09c8f87b39c30af92fba8292659394edade1bbfc9c9e2b2a7bde8cdc0c4e": {
+      "firstSix": "Includes medication administration and basic monitoring",
+      "locator": "p. 240",
+      "sha256": "2befe1d1880ac629590dc1172abd9d63600f2abf331e95cb98d38559467752ed",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/option/1@0dab15c9fb748edf17153d4e35ac840e845ae16fca487f7d907559934fb8a39d": {
+      "firstSix": "Social Supervised congregate activities 1 7d/wk",
+      "locator": "p. 240",
+      "sha256": "e46b68baab14a84cbe85955df097f182ecf4ada2a38c34a6bfd8b0d50b0be3fd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-9fe77e49a385c46100001f2a/trap@2509dac2c1bf16fb67b8c1c2405de013ae8ff4d6399e65c799a4e624203edf6b": {
+      "firstSix": "Includes medication administration and basic monitoring",
+      "locator": "p. 240",
+      "sha256": "2befe1d1880ac629590dc1172abd9d63600f2abf331e95cb98d38559467752ed",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/opening@2b6ab872a77fc7f2c35023730109f91c4738cf809c4cbdafd035cdd867967fc2": {
+      "firstSix": "The registered nurse targets underlying issues",
+      "locator": "p. 203",
+      "sha256": "14dead9c29cf0f7d26d6727684d6b7a3ae7d36bf644b828ce10fea8fd2000b4b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/opening@3e497bd78054265c156e260b3c71535f264627555ab080ce08069e8b2d21a2e3": {
+      "firstSix": "The CAPABLE interdisciplinary team focuses on",
+      "locator": "p. 203",
+      "sha256": "812f4861742d72550577086cb0291be47778da4181784839f63074c2faec4db8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/3@0a1cf000767b49dd75d22e2e9a830b3e06f6400f4346114770941a7cd3a4fd3e": {
+      "firstSix": "The CAPABLE interdisciplinary team focuses on",
+      "locator": "p. 203",
+      "sha256": "812f4861742d72550577086cb0291be47778da4181784839f63074c2faec4db8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/3@48ab1708f52e2f5ee5f92152949813a05e0743b2b099d2feb1e982506ed8c388": {
+      "firstSix": "The CAPABLE interdisciplinary team focuses on",
+      "locator": "p. 203",
+      "sha256": "812f4861742d72550577086cb0291be47778da4181784839f63074c2faec4db8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/1@7fe7cfbf0c92dc312d033e4e6e6af4396fc3ecc801947ea8b628d199b83ad6a9": {
+      "firstSix": "Ensure support focuses on what people",
+      "locator": "section: 1.1.2",
+      "sha256": "22c50dab1482712d6fcbd69f204d6ef0711ee4d63d11011a9f6e2121240c9cd2",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/2@91b64c255bf21978d1c7367ed792ec7fdbf1843c0720a0ebb59e1849d51cce49": {
+      "firstSix": "The occupational therapist assesses patient's ADLs",
+      "locator": "p. 203",
+      "sha256": "1963f9d89990fde14d5ae58450dcaf1186cc3bcd36d72f80df07eb130d6c8afd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/2@46c58ad8b65a0854e5096f5fcda2f10dd634c168e2bfe5a84cf726f31d798766": {
+      "firstSix": "The occupational therapist assesses patient's ADLs",
+      "locator": "p. 203",
+      "sha256": "1963f9d89990fde14d5ae58450dcaf1186cc3bcd36d72f80df07eb130d6c8afd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/trap@b604797fa3a909aa1904414501718dbd7b35de138956e0c849e43a5e90d2dbd7": {
+      "firstSix": "The CAPABLE interdisciplinary team focuses on",
+      "locator": "p. 203",
+      "sha256": "812f4861742d72550577086cb0291be47778da4181784839f63074c2faec4db8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/0@3abe182e111843143d4de25e31520b991a4b95312f508c7d2f2a01eda8aa78d6": {
+      "firstSix": "The occupational therapist assesses patient's ADLs",
+      "locator": "p. 203",
+      "sha256": "1963f9d89990fde14d5ae58450dcaf1186cc3bcd36d72f80df07eb130d6c8afd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-39091ccb6e82bf72c540f1d0/option/0@5f4ef07c8a63f0d219cceb87dda524e3892e4227fac801383df4356f5c48cb72": {
+      "firstSix": "The registered nurse targets underlying issues",
+      "locator": "p. 203",
+      "sha256": "14dead9c29cf0f7d26d6727684d6b7a3ae7d36bf644b828ce10fea8fd2000b4b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/trap@31543a2c35e6c7223fbcb8350aabf05392b0389b3ebd260bf1dc97197ff231f3": {
+      "firstSix": "Home care visits shorter than half",
+      "locator": "section: 1.4.2",
+      "sha256": "c5693c82cd0934b5ad102e2662d8f9cfa35a82da0fdd6c9d9dffa1bbb4f8abf5",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/2@d8b3983ae1cb038ce3650cb2566dcafd7917616af4b69a1d2de07f657aadb9da": {
+      "firstSix": "Formal paid care includes paid home",
+      "locator": "p. 238",
+      "sha256": "ad509c14292a7ce703853ab47306781336343ce4aada446bc4cf0818c72ea86a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/2@fbe89ced9c966f2b91418e9bdab0f059c1377b572df6239a7626e5d602d0a30e": {
+      "firstSix": "Formal paid care includes paid home",
+      "locator": "p. 238",
+      "sha256": "ad509c14292a7ce703853ab47306781336343ce4aada446bc4cf0818c72ea86a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/opening@f1d63685167999c2268b4af460b97d826c86f623fae255e95aa1daea96bc0347": {
+      "firstSix": "Home care visits shorter than half",
+      "locator": "section: 1.4.2",
+      "sha256": "c5693c82cd0934b5ad102e2662d8f9cfa35a82da0fdd6c9d9dffa1bbb4f8abf5",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-29b376657542560d39ffc253/opening@27af306359459a5e04938756a403750e122b030ecd657c99d009bbb885802c35": {
+      "firstSix": "Greater state expenditures on LTSS are",
+      "locator": "p. 245",
+      "sha256": "d35120ff20627f9e4ef613f28b30331d4a9bb1a2564719f9c54208c8ee46199b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/0@9ce23c645d2626fb6a3af2eebba3266b36d6f579da3b8fe668465ae371766f65": {
+      "firstSix": "Ensure home care visits are long",
+      "locator": "section: 1.4.4",
+      "sha256": "fc37424c621144a06152ce5ec3e25eaf5cb22d4250d354b1daac8d2f8621c96d",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/0@2d7ea27e0dc815d0dfc9a8b14fa387701afeb660f97a0758c6724863669ad873": {
+      "firstSix": "This is because the need for",
+      "locator": "p. 245",
+      "sha256": "b1fc5dd66fd27b1643ef300b28c5c8f9a4487e2714a56a793ec7cbc4dc8e0102",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/3@c15c53733c6d8b9b7d5fb91454b2c978df1df6040f8a16851bec975471a08950": {
+      "firstSix": "Greater state expenditures on LTSS are",
+      "locator": "p. 245",
+      "sha256": "d35120ff20627f9e4ef613f28b30331d4a9bb1a2564719f9c54208c8ee46199b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/3@8242e2413256962ad0c78922d46bc66ce1530ed6dd70d7d5be15442a480631f1": {
+      "firstSix": "Ensure home care visits are long",
+      "locator": "section: 1.4.4",
+      "sha256": "fc37424c621144a06152ce5ec3e25eaf5cb22d4250d354b1daac8d2f8621c96d",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-29b376657542560d39ffc253/option/1@5f3dbd5e1b5b1164fe60840be3e2ada8bea0d1ebc7088630fcfbdaabcde2da14": {
+      "firstSix": "Home care visits shorter than half",
+      "locator": "section: 1.4.2",
+      "sha256": "c5693c82cd0934b5ad102e2662d8f9cfa35a82da0fdd6c9d9dffa1bbb4f8abf5",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/2@826e7bb4f667180600ebc0147da5d9a826e10a2e8e9de9d450b5baac9958aa85": {
+      "firstSix": "Other in-home services include home-delivered meals",
+      "locator": "p. 74",
+      "sha256": "6c7143be605576265cd40a52d0040354219743b255e20e699abd822b5e875686",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/trap@9564acd7e076e12f4001aefcfe76172ee7b1ffd3c9239742a24faea8ba4805f6": {
+      "firstSix": "Community supports for aging in place",
+      "locator": "p. 75",
+      "sha256": "69c176ae317bd2bc334c342319439ffcc17400b8e9fbe412c26957c7be2a1283",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/opening@3c73c0cf1836b652da7463fcebd4a22a2fbd366800c546e8e09a57623521215d": {
+      "firstSix": "Availability of appropriate transportation options to",
+      "locator": "p. 74",
+      "sha256": "d9d55318965836ad91dc0867a6647b4412040b328f53fa6e100116dde294c2eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/opening@4978685ad95332a20f02e8bf5d51dbc65138c806611b91d23ada26ae24b8b08d": {
+      "firstSix": "Availability of a wide range of",
+      "locator": "p. 74",
+      "sha256": "dd4e09b34f0a61039f2486fa0b6acf180cb53e876f4db94bb5ed5db599e68210",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/3@bc5bfb7625e300cede88a0527c286b478931fd2faa94d97f2a583bb842630913": {
+      "firstSix": "These range from independent living residences",
+      "locator": "p. 75",
+      "sha256": "fcb08419758e8aed8f22b43aa9b1158df80c0c2d2e216a481833bdce30cdfc35",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/0@31f058a83e3e2b218e009b09933879763f64f9d2bcf59cdbd43efb564e5582dc": {
+      "firstSix": "Availability of appropriate transportation options to",
+      "locator": "p. 74",
+      "sha256": "d9d55318965836ad91dc0867a6647b4412040b328f53fa6e100116dde294c2eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/0@34a9e4420732408e05e20ab365447432c1627ab91106be1b0295cda626fb1cc4": {
+      "firstSix": "Community supports for aging in place",
+      "locator": "p. 75",
+      "sha256": "69c176ae317bd2bc334c342319439ffcc17400b8e9fbe412c26957c7be2a1283",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/1@95d3a22b5ac1d97a7200aeeee7008fe41a3346dfcaf1953cc812b59d3084de63": {
+      "firstSix": "Availability of appropriate transportation options to",
+      "locator": "p. 74",
+      "sha256": "d9d55318965836ad91dc0867a6647b4412040b328f53fa6e100116dde294c2eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0f26d680a9e547202e974f06/option/1@510d9979a5fdf9400ed16bf597c6259ca3ae444a0c8d65ae303e067ee77a1f86": {
+      "firstSix": "Availability of appropriate transportation options to",
+      "locator": "p. 74",
+      "sha256": "d9d55318965836ad91dc0867a6647b4412040b328f53fa6e100116dde294c2eb",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/2@6f97b217f27a145042e1bd9f3186721903e5e3628bbb5ee62ba0127df88e9cb0": {
+      "firstSix": "If a person's depression has not",
+      "locator": "section: 1.9.1",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/2@ea62cd5f45337c4d6e9130b037c619f6538d0f5946be1783877e75d5802adb56": {
+      "firstSix": "If a person's depression has not",
+      "locator": "section: 1.9.1",
+      "sha256": "200c761a97187942c636992c3d610d8d024bd5c83a206bb37c35a0af57234675",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/3@619766c35c0ad851c5c5986179085ada4446712f348401b54f897fd4b44c4a7c": {
+      "firstSix": "Refer people with more severe depression",
+      "locator": "section: 1.16.8",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/3@b330f72504812261b3c9b56f88a17559ef1c60c92641a925e9de507b075afad2": {
+      "firstSix": "Specialist referral In complex cases such",
+      "locator": "p. 1014",
+      "sha256": "188785b4149b3d647fa2a30ba585d74561d1ac266225a7014ef73a2a44d61e5e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/opening@6eccddb97a7126dcde2f047aa28afb2c3e73f3aad182f5e436e24f35b7be9e12": {
+      "firstSix": "It involves coordination between the patient",
+      "locator": "p. 1014",
+      "sha256": "0aea7793522796bf6a17dadecdd49ef7b80326b89f075bb3d5151b7c53a7fe6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/opening@72bb42ed74d4337fb102c4a178505d6c949d0b0b5e3e69c3987c2f0437d0e7f6": {
+      "firstSix": "Refer people with more severe depression",
+      "locator": "section: 1.16.8",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/1@f3c49c00304764debbd4e67c80f9622b628a50565f151aedcb2b9892c2c0e4fe": {
+      "firstSix": "Refer people with more severe depression",
+      "locator": "section: 1.16.8",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/1@2f0c172bd5306b9bc82e4738c9f5b55da9f57eaa332da5e28ef1398ef3fe19cb": {
+      "firstSix": "The clinician can provide referrals for",
+      "locator": "p. 1014",
+      "sha256": "a76b64e3e34f353d5e324e5defa3c8b36baab831b3fc73e158510a17c4bb860a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/option/0@ea8a0ef946b524cf188e4146224a4900d09dd67bf4c620dde2f75ccf5d7a95f1": {
+      "firstSix": "Refer people with more severe depression",
+      "locator": "section: 1.16.8",
+      "sha256": "ac29a6f7dd5cc39cd29909b984c68153ed8a6eac635c73e2c17ba53dbcab1c05",
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html"
+    },
+    "question/mcq-297d8fa36e34babe9751635b/trap@85a06aea147824338bc2c3b5b2a429474896c9268be622e752be58a11b720458": {
+      "firstSix": "Specialist referral In complex cases such",
+      "locator": "p. 1014",
+      "sha256": "188785b4149b3d647fa2a30ba585d74561d1ac266225a7014ef73a2a44d61e5e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/3@4d9d7ed9f0e586f73b64e8b5782c77a292fb1b94e1c83f733f7dda75d0e997f7": {
+      "firstSix": "If providing alarm based telecare ensure",
+      "locator": "section: 1.4.19",
+      "sha256": "4ed2280b47b32ddab2e32f452e8cfad8ad3f13e7f8d97233cc93da69ca851328",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/opening@83713490f49b1a44e7ba03ae891b5164e51dbe4abd3b6b064b7dc3a422dbcdaf": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/opening@e95fb4a2c50723b81e6d9e8d0789a30c4baeeb8430dd568e48f167c8bef3f135": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/1@cae66558955a13cf8df902bdb3d9207ce12acc8b91d4e4d20b71847f3f37c1b5": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/1@0b8121a1d647b3feb70e17f02d14340449ffa7514766305324acff9755d4b07b": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/trap@d11247f6aac8231dc00e1f8a7744fb2e1c50d89318c590e05f4311f7b2422cef": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/0@64d11acf4df7115148054a2bbc5e6335fa5670c7d4c528ebd033bdd615d94898": {
+      "firstSix": "Social Supervised congregate activities 1 7d/wk",
+      "locator": "p. 240",
+      "sha256": "e46b68baab14a84cbe85955df097f182ecf4ada2a38c34a6bfd8b0d50b0be3fd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/2@72efb91d38c4ba0bc8213246335159168318668d94c509b274c672ccca38a074": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-2d5499648d773345a64f3f54/option/2@0a8f4cd6ce3dfa854cf74db7560c25bad61e0154b575086e50248a2ee87df1f5": {
+      "firstSix": "If the alarm is set to",
+      "locator": "section: 1.4.20",
+      "sha256": "03ce2abb3021e505f56e7fd85ace74c66aab99da323f4c7d5895649fbce71d14",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/trap@9ff441e349136bf23e7603df2bea91cf1e9afdfda01e36f4ed9837e1397e9836": {
+      "firstSix": "Write any medicines management requirements into",
+      "locator": "section: 1.3.16",
+      "sha256": "2aee7e4ed26ad9edd51ccbd498ae6bdf1182716bbedcf0fb14d868de9bfce695",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/0@5f2cd2454e0b274ec64865d7e2759a2f5c7923ba496d942b6d8efb9602c079aa": {
+      "firstSix": "Ensure integrated care and support is",
+      "locator": "section: 1.3.7",
+      "sha256": "1db909d7d754501c82102baa62975e3d2330b8dc874474cd4cfb55989582737d",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/0@0be00996500e9c955a2cc35200fab98a2f81585f38367ddffe84837f155f6ece": {
+      "firstSix": "Ensure integrated care and support is",
+      "locator": "section: 1.3.7",
+      "sha256": "1db909d7d754501c82102baa62975e3d2330b8dc874474cd4cfb55989582737d",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/3@469a3c9721673cff30a7e4e0a7012d0ab913bcd99cecfa817ddfc3b96fcedbcc": {
+      "firstSix": "The intervention includes a support team",
+      "locator": "p. 200",
+      "sha256": "c2d78e78471bef4ccd37caec008bcb3f7f55956fb75b5765b7b694840932828e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/3@0ee67b52dcdf31d42662e80b8e1f6f062050d67f2ba37ddb3c888b33ea902113": {
+      "firstSix": "The intervention includes a support team",
+      "locator": "p. 200",
+      "sha256": "c2d78e78471bef4ccd37caec008bcb3f7f55956fb75b5765b7b694840932828e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/2@d3ca02a7aed5ff663cee64b61c8931483e0e19127c1d815790976b8d3e5a4be2": {
+      "firstSix": "Write any medicines management requirements into",
+      "locator": "section: 1.3.16",
+      "sha256": "2aee7e4ed26ad9edd51ccbd498ae6bdf1182716bbedcf0fb14d868de9bfce695",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/2@2aa85266acef838a03ef2c8f8ea805a93c9b6f32d2ffac698168d65f21e44600": {
+      "firstSix": "Write any medicines management requirements into",
+      "locator": "section: 1.3.16",
+      "sha256": "2aee7e4ed26ad9edd51ccbd498ae6bdf1182716bbedcf0fb14d868de9bfce695",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/opening@f46bd34fe58b88f5d11a88301732c91a4d88840dbcaf3af1257398db089d7ab5": {
+      "firstSix": "Their findings and recommendations are reviewed",
+      "locator": "p. 201",
+      "sha256": "92a00339c5634e33cefc1cad81e3dc362c35f804133ebb897c7875b9e3007d2c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-da2f67091323f5850f403af4/opening@26379b71b656621cbea9806b61b4b9bdb89428ec5e4dfb7389712e03d140eb60": {
+      "firstSix": "Ensure integrated care and support is",
+      "locator": "section: 1.3.7",
+      "sha256": "1db909d7d754501c82102baa62975e3d2330b8dc874474cd4cfb55989582737d",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/1@3eeda0c70dfbc35ff93bcc54ce128764fcf417743397366e358c55982a2d156c": {
+      "firstSix": "Write any medicines management requirements into",
+      "locator": "section: 1.3.16",
+      "sha256": "2aee7e4ed26ad9edd51ccbd498ae6bdf1182716bbedcf0fb14d868de9bfce695",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-da2f67091323f5850f403af4/option/1@20e77f417ac556575855d2f11174f33a8a08ab9ec027d74269b1e9fd642aac22": {
+      "firstSix": "Write any medicines management requirements into",
+      "locator": "section: 1.3.16",
+      "sha256": "2aee7e4ed26ad9edd51ccbd498ae6bdf1182716bbedcf0fb14d868de9bfce695",
+      "source": "guidelines/NICE-NG21-older-adults-home-care-recommendations.html"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/opening@a07fb479e189ffc95aa4a52921a48ae66d9bd297df34569bd34280846e476efb": {
+      "firstSix": "Rehabilitation-at-home provides subacute rehabilitation at home",
+      "locator": "p. 238",
+      "sha256": "453d212f11e24428e7a8ae1201303df38165552a24519fcf263e71dadaec5e38",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/opening@1b77ebbf683e8468097eef8a0c8d9b93ff92f8db7cc76a5e0909de7def22b562": {
+      "firstSix": "Periodic follow-up by members of the",
+      "locator": "p. 202",
+      "sha256": "04e926fde21dcfe4f4df28e5fb93bda5bfd52ad55f739913d9977edecdf6fc14",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/trap@acb5330e6f49af7ddafbd55c109cf8aee678e659a33f98797a74a7864dde938e": {
+      "firstSix": "In rehabilitation at home the interdisciplinary",
+      "locator": "p. 242",
+      "sha256": "9dca9c38de7b3fef601f8e31827417ab64cef5ecf1fa38186041654a9eff2eb1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/1@536322d4dad5e09760ec0ba83e0d2902ef3e16ab90c935680d96e554a9709b10": {
+      "firstSix": "Other home-based approaches offer one-time visits",
+      "locator": "p. 238",
+      "sha256": "7bf4e342e6d69cbf663107818421ce23b4f11d63f760441ec4b105625393a5e7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/2@f0341a46aab17869ebd5781f1ce03807bac02a3739de7c67fe5ca5cfdcdc4d7d": {
+      "firstSix": "Rehabilitation-at-home provides subacute rehabilitation at home",
+      "locator": "p. 238",
+      "sha256": "453d212f11e24428e7a8ae1201303df38165552a24519fcf263e71dadaec5e38",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/0@0aabf71f444374502954d47eb90b32418004816fe0577df4de6df31632117d9d": {
+      "firstSix": "HaH provides hospital-level care in a",
+      "locator": "p. 243",
+      "sha256": "8b0a21ec34ef8e369ce45b714e05ea67330211216aeb8a82770370a7906001ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/0@a8e4d71a0821692784e67ee6a55da4fb66b496cfbaaf634b8062666fb96a4a05": {
+      "firstSix": "HaH provides hospital-level care in a",
+      "locator": "p. 243",
+      "sha256": "8b0a21ec34ef8e369ce45b714e05ea67330211216aeb8a82770370a7906001ac",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/3@4dc9c54d056b14bced2b0f0b0fb4aa9b61a84767d994b679c9b1e27e89bd1e34": {
+      "firstSix": "Home-based primary care in which physicians",
+      "locator": "p. 238",
+      "sha256": "7dbb8acf6cfb33b695b941df51565a8715230412326e0b048d06b07170707618",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885/option/3@5fdef756488aa9961ba4f9b88ba82de7a7db0c7dc1d64b0542c02eca5aacae76": {
+      "firstSix": "Periodic follow-up by members of the",
+      "locator": "p. 202",
+      "sha256": "04e926fde21dcfe4f4df28e5fb93bda5bfd52ad55f739913d9977edecdf6fc14",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/opening@1f3acab79ac77e96677c84ef5a5ab089947e091674972741c2fc41e258e8367e": {
+      "firstSix": "Though some individuals with more advanced",
+      "locator": "p. 259",
+      "sha256": "75a328bb431333b33f8b8d538fd7cccc0b9df7cb40120969e4f54dd36f4bb02a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/opening@7a9397db147ef1630381672e52695568fb7ab6b98195c1f0b2d4ae779922906c": {
+      "firstSix": "Ensure that people do not have",
+      "locator": "section: 1.5.11",
+      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/1@141d1308a6c7f9dea090ba92a52b33788b5faea16ace722d07597c6803f7014a": {
+      "firstSix": "Considerable changes in surroundings eg transitioning",
+      "locator": "p. 259",
+      "sha256": "1587985542f88ea1980080caa08b1866ca1825a2df7f9ba1e1ca2db5a7e022f1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/1@e6c3a34635fbe5774e0606bddac9521681025af4e1eeceeaf567b3595e1a325a": {
+      "firstSix": "Persons with dementia also have difficulty",
+      "locator": "p. 259",
+      "sha256": "3f014bc43d9343428dda8d92e11b1e197e01162539fbb1f44386ee5a99f5ee22",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/0@7818e4e3786d1f1ddcc5710a4d9084e4bd0887fdd0a936c3fe5b3c1fa75854cc": {
+      "firstSix": "Ensure that people do not have",
+      "locator": "section: 1.5.11",
+      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/0@862998e27a7de1347a1c961b5ab60d5cfa64d323e484fa5633657956591d5ff4": {
+      "firstSix": "Persons with dementia have expressed a",
+      "locator": "p. 259",
+      "sha256": "f4e3100917da586268b0fbde8befb1bb4221bf505f3edfe66704f3f57fbc6dfa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/trap@a273e0b5f8504576b11cc842d3d4ade5eaeb70f869b62f7069f8f53cbf1a06a6": {
+      "firstSix": "Though some individuals with more advanced",
+      "locator": "p. 259",
+      "sha256": "75a328bb431333b33f8b8d538fd7cccc0b9df7cb40120969e4f54dd36f4bb02a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/3@427ebba3fa645e6fb81b4069f25944a854a6988470cc5a8e380ee91c96f043dd": {
+      "firstSix": "Persons with dementia have expressed a",
+      "locator": "p. 259",
+      "sha256": "f4e3100917da586268b0fbde8befb1bb4221bf505f3edfe66704f3f57fbc6dfa",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/3@a4ab36892f55fe303c222ce36ad36707b7727bc901b7acd521c8707be52e6860": {
+      "firstSix": "Ensure that people do not have",
+      "locator": "section: 1.5.11",
+      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/2@084a921d2e98a19a7fd8eeb64684552c97509d42ecaa4ce4474b6b561ba6e36d": {
+      "firstSix": "Ensure that people do not have",
+      "locator": "section: 1.5.11",
+      "sha256": "e8a641f632f24546b6c2ad76058e9fd1e01c477dcafca89bb27a855059739480",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-aa6c57fcd2fef9ded318785f/option/2@e97aa34d751a9d534222d2ff4e628cca8ed1d1ba2e94cd17c7fc09610480ca95": {
+      "firstSix": "The success of a care transition",
+      "locator": "p. 259",
+      "sha256": "67630eb04319a37faf4e8f6c6853c5a420b10039f034b94806c8f68f739d1c6c",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/trap@4997c9d9f02679883767df4eb8ecd2b73c5a41e0d3c9b2386798279da8636e80": {
+      "firstSix": "Ensure that any essential specialist equipment",
+      "locator": "section: 1.5.18",
+      "sha256": "31519cc35f5b784e17c9281cc8daaa93f9f0b45c970bce2b7a167fad155055ef",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/opening@8d80e5e9fc392ed130ec88b3dd671a22fe2c9ad7c90c9a2c763bdd20da09ea27": {
+      "firstSix": "Ensure that any essential specialist equipment",
+      "locator": "section: 1.5.18",
+      "sha256": "31519cc35f5b784e17c9281cc8daaa93f9f0b45c970bce2b7a167fad155055ef",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/opening@aad132646bc0812826beb122cb3a242c9ceec1a9ab9bcad075b4b52e653e1261": {
+      "firstSix": "For example if a patient had",
+      "locator": "p. 798",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/3@a2aff19bf89dd39c54cfe1e30425123e79aec5f66bc1563fbf727b8e4b7cb7b4": {
+      "firstSix": "Ensure that any essential specialist equipment",
+      "locator": "section: 1.5.18",
+      "sha256": "31519cc35f5b784e17c9281cc8daaa93f9f0b45c970bce2b7a167fad155055ef",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/2@4bc6c87007330e80bdd37cd6d393ec211c58f280f9d05c075271f2946914b69a": {
+      "firstSix": "For example if a patient had",
+      "locator": "p. 798",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/1@23d99e49db2162c334233ba13fc055b0eda1742c156db6de33ae963eeadbd28b": {
+      "firstSix": "For example if a patient had",
+      "locator": "p. 798",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/1@1877f6f1d9a6e106e89b5b3fc05a77c3759fb147582229278fea9966c07725be": {
+      "firstSix": "Ensure that any essential specialist equipment",
+      "locator": "section: 1.5.18",
+      "sha256": "31519cc35f5b784e17c9281cc8daaa93f9f0b45c970bce2b7a167fad155055ef",
+      "source": "guidelines/NICE-NG27-2015-transition-inpatient-community-care-home-recommendations.html"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/0@188aec40ab4cdb2fa892c46cadc02d46eaf7c7f1b47b75a1d30351c44e2c0113": {
+      "firstSix": "For example if a patient had",
+      "locator": "p. 798",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0/option/0@39c055ba0d4e6685b357ae8485cbdf0dedec4e72bb8e81a51827ec833c2d0322": {
+      "firstSix": "For example if a patient had",
+      "locator": "p. 798",
+      "sha256": "14556f3d8ee03f0175425b38bd60c6ed7fc7d191550f5a037c705feac1771e6f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/trap@26b3afdbf0c69749bfcddcb7cdb9e432d31651100cf832fc5dc30b42617500ff": {
+      "firstSix": "Often a physician pharmacist or nurse",
+      "locator": "p. 257",
+      "sha256": "c57a4b59e9a02992d5bc438d4dfc3a0b53572a7e1ebf1e7eccbb2deeef8494ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/3@3cd3b4ee8617701b53c670bd57bfeba5e9b3ce3ef59f47ad8a7b33c7eaa01cae": {
+      "firstSix": "Often a physician pharmacist or nurse",
+      "locator": "p. 257",
+      "sha256": "c57a4b59e9a02992d5bc438d4dfc3a0b53572a7e1ebf1e7eccbb2deeef8494ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/3@04c2666110f1ae14494bcf612883bc00b5769341bbe0d8f573c01527f35bf98e": {
+      "firstSix": "Often a physician pharmacist or nurse",
+      "locator": "p. 257",
+      "sha256": "c57a4b59e9a02992d5bc438d4dfc3a0b53572a7e1ebf1e7eccbb2deeef8494ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/1@f2d112f289fe522423ae43837c7a5ec2ec07850efb74e9190d4547ff9f5d80c4": {
+      "firstSix": "The patient's medication histories are then",
+      "locator": "p. 257",
+      "sha256": "cc8df9dc380ce28e469f806c1d8d440828cca368724afc2aa70b443c5f10fe35",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/1@e579e81b520b60f3ae3e7c5320cd6c8c9422d9a8ca7b3e73da2e2623aa0f94e4": {
+      "firstSix": "The patient's medication histories are then",
+      "locator": "p. 257",
+      "sha256": "cc8df9dc380ce28e469f806c1d8d440828cca368724afc2aa70b443c5f10fe35",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/2@99d6dba5a14c376e1e510a28711941343bb8d0a8bf597c3963e4988dbcf73876": {
+      "firstSix": "Involve patients and their family members",
+      "locator": "section: 1.3.6",
+      "sha256": "4f7103d7f824d0e0b7c0231fbd321a810f42046f88d0187b0a398d815671d4b4",
+      "source": "guidelines/NICE-NG5-medicines-optimisation-recommendations.html"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/2@a50f3c264101f3baedba070498d9147abb79082afb719bf7ae3a4782af4b7e30": {
+      "firstSix": "Often a physician pharmacist or nurse",
+      "locator": "p. 257",
+      "sha256": "c57a4b59e9a02992d5bc438d4dfc3a0b53572a7e1ebf1e7eccbb2deeef8494ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/opening@da773a583dbcebd13d8c1f66fa9fa99c867cd6e56aaf93fca7ba063ca1a0ca09": {
+      "firstSix": "Often a physician pharmacist or nurse",
+      "locator": "p. 257",
+      "sha256": "c57a4b59e9a02992d5bc438d4dfc3a0b53572a7e1ebf1e7eccbb2deeef8494ef",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/opening@7cccf11ff7941f1c866b9da4f16ea078ef319a7c6a0cf0edcf08130968cea105": {
+      "firstSix": "In an acute setting accurately list",
+      "locator": "section: 1.3.1",
+      "sha256": "f8c731c429930a7826c5fba77ff2b45a07f1094f35438f07324b493206869c6d",
+      "source": "guidelines/NICE-NG5-medicines-optimisation-recommendations.html"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/0@62fe711e06a2ce06c7e010f588a29f7fe3dda105397e98fbbb490e6489f40f1f": {
+      "firstSix": "In an acute setting accurately list",
+      "locator": "section: 1.3.1",
+      "sha256": "f8c731c429930a7826c5fba77ff2b45a07f1094f35438f07324b493206869c6d",
+      "source": "guidelines/NICE-NG5-medicines-optimisation-recommendations.html"
+    },
+    "question/mcq-8614eb8a75afb81b95916577/option/0@7679c49cd89f8d407bc623fbef5349c0d6836b3f249902ca66798f41757cdbbc": {
+      "firstSix": "In an acute setting accurately list",
+      "locator": "section: 1.3.1",
+      "sha256": "f8c731c429930a7826c5fba77ff2b45a07f1094f35438f07324b493206869c6d",
+      "source": "guidelines/NICE-NG5-medicines-optimisation-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/0@7c791a6e6e3d55069b3fba1991beda1776f91931964ddc49b43725bb30e46a78": {
+      "firstSix": "2014 Box 2 CURB65 score for",
+      "locator": "section: 1.2.8",
+      "sha256": "35b637cb67df9d60ee4961f315e2a756a163c512b99c5ff9fc6522ea8df58247",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/3@2b6a8c573fada5776bc76296c7c615d908a52639aab62bf399d2a17542501b0e": {
+      "firstSix": "Consider inpatient care for adults with",
+      "locator": "section: 1.2.9",
+      "sha256": "74bdee14a20c7453e54424c50ce082ca5e1f0c9968d8f7adcbaa64d980f10488",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/3@e24e0569ffa376e8d5420e3f0ac72217c95d3959330fc5be7f07d5d778a13ac2": {
+      "firstSix": "Consider inpatient care for adults with",
+      "locator": "section: 1.2.9",
+      "sha256": "74bdee14a20c7453e54424c50ce082ca5e1f0c9968d8f7adcbaa64d980f10488",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/1@993f63206b1e81280199add23ceb174babf461d96ea73c654d606c057322502e": {
+      "firstSix": "Substitution HaH admits patients to their",
+      "locator": "p. 243",
+      "sha256": "66488355d3cdec50941d2fc8138ae0ffb99810559102a771f213e1b721429986",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/1@8ec65243cbcf86624da80ce8e7fc5f1d0217cd51398b0478a6ad6c6aa5435611": {
+      "firstSix": "Substitution HaH admits patients to their",
+      "locator": "p. 243",
+      "sha256": "66488355d3cdec50941d2fc8138ae0ffb99810559102a771f213e1b721429986",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/2@1889931ef99bab34e0c01344d4a6b11c24b9fb3578af539eda42f3739e0b7c47": {
+      "firstSix": "Consider inpatient care for adults with",
+      "locator": "section: 1.2.9",
+      "sha256": "74bdee14a20c7453e54424c50ce082ca5e1f0c9968d8f7adcbaa64d980f10488",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/option/2@605a4d4bce66e1806cc475c9f47092650ea87112185e0f7d714d7a999c706849": {
+      "firstSix": "Consider inpatient care for adults with",
+      "locator": "section: 1.2.9",
+      "sha256": "74bdee14a20c7453e54424c50ce082ca5e1f0c9968d8f7adcbaa64d980f10488",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/trap@690d4ae0cde4d2b9c18ea7c1c457cd954ae37ece8ab06d06cb93b08b667cde9a": {
+      "firstSix": "Consider inpatient care for adults with",
+      "locator": "section: 1.2.9",
+      "sha256": "74bdee14a20c7453e54424c50ce082ca5e1f0c9968d8f7adcbaa64d980f10488",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/opening@f611419cf0d067c378bd9a6d8e56abd533a0ca280df6181621507451b9d5198b": {
+      "firstSix": "2014 Box 2 CURB65 score for",
+      "locator": "section: 1.2.8",
+      "sha256": "35b637cb67df9d60ee4961f315e2a756a163c512b99c5ff9fc6522ea8df58247",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-00384be657f1e1694df1efb6/opening@dced68c183613028e2d34b54c8a173617ed77d513e69ba98778441f789eb49fb": {
+      "firstSix": "When considering referral to a virtual",
+      "locator": "section: 1.2.11",
+      "sha256": "3fa21fca3d3be20f0322fec4426cae436efe0d4105cd59030811cef2c61c89d1",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/trap@1211fcf285c90cb3bd3ae9f82e4e138512db9b639a65fc6a1610b0a335eceffa": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/2@dea3f3e1c07798a644e7af630c8b1b08f5fc46b22c388f9150127e2d3d371d73": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/2@212315f18cc283876555e9f6f8d88d367af52e3fab883088f1b508cefab49e15": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/opening@2b50d04c6ab93cecf821c0244fe1e089a9c727609eec1d6f4a8bfca27625b4dc": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/opening@6f8dbbde26176b3daa8c0468aeeaf2a4bbfb7497fd2665416de297d8cacef20f": {
+      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
+      "locator": "p. 231",
+      "sha256": "41b7f7e8fcd433f223a74ee5dc270d37ee24305b91cdd9d3d03f4f150886248a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/0@cfaf674c4b158b9bc1f969ebff12e8adeb7cd186cc2e10b20e67914f9b37abbf": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/0@1f73c1f385e12116b05e1750c8fd7ced0828d38193cf68c944e4c307d0ea9473": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/3@03f47d3b55a03c020104f715d42c6cdb87ba034beebe67c04048fc213ec79816": {
+      "firstSix": "Healthcare professionals should consider oral nutrition",
+      "locator": "section: 1.6.6",
+      "sha256": "6e78a8102b05081479d34789f36b3feab14be2031f3fdfbde92144150ffb279d",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/3@e475eeb164f6d9be286fccd08f965d41950258d2034b039e30d0801b20471f90": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/1@6dd44700ae60cbec108f04c78b5b23d5a886be507b2afe7d27abd64289e0d93f": {
+      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
+      "locator": "p. 231",
+      "sha256": "41b7f7e8fcd433f223a74ee5dc270d37ee24305b91cdd9d3d03f4f150886248a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c/option/1@974cff58e7ee2c2135e0ebe5b7bb92d2e256da392b4b991e875add685a657764": {
+      "firstSix": "Nutrition support should be considered in",
+      "locator": "section: 1.3.1",
+      "sha256": "50435bf32f01a44404b3a15bb062fcf68dd96c2764281f0035ca7a603aa39c12",
+      "source": "guidelines/NICE-CG32-nutrition-support-for-adults-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/opening@65cf2564eebe37a73877e8a93c5d0460f1d7f5066edeb7abdc51adc6a46b22dc": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/opening@c2f67709f04e15398f7f678ffc2059f2efbec61a045c6e67b0ae175fcc37b08d": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/2@318effc73ef9c5fb06b0f7e2d74675b759686ae5a78ba094214634199c39e7a3": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/3@d144df9ecc80a1696eae972e8b2719f91866ca055298986c9a0a087cbf9c0096": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/3@255ecae377884801b6a73c2a16cf42695000ca358c50da36a06b4d012505638a": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/trap@b3382769de1d7c39310dab61ea2617cdca1de9a2c921a6af05c11647a402ebfb": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/0@83a8ea1789983a5fa7a93d983d78f9991316d034e07f8003c27b9503cca48dff": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/0@6cfee98f9d4666802372dcdcdec3edcdb5181e23ce3ad40ad59368815a70157c": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/1@ea47384934c726e24bcf783bb45c416857099edfc7024948b7462264fe64126f": {
+      "firstSix": "Commissioners and providers of health or",
+      "locator": "section: 1.7.3",
+      "sha256": "6086c4b85dde635bb7467c78ea857c01360f0f6b2b4a6ce26234317966c62837",
+      "source": "guidelines/NICE-SC1-managing-medicines-in-care-homes-recommendations.html"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f/option/1@2b3fbbb22c3e05df315a24f01ad30a3417c569684e3208b897f5c9622166fc3e": {
+      "firstSix": "Within 72 h to 1 wk",
+      "locator": "p. 226",
+      "sha256": "814df0c436f1211c82595eae211459181b04f846d8dccd265ee04e6b96bd1a10",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/trap@51618d90929506f68222d3b89e82a2dcc4dce34a44ea7cf928e28e0d9144d8e5": {
+      "firstSix": "These data are essential to the",
+      "locator": "p. 228",
+      "sha256": "d52e94f0f3e930553f2811d25ffdd363e98ecb4834fc6b14f8fbcb339f6a62bf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/3@7824b5ed8b3f8e5efaebcc3e2a64b0eff7635459a731a39acc9b8f27cff118df": {
+      "firstSix": "The face sheet should be sent",
+      "locator": "p. 228",
+      "sha256": "28582c531c3a479d3c3103a973b9e1de106288f0c6be76ad8ca7051c5fa93f8f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/3@d860af2f5ac1cec68776077c999c6c2e80646787fb5d5638511bf06358d16cc6": {
+      "firstSix": "These data are essential to the",
+      "locator": "p. 228",
+      "sha256": "d52e94f0f3e930553f2811d25ffdd363e98ecb4834fc6b14f8fbcb339f6a62bf",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/0@ea99d0832e976dfd34021371ee708d11b62273f65f9b2af3dc11e0694e213f3d": {
+      "firstSix": "Additional standardized documentation should contain social",
+      "locator": "p. 228",
+      "sha256": "d42319ec6ffbb2e3195595f71c497be49068a45f49a5cf4368e1efc5b657668e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/0@1487828cb6435203b19131b5b077c41526c8df529c8c68841d769cffbf4f4e8c": {
+      "firstSix": "Additional standardized documentation should contain social",
+      "locator": "p. 228",
+      "sha256": "d42319ec6ffbb2e3195595f71c497be49068a45f49a5cf4368e1efc5b657668e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/2@f155a7c7fa10e8978adc311e899f5c17b14e8dfcc3b4f7a5a6901ab82b40ca94": {
+      "firstSix": "In addition to placing critical information",
+      "locator": "p. 228",
+      "sha256": "7d012e843598f83be2027f6113c0b2126f5b0927d94e3cff53b80e870e72ff2d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/1@c79eaffb0301775c128484b317050c736a40ba83482d12e7406706db1459bf32": {
+      "firstSix": "Failure to do so may result",
+      "locator": "p. 228",
+      "sha256": "a4f696cc69d6f6c73ace288c48e1ac3305ec5fadd53fb7eff5049e8c63861524",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/option/1@8ac426c7c2fd92729c3f56076e668c9e5c733b4d8b2cb4054d91e3cd1311152d": {
+      "firstSix": "The face sheet should be sent",
+      "locator": "p. 228",
+      "sha256": "28582c531c3a479d3c3103a973b9e1de106288f0c6be76ad8ca7051c5fa93f8f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/opening@175c2a5ba201222a4fb5d2b756e56449fdcb947e443cbbd8acd5ed223c8b52fb": {
+      "firstSix": "Additional standardized documentation should contain social",
+      "locator": "p. 228",
+      "sha256": "d42319ec6ffbb2e3195595f71c497be49068a45f49a5cf4368e1efc5b657668e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df/opening@5460166a541706fc0390385690168624c740de77f0b0efb6a342e185f7ff0f6c": {
+      "firstSix": "The face sheet should be sent",
+      "locator": "p. 228",
+      "sha256": "28582c531c3a479d3c3103a973b9e1de106288f0c6be76ad8ca7051c5fa93f8f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/2@6024e1d8604791614bc0dbe24fcc31ada8e2bce8ec5c4ebd3f454a441a6018fa": {
+      "firstSix": "For example some of the annual",
+      "locator": "p. 228",
+      "sha256": "8c27b3c867fd15126e1c7c7199a5db6e8628cf6d076b3a7daf8782b14bd7b9c3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/3@489ba2054bfa2bfca19657f049edca81433ac570c09e9e4d252a2c3ef7088b04": {
+      "firstSix": "Psychosocial Within 1 2 wk of",
+      "locator": "p. 227",
+      "sha256": "e0548c94a211f42a9a3d8f82df6e294277d12e973fe0f18aefd491e149cb3f78",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/3@2b1ac46e66ce1d19c28c5b0f0b2ccb1bc580adda37007b625ec2f2e4cafdb904": {
+      "firstSix": "Psychosocial Within 1 2 wk of",
+      "locator": "p. 227",
+      "sha256": "e0548c94a211f42a9a3d8f82df6e294277d12e973fe0f18aefd491e149cb3f78",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/opening@68eaaf04fdf1d2811b928b4c6330b4e5e8dc2360b696cbc184c75f88333f0484": {
+      "firstSix": "For example some of the annual",
+      "locator": "p. 228",
+      "sha256": "8c27b3c867fd15126e1c7c7199a5db6e8628cf6d076b3a7daf8782b14bd7b9c3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/opening@efb780ddda17abc750acb6febae26cbba5258053c17515afeab247857a849a92": {
+      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
+      "locator": "p. 231",
+      "sha256": "41b7f7e8fcd433f223a74ee5dc270d37ee24305b91cdd9d3d03f4f150886248a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/1@957112b716ea8060ad504ade7730e654885f5abf2c105f27ae128cf807d1f369": {
+      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
+      "locator": "p. 231",
+      "sha256": "41b7f7e8fcd433f223a74ee5dc270d37ee24305b91cdd9d3d03f4f150886248a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/1@d33d77fad6940de45d90e9828434d6b3c4c378d88070076fe7fdb52be113c649": {
+      "firstSix": "TABLE 16-6 SCREENING HEALTH MAINTENANCE AND",
+      "locator": "p. 231",
+      "sha256": "41b7f7e8fcd433f223a74ee5dc270d37ee24305b91cdd9d3d03f4f150886248a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/0@6d3472a0dc090ba62e2e977d2ed4b49f890e0042c9b2cdfd0895e20c8c65208b": {
+      "firstSix": "Thus the practices outlined in Table",
+      "locator": "p. 228",
+      "sha256": "a77ee87a8ed90792413ebee68e2b773b6df1914039ea56be8549ba59fef5a031",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/option/0@265c1f4497cc0a1c673eb955b6739f24b55d922f594c705aafdf10da6c8571ae": {
+      "firstSix": "Thus the practices outlined in Table",
+      "locator": "p. 228",
+      "sha256": "a77ee87a8ed90792413ebee68e2b773b6df1914039ea56be8549ba59fef5a031",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a/trap@8fac8d06b0623598c79019595c464b9cb573c855909b9afa7ef531fa94cc9d47": {
+      "firstSix": "Psychosocial Within 1 2 wk of",
+      "locator": "p. 227",
+      "sha256": "e0548c94a211f42a9a3d8f82df6e294277d12e973fe0f18aefd491e149cb3f78",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/opening@0d832edf032a88e60fabf12b44e9cb9f8c0ad0946eecf08c9b1a15a6fb428e0d": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/opening@85615295e20231532155b8250394316e03ae9e8d7ddc7d3280d8a7c384c2f615": {
+      "firstSix": "Consider referring adults with community-acquired pneumonia",
+      "locator": "section: 1.2.5",
+      "sha256": "c49b49da27199088a63fbcbc1e8938e185f88dc344af38d7a762aec1b8202561",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/trap@62049d647211f22385fd3931dd10fede0e2f9603a175efab2dd402716b071b4f": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/3@90b6f1c201801aeb494c8ca73f002e58197fd1a76436033857e20d1255668134": {
+      "firstSix": "Consider referring adults with community-acquired pneumonia",
+      "locator": "section: 1.2.5",
+      "sha256": "c49b49da27199088a63fbcbc1e8938e185f88dc344af38d7a762aec1b8202561",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/3@2905dfbe431acc55fb9e7f26f480da9c375304d72e5388068019f4d2e8616c28": {
+      "firstSix": "Consider referring adults with community-acquired pneumonia",
+      "locator": "section: 1.2.5",
+      "sha256": "c49b49da27199088a63fbcbc1e8938e185f88dc344af38d7a762aec1b8202561",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/2@4e9ef96d31effabd855af82a00a13edc40e5042b2b518f24af8ba8e88c2b5227": {
+      "firstSix": "Worsening condition and/or immediate notification criteria",
+      "locator": "p. 233",
+      "sha256": "3d605834bf2e9e804a454d9980ed1e11a865c9e91eab06596d144125d4ca41bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/2@71f1d4c87e21cd429a487faccdb4e593e4048aa2d89b6b63fe5bd82cfa36aef8": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/0@0151d0bd4467701760ba7a49d4cc8e4f9aeae30e55f1621249f64821ac25f907": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/0@fb34e35ef4016fe5c767f8a3fc782d62951e0648e9d2987bf22b130b6450bd33": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57/option/1@714394e458340c72c6da943f5dcf148f70fb808d992e6d5b60d3e9df77f69446": {
+      "firstSix": "Consider referring adults with community-acquired pneumonia",
+      "locator": "section: 1.2.5",
+      "sha256": "c49b49da27199088a63fbcbc1e8938e185f88dc344af38d7a762aec1b8202561",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/0@5e8b1821709ccd7a6c72cecacbfef86afe8af728049357c808154f2136313ae8": {
+      "firstSix": "Transfer to an acute care hospital",
+      "locator": "p. 230",
+      "sha256": "9f2cbb303032f0346dcc6d073cb8ed68c38c62823ebd8b555c880d3d833b49f8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/3@ec621eea70a7698237f78d444c13d8597dabe05a46b2d345c1e47bf101d072cb": {
+      "firstSix": "Respiratory rate 28/min or 10/min",
+      "locator": "p. 233",
+      "sha256": "180a4ef7748aa0aec180125a89ecd5b9392cfe27e46bffdd2cf3a8a31cfdf663",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/1@cba9b1a67e91f76da2108fee9cf3511bf559de977d4ae5d8b84852a55407d307": {
+      "firstSix": "Change in mental status Consider Contacting",
+      "locator": "p. 233",
+      "sha256": "b49c25372d3a3689b3911c7b33edcef4de8ddd52745e414ed67f9c4252e4693a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/1@c1e046bfe874009d90112469bd44e7608e38ec45703917411cffb9d71cf07f2b": {
+      "firstSix": "Oxygen saturation 90",
+      "locator": "p. 233",
+      "sha256": "99af31f8d0063f01bf63f20196cd02eb7c65dfc566622e070464c0cb65a86062",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/2@846def86d8747ee219ce1a7a325b543293446c0fcabb33115831e9cc07a6fd0d": {
+      "firstSix": "Oxygen saturation 90",
+      "locator": "p. 233",
+      "sha256": "99af31f8d0063f01bf63f20196cd02eb7c65dfc566622e070464c0cb65a86062",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/option/2@82e63e04b3053ca7e6c95b1603372d4f3ff172f2d3eeded251e5f63f8601e84a": {
+      "firstSix": "Refer adults to hospital if they",
+      "locator": "section: 1.2.4",
+      "sha256": "05b9f0fac8e1d82d19796d3045476e5f5194f0d07b5b00b1bd14d1ecf159243c",
+      "source": "guidelines/NICE-NG250-pneumonia-2025-recommendations.html"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/trap@e8aad7ac6ddc482d0797435d953ea52711f58dd98697a364a17f7c60cd8deb9c": {
+      "firstSix": "Because of the risks of acute",
+      "locator": "p. 230",
+      "sha256": "764fdbc891a529753b42178dde60399ca3502383d5988925a7598547e7d1d169",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/opening@22ae3331b635080f6aabcd07ab8dddc2d1e1744c7c5c0d287ab1d6bb5fbb3c53": {
+      "firstSix": "Respiratory rate 28/min or 10/min",
+      "locator": "p. 233",
+      "sha256": "180a4ef7748aa0aec180125a89ecd5b9392cfe27e46bffdd2cf3a8a31cfdf663",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-06d89f211c3e755b5cfbf2ae/opening@fab5eaa4c869bc775ab7d71a1127222aff72e2c1bdf5d26d0490c7ecb4be1d5d": {
+      "firstSix": "Oxygen saturation 90",
+      "locator": "p. 233",
+      "sha256": "99af31f8d0063f01bf63f20196cd02eb7c65dfc566622e070464c0cb65a86062",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/0@cd276ebb235ea828abd9f4c941a64f341a84d4a17134a5ca09d8d69c0f3952a5": {
+      "firstSix": "Because of the risks of acute",
+      "locator": "p. 230",
+      "sha256": "764fdbc891a529753b42178dde60399ca3502383d5988925a7598547e7d1d169",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/0@c56614b6ba23adc5c32ff8a0f100db274055c676b09d9f53954c1b6dbca9302c": {
+      "firstSix": "In addition to placing critical information",
+      "locator": "p. 228",
+      "sha256": "7d012e843598f83be2027f6113c0b2126f5b0927d94e3cff53b80e870e72ff2d",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/3@e86caeea0b16ffbf9802efe216b7c0090b586d63f7cebc393e1f473024713ba3": {
+      "firstSix": "Physicians nurse practitioners and physician assistants",
+      "locator": "p. 234",
+      "sha256": "2552998340d665d45a56d96a37d686cc80d0698b224f63e3575c920cde94becd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/3@13b2c41363a46960e5253f9ec5c408cf8e178337ad101fad5cec76f34bb05fbc": {
+      "firstSix": "NHs care for a high concentration",
+      "locator": "p. 234",
+      "sha256": "f8e585256ace28d550e9554e1dbe665c85f8ec99f8214c7c2562318cbace9aa2",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/2@a1cc2264f217e26b9cd1868f976d6d0201bd82185dfc0c7cf9b73f9bdc39e5b0": {
+      "firstSix": "More proactive discussions of advance directives",
+      "locator": "p. 235",
+      "sha256": "b9764d79efdbdaaecc6b53e21837be0b3b65c8bad9fbe754e28c93ec03ca6119",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/2@ff69a7e4173e8eaf7ae21e8bb50879eb17433b49668cc0d72818b3572cdaf44c": {
+      "firstSix": "More proactive discussions of advance directives",
+      "locator": "p. 235",
+      "sha256": "b9764d79efdbdaaecc6b53e21837be0b3b65c8bad9fbe754e28c93ec03ca6119",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/trap@8122bcfc14e2134c6139e12357035bb5ba662d039e3a78b230a50b547e506838": {
+      "firstSix": "More proactive discussions of advance directives",
+      "locator": "p. 235",
+      "sha256": "b9764d79efdbdaaecc6b53e21837be0b3b65c8bad9fbe754e28c93ec03ca6119",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/opening@bde5450864763c5a463b453cd645dee347d8d60557c169956c3239b44656d676": {
+      "firstSix": "hospital transfers including 1 proactive identification",
+      "locator": "p. 233",
+      "sha256": "02afc22605b74be9a12b1446869c765f1dc24ab57dd3d8381d551c0cfbc5f696",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/opening@1452159e5682d4cc31295ec1961bc01008ad0e767f13530813c6d0a0882faea7": {
+      "firstSix": "More proactive discussions of advance directives",
+      "locator": "p. 235",
+      "sha256": "b9764d79efdbdaaecc6b53e21837be0b3b65c8bad9fbe754e28c93ec03ca6119",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/1@409def7b6f3e8f34b20c92e8b225c475675b97258f67e595a24164cbdff1092f": {
+      "firstSix": "If for example the NH staff",
+      "locator": "p. 232",
+      "sha256": "7dcb8ca7294caa9958fcd0d38f93d1bcf739a9abe748cf38f55927c64f2028bc",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5d20767208837ba0b373d271/option/1@98146101dad8986a9a5e906bc4d0f158190156acdd55f466faa7934dd65106d8": {
+      "firstSix": "hospital transfers including 1 proactive identification",
+      "locator": "p. 233",
+      "sha256": "02afc22605b74be9a12b1446869c765f1dc24ab57dd3d8381d551c0cfbc5f696",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e287134451d352d667a7ec85/opening@9302e86da57a153b0b883e062744ccb2f2ad60ab5317dee296abe8b976e61158": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/opening@f326721018358301e72220d2e2bae4052e5b31cdaf6608dcc1f6bc5f731a34d6": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/0@54dee4d62b730c77df04590fec46af0bc74142bd7aab34bf1a6bc9695e82733d": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/1@0dede10f39f3b7b998cad06d2115c80c07607a3c64409021166c7b3e2b18de0b": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/2@509c901aafcd4b03e51e0c25c2ae1b29e15881c4e09f50c6e9c166b5b24b25a3": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/option/3@bc74e8ada88bac8e1ef72ee92d0dbcc756933286410f4eb48220ea2e45703e02": {
+      "firstSix": "אם אתה גר בביתך או בדיור",
+      "locator": "section: תנאי רביעי – מגורים",
+      "sha256": "d60389fb3fe966a0489603d106db481f3613652202102e502480e81da50a8c30",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-e287134451d352d667a7ec85/trap@103038a0b195fce7a7a61ed9951f0ab582f660ad5910f391f02adadb88d7b9fc": {
+      "firstSix": "אתה זקוק לעזרתו של אדם אחר",
+      "locator": "section: תנאי שלישי – אתה זקוק לעזרת הזולת במידה רבה",
+      "sha256": "01e4f4d4f6f9255b9d293332bf51dc12f1451919a092f831bd4297630a1d80aa",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/opening@1891cb3692036ea2f38d6c7a689102549d747c7efeb7b60201188b44007cebba": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/opening@f1b1dc1c744b94bf03e2db292b1244d243f80f50e33edc232f3d08ef3cbda14b": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/option/0@571d4aba6f260b608054fbfc8748139d5b64515f16be65870f124e0642035878": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/option/1@3ab00b21169f9b17675fe284780c65c5d5a521fb4dbe2828d0ef17cc74a58932": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/option/2@9bab2bcc1adf297a6a6a52d57858c9f96660f6a1b66a32eff84e6957a0d571a4": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/option/3@ac60c8591ec107ee74a25ce5fe764ad4563d9e1e8717700be01b19b4de7d96c5": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-ec401b1215b6a962eef99c47/trap@5ed3a87219b63b4fc93eed18d5671e1dc52b3dcb3ba83297dafab3d58025f8bf": {
+      "firstSix": "אם אתה מקבל גמלת סיעוד והתאשפזת",
+      "locator": "section: אשפוז בבית חולים",
+      "sha256": "c0bf2eef6d7ddb51b2b5271b255bc1f79f38ba6e7fa0d033522d142394616615",
+      "source": "guidelines/BTL-long-term-care-benefit-eligibility-zakaut-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/opening@23b735d1956a8a86b259c727e68171abaeb696d8c031095e2318c9a221757a51": {
+      "firstSix": "חשוב לדעת מי שמלאו לו 90",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "f7686b4efe1a185b4192c21d5f3932ae584f389a8fec63e66a8812b9e2088f3f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/opening@52209dddb5c07bc12debe00c744694e17698f54649c357959a5ad2f03e7feddb": {
+      "firstSix": "הזכאות מתבצעת אוטומטית ואין צורך להגיש",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "38f58455a9106a5e2a0b56687c754a59eaa4b815ae97d6c84bdbdea841a9707c",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/0@64741d131d60564d80aef1833b1d6120418b97572826c616beb5ad3c2bac439b": {
+      "firstSix": "הזכאות מתבצעת אוטומטית ואין צורך להגיש",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "38f58455a9106a5e2a0b56687c754a59eaa4b815ae97d6c84bdbdea841a9707c",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/1@f6dca4a4856b38592112ba7a524853fc708155a7e7ba2bc004dc7f6c37aaa6ae": {
+      "firstSix": "בדיקת תפקוד על ידי גריאטר למי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/2@2907c9118584b9b5f0e92c3ced94afce79d7393734bd2271ead5c309c331d7a8": {
+      "firstSix": "חשוב לדעת מי שמלאו לו 90",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "f7686b4efe1a185b4192c21d5f3932ae584f389a8fec63e66a8812b9e2088f3f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/option/3@31701609790fe5888d73ef5260808808d91be540be3b370ca460d3ee73f5c6b6": {
+      "firstSix": "חשוב לדעת מי שמלאו לו 90",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "f7686b4efe1a185b4192c21d5f3932ae584f389a8fec63e66a8812b9e2088f3f",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
+    },
+    "question/mcq-eff7bff7f17f477d47ce212f/trap@d5353c26efdd94d09289608f0e24d2cfe6e6a2a3c5ca054bb49ad34d2ffd4d9b": {
+      "firstSix": "בדיקת תפקוד על ידי גריאטר למי",
+      "locator": "section: בדיקת יכולת התפקוד תתאפשר במספר דרכים:",
+      "sha256": "d23e369c14499731163ea9e7ed0e465095acddab35322e788b79c84eccc4cc41",
+      "source": "guidelines/BTL-long-term-care-ADL-assessment-Hebrew.html"
     }
   },
   "corrections": {
@@ -109410,8 +110898,8 @@
       "change": "e59503b4a1666585ea836744fbef9348f15842834fd16f1ecd726dcb21e22832"
     },
     "question/mcq-06d89f211c3e755b5cfbf2ae": {
-      "change": "5b2547a8b931ceea353e3011e6eb64cfba9f60151493101238f9802773777d3b",
-      "issue": "explain-q1#47"
+      "issue": "cover-18/clinical-decision-mcq-06d89f211c3e755b5cfbf2ae",
+      "change": "95543de4dcd396c3485025396d13364c72a56ec8bbbd17519e9f1be9e7c0a5a5"
     },
     "question/mcq-0711696008f91800aabf06e8": {
       "change": "e47de24de48f3aac636c036faf046d534d813b17a1c099da82f75a4b1add4285",
@@ -109454,8 +110942,8 @@
       "change": "48c2e017c8b4a3c2518fe8485f0dc10405f2e98d17555c95d6aac35f364009e5"
     },
     "question/mcq-0f26d680a9e547202e974f06": {
-      "change": "d603dd86f77e539e9f6915a7f94de677a1bfbf3e5b98102dbf2b96aad336d214",
-      "issue": "explain-q1#21"
+      "issue": "cover-18/clinical-decision-mcq-0f26d680a9e547202e974f06",
+      "change": "e808c31c02d5e550cc4500af2eda8540bd488fb971852adaee56a8d972a1a921"
     },
     "question/mcq-10df7b76df38a9f088ca263b": {
       "change": "945879f52feaa611efe9358939cb01d459e0c418b0b28c1c5ece1cb11507c693",
@@ -109602,8 +111090,8 @@
       "issue": "explain-q2#82"
     },
     "question/mcq-39091ccb6e82bf72c540f1d0": {
-      "change": "8fee1225286fc4ec56072b25a6647c80e5dcb448380b95d2bd9f6d031c4dfb32",
-      "issue": "explain-q1#3"
+      "issue": "cover-18/clinical-decision-mcq-39091ccb6e82bf72c540f1d0",
+      "change": "b54754c7348ca8e90d78039228b36cc5b1dda5855229fae3284079692b996f05"
     },
     "question/mcq-3986d2ed32cc52ce59192192": {
       "change": "7e2991f9a5e67db05be982001901f254445ccb8bf3ba9dd3240369c59f1b5ca6",
@@ -109890,8 +111378,8 @@
       "change": "63c2b6c429a97386ddf19fd1ce21d72f65f9b5d9f2b7497b03f5b49d1b0d9410"
     },
     "question/mcq-9fe77e49a385c46100001f2a": {
-      "change": "17dad5586ba5262c3296c725ff4c1962e2f2ba5745c3d9ebc7d59392cf0fbb19",
-      "issue": "explain-q1#9"
+      "issue": "cover-18/clinical-decision-mcq-9fe77e49a385c46100001f2a",
+      "change": "9db4ca006557b7234b270f41786ce2bc6971ad837675a3c427772e6335e4c854"
     },
     "question/mcq-a56686e39215eda3af462696": {
       "change": "53da5e9f147d4bb280f66840c870dd379ddef7008173294ca8985e7c62c07d40",
@@ -110022,8 +111510,8 @@
       "issue": "explain-q2#27"
     },
     "question/mcq-da2f67091323f5850f403af4": {
-      "change": "2570b999ed31e0899c796be563186a5115bb5f5bf793f4d3192f82580a155f73",
-      "issue": "explain-q1#33"
+      "issue": "cover-18/clinical-decision-mcq-da2f67091323f5850f403af4",
+      "change": "62c2f9f76ff8e342aff83651c830397fc0d01a5ace695f877f67c641faea652b"
     },
     "question/mcq-db9b1331baf343ee2354792c": {
       "change": "0dbfe158b937d96300c5e1a9410df3e254f2a6ef90b64e6994a1c168301ba75f",
@@ -110986,8 +112474,8 @@
       "change": "1072e37d623b9a94b4b61edf3291c069e094f1b336bce20780ce08bb483bdf93"
     },
     "question/mcq-0e015d5218bea2dce9d6f10e": {
-      "change": "116e2ff4e30022cfa559322d9378aca61313521210ff9bb6892783f88fc45d55",
-      "issue": "explain-q6#1"
+      "issue": "cover-18/clinical-decision-mcq-0e015d5218bea2dce9d6f10e",
+      "change": "e0877c896e74838b542a2a5ac2a0220290867f793825e823c8dc2d5b501f57b5"
     },
     "question/mcq-0ee1b103f817cb1b72fd6e9e": {
       "change": "7050c741a173d505b348381c3466d9e0801184168f353172ca92d394e8d7e7cd",
@@ -111010,8 +112498,8 @@
       "issue": "explain-q6#37"
     },
     "question/mcq-13629dd86cb32118a04a6dad": {
-      "change": "ec9681b8f78bbb3780a2496cb358e47f9018608c7db830dd36767e22ebd0705f",
-      "issue": "explain-q6#38"
+      "issue": "cover-18/clinical-decision-mcq-13629dd86cb32118a04a6dad",
+      "change": "b441cec11b996bd592149173a7731c08706040773791599a37f3634e75e0132a"
     },
     "question/mcq-15662ea47a3077f0548b2025": {
       "change": "ea1a5a58ed0d1f7280d79c5c3740ce2409096dc3a5d80b7f143bed786b44fe0c",
@@ -111398,8 +112886,8 @@
       "issue": "explain-q6#65"
     },
     "question/mcq-7c91e769b4cc7ec153925566": {
-      "change": "4766ea9f3df5cde0c3464965f648a81b57cf0f8b96de34c9ba93a84a65f62ca9",
-      "issue": "explain-q6#12"
+      "issue": "cover-18/clinical-decision-mcq-7c91e769b4cc7ec153925566",
+      "change": "4177cf50e3daf79a61307669996a0e9ed80b27aa70d02dc3dbddfc8bebe1665b"
     },
     "question/mcq-7db32c744ae34f41f296515f": {
       "issue": "cover-16/clinical-decision-mcq-7db32c744ae34f41f296515f",
@@ -111454,8 +112942,8 @@
       "issue": "explain-q6#71"
     },
     "question/mcq-9304694d5f66a0ee77caa3e5": {
-      "change": "438f6e09c9ff94242290ca51ce02ba3ab8d0b66b7e8cd955d34e35aa8b09a172",
-      "issue": "explain-q6#72"
+      "issue": "cover-18/clinical-decision-mcq-9304694d5f66a0ee77caa3e5",
+      "change": "9c360855a0f72fce132e02497bde1cd636a8a076823332244fac60a434c9daa4"
     },
     "question/mcq-9362dd733db7c14016870170": {
       "change": "6438c9ca1b88dd75e100ed123c1b951fbef40cbdab2a64d141674c416a19f95e",
@@ -111506,8 +112994,8 @@
       "issue": "explain-q6#108"
     },
     "question/mcq-9dd01eb43b92c48747fd4409": {
-      "change": "cf52b23526872accf2a950d812da31ff6d548a3c6bc577ce2173d67b43597686",
-      "issue": "explain-q6#75"
+      "issue": "cover-18/clinical-decision-mcq-9dd01eb43b92c48747fd4409",
+      "change": "22cbd2a77b1391637e26b12faaeec78bc763769cc388e2de4102829f2e158272"
     },
     "question/mcq-a0d3ff23f69690ed51088758": {
       "change": "d9f97ddf854c213d266ac1b9bd3d1c03e670402198f4c7721847835bac810226",
@@ -111734,8 +113222,8 @@
       "change": "c7a37b41a966c522694dd7042085be000690ed5bed7e34ce06eb7866af466e89"
     },
     "question/mcq-e9f50d9717ad6d26c4585dcc": {
-      "change": "d9d245f5756f9339efb8cba393e11346f0dd2667cc0e4c9845de4ada2c4c42cc",
-      "issue": "explain-q6#92"
+      "issue": "cover-18/clinical-decision-mcq-e9f50d9717ad6d26c4585dcc",
+      "change": "43980917db60ce3389541e099be292ed16c745112c9999b79c7d1cd3dbb2d9d6"
     },
     "question/mcq-eab434c2b9b9875a4505ce21": {
       "change": "9dd10ddf00871d22aed83d2710f9664c0bb92378c41723be8a0b3edebfd79336",
@@ -117474,8 +118962,8 @@
       "issue": "depth-w13#54"
     },
     "question/mcq-aa6c57fcd2fef9ded318785f": {
-      "change": "9e64bb13237bc31ffbae695dc9ec99664461299ac67ae878f5bbeef23f190e3b",
-      "issue": "depth-w13#26"
+      "issue": "cover-18/clinical-decision-mcq-aa6c57fcd2fef9ded318785f",
+      "change": "6828131e8801ce64681447c9cd04002aa6d7878ed9281837e12dc8674c29d951"
     },
     "question/mcq-aa76722ef29e68d90a45b2aa": {
       "change": "4b5c1511fe3ba4da971ec61430f48fbe0f3b7fcfeab5e41c915a6b84b639d112",
@@ -119848,6 +121336,70 @@
     "question/mcq-8e359891e561228752d78922": {
       "issue": "cover-17/clinical-decision-mcq-8e359891e561228752d78922",
       "change": "b7c656e0d020819a5beddf7134f7ca46ef00ee0c09152e10e795b2cc4ab47322"
+    },
+    "question/mcq-5acee2d958c3195d8016f799": {
+      "issue": "cover-18/clinical-decision-mcq-5acee2d958c3195d8016f799",
+      "change": "cbc60ca8d5b1dedc55fd15d82dcfb786ca21b927a54afa882e088fadeb6ded7d"
+    },
+    "question/mcq-553fe001ba88c16bd58aa995": {
+      "issue": "cover-18/clinical-decision-mcq-553fe001ba88c16bd58aa995",
+      "change": "06447dbfea70edc2779422cf21e35799c928e41566d4041ca8e29e96748cdc85"
+    },
+    "question/mcq-ea8f5269c97d6b96aeee7a74": {
+      "issue": "cover-18/clinical-decision-mcq-ea8f5269c97d6b96aeee7a74",
+      "change": "e74f0008ddbe92e5727657d381964463c2cffc1a7eafdafeef018fa5f21bbbb5"
+    },
+    "question/mcq-29b376657542560d39ffc253": {
+      "issue": "cover-18/clinical-decision-mcq-29b376657542560d39ffc253",
+      "change": "6d3402bec93dbc0170041d21164f6852a641d4fbdacf1bd3db12e005f8d5fe4b"
+    },
+    "question/mcq-297d8fa36e34babe9751635b": {
+      "issue": "cover-18/clinical-decision-mcq-297d8fa36e34babe9751635b",
+      "change": "7572a9721c8c7b0f8a324ebee4a8e4f100dea3fa8239103882d1574c45fe0f11"
+    },
+    "question/mcq-2d5499648d773345a64f3f54": {
+      "issue": "cover-18/clinical-decision-mcq-2d5499648d773345a64f3f54",
+      "change": "35164cfb0f17440f70e5f56ba9ec175d8acb8c34115bc95a4f500f37721eac6e"
+    },
+    "question/mcq-0b812c0afd5b8fbafd89d885": {
+      "issue": "cover-18/clinical-decision-mcq-0b812c0afd5b8fbafd89d885",
+      "change": "6febb5658c80b7d1a8b21d08b0b9c3b8c8d157a8fb0ff97cafc259bd0c3a0f70"
+    },
+    "question/mcq-459fa7697d693f0f39f662e0": {
+      "issue": "cover-18/clinical-decision-mcq-459fa7697d693f0f39f662e0",
+      "change": "7b5cf70a25c0f97b1dd5dbd78df566e6dc75f29f77ad24fcda1a1bdc2b803c78"
+    },
+    "question/mcq-8614eb8a75afb81b95916577": {
+      "issue": "cover-18/clinical-decision-mcq-8614eb8a75afb81b95916577",
+      "change": "5b9d5b25cedbd6f2f5eb7e992238992b5f4c599b4ab0748c3624c07f42d41cf3"
+    },
+    "question/mcq-00384be657f1e1694df1efb6": {
+      "issue": "cover-18/clinical-decision-mcq-00384be657f1e1694df1efb6",
+      "change": "d5a5001530785c1adb0e03e5475265d5cd6090063c70f38955d40535f5858d0c"
+    },
+    "question/mcq-72d7ac9c79201deba0f69c4c": {
+      "issue": "cover-18/clinical-decision-mcq-72d7ac9c79201deba0f69c4c",
+      "change": "7b2f3f6be3581e83e66092951bb84450b2a85bd3b1a57f470c4ddd0865969f87"
+    },
+    "question/mcq-5f0ecdca4ba8002fa385f52f": {
+      "issue": "cover-18/clinical-decision-mcq-5f0ecdca4ba8002fa385f52f",
+      "change": "7c40acbec033ed6b98f4247330626f10c7e639a3588a1a66f16102bc722b34ca"
+    },
+    "question/mcq-8fc24ed906ff2d28f5ca68df": {
+      "issue": "cover-18/clinical-decision-mcq-8fc24ed906ff2d28f5ca68df",
+      "change": "f32ea4df5f18ef0417e7e61526d594417e183dfa8dd0970ee87fed7bf73f2b41"
+    },
+    "question/mcq-7eb0b7c7e909bca73f1bcf0a": {
+      "issue": "cover-18/clinical-decision-mcq-7eb0b7c7e909bca73f1bcf0a",
+      "change": "3eb67154784f8d92658be48173fa90dd8b4cefbe6a0d9f34f01e6beb49ac98e6"
+    },
+    "question/mcq-464ad7ab0c11c64e93671e57": {
+      "issue": "cover-18/clinical-decision-mcq-464ad7ab0c11c64e93671e57",
+      "change": "f3c2b8aa2df063ba3a295f74814d42fe3e9ffefd47a153bcde708955874f2b91"
+    },
+    "question/mcq-5d20767208837ba0b373d271": {
+      "issue": "cover-18/clinical-decision-mcq-5d20767208837ba0b373d271",
+      "change": "65a1be288d4460c7b70ec3249ae30590b50b4f5ac79b00f2aed8a5d547f2c97f"
     }
   }
 }
